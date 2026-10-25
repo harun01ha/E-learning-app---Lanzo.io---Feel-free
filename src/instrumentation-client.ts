@@ -8,9 +8,9 @@ import { sentryOptions } from "@/lib/monitoring/sentry-options";
 
 Sentry.init(sentryOptions(publicEnv.NEXT_PUBLIC_SENTRY_DSN));
 
-if (publicEnv.NEXT_PUBLIC_POSTHOG_KEY) {
+if (publicEnv.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN) {
   try {
-    posthog.init(publicEnv.NEXT_PUBLIC_POSTHOG_KEY, {
+    posthog.init(publicEnv.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN, {
       api_host: publicEnv.NEXT_PUBLIC_POSTHOG_HOST,
       defaults: "2026-08-30",
       // Page views on every client-side navigation.

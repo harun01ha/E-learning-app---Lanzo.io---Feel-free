@@ -17,7 +17,7 @@ export async function GET() {
       errorReports: Boolean(
         process.env.SENTRY_DSN ?? publicEnv.NEXT_PUBLIC_SENTRY_DSN,
       ),
-      analytics: Boolean(publicEnv.NEXT_PUBLIC_POSTHOG_KEY),
+      analytics: Boolean(publicEnv.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN),
     },
     {
       status: database === "error" ? 503 : 200,
