@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { withSentryConfig } from "@sentry/nextjs/config";
 
 // Security headers applied to every route. A full Content-Security-Policy is
 // added later (M3), once auth, analytics and payment hosts are known.
@@ -33,4 +34,12 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+// Sentry uploads source maps at build time so error reports point at real
+// lines of code. Without SENTRY_AUTH_TOKEN (local builds, CI) it skips that.
+export default withSentryConfig(nextConfig, {
+  org: process.env.SENTRY_ORG,
+  project: process.env.SENTRY_PROJECT,
+  authToken: process.env.SENTRY_AUTH_TOKEN,
+  silent: !process.env.CI,
+  widenClientFileUpload: true,
+});
