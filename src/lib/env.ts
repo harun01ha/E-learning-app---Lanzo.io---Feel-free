@@ -11,6 +11,10 @@ import { z } from "zod";
  */
 const publicSchema = z.object({
   NEXT_PUBLIC_SITE_URL: z.url().default("http://localhost:3000"),
+  // Set by the Supabase <> Vercel integration. Optional until features use them.
+  NEXT_PUBLIC_SUPABASE_URL: z.url().optional(),
+  NEXT_PUBLIC_SUPABASE_ANON_KEY: z.string().min(1).optional(),
+  NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: z.string().min(1).optional(),
 });
 
 const serverSchema = z.object({
@@ -25,6 +29,11 @@ export type ServerEnv = z.infer<typeof serverSchema>;
 export function parsePublicEnv(source: Record<string, string | undefined>) {
   return publicSchema.parse({
     NEXT_PUBLIC_SITE_URL: source.NEXT_PUBLIC_SITE_URL || undefined,
+    NEXT_PUBLIC_SUPABASE_URL: source.NEXT_PUBLIC_SUPABASE_URL || undefined,
+    NEXT_PUBLIC_SUPABASE_ANON_KEY:
+      source.NEXT_PUBLIC_SUPABASE_ANON_KEY || undefined,
+    NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY:
+      source.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || undefined,
   });
 }
 
@@ -32,6 +41,11 @@ export function parseServerEnv(source: Record<string, string | undefined>) {
   return serverSchema.parse({ NODE_ENV: source.NODE_ENV || undefined });
 }
 
+// NEXT_PUBLIC_ variables must be read one by one so Next.js can inline them.
 export const publicEnv: PublicEnv = parsePublicEnv({
   NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL,
+  NEXT_PUBLIC_SUPABASE_URL: process.env.NEXT_PUBLIC_SUPABASE_URL,
+  NEXT_PUBLIC_SUPABASE_ANON_KEY: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY,
+  NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY:
+    process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY,
 });
