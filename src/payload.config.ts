@@ -6,6 +6,15 @@ import { lexicalEditor } from "@payloadcms/richtext-lexical";
 import { buildConfig } from "payload";
 import sharp from "sharp";
 
+import { BusinessModels } from "@/cms/collections/business-models";
+import { Categories } from "@/cms/collections/categories";
+import { Lessons } from "@/cms/collections/lessons";
+import { Media } from "@/cms/collections/media";
+import { Modules } from "@/cms/collections/modules";
+import { Phases } from "@/cms/collections/phases";
+import { Resources } from "@/cms/collections/resources";
+import { Roadmaps } from "@/cms/collections/roadmaps";
+import { Tools } from "@/cms/collections/tools";
 import { Users } from "@/cms/collections/users";
 import { resolveDbConnection } from "@/lib/db/connection";
 
@@ -22,7 +31,30 @@ export default buildConfig({
     // No Gravatar: it would send a hash of the admin email to a third party.
     avatar: "default",
   },
-  collections: [Users],
+  collections: [
+    Categories,
+    BusinessModels,
+    Roadmaps,
+    Phases,
+    Modules,
+    Lessons,
+    Resources,
+    Tools,
+    Media,
+    Users,
+  ],
+  // English first; the other languages are ready for later translations.
+  // An untranslated field shows the English text.
+  localization: {
+    locales: [
+      { code: "en", label: "English" },
+      { code: "es", label: "Español" },
+      { code: "zh", label: "中文" },
+      { code: "ru", label: "Русский" },
+    ],
+    defaultLocale: "en",
+    fallback: true,
+  },
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET ?? "",
   typescript: { outputFile: path.resolve(dirname, "payload-types.ts") },

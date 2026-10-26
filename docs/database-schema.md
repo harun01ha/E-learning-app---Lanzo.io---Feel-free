@@ -1,18 +1,31 @@
-# Database schema (planned)
+# Database schema
 
-Not created yet; this is the target for M1 to M6. Full detail is in section 8
-of the discovery proposal.
+Content tables exist (M1). Learner and billing tables are the target for M3 to M6;
+full detail is in section 8 of the discovery proposal.
 
-## Content (written in the CMS, readable when published)
+## Content (Payload CMS, built in M1)
 
-tracks, business_models, model_tags, roadmaps, phases, roadmap_phases
-(reusable phases), modules, lessons (blocks stored as ordered JSON), tasks,
-milestones, resources, lesson_resources, tools, lesson_tools, media,
-quiz_questions, quiz_options.
+Collections in `src/cms/collections`, tables in the `payload` schema.
 
-Every content table has `status` (draft, in_review, published, archived),
-`slug`, `position`, `created_at`, `updated_at`. Text fields are stored per
-language.
+| Admin name | Collection        | Holds                                                                                                                                                                          |
+| ---------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Tracks     | `categories`      | name, description, slug, position                                                                                                                                              |
+| Routes     | `business-models` | track, summary, budget range (USD), weekly hours, difficulty, risk, camera/inventory/client flags, time to first result, risks, quiz tags                                      |
+| Roadmaps   | `roadmaps`        | route, version, estimated hours, ordered phases                                                                                                                                |
+| Phases     | `phases`          | outcome, milestone (title, description, icon), ordered modules, access (free/premium). Reusable across roadmaps                                                                |
+| Modules    | `modules`         | outcome, ordered lessons                                                                                                                                                       |
+| Lessons    | `lessons`         | summary, "what you will achieve", "why this matters", body blocks, minutes, difficulty, cost, next-lesson override, sources, facts to verify, last verified, review by, access |
+| Resources  | `resources`       | external videos, guides and articles: kind, language, publisher, author, dates, link status, licence note, embed allowed                                                       |
+| Tools      | `tools`           | name, URL, cost, free plan, affiliate, last checked                                                                                                                            |
+| Media      | `media`           | uploads with alt text, rights, source, credit                                                                                                                                  |
+
+Lesson body blocks (`src/cms/blocks`): instruction step, image, callout (tip, warning, common mistake), resource, tool, checklist, assignment, text.
+
+- Order lives in the parent: a roadmap lists its phases, a phase its modules, a module its lessons. That is how one phase is shared by many roadmaps.
+- Drafts and versions on routes, roadmaps, phases, modules and lessons (20 versions kept).
+- Text fields are stored per language (en, es, zh, ru); an untranslated field falls back to English.
+- Tickable tasks are the checklist items and assignments inside lessons. Learner progress (M4) will point at lesson + block id + item id, so there is no separate tasks table.
+- Content is readable through the REST API by logged-in admins only. The site reads it on the server through Payload's local API.
 
 ## Learner data (private per user, Row Level Security)
 

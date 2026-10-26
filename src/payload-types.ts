@@ -13,53 +13,53 @@
  * via the `definition` "supportedTimezones".
  */
 export type SupportedTimezones =
-  | "Pacific/Midway"
-  | "Pacific/Niue"
-  | "Pacific/Honolulu"
-  | "Pacific/Rarotonga"
-  | "America/Anchorage"
-  | "Pacific/Gambier"
-  | "America/Los_Angeles"
-  | "America/Tijuana"
-  | "America/Denver"
-  | "America/Phoenix"
-  | "America/Chicago"
-  | "America/Guatemala"
-  | "America/New_York"
-  | "America/Bogota"
-  | "America/Caracas"
-  | "America/Santiago"
-  | "America/Buenos_Aires"
-  | "America/Sao_Paulo"
-  | "Atlantic/South_Georgia"
-  | "Atlantic/Azores"
-  | "Atlantic/Cape_Verde"
-  | "Europe/London"
-  | "Europe/Berlin"
-  | "Africa/Lagos"
-  | "Europe/Athens"
-  | "Africa/Cairo"
-  | "Europe/Moscow"
-  | "Asia/Riyadh"
-  | "Asia/Dubai"
-  | "Asia/Baku"
-  | "Asia/Karachi"
-  | "Asia/Tashkent"
-  | "Asia/Calcutta"
-  | "Asia/Dhaka"
-  | "Asia/Almaty"
-  | "Asia/Jakarta"
-  | "Asia/Bangkok"
-  | "Asia/Shanghai"
-  | "Asia/Singapore"
-  | "Asia/Tokyo"
-  | "Asia/Seoul"
-  | "Australia/Brisbane"
-  | "Australia/Sydney"
-  | "Pacific/Guam"
-  | "Pacific/Noumea"
-  | "Pacific/Auckland"
-  | "Pacific/Fiji";
+  | 'Pacific/Midway'
+  | 'Pacific/Niue'
+  | 'Pacific/Honolulu'
+  | 'Pacific/Rarotonga'
+  | 'America/Anchorage'
+  | 'Pacific/Gambier'
+  | 'America/Los_Angeles'
+  | 'America/Tijuana'
+  | 'America/Denver'
+  | 'America/Phoenix'
+  | 'America/Chicago'
+  | 'America/Guatemala'
+  | 'America/New_York'
+  | 'America/Bogota'
+  | 'America/Caracas'
+  | 'America/Santiago'
+  | 'America/Buenos_Aires'
+  | 'America/Sao_Paulo'
+  | 'Atlantic/South_Georgia'
+  | 'Atlantic/Azores'
+  | 'Atlantic/Cape_Verde'
+  | 'Europe/London'
+  | 'Europe/Berlin'
+  | 'Africa/Lagos'
+  | 'Europe/Athens'
+  | 'Africa/Cairo'
+  | 'Europe/Moscow'
+  | 'Asia/Riyadh'
+  | 'Asia/Dubai'
+  | 'Asia/Baku'
+  | 'Asia/Karachi'
+  | 'Asia/Tashkent'
+  | 'Asia/Calcutta'
+  | 'Asia/Dhaka'
+  | 'Asia/Almaty'
+  | 'Asia/Jakarta'
+  | 'Asia/Bangkok'
+  | 'Asia/Shanghai'
+  | 'Asia/Singapore'
+  | 'Asia/Tokyo'
+  | 'Asia/Seoul'
+  | 'Australia/Brisbane'
+  | 'Australia/Sydney'
+  | 'Pacific/Guam'
+  | 'Pacific/Noumea'
+  | 'Pacific/Auckland'
+  | 'Pacific/Fiji';
 
 export interface Config {
   auth: {
@@ -67,30 +67,46 @@ export interface Config {
   };
   blocks: {};
   collections: {
+    categories: Category;
+    'business-models': BusinessModel;
+    roadmaps: Roadmap;
+    phases: Phase;
+    modules: Module;
+    lessons: Lesson;
+    resources: Resource;
+    tools: Tool;
+    media: Media;
     users: User;
-    "payload-kv": PayloadKv;
-    "payload-locked-documents": PayloadLockedDocument;
-    "payload-preferences": PayloadPreference;
-    "payload-migrations": PayloadMigration;
+    'payload-kv': PayloadKv;
+    'payload-locked-documents': PayloadLockedDocument;
+    'payload-preferences': PayloadPreference;
+    'payload-migrations': PayloadMigration;
   };
   collectionsJoins: {};
   collectionsSelect: {
+    categories: CategoriesSelect<false> | CategoriesSelect<true>;
+    'business-models': BusinessModelsSelect<false> | BusinessModelsSelect<true>;
+    roadmaps: RoadmapsSelect<false> | RoadmapsSelect<true>;
+    phases: PhasesSelect<false> | PhasesSelect<true>;
+    modules: ModulesSelect<false> | ModulesSelect<true>;
+    lessons: LessonsSelect<false> | LessonsSelect<true>;
+    resources: ResourcesSelect<false> | ResourcesSelect<true>;
+    tools: ToolsSelect<false> | ToolsSelect<true>;
+    media: MediaSelect<false> | MediaSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    "payload-kv": PayloadKvSelect<false> | PayloadKvSelect<true>;
-    "payload-locked-documents":
-      PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
-    "payload-preferences":
-      PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
-    "payload-migrations":
-      PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
+    'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
+    'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
+    'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
+    'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
   };
   db: {
     defaultIDType: number;
   };
-  fallbackLocale: null;
+  fallbackLocale:
+    ('false' | 'none' | 'null') | false | null | ('en' | 'es' | 'zh' | 'ru') | ('en' | 'es' | 'zh' | 'ru')[];
   globals: {};
   globalsSelect: {};
-  locale: null;
+  locale: 'en' | 'es' | 'zh' | 'ru';
   widgets: {
     collections: CollectionsWidget;
   };
@@ -120,6 +136,411 @@ export interface UserAuthOperations {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "categories".
+ */
+export interface Category {
+  id: number;
+  name: string;
+  description?: string | null;
+  /**
+   * Used in the web address. Filled in from the title if empty.
+   */
+  slug: string;
+  /**
+   * Lower numbers show first.
+   */
+  position?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "business-models".
+ */
+export interface BusinessModel {
+  id: number;
+  name: string;
+  category: number | Category;
+  summary?: string | null;
+  budgetMinUsd?: number | null;
+  budgetMaxUsd?: number | null;
+  hoursMin?: number | null;
+  hoursMax?: number | null;
+  difficulty?: ('easy' | 'medium' | 'hard') | null;
+  riskLevel?: ('low' | 'medium' | 'high') | null;
+  needsCamera?: boolean | null;
+  needsInventory?: boolean | null;
+  clientFacing?: boolean | null;
+  /**
+   * For example "4 to 8 weeks".
+   */
+  timeToFirstResult?: string | null;
+  risks?: string | null;
+  /**
+   * Interests and skills the quiz matches against.
+   */
+  tags?:
+    | {
+        kind: 'interest' | 'skill';
+        tag: string;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Used in the web address. Filled in from the title if empty.
+   */
+  slug: string;
+  /**
+   * Lower numbers show first.
+   */
+  position?: number | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "roadmaps".
+ */
+export interface Roadmap {
+  id: number;
+  title: string;
+  businessModel: number | BusinessModel;
+  version?: number | null;
+  estTotalHours?: number | null;
+  /**
+   * In order. Drag to reorder.
+   */
+  phases?: (number | Phase)[] | null;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "phases".
+ */
+export interface Phase {
+  id: number;
+  title: string;
+  outcome?: string | null;
+  milestone: {
+    title: string;
+    description?: string | null;
+    /**
+     * Icon name.
+     */
+    badgeIcon?: string | null;
+  };
+  /**
+   * In order. Drag to reorder.
+   */
+  modules?: (number | Module)[] | null;
+  accessTier: 'free' | 'premium';
+  /**
+   * Used in the web address. Filled in from the title if empty.
+   */
+  slug: string;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "modules".
+ */
+export interface Module {
+  id: number;
+  title: string;
+  outcome?: string | null;
+  /**
+   * In order. Drag to reorder.
+   */
+  lessons?: (number | Lesson)[] | null;
+  /**
+   * Used in the web address. Filled in from the title if empty.
+   */
+  slug: string;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "lessons".
+ */
+export interface Lesson {
+  id: number;
+  title: string;
+  summary?: string | null;
+  outcome?: string | null;
+  whyItMatters?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  blocks?:
+    | (
+        | {
+            title: string;
+            body: {
+              root: {
+                type: string;
+                children: {
+                  type: any;
+                  version: number;
+                  [k: string]: unknown;
+                }[];
+                direction: ('ltr' | 'rtl') | null;
+                format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+                indent: number;
+                version: number;
+              };
+              [k: string]: unknown;
+            };
+            image?: (number | null) | Media;
+            link?: {
+              label?: string | null;
+              url?: string | null;
+            };
+            /**
+             * Tick if this step still needs a screenshot.
+             */
+            needsScreenshot?: boolean | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'instructionStep';
+          }
+        | {
+            image: number | Media;
+            caption?: string | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'image';
+          }
+        | {
+            kind: 'tip' | 'warning' | 'mistake';
+            body: {
+              root: {
+                type: string;
+                children: {
+                  type: any;
+                  version: number;
+                  [k: string]: unknown;
+                }[];
+                direction: ('ltr' | 'rtl') | null;
+                format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+                indent: number;
+                version: number;
+              };
+              [k: string]: unknown;
+            };
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'callout';
+          }
+        | {
+            resource: number | Resource;
+            why: string;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'resource';
+          }
+        | {
+            tool: number | Tool;
+            note?: string | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'tool';
+          }
+        | {
+            title?: string | null;
+            /**
+             * Each item becomes a box the learner can tick.
+             */
+            items: {
+              text: string;
+              required?: boolean | null;
+              id?: string | null;
+            }[];
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'checklist';
+          }
+        | {
+            title: string;
+            instructions: {
+              root: {
+                type: string;
+                children: {
+                  type: any;
+                  version: number;
+                  [k: string]: unknown;
+                }[];
+                direction: ('ltr' | 'rtl') | null;
+                format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+                indent: number;
+                version: number;
+              };
+              [k: string]: unknown;
+            };
+            proofType: 'none' | 'note' | 'link';
+            required?: boolean | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'assignment';
+          }
+        | {
+            body: {
+              root: {
+                type: string;
+                children: {
+                  type: any;
+                  version: number;
+                  [k: string]: unknown;
+                }[];
+                direction: ('ltr' | 'rtl') | null;
+                format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+                indent: number;
+                version: number;
+              };
+              [k: string]: unknown;
+            };
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'richText';
+          }
+      )[]
+    | null;
+  estMinutes?: number | null;
+  difficulty?: ('easy' | 'medium' | 'hard') | null;
+  /**
+   * For example "Free" or "About $39/month".
+   */
+  estCostText?: string | null;
+  nextLessonOverride?: (number | null) | Lesson;
+  /**
+   * Research trail. Shown to admins only, never on the site.
+   */
+  sources?:
+    | {
+        label: string;
+        url?: string | null;
+        note?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Prices, fees, rules marked [verify].
+   */
+  verifyNotes?: string | null;
+  lastVerifiedAt?: string | null;
+  reviewDueAt?: string | null;
+  accessTier: 'free' | 'premium';
+  /**
+   * Used in the web address. Filled in from the title if empty.
+   */
+  slug: string;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "media".
+ */
+export interface Media {
+  id: number;
+  alt: string;
+  rights: 'own_screenshot' | 'licensed' | 'public_domain';
+  /**
+   * Where it came from.
+   */
+  source?: string | null;
+  credit?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+  sizes?: {
+    card?: {
+      url?: string | null;
+      width?: number | null;
+      height?: number | null;
+      mimeType?: string | null;
+      filesize?: number | null;
+      filename?: string | null;
+    };
+    content?: {
+      url?: string | null;
+      width?: number | null;
+      height?: number | null;
+      mimeType?: string | null;
+      filesize?: number | null;
+      filename?: string | null;
+    };
+  };
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "resources".
+ */
+export interface Resource {
+  id: number;
+  title: string;
+  url: string;
+  kind: 'video' | 'doc' | 'article' | 'tool_page';
+  language?: ('en' | 'es' | 'zh' | 'ru') | null;
+  publisher?: string | null;
+  author?: string | null;
+  publishedAt?: string | null;
+  lastCheckedAt?: string | null;
+  linkStatus?: ('ok' | 'broken' | 'changed') | null;
+  /**
+   * Who owns it and whether we may embed or link it.
+   */
+  licenseNote?: string | null;
+  embedAllowed?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "tools".
+ */
+export interface Tool {
+  id: number;
+  name: string;
+  url: string;
+  /**
+   * For example "From $39/month [verify]".
+   */
+  costText?: string | null;
+  freeTier?: boolean | null;
+  affiliate?: boolean | null;
+  lastCheckedAt?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
 export interface User {
@@ -143,7 +564,7 @@ export interface User {
       }[]
     | null;
   password?: string | null;
-  collection: "users";
+  collection: 'users';
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -168,13 +589,50 @@ export interface PayloadKv {
  */
 export interface PayloadLockedDocument {
   id: number;
-  document?: {
-    relationTo: "users";
-    value: number | User;
-  } | null;
+  document?:
+    | ({
+        relationTo: 'categories';
+        value: number | Category;
+      } | null)
+    | ({
+        relationTo: 'business-models';
+        value: number | BusinessModel;
+      } | null)
+    | ({
+        relationTo: 'roadmaps';
+        value: number | Roadmap;
+      } | null)
+    | ({
+        relationTo: 'phases';
+        value: number | Phase;
+      } | null)
+    | ({
+        relationTo: 'modules';
+        value: number | Module;
+      } | null)
+    | ({
+        relationTo: 'lessons';
+        value: number | Lesson;
+      } | null)
+    | ({
+        relationTo: 'resources';
+        value: number | Resource;
+      } | null)
+    | ({
+        relationTo: 'tools';
+        value: number | Tool;
+      } | null)
+    | ({
+        relationTo: 'media';
+        value: number | Media;
+      } | null)
+    | ({
+        relationTo: 'users';
+        value: number | User;
+      } | null);
   globalSlug?: string | null;
   user: {
-    relationTo: "users";
+    relationTo: 'users';
     value: number | User;
   };
   updatedAt: string;
@@ -187,7 +645,7 @@ export interface PayloadLockedDocument {
 export interface PayloadPreference {
   id: number;
   user: {
-    relationTo: "users";
+    relationTo: 'users';
     value: number | User;
   };
   key?: string | null;
@@ -213,6 +671,289 @@ export interface PayloadMigration {
   batch?: number | null;
   updatedAt: string;
   createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "categories_select".
+ */
+export interface CategoriesSelect<T extends boolean = true> {
+  name?: T;
+  description?: T;
+  slug?: T;
+  position?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "business-models_select".
+ */
+export interface BusinessModelsSelect<T extends boolean = true> {
+  name?: T;
+  category?: T;
+  summary?: T;
+  budgetMinUsd?: T;
+  budgetMaxUsd?: T;
+  hoursMin?: T;
+  hoursMax?: T;
+  difficulty?: T;
+  riskLevel?: T;
+  needsCamera?: T;
+  needsInventory?: T;
+  clientFacing?: T;
+  timeToFirstResult?: T;
+  risks?: T;
+  tags?:
+    | T
+    | {
+        kind?: T;
+        tag?: T;
+        id?: T;
+      };
+  slug?: T;
+  position?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "roadmaps_select".
+ */
+export interface RoadmapsSelect<T extends boolean = true> {
+  title?: T;
+  businessModel?: T;
+  version?: T;
+  estTotalHours?: T;
+  phases?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "phases_select".
+ */
+export interface PhasesSelect<T extends boolean = true> {
+  title?: T;
+  outcome?: T;
+  milestone?:
+    | T
+    | {
+        title?: T;
+        description?: T;
+        badgeIcon?: T;
+      };
+  modules?: T;
+  accessTier?: T;
+  slug?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "modules_select".
+ */
+export interface ModulesSelect<T extends boolean = true> {
+  title?: T;
+  outcome?: T;
+  lessons?: T;
+  slug?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "lessons_select".
+ */
+export interface LessonsSelect<T extends boolean = true> {
+  title?: T;
+  summary?: T;
+  outcome?: T;
+  whyItMatters?: T;
+  blocks?:
+    | T
+    | {
+        instructionStep?:
+          | T
+          | {
+              title?: T;
+              body?: T;
+              image?: T;
+              link?:
+                | T
+                | {
+                    label?: T;
+                    url?: T;
+                  };
+              needsScreenshot?: T;
+              id?: T;
+              blockName?: T;
+            };
+        image?:
+          | T
+          | {
+              image?: T;
+              caption?: T;
+              id?: T;
+              blockName?: T;
+            };
+        callout?:
+          | T
+          | {
+              kind?: T;
+              body?: T;
+              id?: T;
+              blockName?: T;
+            };
+        resource?:
+          | T
+          | {
+              resource?: T;
+              why?: T;
+              id?: T;
+              blockName?: T;
+            };
+        tool?:
+          | T
+          | {
+              tool?: T;
+              note?: T;
+              id?: T;
+              blockName?: T;
+            };
+        checklist?:
+          | T
+          | {
+              title?: T;
+              items?:
+                | T
+                | {
+                    text?: T;
+                    required?: T;
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        assignment?:
+          | T
+          | {
+              title?: T;
+              instructions?: T;
+              proofType?: T;
+              required?: T;
+              id?: T;
+              blockName?: T;
+            };
+        richText?:
+          | T
+          | {
+              body?: T;
+              id?: T;
+              blockName?: T;
+            };
+      };
+  estMinutes?: T;
+  difficulty?: T;
+  estCostText?: T;
+  nextLessonOverride?: T;
+  sources?:
+    | T
+    | {
+        label?: T;
+        url?: T;
+        note?: T;
+        id?: T;
+      };
+  verifyNotes?: T;
+  lastVerifiedAt?: T;
+  reviewDueAt?: T;
+  accessTier?: T;
+  slug?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "resources_select".
+ */
+export interface ResourcesSelect<T extends boolean = true> {
+  title?: T;
+  url?: T;
+  kind?: T;
+  language?: T;
+  publisher?: T;
+  author?: T;
+  publishedAt?: T;
+  lastCheckedAt?: T;
+  linkStatus?: T;
+  licenseNote?: T;
+  embedAllowed?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "tools_select".
+ */
+export interface ToolsSelect<T extends boolean = true> {
+  name?: T;
+  url?: T;
+  costText?: T;
+  freeTier?: T;
+  affiliate?: T;
+  lastCheckedAt?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "media_select".
+ */
+export interface MediaSelect<T extends boolean = true> {
+  alt?: T;
+  rights?: T;
+  source?: T;
+  credit?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  url?: T;
+  thumbnailURL?: T;
+  filename?: T;
+  mimeType?: T;
+  filesize?: T;
+  width?: T;
+  height?: T;
+  focalX?: T;
+  focalY?: T;
+  sizes?:
+    | T
+    | {
+        card?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+        content?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+      };
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -286,7 +1027,7 @@ export interface CollectionsWidget {
   data?: {
     [k: string]: unknown;
   };
-  width: "full";
+  width: 'full';
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -296,6 +1037,7 @@ export interface Auth {
   [k: string]: unknown;
 }
 
-declare module "payload" {
+
+declare module 'payload' {
   export interface GeneratedTypes extends Config {}
 }
