@@ -10,7 +10,12 @@ import type { CollectionSlug, Payload } from "payload";
 import { editorFeatures } from "@/cms/editor";
 
 import { trimTableCells } from "./markdown";
-import { type OutlineSpec, type PhaseSpec, parseOutline } from "./outline";
+import {
+  lessonOrder,
+  type OutlineSpec,
+  type PhaseSpec,
+  parseOutline,
+} from "./outline";
 import { type LessonSpec, parseLesson } from "./parse-lesson";
 
 /**
@@ -87,6 +92,7 @@ export async function importContent(
   }
 
   // Lessons.
+  const order = lessonOrder(outlines.map((o) => o.spec));
   const lessonIds = new Map<string, number | string>();
   for (const spec of lessons.values()) {
     const blocks = spec.blocks.flatMap((b): Record<string, unknown>[] => {
@@ -126,6 +132,7 @@ export async function importContent(
     const data = {
       title: spec.title,
       slug: spec.slug,
+      order: order.get(spec.slug),
       summary: spec.summary,
       outcome: spec.outcome,
       whyItMatters: toRichText(spec.whyItMatters),

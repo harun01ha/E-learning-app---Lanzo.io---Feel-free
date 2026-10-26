@@ -446,6 +446,10 @@ export interface Lesson {
   verifyNotes?: string | null;
   lastVerifiedAt?: string | null;
   reviewDueAt?: string | null;
+  /**
+   * Reading order in the route, set by Import drafts. 02.05 = phase 2, lesson 5.
+   */
+  order?: string | null;
   accessTier: 'free' | 'premium';
   /**
    * Used in the web address. Filled in from the title if empty.
@@ -873,6 +877,7 @@ export interface LessonsSelect<T extends boolean = true> {
   verifyNotes?: T;
   lastVerifiedAt?: T;
   reviewDueAt?: T;
+  order?: T;
   accessTier?: T;
   slug?: T;
   updatedAt?: T;

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { parseOutline } from "./outline";
+import { lessonOrder, parseOutline } from "./outline";
 
 describe("parseOutline", () => {
   it("reads phases, shared references, resources and tools", () => {
@@ -35,5 +35,36 @@ tools:
     expect(() =>
       parseOutline("phases:\n  - { slug: p, title: P, modules: [] }"),
     ).toThrow(/milestone/);
+  });
+});
+
+describe("lessonOrder", () => {
+  it("numbers lessons by phase and position, including shared phases", () => {
+    const shared = parseOutline(`
+phases:
+  - slug: start-here
+    title: Start here
+    milestone: { title: Ready }
+    modules:
+      - { slug: s, title: S, lessons: [intro, money] }
+`);
+    const route = parseOutline(`
+route: { slug: r, name: Route, track: { slug: t, name: Track } }
+phases:
+  - ref: start-here
+  - slug: p2
+    title: Phase 2
+    milestone: { title: Done }
+    modules:
+      - { slug: m1, title: M1, lessons: [a] }
+      - { slug: m2, title: M2, lessons: [b] }
+`);
+    const order = lessonOrder([shared, route]);
+    expect(Object.fromEntries(order)).toEqual({
+      intro: "01.01",
+      money: "01.02",
+      a: "02.01",
+      b: "02.02",
+    });
   });
 });

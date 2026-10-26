@@ -113,3 +113,28 @@ export function parseOutline(
 function asArray(value: unknown): unknown[] {
   return Array.isArray(value) ? value : [];
 }
+
+/**
+ * Reading order of every lesson, from the route outlines, as "02.05" for
+ * phase 2, lesson 5. Zero-padded so it sorts correctly as text.
+ * Shared phases (`ref`) take their number from the route that uses them.
+ */
+export function lessonOrder(outlines: OutlineSpec[]): Map<string, string> {
+  const phases = new Map<string, PhaseSpec>();
+  for (const o of outlines) {
+    for (const p of o.phases) if (!("ref" in p)) phases.set(p.slug, p);
+  }
+  const order = new Map<string, string>();
+  const pad = (n: number) => String(n).padStart(2, "0");
+  for (const o of outlines) {
+    if (!o.route) continue;
+    o.phases.forEach((entry, i) => {
+      const phase = "ref" in entry ? phases.get(entry.ref) : entry;
+      const slugs = phase?.modules.flatMap((m) => m.lessons) ?? [];
+      slugs.forEach((slug, j) => {
+        if (!order.has(slug)) order.set(slug, `${pad(i + 1)}.${pad(j + 1)}`);
+      });
+    });
+  }
+  return order;
+}
