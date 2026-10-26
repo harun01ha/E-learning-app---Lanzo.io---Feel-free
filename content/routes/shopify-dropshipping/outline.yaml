@@ -1,0 +1,177 @@
+# Shopify dropshipping route. Approved by Harun on 2026-10-26.
+# Outline doc: https://claude.ai/artifact/MjxRRRKbyKzbqPpFEBys6n
+# Lessons without a file yet show as import warnings; that is expected while
+# the route is being written.
+route:
+  slug: shopify-dropshipping
+  name: Shopify dropshipping
+  track: { slug: e-commerce, name: E-commerce }
+  summary: Go from zero to a first test campaign with its numbers tracked, selling one product from a supplier through your own Shopify store.
+roadmap:
+  title: Shopify dropshipping
+phases:
+  - ref: start-here
+  - ref: ecommerce-foundations
+
+  - slug: dropshipping-find-product
+    title: Find a product
+    outcome: One product that is safe to sell and passes your profit sheet.
+    accessTier: premium
+    milestone:
+      title: Product passes safety and profit checks
+    modules:
+      - slug: dropshipping-product-ideas
+        title: Collect ideas
+        lessons:
+          - good-first-test-product
+          - ideas-from-ad-libraries
+          - ideas-from-tiktok-and-catalogues
+          - products-to-avoid
+      - slug: dropshipping-product-choice
+        title: Choose one
+        lessons:
+          - checking-demand-and-competition
+          - scoring-your-shortlist
+          - run-the-numbers-on-your-top-pick
+
+  - slug: dropshipping-supplier
+    title: Supplier and delivery
+    outcome: A checked sample and a supplier you trust, with real delivery times.
+    accessTier: premium
+    milestone:
+      title: Sample checked, supplier chosen
+    modules:
+      - slug: dropshipping-supplier-choice
+        title: Choose your supplier
+        lessons:
+          - supplier-options-compared
+          - shipping-times-and-tracking
+          - customs-and-import-duties
+          - order-and-check-a-sample
+          - returns-refunds-and-defects
+          - supplier-decision
+
+  - slug: dropshipping-build-store
+    title: Build the store
+    outcome: A Shopify store that is honest, legal for your country and able to take a real order.
+    accessTier: premium
+    milestone:
+      title: Launch checklist passed, test order works
+    modules:
+      - slug: dropshipping-store-setup
+        title: Store set-up
+        lessons:
+          - shopify-account-and-plan
+          - brand-name-and-domain
+          - free-theme-setup
+      - slug: dropshipping-store-pages
+        title: Pages and trust
+        lessons:
+          - the-product-page
+          - earning-trust-without-tricks
+          - policy-pages
+      - slug: dropshipping-store-launch-ready
+        title: Ready to sell
+        lessons:
+          - payments-tax-settings-and-test-order
+          - shopify-apps-you-need
+          - privacy-cookies-and-launch-checklist
+
+  - slug: dropshipping-videos-organic
+    title: Videos and organic TikTok
+    outcome: Your own product videos, posted for free, with two weeks of numbers.
+    accessTier: premium
+    milestone:
+      title: 5 videos made, 2 weeks of organic numbers
+    modules:
+      - slug: dropshipping-make-videos
+        title: Make your videos
+        lessons:
+          - film-your-own-videos
+          - hooks-and-scripts
+          - editing-on-your-phone
+      - slug: dropshipping-organic
+        title: Post for free
+        lessons:
+          - organic-tiktok
+          - posting-plan-and-organic-numbers
+          - reuse-on-reels-and-shorts
+
+  - slug: dropshipping-paid-ads
+    title: Paid ads on every major platform
+    outcome: You understand Meta, TikTok and Google ads, and one platform is ready for your first test.
+    accessTier: premium
+    milestone:
+      title: One platform ready, stop rules written
+    modules:
+      - slug: dropshipping-ads-basics
+        title: Before you spend
+        lessons:
+          - how-a-paid-test-works
+          - budget-and-stop-rules
+          - ad-rules-everywhere
+      - slug: dropshipping-meta-ads
+        title: Meta (Facebook and Instagram)
+        lessons:
+          - meta-account-pixel-tracking
+          - meta-test-campaign
+          - reading-meta-ads-manager
+      - slug: dropshipping-tiktok-ads
+        title: TikTok
+        lessons:
+          - tiktok-ads-account-and-pixel
+          - tiktok-test-campaign
+          - boosting-organic-tiktok-videos
+      - slug: dropshipping-google-ads
+        title: Google
+        lessons:
+          - google-merchant-center
+          - google-shopping-test-campaign
+          - google-search-and-youtube-ads
+      - slug: dropshipping-other-ads
+        title: Other platforms (optional)
+        lessons:
+          - pinterest-and-snapchat-ads
+
+  - slug: dropshipping-launch
+    title: Launch and read the numbers
+    outcome: Your first test ran, you tracked it against break-even, and you made a clear decision.
+    accessTier: premium
+    milestone:
+      title: Test ran, numbers tracked, decision made
+    modules:
+      - slug: dropshipping-run-test
+        title: Run the test
+        lessons:
+          - launch-the-test
+          - daily-15-minute-check
+          - reading-the-numbers
+      - slug: dropshipping-orders
+        title: Orders and customers
+        lessons:
+          - placing-orders-and-tracking
+          - customer-service
+          - refunds-returns-and-chargebacks
+      - slug: dropshipping-decision
+        title: Decide
+        lessons:
+          - stop-change-or-continue
+
+  - slug: dropshipping-after-first-test
+    title: After your first test (optional)
+    outcome: You know how to grow what works, or try again with what you learned.
+    accessTier: premium
+    milestone:
+      title: Next step planned
+    modules:
+      - slug: dropshipping-next-steps
+        title: Next steps
+        lessons:
+          - scaling-a-winner
+          - testing-a-second-product
+          - email-and-abandoned-cart
+          - second-platform-or-country
+          - when-to-stop-and-what-you-keep
+
+resources: []
+tools: []

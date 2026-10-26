@@ -87,6 +87,16 @@ describe("parseLesson", () => {
     });
   });
 
+  it("closes a checklist whose ::: Prettier indented under the list", () => {
+    const spec = parseLesson(
+      "---\nslug: a\ntitle: A\n---\n::: checklist\n\n- One\n- Two\n  :::\n\n::: assignment note Do it\nNow.\n:::",
+    );
+    expect(spec.blocks.map((b) => b.blockType)).toEqual([
+      "checklist",
+      "assignment",
+    ]);
+  });
+
   it("defaults to free access", () => {
     const spec = parseLesson("---\nslug: a\ntitle: A\n---\nHello");
     expect(spec.accessTier).toBe("free");
