@@ -16,8 +16,10 @@ export const Lessons: CollectionConfig = {
   admin: {
     group: "Roadmaps",
     useAsTitle: "title",
-    defaultColumns: ["title", "accessTier", "reviewDueAt", "_status"],
+    defaultColumns: ["order", "title", "accessTier", "reviewDueAt", "_status"],
   },
+  // Reading order in the admin list (see the "order" field).
+  defaultSort: "order",
   versions: draftVersions,
   access: { read: isAdmin, create: isAdmin, update: isAdmin, delete: isAdmin },
   fields: [
@@ -114,6 +116,16 @@ export const Lessons: CollectionConfig = {
           ],
         },
       ],
+    },
+    {
+      name: "order",
+      type: "text",
+      admin: {
+        position: "sidebar",
+        readOnly: true,
+        description:
+          "Reading order in the route, set by Import drafts. 02.05 = phase 2, lesson 5.",
+      },
     },
     accessTierField,
     slugField(),
