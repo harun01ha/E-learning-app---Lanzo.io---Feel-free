@@ -1,0 +1,69 @@
+---
+slug: good-first-test-product
+title: What makes a good first test product
+summary: The eight checks a product should pass before you spend a single dollar testing it.
+outcome: You know the first-product checklist and can explain each check in your own words.
+estMinutes: 12
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-04-26
+sources:
+  - { label: Original lesson, note: Written for this course }
+---
+
+::: why
+Your first test is a learning test. You want a product that gives you clean, fast answers with a small budget, not the "perfect" product. A product that fails the checks below can lose you money even if people love it.
+:::
+
+## The first-product checklist
+
+A good first test product passes **all eight** checks. Keep this list open for the rest of the phase.
+
+| Check                       | What it means                                                                   | Why it matters for you                                            |
+| --------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| 1. Solves a clear problem   | You can say in one sentence what problem it fixes or what it makes easier       | Clear problems make clear ads and clear product pages             |
+| 2. Easy to show on video    | The benefit is visible in 5 seconds on a phone screen                           | You will film your own videos in Phase 6                          |
+| 3. Not easy to find locally | People can't pick it up at the supermarket next door for less                   | Otherwise they have no reason to wait for delivery                |
+| 4. Healthy price gap        | Selling price is roughly 3 times (or more) your product plus shipping cost      | Leaves room for fees, refunds and ads (you will check exactly)    |
+| 5. Selling price $20 to $60 | An impulse price for most people, but high enough to leave real profit per sale | Very cheap products can't pay for ads; expensive ones need trust  |
+| 6. Ships well               | Small, light, not fragile, no liquids, no batteries if you can avoid them       | Cheaper shipping, fewer broken parcels, fewer customs problems    |
+| 7. Safe and allowed         | No safety risk, no health claims, no brands or characters you don't own         | Lesson 3.4 covers this in detail; it can get your accounts banned |
+| 8. One size, few variants   | Ideally one model, or a few colours. No clothing sizes for your first test      | Sizes create returns and stock confusion                          |
+
+::: callout tip
+The "3 times" rule in check 4 is only a quick filter for this phase. Lesson 3.7 replaces it with your real profit sheet. A product can pass the quick filter and still fail the real numbers.
+:::
+
+## Good and bad examples
+
+These are made-up examples to show the thinking, not product recommendations.
+
+- **Better:** a clip-on phone holder for a car vent. Clear problem, easy to film, small and light, one size.
+- **Worse:** a winter coat. Sizes, returns, bulky shipping, and people can buy one in any shop.
+- **Worse:** a "fat-burning" belt. A health claim you can't prove, banned or restricted on ad platforms, and unhappy customers.
+- **Worse:** a phone case with a famous cartoon character. Someone else owns that character; selling it is trademark or copyright infringement.
+
+::: callout mistake
+Don't choose a product because **you** like it. Choose it because it passes the checks. Your taste is one opinion; the test gives you data from hundreds of people.
+:::
+
+## What "winning" means here
+
+You are not looking for a product that will make you rich. You are looking for a product that lets you run a clean test, learn how the whole system works, and get a clear answer: does this make money at my break-even, or not?
+
+::: checklist The eight checks
+
+- Solves a clear problem
+- Easy to show on video
+- Not easy to find locally
+- Healthy price gap (about 3× or more)
+- Selling price around $20 to $60 (or €20 to €60)
+- Ships well
+- Safe and allowed
+- One size, few variants
+  :::
+
+::: assignment note Explain the checks
+Copy the eight checks into a new tab in your profit sheet called "Product ideas". Next to each check, write one sentence in your own words on why it matters. You will score ideas against these columns in the next lessons.
+:::
