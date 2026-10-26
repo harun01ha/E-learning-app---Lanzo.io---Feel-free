@@ -43,6 +43,14 @@ describe("content folder", () => {
     expect(unplaced).toEqual([]);
   });
 
+  it("has a lesson file for every lesson in the dropshipping route", () => {
+    const slugs = new Set(lessons.map((l) => l.slug));
+    const order = lessonOrder(outlines);
+    const missing = [...order.keys()].filter((s) => !slugs.has(s));
+    expect(order.size).toBe(65);
+    expect(missing).toEqual([]);
+  });
+
   it("gives every lesson a summary, an outcome and a why block", () => {
     const incomplete = lessons
       .filter((l) => !l.summary || !l.outcome || !l.whyItMatters)
