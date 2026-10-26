@@ -1,0 +1,25 @@
+# Shared by the e-commerce routes (dropshipping, Amazon FBA, Amazon FBM,
+# print on demand). Free.
+phases:
+  - slug: ecommerce-foundations
+    title: Foundations and your country
+    outcome: You understand how an online sale makes or loses money, what it costs to start, and the rules of the country you will sell to.
+    accessTier: free
+    milestone:
+      title: Profit sheet, start-up costs and country chosen
+      description: Your profit sheet works with a sample product, you know your start-up costs, and you have picked one country to sell to.
+    modules:
+      - slug: ecommerce-money
+        title: How the money works
+        lessons:
+          - ways-to-sell-products-online
+          - how-money-moves
+          - the-profit-sheet
+          - break-even-cost-per-purchase
+          - what-it-costs-to-start
+      - slug: ecommerce-country-rules
+        title: Your country's rules
+        lessons:
+          - selling-to-the-us
+          - selling-to-the-eu
+          - pick-your-selling-country

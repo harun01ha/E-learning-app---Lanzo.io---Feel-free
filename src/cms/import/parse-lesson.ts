@@ -121,7 +121,7 @@ export function parseLesson(source: string, file = "lesson"): LessonSpec {
     const inner: string[] = [];
     let closed = false;
     for (i = i + 1; i < lines.length; i++) {
-      if (/^:::\s*$/.test(lines[i])) {
+      if (/^\s*:::\s*$/.test(lines[i])) {
         closed = true;
         break;
       }

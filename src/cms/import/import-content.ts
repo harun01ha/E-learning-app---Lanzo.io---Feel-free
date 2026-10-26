@@ -7,6 +7,9 @@ import {
 } from "@payloadcms/richtext-lexical";
 import type { CollectionSlug, Payload } from "payload";
 
+import { editorFeatures } from "@/cms/editor";
+
+import { trimTableCells } from "./markdown";
 import { type OutlineSpec, type PhaseSpec, parseOutline } from "./outline";
 import { type LessonSpec, parseLesson } from "./parse-lesson";
 
@@ -28,11 +31,17 @@ export async function importContent(
   contentDir: string,
 ): Promise<ImportReport> {
   const report: ImportReport = { created: [], updated: [], warnings: [] };
-  const editorConfig = await editorConfigFactory.default({
+  const editorConfig = await editorConfigFactory.fromFeatures({
     config: payload.config,
+    features: editorFeatures,
   });
   const toRichText = (markdown?: string) =>
-    markdown ? convertMarkdownToLexical({ editorConfig, markdown }) : undefined;
+    markdown
+      ? convertMarkdownToLexical({
+          editorConfig,
+          markdown: trimTableCells(markdown),
+        })
+      : undefined;
 
   const lessons = new Map<string, LessonSpec>();
   for (const file of await listFiles(path.join(contentDir, "lessons"), ".md")) {

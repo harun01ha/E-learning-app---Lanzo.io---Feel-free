@@ -1,0 +1,17 @@
+# Shared by every route. Free.
+phases:
+  - slug: start-here
+    title: Start here
+    outcome: You know how the course works, how much money and time you will put in, and the rules you will follow.
+    accessTier: free
+    milestone:
+      title: Budget limit and weekly time set
+      description: You have written down the most money you can afford to lose and blocked your weekly working time.
+    modules:
+      - slug: start-here-basics
+        title: Before you begin
+        lessons:
+          - how-this-course-works
+          - your-money-plan
+          - your-weekly-time-plan
+          - honest-business-rules
