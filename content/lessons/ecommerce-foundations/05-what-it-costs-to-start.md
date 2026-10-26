@@ -13,8 +13,7 @@ sources:
   - {
       label: Shopify pricing,
       url: "https://www.shopify.com/pricing",
-      note: Plan prices,
-      trial offer and card rates (US page),
+      note: "Plan prices, trial offer and card rates (US page)",
     }
   - {
       label: "Shopify Help Center: Shopify Payments supported countries",

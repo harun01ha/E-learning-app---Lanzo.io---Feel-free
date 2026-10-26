@@ -18,8 +18,7 @@ sources:
   - {
       label: "TikTok: About Creative Center",
       url: "https://ads.tiktok.com/help/article/creative-center?lang=en-GB",
-      note: Free,
-      public; Top Ads and trends; login unlocks more data,
+      note: "Free, public; Top Ads and trends; login unlocks more data",
     }
   - {
       label: Google Ads Transparency Center,

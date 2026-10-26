@@ -97,6 +97,14 @@ describe("parseLesson", () => {
     ]);
   });
 
+  it("rejects a source note split by an unquoted comma", () => {
+    expect(() =>
+      parseLesson(
+        "---\nslug: a\ntitle: A\nsources:\n  - { label: X, note: one, two }\n---\n",
+      ),
+    ).toThrow(/unknown keys/);
+  });
+
   it("defaults to free access", () => {
     const spec = parseLesson("---\nslug: a\ntitle: A\n---\nHello");
     expect(spec.accessTier).toBe("free");
