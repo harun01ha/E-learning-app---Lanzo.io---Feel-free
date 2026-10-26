@@ -1,0 +1,57 @@
+---
+slug: pick-your-selling-country
+title: Pick your one selling country
+summary: Choose one country to sell to first, using a simple scoring table.
+outcome: You have chosen one selling country and written down who to ask about its rules.
+estMinutes: 15
+difficulty: easy
+estCostText: Free
+accessTier: free
+reviewDueAt: 2027-04-26
+sources:
+  - { label: Original lesson, note: Written for this course }
+---
+
+::: why
+Selling to several countries at once multiplies the rules, delivery times, languages and ad settings you have to manage. With a small budget, it also splits your data so you can't tell what works. One country keeps your first test clean.
+:::
+
+## Score your options
+
+Pick two or three candidate countries (for example: where you live, the US, and one EU country). Score each from 1 (bad) to 3 (good):
+
+| Question                                                       | Country A | Country B | Country C |
+| -------------------------------------------------------------- | --------- | --------- | --------- |
+| Can I legally sell there with my current or planned set-up?    |           |           |           |
+| Can I take payments from there (lesson 2.5)?                   |           |           |           |
+| Can my likely suppliers deliver there in a time I can promise? |           |           |           |
+| Do I understand its main rules (lessons 2.6 to 2.8)?           |           |           |           |
+| Do I speak the language well enough for pages and support?     |           |           |           |
+| Is there enough demand? (Phase 3 checks this per product)      |           |           |           |
+| **Total**                                                      |           |           |           |
+
+## How to decide
+
+- If one country scores clearly highest, choose it.
+- If it's close, choose the one where **delivery times** and **payments** are easiest. Those two cause the most problems for beginners.
+- If you live in the country with the best score, even better: you understand its customers, and support is easier.
+
+::: callout tip
+Your choice isn't forever. Once a product works, Phase 9 shows how to add a second country.
+:::
+
+::: callout mistake
+Don't pick a country only because a course or video said it has "the most buyers". A big market where you can't take payments or deliver on time is worse than a smaller one where you can.
+:::
+
+::: checklist My country
+
+- I scored two or three countries
+- I chose one
+- I know its main rules from the earlier lessons
+- I know who to ask (an accountant or official office) about tax and registration
+  :::
+
+::: assignment note Your selling country
+Write the country you chose, its total score, and the name or type of person you will ask about tax and registration (for example "local accountant" or "free zone advisor").
+:::

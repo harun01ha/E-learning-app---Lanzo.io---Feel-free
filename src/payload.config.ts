@@ -8,6 +8,7 @@ import { buildConfig } from "payload";
 import sharp from "sharp";
 
 import { BusinessModels } from "@/cms/collections/business-models";
+import { editorFeatures } from "@/cms/editor";
 import { Categories } from "@/cms/collections/categories";
 import { Lessons } from "@/cms/collections/lessons";
 import { Media } from "@/cms/collections/media";
@@ -63,7 +64,7 @@ export default buildConfig({
     fallback: true,
   },
   endpoints: [importContentEndpoint],
-  editor: lexicalEditor(),
+  editor: lexicalEditor({ features: editorFeatures }),
   secret: process.env.PAYLOAD_SECRET ?? "",
   typescript: { outputFile: path.resolve(dirname, "payload-types.ts") },
   db: postgresAdapter({
