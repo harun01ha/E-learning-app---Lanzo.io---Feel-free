@@ -36,4 +36,6 @@ copied into `src/components/ui`), Vitest + Testing Library. Planned: Supabase
 - `src/components/ui` shadcn/ui primitives
 - `src/components/<area>` product components
 - `src/lib` utilities and env validation
+- `content/` lesson drafts as files (format in `content/README.md`)
+- `scripts/` one-off scripts run with `payload run`
 - `docs/` product and technical documentation
