@@ -3,6 +3,7 @@ import { fileURLToPath } from "url";
 
 import { postgresAdapter } from "@payloadcms/db-postgres";
 import { lexicalEditor } from "@payloadcms/richtext-lexical";
+import { vercelBlobStorage } from "@payloadcms/storage-vercel-blob";
 import { buildConfig } from "payload";
 import sharp from "sharp";
 
@@ -80,6 +81,23 @@ export default buildConfig({
     migrationDir: path.resolve(dirname, "migrations"),
   }),
   sharp,
+  plugins: [
+    // Lesson images and files live in Vercel Blob. Vercel sets
+    // BLOB_READ_WRITE_TOKEN when a Blob store is connected to the project.
+    // Without the token (local development) files stay on local disk.
+    vercelBlobStorage({
+      collections: { media: true },
+      token: process.env.BLOB_READ_WRITE_TOKEN,
+      // Same database columns with or without the token, so migrations
+      // match across local and production.
+      alwaysInsertFields: true,
+      // Two files with the same name never overwrite each other.
+      addRandomSuffix: true,
+      // Upload straight from the browser to Blob, skipping Vercel's 4.5 MB
+      // request limit for server functions.
+      clientUploads: true,
+    }),
+  ],
   // We read content through Payload directly, so the GraphQL API stays off.
   graphQL: { disable: true },
   telemetry: false,
