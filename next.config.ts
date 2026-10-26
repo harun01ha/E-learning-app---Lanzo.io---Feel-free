@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { withPayload } from "@payloadcms/next/withPayload";
 import { withSentryConfig } from "@sentry/nextjs/config";
 
 // Security headers applied to every route. A full Content-Security-Policy is
@@ -36,7 +37,7 @@ const nextConfig: NextConfig = {
 
 // Sentry uploads source maps at build time so error reports point at real
 // lines of code. Without SENTRY_AUTH_TOKEN (local builds, CI) it skips that.
-export default withSentryConfig(nextConfig, {
+export default withSentryConfig(withPayload(nextConfig), {
   org: process.env.SENTRY_ORG,
   project: process.env.SENTRY_PROJECT,
   authToken: process.env.SENTRY_AUTH_TOKEN,
