@@ -1,0 +1,104 @@
+import { describe, expect, it } from "vitest";
+
+import { LessonParseError, parseLesson } from "./parse-lesson";
+
+const lesson = `---
+slug: create-shopify-account
+title: Create your Shopify account
+summary: Open a store account.
+estMinutes: 20
+difficulty: easy
+accessTier: premium
+sources:
+  - label: Jordan Welch video
+    url: https://www.youtube.com/watch?v=DNdBJ5tgyjI
+---
+
+::: why
+Your store needs a home.
+:::
+
+Intro paragraph with **bold**.
+
+::: step Go to shopify.com [screenshot]
+Click **Start free trial**.
+:::
+
+::: callout warning
+Use a business email.
+:::
+
+::: resource https://www.youtube.com/watch?v=DNdBJ5tgyjI
+Shows the whole flow.
+:::
+
+::: tool Shopify
+:::
+
+::: checklist Before you continue
+- Account created
+- Two-factor login on (optional)
+:::
+
+::: assignment link Create your account
+Send the link to your admin page.
+:::
+`;
+
+describe("parseLesson", () => {
+  it("reads front matter", () => {
+    const spec = parseLesson(lesson);
+    expect(spec).toMatchObject({
+      slug: "create-shopify-account",
+      title: "Create your Shopify account",
+      estMinutes: 20,
+      difficulty: "easy",
+      accessTier: "premium",
+      whyItMatters: "Your store needs a home.",
+    });
+    expect(spec.sources[0].url).toContain("youtube.com");
+  });
+
+  it("turns the body into blocks in order", () => {
+    const { blocks } = parseLesson(lesson);
+    expect(blocks.map((b) => b.blockType)).toEqual([
+      "richText",
+      "instructionStep",
+      "callout",
+      "resource",
+      "tool",
+      "checklist",
+      "assignment",
+    ]);
+    expect(blocks[1]).toMatchObject({
+      title: "Go to shopify.com",
+      needsScreenshot: true,
+    });
+    expect(blocks[5]).toMatchObject({
+      title: "Before you continue",
+      items: [
+        { text: "Account created", required: true },
+        { text: "Two-factor login on", required: false },
+      ],
+    });
+    expect(blocks[6]).toMatchObject({
+      title: "Create your account",
+      proofType: "link",
+    });
+  });
+
+  it("defaults to free access", () => {
+    const spec = parseLesson("---\nslug: a\ntitle: A\n---\nHello");
+    expect(spec.accessTier).toBe("free");
+  });
+
+  it("rejects missing slugs, unclosed and unknown blocks", () => {
+    expect(() => parseLesson("---\ntitle: A\n---\n")).toThrow(LessonParseError);
+    expect(() =>
+      parseLesson("---\nslug: a\ntitle: A\n---\n::: step X\nno end"),
+    ).toThrow(/never closed/);
+    expect(() =>
+      parseLesson("---\nslug: a\ntitle: A\n---\n::: video\n:::"),
+    ).toThrow(/unknown block/);
+  });
+});

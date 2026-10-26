@@ -1,0 +1,115 @@
+import { parse as parseYaml } from "yaml";
+
+/**
+ * A route's outline (content/routes/<route>/outline.yaml): the route, its
+ * roadmap, and the phases, modules and lesson order. A phase can be a
+ * reference to a shared phase (`ref: start-here`) defined in content/shared.
+ */
+export type ModuleSpec = {
+  slug: string;
+  title: string;
+  outcome?: string;
+  lessons: string[];
+};
+
+export type PhaseSpec = {
+  slug: string;
+  title: string;
+  outcome?: string;
+  accessTier: "free" | "premium";
+  milestone: { title: string; description?: string };
+  modules: ModuleSpec[];
+};
+
+export type PhaseEntry = PhaseSpec | { ref: string };
+
+export type ResourceSpec = {
+  title: string;
+  url: string;
+  kind: "video" | "doc" | "article" | "tool_page";
+  language?: "en" | "es" | "zh" | "ru";
+  publisher?: string;
+  author?: string;
+  licenseNote?: string;
+};
+
+export type ToolSpec = {
+  name: string;
+  url: string;
+  costText?: string;
+  freeTier?: boolean;
+  affiliate?: boolean;
+};
+
+export type OutlineSpec = {
+  route?: {
+    slug: string;
+    name: string;
+    track: { slug: string; name: string };
+    summary?: string;
+  };
+  roadmap?: { title: string; version?: number };
+  phases: PhaseEntry[];
+  resources: ResourceSpec[];
+  tools: ToolSpec[];
+};
+
+export function parseOutline(
+  source: string,
+  file = "outline.yaml",
+): OutlineSpec {
+  const raw = (parseYaml(source) ?? {}) as Record<string, unknown>;
+  const fail = (message: string): never => {
+    throw new Error(`${file}: ${message}`);
+  };
+
+  const phases = (asArray(raw.phases) as Record<string, unknown>[]).map(
+    (p, i): PhaseEntry => {
+      if (typeof p.ref === "string") return { ref: p.ref };
+      if (!p.slug || !p.title) fail(`phase ${i + 1} needs a slug and a title`);
+      const milestone = (p.milestone ?? {}) as Record<string, unknown>;
+      if (!milestone.title) fail(`phase "${p.slug}" needs a milestone title`);
+      return {
+        slug: String(p.slug),
+        title: String(p.title),
+        outcome: p.outcome ? String(p.outcome) : undefined,
+        accessTier: p.accessTier === "premium" ? "premium" : "free",
+        milestone: {
+          title: String(milestone.title),
+          description: milestone.description
+            ? String(milestone.description)
+            : undefined,
+        },
+        modules: (asArray(p.modules) as Record<string, unknown>[]).map(
+          (m, j) => {
+            if (!m.slug || !m.title)
+              fail(`module ${j + 1} of "${p.slug}" needs a slug and a title`);
+            return {
+              slug: String(m.slug),
+              title: String(m.title),
+              outcome: m.outcome ? String(m.outcome) : undefined,
+              lessons: asArray(m.lessons).map(String),
+            };
+          },
+        ),
+      };
+    },
+  );
+
+  const route = raw.route as OutlineSpec["route"] | undefined;
+  if (route && (!route.slug || !route.name || !route.track?.slug)) {
+    fail("route needs a slug, a name and a track");
+  }
+
+  return {
+    route,
+    roadmap: raw.roadmap as OutlineSpec["roadmap"],
+    phases,
+    resources: asArray(raw.resources) as ResourceSpec[],
+    tools: asArray(raw.tools) as ToolSpec[],
+  };
+}
+
+function asArray(value: unknown): unknown[] {
+  return Array.isArray(value) ? value : [];
+}

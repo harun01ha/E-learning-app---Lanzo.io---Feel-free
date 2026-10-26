@@ -16,6 +16,7 @@ import { Resources } from "@/cms/collections/resources";
 import { Roadmaps } from "@/cms/collections/roadmaps";
 import { Tools } from "@/cms/collections/tools";
 import { Users } from "@/cms/collections/users";
+import { importContentEndpoint } from "@/cms/endpoints/import-content";
 import { resolveDbConnection } from "@/lib/db/connection";
 
 const filename = fileURLToPath(import.meta.url);
@@ -30,6 +31,11 @@ export default buildConfig({
     meta: { titleSuffix: " | Online Business App" },
     // No Gravatar: it would send a hash of the admin email to a third party.
     avatar: "default",
+    components: {
+      afterDashboard: [
+        "@/cms/components/import-content-button#ImportContentButton",
+      ],
+    },
   },
   collections: [
     Categories,
@@ -55,6 +61,7 @@ export default buildConfig({
     defaultLocale: "en",
     fallback: true,
   },
+  endpoints: [importContentEndpoint],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET ?? "",
   typescript: { outputFile: path.resolve(dirname, "payload-types.ts") },

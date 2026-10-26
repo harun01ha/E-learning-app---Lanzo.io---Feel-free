@@ -1,0 +1,93 @@
+# Course content
+
+Lesson drafts written as files. In the admin, the **Import drafts** card on the
+dashboard (or `npm run content:import` locally) loads them into the CMS as
+drafts. Published lessons are never changed, nothing is deleted, and running
+it again updates the same drafts.
+
+```
+content/
+  shared/<name>.yaml           phases shared by many routes (Start here, track foundations)
+  routes/<route>/outline.yaml  route, roadmap, phases, modules, lesson order, resources, tools
+  lessons/<any folders>/<file>.md   one lesson per file
+```
+
+## Outline (`outline.yaml`)
+
+```yaml
+route:
+  slug: shopify-dropshipping
+  name: Shopify dropshipping
+  track: { slug: e-commerce, name: E-commerce }
+roadmap:
+  title: Shopify dropshipping
+phases:
+  - ref: start-here # a phase defined in content/shared
+  - slug: dropshipping-build-store
+    title: Build your store
+    accessTier: premium
+    milestone: { title: My store can take a real order }
+    modules:
+      - slug: store-setup
+        title: Store setup
+        lessons: [create-shopify-account] # lesson slugs, in order
+resources:
+  - { title: Video title, url: "https://...", kind: video, publisher: Channel }
+tools:
+  - {
+      name: Shopify,
+      url: "https://www.shopify.com",
+      costText: "From ... [verify]",
+    }
+```
+
+## Lesson (`.md`)
+
+```markdown
+---
+slug: create-shopify-account
+title: Create your Shopify account
+summary: One sentence.
+outcome: What the learner has at the end.
+estMinutes: 20
+difficulty: easy # easy | medium | hard
+estCostText: Free trial, then a paid plan [verify]
+accessTier: premium # free | premium
+reviewDueAt: 2027-04-01
+verifyNotes: Trial length and plan prices.
+sources:
+  - { label: Source name, url: "https://...", note: What we took from it }
+---
+
+::: why
+Why this lesson matters (one short paragraph).
+:::
+
+Plain Markdown becomes a text block.
+
+::: step Go to shopify.com [screenshot]
+Step text. `[screenshot]` flags that a screenshot is still needed.
+:::
+
+::: callout warning
+tip, warning or mistake.
+:::
+
+::: resource https://... (must be listed under resources in an outline)
+Why it's worth watching.
+:::
+
+::: tool Shopify (must be listed under tools in an outline)
+Optional note.
+:::
+
+::: checklist Optional title
+
+- Item
+- Another item (optional)
+  :::
+
+::: assignment link Title of the task
+Instructions. Proof: none, note or link.
+:::
+```

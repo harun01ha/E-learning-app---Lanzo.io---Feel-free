@@ -22,6 +22,10 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   poweredByHeader: false,
+  // Lesson files are read at runtime by the CMS import endpoint.
+  outputFileTracingIncludes: {
+    "/api/**": ["./content/**/*"],
+  },
   turbopack: {
     rules: {
       "*.css": {
