@@ -34,7 +34,7 @@ Open a new Google Sheet or Excel file and name it "Profit sheet". Make one row p
 | ------------------------- | ----------------------------------------------------------------------- |
 | A. Product                | Its name                                                                |
 | B. Selling price          | What the customer pays, including shipping if shipping is "free"        |
-| C. Tax inside the price   | Only if your prices include VAT (EU, UAE). Otherwise 0                  |
+| C. Tax inside the price   | Only if your prices include VAT (EU). Otherwise 0                       |
 | D. Revenue                | B − C. The money that is really yours                                   |
 | E. Product cost           | What the supplier charges for the item                                  |
 | F. Shipping cost          | What the supplier charges to ship to your customer                      |
@@ -68,7 +68,7 @@ The numbers below are **example figures** to show how the sheet works. Replace t
 This product leaves about $21 per sale **before** you pay to find the customer. The next lesson shows how much of that you can spend on ads.
 
 ::: callout warning
-In the EU, prices shown to consumers must include taxes and delivery charges. In the UAE, prices usually include 5% VAT too. So if you sell for €39.99 and VAT is included, part of that money is the government's. Put it in column C. (The VAT rate depends on the country; the "Your country's rules" lessons explain this.)
+In the EU, prices shown to consumers must include taxes and delivery charges. So if you sell for €39.99 and VAT is included, part of that money is the government's. Put it in column C. (The VAT rate depends on the country; the "Your country's rules" lessons explain this.)
 :::
 
 ::: callout tip

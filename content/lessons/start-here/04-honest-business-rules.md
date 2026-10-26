@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-04-26
-verifyNotes: FTC rule details and EU price-reduction rule checked on 2026-10-26 on the official pages linked below. UAE consumer protection law not yet checked.
+verifyNotes: FTC rule details and EU price-reduction rule checked on 2026-10-26 on the official pages linked below.
 sources:
   - {
       label: "FTC: Consumer Reviews and Testimonials Rule, questions and answers",
@@ -63,7 +63,7 @@ Show the real delivery time, the full price including shipping, and your return 
 Only collect the customer data you need, keep it safe, and follow the privacy rules of the country you sell to. Your route covers the details.
 
 ::: callout warning
-These rules are not legal advice, and laws differ by country. Before you sell, check the rules where you and your customers are, and ask a local accountant or lawyer when you are unsure. Your route has a lesson for the US, the EU and the UAE.
+These rules are not legal advice, and laws differ by country. Before you sell, check the rules where you and your customers are, and ask a local accountant or lawyer when you are unsure. Your route has a lesson for the US and one for the EU.
 :::
 
 ::: callout tip

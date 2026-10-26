@@ -25,7 +25,7 @@ Pick two or three candidate countries (for example: where you live, the US, and 
 | Can I legally sell there with my current or planned set-up?    |           |           |           |
 | Can I take payments from there (lesson 2.5)?                   |           |           |           |
 | Can my likely suppliers deliver there in a time I can promise? |           |           |           |
-| Do I understand its main rules (lessons 2.6 to 2.8)?           |           |           |           |
+| Do I understand its main rules (lessons 2.6 and 2.7)?          |           |           |           |
 | Do I speak the language well enough for pages and support?     |           |           |           |
 | Is there enough demand? (Phase 3 checks this per product)      |           |           |           |
 | **Total**                                                      |           |           |           |

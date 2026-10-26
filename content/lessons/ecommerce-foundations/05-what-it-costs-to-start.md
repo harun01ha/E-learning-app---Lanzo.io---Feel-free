@@ -1,6 +1,6 @@
 ---
 slug: what-it-costs-to-start
-title: "What it costs to start: US, EU and UAE examples"
+title: "What it costs to start: US and EU examples"
 summary: A cost breakdown for a first dropshipping test, with checked platform prices and clearly marked example figures.
 outcome: You have your own start-up cost sheet with a total.
 estMinutes: 20
@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-01-26
-verifyNotes: Shopify plan prices, trial and card rates checked on shopify.com/pricing (US page, USD) on 2026-10-26. Shopify Payments country list and the UAE Advanced-plan change checked on Shopify's help center and changelog on 2026-10-26. Domain, sample, app and licence costs are example figures, not checked prices. Review often; prices change.
+verifyNotes: Shopify plan prices, trial and card rates checked on shopify.com/pricing (US page, USD) on 2026-10-26. Shopify Payments country list checked on Shopify's help center on 2026-10-26. Domain, sample, app and licence costs are example figures, not checked prices. Review often; prices change.
 sources:
   - {
       label: Shopify pricing,
@@ -20,11 +20,6 @@ sources:
       label: "Shopify Help Center: Shopify Payments supported countries",
       url: "https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries",
       note: Countries where Shopify Payments is available,
-    }
-  - {
-      label: "Shopify Changelog: Shopify Payments in the UAE on the Advanced plan",
-      url: "https://changelog.shopify.com/posts/shopify-payments-in-the-united-arab-emirates-available-on-shopify-advanced-plan",
-      note: UAE merchants need the Advanced plan for Shopify Payments,
     }
 ---
 
@@ -55,7 +50,7 @@ At the time of checking, Shopify's pricing page offered **3 days free, then $1 a
 | Domain          | Yearly            | Lesson 5.2                                        |
 | Sample product  | Once per product  | Lesson 4.4, from your supplier                    |
 | Apps            | Monthly           | Lesson 5.8 (many have free plans)                 |
-| Business set-up | Once, then yearly | Lessons 2.6 to 2.8 and a local accountant         |
+| Business set-up | Once, then yearly | Lessons 2.6 and 2.7, and a local accountant       |
 | Ad test budget  | During the test   | Lesson 7.2, your own choice                       |
 | Safety buffer   | Kept aside        | About 20% of everything above, to cover surprises |
 
@@ -84,10 +79,6 @@ Business set-up can be as simple as selling under your own name, or forming a co
 
 ::: step If you are in the EU
 Most countries let you register as a sole trader before forming a company, and some have simplified schemes for small businesses. Costs and VAT rules vary by country, so check your country's official business portal. Shopify Payments is available in most EU countries, including Spain, France, Germany, Italy and the Netherlands.
-:::
-
-::: step If you are in the UAE
-You need an e-commerce licence before you trade (lesson 2.8), and licence costs vary a lot between emirates and free zones, so get quotes. **Important:** since 26 August 2026, Shopify Payments in the UAE is available on the **Advanced** plan ($399 a month on the US page). On the Basic plan you would need a third-party payment provider, which has its own fees and approval process. Ask for those fees before you choose.
 :::
 
 ::: callout warning
