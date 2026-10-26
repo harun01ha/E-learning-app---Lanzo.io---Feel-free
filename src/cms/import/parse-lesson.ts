@@ -92,11 +92,23 @@ export function parseLesson(source: string, file = "lesson"): LessonSpec {
     reviewDueAt: meta.reviewDueAt ? String(meta.reviewDueAt) : undefined,
     verifyNotes: optionalString(meta.verifyNotes),
     sources: Array.isArray(meta.sources)
-      ? (meta.sources as Record<string, unknown>[]).map((s) => ({
-          label: String(s.label ?? s.url ?? "Source"),
-          url: optionalString(s.url),
-          note: optionalString(s.note),
-        }))
+      ? (meta.sources as Record<string, unknown>[]).map((s) => {
+          // An unquoted comma inside { note: a, b } silently becomes an
+          // extra key, so reject anything that isn't label, url or note.
+          const extra = Object.keys(s).filter(
+            (k) => !["label", "url", "note"].includes(k),
+          );
+          if (extra.length)
+            throw new LessonParseError(
+              file,
+              `source "${String(s.label)}" has unknown keys (${extra.join(", ")}); put text with commas in quotes`,
+            );
+          return {
+            label: String(s.label ?? s.url ?? "Source"),
+            url: optionalString(s.url),
+            note: optionalString(s.note),
+          };
+        })
       : [],
     blocks: [],
   };

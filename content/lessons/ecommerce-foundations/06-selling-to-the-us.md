@@ -18,8 +18,7 @@ sources:
   - {
       label: "FTC: Business Guide to the Mail, Internet, or Telephone Order Merchandise Rule",
       url: "https://www.ftc.gov/business-guidance/resources/business-guide-ftcs-mail-internet-or-telephone-order-merchandise-rule",
-      note: Shipping promises,
-      delays and refunds,
+      note: "Shipping promises, delays and refunds",
     }
   - {
       label: "The White House: Suspending Duty-Free De Minimis Treatment for All Countries",
