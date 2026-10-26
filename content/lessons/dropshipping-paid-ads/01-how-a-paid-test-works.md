@@ -1,0 +1,66 @@
+---
+slug: how-a-paid-test-works
+title: How a paid test works, and choosing your first platform
+summary: What a first paid test can and can't tell you, how the three big platforms differ, and how to pick one.
+outcome: You have chosen one platform (Meta, TikTok or Google) for your first paid test, with a written reason.
+estMinutes: 20
+difficulty: medium
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-04-26
+verifyNotes: TikTok minimum budgets checked on TikTok's help page on 2026-10-26 (campaign daily budget above $50, ad group above $20). Meta and Google minimums depend on currency and settings; check in the ad tool.
+sources:
+  - {
+      label: "TikTok: About budgets for ads in TikTok Ads Manager",
+      url: "https://ads.tiktok.com/help/article/budget",
+      note: Minimum daily budgets for campaigns and ad groups,
+    }
+---
+
+::: why
+Your first paid test isn't about getting rich. It's about buying **information**: do strangers who see your video click, add to cart and buy, at a cost below your break-even? A small, clean test on one platform answers that. A budget split across three platforms answers nothing.
+:::
+
+## What a test is
+
+You pay a platform to show your videos to people who might want the product. You set a budget and a limit (lesson 7.2). After enough spending, you compare your **cost per purchase** with your **break-even cost per purchase** from lesson 2.4, and decide: stop, change or continue (Phase 8).
+
+| A test **can** tell you                         | A test **can't** tell you                           |
+| ----------------------------------------------- | --------------------------------------------------- |
+| Whether your video stops people and gets clicks | Whether the product would work with a bigger budget |
+| Whether visitors add to cart and buy            | Whether you'll be profitable for months             |
+| Roughly what a sale costs you today             | Anything, if the budget is too small or split up    |
+
+## The three big platforms
+
+| Platform               | **Meta** (Facebook, Instagram)                            | **TikTok**                                                                                  | **Google** (Search, Shopping, YouTube)                               |
+| ---------------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| How people find you    | You interrupt their scrolling with a video                | You interrupt their scrolling with a video                                                  | They **search** for something, or watch YouTube                      |
+| Best for               | Products that need a short demonstration, many age groups | Products that are fun to watch, younger audiences, videos that already did well organically | Products people already search for by name ("car vent phone holder") |
+| What you need          | Videos from Phase 6, a Facebook page                      | Videos from Phase 6, your TikTok account                                                    | A Merchant Center product feed; for YouTube, videos                  |
+| Minimum budget         | Set in the ad tool; varies by currency                    | Campaign daily budget above $50 and ad group above $20 (TikTok help, 26 Oct 2026)           | Set in the ad tool; you choose a daily budget                        |
+| Data you'll learn from | Detailed, fast                                            | Detailed, fast                                                                              | Search terms people used; slower to collect                          |
+
+## How to choose
+
+Answer these three questions:
+
+1. **Did one organic video do clearly better on TikTok or on Instagram (Phase 6)?** Then start on that platform: TikTok, or Meta for Instagram.
+2. **Do people search for this product by name?** If Google Trends and Google searches show steady demand (lesson 3.5) and your product isn't easy to show in a video, start with Google Shopping.
+3. **Still not sure?** Start with **Meta**. It reaches the widest range of people and its tools are the most complete for small stores.
+
+::: callout tip
+TikTok's minimum budgets are higher than many beginners expect. Check that your test budget (lesson 7.2) covers the platform's minimum for at least a full week before choosing it.
+:::
+
+::: callout mistake
+Don't pick the platform with "the cheapest clicks". Cheap clicks from people who don't buy cost more in the end. What matters is the **cost per purchase**.
+:::
+
+## You'll still learn all three
+
+The next lessons teach Meta, TikTok and Google in full, and Pinterest and Snapchat in short. Read all of them: understanding the others helps you later (Phase 9). But **set up and run only your chosen platform** for this first test.
+
+::: assignment note Your platform
+Write which platform you chose for your first test and answer the three questions above in one line each.
+:::
