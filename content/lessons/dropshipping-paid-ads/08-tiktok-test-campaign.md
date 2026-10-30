@@ -39,7 +39,7 @@ So a 7-day TikTok test costs at least about $210 to $350. Compare that with your
 
 ## Build it
 
-::: step 1. Create a campaign with the Sales objective [screenshot]
+::: step 1. Create a campaign with the Sales objective [screenshot 7-8-a.png]
 In TikTok Ads Manager, click **Create**, choose **Sales**, and choose your **website** as the destination. If you don't see Sales yet (TikTok is still rolling it out), choose the website conversions option you're offered.
 :::
 

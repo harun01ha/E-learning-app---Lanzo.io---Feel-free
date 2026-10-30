@@ -91,6 +91,31 @@ export async function importContent(
     }
   }
 
+  // Screenshots already uploaded to Media, found by file name, so a
+  // re-import keeps them in their step instead of wiping them.
+  const mediaIds = new Map<string, number | string>();
+  const wanted = [
+    ...new Set(
+      [...lessons.values()].flatMap((l) =>
+        l.blocks.flatMap((b) =>
+          b.blockType === "instructionStep" && b.screenshotFile
+            ? [b.screenshotFile]
+            : [],
+        ),
+      ),
+    ),
+  ];
+  if (wanted.length) {
+    const found = await payload.find({
+      collection: "media",
+      where: { filename: { in: wanted } },
+      limit: wanted.length,
+      pagination: false,
+      depth: 0,
+    });
+    for (const m of found.docs) if (m.filename) mediaIds.set(m.filename, m.id);
+  }
+
   // Lessons.
   const order = lessonOrder(outlines.map((o) => o.spec));
   const lessonIds = new Map<string, number | string>();
@@ -99,8 +124,20 @@ export async function importContent(
       switch (b.blockType) {
         case "richText":
           return [{ blockType: "richText", body: toRichText(b.body) }];
-        case "instructionStep":
-          return [{ ...b, body: toRichText(b.body) }];
+        case "instructionStep": {
+          const { screenshotFile, ...step } = b;
+          const image = screenshotFile && mediaIds.get(screenshotFile);
+          return [
+            image
+              ? {
+                  ...step,
+                  body: toRichText(b.body),
+                  image,
+                  needsScreenshot: false,
+                }
+              : { ...step, body: toRichText(b.body) },
+          ];
+        }
         case "callout":
           return [{ ...b, body: toRichText(b.body) }];
         case "assignment":

@@ -46,6 +46,20 @@ Send the link to your admin page.
 `;
 
 describe("parseLesson", () => {
+  it("reads a screenshot file name on a step", () => {
+    const spec = parseLesson(
+      lesson.replace("[screenshot]", "[screenshot 5-1-a.png]"),
+    );
+    expect(spec.blocks).toContainEqual(
+      expect.objectContaining({
+        blockType: "instructionStep",
+        title: "Go to shopify.com",
+        needsScreenshot: true,
+        screenshotFile: "5-1-a.png",
+      }),
+    );
+  });
+
   it("reads front matter", () => {
     const spec = parseLesson(lesson);
     expect(spec).toMatchObject({

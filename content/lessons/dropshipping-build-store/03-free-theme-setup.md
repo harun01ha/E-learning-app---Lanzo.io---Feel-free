@@ -31,7 +31,7 @@ On 26 October 2026, the Shopify Theme Store listed **Horizon** as a free theme m
 
 ## Set it up
 
-::: step 1. Add the theme [screenshot]
+::: step 1. Add the theme [screenshot 5-3-a.png]
 In Shopify admin, go to **Online Store → Themes**. Add a free Shopify theme and click **Customize**.
 :::
 

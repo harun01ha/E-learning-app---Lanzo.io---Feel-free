@@ -38,7 +38,7 @@ Google Shopping ads aren't built from videos or keywords but from your **product
 
 ## Set it up
 
-::: step 1. Install Google & YouTube in Shopify [screenshot]
+::: step 1. Install Google & YouTube in Shopify [screenshot 7-10-a.png]
 Add the **Google & YouTube** channel (Google's official app). Connect your Google account. Create or connect a **Google Merchant Center** account and a **Google Ads** account. Use your business email.
 :::
 

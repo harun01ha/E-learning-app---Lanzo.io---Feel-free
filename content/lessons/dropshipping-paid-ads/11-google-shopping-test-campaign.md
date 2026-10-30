@@ -50,7 +50,7 @@ The Google & YouTube app can set up your **Google tag** and conversion tracking 
 
 ## Build the campaign
 
-::: step 1. New campaign with the Sales objective [screenshot]
+::: step 1. New campaign with the Sales objective [screenshot 7-11-a.png]
 In Google Ads, click the **plus button → New campaign**, choose **Sales**, then campaign type **Shopping**.
 :::
 
