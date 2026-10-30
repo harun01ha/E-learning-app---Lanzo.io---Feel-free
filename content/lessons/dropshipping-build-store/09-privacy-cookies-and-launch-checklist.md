@@ -32,7 +32,7 @@ Your store will collect names, addresses and browsing data, and in Phase 7 you'l
 Shopify's cookie banner needs a privacy policy (lesson 5.6).
 :::
 
-::: step 2. Turn on the cookie banner [screenshot]
+::: step 2. Turn on the cookie banner [screenshot 5-9-a.png]
 Go to **Settings → Customer privacy → Cookie banner**. Turn on **automated settings**, or choose regions yourself. With automated settings, Shopify shows the banner to visitors in the **UK and EEA** when you have active markets there.
 :::
 

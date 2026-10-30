@@ -39,7 +39,7 @@ Ads only get better if the platform knows **who bought**. The pixel and its serv
 
 ## Set it up
 
-::: step 1. Create the Page and business portfolio [screenshot]
+::: step 1. Create the Page and business portfolio [screenshot 7-4-a.png]
 Create a Facebook Page with your brand name, logo and store link. Then create a business portfolio in Meta Business Suite and add the Page and your Instagram account.
 :::
 
@@ -47,7 +47,7 @@ Create a Facebook Page with your brand name, logo and store link. Then create a 
 In the business portfolio settings, create an ad account. Use your **store currency** and **your time zone**. Add a payment method. Turn on two-step login for your Facebook account.
 :::
 
-::: step 3. Install Meta's app in Shopify [screenshot]
+::: step 3. Install Meta's app in Shopify [screenshot 7-4-b.png]
 In Shopify, add the **Facebook & Instagram** sales channel (Meta's official app). Connect your Facebook account, business portfolio, Page, Instagram account and ad account. Let it create or connect a pixel.
 :::
 

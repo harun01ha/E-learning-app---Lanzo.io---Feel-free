@@ -33,7 +33,7 @@ Like Meta, TikTok can only find buyers if it knows who bought. Its pixel and ser
 
 ## Set it up
 
-::: step 1. Create a TikTok For Business account [screenshot]
+::: step 1. Create a TikTok For Business account [screenshot 7-7-a.png]
 Go to TikTok Ads Manager and sign up with your business email. Choose your **selling country**, **currency** (the same as your store) and **time zone**. These are hard to change later.
 :::
 
@@ -45,7 +45,7 @@ Create a **Business Center** (TikTok's container for ad accounts, pixels and peo
 Add a payment method. Turn on two-step verification.
 :::
 
-::: step 4. Install TikTok's app in Shopify [screenshot]
+::: step 4. Install TikTok's app in Shopify [screenshot 7-7-b.png]
 In Shopify, add the **TikTok** app (TikTok's official app) and connect your TikTok For Business account and ad account. It installs the TikTok pixel in one click. You can also start from TikTok's side: **Events Manager → Connect data source → Web → Partner integration → Shopify**.
 :::
 

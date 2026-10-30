@@ -37,7 +37,7 @@ Posting on TikTok costs nothing but time, and it gives you real data before you 
 Use your brand name and support email from lesson 5.2. Keep your personal account separate.
 :::
 
-::: step 2. Switch to a business account [screenshot]
+::: step 2. Switch to a business account [screenshot 6-4-a.png]
 In **Settings → Account**, switch to a **Business account** and pick the category that fits your store.
 :::
 

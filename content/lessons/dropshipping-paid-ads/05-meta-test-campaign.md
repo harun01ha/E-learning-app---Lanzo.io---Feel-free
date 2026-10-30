@@ -36,7 +36,7 @@ A first campaign should be **simple**: one goal, one audience, a few videos and 
 
 ## Build it
 
-::: step 1. Create a Sales campaign [screenshot]
+::: step 1. Create a Sales campaign [screenshot 7-5-a.png]
 In **Ads Manager**, click **Create** and choose **Sales**. Meta now sets up sales campaigns with its **Advantage+** automation on by default, including a budget at campaign level. For a first test, keep the defaults.
 :::
 

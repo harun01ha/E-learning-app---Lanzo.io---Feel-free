@@ -65,8 +65,11 @@ Why this lesson matters (one short paragraph).
 
 Plain Markdown becomes a text block.
 
-::: step Go to shopify.com [screenshot]
-Step text. `[screenshot]` flags that a screenshot is still needed.
+::: step Go to shopify.com [screenshot 5-1-a.png]
+Step text. `[screenshot]` flags that a screenshot is still needed. Add a file
+name (`[screenshot 5-1-a.png]`) and Import drafts attaches the Media file with
+that exact name to the step. Don't attach images by hand in the admin: the next
+import replaces the lesson draft and they would be lost.
 :::
 
 ::: callout warning

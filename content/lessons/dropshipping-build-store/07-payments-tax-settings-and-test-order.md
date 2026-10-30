@@ -40,7 +40,7 @@ If checkout doesn't work, nothing else matters. And if tax is set up wrong, you 
 
 **Shopify Payments** is Shopify's own card payment service. You can use it if **your business is located** in a supported country. On 26 October 2026, Shopify's list included the **United States** and **26 of the 27 EU countries** (Slovakia was not listed), plus the UK, Norway and Switzerland among others.
 
-::: step Set up Shopify Payments [screenshot]
+::: step Set up Shopify Payments [screenshot 5-7-a.png]
 In **Settings → Payments**, activate Shopify Payments. You'll give your business type, personal or company details, ID for verification, and the bank account for payouts. Use real details; payouts are held if verification fails.
 :::
 

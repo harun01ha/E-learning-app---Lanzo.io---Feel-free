@@ -8,6 +8,7 @@ import { parse as parseYaml } from "yaml";
  *
  *   ::: why                      -> "Why this matters"
  *   ::: step Title [screenshot]  -> instruction step (flag: needs screenshot)
+ *   ::: step Title [screenshot 5-1-a.png] -> same, filled from that Media file
  *   ::: callout tip|warning|mistake
  *   ::: resource https://...     -> body = why it's worth it
  *   ::: tool Shopify             -> body = optional note
@@ -25,6 +26,8 @@ export type LessonBlockSpec =
       title: string;
       body: string;
       needsScreenshot: boolean;
+      // File name of the screenshot in Media, once it has been chosen.
+      screenshotFile?: string;
     }
   | { blockType: "callout"; kind: "tip" | "warning" | "mistake"; body: string }
   | { blockType: "resource"; url: string; why: string }
@@ -161,11 +164,17 @@ function toBlock(
       spec.whyItMatters = content;
       return [];
     case "step": {
-      const needsScreenshot = /\[screenshot\]/i.test(args);
-      const title = args.replace(/\[screenshot\]/i, "").trim();
+      const marker = /\[screenshot(?:\s+([^\]\s]+))?\]/i.exec(args);
+      const title = args.replace(/\[screenshot[^\]]*\]/i, "").trim();
       if (!title) throw new LessonParseError(file, "a step needs a title");
       return [
-        { blockType: "instructionStep", title, body: content, needsScreenshot },
+        {
+          blockType: "instructionStep",
+          title,
+          body: content,
+          needsScreenshot: Boolean(marker),
+          ...(marker?.[1] ? { screenshotFile: marker[1] } : {}),
+        },
       ];
     }
     case "callout": {

@@ -28,7 +28,7 @@ This is where your business gets a home. Ten careful minutes now (the right plan
 
 ## Open the account
 
-::: step 1. Go to shopify.com and start the trial [screenshot]
+::: step 1. Go to shopify.com and start the trial [screenshot 5-1-a.png]
 Use a **business email address** you will keep (a new Gmail just for the business is fine for now). Don't use a work email from another job.
 :::
 
@@ -36,11 +36,11 @@ Use a **business email address** you will keep (a new Gmail just for the busines
 Shopify asks what you sell and where. Choose that you'll sell online and pick your **selling country** from Phase 2. You can skip optional steps.
 :::
 
-::: step 3. Turn on two-step login [screenshot]
+::: step 3. Turn on two-step login [screenshot 5-1-b.png]
 In your Shopify account settings, turn on two-step authentication with an authenticator app. Your store will hold customer data and money; a password alone isn't enough.
 :::
 
-::: step 4. Fill in store details [screenshot]
+::: step 4. Fill in store details [screenshot 5-1-c.png]
 In **Settings → General**, add your store name (you'll pick the brand name in the next lesson; a placeholder is fine), your business contact email, your **store currency** (USD for the US, EUR for the EU) and your time zone.
 :::
 
