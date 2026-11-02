@@ -29,6 +29,8 @@ const serverSchema = z.object({
   NODE_ENV: z
     .enum(["development", "test", "production"])
     .default("development"),
+  // Set by Vercel: "production", "preview" or "development". Empty locally.
+  VERCEL_ENV: z.enum(["production", "preview", "development"]).optional(),
 });
 
 export type PublicEnv = z.infer<typeof publicSchema>;
@@ -50,7 +52,10 @@ export function parsePublicEnv(source: Record<string, string | undefined>) {
 }
 
 export function parseServerEnv(source: Record<string, string | undefined>) {
-  return serverSchema.parse({ NODE_ENV: source.NODE_ENV || undefined });
+  return serverSchema.parse({
+    NODE_ENV: source.NODE_ENV || undefined,
+    VERCEL_ENV: source.VERCEL_ENV || undefined,
+  });
 }
 
 // NEXT_PUBLIC_ variables must be read one by one so Next.js can inline them.

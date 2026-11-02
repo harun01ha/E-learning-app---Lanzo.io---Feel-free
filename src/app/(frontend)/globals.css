@@ -4,8 +4,11 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
- * Design tokens. One accent colour (primary) for "next action" and progress,
- * green (success) only for completed things. Everything else is neutral.
+ * Design tokens. Primary (indigo) = the brand and the next action.
+ * Reward (gold) = XP, streaks, badges and celebrations only.
+ * Success (green) = done things and tips. Heads-up (blue) and mistake
+ * (warm orange) are the two warning boxes. Everything else is neutral.
+ * "-ink" tokens are the text version of a colour (AA on its soft fill).
  * See docs/design-system.md.
  */
 :root {
@@ -26,6 +29,18 @@
   --accent-foreground: oklch(0.3 0.12 268);
   --success: oklch(0.55 0.14 155);
   --success-foreground: oklch(0.99 0 0);
+  --success-soft: oklch(0.96 0.03 155);
+  --success-ink: oklch(0.43 0.11 155);
+  --primary-soft: oklch(0.95 0.025 268);
+  --primary-ink: oklch(0.45 0.19 268);
+  --reward: oklch(0.82 0.16 80);
+  --reward-foreground: oklch(0.25 0.05 70);
+  --reward-soft: oklch(0.96 0.045 85);
+  --reward-ink: oklch(0.47 0.11 65);
+  --heads-up-soft: oklch(0.96 0.02 240);
+  --heads-up-ink: oklch(0.45 0.12 240);
+  --mistake-soft: oklch(0.96 0.03 55);
+  --mistake-ink: oklch(0.48 0.14 45);
   --destructive: oklch(0.58 0.22 27);
   --border: oklch(0.91 0.005 270);
   --input: oklch(0.91 0.005 270);
@@ -50,6 +65,18 @@
     --accent-foreground: oklch(0.9 0.05 268);
     --success: oklch(0.7 0.14 155);
     --success-foreground: oklch(0.16 0.01 270);
+    --success-soft: oklch(0.26 0.04 155);
+    --success-ink: oklch(0.8 0.12 155);
+    --primary-soft: oklch(0.27 0.05 268);
+    --primary-ink: oklch(0.8 0.1 268);
+    --reward: oklch(0.82 0.15 80);
+    --reward-foreground: oklch(0.22 0.04 70);
+    --reward-soft: oklch(0.27 0.05 80);
+    --reward-ink: oklch(0.85 0.12 82);
+    --heads-up-soft: oklch(0.26 0.04 240);
+    --heads-up-ink: oklch(0.82 0.08 240);
+    --mistake-soft: oklch(0.27 0.05 50);
+    --mistake-ink: oklch(0.82 0.1 55);
     --destructive: oklch(0.65 0.2 27);
     --border: oklch(0.3 0.008 270);
     --input: oklch(0.3 0.008 270);
@@ -59,6 +86,7 @@
 
 @theme inline {
   --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-display-face);
   --font-mono: var(--font-geist-mono);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -80,6 +108,18 @@
   --color-accent-foreground: var(--accent-foreground);
   --color-success: var(--success);
   --color-success-foreground: var(--success-foreground);
+  --color-success-soft: var(--success-soft);
+  --color-success-ink: var(--success-ink);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-ink: var(--primary-ink);
+  --color-reward: var(--reward);
+  --color-reward-foreground: var(--reward-foreground);
+  --color-reward-soft: var(--reward-soft);
+  --color-reward-ink: var(--reward-ink);
+  --color-heads-up-soft: var(--heads-up-soft);
+  --color-heads-up-ink: var(--heads-up-ink);
+  --color-mistake-soft: var(--mistake-soft);
+  --color-mistake-ink: var(--mistake-ink);
   --color-destructive: var(--destructive);
   --color-border: var(--border);
   --color-input: var(--input);
@@ -92,5 +132,59 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+/*
+ * Motion. Short (150-300 ms) and ease-out. Everything here is switched off
+ * when the device asks for reduced motion.
+ */
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in oklch, var(--primary) 45%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 18px color-mix(in oklch, var(--primary) 0%, transparent);
+  }
+}
+@keyframes check-pop {
+  0% {
+    transform: scale(0.6);
+  }
+  60% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@layer utilities {
+  .animate-pulse-ring {
+    animation: pulse-ring 1.8s ease-out infinite;
+  }
+  .animate-check-pop {
+    animation: check-pop 250ms ease-out;
+  }
+  .animate-rise-in {
+    animation: rise-in 300ms ease-out both;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
   }
 }

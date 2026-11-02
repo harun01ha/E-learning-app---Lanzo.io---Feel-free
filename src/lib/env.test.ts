@@ -24,6 +24,13 @@ describe("parsePublicEnv", () => {
 });
 
 describe("parseServerEnv", () => {
+  it("reads VERCEL_ENV, which hides the design preview in production", () => {
+    expect(parseServerEnv({ VERCEL_ENV: "production" }).VERCEL_ENV).toBe(
+      "production",
+    );
+    expect(parseServerEnv({}).VERCEL_ENV).toBeUndefined();
+  });
+
   it("rejects an unknown NODE_ENV", () => {
     expect(() => parseServerEnv({ NODE_ENV: "staging" })).toThrow();
   });
