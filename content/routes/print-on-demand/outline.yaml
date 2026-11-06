@@ -73,6 +73,26 @@ phases:
           - pod-hiring-a-designer
           - pod-mockups
           - pod-first-collection
+  - slug: pod-products
+    title: Products, printers and samples
+    outcome: Your products and printer chosen, samples checked in your hands, and every product priced with profit.
+    accessTier: premium
+    milestone:
+      title: Samples checked, products priced
+      description: You held your samples, chose your printer for each product, and your price sheet shows profit on every one.
+    modules:
+      - slug: pod-product-choice
+        title: Choose products
+        lessons:
+          - pod-best-first-products
+          - pod-print-methods
+          - pod-choosing-blanks
+      - slug: pod-printer-and-samples
+        title: Printer and samples
+        lessons:
+          - pod-printer-near-buyers
+          - pod-order-and-check-samples
+          - pod-product-list-and-prices
 resources:
   - {
       title: "How to start a print-on-demand business (Printful guide)",
