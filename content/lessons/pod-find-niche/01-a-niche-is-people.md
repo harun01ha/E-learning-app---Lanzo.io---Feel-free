@@ -1,0 +1,70 @@
+---
+slug: pod-a-niche-is-people
+title: A niche is a group of people, not a product
+summary: Why "T-shirts" is not a niche, how to describe the people you design for, and what makes a niche good for a beginner.
+outcome: You have a list of 10 niche ideas written as groups of people.
+estMinutes: 15
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-05-06
+verifyNotes: No platform facts in this lesson. Method lesson; review wording only.
+sources:
+  - {
+      label: "Printful: How to start a print-on-demand business (2026)",
+      url: "https://www.printful.com/blog/how-to-start-a-print-on-demand-business",
+      note: "Pick a niche first, then products",
+    }
+---
+
+::: why
+"Funny T-shirts" competes with millions of listings. "Shirts for nurses who work night shifts" speaks to a person who instantly thinks "that's me". People buy designs that say something about who they are or what they love. Your niche is those people.
+:::
+
+## Product versus niche
+
+| Not a niche (a product) | A niche (people)                   |
+| ----------------------- | ---------------------------------- |
+| T-shirts                | Night-shift nurses                 |
+| Mugs                    | Teachers in their first year       |
+| Posters                 | People who keep sourdough starters |
+| Hoodies                 | Trail runners who run in the rain  |
+| Gifts                   | New grandparents of twins          |
+
+The right side tells you what to design. The left side tells you nothing.
+
+## What makes a niche good for a beginner
+
+1. **People feel proud of it.** Jobs, hobbies, pets, places, life moments. Pride makes people buy things that show it.
+2. **They have inside jokes or phrases.** These become your design ideas.
+3. **They buy gifts for each other.** Friends and family search for "gift for a beekeeper".
+4. **You understand it.** You don't need to be in the niche, but you need to "get" it, or be willing to learn.
+5. **It isn't owned by a brand.** "Fans of a famous TV show" belongs to the show's owner. More on that in lesson 4.
+
+## Go one level deeper
+
+Most broad niches are crowded. Add a second detail to find a smaller group that's easier to reach:
+
+- Dog owners → **owners of rescue greyhounds**
+- Teachers → **teachers who teach maths**
+- Gardeners → **people growing vegetables on a balcony**
+- Runners → **runners training for their first marathon**
+
+::: callout tip
+A good test: can you picture one real person in this niche, their day, and what would make them smile? If yes, you can design for them.
+:::
+
+::: callout mistake
+Don't pick a niche only because you saw it "is profitable" in a video. If you don't understand the people, your designs will feel generic and they'll scroll past.
+:::
+
+::: checklist My niche list
+
+- I wrote 10 niche ideas as groups of people, not products
+- At least 5 of them go one level deeper
+- I crossed out any that are really a brand, a show, a team or a famous person
+  :::
+
+::: assignment note Your 10 niche ideas
+Write your 10 niche ideas here, one per line. For each, add one phrase or inside joke those people would recognise.
+:::

@@ -31,6 +31,26 @@ phases:
         lessons:
           - pod-money-on-one-product
           - pod-what-it-costs-to-start
+  - slug: pod-find-niche
+    title: Find your niche
+    outcome: One niche that people search for, that you can design for, and that is safe from trademark trouble.
+    accessTier: premium
+    milestone:
+      title: One niche picked and checked
+      description: Your chosen niche scored best on your sheet and passed the demand and trademark checks.
+    modules:
+      - slug: pod-niche-ideas
+        title: Collect niche ideas
+        lessons:
+          - pod-a-niche-is-people
+          - pod-ideas-from-etsy-search
+          - pod-ideas-from-pinterest-tiktok-seasons
+      - slug: pod-niche-checks
+        title: Check and choose
+        lessons:
+          - trademarks-copyright-what-not-to-print
+          - pod-checking-demand-with-search-tools
+          - pod-score-your-niches
 resources:
   - {
       title: "How to start a print-on-demand business (Printful guide)",
@@ -45,6 +65,18 @@ resources:
       publisher: Printify,
     }
 tools:
+  - {
+      name: eRank,
+      url: "https://erank.com",
+      costText: "Free plan with daily limits; paid plans from about $6/month [verify]",
+    }
+  - { name: Google Trends, url: "https://trends.google.com", costText: Free }
+  - {
+      name: USPTO Trademark Search,
+      url: "https://tmsearch.uspto.gov",
+      costText: Free,
+    }
+  - { name: TMview, url: "https://www.tmdn.org/tmview/", costText: Free }
   - {
       name: Etsy,
       url: "https://www.etsy.com/sell",
