@@ -58,8 +58,7 @@ describe("content folder", () => {
         ...outlines.filter((o) => o.route?.slug === slug),
       ]).size;
     expect(count("shopify-dropshipping")).toBe(65);
-    // Grows phase by phase until all 65 lessons are written.
-    expect(count("print-on-demand")).toBe(47);
+    expect(count("print-on-demand")).toBe(65);
   });
 
   it("gives every lesson a summary, an outcome and a why block", () => {
