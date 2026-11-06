@@ -144,6 +144,26 @@ phases:
         lessons:
           - pod-seasonal-calendar
           - pod-getting-reviews-honestly
+  - slug: pod-orders-and-decisions
+    title: Orders, customers and decisions
+    outcome: You handle orders, delays, messages and misprints calmly, review your numbers every month and decide your next step with real data.
+    accessTier: premium
+    milestone:
+      title: Next step decided
+      description: You've reviewed your real numbers and decided to keep, change or stop, with a dated next step.
+    modules:
+      - slug: pod-orders-run
+        title: Run your orders
+        lessons:
+          - pod-when-an-order-comes-in
+          - pod-tracking-and-delays
+          - pod-answering-customer-messages
+          - pod-misprints-and-reprints
+      - slug: pod-orders-decide
+        title: Review and decide
+        lessons:
+          - pod-monthly-numbers-review
+          - pod-keep-change-or-stop
 resources:
   - {
       title: "How to start a print-on-demand business (Printful guide)",
