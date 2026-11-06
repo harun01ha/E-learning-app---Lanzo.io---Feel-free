@@ -100,3 +100,27 @@ phases:
           - fbm-returns-refunds
           - fbm-safe-t-claims
           - fbm-a-to-z-claims
+
+  - slug: fbm-launch
+    title: Launch your product
+    outcome: Your product is live with a dated launch plan, a 30-day ad test with stop rules, honest review requests and a written keep, change or stop decision.
+    accessTier: premium
+    milestone:
+      title: First 30 days reviewed
+      description: You ran your 30-day launch, kept the Featured Offer, asked for reviews the honest way and wrote a keep, change or stop decision based on real numbers.
+    modules:
+      - slug: fbm-launch-plan-ads
+        title: Plan and ads
+        lessons:
+          - fbm-launch-plan
+          - fbm-ads-without-prime
+      - slug: fbm-launch-trust
+        title: Reviews, discounts and the Featured Offer
+        lessons:
+          - fbm-honest-reviews
+          - fbm-coupons-deals
+          - fbm-featured-offer
+      - slug: fbm-launch-review
+        title: Review the launch
+        lessons:
+          - fbm-first-30-days-review
