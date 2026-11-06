@@ -1,0 +1,97 @@
+---
+slug: print-companies-compared
+title: Printify, Printful and Gelato compared
+summary: How the three big print companies work, what their free and paid plans cost, and a simple rule for picking one.
+outcome: You have picked one print company to start with and opened a free account.
+estMinutes: 20
+difficulty: easy
+estCostText: Free plans available
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "Checked 2026-11-05/06 on official pages: Printify Premium $39/month (from 17 Feb 2026) or $299/year, up to 20% off most products (Printify Help Center). Printful free to use; Growth $24.99/month, free from $12K/year in sales, up to 33% off products, 25% off samples; Free plan 20% off samples (printful.com/pricing). Gelato free plan (2 stores); Gelato+ $29.99/month or $239.88/year, local production in 33 countries (Gelato support). Prices change often: review every 3 months."
+sources:
+  - {
+      label: "Printify Help: Premium plan changes (Feb 2026)",
+      url: "https://help.printify.com/hc/en-us/articles/42641734110225",
+      note: Premium monthly and yearly price and discount,
+    }
+  - {
+      label: Printful pricing,
+      url: "https://www.printful.com/pricing",
+      note: "Free plan, Growth plan price and discounts",
+    }
+  - {
+      label: "Gelato support: plans",
+      url: "https://support.gelato.com/en/articles/8996310",
+      note: "Free plan, Gelato+ price and local production countries",
+    }
+  - {
+      label: "Printful: How to start a print-on-demand business (2026)",
+      url: "https://www.printful.com/blog/how-to-start-a-print-on-demand-business",
+      note: In-house printing versus a provider network,
+    }
+---
+
+::: why
+Your print company makes every single item your customers receive. A cheaper base price means nothing if prints fade or parcels take three weeks. This lesson gives you a fair comparison and a simple rule, so you can choose in an afternoon instead of reading reviews for a week.
+:::
+
+## How each one works
+
+- **Printify** is a **network**. It connects you to many independent print shops ("print providers") in different countries. You choose the provider for each product, so prices and quality vary by provider.
+- **Printful** mostly prints **in its own facilities**, so quality and processes are more uniform. Base prices tend to be higher.
+- **Gelato** routes each order to a partner printer **close to the buyer**. It says it has local production in 33 countries.
+
+All three connect to Etsy and Shopify, have no minimum order, and charge you only when an order comes in.
+
+## Plans and prices (checked November 2026)
+
+|          | Free plan      | Paid plan                                                    | What the paid plan gives                 |
+| -------- | -------------- | ------------------------------------------------------------ | ---------------------------------------- |
+| Printify | Yes            | Premium: $39/month, or $299/year                             | Up to 20% off most products              |
+| Printful | Yes            | Growth: $24.99/month, free once you reach $12K/year in sales | Up to 33% off products, 25% off samples  |
+| Gelato   | Yes (2 stores) | Gelato+: $29.99/month, or $239.88/year                       | Product discounts, more stores and users |
+
+Printful's free plan also gives 20% off sample orders.
+
+::: callout tip
+**Start on the free plan.** A paid plan only pays off when its discount saves more than its fee. Example with made-up numbers: if a T-shirt costs you $12 and a plan takes 20% off, you save $2.40 per shirt. At $39 a month you'd need about 17 shirt sales a month just to break even on the plan. Come back to paid plans once you're selling regularly.
+:::
+
+## The simple rule for picking
+
+Pick the company that has, in this order:
+
+1. **The product you want**, for example a heavyweight T-shirt or a ceramic mug.
+2. **A printer near your buyers.** Selling mostly to the US? Choose a US printer. Mostly to the EU? Choose one inside the EU, so buyers avoid customs charges and long delivery.
+3. **A sample you're happy with.** You'll order samples in Phase 6. If the sample disappoints, switch.
+
+Price comes fourth. A dollar cheaper is worth nothing if a buyer leaves a 1-star review.
+
+::: step Open a free account
+Create a free account with the company you picked. Don't connect your shop or enter card details yet; you'll do that in Phase 7.
+:::
+
+::: step Find one product in the catalogue
+Look up one product you'd like to sell. Note its base price and the shipping cost to your main buying country. You'll use these in the next lesson.
+:::
+
+::: callout mistake
+Don't mix three print companies on day one. Each has its own catalogue, sizes and colours, and your listings get confusing. Start with one; you can add a second later for a product the first doesn't do well.
+:::
+
+::: callout warning
+Prices and plans on these sites change several times a year. Always check the company's own pricing page before you decide.
+:::
+
+::: checklist My print company
+
+- I know the difference between a network and in-house printing
+- I picked one company using the three-step rule
+- I opened a free account
+- I noted one product's base price and shipping cost
+  :::
+
+::: assignment note Your pick
+Write which print company you chose and why, in one or two sentences. Add the product, its base price and its shipping cost to your main buying country.
+:::

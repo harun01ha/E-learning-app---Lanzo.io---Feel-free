@@ -1,0 +1,67 @@
+# Print on demand route. Outline approved by Harun on 2026-11-06.
+# Outline doc: https://claude.ai/artifact/4yf5gjdm21Zaq4Ts7NXwdH
+# Phases are added here as their lessons are written.
+route:
+  slug: print-on-demand
+  name: Print on demand
+  track: { slug: e-commerce, name: E-commerce }
+  summary: Go from zero to a live Etsy shop with your own designs, printed and shipped by a print company, and a small test you can learn from.
+roadmap:
+  title: Print on demand
+phases:
+  - ref: start-here
+  - ref: ecommerce-foundations
+
+  - slug: pod-how-it-works
+    title: How print on demand works
+    outcome: You know where you'll sell, which print company fits you, and what one sale really leaves you.
+    accessTier: premium
+    milestone:
+      title: Profit sheet works for one real product
+      description: You have checked one real product's base price and shipping and your sheet shows its profit after Etsy fees.
+    modules:
+      - slug: pod-the-model
+        title: The model
+        lessons:
+          - what-print-on-demand-is
+          - where-to-sell-print-on-demand
+          - print-companies-compared
+      - slug: pod-the-money
+        title: The money
+        lessons:
+          - pod-money-on-one-product
+          - pod-what-it-costs-to-start
+resources:
+  - {
+      title: "How to start a print-on-demand business (Printful guide)",
+      url: "https://www.printful.com/blog/how-to-start-a-print-on-demand-business",
+      kind: article,
+      publisher: Printful,
+    }
+  - {
+      title: "How to start a print-on-demand business (Printify guide)",
+      url: "https://printify.com/blog/how-to-start-a-print-on-demand-business/",
+      kind: article,
+      publisher: Printify,
+    }
+tools:
+  - {
+      name: Etsy,
+      url: "https://www.etsy.com/sell",
+      costText: "No monthly fee; fees per listing and per sale [verify]",
+    }
+  - {
+      name: Printify,
+      url: "https://printify.com",
+      costText: "Free plan; Premium $39/month or $299/year [verify]",
+    }
+  - {
+      name: Printful,
+      url: "https://www.printful.com/pricing",
+      costText: "Free plan; Growth $24.99/month [verify]",
+    }
+  - {
+      name: Gelato,
+      url: "https://www.gelato.com",
+      costText: "Free plan; Gelato+ $29.99/month or $239.88/year [verify]",
+    }
