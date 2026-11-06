@@ -144,6 +144,45 @@ phases:
         lessons:
           - pod-seasonal-calendar
           - pod-getting-reviews-honestly
+  - slug: pod-orders-and-decisions
+    title: Orders, customers and decisions
+    outcome: You handle orders, delays, messages and misprints calmly, review your numbers every month and decide your next step with real data.
+    accessTier: premium
+    milestone:
+      title: Next step decided
+      description: You've reviewed your real numbers and decided to keep, change or stop, with a dated next step.
+    modules:
+      - slug: pod-orders-run
+        title: Run your orders
+        lessons:
+          - pod-when-an-order-comes-in
+          - pod-tracking-and-delays
+          - pod-answering-customer-messages
+          - pod-misprints-and-reprints
+      - slug: pod-orders-decide
+        title: Review and decide
+        lessons:
+          - pod-monthly-numbers-review
+          - pod-keep-change-or-stop
+  - slug: pod-grow
+    title: Grow (optional)
+    outcome: You've chosen your next growth step, from more designs to your own store, another marketplace or an email list.
+    accessTier: premium
+    milestone:
+      title: Growth step planned
+      description: Your next growth step is chosen and planned with your own numbers.
+    modules:
+      - slug: pod-grow-etsy
+        title: Grow what works
+        lessons:
+          - pod-more-designs-that-work
+      - slug: pod-grow-beyond
+        title: Beyond Etsy
+        lessons:
+          - pod-own-shopify-store
+          - pod-paid-ads-own-store
+          - pod-other-marketplaces
+          - pod-email-list-returning-customers
 resources:
   - {
       title: "How to start a print-on-demand business (Printful guide)",
