@@ -164,3 +164,27 @@ phases:
           - fba-honest-reviews-vine
           - fba-coupons-deals
           - fba-reading-business-reports
+  - slug: fba-run-business
+    title: Run the business
+    outcome: Healthy stock, a healthy account, clean monthly numbers and a clear keep, change or stop decision.
+    accessTier: premium
+    milestone:
+      title: First monthly review and decision
+      description: You reviewed one full month of real numbers, your account health is green, and you wrote a keep, change or stop decision with the reason.
+    modules:
+      - slug: fba-stock
+        title: Stock and fees
+        lessons:
+          - fba-restocking-inventory-health
+          - fba-storage-aged-stock-fees
+      - slug: fba-account-customers
+        title: Account and customers
+        lessons:
+          - fba-account-health-policies
+          - fba-returns-reimbursements
+          - fba-customer-messages
+      - slug: fba-decisions
+        title: Numbers and decisions
+        lessons:
+          - fba-monthly-numbers-review
+          - fba-keep-change-or-stop
