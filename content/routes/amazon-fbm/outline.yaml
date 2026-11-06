@@ -55,3 +55,26 @@ phases:
   - ref: fba-supplier # shared with Amazon FBA (content/shared/amazon-seller-basics.yaml)
   - ref: fba-brand-safety
   - ref: fba-account-listing
+
+  - slug: fbm-stock-shipping
+    title: Get your stock in and set up shipping
+    outcome: Your stock is at your door and counted, your packing space works, and your shipping and returns settings are ready for the first order.
+    accessTier: premium
+    milestone:
+      title: Ready to ship the first order
+      description: Your stock arrived and was counted, duties are paid, a test parcel arrived undamaged and on time, and your listing shows your real quantity with a handling time you can keep.
+    modules:
+      - slug: fbm-stock-in
+        title: Get your stock in
+        lessons:
+          - fbm-freight-to-your-door
+          - fbm-import-duties-customs
+          - fbm-packing-space-tools
+      - slug: fbm-shipping-setup
+        title: Shipping and returns setup
+        lessons:
+          - fbm-shipping-packaging
+          - fbm-carriers-buy-shipping
+          - fbm-shipping-settings-handling-time
+          - fbm-returns-settings
+          - fbm-test-parcel-go-live
