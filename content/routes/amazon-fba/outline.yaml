@@ -75,3 +75,24 @@ phases:
           - fba-price-moq-terms
           - fba-paying-safely-contract
           - fba-inspection-before-shipping
+  - slug: fba-brand-safety
+    title: Brand, safety and packaging
+    outcome: A brand with a filed trademark, the right barcodes, packaging Amazon accepts and the safety paperwork your product needs.
+    accessTier: premium
+    milestone:
+      title: Launch-ready product
+      description: Your trademark is filed, your barcode and labels are decided, your packaging spec is with the supplier and your safety documents are in a folder.
+    modules:
+      - slug: fba-brand
+        title: Your brand
+        lessons:
+          - fba-brand-name
+          - fba-trademark-brand-registry
+          - fba-barcodes-gtin-fnsku
+          - fba-packaging-inserts
+      - slug: fba-safety
+        title: Safety and protection
+        lessons:
+          - fba-product-safety-us
+          - fba-product-liability-insurance
+          - fba-launch-ready-checklist
