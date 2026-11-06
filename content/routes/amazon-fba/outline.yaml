@@ -164,3 +164,46 @@ phases:
           - fba-honest-reviews-vine
           - fba-coupons-deals
           - fba-reading-business-reports
+  - slug: fba-run-business
+    title: Run the business
+    outcome: Healthy stock, a healthy account, clean monthly numbers and a clear keep, change or stop decision.
+    accessTier: premium
+    milestone:
+      title: First monthly review and decision
+      description: You reviewed one full month of real numbers, your account health is green, and you wrote a keep, change or stop decision with the reason.
+    modules:
+      - slug: fba-stock
+        title: Stock and fees
+        lessons:
+          - fba-restocking-inventory-health
+          - fba-storage-aged-stock-fees
+      - slug: fba-account-customers
+        title: Account and customers
+        lessons:
+          - fba-account-health-policies
+          - fba-returns-reimbursements
+          - fba-customer-messages
+      - slug: fba-decisions
+        title: Numbers and decisions
+        lessons:
+          - fba-monthly-numbers-review
+          - fba-keep-change-or-stop
+  - slug: fba-grow
+    title: Grow (optional)
+    outcome: A written plan for your next step, based on your numbers, not on hype.
+    accessTier: premium
+    milestone:
+      title: Growth plan chosen
+      description: You picked one growth step (second product, Europe, outside traffic, brand ads or other channels), checked its cost and rules, and wrote a 90-day plan.
+    modules:
+      - slug: fba-grow-range
+        title: Grow your range and markets
+        lessons:
+          - fba-second-product
+          - fba-selling-in-europe
+      - slug: fba-grow-traffic
+        title: Grow traffic and channels
+        lessons:
+          - fba-outside-traffic
+          - fba-sponsored-brands-store
+          - fba-multi-channel-fulfillment
