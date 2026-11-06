@@ -32,3 +32,24 @@ phases:
           - amazon-fees-2026
           - fba-money-on-one-product
           - fba-what-it-costs-to-start
+  - slug: fba-find-product
+    title: Find a product
+    outcome: One product idea that passed demand, competition, profit, safety and patent checks.
+    accessTier: premium
+    milestone:
+      title: One product chosen and checked
+      description: Your chosen product scored best on your sheet, meets the profit guidelines and passed the restriction, hazmat and patent checks.
+    modules:
+      - slug: fba-product-ideas
+        title: Collect product ideas
+        lessons:
+          - fba-good-first-product
+          - fba-ideas-from-amazon
+          - fba-reading-competitors
+          - fba-research-tools
+      - slug: fba-product-checks
+        title: Check and choose
+        lessons:
+          - fba-restricted-hazmat-gated
+          - fba-patents-trademarks-to-avoid
+          - fba-score-and-choose

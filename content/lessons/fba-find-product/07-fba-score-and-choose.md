@@ -1,0 +1,86 @@
+---
+slug: fba-score-and-choose
+title: "Score your ideas and choose one product"
+summary: Put your shortlist through one scoring sheet and the profit sheet, and pick the product you'll take to suppliers.
+outcome: One product chosen, with its score, profit estimate and improvement list written down.
+estMinutes: 40
+difficulty: medium
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-05-06
+verifyNotes: "Scoring weights and pass marks are this course's guidelines. Profit targets (20% margin after ads, 100% ROI) as in Phase 3, in line with Brand Builder University's checklist. Checked 2026-11-06."
+sources:
+  - {
+      label: "Brand Builder University: Amazon FBA checklist",
+      url: "https://www.brandbuilderuni.com/blog/amazon-fba-checklist",
+      note: "Product selection signals and profit targets",
+    }
+---
+
+::: why
+After all that research, it's easy to freeze, or to pick the idea you happen to like most. A simple scoring sheet makes the choice fair, and the profit sheet makes sure the winner can actually make money.
+:::
+
+## Step 1: Keep only the ideas that passed
+
+From your "Ideas" tab, keep ideas that are:
+
+- **Clear** on limits (lesson 5)
+- **Low risk** on patents and trademarks (lesson 6)
+
+Everything else is out, however good it looks. Aim for 3 to 5 ideas left. If you have fewer than 3, go back to lesson 2 for more ideas.
+
+## Step 2: Score each idea from 1 to 5
+
+| Factor              | 1 means                               | 5 means                                    | Weight |
+| ------------------- | ------------------------------------- | ------------------------------------------ | ------ |
+| Demand              | Low or falling sales                  | Strong, steady sales all year              | × 3    |
+| Competition         | Top sellers have thousands of reviews | Several top sellers with under 500 reviews | × 3    |
+| Improvement         | No clear complaints                   | Clear, fixable complaints repeated often   | × 2    |
+| Size and simplicity | Bulky or complex                      | Small, light, simple                       | × 2    |
+| Brand potential     | Hard to build a brand around          | Fits a brand you could add products to     | × 1    |
+
+Multiply each score by its weight and add them up. The best possible score is 55.
+
+**Our guideline:** an idea scoring under 35 isn't ready.
+
+## Step 3: Run the profit sheet
+
+For your top 2 or 3 ideas, fill in a row on your FBA profit sheet from Phase 3:
+
+- **Price:** the typical page-one price you'll match.
+- **Landed cost:** a rough guess for now. A common rule of thumb is that the factory price is often about 10% to 25% of the Amazon price, but it varies a lot. You'll replace it with real quotes in Phase 5.
+- **Fees:** from the Revenue Calculator, using a similar competitor's size and weight.
+
+Keep only ideas with at least **20% margin after ads** and **100% ROI**.
+
+::: callout tip
+If two ideas are close, choose the **smaller and simpler** one. Your first product's job is to teach you the process without big losses. A bigger profit on paper means nothing if the product is harder to get right.
+:::
+
+## Step 4: Choose and write it down
+
+Write a short **product brief** for your winner. You'll send it to suppliers in Phase 5:
+
+- Product type and main search term
+- Target price
+- Size and weight you're aiming for
+- Your top 3 improvements from the reviews
+- Colours or variations (keep it to 1 or 2 for a first order)
+- Any must-haves, for example "food-safe silicone"
+
+::: callout mistake
+Don't launch three products at once to "spread the risk". It splits your money, your attention and your ad budget. One product, done well.
+:::
+
+::: checklist My product choice
+
+- Only Clear and Low-risk ideas are left
+- I scored each one and the winner scores 35 or more
+- The winner meets 20% margin after ads and 100% ROI on my sheet
+- I wrote a product brief with 3 improvements
+  :::
+
+::: assignment note My product brief
+Paste your product brief: product type, search term, target price, size and weight, top 3 improvements, variations and must-haves. Add its score.
+:::
