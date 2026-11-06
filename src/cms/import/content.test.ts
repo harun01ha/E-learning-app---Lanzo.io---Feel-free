@@ -60,7 +60,7 @@ describe("content folder", () => {
     expect(count("shopify-dropshipping")).toBe(65);
     expect(count("print-on-demand")).toBe(65);
     expect(count("amazon-fba")).toBe(75);
-    expect(count("amazon-fbm")).toBe(37);
+    expect(count("amazon-fbm")).toBe(77);
   });
 
   it("gives every lesson a summary, an outcome and a why block", () => {
