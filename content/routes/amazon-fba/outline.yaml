@@ -96,3 +96,114 @@ phases:
           - fba-product-safety-us
           - fba-product-liability-insurance
           - fba-launch-ready-checklist
+  - slug: fba-account-listing
+    title: Seller account and listing
+    outcome: A verified Amazon seller account and a complete listing ready for your stock.
+    accessTier: premium
+    milestone:
+      title: Account verified and listing complete
+      description: Your Professional account passed identity checks, tax and payment details are set, and your listing has a compliant title, highlights, bullets, images and price.
+    modules:
+      - slug: fba-account
+        title: Your seller account
+        lessons:
+          - fba-choosing-plan-account-type
+          - fba-registering-identity
+          - fba-tax-payment-setup
+      - slug: fba-listing
+        title: Your listing
+        lessons:
+          - fba-creating-listing
+          - fba-keywords
+          - fba-title-bullets-description
+          - fba-photos-video
+          - fba-a-plus-content
+          - fba-setting-price
+  - slug: fba-shipping
+    title: Ship to Amazon
+    outcome: Your stock imported legally, labelled correctly and checked in at Amazon's warehouses.
+    accessTier: premium
+    milestone:
+      title: Stock checked in at Amazon
+      description: Your shipment cleared US customs with the right duties paid, and Amazon received every unit you sent (or you opened a case for any missing ones).
+    modules:
+      - slug: fba-freight
+        title: Freight and customs
+        lessons:
+          - fba-air-or-sea
+          - fba-freight-forwarders
+          - fba-import-duties-customs
+      - slug: fba-inbound
+        title: Sending to Amazon
+        lessons:
+          - fba-prep-labels-boxes
+          - fba-send-to-amazon
+          - fba-inbound-placement-choices
+          - fba-missing-stock
+  - slug: fba-launch
+    title: Launch
+    outcome: Your product is live, getting its first honest reviews and sales, with a first ad test run against stop rules.
+    accessTier: premium
+    milestone:
+      title: First ad test finished
+      description: Your first 30-day ad test is done, you've recorded sessions, conversion, ad cost and profit each week, and you've made a keep, change or stop call on the ads.
+    modules:
+      - slug: fba-launch-basics
+        title: Launch basics
+        lessons:
+          - fba-launch-plan
+          - fba-how-amazon-search-ranks
+      - slug: fba-ads
+        title: Ads
+        lessons:
+          - fba-sponsored-products-basics
+          - fba-first-ad-test
+      - slug: fba-launch-growth
+        title: Reviews, offers and reports
+        lessons:
+          - fba-honest-reviews-vine
+          - fba-coupons-deals
+          - fba-reading-business-reports
+  - slug: fba-run-business
+    title: Run the business
+    outcome: Healthy stock, a healthy account, clean monthly numbers and a clear keep, change or stop decision.
+    accessTier: premium
+    milestone:
+      title: First monthly review and decision
+      description: You reviewed one full month of real numbers, your account health is green, and you wrote a keep, change or stop decision with the reason.
+    modules:
+      - slug: fba-stock
+        title: Stock and fees
+        lessons:
+          - fba-restocking-inventory-health
+          - fba-storage-aged-stock-fees
+      - slug: fba-account-customers
+        title: Account and customers
+        lessons:
+          - fba-account-health-policies
+          - fba-returns-reimbursements
+          - fba-customer-messages
+      - slug: fba-decisions
+        title: Numbers and decisions
+        lessons:
+          - fba-monthly-numbers-review
+          - fba-keep-change-or-stop
+  - slug: fba-grow
+    title: Grow (optional)
+    outcome: A written plan for your next step, based on your numbers, not on hype.
+    accessTier: premium
+    milestone:
+      title: Growth plan chosen
+      description: You picked one growth step (second product, Europe, outside traffic, brand ads or other channels), checked its cost and rules, and wrote a 90-day plan.
+    modules:
+      - slug: fba-grow-range
+        title: Grow your range and markets
+        lessons:
+          - fba-second-product
+          - fba-selling-in-europe
+      - slug: fba-grow-traffic
+        title: Grow traffic and channels
+        lessons:
+          - fba-outside-traffic
+          - fba-sponsored-brands-store
+          - fba-multi-channel-fulfillment
