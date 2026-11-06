@@ -29,17 +29,19 @@ Price decides both whether people buy and whether you make money. Too high and a
 | **Launch price** | A bit lower while you have no reviews | Our guideline: 10 to 15% under target, still above your floor              |
 | **Floor price**  | The lowest you'll ever go             | The price where profit after ads is zero on your sheet                     |
 
-Use your FBA profit sheet from Phase 3 with your real costs to find each one.
+Use your profit sheet from Phase 3 (the FBA or FBM tab) with your real costs to find each one.
 
 ## Example
 
-Using the Phase 3 example with real-looking costs:
+Using the FBA route's Phase 3 example with real-looking costs:
 
 - Target price: **$24.99** (30% margin after ads)
 - Launch price: **$21.99** (about $5.12 profit after ads, 23% margin)
 - Floor: about **$15.75**, where profit after $3 of ads per unit reaches $0
 
 These are example figures to show the method.
+
+**With FBM**, the same product's costs are higher (Phase 3 of the FBM route), so its floor is about **$20.80**, and a $21.99 launch price would leave under $1 a unit. If your launch price is that close to your floor, raise it or rethink the product. If you offer free shipping, remember your price has to cover the label.
 
 ::: callout tip
 Prices ending in .99 or .97 are normal on Amazon. More important than the cents is being in the same range as the products you're competing with.
@@ -56,7 +58,7 @@ Prices ending in .99 or .97 are normal on Amazon. More important than the cents 
 Amazon's free **Automate Pricing** tool can adjust your price within limits you set. For a private label product with only one seller (you), you rarely need it at first. Set your floor and ceiling if you use it.
 
 ::: callout mistake
-Don't drop to your floor price on day one to "get sales". You'll train buyers and Amazon that your product is cheap, and have no room for coupons later (Phase 9).
+Don't drop to your floor price on day one to "get sales". You'll train buyers and Amazon that your product is cheap, and have no room for coupons later (in the launch phase).
 :::
 
 ::: checklist My prices
