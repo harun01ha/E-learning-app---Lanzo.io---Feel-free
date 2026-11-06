@@ -1,0 +1,79 @@
+---
+slug: fbm-other-marketplaces
+title: "Selling the same stock on other marketplaces"
+summary: Use the stock and shipping you already have to sell on Walmart Marketplace or your own Shopify store, without breaking your Amazon numbers.
+outcome: You've chosen whether to add one other sales channel and know how you'll keep stock counts in sync.
+estMinutes: 25
+difficulty: medium
+estCostText: "Walmart: no monthly fee, referral fees mostly 15%; Shopify Basic from $29 a month (yearly) or $39 (monthly), check current prices"
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "Walmart Marketplace: no setup or monthly fees; referral fees 6 to 15% for most categories, 15% the most common; New-Seller Savings 2026 for sellers going live after 1 Feb 2026 (Aura, Mar 2026; check Walmart's own pages). Shopify plan price as in this platform's Shopify route; confirm on shopify.com/pricing. Amazon competitive pricing affects the Featured Offer (PPC Land, Jul 2026). US and EU examples only. Checked 2026-11-06."
+sources:
+  - {
+      label: "Aura: Walmart seller fees breakdown",
+      url: "https://goaura.com/blog/walmart-seller-fees-breakdown",
+      note: "Walmart fees and 2026 new-seller savings",
+    }
+  - {
+      label: "Shopify: Pricing",
+      url: "https://www.shopify.com/pricing",
+      note: Current plan prices,
+    }
+  - {
+      label: "PPC Land: Featured Offer changes from July 2026",
+      url: "https://ppc.land/amazon-cuts-featured-offer-eligibility-gate-starting-july-2026/",
+      note: Competitive price matters on Amazon,
+    }
+---
+
+::: why
+With FBM, your stock is already on your own shelf and you already ship parcels every day. Selling the same product on a second channel can add sales with almost no extra set-up. The risks are overselling and lowering your Amazon price by accident.
+:::
+
+## Two options for US sellers
+
+| Channel                 | What it is                                                 | Costs (check current prices)                                            |
+| ----------------------- | ---------------------------------------------------------- | ----------------------------------------------------------------------- |
+| **Walmart Marketplace** | The second-biggest US marketplace; you apply to join       | No monthly fee; referral fee mostly **15%**, from 6% in some categories |
+| **Your Shopify store**  | Your own website (see the Shopify routes on this platform) | Monthly plan plus payment fees; you bring the traffic yourself          |
+
+For EU sellers, the same idea works with other Amazon EU stores or national marketplaces, but VAT, product safety and packaging rules apply in each country. Read the FBA route's Europe lesson first.
+
+## Walmart Marketplace in short
+
+- You apply and Walmart reviews your business; approval isn't automatic.
+- Many listing, shipping and returns rules look like Amazon's, so your routine transfers.
+- Walmart had new-seller fee discounts in 2026 for sellers going live after 1 February. Check what's on offer when you apply.
+
+## Keep the stock in sync
+
+The biggest risk: one unit left, sold on two channels at once.
+
+- **Simple start:** give each channel its own share of stock (for example 80% Amazon, 20% Walmart), and update counts daily.
+- **Later:** use an inventory app that updates every channel automatically when an order comes in.
+- Keep the same handling time on both, and ship every order the same day.
+
+## Keep your Amazon price safe
+
+Since July 2026, Amazon ranks offers partly on a competitive price, including prices elsewhere. Selling **cheaper** on another site can cost you the Featured Offer on Amazon (Phase 10). Keep your price the same or higher elsewhere.
+
+::: callout tip
+Add one channel at a time, and only once your Amazon routine runs smoothly. A second channel doubles your messages, returns and rules.
+:::
+
+::: callout mistake
+Don't list all your stock on two channels with no sync. One oversold order means a cancellation, and cancellations count on both.
+:::
+
+::: checklist My second channel
+
+- I compared Walmart and my own store for my product
+- I chose one channel, or decided to wait
+- I know how I'll split or sync stock
+- My price elsewhere is not lower than on Amazon
+  :::
+
+::: assignment note My channel plan
+Write the channel you chose (or why you'll wait), its fees, your profit per unit there, and how you'll keep stock in sync.
+:::
