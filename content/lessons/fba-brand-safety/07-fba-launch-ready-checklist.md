@@ -44,7 +44,7 @@ Go through each line. If it isn't done, write the date you'll finish it.
 ::: checklist Barcodes and labels
 
 - GTIN bought from GS1 for each variation
-- Decision made: GTIN only, or FNSKU on every unit
+- Decision made: GTIN only, or FNSKU on every unit (FBA only)
 - Supplier knows who applies labels and where
   :::
 
@@ -70,7 +70,7 @@ Share this checklist with your supplier and inspector. When everyone works from 
 :::
 
 ::: callout mistake
-Don't think "I'll fix it when it arrives". Amazon can refuse, reject or mark units as defective at check-in, and you'll pay to get them back.
+Don't think "I'll fix it when it arrives". With FBA, Amazon can refuse, reject or mark units as defective at check-in, and you'll pay to get them back. If you ship yourself, every fix means opening and relabelling units by hand.
 :::
 
 ::: assignment note What's left

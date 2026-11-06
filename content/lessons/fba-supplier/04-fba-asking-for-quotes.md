@@ -71,7 +71,7 @@ Add a tab "Quotes":
 
 ## Update your profit sheet
 
-Take the price at your planned quantity and put it into the landed cost on your FBA profit sheet. Add a rough freight estimate for now (you'll get real freight quotes in Phase 8). Does the product still meet 20% margin and 100% ROI?
+Take the price at your planned quantity and put it into the landed cost on your profit sheet. Add a rough freight estimate for now (you'll get real freight quotes in Phase 8). Does the product still meet 20% margin and 100% ROI?
 
 ::: callout mistake
 Don't send your request to 50 suppliers at once. You'll drown in replies. Three to five well-checked suppliers are enough.
