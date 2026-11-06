@@ -21,7 +21,7 @@ sources:
 Shipping is often the second-biggest cost after the product itself, and the biggest cause of delays. The right method depends on how big and heavy your order is and how quickly you need it.
 :::
 
-## The three main options from Asia to the US
+## The main options from Asia to the US
 
 These are typical ranges, not quotes. Real prices and times change with the season and the route.
 
