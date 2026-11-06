@@ -32,7 +32,25 @@ phases:
           - fbm-money-on-one-product
           - fbm-what-it-costs-to-start
 
-  # Phase 4 (find an FBM-friendly product) goes here when written.
+  - slug: fbm-find-product
+    title: Find an FBM-friendly product
+    outcome: One product idea that ships well, makes money with FBM and passed demand, competition, safety and patent checks.
+    accessTier: premium
+    milestone:
+      title: One product chosen and checked
+      description: Your chosen product scored best on your sheet, meets the profit guidelines with FBM, costs less to ship yourself than with FBA, and passed the restriction, hazmat and patent checks.
+    modules:
+      - slug: fbm-product-ideas
+        title: Collect and compare ideas
+        lessons:
+          - fbm-good-first-product
+          - fbm-ideas-and-competition
+          - fbm-shipping-cost-check
+      - slug: fbm-product-checks
+        title: Check and choose
+        lessons:
+          - fbm-restrictions-hazmat-patents
+          - fbm-score-and-choose
 
   - ref: fba-supplier # shared with Amazon FBA (content/shared/amazon-supplier-brand.yaml)
   - ref: fba-brand-safety
