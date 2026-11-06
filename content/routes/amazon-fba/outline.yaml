@@ -119,3 +119,24 @@ phases:
           - fba-photos-video
           - fba-a-plus-content
           - fba-setting-price
+  - slug: fba-shipping
+    title: Ship to Amazon
+    outcome: Your stock imported legally, labelled correctly and checked in at Amazon's warehouses.
+    accessTier: premium
+    milestone:
+      title: Stock checked in at Amazon
+      description: Your shipment cleared US customs with the right duties paid, and Amazon received every unit you sent (or you opened a case for any missing ones).
+    modules:
+      - slug: fba-freight
+        title: Freight and customs
+        lessons:
+          - fba-air-or-sea
+          - fba-freight-forwarders
+          - fba-import-duties-customs
+      - slug: fba-inbound
+        title: Sending to Amazon
+        lessons:
+          - fba-prep-labels-boxes
+          - fba-send-to-amazon
+          - fba-inbound-placement-choices
+          - fba-missing-stock
