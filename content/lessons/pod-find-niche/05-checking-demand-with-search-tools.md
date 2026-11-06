@@ -1,0 +1,77 @@
+---
+slug: pod-checking-demand-with-search-tools
+title: Checking demand with search tools
+summary: Use a free Etsy keyword tool to estimate how many people search for your niche and how crowded it is.
+outcome: Each niche on your shortlist has a demand and competition note from a keyword tool.
+estMinutes: 25
+difficulty: medium
+estCostText: Free plan is enough
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "eRank free plan (5 keyword lookups a day, $0) and paid plans from $5.99/month from a third-party review dated 2026-08-24 (revenuegeeks.com), which says it checked erank.com. Confirm on erank.com before publishing. Printful's 2026 guide names eRank and recommends high search volume with low-to-medium competition. Keyword tool numbers are estimates, not Etsy data."
+sources:
+  - {
+      label: "Printful: How to start a print-on-demand business (2026)",
+      url: "https://www.printful.com/blog/how-to-start-a-print-on-demand-business",
+      note: Look for good search volume with low to medium competition,
+    }
+  - {
+      label: "RevenueGeeks: eRank review (Aug 2026)",
+      url: "https://revenuegeeks.com/software/erank",
+      note: eRank free plan limits and paid prices,
+    }
+---
+
+::: why
+Your eyes on Etsy show you what exists. A keyword tool adds a rough number: how many people search for a phrase and how many listings fight for it. That helps you avoid a niche nobody searches for, or one with a million listings.
+:::
+
+## The tool: eRank
+
+eRank is a popular Etsy keyword tool with a **free plan** (a few keyword lookups a day, enough for this lesson). Paid plans start at a few dollars a month; you don't need one now.
+
+::: callout warning
+Keyword tools **estimate**. Etsy doesn't publish exact search numbers. Use the numbers to compare your niches with each other, not as a promise of sales.
+:::
+
+::: step Create a free eRank account
+Sign up on erank.com with the free plan. You don't need to connect your Etsy shop yet.
+:::
+
+::: step Look up your best phrase for each niche
+Use the keyword tool to look up one main search phrase per niche, for example "night shift nurse gift". Note the search estimate and the competition (how many listings use it).
+:::
+
+::: step Look at the related phrases
+The tool shows related searches. Note 3 to 5 longer phrases with decent searches and lower competition. These become your listing titles and tags later.
+:::
+
+## How to read the numbers
+
+| Searches | Competition   | What it means                              |
+| -------- | ------------- | ------------------------------------------ |
+| Good     | Low to medium | Promising. Shortlist it                    |
+| Good     | Very high     | Crowded. Look for a deeper niche inside it |
+| Very low | Low           | Few buyers. Probably too small on its own  |
+| Very low | Very high     | Skip                                       |
+
+Printful's guide gives the same rule of thumb: look for phrases with good search volume and low-to-medium competition.
+
+::: callout tip
+Long phrases ("gift for balcony vegetable gardener") have fewer searches but buyers who know exactly what they want. For a new shop, several long phrases are often better than one huge one.
+:::
+
+::: callout mistake
+Don't pay for tools before you have a shop. The free plan and Etsy's own search bar are enough until you're listing regularly.
+:::
+
+::: checklist Demand check
+
+- I opened a free eRank account
+- I looked up one main phrase for each niche on my shortlist
+- I noted searches, competition and 3 to 5 related long phrases
+  :::
+
+::: assignment note Demand notes
+For your top 3 niches, write the main phrase, its search estimate, its competition, and the best long phrase you found.
+:::
