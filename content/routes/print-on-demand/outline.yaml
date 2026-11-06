@@ -51,6 +51,28 @@ phases:
           - trademarks-copyright-what-not-to-print
           - pod-checking-demand-with-search-tools
           - pod-score-your-niches
+  - slug: pod-designs
+    title: Make designs that sell
+    outcome: Ten original, print-ready designs for your niche, with every font and graphic licence checked.
+    accessTier: premium
+    milestone:
+      title: 10 print-ready designs
+      description: Ten designs saved as print files at the right size, with mockups and a licence note for each.
+    modules:
+      - slug: pod-design-basics
+        title: Design basics
+        lessons:
+          - pod-what-makes-a-design-sell
+          - pod-design-in-canva
+          - pod-fonts-and-graphics-licences
+          - pod-ai-images-safely
+      - slug: pod-design-production
+        title: Ready to print
+        lessons:
+          - pod-print-files
+          - pod-hiring-a-designer
+          - pod-mockups
+          - pod-first-collection
 resources:
   - {
       title: "How to start a print-on-demand business (Printful guide)",
@@ -65,6 +87,11 @@ resources:
       publisher: Printify,
     }
 tools:
+  - {
+      name: Canva,
+      url: "https://www.canva.com",
+      costText: "Free plan; Pro is paid [verify]",
+    }
   - {
       name: eRank,
       url: "https://erank.com",

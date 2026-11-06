@@ -59,7 +59,7 @@ describe("content folder", () => {
       ]).size;
     expect(count("shopify-dropshipping")).toBe(65);
     // Grows phase by phase until all 65 lessons are written.
-    expect(count("print-on-demand")).toBe(23);
+    expect(count("print-on-demand")).toBe(31);
   });
 
   it("gives every lesson a summary, an outcome and a why block", () => {
