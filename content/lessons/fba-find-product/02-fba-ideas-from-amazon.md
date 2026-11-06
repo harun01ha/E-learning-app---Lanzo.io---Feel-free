@@ -1,0 +1,77 @@
+---
+slug: fba-ideas-from-amazon
+title: "Product ideas from Amazon itself: Best Sellers, Movers and Shakers and more"
+summary: Use Amazon's free public lists and the Best Sellers Rank to collect 20 product ideas in an hour.
+outcome: You have a list of 20 product ideas that already sell on Amazon and pass your rules.
+estMinutes: 45
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-05-06
+verifyNotes: "Lists and their update timing from Amazon's Product ideas in 2026 post (5 Jan 2026), checked 2026-11-06: Best Sellers, Best Sellers Rank in Product details, Movers and Shakers (biggest rank gains in 24 hours, hourly), Hot New Releases, Most Wished For, Amazon Seller app."
+sources:
+  - {
+      label: "Amazon: Product ideas in 2026",
+      url: "https://sell.amazon.com/blog/product-ideas",
+      note: "Best Sellers, Movers and Shakers, New Releases, Most Wished For, BSR",
+    }
+---
+
+::: why
+The safest product idea is one people already buy every day. Amazon shows you, for free, which products sell, which are rising and what people wish for. You don't need a paid tool to start.
+:::
+
+## Amazon's free idea lists
+
+All of these are on amazon.com. Open them in a browser while logged out or logged in; it doesn't matter.
+
+| List               | What it shows                                              | Good for                       |
+| ------------------ | ---------------------------------------------------------- | ------------------------------ |
+| Best Sellers       | The top-selling products in each department, updated often | Proven demand                  |
+| Movers and Shakers | Biggest gains in sales rank in the last 24 hours           | Rising products                |
+| Hot New Releases   | Best-selling new products                                  | What's working for new sellers |
+| Most Wished For    | Products people add to wish lists                          | Demand that may not be met yet |
+
+## The Best Sellers Rank (BSR)
+
+Open any product and scroll to **Product details**. You'll see a line like "Best Sellers Rank: #1,250 in Kitchen & Dining". A lower number means more sales. A product can have more than one rank: one for the department and one for a smaller sub-category.
+
+BSR is a snapshot, not an average. A product can jump around in a day. Look at it a few times over a week, or use a tool that shows its history (next lessons).
+
+::: callout tip
+As a rough rule of thumb, a product with a department rank under about 5,000 in a big department like Home and Kitchen often sells at least several units a day. This is a rough guide from experience, not Amazon data. You'll get better sales estimates from the research tools in lesson 4.
+:::
+
+## How to collect 20 ideas in an hour
+
+1. Pick 2 or 3 departments that fit your rules, for example Home and Kitchen, Sports and Outdoors, Pet Supplies.
+2. In each, open Best Sellers and go **two or three levels down** into sub-categories (for example Home and Kitchen → Kitchen and Dining → Kitchen Utensils and Gadgets → Specialty Tools). Smaller sub-categories show products big sellers miss.
+3. For each product that passes your rules from the last lesson, write a line in a new sheet tab called "Ideas": product type (not brand), link, price, BSR and sub-category.
+4. Check Movers and Shakers and Hot New Releases in the same sub-categories for anything rising.
+5. Stop at 20 ideas.
+
+::: callout warning
+Write the **product type**, not the brand. "Silicone food bags" is an idea. "Brand X food bags" is someone else's business. You'll make your own version.
+:::
+
+## Other free places to find ideas
+
+- **Amazon search bar suggestions.** Type a word like "kitchen" and see what Amazon suggests. Those are real searches.
+- **"Customers also bought"** on any product page.
+- **Your own life.** Things you've bought that annoyed you are often products you could improve.
+
+::: callout mistake
+Don't skip straight to the first product that looks good. You need many ideas so you can throw most of them away in the checks that follow.
+:::
+
+::: checklist My idea list
+
+- I opened Best Sellers, Movers and Shakers, Hot New Releases and Most Wished For
+- I found the Best Sellers Rank on a product page
+- I have 20 ideas in my "Ideas" tab, written as product types
+- Every idea passes my product rules
+  :::
+
+::: assignment note My top 5 ideas
+Paste your five favourite ideas from the list with their price and BSR, and one sentence each on why it passes your rules.
+:::
