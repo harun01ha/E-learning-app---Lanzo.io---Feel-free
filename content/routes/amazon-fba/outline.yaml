@@ -53,3 +53,25 @@ phases:
           - fba-restricted-hazmat-gated
           - fba-patents-trademarks-to-avoid
           - fba-score-and-choose
+  - slug: fba-supplier
+    title: Find a supplier
+    outcome: A checked supplier, a tested sample and an order placed with safe payment and an inspection booked.
+    accessTier: premium
+    milestone:
+      title: Sample approved and order placed
+      description: You compared samples from at least two suppliers, chose one, signed an order with clear terms and paid the deposit through a protected method.
+    modules:
+      - slug: fba-supplier-search
+        title: Find and check suppliers
+        lessons:
+          - fba-where-products-are-made
+          - fba-finding-suppliers-alibaba
+          - fba-checking-supplier-is-real
+          - fba-asking-for-quotes
+      - slug: fba-supplier-order
+        title: Samples and the order
+        lessons:
+          - fba-samples
+          - fba-price-moq-terms
+          - fba-paying-safely-contract
+          - fba-inspection-before-shipping
