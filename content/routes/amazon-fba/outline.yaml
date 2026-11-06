@@ -1,0 +1,34 @@
+# Amazon FBA route. Outline approved by Harun on 2026-11-06.
+# Outline doc: https://claude.ai/artifact/GVH9xegzvTh5NvqnEb4z9v
+# Phases are added here as their lessons are written.
+route:
+  slug: amazon-fba
+  name: Amazon FBA
+  track: { slug: e-commerce, name: E-commerce }
+  summary: Go from zero to your own branded product selling on Amazon, stored and shipped by Amazon, with a budget and stop rules you set before you spend.
+roadmap:
+  title: Amazon FBA
+phases:
+  - ref: start-here
+  - ref: ecommerce-foundations
+
+  - slug: fba-how-it-works
+    title: How Amazon FBA works
+    outcome: You know how FBA works, every fee it charges, what one sale leaves you and whether your budget is enough to start.
+    accessTier: premium
+    milestone:
+      title: Go or no-go on your budget
+      description: Your profit sheet shows one example product's profit after every Amazon fee, and your start budget is written down next to the money you can afford to lose.
+    modules:
+      - slug: fba-the-model
+        title: The model
+        lessons:
+          - fba-is-it-right-for-you
+          - how-amazon-fba-works
+          - fba-private-label-wholesale-arbitrage
+      - slug: fba-the-money
+        title: The money
+        lessons:
+          - amazon-fees-2026
+          - fba-money-on-one-product
+          - fba-what-it-costs-to-start
