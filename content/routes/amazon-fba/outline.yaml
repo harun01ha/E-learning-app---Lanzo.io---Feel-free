@@ -140,3 +140,27 @@ phases:
           - fba-send-to-amazon
           - fba-inbound-placement-choices
           - fba-missing-stock
+  - slug: fba-launch
+    title: Launch
+    outcome: Your product is live, getting its first honest reviews and sales, with a first ad test run against stop rules.
+    accessTier: premium
+    milestone:
+      title: First ad test finished
+      description: Your first 30-day ad test is done, you've recorded sessions, conversion, ad cost and profit each week, and you've made a keep, change or stop call on the ads.
+    modules:
+      - slug: fba-launch-basics
+        title: Launch basics
+        lessons:
+          - fba-launch-plan
+          - fba-how-amazon-search-ranks
+      - slug: fba-ads
+        title: Ads
+        lessons:
+          - fba-sponsored-products-basics
+          - fba-first-ad-test
+      - slug: fba-launch-growth
+        title: Reviews, offers and reports
+        lessons:
+          - fba-honest-reviews-vine
+          - fba-coupons-deals
+          - fba-reading-business-reports
