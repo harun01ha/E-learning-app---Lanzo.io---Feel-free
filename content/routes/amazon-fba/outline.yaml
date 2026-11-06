@@ -96,3 +96,26 @@ phases:
           - fba-product-safety-us
           - fba-product-liability-insurance
           - fba-launch-ready-checklist
+  - slug: fba-account-listing
+    title: Seller account and listing
+    outcome: A verified Amazon seller account and a complete listing ready for your stock.
+    accessTier: premium
+    milestone:
+      title: Account verified and listing complete
+      description: Your Professional account passed identity checks, tax and payment details are set, and your listing has a compliant title, highlights, bullets, images and price.
+    modules:
+      - slug: fba-account
+        title: Your seller account
+        lessons:
+          - fba-choosing-plan-account-type
+          - fba-registering-identity
+          - fba-tax-payment-setup
+      - slug: fba-listing
+        title: Your listing
+        lessons:
+          - fba-creating-listing
+          - fba-keywords
+          - fba-title-bullets-description
+          - fba-photos-video
+          - fba-a-plus-content
+          - fba-setting-price
