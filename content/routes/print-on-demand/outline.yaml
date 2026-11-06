@@ -73,6 +73,116 @@ phases:
           - pod-hiring-a-designer
           - pod-mockups
           - pod-first-collection
+  - slug: pod-products
+    title: Products, printers and samples
+    outcome: Your products and printer chosen, samples checked in your hands, and every product priced with profit.
+    accessTier: premium
+    milestone:
+      title: Samples checked, products priced
+      description: You held your samples, chose your printer for each product, and your price sheet shows profit on every one.
+    modules:
+      - slug: pod-product-choice
+        title: Choose products
+        lessons:
+          - pod-best-first-products
+          - pod-print-methods
+          - pod-choosing-blanks
+      - slug: pod-printer-and-samples
+        title: Printer and samples
+        lessons:
+          - pod-printer-near-buyers
+          - pod-order-and-check-samples
+          - pod-product-list-and-prices
+  - slug: pod-etsy-shop
+    title: Open your Etsy shop
+    outcome: Your Etsy shop is open with your first 10 listings, honest policies, correct tax settings and product safety information.
+    accessTier: premium
+    milestone:
+      title: Shop live with 10 listings
+      description: Your shop passed the launch checklist and your first 10 listings are live.
+    modules:
+      - slug: pod-etsy-setup
+        title: Set up the shop
+        lessons:
+          - pod-etsy-account-and-payments
+          - pod-shop-name-banner-about
+          - pod-connect-printer-to-etsy
+      - slug: pod-etsy-listings
+        title: Great listings
+        lessons:
+          - pod-titles-and-tags
+          - pod-listing-photos-and-video
+          - pod-descriptions-and-production-partner
+          - pod-prices-shipping-processing
+      - slug: pod-etsy-rules
+        title: Rules and launch
+        lessons:
+          - pod-shop-policies-returns
+          - pod-taxes-on-etsy
+          - pod-product-safety-and-launch-checklist
+  - slug: pod-first-visitors
+    title: Get your first visitors
+    outcome: Your shop gets visitors from Etsy search, a small Etsy Ads test, Pinterest and short videos, and you log the numbers every week.
+    accessTier: premium
+    milestone:
+      title: First visitor plan running
+      description: Your free channels have run for two weeks, your Etsy Ads test has its stop rules, and your numbers are logged.
+    modules:
+      - slug: pod-visitors-etsy
+        title: Get found on Etsy
+        lessons:
+          - pod-how-etsy-search-works
+          - pod-reading-etsy-stats
+          - pod-etsy-ads-small-test
+      - slug: pod-visitors-outside
+        title: Free visitors from outside Etsy
+        lessons:
+          - pod-pinterest-for-pod
+          - pod-short-videos-tiktok-reels
+      - slug: pod-visitors-plan
+        title: Plan ahead and build trust
+        lessons:
+          - pod-seasonal-calendar
+          - pod-getting-reviews-honestly
+  - slug: pod-orders-and-decisions
+    title: Orders, customers and decisions
+    outcome: You handle orders, delays, messages and misprints calmly, review your numbers every month and decide your next step with real data.
+    accessTier: premium
+    milestone:
+      title: Next step decided
+      description: You've reviewed your real numbers and decided to keep, change or stop, with a dated next step.
+    modules:
+      - slug: pod-orders-run
+        title: Run your orders
+        lessons:
+          - pod-when-an-order-comes-in
+          - pod-tracking-and-delays
+          - pod-answering-customer-messages
+          - pod-misprints-and-reprints
+      - slug: pod-orders-decide
+        title: Review and decide
+        lessons:
+          - pod-monthly-numbers-review
+          - pod-keep-change-or-stop
+  - slug: pod-grow
+    title: Grow (optional)
+    outcome: You've chosen your next growth step, from more designs to your own store, another marketplace or an email list.
+    accessTier: premium
+    milestone:
+      title: Growth step planned
+      description: Your next growth step is chosen and planned with your own numbers.
+    modules:
+      - slug: pod-grow-etsy
+        title: Grow what works
+        lessons:
+          - pod-more-designs-that-work
+      - slug: pod-grow-beyond
+        title: Beyond Etsy
+        lessons:
+          - pod-own-shopify-store
+          - pod-paid-ads-own-store
+          - pod-other-marketplaces
+          - pod-email-list-returning-customers
 resources:
   - {
       title: "How to start a print-on-demand business (Printful guide)",
