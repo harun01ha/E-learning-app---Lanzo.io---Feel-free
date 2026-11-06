@@ -124,3 +124,26 @@ phases:
         title: Review the launch
         lessons:
           - fbm-first-30-days-review
+
+  - slug: fbm-run-business
+    title: Run the business month by month
+    outcome: You review your numbers every month, reorder before you run out, keep your account healthy, plan for the holiday peak and make a clear keep, change or stop decision.
+    accessTier: premium
+    milestone:
+      title: Three months reviewed
+      description: You have three months of real numbers, a reorder plan, green Account Health and a written keep, change or stop decision.
+    modules:
+      - slug: fbm-run-numbers-stock
+        title: Numbers and stock
+        lessons:
+          - fbm-monthly-numbers
+          - fbm-reordering-stock-at-home
+      - slug: fbm-run-health-peak
+        title: Account health and peak season
+        lessons:
+          - fbm-account-health
+          - fbm-holiday-peak
+      - slug: fbm-run-decide
+        title: Decide
+        lessons:
+          - fbm-keep-change-or-stop
