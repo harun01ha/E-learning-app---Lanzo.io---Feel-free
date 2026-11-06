@@ -93,6 +93,33 @@ phases:
           - pod-printer-near-buyers
           - pod-order-and-check-samples
           - pod-product-list-and-prices
+  - slug: pod-etsy-shop
+    title: Open your Etsy shop
+    outcome: Your Etsy shop is open with your first 10 listings, honest policies, correct tax settings and product safety information.
+    accessTier: premium
+    milestone:
+      title: Shop live with 10 listings
+      description: Your shop passed the launch checklist and your first 10 listings are live.
+    modules:
+      - slug: pod-etsy-setup
+        title: Set up the shop
+        lessons:
+          - pod-etsy-account-and-payments
+          - pod-shop-name-banner-about
+          - pod-connect-printer-to-etsy
+      - slug: pod-etsy-listings
+        title: Great listings
+        lessons:
+          - pod-titles-and-tags
+          - pod-listing-photos-and-video
+          - pod-descriptions-and-production-partner
+          - pod-prices-shipping-processing
+      - slug: pod-etsy-rules
+        title: Rules and launch
+        lessons:
+          - pod-shop-policies-returns
+          - pod-taxes-on-etsy
+          - pod-product-safety-and-launch-checklist
 resources:
   - {
       title: "How to start a print-on-demand business (Printful guide)",
