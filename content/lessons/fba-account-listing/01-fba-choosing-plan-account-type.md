@@ -39,7 +39,7 @@ The details you enter when you register (your name, business type, address and b
 | Ads (Sponsored Products) | No                  | Yes            |
 | New Seller Incentives    | No                  | Yes            |
 
-For private label FBA, choose **Professional**. You need ads to launch, and the new seller incentives are worth far more than the monthly fee if you use them.
+For your own brand, with FBA or FBM, choose **Professional**. You need ads to launch, and the new seller incentives are worth far more than the monthly fee if you use them.
 
 ::: callout tip
 You can register while your product is still in production. If you won't list for a while, you can switch to Individual temporarily to avoid the monthly fee, then switch back before you list. Check the incentive rules first: they count from your first listing.

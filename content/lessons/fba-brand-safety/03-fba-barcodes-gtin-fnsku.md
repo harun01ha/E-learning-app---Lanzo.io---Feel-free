@@ -28,7 +28,7 @@ sources:
 ---
 
 ::: why
-Every unit you send to Amazon needs the right barcode, or it can be refused, mixed up with someone else's stock, or marked defective with no refund. The rules changed in 2026, so older guides are wrong here.
+Every product needs a real barcode to be listed on Amazon. If your stock goes to Amazon's warehouses (FBA), a wrong label can also get units refused, mixed up with someone else's stock, or marked defective with no refund. The rules changed in 2026, so older guides are wrong here.
 :::
 
 ## Two kinds of barcodes
@@ -58,10 +58,15 @@ Don't buy cheap barcodes from resellers on marketplaces. Amazon checks that GTIN
    - Units without the right label are marked defective and aren't refunded if lost.
 2. **Amazon no longer labels or preps units in the US (from 1 January 2026).** You can't pay Amazon to stick labels on for you. Your supplier or a prep company must do it.
 
+## If you ship orders yourself (FBM)
+
+You need the **GTIN** only. FNSKU labels and the 2026 commingling and prep changes below are about stock stored in Amazon's warehouses. Still print the GTIN on the box: it costs nothing extra and keeps the door open if you later send some stock to FBA.
+
 ## What to do for your first product
 
 | Your situation at shipping time              | Barcode on each unit                        |
 | -------------------------------------------- | ------------------------------------------- |
+| Shipping every order yourself (FBM)          | GTIN only                                   |
 | Brand Registry done, GTIN printed on the box | GTIN only                                   |
 | Brand Registry not done yet                  | FNSKU label on every unit                   |
 | Not sure                                     | FNSKU label on every unit (always accepted) |
@@ -77,8 +82,8 @@ Don't cover the FNSKU with tape or put two different scannable barcodes side by 
 ::: checklist My barcodes
 
 - I bought a GTIN from GS1 (one per colour or size)
-- I know what an FNSKU is and where it comes from
-- I know the March 2026 commingling change and the January 2026 prep change
+- I know what an FNSKU is and whether I need one (FBA only)
+- If I use FBA, I know the March 2026 commingling change and the January 2026 prep change
 - I decided which barcode goes on each unit and told my supplier
 - "Correct barcode on every unit" is on my inspection checklist
   :::

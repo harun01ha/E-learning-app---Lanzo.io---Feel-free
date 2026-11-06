@@ -53,72 +53,11 @@ phases:
           - fba-restricted-hazmat-gated
           - fba-patents-trademarks-to-avoid
           - fba-score-and-choose
-  - slug: fba-supplier
-    title: Find a supplier
-    outcome: A checked supplier, a tested sample and an order placed with safe payment and an inspection booked.
-    accessTier: premium
-    milestone:
-      title: Sample approved and order placed
-      description: You compared samples from at least two suppliers, chose one, signed an order with clear terms and paid the deposit through a protected method.
-    modules:
-      - slug: fba-supplier-search
-        title: Find and check suppliers
-        lessons:
-          - fba-where-products-are-made
-          - fba-finding-suppliers-alibaba
-          - fba-checking-supplier-is-real
-          - fba-asking-for-quotes
-      - slug: fba-supplier-order
-        title: Samples and the order
-        lessons:
-          - fba-samples
-          - fba-price-moq-terms
-          - fba-paying-safely-contract
-          - fba-inspection-before-shipping
-  - slug: fba-brand-safety
-    title: Brand, safety and packaging
-    outcome: A brand with a filed trademark, the right barcodes, packaging Amazon accepts and the safety paperwork your product needs.
-    accessTier: premium
-    milestone:
-      title: Launch-ready product
-      description: Your trademark is filed, your barcode and labels are decided, your packaging spec is with the supplier and your safety documents are in a folder.
-    modules:
-      - slug: fba-brand
-        title: Your brand
-        lessons:
-          - fba-brand-name
-          - fba-trademark-brand-registry
-          - fba-barcodes-gtin-fnsku
-          - fba-packaging-inserts
-      - slug: fba-safety
-        title: Safety and protection
-        lessons:
-          - fba-product-safety-us
-          - fba-product-liability-insurance
-          - fba-launch-ready-checklist
-  - slug: fba-account-listing
-    title: Seller account and listing
-    outcome: A verified Amazon seller account and a complete listing ready for your stock.
-    accessTier: premium
-    milestone:
-      title: Account verified and listing complete
-      description: Your Professional account passed identity checks, tax and payment details are set, and your listing has a compliant title, highlights, bullets, images and price.
-    modules:
-      - slug: fba-account
-        title: Your seller account
-        lessons:
-          - fba-choosing-plan-account-type
-          - fba-registering-identity
-          - fba-tax-payment-setup
-      - slug: fba-listing
-        title: Your listing
-        lessons:
-          - fba-creating-listing
-          - fba-keywords
-          - fba-title-bullets-description
-          - fba-photos-video
-          - fba-a-plus-content
-          - fba-setting-price
+  - ref: fba-supplier # shared with Amazon FBM (content/shared/amazon-seller-basics.yaml)
+  - ref: fba-brand-safety
+
+  - ref: fba-account-listing # shared with Amazon FBM
+
   - slug: fba-shipping
     title: Ship to Amazon
     outcome: Your stock imported legally, labelled correctly and checked in at Amazon's warehouses.

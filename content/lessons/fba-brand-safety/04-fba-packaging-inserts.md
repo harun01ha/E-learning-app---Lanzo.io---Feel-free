@@ -23,14 +23,14 @@ sources:
 ---
 
 ::: why
-Packaging decides three things at once: your fulfilment fee (through size and weight), whether Amazon accepts your units, and the buyer's first impression. A few centimetres or a missing warning can cost you on every single unit.
+Packaging decides three things at once: what you pay to fulfil each order (through size and weight), whether units arrive undamaged and are accepted (by Amazon's warehouses if you use FBA), and the buyer's first impression. A few centimetres or a missing warning can cost you on every single unit.
 :::
 
 ## Small and strong
 
-- **Measure the packed unit**, not the product. Fees use the outside size of the box or bag.
+- **Measure the packed unit**, not the product. FBA fees and carrier prices both use the outside size of the box or bag.
 - **Remove air.** A box 1 cm smaller on one side can drop your product into a cheaper size band (remember the dimensional weight example in Phase 3).
-- **Survive a drop.** Amazon's warehouses and delivery vans are rough. Ask your inspector to drop a few packed units.
+- **Survive a drop.** Warehouses, carriers and delivery vans are rough. Ask your inspector to drop a few packed units.
 - **One unit, one package.** Every sellable unit must be its own closed package with its barcode.
 
 ## Poly bags
@@ -57,7 +57,11 @@ If your product goes in a plastic bag:
 | Material or care information if relevant       | Fewer returns and complaints              |
 
 ::: callout warning
-Since **1 January 2026**, Amazon no longer preps or labels units in the US. Bagging, boxing and labels must be done by your factory or a prep company before stock reaches Amazon. Write it into your order.
+**If you use FBA:** since **1 January 2026**, Amazon no longer preps or labels units in the US. Bagging, boxing and labels must be done by your factory or a prep company before stock reaches Amazon. Write it into your order.
+:::
+
+::: callout tip
+If you ship orders yourself (FBM), this is the **product package**. You'll also put it in a shipping box or mailer when an order comes in; that's covered in the shipping setup phase of the FBM route.
 :::
 
 ## The insert card
@@ -82,7 +86,7 @@ Don't design a big, beautiful box to impress buyers. On Amazon, buyers choose fr
 
 ::: checklist My packaging
 
-- I measured the packed unit and checked its size tier
+- I measured the packed unit and checked its size tier (FBA) or shipping weight (FBM)
 - My poly bag meets thickness and warning rules, if I use one
 - My package shows country of origin, logo and needed warnings
 - My insert helps buyers and doesn't ask for positive reviews
