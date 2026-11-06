@@ -164,6 +164,25 @@ phases:
         lessons:
           - pod-monthly-numbers-review
           - pod-keep-change-or-stop
+  - slug: pod-grow
+    title: Grow (optional)
+    outcome: You've chosen your next growth step, from more designs to your own store, another marketplace or an email list.
+    accessTier: premium
+    milestone:
+      title: Growth step planned
+      description: Your next growth step is chosen and planned with your own numbers.
+    modules:
+      - slug: pod-grow-etsy
+        title: Grow what works
+        lessons:
+          - pod-more-designs-that-work
+      - slug: pod-grow-beyond
+        title: Beyond Etsy
+        lessons:
+          - pod-own-shopify-store
+          - pod-paid-ads-own-store
+          - pod-other-marketplaces
+          - pod-email-list-returning-customers
 resources:
   - {
       title: "How to start a print-on-demand business (Printful guide)",
