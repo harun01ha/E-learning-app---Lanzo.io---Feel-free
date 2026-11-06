@@ -124,3 +124,46 @@ phases:
         title: Review the launch
         lessons:
           - fbm-first-30-days-review
+
+  - slug: fbm-run-business
+    title: Run the business month by month
+    outcome: You review your numbers every month, reorder before you run out, keep your account healthy, plan for the holiday peak and make a clear keep, change or stop decision.
+    accessTier: premium
+    milestone:
+      title: Three months reviewed
+      description: You have three months of real numbers, a reorder plan, green Account Health and a written keep, change or stop decision.
+    modules:
+      - slug: fbm-run-numbers-stock
+        title: Numbers and stock
+        lessons:
+          - fbm-monthly-numbers
+          - fbm-reordering-stock-at-home
+      - slug: fbm-run-health-peak
+        title: Account health and peak season
+        lessons:
+          - fbm-account-health
+          - fbm-holiday-peak
+      - slug: fbm-run-decide
+        title: Decide
+        lessons:
+          - fbm-keep-change-or-stop
+
+  - slug: fbm-grow
+    title: Grow beyond the first product
+    outcome: You know your next step, whether that's Prime, a 3PL, adding FBA, a second channel or a second product, and you've planned it with real numbers.
+    accessTier: premium
+    milestone:
+      title: Growth plan written
+      description: You compared your growth options with your own numbers and wrote one next step with a date.
+    modules:
+      - slug: fbm-grow-shipping
+        title: Ship faster and bigger
+        lessons:
+          - fbm-seller-fulfilled-prime
+          - fbm-moving-to-3pl
+          - fbm-hybrid-with-fba
+      - slug: fbm-grow-sales
+        title: More channels and products
+        lessons:
+          - fbm-other-marketplaces
+          - fbm-second-product
