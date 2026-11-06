@@ -1,8 +1,8 @@
 ---
 slug: fba-creating-listing
 title: "Creating your listing in Seller Central"
-summary: Create a new product listing with your GTIN, choose FBA as the fulfilment method, and get your FNSKU label file for the factory.
-outcome: Your product exists in Seller Central as an FBA listing, with its FNSKU label file saved.
+summary: Create a new product listing with your GTIN, choose how it's fulfilled (FBA or FBM), and, for FBA, get your FNSKU label file for the factory.
+outcome: Your product exists in Seller Central with the right fulfilment method, and, for FBA, its FNSKU label file is saved.
 estMinutes: 40
 difficulty: medium
 estCostText: Free
@@ -23,7 +23,7 @@ sources:
 ---
 
 ::: why
-Your listing is your shop window and also the record Amazon uses to receive, store and ship your stock. Creating it before production finishes means you can send the factory the exact labels Amazon expects.
+Your listing is your shop window and the record Amazon uses for every order. Creating it before production finishes gives you time to get it right, and with FBA, lets you send the factory the exact labels Amazon expects.
 :::
 
 ## Before you start
@@ -42,7 +42,7 @@ Have these ready:
 3. Pick the **product type** that fits best. Search with simple words like "food storage bag".
 4. Fill in the required fields: brand name, product name (title), GTIN, and any category details Amazon asks for.
 5. Add your **offer**: price, quantity (0 for now), condition **New**.
-6. Under fulfilment, choose **Fulfilled by Amazon**.
+6. Under fulfilment, choose **Fulfilled by Amazon** if you're on the FBA route, or the option to **ship it yourself** (Fulfilled by Merchant) if you're on the FBM route.
 7. Save. Amazon may take a little while to make the listing live; you can keep improving it.
 
 ::: callout tip
@@ -55,9 +55,11 @@ If you sell more than one colour or size, you can group them under one "parent" 
 
 ## Dangerous goods questions
 
-Amazon asks whether the product contains batteries, liquids or hazardous materials. Answer honestly. If you followed Phase 4, the answer should be "no". If unsure, say so and provide a safety data sheet; a wrong answer can block your stock later.
+Amazon asks whether the product contains batteries, liquids or hazardous materials. Answer honestly. If you followed Phase 4, the answer should be "no". If unsure, say so and provide a safety data sheet; a wrong answer can block your listing or your stock later.
 
-## Get your FNSKU label file
+## Get your FNSKU label file (FBA only)
+
+If you ship orders yourself, skip this part: your GTIN barcode is enough.
 
 1. Open your listing's inventory page and find **Print item labels**.
 2. Choose the label size your factory will print (a common sheet size or a label printer size).
@@ -74,11 +76,11 @@ Don't list your product on an existing listing from another brand to "borrow" it
 ::: checklist My listing
 
 - I created a new listing with my brand and GTIN
-- I chose Fulfilled by Amazon
+- I chose the right fulfilment method for my route
 - I answered the dangerous goods questions honestly
-- I downloaded the FNSKU labels and sent them to my supplier
+- FBA only: I downloaded the FNSKU labels and sent them to my supplier
   :::
 
 ::: assignment note My listing details
-Write your product's ASIN (Amazon's product number), its FNSKU, the product type you chose, and the date you sent labels to the supplier.
+Write your product's ASIN (Amazon's product number), the product type you chose and your fulfilment method. For FBA, add the FNSKU and the date you sent labels to the supplier.
 :::

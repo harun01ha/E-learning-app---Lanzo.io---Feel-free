@@ -52,5 +52,6 @@ phases:
           - fbm-restrictions-hazmat-patents
           - fbm-score-and-choose
 
-  - ref: fba-supplier # shared with Amazon FBA (content/shared/amazon-supplier-brand.yaml)
+  - ref: fba-supplier # shared with Amazon FBA (content/shared/amazon-seller-basics.yaml)
   - ref: fba-brand-safety
+  - ref: fba-account-listing

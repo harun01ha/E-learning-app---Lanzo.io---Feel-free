@@ -58,7 +58,7 @@ Most US states have **marketplace facilitator** laws: **Amazon collects and pays
 - Your **payments report** in Seller Central shows every sale, fee and refund. Download it every month.
 
 ::: callout tip
-Create a simple monthly folder: Amazon payments report, supplier invoices, freight invoices, ad invoices and any other costs. Your accountant will thank you, and your monthly review (Phase 10) will be much easier.
+Create a simple monthly folder: Amazon payments report, supplier invoices, freight invoices, ad invoices and any other costs. Your accountant will thank you, and your monthly review (in the run-the-business phase) will be much easier.
 :::
 
 ::: callout mistake
