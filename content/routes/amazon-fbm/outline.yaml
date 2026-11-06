@@ -78,3 +78,92 @@ phases:
           - fbm-shipping-settings-handling-time
           - fbm-returns-settings
           - fbm-test-parcel-go-live
+
+  - slug: fbm-daily-operations
+    title: Run your daily operations
+    outcome: You ship every order on time with the same daily routine, answer buyers within 24 hours and handle returns and claims inside Amazon's deadlines.
+    accessTier: premium
+    milestone:
+      title: First week of orders shipped well
+      description: Every order shipped on time with valid tracking, every message answered within 24 hours, and your Account Health numbers are green.
+    modules:
+      - slug: fbm-orders
+        title: Orders and numbers
+        lessons:
+          - fbm-daily-order-routine
+          - fbm-pick-pack-confirm
+          - fbm-performance-numbers
+      - slug: fbm-buyers
+        title: Buyers, returns and claims
+        lessons:
+          - fbm-customer-messages
+          - fbm-returns-refunds
+          - fbm-safe-t-claims
+          - fbm-a-to-z-claims
+
+  - slug: fbm-launch
+    title: Launch your product
+    outcome: Your product is live with a dated launch plan, a 30-day ad test with stop rules, honest review requests and a written keep, change or stop decision.
+    accessTier: premium
+    milestone:
+      title: First 30 days reviewed
+      description: You ran your 30-day launch, kept the Featured Offer, asked for reviews the honest way and wrote a keep, change or stop decision based on real numbers.
+    modules:
+      - slug: fbm-launch-plan-ads
+        title: Plan and ads
+        lessons:
+          - fbm-launch-plan
+          - fbm-ads-without-prime
+      - slug: fbm-launch-trust
+        title: Reviews, discounts and the Featured Offer
+        lessons:
+          - fbm-honest-reviews
+          - fbm-coupons-deals
+          - fbm-featured-offer
+      - slug: fbm-launch-review
+        title: Review the launch
+        lessons:
+          - fbm-first-30-days-review
+
+  - slug: fbm-run-business
+    title: Run the business month by month
+    outcome: You review your numbers every month, reorder before you run out, keep your account healthy, plan for the holiday peak and make a clear keep, change or stop decision.
+    accessTier: premium
+    milestone:
+      title: Three months reviewed
+      description: You have three months of real numbers, a reorder plan, green Account Health and a written keep, change or stop decision.
+    modules:
+      - slug: fbm-run-numbers-stock
+        title: Numbers and stock
+        lessons:
+          - fbm-monthly-numbers
+          - fbm-reordering-stock-at-home
+      - slug: fbm-run-health-peak
+        title: Account health and peak season
+        lessons:
+          - fbm-account-health
+          - fbm-holiday-peak
+      - slug: fbm-run-decide
+        title: Decide
+        lessons:
+          - fbm-keep-change-or-stop
+
+  - slug: fbm-grow
+    title: Grow beyond the first product
+    outcome: You know your next step, whether that's Prime, a 3PL, adding FBA, a second channel or a second product, and you've planned it with real numbers.
+    accessTier: premium
+    milestone:
+      title: Growth plan written
+      description: You compared your growth options with your own numbers and wrote one next step with a date.
+    modules:
+      - slug: fbm-grow-shipping
+        title: Ship faster and bigger
+        lessons:
+          - fbm-seller-fulfilled-prime
+          - fbm-moving-to-3pl
+          - fbm-hybrid-with-fba
+      - slug: fbm-grow-sales
+        title: More channels and products
+        lessons:
+          - fbm-other-marketplaces
+          - fbm-second-product
