@@ -1,7 +1,7 @@
 ---
 slug: fba-storage-aged-stock-fees
 title: "Storage, aged stock and what to do with stock that doesn't sell"
-summary: Keep storage costs low through the year and in Q4, and know your options for slow stock: discount, remove, liquidate or dispose.
+summary: "Keep storage costs low through the year and in Q4, and know your options for slow stock: discount, remove, liquidate or dispose."
 outcome: You know your monthly storage cost and have a plan for any stock older than 6 months.
 estMinutes: 25
 difficulty: medium
