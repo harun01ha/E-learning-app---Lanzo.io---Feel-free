@@ -188,3 +188,22 @@ phases:
         lessons:
           - fba-monthly-numbers-review
           - fba-keep-change-or-stop
+  - slug: fba-grow
+    title: Grow (optional)
+    outcome: A written plan for your next step, based on your numbers, not on hype.
+    accessTier: premium
+    milestone:
+      title: Growth plan chosen
+      description: You picked one growth step (second product, Europe, outside traffic, brand ads or other channels), checked its cost and rules, and wrote a 90-day plan.
+    modules:
+      - slug: fba-grow-range
+        title: Grow your range and markets
+        lessons:
+          - fba-second-product
+          - fba-selling-in-europe
+      - slug: fba-grow-traffic
+        title: Grow traffic and channels
+        lessons:
+          - fba-outside-traffic
+          - fba-sponsored-brands-store
+          - fba-multi-channel-fulfillment
