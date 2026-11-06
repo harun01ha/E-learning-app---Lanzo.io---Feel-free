@@ -1,0 +1,86 @@
+---
+slug: fba-private-label-wholesale-arbitrage
+title: "Private label, wholesale or arbitrage: three ways to sell with FBA"
+summary: Compare the three main FBA models on money, risk and control, and see why this route teaches private label.
+outcome: You know the three FBA models and why private label is the path in this route.
+estMinutes: 15
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-05-06
+verifyNotes: "Model descriptions from LivePlan (May 2026) and The Selling Guys ungating guide (updated 2026), checked against Amazon's Brand Registry page on 2026-11-06. Cost and risk ratings are our guidelines, not Amazon's."
+sources:
+  - {
+      label: "LivePlan: Amazon FBA business plan",
+      url: "https://www.liveplan.com/blog/planning/amazon-fba-business",
+      note: "Reseller, private label and proprietary models",
+    }
+  - {
+      label: "The Selling Guys: How to get ungated on Amazon",
+      url: "https://www.thesellingguys.com/how-to-get-ungated-in-amazon-restricted-categories/",
+      note: "Ungating with invoices; warning about fake invoices",
+    }
+  - {
+      label: "Amazon Brand Registry",
+      url: "https://sell.amazon.com/brand-registry",
+      note: Tools for brand owners,
+    }
+---
+
+::: why
+"Selling on Amazon" can mean very different businesses. Some people buy discounted items in shops and resell them; others create their own brand. The model you pick decides your budget, your risks and how much of the business you really own.
+:::
+
+## The three models
+
+|                                    | Private label                     | Wholesale                                                    | Arbitrage                                          |
+| ---------------------------------- | --------------------------------- | ------------------------------------------------------------ | -------------------------------------------------- |
+| What you sell                      | Your own brand, made by a factory | Other brands, bought in bulk from the brand or a distributor | Other brands, bought cheaply in shops or online    |
+| Typical start money (our estimate) | $3,000 to $5,500                  | $2,000 to $5,000                                             | $300 to $1,500                                     |
+| Your own listing?                  | Yes, you create it                | No, you share a listing with other sellers                   | No, you share a listing with other sellers         |
+| Main risk                          | Product doesn't sell              | Price wars, brand won't approve you                          | Brand complaints, account problems, stock runs out |
+| Do you build something you own?    | Yes: a brand you can grow or sell | Partly: supplier relationships                               | Very little                                        |
+
+## Private label
+
+You find a product that already sells, improve it a little, and have a factory make it with **your brand** on it. You create a new listing, so you control the photos, words and price. With a registered trademark you can join **Brand Registry**, which gives extra tools and protection.
+
+**Why this route teaches it:** it's the model where your work builds something that lasts, and Amazon's new seller offers reward new brands most.
+
+## Wholesale
+
+You buy products from real brands (or their official distributors) and sell them on the brand's existing listing. Many sellers can be on the same listing; the one who "wins the Buy Box" gets most sales, usually on price and delivery speed.
+
+Many brands and categories are **gated**: you need Amazon's approval, often by showing invoices from an authorised distributor.
+
+## Arbitrage
+
+You buy items for less in shops (retail arbitrage) or on websites (online arbitrage) and resell them on Amazon. It's cheap to start, but brands can complain that you're not an authorised seller, and Amazon may ask for invoices that shop receipts can't always satisfy.
+
+::: callout warning
+Never buy "ungating invoices" or pay services that promise approval with documents. Fake or edited invoices can get your account closed for good. Only use real invoices from real suppliers.
+:::
+
+::: callout tip
+Wholesale and arbitrage are taught in the **Amazon FBM** route, where they fit better because you can test small amounts from home.
+:::
+
+## A fourth idea: your own invention
+
+Some sellers design something truly new. It can be great, but it usually needs more money, design work and often patents. This route focuses on improving products that already sell, which is safer for a first product.
+
+::: callout mistake
+Don't pick a model because someone online made money with it. Pick it because your budget, your time and your appetite for risk fit it.
+:::
+
+::: checklist I know my model
+
+- I can explain private label, wholesale and arbitrage in one sentence each
+- I know what "gated" and "Buy Box" mean
+- I know this route teaches private label
+- I know fake invoices can end an Amazon account
+  :::
+
+::: assignment note Why private label for me?
+Write one or two sentences on why private label fits you, or which other model you'd rather learn first and why.
+:::
