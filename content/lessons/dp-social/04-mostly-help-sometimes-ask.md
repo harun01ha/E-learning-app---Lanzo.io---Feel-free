@@ -1,0 +1,58 @@
+---
+slug: mostly-help-sometimes-ask
+title: Mostly help, sometimes ask
+summary: If every post sells, people tune out. Give useful content most of the time and point to your free product or paid product regularly, but not constantly.
+outcome: You have a posting mix that balances helpful posts and asks, and three ways to mention your product naturally.
+estMinutes: 15
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "Two value posts per ask from source video 1 (research only); this route recommends more helpful posts per ask at the start (our guideline). Disclosure rules per the FTC endorsement guidance apply to affiliate links. Reviewed 2026-11-07."
+sources:
+  - label: "FTC, endorsement guides: what people are asking"
+    url: https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking
+    note: Disclosing affiliate links and paid relationships
+---
+
+::: why
+People follow accounts that help them. They buy from accounts they trust. Constant selling breaks trust; never selling means nobody knows you have a product. A simple rhythm solves both.
+:::
+
+## A simple mix (our guideline)
+
+For every **4 to 5 posts**:
+
+- **3 to 4 helpful posts:** tips, how-tos, mistakes, answers to questions. No pitch, or just "more in my free list".
+- **1 ask:** point clearly to your free product or your paid product.
+
+Source videos suggest two helpful posts per ask. Starting with more help builds trust faster for a new account.
+
+## Natural ways to ask
+
+- **Show the product being used:** "Here's how I plan my week in my night-shift planner."
+- **Answer a question with the product:** "Someone asked what's in the guide. Here's the inside."
+- **Share a real buyer's result**, with permission: "Jess used the guide for her first month of nights. Here's what she said."
+- **Launch news:** "The guide is out. Waitlist price until Sunday."
+
+## Asks that hurt trust
+
+- "Link in bio!!!" on every post
+- fake urgency ("only 3 left")
+- promising results ("this will change your life")
+- recommending tools only because you earn a commission, without saying so
+
+## Affiliate links
+
+If you recommend tools with an affiliate link, say so clearly (for example "affiliate link: I earn a small commission"). It's required in the US and good practice everywhere. Only recommend tools you've used.
+
+::: checklist Before you continue
+
+- I'll post 3 to 4 helpful posts for every ask
+- I wrote three natural ways to mention my product
+- I'll disclose any affiliate links
+  :::
+
+::: assignment note Plan two weeks
+Plan your next two weeks of posts and mark each as "help" or "ask". Check the mix.
+:::
