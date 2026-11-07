@@ -182,3 +182,25 @@ phases:
           - marketplace-rules
           - reviews-job-success-levels
           - marketplace-scams
+
+  - slug: fl-direct
+    title: Getting clients directly
+    outcome: You can find businesses that need you, reach them within the rules, run discovery calls, send proposals and track every lead.
+    accessTier: premium
+    milestone:
+      title: Outreach running
+      description: Your network is told, you have a 50-business lead list, 20 personal messages sent and a tracker with a weekly review.
+    modules:
+      - slug: fl-direct-find
+        title: Find clients
+        lessons:
+          - start-with-people-you-know
+          - find-leads
+          - cold-outreach-rules
+          - personal-outreach-with-ai
+      - slug: fl-direct-win
+        title: Win clients
+        lessons:
+          - the-discovery-call
+          - proposals-that-win
+          - follow-ups-and-client-tracker
