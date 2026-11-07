@@ -256,3 +256,23 @@ phases:
           - mostly-help-sometimes-ask
           - faceless-videos-with-ai
           - comments-messages-keyword-replies
+
+  - slug: dp-launch
+    title: Launch and first sales
+    outcome: You launched to your waitlist, found your first buyers, collected honest feedback, and reviewed your first numbers with clear change-or-stop rules.
+    accessTier: premium
+    milestone:
+      title: Launch done and first numbers reviewed
+      description: Your product launched with a dated plan, you collected feedback from buyers, and you reviewed your six numbers and wrote your change-or-stop rules.
+    modules:
+      - slug: dp-launch-go
+        title: Launch
+        lessons:
+          - your-launch-plan
+          - your-first-ten-buyers
+          - feedback-and-honest-reviews
+      - slug: dp-launch-learn
+        title: Learn from the numbers
+        lessons:
+          - numbers-to-track
+          - stop-or-change-rules
