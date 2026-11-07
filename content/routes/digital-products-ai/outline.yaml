@@ -235,3 +235,65 @@ phases:
           - youtube-long-form-for-sellers
           - google-search-and-your-blog
           - repurpose-your-content
+
+  - slug: dp-social
+    title: Get found with short videos
+    outcome: If short videos are your main channel, you've picked one platform, researched what works, made videos with strong hooks, balanced help and asks, used AI honestly and set up a reply routine.
+    accessTier: premium
+    milestone:
+      title: 30 days of posts planned
+      description: Your profile points to your free product, you have an idea bank from 25 researched videos, your first videos are posted, and your posting and reply plan covers the next 30 days.
+    modules:
+      - slug: dp-social-start
+        title: Start right
+        lessons:
+          - pick-one-short-video-platform
+          - study-what-works-without-copying
+          - hooks-and-simple-post-formats
+      - slug: dp-social-trust
+        title: Build trust
+        lessons:
+          - mostly-help-sometimes-ask
+          - faceless-videos-with-ai
+          - comments-messages-keyword-replies
+
+  - slug: dp-launch
+    title: Launch and first sales
+    outcome: You launched to your waitlist, found your first buyers, collected honest feedback, and reviewed your first numbers with clear change-or-stop rules.
+    accessTier: premium
+    milestone:
+      title: Launch done and first numbers reviewed
+      description: Your product launched with a dated plan, you collected feedback from buyers, and you reviewed your six numbers and wrote your change-or-stop rules.
+    modules:
+      - slug: dp-launch-go
+        title: Launch
+        lessons:
+          - your-launch-plan
+          - your-first-ten-buyers
+          - feedback-and-honest-reviews
+      - slug: dp-launch-learn
+        title: Learn from the numbers
+        lessons:
+          - numbers-to-track
+          - stop-or-change-rules
+
+  - slug: dp-grow
+    title: Grow and keep going
+    outcome: You planned your product ladder, bundles and updates, set up honest affiliates, decided on ads and live offers, and have a sustainable 90-day plan.
+    accessTier: premium
+    milestone:
+      title: Your next 90 days are planned
+      description: Your product ladder, update policy, affiliate rules and weekly rhythm are written, and your next 90-day goal is in your calendar.
+    modules:
+      - slug: dp-grow-products
+        title: Grow your products
+        lessons:
+          - your-product-ladder
+          - bundles-and-updates
+          - affiliates-both-ways
+      - slug: dp-grow-next
+        title: Next steps
+        lessons:
+          - small-paid-ads-test
+          - community-or-coaching-later
+          - your-next-90-days
