@@ -109,3 +109,33 @@ phases:
           - yt-editing-for-retention
           - yt-captions-music-sound
           - yt-thumbnails
+
+  - slug: yt-ai-video
+    title: "Make visuals with AI video: Google Flow and Higgsfield"
+    outcome: You can plan, prompt, generate, fix and budget AI video clips in Google Flow and Higgsfield, keep them consistent, and publish them within the rules.
+    accessTier: premium
+    milestone:
+      title: AI visuals made
+      description: Your first video's AI shots are planned in a shot list, generated from a prompt library, consistent in style, within budget and checked against the rules.
+    modules:
+      - slug: yt-ai-video-basics
+        title: Models and prompting
+        lessons:
+          - yt-ai-video-2026
+          - yt-ai-video-models
+          - yt-video-prompt-formula
+          - yt-camera-lighting-words
+      - slug: yt-ai-video-tools
+        title: The tools step by step
+        lessons:
+          - yt-google-flow-step-by-step
+          - yt-higgsfield-step-by-step
+          - yt-consistent-characters-style
+      - slug: yt-ai-video-production
+        title: Production
+        lessons:
+          - yt-script-to-shot-list
+          - yt-ai-video-credits-budget
+          - yt-ai-video-sound
+          - yt-fix-bad-generations
+          - yt-ai-video-rules
