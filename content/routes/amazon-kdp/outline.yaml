@@ -222,3 +222,47 @@ phases:
           - kdp-ads-read-numbers
           - kdp-ads-improve-pause
           - kdp-ads-decision
+
+  - slug: kdp-money
+    title: Numbers and money
+    outcome: You can read KDP's reports, know when and how you're paid, track profit per book, handle tax basics and make a 90-day decision.
+    accessTier: premium
+    milestone:
+      title: 90-day review done
+      description: Your profit sheet is up to date with final royalties and costs, your tax habits are in place, and you made a written decision for your book.
+    modules:
+      - slug: kdp-money-track
+        title: Track the money
+        lessons:
+          - kdp-reports
+          - kdp-getting-paid
+          - kdp-profit-sheet
+      - slug: kdp-money-review
+        title: Tax and review
+        lessons:
+          - kdp-taxes-royalties
+          - kdp-90-day-review
+
+  - slug: kdp-grow
+    title: Grow your catalogue (optional)
+    outcome: You have a plan for book two, know which extra formats, languages and stores fit your books, and decided what to outsource and whether to keep, change or stop.
+    accessTier: premium
+    milestone:
+      title: Six-month growth plan
+      description: You chose your second book, decided on hardcover, audio, translation and wide for your catalogue, and wrote a keep, change or stop plan for the next six months.
+    modules:
+      - slug: kdp-grow-catalogue
+        title: More books, more formats
+        lessons:
+          - kdp-book-two-series
+          - kdp-hardcover-expanded
+          - kdp-audiobooks
+      - slug: kdp-grow-reach
+        title: More readers
+        lessons:
+          - kdp-translations
+          - kdp-selling-wide
+      - slug: kdp-grow-decide
+        title: Decide
+        lessons:
+          - kdp-outsource-keep-stop
