@@ -153,3 +153,32 @@ phases:
           - linkedin-profile-for-clients
           - first-testimonials-honestly
           - your-one-line-pitch
+
+  - slug: fl-marketplaces
+    title: Getting clients on marketplaces
+    outcome: You have one marketplace profile or gig live, a proposal or gig system, and you know the fees, rules and scams.
+    accessTier: premium
+    milestone:
+      title: Marketplace live
+      description: Your profile or gig is live, your prices work after fees, and you have a weekly target and review.
+    modules:
+      - slug: fl-market-choose
+        title: Choose
+        lessons:
+          - marketplaces-compared
+      - slug: fl-market-upwork
+        title: Upwork
+        lessons:
+          - your-upwork-profile
+          - upwork-proposals-and-connects
+      - slug: fl-market-fiverr
+        title: Fiverr
+        lessons:
+          - your-first-fiverr-gig
+          - getting-found-on-fiverr
+      - slug: fl-market-safe
+        title: Stay safe
+        lessons:
+          - marketplace-rules
+          - reviews-job-success-levels
+          - marketplace-scams
