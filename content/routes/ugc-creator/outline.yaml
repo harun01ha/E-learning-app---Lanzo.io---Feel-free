@@ -11,3 +11,23 @@ roadmap:
 phases:
   - ref: start-here
   - ref: creator-freelance-basics
+
+  - slug: ugc-how-it-works
+    title: How UGC works
+    outcome: You know what UGC creators sell, who buys it, the common video types, the 2026 market and whether it fits you.
+    accessTier: premium
+    milestone:
+      title: Route decision made
+      description: You have spotted three real brands using UGC, picked three formats to practise, and decided to continue.
+    modules:
+      - slug: ugc-the-job
+        title: The job
+        lessons:
+          - what-ugc-is
+          - who-buys-ugc
+          - ugc-video-types
+      - slug: ugc-the-market
+        title: The market and you
+        lessons:
+          - ugc-market-2026
+          - is-ugc-right-for-you

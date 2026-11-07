@@ -1,0 +1,67 @@
+---
+slug: ugc-video-types
+title: The UGC video types brands ask for
+summary: Learn the common UGC formats (testimonial, demo, unboxing, problem and solution, and more) so you can read any brief and know what is expected.
+outcome: You can recognise ten common UGC formats and pick three you'll practise first.
+estMinutes: 25
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: Format names are common industry terms; names vary between brands. Reviewed 2026-11-07.
+sources: []
+---
+
+::: why
+Briefs use short names like "unboxing", "talking head" or "problem/solution". If you know the formats, you understand a brief in seconds, you can suggest ideas, and your portfolio shows range without wasted effort.
+:::
+
+## Ten common formats
+
+| Format                   | What it looks like                                                            | Good for                                |
+| ------------------------ | ----------------------------------------------------------------------------- | --------------------------------------- |
+| Testimonial              | You talk to camera about your own experience with the product                 | Trust, almost any product               |
+| Talking head ad          | You talk to camera following a script with a hook, benefit and call to action | Paid ads                                |
+| Problem and solution     | Show a real everyday problem, then the product fixing it                      | Gadgets, cleaning, home, apps           |
+| Demo or how-to           | Show how to use the product, step by step                                     | Anything with a learning curve          |
+| Unboxing                 | Open the package and react to what's inside                                   | Gifts, subscriptions, premium packaging |
+| Product B-roll           | No talking: close-up clips of the product in use, with music or captions      | Product pages, ad editing               |
+| Voiceover                | B-roll clips with your recorded voice on top                                  | Shy on camera; demos                    |
+| Day in my life / routine | The product shown naturally inside a routine                                  | Skincare, food, fitness, pets           |
+| Comparison               | Show how you did it before and how the product changed it                     | Kitchen, cleaning, tools                |
+| FAQ or myth-busting      | Answer common questions buyers have                                           | Products with doubts or objections      |
+
+Brands also use **app screen recordings** (for software), **green screen** (you in front of a page or review), and **"street-style" or reaction** videos. Learn the ten above first.
+
+## Hooks and versions
+
+Many briefs ask for **one video with several hooks**: the same video with two or three different opening lines. Brands test them in ads to see which stops more people. Phase 5 has a full lesson on hooks.
+
+## Honest formats only
+
+Some formats are easy to fake. Stay honest:
+
+- **Before and after:** only real results that you filmed, with no editing that changes the result, and no health or body claims. Many ad platforms restrict before-and-after images for health, weight-loss and beauty products. When in doubt, skip it.
+- **Testimonial:** only your real experience, after really using the product.
+- **Comparison:** compare with how you did things before, not with named competitor brands, unless the brand's legal team approves the claims.
+
+::: callout tip
+Start with formats that suit you. If you're nervous on camera, voiceover and B-roll videos are a real service that brands buy. You can add talking videos later.
+:::
+
+::: callout mistake
+Making ten videos of the same format for your portfolio. Brands want to see you can do different types. Your portfolio plan in Phase 6 mixes them.
+:::
+
+::: checklist I can recognise
+
+- Testimonial and talking head ad
+- Problem and solution, demo, unboxing
+- B-roll and voiceover
+- Routine, comparison and FAQ
+- Multiple hook versions
+  :::
+
+::: assignment note Pick your first three formats
+Watch three UGC ads you found in the last lesson and name each one's format. Then write the three formats you will practise first, and why they suit you.
+:::
