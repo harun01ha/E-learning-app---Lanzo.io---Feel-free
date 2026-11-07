@@ -63,7 +63,7 @@ describe("content folder", () => {
     expect(count("amazon-fbm")).toBe(77);
     expect(count("ugc-creator")).toBe(56);
     expect(count("faceless-youtube")).toBe(79);
-    expect(count("amazon-kdp")).toBe(37);
+    expect(count("amazon-kdp")).toBe(42);
   });
 
   it("gives every lesson a summary, an outcome and a why block", () => {
