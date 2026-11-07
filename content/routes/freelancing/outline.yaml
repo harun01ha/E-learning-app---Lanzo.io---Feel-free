@@ -246,3 +246,24 @@ phases:
         lessons:
           - saying-no-and-ending
           - protect-accounts-from-suspension
+
+  - slug: fl-grow
+    title: Grow your freelance business
+    outcome: You know how to add retainers, raise prices, keep past clients close, work with others, create products and plan the next 90 days without burning out.
+    accessTier: premium
+    milestone:
+      title: 90-day plan written
+      description: You have a retainer offer, a price-review rule, a past-client routine and a written 90-day growth plan.
+    modules:
+      - slug: fl-grow-income
+        title: Steadier income
+        lessons:
+          - freelance-retainers
+          - raising-your-freelance-prices
+          - repeat-clients-and-referrals
+      - slug: fl-grow-scale
+        title: Grow beyond your hours
+        lessons:
+          - from-freelancer-to-small-team
+          - products-from-your-service
+          - time-energy-and-90-day-plan
