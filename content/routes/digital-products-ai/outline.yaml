@@ -215,3 +215,23 @@ phases:
         lessons:
           - your-welcome-emails
           - launch-to-your-waitlist
+
+  - slug: dp-search
+    title: Get found through search
+    outcome: You've chosen your main channel and, if it's search, set up Pinterest, YouTube or your Payhip blog with a sustainable 30-day plan.
+    accessTier: premium
+    milestone:
+      title: 30 days of search content planned
+      description: You chose one main channel, published your first pins, video or article linking to your free product, and wrote a 30-day calendar.
+    modules:
+      - slug: dp-search-choose
+        title: Choose your channel
+        lessons:
+          - search-vs-social
+      - slug: dp-search-channels
+        title: Search channels
+        lessons:
+          - pinterest-for-digital-products
+          - youtube-long-form-for-sellers
+          - google-search-and-your-blog
+          - repurpose-your-content

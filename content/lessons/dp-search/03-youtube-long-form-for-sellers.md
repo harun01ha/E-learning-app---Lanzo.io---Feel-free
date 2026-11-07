@@ -1,0 +1,66 @@
+---
+slug: youtube-long-form-for-sellers
+title: Long YouTube videos for sellers
+summary: Long videos that answer the exact questions your buyers search build trust like nothing else. Plan videos around searches, teach for real, and point viewers to your free product.
+outcome: You have a list of 10 video ideas based on real searches and a plan for your first video.
+estMinutes: 40
+difficulty: medium
+estCostText: Free (a phone and a free editor are enough)
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: 'Long-form YouTube as a trust-building channel from source videos 2 and 3 (research only). YouTube recommendation basics per YouTube''s "How YouTube Works" pages. Production depth is covered in the Faceless YouTube route. Reviewed 2026-11-07.'
+sources:
+  - label: How YouTube Works, recommendations
+    url: https://www.youtube.com/howyoutubeworks/product-features/recommendations/
+    note: How YouTube suggests videos to viewers
+---
+
+::: why
+A viewer who watches you explain their problem for 10 minutes starts to trust you. YouTube is also a search engine, so a good video can bring buyers for years. It's more work per piece than other channels, so it suits sellers who like teaching.
+:::
+
+## Pick topics people search
+
+- Use YouTube's search suggestions (phase 3) for your topic.
+- Look at the most-viewed videos on those searches. What's missing in them? (Comments tell you.)
+- Choose topics where your product is the natural next step.
+
+**Example list for the night-shift meal guide:**
+
+1. What to eat on a 12-hour night shift (no microwave)
+2. Night-shift meal prep in 2 hours
+3. 10 snacks that won't wreck your sleep after a night shift
+4. Night-shift grocery list on a budget
+
+## Structure of a good teaching video
+
+1. **The promise** (first 15 seconds): what they'll know or have by the end.
+2. **Teach it fully:** real steps, real examples. Don't hold back the good stuff.
+3. **Show, don't only tell:** your screen, your kitchen, your template.
+4. **One clear call to action:** "Grab the free 5-meal list, link in the description." Mention your paid product briefly if it fits.
+
+## Make it findable
+
+- title with the search words people use
+- a description that explains the video in 2 to 3 sentences with those words, and your links
+- chapters for longer videos
+- a clear thumbnail with a few words
+
+## Keep it simple
+
+A phone, natural light and clear sound are enough to start. Faceless works too: screen recording with voice-over. The **Faceless YouTube** route in this app goes much deeper on production, rules and AI tools.
+
+::: callout tip
+One good video every two weeks beats three rushed ones a week. Consistency over months is what counts.
+:::
+
+::: checklist Before you continue
+
+- I have 10 video ideas from real searches
+- I know the four-part structure
+- I know how to make a video findable
+  :::
+
+::: assignment note First video plan
+Pick your first topic and write the promise, the steps you'll teach, what you'll show and your call to action.
+:::
