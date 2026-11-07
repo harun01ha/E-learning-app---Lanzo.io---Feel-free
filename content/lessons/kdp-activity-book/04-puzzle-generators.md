@@ -1,0 +1,78 @@
+---
+slug: kdp-puzzle-generators
+title: Puzzle and activity generators
+summary: Use puzzle generators to create word searches, sudoku, mazes and more, check their commercial licence, and make sure every puzzle and answer is correct.
+outcome: You can generate puzzles with a tool whose licence allows selling, and you have a checking routine.
+estMinutes: 40
+difficulty: medium
+estCostText: "Free to about $20 a month"
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "Book Bolt pricing (RevenueGeeks, July 2026): Newbie $9.99/month, Pro $19.99/month; Book Bolt includes puzzle and interior tools. Many free online generators limit use to personal or classroom use: licence check is our rule. Checking routine is ours. Checked 2026-11-07."
+sources:
+  - {
+      label: "RevenueGeeks: Book Bolt pricing",
+      url: "https://revenuegeeks.com/software/book-bolt/pricing",
+      note: "Plans of a KDP tool with puzzle generators",
+    }
+  - {
+      label: "Amazon KDP: Guide to Kindle content quality",
+      url: "https://kdp.amazon.com/en_US/help/topic/G200952510",
+      note: "Errors readers report can lead to quality notices",
+    }
+---
+
+::: why
+A puzzle book with one impossible sudoku or a word that isn't in the grid collects one-star reviews fast. Generators save time, but the licence and the checking are your job.
+:::
+
+## What generators can make
+
+- Word searches (with answer grids)
+- Sudoku at several difficulty levels (with solutions)
+- Mazes
+- Crosswords, word scrambles, cryptograms
+- Number and dot-to-dot activities
+
+## Check the licence first
+
+Before you use any generator, find its **terms of use** and check:
+
+| Question                           | You need                                 |
+| ---------------------------------- | ---------------------------------------- |
+| May I **sell** what I make?        | "Commercial use" allowed                 |
+| May I use it in **printed books**? | Not limited to classroom or personal use |
+| Do I need to credit the tool?      | Fine, if you do it                       |
+| Is there a page or puzzle limit?   | Enough for your book                     |
+
+Many free online puzzle makers are **for personal or classroom use only**. Selling those puzzles breaks their terms. KDP-focused tools such as **Book Bolt** (from $9.99/month in 2026) include puzzle generators made for publishing; still read their terms.
+
+## Make the puzzles fit your buyer
+
+- **Difficulty:** label it clearly (easy, medium, hard) and keep it consistent with your title.
+- **Theme:** word lists that match your theme (nature words for a nature word search).
+- **Size:** large print (bigger grid letters) for seniors; simple grids for young kids.
+- **Word lists:** write your own. Check spelling and avoid words that could offend.
+
+## Checking routine (our guideline)
+
+1. **Solve 1 in 10 puzzles** yourself, plus every puzzle in the first 10 pages (the Look Inside pages).
+2. Check that **every answer page matches** its puzzle number.
+3. Check that grids aren't cut off by margins.
+4. Ask one person from your target audience to try a few pages.
+
+::: callout mistake
+Putting all solutions in random order or without numbers. Number each puzzle and its solution so buyers can find answers fast. Missing solutions are a frequent complaint.
+:::
+
+::: checklist Puzzles ready
+
+- Generator licence allows selling in books
+- Difficulty and theme fit my buyer
+- Own word lists checked
+- Sample puzzles solved, solutions matched
+  :::
+
+::: assignment note Puzzle test
+Generate 10 puzzles for your book, solve 3 yourself, and write the licence terms of the tool you used.
+:::

@@ -103,3 +103,27 @@ phases:
           - kdp-format-ebook
           - kdp-format-paperback
           - kdp-front-back-matter
+
+  - slug: kdp-activity-book
+    title: Make an activity or low-content book
+    outcome: You can plan, design and check a colouring, puzzle, activity or journal book with the right tools, licences, AI disclosure and print settings.
+    accessTier: premium
+    milestone:
+      title: Finished activity book interior
+      description: Your activity book interior PDF is built from a master template, checked on screen, on paper and by a real user, with print settings and cost per copy decided.
+    modules:
+      - slug: kdp-activity-plan
+        title: Plan it
+        lessons:
+          - kdp-activity-book-types
+          - kdp-print-specs
+      - slug: kdp-activity-make
+        title: Make it
+        lessons:
+          - kdp-interiors-canva
+          - kdp-puzzle-generators
+          - kdp-ai-illustrations
+      - slug: kdp-activity-check
+        title: Check it
+        lessons:
+          - kdp-test-interior
