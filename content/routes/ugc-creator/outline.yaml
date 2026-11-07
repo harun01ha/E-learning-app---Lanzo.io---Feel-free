@@ -77,3 +77,24 @@ phases:
           - ugc-editing-basics
           - ugc-captions-music-export
           - ugc-video-self-check
+
+  - slug: ugc-portfolio-prices
+    title: Portfolio and prices
+    outcome: You have a labelled practice portfolio online, clear packages, a rate card with add-ons, and your standard working terms.
+    accessTier: premium
+    milestone:
+      title: Portfolio live and prices set
+      description: Your portfolio page shows four or more labelled practice videos, and your rate card and working terms are ready to send.
+    modules:
+      - slug: ugc-portfolio
+        title: Your portfolio
+        lessons:
+          - plan-practice-videos
+          - free-portfolio-page
+      - slug: ugc-prices
+        title: Your prices and terms
+        lessons:
+          - ugc-packages
+          - ugc-usage-rights
+          - ugc-rate-card
+          - ugc-working-terms
