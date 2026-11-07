@@ -78,3 +78,28 @@ phases:
           - kdp-find-your-angle
           - kdp-validate-choose
           - kdp-plan-series
+
+  - slug: kdp-write-book
+    title: Write a non-fiction book
+    outcome: You can outline, write, edit and format a useful non-fiction book, using AI only as a helper, and you have print and ebook files ready to upload.
+    accessTier: premium
+    milestone:
+      title: Finished interior files
+      description: Your edited, fact-checked and beta-read manuscript is formatted as an ebook (checked in Kindle Previewer) and as a print-ready paperback PDF, with front and back matter.
+    modules:
+      - slug: kdp-write-plan
+        title: Plan and write
+        lessons:
+          - kdp-outline-book
+          - kdp-write-with-ai
+      - slug: kdp-write-improve
+        title: Make it good
+        lessons:
+          - kdp-edit-proofread
+          - kdp-beta-readers
+      - slug: kdp-write-format
+        title: Format it
+        lessons:
+          - kdp-format-ebook
+          - kdp-format-paperback
+          - kdp-front-back-matter
