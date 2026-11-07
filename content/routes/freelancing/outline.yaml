@@ -1,0 +1,34 @@
+# Freelancing route. Outline approved by Harun on 2026-11-07.
+# Outline doc: https://claude.ai/artifact/V1VD1J3ujaEX8Uf7jtyK7c
+# Phases are added here as their lessons are written.
+route:
+  slug: freelancing
+  name: Freelancing
+  track: { slug: services, name: Services }
+  summary: Go from zero to your first paying freelance client and repeat work, with a skill that's in demand in the AI era, a clear offer and price, a labelled practice portfolio and honest, safe ways of working.
+roadmap:
+  title: Freelancing
+phases:
+  - ref: start-here
+  - ref: creator-freelance-basics
+
+  - slug: fl-how-it-works
+    title: How freelancing works in 2026
+    outcome: You know what freelancers sell, what AI has changed, where clients come from, and the steps from zero to a repeat client.
+    accessTier: premium
+    milestone:
+      title: Your plan is set
+      description: You have written down your weekly hours, your side-hustle rules, your basic work setup and the roadmap step you're on.
+    modules:
+      - slug: fl-the-job
+        title: The job
+        lessons:
+          - what-freelancing-is
+          - ai-and-freelancing-2026
+          - where-freelance-work-comes-from
+      - slug: fl-your-start
+        title: Your start
+        lessons:
+          - start-freelancing-on-the-side
+          - the-freelance-roadmap
+          - freelance-work-setup
