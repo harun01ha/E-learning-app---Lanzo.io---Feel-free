@@ -60,3 +60,29 @@ phases:
         lessons:
           - stay-useful-as-ai-grows
           - test-your-niche
+
+  - slug: fl-vibe-coding
+    title: "Skill track: vibe coding websites and tools (optional)"
+    outcome: You can plan, build, secure, test, publish and hand over a small business website built with AI tools.
+    accessTier: premium
+    milestone:
+      title: Practice site handed over
+      description: Your labelled practice website is live, passes the test checklist and has a full handover pack.
+    modules:
+      - slug: fl-vibe-plan
+        title: Plan
+        lessons:
+          - vibe-coding-what-it-can-do
+          - choose-your-vibe-coding-tool
+          - brief-to-build-plan
+      - slug: fl-vibe-build
+        title: Build and launch
+        lessons:
+          - build-a-small-business-website
+          - forms-bookings-payments-safely
+          - domain-hosting-go-live
+      - slug: fl-vibe-handover
+        title: Test and hand over
+        lessons:
+          - test-before-handover
+          - handover-and-care-plans
