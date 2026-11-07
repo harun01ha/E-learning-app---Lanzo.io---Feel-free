@@ -2,7 +2,7 @@
 slug: where-brands-find-creators
 title: Where brands find UGC creators
 summary: The main ways brands hire creators, from marketplaces to direct pitches, and how you'll use two of them together.
-outcome: You know the main channels brands use to hire creators and have chosen your two: one marketplace plus direct pitching.
+outcome: "You know the main channels brands use to hire creators and have chosen your two: one marketplace plus direct pitching."
 estMinutes: 20
 difficulty: easy
 estCostText: Free

@@ -13,8 +13,7 @@ sources:
   - {
       label: "FTC: CAN-SPAM Act compliance guide for business",
       url: "https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business",
-      note: US rules for commercial email,
-      including business-to-business,
+      note: "US rules for commercial email, including business-to-business",
     }
 ---
 
