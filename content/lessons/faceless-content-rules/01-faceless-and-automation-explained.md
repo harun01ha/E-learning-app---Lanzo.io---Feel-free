@@ -1,0 +1,89 @@
+---
+slug: faceless-and-automation-explained
+title: What "faceless" and "YouTube automation" really mean
+summary: Understand what a faceless channel is, what people mean by "YouTube automation", and what the honest odds look like before you invest months of work.
+outcome: You can explain faceless content in your own words and you've decided, with clear eyes, whether to continue.
+estMinutes: 20
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "YouTube Partner Program thresholds from YouTube Help (expanded YPP, checked 2026-11-07): 500 subscribers + 3 public uploads in 90 days + 3,000 watch hours in 12 months or 3M Shorts views in 90 days for fan funding; 1,000 subscribers + 4,000 watch hours or 10M Shorts views for ad revenue. Inauthentic content policy renamed 15 Jul 2025. 'Automation' meaning is our summary of common usage in courses (Harun's 2026 course transcript). No success rates are given because no reliable public data exists."
+sources:
+  - {
+      label: "YouTube Help: YouTube Partner Program overview and eligibility",
+      url: "https://support.google.com/youtube/answer/72851",
+      note: Official requirements to earn money on YouTube,
+    }
+  - {
+      label: "YouTube Help: Channel monetization policies",
+      url: "https://support.google.com/youtube/answer/1311392",
+      note: "Inauthentic and reused content rules",
+    }
+---
+
+::: why
+"Faceless YouTube" is sold online as easy passive income. It isn't. It can become a real business, but only if you know what it is, what it costs in time, and what YouTube does and doesn't pay for. This lesson gives you the honest picture before you start.
+:::
+
+## What a faceless channel is
+
+A faceless channel is a YouTube channel where **you don't appear on camera**. The video is made of other things:
+
+- A **voiceover** (your own voice or an AI voice)
+- **Visuals:** stock footage, screen recordings, animations, maps, diagrams, AI images or AI video clips
+- **Text, music and sound effects**
+
+Think of documentaries, history explainers, "how it works" videos, finance explainers, nature facts or calm sleep stories. The viewer comes for the **topic and the story**, not for a person.
+
+## What "YouTube automation" means
+
+In many online courses, "YouTube automation" means **paying other people to make the videos for you**: a script writer, a voice artist, an editor and a thumbnail designer. The channel owner manages the team.
+
+That's a real way to run a channel later. But it has three problems at the start:
+
+1. It costs money **before** the channel earns anything.
+2. You can't judge a script or an edit if you've never made one.
+3. Teams that copy a template video after video often break YouTube's **inauthentic content** rules (lesson 4 of this phase).
+
+So in this route you **make your first videos yourself**, with AI as a helper. Hiring is the last, optional phase, once you know what good looks like.
+
+## How YouTube pays (the short version)
+
+You earn from ads only after you join the **YouTube Partner Program (YPP)**. In 2026 there are two levels:
+
+| Level       | What it unlocks                                   | What you need                                                                                                                      |
+| ----------- | ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| First level | Fan funding (memberships, Super Thanks), Shopping | 500 subscribers, 3 public uploads in the last 90 days, and 3,000 watch hours in 12 months **or** 3 million Shorts views in 90 days |
+| Ad revenue  | Money from ads on your videos                     | 1,000 subscribers and 4,000 watch hours in 12 months **or** 10 million Shorts views in 90 days                                     |
+
+You also have to follow YouTube's monetization policies. Phase 10 covers the details.
+
+## The honest odds
+
+- Many channels **never** reach the Partner Program. There's no reliable public number for how many, so be wary of anyone who quotes one.
+- Reaching it usually takes **many months** of regular uploads.
+- Income per video varies hugely by topic, country of viewers and video length.
+- Any course that shows a screenshot of big earnings is showing you **one** result, not the typical one.
+
+What you can control: picking a topic you can keep making videos about, making each video genuinely useful or entertaining, and learning from your numbers.
+
+::: callout warning
+We can't promise views, subscribers or income, and nobody honest can. What this route promises is a real channel, a repeatable process, your numbers tracked and a clear decision at the end.
+:::
+
+::: callout mistake
+Buying an "automation" package, a done-for-you channel or a coaching program before you've made a single video yourself.
+:::
+
+::: checklist Before you continue
+
+- I can explain what a faceless channel is
+- I know "automation" usually means paying a team, and why we start solo
+- I know the two Partner Program levels exist
+- I accept it may take many months and may not pay
+  :::
+
+::: assignment note Your reason for starting
+Write two or three sentences: why do you want a faceless channel, how many hours a week can you give it, and what would make you happy after six months even if it doesn't earn yet?
+:::

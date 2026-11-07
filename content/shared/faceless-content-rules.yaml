@@ -1,0 +1,24 @@
+# Shared by the faceless YouTube route now and the short-form theme pages
+# route later. Approved by Harun on 2026-11-07.
+phases:
+  - slug: faceless-content-rules
+    title: Faceless content rules
+    outcome: You know the copyright basics, where to get material you're allowed to use, YouTube's monetization and AI rules, and what to do if a claim or strike arrives.
+    accessTier: premium
+    milestone:
+      title: Rules ready
+      description: You have a list of safe sources, a sources log template, an AI tools list with label decisions and a response plan for claims and strikes.
+    modules:
+      - slug: faceless-rules-what-and-copyright
+        title: What it is and copyright
+        lessons:
+          - faceless-and-automation-explained
+          - copyright-basics-us-eu
+          - footage-music-you-can-use
+      - slug: faceless-rules-youtube
+        title: YouTube's rules
+        lessons:
+          - youtube-inauthentic-content-rules
+          - ai-tools-and-the-ai-label
+          - claims-strikes-appeals
+          - risky-reused-content-niches

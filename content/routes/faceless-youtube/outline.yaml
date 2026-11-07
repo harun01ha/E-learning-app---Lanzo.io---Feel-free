@@ -1,0 +1,13 @@
+# Faceless YouTube route. Outline approved by Harun on 2026-11-07.
+# Outline doc: https://claude.ai/artifact/Vc1QiarDMPasa8p4fM2ZGE
+# Phases are added here as their lessons are written.
+route:
+  slug: faceless-youtube
+  name: Faceless YouTube
+  track: { slug: content-creation, name: Content creation }
+  summary: Go from zero to a channel in one niche with at least 10 published videos, a repeatable process to make them, your numbers tracked and a clear decision on what to do next, without showing your face.
+roadmap:
+  title: Faceless YouTube
+phases:
+  - ref: start-here
+  - ref: faceless-content-rules
