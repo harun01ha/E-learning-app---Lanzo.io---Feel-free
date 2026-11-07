@@ -52,3 +52,29 @@ phases:
           - kdp-content-rules-ai
           - kdp-copyright-trademarks
           - kdp-business-tax-basics
+
+  - slug: kdp-find-idea
+    title: Find your book idea
+    outcome: You know how buyers find books, can read Best Sellers Rank, find real search demand, judge competition, use free and paid tools wisely, give your idea a clear angle and choose one book with a series in mind.
+    accessTier: premium
+    milestone:
+      title: One validated book idea
+      description: You have scored your top three ideas, written a one-page plan for the winner with its angle, price and deadline, and listed two follow-up books.
+    modules:
+      - slug: kdp-research-basics
+        title: How books get found
+        lessons:
+          - kdp-how-readers-find-books
+          - kdp-best-sellers-rank
+      - slug: kdp-research-do-it
+        title: Do the research
+        lessons:
+          - kdp-find-demand
+          - kdp-check-competition
+          - kdp-research-tools
+      - slug: kdp-research-decide
+        title: Decide
+        lessons:
+          - kdp-find-your-angle
+          - kdp-validate-choose
+          - kdp-plan-series
