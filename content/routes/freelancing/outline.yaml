@@ -204,3 +204,25 @@ phases:
           - the-discovery-call
           - proposals-that-win
           - follow-ups-and-client-tracker
+
+  - slug: fl-deliver
+    title: Delivering great work
+    outcome: You can onboard a client, keep them updated, use AI safely and honestly, check quality, handle changes and close projects cleanly.
+    accessTier: premium
+    milestone:
+      title: Delivery kit ready
+      description: Your onboarding, update, AI policy, quality, change request, close and review templates are in one delivery kit.
+    modules:
+      - slug: fl-deliver-start
+        title: Start well
+        lessons:
+          - client-onboarding
+          - project-tools-and-updates
+          - ai-in-delivery
+      - slug: fl-deliver-finish
+        title: Finish well
+        lessons:
+          - quality-checks-before-delivery
+          - revisions-and-scope-creep
+          - project-handover-and-close
+          - ask-for-review-and-referral
