@@ -276,3 +276,24 @@ phases:
         lessons:
           - numbers-to-track
           - stop-or-change-rules
+
+  - slug: dp-grow
+    title: Grow and keep going
+    outcome: You planned your product ladder, bundles and updates, set up honest affiliates, decided on ads and live offers, and have a sustainable 90-day plan.
+    accessTier: premium
+    milestone:
+      title: Your next 90 days are planned
+      description: Your product ladder, update policy, affiliate rules and weekly rhythm are written, and your next 90-day goal is in your calendar.
+    modules:
+      - slug: dp-grow-products
+        title: Grow your products
+        lessons:
+          - your-product-ladder
+          - bundles-and-updates
+          - affiliates-both-ways
+      - slug: dp-grow-next
+        title: Next steps
+        lessons:
+          - small-paid-ads-test
+          - community-or-coaching-later
+          - your-next-90-days
