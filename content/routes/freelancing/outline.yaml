@@ -132,3 +132,24 @@ phases:
           - your-first-freelance-prices
           - scope-revisions-exclusions
           - pricing-ai-assisted-work
+
+  - slug: fl-portfolio
+    title: Portfolio and profile
+    outcome: You have labelled practice projects with case studies, a portfolio page, a client-focused LinkedIn profile, honest testimonials and a tested pitch.
+    accessTier: premium
+    milestone:
+      title: Proof ready
+      description: Your portfolio page shows three labelled projects with case studies, your LinkedIn speaks to clients and your pitch is tested.
+    modules:
+      - slug: fl-portfolio-proof
+        title: Your proof
+        lessons:
+          - portfolio-without-clients
+          - case-studies-that-sell
+          - one-page-portfolio-site
+      - slug: fl-portfolio-profile
+        title: Your profile
+        lessons:
+          - linkedin-profile-for-clients
+          - first-testimonials-honestly
+          - your-one-line-pitch

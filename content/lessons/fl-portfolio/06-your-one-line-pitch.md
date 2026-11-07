@@ -1,0 +1,52 @@
+---
+slug: your-one-line-pitch
+title: "Your one-line pitch: I help X do Y"
+summary: Write a clear one-sentence pitch and a 30-second version you can use everywhere (profile, outreach, calls), and test it with real people.
+outcome: You have a tested one-line pitch and a 30-second introduction.
+estMinutes: 20
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: Pitch formula is a common pattern (also in the Elon University guide, research only). Reviewed 2026-11-07.
+sources: []
+---
+
+::: why
+If you can't explain what you do in one sentence, clients won't remember you or refer you. A clear pitch makes every proposal, profile and conversation easier, and it's what people repeat when they recommend you.
+:::
+
+## The formula
+
+**I help [specific client] [get a result or avoid a problem] with [service].**
+
+| Weak                             | Strong                                                                                  |
+| -------------------------------- | --------------------------------------------------------------------------------------- |
+| "I'm a freelance web developer." | "I help physiotherapy clinics get more bookings with fast, phone-friendly websites."    |
+| "I do AI automation."            | "I help small agencies stop copying leads by hand by automating their enquiry process." |
+| "I'm a video editor."            | "I help podcasters turn each episode into 10 short clips for social media."             |
+
+## The 30-second version
+
+1. Your pitch.
+2. One proof point (a project or result).
+3. How you work in one line.
+4. A soft invitation.
+
+> "I help small agencies stop copying leads by hand by automating their enquiry process. In my last project, enquiries are now sorted and answered in under five minutes. I map your process first, build it in about a week, and document everything. If that's ever useful, I'm happy to look at your process."
+
+## Test it
+
+Say it to three people. Ask them to repeat back what you do. If they can't, simplify.
+
+::: checklist Portfolio and profile done
+
+- One-line pitch written and tested
+- 30-second introduction practised
+- Pitch used on portfolio page and LinkedIn
+- Three labelled practice projects (or real ones) with case studies
+  :::
+
+::: assignment note Phase 8 milestone
+Check: portfolio page with three labelled projects, LinkedIn updated, pitch tested. When all three are done, you're ready to find clients in Phases 9 and 10.
+:::
