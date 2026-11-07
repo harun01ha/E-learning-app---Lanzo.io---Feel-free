@@ -31,3 +31,23 @@ phases:
         lessons:
           - ugc-market-2026
           - is-ugc-right-for-you
+
+  - slug: ugc-niche-setup
+    title: Niche and setup
+    outcome: You have one or two niches, a tested phone setup, home filming spots, free tools and a professional creator identity.
+    accessTier: premium
+    milestone:
+      title: Ready to film
+      description: Your niche is chosen, your light and sound are tested, your filming spots are set and you have exported your first test clip.
+    modules:
+      - slug: ugc-niche
+        title: Your niche
+        lessons:
+          - choose-ugc-niches
+      - slug: ugc-setup
+        title: Your setup
+        lessons:
+          - phone-light-sound-kit
+          - home-filming-set
+          - ugc-free-tools
+          - creator-email-and-accounts
