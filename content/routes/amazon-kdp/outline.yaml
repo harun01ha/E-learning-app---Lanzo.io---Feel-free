@@ -176,3 +176,27 @@ phases:
         lessons:
           - kdp-proof-copies
           - kdp-aplus-author-central
+
+  - slug: kdp-launch
+    title: Reviews and launch
+    outcome: You know Amazon's review rules, have advance readers lined up the allowed way, and run a two-week launch with one promotion, a reader list and outside posts.
+    accessTier: premium
+    milestone:
+      title: Launched with first honest reviews
+      description: Your book launched to a team of advance readers with no review required, one KDP Select promotion was used on purpose, and your first honest reviews are in.
+    modules:
+      - slug: kdp-launch-reviews
+        title: Reviews the allowed way
+        lessons:
+          - kdp-reviews-rules
+          - kdp-advance-readers
+      - slug: kdp-launch-plan
+        title: Launch
+        lessons:
+          - kdp-launch-week
+          - kdp-free-days-countdown
+      - slug: kdp-launch-readers
+        title: Reach more readers
+        lessons:
+          - kdp-reader-list
+          - kdp-promote-outside
