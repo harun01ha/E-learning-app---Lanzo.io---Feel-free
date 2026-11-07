@@ -103,3 +103,24 @@ phases:
           - your-voice-ai-drafts
           - fact-check-ai-content
           - first-version-scope
+
+  - slug: dp-build-guides
+    title: Build guides and workbooks
+    outcome: You've written, designed, exported and tested a guide or workbook, with honest previews ready for your shop.
+    accessTier: premium
+    milestone:
+      title: First version finished and tested
+      description: Your PDF is drafted section by section, laid out, fact-checked, tested on a phone, computer and printer, and you have five honest preview images.
+    modules:
+      - slug: dp-guides-write
+        title: Write it
+        lessons:
+          - write-a-guide-with-ai
+          - workbooks-checklists-worksheets
+      - slug: dp-guides-design
+        title: Design and finish
+        lessons:
+          - design-with-canva-and-gamma
+          - ai-images-for-your-product
+          - export-and-test-your-pdf
+          - honest-mockups-and-previews
