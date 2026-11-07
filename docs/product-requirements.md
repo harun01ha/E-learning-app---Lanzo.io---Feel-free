@@ -22,8 +22,8 @@ Four tracks, 10 routes, each built as Start here (shared) > track foundation
 (shared) > route phases, every phase ending in a real-world milestone.
 
 - E-commerce: Shopify dropshipping (pilot), Amazon FBA, Amazon FBM, Print on demand
-- Content creation: UGC creator, Faceless YouTube, Short-form theme pages
-- Digital products: templates, printables and guides
+- Content creation: UGC creator, Faceless YouTube
+- Digital products: Amazon KDP (self-published books), templates, printables and guides
 - Services: Freelancing, Social media management
 
 Launch waits until all launch routes are written and checked.

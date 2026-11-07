@@ -1,0 +1,33 @@
+# Amazon KDP route. Outline approved by Harun on 2026-11-07.
+# Outline doc: https://claude.ai/artifact/Pc9z4ceZa81cfnZusXWpAL
+# Phases are added here as their lessons are written.
+route:
+  slug: amazon-kdp
+  name: Amazon KDP
+  track: { slug: digital-products, name: Digital products }
+  summary: Go from zero to one book live on Amazon as an ebook and paperback, launched with honest reviews, a small ads test with stop rules and a clear decision on your next book.
+roadmap:
+  title: Amazon KDP
+phases:
+  - ref: start-here
+
+  - slug: kdp-how-it-works
+    title: How KDP works
+    outcome: You know how KDP works, which formats to sell, what each sale earns, what Kindle+ and KDP Select mean, which kind of book to make and whether this route fits you.
+    accessTier: premium
+    milestone:
+      title: Route decision made
+      description: You have chosen your book path (guide or activity book), priced three example books and set your time and money limit for book one.
+    modules:
+      - slug: kdp-basics
+        title: The basics
+        lessons:
+          - kdp-what-is-kdp
+          - kdp-formats
+          - kdp-content-levels
+      - slug: kdp-money
+        title: How the money works
+        lessons:
+          - kdp-royalties-printing
+          - kdp-kindle-plus-select
+          - kdp-right-for-you

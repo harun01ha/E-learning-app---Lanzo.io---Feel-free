@@ -3,6 +3,7 @@
 import {
   ArrowRight,
   Bell,
+  BookOpen,
   BellRing,
   Box,
   Camera,
@@ -36,6 +37,7 @@ const icons = {
   video: Video,
   film: Film,
   file: File,
+  book: BookOpen,
   laptop: Laptop,
   share: Share2,
 };
