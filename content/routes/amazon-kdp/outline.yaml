@@ -103,3 +103,166 @@ phases:
           - kdp-format-ebook
           - kdp-format-paperback
           - kdp-front-back-matter
+
+  - slug: kdp-activity-book
+    title: Make an activity or low-content book
+    outcome: You can plan, design and check a colouring, puzzle, activity or journal book with the right tools, licences, AI disclosure and print settings.
+    accessTier: premium
+    milestone:
+      title: Finished activity book interior
+      description: Your activity book interior PDF is built from a master template, checked on screen, on paper and by a real user, with print settings and cost per copy decided.
+    modules:
+      - slug: kdp-activity-plan
+        title: Plan it
+        lessons:
+          - kdp-activity-book-types
+          - kdp-print-specs
+      - slug: kdp-activity-make
+        title: Make it
+        lessons:
+          - kdp-interiors-canva
+          - kdp-puzzle-generators
+          - kdp-ai-illustrations
+      - slug: kdp-activity-check
+        title: Check it
+        lessons:
+          - kdp-test-interior
+
+  - slug: kdp-cover
+    title: Cover design
+    outcome: You know what makes a cover sell in your category, the exact ebook and paperback cover specs, how to make or commission a cover safely, and how to test it.
+    accessTier: premium
+    milestone:
+      title: Tested cover ready
+      description: Your ebook cover and paperback full-wrap cover meet KDP's specs and your chosen version won a thumbnail test with target readers.
+    modules:
+      - slug: kdp-cover-plan
+        title: Plan it
+        lessons:
+          - kdp-cover-what-sells
+          - kdp-cover-make-or-hire
+      - slug: kdp-cover-files
+        title: Make the files
+        lessons:
+          - kdp-ebook-cover-specs
+          - kdp-paperback-cover
+      - slug: kdp-cover-check
+        title: Check it
+        lessons:
+          - kdp-test-cover
+
+  - slug: kdp-publish
+    title: Publish your book
+    outcome: Your title, description, keywords, categories and prices are set inside KDP's rules, you checked a printed proof, and both formats are live with A+ Content and an author page.
+    accessTier: premium
+    milestone:
+      title: Book live in ebook and paperback
+      description: Both formats are published and linked, with a checked printed proof, chosen keywords and categories, prices worked out per sale, and A+ Content submitted.
+    modules:
+      - slug: kdp-publish-listing
+        title: Write the listing
+        lessons:
+          - kdp-title-subtitle
+          - kdp-description
+          - kdp-keywords
+          - kdp-categories
+      - slug: kdp-publish-money
+        title: Price and programme
+        lessons:
+          - kdp-pricing
+          - kdp-select-or-wide
+      - slug: kdp-publish-golive
+        title: Go live
+        lessons:
+          - kdp-proof-copies
+          - kdp-aplus-author-central
+
+  - slug: kdp-launch
+    title: Reviews and launch
+    outcome: You know Amazon's review rules, have advance readers lined up the allowed way, and run a two-week launch with one promotion, a reader list and outside posts.
+    accessTier: premium
+    milestone:
+      title: Launched with first honest reviews
+      description: Your book launched to a team of advance readers with no review required, one KDP Select promotion was used on purpose, and your first honest reviews are in.
+    modules:
+      - slug: kdp-launch-reviews
+        title: Reviews the allowed way
+        lessons:
+          - kdp-reviews-rules
+          - kdp-advance-readers
+      - slug: kdp-launch-plan
+        title: Launch
+        lessons:
+          - kdp-launch-week
+          - kdp-free-days-countdown
+      - slug: kdp-launch-readers
+        title: Reach more readers
+        lessons:
+          - kdp-reader-list
+          - kdp-promote-outside
+
+  - slug: kdp-ads
+    title: Amazon Ads
+    outcome: You understand how book ads work, ran one small test with a fixed budget and written stop rules, read the numbers and made a clear keep, fix or stop decision.
+    accessTier: premium
+    milestone:
+      title: First ads test done
+      description: One small Sponsored Products test ran to its planned end with a fixed budget and stop rules, and you recorded a decision based on its numbers.
+    modules:
+      - slug: kdp-ads-start
+        title: Start small
+        lessons:
+          - kdp-ads-how-they-work
+          - kdp-ads-auto-campaign
+          - kdp-ads-manual-targeting
+          - kdp-ads-budget-stop-rules
+      - slug: kdp-ads-learn
+        title: Learn from the numbers
+        lessons:
+          - kdp-ads-read-numbers
+          - kdp-ads-improve-pause
+          - kdp-ads-decision
+
+  - slug: kdp-money
+    title: Numbers and money
+    outcome: You can read KDP's reports, know when and how you're paid, track profit per book, handle tax basics and make a 90-day decision.
+    accessTier: premium
+    milestone:
+      title: 90-day review done
+      description: Your profit sheet is up to date with final royalties and costs, your tax habits are in place, and you made a written decision for your book.
+    modules:
+      - slug: kdp-money-track
+        title: Track the money
+        lessons:
+          - kdp-reports
+          - kdp-getting-paid
+          - kdp-profit-sheet
+      - slug: kdp-money-review
+        title: Tax and review
+        lessons:
+          - kdp-taxes-royalties
+          - kdp-90-day-review
+
+  - slug: kdp-grow
+    title: Grow your catalogue (optional)
+    outcome: You have a plan for book two, know which extra formats, languages and stores fit your books, and decided what to outsource and whether to keep, change or stop.
+    accessTier: premium
+    milestone:
+      title: Six-month growth plan
+      description: You chose your second book, decided on hardcover, audio, translation and wide for your catalogue, and wrote a keep, change or stop plan for the next six months.
+    modules:
+      - slug: kdp-grow-catalogue
+        title: More books, more formats
+        lessons:
+          - kdp-book-two-series
+          - kdp-hardcover-expanded
+          - kdp-audiobooks
+      - slug: kdp-grow-reach
+        title: More readers
+        lessons:
+          - kdp-translations
+          - kdp-selling-wide
+      - slug: kdp-grow-decide
+        title: Decide
+        lessons:
+          - kdp-outsource-keep-stop
