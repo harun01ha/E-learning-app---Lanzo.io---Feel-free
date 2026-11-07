@@ -160,3 +160,24 @@ phases:
           - yt-end-screens-cards-playlists
           - yt-long-to-shorts
           - yt-publishing-schedule
+
+  - slug: yt-numbers
+    title: Learn from your numbers
+    outcome: You can read impressions, click-through rate and retention, test titles and thumbnails, use comments as research and make a clear decision after 90 days.
+    accessTier: premium
+    milestone:
+      title: 90-day review done
+      description: Your tracking sheet is filled for your first videos, you've run an A/B test, and you've written a keep, change or switch decision with a plan for the next 90 days.
+    modules:
+      - slug: yt-numbers-read
+        title: Read your numbers
+        lessons:
+          - yt-analytics-basics
+          - yt-impressions-ctr
+          - yt-retention-graphs
+      - slug: yt-numbers-improve
+        title: Improve and decide
+        lessons:
+          - yt-ab-testing
+          - yt-comments-community
+          - yt-90-day-review
