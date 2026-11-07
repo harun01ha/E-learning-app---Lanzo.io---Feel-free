@@ -1,0 +1,299 @@
+# Sell digital products with AI. Outline approved by Harun on 2026-11-07
+# ("Payhip to start, yes to rest").
+# Outline doc: https://claude.ai/artifact/7fazqTQtNfLnFfnqLnbxLh
+# Phases are added here as their lessons are written.
+route:
+  slug: digital-products-ai
+  name: Digital products with AI
+  track: { slug: digital-products, name: Digital products }
+  summary: Make one useful digital product with AI as your helper, sell it from your own Payhip shop, and find buyers through email and one main channel, with honest selling rules and no income promises.
+roadmap:
+  title: Digital products with AI
+phases:
+  - ref: start-here
+
+  - slug: dp-how-it-works
+    title: How selling digital products works
+    outcome: You know what digital products are, which formats suit a first product, how the money really works, and how to spot guru traps.
+    accessTier: premium
+    milestone:
+      title: Route chosen and 90-day plan written
+      description: You've picked two possible formats, worked out what you keep per sale, written a monthly tool budget and put the 13-week plan in your calendar.
+    modules:
+      - slug: dp-the-business
+        title: The business
+        lessons:
+          - what-a-digital-product-is
+          - digital-product-formats
+          - digital-product-money
+      - slug: dp-your-start
+        title: Your start
+        lessons:
+          - what-ai-changes-for-digital-products
+          - spot-the-guru-traps
+          - digital-products-90-day-plan
+
+  - slug: dp-rules
+    title: Rules before you sell
+    outcome: You know the copyright, licence, buyer-rights, tax, claims, review and privacy rules that apply to digital products, and how your platform helps.
+    accessTier: premium
+    milestone:
+      title: Rules checklist done
+      description: You've started a licence log, drafted your refund promise, rewritten your headline without risky claims, written down your honest selling rules and listed the data you'll collect.
+    modules:
+      - slug: dp-rules-what-you-sell
+        title: What you're allowed to sell
+        lessons:
+          - ai-and-copyright-for-products
+          - licences-fonts-images-plr
+      - slug: dp-rules-buyers-and-tax
+        title: Buyers and tax
+        lessons:
+          - buyers-rights-digital-downloads
+          - vat-and-sales-tax-on-digital-sales
+      - slug: dp-rules-honest-selling
+        title: Honest selling and privacy
+        lessons:
+          - claims-and-disclaimers
+          - reviews-testimonials-ai-honesty
+          - privacy-basics-for-sellers
+
+  - slug: dp-idea
+    title: Find a product people want
+    outcome: You've found a specific problem for a specific person, checked real demand and competition, and validated one idea before building.
+    accessTier: premium
+    milestone:
+      title: One idea backed by real evidence
+      description: You have a one-sentence promise, a research sheet, a competitor comparison and real evidence from conversations, a waitlist or pre-orders.
+    modules:
+      - slug: dp-idea-find
+        title: Find ideas
+        lessons:
+          - problem-first-not-product-first
+          - your-three-lists
+          - one-person-one-problem
+      - slug: dp-idea-research
+        title: Research demand
+        lessons:
+          - free-demand-research
+          - etsy-research-for-digital-products
+          - check-competition-find-gap
+      - slug: dp-idea-decide
+        title: Decide and validate
+        lessons:
+          - ai-era-product-ideas
+          - validate-before-you-build
+
+  - slug: dp-plan
+    title: Plan your product with AI
+    outcome: You've chosen the format, outlined the product from your own knowledge with AI help, set your style and fact-checking routine, and fixed the version 1 scope.
+    accessTier: premium
+    milestone:
+      title: Product outline approved by you
+      description: You have the outline, a one-page style guide, a fact log and a written version 1 scope with a finish date.
+    modules:
+      - slug: dp-plan-shape
+        title: Shape the product
+        lessons:
+          - pick-the-format-for-the-result
+          - outline-with-ai
+      - slug: dp-plan-quality
+        title: Keep it yours and correct
+        lessons:
+          - your-voice-ai-drafts
+          - fact-check-ai-content
+          - first-version-scope
+
+  - slug: dp-build-guides
+    title: Build guides and workbooks
+    outcome: You've written, designed, exported and tested a guide or workbook, with honest previews ready for your shop.
+    accessTier: premium
+    milestone:
+      title: First version finished and tested
+      description: Your PDF is drafted section by section, laid out, fact-checked, tested on a phone, computer and printer, and you have five honest preview images.
+    modules:
+      - slug: dp-guides-write
+        title: Write it
+        lessons:
+          - write-a-guide-with-ai
+          - workbooks-checklists-worksheets
+      - slug: dp-guides-design
+        title: Design and finish
+        lessons:
+          - design-with-canva-and-gamma
+          - ai-images-for-your-product
+          - export-and-test-your-pdf
+          - honest-mockups-and-previews
+
+  - slug: dp-build-templates
+    title: Build templates and tools
+    outcome: You can build, package and deliver Notion, spreadsheet, Canva, printable, prompt-kit or mini-course products, and test them with real users.
+    accessTier: premium
+    milestone:
+      title: First version finished and tested
+      description: Your template or tool is built for one job, packaged with a start page and delivery instructions, tested by three real users and improved.
+    modules:
+      - slug: dp-templates-tools
+        title: Templates and tools
+        lessons:
+          - notion-templates
+          - spreadsheet-tools
+          - canva-templates-for-sale
+          - printables-and-planners
+      - slug: dp-templates-more
+        title: Kits, courses and testing
+        lessons:
+          - prompt-kits-worth-paying-for
+          - mini-course-video-or-email
+          - test-with-three-users
+
+  - slug: dp-ai-app
+    title: "Optional track: build a small AI app"
+    outcome: You can decide if an app fits, choose a builder, plan, build, secure, test and run a small paid web app honestly.
+    accessTier: premium
+    milestone:
+      title: App tested by 3 people
+      description: Your app's main task works, payments pass all five test cases, the four security checks pass, at least three testers used it for two weeks, and your subscription terms are written.
+    modules:
+      - slug: dp-app-decide
+        title: Decide and plan
+        lessons:
+          - when-an-app-beats-a-pdf
+          - choose-an-ai-app-builder
+          - write-the-app-plan
+      - slug: dp-app-build
+        title: Build safely
+        lessons:
+          - build-the-first-version
+          - logins-payments-subscriptions
+          - privacy-and-security-for-ai-apps
+      - slug: dp-app-run
+        title: Test and run
+        lessons:
+          - test-and-fix-with-users
+          - running-a-subscription-honestly
+
+  - slug: dp-shop
+    title: Set up your shop
+    outcome: Your Payhip shop is live with payments, tax settings, EU consent and withdrawal options, an honest product page, a fair price, a licence and a refund policy.
+    accessTier: premium
+    milestone:
+      title: Shop live with one product
+      description: You've made a test purchase, your product page and previews are published, and your licence, refund policy and privacy notice are live.
+    modules:
+      - slug: dp-shop-setup
+        title: Set up
+        lessons:
+          - where-to-sell-compared
+          - set-up-your-payhip-store
+      - slug: dp-shop-sell
+        title: Sell
+        lessons:
+          - product-page-that-sells
+          - price-your-digital-product
+          - licences-and-delivery
+          - checkout-add-on-offers
+          - your-refund-policy
+
+  - slug: dp-email
+    title: Your email list
+    outcome: You have a free starter product on Payhip, an email tool connected with proper consent, an automated welcome sequence and a waitlist ready for launch.
+    accessTier: premium
+    milestone:
+      title: Free starter product and welcome emails live
+      description: Your free product is on Payhip at $0, sign-ups join your list with clear consent, the six welcome emails run automatically and your waitlist is live.
+    modules:
+      - slug: dp-email-build
+        title: Build your list
+        lessons:
+          - why-an-email-list-matters
+          - free-starter-product
+          - choose-an-email-tool
+          - sign-up-forms-and-consent
+      - slug: dp-email-sequences
+        title: Emails that sell
+        lessons:
+          - your-welcome-emails
+          - launch-to-your-waitlist
+
+  - slug: dp-search
+    title: Get found through search
+    outcome: You've chosen your main channel and, if it's search, set up Pinterest, YouTube or your Payhip blog with a sustainable 30-day plan.
+    accessTier: premium
+    milestone:
+      title: 30 days of search content planned
+      description: You chose one main channel, published your first pins, video or article linking to your free product, and wrote a 30-day calendar.
+    modules:
+      - slug: dp-search-choose
+        title: Choose your channel
+        lessons:
+          - search-vs-social
+      - slug: dp-search-channels
+        title: Search channels
+        lessons:
+          - pinterest-for-digital-products
+          - youtube-long-form-for-sellers
+          - google-search-and-your-blog
+          - repurpose-your-content
+
+  - slug: dp-social
+    title: Get found with short videos
+    outcome: If short videos are your main channel, you've picked one platform, researched what works, made videos with strong hooks, balanced help and asks, used AI honestly and set up a reply routine.
+    accessTier: premium
+    milestone:
+      title: 30 days of posts planned
+      description: Your profile points to your free product, you have an idea bank from 25 researched videos, your first videos are posted, and your posting and reply plan covers the next 30 days.
+    modules:
+      - slug: dp-social-start
+        title: Start right
+        lessons:
+          - pick-one-short-video-platform
+          - study-what-works-without-copying
+          - hooks-and-simple-post-formats
+      - slug: dp-social-trust
+        title: Build trust
+        lessons:
+          - mostly-help-sometimes-ask
+          - faceless-videos-with-ai
+          - comments-messages-keyword-replies
+
+  - slug: dp-launch
+    title: Launch and first sales
+    outcome: You launched to your waitlist, found your first buyers, collected honest feedback, and reviewed your first numbers with clear change-or-stop rules.
+    accessTier: premium
+    milestone:
+      title: Launch done and first numbers reviewed
+      description: Your product launched with a dated plan, you collected feedback from buyers, and you reviewed your six numbers and wrote your change-or-stop rules.
+    modules:
+      - slug: dp-launch-go
+        title: Launch
+        lessons:
+          - your-launch-plan
+          - your-first-ten-buyers
+          - feedback-and-honest-reviews
+      - slug: dp-launch-learn
+        title: Learn from the numbers
+        lessons:
+          - numbers-to-track
+          - stop-or-change-rules
+
+  - slug: dp-grow
+    title: Grow and keep going
+    outcome: You planned your product ladder, bundles and updates, set up honest affiliates, decided on ads and live offers, and have a sustainable 90-day plan.
+    accessTier: premium
+    milestone:
+      title: Your next 90 days are planned
+      description: Your product ladder, update policy, affiliate rules and weekly rhythm are written, and your next 90-day goal is in your calendar.
+    modules:
+      - slug: dp-grow-products
+        title: Grow your products
+        lessons:
+          - your-product-ladder
+          - bundles-and-updates
+          - affiliates-both-ways
+      - slug: dp-grow-next
+        title: Next steps
+        lessons:
+          - small-paid-ads-test
+          - community-or-coaching-later
+          - your-next-90-days

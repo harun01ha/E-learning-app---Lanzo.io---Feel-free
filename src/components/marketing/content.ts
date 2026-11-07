@@ -56,7 +56,7 @@ export const tracks = [
   },
   {
     name: "Digital products",
-    routes: ["Amazon KDP", "Templates, printables and guides"],
+    routes: ["Amazon KDP", "Digital products with AI"],
   },
   {
     name: "Services",

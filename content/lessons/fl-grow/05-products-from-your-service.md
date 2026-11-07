@@ -40,7 +40,7 @@ Client work earns money for your time. Products earn money without it. Templates
 3. Offer it to your network and past clients first.
 4. Improve it from feedback.
 
-This app's **Digital products** track (Amazon KDP, and Templates, printables and guides) teaches how to create and sell products in depth.
+This app's **Digital products** track (Amazon KDP, and Digital products with AI) teaches how to create and sell products in depth.
 
 ::: callout tip
 Products and services feed each other: DIY buyers who struggle often hire you for the done-for-you version.
