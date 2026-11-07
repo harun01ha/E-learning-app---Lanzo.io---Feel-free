@@ -1,0 +1,62 @@
+---
+slug: checkout-add-on-offers
+title: "Add-on offers at checkout, done honestly"
+summary: Bundles, cross-sells and add-on offers can raise what each buyer spends, if they genuinely help the buyer and there's no trickery.
+outcome: You've planned one honest add-on offer or bundle for your shop.
+estMinutes: 15
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "Order bump, upsell and down-sell funnel from source video 2 (research only). Payhip offers cross-sells and coupons (2025 feature round-up). Honesty rules follow the route decision. Reviewed 2026-11-07."
+sources:
+  - label: "Payhip, what's new in 2025"
+    url: https://payhip.com/blog/whats-new-at-payhip-2025/
+    note: Cross-sells and coupon features
+---
+
+::: why
+Getting a buyer is the hardest and most expensive part. Offering them something useful at the right moment, like a matching template or a bundle, is the easiest way to grow without finding more buyers.
+:::
+
+## The main types
+
+| Type                    | What it is                                       | Example                              |
+| ----------------------- | ------------------------------------------------ | ------------------------------------ |
+| **Bundle**              | Several products together at a lower total       | Guide + shopping list + recipe cards |
+| **Add-on (order bump)** | A small extra offered at checkout                | "Add the 4-week meal tracker for $7" |
+| **Cross-sell**          | A related product shown after or during purchase | "People who bought this also use…"   |
+| **Upgrade**             | A bigger version offered after the purchase      | The guide plus the video walkthrough |
+
+## Honest add-on rules
+
+- the add-on must be **useful with** the main product, not random
+- **never pre-tick** the add-on box; the buyer chooses
+- show the **full price** of everything before payment
+- don't make the main product feel incomplete without the add-on
+- no fake "only for the next 10 minutes" timers
+
+## Start simple
+
+For your first product, one add-on is enough. Good candidates:
+
+- a tracker or worksheet pack that goes with the guide
+- a team licence (phase 8, lesson 5)
+- a short video walkthrough
+
+Add more only when you have more products.
+
+::: callout tip
+Look at your testers' questions. If several asked "is there a version for X?", that's your add-on or your next product.
+:::
+
+::: checklist Before you continue
+
+- I know the four types of offers
+- I'll follow the honest add-on rules
+- I picked one add-on or bundle for later
+  :::
+
+::: assignment note One add-on
+Describe one add-on: what it is, why it helps the buyer of your main product, and its price.
+:::

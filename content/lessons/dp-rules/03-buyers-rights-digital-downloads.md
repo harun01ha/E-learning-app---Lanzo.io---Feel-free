@@ -8,11 +8,14 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "EU Consumer Rights Directive 2011/83/EU, Article 16(m): no withdrawal right for digital content not on a tangible medium if performance began with the consumer's prior express consent and acknowledgement that they lose the right. Check how your platform shows this at checkout. US: no general federal refund right; state rules and platform policies apply. General information, not legal advice. Reviewed 2026-11-07."
+verifyNotes: "EU Consumer Rights Directive 2011/83/EU, Article 16(m): no withdrawal right for digital content not on a tangible medium if performance began with the consumer's prior express consent and acknowledgement that they lose the right. Directive (EU) 2023/2673 adds an online withdrawal function from 19 June 2026 (per Payhip help; EUR-Lex text not loadable from our research tool). Payhip: add a required consent checkbox with custom checkout questions; Payhip suggests a form for withdrawals until it builds one in. US: no general federal refund right; state rules and platform policies apply. General information, not legal advice. Reviewed 2026-11-07."
 sources:
   - label: EU Consumer Rights Directive 2011/83/EU
     url: https://eur-lex.europa.eu/eli/dir/2011/83/oj
     note: Article 9 (14-day withdrawal) and Article 16(m) (digital content exception)
+  - label: Payhip help, EU right of withdrawal
+    url: https://help.payhip.com/article/395-eu-right-of-withdrawal
+    note: Consent checkbox via custom checkout questions; online withdrawal function from 19 June 2026 (Directive 2023/2673)
 ---
 
 ::: why
