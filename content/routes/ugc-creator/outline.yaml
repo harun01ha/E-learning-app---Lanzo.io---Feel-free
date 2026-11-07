@@ -77,3 +77,90 @@ phases:
           - ugc-editing-basics
           - ugc-captions-music-export
           - ugc-video-self-check
+
+  - slug: ugc-portfolio-prices
+    title: Portfolio and prices
+    outcome: You have a labelled practice portfolio online, clear packages, a rate card with add-ons, and your standard working terms.
+    accessTier: premium
+    milestone:
+      title: Portfolio live and prices set
+      description: Your portfolio page shows four or more labelled practice videos, and your rate card and working terms are ready to send.
+    modules:
+      - slug: ugc-portfolio
+        title: Your portfolio
+        lessons:
+          - plan-practice-videos
+          - free-portfolio-page
+      - slug: ugc-prices
+        title: Your prices and terms
+        lessons:
+          - ugc-packages
+          - ugc-usage-rights
+          - ugc-rate-card
+          - ugc-working-terms
+
+  - slug: ugc-find-brands
+    title: Find brands and pitch
+    outcome: You have a marketplace profile, a list of 50 brands, pitch and follow-up templates, and a tracker with your first outreach numbers.
+    accessTier: premium
+    milestone:
+      title: Outreach running
+      description: Your marketplace profile is live, you have sent at least ten personalised pitches with follow-ups, and your tracker shows your weekly numbers.
+    modules:
+      - slug: ugc-where-to-look
+        title: Where to find work
+        lessons:
+          - where-brands-find-creators
+          - ugc-marketplace-profile
+          - build-brand-list
+      - slug: ugc-outreach
+        title: Pitching
+        lessons:
+          - ugc-pitch-email
+          - ugc-social-dms
+          - ugc-follow-ups
+          - ugc-outreach-tracker
+
+  - slug: ugc-do-the-job
+    title: Do the job
+    outcome: You can take a paid job from brief to payment with clear terms, an approved script, organised delivery and a wrap-up that leads to more work.
+    accessTier: premium
+    milestone:
+      title: Job workflow ready
+      description: Your brief checklist, contract red-flag list, script approval format, production template, revision and delivery templates are ready, or you have finished a first paid job.
+    modules:
+      - slug: ugc-before-filming
+        title: Before you film
+        lessons:
+          - ugc-brief-and-kickoff
+          - ugc-contract-red-flags
+          - ugc-deposits-and-terms
+          - ugc-script-to-brief
+      - slug: ugc-make-and-deliver
+        title: Make and deliver
+        lessons:
+          - ugc-production-day
+          - ugc-handling-revisions
+          - ugc-delivering-files
+          - ugc-invoice-and-wrap-up
+
+  - slug: ugc-grow
+    title: Grow
+    outcome: You know how to win retainers, charge for ads from your account and performance deals, raise your rates, read your monthly numbers and decide your next step.
+    accessTier: premium
+    milestone:
+      title: Decision made with real numbers
+      description: You have reviewed at least one month of numbers and written a clear decision to keep going, change one thing or stop.
+    modules:
+      - slug: ugc-grow-offers
+        title: Bigger and better deals
+        lessons:
+          - ugc-retainers
+          - ugc-whitelisting-spark-ads
+          - ugc-performance-deals
+          - ugc-raising-rates
+      - slug: ugc-grow-review
+        title: Review and decide
+        lessons:
+          - ugc-monthly-numbers
+          - ugc-keep-change-or-stop
