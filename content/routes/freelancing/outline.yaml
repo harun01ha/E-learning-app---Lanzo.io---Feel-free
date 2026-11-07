@@ -32,3 +32,31 @@ phases:
           - start-freelancing-on-the-side
           - the-freelance-roadmap
           - freelance-work-setup
+
+  - slug: fl-niche
+    title: Choose your niche, with AI in mind
+    outcome: You know the classic and AI service niches, the risks of each, and have tested demand for your first service.
+    accessTier: premium
+    milestone:
+      title: Niche chosen
+      description: You scored three services, ran the AI risk test and checked real job posts, gigs and businesses for your first service.
+    modules:
+      - slug: fl-niche-choose
+        title: How to choose
+        lessons:
+          - pick-your-freelance-service
+          - classic-freelance-niches
+          - ai-niche-map
+      - slug: fl-niche-ai
+        title: AI service niches
+        lessons:
+          - vibe-coding-as-a-service
+          - ai-automation-as-a-service
+          - ai-chatbots-and-voice-agents
+          - ai-video-images-and-ads
+          - ai-data-work
+      - slug: fl-niche-decide
+        title: Decide and test
+        lessons:
+          - stay-useful-as-ai-grows
+          - test-your-niche
