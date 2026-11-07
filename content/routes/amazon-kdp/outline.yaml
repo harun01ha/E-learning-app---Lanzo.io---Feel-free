@@ -150,3 +150,29 @@ phases:
         title: Check it
         lessons:
           - kdp-test-cover
+
+  - slug: kdp-publish
+    title: Publish your book
+    outcome: Your title, description, keywords, categories and prices are set inside KDP's rules, you checked a printed proof, and both formats are live with A+ Content and an author page.
+    accessTier: premium
+    milestone:
+      title: Book live in ebook and paperback
+      description: Both formats are published and linked, with a checked printed proof, chosen keywords and categories, prices worked out per sale, and A+ Content submitted.
+    modules:
+      - slug: kdp-publish-listing
+        title: Write the listing
+        lessons:
+          - kdp-title-subtitle
+          - kdp-description
+          - kdp-keywords
+          - kdp-categories
+      - slug: kdp-publish-money
+        title: Price and programme
+        lessons:
+          - kdp-pricing
+          - kdp-select-or-wide
+      - slug: kdp-publish-golive
+        title: Go live
+        lessons:
+          - kdp-proof-copies
+          - kdp-aplus-author-central
