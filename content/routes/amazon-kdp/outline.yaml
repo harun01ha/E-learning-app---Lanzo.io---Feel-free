@@ -200,3 +200,25 @@ phases:
         lessons:
           - kdp-reader-list
           - kdp-promote-outside
+
+  - slug: kdp-ads
+    title: Amazon Ads
+    outcome: You understand how book ads work, ran one small test with a fixed budget and written stop rules, read the numbers and made a clear keep, fix or stop decision.
+    accessTier: premium
+    milestone:
+      title: First ads test done
+      description: One small Sponsored Products test ran to its planned end with a fixed budget and stop rules, and you recorded a decision based on its numbers.
+    modules:
+      - slug: kdp-ads-start
+        title: Start small
+        lessons:
+          - kdp-ads-how-they-work
+          - kdp-ads-auto-campaign
+          - kdp-ads-manual-targeting
+          - kdp-ads-budget-stop-rules
+      - slug: kdp-ads-learn
+        title: Learn from the numbers
+        lessons:
+          - kdp-ads-read-numbers
+          - kdp-ads-improve-pause
+          - kdp-ads-decision
