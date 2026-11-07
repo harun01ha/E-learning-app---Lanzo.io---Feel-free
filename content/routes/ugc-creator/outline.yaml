@@ -51,3 +51,29 @@ phases:
           - home-filming-set
           - ugc-free-tools
           - creator-email-and-accounts
+
+  - slug: ugc-first-videos
+    title: Make your first videos
+    outcome: You can write, film, edit and export a short UGC video with three hook versions, and judge it like a brand would.
+    accessTier: premium
+    milestone:
+      title: First practice video finished
+      description: You have a finished practice video with three hook versions that scores 26 or more on the self-check.
+    modules:
+      - slug: ugc-scripts
+        title: Scripts and hooks
+        lessons:
+          - ugc-script-shape
+          - ugc-hooks
+      - slug: ugc-filming
+        title: Filming
+        lessons:
+          - ugc-filming-yourself
+          - ugc-b-roll
+          - ugc-voiceovers
+      - slug: ugc-editing
+        title: Editing and checking
+        lessons:
+          - ugc-editing-basics
+          - ugc-captions-music-export
+          - ugc-video-self-check
