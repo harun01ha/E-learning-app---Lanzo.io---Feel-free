@@ -1,0 +1,13 @@
+# UGC creator route. Outline approved by Harun on 2026-11-07.
+# Outline doc: https://claude.ai/artifact/24miBrjFyeDU5KWT3ZTKo5
+# Phases are added here as their lessons are written.
+route:
+  slug: ugc-creator
+  name: UGC creator
+  track: { slug: content-creation, name: Content creation }
+  summary: Go from zero to your first paid short videos for brands, with a practice portfolio, clear prices and honest, safe ways of working.
+roadmap:
+  title: UGC creator
+phases:
+  - ref: start-here
+  - ref: creator-freelance-basics
