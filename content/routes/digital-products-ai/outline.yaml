@@ -124,3 +124,25 @@ phases:
           - ai-images-for-your-product
           - export-and-test-your-pdf
           - honest-mockups-and-previews
+
+  - slug: dp-build-templates
+    title: Build templates and tools
+    outcome: You can build, package and deliver Notion, spreadsheet, Canva, printable, prompt-kit or mini-course products, and test them with real users.
+    accessTier: premium
+    milestone:
+      title: First version finished and tested
+      description: Your template or tool is built for one job, packaged with a start page and delivery instructions, tested by three real users and improved.
+    modules:
+      - slug: dp-templates-tools
+        title: Templates and tools
+        lessons:
+          - notion-templates
+          - spreadsheet-tools
+          - canva-templates-for-sale
+          - printables-and-planners
+      - slug: dp-templates-more
+        title: Kits, courses and testing
+        lessons:
+          - prompt-kits-worth-paying-for
+          - mini-course-video-or-email
+          - test-with-three-users
