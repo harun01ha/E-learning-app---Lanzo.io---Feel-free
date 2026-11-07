@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help custom thumbnails (72431): videos 16:9, 3840 x 2160 recommended, minimum width 640 px; JPG or PNG; up to 50 MB on desktop (2 MB on mobile); account must be verified; must follow Community Guidelines (violations can mean removal and a strike). Test & Compare for thumbnails covered in Phase 9. AI image use and label rules (14328491). Design rules are our guidance. Checked 2026-11-07."
+verifyNotes: "YouTube Help custom thumbnails (72431): videos 16:9, 3840 x 2160 recommended, minimum width 640 px; JPG or PNG; up to 50 MB on desktop (2 MB on mobile); account must be verified; must follow Community Guidelines (violations can mean removal and a strike). A/B testing of titles and thumbnails covered in Phase 9 (answer 16391400). AI image use and label rules (14328491). Design rules are our guidance. Checked 2026-11-07."
 sources:
   - {
       label: "YouTube Help: Add video thumbnails",
@@ -65,7 +65,7 @@ The thumbnail is often the biggest reason someone clicks or scrolls past. A clea
 
 ## Make a version B
 
-Make a **second** thumbnail with a different idea (a different subject or different words). YouTube's **Test & Compare** tool can test them later (Phase 9).
+Make a **second** thumbnail with a different idea (a different subject or different words). YouTube's built-in **A/B testing** can compare them later (Phase 9).
 
 ::: callout mistake
 Fake red arrows and circles around things that aren't in the video, shocked faces or fake "LEAKED" stamps. People click, feel tricked, and leave.
