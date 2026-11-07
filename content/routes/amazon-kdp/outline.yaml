@@ -31,3 +31,24 @@ phases:
           - kdp-royalties-printing
           - kdp-kindle-plus-select
           - kdp-right-for-you
+
+  - slug: kdp-rules-setup
+    title: Rules and set-up
+    outcome: Your KDP account, tax profile and bank are ready, and you know the content, AI, copyright, author name, ISBN and tax rules that keep your books and account safe.
+    accessTier: premium
+    milestone:
+      title: Account ready, rules understood
+      description: Your KDP account is set up with tax and bank details, you have a rights sheet, an AI plan, an author name and an ISBN decision for book one.
+    modules:
+      - slug: kdp-setup
+        title: Set up your account
+        lessons:
+          - kdp-account-setup
+          - kdp-pen-names
+          - kdp-isbn
+      - slug: kdp-rules
+        title: Rules that protect you
+        lessons:
+          - kdp-content-rules-ai
+          - kdp-copyright-trademarks
+          - kdp-business-tax-basics
