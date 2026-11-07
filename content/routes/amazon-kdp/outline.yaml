@@ -222,3 +222,23 @@ phases:
           - kdp-ads-read-numbers
           - kdp-ads-improve-pause
           - kdp-ads-decision
+
+  - slug: kdp-money
+    title: Numbers and money
+    outcome: You can read KDP's reports, know when and how you're paid, track profit per book, handle tax basics and make a 90-day decision.
+    accessTier: premium
+    milestone:
+      title: 90-day review done
+      description: Your profit sheet is up to date with final royalties and costs, your tax habits are in place, and you made a written decision for your book.
+    modules:
+      - slug: kdp-money-track
+        title: Track the money
+        lessons:
+          - kdp-reports
+          - kdp-getting-paid
+          - kdp-profit-sheet
+      - slug: kdp-money-review
+        title: Tax and review
+        lessons:
+          - kdp-taxes-royalties
+          - kdp-90-day-review
