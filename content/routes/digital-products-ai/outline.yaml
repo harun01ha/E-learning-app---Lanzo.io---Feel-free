@@ -57,3 +57,29 @@ phases:
           - claims-and-disclaimers
           - reviews-testimonials-ai-honesty
           - privacy-basics-for-sellers
+
+  - slug: dp-idea
+    title: Find a product people want
+    outcome: You've found a specific problem for a specific person, checked real demand and competition, and validated one idea before building.
+    accessTier: premium
+    milestone:
+      title: One idea backed by real evidence
+      description: You have a one-sentence promise, a research sheet, a competitor comparison and real evidence from conversations, a waitlist or pre-orders.
+    modules:
+      - slug: dp-idea-find
+        title: Find ideas
+        lessons:
+          - problem-first-not-product-first
+          - your-three-lists
+          - one-person-one-problem
+      - slug: dp-idea-research
+        title: Research demand
+        lessons:
+          - free-demand-research
+          - etsy-research-for-digital-products
+          - check-competition-find-gap
+      - slug: dp-idea-decide
+        title: Decide and validate
+        lessons:
+          - ai-era-product-ideas
+          - validate-before-you-build
