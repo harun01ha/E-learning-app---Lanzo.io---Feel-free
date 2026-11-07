@@ -207,6 +207,7 @@ export type ComingSoonRoute = {
     | "video"
     | "film"
     | "file"
+    | "book"
     | "laptop"
     | "share";
   votes: string;
@@ -251,10 +252,10 @@ export const comingSoon: ComingSoonRoute[] = [
     votes: PLACEHOLDER("VOTES"),
   },
   {
-    slug: "theme-pages",
-    name: "Short-form theme pages",
-    outcome: "Grow a themed TikTok or Instagram page around one topic",
-    icon: "film",
+    slug: "amazon-kdp",
+    name: "Amazon KDP",
+    outcome: "Self-publish books on Amazon, printed only when someone orders",
+    icon: "book",
     votes: PLACEHOLDER("VOTES"),
   },
   {

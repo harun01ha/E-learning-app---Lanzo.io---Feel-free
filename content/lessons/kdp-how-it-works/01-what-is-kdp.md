@@ -1,0 +1,85 @@
+---
+slug: kdp-what-is-kdp
+title: What Amazon KDP is (and what it isn't)
+summary: Learn what Kindle Direct Publishing is, how a self-published book reaches a reader, and what Amazon does for you and what you still have to do.
+outcome: You can explain how KDP works from file to sale, and what's realistic for a first book.
+estMinutes: 15
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "KDP: free to publish ebooks, paperbacks and hardcovers; print on demand (Amazon prints each order); royalties paid monthly about 60 days after the month of sale. Kindle Unlimited renamed Kindle+ (October 2026, reported widely; KDP help pages now say Kindle+). Checked 2026-11-07."
+sources:
+  - {
+      label: "Amazon KDP: Self-publishing help",
+      url: "https://kdp.amazon.com/self-publishing/help",
+      note: "Amazon's own help centre for every step",
+    }
+  - {
+      label: "Amazon KDP: KDP Select enrollment",
+      url: "https://kdp.amazon.com/en_US/help/topic/GD9PMU58BV24QFZ7",
+      note: "Shows the Kindle+ name now used for Kindle Unlimited",
+    }
+---
+
+::: why
+Many videos sell KDP as "upload a book, earn passive income". The truth is more useful: KDP removes the hard parts of publishing (printing, stock, shipping, payments), so what's left is **choosing the right book and making it good**. That's what this route teaches.
+:::
+
+## What KDP is
+
+**Kindle Direct Publishing (KDP)** is Amazon's free self-publishing service. You upload two things:
+
+1. Your **interior** (the inside of the book): a Word, EPUB or PDF file.
+2. Your **cover**: an image or PDF.
+
+Then you add a title, description, keywords and a price. Within about 72 hours your book can be on sale on Amazon in many countries.
+
+## What Amazon does for you
+
+- **Prints each paperback or hardcover when someone orders it** (print on demand). You hold no stock and pay nothing upfront.
+- Delivers ebooks to Kindle devices and apps.
+- Handles payment, delivery, customer service and returns.
+- Pays you a **royalty** (your share of each sale) every month, about 60 days after the month of the sale.
+
+## What you still do
+
+- Find a book idea that people already search for (Phase 4).
+- Write or create the book (Phases 5 and 6).
+- Make a cover that fits the category (Phase 7).
+- Write a listing that helps people find and choose it (Phase 8).
+- Get first readers and honest reviews (Phase 9).
+- Decide whether to advertise (Phase 10).
+
+## The kinds of books people publish
+
+| Type           | Examples                                    | Effort                           |
+| -------------- | ------------------------------------------- | -------------------------------- |
+| Non-fiction    | How-to guides, cookbooks, workbooks         | High: writing and checking facts |
+| Activity books | Colouring, puzzles, mazes, kids' activities | Medium: design work              |
+| Low-content    | Journals, planners, logbooks                | Low effort, but very crowded     |
+| Fiction        | Novels, short stories, children's stories   | High: writing skill and series   |
+
+This route teaches **non-fiction guides and activity books** step by step. Fiction works on KDP too, but it's a craft of its own (we give an overview only).
+
+## Honest expectations
+
+- Most books sell few copies. A first book is a **test** that teaches you research, production and launch.
+- Results usually come from **several books in one area** (a series or catalogue), not one hit.
+- We don't promise income, and you should be careful with courses that do. Big royalty screenshots show results from one person, usually after years and many books.
+
+::: callout warning
+Kindle Unlimited was renamed **Kindle+** in October 2026. Older videos and guides still say Kindle Unlimited or "KU": it's the same reading subscription (lesson 5 of this phase).
+:::
+
+::: checklist I understand KDP
+
+- I know the two files a book needs
+- I know Amazon prints and ships each copy
+- I know what is still my job
+- I see my first book as a test
+  :::
+
+::: assignment note Your first thoughts
+Write three topics you know well or enjoy, and one type of book (guide, activity book, journal) you might like to make. You'll test these ideas in Phase 4.
+:::

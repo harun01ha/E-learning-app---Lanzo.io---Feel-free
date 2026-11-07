@@ -1,0 +1,79 @@
+---
+slug: kdp-formats
+title: "Ebook, paperback, hardcover, audiobook: the formats"
+summary: Compare the four formats you can sell through KDP, what each needs, and which to start with.
+outcome: You know which formats fit your book and why we start with ebook plus paperback.
+estMinutes: 15
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "Paperback: black or colour ink, many trim sizes, 24-828 pages. Hardcover: 75-550 pages; not on kdp.amazon.co.jp. Low-content books: paperback and hardcover only, no free KDP ISBN. Audiobooks with virtual voice: invite-only beta, US only, $3.99-$14.99, 40% royalty. Checked on KDP help 2026-11-07."
+sources:
+  - {
+      label: "Amazon KDP: Paperback printing cost",
+      url: "https://kdp.amazon.com/en_US/help/topic/G201834340",
+      note: "Page ranges and ink options for paperbacks",
+    }
+  - {
+      label: "Amazon KDP: Hardcover printing cost",
+      url: "https://kdp.amazon.com/en_US/help/topic/GHT976ZKSKUXBB6H",
+      note: Hardcover page ranges and costs,
+    }
+  - {
+      label: "Amazon KDP: Pricing and royalties for audiobooks",
+      url: "https://kdp.amazon.com/en_US/help/topic/GHJW2N8GLTQLK9TY",
+      note: "Virtual voice audiobook beta terms",
+    }
+  - {
+      label: "Amazon KDP: Low-content books",
+      url: "https://kdp.amazon.com/en_US/help/topic/GGE5T76TWKA85DJM",
+      note: "Which formats low-content books can use",
+    }
+---
+
+::: why
+One book can be sold in several formats, and each format reaches different buyers. Knowing the options now helps you plan files and prices from the start, instead of redoing work later.
+:::
+
+## The four formats
+
+| Format           | Who buys it                             | What you need                          | Notes                                 |
+| ---------------- | --------------------------------------- | -------------------------------------- | ------------------------------------- |
+| **Kindle ebook** | Kindle readers, Kindle+ subscribers     | Ebook file + front cover               | Cheapest to make, instant delivery    |
+| **Paperback**    | People who want print, gifts, workbooks | Print-ready interior + full wrap cover | 24 to 828 pages, many sizes           |
+| **Hardcover**    | Gifts, kids' books, premium buyers      | Separate interior + hardcover wrap     | 75 to 550 pages, higher printing cost |
+| **Audiobook**    | Listeners                               | Narration (human or AI voice)          | See below                             |
+
+## Which format fits which book
+
+- **Guides and how-to books:** ebook + paperback.
+- **Workbooks, colouring, puzzles, journals:** paperback only. People write in them, so an ebook makes little sense.
+- **Children's picture books:** paperback (and hardcover later), in colour.
+- **Low-content books** (journals, planners): paperback or hardcover only.
+
+## Audiobooks in short
+
+- **Virtual voice (KDP, beta):** Amazon turns your ebook into an AI-narrated audiobook. In November 2026 it's **invite-only, US only**, priced $3.99 to $14.99, with a 40% royalty.
+- **Human narration:** through Audible's ACX or a narrator you hire. Better quality, but it costs money or a royalty share.
+
+We cover both in the optional last phase.
+
+## Our plan for your first book
+
+Start with **ebook + paperback** for a guide, or **paperback only** for an activity book. Add hardcover and audio once the book has proven it sells.
+
+::: callout tip
+Make the paperback interior with the final trim size from day one (Phase 5 or 6). Changing the size later means redoing the whole layout and the cover.
+:::
+
+::: checklist My formats
+
+- I know which formats suit my type of book
+- I'll start with ebook + paperback (or paperback only)
+- Hardcover and audio come later
+  :::
+
+::: assignment note Pick your first formats
+For each of the three topics from lesson 1, write which formats you'd publish and why.
+:::

@@ -52,11 +52,11 @@ export const tracks = [
   },
   {
     name: "Content creation",
-    routes: ["UGC creator", "Faceless YouTube", "Short-form theme pages"],
+    routes: ["UGC creator", "Faceless YouTube"],
   },
   {
     name: "Digital products",
-    routes: ["Templates, printables and guides"],
+    routes: ["Amazon KDP", "Templates, printables and guides"],
   },
   {
     name: "Services",

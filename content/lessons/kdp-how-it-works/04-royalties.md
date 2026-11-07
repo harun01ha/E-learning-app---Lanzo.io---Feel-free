@@ -1,0 +1,118 @@
+---
+slug: kdp-royalties-printing
+title: Royalties and printing costs, with a worked example
+summary: Learn how much you earn per ebook and paperback sale, including the 2026 rules and printing costs, with real numbers.
+outcome: You can work out your royalty for any price before you publish.
+estMinutes: 30
+difficulty: medium
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "Ebook: 35% or 70% of list price without VAT; 70% minus delivery cost (average about $0.06 per unit, by file size); 70% band $2.99-$12.99 on Amazon.com from 7 July 2026 (was $9.99 since 2007). Paperback Amazon.com: 50% at list price $9.98 or less, 60% at $9.99 or more, minus printing; EU stores 9.98/9.99 EUR; UK 7.98/7.99 GBP; Expanded Distribution 40%. Printing (Amazon.com, black ink, white/cream): 24-110 pages $2.30 regular / $2.84 large trim; 110-828 pages $1.00 + $0.012 per page regular, $0.017 large. EU: 0.75 EUR + 0.012. Regular trim up to 6.12 x 9 in. Worked examples are ours. Checked 2026-11-07."
+sources:
+  - {
+      label: "Amazon KDP: eBook list price requirements",
+      url: "https://kdp.amazon.com/en_US/help/topic/G200634560",
+      note: "The 70% price band and the July 2026 change",
+    }
+  - {
+      label: "Amazon KDP: eBook royalties",
+      url: "https://kdp.amazon.com/en_US/help/topic/G200644210",
+      note: "35% and 70% options and delivery costs",
+    }
+  - {
+      label: "Amazon KDP: Paperback royalty",
+      url: "https://kdp.amazon.com/help/topic/G201834330",
+      note: "50% and 60% thresholds per marketplace",
+    }
+  - {
+      label: "Amazon KDP: Paperback printing cost",
+      url: "https://kdp.amazon.com/en_US/help/topic/G201834340",
+      note: Printing cost tables,
+    }
+  - {
+      label: "Amazon KDP: Royalty calculator",
+      url: "https://kdp.amazon.com/en_US/royalty-calculator",
+      note: "Check your own numbers",
+    }
+---
+
+::: why
+Price decides what you earn per copy and whether ads can ever pay off. A few cents of printing cost or a price one cent below a threshold can halve your royalty. Do the maths before you publish, not after.
+:::
+
+## Ebook royalties
+
+You pick one of two options:
+
+| Option  | Rate                                                            | When you can use it                                                |
+| ------- | --------------------------------------------------------------- | ------------------------------------------------------------------ |
+| **70%** | 70% of the list price (without VAT) minus a small delivery cost | Price **$2.99 to $12.99** on Amazon.com, in the eligible countries |
+| **35%** | 35% of the list price                                           | Any allowed price                                                  |
+
+- **New in 2026:** since **7 July 2026**, the 70% option goes up to **$12.99** (it was $9.99 since 2007). Other Amazon stores got matching changes.
+- The **delivery cost** depends on the file size. Amazon says it averages about **$0.06** per sale. Big image-heavy files cost more.
+
+## Paperback royalties
+
+Paperback royalty = **rate × list price − printing cost**.
+
+| Store                                                    | 50% rate            | 60% rate            |
+| -------------------------------------------------------- | ------------------- | ------------------- |
+| Amazon.com                                               | Price $9.98 or less | Price $9.99 or more |
+| Amazon EU stores (.de, .fr, .es, .it, .nl, .ie, .com.be) | €9.98 or less       | €9.99 or more       |
+| Amazon.co.uk                                             | £7.98 or less       | £7.99 or more       |
+
+Copies sold through **Expanded Distribution** (bookshops and libraries outside Amazon) earn 40% minus printing.
+
+## Printing costs (black ink, Amazon.com)
+
+| Pages      | Regular size (up to 6.12 × 9 in) | Large size              |
+| ---------- | -------------------------------- | ----------------------- |
+| 24 to 110  | $2.30 flat                       | $2.84 flat              |
+| 110 to 828 | $1.00 + $0.012 per page          | $1.00 + $0.017 per page |
+
+EU stores: €0.75 + €0.012 per page for regular sizes. Colour ink costs much more (Phase 6).
+
+## Worked example 1: a 120-page guide (our example)
+
+6 × 9 inch paperback, black ink, 120 pages. Printing = $1.00 + 120 × $0.012 = **$2.44**.
+
+| List price | Rate | Royalty                   |
+| ---------- | ---- | ------------------------- |
+| $8.99      | 50%  | $4.50 − $2.44 = **$2.06** |
+| $9.99      | 60%  | $5.99 − $2.44 = **$3.55** |
+| $12.99     | 60%  | $7.79 − $2.44 = **$5.35** |
+
+Ebook of the same guide at $4.99, 70% option: about $3.49 − $0.06 = **$3.43**.
+
+## Worked example 2: a colouring book (our example)
+
+8.5 × 11 inch (large size), black ink, 100 pages. Printing = **$2.84**.
+
+| List price | Rate | Royalty                   |
+| ---------- | ---- | ------------------------- |
+| $7.99      | 50%  | $4.00 − $2.84 = **$1.16** |
+| $9.99      | 60%  | $5.99 − $2.84 = **$3.15** |
+
+Raising the price by $2 almost triples the royalty. This is why many activity books sit at $9.99 or above.
+
+::: callout tip
+Always confirm your numbers with KDP's **royalty calculator** before you publish. Prices and costs change, and the calculator shows every store.
+:::
+
+::: callout mistake
+Pricing a paperback at $9.98 or $8.99 "to look cheap". On Amazon.com you drop to the 50% rate and may earn less than half of what $9.99 would give you.
+:::
+
+::: checklist Royalty maths
+
+- I know the ebook 70% price band ($2.99 to $12.99)
+- I know the paperback 50%/60% threshold
+- I can calculate printing cost for my page count
+- I'll check the KDP calculator before publishing
+  :::
+
+::: assignment note Price three books
+Use the calculator for a 100-page colouring book and a 150-page guide at three prices each. Write down the royalty per copy for ebook and paperback.
+:::
