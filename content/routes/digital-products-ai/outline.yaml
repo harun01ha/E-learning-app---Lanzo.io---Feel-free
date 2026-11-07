@@ -32,3 +32,28 @@ phases:
           - what-ai-changes-for-digital-products
           - spot-the-guru-traps
           - digital-products-90-day-plan
+
+  - slug: dp-rules
+    title: Rules before you sell
+    outcome: You know the copyright, licence, buyer-rights, tax, claims, review and privacy rules that apply to digital products, and how your platform helps.
+    accessTier: premium
+    milestone:
+      title: Rules checklist done
+      description: You've started a licence log, drafted your refund promise, rewritten your headline without risky claims, written down your honest selling rules and listed the data you'll collect.
+    modules:
+      - slug: dp-rules-what-you-sell
+        title: What you're allowed to sell
+        lessons:
+          - ai-and-copyright-for-products
+          - licences-fonts-images-plr
+      - slug: dp-rules-buyers-and-tax
+        title: Buyers and tax
+        lessons:
+          - buyers-rights-digital-downloads
+          - vat-and-sales-tax-on-digital-sales
+      - slug: dp-rules-honest-selling
+        title: Honest selling and privacy
+        lessons:
+          - claims-and-disclaimers
+          - reviews-testimonials-ai-honesty
+          - privacy-basics-for-sellers
