@@ -1,0 +1,34 @@
+# Sell digital products with AI. Outline approved by Harun on 2026-11-07
+# ("Payhip to start, yes to rest").
+# Outline doc: https://claude.ai/artifact/7fazqTQtNfLnFfnqLnbxLh
+# Phases are added here as their lessons are written.
+route:
+  slug: digital-products-ai
+  name: Digital products with AI
+  track: { slug: digital-products, name: Digital products }
+  summary: Make one useful digital product with AI as your helper, sell it from your own Payhip shop, and find buyers through email and one main channel, with honest selling rules and no income promises.
+roadmap:
+  title: Digital products with AI
+phases:
+  - ref: start-here
+
+  - slug: dp-how-it-works
+    title: How selling digital products works
+    outcome: You know what digital products are, which formats suit a first product, how the money really works, and how to spot guru traps.
+    accessTier: premium
+    milestone:
+      title: Route chosen and 90-day plan written
+      description: You've picked two possible formats, worked out what you keep per sale, written a monthly tool budget and put the 13-week plan in your calendar.
+    modules:
+      - slug: dp-the-business
+        title: The business
+        lessons:
+          - what-a-digital-product-is
+          - digital-product-formats
+          - digital-product-money
+      - slug: dp-your-start
+        title: Your start
+        lessons:
+          - what-ai-changes-for-digital-products
+          - spot-the-guru-traps
+          - digital-products-90-day-plan
