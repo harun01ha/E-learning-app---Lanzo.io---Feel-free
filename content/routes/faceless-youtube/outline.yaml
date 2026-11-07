@@ -74,3 +74,152 @@ phases:
         lessons:
           - yt-studio-tour
           - yt-tools-and-budget
+
+  - slug: yt-first-video
+    title: Make your first video
+    outcome: You've made a complete first video step by step, from title and research to script, voice, visuals, edit, sound, captions and thumbnail.
+    accessTier: premium
+    milestone:
+      title: First video finished
+      description: Your first video is exported at YouTube's settings, with a checked script, clean voice, logged visuals, retention edit, licensed music and two thumbnails.
+    modules:
+      - slug: yt-video-plan
+        title: Plan and write
+        lessons:
+          - yt-packaging-first
+          - yt-research-fact-check
+          - yt-script-with-ai
+          - yt-hooks-first-30-seconds
+      - slug: yt-video-voice
+        title: Voice
+        lessons:
+          - yt-record-your-voice
+          - yt-ai-voice
+      - slug: yt-video-visuals
+        title: Visuals
+        lessons:
+          - yt-footage-screen-recording
+          - yt-choosing-visuals
+          - yt-animation-text-graphics
+      - slug: yt-video-edit
+        title: Edit and finish
+        lessons:
+          - yt-edit-in-capcut
+          - yt-davinci-resolve-basics
+          - yt-editing-for-retention
+          - yt-captions-music-sound
+          - yt-thumbnails
+
+  - slug: yt-ai-video
+    title: "Make visuals with AI video: Google Flow and Higgsfield"
+    outcome: You can plan, prompt, generate, fix and budget AI video clips in Google Flow and Higgsfield, keep them consistent, and publish them within the rules.
+    accessTier: premium
+    milestone:
+      title: AI visuals made
+      description: Your first video's AI shots are planned in a shot list, generated from a prompt library, consistent in style, within budget and checked against the rules.
+    modules:
+      - slug: yt-ai-video-basics
+        title: Models and prompting
+        lessons:
+          - yt-ai-video-2026
+          - yt-ai-video-models
+          - yt-video-prompt-formula
+          - yt-camera-lighting-words
+      - slug: yt-ai-video-tools
+        title: The tools step by step
+        lessons:
+          - yt-google-flow-step-by-step
+          - yt-higgsfield-step-by-step
+          - yt-consistent-characters-style
+      - slug: yt-ai-video-production
+        title: Production
+        lessons:
+          - yt-script-to-shot-list
+          - yt-ai-video-credits-budget
+          - yt-ai-video-sound
+          - yt-fix-bad-generations
+          - yt-ai-video-rules
+
+  - slug: yt-publish
+    title: Upload and publish
+    outcome: You can publish a video with a strong title, a full description, correct settings, viewer paths and Shorts, on a schedule you can keep.
+    accessTier: premium
+    milestone:
+      title: First video published
+      description: Your first video is live with correct settings, chapters, credits, an end screen and at least one Short, and your first 10 videos are in a calendar.
+    modules:
+      - slug: yt-publish-details
+        title: The details
+        lessons:
+          - yt-titles
+          - yt-description-chapters-tags
+          - yt-upload-settings
+      - slug: yt-publish-growth
+        title: Keep viewers and keep going
+        lessons:
+          - yt-end-screens-cards-playlists
+          - yt-long-to-shorts
+          - yt-publishing-schedule
+
+  - slug: yt-numbers
+    title: Learn from your numbers
+    outcome: You can read impressions, click-through rate and retention, test titles and thumbnails, use comments as research and make a clear decision after 90 days.
+    accessTier: premium
+    milestone:
+      title: 90-day review done
+      description: Your tracking sheet is filled for your first videos, you've run an A/B test, and you've written a keep, change or switch decision with a plan for the next 90 days.
+    modules:
+      - slug: yt-numbers-read
+        title: Read your numbers
+        lessons:
+          - yt-analytics-basics
+          - yt-impressions-ctr
+          - yt-retention-graphs
+      - slug: yt-numbers-improve
+        title: Improve and decide
+        lessons:
+          - yt-ab-testing
+          - yt-comments-community
+          - yt-90-day-review
+
+  - slug: yt-get-paid
+    title: Get paid
+    outcome: You know how to apply to the Partner Program, get paid with the right tax setup, use fan funding, earn honestly from affiliates and sponsors, plan your own products and track your money.
+    accessTier: premium
+    milestone:
+      title: Money plan ready
+      description: Your channel passes a self-review, you know your tax form and accountant questions, and you have an affiliate plan, a disclosure script and a monthly money sheet.
+    modules:
+      - slug: yt-get-paid-youtube
+        title: Money from YouTube
+        lessons:
+          - yt-apply-ypp
+          - yt-adsense-tax
+          - yt-fan-funding
+      - slug: yt-get-paid-beyond
+        title: Money beyond YouTube
+        lessons:
+          - yt-affiliate-sponsorships
+          - yt-own-products
+          - yt-monthly-money
+
+  - slug: yt-grow
+    title: Grow and outsource (optional)
+    outcome: You can document your process, decide what to outsource, hire and manage helpers safely, keep your channel original, and make a clear decision about its future.
+    accessTier: premium
+    milestone:
+      title: Next six months decided
+      description: You have SOPs, a quality review checklist, an outsourcing decision, a second-channel decision and a written keep, change, pause or stop plan.
+    modules:
+      - slug: yt-grow-team
+        title: Process and team
+        lessons:
+          - yt-sops
+          - yt-what-to-outsource-first
+          - yt-hiring-freelancers
+          - yt-quality-control
+      - slug: yt-grow-decide
+        title: What next
+        lessons:
+          - yt-second-channel
+          - yt-keep-change-stop
