@@ -11,3 +11,24 @@ roadmap:
 phases:
   - ref: start-here
   - ref: faceless-content-rules
+
+  - slug: yt-how-it-works
+    title: How YouTube works
+    outcome: You know how YouTube pays, what RPM means, how videos get recommended, where views come from, the role of Shorts, and whether this route fits you.
+    accessTier: premium
+    milestone:
+      title: Route decision made
+      description: You have an income map, five real search questions in a niche you like, a format plan and a clear decision to continue.
+    modules:
+      - slug: yt-money
+        title: How the money works
+        lessons:
+          - yt-how-youtube-pays
+          - yt-rpm-cpm-niche
+      - slug: yt-views
+        title: How views work
+        lessons:
+          - yt-how-recommendations-work
+          - yt-browse-search-suggested
+          - yt-long-videos-vs-shorts
+          - yt-is-faceless-right-for-you
