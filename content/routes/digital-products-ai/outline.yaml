@@ -194,3 +194,24 @@ phases:
           - licences-and-delivery
           - checkout-add-on-offers
           - your-refund-policy
+
+  - slug: dp-email
+    title: Your email list
+    outcome: You have a free starter product on Payhip, an email tool connected with proper consent, an automated welcome sequence and a waitlist ready for launch.
+    accessTier: premium
+    milestone:
+      title: Free starter product and welcome emails live
+      description: Your free product is on Payhip at $0, sign-ups join your list with clear consent, the six welcome emails run automatically and your waitlist is live.
+    modules:
+      - slug: dp-email-build
+        title: Build your list
+        lessons:
+          - why-an-email-list-matters
+          - free-starter-product
+          - choose-an-email-tool
+          - sign-up-forms-and-consent
+      - slug: dp-email-sequences
+        title: Emails that sell
+        lessons:
+          - your-welcome-emails
+          - launch-to-your-waitlist
