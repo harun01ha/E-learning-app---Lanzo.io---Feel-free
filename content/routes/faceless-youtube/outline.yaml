@@ -74,3 +74,38 @@ phases:
         lessons:
           - yt-studio-tour
           - yt-tools-and-budget
+
+  - slug: yt-first-video
+    title: Make your first video
+    outcome: You've made a complete first video step by step, from title and research to script, voice, visuals, edit, sound, captions and thumbnail.
+    accessTier: premium
+    milestone:
+      title: First video finished
+      description: Your first video is exported at YouTube's settings, with a checked script, clean voice, logged visuals, retention edit, licensed music and two thumbnails.
+    modules:
+      - slug: yt-video-plan
+        title: Plan and write
+        lessons:
+          - yt-packaging-first
+          - yt-research-fact-check
+          - yt-script-with-ai
+          - yt-hooks-first-30-seconds
+      - slug: yt-video-voice
+        title: Voice
+        lessons:
+          - yt-record-your-voice
+          - yt-ai-voice
+      - slug: yt-video-visuals
+        title: Visuals
+        lessons:
+          - yt-footage-screen-recording
+          - yt-choosing-visuals
+          - yt-animation-text-graphics
+      - slug: yt-video-edit
+        title: Edit and finish
+        lessons:
+          - yt-edit-in-capcut
+          - yt-davinci-resolve-basics
+          - yt-editing-for-retention
+          - yt-captions-music-sound
+          - yt-thumbnails
