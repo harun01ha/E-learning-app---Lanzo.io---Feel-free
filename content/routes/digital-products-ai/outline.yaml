@@ -172,3 +172,25 @@ phases:
         lessons:
           - test-and-fix-with-users
           - running-a-subscription-honestly
+
+  - slug: dp-shop
+    title: Set up your shop
+    outcome: Your Payhip shop is live with payments, tax settings, EU consent and withdrawal options, an honest product page, a fair price, a licence and a refund policy.
+    accessTier: premium
+    milestone:
+      title: Shop live with one product
+      description: You've made a test purchase, your product page and previews are published, and your licence, refund policy and privacy notice are live.
+    modules:
+      - slug: dp-shop-setup
+        title: Set up
+        lessons:
+          - where-to-sell-compared
+          - set-up-your-payhip-store
+      - slug: dp-shop-sell
+        title: Sell
+        lessons:
+          - product-page-that-sells
+          - price-your-digital-product
+          - licences-and-delivery
+          - checkout-add-on-offers
+          - your-refund-policy
