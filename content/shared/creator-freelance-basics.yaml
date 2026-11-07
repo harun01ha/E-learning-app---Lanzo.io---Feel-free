@@ -1,0 +1,24 @@
+# Shared by the creator and service routes (UGC creator now; freelancing and
+# social media management later). Approved by Harun on 2026-11-07.
+phases:
+  - slug: creator-freelance-basics
+    title: Creator and freelance basics
+    outcome: You know your minimum rate, how you'll be paid, the tax basics where you live, and how to stay honest and safe with clients.
+    accessTier: premium
+    milestone:
+      title: Business basics ready
+      description: You have your minimum rate, payment rules, an invoice template, an agreement template and two-step login on your main accounts.
+    modules:
+      - slug: creator-freelance-money
+        title: Your work and your money
+        lessons:
+          - how-service-income-works
+          - your-minimum-rate
+          - working-for-yourself-us-eu
+      - slug: creator-freelance-paperwork
+        title: Getting paid and staying safe
+        lessons:
+          - getting-paid-safely
+          - invoices-that-get-paid
+          - contracts-in-plain-words
+          - disclosure-rules-and-scams

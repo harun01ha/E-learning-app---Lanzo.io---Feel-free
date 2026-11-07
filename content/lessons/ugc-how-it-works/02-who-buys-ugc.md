@@ -1,0 +1,79 @@
+---
+slug: who-buys-ugc
+title: Who buys UGC and why
+summary: Meet the businesses that hire UGC creators, where they use the videos, and what problem each one is trying to solve.
+outcome: You can name three types of buyers, where they use UGC, and what each one cares about most.
+estMinutes: 20
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: General description of buyer types and uses; no figures. Reviewed 2026-11-07.
+sources: []
+---
+
+::: why
+Pitching "I make UGC" to anyone gets few replies. Pitching a specific buyer with a specific need gets many more. Knowing who buys and why is the base of your niche, your portfolio and your pitch.
+:::
+
+## The main buyers
+
+### 1. Online brands selling physical products
+
+Skincare, home gadgets, pet products, fitness gear, kitchen tools, supplements, baby products, fashion accessories. Most sell through their own online store, Amazon or TikTok Shop.
+
+**What they want:** many videos to test in ads, fast. Videos that show the product working.
+
+### 2. Apps and software
+
+Budgeting apps, language apps, AI tools, productivity apps, games.
+
+**What they want:** a real person showing the app on screen and explaining one benefit simply. Screen recordings plus a talking face.
+
+### 3. Service businesses
+
+Online courses, coaching, meal-kit and subscription services, travel and local businesses with online sales.
+
+**What they want:** trust. A natural explainer of what the service is like.
+
+### 4. Agencies
+
+Marketing agencies make ads for many brands and hire creators for them.
+
+**What they want:** creators who follow briefs exactly, deliver on time and come back for the next client. Agencies can become steady repeat clients.
+
+## Where the videos end up
+
+| Place                                                        | Why the brand uses UGC there             |
+| ------------------------------------------------------------ | ---------------------------------------- |
+| Paid social ads (Meta, TikTok, YouTube, Snapchat, Pinterest) | Natural videos often blend into the feed |
+| The brand's own social accounts                              | Fresh content without a film crew        |
+| Product pages and Amazon listings                            | Show the product in a real home          |
+| TikTok Shop and live shopping pages                          | Demos that help people decide            |
+| Emails and landing pages                                     | Short clips that explain the product     |
+
+Where the video is used changes its value. A video running as a paid ad for a year is worth more to the brand than a post on its page. That is why **usage rights** matter, and your route has a full lesson on them.
+
+## Why brands don't just film it themselves
+
+- They need **many different faces and voices** to see which one works with their buyers.
+- Ads **wear out**: people get tired of the same video, so brands need new ones often.
+- Filming in-house takes staff time, and studio shoots look like ads.
+
+This ongoing need is why good creators get repeat work.
+
+::: callout tip
+Look at your own phone. Next time you scroll social media, note three ads that look like a normal person talking about a product. Those are often UGC. Look at who made the product.
+:::
+
+::: checklist I know
+
+- The four main buyer types
+- Where brands use UGC
+- Why paid ad use is worth more
+- Why brands keep needing new videos
+  :::
+
+::: assignment note Spot three buyers
+Find three brands that use UGC-style videos in their ads or on their pages (on TikTok, Instagram or the Meta Ad Library). For each, write the brand, the product, the buyer type and where you saw the video.
+:::
