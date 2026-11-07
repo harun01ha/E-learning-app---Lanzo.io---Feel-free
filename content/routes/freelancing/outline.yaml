@@ -111,3 +111,24 @@ phases:
         lessons:
           - automation-testing-error-alerts
           - document-and-hand-over-automation
+
+  - slug: fl-offer
+    title: Your offer and price
+    outcome: You have a packaged offer in three tiers with prices, a one-page scope of work and an honest way to explain AI use.
+    accessTier: premium
+    milestone:
+      title: Offer ready to sell
+      description: Your three-tier offer has prices above your floor, a scope-of-work template, an extras list and an AI line.
+    modules:
+      - slug: fl-offer-package
+        title: Package it
+        lessons:
+          - package-your-service
+          - three-tier-packages
+      - slug: fl-offer-price
+        title: Price it
+        lessons:
+          - freelance-pricing-models
+          - your-first-freelance-prices
+          - scope-revisions-exclusions
+          - pricing-ai-assisted-work
