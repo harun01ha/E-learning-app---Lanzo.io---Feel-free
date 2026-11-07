@@ -226,3 +226,23 @@ phases:
           - revisions-and-scope-creep
           - project-handover-and-close
           - ask-for-review-and-referral
+
+  - slug: fl-problems
+    title: When things go wrong
+    outcome: You can handle late payments, difficult clients, disputes, ending a relationship and account problems calmly and within the rules.
+    accessTier: premium
+    milestone:
+      title: Protected
+      description: Your late-payment process, red-flag list, scripts, dispute notes, two-step login and backups are in place.
+    modules:
+      - slug: fl-problems-money
+        title: Money and clients
+        lessons:
+          - late-payments-what-to-do
+          - difficult-clients
+          - marketplace-disputes
+      - slug: fl-problems-protect
+        title: Protect yourself
+        lessons:
+          - saying-no-and-ending
+          - protect-accounts-from-suspension
