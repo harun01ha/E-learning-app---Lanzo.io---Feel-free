@@ -54,3 +54,23 @@ phases:
           - yt-channel-angle
           - yt-20-video-ideas
           - yt-validate-and-choose
+
+  - slug: yt-channel-setup
+    title: Set up your channel
+    outcome: Your channel exists as a protected Brand Account with a clear name, branding, page, playlists, Studio defaults and a free-first tool list.
+    accessTier: premium
+    milestone:
+      title: Channel ready
+      description: Your channel has 2-Step Verification, custom thumbnails unlocked, a banner and profile picture, a description, playlists, upload defaults and a written tool budget.
+    modules:
+      - slug: yt-setup-account
+        title: Account and brand
+        lessons:
+          - yt-account-and-security
+          - yt-name-handle-branding
+          - yt-channel-page
+      - slug: yt-setup-tools
+        title: Studio and tools
+        lessons:
+          - yt-studio-tour
+          - yt-tools-and-budget
