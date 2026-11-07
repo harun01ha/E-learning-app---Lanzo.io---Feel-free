@@ -98,3 +98,25 @@ phases:
           - ugc-usage-rights
           - ugc-rate-card
           - ugc-working-terms
+
+  - slug: ugc-find-brands
+    title: Find brands and pitch
+    outcome: You have a marketplace profile, a list of 50 brands, pitch and follow-up templates, and a tracker with your first outreach numbers.
+    accessTier: premium
+    milestone:
+      title: Outreach running
+      description: Your marketplace profile is live, you have sent at least ten personalised pitches with follow-ups, and your tracker shows your weekly numbers.
+    modules:
+      - slug: ugc-where-to-look
+        title: Where to find work
+        lessons:
+          - where-brands-find-creators
+          - ugc-marketplace-profile
+          - build-brand-list
+      - slug: ugc-outreach
+        title: Pitching
+        lessons:
+          - ugc-pitch-email
+          - ugc-social-dms
+          - ugc-follow-ups
+          - ugc-outreach-tracker
