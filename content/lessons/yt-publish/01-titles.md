@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Title length guideline (about 60 characters visible on most phones) and patterns are ours/common practice. Title test with Test & Compare covers thumbnails and titles where available (Phase 9 verifies). Misleading metadata is covered by YouTube's spam, deceptive practices and scams policy (Help 2801973). Checked 2026-11-07."
+verifyNotes: "Title length guideline (about 60 characters visible on most phones) and patterns are ours/common practice. YouTube A/B testing covers titles, thumbnails or both (answer 16391400). Misleading metadata is covered by YouTube's spam, deceptive practices and scams policy (Help 2801973). Checked 2026-11-07."
 sources:
   - {
       label: "YouTube Help: Spam policy",
@@ -49,7 +49,7 @@ Titles that promise something the video doesn't contain can count as **malicious
 
 ## Test later
 
-Once your channel has advanced features, YouTube's **Test & Compare** tool can test thumbnails (and, where available, titles) against each other. Phase 9 shows how.
+Once your channel has advanced features, YouTube's built-in **A/B testing** can compare up to three titles, thumbnails or both. Phase 9 shows how.
 
 ::: callout tip
 Read your title next to your thumbnail on a phone-size preview. If you need both to understand the video, that's fine. If either is confusing alone, simplify it.

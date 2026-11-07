@@ -181,3 +181,24 @@ phases:
           - yt-ab-testing
           - yt-comments-community
           - yt-90-day-review
+
+  - slug: yt-get-paid
+    title: Get paid
+    outcome: You know how to apply to the Partner Program, get paid with the right tax setup, use fan funding, earn honestly from affiliates and sponsors, plan your own products and track your money.
+    accessTier: premium
+    milestone:
+      title: Money plan ready
+      description: Your channel passes a self-review, you know your tax form and accountant questions, and you have an affiliate plan, a disclosure script and a monthly money sheet.
+    modules:
+      - slug: yt-get-paid-youtube
+        title: Money from YouTube
+        lessons:
+          - yt-apply-ypp
+          - yt-adsense-tax
+          - yt-fan-funding
+      - slug: yt-get-paid-beyond
+        title: Money beyond YouTube
+        lessons:
+          - yt-affiliate-sponsorships
+          - yt-own-products
+          - yt-monthly-money
