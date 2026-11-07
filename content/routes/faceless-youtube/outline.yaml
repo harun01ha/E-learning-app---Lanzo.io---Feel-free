@@ -139,3 +139,24 @@ phases:
           - yt-ai-video-sound
           - yt-fix-bad-generations
           - yt-ai-video-rules
+
+  - slug: yt-publish
+    title: Upload and publish
+    outcome: You can publish a video with a strong title, a full description, correct settings, viewer paths and Shorts, on a schedule you can keep.
+    accessTier: premium
+    milestone:
+      title: First video published
+      description: Your first video is live with correct settings, chapters, credits, an end screen and at least one Short, and your first 10 videos are in a calendar.
+    modules:
+      - slug: yt-publish-details
+        title: The details
+        lessons:
+          - yt-titles
+          - yt-description-chapters-tags
+          - yt-upload-settings
+      - slug: yt-publish-growth
+        title: Keep viewers and keep going
+        lessons:
+          - yt-end-screens-cards-playlists
+          - yt-long-to-shorts
+          - yt-publishing-schedule
