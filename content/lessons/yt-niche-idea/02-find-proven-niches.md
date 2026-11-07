@@ -1,0 +1,79 @@
+---
+slug: yt-find-proven-niches
+title: Find niches that already work (outliers, by hand and with free tools)
+summary: Learn how to find topics that already get views by spotting "outlier" videos, which do far better than their channel's usual numbers, first by hand and then with a free browser extension.
+outcome: You have a list of at least 10 outlier videos in your shortlisted niches, with notes on why they worked.
+estMinutes: 45
+difficulty: medium
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "Outlier method (video views compared with the channel's typical views) is common creator practice and appears in the 2026 course transcript Harun supplied; written in our own words. vidIQ: free plan with 150 monthly AI credits and core tools; Boost $19/month or $199/year, Max $49/month or $468/year (vidIQ comparison page, US pricing checked 26 Oct 2026). The free extension shows views per hour and channel stats (1of10 review, Aug 2026). 3x threshold is our guideline. Checked 2026-11-07."
+sources:
+  - {
+      label: "vidIQ: vidIQ vs OutlierKit (plans and prices)",
+      url: "https://vidiq.com/compare/vidiq-vs-outlierkit/",
+      note: "vidIQ's own description of its free and paid plans",
+    }
+---
+
+::: why
+The safest way to find a topic is to look at what viewers **already** watch. A small channel with one video that took off shows you a topic with demand, even when the channel itself is unknown.
+:::
+
+## What an outlier is
+
+An **outlier** is a video that got **far more views than that channel usually gets**.
+
+Example: a channel's videos usually get about 5,000 views. One got 80,000. That's **16 times** its normal. Something about that topic, title or thumbnail worked.
+
+Outliers from **small channels** are the most useful, because the views can't come from a big subscriber base. The topic itself pulled them in.
+
+## Find outliers by hand (free, no tools)
+
+1. Search YouTube for a broad topic in your niche ("ancient history", "budgeting", "space facts").
+2. Open five to ten channels from the results, preferably with **under 100,000 subscribers**.
+3. On each channel, open the **Videos** tab and choose **Popular**.
+4. Compare the top videos with the channel's **recent normal** videos.
+5. Our guideline: anything with **3 times or more** the usual views is an outlier. Write it down.
+
+## Use a free extension to go faster
+
+**vidIQ** has a free Chrome extension that shows extra numbers on YouTube pages, such as **views per hour** and channel stats. The free plan includes basic tools and a small number of AI credits each month. Paid plans exist; you don't need them now.
+
+How to use it:
+
+- Install the extension from vidIQ's website and sign in.
+- When you browse a channel or search, look at views per hour on recent videos: high numbers on a new video from a small channel signal a topic that's taking off.
+
+Tools and prices change. Check vidIQ's plans page before you pay for anything. There are other tools that do similar things; one is enough.
+
+## Your outlier log
+
+Keep a simple table:
+
+| Video title | Channel (subs) | Views   | Usual views | Times normal | Why I think it worked              |
+| ----------- | -------------- | ------- | ----------- | ------------ | ---------------------------------- |
+| (title)     | (name, 40k)    | 210,000 | 15,000      | 14x          | Curious question, simple thumbnail |
+
+The last column is the most important. You're learning **why** things work.
+
+::: callout warning
+You're studying **topics and ideas**, not copying videos. Never re-upload, re-edit or closely copy someone's script. Phase 2 explained why that's both a copyright and a monetization risk.
+:::
+
+::: callout mistake
+Only looking at huge channels. A video with 2 million views on a 5-million-subscriber channel tells you little about the topic.
+:::
+
+::: checklist Outlier research
+
+- I searched at least three broad topics in my niches
+- I checked the Popular tab of small channels
+- I logged at least 10 outliers
+- I wrote why each one worked
+  :::
+
+::: assignment note Your outlier log
+Create your outlier log with at least 10 videos across your shortlisted niches. Highlight the three topics that appear more than once.
+:::

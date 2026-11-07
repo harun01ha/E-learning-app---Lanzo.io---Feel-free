@@ -1,0 +1,75 @@
+---
+slug: yt-browse-search-suggested
+title: "Where views come from: browse, search and suggested"
+summary: Learn the main traffic sources on YouTube, how a faceless video can be found through search, the Home page or next to other videos, and how to plan for each.
+outcome: You know the main traffic sources and you've decided which one your first videos will aim for.
+estMinutes: 20
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "YouTube Help traffic sources (9314355): browse features (Home, subscriptions, Watch Later and similar), suggested videos (next to or after other videos, and description links), YouTube search, Shorts, channel pages, playlists, notifications, end screens, external, direct or unknown. Pros and cons of search vs browse are our guidance, informed by the Faceless YouTube Blueprint starter PDF (2023) Harun supplied. Checked 2026-11-07."
+sources:
+  - {
+      label: "YouTube Help: Traffic sources in YouTube Analytics",
+      url: "https://support.google.com/youtube/answer/9314355",
+      note: The official list of where views come from,
+    }
+---
+
+::: why
+A video built to be **searched for** looks different from a video built to be **recommended**. Knowing which one you're making changes your title, your thumbnail and even your topic.
+:::
+
+## The main sources
+
+YouTube Studio shows where each view came from. The three that matter most for faceless channels:
+
+| Source               | What it is                                      | Good for                                          |
+| -------------------- | ----------------------------------------------- | ------------------------------------------------- |
+| **YouTube search**   | Someone typed a question and found your video   | Steady views over months, even with a new channel |
+| **Browse features**  | The Home page and subscription feed             | Big view numbers if YouTube likes the video       |
+| **Suggested videos** | Your video shown next to or after another video | Riding on popular videos in your niche            |
+
+Others: Shorts feed, playlists, channel page, notifications, end screens, external sites and direct links.
+
+## Search: the beginner's friend
+
+People search for things like "how did the Romans build roads" or "how to use a budget spreadsheet".
+
+- **Pros:** a new channel can rank for specific questions; views keep coming for months or years.
+- **Cons:** smaller numbers; you compete with big channels on popular searches.
+- **How to aim for it:** pick a clear question, use the words people type in your title, and answer it well.
+
+## Browse and suggested: bigger but less predictable
+
+These depend on YouTube deciding your video will satisfy people who didn't ask for it.
+
+- **Pros:** can bring far more views than search.
+- **Cons:** hard to predict; usually needs a strong title and thumbnail, and a channel with some history.
+- **How to aim for it:** curiosity-driven titles, strong thumbnails, a topic that's interesting even if nobody searched for it ("The town that disappeared overnight").
+
+## A plan for your first 10 videos (our guideline)
+
+- Make **about half** your first videos answer **specific searches** in your niche.
+- Make the other half **interesting stories or explainers** aimed at browse and suggested.
+- After 10 videos, look at the traffic sources (Phase 9) and do more of what works.
+
+::: callout tip
+Type your topic into YouTube search and look at the suggestions that appear as you type. Those are real searches people make.
+:::
+
+::: callout mistake
+Making only broad videos ("History of the world") with no search demand and no strong hook. They usually get neither search nor browse views.
+:::
+
+::: checklist Traffic sources
+
+- I know search, browse and suggested
+- I know search is easier for a new channel
+- I've planned a mix for my first 10 videos
+  :::
+
+::: assignment note Five searches
+Using YouTube's search suggestions, find five real questions people search in a niche you like. Write them down; they're candidates for your first videos.
+:::

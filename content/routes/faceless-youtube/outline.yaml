@@ -11,3 +11,215 @@ roadmap:
 phases:
   - ref: start-here
   - ref: faceless-content-rules
+
+  - slug: yt-how-it-works
+    title: How YouTube works
+    outcome: You know how YouTube pays, what RPM means, how videos get recommended, where views come from, the role of Shorts, and whether this route fits you.
+    accessTier: premium
+    milestone:
+      title: Route decision made
+      description: You have an income map, five real search questions in a niche you like, a format plan and a clear decision to continue.
+    modules:
+      - slug: yt-money
+        title: How the money works
+        lessons:
+          - yt-how-youtube-pays
+          - yt-rpm-cpm-niche
+      - slug: yt-views
+        title: How views work
+        lessons:
+          - yt-how-recommendations-work
+          - yt-browse-search-suggested
+          - yt-long-videos-vs-shorts
+          - yt-is-faceless-right-for-you
+
+  - slug: yt-niche-idea
+    title: Niche and channel idea
+    outcome: You've chosen one niche and a clear channel angle, backed by real outlier research, a five-channel study and 20 video ideas.
+    accessTier: premium
+    milestone:
+      title: Niche chosen
+      description: You have an outlier log, a five-channel comparison, a one-sentence angle, 20 video ideas and a written 10-video test with a review date.
+    modules:
+      - slug: yt-niche-research
+        title: Research
+        lessons:
+          - yt-faceless-channel-types
+          - yt-find-proven-niches
+          - yt-ai-niche-research
+          - yt-study-competitors
+      - slug: yt-niche-decide
+        title: Decide
+        lessons:
+          - yt-channel-angle
+          - yt-20-video-ideas
+          - yt-validate-and-choose
+
+  - slug: yt-channel-setup
+    title: Set up your channel
+    outcome: Your channel exists as a protected Brand Account with a clear name, branding, page, playlists, Studio defaults and a free-first tool list.
+    accessTier: premium
+    milestone:
+      title: Channel ready
+      description: Your channel has 2-Step Verification, custom thumbnails unlocked, a banner and profile picture, a description, playlists, upload defaults and a written tool budget.
+    modules:
+      - slug: yt-setup-account
+        title: Account and brand
+        lessons:
+          - yt-account-and-security
+          - yt-name-handle-branding
+          - yt-channel-page
+      - slug: yt-setup-tools
+        title: Studio and tools
+        lessons:
+          - yt-studio-tour
+          - yt-tools-and-budget
+
+  - slug: yt-first-video
+    title: Make your first video
+    outcome: You've made a complete first video step by step, from title and research to script, voice, visuals, edit, sound, captions and thumbnail.
+    accessTier: premium
+    milestone:
+      title: First video finished
+      description: Your first video is exported at YouTube's settings, with a checked script, clean voice, logged visuals, retention edit, licensed music and two thumbnails.
+    modules:
+      - slug: yt-video-plan
+        title: Plan and write
+        lessons:
+          - yt-packaging-first
+          - yt-research-fact-check
+          - yt-script-with-ai
+          - yt-hooks-first-30-seconds
+      - slug: yt-video-voice
+        title: Voice
+        lessons:
+          - yt-record-your-voice
+          - yt-ai-voice
+      - slug: yt-video-visuals
+        title: Visuals
+        lessons:
+          - yt-footage-screen-recording
+          - yt-choosing-visuals
+          - yt-animation-text-graphics
+      - slug: yt-video-edit
+        title: Edit and finish
+        lessons:
+          - yt-edit-in-capcut
+          - yt-davinci-resolve-basics
+          - yt-editing-for-retention
+          - yt-captions-music-sound
+          - yt-thumbnails
+
+  - slug: yt-ai-video
+    title: "Make visuals with AI video: Google Flow and Higgsfield"
+    outcome: You can plan, prompt, generate, fix and budget AI video clips in Google Flow and Higgsfield, keep them consistent, and publish them within the rules.
+    accessTier: premium
+    milestone:
+      title: AI visuals made
+      description: Your first video's AI shots are planned in a shot list, generated from a prompt library, consistent in style, within budget and checked against the rules.
+    modules:
+      - slug: yt-ai-video-basics
+        title: Models and prompting
+        lessons:
+          - yt-ai-video-2026
+          - yt-ai-video-models
+          - yt-video-prompt-formula
+          - yt-camera-lighting-words
+      - slug: yt-ai-video-tools
+        title: The tools step by step
+        lessons:
+          - yt-google-flow-step-by-step
+          - yt-higgsfield-step-by-step
+          - yt-consistent-characters-style
+      - slug: yt-ai-video-production
+        title: Production
+        lessons:
+          - yt-script-to-shot-list
+          - yt-ai-video-credits-budget
+          - yt-ai-video-sound
+          - yt-fix-bad-generations
+          - yt-ai-video-rules
+
+  - slug: yt-publish
+    title: Upload and publish
+    outcome: You can publish a video with a strong title, a full description, correct settings, viewer paths and Shorts, on a schedule you can keep.
+    accessTier: premium
+    milestone:
+      title: First video published
+      description: Your first video is live with correct settings, chapters, credits, an end screen and at least one Short, and your first 10 videos are in a calendar.
+    modules:
+      - slug: yt-publish-details
+        title: The details
+        lessons:
+          - yt-titles
+          - yt-description-chapters-tags
+          - yt-upload-settings
+      - slug: yt-publish-growth
+        title: Keep viewers and keep going
+        lessons:
+          - yt-end-screens-cards-playlists
+          - yt-long-to-shorts
+          - yt-publishing-schedule
+
+  - slug: yt-numbers
+    title: Learn from your numbers
+    outcome: You can read impressions, click-through rate and retention, test titles and thumbnails, use comments as research and make a clear decision after 90 days.
+    accessTier: premium
+    milestone:
+      title: 90-day review done
+      description: Your tracking sheet is filled for your first videos, you've run an A/B test, and you've written a keep, change or switch decision with a plan for the next 90 days.
+    modules:
+      - slug: yt-numbers-read
+        title: Read your numbers
+        lessons:
+          - yt-analytics-basics
+          - yt-impressions-ctr
+          - yt-retention-graphs
+      - slug: yt-numbers-improve
+        title: Improve and decide
+        lessons:
+          - yt-ab-testing
+          - yt-comments-community
+          - yt-90-day-review
+
+  - slug: yt-get-paid
+    title: Get paid
+    outcome: You know how to apply to the Partner Program, get paid with the right tax setup, use fan funding, earn honestly from affiliates and sponsors, plan your own products and track your money.
+    accessTier: premium
+    milestone:
+      title: Money plan ready
+      description: Your channel passes a self-review, you know your tax form and accountant questions, and you have an affiliate plan, a disclosure script and a monthly money sheet.
+    modules:
+      - slug: yt-get-paid-youtube
+        title: Money from YouTube
+        lessons:
+          - yt-apply-ypp
+          - yt-adsense-tax
+          - yt-fan-funding
+      - slug: yt-get-paid-beyond
+        title: Money beyond YouTube
+        lessons:
+          - yt-affiliate-sponsorships
+          - yt-own-products
+          - yt-monthly-money
+
+  - slug: yt-grow
+    title: Grow and outsource (optional)
+    outcome: You can document your process, decide what to outsource, hire and manage helpers safely, keep your channel original, and make a clear decision about its future.
+    accessTier: premium
+    milestone:
+      title: Next six months decided
+      description: You have SOPs, a quality review checklist, an outsourcing decision, a second-channel decision and a written keep, change, pause or stop plan.
+    modules:
+      - slug: yt-grow-team
+        title: Process and team
+        lessons:
+          - yt-sops
+          - yt-what-to-outsource-first
+          - yt-hiring-freelancers
+          - yt-quality-control
+      - slug: yt-grow-decide
+        title: What next
+        lessons:
+          - yt-second-channel
+          - yt-keep-change-stop
