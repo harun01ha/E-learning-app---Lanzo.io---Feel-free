@@ -132,3 +132,138 @@ phases:
           - your-first-freelance-prices
           - scope-revisions-exclusions
           - pricing-ai-assisted-work
+
+  - slug: fl-portfolio
+    title: Portfolio and profile
+    outcome: You have labelled practice projects with case studies, a portfolio page, a client-focused LinkedIn profile, honest testimonials and a tested pitch.
+    accessTier: premium
+    milestone:
+      title: Proof ready
+      description: Your portfolio page shows three labelled projects with case studies, your LinkedIn speaks to clients and your pitch is tested.
+    modules:
+      - slug: fl-portfolio-proof
+        title: Your proof
+        lessons:
+          - portfolio-without-clients
+          - case-studies-that-sell
+          - one-page-portfolio-site
+      - slug: fl-portfolio-profile
+        title: Your profile
+        lessons:
+          - linkedin-profile-for-clients
+          - first-testimonials-honestly
+          - your-one-line-pitch
+
+  - slug: fl-marketplaces
+    title: Getting clients on marketplaces
+    outcome: You have one marketplace profile or gig live, a proposal or gig system, and you know the fees, rules and scams.
+    accessTier: premium
+    milestone:
+      title: Marketplace live
+      description: Your profile or gig is live, your prices work after fees, and you have a weekly target and review.
+    modules:
+      - slug: fl-market-choose
+        title: Choose
+        lessons:
+          - marketplaces-compared
+      - slug: fl-market-upwork
+        title: Upwork
+        lessons:
+          - your-upwork-profile
+          - upwork-proposals-and-connects
+      - slug: fl-market-fiverr
+        title: Fiverr
+        lessons:
+          - your-first-fiverr-gig
+          - getting-found-on-fiverr
+      - slug: fl-market-safe
+        title: Stay safe
+        lessons:
+          - marketplace-rules
+          - reviews-job-success-levels
+          - marketplace-scams
+
+  - slug: fl-direct
+    title: Getting clients directly
+    outcome: You can find businesses that need you, reach them within the rules, run discovery calls, send proposals and track every lead.
+    accessTier: premium
+    milestone:
+      title: Outreach running
+      description: Your network is told, you have a 50-business lead list, 20 personal messages sent and a tracker with a weekly review.
+    modules:
+      - slug: fl-direct-find
+        title: Find clients
+        lessons:
+          - start-with-people-you-know
+          - find-leads
+          - cold-outreach-rules
+          - personal-outreach-with-ai
+      - slug: fl-direct-win
+        title: Win clients
+        lessons:
+          - the-discovery-call
+          - proposals-that-win
+          - follow-ups-and-client-tracker
+
+  - slug: fl-deliver
+    title: Delivering great work
+    outcome: You can onboard a client, keep them updated, use AI safely and honestly, check quality, handle changes and close projects cleanly.
+    accessTier: premium
+    milestone:
+      title: Delivery kit ready
+      description: Your onboarding, update, AI policy, quality, change request, close and review templates are in one delivery kit.
+    modules:
+      - slug: fl-deliver-start
+        title: Start well
+        lessons:
+          - client-onboarding
+          - project-tools-and-updates
+          - ai-in-delivery
+      - slug: fl-deliver-finish
+        title: Finish well
+        lessons:
+          - quality-checks-before-delivery
+          - revisions-and-scope-creep
+          - project-handover-and-close
+          - ask-for-review-and-referral
+
+  - slug: fl-problems
+    title: When things go wrong
+    outcome: You can handle late payments, difficult clients, disputes, ending a relationship and account problems calmly and within the rules.
+    accessTier: premium
+    milestone:
+      title: Protected
+      description: Your late-payment process, red-flag list, scripts, dispute notes, two-step login and backups are in place.
+    modules:
+      - slug: fl-problems-money
+        title: Money and clients
+        lessons:
+          - late-payments-what-to-do
+          - difficult-clients
+          - marketplace-disputes
+      - slug: fl-problems-protect
+        title: Protect yourself
+        lessons:
+          - saying-no-and-ending
+          - protect-accounts-from-suspension
+
+  - slug: fl-grow
+    title: Grow your freelance business
+    outcome: You know how to add retainers, raise prices, keep past clients close, work with others, create products and plan the next 90 days without burning out.
+    accessTier: premium
+    milestone:
+      title: 90-day plan written
+      description: You have a retainer offer, a price-review rule, a past-client routine and a written 90-day growth plan.
+    modules:
+      - slug: fl-grow-income
+        title: Steadier income
+        lessons:
+          - freelance-retainers
+          - raising-your-freelance-prices
+          - repeat-clients-and-referrals
+      - slug: fl-grow-scale
+        title: Grow beyond your hours
+        lessons:
+          - from-freelancer-to-small-team
+          - products-from-your-service
+          - time-energy-and-90-day-plan
