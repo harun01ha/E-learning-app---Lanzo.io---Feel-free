@@ -65,7 +65,7 @@ describe("content folder", () => {
     expect(count("faceless-youtube")).toBe(79);
     expect(count("amazon-kdp")).toBe(74);
     expect(count("freelancing")).toBe(87);
-    expect(count("digital-products-ai")).toBe(43);
+    expect(count("digital-products-ai")).toBe(51);
   });
 
   it("gives every lesson a summary, an outcome and a why block", () => {

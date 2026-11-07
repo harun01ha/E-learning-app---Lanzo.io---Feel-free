@@ -146,3 +146,29 @@ phases:
           - prompt-kits-worth-paying-for
           - mini-course-video-or-email
           - test-with-three-users
+
+  - slug: dp-ai-app
+    title: "Optional track: build a small AI app"
+    outcome: You can decide if an app fits, choose a builder, plan, build, secure, test and run a small paid web app honestly.
+    accessTier: premium
+    milestone:
+      title: App tested by 3 people
+      description: Your app's main task works, payments pass all five test cases, the four security checks pass, at least three testers used it for two weeks, and your subscription terms are written.
+    modules:
+      - slug: dp-app-decide
+        title: Decide and plan
+        lessons:
+          - when-an-app-beats-a-pdf
+          - choose-an-ai-app-builder
+          - write-the-app-plan
+      - slug: dp-app-build
+        title: Build safely
+        lessons:
+          - build-the-first-version
+          - logins-payments-subscriptions
+          - privacy-and-security-for-ai-apps
+      - slug: dp-app-run
+        title: Test and run
+        lessons:
+          - test-and-fix-with-users
+          - running-a-subscription-honestly
