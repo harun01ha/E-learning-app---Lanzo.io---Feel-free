@@ -64,7 +64,7 @@ describe("content folder", () => {
     expect(count("ugc-creator")).toBe(56);
     expect(count("faceless-youtube")).toBe(79);
     expect(count("amazon-kdp")).toBe(74);
-    expect(count("freelancing")).toBe(35);
+    expect(count("freelancing")).toBe(42);
   });
 
   it("gives every lesson a summary, an outcome and a why block", () => {

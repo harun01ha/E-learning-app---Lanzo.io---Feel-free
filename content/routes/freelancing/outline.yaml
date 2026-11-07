@@ -86,3 +86,28 @@ phases:
         lessons:
           - test-before-handover
           - handover-and-care-plans
+
+  - slug: fl-ai-automation
+    title: "Skill track: AI automation (optional)"
+    outcome: You can map a business process, build and test automations with AI steps, keep keys and data safe, and hand them over with documentation.
+    accessTier: premium
+    milestone:
+      title: Practice automation handed over
+      description: You have a working practice automation with an AI step, error alerts, a tested chatbot or sorting step and a one-page handover document.
+    modules:
+      - slug: fl-auto-basics
+        title: Basics
+        lessons:
+          - thinking-in-automations
+          - first-zapier-or-make-automation
+          - n8n-basics
+      - slug: fl-auto-ai
+        title: Adding AI
+        lessons:
+          - ai-steps-costs-and-keys
+          - website-chatbot-from-business-info
+      - slug: fl-auto-reliable
+        title: Make it reliable
+        lessons:
+          - automation-testing-error-alerts
+          - document-and-hand-over-automation
