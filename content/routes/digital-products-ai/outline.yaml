@@ -83,3 +83,23 @@ phases:
         lessons:
           - ai-era-product-ideas
           - validate-before-you-build
+
+  - slug: dp-plan
+    title: Plan your product with AI
+    outcome: You've chosen the format, outlined the product from your own knowledge with AI help, set your style and fact-checking routine, and fixed the version 1 scope.
+    accessTier: premium
+    milestone:
+      title: Product outline approved by you
+      description: You have the outline, a one-page style guide, a fact log and a written version 1 scope with a finish date.
+    modules:
+      - slug: dp-plan-shape
+        title: Shape the product
+        lessons:
+          - pick-the-format-for-the-result
+          - outline-with-ai
+      - slug: dp-plan-quality
+        title: Keep it yours and correct
+        lessons:
+          - your-voice-ai-drafts
+          - fact-check-ai-content
+          - first-version-scope
