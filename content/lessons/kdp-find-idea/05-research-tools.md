@@ -1,0 +1,85 @@
+---
+slug: kdp-research-tools
+title: "Research tools: free first, then paid"
+summary: See which tools help with KDP research, what they do, what they cost in November 2026, and when a paid tool is worth it.
+outcome: You've picked your research tools, staying free until your process needs more.
+estMinutes: 25
+difficulty: easy
+estCostText: "Free to about $20 a month"
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "Self-Publishing Titans pricing page 2026-11-07: Hobbyist $20/month monthly or $15/month yearly; Author $35/$25; free tools incl. BSR calculator, royalty calculator, category finder, cover template generator, free keyword research. Book Bolt (RevenueGeeks, updated 11 July 2026): Newbie $9.99/month, Pro $19.99/month, 3-day trial. Publisher Rocket: one-time $199 (publishing.co.uk citing Rocket's site 12 Aug 2026; may become subscription). DS Amazon Quick View: free Chrome extension showing BSR in search results (mentioned in Harun's source; verify availability). Search volumes are tool estimates. Checked 2026-11-07."
+sources:
+  - {
+      label: "Self-Publishing Titans: Pricing and free tools",
+      url: "https://www.selfpublishingtitans.com/pricing?tab=month",
+      note: "Plans and free tools, checked 2026-11-07",
+    }
+  - {
+      label: "RevenueGeeks: Book Bolt pricing",
+      url: "https://revenuegeeks.com/software/book-bolt/pricing",
+      note: "Book Bolt plans (updated July 2026)",
+    }
+  - {
+      label: "Publishing.co.uk: How much does Publisher Rocket cost",
+      url: "https://publishing.co.uk/guides/how-much-does-publisher-rocket-cost/",
+      note: "One-time price, read from Rocket's site in August 2026",
+    }
+  - {
+      label: "Chrome Web Store: DS Amazon Quick View",
+      url: "https://chrome.google.com/webstore/detail/ds-amazon-quick-view/jkompbllimaoekaogchhkmkdogpkhojg",
+      note: Free extension that shows BSR in search results,
+    }
+---
+
+::: why
+Tools can save hours and add numbers Amazon doesn't show, like estimated monthly searches. But no tool can tell you what will sell, and paying for one too early is a common way to lose money before your first book.
+:::
+
+## What tools add
+
+- **Estimated search volume:** roughly how many people search a phrase each month.
+- **BSR in search results:** see every book's rank without opening each page.
+- **Category data** and keyword ideas for your listing.
+
+All numbers are **estimates** from the tool's own data, not from Amazon.
+
+## Free tools
+
+| Tool                                        | What it does                                                                              |
+| ------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Amazon search bar and bestseller lists      | Real search suggestions, category leaders (lesson 3)                                      |
+| **KDP royalty calculator**                  | Your earnings per price                                                                   |
+| **Self-Publishing Titans free tools**       | BSR to sales calculator, category finder, free keyword research, cover template generator |
+| **DS Amazon Quick View** (Chrome extension) | Shows BSR and other data directly in search results                                       |
+
+## Paid tools (prices checked November 2026)
+
+| Tool                       | Price                                                   | Strong at                                               |
+| -------------------------- | ------------------------------------------------------- | ------------------------------------------------------- |
+| **Self-Publishing Titans** | Hobbyist $20/month (or $15/month billed yearly)         | Search volume and opportunity scores, beginner-friendly |
+| **Book Bolt**              | $9.99/month (Newbie) or $19.99/month (Pro), 3-day trial | Research plus interior designer for activity books      |
+| **Publisher Rocket**       | $199 one-time (may change to subscription)              | Keywords, categories and ad keyword lists               |
+
+We're not paid by any of these tools. Prices change, so check before you buy.
+
+## Our rule for paid tools
+
+1. Do lessons 3 and 4 with **free tools only** first.
+2. If you have 3 to 5 promising phrases and want search numbers to decide, buy **one month** of one tool.
+3. Do all your research in that month, then cancel if you don't need it.
+
+::: callout warning
+Tools sometimes show "opportunity scores" or "hot niches". Everyone who pays for the tool sees the same list, so those niches fill up fast. Use scores as one input, never as the decision.
+:::
+
+::: checklist My tools
+
+- I've installed or bookmarked the free tools
+- I'll finish free research before paying
+- If I pay, it's one month of one tool
+  :::
+
+::: assignment note Tool plan
+Write which free tools you'll use and whether you'll buy a month of a paid tool. If yes, which one and why.
+:::

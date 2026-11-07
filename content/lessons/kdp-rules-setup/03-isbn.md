@@ -1,0 +1,84 @@
+---
+slug: kdp-isbn
+title: "ISBNs: free KDP ISBN or your own (US and EU)"
+summary: Understand what an ISBN is, when you need one, and whether to use KDP's free ISBN or buy your own.
+outcome: You've decided which ISBN option to use for your first book.
+estMinutes: 15
+difficulty: easy
+estCostText: "Free (own ISBNs from $125 in the US)"
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "KDP ISBN pages (G7DMSKCM9DVS65TC, GTJ8LBXL6Z4WV5QX): eBooks don't need an ISBN (ASIN assigned); paperback and hardcover need one; free KDP ISBN imprint 'Independently published', usable only with KDP; own ISBN usable elsewhere, publisher/imprint must match registration; Bowker is the US agency (KDP mentions discounted rates for KDP authors). Low-content books: no free ISBN, optional own ISBN. Bowker myidentifiers prices 2026-11-07: 1 ISBN $125, 10 for $295, 100 for $575. EU: national agencies, prices vary (some free); find via International ISBN Agency. One ISBN per format is standard ISBN practice. Checked 2026-11-07."
+sources:
+  - {
+      label: "Amazon KDP: What is an ISBN and imprint name?",
+      url: "https://kdp.amazon.com/en_US/help/topic/G7DMSKCM9DVS65TC",
+      note: "Which formats need an ISBN",
+    }
+  - {
+      label: "Amazon KDP: Get an ISBN",
+      url: "https://kdp.amazon.com/en_US/help/topic/GTJ8LBXL6Z4WV5QX",
+      note: "Free KDP ISBN compared with your own",
+    }
+  - {
+      label: "Bowker: Buy ISBNs (US agency)",
+      url: "https://www.myidentifiers.com/Get-your-isbn-now/href=",
+      note: "US prices checked 2026-11-07",
+    }
+  - {
+      label: "International ISBN Agency: Find an agency",
+      url: "https://www.isbn-international.org/agencies",
+      note: "Your national ISBN agency in the EU and elsewhere",
+    }
+---
+
+::: why
+The ISBN decision is permanent for each book: you can't swap it after publishing without making a new edition. It also decides where else you can sell that paperback.
+:::
+
+## What an ISBN is
+
+An **ISBN** is the 13-digit number that identifies one edition and format of a book worldwide. Bookshops and libraries use it to order books.
+
+## When you need one
+
+| Format                              | ISBN needed?                                      |
+| ----------------------------------- | ------------------------------------------------- |
+| Kindle ebook                        | **No.** Amazon gives it an ASIN (its own number). |
+| Paperback                           | **Yes**, one for the paperback.                   |
+| Hardcover                           | **Yes**, a separate one for the hardcover.        |
+| Low-content book (journal, planner) | Optional, and KDP's free ISBN isn't available.    |
+
+## Option 1: KDP's free ISBN
+
+- Costs nothing, assigned in two clicks when you set up the paperback.
+- The publisher (imprint) shows as **"Independently published"**.
+- It can **only be used with KDP**. If you later publish the same paperback through another printer, you need a different ISBN.
+
+## Option 2: Your own ISBN
+
+- You appear as the publisher, with your own imprint name.
+- You can use it with any printer or distributor.
+- **US:** buy from **Bowker**. In November 2026: 1 ISBN $125, 10 for $295, 100 for $575. KDP mentions discounts for KDP authors, so check before you pay.
+- **EU:** each country has its own **national ISBN agency** with its own prices (some are free). Find yours through the International ISBN Agency.
+- In KDP, enter the publisher and imprint **exactly** as registered with the agency.
+
+## Our recommendation
+
+For a **first book on KDP only**, the free KDP ISBN is fine. Buy your own when you plan to sell print outside Amazon or want your imprint name on every book.
+
+::: callout warning
+Only buy ISBNs from your **official national agency** (or a reseller it authorises). Cheap "ISBN" sellers may give you numbers registered to someone else.
+:::
+
+::: checklist ISBN decision
+
+- I know my ebook needs no ISBN
+- I know each print format needs its own
+- I've chosen free KDP ISBN or my own
+- If buying, I've found my official agency
+  :::
+
+::: assignment note ISBN choice
+Write which option you'll use for your first paperback and why. If you'll buy one, note your agency's price.
+:::
