@@ -32,3 +32,25 @@ phases:
           - yt-browse-search-suggested
           - yt-long-videos-vs-shorts
           - yt-is-faceless-right-for-you
+
+  - slug: yt-niche-idea
+    title: Niche and channel idea
+    outcome: You've chosen one niche and a clear channel angle, backed by real outlier research, a five-channel study and 20 video ideas.
+    accessTier: premium
+    milestone:
+      title: Niche chosen
+      description: You have an outlier log, a five-channel comparison, a one-sentence angle, 20 video ideas and a written 10-video test with a review date.
+    modules:
+      - slug: yt-niche-research
+        title: Research
+        lessons:
+          - yt-faceless-channel-types
+          - yt-find-proven-niches
+          - yt-ai-niche-research
+          - yt-study-competitors
+      - slug: yt-niche-decide
+        title: Decide
+        lessons:
+          - yt-channel-angle
+          - yt-20-video-ideas
+          - yt-validate-and-choose
