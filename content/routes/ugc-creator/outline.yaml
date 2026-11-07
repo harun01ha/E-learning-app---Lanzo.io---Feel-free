@@ -143,3 +143,24 @@ phases:
           - ugc-handling-revisions
           - ugc-delivering-files
           - ugc-invoice-and-wrap-up
+
+  - slug: ugc-grow
+    title: Grow
+    outcome: You know how to win retainers, charge for ads from your account and performance deals, raise your rates, read your monthly numbers and decide your next step.
+    accessTier: premium
+    milestone:
+      title: Decision made with real numbers
+      description: You have reviewed at least one month of numbers and written a clear decision to keep going, change one thing or stop.
+    modules:
+      - slug: ugc-grow-offers
+        title: Bigger and better deals
+        lessons:
+          - ugc-retainers
+          - ugc-whitelisting-spark-ads
+          - ugc-performance-deals
+          - ugc-raising-rates
+      - slug: ugc-grow-review
+        title: Review and decide
+        lessons:
+          - ugc-monthly-numbers
+          - ugc-keep-change-or-stop
