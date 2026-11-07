@@ -1,0 +1,73 @@
+---
+slug: test-your-niche
+title: Test your niche in one afternoon
+summary: A step-by-step check of real demand for your service using marketplace job posts, gig listings, prices and local businesses, before you spend weeks learning.
+outcome: You have demand notes for your top one or two services and a final choice for your first offer.
+estMinutes: 60
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: Method and thresholds are our guidelines. Marketplace search features change, so steps are general. Reviewed 2026-11-07.
+sources: []
+---
+
+::: why
+Your opinion about what's in demand doesn't pay. Clients posting jobs and buying gigs do. One afternoon of looking at real listings tells you whether people pay for your service, what they ask for, and what a realistic starting price is.
+:::
+
+## Step 1: Job posts (30 minutes)
+
+On Upwork (you can search jobs with a free account) or another marketplace:
+
+1. Search your service in plain words ("Webflow website", "n8n automation", "podcast clips").
+2. Look at jobs posted in the **last 7 days**.
+3. Write down for 10 jobs: what the client wants, their budget, and the words they use.
+
+## Step 2: Gig listings (20 minutes)
+
+On Fiverr:
+
+1. Search the same service.
+2. Open 10 gigs on the first page. Note their starter price, what's included, delivery time and number of reviews.
+3. Look for gigs with few reviews but recent orders. That shows newer sellers can still get work.
+
+## Step 3: Local and direct (10 minutes)
+
+Search Google Maps for 10 businesses of your target type nearby (for example "physiotherapy clinic"). Look at their websites and social media. Do they have the problem you'd solve? (No booking form, old site, no replies to messages.)
+
+## Read your notes
+
+| Signal                                                       | Our guideline                        |
+| ------------------------------------------------------------ | ------------------------------------ |
+| Recent job posts for your exact service                      | At least 5 a week on one marketplace |
+| Gigs from newer sellers with reviews                         | At least 2 or 3 on the first pages   |
+| Businesses in your target type that clearly have the problem | At least 4 out of 10                 |
+
+Meets two or three: good to go. Meets one or none: try a different wording, a different client type, or the next service on your scorecard.
+
+These numbers are our guidelines for a quick check, not proof of income.
+
+## Use the words clients use
+
+Clients rarely say "AI automation". They say "connect my Shopify orders to Google Sheets" or "stop copying leads by hand". Write down their exact phrases. You'll use them in your offer, profile and proposals.
+
+::: callout tip
+Save 3 job posts that you'd love to win. They'll guide your practice projects in Phase 8: build something that would answer exactly those posts.
+:::
+
+::: callout mistake
+Choosing a service because a social media video said it pays well, without checking a single real job post.
+:::
+
+::: checklist Niche chosen
+
+- I checked job posts, gigs and local businesses for my top service
+- I wrote down client phrases and typical budgets
+- My service meets at least two of the three signals
+- I've decided: my first service is ...
+  :::
+
+::: assignment note Your niche decision
+Write one sentence: "My first service is [service] for [client type]. Clients describe the problem as [their words]. Typical budgets I saw: [range]." This is your Phase 4 milestone.
+:::

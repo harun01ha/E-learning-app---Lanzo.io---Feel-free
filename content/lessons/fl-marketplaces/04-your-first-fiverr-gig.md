@@ -1,0 +1,57 @@
+---
+slug: your-first-fiverr-gig
+title: Your first Fiverr gig
+summary: Turn your three-tier offer into a Fiverr gig, with a clear title, packages, description, requirements and FAQ.
+outcome: Your first gig is published with three packages.
+estMinutes: 60
+difficulty: easy
+estCostText: Free to list; Fiverr keeps 20% of each order
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "Fiverr guide (3 Aug 2026): 20% commission including extras; funds held 14 days after completion (7 for some levels). Gig sections general; check Fiverr Help for current gig editor steps. Reviewed 2026-11-07."
+sources:
+  - label: "Fiverr: Fiverr vs Upwork guide (3 Aug 2026)"
+    url: https://www.fiverr.com/resources/guides/business/fiverr-vs-upwork
+    note: "Fiverr keeps 20% of each transaction; funds held 14 days (7 for some seller levels)"
+---
+
+::: why
+On Fiverr, your gig is your shop window. Clients compare gigs side by side and buy without talking to you first. A clear gig with good packages does the selling for you.
+:::
+
+## Gig sections
+
+| Section        | What to do                                                                        |
+| -------------- | --------------------------------------------------------------------------------- |
+| Title          | Starts with "I will": "I will automate your website leads into your CRM with n8n" |
+| Category       | The most specific category that matches                                           |
+| Packages       | Your three tiers from Phase 7, adjusted for the 20% fee                           |
+| Description    | Problem, what you deliver, how you work, honest AI line, what you need from them  |
+| Requirements   | Questions the buyer answers after ordering (access, examples, goals)              |
+| FAQ            | 4 to 6 real questions: timeline, revisions, tools, what's not included            |
+| Images / video | Clean, real images of your work (labelled practice where needed)                  |
+
+## Packages on Fiverr
+
+Fiverr uses three packages (Basic, Standard, Premium). Use your tier table. Remember Fiverr keeps 20% of each order, including extras, so check your Phase 7 floor still holds.
+
+## Delivery time
+
+Set times you can always meet, even with a busy week. Late deliveries hurt your gig's ranking and your reviews.
+
+::: callout warning
+Only show real work in gig images. Practice projects must be labelled. No fake stats, borrowed screenshots or other sellers' work.
+:::
+
+::: checklist Gig published
+
+- "I will" title with the result
+- Three packages above my floor after the 20% fee
+- Description with honest AI line
+- Requirements and FAQ written
+- Real images
+  :::
+
+::: assignment note Compare yours
+Put your gig next to the top three gigs in your search. Write one way yours is clearer or more specific. If there isn't one, improve it.
+:::

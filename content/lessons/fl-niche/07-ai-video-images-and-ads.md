@@ -1,0 +1,74 @@
+---
+slug: ai-video-images-and-ads
+title: AI video, images and ads as a service
+summary: The fast-growing market for AI-made ads, product images and videos, what clients buy, the tools, and the honesty rules (no fake people pretending to be customers, label deepfakes, respect copyright).
+outcome: You know what AI content services clients buy and the rules that keep your work honest and safe.
+estMinutes: 25
+difficulty: medium
+estCostText: Free trials to about $30 a month per tool
+accessTier: premium
+reviewDueAt: 2027-02-06
+verifyNotes: "Upwork: AI video generation and editing +329%, AI image +95% (2025 US earnings). Fiverr: AI UGC video ads +265%, AI video ads +63% (searches, June 2026 release). EU AI Act Article 50: deepfakes must be disclosed from 2 Aug 2026. FTC final rule (14 Aug 2024) bans fake reviews and testimonials, including by people who don't exist (AI-generated) or without actual experience. Tools are examples. Reviewed 2026-11-07."
+sources:
+  - label: "Upwork In-Demand Skills 2026 (press release via GlobeNewswire, 4 Feb 2026)"
+    url: https://aimagazine.com/globenewswire/3232122
+    note: AI video and image skill growth
+  - label: "Fiverr Business Trends Index 2026 (press release, June 2026)"
+    url: https://finviz.com/news/360535/businesses-race-to-hire-claude-code-specialists-as-demand-surges-938
+    note: AI ad video search growth
+  - label: EU AI Act Article 50 (transparency duties)
+    url: https://artificialintelligenceact.eu/article/50/
+    note: Deepfake disclosure
+  - label: "FTC final rule banning fake reviews and testimonials (14 Aug 2024)"
+    url: https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials
+    note: Covers AI-generated reviewers and people without real experience
+---
+
+::: why
+AI video generation was the fastest-growing skill on Upwork in 2025. Brands need far more ad versions than they can film. If you have an eye for what makes people stop scrolling, AI tools let you produce content that used to need a film crew. The honesty rules are what separate a long-term business from a banned account.
+:::
+
+## What clients buy
+
+| Service               | Example                                                                        |
+| --------------------- | ------------------------------------------------------------------------------ |
+| Product images        | The product on a kitchen table, at the beach, in winter, without a photo shoot |
+| Ad variations         | 20 versions of one ad with different hooks, backgrounds and formats            |
+| Short ad videos       | Product animations, explainer clips, AI b-roll mixed with real footage         |
+| Video editing with AI | Long videos cut into short clips with captions, faster                         |
+| Social content packs  | A month of branded images and short videos                                     |
+
+Upwork's 2026 report: AI video generation and editing grew 329% and AI image generation 95% in 2025. Fiverr reported searches for AI video ads up 63% and "AI UGC video ads" up 265%.
+
+## Tools
+
+The tools change every few months. The **Faceless YouTube** route in this app has a full phase on AI video tools (including Higgsfield and Google Flow) that applies here too. Image tools, AI video tools and an editor (CapCut, DaVinci Resolve, Premiere) are the usual kit.
+
+## The honesty rules
+
+::: callout warning
+**"AI UGC" often means fake people pretending to be real customers.** An AI avatar saying "I used this cream for a month and my skin cleared up" is a fake testimonial. In the US, the FTC's 2024 rule bans testimonials from people who don't exist (including AI-generated ones) or who have no real experience of the product; in the EU, misleading ads break consumer law, and from 2 August 2026 realistic AI deepfakes must be labelled. We don't teach or accept this.
+:::
+
+Our rules:
+
+1. **No fake customers or fake experiences.** AI presenters may explain a product clearly labelled as AI, never claim personal use.
+2. **Label realistic AI people, voices and scenes** where the platform or law requires, and when in doubt.
+3. **Only real product features.** AI images must show the product as it really is (same colour, size, details).
+4. **Copyright and likeness:** never copy a real person's face or voice, a celebrity, a brand's logo or a film's style without permission.
+5. **Check platform rules.** Meta, TikTok and YouTube have their own AI labelling rules for ads and posts.
+
+::: callout tip
+The safest and most valuable AI content work mixes AI with real footage: real product shots plus AI backgrounds, real creators plus AI b-roll and editing. Clients get speed without the trust risk.
+:::
+
+::: checklist Before you continue
+
+- I know the five common AI content services
+- I know "AI UGC" with fake customer stories is off-limits
+- I know realistic AI content must be labelled where required
+  :::
+
+::: assignment note Make one honest image
+Take a photo of something you own (a mug, a plant). Use a free AI image tool to place it in three new scenes without changing the product. Check: does it still look exactly like the real thing?
+:::
