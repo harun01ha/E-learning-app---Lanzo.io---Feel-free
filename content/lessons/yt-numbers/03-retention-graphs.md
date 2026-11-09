@@ -23,6 +23,9 @@ The retention graph is the closest thing to watching over your viewers' shoulder
 
 ## Where to find it
 
+::: image yt-numbers-03-a.png
+The audience retention graph for one video.
+:::
 YouTube Studio > **Content** > your video > **Analytics** > **Engagement**. Look for **audience retention** and **key moments**.
 
 The graph shows, for each moment of the video, what share of viewers were still watching.

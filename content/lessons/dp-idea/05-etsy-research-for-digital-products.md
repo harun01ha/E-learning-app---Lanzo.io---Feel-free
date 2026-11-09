@@ -24,6 +24,9 @@ Etsy shows you, for free, what buyers already pay for: prices, reviews, best-sel
 
 ## What to look at
 
+::: image dp-idea-05-a.png
+Etsy search results for a digital product idea.
+:::
 Search Etsy for your idea in buyer words ("night shift meal planner", "student loan budget template"). For the top 20 results, note:
 
 | What                                 | What it tells you                            |

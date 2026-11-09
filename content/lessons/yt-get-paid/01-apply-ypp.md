@@ -48,6 +48,10 @@ Reviewers look at your channel's main theme, most viewed videos, newest videos, 
 
 ## Apply step by step
 
+::: image yt-get-paid-01-a.png
+YouTube Studio > Earn: your progress toward the Partner Program.
+:::
+
 1. YouTube Studio > **Earn** > **Apply Now**
 2. Review and accept the **Base terms**
 3. **Set up AdSense for YouTube** or link your existing account (one per person)

@@ -33,6 +33,9 @@ A few settings on the upload screen have legal and monetization consequences. Ge
 
 ## Upload step by step
 
+::: image yt-publish-03-a.png
+The upload details page, with the Audience (made for kids) question.
+:::
 In YouTube Studio, click **Create > Upload video** and pick your exported file. While it uploads, fill in:
 
 **Details**
@@ -52,6 +55,10 @@ In YouTube Studio, click **Create > Upload video** and pick your exported file. 
 - **Category:** for example Education, Science and Technology, or Entertainment
 - **Comments:** on, with "hold potentially inappropriate comments for review"
 - **License:** Standard YouTube License (default) is right for most creators
+
+::: image yt-publish-03-b.png
+Under Show more: paid promotion and altered or synthetic (AI) content.
+:::
 
 **Video elements:** captions, end screen and cards (next lesson).
 

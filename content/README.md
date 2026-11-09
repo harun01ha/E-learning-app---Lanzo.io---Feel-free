@@ -72,6 +72,12 @@ that exact name to the step. Don't attach images by hand in the admin: the next
 import replaces the lesson draft and they would be lost.
 :::
 
+::: image 5-1-b.png
+Optional caption. A picture outside a step (for example after a heading, or a
+diagram). Import drafts places the Media file with that exact name; if it isn't
+in Media yet, the picture is skipped and the import report says so.
+:::
+
 ::: callout warning
 tip, warning or mistake.
 :::

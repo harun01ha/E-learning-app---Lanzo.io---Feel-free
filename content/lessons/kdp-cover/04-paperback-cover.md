@@ -48,6 +48,10 @@ Spine = 120 × 0.002252 = **0.27 in**. Width = 0.125 + 6 + 0.27 + 6 + 0.125 = **
 
 ## Easier: use KDP's template
 
+::: image kdp-cover-04-a.png
+KDP's cover calculator: pick paperback, ink, paper, trim size and page count to get your template.
+:::
+
 1. Open KDP's **cover calculator and template generator**.
 2. Enter binding, ink and paper, trim size and **final page count**.
 3. Download the template (PDF and PNG). It marks the bleed, spine, safe areas and **barcode** area.

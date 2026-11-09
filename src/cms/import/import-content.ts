@@ -100,7 +100,9 @@ export async function importContent(
         l.blocks.flatMap((b) =>
           b.blockType === "instructionStep" && b.screenshotFile
             ? [b.screenshotFile]
-            : [],
+            : b.blockType === "image"
+              ? [b.file]
+              : [],
         ),
       ),
     ),
@@ -136,6 +138,22 @@ export async function importContent(
                   needsScreenshot: false,
                 }
               : { ...step, body: toRichText(b.body) },
+          ];
+        }
+        case "image": {
+          const image = mediaIds.get(b.file);
+          if (!image) {
+            report.warnings.push(
+              `Lesson "${spec.slug}": image ${b.file} is not in Media yet, skipped`,
+            );
+            return [];
+          }
+          return [
+            {
+              blockType: "image",
+              image,
+              ...(b.caption ? { caption: b.caption } : {}),
+            },
           ];
         }
         case "callout":

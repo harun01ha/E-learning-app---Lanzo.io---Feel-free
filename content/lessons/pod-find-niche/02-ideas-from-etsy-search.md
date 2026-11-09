@@ -27,7 +27,7 @@ Etsy already shows you what buyers type and what they buy. Five minutes in the s
 Open Etsy in a private browser window (so your own history doesn't change the results) and type the start of a niche idea, for example "nurse gift". Don't press enter yet.
 :::
 
-::: step Write down the suggestions
+::: step Write down the suggestions [screenshot pod-find-niche-02-a.png]
 The list that drops down is what other buyers often search for. Write down every suggestion that matches your niche. These are real search phrases you can design for and use as tags later.
 :::
 

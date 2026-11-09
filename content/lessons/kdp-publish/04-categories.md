@@ -21,6 +21,10 @@ Categories are the shelves of Amazon's store. Readers browse them, and the bests
 
 ## The basics
 
+::: image kdp-publish-04-a.png
+Choosing categories in KDP: tick the ones that fit your book.
+:::
+
 - You choose **up to 3 categories** for each book format during set-up.
 - You can **change them later.** Changes can take **up to 72 hours** to show.
 - Ebook and paperback are set separately, and their category lists are not identical.

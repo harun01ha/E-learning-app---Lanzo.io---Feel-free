@@ -60,6 +60,31 @@ describe("parseLesson", () => {
     );
   });
 
+  it("reads an image block with a caption", () => {
+    const spec = parseLesson(
+      lesson.replace(
+        "::: callout warning",
+        "::: image yt-numbers-01-a.png\nThe Overview tab.\n:::\n\n::: callout warning",
+      ),
+    );
+    expect(spec.blocks).toContainEqual({
+      blockType: "image",
+      file: "yt-numbers-01-a.png",
+      caption: "The Overview tab.",
+    });
+  });
+
+  it("rejects an image without a file name", () => {
+    expect(() =>
+      parseLesson(
+        lesson.replace(
+          "::: callout warning",
+          "::: image\n:::\n\n::: callout warning",
+        ),
+      ),
+    ).toThrow(/file name/);
+  });
+
   it("reads front matter", () => {
     const spec = parseLesson(lesson);
     expect(spec).toMatchObject({

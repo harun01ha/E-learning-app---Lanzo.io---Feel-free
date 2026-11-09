@@ -23,6 +23,9 @@ When someone likes one of your videos, they often click your channel name to dec
 
 ## Where to edit
 
+::: image yt-channel-setup-03-a.png
+YouTube Studio > Customization > Basic info: description, handle and links.
+:::
 In **YouTube Studio**, open **Customization** in the left menu. You'll find the name, handle, description, links and contact email there. (Menu names change; if it looks different, follow YouTube's help page.)
 
 ## Write your description

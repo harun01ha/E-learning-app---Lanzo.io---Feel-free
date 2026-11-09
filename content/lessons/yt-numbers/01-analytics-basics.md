@@ -28,6 +28,9 @@ YouTube Studio is full of numbers. Most don't matter yet. A few tell you clearly
 
 ## Where to find them
 
+::: image yt-numbers-01-a.png
+Channel Analytics, Overview tab.
+:::
 In YouTube Studio, open **Analytics**. Main tabs:
 
 - **Overview:** channel views, watch time, subscribers
