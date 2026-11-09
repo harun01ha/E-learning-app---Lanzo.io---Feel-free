@@ -27,6 +27,9 @@ Affiliates let people who already have an audience sell your product for a share
 
 ## Way 1: others sell your product
 
+::: image dp-grow-03-a.png
+Payhip > Marketing > Affiliates: the sign-up link for affiliates (blurred here) and the reminder that you pay them yourself.
+:::
 In Payhip you can turn on an affiliate program from the Marketing section:
 
 - **You set the commission** as a percentage.

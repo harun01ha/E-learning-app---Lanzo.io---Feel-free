@@ -18,8 +18,12 @@ A blurry, huge or broken file is the fastest way to get a refund request. Ten mi
 
 ## Export settings
 
-- **For screens:** "PDF Standard" or similar, with text kept as text (so it can be searched and read aloud).
-- **For printing:** "PDF Print" if you have a print version.
+::: image dp-build-guides-05-a.png
+Canva > Share > Download > PDF: choose the Digital or Print preset.
+:::
+
+- **For screens:** the **Digital** preset (older Canva versions call it "PDF Standard"), with text kept as text (so it can be searched and read aloud).
+- **For printing:** the **Print** preset (older versions: "PDF Print") if you have a print version.
 - **Fonts embedded** (most tools do this automatically).
 - **File size:** aim for under about 20 MB (our guideline) so it downloads easily on mobile. Compress large images before export.
 
