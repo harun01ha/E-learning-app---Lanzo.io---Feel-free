@@ -57,7 +57,7 @@ Make your canvas the print area size. Designing small and stretching it later ma
 Use PNG for designs on fabric or anything with a coloured background. JPEG can't be transparent.
 :::
 
-::: step Upload and check the preview
+::: step Upload and check the preview [screenshot pod-designs-05-a.png]
 Upload to the editor. If it warns about low resolution, fix the file rather than ignoring it. Check the design isn't touching the edges of the print area.
 :::
 

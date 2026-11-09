@@ -48,6 +48,9 @@ AI can help outline and draft, but pages of generic AI text don't help readers a
 
 ## Publish on Payhip
 
+::: image dp-search-04-a.png
+Payhip > Store > Blog Posts > Add new blog post (example text, not saved).
+:::
 Payhip lets you add a blog to your store (Store → Blog Posts in its help page): a title, your text, a cover image and a custom URL. Add the blog to your store menu and link each article to your free product.
 
 ## Be patient

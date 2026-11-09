@@ -41,6 +41,9 @@ Use the same steps as your paid product, but much smaller: outline, draft with A
 
 ## Set it up on Payhip
 
+::: image dp-email-02-a.png
+Payhip > Marketing > Mailing Lists: pick your email tool and paste its API key.
+:::
 Following Payhip's help page:
 
 1. Add a new digital product and upload the file.
