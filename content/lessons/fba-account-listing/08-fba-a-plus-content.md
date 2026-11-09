@@ -31,6 +31,8 @@ Amazon says, from its own data, that Basic A+ Content can increase sales by **up
 
 ## A simple A+ layout for a first product
 
+**See this screen:** [Amazon: A+ Content](https://sell.amazon.com/tools/a-content)
+
 1. **Banner:** your brand logo with the product in use and one line on what makes it different.
 2. **Three benefits:** three images side by side, each with a two- or three-word heading and one sentence.
 3. **How to use:** step-by-step images.

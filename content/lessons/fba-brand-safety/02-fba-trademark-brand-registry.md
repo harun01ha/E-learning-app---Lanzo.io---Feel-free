@@ -62,6 +62,7 @@ Pick your goods description from the USPTO's ready-made list (the ID Manual). It
 
 ## Step 2: Enrol in Brand Registry
 
+**See this screen:** [Amazon Brand Registry: requirements and how to enrol](https://brandservices.amazon.com/brandregistry)
 Brand Registry is **free**. You'll need:
 
 - Your trademark number (a **pending** application is accepted in some cases, for example through IP Accelerator)

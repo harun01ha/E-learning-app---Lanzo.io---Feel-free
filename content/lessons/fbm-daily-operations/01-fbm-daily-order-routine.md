@@ -23,6 +23,7 @@ FBM rewards boring consistency. The same time every day, the same steps in the s
 
 ## The daily routine
 
+**See this screen:** [Amazon: How to manage seller-fulfilled orders](https://sell.amazon.com/blog/amazon-order-management)
 Our guideline: one block of 30 to 60 minutes, before your cutoff time.
 
 1. **Orders:** open Manage Orders and print every unshipped order.

@@ -35,6 +35,7 @@ The delivery date on your listing is a promise. Too slow, and buyers choose a Pr
 
 ## Set up your shipping template
 
+**See this screen:** [Amazon: How Amazon FBM shipping works](https://sell.amazon.com/blog/amazon-fbm-shipping)
 In Seller Central: **Settings → Shipping settings → Shipping templates**.
 
 1. Create a template, for example "Standard FBM".

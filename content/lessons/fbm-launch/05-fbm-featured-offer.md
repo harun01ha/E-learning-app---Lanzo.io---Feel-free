@@ -53,6 +53,8 @@ Amazon hasn't published how these are weighted.
 
 ## How to check
 
+**See this screen:** [Amazon: Pricing strategies and the Featured Offer](https://sell.amazon.com/blog/amazon-pricing-strategies)
+
 1. **Open your listing on Amazon** (signed out, or in a private window) and look for Add to Cart.
 2. **Business Reports > Detail Page Sales and Traffic:** the **Featured Offer percentage** shows how often your offer had the button.
 3. **Pricing > Pricing Health:** shows offers flagged for uncompetitive prices and why.

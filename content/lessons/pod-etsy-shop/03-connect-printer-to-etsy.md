@@ -34,6 +34,8 @@ In Printify or Printful, find the option to add or connect a store and choose **
 
 ::: step Approve the connection on Etsy
 You'll be sent to Etsy to approve access. Read what it asks for, then allow it. You'll come back to your print company's dashboard.
+
+**See this screen:** [Printify Help: How can I connect my Etsy shop to Printify?](https://help.printify.com/hc/en-us/articles/4483617508241-How-can-I-connect-my-Etsy-shop-to-Printify)
 :::
 
 ::: step Add a payment method to your print company

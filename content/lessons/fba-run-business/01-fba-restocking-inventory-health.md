@@ -59,6 +59,7 @@ If you need more space, **Capacity Manager** lets you request it for a reservati
 
 ## Inventory Performance Index (IPI)
 
+**See this screen:** [Amazon: What is the FBA Inventory tool?](https://sell.amazon.com/blog/fba-inventory)
 A score from 0 to 1,000 that reflects how well you manage stock: not too much excess, good sell-through, few stranded units (stock not linked to an active listing), and staying in stock. A low score (third-party reports say below about 400) can mean tighter limits.
 
 ## The low-inventory-level fee

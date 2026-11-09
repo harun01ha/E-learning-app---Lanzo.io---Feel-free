@@ -44,6 +44,8 @@ Keep it simple: your shop name in one of your collection's fonts, or a small ico
 
 ::: step Banner
 Show your style: a clean image of 2 or 3 of your best products, or a simple background with your shop name. Make sure nothing important is cut off on a phone.
+
+**See this screen:** [Etsy Help: How to Customize Your Shop's Appearance](https://help.etsy.com/hc/en-us/articles/115015663247-How-to-Customize-Your-Shop-s-Appearance)
 :::
 
 ::: step About section

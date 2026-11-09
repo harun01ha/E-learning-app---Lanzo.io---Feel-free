@@ -27,6 +27,8 @@ The ads dashboard has many columns. Only a few tell you whether to keep spending
 
 ## The metrics that matter
 
+**See this screen:** [Amazon Ads: Creating and using reports for book advertising](https://advertising.amazon.com/library/guides/book-advertising-reporting)
+
 | Metric                    | What it means                      | What to look for (our guideline)                        |
 | ------------------------- | ---------------------------------- | ------------------------------------------------------- |
 | **Impressions**           | Times your ad was shown            | Zero after 2–3 days = bid too low or targets too narrow |

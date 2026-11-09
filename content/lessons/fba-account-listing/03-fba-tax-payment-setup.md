@@ -37,6 +37,7 @@ This lesson is general information, not tax advice. Tax depends on where you liv
 
 ## The tax interview
 
+**See this screen:** [Amazon: Seller registration in 5 steps](https://sell.amazon.com/sell/registration-guide)
 In Seller Central, Amazon asks you to complete a **tax interview**. It fills in the right US form for you:
 
 | You are                               | Form         |

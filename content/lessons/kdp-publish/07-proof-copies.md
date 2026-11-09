@@ -39,6 +39,7 @@ You pay **printing cost + shipping + any taxes**. Neither earns royalties.
 
 ## Step 1: order the proof
 
+**See this screen:** [KDP Help: How do I order a proof or author copy?](https://kdp.amazon.com/en_US/help/topic/GVEG4YA9G2T7N6DR)
 In the paperback set-up, after uploading your interior and cover and running the previewer, choose **Request printed proof**. Delivery time depends on your country.
 
 ## Step 2: check it with this list

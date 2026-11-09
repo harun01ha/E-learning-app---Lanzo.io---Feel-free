@@ -53,6 +53,7 @@ Amazon may ask you to **verify your identity** later. Have your ID ready.
 
 ## Step 4: The tax interview
 
+**See this screen:** [KDP Help: Complete Tax Profile](https://kdp.amazon.com/help?topicId=AKFOFMALOKWV9)
 Go to **Your Account > Tax Information > Complete Tax Profile** and answer the questions. Every publisher must do this.
 
 | You are                                         | Form                                          | What it means                                                       |

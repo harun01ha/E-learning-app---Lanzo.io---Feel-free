@@ -37,6 +37,7 @@ Have ready:
 
 ## The steps
 
+**See this screen:** [Amazon: Send to Amazon simplifies shipments](https://sell.amazon.com/blog/send-to-amazon-shipment-creation)
 The screen names may change a little, but the flow is:
 
 1. **Choose inventory to send.** In Seller Central, open **Send to Amazon**. Pick your product, set the quantity, and confirm the ship-from address.

@@ -39,6 +39,8 @@ A shipping profile tells Etsy where you ship from, which services, to which coun
 
 ::: step Create one profile per printer location
 For example "US printer, T-shirts". The origin is your print company's location, not your home.
+
+**See this screen:** [Etsy Help: How to Set Up Shipping Information](https://help.etsy.com/hc/en-us/articles/115014115187-How-to-Set-Up-Shipping-Information)
 :::
 
 ::: step Add your main country first
