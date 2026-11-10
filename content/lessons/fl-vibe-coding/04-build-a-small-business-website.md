@@ -18,6 +18,10 @@ Reading about building doesn't make you a builder. Your first full site will tea
 
 ## Step by step
 
+::: image fl-vibe-coding-04-a.png
+Lovable: your prompt and the AI's reply on the left, the live preview of the practice salon site on the right. Example project, not a real business.
+:::
+
 1. **Start the project** with your context prompt from lesson 3.
 2. **Build the layout:** header, footer and empty sections in the right order. Check on a phone-sized view straight away.
 3. **Build one section at a time**, from top to bottom. After each, check mobile and desktop views.

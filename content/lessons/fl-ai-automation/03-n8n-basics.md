@@ -39,6 +39,10 @@ Our advice: **use n8n Cloud for client work until you're confident running serve
 
 ## Your first n8n workflow
 
+::: image fl-ai-automation-03-a.png
+An n8n workflow on the canvas: each box is one step, and the lines show the order they run in.
+:::
+
 1. Start a free trial of n8n Cloud.
 2. Create a workflow with a **Schedule** trigger (every morning at 8:00).
 3. Add a step that reads rows from a test Google Sheet (for example tasks with due dates).

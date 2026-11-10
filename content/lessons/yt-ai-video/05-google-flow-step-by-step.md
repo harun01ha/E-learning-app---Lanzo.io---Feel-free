@@ -67,6 +67,8 @@ Image generation in Flow is free, so do your exploring here, not in video.
 
 ## Step 3: your first video clip (text to video)
 
+**See this screen:** [Google Flow Help: Create videos in Google Flow](https://support.google.com/flow/answer/16353334?hl=en&co=GENIE.Platform%3DDesktop)
+
 1. Click the model name, choose **Video**, and pick the model: **Omni Flash 1.2** (main) or **Veo 3.1 Lite** (cheaper, short fixed lengths).
 2. Set **orientation** (16:9 for long videos, 9:16 for Shorts), **number of outputs** (1 while learning) and **length**.
 3. For tests, use **360p** with Omni Flash: it costs a third of 720p.

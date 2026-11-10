@@ -78,6 +78,8 @@ Higgsfield has separate areas for **Image** (including Soul and Popcorn), **Vide
 
 ## Step 4: Cinema Studio (directed shots)
 
+**See this screen:** [Higgsfield Help: How to use Cinema Studio](https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-cinema-studio)
+
 Cinema Studio 4.0 runs on **Seedance 2.5** and needs the Plus plan or higher.
 
 1. Open **Cinema Studio**. Version 4.0 loads by default.

@@ -33,6 +33,10 @@ A good calculator or tracker saves people hours every month, and they can see th
 
 ## Make it buyer-friendly
 
+::: image dp-build-templates-02-a.png
+Google Sheets: Data > Protect sheets and ranges. Lock the formula cells so buyers can't break them by mistake.
+:::
+
 - a **Start here** tab with 3 setup steps
 - **coloured input cells** (for example light yellow) and a note: "Only type in yellow cells"
 - **protected formula cells** so buyers don't break them by accident (Google Sheets: Data → Protect sheets and ranges; Excel: Review → Protect Sheet)
