@@ -41,6 +41,8 @@ Menus in CapCut change from time to time. If a button isn't where we describe it
 
 ## Step 2: the voiceover is your spine
 
+**See this screen:** [CapCut: How to use CapCut on PC and Mac](https://www.capcut.com/resource/how-to-use-capcut-on-pc)
+
 1. Drag the **voiceover** onto the timeline first.
 2. Listen through and **cut** any remaining mistakes, long pauses and breaths. Use the **split** tool at the start and end of the bad bit, then delete it. Close the gap.
 3. Aim for tight but natural pacing: leave short pauses where a point needs to land.

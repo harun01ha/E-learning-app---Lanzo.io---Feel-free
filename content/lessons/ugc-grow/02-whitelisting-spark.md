@@ -36,6 +36,8 @@ The ad keeps your name, profile picture and the post's likes and comments. The b
 
 ## How it works on TikTok
 
+**See this screen:** [TikTok Ads Help: How to create Spark Ads](https://ads.tiktok.com/help/article/spark-ads-creation-guide)
+
 1. In TikTok settings, under creator tools, turn on **Ad authorization**.
 2. On the video, open its **Ad settings** and authorise it.
 3. Choose the **duration** (options reported include 7, 30, 60 or 365 days).

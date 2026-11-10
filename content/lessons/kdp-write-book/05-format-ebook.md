@@ -57,6 +57,8 @@ Paid prices are from a 2026 comparison; check the vendor's site. Start with Word
 
 ## Kindle Create in 6 steps
 
+**See this screen:** [KDP Help: Getting started with Kindle Create](https://kdp.amazon.com/en_US/help/topic/GUGQ4WDZ92F733GC)
+
 1. Download and open **Kindle Create**, choose a reflowable book.
 2. Import your **DOCX**.
 3. Accept the detected **chapter titles** (it uses your Heading 1 style).

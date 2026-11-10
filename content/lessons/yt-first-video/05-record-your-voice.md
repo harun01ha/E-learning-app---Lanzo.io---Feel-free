@@ -43,6 +43,8 @@ Viewers forgive simple visuals, but they leave quickly when the voice is hard to
 
 ## Clean it up in Audacity (free)
 
+**See this screen:** [Audacity Manual: Noise Reduction](https://manual.audacityteam.org/man/noise_reduction.html)
+
 Download Audacity from its official site. Then, in order:
 
 1. **Cut mistakes:** select the bad take and delete it. Keep the good repeat.

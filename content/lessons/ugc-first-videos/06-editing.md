@@ -29,6 +29,8 @@ Good editing makes an average take look professional, and bad editing ruins a gr
 
 ## The edit in seven steps
 
+**See this screen:** [CapCut: Tutorial for beginners](https://www.capcut.com/resource/capcut-tutorial-for-beginners)
+
 ### 1. Pick your best takes
 
 Watch each sentence's takes and keep the best one. Delete the rest from the timeline.
