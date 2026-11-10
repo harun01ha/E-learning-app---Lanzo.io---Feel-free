@@ -31,6 +31,18 @@ export type ImportReport = {
   warnings: string[];
 };
 
+const MAX_UPLOADS_PER_RUN = 20;
+const REPO_SOURCE = "Repository: content/images/";
+const repoSource = (file: string) => REPO_SOURCE + file;
+
+function mimeType(file: string): string {
+  const ext = path.extname(file).toLowerCase();
+  if (ext === ".jpg" || ext === ".jpeg") return "image/jpeg";
+  if (ext === ".webp") return "image/webp";
+  if (ext === ".pdf") return "application/pdf";
+  return "image/png";
+}
+
 export async function importContent(
   payload: Payload,
   contentDir: string,
@@ -91,6 +103,16 @@ export async function importContent(
     }
   }
 
+  // Alt text for each image: its caption, or the title of its step.
+  const altTexts = new Map<string, string>();
+  for (const l of lessons.values())
+    for (const b of l.blocks) {
+      if (b.blockType === "image" && b.caption)
+        altTexts.set(b.file, b.caption.trim());
+      if (b.blockType === "instructionStep" && b.screenshotFile && b.title)
+        altTexts.set(b.screenshotFile, b.title);
+    }
+
   // Screenshots already uploaded to Media, found by file name, so a
   // re-import keeps them in their step instead of wiping them.
   const mediaIds = new Map<string, number | string>();
@@ -108,14 +130,57 @@ export async function importContent(
     ),
   ];
   if (wanted.length) {
+    // Blob storage adds a random suffix to stored file names, so files
+    // uploaded by this import are found by their "source" note instead.
     const found = await payload.find({
       collection: "media",
-      where: { filename: { in: wanted } },
-      limit: wanted.length,
+      where: {
+        or: [
+          { filename: { in: wanted } },
+          { source: { in: wanted.map(repoSource) } },
+        ],
+      },
       pagination: false,
       depth: 0,
     });
-    for (const m of found.docs) if (m.filename) mediaIds.set(m.filename, m.id);
+    for (const m of found.docs) {
+      const fromRepo = m.source?.startsWith(REPO_SOURCE)
+        ? m.source.slice(REPO_SOURCE.length)
+        : undefined;
+      if (fromRepo && wanted.includes(fromRepo)) mediaIds.set(fromRepo, m.id);
+      else if (m.filename && !mediaIds.has(m.filename))
+        mediaIds.set(m.filename, m.id);
+    }
+  }
+
+  // Images that are in the repo (content/images) but not in Media yet are
+  // uploaded here, so nobody has to upload them by hand. Captions become
+  // the alt text. A few per click keeps each import well inside the
+  // server's time limit; clicking again continues where it stopped.
+  const imageDir = path.join(contentDir, "images");
+  const inRepo = new Set(await readdir(imageDir).catch(() => []));
+  const toUpload = wanted.filter(
+    (file) => !mediaIds.has(file) && inRepo.has(file),
+  );
+  for (const [i, file] of toUpload.entries()) {
+    if (i >= MAX_UPLOADS_PER_RUN) {
+      report.warnings.push(
+        `${toUpload.length - i} images still to upload: click Import drafts again`,
+      );
+      break;
+    }
+    const data = await readFile(path.join(imageDir, file));
+    const doc = await payload.create({
+      collection: "media",
+      data: {
+        alt: altTexts.get(file) ?? file,
+        rights: "own_screenshot",
+        source: repoSource(file),
+      },
+      file: { data, mimetype: mimeType(file), name: file, size: data.length },
+    });
+    mediaIds.set(file, doc.id);
+    report.created.push(`media: ${file}`);
   }
 
   // Lessons.

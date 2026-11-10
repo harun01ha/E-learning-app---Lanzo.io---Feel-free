@@ -74,4 +74,18 @@ describe("content folder", () => {
       .map((l) => l.slug);
     expect(incomplete).toEqual([]);
   });
+
+  // Step screenshots may still be planned (not taken yet), but an image
+  // block always needs its file.
+  it("has every image block's file in content/images, so Import drafts can upload it", () => {
+    const images = new Set(readdirSync(path.join(contentDir, "images")));
+    const missing = lessons.flatMap((l) =>
+      l.blocks.flatMap((b) =>
+        b.blockType === "image" && !images.has(b.file)
+          ? [`${l.slug}: ${b.file}`]
+          : [],
+      ),
+    );
+    expect(missing).toEqual([]);
+  });
 });
