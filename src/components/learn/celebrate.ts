@@ -9,8 +9,10 @@
 const SOUND_KEY = "obapp:sound";
 
 export function prefersReducedMotion() {
+  if (typeof window === "undefined") return false;
+  // The app's own "Reduce motion" setting, or the device's.
+  if (document.documentElement.dataset.motion === "reduce") return true;
   return (
-    typeof window !== "undefined" &&
     window.matchMedia?.("(prefers-reduced-motion: reduce)").matches === true
   );
 }

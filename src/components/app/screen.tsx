@@ -1,0 +1,41 @@
+import { Search } from "lucide-react";
+import Link from "next/link";
+import type { ReactNode } from "react";
+
+/** The frame of every tab screen: same width, same header, same spacing. */
+export function Screen({
+  title,
+  eyebrow,
+  search = false,
+  children,
+}: {
+  title: string;
+  eyebrow?: ReactNode;
+  search?: boolean;
+  children: ReactNode;
+}) {
+  return (
+    <main className="mx-auto w-full max-w-xl flex-1 px-4 pt-5 pb-28">
+      <header className="flex items-start justify-between gap-3">
+        <div className="min-w-0">
+          {eyebrow && (
+            <p className="text-muted-foreground text-sm">{eyebrow}</p>
+          )}
+          <h1 className="font-display text-2xl leading-tight font-bold">
+            {title}
+          </h1>
+        </div>
+        {search && (
+          <Link
+            href="/learn/search"
+            className="focus-visible:ring-ring/50 -mr-2 inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
+          >
+            <Search className="size-5" aria-hidden="true" />
+            Search
+          </Link>
+        )}
+      </header>
+      {children}
+    </main>
+  );
+}
