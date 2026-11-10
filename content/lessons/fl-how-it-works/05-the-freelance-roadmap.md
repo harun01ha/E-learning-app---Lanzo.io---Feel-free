@@ -27,6 +27,10 @@ Freelancing feels overwhelming when you try to do everything at once. Breaking i
 | 5. Repeat client   | One client has hired you a second time, or pays monthly                   | 11, 12        |
 | 6. Steady business | Most work comes from repeat clients and referrals                         | 13            |
 
+::: image fl-how-it-works-05-d.png
+The six steps of the roadmap, from skill to steady business.
+:::
+
 ## How to use it
 
 - Work on **one step at a time**. If you have no skill yet, don't build a website about your services.

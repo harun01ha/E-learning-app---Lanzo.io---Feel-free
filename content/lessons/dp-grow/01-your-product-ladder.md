@@ -29,6 +29,10 @@ Each step solves the **next** problem the same person has. Example for "busy par
 
 You don't build all of this now. You write it down so each new product fits.
 
+::: image dp-grow-01-d.png
+The example ladder: each step solves the next problem for the same person. Example prices.
+:::
+
 ## Choose the next step from feedback
 
 Look at your feedback table from the launch phase:

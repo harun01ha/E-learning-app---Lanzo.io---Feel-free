@@ -35,6 +35,10 @@ You sell a guide for $27 on Payhip's free plan to a buyer in the US.
 
 Sales tax or VAT is added on top for some buyers. On Payhip, digital EU and UK VAT is collected and paid by Payhip, so it isn't your money and doesn't appear in your take-home amount.
 
+::: image dp-how-it-works-03-d.png
+Where one $27 sale goes on Payhip's free plan. Example numbers.
+:::
+
 ## When a paid plan makes sense
 
 Payhip's Plus plan costs $29 a month and cuts the fee to 2%. That saves 3% of sales, so it only pays for itself above roughly **$970 of sales a month** ($29 ÷ 0.03). Until then, stay on the free plan.

@@ -36,6 +36,10 @@ Our guideline: one block of 30 to 60 minutes, before your cutoff time.
 
 Check the Amazon Seller app once more in the evening for messages.
 
+::: image fbm-daily-operations-01-d.png
+The daily routine in order. Parcels must go before your carrier's cutoff.
+:::
+
 ## Weekends and holidays
 
 - **Messages:** Amazon expects replies within **24 hours, weekends included**. Five minutes on the phone is enough.

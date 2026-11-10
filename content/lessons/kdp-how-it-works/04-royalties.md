@@ -86,6 +86,10 @@ EU stores: €0.75 + €0.012 per page for regular sizes. Colour ink costs much 
 
 Ebook of the same guide at $4.99, 70% option: about $3.49 − $0.06 = **$3.43**.
 
+::: image kdp-how-it-works-04-d.png
+Worked example 1 as a picture: one dollar more moves you to the 60% rate and adds $1.49 per copy.
+:::
+
 ## Worked example 2: a colouring book (our example)
 
 8.5 × 11 inch (large size), black ink, 100 pages. Printing = **$2.84**.

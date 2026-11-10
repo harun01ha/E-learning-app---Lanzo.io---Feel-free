@@ -41,6 +41,10 @@ The graph shows, for each moment of the video, what share of viewers were still 
 
 A drop near the end is normal: people leave when the video is clearly finishing. Keep endings short.
 
+::: image yt-numbers-03-d.png
+The four shapes, drawn as examples.
+:::
+
 ## How to read it
 
 1. Watch the **first 30 seconds** of your video while looking at the graph. Where exactly do people leave?

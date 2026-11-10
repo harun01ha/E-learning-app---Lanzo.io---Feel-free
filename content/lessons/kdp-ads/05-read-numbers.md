@@ -41,6 +41,10 @@ The ads dashboard has many columns. Only a few tell you whether to keep spending
 | **ACOS**                  | Spend ÷ sales × 100                | Compare with your break-even (lesson 4)                 |
 | **KENP read** (estimated) | Kindle+ pages read after ad clicks | Adds value not shown in ACOS                            |
 
+::: image kdp-ads-05-d.png
+Impressions, clicks and orders: the ratio between each step tells you what to fix.
+:::
+
 ## Reading the story
 
 - **Many impressions, few clicks:** the ad shows to the wrong people, or the cover doesn't stand out there.
