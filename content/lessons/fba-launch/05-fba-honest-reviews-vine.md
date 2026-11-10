@@ -46,6 +46,7 @@ Amazon watches for unusual review patterns. Penalties include removing all revie
 
 ## Tool 1: Request a Review
 
+**See this screen:** [Amazon: How to get authentic customer reviews](https://sell.amazon.com/blog/customer-product-reviews)
 In Seller Central, on each order, there's a **Request a Review** button. It sends a standard Amazon message asking the buyer for a review and seller feedback.
 
 - You can use it between 5 and 30 days after delivery.

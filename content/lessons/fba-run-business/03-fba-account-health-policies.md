@@ -23,6 +23,7 @@ Amazon can limit or suspend an account that misses its targets or breaks a polic
 
 ## Your Account Health page
 
+**See this screen:** [Amazon: Seller policies to know](https://sell.amazon.com/blog/selling-policies)
 In Seller Central: **Performance → Account Health**. Look at three things:
 
 ### 1. Account Health Rating

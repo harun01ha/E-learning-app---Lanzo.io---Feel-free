@@ -44,6 +44,10 @@ The thumbnail is often the biggest reason someone clicks or scrolls past. A clea
 
 ## Make it in Canva (free)
 
+::: image yt-first-video-14-a.png
+A blank 1280 x 720 design in Canva with big bold words. Effects (top bar) adds an outline or glow.
+:::
+
 1. Start from a **YouTube thumbnail** template or a blank 1280 x 720 design.
 2. Add your **main image**: a frame from your video, a stock photo, or an **AI image** (Phase 7).
 3. Remove or simplify the background if needed. (Some background tools are Pro; a solid colour background works fine.)

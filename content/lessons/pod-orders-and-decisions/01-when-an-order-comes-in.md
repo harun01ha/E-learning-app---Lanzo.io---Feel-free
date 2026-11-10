@@ -46,6 +46,9 @@ Your first order is exciting, and a little scary. The good news: with your print
 
 ## Choose your approval setting
 
+::: image pod-orders-and-decisions-01-a.png
+Printify > Settings > Order settings: choose Manual or an automatic delay.
+:::
 Both Printify and Printful offer the same choices:
 
 | Setting                                | What happens                              | Good for                                                  |

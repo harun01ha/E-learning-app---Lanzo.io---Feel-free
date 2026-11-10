@@ -36,6 +36,8 @@ These are this course's guidelines, using the example budget from Phase 3.
 
 ## Set it up
 
+**See this screen:** [Amazon Ads: A guide to targeting with Sponsored Products](https://advertising.amazon.com/library/guides/targeting-with-sponsored-products)
+
 1. In Seller Central, go to **Advertising → Campaign Manager**.
 2. Create a **Sponsored Products** campaign, **automatic** targeting, $10 a day, your product.
 3. Create a second **Sponsored Products** campaign, **manual**, keywords in **exact** match, $10 a day.
@@ -44,6 +46,7 @@ These are this course's guidelines, using the example budget from Phase 3.
 
 ## Weekly review (15 minutes)
 
+**See this screen:** [Amazon Ads: Best practices for Sponsored Products](https://advertising.amazon.com/library/guides/sponsored-products-best-practices)
 Every 7 days:
 
 1. Open the **search term report** for the automatic campaign.

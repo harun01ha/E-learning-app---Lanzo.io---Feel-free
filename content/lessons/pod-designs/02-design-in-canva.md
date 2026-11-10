@@ -34,7 +34,7 @@ These rules can change. Read Canva's current licence before you sell, and keep a
 
 ## Make the design
 
-::: step Create a custom size
+::: step Create a custom size [screenshot pod-designs-02-a.png]
 Open Canva, choose **Create a design**, then **Custom size**. Enter the size your print company asks for, in pixels (you'll find it in its product page; lesson 5 explains). If you don't know yet, 4500 × 5400 px is a common example size for a T-shirt front; check your print company's exact size later.
 :::
 
@@ -54,7 +54,7 @@ If you add a shape or icon, combine it with your text so the result is clearly y
 Zoom out until the design is thumbnail-sized. Can you still read it? If not, make the text bigger or shorten the phrase.
 :::
 
-::: step Download as PNG
+::: step Download as PNG [screenshot pod-designs-02-b.png]
 Click **Share**, then **Download**, choose **PNG**. A transparent background lets the shirt colour show through. In Canva this option may need Pro. Free workaround: download with a plain white background for white products, or remove the background later in your print company's editor if it offers that.
 :::
 

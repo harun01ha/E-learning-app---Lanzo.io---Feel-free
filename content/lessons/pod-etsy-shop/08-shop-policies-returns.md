@@ -53,6 +53,8 @@ Print companies usually do **not** accept returns for a change of mind or a wron
 
 ::: step Returns and exchanges
 Set whether you accept returns and exchanges, and within how many days. Make sure your EU rules are covered if you sell there.
+
+**See this screen:** [Etsy Help: How to Set Up Your Shop Policies](https://help.etsy.com/hc/en-us/articles/115014372467-How-to-Set-Up-Your-Shop-Policies)
 :::
 
 ::: step Problems with orders

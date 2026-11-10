@@ -30,6 +30,7 @@ Price decides two things: whether a reader buys, and how much you keep. A few ce
 
 ## The two formulas
 
+**See this screen:** [KDP Help: Print Book Pricing Page](https://kdp.amazon.com/en_US/help/topic/G8BKPU9AGVZSF9QF)
 **Ebook (70% option):** royalty = 70% × (list price − delivery cost)
 Delivery cost depends on file size. For a text-only book it is usually a few cents.
 

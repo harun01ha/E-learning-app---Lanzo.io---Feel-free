@@ -39,6 +39,10 @@ Keep a person in the loop for steps where a mistake is costly or the relationshi
 
 In the example: steps 3, 4 and 5 are easy rule-based automations; step 2 can be an AI step with the owner approving; nothing should send a final quote without the owner checking.
 
+::: image fl-ai-automation-01-d.png
+The wholesale enquiry example: trigger, steps to automate, the step a person checks, and the result.
+:::
+
 ## APIs and webhooks in plain words
 
 - **API:** a door that one app opens so other apps can read or send information, using a key. Automation tools use these doors for you.

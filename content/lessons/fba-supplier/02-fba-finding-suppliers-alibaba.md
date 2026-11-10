@@ -44,6 +44,10 @@ Suppliers answer serious-looking buyers faster. A complete profile and a clear f
 
 ## Use these filters
 
+::: image fba-supplier-02-a.png
+Alibaba search for a silicone baking mat with the Verified Supplier, 5+ Years Supplier Exp. and Trade Assurance filters turned on. Prices are shown in USD.
+:::
+
 | Filter                     | Why                                                                                                                  |
 | -------------------------- | -------------------------------------------------------------------------------------------------------------------- |
 | Verified supplier          | The company was checked by a third-party inspection firm                                                             |

@@ -42,7 +42,7 @@ A mockup is a picture of your design placed on a product, made on a computer bef
 Place your design and check it sits well in the print area.
 :::
 
-::: step Generate mockups
+::: step Generate mockups [screenshot pod-designs-07-a.png]
 Use the editor's mockup or preview option. Pick the angles and styles that show your design clearly.
 :::
 

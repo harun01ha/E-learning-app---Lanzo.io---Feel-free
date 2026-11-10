@@ -85,6 +85,10 @@ About $7.50 a unit after ads. Without ads it would be $10.58, but almost no new 
 Look at what dimensional weight did: if the box were 1 inch thinner (10 × 8 × 1), the dimensional weight would drop to about 9 oz. Amazon would then charge on the real 12 oz: $4.35 instead of $5.22, saving $0.87 on every unit. **Smaller packaging is one of the easiest ways to raise FBA profit.**
 :::
 
+::: image fba-how-it-works-05-d.png
+The worked example as a picture: where each part of the $24.99 price goes. Example numbers.
+:::
+
 ## Don't forget the monthly plan
 
 The Professional plan is $39.99 a month whatever you sell. At 100 sales a month that's $0.40 a unit; at 20 sales it's $2.00 a unit. Add a line below your table for it.

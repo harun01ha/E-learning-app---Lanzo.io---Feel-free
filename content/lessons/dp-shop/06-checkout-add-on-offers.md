@@ -38,6 +38,9 @@ Getting a buyer is the hardest and most expensive part. Offering them something 
 
 ## Start simple
 
+::: image dp-shop-06-a.png
+Payhip > Marketing > Cross Selling > Add Cross-Sell, set up with two hidden example products.
+:::
 For your first product, one add-on is enough. Good candidates:
 
 - a tracker or worksheet pack that goes with the guide

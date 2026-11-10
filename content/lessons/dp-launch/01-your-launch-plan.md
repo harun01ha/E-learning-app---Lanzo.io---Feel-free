@@ -32,6 +32,10 @@ A launch gives people a reason to look now, gives you a burst of sales and feedb
 | Day 8        | Price goes up as promised; thank-you email to buyers                        |
 | Day 10 to 14 | Ask buyers for feedback; review your numbers (lesson 4)                     |
 
+::: image dp-launch-01-d.png
+The two-week launch timeline at a glance.
+:::
+
 ## Prepare everything before Day 0
 
 - all three launch emails written and scheduled

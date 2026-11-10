@@ -43,6 +43,8 @@ Check your print company's help centre or ask support: who is the manufacturer f
 
 ::: step Add the information on Etsy
 Etsy lets you add product safety information to your shop and listings. Fill it in with the details your print company gives you.
+
+**See this screen:** [Etsy Help: What is the General Product Safety Regulation (GPSR)?](https://help.etsy.com/hc/en-us/articles/28211364687383-What-is-the-General-Product-Safety-Regulation-GPSR)
 :::
 
 ::: step If you can't meet it, don't sell to the EU yet

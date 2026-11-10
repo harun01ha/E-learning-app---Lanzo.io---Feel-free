@@ -49,6 +49,9 @@ To stay within Canva's rules (read their licence page yourself):
 
 ## Deliver as a template link
 
+::: image dp-build-templates-03-a.png
+Canva's Share menu. The crown next to Template link marks a paid (Pro) feature.
+:::
 In Canva: **Share → template link** (the menu name may change). Put the link in a delivery PDF with instructions. Buyers who open it get their own copy.
 
 ::: callout tip

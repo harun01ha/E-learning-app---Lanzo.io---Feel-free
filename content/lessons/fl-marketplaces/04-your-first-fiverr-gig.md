@@ -33,6 +33,8 @@ On Fiverr, your gig is your shop window. Clients compare gigs side by side and b
 
 ## Packages on Fiverr
 
+**See this screen:** [Fiverr Help: Creating and managing Gig packages](https://help.fiverr.com/hc/en-us/articles/360010559138-Creating-and-managing-Gig-packages)
+
 Fiverr uses three packages (Basic, Standard, Premium). Use your tier table. Remember Fiverr keeps 20% of each order, including extras, so check your Phase 7 floor still holds.
 
 ## Delivery time

@@ -23,6 +23,7 @@ In a system that moves millions of units, some go missing or get damaged. Amazon
 
 ## Step 1: Watch your shipment close
 
+**See this screen:** [Amazon: How to track FBA shipments](https://sell.amazon.com/blog/fba-shipment-tracking)
 In Send to Amazon (or the Shipments page), compare **units shipped** with **units received**. It's normal for receiving to take a while; wait until the shipment shows **Closed** or Amazon's tool shows a final count.
 
 ## Step 2: If units are missing

@@ -42,6 +42,10 @@ The other way to sell on Amazon is **FBM** (Fulfilled by Merchant): you store an
 6. **Amazon pays you** the sale price minus its fees, usually every two weeks.
 7. **If the customer returns it**, Amazon takes it back and checks whether it can be sold again.
 
+::: image fba-how-it-works-02-d.png
+The seven steps from factory to customer, and who does each one.
+:::
+
 ## Who does what
 
 | Job                                   | You                  | Amazon                    |

@@ -43,6 +43,10 @@ After a few business days, the provider sends the money to your bank. New accoun
 Refunds, returns and **chargebacks** (when a customer asks their bank to reverse a payment) come out of your balance, sometimes weeks later.
 :::
 
+::: image ecommerce-foundations-02-d.png
+Money out (orange) happens before the payout (green). The dashed box is your cash gap.
+:::
+
 ## Your cash gap
 
 For a while, money goes out (ads, supplier) before money comes in (payouts). That difference is your **cash gap**. If sales grow quickly, the gap grows too. This is why your budget from "Your money plan" has to cover spending for several days ahead, not just one order.

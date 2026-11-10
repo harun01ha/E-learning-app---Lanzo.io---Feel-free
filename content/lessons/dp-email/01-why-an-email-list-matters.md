@@ -40,6 +40,10 @@ An email list stays yours. You can move it to another email tool at any time.
 3. **Welcome emails** build trust and introduce your paid product.
 4. **Launches and new products** go to your list first.
 
+::: image dp-email-01-d.png
+How a stranger becomes a buyer, with your email list in the middle.
+:::
+
 ## How big does it need to be?
 
 Not big. A small list of the right people beats a big list of random ones. Even 100 people who signed up for your exact topic can give you your first sales and the feedback to improve.

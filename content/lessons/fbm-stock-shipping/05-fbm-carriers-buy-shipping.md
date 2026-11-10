@@ -39,6 +39,8 @@ Prices change, so compare for your own parcel size, weight and a far zone.
 
 ## Buy Shipping, step by step
 
+**See this screen:** [Amazon: Buy Shipping](https://sell.amazon.com/tools/buy-shipping)
+
 1. Open the order in **Manage Orders** and choose **Buy shipping**.
 2. Enter the **packed weight and box size** (exactly, or the price will be adjusted later).
 3. Pick a service. Amazon shows the price, the delivery date and any badges.

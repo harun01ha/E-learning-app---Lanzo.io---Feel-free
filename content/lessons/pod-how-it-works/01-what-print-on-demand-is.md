@@ -52,6 +52,10 @@ The item is printed and sent to your buyer. Printful's own guide says its averag
 What's left after the print company, the marketplace fees and any ads is your profit. Phase 3, lesson 4 shows how to work it out.
 :::
 
+::: image pod-how-it-works-01-d.png
+One print on demand order, from your shop to the print company and back to the buyer.
+:::
+
 ## Who does what
 
 | You do                                   | The print company does        |

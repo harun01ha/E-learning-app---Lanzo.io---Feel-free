@@ -9,6 +9,7 @@ import { parse as parseYaml } from "yaml";
  *   ::: why                      -> "Why this matters"
  *   ::: step Title [screenshot]  -> instruction step (flag: needs screenshot)
  *   ::: step Title [screenshot 5-1-a.png] -> same, filled from that Media file
+ *   ::: image 5-1-a.png          -> picture from that Media file; body = caption
  *   ::: callout tip|warning|mistake
  *   ::: resource https://...     -> body = why it's worth it
  *   ::: tool Shopify             -> body = optional note
@@ -29,6 +30,7 @@ export type LessonBlockSpec =
       // File name of the screenshot in Media, once it has been chosen.
       screenshotFile?: string;
     }
+  | { blockType: "image"; file: string; caption?: string }
   | { blockType: "callout"; kind: "tip" | "warning" | "mistake"; body: string }
   | { blockType: "resource"; url: string; why: string }
   | { blockType: "tool"; name: string; note: string }
@@ -174,6 +176,21 @@ function toBlock(
           body: content,
           needsScreenshot: Boolean(marker),
           ...(marker?.[1] ? { screenshotFile: marker[1] } : {}),
+        },
+      ];
+    }
+    case "image": {
+      if (!/^[\w.-]+\.(png|jpe?g|webp|gif|svg)$/i.test(args)) {
+        throw new LessonParseError(
+          file,
+          `an image needs a file name like 5-1-a.png, not "${args}"`,
+        );
+      }
+      return [
+        {
+          blockType: "image",
+          file: args,
+          ...(content ? { caption: content } : {}),
         },
       ];
     }

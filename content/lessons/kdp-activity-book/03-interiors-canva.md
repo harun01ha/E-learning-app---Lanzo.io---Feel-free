@@ -62,7 +62,7 @@ An activity book is many pages that must look consistent and print correctly. A 
 
 ## Export
 
-- Download as **PDF Print** (or "PDF for print") in Canva, which gives 300 DPI.
+- In Canva, download as **PDF** and choose the **Print** preset (older versions call it "PDF Print"), which gives 300 DPI.
 - Check the PDF page size is exactly your trim (or trim + bleed).
 - Combine all pages into **one PDF** in the right order.
 

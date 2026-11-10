@@ -34,7 +34,7 @@ A wrong setting now, like the wrong country or currency, can cost you conversion
 - Your **phone** for two-step login
 - Your **shop name idea** (next lesson) and **one finished design with mockups**, because Etsy needs a first listing before your shop can open
 
-::: step Create your account on a computer
+::: step Create your account on a computer [screenshot pod-etsy-shop-01-a.png]
 Go to etsy.com/sell and choose Get started. Etsy recommends setting up on a desktop browser; afterwards you can manage the shop in the Etsy Seller app.
 :::
 
@@ -50,7 +50,7 @@ Etsy says the shop **language can't be changed later**. Choose the **currency of
 Add the bank account where Etsy pays you, and a card for Etsy's bills. Sellers in Germany, Austria and the Netherlands must add a card.
 :::
 
-::: step Pay the set-up fee
+::: step Pay the set-up fee [screenshot pod-etsy-shop-01-b.png]
 Etsy charges a one-time, non-refundable shop set-up fee. The amount depends on your country and is shown before you pay.
 :::
 

@@ -37,6 +37,8 @@ If there's no clear winner, YouTube keeps your **first** option. Tests usually f
 
 ## Start a test
 
+**See this screen:** [YouTube Help: A/B test titles and thumbnails](https://support.google.com/youtube/answer/16391400?hl=en)
+
 1. In YouTube Studio, open the video (Upload, or Content for an existing one).
 2. Next to the **Title** box or under **Thumbnail**, click **A/B Testing**.
 3. Choose title only, thumbnail only, or both.

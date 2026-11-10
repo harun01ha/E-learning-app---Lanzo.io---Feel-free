@@ -23,6 +23,8 @@ A great video can still be rejected for three small reasons: captions hidden beh
 
 ## Captions
 
+**See this screen:** [CapCut Help: How do I recognise subtitles?](https://www.capcut.com/help/how-to-recognise-subtitles)
+
 - **Placement:** keep captions and text in the middle of the screen. Apps put buttons on the right side and the caption and account name at the bottom, so avoid the **bottom fifth** and the **right edge** (our guideline).
 - **Style:** simple, bold, high-contrast font. White text with a dark outline or shadow works on most backgrounds.
 - **Size:** easy to read on a phone at arm's length.
@@ -46,6 +48,8 @@ So, as our rule:
 3. Never use a popular song just because it's trending.
 
 ## Export settings (our guideline)
+
+**See this screen:** [CapCut Help: How do I export videos?](https://www.capcut.com/help/export-videos-in-capcut)
 
 | Setting    | Value                         |
 | ---------- | ----------------------------- |

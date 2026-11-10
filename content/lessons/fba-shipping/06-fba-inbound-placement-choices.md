@@ -28,6 +28,8 @@ Amazon wants your stock spread across the country so orders arrive fast. If you 
 
 ## The three options
 
+**See this screen:** [Amazon: Send to Amazon simplifies shipments](https://sell.amazon.com/blog/send-to-amazon-shipment-creation)
+
 | Option                 | What happens                            | Example fee, small standard   | Your extra shipping         |
 | ---------------------- | --------------------------------------- | ----------------------------- | --------------------------- |
 | Minimal split          | You ship everything to **one** location | About $0.21 to $0.30 per unit | Lowest: one delivery        |

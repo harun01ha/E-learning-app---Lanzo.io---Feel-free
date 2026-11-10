@@ -23,6 +23,9 @@ The retention graph is the closest thing to watching over your viewers' shoulder
 
 ## Where to find it
 
+::: image yt-numbers-03-a.png
+The audience retention graph for one video.
+:::
 YouTube Studio > **Content** > your video > **Analytics** > **Engagement**. Look for **audience retention** and **key moments**.
 
 The graph shows, for each moment of the video, what share of viewers were still watching.
@@ -37,6 +40,10 @@ The graph shows, for each moment of the video, what share of viewers were still 
 | **A slow slide**   | Gentle constant decline            | Normal; steeper = pacing too slow                   | Pattern breaks, tighter edit (Phase 6)                  |
 
 A drop near the end is normal: people leave when the video is clearly finishing. Keep endings short.
+
+::: image yt-numbers-03-d.png
+The four shapes, drawn as examples.
+:::
 
 ## How to read it
 

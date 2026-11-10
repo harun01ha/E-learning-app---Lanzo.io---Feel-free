@@ -23,6 +23,7 @@ Stats show you what buyers do, not what you hope they do. A few numbers, checked
 
 ## Where to find them
 
+**See this screen:** [Etsy Help: How to Use Etsy Stats for Your Shop](https://help.etsy.com/hc/en-us/articles/115015774268-How-to-Use-Etsy-Stats-for-Your-Shop)
 In **Shop Manager**, choose **Stats**. In the Etsy Seller app, tap **More**, then **Stats**.
 
 ## The numbers that matter

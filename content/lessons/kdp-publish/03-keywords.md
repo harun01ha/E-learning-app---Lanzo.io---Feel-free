@@ -21,6 +21,9 @@ Amazon is a search engine. The keyword boxes tell it which searches your book sh
 
 ## The rules
 
+::: image kdp-publish-03-a.png
+The seven keyword boxes on the KDP details page, filled with example phrases.
+:::
 You get **up to 7 keywords or short phrases**. You can change them any time after publishing.
 
 Don't use:

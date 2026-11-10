@@ -70,6 +70,8 @@ Thirty days is easy to miss. File the same week you find the problem.
 
 ## How to file
 
+**See this screen:** [Amazon: How to manage seller-fulfilled customer returns](https://sell.amazon.com/blog/manage-customer-returns)
+
 1. In Seller Central, go to **Performance > SAFE-T claims** and choose the order.
 2. Choose the reason that fits best.
 3. Describe what came back in two or three plain sentences and add your photos.

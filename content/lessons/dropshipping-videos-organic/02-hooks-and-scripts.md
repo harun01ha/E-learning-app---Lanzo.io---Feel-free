@@ -38,6 +38,10 @@ Use this simple structure:
 4. **One or two facts** that answer doubts: "fits most vent types", "one hand release" (15 to 25 seconds)
 5. **Call to action**: "Link in bio" or "Tap Shop now" (last 2 seconds)
 
+::: image dropshipping-videos-organic-02-d.png
+The five parts of a short script, with timings and the example lines.
+:::
+
 ## Example script
 
 - **Hook (text):** "My phone fell off the seat at every turn…"

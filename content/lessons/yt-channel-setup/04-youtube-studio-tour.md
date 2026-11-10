@@ -27,6 +27,10 @@ Go to **studio.youtube.com** on a computer, signed in with your channel account.
 
 ## The main sections (left menu)
 
+::: image yt-channel-setup-04-a.png
+The YouTube Studio dashboard with the left menu.
+:::
+
 | Section                  | What it's for                                                                | When you'll use it |
 | ------------------------ | ---------------------------------------------------------------------------- | ------------------ |
 | **Dashboard**            | Summary of your latest video and channel                                     | Every visit        |
@@ -54,6 +58,9 @@ This saves minutes on every upload and avoids forgetting important lines.
 
 ## Check your feature level
 
+::: image yt-channel-setup-04-b.png
+Settings > Channel > Feature eligibility.
+:::
 In **Settings > Channel > Feature eligibility**, confirm intermediate features are on (custom thumbnails need them).
 
 ::: callout tip

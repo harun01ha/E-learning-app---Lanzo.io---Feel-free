@@ -23,6 +23,7 @@ sources:
 
 ## Where to find it
 
+**See this screen:** [Amazon: 5 ways to use Amazon seller dashboards and tools](https://sell.amazon.com/blog/amazon-seller-dashboard)
 In Seller Central: **Reports → Business Reports → Detail Page Sales and Traffic by Child Item**.
 
 | Column                  | Meaning                                                    |

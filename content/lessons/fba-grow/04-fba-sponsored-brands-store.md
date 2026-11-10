@@ -34,6 +34,7 @@ Sponsored Products (Phase 9) shows one product at a time. Sponsored Brands shows
 
 ## Step 1: build your Store
 
+**See this screen:** [Amazon Ads: How to open your Store on Amazon](https://advertising.amazon.com/library/guides/getting-started-with-stores)
 Your Store is a free mini-website on Amazon at your own address (amazon.com/stores/yourbrand).
 
 1. In Seller Central: **Stores → Manage Stores → Create Store**.

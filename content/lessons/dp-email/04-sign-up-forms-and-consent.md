@@ -24,6 +24,9 @@ Clear consent isn't only about rules. Subscribers who know exactly what they sig
 
 ## A clear sign-up form
 
+::: image dp-email-04-a.png
+A draft MailerLite embedded form: clear heading, what else they'll get, and the privacy line (Settings > Privacy policy).
+:::
 Above or next to the email box:
 
 > **Get "5 no-microwave meals for your next night shift" free.**

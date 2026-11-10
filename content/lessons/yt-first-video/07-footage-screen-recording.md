@@ -59,6 +59,8 @@ For history and science channels: national archives, the Library of Congress, NA
 
 ## Screen recordings with OBS Studio (free)
 
+**See this screen:** [OBS Studio: Quick Start Guide](https://obsproject.com/kb/quick-start-guide)
+
 OBS Studio works on Windows, Mac and Linux.
 
 1. Download it from the official site and run the setup wizard. Choose "optimise for recording".

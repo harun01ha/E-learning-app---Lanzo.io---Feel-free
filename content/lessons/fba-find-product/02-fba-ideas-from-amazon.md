@@ -44,6 +44,10 @@ As a rough rule of thumb, a product with a department rank under about 5,000 in 
 
 ## How to collect 20 ideas in an hour
 
+::: image fba-find-product-02-a.png
+Amazon Best Sellers, two levels down in a category (prices in USD).
+:::
+
 1. Pick 2 or 3 departments that fit your rules, for example Home and Kitchen, Sports and Outdoors, Pet Supplies.
 2. In each, open Best Sellers and go **two or three levels down** into sub-categories (for example Home and Kitchen → Kitchen and Dining → Kitchen Utensils and Gadgets → Specialty Tools). Smaller sub-categories show products big sellers miss.
 3. For each product that passes your rules from the last lesson, write a line in a new sheet tab called "Ideas": product type (not brand), link, price, BSR and sub-category.

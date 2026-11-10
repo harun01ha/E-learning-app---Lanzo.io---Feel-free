@@ -36,6 +36,10 @@ Identity verification is the gate to selling. If documents don't match or photos
 
 ## Step by step
 
+::: image fba-account-listing-02-a.png
+The Sell on Amazon page, where you start signing up (US site).
+:::
+
 1. Go to sell.amazon.com and choose **Sign up**.
 2. Create your account with the email you'll keep.
 3. Enter your business type, legal name and address **exactly** as on your documents.

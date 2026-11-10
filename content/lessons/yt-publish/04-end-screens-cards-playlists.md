@@ -28,6 +28,8 @@ A viewer who finishes one of your videos and starts another is worth much more t
 
 ## End screens
 
+**See this screen:** [YouTube Help: Add end screens to videos](https://support.google.com/youtube/answer/6388789?hl=en)
+
 The clickable boxes in the **last 5 to 20 seconds** of a video.
 
 - Your video must be at least **25 seconds** long.

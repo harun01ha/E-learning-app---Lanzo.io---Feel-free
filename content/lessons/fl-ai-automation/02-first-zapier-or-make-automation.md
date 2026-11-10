@@ -24,6 +24,8 @@ You'll need: a free Zapier or Make account, a free form tool (Google Forms or si
 
 ## Step by step
 
+**See this screen:** [Zapier Help: Zap workflows quick start guide](https://help.zapier.com/hc/en-us/articles/22234847450893-Zap-workflows-quick-start-guide)
+
 1. **Create the form** with name, email and "What do you need help with?".
 2. **Create the spreadsheet** with matching column headers.
 3. **Start a new automation** and choose the form tool as the **trigger** ("new response").

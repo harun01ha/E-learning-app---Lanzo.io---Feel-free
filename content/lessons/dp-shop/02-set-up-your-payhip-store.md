@@ -27,15 +27,19 @@ A store set up properly from the start means no tax surprises, no EU refund loop
 
 ## Step by step
 
+::: image dp-shop-02-a.png
+Payhip > Products > Add new digital product (example title and price, not saved).
+:::
+
 1. **Create your account** at payhip.com and choose a store name. Use your brand or product name; don't overthink it. You can change it later.
 2. **Connect payments.** Payhip asks you to connect a payment processor before selling. Most sellers connect **PayPal** plus **Stripe** (for cards). You'll need to verify your identity with them.
 3. **Tax settings.**
    - Decide whether prices **include tax** or tax is **added at checkout**. For EU buyers, prices including VAT are what they're used to; many sellers choose that.
    - When you add a product, set its **tax category** (under the product's advanced options) so US sales tax is calculated correctly.
-4. **EU consent checkbox.** Add a **custom checkout question** as a required checkbox with your consent wording from phase 2.
-5. **Withdrawal option.** Create a simple online form (Payhip suggests Google Forms) where EU buyers can withdraw, and link it in your store footer and refund policy.
-6. **Policies.** Add your refund policy (lesson 7), privacy notice (phase 2 notes) and terms. Free policy generators can give you a starting template; adjust it to what you actually do.
-7. **Store look.** Add a logo or simple name image, one brand colour and a short "about" line: who you help and how.
+
+::: image dp-shop-02-b.png
+Payhip > Account settings > Taxes: what Payhip handles for US sales tax and EU/UK digital VAT.
+::: 4. **EU consent checkbox.** Add a **custom checkout question** as a required checkbox with your consent wording from phase 2. 5. **Withdrawal option.** Create a simple online form (Payhip suggests Google Forms) where EU buyers can withdraw, and link it in your store footer and refund policy. 6. **Policies.** Add your refund policy (lesson 7), privacy notice (phase 2 notes) and terms. Free policy generators can give you a starting template; adjust it to what you actually do. 7. **Store look.** Add a logo or simple name image, one brand colour and a short "about" line: who you help and how.
 
 ## Before you go live
 

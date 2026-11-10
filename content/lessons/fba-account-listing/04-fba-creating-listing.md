@@ -37,6 +37,8 @@ Have these ready:
 
 ## Create the listing
 
+**See this screen:** [Amazon: How to create Amazon product listings](https://sell.amazon.com/blog/amazon-product-listings)
+
 1. In Seller Central, go to **Add a product** (under Catalog).
 2. Choose **I'm adding a product not sold on Amazon**. You're creating a new listing, not joining someone else's.
 3. Pick the **product type** that fits best. Search with simple words like "food storage bag".
@@ -59,6 +61,7 @@ Amazon asks whether the product contains batteries, liquids or hazardous materia
 
 ## Get your FNSKU label file (FBA only)
 
+**See this screen:** [Amazon: FBA prep, packaging, and labeling](https://sell.amazon.com/blog/fba-packaging-prep-labeling)
 If you ship orders yourself, skip this part: your GTIN barcode is enough.
 
 1. Open your listing's inventory page and find **Print item labels**.

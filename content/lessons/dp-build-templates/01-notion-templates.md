@@ -39,6 +39,9 @@ Good: "Job search tracker for nurses changing hospitals." Weak: "Life operating 
 
 ## Deliver it
 
+::: image dp-build-templates-01-a.png
+Notion > Share > Publish, before publishing. After you click Publish, turn on Allow duplicate as template (this example page was left unpublished).
+:::
 Following Payhip's own guide:
 
 1. In Notion: **Share → Publish → Publish**, then turn on **Allow duplicate as template**.

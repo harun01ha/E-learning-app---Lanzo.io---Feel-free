@@ -57,6 +57,8 @@ In Shop Manager, go to **Marketing → Etsy Ads** and start a campaign.
 
 ::: step Set your daily budget
 Enter the daily budget you chose. Write the start date and the end date (30 days later) in your price sheet.
+
+**See this screen:** [Etsy Help: How to Set Up and Manage an Etsy Ads Campaign](https://help.etsy.com/hc/en-us/articles/360033701174-How-to-Set-Up-and-Manage-an-Etsy-Ads-Campaign)
 :::
 
 ::: step Choose the listings
