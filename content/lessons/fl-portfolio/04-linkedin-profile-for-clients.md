@@ -18,6 +18,8 @@ When you message a business owner, they look you up. LinkedIn is usually the fir
 
 ## Section by section
 
+**See this screen:** [LinkedIn Help: Edit your profile](https://www.linkedin.com/help/linkedin/answer/a546603)
+
 | Section         | For clients                                                                                                            |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | Photo           | Clear, friendly, face visible, plain background                                                                        |

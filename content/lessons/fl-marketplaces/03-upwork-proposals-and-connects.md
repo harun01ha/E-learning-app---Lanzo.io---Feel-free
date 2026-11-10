@@ -45,6 +45,8 @@ Clients see the first lines before opening. Make them about the client, not you.
 
 ## Connects
 
+**See this screen:** [Upwork Help: About Connects](https://support.upwork.com/hc/en-us/articles/211062898-Understanding-and-using-Connects)
+
 - Connects cost $0.15 each (Upwork Help, November 2026). Each job shows how many it needs.
 - Connects come back only if the client cancels before hiring or Upwork removes the job. Not if you're not hired.
 - Track your spend: Connects spent per week, replies, interviews, hires.

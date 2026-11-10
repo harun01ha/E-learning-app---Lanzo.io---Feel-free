@@ -21,6 +21,8 @@ On Upwork, clients see your profile next to your proposal and decide in seconds.
 
 ## Section by section
 
+**See this screen:** [Upwork Help: How to build your freelancer profile](https://support.upwork.com/hc/en-us/articles/360016252373-How-to-build-your-freelancer-profile-the-essentials)
+
 | Section            | What to write                                                                              |
 | ------------------ | ------------------------------------------------------------------------------------------ |
 | Photo              | Clear, professional, friendly, your real face                                              |

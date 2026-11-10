@@ -27,8 +27,12 @@ People search Pinterest for "budget planner", "meal prep for night shift" or "No
 
 ## Set up
 
+::: image dp-search-02-a.png
+Pinterest Settings > Link to Pinterest: claim your website under Websites.
+:::
+
 1. Create a **business account** (free) or convert your personal one.
-2. **Add and claim your website** (your Payhip store or your own domain if you have one). Claiming gives you analytics and lets your logo appear on your pins.
+2. **Add and claim your website** in Settings > Link to Pinterest > Websites > Claim (your Payhip store or your own domain if you have one). Claiming gives you analytics and lets your logo appear on your pins.
 3. Write a profile description with your keywords: _"Night-shift meal prep ideas, no-microwave lunches and printable meal planners for nurses."_
 
 ## Boards

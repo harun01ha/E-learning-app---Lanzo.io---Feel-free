@@ -55,7 +55,7 @@ One board per niche or product type, with plain names buyers would search: "Gard
 Make tall pins: Pinterest recommends a **2:3 ratio, 1000 × 1500 pixels**. Use your best mockups, add a few words that say what it is ("Gift for a gardener mum"), and keep the text readable on a phone.
 :::
 
-::: step Link each pin to the listing
+::: step Link each pin to the listing [screenshot pod-first-visitors-04-a.png]
 When you create a pin, paste the link to the **exact Etsy listing**, not your shop's front page. Write a title and description with the words buyers search, just like your Etsy title.
 :::
 

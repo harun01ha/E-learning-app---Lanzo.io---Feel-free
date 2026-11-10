@@ -38,7 +38,7 @@ Keyword tools **estimate**. Etsy doesn't publish exact search numbers. Use the n
 Sign up on erank.com with the free plan. You don't need to connect your Etsy shop yet.
 :::
 
-::: step Look up your best phrase for each niche
+::: step Look up your best phrase for each niche [screenshot pod-find-niche-05-a.png]
 Use the keyword tool to look up one main search phrase per niche, for example "night shift nurse gift". Note the search estimate and the competition (how many listings use it).
 :::
 
