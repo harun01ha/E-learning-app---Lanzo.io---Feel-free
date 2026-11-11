@@ -1,0 +1,86 @@
+import type { LessonRef, PhaseNode, RouteNode, RouteOutline } from "./types";
+
+/** Every lesson of a route in reading order, with where it sits. */
+export type LessonPlace = LessonRef & {
+  /** 1-based position in the route. */
+  n: number;
+  phaseIndex: number;
+  phase: PhaseNode;
+  /** True for the last lesson of its phase (the milestone lesson). */
+  endsPhase: boolean;
+};
+
+export function lessonsOf(route: RouteNode): LessonPlace[] {
+  const out: LessonPlace[] = [];
+  route.phases.forEach((phase, phaseIndex) => {
+    const all = phase.modules.flatMap((m) => m.lessons);
+    all.forEach((l, i) =>
+      out.push({
+        ...l,
+        n: out.length + 1,
+        phaseIndex,
+        phase,
+        endsPhase: i === all.length - 1,
+      }),
+    );
+  });
+  return out;
+}
+
+export function phaseLessons(phase: PhaseNode): LessonRef[] {
+  return phase.modules.flatMap((m) => m.lessons);
+}
+
+export function totalMinutes(lessons: { minutes: number }[]) {
+  return lessons.reduce((t, l) => t + l.minutes, 0);
+}
+
+/** "45 min" under an hour, otherwise hours rounded to a half: "12.5 h". */
+export function formatDuration(minutes: number) {
+  if (minutes < 60) return `${Math.max(1, Math.round(minutes))} min`;
+  const h = Math.round(minutes / 30) / 2;
+  return `${h} h`;
+}
+
+export function outline(route: RouteNode): RouteOutline {
+  return {
+    slug: route.slug,
+    name: route.name,
+    phases: route.phases.map((p) => ({
+      title: p.title,
+      outcome: p.outcome,
+      milestone: p.milestone,
+      lessons: phaseLessons(p).map(({ slug, title, minutes }) => ({
+        slug,
+        title,
+        minutes,
+      })),
+    })),
+  };
+}
+
+/** All lesson slugs of an outline, in order. */
+export function outlineSlugs(o: RouteOutline): string[] {
+  return o.phases.flatMap((p) => p.lessons.map((l) => l.slug));
+}
+
+export function lessonHref(routeSlug: string, lessonSlug: string) {
+  return `/learn/routes/${routeSlug}/${lessonSlug}`;
+}
+
+/**
+ * The one lesson to do next: the first lesson in order that isn't done.
+ * Null when the whole route is done.
+ */
+export function nextLessonSlug(
+  lessons: string[],
+  done: Record<string, unknown>,
+): string | null {
+  return lessons.find((s) => !done[s]) ?? null;
+}
+
+export function percentDone(lessons: string[], done: Record<string, unknown>) {
+  if (!lessons.length) return 0;
+  const n = lessons.filter((s) => done[s]).length;
+  return Math.round((100 * n) / lessons.length);
+}

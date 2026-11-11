@@ -1,0 +1,73 @@
+import { ArrowLeft } from "lucide-react";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+
+import { Gate, ScreenSkeleton } from "@/components/app/gate";
+import { RoadmapView } from "@/components/app/roadmap-view";
+import { loadCatalog } from "@/lib/learn/catalog";
+import { outline } from "@/lib/learn/route-math";
+
+export const metadata = { title: "Roadmap" };
+
+export default function RoadmapPage({
+  params,
+}: PageProps<"/learn/routes/[route]">) {
+  return (
+    <Suspense fallback={<ScreenSkeleton />}>
+      <Roadmap params={params} />
+    </Suspense>
+  );
+}
+
+async function Roadmap({
+  params,
+}: {
+  params: PageProps<"/learn/routes/[route]">["params"];
+}) {
+  const { route: slug } = await params;
+  return (
+    <Gate next={`/learn/routes/${slug}`}>
+      {async () => {
+        const { routes } = await loadCatalog();
+        const route = routes.find((r) => r.slug === slug);
+        if (!route) notFound();
+        return (
+          <main className="mx-auto w-full max-w-xl flex-1 px-4 pt-3 pb-48">
+            <Link
+              href="/learn/routes"
+              className="text-muted-foreground focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm outline-none focus-visible:ring-[3px]"
+            >
+              <ArrowLeft className="size-5" aria-hidden="true" />
+              All routes
+            </Link>
+            <header className="mt-1 space-y-2">
+              {route.track && (
+                <p className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">
+                  {route.track}
+                </p>
+              )}
+              <h1 className="font-display text-3xl leading-tight font-bold">
+                {route.name}
+              </h1>
+              {route.summary && (
+                <p className="text-muted-foreground text-base leading-relaxed">
+                  {route.summary}
+                </p>
+              )}
+            </header>
+            <RoadmapView
+              route={outline(route)}
+              modules={route.phases.map((p) =>
+                p.modules.map((m) => ({
+                  title: m.title,
+                  lessons: m.lessons.map((l) => l.slug),
+                })),
+              )}
+            />
+          </main>
+        );
+      }}
+    </Gate>
+  );
+}

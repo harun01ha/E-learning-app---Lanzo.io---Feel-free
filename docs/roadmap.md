@@ -4,7 +4,7 @@
 | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------- | ----------- |
 | M0 Foundations                       | Next.js, Tailwind, shadcn/ui, tests, CI, docs, placeholder landing page; then Vercel, Supabase, Sentry, PostHog setup | Done        |
 | M1 Content model and CMS             | Payload, collections, 8 block types, drafts, reusable phases, translation-ready fields, import script                 | In progress |
-| M2 Catalog, roadmap and lesson pages | Public catalog, model detail, roadmap, module, lesson rendering                                                       | Not started |
+| M2 Catalog, roadmap and lesson pages | Public catalog, model detail, roadmap, module, lesson rendering                                                       | In progress |
 | M3 Accounts                          | Supabase Auth, profiles, onboarding, settings, export/delete                                                          | Not started |
 | M4 Progress and Today                | Enrollment, tasks, milestones, next action                                                                            | Not started |
 | M5 Discovery quiz                    | Questions from CMS, scoring engine, results                                                                           | Not started |

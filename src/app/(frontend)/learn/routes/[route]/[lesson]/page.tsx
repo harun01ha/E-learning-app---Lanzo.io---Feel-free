@@ -1,0 +1,131 @@
+import { Target } from "lucide-react";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+
+import { Gate, ScreenSkeleton } from "@/components/app/gate";
+import { StepBody } from "@/components/app/lesson-parts";
+import { LessonPlayer, type PlayerStep } from "@/components/app/lesson-player";
+import { RichText, rootNodes } from "@/components/app/rich-text";
+import { loadCatalog } from "@/lib/learn/catalog";
+import { loadLesson } from "@/lib/learn/lesson";
+import { lessonHref, lessonsOf } from "@/lib/learn/route-math";
+import { buildSteps, type StepSpec } from "@/lib/learn/steps";
+import type { Lesson } from "@/payload-types";
+
+export const metadata = { title: "Lesson" };
+
+type Params = PageProps<"/learn/routes/[route]/[lesson]">["params"];
+
+export default function LessonPage({ params }: { params: Params }) {
+  return (
+    <Suspense fallback={<ScreenSkeleton />}>
+      <LessonScreen params={params} />
+    </Suspense>
+  );
+}
+
+async function LessonScreen({ params }: { params: Params }) {
+  const { route: routeSlug, lesson: slug } = await params;
+  return (
+    <Gate next={`/learn/routes/${routeSlug}/${slug}`}>
+      {async () => {
+        const [{ routes }, lesson] = await Promise.all([
+          loadCatalog(),
+          loadLesson(slug),
+        ]);
+        const route = routes.find((r) => r.slug === routeSlug);
+        const all = route ? lessonsOf(route) : [];
+        const i = all.findIndex((l) => l.slug === slug);
+        if (!route || !lesson || i < 0) notFound();
+        const place = all[i];
+        const next = all[i + 1];
+
+        return (
+          <LessonPlayer
+            route={{ slug: route.slug, name: route.name }}
+            lesson={{
+              slug,
+              title: lesson.title,
+              n: place.n,
+              total: all.length,
+              outcome: lesson.outcome ?? "",
+            }}
+            phaseLabel={`Phase ${place.phaseIndex + 1} · ${place.phase.title}`}
+            backHref={`/learn/routes/${route.slug}`}
+            steps={buildSteps(lesson).map((s) => toPlayerStep(s, lesson))}
+            next={
+              next
+                ? {
+                    slug: next.slug,
+                    href: lessonHref(route.slug, next.slug),
+                    title: next.title,
+                    minutes: next.minutes,
+                    summary: next.summary,
+                  }
+                : null
+            }
+            milestone={place.endsPhase ? place.phase.milestone || null : null}
+          />
+        );
+      }}
+    </Gate>
+  );
+}
+
+function toPlayerStep(s: StepSpec, lesson: Lesson): PlayerStep {
+  switch (s.kind) {
+    case "intro":
+      return { ...s, body: <Intro lesson={lesson} /> };
+    case "content":
+      return { ...s, body: <StepBody parts={s.parts} /> };
+    case "checklist":
+      return { ...s };
+    case "task":
+      return {
+        ...s,
+        body: <RichText nodes={s.instructions} />,
+      };
+  }
+}
+
+const difficultyText = { easy: "Easy", medium: "Medium", hard: "Hard" };
+
+/** Step 1: what you'll do, what you'll have at the end, and why. */
+function Intro({ lesson }: { lesson: Lesson }) {
+  const why = rootNodes(lesson.whyItMatters);
+  const meta = [
+    lesson.estMinutes && `About ${lesson.estMinutes} min`,
+    lesson.difficulty && difficultyText[lesson.difficulty],
+    lesson.estCostText && `Cost: ${lesson.estCostText}`,
+  ].filter(Boolean);
+
+  return (
+    <div className="space-y-6">
+      {lesson.summary && (
+        <p className="text-xl leading-relaxed">{lesson.summary}</p>
+      )}
+      {lesson.outcome && (
+        <div className="bg-primary-soft rounded-2xl p-4">
+          <p className="text-primary-ink flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase">
+            <Target className="size-4" aria-hidden="true" />
+            By the end
+          </p>
+          <p className="mt-1 text-lg leading-relaxed font-medium">
+            {lesson.outcome}
+          </p>
+        </div>
+      )}
+      {why.length > 0 && (
+        <section aria-labelledby="why" className="space-y-1">
+          <h2 id="why" className="text-muted-foreground text-sm font-semibold">
+            Why this matters
+          </h2>
+          <RichText nodes={why} />
+        </section>
+      )}
+      {meta.length > 0 && (
+        <p className="text-muted-foreground text-sm">{meta.join(" · ")}</p>
+      )}
+    </div>
+  );
+}

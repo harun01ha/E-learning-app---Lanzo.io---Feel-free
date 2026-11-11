@@ -47,8 +47,12 @@
   --ring: oklch(0.5 0.2 268);
 }
 
+/*
+ * Dark mode follows the device, unless the learner picked Light or Dark in
+ * the app's settings (data-theme on <html>).
+ */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --background: oklch(0.16 0.008 270);
     --foreground: oklch(0.96 0.003 270);
     --card: oklch(0.2 0.008 270);
@@ -81,7 +85,44 @@
     --border: oklch(0.3 0.008 270);
     --input: oklch(0.3 0.008 270);
     --ring: oklch(0.7 0.15 268);
+    color-scheme: dark;
   }
+}
+
+:root[data-theme="dark"] {
+  --background: oklch(0.16 0.008 270);
+  --foreground: oklch(0.96 0.003 270);
+  --card: oklch(0.2 0.008 270);
+  --card-foreground: oklch(0.96 0.003 270);
+  --popover: oklch(0.2 0.008 270);
+  --popover-foreground: oklch(0.96 0.003 270);
+  --primary: oklch(0.7 0.15 268);
+  --primary-foreground: oklch(0.16 0.01 270);
+  --secondary: oklch(0.25 0.008 270);
+  --secondary-foreground: oklch(0.96 0.003 270);
+  --muted: oklch(0.25 0.008 270);
+  --muted-foreground: oklch(0.72 0.01 270);
+  --accent: oklch(0.28 0.04 268);
+  --accent-foreground: oklch(0.9 0.05 268);
+  --success: oklch(0.7 0.14 155);
+  --success-foreground: oklch(0.16 0.01 270);
+  --success-soft: oklch(0.26 0.04 155);
+  --success-ink: oklch(0.8 0.12 155);
+  --primary-soft: oklch(0.27 0.05 268);
+  --primary-ink: oklch(0.8 0.1 268);
+  --reward: oklch(0.82 0.15 80);
+  --reward-foreground: oklch(0.22 0.04 70);
+  --reward-soft: oklch(0.27 0.05 80);
+  --reward-ink: oklch(0.85 0.12 82);
+  --heads-up-soft: oklch(0.26 0.04 240);
+  --heads-up-ink: oklch(0.82 0.08 240);
+  --mistake-soft: oklch(0.27 0.05 50);
+  --mistake-ink: oklch(0.82 0.1 55);
+  --destructive: oklch(0.65 0.2 27);
+  --border: oklch(0.3 0.008 270);
+  --input: oklch(0.3 0.008 270);
+  --ring: oklch(0.7 0.15 268);
+  color-scheme: dark;
 }
 
 @theme inline {
@@ -186,5 +227,177 @@
     animation-duration: 1ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 1ms !important;
+  }
+}
+:root[data-motion="reduce"] *,
+:root[data-motion="reduce"] *::before,
+:root[data-motion="reduce"] *::after {
+  animation-duration: 1ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 1ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Reading settings: bigger text and the easy-read font. */
+:root[data-text="large"] {
+  font-size: 112.5%;
+}
+:root[data-text="xl"] {
+  font-size: 125%;
+}
+:root[data-font="easy"] {
+  --font-geist-sans: var(--font-easy-read);
+  --font-display-face: var(--font-easy-read);
+}
+:root[data-font="easy"] body {
+  letter-spacing: 0.01em;
+  word-spacing: 0.06em;
+}
+
+/*
+ * Lesson text. Short lines (the column is about 70 characters wide), roomy
+ * line spacing, no justified text, no italics for long text.
+ * Explanation tables become cards (.info-cards); real data tables keep their
+ * grid and scroll sideways on a phone (.data-table).
+ */
+@layer components {
+  .lesson-prose {
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    overflow-wrap: break-word;
+  }
+  .lesson-prose > * + * {
+    margin-top: 1em;
+  }
+  .lesson-prose h3,
+  .lesson-prose h4:not(.info-card-title) {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.15em;
+    line-height: 1.3;
+    margin-top: 1.75em;
+  }
+  .lesson-prose strong {
+    font-weight: 650;
+  }
+  .lesson-prose em {
+    font-style: normal;
+    font-weight: 550;
+  }
+  .lesson-prose a {
+    color: var(--primary-ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    font-weight: 550;
+  }
+  .lesson-prose ul:not(.info-cards),
+  .lesson-prose ol {
+    padding-left: 1.4em;
+  }
+  .lesson-prose ul:not(.info-cards) {
+    list-style: disc;
+  }
+  .lesson-prose ol {
+    list-style: decimal;
+  }
+  .lesson-prose li + li {
+    margin-top: 0.5em;
+  }
+  .lesson-prose li::marker {
+    color: var(--muted-foreground);
+  }
+  .lesson-prose blockquote {
+    border-left: 3px solid var(--border);
+    padding-left: 1em;
+    color: var(--muted-foreground);
+  }
+  .lesson-prose code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background: var(--muted);
+    border-radius: 0.375rem;
+    padding: 0.1em 0.35em;
+  }
+  .lesson-prose .cell-line {
+    display: block;
+  }
+  .lesson-prose .cell-line + .cell-line {
+    margin-top: 0.35em;
+  }
+
+  /* Explanation tables, one card per row. */
+  .info-cards {
+    display: grid;
+    gap: 0.75rem;
+  }
+  .info-cards > .info-card + .info-card {
+    margin-top: 0;
+  }
+  .info-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    padding: 0.875rem 1rem;
+  }
+  .info-card-title {
+    font-weight: 650;
+    font-size: 1.0625rem;
+    line-height: 1.35;
+  }
+  .info-card dl {
+    margin-top: 0.5rem;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .info-card dt {
+    color: var(--muted-foreground);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+  .info-card dd {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  /* Real data tables. */
+  .data-table {
+    max-width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    background: var(--card);
+    outline: none;
+  }
+  .data-table:focus-visible {
+    box-shadow: 0 0 0 3px color-mix(in oklch, var(--ring) 50%, transparent);
+  }
+  .data-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+    line-height: 1.45;
+    font-variant-numeric: tabular-nums;
+  }
+  .data-table th,
+  .data-table td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.6rem 0.75rem;
+    border-bottom: 1px solid var(--border);
+    min-width: 7.5rem;
+  }
+  .data-table tbody th {
+    font-weight: 550;
+  }
+  .data-table thead th {
+    background: var(--muted);
+    color: var(--muted-foreground);
+    font-size: 0.8125rem;
+    font-weight: 600;
+  }
+  .data-table tbody tr:last-child th,
+  .data-table tbody tr:last-child td {
+    border-bottom: 0;
   }
 }

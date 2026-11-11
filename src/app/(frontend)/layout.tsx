@@ -1,6 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Geist, Geist_Mono } from "next/font/google";
+import {
+  Bricolage_Grotesque,
+  Geist,
+  Geist_Mono,
+  Lexend,
+} from "next/font/google";
 
+import { SETTINGS_SCRIPT } from "@/components/app/settings-script";
 import { publicEnv } from "@/lib/env";
 import "./globals.css";
 
@@ -19,6 +25,14 @@ const display = Bricolage_Grotesque({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+});
+
+// "Easy-read font" setting. Lexend was designed to make reading easier,
+// including for many dyslexic readers. Only downloaded when switched on.
+const easyRead = Lexend({
+  variable: "--font-easy-read",
+  subsets: ["latin"],
+  preload: false,
 });
 
 // Working name until the brand is decided.
@@ -45,8 +59,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${display.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${display.variable} ${easyRead.variable} h-full antialiased`}
+      // The settings script below sets data attributes before React loads.
+      suppressHydrationWarning
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: SETTINGS_SCRIPT }} />
+      </head>
       <body className="flex min-h-full flex-col font-sans">{children}</body>
     </html>
   );
