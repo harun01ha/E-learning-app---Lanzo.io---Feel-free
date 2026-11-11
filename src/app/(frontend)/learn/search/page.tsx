@@ -30,13 +30,13 @@ async function SearchScreen({ searchParams }: { searchParams: SearchParams }) {
   return (
     <Gate next={`/learn/search${q ? `?q=${encodeURIComponent(q)}` : ""}`}>
       {async () => {
-        const [{ routes }, hits] = await Promise.all([
+        const [{ routes, setup }, hits] = await Promise.all([
           loadCatalog(),
           searchLessons(q),
         ]);
         // Where each lesson lives: its first route, for the link and label.
         const home = new Map<string, { route: string; name: string }>();
-        for (const r of routes)
+        for (const r of setup ? [setup, ...routes] : routes)
           for (const l of lessonsOf(r))
             if (!home.has(l.slug))
               home.set(l.slug, { route: r.slug, name: r.name });

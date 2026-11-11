@@ -1,4 +1,5 @@
-import { UserRound } from "lucide-react";
+import { ArrowRight, ShieldCheck, Sparkles, UserRound } from "lucide-react";
+import Link from "next/link";
 import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
@@ -26,6 +27,37 @@ export default function ProfilePage() {
                 </p>
               </div>
             </div>
+            <ul className="mt-4 space-y-2">
+              {[
+                {
+                  href: "/learn/quiz",
+                  Icon: Sparkles,
+                  label: "Which business fits you? (quiz)",
+                },
+                {
+                  href: "/learn/routes/start-here",
+                  Icon: ShieldCheck,
+                  label: "Setup lessons: money, time and rules",
+                },
+              ].map(({ href, Icon, label }) => (
+                <li key={href}>
+                  <Link
+                    href={href}
+                    className="focus-visible:ring-ring/50 bg-card flex min-h-12 items-center gap-3 rounded-2xl border px-4 py-2 outline-none focus-visible:ring-[3px]"
+                  >
+                    <Icon
+                      className="text-primary-ink size-5 shrink-0"
+                      aria-hidden="true"
+                    />
+                    <span className="min-w-0 flex-1 font-medium">{label}</span>
+                    <ArrowRight
+                      className="text-muted-foreground size-4 shrink-0"
+                      aria-hidden="true"
+                    />
+                  </Link>
+                </li>
+              ))}
+            </ul>
             <div className="mt-8">
               <SettingsPanel />
             </div>

@@ -28,7 +28,14 @@ export type RouteNode = {
   phases: PhaseNode[];
 };
 
-export type Catalog = { routes: RouteNode[] };
+export type Catalog = {
+  routes: RouteNode[];
+  /**
+   * The short setup every learner does once (money plan, time plan, rules),
+   * shown as its own mini route instead of at the start of every route.
+   */
+  setup: RouteNode | null;
+};
 
 /** A route reduced to what progress screens need in the browser. */
 export type RouteOutline = {
@@ -40,4 +47,13 @@ export type RouteOutline = {
     milestone: string;
     lessons: { slug: string; title: string; minutes: number }[];
   }[];
+};
+
+/** What the quiz and the first-time Home need to know about a route. */
+export type RouteCardData = {
+  slug: string;
+  name: string;
+  summary: string;
+  track: string;
+  lessons: number;
 };

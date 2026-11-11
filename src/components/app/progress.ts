@@ -1,5 +1,6 @@
 "use client";
 
+import { JOURNEY_KEY } from "./journey";
 import { readJson, removeKeys, useStored, writeJson } from "./local-store";
 
 /**
@@ -106,5 +107,7 @@ export function saveWork(lesson: string, work: LessonWork) {
 }
 
 export function resetAllProgress() {
-  removeKeys((k) => k === PROGRESS_KEY || k.startsWith(WORK_PREFIX));
+  removeKeys(
+    (k) => k === PROGRESS_KEY || k === JOURNEY_KEY || k.startsWith(WORK_PREFIX),
+  );
 }

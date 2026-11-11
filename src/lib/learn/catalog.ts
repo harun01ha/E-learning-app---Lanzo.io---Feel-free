@@ -1,6 +1,7 @@
 import { cacheLife, cacheTag } from "next/cache";
 
 import { cms } from "./payload";
+import { SETUP_SLUG } from "./route-math";
 import type {
   Catalog,
   LessonRef,
@@ -97,13 +98,18 @@ export async function loadCatalog(): Promise<Catalog> {
   const trackName = new Map<Id, string>(tracks.docs.map((t) => [t.id, t.name]));
 
   const routes: RouteNode[] = [];
+  let setupPhase: PhaseNode | null = null;
   for (const m of models.docs) {
     const roadmap = roadmaps.docs.find((r) => idOf(r.businessModel) === m.id);
     if (!roadmap || !m.slug) continue;
     const routePhases = ids(roadmap.phases)
       .map((id) => phaseById.get(id))
       .filter((x): x is PhaseNode => Boolean(x && x.modules.length));
-    if (!routePhases.length) continue;
+    // The setup phase is listed in every route's content; the app shows it
+    // once, before the learner's first route, instead.
+    const own = routePhases.filter((p) => p.slug !== SETUP_SLUG);
+    setupPhase ??= routePhases.find((p) => p.slug === SETUP_SLUG) ?? null;
+    if (!own.length) continue;
     const category = idOf(m.category);
     routes.push({
       slug: m.slug,
@@ -116,8 +122,24 @@ export async function loadCatalog(): Promise<Catalog> {
         m.budgetMinUsd != null || m.budgetMaxUsd != null
           ? { min: m.budgetMinUsd ?? null, max: m.budgetMaxUsd ?? null }
           : null,
-      phases: routePhases,
+      phases: own,
     });
   }
-  return { routes };
+  const setup: RouteNode | null = setupPhase && {
+    slug: SETUP_SLUG,
+    name: "Before you begin",
+    summary: setupPhase.outcome,
+    track: "",
+    difficulty: "easy",
+    timeToFirstResult: null,
+    budget: null,
+    phases: [setupPhase],
+  };
+  return { routes, setup };
+}
+
+/** A route by its slug, including the setup mini route. */
+export function findRoute(catalog: Catalog, slug: string): RouteNode | null {
+  if (catalog.setup?.slug === slug) return catalog.setup;
+  return catalog.routes.find((r) => r.slug === slug) ?? null;
 }

@@ -1,0 +1,27 @@
+import { Suspense } from "react";
+
+import { Gate, ScreenSkeleton } from "@/components/app/gate";
+import { QuizFlow } from "@/components/app/quiz-flow";
+import { loadCatalog } from "@/lib/learn/catalog";
+import { cardData, outline } from "@/lib/learn/route-math";
+
+export const metadata = { title: "Which business fits you?" };
+
+export default function QuizPage() {
+  return (
+    <Suspense fallback={<ScreenSkeleton />}>
+      <Gate next="/learn/quiz">
+        {async () => {
+          const { routes, setup } = await loadCatalog();
+          return (
+            <QuizFlow
+              cards={routes.map(cardData)}
+              outlines={routes.map(outline)}
+              setup={setup && outline(setup)}
+            />
+          );
+        }}
+      </Gate>
+    </Suspense>
+  );
+}

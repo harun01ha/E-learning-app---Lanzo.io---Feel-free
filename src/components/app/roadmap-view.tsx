@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Check, ChevronDown } from "lucide-react";
+import { ArrowRight, Check, ChevronDown, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -16,6 +16,7 @@ import {
 import type { RouteOutline } from "@/lib/learn/types";
 import { cn } from "@/lib/utils";
 
+import { chooseRoute } from "./journey";
 import { useProgress } from "./progress";
 
 type State = "done" | "current" | "upcoming";
@@ -33,9 +34,12 @@ type PhaseView = RouteOutline["phases"][number] & {
  */
 export function RoadmapView({
   route,
+  setup,
   modules,
 }: {
   route: RouteOutline;
+  /** The one-time setup lessons, done before the first route lesson. */
+  setup: RouteOutline | null;
   /** Module titles per phase, with the lesson slugs under each. */
   modules: { title: string; lessons: string[] }[][];
 }) {
@@ -60,6 +64,25 @@ export function RoadmapView({
   }));
   const currentPhase = phases.find((p) => p.state === "current");
 
+  // Setup comes first, once, before any route.
+  const setupLessons = setup ? setup.phases.flatMap((p) => p.lessons) : [];
+  const setupNext = setupLessons.find((l) => !done[l.slug]);
+  const setupDone = setupLessons.filter((l) => done[l.slug]).length;
+  const button =
+    progress && setup && setupNext
+      ? {
+          href: lessonHref(setup.slug, setupNext.slug),
+          eyebrow: `First, the setup · ${setupDone + 1} of ${setupLessons.length}`,
+          title: setupNext.title,
+          minutes: setupNext.minutes,
+        }
+      : nextLesson && {
+          href: lessonHref(route.slug, nextLesson.slug),
+          eyebrow: doneCount ? "Continue" : "Start",
+          title: nextLesson.title,
+          minutes: nextLesson.minutes,
+        };
+
   return (
     <>
       <div className="mt-5 space-y-2">
@@ -76,6 +99,25 @@ export function RoadmapView({
         <ProgressBar value={percent} label="Route progress" />
       </div>
 
+      {progress && setup && setupNext && (
+        <section className="bg-primary-soft mt-6 flex gap-3 rounded-2xl p-4">
+          <ShieldCheck
+            className="text-primary-ink mt-0.5 size-5 shrink-0"
+            aria-hidden="true"
+          />
+          <div className="min-w-0">
+            <h2 className="font-semibold">Before you begin</h2>
+            <p className="mt-0.5 text-base leading-snug">
+              {setupDone
+                ? `${setupDone} of ${setupLessons.length} setup lessons done.`
+                : `${setupLessons.length} short setup lessons first.`}{" "}
+              Your money limit, your weekly time and the rules. You do them
+              once, for every route.
+            </p>
+          </div>
+        </section>
+      )}
+
       <ol className="mt-6" aria-label="Phases">
         {phases.map((p, i) => (
           <Phase
@@ -89,18 +131,20 @@ export function RoadmapView({
         ))}
       </ol>
 
-      {nextLesson && (
+      {button && (
         <div className="bg-background/95 fixed inset-x-0 bottom-16 z-10 border-t px-4 py-2.5 backdrop-blur">
           <Link
-            href={lessonHref(route.slug, nextLesson.slug)}
+            href={button.href}
+            onClick={() => {
+              if (setup) chooseRoute(route.slug);
+            }}
             className="group bg-primary text-primary-foreground focus-visible:ring-ring/50 mx-auto flex h-14 max-w-xl items-center justify-between gap-3 rounded-full px-5 outline-none focus-visible:ring-[3px]"
           >
             <span className="flex min-w-0 flex-col leading-tight">
               <span className="text-xs opacity-85">
-                {doneCount ? "Continue" : "Start"} · about {nextLesson.minutes}{" "}
-                min
+                {button.eyebrow} · about {button.minutes} min
               </span>
-              <span className="truncate font-semibold">{nextLesson.title}</span>
+              <span className="truncate font-semibold">{button.title}</span>
             </span>
             <ArrowRight
               className="size-5 shrink-0 transition-transform duration-200 ease-out group-hover:translate-x-0.5"
