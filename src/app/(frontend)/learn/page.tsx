@@ -21,11 +21,7 @@ async function Home({ viewer }: { viewer: Viewer }) {
   const { routes } = await loadCatalog();
   const first = viewer.name?.split(" ")[0];
   return (
-    <Screen
-      eyebrow={first ? `Hi ${first},` : "Hi,"}
-      title="Let's keep building"
-      search
-    >
+    <Screen title={first ? `Hi ${first}` : "Welcome"} search>
       <HomeDashboard routes={routes.map(outline)} />
       <p className="text-muted-foreground mt-10 text-center text-sm">
         Private beta · your progress is saved on this device for now.

@@ -48,6 +48,7 @@ export function outline(route: RouteNode): RouteOutline {
     name: route.name,
     phases: route.phases.map((p) => ({
       title: p.title,
+      outcome: p.outcome,
       milestone: p.milestone,
       lessons: phaseLessons(p).map(({ slug, title, minutes }) => ({
         slug,

@@ -1,4 +1,4 @@
-import { Clock, Gauge, Target, Wallet } from "lucide-react";
+import { Target } from "lucide-react";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 
@@ -48,6 +48,7 @@ async function LessonScreen({ params }: { params: Params }) {
               title: lesson.title,
               n: place.n,
               total: all.length,
+              outcome: lesson.outcome ?? "",
             }}
             phaseLabel={`Phase ${place.phaseIndex + 1} · ${place.phase.title}`}
             backHref={`/learn/routes/${route.slug}`}
@@ -82,84 +83,48 @@ function toPlayerStep(s: StepSpec, lesson: Lesson): PlayerStep {
     case "task":
       return {
         ...s,
-        body: (
-          <div className="border-primary/40 bg-card space-y-3 rounded-3xl border-2 p-4">
-            <p className="text-primary-ink text-xs font-semibold tracking-wide uppercase">
-              Your task
-            </p>
-            <RichText nodes={s.instructions} />
-          </div>
-        ),
+        body: <RichText nodes={s.instructions} />,
       };
   }
 }
 
 const difficultyText = { easy: "Easy", medium: "Medium", hard: "Hard" };
 
-/** Step 1: the lesson in three lines, then why it matters. */
+/** Step 1: what you'll do, what you'll have at the end, and why. */
 function Intro({ lesson }: { lesson: Lesson }) {
   const why = rootNodes(lesson.whyItMatters);
-  const facts = [
-    lesson.estMinutes && {
-      Icon: Clock,
-      label: "Time",
-      value: `About ${lesson.estMinutes} min`,
-    },
-    lesson.difficulty && {
-      Icon: Gauge,
-      label: "Level",
-      value: difficultyText[lesson.difficulty],
-    },
-    lesson.estCostText && {
-      Icon: Wallet,
-      label: "Cost",
-      value: lesson.estCostText,
-    },
-  ].filter(Boolean) as { Icon: typeof Clock; label: string; value: string }[];
+  const meta = [
+    lesson.estMinutes && `About ${lesson.estMinutes} min`,
+    lesson.difficulty && difficultyText[lesson.difficulty],
+    lesson.estCostText && `Cost: ${lesson.estCostText}`,
+  ].filter(Boolean);
 
   return (
-    <div className="space-y-5">
-      <div className="bg-primary-soft space-y-3 rounded-3xl p-4">
-        <p className="text-primary-ink text-xs font-semibold tracking-wide uppercase">
-          In short
-        </p>
-        {lesson.summary && (
-          <p className="text-lg leading-relaxed font-medium">
-            {lesson.summary}
+    <div className="space-y-6">
+      {lesson.summary && (
+        <p className="text-xl leading-relaxed">{lesson.summary}</p>
+      )}
+      {lesson.outcome && (
+        <div className="bg-primary-soft rounded-2xl p-4">
+          <p className="text-primary-ink flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase">
+            <Target className="size-4" aria-hidden="true" />
+            By the end
           </p>
-        )}
-        {lesson.outcome && (
-          <p className="flex items-start gap-2 text-base leading-relaxed">
-            <Target
-              className="text-primary-ink mt-1 size-4 shrink-0"
-              aria-hidden="true"
-            />
-            <span>
-              <strong className="font-semibold">By the end: </strong>
-              {lesson.outcome}
-            </span>
+          <p className="mt-1 text-lg leading-relaxed font-medium">
+            {lesson.outcome}
           </p>
-        )}
-      </div>
-      {facts.length > 0 && (
-        <dl className="flex flex-wrap gap-2 text-sm">
-          {facts.map(({ Icon, label, value }) => (
-            <div
-              key={label}
-              className="bg-muted inline-flex items-center gap-1.5 rounded-full px-3 py-1.5"
-            >
-              <Icon className="size-4" aria-hidden="true" />
-              <dt className="sr-only">{label}</dt>
-              <dd>{value}</dd>
-            </div>
-          ))}
-        </dl>
+        </div>
       )}
       {why.length > 0 && (
-        <section className="space-y-2">
-          <h3 className="font-display text-lg font-bold">Why this matters</h3>
+        <section aria-labelledby="why" className="space-y-1">
+          <h2 id="why" className="text-muted-foreground text-sm font-semibold">
+            Why this matters
+          </h2>
           <RichText nodes={why} />
         </section>
+      )}
+      {meta.length > 0 && (
+        <p className="text-muted-foreground text-sm">{meta.join(" · ")}</p>
       )}
     </div>
   );

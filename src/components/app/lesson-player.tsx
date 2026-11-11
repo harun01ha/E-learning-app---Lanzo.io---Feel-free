@@ -4,10 +4,10 @@ import {
   ArrowLeft,
   ArrowRight,
   Check,
+  CircleCheck,
   Eye,
   EyeOff,
   Flag,
-  Sparkles,
   Volume2,
   VolumeX,
 } from "lucide-react";
@@ -20,16 +20,17 @@ import {
   setSoundOn,
   soundOn,
 } from "@/components/learn/celebrate";
-import { Checklist } from "@/components/learn/checklist";
 import { Confetti } from "@/components/learn/confetti";
 import { NoteBox } from "@/components/learn/note-box";
 import { cn } from "@/lib/utils";
 
+import { LessonChecklist } from "./lesson-checklist";
 import {
   type LessonWork,
   markDone,
   readWork,
   saveWork,
+  setBuilt,
   setLast,
   useProgress,
 } from "./progress";
@@ -54,7 +55,14 @@ export type NextLesson = {
 
 type Props = {
   route: { slug: string; name: string };
-  lesson: { slug: string; title: string; n: number; total: number };
+  lesson: {
+    slug: string;
+    title: string;
+    n: number;
+    total: number;
+    /** What the learner has at the end: the "done when" of the action. */
+    outcome: string;
+  };
   phaseLabel: string;
   backHref: string;
   steps: PlayerStep[];
@@ -63,13 +71,24 @@ type Props = {
   milestone: string | null;
 };
 
-const emptyWork: LessonWork = { checked: {}, notes: {}, step: 0 };
+const emptyWork: LessonWork = {
+  checked: {},
+  notes: {},
+  actions: {},
+  step: 0,
+  maxStep: 0,
+};
+
+const primaryButton =
+  "bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-12 items-center justify-center gap-2 rounded-full px-5 font-semibold outline-none focus-visible:ring-[3px]";
+const secondaryButton =
+  "bg-card focus-visible:ring-ring/50 inline-flex h-12 items-center justify-center gap-2 rounded-full border px-5 font-semibold outline-none focus-visible:ring-[3px]";
 
 /**
- * A lesson in short steps: one step per screen, one main button, a progress
- * bar with the time left, and a calm celebration at the end. Ticks, notes
- * and the current step save as the learner goes, so they can stop any time
- * and pick up where they left off.
+ * A lesson in short steps: one step per screen and the same Back / Next
+ * buttons in the same place every time. Ticks, notes, confirmed actions and
+ * the current step save as the learner goes, so they can stop any time and
+ * pick up where they left off.
  */
 export function LessonPlayer(p: Props) {
   const [step, setStep] = useState(0);
@@ -80,7 +99,8 @@ export function LessonPlayer(p: Props) {
   const settings = useSettings();
   const focus = settings?.focus ?? false;
   const progress = useProgress();
-  const doneOn = progress?.done[p.lesson.slug];
+  const doneBefore = Boolean(progress?.done[p.lesson.slug]);
+  const lastTask = p.steps.findLastIndex((s) => s.kind === "task");
 
   const minutesFrom = (i: number) =>
     p.steps.slice(i).reduce((t, x) => t + x.minutes, 0);
@@ -100,7 +120,7 @@ export function LessonPlayer(p: Props) {
     const saved = readWork(p.lesson.slug);
     const start = Math.min(saved.step ?? 0, p.steps.length - 1);
     // eslint-disable-next-line react-hooks/set-state-in-effect -- read browser storage once after hydration
-    setWork(saved);
+    setWork({ ...saved, maxStep: Math.max(saved.maxStep ?? 0, start) });
     setStep(start);
     setLoaded(true);
     remember(start);
@@ -114,139 +134,175 @@ export function LessonPlayer(p: Props) {
 
   const go = (to: number) => {
     setStep(to);
-    store({ ...work, step: to });
+    store({ ...work, step: to, maxStep: Math.max(work.maxStep, to) });
     remember(to);
     window.scrollTo({ top: 0 });
     requestAnimationFrame(() => heading.current?.focus());
   };
 
+  const confirmAction = (at: number, on: boolean) => {
+    store({ ...work, actions: { ...work.actions, [at]: on } });
+    if (at === lastTask)
+      setBuilt(
+        p.lesson.slug,
+        on
+          ? {
+              route: p.route.slug,
+              title: p.lesson.title,
+              outcome: p.lesson.outcome || p.lesson.title,
+              day: new Date().toISOString().slice(0, 10),
+            }
+          : null,
+      );
+    if (on) haptic(12);
+  };
+
   const finish = () => {
     markDone(p.lesson.slug);
     store({ ...work, step: 0 });
-    if (p.next)
-      setLast({
-        route: p.route.slug,
-        routeName: p.route.name,
-        lesson: p.next.slug,
-        title: p.next.title,
-        step: 0,
-        steps: 0,
-        minutesLeft: p.next.minutes,
-      });
-    else setLast(null);
+    setLast(
+      p.next
+        ? {
+            route: p.route.slug,
+            routeName: p.route.name,
+            lesson: p.next.slug,
+            title: p.next.title,
+            step: 0,
+            steps: 0,
+            minutesLeft: p.next.minutes,
+          }
+        : null,
+    );
     setFinished(true);
-    haptic([20, 80, 30]);
     chime();
     window.scrollTo({ top: 0 });
   };
 
-  if (finished) return <Completion {...p} />;
+  if (finished)
+    return (
+      <Completion
+        {...p}
+        actionOpen={lastTask >= 0 && !work.actions[lastTask]}
+      />
+    );
 
   const s = p.steps[step];
   const last = step === p.steps.length - 1;
 
   return (
-    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pb-36">
-      <header className="bg-background/95 sticky top-0 z-10 -mx-4 px-4 pt-2 pb-3 backdrop-blur">
-        <div className="flex items-center gap-1">
+    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pb-32">
+      <header className="bg-background/95 sticky top-0 z-10 -mx-4 px-4 pt-1 pb-3 backdrop-blur">
+        <div className="flex items-center justify-between gap-2">
           <Link
             href={p.backHref}
-            className="focus-visible:ring-ring/50 -ml-2 flex size-11 shrink-0 items-center justify-center rounded-full outline-none focus-visible:ring-[3px]"
+            className="focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
           >
             <ArrowLeft className="size-5" aria-hidden="true" />
-            <span className="sr-only">Back to the roadmap</span>
+            Roadmap
           </Link>
-          <p
-            className={cn(
-              "text-muted-foreground min-w-0 flex-1 truncate text-sm",
-              focus && "invisible",
-            )}
-          >
-            {p.phaseLabel}
-          </p>
-          <p
-            className="shrink-0 px-1 text-sm font-semibold tabular-nums"
-            aria-live="polite"
-          >
-            {minutesFrom(step)} min left
-          </p>
           <button
             type="button"
             aria-pressed={focus}
             onClick={() => updateSettings({ focus: !focus })}
-            className="focus-visible:ring-ring/50 -mr-2 inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
+            className="focus-visible:ring-ring/50 text-muted-foreground -mr-2 inline-flex h-11 items-center gap-1.5 rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
           >
             {focus ? (
               <EyeOff className="size-4" aria-hidden="true" />
             ) : (
               <Eye className="size-4" aria-hidden="true" />
             )}
-            Focus
+            {focus ? "Focus on" : "Focus"}
           </button>
         </div>
-        <div
-          className="mt-1 flex gap-1"
-          role="img"
-          aria-label={`Step ${step + 1} of ${p.steps.length}`}
-        >
-          {p.steps.map((x, i) => (
-            <span
-              key={i}
-              className={cn(
-                "h-1.5 flex-1 rounded-full transition-colors duration-300 ease-out",
-                i <= step ? "bg-primary" : "bg-muted",
-              )}
-            />
-          ))}
-        </div>
+        <StepBar
+          steps={p.steps}
+          current={step}
+          reached={work.maxStep}
+          onGo={go}
+        />
       </header>
-
-      {step === 0 && !focus && (
-        <div className="mt-3 space-y-1">
-          <p className="text-muted-foreground text-sm">
-            Lesson {p.lesson.n} of {p.lesson.total} · {p.route.name}
-          </p>
-          <h1 className="font-display text-3xl leading-tight font-bold">
-            {p.lesson.title}
-          </h1>
-          {doneOn && (
-            <p className="bg-success-soft text-success-ink inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-sm font-semibold">
-              <Check className="size-4" aria-hidden="true" />
-              You finished this lesson
-            </p>
-          )}
-        </div>
-      )}
 
       <section
         key={step}
-        className="animate-rise-in mt-5 space-y-5"
+        className="animate-rise-in mt-4 space-y-5"
         aria-labelledby="step-title"
       >
-        <div className="flex items-center gap-3">
-          <span className="bg-primary-soft font-display text-primary-ink flex size-9 shrink-0 items-center justify-center rounded-full font-bold">
-            {step + 1}
-          </span>
-          <div className="min-w-0">
-            <p className="text-muted-foreground text-xs font-semibold">
-              Step {step + 1} of {p.steps.length} · about {s.minutes} min
-            </p>
+        <div className="space-y-1">
+          {step === 0 && !focus && (
+            <p className="text-muted-foreground text-sm">{p.phaseLabel}</p>
+          )}
+          <p
+            className="text-primary-ink text-sm font-semibold"
+            aria-live="polite"
+          >
+            Step {step + 1} of {p.steps.length}
+            <span className="text-muted-foreground font-normal">
+              {" "}
+              · about {minutesFrom(step)} min left
+            </span>
+          </p>
+          {step === 0 ? (
+            <h1
+              id="step-title"
+              ref={heading}
+              tabIndex={-1}
+              className="font-display text-3xl leading-tight font-bold outline-none"
+            >
+              {p.lesson.title}
+            </h1>
+          ) : (
             <h2
               id="step-title"
               ref={heading}
               tabIndex={-1}
-              className="font-display text-xl leading-tight font-bold outline-none"
+              className="font-display text-2xl leading-tight font-bold outline-none"
             >
-              {step === 0 && focus ? p.lesson.title : s.title}
+              {s.title}
             </h2>
-          </div>
+          )}
+          {step === 0 && doneBefore && !focus && (
+            <p className="text-success-ink inline-flex items-center gap-1.5 pt-1 text-sm font-semibold">
+              <CircleCheck className="size-4" aria-hidden="true" />
+              You finished this lesson before
+            </p>
+          )}
         </div>
 
-        {s.body}
+        {s.kind === "task" ? (
+          <ActionCard
+            doneWhen={step === lastTask ? p.lesson.outcome : ""}
+            confirmed={work.actions[step] ?? false}
+            onConfirm={(on) => confirmAction(step, on)}
+            loaded={loaded}
+            proof={
+              loaded && s.proof === "note" ? (
+                <NoteBox
+                  label="Your note (optional)"
+                  hint="A few lines is plenty. Only you can see it."
+                  placeholder="Write what you did or found…"
+                  value={work.notes[step] ?? ""}
+                  onSave={(note) =>
+                    store({ ...work, notes: { ...work.notes, [step]: note } })
+                  }
+                />
+              ) : loaded && s.proof === "link" ? (
+                <LinkBox
+                  value={work.notes[step] ?? ""}
+                  onSave={(link) =>
+                    store({ ...work, notes: { ...work.notes, [step]: link } })
+                  }
+                />
+              ) : null
+            }
+          >
+            {s.body}
+          </ActionCard>
+        ) : (
+          s.body
+        )}
 
         {s.kind === "checklist" && loaded && s.items && (
-          <Checklist
-            title="Tick each one when it's true"
+          <LessonChecklist
             items={s.items}
             checked={s.items.map((_, i) => work.checked[step]?.[i] ?? false)}
             onChange={(checked) =>
@@ -254,35 +310,18 @@ export function LessonPlayer(p: Props) {
             }
           />
         )}
-
-        {s.kind === "task" && loaded && s.proof === "note" && (
-          <NoteBox
-            label="Your note"
-            hint="A few lines is plenty. Only you can see it."
-            placeholder="Write what you did or found…"
-            value={work.notes[step] ?? ""}
-            onSave={(note) =>
-              store({ ...work, notes: { ...work.notes, [step]: note } })
-            }
-          />
-        )}
-        {s.kind === "task" && loaded && s.proof === "link" && (
-          <LinkBox
-            value={work.notes[step] ?? ""}
-            onSave={(link) =>
-              store({ ...work, notes: { ...work.notes, [step]: link } })
-            }
-          />
-        )}
       </section>
 
-      <div className="bg-background/95 fixed inset-x-0 bottom-0 z-10 border-t px-4 pt-3 pb-[max(1rem,env(safe-area-inset-bottom))] backdrop-blur">
+      <nav
+        aria-label="Lesson steps"
+        className="bg-background/95 fixed inset-x-0 bottom-0 z-10 border-t px-4 pt-2.5 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur"
+      >
         <div className="mx-auto flex max-w-xl gap-3">
           {step > 0 && (
             <button
               type="button"
               onClick={() => go(step - 1)}
-              className="focus-visible:ring-ring/50 h-13 flex-1 rounded-full border font-semibold outline-none focus-visible:ring-[3px]"
+              className={cn(secondaryButton, "flex-1")}
             >
               Back
             </button>
@@ -290,9 +329,9 @@ export function LessonPlayer(p: Props) {
           <button
             type="button"
             onClick={() => (last ? finish() : go(step + 1))}
-            className="bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-13 flex-[2] items-center justify-center gap-2 rounded-full font-semibold outline-none focus-visible:ring-[3px]"
+            className={cn(primaryButton, "flex-[2]")}
           >
-            {last ? "Mark as done" : step === 0 ? "Start" : "Next step"}
+            {last ? "Finish lesson" : "Next"}
             {last ? (
               <Check className="size-4" aria-hidden="true" />
             ) : (
@@ -300,7 +339,146 @@ export function LessonPlayer(p: Props) {
             )}
           </button>
         </div>
+      </nav>
+    </div>
+  );
+}
+
+/**
+ * Segmented progress: done steps filled, the current one filled and taller,
+ * upcoming ones empty. Steps already reached can be tapped to go back.
+ */
+function StepBar({
+  steps,
+  current,
+  reached,
+  onGo,
+}: {
+  steps: PlayerStep[];
+  current: number;
+  reached: number;
+  onGo: (i: number) => void;
+}) {
+  return (
+    <ol className="mt-1 flex items-center gap-1" aria-label="Lesson steps">
+      {steps.map((x, i) => {
+        const state = i < current ? "done" : i === current ? "current" : "next";
+        const canGo = i !== current && i <= reached;
+        const bar = (
+          <span
+            aria-hidden="true"
+            className={cn(
+              "block w-full rounded-full transition-colors duration-200",
+              state === "current" ? "bg-primary h-2" : "h-1.5",
+              state === "done" && "bg-primary/60",
+              state === "next" && "bg-muted",
+            )}
+          />
+        );
+        const label = `Step ${i + 1}: ${i === 0 ? "Before you start" : x.title}${
+          state === "done" ? " (done)" : state === "current" ? " (current)" : ""
+        }`;
+        return (
+          <li key={i} className="flex-1">
+            {canGo ? (
+              <button
+                type="button"
+                onClick={() => onGo(i)}
+                aria-label={`Go to ${label}`}
+                className="focus-visible:ring-ring/50 flex h-6 w-full items-center rounded-full outline-none focus-visible:ring-[3px]"
+              >
+                {bar}
+              </button>
+            ) : (
+              <span
+                className="flex h-6 items-center"
+                aria-current={state === "current" ? "step" : undefined}
+              >
+                {bar}
+                <span className="sr-only">{label}</span>
+              </span>
+            )}
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+/**
+ * The practical part of a lesson: what to do, when it counts as done, and
+ * an explicit "I've done this" box. Reading the lesson never ticks it.
+ */
+function ActionCard({
+  doneWhen,
+  confirmed,
+  onConfirm,
+  loaded,
+  proof,
+  children,
+}: {
+  doneWhen: string;
+  confirmed: boolean;
+  onConfirm: (on: boolean) => void;
+  loaded: boolean;
+  proof: ReactNode;
+  children: ReactNode;
+}) {
+  const id = useId();
+  return (
+    <div className="space-y-4">
+      <div className="border-primary/50 bg-card space-y-4 rounded-2xl border-2 p-4">
+        <p className="text-primary-ink text-xs font-bold tracking-wide uppercase">
+          Your action
+        </p>
+        <div className="-mt-2">{children}</div>
+        {doneWhen && (
+          <div className="border-t pt-3">
+            <p className="text-muted-foreground text-xs font-bold tracking-wide uppercase">
+              Done when
+            </p>
+            <p className="mt-1 text-base leading-relaxed">{doneWhen}</p>
+          </div>
+        )}
       </div>
+      {proof}
+      {loaded && (
+        <label
+          htmlFor={id}
+          className={cn(
+            "flex min-h-14 cursor-pointer items-center gap-3 rounded-2xl border-2 px-4 py-3",
+            confirmed ? "border-success bg-success-soft" : "bg-card",
+          )}
+        >
+          <input
+            id={id}
+            type="checkbox"
+            checked={confirmed}
+            onChange={() => onConfirm(!confirmed)}
+            className="peer sr-only"
+          />
+          <span
+            aria-hidden="true"
+            className={cn(
+              "peer-focus-visible:ring-ring/50 flex size-7 shrink-0 items-center justify-center rounded-lg border-2 peer-focus-visible:ring-[3px]",
+              confirmed
+                ? "border-success bg-success text-success-foreground"
+                : "border-muted-foreground/50 bg-background",
+            )}
+          >
+            {confirmed && <Check className="size-4" strokeWidth={3} />}
+          </span>
+          <span className="font-semibold">
+            {confirmed ? "Done. Nice work." : "I've completed this action"}
+          </span>
+        </label>
+      )}
+      {loaded && !confirmed && (
+        <p className="text-muted-foreground text-sm">
+          Not ready yet? That&apos;s fine. You can finish the lesson now and
+          tick this later.
+        </p>
+      )}
     </div>
   );
 }
@@ -318,7 +496,7 @@ function LinkBox({
   return (
     <div className="space-y-2">
       <label htmlFor={id} className="text-sm font-semibold">
-        Paste your link
+        Paste your link (optional)
       </label>
       <input
         id={id}
@@ -342,58 +520,83 @@ function LinkBox({
   );
 }
 
-function Completion({ lesson, route, backHref, next, milestone }: Props) {
+function Completion({
+  lesson,
+  route,
+  backHref,
+  next,
+  milestone,
+  actionOpen,
+}: Props & { actionOpen: boolean }) {
   const [sound, setSound] = useState(false);
-  // eslint-disable-next-line react-hooks/set-state-in-effect -- read the saved sound choice after hydration
-  useEffect(() => setSound(soundOn()), []);
+  const heading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- read the saved sound choice after hydration
+    setSound(soundOn());
+    heading.current?.focus();
+  }, []);
 
   return (
-    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-8 pb-10">
-      <Confetti fire />
-      <div className="animate-rise-in text-center">
-        <span className="animate-check-pop bg-success text-success-foreground mx-auto flex size-20 items-center justify-center rounded-full">
-          <Sparkles className="size-10" aria-hidden="true" />
+    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-10 pb-10">
+      {/* A small burst only when a whole phase is done; never with reduced motion. */}
+      {milestone && <Confetti fire />}
+      <div className="animate-rise-in">
+        <span className="bg-success-soft text-success-ink flex size-14 items-center justify-center rounded-full">
+          <Check className="size-7" strokeWidth={3} aria-hidden="true" />
         </span>
-        <p className="text-success-ink mt-4 text-sm font-semibold">
-          Lesson {lesson.n} of {lesson.total} done
+        <p className="text-success-ink mt-5 text-sm font-semibold">
+          Lesson {lesson.n} of {lesson.total} done · {route.name}
         </p>
-        <h1 className="font-display mt-1 text-3xl leading-tight font-bold">
-          {lesson.title}
+        <h1
+          ref={heading}
+          tabIndex={-1}
+          className="font-display mt-1 text-3xl leading-tight font-bold outline-none"
+        >
+          {actionOpen || !lesson.outcome ? lesson.title : lesson.outcome}
         </h1>
-        <p className="text-muted-foreground mt-2">
-          Nice work. One more step on your {route.name} route.
-        </p>
+        {actionOpen ? (
+          <p className="text-muted-foreground mt-2 text-base leading-relaxed">
+            Lesson read. Your action is still open: come back and tick it when
+            you&apos;ve done it.
+          </p>
+        ) : (
+          lesson.outcome && (
+            <p className="text-muted-foreground mt-2 text-base">
+              {lesson.title}
+            </p>
+          )
+        )}
       </div>
 
       {milestone && (
-        <section className="bg-reward-soft mt-6 rounded-3xl p-4">
-          <p className="text-reward-ink flex items-center gap-1.5 text-xs font-semibold tracking-wide uppercase">
+        <section className="bg-reward-soft mt-6 rounded-2xl p-4">
+          <p className="text-reward-ink flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase">
             <Flag className="size-4" aria-hidden="true" />
             Phase complete
           </p>
-          <p className="font-display mt-1 text-lg font-bold">{milestone}</p>
+          <p className="mt-1 text-lg font-semibold">{milestone}</p>
         </section>
       )}
 
       {next ? (
-        <section className="border-primary/40 mt-6 rounded-3xl border-2 border-dashed p-4">
-          <p className="text-primary-ink text-xs font-semibold">
+        <section className="mt-6 rounded-2xl border p-4">
+          <p className="text-muted-foreground text-xs font-bold tracking-wide uppercase">
             Up next · about {next.minutes} min
           </p>
           <h2 className="font-display mt-1 text-lg font-bold">{next.title}</h2>
           {next.summary && (
-            <p className="text-muted-foreground mt-1 text-base">
+            <p className="text-muted-foreground mt-1 text-base leading-relaxed">
               {next.summary}
             </p>
           )}
         </section>
       ) : (
-        <section className="bg-success-soft mt-6 rounded-3xl p-4">
+        <section className="bg-success-soft mt-6 rounded-2xl p-4">
           <h2 className="font-display text-lg font-bold">
             You reached the end of this route
           </h2>
           <p className="mt-1 text-base">
-            Every lesson is done. Look back at your roadmap any time.
+            Every lesson is done. Your roadmap stays here whenever you need it.
           </p>
         </section>
       )}
@@ -401,17 +604,14 @@ function Completion({ lesson, route, backHref, next, milestone }: Props) {
       <div className="flex-1" />
       <Link
         href={next ? next.href : backHref}
-        className="bg-primary text-primary-foreground focus-visible:ring-ring/50 mt-6 inline-flex h-14 items-center justify-center gap-2 rounded-full text-base font-semibold outline-none focus-visible:ring-[3px]"
+        className={cn(primaryButton, "mt-8 h-14 text-base")}
       >
-        {next ? "Next lesson" : "Back to the roadmap"}
+        {next ? "Continue to next lesson" : "Back to the roadmap"}
         <ArrowRight className="size-5" aria-hidden="true" />
       </Link>
       {next && (
-        <Link
-          href={backHref}
-          className="text-muted-foreground focus-visible:ring-ring/50 mt-2 inline-flex h-11 items-center justify-center rounded-full text-sm font-medium outline-none focus-visible:ring-[3px]"
-        >
-          Take a break: back to the roadmap
+        <Link href={backHref} className={cn(secondaryButton, "mt-3")}>
+          Back to the roadmap
         </Link>
       )}
       <button
@@ -422,7 +622,7 @@ function Completion({ lesson, route, backHref, next, milestone }: Props) {
           setSoundOn(!sound);
           setSound(!sound);
         }}
-        className="text-muted-foreground focus-visible:ring-ring/50 mx-auto mt-1 inline-flex h-11 items-center gap-2 rounded-full px-4 text-sm outline-none focus-visible:ring-[3px]"
+        className="text-muted-foreground focus-visible:ring-ring/50 mx-auto mt-3 inline-flex h-11 items-center gap-2 rounded-full px-4 text-sm outline-none focus-visible:ring-[3px]"
       >
         {sound ? (
           <Volume2 className="size-4" aria-hidden="true" />

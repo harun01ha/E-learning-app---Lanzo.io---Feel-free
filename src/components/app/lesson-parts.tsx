@@ -4,6 +4,7 @@ import { Callout } from "@/components/learn/callout";
 import type { LessonBlock, Part } from "@/lib/learn/steps";
 import type { Media, Resource, Tool } from "@/payload-types";
 
+import { InstructionalImage } from "./instructional-image";
 import { RichText, rootNodes } from "./rich-text";
 
 const isDoc = <T extends object>(v: unknown): v is T =>
@@ -16,39 +17,21 @@ function LessonImage({ media, caption }: { media: Media; caption?: string }) {
   const srcSet = [
     small?.url && small.width ? `${small.url} ${small.width}w` : null,
     big?.url && big.width ? `${big.url} ${big.width}w` : null,
-    media.width ? `${media.url} ${media.width}w` : null,
   ]
     .filter(Boolean)
     .join(", ");
   return (
-    <figure className="space-y-2">
-      <a
-        href={big?.url ?? media.url}
-        target="_blank"
-        rel="noopener"
-        className="focus-visible:ring-ring/50 block overflow-hidden rounded-2xl border outline-none focus-visible:ring-[3px]"
-      >
-        {/* Plain <img>: lesson images come from the CMS with their own sizes. */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={small?.url ?? media.url}
-          srcSet={srcSet || undefined}
-          sizes="(max-width: 640px) 100vw, 576px"
-          width={media.width ?? undefined}
-          height={media.height ?? undefined}
-          alt={media.alt ?? caption ?? ""}
-          loading="lazy"
-          decoding="async"
-          className="h-auto w-full"
-        />
-        <span className="sr-only"> (open the full-size picture)</span>
-      </a>
-      {caption && (
-        <figcaption className="text-muted-foreground text-sm">
-          {caption}
-        </figcaption>
-      )}
-    </figure>
+    <InstructionalImage
+      caption={caption}
+      image={{
+        src: big?.url ?? media.url,
+        srcSet: srcSet || undefined,
+        full: media.url,
+        width: media.width ?? undefined,
+        height: media.height ?? undefined,
+        alt: media.alt ?? caption ?? "",
+      }}
+    />
   );
 }
 

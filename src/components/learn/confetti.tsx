@@ -27,10 +27,10 @@ export function Confetti({ fire }: { fire: boolean }) {
     const colors = ["--primary", "--reward", "--success"].map(
       (v) => style.getPropertyValue(v).trim() || "#999",
     );
-    const pieces = Array.from({ length: 90 }, () => ({
+    const pieces = Array.from({ length: 40 }, () => ({
       x: width / 2,
       y: height * 0.35,
-      vx: (Math.random() - 0.5) * 9,
+      vx: (Math.random() - 0.5) * 6,
       vy: -Math.random() * 9 - 3,
       size: 5 + Math.random() * 5,
       spin: Math.random() * Math.PI,

@@ -25,9 +25,21 @@ export type Progress = {
   last: LastLesson | null;
   /** Routes the learner has opened a lesson in → the day they last did. */
   routes: Record<string, string>;
+  /**
+   * Real-world actions the learner confirmed ("I've completed this
+   * action"), by lesson. Never filled in just because a lesson was read.
+   */
+  built: Record<string, BuiltThing>;
 };
 
-const empty: Progress = { done: {}, last: null, routes: {} };
+export type BuiltThing = {
+  route: string;
+  title: string;
+  outcome: string;
+  day: string;
+};
+
+const empty: Progress = { done: {}, last: null, routes: {}, built: {} };
 
 export function useProgress() {
   return useStored<Progress>(PROGRESS_KEY, empty);
@@ -58,14 +70,32 @@ export function setLast(last: LastLesson | null) {
   writeJson(PROGRESS_KEY, { ...p, last, routes });
 }
 
+export function setBuilt(lesson: string, thing: BuiltThing | null) {
+  const p = readProgress();
+  const built = { ...p.built };
+  if (thing) built[lesson] = thing;
+  else delete built[lesson];
+  writeJson(PROGRESS_KEY, { ...p, built });
+}
+
 /** What the learner ticked and wrote in one lesson, by step number. */
 export type LessonWork = {
   checked: Record<number, boolean[]>;
   notes: Record<number, string>;
+  /** Actions confirmed as done, by step number. */
+  actions: Record<number, boolean>;
   step: number;
+  /** Furthest step reached, so earlier steps can be revisited. */
+  maxStep: number;
 };
 
-const emptyWork: LessonWork = { checked: {}, notes: {}, step: 0 };
+const emptyWork: LessonWork = {
+  checked: {},
+  notes: {},
+  actions: {},
+  step: 0,
+  maxStep: 0,
+};
 
 export function readWork(lesson: string) {
   return readJson<LessonWork>(WORK_PREFIX + lesson, emptyWork);

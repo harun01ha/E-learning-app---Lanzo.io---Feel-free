@@ -36,6 +36,7 @@ export type RouteOutline = {
   name: string;
   phases: {
     title: string;
+    outcome: string;
     milestone: string;
     lessons: { slug: string; title: string; minutes: number }[];
   }[];

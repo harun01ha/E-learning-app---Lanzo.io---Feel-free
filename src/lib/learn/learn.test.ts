@@ -7,6 +7,7 @@ import {
   percentDone,
 } from "./route-math";
 import { buildSteps, type RichNode } from "./steps";
+import { tableLayout } from "./table-layout";
 import type { RouteNode } from "./types";
 
 const text = (t: string): RichNode => ({
@@ -147,5 +148,57 @@ describe("route maths", () => {
   it("formats durations simply", () => {
     expect(formatDuration(40)).toBe("40 min");
     expect(formatDuration(95)).toBe("1.5 h");
+  });
+});
+
+describe("tableLayout", () => {
+  it("turns an explanation table into cards", () => {
+    expect(
+      tableLayout([
+        ["Section", "What it's for", "When you'll use it"],
+        ["Dashboard", "Summary of your latest video", "Every visit"],
+        ["Content", "All your videos and Shorts", "Every upload"],
+      ]),
+    ).toBe("cards");
+  });
+
+  it("keeps money, spreadsheets and fill-in worksheets as tables", () => {
+    expect(
+      tableLayout([
+        ["Item", "Example (US store)"],
+        ["Selling price (B)", "$39.99"],
+        ["Product cost (E)", "$9.00"],
+      ]),
+    ).toBe("table");
+    expect(
+      tableLayout([
+        ["Column", "What goes in it"],
+        ["A. Product", "Its name"],
+        ["B. Selling price", "What the customer pays"],
+      ]),
+    ).toBe("table");
+    expect(
+      tableLayout([
+        ["Item", "Your number"],
+        ["Total spend", ""],
+        ["Orders from ads", ""],
+      ]),
+    ).toBe("table");
+  });
+
+  it("keeps wide tables and tables with one row", () => {
+    expect(
+      tableLayout([
+        ["A", "B", "C", "D", "E"],
+        ["a", "b", "c", "d", "e"],
+        ["a", "b", "c", "d", "e"],
+      ]),
+    ).toBe("table");
+    expect(
+      tableLayout([
+        ["Term", "Meaning"],
+        ["SKU", "A product code"],
+      ]),
+    ).toBe("table");
   });
 });
