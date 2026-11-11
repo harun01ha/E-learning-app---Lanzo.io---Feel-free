@@ -4,11 +4,15 @@ import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { StepBody } from "@/components/app/lesson-parts";
-import { LessonPlayer, type PlayerStep } from "@/components/app/lesson-player";
+import {
+  LessonPlayer,
+  type PlayerStep,
+  type RouteStart,
+} from "@/components/app/lesson-player";
 import { RichText, rootNodes } from "@/components/app/rich-text";
-import { loadCatalog } from "@/lib/learn/catalog";
+import { findRoute, loadCatalog } from "@/lib/learn/catalog";
 import { loadLesson } from "@/lib/learn/lesson";
-import { lessonHref, lessonsOf } from "@/lib/learn/route-math";
+import { SETUP_SLUG, lessonHref, lessonsOf } from "@/lib/learn/route-math";
 import { buildSteps, type StepSpec } from "@/lib/learn/steps";
 import type { Lesson } from "@/payload-types";
 
@@ -29,16 +33,43 @@ async function LessonScreen({ params }: { params: Params }) {
   return (
     <Gate next={`/learn/routes/${routeSlug}/${slug}`}>
       {async () => {
-        const [{ routes }, lesson] = await Promise.all([
+        const [catalog, lesson] = await Promise.all([
           loadCatalog(),
           loadLesson(slug),
         ]);
-        const route = routes.find((r) => r.slug === routeSlug);
+        const route = findRoute(catalog, routeSlug);
         const all = route ? lessonsOf(route) : [];
         const i = all.findIndex((l) => l.slug === slug);
         if (!route || !lesson || i < 0) notFound();
         const place = all[i];
         const next = all[i + 1];
+        const isSetup = route.slug === SETUP_SLUG;
+        // The last setup lesson leads into the first lesson of the chosen
+        // route, which only the browser knows.
+        const routeStarts =
+          isSetup && !next
+            ? Object.fromEntries(
+                catalog.routes.flatMap((r): [string, RouteStart][] => {
+                  const first = lessonsOf(r)[0];
+                  return first
+                    ? [
+                        [
+                          r.slug,
+                          {
+                            route: r.slug,
+                            routeName: r.name,
+                            slug: first.slug,
+                            href: lessonHref(r.slug, first.slug),
+                            title: first.title,
+                            minutes: first.minutes,
+                            summary: first.summary,
+                          },
+                        ],
+                      ]
+                    : [];
+                }),
+              )
+            : undefined;
 
         return (
           <LessonPlayer
@@ -50,8 +81,14 @@ async function LessonScreen({ params }: { params: Params }) {
               total: all.length,
               outcome: lesson.outcome ?? "",
             }}
-            phaseLabel={`Phase ${place.phaseIndex + 1} · ${place.phase.title}`}
-            backHref={`/learn/routes/${route.slug}`}
+            phaseLabel={
+              isSetup
+                ? "Setup · done once, for every route"
+                : `Phase ${place.phaseIndex + 1} · ${place.phase.title}`
+            }
+            backHref={isSetup ? "/learn" : `/learn/routes/${route.slug}`}
+            backLabel={isSetup ? "Home" : undefined}
+            routeStarts={isSetup ? (routeStarts ?? {}) : undefined}
             steps={buildSteps(lesson).map((s) => toPlayerStep(s, lesson))}
             next={
               next

@@ -13,9 +13,12 @@ const tabs = [
   { href: "/learn/profile", label: "Profile", Icon: UserRound },
 ];
 
-/** Lesson pages are a focused flow, so they hide the tab bar. */
+/** Lesson pages and the quiz are focused flows, so they hide the tab bar. */
 export function isLessonPath(path: string) {
-  return /^\/learn\/routes\/[^/]+\/[^/]+/.test(path);
+  return (
+    /^\/learn\/routes\/[^/]+\/[^/]+/.test(path) ||
+    path.startsWith("/learn/quiz")
+  );
 }
 
 function activeTab(path: string) {

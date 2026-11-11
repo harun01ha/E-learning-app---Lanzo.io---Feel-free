@@ -5,7 +5,7 @@ import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { RoadmapView } from "@/components/app/roadmap-view";
-import { loadCatalog } from "@/lib/learn/catalog";
+import { findRoute, loadCatalog } from "@/lib/learn/catalog";
 import { outline } from "@/lib/learn/route-math";
 
 export const metadata = { title: "Roadmap" };
@@ -29,9 +29,13 @@ async function Roadmap({
   return (
     <Gate next={`/learn/routes/${slug}`}>
       {async () => {
-        const { routes } = await loadCatalog();
-        const route = routes.find((r) => r.slug === slug);
+        const catalog = await loadCatalog();
+        const route = findRoute(catalog, slug);
         if (!route) notFound();
+        const setup =
+          catalog.setup && catalog.setup.slug !== route.slug
+            ? outline(catalog.setup)
+            : null;
         return (
           <main className="mx-auto w-full max-w-xl flex-1 px-4 pt-3 pb-48">
             <Link
@@ -58,6 +62,7 @@ async function Roadmap({
             </header>
             <RoadmapView
               route={outline(route)}
+              setup={setup}
               modules={route.phases.map((p) =>
                 p.modules.map((m) => ({
                   title: m.title,

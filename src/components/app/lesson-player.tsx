@@ -24,6 +24,7 @@ import { Confetti } from "@/components/learn/confetti";
 import { NoteBox } from "@/components/learn/note-box";
 import { cn } from "@/lib/utils";
 
+import { useJourney } from "./journey";
 import { LessonChecklist } from "./lesson-checklist";
 import {
   type LessonWork,
@@ -53,6 +54,9 @@ export type NextLesson = {
   summary: string;
 };
 
+/** The first lesson of a route, for "what comes after the setup". */
+export type RouteStart = NextLesson & { route: string; routeName: string };
+
 type Props = {
   route: { slug: string; name: string };
   lesson: {
@@ -65,10 +69,17 @@ type Props = {
   };
   phaseLabel: string;
   backHref: string;
+  /** Words on the back link: "Roadmap" unless set. */
+  backLabel?: string;
   steps: PlayerStep[];
   next: NextLesson | null;
   /** The phase's milestone, when this lesson is the last of its phase. */
   milestone: string | null;
+  /**
+   * Only for the setup lessons: the first lesson of every route, so the
+   * last setup lesson can lead into the route the learner chose.
+   */
+  routeStarts?: Record<string, RouteStart>;
 };
 
 const emptyWork: LessonWork = {
@@ -99,6 +110,13 @@ export function LessonPlayer(p: Props) {
   const settings = useSettings();
   const focus = settings?.focus ?? false;
   const progress = useProgress();
+  const journey = useJourney();
+  // After the last setup lesson, go on to the route the learner chose.
+  const after =
+    !p.next && p.routeStarts && journey?.chosen
+      ? (p.routeStarts[journey.chosen] ?? null)
+      : null;
+  const next: NextLesson | null = p.next ?? after;
   const doneBefore = Boolean(progress?.done[p.lesson.slug]);
   const lastTask = p.steps.findLastIndex((s) => s.kind === "task");
 
@@ -161,15 +179,15 @@ export function LessonPlayer(p: Props) {
     markDone(p.lesson.slug);
     store({ ...work, step: 0 });
     setLast(
-      p.next
+      next
         ? {
-            route: p.route.slug,
-            routeName: p.route.name,
-            lesson: p.next.slug,
-            title: p.next.title,
+            route: after ? after.route : p.route.slug,
+            routeName: after ? after.routeName : p.route.name,
+            lesson: next.slug,
+            title: next.title,
             step: 0,
             steps: 0,
-            minutesLeft: p.next.minutes,
+            minutesLeft: next.minutes,
           }
         : null,
     );
@@ -182,6 +200,9 @@ export function LessonPlayer(p: Props) {
     return (
       <Completion
         {...p}
+        next={next}
+        after={after}
+        quizDone={Boolean(journey?.quizDone)}
         actionOpen={lastTask >= 0 && !work.actions[lastTask]}
       />
     );
@@ -198,7 +219,7 @@ export function LessonPlayer(p: Props) {
             className="focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
           >
             <ArrowLeft className="size-5" aria-hidden="true" />
-            Roadmap
+            {p.backLabel ?? "Roadmap"}
           </Link>
           <button
             type="button"
@@ -524,10 +545,20 @@ function Completion({
   lesson,
   route,
   backHref,
+  backLabel,
   next,
   milestone,
   actionOpen,
-}: Props & { actionOpen: boolean }) {
+  routeStarts,
+  after,
+  quizDone,
+}: Props & {
+  actionOpen: boolean;
+  after: RouteStart | null;
+  quizDone: boolean;
+}) {
+  const isSetup = Boolean(routeStarts);
+  const backText = `Back to ${backLabel === "Home" ? "Home" : "the roadmap"}`;
   const [sound, setSound] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
@@ -578,10 +609,20 @@ function Completion({
         </section>
       )}
 
+      {isSetup && !next && (
+        <section className="bg-success-soft mt-6 rounded-2xl p-4">
+          <h2 className="font-display text-lg font-bold">Setup done</h2>
+          <p className="mt-1 text-base">
+            You did this once, and it counts for every route. Now choose the
+            business you&apos;ll build.
+          </p>
+        </section>
+      )}
       {next ? (
         <section className="mt-6 rounded-2xl border p-4">
           <p className="text-muted-foreground text-xs font-bold tracking-wide uppercase">
-            Up next · about {next.minutes} min
+            {after ? `Setup done · now ${after.routeName}` : "Up next"} · about{" "}
+            {next.minutes} min
           </p>
           <h2 className="font-display mt-1 text-lg font-bold">{next.title}</h2>
           {next.summary && (
@@ -590,7 +631,7 @@ function Completion({
             </p>
           )}
         </section>
-      ) : (
+      ) : isSetup ? null : (
         <section className="bg-success-soft mt-6 rounded-2xl p-4">
           <h2 className="font-display text-lg font-bold">
             You reached the end of this route
@@ -603,15 +644,29 @@ function Completion({
 
       <div className="flex-1" />
       <Link
-        href={next ? next.href : backHref}
+        href={
+          next
+            ? next.href
+            : isSetup
+              ? quizDone
+                ? "/learn/routes"
+                : "/learn/quiz"
+              : backHref
+        }
         className={cn(primaryButton, "mt-8 h-14 text-base")}
       >
-        {next ? "Continue to next lesson" : "Back to the roadmap"}
+        {after
+          ? `Start ${after.routeName}`
+          : next
+            ? "Continue to next lesson"
+            : isSetup
+              ? "Choose your route"
+              : backText}
         <ArrowRight className="size-5" aria-hidden="true" />
       </Link>
       {next && (
         <Link href={backHref} className={cn(secondaryButton, "mt-3")}>
-          Back to the roadmap
+          {backText}
         </Link>
       )}
       <button

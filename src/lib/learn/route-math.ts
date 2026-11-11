@@ -1,4 +1,16 @@
-import type { LessonRef, PhaseNode, RouteNode, RouteOutline } from "./types";
+import type {
+  LessonRef,
+  PhaseNode,
+  RouteCardData,
+  RouteNode,
+  RouteOutline,
+} from "./types";
+
+/**
+ * The shared "Start here" phase (money plan, time plan, rules). Learners do
+ * it once before their first route, so routes open with their own lessons.
+ */
+export const SETUP_SLUG = "start-here";
 
 /** Every lesson of a route in reading order, with where it sits. */
 export type LessonPlace = LessonRef & {
@@ -83,4 +95,29 @@ export function percentDone(lessons: string[], done: Record<string, unknown>) {
   if (!lessons.length) return 0;
   const n = lessons.filter((s) => done[s]).length;
   return Math.round((100 * n) / lessons.length);
+}
+
+/**
+ * Where "start" goes for a route: the next setup lesson while setup isn't
+ * finished, then the route's own next lesson.
+ */
+export function startHref(
+  route: RouteOutline,
+  setup: RouteOutline | null,
+  done: Record<string, unknown>,
+): string | null {
+  const setupNext = setup ? nextLessonSlug(outlineSlugs(setup), done) : null;
+  if (setup && setupNext) return lessonHref(setup.slug, setupNext);
+  const next = nextLessonSlug(outlineSlugs(route), done);
+  return next ? lessonHref(route.slug, next) : null;
+}
+
+export function cardData(route: RouteNode): RouteCardData {
+  return {
+    slug: route.slug,
+    name: route.name,
+    summary: route.summary,
+    track: route.track,
+    lessons: lessonsOf(route).length,
+  };
 }
