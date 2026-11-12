@@ -6,7 +6,7 @@ outcome: One product that passes both the safety check and the profit sheet, wit
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-04-26
 sources:
   - { label: Original lesson, note: Written for this course }

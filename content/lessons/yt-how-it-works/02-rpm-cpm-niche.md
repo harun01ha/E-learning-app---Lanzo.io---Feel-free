@@ -6,7 +6,7 @@ outcome: You can read an RPM figure correctly and you won't choose a niche from 
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "YouTube Help (9314357): RPM = creator revenue per 1,000 views after YouTube's share, incl. all revenue types and all views; CPM = advertiser cost per 1,000 ad impressions before revenue share. Reported CPM ranges from OutlierKit RPM benchmarks page (compiling Virlo Apr/Jul 2026 and OutlierKit's own figures): personal finance $15-25 (Virlo) or $18-45 (OutlierKit), tech reviews $10-18, gaming $3-6 / $3-8. Methods undisclosed; used only as illustration, labelled. Checked 2026-11-07."
 sources:

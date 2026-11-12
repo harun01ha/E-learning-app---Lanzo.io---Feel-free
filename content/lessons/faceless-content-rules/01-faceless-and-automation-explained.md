@@ -6,7 +6,7 @@ outcome: You can explain faceless content in your own words and you've decided, 
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "YouTube Partner Program thresholds from YouTube Help (expanded YPP, checked 2026-11-07): 500 subscribers + 3 public uploads in 90 days + 3,000 watch hours in 12 months or 3M Shorts views in 90 days for fan funding; 1,000 subscribers + 4,000 watch hours or 10M Shorts views for ad revenue. Inauthentic content policy renamed 15 Jul 2025. 'Automation' meaning is our summary of common usage in courses (Harun's 2026 course transcript). No success rates are given because no reliable public data exists."
 sources:

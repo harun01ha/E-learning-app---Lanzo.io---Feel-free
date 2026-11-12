@@ -6,7 +6,7 @@ outcome: You can explain how KDP works from file to sale, and what's realistic f
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "KDP: free to publish ebooks, paperbacks and hardcovers; print on demand (Amazon prints each order); royalties paid monthly about 60 days after the month of sale. Kindle Unlimited renamed Kindle+ (October 2026, reported widely; KDP help pages now say Kindle+). Checked 2026-11-07."
 sources:

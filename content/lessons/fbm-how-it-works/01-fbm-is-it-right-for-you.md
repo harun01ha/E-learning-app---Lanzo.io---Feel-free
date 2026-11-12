@@ -6,7 +6,7 @@ outcome: You've written whether FBM fits your time, space and product type, and 
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: "FBM means the seller stores, packs, ships and handles returns and customer service (Kase, Jun 2026; Aura, Jul 2026). Over 87% of US seller-fulfilled orders ship within one day (Amazon, quoted by ChannelMax, Jun 2026). When FBM tends to beat FBA (heavy, bulky, slow, seasonal) from SellerSprite (Jun 2026) and Kase. Time and space checks are this course's guidelines. Checked 2026-11-06."
 sources:

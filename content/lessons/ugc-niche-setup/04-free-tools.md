@@ -6,7 +6,7 @@ outcome: You have installed a free video editor and a design tool, and set up cl
 estMinutes: 25
 difficulty: easy
 estCostText: "Free; paid plans optional later"
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "CapCut Free costs $0; Pro $19.99 a month or $179.99 a year (CapCut pricing page as reported by Dupple, checked 10 Oct 2026). No app watermark on normal free exports, but some templates, effects and stock items are Pro-only and some carry watermarks. Canva has a free plan. Google accounts include 15 GB of free storage shared across Gmail, Drive and Photos. Re-check prices and plan limits before each review. Checked 2026-11-07."
 sources:

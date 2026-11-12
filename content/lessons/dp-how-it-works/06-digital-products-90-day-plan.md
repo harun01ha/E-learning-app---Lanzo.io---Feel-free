@@ -6,7 +6,7 @@ outcome: You have a written budget and a week-by-week plan for your first 90 day
 estMinutes: 20
 difficulty: easy
 estCostText: "$0 to about $60 a month (example)"
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Example budget uses Payhip's free plan (checked 2026-11-07) and Kit's free plan (up to 10,000 subscribers, per a third-party review updated 2026; confirm on kit.com). AI chat and design tool prices change often and vary by country: labelled as examples. Plan timing is our guideline."
 sources:

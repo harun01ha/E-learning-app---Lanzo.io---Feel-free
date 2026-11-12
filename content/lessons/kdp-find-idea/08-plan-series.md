@@ -6,7 +6,7 @@ outcome: You have a short list of follow-up books that fit your first one.
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "KDP series: books can be grouped into a series with a series page on Amazon; low-content books without ISBN can't be in a series (GGE5T76TWKA85DJM); series set-up page GMFKBUS43QQ5AJ5A. Series benefit (readers buying related titles) is general observation, not an Amazon guarantee. Checked 2026-11-07."
 sources:

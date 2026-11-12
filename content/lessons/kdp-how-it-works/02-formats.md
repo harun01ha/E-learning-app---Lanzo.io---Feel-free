@@ -6,7 +6,7 @@ outcome: You know which formats fit your book and why we start with ebook plus p
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Paperback: black or colour ink, many trim sizes, 24-828 pages. Hardcover: 75-550 pages; not on kdp.amazon.co.jp. Low-content books: paperback and hardcover only, no free KDP ISBN. Audiobooks with virtual voice: invite-only beta, US only, $3.99-$14.99, 40% royalty. Checked on KDP help 2026-11-07."
 sources:

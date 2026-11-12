@@ -6,7 +6,7 @@ outcome: Each niche on your shortlist has a demand and competition note from a k
 estMinutes: 25
 difficulty: medium
 estCostText: Free plan is enough
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "eRank free plan (5 keyword lookups a day, $0) and paid plans from $5.99/month from a third-party review dated 2026-08-24 (revenuegeeks.com), which says it checked erank.com. Confirm on erank.com before publishing. Printful's 2026 guide names eRank and recommends high search volume with low-to-medium competition. Keyword tool numbers are estimates, not Etsy data."
 sources:

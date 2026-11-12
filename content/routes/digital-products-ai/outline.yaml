@@ -11,11 +11,23 @@ roadmap:
   title: Digital products with AI
 phases:
   - ref: start-here
+  - slug: digital-products-ai-quick-win
+    title: Your quick win
+    outcome: One real result in about 15 minutes, before the rest of the route.
+    accessTier: free
+    milestone:
+      title: Five ideas and one promise
+      description: You have five product ideas from what you know and a one-sentence promise for the best one.
+    modules:
+      - slug: digital-products-ai-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-digital-products
 
   - slug: dp-how-it-works
     title: How selling digital products works
     outcome: You know what digital products are, which formats suit a first product, how the money really works, and how to spot guru traps.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: Route chosen and 90-day plan written
       description: You've picked two possible formats, worked out what you keep per sale, written a monthly tool budget and put the 13-week plan in your calendar.
@@ -36,7 +48,7 @@ phases:
   - slug: dp-rules
     title: Rules before you sell
     outcome: You know the copyright, licence, buyer-rights, tax, claims, review and privacy rules that apply to digital products, and how your platform helps.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: Rules checklist done
       description: You've started a licence log, drafted your refund promise, rewritten your headline without risky claims, written down your honest selling rules and listed the data you'll collect.
@@ -61,7 +73,7 @@ phases:
   - slug: dp-idea
     title: Find a product people want
     outcome: You've found a specific problem for a specific person, checked real demand and competition, and validated one idea before building.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: One idea backed by real evidence
       description: You have a one-sentence promise, a research sheet, a competitor comparison and real evidence from conversations, a waitlist or pre-orders.

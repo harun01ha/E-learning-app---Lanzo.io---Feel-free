@@ -10,12 +10,24 @@ roadmap:
   title: Freelancing
 phases:
   - ref: start-here
+  - slug: freelancing-quick-win
+    title: Your quick win
+    outcome: One real result in about 15 minutes, before the rest of the route.
+    accessTier: free
+    milestone:
+      title: First offer written
+      description: You wrote a 4-line offer and found three real job posts that ask for it.
+    modules:
+      - slug: freelancing-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-freelancing
   - ref: creator-freelance-basics
 
   - slug: fl-how-it-works
     title: How freelancing works in 2026
     outcome: You know what freelancers sell, what AI has changed, where clients come from, and the steps from zero to a repeat client.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: Your plan is set
       description: You have written down your weekly hours, your side-hustle rules, your basic work setup and the roadmap step you're on.
@@ -36,7 +48,7 @@ phases:
   - slug: fl-niche
     title: Choose your niche, with AI in mind
     outcome: You know the classic and AI service niches, the risks of each, and have tested demand for your first service.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: Niche chosen
       description: You scored three services, ran the AI risk test and checked real job posts, gigs and businesses for your first service.

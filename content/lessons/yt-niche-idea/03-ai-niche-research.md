@@ -6,7 +6,7 @@ outcome: You have AI-assisted niche notes that you've checked against real video
 estMinutes: 30
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Prompts are ours. ChatGPT, Claude and Gemini all have free plans with usage limits (check each site; limits change). AI tools can invent facts, numbers and channels, so all outputs are checked against YouTube. Inauthentic content rule: AI-assisted original work stays eligible; template copies don't (answer 1311392). Checked 2026-11-07."
 sources:

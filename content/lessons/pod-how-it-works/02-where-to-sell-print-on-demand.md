@@ -6,7 +6,7 @@ outcome: You know why you'll start on Etsy and what you'd need for your own stor
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: Etsy fees (listing $0.20 for 4 months, 6.5% transaction fee including shipping) checked on Etsy's Help Center on 2026-11-06. Shopify Basic price from shopify.com/pricing (US) on 2026-10-26. Printify's channel difficulty table from its 2026 guide. Amazon Merch on Demand needs an application to join; check its current status before relying on it.
 sources:

@@ -6,7 +6,7 @@ outcome: You have a list of 20 product ideas that already sell on Amazon and pas
 estMinutes: 45
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: "Lists and their update timing from Amazon's Product ideas in 2026 post (5 Jan 2026), checked 2026-11-06: Best Sellers, Best Sellers Rank in Product details, Movers and Shakers (biggest rank gains in 24 hours, hourly), Hot New Releases, Most Wished For, Amazon Seller app."
 sources:

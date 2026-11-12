@@ -6,7 +6,7 @@ outcome: You know what you could sell with vibe coding, which tools fit which jo
 estMinutes: 25
 difficulty: medium
 estCostText: Free plans to about $25 a month per tool
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Tools named as examples; features and prices change monthly, so check each site. CVE-2025-48757 (published 30 May 2025): insufficient row-level security in sites generated with Lovable let attackers read or write database tables; Lovable disputes the description and says customers are responsible for their app's data. Fiverr search data June 2026. Reviewed 2026-11-07."
 sources:

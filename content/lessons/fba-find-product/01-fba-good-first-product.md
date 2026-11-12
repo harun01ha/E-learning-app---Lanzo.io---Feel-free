@@ -6,7 +6,7 @@ outcome: You have a written list of rules your first product must pass.
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: "Amazon's own product-idea criteria (easy to ship, long shelf life, brandable, year-round, avoid restricted and hazmat) from sell.amazon.com/blog/product-ideas (5 Jan 2026), checked 2026-11-06. Price and size ranges are our guidelines, based on the fee lesson in Phase 3."
 sources:

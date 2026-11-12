@@ -6,7 +6,7 @@ outcome: Every idea on your shortlist is marked clear, needs approval or out.
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: "Restriction types (prohibited, restricted, regulated, approval categories) and example approval categories from Amazon's Account Alchemy post on restricted products (Seller Forums, about 2025-2026). Dangerous goods examples, SDS and classification steps from Amazon's hazmat post (4 Jan 2025). Checked 2026-11-06. Examples are not a full list: students must check their own product."
 sources:

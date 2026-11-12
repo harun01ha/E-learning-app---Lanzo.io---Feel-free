@@ -6,7 +6,7 @@ outcome: You know what AI content services clients buy and the rules that keep y
 estMinutes: 25
 difficulty: medium
 estCostText: Free trials to about $30 a month per tool
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Upwork: AI video generation and editing +329%, AI image +95% (2025 US earnings). Fiverr: AI UGC video ads +265%, AI video ads +63% (searches, June 2026 release). EU AI Act Article 50: deepfakes must be disclosed from 2 Aug 2026. FTC final rule (14 Aug 2024) bans fake reviews and testimonials, including by people who don't exist (AI-generated) or without actual experience. Tools are examples. Reviewed 2026-11-07."
 sources:

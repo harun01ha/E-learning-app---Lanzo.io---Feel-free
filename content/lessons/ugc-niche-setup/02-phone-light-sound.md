@@ -6,7 +6,7 @@ outcome: You have tested your phone's camera settings and decided what, if anyth
 estMinutes: 25
 difficulty: easy
 estCostText: "Free to about $50, optional"
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Equipment prices vary by country and shop and are rough examples only. Example: a basic wireless clip-on mic kit listed at $29 (Digital Camera World, Nov 2025). The $50 limit is our guideline. Reviewed 2026-11-07."
 sources:

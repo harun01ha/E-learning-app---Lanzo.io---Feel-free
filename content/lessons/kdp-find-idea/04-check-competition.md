@@ -6,7 +6,7 @@ outcome: Each of your top phrases has a competition rating and notes on what the
 estMinutes: 35
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Competition checklist and scoring are our guidelines. KDP Sales Ranking (G201648140) used for BSR limits. Large publishers and review counts as competitive signals are general observation, not Amazon rules. Checked 2026-11-07."
 sources:

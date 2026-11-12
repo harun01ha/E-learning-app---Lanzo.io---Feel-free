@@ -6,7 +6,7 @@ outcome: Each of your top ideas has an estimated packed size, billable weight, l
 estMinutes: 40
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "USPS: dimensional weight for parcels over 1 cubic foot, divisor 139 from 12 July 2026 (was 166), fractions of an inch now round up (ship.com summary of the USPS change; Shippo, May 2026). UPS: divisor 139 for daily rates, 166 for retail rates (ups.com). Zones run from 1 (close) to 8 (far) in the mainland US. Example box and prices are made up to show the method. Checked 2026-11-06."
 sources:

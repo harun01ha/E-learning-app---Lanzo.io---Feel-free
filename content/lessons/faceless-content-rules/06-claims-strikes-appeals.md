@@ -6,7 +6,7 @@ outcome: If your channel gets a claim, warning or strike, you know exactly what 
 estMinutes: 30
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "YouTube Help: Content ID claims (6013276): block/monetize/track, not a strike, options: leave, remove segment (trim, mute, replace song with Audio Library), dispute; Shorts 1-3 min with active claim blocked; disputes without valid reason can lead to takedown and strike. Copyright strikes (2814000): Copyright School clears so strike expires after 90 days; 3 active strikes = termination; resolve by waiting, retraction or counter notification; scheduled removal gives 7 days to delete; deleting otherwise doesn't remove strike. Community Guidelines strikes (2802032): first violation usually a warning, policy training makes it expire after 90 days; strike 1 = 1 week no uploads, strike 2 within 90 days = 2 weeks, 3 in 90 days = removal; appeals possible; making another channel to get around it can terminate all. Checked 2026-11-07."
 sources:

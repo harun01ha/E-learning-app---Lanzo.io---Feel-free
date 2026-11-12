@@ -6,7 +6,7 @@ outcome: You know the rules that protect your account, and you'll disclose AI co
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Content guidelines (G200672390): must inform KDP of AI-generated content (text, images, translations) when publishing; AI-assisted not required; AI-generated even if substantially edited; author responsible for all content following guidelines; KDP doesn't allow content typically disappointing to customers, may remove; public domain allowed only if differentiated. Prohibited categories (illegal, infringing, offensive, poor experience) from same page. We recommend disclosing when unsure (our guideline). Checked 2026-11-07."
 sources:

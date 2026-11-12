@@ -6,7 +6,7 @@ outcome: You know whether AI data work fits you as a bridge income, and how to s
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Upwork: AI data annotation and labelling +154% (2025 US earnings). FTC task scam alert (Aug 2025): unsolicited WhatsApp/Telegram/text offers, 'optimization' tasks, fake earnings, deposit to unlock, never pay to get paid, report at ReportFraud.ftc.gov. Pay levels not stated because they vary widely. Reviewed 2026-11-07."
 sources:

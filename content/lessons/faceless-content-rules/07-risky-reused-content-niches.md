@@ -6,7 +6,7 @@ outcome: You can spot a high-risk niche quickly and turn a risky idea into an or
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Based on YouTube reused and inauthentic content rules (answer 1311392: clips with little narrative, compilations from social media, readings of others' text, slideshows, templated AI not allowed; commentary, critical review, new storyline with commentary allowed), Content ID and copyright strike pages (6013276, 2814000). The course transcript Harun supplied ends with its author appealing an inauthentic-content decision. Risk ratings are our guideline. Checked 2026-11-07."
 sources:

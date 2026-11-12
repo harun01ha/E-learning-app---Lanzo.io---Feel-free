@@ -6,7 +6,7 @@ outcome: You know how to keep your book free of rights problems and protect your
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "KDP IP FAQ (G200672400): must hold publishing rights; uploading content without rights can lead to rejection/removal, account impact, loss of royalties; author of original work typically owns copyright; Amazon doesn't require a copyright page. Public domain (G200743940): must be translated (original translation), annotated (original annotations) or illustrated (10+ original illustrations); title must include (Translated), (Annotated) or (Illustrated); description starts with bulleted summary of originality; not eligible for all royalty options or KDP Select. Metadata guidelines: no unauthorized references to other titles/authors. US copyright registration optional via copyright.gov; EU has no registration system (Berne, automatic). General information. Checked 2026-11-07."
 sources:

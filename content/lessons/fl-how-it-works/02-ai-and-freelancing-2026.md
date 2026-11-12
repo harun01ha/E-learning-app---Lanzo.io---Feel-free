@@ -6,7 +6,7 @@ outcome: You know which kinds of freelance work AI is pushing down, which it is 
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Figures from Upwork's In-Demand Skills 2026 release (4 Feb 2026, US demand, 2025 vs 2024 earnings), Fiverr's 2026 Business Trends Index release (June 2026) and the WashU Olin study (Aug 2023). Platform data, not the whole market. Reviewed 2026-11-07."
 sources:

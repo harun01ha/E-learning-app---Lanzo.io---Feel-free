@@ -6,7 +6,7 @@ outcome: You can say in one sentence why a buyer would choose your product over 
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Method and gap types are our guidelines. Reviewed 2026-11-07.
 sources: []

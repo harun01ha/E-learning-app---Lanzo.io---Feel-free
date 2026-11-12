@@ -6,7 +6,7 @@ outcome: Your niche list has notes on what already sells on Etsy for each idea.
 estMinutes: 25
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Etsy's search screens (suggestions, results count, listing labels such as bestseller or popular now, review counts) were NOT checked live from the sandbox. Check them on etsy.com before publishing; labels and filters change often.
 sources:

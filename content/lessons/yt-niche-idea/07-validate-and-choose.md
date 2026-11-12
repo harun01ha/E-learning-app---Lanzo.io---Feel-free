@@ -6,7 +6,7 @@ outcome: You've chosen one niche and angle, with a 10-video test and a date to r
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Scoring sheet and 10-video test are our guidelines. Earning potential uses reported ranges only (Phase 3 lesson 2). Checked 2026-11-07."
 sources: []

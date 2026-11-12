@@ -6,7 +6,7 @@ outcome: You know which AI-related product ideas are worth paying for and can ju
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Product ideas and value test are our analysis, informed by the source videos (research only). Reviewed 2026-11-07.
 sources: []

@@ -6,7 +6,7 @@ outcome: Your profit sheet shows the profit on one real product after every Etsy
 estMinutes: 25
 difficulty: medium
 estCostText: Free (Google Sheets or Excel)
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Etsy fees checked on Etsy's Help Center on 2026-11-06: listing $0.20, transaction 6.5% of the order total including shipping, payment processing 3% + $0.25 (US) and 4% + €0.30 (most EU countries), currency conversion 2.5%, regulatory operating fee in France, Italy and Spain (rate on a separate Etsy page). Offsite Ads 15% (12% above $10,000 a year) from Printify and Printful help centres. Product and shipping costs in the example are example figures."
 sources:

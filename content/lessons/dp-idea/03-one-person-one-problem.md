@@ -6,7 +6,7 @@ outcome: You have a one-sentence promise for each idea on your shortlist.
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: '"I help [person] get [result] without [obstacle]" formula and the HIT test (hyper-specific, intriguing, transformation) adapted from source video 3 (research only). Reviewed 2026-11-07.'
 sources: []

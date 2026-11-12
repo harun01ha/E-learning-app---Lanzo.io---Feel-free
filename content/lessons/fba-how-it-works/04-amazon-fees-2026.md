@@ -6,7 +6,7 @@ outcome: You can name every FBA fee, roughly what it costs and how to keep it lo
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Checked 2026-11-06. Plan and referral fees from sell.amazon.com/pricing. 2026 changes from Amazon's Seller Forums announcement (effective 15 Jan 2026, average +$0.08 per unit). Fulfilment fee rows, storage rates and inbound placement ranges are from third-party copies of Amazon's 2026 rate card (FBA Essentials, Fee Math, AMZ Prep) because Amazon's fee page could not be opened; students must confirm in the Revenue Calculator. 3.5% fuel and logistics surcharge from 17 Apr 2026 (Retail Dive). New seller exemptions from sell.amazon.com/incentives."
 sources:

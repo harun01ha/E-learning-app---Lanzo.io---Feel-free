@@ -6,7 +6,7 @@ outcome: You have a sales and search estimate for your top 5 ideas from at least
 estMinutes: 40
 difficulty: medium
 estCostText: "Free (Amazon's explorer, Helium 10 free plan) or about $29 to $49 a month for a paid tool"
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Product Opportunity Explorer: in Seller Central under Growth, login needed; shows search volume and trend, products in the top 80% of clicks, reviews, ratings, Prime share, ad share, review insights and return reasons (sell.amazon.com pages, checked 2026-11-06). Tool prices and accuracy test from EcomCrew, March 2026 (affiliate disclosure): Helium 10 free plan, Platinum $129 a month or $99 yearly; Jungle Scout Starter $49 a month or $29 yearly. Prices change: check the tool's own page."
 sources:

@@ -10,12 +10,24 @@ roadmap:
   title: Amazon FBA
 phases:
   - ref: start-here
+  - slug: amazon-fba-quick-win
+    title: Your quick win
+    outcome: One real result in about 15 minutes, before the rest of the route.
+    accessTier: free
+    milestone:
+      title: One real product's fees checked
+      description: You used Amazon's Revenue Calculator on a real product and know what is left after fees.
+    modules:
+      - slug: amazon-fba-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-amazon-fba
   - ref: ecommerce-foundations
 
   - slug: fba-how-it-works
     title: How Amazon FBA works
     outcome: You know how FBA works, every fee it charges, what one sale leaves you and whether your budget is enough to start.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: Go or no-go on your budget
       description: Your profit sheet shows one example product's profit after every Amazon fee, and your start budget is written down next to the money you can afford to lose.
@@ -35,7 +47,7 @@ phases:
   - slug: fba-find-product
     title: Find a product
     outcome: One product idea that passed demand, competition, profit, safety and patent checks.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: One product chosen and checked
       description: Your chosen product scored best on your sheet, meets the profit guidelines and passed the restriction, hazmat and patent checks.

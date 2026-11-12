@@ -6,7 +6,7 @@ outcome: You have picked one print company to start with and opened a free accou
 estMinutes: 20
 difficulty: easy
 estCostText: Free plans available
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Checked 2026-11-05/06 on official pages: Printify Premium $39/month (from 17 Feb 2026) or $299/year, up to 20% off most products (Printify Help Center). Printful free to use; Growth $24.99/month, free from $12K/year in sales, up to 33% off products, 25% off samples; Free plan 20% off samples (printful.com/pricing). Gelato free plan (2 stores); Gelato+ $29.99/month or $239.88/year, local production in 33 countries (Gelato support). Prices change often: review every 3 months."
 sources:

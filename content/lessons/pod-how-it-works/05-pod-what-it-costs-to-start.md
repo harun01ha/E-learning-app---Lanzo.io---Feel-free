@@ -6,7 +6,7 @@ outcome: You have your own start-up budget for print on demand with a total.
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Etsy listing fee ($0.20) checked on Etsy's Help Center on 2026-11-06. Etsy's shop set-up fee varies by country; Printful's help centre says it is typically around $15 (checked 2026-11-05). Printful Free plan gives 20% off samples (printful.com/pricing, 2026-11-06). Sample, graphics and ad amounts are example figures."
 sources:

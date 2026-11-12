@@ -6,7 +6,7 @@ outcome: You have a one-sentence channel angle you can use for every decision.
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Angle formula and examples are ours. Linked to YouTube's inauthentic content guidance that AI-assisted original work with the creator's own perspective stays eligible (answer 1311392). Checked 2026-11-07."
 sources:

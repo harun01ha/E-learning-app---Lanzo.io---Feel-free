@@ -4,7 +4,7 @@ phases:
   - slug: creator-freelance-basics
     title: Creator and freelance basics
     outcome: You know your minimum rate, how you'll be paid, the tax basics where you live, and how to stay honest and safe with clients.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: Business basics ready
       description: You have your minimum rate, payment rules, an invoice template, an agreement template and two-step login on your main accounts.

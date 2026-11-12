@@ -6,7 +6,7 @@ outcome: You can check any video idea against YouTube's inauthentic and reused c
 estMinutes: 30
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "YouTube Help monetization policies (answer 1311392): 'repetitious content' renamed 'inauthentic content' on 15 Jul 2025; definitions and allowed/not-allowed examples as summarised; applies to the whole channel; reused content rule applies even with the owner's permission. July 2026 guidance (16 Jul 2026, reported by Logie 30 Jul 2026, secondary source): generic or template content, unsatisfying content and AI personas giving health, money or legal advice not monetizable; AI-assisted original work stays eligible. Checked 2026-11-07."
 sources:

@@ -6,7 +6,7 @@ outcome: You can work out what you keep from one sale and how many sales a month
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Payhip fees checked on payhip.com on 2026-11-07 (Free 5%, Plus $29/month + 2%, Pro $99/month + 0%). Card processing of about 2.9% + $0.30 is an example; check your payment provider. All sale numbers are examples, not predictions."
 sources:

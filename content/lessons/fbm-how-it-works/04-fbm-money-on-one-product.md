@@ -6,7 +6,7 @@ outcome: Your profit sheet shows the profit, margin and return on one example FB
 estMinutes: 30
 difficulty: medium
 estCostText: Free (Google Sheets or Excel)
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Product, landed cost, shipping label, packaging, time, ads and problem figures are example numbers made up to show the method; real labels come from Buy Shipping or carrier quotes. Referral 15% from sell.amazon.com/pricing. Higher ad cost without the Prime badge is an assumption in line with SellerSprite's 2026 example ($3.00 FBA vs $4.50 FBM ads per unit). Heavy-item comparison quoted from SellerSprite's example (35 lb, $89.99: FBA fees $50+ vs about $34 self-shipped). Margin and ROI guidelines as in the FBA route. Checked 2026-11-06."
 sources:

@@ -6,7 +6,7 @@ outcome: You have real evidence (conversations, sign-ups or pre-orders) for one 
 estMinutes: 30
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Waitlist approach from source video 2 (research only). Thresholds are our guidelines, not rules. Pre-sales must be refundable and delivered on the date promised. Reviewed 2026-11-07."
 sources: []

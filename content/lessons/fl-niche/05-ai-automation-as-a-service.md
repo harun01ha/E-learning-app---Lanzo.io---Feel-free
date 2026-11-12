@@ -6,7 +6,7 @@ outcome: You can explain three automations a small business would pay for and wh
 estMinutes: 25
 difficulty: medium
 estCostText: Free plans to about $30 a month
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "n8n hosting docs (checked 2026-11-07): self-host with Docker and others; free Community edition without a licence key; n8n Cloud separate. Zapier and Make plans change, so check their pricing pages. Fiverr search data June 2026. Reviewed 2026-11-07."
 sources:

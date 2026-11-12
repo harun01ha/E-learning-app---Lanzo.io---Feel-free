@@ -6,7 +6,7 @@ outcome: You know which content level your first book will be and its trade-offs
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "KDP low-content definition: minimal or no content on interior pages, repetitive, designed to be filled in; puzzle and colouring books typically don't qualify. No free KDP ISBN for low-content; no Expanded Distribution, series, or Look Inside sample when published without ISBN; must tick Low-content box. 'Medium content' is an industry term, not a KDP category. Checked 2026-11-07."
 sources:

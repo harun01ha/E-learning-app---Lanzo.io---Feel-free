@@ -6,7 +6,7 @@ outcome: You have a list of at least 10 specific search phrases buyers use in yo
 estMinutes: 40
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Method (broad term, then search-bar suggestions, bestseller lists, also-bought rows) is general Amazon research practice, written in our words; example niches are ours. Amazon Best Sellers lists by category exist on amazon.com/best-sellers-books-Amazon. Checked 2026-11-07."
 sources:

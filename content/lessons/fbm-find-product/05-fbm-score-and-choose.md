@@ -6,7 +6,7 @@ outcome: You've chosen one product that scored best, meets the profit guidelines
 estMinutes: 35
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Reselling risks (brand gating, authenticity complaints, invoices required) as described in the FBA route's private label, wholesale and arbitrage lesson and Amazon's restricted products guidance. Scoring weights and profit guidelines (20% margin, 100% ROI) are this course's guidelines. Checked 2026-11-06."
 sources:

@@ -6,7 +6,7 @@ outcome: Your top 3 products are scored and ranked.
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-04-26
 sources:
   - { label: Original lesson, note: Written for this course }

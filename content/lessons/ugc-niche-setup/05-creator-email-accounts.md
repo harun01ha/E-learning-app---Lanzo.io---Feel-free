@@ -6,7 +6,7 @@ outcome: You have a creator name, a work email with a signature, and decided whi
 estMinutes: 25
 difficulty: easy
 estCostText: "Free; a custom domain email is optional and paid"
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: General setup guidance. Platform settings change; students follow each platform's current menus. Reviewed 2026-11-07.
 sources: []

@@ -6,7 +6,7 @@ outcome: You can work out your royalty for any price before you publish.
 estMinutes: 30
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Ebook: 35% or 70% of list price without VAT; 70% minus delivery cost (average about $0.06 per unit, by file size); 70% band $2.99-$12.99 on Amazon.com from 7 July 2026 (was $9.99 since 2007). Paperback Amazon.com: 50% at list price $9.98 or less, 60% at $9.99 or more, minus printing; EU stores 9.98/9.99 EUR; UK 7.98/7.99 GBP; Expanded Distribution 40%. Printing (Amazon.com, black ink, white/cream): 24-110 pages $2.30 regular / $2.84 large trim; 110-828 pages $1.00 + $0.012 per page regular, $0.017 large. EU: 0.75 EUR + 0.012. Regular trim up to 6.12 x 9 in. Worked examples are ours. Checked 2026-11-07."
 sources:

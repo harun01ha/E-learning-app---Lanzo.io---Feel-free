@@ -6,7 +6,7 @@ outcome: You can use BSR to judge whether similar books sell, without over-trust
 estMinutes: 20
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "KDP Sales Ranking (G201648140): rank relative to other books' customer activity; recent activity weighted more, full history considered; updated at least daily, changes can take up to 2 days; each format has its own BSR; Amazon says rank is not an accurate way to track activity or compare across categories; free promo downloads don't count toward paid lists. BSR thresholds (50,000 / 200,000 in Books on Amazon.com) are our rough guidelines; BSR-to-sales calculators are third-party estimates. Checked 2026-11-07."
 sources:

@@ -6,7 +6,7 @@ outcome: You know which signals your research must check before you make a book.
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "KDP categories (G200652170): 3 categories when creating a book; keywords help placement. Keywords (G201298500) used for discoverability. Book trends data (G3WC49TM63DUM4VW): beta, English only, customers who engaged in last 30 days, not a sales report. Discovery paths are general Amazon store behaviour, described in our words. Checked 2026-11-07."
 sources:

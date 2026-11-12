@@ -6,7 +6,7 @@ outcome: You have a written start budget, a buffer and a maximum you won't go pa
 estMinutes: 25
 difficulty: medium
 estCostText: Free (Google Sheets or Excel)
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Checked 2026-11-06. Professional plan $39.99 a month (sell.amazon.com/pricing). USPTO base trademark application $350 per class from 18 Jan 2025, plus surcharges for free-text descriptions (Reed Smith summary of the USPTO rule). GS1 US single GTIN licence $30 with no renewal (barcode.graphics, a GS1 US partner page). New seller ad and Vine credits from sell.amazon.com/incentives. Unit price, freight, samples, inspection, photos and ad budget are example figures; samples about $50 each from Brand Builder University's checklist."
 sources:

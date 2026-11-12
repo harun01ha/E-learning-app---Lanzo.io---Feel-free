@@ -6,7 +6,7 @@ outcome: You've checked your chosen service against the AI risk test and know ho
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Based on the WashU Olin study (2023) and Upwork In-Demand Skills 2026 quotes and survey (77% of 349 business leaders, Oct 2025, say AI increases their need for specialised fractional talent). Risk test is our guidance. Reviewed 2026-11-07."
 sources:

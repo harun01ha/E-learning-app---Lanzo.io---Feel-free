@@ -6,7 +6,7 @@ outcome: You know the signals behind recommendations and can explain click-throu
 estMinutes: 25
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "How YouTube Works, recommendations page: signals = viewing behaviour (watch and search history), likes, dislikes, subscriptions, feedback incl. satisfaction surveys, channel reputation and quality; appear on Home, Up Next/Watch Next, search ranked by relevance, engagement, quality. SocialPilot 21 Sep 2026 (industry article, used where it agrees with YouTube): satisfaction is the main input, Shorts use a separate recommendation system, public view counts changed to first-frame counting in Aug 2026. Click-through rate and average view duration definitions from YouTube Studio analytics (Phase 9). Checked 2026-11-07."
 sources:

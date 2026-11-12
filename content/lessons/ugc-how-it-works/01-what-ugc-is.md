@@ -6,7 +6,7 @@ outcome: You can explain in two sentences what a UGC creator sells and why follo
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Definitions and comparison are general. No platform facts or prices. Reviewed 2026-11-07.
 sources: []

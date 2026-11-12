@@ -6,7 +6,7 @@ outcome: You know the main tax rules that apply to your service income, and you 
 estMinutes: 30
 difficulty: medium
 estCostText: "Free to read; an accountant's advice usually costs money"
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "US: self-employment tax 15.3% (12.4% Social Security + 2.9% Medicare) on 92.35% of net earnings, owed from $400 net earnings; half deductible; Social Security part stops at the 2026 wage base of $184,500; quarterly estimated payments if you expect to owe $1,000 or more (NerdWallet, updated 14 Oct 2026). 1099-NEC/MISC threshold $2,000 for payments made in 2026, indexed from 2027; 1099-K back to $20,000 and 200 transactions; all income taxable with or without a form (Patriot Software). EU: SME VAT scheme from 1 Jan 2025, national thresholds up to EUR 85,000, cross-border exemption needs EU turnover up to EUR 100,000 (European Commission SME VAT page). B2B services to another EU country usually reverse charge: general rule, check locally. Checked 2026-11-07."
 sources:

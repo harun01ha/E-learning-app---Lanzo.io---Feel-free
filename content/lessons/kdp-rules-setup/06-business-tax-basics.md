@@ -6,7 +6,7 @@ outcome: You know your tax and record-keeping duties and have a simple system fo
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "KDP year-end tax forms (G201990460): Form 1099-MISC to US publishers above $10 global royalty threshold, by 31 January; Form 1042-S to non-US publishers with US-sourced income, threshold $0.49, by 15 March; report payments made Jan-Dec. EU VAT on ebooks: Amazon is the seller to customers and handles VAT on sales (KDP EU VAT invoices page GZU8XMCDUGR6PM7F exists). US: royalties usually self-employment income on Schedule C (IRS general). EU: register self-employment per country. All general information, not tax advice. Checked 2026-11-07."
 sources:

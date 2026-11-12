@@ -6,7 +6,7 @@ outcome: You've picked your research tools, staying free until your process need
 estMinutes: 25
 difficulty: easy
 estCostText: "Free to about $20 a month"
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Self-Publishing Titans pricing page 2026-11-07: Hobbyist $20/month monthly or $15/month yearly; Author $35/$25; free tools incl. BSR calculator, royalty calculator, category finder, cover template generator, free keyword research. Book Bolt (RevenueGeeks, updated 11 July 2026): Newbie $9.99/month, Pro $19.99/month, 3-day trial. Publisher Rocket: one-time $199 (publishing.co.uk citing Rocket's site 12 Aug 2026; may become subscription). DS Amazon Quick View: free Chrome extension showing BSR in search results (mentioned in Harun's source; verify availability). Search volumes are tool estimates. Checked 2026-11-07."
 sources:

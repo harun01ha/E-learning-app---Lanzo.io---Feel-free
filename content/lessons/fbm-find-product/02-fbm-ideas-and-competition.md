@@ -6,7 +6,7 @@ outcome: You have a list of at least 10 ideas, each with notes on demand, compet
 estMinutes: 45
 difficulty: medium
 estCostText: Free (paid research tools optional)
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Best Sellers, Movers and Shakers and Best Sellers Rank are public Amazon pages; Product Opportunity Explorer is free in Seller Central for Professional sellers (as in the FBA route, checked 2026-11). 'Ships from' and 'Sold by' lines on the product page show who fulfils an offer. Thresholds (reviews, number of FBM offers) are this course's guidelines. Checked 2026-11-06."
 sources:

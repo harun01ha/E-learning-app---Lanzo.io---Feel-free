@@ -6,7 +6,7 @@ outcome: You can explain print on demand in two sentences and name its three big
 estMinutes: 12
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: Printful's average fulfilment time (2 to 5 business days, plus shipping) taken from Printful's own 2026 guide on 2026-11-05. Etsy's "production partner" rule checked on etsy.com/new-guidelines on 2026-11-05.
 sources:
