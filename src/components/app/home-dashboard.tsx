@@ -11,6 +11,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 
 import { ProgressBar } from "@/components/learn/progress";
+import { routeLevel, weekStats } from "@/lib/learn/dashboard";
 import { QUIZ, rankRoutes } from "@/lib/learn/quiz";
 import {
   formatDuration,
@@ -23,6 +24,7 @@ import {
 } from "@/lib/learn/route-math";
 import type { RouteCardData, RouteOutline } from "@/lib/learn/types";
 
+import { LevelCard, WeekCard } from "./dashboard-cards";
 import { saveAnswer, useJourney } from "./journey";
 import { type LastLesson, type Progress, useProgress } from "./progress";
 
@@ -127,6 +129,9 @@ export function HomeDashboard({
     .sort((a, b) => b.day.localeCompare(a.day))
     .slice(0, 3);
   const others = followed.filter((r) => r.slug !== main.slug);
+  const today = new Date().toISOString().slice(0, 10);
+  const week = weekStats(progress.done, today, journey.weeklyGoal);
+  const level = routeLevel(main, progress.done);
 
   return (
     <>
@@ -165,6 +170,9 @@ export function HomeDashboard({
           )}
         </div>
       </section>
+
+      <WeekCard week={week} />
+      <LevelCard level={level} routeName={main.name} />
 
       <section aria-labelledby="where" className="mt-8">
         <h2 id="where" className="font-display text-lg font-bold">
