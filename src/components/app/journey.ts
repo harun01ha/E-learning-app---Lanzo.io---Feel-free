@@ -19,6 +19,11 @@ export type Journey = {
   chosen: string | null;
   /** Lessons per week the learner aims for. */
   weeklyGoal: number;
+  /**
+   * Where the learner heard about us, for the ads test. Missing = not
+   * asked yet; null = skipped.
+   */
+  heardFrom?: string | null;
 };
 
 const empty: Journey = {
@@ -63,4 +68,19 @@ export function chooseRoute(route: string) {
 
 export function setWeeklyGoal(goal: number) {
   writeJson(JOURNEY_KEY, { ...readJourney(), weeklyGoal: goal });
+}
+
+export const HEARD_FROM = [
+  "TikTok",
+  "Instagram",
+  "YouTube",
+  "X",
+  "Facebook",
+  "Google",
+  "A friend",
+  "Other",
+] as const;
+
+export function setHeardFrom(source: string | null) {
+  writeJson(JOURNEY_KEY, { ...readJourney(), heardFrom: source });
 }

@@ -124,4 +124,40 @@ describe("content folder", () => {
     );
     expect(missing).toEqual([]);
   });
+
+  // The lesson screen finds a lesson by slug and offers the one after it.
+  // A slug twice in a route would send the learner back to the earlier
+  // copy (stuck in a loop), and a missing shared phase would leave a gap.
+  it("gives every route one clear path: each lesson leads to the next, with no repeats or gaps", () => {
+    const shared = new Map(
+      outlines
+        .filter((o) => !o.route)
+        .flatMap((o) => o.phases)
+        .filter((p): p is PhaseSpec => !("ref" in p))
+        .map((p) => [p.slug, p]),
+    );
+    for (const o of outlines.filter((x) => x.route)) {
+      const phases = o.phases
+        .map((p) => ("ref" in p ? shared.get(p.ref) : p))
+        // The setup is shown once, apart from the route.
+        .filter((p) => p?.slug !== "start-here");
+      expect(
+        phases,
+        `${o.route!.slug}: a shared phase is missing`,
+      ).not.toContain(undefined);
+      const slugs = phases.flatMap((p) => p!.modules.flatMap((m) => m.lessons));
+      const repeats = slugs.filter((s, i) => slugs.indexOf(s) !== i);
+      expect(repeats, `${o.route!.slug} repeats lessons`).toEqual([]);
+      expect(
+        phases.every((p) => p!.modules.some((m) => m.lessons.length)),
+      ).toBe(true);
+      // Walk the route the way a learner does.
+      const done: Record<string, string> = {};
+      for (const slug of slugs) {
+        expect(slugs.find((s) => !done[s])).toBe(slug);
+        done[slug] = "2026-11-12";
+      }
+      expect(slugs.find((s) => !done[s])).toBeUndefined();
+    }
+  });
 });

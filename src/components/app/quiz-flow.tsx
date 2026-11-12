@@ -6,7 +6,6 @@ import {
   Check,
   CircleCheck,
   RotateCcw,
-  ShieldCheck,
   X,
 } from "lucide-react";
 import Link from "next/link";
@@ -17,7 +16,6 @@ import { ProgressBar } from "@/components/learn/progress";
 import { QUIZ, isComplete, rankRoutes } from "@/lib/learn/quiz";
 import {
   formatDuration,
-  outlineSlugs,
   startHref,
   totalMinutes,
 } from "@/lib/learn/route-math";
@@ -25,10 +23,12 @@ import type { RouteCardData, RouteOutline } from "@/lib/learn/types";
 import { cn } from "@/lib/utils";
 
 import {
+  HEARD_FROM,
   chooseRoute,
   finishQuiz,
   restartQuiz,
   saveAnswer,
+  setHeardFrom,
   useJourney,
 } from "./journey";
 import { useProgress } from "./progress";
@@ -231,7 +231,44 @@ function QuizResult({
   const setupLeft = setup
     ? setup.phases.flatMap((p) => p.lessons).filter((l) => !done[l.slug])
     : [];
-  const setupCount = setup ? outlineSlugs(setup).length : 0;
+  const topOutline = outlines.find((o) => o.slug === best?.slug);
+  const quickWin = topOutline?.phases[0]?.lessons[0];
+  // The route's first real milestone: the end of its free part.
+  const freePhases = topOutline?.phases.filter((p) => p.free) ?? [];
+  const milestone = freePhases.at(-1) ?? topOutline?.phases.at(-1) ?? null;
+  const freeLessons = freePhases.reduce((t, p) => t + p.lessons.length, 0);
+  const plan = [
+    {
+      title: "Set your limits",
+      text: setupLeft.length
+        ? `${setupLeft.length} short lessons, about ${formatDuration(totalMinutes(setupLeft))}: your money limit, weekly time and the rules. Done once, for every route.`
+        : "Done: your money limit, weekly time and the rules.",
+      done: setup !== null && setupLeft.length === 0,
+    },
+    ...(quickWin
+      ? [
+          {
+            title: `Quick win: ${quickWin.title.replace(/^Quick win:\s*/i, "")}`,
+            text: `One real result in about ${formatDuration(quickWin.minutes)}.`,
+            done: Boolean(done[quickWin.slug]),
+          },
+        ]
+      : []),
+    ...(milestone
+      ? [
+          {
+            title: milestone.milestone || milestone.title,
+            text: freeLessons
+              ? `Your first real milestone. Free up to here: ${freeLessons} lessons.`
+              : "Your first real milestone.",
+            done: milestone.lessons.every((l) => done[l.slug]),
+          },
+        ]
+      : []),
+  ];
+  const firstWin =
+    totalMinutes(setupLeft) +
+    (quickWin && !done[quickWin.slug] ? quickWin.minutes : 0);
 
   const start = (slug: string) => {
     chooseRoute(slug);
@@ -257,7 +294,7 @@ function QuizResult({
 
       <div className="animate-rise-in mt-6">
         <p className="text-primary-ink text-xs font-bold tracking-wide uppercase">
-          Your best match
+          Your plan is ready
         </p>
         <h1
           ref={headingRef}
@@ -290,22 +327,48 @@ function QuizResult({
         )}
       </div>
 
-      {setupLeft.length > 0 && (
-        <section className="bg-primary-soft mt-4 flex gap-3 rounded-2xl p-4">
-          <ShieldCheck
-            className="text-primary-ink mt-0.5 size-5 shrink-0"
-            aria-hidden="true"
-          />
-          <p className="text-base leading-snug">
-            <span className="font-semibold">First, a short setup.</span>{" "}
-            {setupLeft.length === setupCount
-              ? `${setupCount} quick lessons`
-              : `${setupLeft.length} of ${setupCount} quick lessons left`}{" "}
-            (about {formatDuration(totalMinutes(setupLeft))}): your money limit,
-            your weekly time and the rules. You do them once, for every route.
-          </p>
-        </section>
-      )}
+      <section aria-labelledby="first-steps" className="mt-6">
+        <div className="flex items-baseline justify-between gap-3">
+          <h2 id="first-steps" className="font-display text-lg font-bold">
+            Your first 3 steps
+          </h2>
+          {firstWin > 0 && (
+            <p className="text-success-ink text-sm font-semibold">
+              First win in about {formatDuration(firstWin)}
+            </p>
+          )}
+        </div>
+        <ol className="mt-3 space-y-3">
+          {plan.map((step, i) => (
+            <li key={step.title} className="flex items-start gap-3">
+              <span
+                aria-hidden="true"
+                className={cn(
+                  "flex size-8 shrink-0 items-center justify-center rounded-full text-sm font-bold",
+                  step.done
+                    ? "bg-success text-success-foreground"
+                    : "bg-primary-soft text-primary-ink",
+                )}
+              >
+                {step.done ? (
+                  <Check className="size-4" strokeWidth={3} />
+                ) : (
+                  i + 1
+                )}
+              </span>
+              <span className="min-w-0">
+                <span className="block font-semibold">
+                  {step.title}
+                  {step.done && <span className="sr-only"> (done)</span>}
+                </span>
+                <span className="text-muted-foreground block text-base leading-snug">
+                  {step.text}
+                </span>
+              </span>
+            </li>
+          ))}
+        </ol>
+      </section>
 
       <button
         type="button"
@@ -315,12 +378,14 @@ function QuizResult({
         {setupLeft.length ? "Start with the setup" : `Start ${top.name}`}
         <ArrowRight className="size-5" aria-hidden="true" />
       </button>
-      <Link
-        href={`/learn/routes/${top.slug}`}
-        className={cn(secondaryButton, "mt-3")}
-      >
-        See the roadmap
-      </Link>
+      <div className="mt-3 grid grid-cols-2 gap-3">
+        <Link href={`/learn/routes/${top.slug}`} className={secondaryButton}>
+          See the roadmap
+        </Link>
+        <Link href="/learn/routes" className={secondaryButton}>
+          Change route
+        </Link>
+      </div>
 
       {second && (
         <section className="mt-8 rounded-2xl border p-4">
@@ -346,6 +411,8 @@ function QuizResult({
         </section>
       )}
 
+      <HeardFrom />
+
       <div className="mt-8 flex flex-wrap items-center justify-center gap-x-4">
         <button
           type="button"
@@ -366,5 +433,44 @@ function QuizResult({
         A suggestion, not a promise. You can switch routes any time.
       </p>
     </div>
+  );
+}
+
+/**
+ * "Where did you hear about us?" Optional, one tap, never blocks the plan.
+ * Helps the founder see which channel brings learners during the ads test.
+ */
+function HeardFrom() {
+  const journey = useJourney();
+  if (!journey || journey.heardFrom !== undefined) return null;
+  return (
+    <section aria-labelledby="heard" className="mt-8 rounded-2xl border p-4">
+      <div className="flex items-baseline justify-between gap-3">
+        <h2 id="heard" className="font-semibold">
+          Where did you hear about us?
+        </h2>
+        <button
+          type="button"
+          onClick={() => setHeardFrom(null)}
+          className="text-muted-foreground focus-visible:ring-ring/50 -mr-2 inline-flex h-11 items-center rounded-full px-2 text-sm outline-none focus-visible:ring-[3px]"
+        >
+          Skip
+        </button>
+      </div>
+      <p className="text-muted-foreground text-sm">Optional. One tap.</p>
+      <ul className="mt-3 flex flex-wrap gap-2">
+        {HEARD_FROM.map((h) => (
+          <li key={h}>
+            <button
+              type="button"
+              onClick={() => setHeardFrom(h)}
+              className="bg-card hover:border-primary/50 focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full border px-4 text-sm font-medium outline-none focus-visible:ring-[3px]"
+            >
+              {h}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }

@@ -7,6 +7,7 @@ import { XP } from "@/lib/learn/rewards";
 import type { RouteOutline } from "@/lib/learn/types";
 import { cn } from "@/lib/utils";
 
+import { QuestList } from "./dashboard-cards";
 import { useRewards } from "./use-rewards";
 
 /**
@@ -68,6 +69,16 @@ export function AchievementsView({
         </p>
       </section>
 
+      <section
+        aria-label="Weekly quests"
+        className="bg-card mt-4 rounded-2xl border p-4"
+      >
+        <QuestList quests={r.quests} />
+        <p className="text-muted-foreground mt-3 text-sm">
+          New quests every Monday.
+        </p>
+      </section>
+
       <section aria-labelledby="badges" className="mt-8">
         <h2 id="badges" className="font-display text-lg font-bold">
           Badges
@@ -124,6 +135,7 @@ export function AchievementsView({
             ["Quick check right first try", XP.checkFirstTry],
             ["Quick check right after another go", XP.checkLater],
             ["Finish a whole phase", XP.phase],
+            ["Finish a weekly quest", XP.quest],
           ].map(([label, xp]) => (
             <li
               key={label}

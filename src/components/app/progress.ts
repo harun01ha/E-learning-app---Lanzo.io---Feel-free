@@ -33,6 +33,8 @@ export type Progress = {
   built: Record<string, BuiltThing>;
   /** Quick checks answered right: "<lesson>#<step>" → XP earned. */
   checks?: Record<string, number>;
+  /** Day each quick check was answered right, for weekly quests. */
+  checkDays?: Record<string, string>;
 };
 
 export type BuiltThing = {
@@ -85,7 +87,12 @@ export function setBuilt(lesson: string, thing: BuiltThing | null) {
 export function setCheckXp(key: string, xp: number) {
   const p = readProgress();
   if (p.checks?.[key] !== undefined) return;
-  writeJson(PROGRESS_KEY, { ...p, checks: { ...p.checks, [key]: xp } });
+  const day = new Date().toISOString().slice(0, 10);
+  writeJson(PROGRESS_KEY, {
+    ...p,
+    checks: { ...p.checks, [key]: xp },
+    checkDays: { ...p.checkDays, [key]: day },
+  });
 }
 
 /** What the learner ticked and wrote in one lesson, by step number. */

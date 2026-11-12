@@ -155,4 +155,63 @@ describe("business quiz", () => {
       isComplete(Object.fromEntries(QUIZ.map((q) => [q.id, q.options[0].id]))),
     ).toBe(true);
   });
+
+  // Wrong-route advice is the worst thing the quiz can do, so check every
+  // possible set of answers, not just a few typical people.
+  describe("every possible set of answers", () => {
+    function* everyAnswerSet(
+      i = 0,
+      acc: QuizAnswers = {},
+    ): Generator<QuizAnswers> {
+      if (i === QUIZ.length) {
+        yield { ...acc };
+        return;
+      }
+      for (const o of QUIZ[i].options)
+        yield* everyAnswerSet(i + 1, { ...acc, [QUIZ[i].id]: o.id });
+    }
+    const all = [...everyAnswerSet()];
+    // A deal-breaker answer and the routes it must never lead to.
+    const dealBreakers: [string, string, string[]][] = [
+      ["money", "none", ["amazon-fba", "amazon-fbm", "shopify-dropshipping"]],
+      ["camera", "none", ["ugc-creator"]],
+      [
+        "products",
+        "digital",
+        ["amazon-fba", "amazon-fbm", "shopify-dropshipping"],
+      ],
+      ["people", "rather-not", ["freelancing", "ugc-creator"]],
+    ];
+
+    it("covers all of them", () => {
+      const expected = QUIZ.reduce((n, q) => n * q.options.length, 1);
+      expect(all.length).toBe(expected);
+      expect(all.every(isComplete)).toBe(true);
+    });
+
+    it("never suggests a route an answer rules out, as the match or the runner-up", () => {
+      const wrong: string[] = [];
+      for (const a of all) {
+        const [best, second] = rankRoutes(a, ALL);
+        for (const [q, option, never] of dealBreakers)
+          if (a[q] === option)
+            for (const m of [best, second])
+              if (never.includes(m.slug))
+                wrong.push(`${JSON.stringify(a)} -> ${m.slug}`);
+      }
+      expect(wrong.slice(0, 5)).toEqual([]);
+    });
+
+    it("can lead to every route, so none is a dead end", () => {
+      const tops = new Set(all.map(top));
+      expect([...tops].sort()).toEqual([...ALL].sort());
+    });
+
+    it("always gives a reason for the match", () => {
+      const silent = all.filter(
+        (a) => rankRoutes(a, ALL)[0].reasons.length === 0,
+      );
+      expect(silent.slice(0, 3)).toEqual([]);
+    });
+  });
 });
