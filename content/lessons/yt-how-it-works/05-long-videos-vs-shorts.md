@@ -6,7 +6,7 @@ outcome: You've decided the role of long videos and Shorts on your channel.
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Shorts revenue sharing (YouTube Help 12504220): pool, 45% creator share, from 1 Feb 2027 10M qualified Shorts views in 90 days needed to earn Shorts revenue. YPP thresholds via long-form hours or Shorts views (72851). Shorts separate recommendation system (SocialPilot 21 Sep 2026, secondary). Shorts length up to 3 minutes; 1-3 minute Shorts with an active Content ID claim are blocked (6013276). Mix ratio is our guideline. Checked 2026-11-07."
 sources:

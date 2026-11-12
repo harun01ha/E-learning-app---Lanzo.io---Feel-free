@@ -6,7 +6,7 @@ outcome: You have a list of 10 niche ideas written as groups of people.
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: No platform facts in this lesson. Method lesson; review wording only.
 sources:

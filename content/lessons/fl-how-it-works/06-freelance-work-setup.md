@@ -6,7 +6,7 @@ outcome: You have a professional email, a shared calendar link, a folder system 
 estMinutes: 30
 difficulty: easy
 estCostText: Free to about $10 a month
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Tools named as examples, not endorsements. Prices change, so check each site. Reviewed 2026-11-07.
 sources: []

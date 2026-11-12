@@ -6,7 +6,7 @@ outcome: Your profit sheet shows the profit, margin and return on one example FB
 estMinutes: 30
 difficulty: medium
 estCostText: Free (Google Sheets or Excel)
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Fee rates checked 2026-11-06 as in the fee lesson: 15% Home and Kitchen referral (sell.amazon.com/pricing); large standard 16 to 20 oz, $10 to $50, $5.22 including the 3.5% surcharge (FBA Essentials copy of the 2026 rate card); storage $0.78 per cubic foot January to September; minimal split placement fee range from AMZ Prep. Product cost, freight, ad cost and price are example figures. Targets (20% margin, 100% return) are our guidelines, in line with Brand Builder University's checklist."
 sources:

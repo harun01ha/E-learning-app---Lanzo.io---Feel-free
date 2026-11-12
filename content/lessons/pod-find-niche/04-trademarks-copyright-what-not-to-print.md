@@ -6,7 +6,7 @@ outcome: Every phrase on your niche list has been checked for trademarks, and ri
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Etsy IP policy checked on etsy.com/legal/ip on 2026-11-06: sellers are responsible for not infringing; repeat notices can end selling privileges. USPTO Trademark Search (tmsearch.uspto.gov) replaced TESS in 2023 (uspto.gov). TMview is free and run by EUIPO; it is not an official register (tmdn.org). This lesson is general information, not legal advice."
 sources:

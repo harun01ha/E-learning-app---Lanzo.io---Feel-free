@@ -11,6 +11,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 
 import { ProgressBar } from "@/components/learn/progress";
+import { routeLevel, weekStats } from "@/lib/learn/dashboard";
 import { QUIZ, rankRoutes } from "@/lib/learn/quiz";
 import {
   formatDuration,
@@ -23,11 +24,19 @@ import {
 } from "@/lib/learn/route-math";
 import type { RouteCardData, RouteOutline } from "@/lib/learn/types";
 
+import { LevelCard, WeekCard } from "./dashboard-cards";
 import { saveAnswer, useJourney } from "./journey";
 import { type LastLesson, type Progress, useProgress } from "./progress";
 
+/** Laptop: main column on the left, a narrower column on the right. */
+const twoColumns =
+  "lg:grid lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start lg:gap-x-6 xl:grid-cols-[minmax(0,1fr)_22rem] xl:gap-x-8";
+const heroCard = "bg-primary text-primary-foreground rounded-3xl p-5 lg:p-8";
+const heroTitle =
+  "font-display mt-1 text-2xl leading-tight font-bold lg:text-3xl";
+
 const heroButton =
-  "bg-card text-foreground focus-visible:ring-ring/50 mt-4 flex h-12 items-center justify-center gap-2 rounded-full text-base font-semibold outline-none focus-visible:ring-[3px]";
+  "bg-card text-foreground focus-visible:ring-ring/50 mt-4 flex h-12 items-center justify-center gap-2 rounded-full text-base font-semibold outline-none focus-visible:ring-[3px] lg:mt-6 lg:inline-flex lg:px-8";
 
 /** Where the learner is in one route: next lesson, phase, counts. */
 function routeState(r: RouteOutline, progress: Progress) {
@@ -127,108 +136,126 @@ export function HomeDashboard({
     .sort((a, b) => b.day.localeCompare(a.day))
     .slice(0, 3);
   const others = followed.filter((r) => r.slug !== main.slug);
+  const today = new Date().toISOString().slice(0, 10);
+  const week = weekStats(progress.done, today, journey.weeklyGoal);
+  const level = routeLevel(main, progress.done);
 
   return (
-    <>
-      <section aria-labelledby="continue" className="mt-6">
-        <div className="bg-primary text-primary-foreground rounded-3xl p-5">
-          <h2
-            id="continue"
-            className="text-xs font-bold tracking-wide uppercase opacity-85"
-          >
-            Continue building
-          </h2>
-          {target ? (
-            <>
-              <p className="mt-1 text-sm opacity-90">{main.name}</p>
-              <p className="font-display mt-0.5 text-2xl leading-tight font-bold">
-                {target.title}
+    <div className={twoColumns}>
+      <div className="min-w-0">
+        <section aria-labelledby="continue" className="mt-6">
+          <div className={heroCard}>
+            <h2
+              id="continue"
+              className="text-xs font-bold tracking-wide uppercase opacity-85"
+            >
+              Continue building
+            </h2>
+            {target ? (
+              <>
+                <p className="mt-1 text-sm opacity-90">{main.name}</p>
+                <p className="font-display mt-0.5 text-2xl leading-tight font-bold lg:text-3xl">
+                  {target.title}
+                </p>
+                <p className="mt-1 text-sm opacity-90">
+                  About {target.minutes} min
+                  {resume && resume.step > 0 && resume.steps
+                    ? ` · you stopped at step ${resume.step + 1} of ${resume.steps}`
+                    : ""}
+                </p>
+                <Link
+                  href={lessonHref(main.slug, target.slug)}
+                  className={heroButton}
+                >
+                  {resume && resume.step > 0 ? "Continue" : "Start lesson"}
+                  <ArrowRight className="size-5" aria-hidden="true" />
+                </Link>
+              </>
+            ) : (
+              <p className="font-display mt-1 text-2xl leading-tight font-bold">
+                You finished every lesson in {main.name}
               </p>
-              <p className="mt-1 text-sm opacity-90">
-                About {target.minutes} min
-                {resume && resume.step > 0 && resume.steps
-                  ? ` · you stopped at step ${resume.step + 1} of ${resume.steps}`
-                  : ""}
-              </p>
-              <Link
-                href={lessonHref(main.slug, target.slug)}
-                className="bg-card text-foreground focus-visible:ring-ring/50 mt-4 flex h-12 items-center justify-center gap-2 rounded-full text-base font-semibold outline-none focus-visible:ring-[3px]"
-              >
-                {resume && resume.step > 0 ? "Continue" : "Start lesson"}
-                <ArrowRight className="size-5" aria-hidden="true" />
-              </Link>
-            </>
-          ) : (
-            <p className="font-display mt-1 text-2xl leading-tight font-bold">
-              You finished every lesson in {main.name}
-            </p>
-          )}
-        </div>
-      </section>
-
-      <section aria-labelledby="where" className="mt-8">
-        <h2 id="where" className="font-display text-lg font-bold">
-          Your progress
-        </h2>
-        <Link
-          href={`/learn/routes/${main.slug}`}
-          className="focus-visible:ring-ring/50 bg-card mt-3 block space-y-2 rounded-2xl border p-4 outline-none focus-visible:ring-[3px]"
-        >
-          <span className="flex items-baseline justify-between gap-3">
-            <span className="font-semibold">{main.name}</span>
-            <span className="text-muted-foreground text-sm tabular-nums">
-              {state.done} of {state.total} lessons
-            </span>
-          </span>
-          <ProgressBar value={state.percent} label={`${main.name} progress`} />
-          {targetPhase >= 0 && (
-            <span className="text-muted-foreground flex items-center gap-1 text-sm">
-              Phase {targetPhase + 1}: {main.phases[targetPhase].title}
-              <ArrowRight className="size-3.5 shrink-0" aria-hidden="true" />
-            </span>
-          )}
-        </Link>
-        {others.length > 0 && (
-          <ul className="mt-2 space-y-2">
-            {others.map((r) => {
-              const o = routeState(r, progress);
-              return (
-                <li key={r.slug}>
-                  <Link
-                    href={`/learn/routes/${r.slug}`}
-                    className="focus-visible:ring-ring/50 flex min-h-12 items-center justify-between gap-3 rounded-2xl border px-4 py-2 text-sm outline-none focus-visible:ring-[3px]"
-                  >
-                    <span className="font-medium">{r.name}</span>
-                    <span className="text-muted-foreground tabular-nums">
-                      {o.done} of {o.total}
-                    </span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        )}
-      </section>
-
-      {built.length > 0 && (
-        <section aria-labelledby="built" className="mt-8">
-          <h2 id="built" className="font-display text-lg font-bold">
-            What you&apos;ve built
-          </h2>
-          <ul className="mt-3 space-y-3">
-            {built.map((b) => (
-              <li key={b.title} className="flex items-start gap-2.5">
-                <CircleCheck
-                  className="text-success-ink mt-0.5 size-5 shrink-0"
-                  aria-hidden="true"
-                />
-                <span className="text-base leading-snug">{b.outcome}</span>
-              </li>
-            ))}
-          </ul>
+            )}
+          </div>
         </section>
-      )}
-    </>
+
+        {/* Phone: right under the main card. Laptop: in the right column. */}
+        <div className="lg:hidden">
+          <WeekCard week={week} />
+          <LevelCard level={level} routeName={main.name} />
+        </div>
+
+        <section aria-labelledby="where" className="mt-8">
+          <h2 id="where" className="font-display text-lg font-bold">
+            Your progress
+          </h2>
+          <Link
+            href={`/learn/routes/${main.slug}`}
+            className="focus-visible:ring-ring/50 bg-card mt-3 block space-y-2 rounded-2xl border p-4 outline-none focus-visible:ring-[3px]"
+          >
+            <span className="flex items-baseline justify-between gap-3">
+              <span className="font-semibold">{main.name}</span>
+              <span className="text-muted-foreground text-sm tabular-nums">
+                {state.done} of {state.total} lessons
+              </span>
+            </span>
+            <ProgressBar
+              value={state.percent}
+              label={`${main.name} progress`}
+            />
+            {targetPhase >= 0 && (
+              <span className="text-muted-foreground flex items-center gap-1 text-sm">
+                Phase {targetPhase + 1}: {main.phases[targetPhase].title}
+                <ArrowRight className="size-3.5 shrink-0" aria-hidden="true" />
+              </span>
+            )}
+          </Link>
+          {others.length > 0 && (
+            <ul className="mt-2 space-y-2">
+              {others.map((r) => {
+                const o = routeState(r, progress);
+                return (
+                  <li key={r.slug}>
+                    <Link
+                      href={`/learn/routes/${r.slug}`}
+                      className="focus-visible:ring-ring/50 flex min-h-12 items-center justify-between gap-3 rounded-2xl border px-4 py-2 text-sm outline-none focus-visible:ring-[3px]"
+                    >
+                      <span className="font-medium">{r.name}</span>
+                      <span className="text-muted-foreground tabular-nums">
+                        {o.done} of {o.total}
+                      </span>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </section>
+
+        {built.length > 0 && (
+          <section aria-labelledby="built" className="mt-8">
+            <h2 id="built" className="font-display text-lg font-bold">
+              What you&apos;ve built
+            </h2>
+            <ul className="mt-3 space-y-3">
+              {built.map((b) => (
+                <li key={b.title} className="flex items-start gap-2.5">
+                  <CircleCheck
+                    className="text-success-ink mt-0.5 size-5 shrink-0"
+                    aria-hidden="true"
+                  />
+                  <span className="text-base leading-snug">{b.outcome}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </div>
+      <aside aria-label="Your week and level" className="hidden lg:block">
+        <WeekCard week={week} />
+        <LevelCard level={level} routeName={main.name} />
+      </aside>
+    </div>
   );
 }
 
@@ -245,103 +272,105 @@ function Welcome({
   const started = QUIZ.filter((q) => answered[q.id]).length;
 
   return (
-    <>
-      <section aria-labelledby="quiz" className="mt-6">
-        <div className="bg-primary text-primary-foreground rounded-3xl p-5">
-          <p className="flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase opacity-85">
-            <Sparkles className="size-4" aria-hidden="true" />
-            Find your business · 2 min
-          </p>
-          <h2
-            id="quiz"
-            className="font-display mt-1 text-2xl leading-tight font-bold"
-          >
-            Which online business fits you?
+    <div className={twoColumns}>
+      <div className="min-w-0">
+        <section aria-labelledby="quiz" className="mt-6">
+          <div className={heroCard}>
+            <p className="flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase opacity-85">
+              <Sparkles className="size-4" aria-hidden="true" />
+              Find your business · 2 min
+            </p>
+            <h2 id="quiz" className={heroTitle}>
+              Which online business fits you?
+            </h2>
+            {started > 0 ? (
+              <>
+                <p className="mt-1 text-base opacity-90">
+                  You&apos;ve answered {started} of {QUIZ.length} questions.
+                </p>
+                <Link href="/learn/quiz" className={heroButton}>
+                  Continue the quiz
+                  <ArrowRight className="size-5" aria-hidden="true" />
+                </Link>
+              </>
+            ) : (
+              <>
+                <p className="mt-1 text-base opacity-90">
+                  {QUIZ.length} quick questions. You&apos;ll get your best match
+                  and why it fits you.
+                </p>
+                <p className="mt-4 text-base font-semibold" id="q1">
+                  {first.question}
+                </p>
+                <ul
+                  className="mt-2 grid grid-cols-2 gap-2"
+                  aria-labelledby="q1"
+                >
+                  {first.options.map((o) => (
+                    <li key={o.id}>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          saveAnswer(first.id, o.id);
+                          router.push("/learn/quiz");
+                        }}
+                        className="bg-card text-foreground focus-visible:ring-ring/50 flex min-h-12 w-full items-center justify-center rounded-2xl px-3 py-2 text-center text-sm font-semibold outline-none focus-visible:ring-[3px]"
+                      >
+                        {o.label}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </div>
+        </section>
+
+        <section aria-labelledby="how" className="mt-8">
+          <h2 id="how" className="font-display text-lg font-bold">
+            How it works
           </h2>
-          {started > 0 ? (
-            <>
-              <p className="mt-1 text-base opacity-90">
-                You&apos;ve answered {started} of {QUIZ.length} questions.
-              </p>
-              <Link href="/learn/quiz" className={heroButton}>
-                Continue the quiz
-                <ArrowRight className="size-5" aria-hidden="true" />
-              </Link>
-            </>
-          ) : (
-            <>
-              <p className="mt-1 text-base opacity-90">
-                {QUIZ.length} quick questions. You&apos;ll get your best match
-                and why it fits you.
-              </p>
-              <p className="mt-4 text-base font-semibold" id="q1">
-                {first.question}
-              </p>
-              <ul className="mt-2 grid grid-cols-2 gap-2" aria-labelledby="q1">
-                {first.options.map((o) => (
-                  <li key={o.id}>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        saveAnswer(first.id, o.id);
-                        router.push("/learn/quiz");
-                      }}
-                      className="bg-card text-foreground focus-visible:ring-ring/50 flex min-h-12 w-full items-center justify-center rounded-2xl px-3 py-2 text-center text-sm font-semibold outline-none focus-visible:ring-[3px]"
-                    >
-                      {o.label}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </>
-          )}
-        </div>
-      </section>
-
-      <section aria-labelledby="how" className="mt-8">
-        <h2 id="how" className="font-display text-lg font-bold">
-          How it works
-        </h2>
-        <ol className="mt-3 space-y-3">
-          {[
-            {
-              Icon: Sparkles,
-              title: "Find your business",
-              text: "The quiz matches you with one of our routes.",
-            },
-            {
-              Icon: ShieldCheck,
-              title: "Set your limits",
-              text: "4 short setup lessons: money, time and rules. Done once.",
-            },
-            {
-              Icon: Footprints,
-              title: "Build it step by step",
-              text: "Each lesson ends with one real action you take.",
-            },
-          ].map(({ Icon, title, text }, i) => (
-            <li key={title} className="flex items-start gap-3">
-              <span
-                aria-hidden="true"
-                className="bg-primary-soft text-primary-ink flex size-10 shrink-0 items-center justify-center rounded-full"
-              >
-                <Icon className="size-5" />
-              </span>
-              <span className="min-w-0">
-                <span className="block font-semibold">
-                  <span className="sr-only">Step {i + 1}: </span>
-                  {title}
+          <ol className="mt-3 space-y-3 lg:grid lg:grid-cols-3 lg:gap-4 lg:space-y-0">
+            {[
+              {
+                Icon: Sparkles,
+                title: "Find your business",
+                text: "The quiz matches you with one of our routes.",
+              },
+              {
+                Icon: ShieldCheck,
+                title: "Set your limits",
+                text: "4 short setup lessons: money, time and rules. Done once.",
+              },
+              {
+                Icon: Footprints,
+                title: "Build it step by step",
+                text: "Each lesson ends with one real action you take.",
+              },
+            ].map(({ Icon, title, text }, i) => (
+              <li key={title} className="flex items-start gap-3">
+                <span
+                  aria-hidden="true"
+                  className="bg-primary-soft text-primary-ink flex size-10 shrink-0 items-center justify-center rounded-full"
+                >
+                  <Icon className="size-5" />
                 </span>
-                <span className="text-muted-foreground block text-base leading-snug">
-                  {text}
+                <span className="min-w-0">
+                  <span className="block font-semibold">
+                    <span className="sr-only">Step {i + 1}: </span>
+                    {title}
+                  </span>
+                  <span className="text-muted-foreground block text-base leading-snug">
+                    {text}
+                  </span>
                 </span>
-              </span>
-            </li>
-          ))}
-        </ol>
-      </section>
+              </li>
+            ))}
+          </ol>
+        </section>
+      </div>
 
-      <section aria-labelledby="browse" className="mt-8">
+      <section aria-labelledby="browse" className="mt-8 lg:mt-6">
         <h2 id="browse" className="font-display text-lg font-bold">
           Or pick a route yourself
         </h2>
@@ -369,7 +398,7 @@ function Welcome({
           ))}
         </ul>
       </section>
-    </>
+    </div>
   );
 }
 
@@ -382,15 +411,12 @@ function MatchCard({
   href: string | null;
 }) {
   return (
-    <section aria-labelledby="match" className="mt-6">
-      <div className="bg-primary text-primary-foreground rounded-3xl p-5">
+    <section aria-labelledby="match" className="mt-6 lg:max-w-2xl">
+      <div className={heroCard}>
         <p className="text-xs font-bold tracking-wide uppercase opacity-85">
           Your route
         </p>
-        <h2
-          id="match"
-          className="font-display mt-1 text-2xl leading-tight font-bold"
-        >
+        <h2 id="match" className={heroTitle}>
           {card.name}
         </h2>
         {card.summary && (
@@ -449,16 +475,13 @@ function SetupCard({
       : next;
   const left = lessons.filter((l) => !done[l.slug]);
   return (
-    <section aria-labelledby="setup" className="mt-6">
-      <div className="bg-primary text-primary-foreground rounded-3xl p-5">
+    <section aria-labelledby="setup" className="mt-6 lg:max-w-2xl">
+      <div className={heroCard}>
         <p className="flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase opacity-85">
           <ShieldCheck className="size-4" aria-hidden="true" />
           Before you begin · {count} of {lessons.length} done
         </p>
-        <h2
-          id="setup"
-          className="font-display mt-1 text-2xl leading-tight font-bold"
-        >
+        <h2 id="setup" className={heroTitle}>
           {target.title}
         </h2>
         <p className="mt-1 text-sm opacity-90">

@@ -6,7 +6,7 @@ outcome: Your best idea has a one-sentence angle that explains why a buyer would
 estMinutes: 30
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Angle method (different, looks different, better product) inspired by Harun's video source, written in our words; examples are ours. Copying another book's text or design can breach copyright (KDP IP FAQ G200672400). Checked 2026-11-07."
 sources:

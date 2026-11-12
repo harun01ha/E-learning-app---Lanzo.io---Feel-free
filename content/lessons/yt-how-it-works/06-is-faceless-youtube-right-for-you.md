@@ -6,7 +6,7 @@ outcome: You've made a clear decision to continue with this route or try another
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Self-assessment and time estimates are our guidelines based on the route outline (5-10 hours a week, about 10 to 20 hours for a first long video, many months to YPP). Start cost from the outline: $0 to about $60 one-off for a microphone, optional monthly tools only when needed. No income figures given."
 sources: []

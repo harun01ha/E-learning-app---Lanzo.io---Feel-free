@@ -10,12 +10,24 @@ roadmap:
   title: Faceless YouTube
 phases:
   - ref: start-here
+  - slug: faceless-youtube-quick-win
+    title: Your quick win
+    outcome: One real result in about 15 minutes, before the rest of the route.
+    accessTier: free
+    milestone:
+      title: 3 outlier videos found
+      description: You found three videos that beat their channel's usual views and noted why.
+    modules:
+      - slug: faceless-youtube-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-faceless-youtube
   - ref: faceless-content-rules
 
   - slug: yt-how-it-works
     title: How YouTube works
     outcome: You know how YouTube pays, what RPM means, how videos get recommended, where views come from, the role of Shorts, and whether this route fits you.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: Route decision made
       description: You have an income map, five real search questions in a niche you like, a format plan and a clear decision to continue.
@@ -36,7 +48,7 @@ phases:
   - slug: yt-niche-idea
     title: Niche and channel idea
     outcome: You've chosen one niche and a clear channel angle, backed by real outlier research, a five-channel study and 20 video ideas.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: Niche chosen
       description: You have an outlier log, a five-channel comparison, a one-sentence angle, 20 video ideas and a written 10-video test with a review date.

@@ -6,7 +6,7 @@ outcome: You have a clear yes, not yet or no for FBA, based on your money, time 
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: "Start budget and timeline are our estimates for one private label product sold in the US, built in the last lesson of this phase. Amazon plan price ($39.99 a month) checked on sell.amazon.com/pricing on 2026-11-06."
 sources:

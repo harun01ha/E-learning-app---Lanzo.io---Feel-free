@@ -17,9 +17,16 @@ export type Journey = {
   quizDone: string | null;
   /** The route the learner picked to start with. */
   chosen: string | null;
+  /** Lessons per week the learner aims for. */
+  weeklyGoal: number;
 };
 
-const empty: Journey = { answers: {}, quizDone: null, chosen: null };
+const empty: Journey = {
+  answers: {},
+  quizDone: null,
+  chosen: null,
+  weeklyGoal: 3,
+};
 
 export function useJourney() {
   return useStored<Journey>(JOURNEY_KEY, empty);
@@ -52,4 +59,8 @@ export function restartQuiz() {
 
 export function chooseRoute(route: string) {
   writeJson(JOURNEY_KEY, { ...readJourney(), chosen: route });
+}
+
+export function setWeeklyGoal(goal: number) {
+  writeJson(JOURNEY_KEY, { ...readJourney(), weeklyGoal: goal });
 }

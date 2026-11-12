@@ -6,7 +6,7 @@ outcome: You have a written checklist your product ideas must pass before you re
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Carrier limits: USPS Ground Advantage up to 70 lb and 130 inches length plus girth (Shippo, May 2026); UPS up to 150 lb, 108 inches long, 165 inches length plus girth (ups.com, checked 2026-11-06). Product rules (weight band, price range, no fragile or hazmat first) are this course's guidelines. FBM advantage for heavy, bulky and slow products from SellerSprite and Kase (2026)."
 sources:

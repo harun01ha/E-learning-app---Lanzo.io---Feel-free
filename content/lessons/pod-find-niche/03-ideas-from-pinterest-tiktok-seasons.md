@@ -6,7 +6,7 @@ outcome: Your niche notes include phrases from social media and the key gifting 
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: Google Trends is free (trends.google.com, checked 2026-11-06). Printify's 2026 guide recommends seasonal campaigns. Holiday dates are standard calendar dates; check country-specific days (for example Mother's Day differs between the US and many EU countries).
 sources:

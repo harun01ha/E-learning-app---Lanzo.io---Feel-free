@@ -6,7 +6,7 @@ outcome: You can describe a product idea as a problem, a person and a result, no
 estMinutes: 12
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: 'Problem-first approach drawn from source video 2 ("people buy outcomes, not formats"), research only, written in our words. Reviewed 2026-11-07.'
 sources: []

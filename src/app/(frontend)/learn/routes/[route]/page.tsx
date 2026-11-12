@@ -37,7 +37,7 @@ async function Roadmap({
             ? outline(catalog.setup)
             : null;
         return (
-          <main className="mx-auto w-full max-w-xl flex-1 px-4 pt-3 pb-48">
+          <main className="mx-auto w-full max-w-xl flex-1 px-4 pt-3 pb-48 lg:max-w-6xl lg:px-10 lg:pt-6 lg:pb-16">
             <Link
               href="/learn/routes"
               className="text-muted-foreground focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm outline-none focus-visible:ring-[3px]"
@@ -45,22 +45,24 @@ async function Roadmap({
               <ArrowLeft className="size-5" aria-hidden="true" />
               All routes
             </Link>
-            <header className="mt-1 space-y-2">
-              {route.track && (
-                <p className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">
-                  {route.track}
-                </p>
-              )}
-              <h1 className="font-display text-3xl leading-tight font-bold">
-                {route.name}
-              </h1>
-              {route.summary && (
-                <p className="text-muted-foreground text-base leading-relaxed">
-                  {route.summary}
-                </p>
-              )}
-            </header>
             <RoadmapView
+              header={
+                <header className="mt-1 space-y-2">
+                  {route.track && (
+                    <p className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">
+                      {route.track}
+                    </p>
+                  )}
+                  <h1 className="font-display text-3xl leading-tight font-bold">
+                    {route.name}
+                  </h1>
+                  {route.summary && (
+                    <p className="text-muted-foreground text-base leading-relaxed">
+                      {route.summary}
+                    </p>
+                  )}
+                </header>
+              }
               route={outline(route)}
               setup={setup}
               modules={route.phases.map((p) =>

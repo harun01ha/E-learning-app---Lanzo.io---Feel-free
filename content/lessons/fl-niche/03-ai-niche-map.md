@@ -6,7 +6,7 @@ outcome: You can name the main AI service niches and which ones suit a beginner.
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Growth figures from Upwork In-Demand Skills 2026 (US, 2025 vs 2024) and Fiverr Business Trends Index 2026 (searches, May-Oct 2025 vs Nov 2025-Apr 2026). Difficulty ratings are our guidance. Reviewed 2026-11-07."
 sources:

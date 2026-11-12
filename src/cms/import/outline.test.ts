@@ -39,7 +39,7 @@ tools:
 });
 
 describe("lessonOrder", () => {
-  it("numbers lessons by phase and position, including shared phases", () => {
+  it("numbers lessons by phase and position, including shared phases, with setup as phase 00", () => {
     const shared = parseOutline(`
 phases:
   - slug: start-here
@@ -61,10 +61,10 @@ phases:
 `);
     const order = lessonOrder([shared, route]);
     expect(Object.fromEntries(order)).toEqual({
-      intro: "01.01",
-      money: "01.02",
-      a: "02.01",
-      b: "02.02",
+      intro: "00.01",
+      money: "00.02",
+      a: "01.01",
+      b: "01.02",
     });
   });
 });

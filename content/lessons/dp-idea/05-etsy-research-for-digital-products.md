@@ -6,7 +6,7 @@ outcome: You know the price range, best sellers and gaps for your idea on Etsy.
 estMinutes: 30
 difficulty: easy
 estCostText: Free (paid research tools optional)
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Etsy used for research only, per the route decision (Harun, 2026-11-07); selling on Etsy is taught in the print on demand route. EverBee prices from a competitor's review page (2026): free plan with limited data, Growth $29.99/month; its sales numbers are estimates, as Etsy doesn't share sales data with third-party tools. Reviewed 2026-11-07."
 sources:

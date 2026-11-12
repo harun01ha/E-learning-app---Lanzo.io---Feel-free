@@ -6,7 +6,7 @@ outcome: You know the main traffic sources and you've decided which one your fir
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "YouTube Help traffic sources (9314355): browse features (Home, subscriptions, Watch Later and similar), suggested videos (next to or after other videos, and description links), YouTube search, Shorts, channel pages, playlists, notifications, end screens, external, direct or unknown. Pros and cons of search vs browse are our guidance, informed by the Faceless YouTube Blueprint starter PDF (2023) Harun supplied. Checked 2026-11-07."
 sources:

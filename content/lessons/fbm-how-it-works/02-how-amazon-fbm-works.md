@@ -6,7 +6,7 @@ outcome: You can explain each step of an FBM order and the four numbers Amazon c
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Tracking required on seller-fulfilled orders; Buy Shipping confirms the order and uploads tracking automatically (SalesDuo; Aura, Jul 2026). Featured Offer judges total price including shipping (Aura). Prime badge for seller-fulfilled offers only through Seller Fulfilled Prime (StarterX; Kase). Handling time rule from 29 Jun 2026 (ChannelMax). Metric targets: valid tracking 95%+, on-time delivery 90%+ (Aura; Kase), late shipment under 4%, pre-fulfilment cancellation under 2.5% (SalesDuo account health guide, used in the FBA route). Confirm targets in Seller Central. Checked 2026-11-06."
 sources:

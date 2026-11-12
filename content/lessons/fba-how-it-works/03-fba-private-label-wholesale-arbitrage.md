@@ -6,7 +6,7 @@ outcome: You know the three FBA models and why private label is the path in this
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: "Model descriptions from LivePlan (May 2026) and The Selling Guys ungating guide (updated 2026), checked against Amazon's Brand Registry page on 2026-11-06. Cost and risk ratings are our guidelines, not Amazon's."
 sources:

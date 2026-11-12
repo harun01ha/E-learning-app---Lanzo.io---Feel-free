@@ -6,7 +6,7 @@ outcome: You've chosen one validated book idea and written its one-page plan.
 estMinutes: 30
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Scoring sheet and thresholds are our guidelines, built on lessons 2-6. Royalty check uses KDP calculator (Phase 2). Checked 2026-11-07."
 sources:

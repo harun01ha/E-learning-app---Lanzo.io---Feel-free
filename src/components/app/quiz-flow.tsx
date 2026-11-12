@@ -123,7 +123,7 @@ export function QuizFlow({
   };
 
   return (
-    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-1 pb-10">
+    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-1 pb-10 lg:pt-8">
       <header className="flex items-center justify-between gap-2">
         <Link
           href="/learn"
@@ -244,7 +244,7 @@ function QuizResult({
   const top = card(best.slug);
 
   return (
-    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-1 pb-10">
+    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-1 pb-10 lg:pt-8">
       <header className="flex items-center justify-between gap-2">
         <Link
           href="/learn"

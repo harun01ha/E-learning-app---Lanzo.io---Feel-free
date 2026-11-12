@@ -1,0 +1,141 @@
+/**
+ * The maths behind the Home dashboard: levels and the weekly plan.
+ *
+ * Levels reward real progress through a route (whole phases done), not
+ * time spent in the app. The weekly plan replaces a daily streak: busy
+ * people can catch up on any day of the week without losing anything.
+ *
+ * Dates are YYYY-MM-DD strings, as progress stores them.
+ */
+import type { RouteOutline } from "./types";
+
+export const LEVELS = [
+  { name: "Explorer", about: "You've started your route." },
+  { name: "Builder", about: "You've finished your first phase." },
+  { name: "Launcher", about: "You're past the halfway point." },
+  { name: "Operator", about: "You've finished every phase." },
+] as const;
+
+export type RouteLevel = {
+  /** 0-based index in LEVELS. */
+  level: number;
+  name: string;
+  about: string;
+  phasesDone: number;
+  phases: number;
+  /** What unlocks the next level, or null at the top. */
+  next: { name: string; phasesNeeded: number; phaseTitle: string } | null;
+};
+
+export function routeLevel(
+  route: RouteOutline,
+  done: Record<string, unknown>,
+): RouteLevel {
+  const phases = route.phases.length;
+  const isDone = route.phases.map(
+    (p) => p.lessons.length > 0 && p.lessons.every((l) => done[l.slug]),
+  );
+  const phasesDone = isDone.filter(Boolean).length;
+  // Phases done needed for each level.
+  const need = [0, 1, Math.max(2, Math.ceil(phases / 2)), phases];
+  let level = 0;
+  for (let i = 0; i < need.length; i++) if (phasesDone >= need[i]) level = i;
+  const firstOpen = isDone.findIndex((d) => !d);
+  const next =
+    level < LEVELS.length - 1
+      ? {
+          name: LEVELS[level + 1].name,
+          phasesNeeded: Math.max(1, need[level + 1] - phasesDone),
+          phaseTitle: firstOpen >= 0 ? route.phases[firstOpen].title : "",
+        }
+      : null;
+  return {
+    level,
+    name: LEVELS[level].name,
+    about: LEVELS[level].about,
+    phasesDone,
+    phases,
+    next,
+  };
+}
+
+/** Adds days to a YYYY-MM-DD date. */
+export function addDays(day: string, n: number) {
+  const d = new Date(`${day}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+
+/** The Monday of the week a date falls in. */
+export function weekStart(day: string) {
+  const dow = (new Date(`${day}T00:00:00Z`).getUTCDay() + 6) % 7;
+  return addDays(day, -dow);
+}
+
+export type WeekDay = {
+  date: string;
+  /** One letter: M T W T F S S. */
+  label: string;
+  lessons: number;
+  today: boolean;
+  future: boolean;
+};
+
+export type WeekStats = {
+  goal: number;
+  count: number;
+  met: boolean;
+  /** Lessons finished last week, for a gentle comparison. */
+  lastWeek: number;
+  days: WeekDay[];
+  /** Days left this week, today included. */
+  daysLeft: number;
+};
+
+export function weekStats(
+  done: Record<string, string>,
+  today: string,
+  goal: number,
+): WeekStats {
+  const start = weekStart(today);
+  const prev = addDays(start, -7);
+  const perDay = new Map<string, number>();
+  for (const day of Object.values(done))
+    perDay.set(day, (perDay.get(day) ?? 0) + 1);
+  const days = Array.from({ length: 7 }, (_, i) => {
+    const date = addDays(start, i);
+    return {
+      date,
+      label: "MTWTFSS"[i],
+      lessons: perDay.get(date) ?? 0,
+      today: date === today,
+      future: date > today,
+    };
+  });
+  const count = days.reduce((t, d) => t + d.lessons, 0);
+  let lastWeek = 0;
+  for (let i = 0; i < 7; i++) lastWeek += perDay.get(addDays(prev, i)) ?? 0;
+  return {
+    goal,
+    count,
+    met: count >= goal,
+    lastWeek,
+    days,
+    daysLeft: days.filter((d) => d.date >= today).length,
+  };
+}
+
+/** One short, kind line about the week. Never guilt. */
+export function weekMessage(w: WeekStats) {
+  if (w.met)
+    return w.count > w.goal
+      ? `Goal done, plus ${w.count - w.goal} extra. Nice work.`
+      : "Weekly goal done. Anything more is a bonus.";
+  const left = w.goal - w.count;
+  const lessons = `${left} lesson${left === 1 ? "" : "s"}`;
+  if (w.count === 0)
+    return w.daysLeft === 7
+      ? `New week. Your goal: ${lessons}.`
+      : `${lessons} to go, ${w.daysLeft} day${w.daysLeft === 1 ? "" : "s"} left. Short ones count too.`;
+  return `${lessons} to go, ${w.daysLeft} day${w.daysLeft === 1 ? "" : "s"} left.`;
+}

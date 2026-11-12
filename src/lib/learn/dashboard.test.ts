@@ -1,0 +1,103 @@
+import { describe, expect, it } from "vitest";
+
+import {
+  addDays,
+  routeLevel,
+  weekMessage,
+  weekStart,
+  weekStats,
+} from "./dashboard";
+import type { RouteOutline } from "./types";
+
+const phase = (title: string, slugs: string[]) => ({
+  title,
+  outcome: "",
+  milestone: "",
+  lessons: slugs.map((slug) => ({ slug, title: slug, minutes: 10 })),
+});
+const route: RouteOutline = {
+  slug: "r",
+  name: "R",
+  phases: [
+    phase("One", ["a", "b"]),
+    phase("Two", ["c"]),
+    phase("Three", ["d"]),
+    phase("Four", ["e"]),
+  ],
+};
+
+describe("routeLevel", () => {
+  it("climbs with whole phases done", () => {
+    expect(routeLevel(route, {}).name).toBe("Explorer");
+    expect(routeLevel(route, { a: 1 }).name).toBe("Explorer");
+    expect(routeLevel(route, { a: 1, b: 1 }).name).toBe("Builder");
+    expect(routeLevel(route, { a: 1, b: 1, c: 1 }).name).toBe("Launcher");
+    expect(routeLevel(route, { a: 1, b: 1, c: 1, d: 1, e: 1 }).name).toBe(
+      "Operator",
+    );
+  });
+
+  it("says what unlocks the next level", () => {
+    expect(routeLevel(route, { a: 1 }).next).toEqual({
+      name: "Builder",
+      phasesNeeded: 1,
+      phaseTitle: "One",
+    });
+    expect(routeLevel(route, { a: 1, b: 1 }).next).toEqual({
+      name: "Launcher",
+      phasesNeeded: 1,
+      phaseTitle: "Two",
+    });
+    expect(routeLevel(route, { a: 1, b: 1, c: 1, d: 1, e: 1 }).next).toBeNull();
+  });
+});
+
+describe("weekly plan", () => {
+  it("finds the Monday of a week", () => {
+    expect(weekStart("2026-11-12")).toBe("2026-11-09"); // Thursday
+    expect(weekStart("2026-11-09")).toBe("2026-11-09"); // Monday
+    expect(weekStart("2026-11-15")).toBe("2026-11-09"); // Sunday
+    expect(addDays("2026-12-31", 1)).toBe("2027-01-01");
+  });
+
+  it("counts this week's lessons by day and last week's total", () => {
+    const w = weekStats(
+      {
+        a: "2026-11-09",
+        b: "2026-11-09",
+        c: "2026-11-11",
+        old: "2026-11-05",
+        older: "2026-10-01",
+      },
+      "2026-11-12",
+      3,
+    );
+    expect(w.count).toBe(3);
+    expect(w.met).toBe(true);
+    expect(w.lastWeek).toBe(1);
+    expect(w.days.map((d) => d.lessons)).toEqual([2, 0, 1, 0, 0, 0, 0]);
+    expect(w.days[3].today).toBe(true);
+    expect(w.days[4].future).toBe(true);
+    expect(w.daysLeft).toBe(4);
+  });
+
+  it("speaks kindly about the week", () => {
+    const w = (count: number, today: string) =>
+      weekStats(
+        Object.fromEntries(
+          Array.from({ length: count }, (_, i) => [`l${i}`, "2026-11-09"]),
+        ),
+        today,
+        3,
+      );
+    expect(weekMessage(w(0, "2026-11-09"))).toBe(
+      "New week. Your goal: 3 lessons.",
+    );
+    expect(weekMessage(w(1, "2026-11-14"))).toBe(
+      "2 lessons to go, 2 days left.",
+    );
+    expect(weekMessage(w(3, "2026-11-14"))).toBe(
+      "Weekly goal done. Anything more is a bonus.",
+    );
+  });
+});

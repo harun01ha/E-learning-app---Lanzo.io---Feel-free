@@ -6,7 +6,7 @@ outcome: Your KDP account is ready to publish and to receive royalties.
 estMinutes: 40
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Create a KDP Account (G200620010): sign up at kdp.amazon.com with an existing or new Amazon account; Business type individual or corporation; legal name, not pen name; mailing address; identity verification may be requested; bank via Getting Paid after two-step verification; direct deposit, wire or check, no PayPal; tax profile required for all publishers. Tax withholding (G201274690): non-US persons 30% US withholding on Amazon.com eBook and certain print sales incl. KDP Select fund unless treaty rate via W-8 with TIN or home tax ID; expired W-8 reverts to 30%. Checked 2026-11-07."
 sources:

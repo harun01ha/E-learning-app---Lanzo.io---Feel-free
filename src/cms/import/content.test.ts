@@ -3,7 +3,7 @@ import path from "path";
 
 import { describe, expect, it } from "vitest";
 
-import { lessonOrder, parseOutline } from "./outline";
+import { lessonOrder, parseOutline, type PhaseSpec } from "./outline";
 import { parseLesson } from "./parse-lesson";
 
 // Checks the real lesson files in content/, so a broken lesson fails CI
@@ -57,15 +57,39 @@ describe("content folder", () => {
         ...shared,
         ...outlines.filter((o) => o.route?.slug === slug),
       ]).size;
-    expect(count("shopify-dropshipping")).toBe(65);
-    expect(count("print-on-demand")).toBe(65);
-    expect(count("amazon-fba")).toBe(75);
-    expect(count("amazon-fbm")).toBe(77);
-    expect(count("ugc-creator")).toBe(56);
-    expect(count("faceless-youtube")).toBe(79);
-    expect(count("amazon-kdp")).toBe(74);
-    expect(count("freelancing")).toBe(87);
-    expect(count("digital-products-ai")).toBe(86);
+    expect(count("shopify-dropshipping")).toBe(66);
+    expect(count("print-on-demand")).toBe(66);
+    expect(count("amazon-fba")).toBe(76);
+    expect(count("amazon-fbm")).toBe(78);
+    expect(count("ugc-creator")).toBe(57);
+    expect(count("faceless-youtube")).toBe(80);
+    expect(count("amazon-kdp")).toBe(75);
+    expect(count("freelancing")).toBe(88);
+    expect(count("digital-products-ai")).toBe(87);
+  });
+
+  // Freemium plan (docs/decisions.md, 2026-11-12): every route opens with a
+  // free quick win, and a lesson's tier always matches its phase's tier.
+  it("starts every route with a free quick win and keeps lesson tiers in line with their phase", () => {
+    const shared = new Map(
+      outlines
+        .filter((o) => !o.route)
+        .flatMap((o) => o.phases)
+        .filter((p) => !("ref" in p))
+        .map((p) => [(p as PhaseSpec).slug, p as PhaseSpec]),
+    );
+    const tierOf = new Map(lessons.map((l) => [l.slug, l.accessTier]));
+    const mismatched: string[] = [];
+    for (const o of outlines.filter((x) => x.route)) {
+      const phases = o.phases.map((e) => ("ref" in e ? shared.get(e.ref)! : e));
+      expect(phases[0].slug).toBe("start-here");
+      expect(phases[1].slug).toBe(`${o.route!.slug}-quick-win`);
+      expect(phases[1].accessTier).toBe("free");
+      for (const p of phases)
+        for (const slug of p.modules.flatMap((m) => m.lessons))
+          if (tierOf.get(slug) !== p.accessTier) mismatched.push(slug);
+    }
+    expect(mismatched).toEqual([]);
   });
 
   it("gives every lesson a summary, an outcome and a why block", () => {

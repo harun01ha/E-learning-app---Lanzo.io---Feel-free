@@ -10,11 +10,23 @@ roadmap:
   title: Amazon KDP
 phases:
   - ref: start-here
+  - slug: amazon-kdp-quick-win
+    title: Your quick win
+    outcome: One real result in about 15 minutes, before the rest of the route.
+    accessTier: free
+    milestone:
+      title: One book topic checked
+      description: You checked three real books in one topic and decided if that kind of book sells.
+    modules:
+      - slug: amazon-kdp-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-amazon-kdp
 
   - slug: kdp-how-it-works
     title: How KDP works
     outcome: You know how KDP works, which formats to sell, what each sale earns, what Kindle+ and KDP Select mean, which kind of book to make and whether this route fits you.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: Route decision made
       description: You have chosen your book path (guide or activity book), priced three example books and set your time and money limit for book one.
@@ -35,7 +47,7 @@ phases:
   - slug: kdp-rules-setup
     title: Rules and set-up
     outcome: Your KDP account, tax profile and bank are ready, and you know the content, AI, copyright, author name, ISBN and tax rules that keep your books and account safe.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: Account ready, rules understood
       description: Your KDP account is set up with tax and bank details, you have a rights sheet, an AI plan, an author name and an ISBN decision for book one.
@@ -56,7 +68,7 @@ phases:
   - slug: kdp-find-idea
     title: Find your book idea
     outcome: You know how buyers find books, can read Best Sellers Rank, find real search demand, judge competition, use free and paid tools wisely, give your idea a clear angle and choose one book with a series in mind.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: One validated book idea
       description: You have scored your top three ideas, written a one-page plan for the winner with its angle, price and deadline, and listed two follow-up books.

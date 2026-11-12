@@ -6,7 +6,7 @@ outcome: You know what to use AI for and where your own work makes the differenc
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Our analysis; the source videos argue AI removes the "building wall" (research only). Reviewed 2026-11-07.
 sources: []

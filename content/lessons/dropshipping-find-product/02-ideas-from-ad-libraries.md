@@ -6,7 +6,7 @@ outcome: You have collected at least 5 product ideas from the free ad libraries,
 estMinutes: 30
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-04-26
 verifyNotes: Ad library features change often. Checked 2026-10-26 - Meta Ad Library shows ads that are currently running (inactive ads mainly for political or social issue ads, and EU ads); TikTok Creative Center is free and works without login (login unlocks more); Google Ads Transparency Center lets anyone search an advertiser's ads.
 sources:

@@ -6,7 +6,7 @@ outcome: Every idea on your list has passed the "avoid" check, and the risky one
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-04-26
 verifyNotes: Platform policies change. Before publishing, re-check Meta's health and wellness ad policy, the CPSC online sellers guide and Shopify's Acceptable Use Policy (all linked). Meta and CPSC pages could not be read automatically on 2026-10-26.
 sources:

@@ -6,7 +6,7 @@ outcome: You have a research sheet with real searches, questions and complaints 
 estMinutes: 40
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "YouTube autocomplete and comment research from source video 2 (research only). Pinterest Trends features per Pinterest Help (needs a Pinterest account; top weekly trends visible without one). Google Trends shows relative interest, not search numbers. Reviewed 2026-11-07."
 sources:

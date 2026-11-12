@@ -6,7 +6,7 @@ outcome: You can recognise ten common UGC formats and pick three you'll practise
 estMinutes: 25
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Format names are common industry terms; names vary between brands. Reviewed 2026-11-07.
 sources: []

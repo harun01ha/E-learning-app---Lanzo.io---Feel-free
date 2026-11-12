@@ -6,7 +6,7 @@ outcome: You can explain in one sentence what you'd sell as a freelancer, and yo
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Definitions and trade-offs are general. No income figures. Reviewed 2026-11-07.
 sources: []

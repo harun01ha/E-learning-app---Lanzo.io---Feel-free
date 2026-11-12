@@ -6,7 +6,7 @@ outcome: You know which formats suit a first product and which to leave for late
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Format list and difficulty ratings are our guidelines, built from the source videos (research only) and our own experience. Reviewed 2026-11-07.
 sources: []

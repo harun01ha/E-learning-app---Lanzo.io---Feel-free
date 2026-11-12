@@ -2,7 +2,7 @@
 
 import { ArrowRight, Check, ChevronDown, ShieldCheck } from "lucide-react";
 import Link from "next/link";
-import { useState } from "react";
+import { type ReactNode, useState } from "react";
 
 import { ProgressBar } from "@/components/learn/progress";
 import {
@@ -33,10 +33,13 @@ type PhaseView = RouteOutline["phases"][number] & {
  * lesson.
  */
 export function RoadmapView({
+  header,
   route,
   setup,
   modules,
 }: {
+  /** Route name and summary: on a laptop they stay in the left column. */
+  header: ReactNode;
   route: RouteOutline;
   /** The one-time setup lessons, done before the first route lesson. */
   setup: RouteOutline | null;
@@ -83,42 +86,73 @@ export function RoadmapView({
           minutes: nextLesson.minutes,
         };
 
+  const startButton = (className: string) =>
+    button && (
+      <Link
+        href={button.href}
+        onClick={() => {
+          if (setup) chooseRoute(route.slug);
+        }}
+        className={cn(
+          "group bg-primary text-primary-foreground focus-visible:ring-ring/50 flex h-14 items-center justify-between gap-3 rounded-full px-5 outline-none focus-visible:ring-[3px]",
+          className,
+        )}
+      >
+        <span className="flex min-w-0 flex-col leading-tight">
+          <span className="text-xs opacity-85">
+            {button.eyebrow} · about {button.minutes} min
+          </span>
+          <span className="truncate font-semibold">{button.title}</span>
+        </span>
+        <ArrowRight
+          className="size-5 shrink-0 transition-transform duration-200 ease-out group-hover:translate-x-0.5"
+          aria-hidden="true"
+        />
+      </Link>
+    );
+
   return (
-    <>
-      <div className="mt-5 space-y-2">
-        <div className="flex items-baseline justify-between gap-3 text-sm">
-          <span className="font-semibold">
-            {currentPhase
-              ? `Phase ${currentPhase.n} of ${phases.length}`
-              : "Route complete"}
-          </span>
-          <span className="text-muted-foreground tabular-nums">
-            {progress ? `${doneCount} of ${slugs.length} lessons` : ""}
-          </span>
+    <div className="lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] lg:items-start lg:gap-8 xl:grid-cols-[22rem_minmax(0,1fr)] xl:gap-12">
+      {/* Laptop: the route, its progress and the start button stay in view. */}
+      <div className="lg:sticky lg:top-8">
+        {header}
+        <div className="mt-5 space-y-2">
+          <div className="flex items-baseline justify-between gap-3 text-sm">
+            <span className="font-semibold">
+              {currentPhase
+                ? `Phase ${currentPhase.n} of ${phases.length}`
+                : "Route complete"}
+            </span>
+            <span className="text-muted-foreground tabular-nums">
+              {progress ? `${doneCount} of ${slugs.length} lessons` : ""}
+            </span>
+          </div>
+          <ProgressBar value={percent} label="Route progress" />
         </div>
-        <ProgressBar value={percent} label="Route progress" />
+
+        {progress && setup && setupNext && (
+          <section className="bg-primary-soft mt-6 flex gap-3 rounded-2xl p-4">
+            <ShieldCheck
+              className="text-primary-ink mt-0.5 size-5 shrink-0"
+              aria-hidden="true"
+            />
+            <div className="min-w-0">
+              <h2 className="font-semibold">Before you begin</h2>
+              <p className="mt-0.5 text-base leading-snug">
+                {setupDone
+                  ? `${setupDone} of ${setupLessons.length} setup lessons done.`
+                  : `${setupLessons.length} short setup lessons first.`}{" "}
+                Your money limit, your weekly time and the rules. You do them
+                once, for every route.
+              </p>
+            </div>
+          </section>
+        )}
+
+        {startButton("mt-6 hidden lg:flex")}
       </div>
 
-      {progress && setup && setupNext && (
-        <section className="bg-primary-soft mt-6 flex gap-3 rounded-2xl p-4">
-          <ShieldCheck
-            className="text-primary-ink mt-0.5 size-5 shrink-0"
-            aria-hidden="true"
-          />
-          <div className="min-w-0">
-            <h2 className="font-semibold">Before you begin</h2>
-            <p className="mt-0.5 text-base leading-snug">
-              {setupDone
-                ? `${setupDone} of ${setupLessons.length} setup lessons done.`
-                : `${setupLessons.length} short setup lessons first.`}{" "}
-              Your money limit, your weekly time and the rules. You do them
-              once, for every route.
-            </p>
-          </div>
-        </section>
-      )}
-
-      <ol className="mt-6" aria-label="Phases">
+      <ol className="mt-6 lg:mt-1" aria-label="Phases">
         {phases.map((p, i) => (
           <Phase
             key={p.n}
@@ -132,28 +166,11 @@ export function RoadmapView({
       </ol>
 
       {button && (
-        <div className="bg-background/95 fixed inset-x-0 bottom-16 z-10 border-t px-4 py-2.5 backdrop-blur">
-          <Link
-            href={button.href}
-            onClick={() => {
-              if (setup) chooseRoute(route.slug);
-            }}
-            className="group bg-primary text-primary-foreground focus-visible:ring-ring/50 mx-auto flex h-14 max-w-xl items-center justify-between gap-3 rounded-full px-5 outline-none focus-visible:ring-[3px]"
-          >
-            <span className="flex min-w-0 flex-col leading-tight">
-              <span className="text-xs opacity-85">
-                {button.eyebrow} · about {button.minutes} min
-              </span>
-              <span className="truncate font-semibold">{button.title}</span>
-            </span>
-            <ArrowRight
-              className="size-5 shrink-0 transition-transform duration-200 ease-out group-hover:translate-x-0.5"
-              aria-hidden="true"
-            />
-          </Link>
+        <div className="bg-background/95 fixed inset-x-0 bottom-16 z-10 border-t px-4 py-2.5 backdrop-blur lg:hidden">
+          {startButton("mx-auto max-w-xl")}
         </div>
       )}
-    </>
+    </div>
   );
 }
 

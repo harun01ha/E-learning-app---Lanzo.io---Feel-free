@@ -6,7 +6,7 @@ outcome: You've decided whether this route fits you, with a time and money limit
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Costs are our examples: KDP account, KDP ISBN and Kindle Create are free; paid tools, editors and designers optional; proof copies cost printing plus shipping. Risks from KDP content guidelines (AI disclosure, poor customer experience removals), review rules. Time estimates are our guidelines. Checked 2026-11-07."
 sources:

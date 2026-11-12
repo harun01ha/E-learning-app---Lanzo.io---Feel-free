@@ -6,7 +6,7 @@ outcome: One product chosen, with its score, profit estimate and improvement lis
 estMinutes: 40
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: "Scoring weights and pass marks are this course's guidelines. Profit targets (20% margin after ads, 100% ROI) as in Phase 3, in line with Brand Builder University's checklist. Checked 2026-11-06."
 sources:

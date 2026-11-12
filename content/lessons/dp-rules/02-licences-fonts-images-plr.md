@@ -6,7 +6,7 @@ outcome: You can check that every font, image and element in your product is all
 estMinutes: 18
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Canva rules summarised from a third-party explainer (licenseorg.com, Feb 2026) because Canva's help pages could not be loaded from our research tool: students must read Canva's own licence page. Google Fonts are released under open-source licences that allow commercial use (check each font's licence file). PLR guidance is our guideline. Reviewed 2026-11-07."
 sources:

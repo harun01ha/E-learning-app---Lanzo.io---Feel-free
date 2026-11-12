@@ -6,7 +6,7 @@ outcome: Your idea list has 10 products, each with where you found it.
 estMinutes: 30
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-04-26
 verifyNotes: Check Amazon list names (Best Sellers, Movers & Shakers) before publishing. Supplier sites change their catalogues daily.
 sources:

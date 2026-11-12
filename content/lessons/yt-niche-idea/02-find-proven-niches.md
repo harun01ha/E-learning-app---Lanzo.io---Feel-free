@@ -6,7 +6,7 @@ outcome: You have a list of at least 10 outlier videos in your shortlisted niche
 estMinutes: 45
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Outlier method (video views compared with the channel's typical views) is common creator practice and appears in the 2026 course transcript Harun supplied; written in our own words. vidIQ: free plan with 150 monthly AI credits and core tools; Boost $19/month or $199/year, Max $49/month or $468/year (vidIQ comparison page, US pricing checked 26 Oct 2026). The free extension shows views per hour and channel stats (1of10 review, Aug 2026). 3x threshold is our guideline. Checked 2026-11-07."
 sources:

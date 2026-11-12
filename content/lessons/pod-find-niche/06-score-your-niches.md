@@ -6,7 +6,7 @@ outcome: You have picked one niche, with its score and the reasons written down.
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: Scoring criteria and thresholds are this course's own guideline, not an industry standard. No platform facts.
 sources:

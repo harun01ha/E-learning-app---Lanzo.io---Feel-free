@@ -8,10 +8,14 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-/** The student app: every screen shares the same tab bar at the bottom. */
+/**
+ * The student app: every screen shares the same tab bar at the bottom on a
+ * phone, or the same menu on the left on a laptop. The page moves right only
+ * while that menu is there (lessons and the quiz hide it).
+ */
 export default function LearnLayout({ children }: LayoutProps<"/learn">) {
   return (
-    <div className="flex flex-1 flex-col">
+    <div className="flex flex-1 flex-col lg:[&:has(>[data-sidebar])]:pl-64">
       {children}
       {/* The tab bar reads the URL, which is only known at request time. */}
       <Suspense fallback={null}>

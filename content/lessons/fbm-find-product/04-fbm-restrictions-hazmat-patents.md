@@ -6,7 +6,7 @@ outcome: Every idea on your shortlist is marked clear, gated, hazmat or patent r
 estMinutes: 35
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Restriction types and approval category examples from Amazon's Seller Forums post on restricted products; dangerous goods examples from Amazon's hazmat blog (4 Jan 2025); both apply to all Amazon sellers, not only FBA. Carrier dangerous goods rules: USPS Publication 52 (Hazardous, Restricted and Perishable Mail). APEX: US utility patents, 3 weeks to respond, $4,000 deposit each side (Mondaq, Sep 2025). General information, not legal advice. Checked 2026-11-06."
 sources:

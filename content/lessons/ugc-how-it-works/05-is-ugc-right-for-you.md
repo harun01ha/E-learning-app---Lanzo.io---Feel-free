@@ -6,7 +6,7 @@ outcome: You have made a clear decision to start this route, or to switch to ano
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Self-check questions are our guidelines. Reviewed 2026-11-07.
 sources: []

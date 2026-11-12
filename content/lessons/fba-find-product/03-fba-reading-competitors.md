@@ -6,7 +6,7 @@ outcome: For your top ideas you know how strong the competition is and three imp
 estMinutes: 45
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: "Amazon says high demand with fewer reviews suggests lower competition and recommends reading reviews for pros and cons (sell.amazon.com/blog/product-ideas, 5 Jan 2026). Review count and rating thresholds are our guidelines, close to Brand Builder University's checklist (1,000+ reviews dominating, 4.5 stars or below on page one). Checked 2026-11-06."
 sources:

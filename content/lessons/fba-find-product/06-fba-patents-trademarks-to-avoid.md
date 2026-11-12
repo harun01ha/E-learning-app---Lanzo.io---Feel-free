@@ -6,7 +6,7 @@ outcome: Your shortlist ideas have a basic patent and trademark check written do
 estMinutes: 35
 difficulty: medium
 estCostText: Free (a patent attorney's opinion costs extra if you want one)
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: "USPTO Patent Public Search and search strategy pages, checked 2026-11-06. APEX details from Mondaq overview (9 Sep 2025): US utility patents only, sellers have 3 weeks to respond, $4,000 deposit each side, listings removed if infringement found. General information, not legal advice."
 sources:

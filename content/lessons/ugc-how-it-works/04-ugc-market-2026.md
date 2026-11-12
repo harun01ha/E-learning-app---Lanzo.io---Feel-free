@@ -6,7 +6,7 @@ outcome: You understand the current price ranges, the competition and the role o
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Rate ranges from JoinBrands (15 Aug 2026): beginner about $150-$400 per video, intermediate $400-$1,000, experienced $1,000-$3,000+. Marketplace prices from SideShift (Oct 2025): Trend about $69-$91 a video brand-side, Billo from $99. AI UGC costs from eCommerce Fastlane via Pulse (25 Mar 2026): about $2.50 per AI video, cited without data. TikTok AIGC labelling and ad rules from Cinerads (21 Jul 2026), a third-party summary: check TikTok's own policy pages. FTC Consumer Reviews rule (in force 21 Oct 2024) bans fake testimonials including from people who don't exist. These are reported ranges, not promises. Checked 2026-11-07."
 sources:

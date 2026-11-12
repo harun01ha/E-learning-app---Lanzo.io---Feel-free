@@ -6,7 +6,7 @@ outcome: Each idea still on your list has a demand rating and a competition rati
 estMinutes: 30
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-04-26
 sources:
   - { label: Original lesson, note: Written for this course }

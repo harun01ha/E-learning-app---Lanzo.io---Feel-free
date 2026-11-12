@@ -6,7 +6,7 @@ outcome: You can explain what you'll sell, how buyers get it, and what work stay
 estMinutes: 12
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Definitions written in our own words from the three source videos (research only). Reviewed 2026-11-07.
 sources: []

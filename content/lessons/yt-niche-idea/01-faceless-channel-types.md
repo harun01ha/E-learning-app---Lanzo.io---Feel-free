@@ -6,7 +6,7 @@ outcome: You've shortlisted two or three channel types that fit your interests a
 estMinutes: 25
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Channel types and effort ratings are our guidelines, informed by the niche guide and blueprint PDFs and the 2026 course transcript Harun supplied, filtered by YouTube's reused and inauthentic content rules (answer 1311392). Checked 2026-11-07."
 sources:

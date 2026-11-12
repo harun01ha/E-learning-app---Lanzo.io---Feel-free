@@ -10,12 +10,24 @@ roadmap:
   title: Print on demand
 phases:
   - ref: start-here
+  - slug: print-on-demand-quick-win
+    title: Your quick win
+    outcome: One real result in about 15 minutes, before the rest of the route.
+    accessTier: free
+    milestone:
+      title: First design on a product
+      description: You made your first design in Canva and saved a mockup of it on a real product.
+    modules:
+      - slug: print-on-demand-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-print-on-demand
   - ref: ecommerce-foundations
 
   - slug: pod-how-it-works
     title: How print on demand works
     outcome: You know where you'll sell, which print company fits you, and what one sale really leaves you.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: Profit sheet works for one real product
       description: You have checked one real product's base price and shipping and your sheet shows its profit after Etsy fees.
@@ -34,7 +46,7 @@ phases:
   - slug: pod-find-niche
     title: Find your niche
     outcome: One niche that people search for, that you can design for, and that is safe from trademark trouble.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: One niche picked and checked
       description: Your chosen niche scored best on your sheet and passed the demand and trademark checks.

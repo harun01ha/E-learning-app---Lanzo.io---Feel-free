@@ -6,7 +6,7 @@ outcome: You have a shortlist of three product ideas based on your own knowledge
 estMinutes: 25
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Based on the three-circle method in source video 3 (research only), adapted and written in our words. Reviewed 2026-11-07."
 sources: []

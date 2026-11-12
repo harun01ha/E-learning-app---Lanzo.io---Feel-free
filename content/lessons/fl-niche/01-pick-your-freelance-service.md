@@ -6,7 +6,7 @@ outcome: You have scored three possible services and picked one to test.
 estMinutes: 25
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Scoring method is ours. Reviewed 2026-11-07.
 sources: []

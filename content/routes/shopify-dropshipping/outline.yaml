@@ -11,12 +11,24 @@ roadmap:
   title: Shopify dropshipping
 phases:
   - ref: start-here
+  - slug: shopify-dropshipping-quick-win
+    title: Your quick win
+    outcome: One real result in about 15 minutes, before the rest of the route.
+    accessTier: free
+    milestone:
+      title: 3 real products found and one checked
+      description: You found three products in live ads and ran the quick money check on one.
+    modules:
+      - slug: shopify-dropshipping-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-dropshipping
   - ref: ecommerce-foundations
 
   - slug: dropshipping-find-product
     title: Find a product
     outcome: One product that is safe to sell and passes your profit sheet.
-    accessTier: premium
+    accessTier: free
     milestone:
       title: Product passes safety and profit checks
     modules:

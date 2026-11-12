@@ -6,7 +6,7 @@ outcome: You know the first-product checklist and can explain each check in your
 estMinutes: 12
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-04-26
 sources:
   - { label: Original lesson, note: Written for this course }

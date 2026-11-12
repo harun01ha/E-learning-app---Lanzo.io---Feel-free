@@ -6,7 +6,7 @@ outcome: You know which roadmap step you're on now and what finishes it.
 estMinutes: 10
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Roadmap is our course structure. Reviewed 2026-11-07.
 sources: []

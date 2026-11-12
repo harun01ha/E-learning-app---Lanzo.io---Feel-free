@@ -6,7 +6,7 @@ outcome: You know what KDP Select gives and costs you, so you can decide per boo
 estMinutes: 20
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "KDP Select: free 90-day program for Kindle eBooks and audiobooks; renews automatically unless turned off; eBook may only be distributed through KDP and public libraries during enrollment; print and other formats can be sold elsewhere. Benefits: Kindle+ (renamed from Kindle Unlimited, October 2026) pages-read share of the KDP Select Global Fund (KENP); Kindle Countdown Deals (Amazon.com and .co.uk) and Free Book Promotion (up to 5 free days per 90-day period, page G201298240); whether both can be used in one period not stated on current pages, so we don't claim either way. Per-page rate varies monthly; we don't quote one. Checked 2026-11-07."
 sources:

@@ -6,7 +6,7 @@ outcome: Your shop uses only real reviews, honest urgency and clear AI labels.
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "FTC final rule on fake reviews and testimonials (announced 14 Aug 2024) bans fake reviews including AI-generated ones, and buying reviews. EU AI Act Article 50: deepfake content must be disclosed, applying from 2 Aug 2026. Fake countdowns: this route's honest selling rule (Harun, 2026-11-07). General information, not legal advice."
 sources:

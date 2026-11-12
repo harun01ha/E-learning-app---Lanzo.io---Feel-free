@@ -6,7 +6,7 @@ outcome: You know the main classic niches, what clients buy in each, and how to 
 estMinutes: 25
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Demand notes from Upwork In-Demand Skills 2026 (most in-demand skills lists, 2025 US earnings) and the WashU Olin study. Learn-it notes are our guidance. Reviewed 2026-11-07."
 sources:

@@ -6,7 +6,7 @@ outcome: You've checked your contract, chosen your weekly freelance hours and se
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Employment contract points are general information, not legal advice. Savings buffer is our guideline. Reviewed 2026-11-07.
 sources: []

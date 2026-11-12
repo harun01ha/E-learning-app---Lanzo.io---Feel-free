@@ -6,7 +6,7 @@ outcome: You know the four client channels and which two you'll start with.
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Channel comparison is our general guidance. Platform fees are checked in Phase 9. Reviewed 2026-11-07.
 sources: []

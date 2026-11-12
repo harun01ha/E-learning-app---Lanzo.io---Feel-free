@@ -6,7 +6,7 @@ outcome: You can explain the whole FBA journey and which jobs are yours and whic
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-05-06
 verifyNotes: "Checked 2026-11-06 against Amazon's FBA handbook chapter 4 (Seller University, 2021) and the Singapore Beginner's Guide to FBA (2022) for the process; plan prices on sell.amazon.com/pricing. Process screens may have changed: check Seller Central when you reach Phase 8."
 sources:

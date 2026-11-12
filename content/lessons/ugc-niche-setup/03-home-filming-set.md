@@ -6,7 +6,7 @@ outcome: You have two or three filming spots set up and photographed, with notes
 estMinutes: 30
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Practical guidance only. Reviewed 2026-11-07.
 sources: []

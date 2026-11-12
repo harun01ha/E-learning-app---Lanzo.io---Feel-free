@@ -6,7 +6,7 @@ outcome: You have a written FBM start budget, a buffer and a maximum you won't g
 estMinutes: 25
 difficulty: medium
 estCostText: Free (Google Sheets or Excel)
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Checked 2026-11-06. Professional plan $39.99 a month (sell.amazon.com/pricing). USPTO base trademark application $350 per class; GS1 US single GTIN $30 with no renewal (as in the FBA route). Product, freight, sample, inspection, photo, supplies and ad figures are examples. FBM removes FBA-only costs (inbound placement, prep, storage at Amazon). New seller incentives listed on sell.amazon.com/incentives may not all apply to seller-fulfilled offers; told to check."
 sources:

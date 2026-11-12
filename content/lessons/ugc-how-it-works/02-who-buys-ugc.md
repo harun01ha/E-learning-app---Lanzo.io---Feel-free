@@ -6,7 +6,7 @@ outcome: You can name three types of buyers, where they use UGC, and what each o
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: General description of buyer types and uses; no figures. Reviewed 2026-11-07.
 sources: []

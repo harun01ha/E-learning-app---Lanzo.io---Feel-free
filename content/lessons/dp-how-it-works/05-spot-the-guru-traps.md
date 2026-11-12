@@ -6,7 +6,7 @@ outcome: You can watch any "make money with digital products" video and separate
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Patterns observed across the three source videos (research only). FTC guidance on earnings claims linked below; re-check the page before each review."
 sources:

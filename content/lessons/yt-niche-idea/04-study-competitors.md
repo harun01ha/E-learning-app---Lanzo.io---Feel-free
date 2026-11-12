@@ -6,7 +6,7 @@ outcome: You have a one-page comparison of five channels and a list of gaps you 
 estMinutes: 45
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Method is ours (common creator practice), written in our own words; the 2026 course transcript describes studying channels' top videos and gaps. Uses only public information on YouTube channel pages. Checked 2026-11-07."
 sources: []

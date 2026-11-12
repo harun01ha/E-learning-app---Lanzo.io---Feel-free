@@ -118,6 +118,9 @@ function asArray(value: unknown): unknown[] {
  * Reading order of every lesson, from the route outlines, as "02.05" for
  * phase 2, lesson 5. Zero-padded so it sorts correctly as text.
  * Shared phases (`ref`) take their number from the route that uses them.
+ * The one-time setup (start-here) is phase "00", so the numbers match the
+ * phase numbers the student app shows and the "Lesson 3.4" references in
+ * the lessons.
  */
 export function lessonOrder(outlines: OutlineSpec[]): Map<string, string> {
   const phases = new Map<string, PhaseSpec>();
@@ -128,11 +131,15 @@ export function lessonOrder(outlines: OutlineSpec[]): Map<string, string> {
   const pad = (n: number) => String(n).padStart(2, "0");
   for (const o of outlines) {
     if (!o.route) continue;
+    const setupFirst =
+      "ref" in (o.phases[0] ?? {}) &&
+      (o.phases[0] as { ref: string }).ref === "start-here";
     o.phases.forEach((entry, i) => {
       const phase = "ref" in entry ? phases.get(entry.ref) : entry;
+      const n = setupFirst ? i : i + 1;
       const slugs = phase?.modules.flatMap((m) => m.lessons) ?? [];
       slugs.forEach((slug, j) => {
-        if (!order.has(slug)) order.set(slug, `${pad(i + 1)}.${pad(j + 1)}`);
+        if (!order.has(slug)) order.set(slug, `${pad(n)}.${pad(j + 1)}`);
       });
     });
   }

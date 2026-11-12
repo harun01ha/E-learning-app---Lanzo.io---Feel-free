@@ -6,7 +6,7 @@ outcome: You have demand notes for your top one or two services and a final choi
 estMinutes: 60
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Method and thresholds are our guidelines. Marketplace search features change, so steps are general. Reviewed 2026-11-07.
 sources: []

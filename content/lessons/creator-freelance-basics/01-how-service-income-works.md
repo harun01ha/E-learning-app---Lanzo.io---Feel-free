@@ -6,7 +6,7 @@ outcome: You can explain how a service business earns money, what it costs to st
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: No platform facts or prices in this lesson. Reviewed 2026-11-07.
 sources: []

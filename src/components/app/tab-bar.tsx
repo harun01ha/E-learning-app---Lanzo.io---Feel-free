@@ -1,6 +1,6 @@
 "use client";
 
-import { BarChart3, Compass, Home, UserRound } from "lucide-react";
+import { BarChart3, Compass, Home, Search, UserRound } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -31,44 +31,112 @@ function activeTab(path: string) {
 
 /**
  * The same four tabs, in the same place, on every screen. Each has an icon
- * and a word, so nobody has to guess what an icon means.
+ * and a word, so nobody has to guess what an icon means. Phones get a bar at
+ * the bottom; laptops get the same four as a menu on the left.
  */
 export function TabBar() {
   const path = usePathname();
   if (isLessonPath(path)) return null;
   const active = activeTab(path);
   return (
+    <>
+      <nav
+        aria-label="Main"
+        className="bg-background/95 fixed inset-x-0 bottom-0 z-20 border-t pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
+      >
+        <ul className="mx-auto flex max-w-xl">
+          {tabs.map(({ href, label, Icon }) => {
+            const on = href === active;
+            return (
+              <li key={href} className="flex-1">
+                <Link
+                  href={href}
+                  aria-current={on ? "page" : undefined}
+                  className={cn(
+                    "focus-visible:ring-ring/50 flex h-16 flex-col items-center justify-center gap-1 text-xs font-medium outline-none focus-visible:ring-[3px] focus-visible:ring-inset",
+                    on ? "text-primary-ink" : "text-muted-foreground",
+                  )}
+                >
+                  <span
+                    className={cn(
+                      "flex h-7 w-14 items-center justify-center rounded-full transition-colors duration-200",
+                      on && "bg-primary-soft",
+                    )}
+                  >
+                    <Icon className="size-5" aria-hidden="true" />
+                  </span>
+                  {label}
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
+      </nav>
+      <SideMenu active={active} path={path} />
+    </>
+  );
+}
+
+/** Laptop and desktop: a fixed menu on the left with the same four tabs. */
+function SideMenu({ active, path }: { active: string; path: string }) {
+  const item =
+    "focus-visible:ring-ring/50 flex h-11 items-center gap-3 rounded-xl px-3 text-[0.95rem] font-medium outline-none transition-colors duration-150 focus-visible:ring-[3px]";
+  return (
     <nav
       aria-label="Main"
-      className="bg-background/95 fixed inset-x-0 bottom-0 z-20 border-t pb-[env(safe-area-inset-bottom)] backdrop-blur"
+      data-sidebar
+      className="bg-card fixed inset-y-0 left-0 z-20 hidden w-64 flex-col border-r px-4 py-6 lg:flex"
     >
-      <ul className="mx-auto flex max-w-xl">
+      <Link
+        href="/learn"
+        className="focus-visible:ring-ring/50 flex items-center gap-2.5 rounded-xl px-2 py-1 outline-none focus-visible:ring-[3px]"
+      >
+        <span
+          aria-hidden="true"
+          className="bg-primary text-primary-foreground font-display flex size-9 items-center justify-center rounded-xl text-lg font-bold"
+        >
+          O
+        </span>
+        <span className="font-display text-base leading-tight font-bold">
+          Online Business App
+        </span>
+      </Link>
+
+      <Link
+        href="/learn/search"
+        aria-current={path.startsWith("/learn/search") ? "page" : undefined}
+        className="bg-muted/60 text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 mt-6 flex h-11 items-center gap-2.5 rounded-xl border px-3 text-sm outline-none focus-visible:ring-[3px]"
+      >
+        <Search className="size-4" aria-hidden="true" />
+        Search lessons
+      </Link>
+
+      <ul className="mt-6 space-y-1">
         {tabs.map(({ href, label, Icon }) => {
-          const on = href === active;
+          const on = href === active && !path.startsWith("/learn/search");
           return (
-            <li key={href} className="flex-1">
+            <li key={href}>
               <Link
                 href={href}
                 aria-current={on ? "page" : undefined}
                 className={cn(
-                  "focus-visible:ring-ring/50 flex h-16 flex-col items-center justify-center gap-1 text-xs font-medium outline-none focus-visible:ring-[3px] focus-visible:ring-inset",
-                  on ? "text-primary-ink" : "text-muted-foreground",
+                  item,
+                  on
+                    ? "bg-primary-soft text-primary-ink font-semibold"
+                    : "text-muted-foreground hover:bg-muted hover:text-foreground",
                 )}
               >
-                <span
-                  className={cn(
-                    "flex h-7 w-14 items-center justify-center rounded-full transition-colors duration-200",
-                    on && "bg-primary-soft",
-                  )}
-                >
-                  <Icon className="size-5" aria-hidden="true" />
-                </span>
+                <Icon className="size-5" aria-hidden="true" />
                 {label}
               </Link>
             </li>
           );
         })}
       </ul>
+
+      <p className="text-muted-foreground mt-auto px-2 text-xs leading-relaxed">
+        Private beta. Your progress is saved on this device for now.
+      </p>
     </nav>
   );
 }

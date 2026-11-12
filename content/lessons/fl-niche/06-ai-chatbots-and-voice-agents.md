@@ -6,7 +6,7 @@ outcome: You know what a chatbot or voice agent project involves and the rules y
 estMinutes: 25
 difficulty: medium
 estCostText: Free trials; running costs depend on usage
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "EU AI Act Article 50(1): people must be informed they are interacting with an AI system unless obvious; applies from 2 Aug 2026 (artificialintelligenceact.eu, checked 2026-11-07). FCC Declaratory Ruling (Feb 2024): AI-generated voices in calls count as 'artificial' under the TCPA. Growth: Upwork chatbot development +71% (2025), Fiverr AI voice agents +49% (searches). General information, not legal advice. Reviewed 2026-11-07."
 sources:

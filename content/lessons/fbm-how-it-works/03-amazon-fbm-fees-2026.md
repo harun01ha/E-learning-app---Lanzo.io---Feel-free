@@ -6,7 +6,7 @@ outcome: You have a list of every Amazon fee and every own cost for one FBM orde
 estMinutes: 20
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Checked 2026-11-06. Professional plan $39.99 a month, Individual $0.99 per item; referral fee is a share of the total price including shipping, usually 15%, minimum $0.30 (sell.amazon.com/pricing; Aura, Jul 2026). Refund administration fee keeps 20% of the referral fee, up to $5 (Kase, Jun 2026). No FBA fulfilment, storage or inbound placement fees for FBM orders. The 3.5% fuel surcharge applies to FBA and MCF fees, not to FBM (SellerSprite, Jun 2026). Prepaid return labels required in most seller-fulfilled categories (Feedvisor, Apr 2026)."
 sources:

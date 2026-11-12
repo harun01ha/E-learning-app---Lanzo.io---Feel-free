@@ -6,7 +6,7 @@ outcome: You have 20 video ideas with working titles, each tagged as search or b
 estMinutes: 40
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "Method and prompt are ours. Search vs browse mix follows Phase 3 lesson 4 (our guideline). Checked 2026-11-07."
 sources: []

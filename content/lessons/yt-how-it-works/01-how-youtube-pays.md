@@ -6,7 +6,7 @@ outcome: You can explain each income stream, what it requires and which ones a n
 estMinutes: 25
 difficulty: easy
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "YouTube Help YPP overview (72851): 1,000 subs + 4,000 watch hours/12 months or 10M Shorts views/90 days for ads; 2-Step Verification, one AdSense for YouTube account, no active Community Guidelines strikes, advanced features; review about 1 month; reapply after 30 days, or 90 days after a repeat rejection; appeal within 21 days. Expanded YPP (13429240): 500 subs, 3 uploads in 90 days, 3,000 hours or 3M Shorts views for fan funding. Long-form ad share 55% of net (widely reported, YouTube partner earnings overview 72902). Shorts (12504220): pooled revenue, creators keep 45% of allocation; from 1 Feb 2027 at least 10M qualified Shorts views in last 90 days needed to earn Shorts ad and Premium revenue. Checked 2026-11-07."
 sources:

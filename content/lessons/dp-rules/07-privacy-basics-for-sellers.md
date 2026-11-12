@@ -6,7 +6,7 @@ outcome: You know what consent you need for emails, what to put in a privacy not
 estMinutes: 15
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: "European Commission data protection page for businesses (GDPR basics); EU ePrivacy Directive 2002/58/EC Article 13 (consent for marketing emails, soft opt-in for existing customers); FTC CAN-SPAM guide (honest headers and subject, physical address, opt-out honoured within 10 business days). General information, not legal advice. Reviewed 2026-11-07."
 sources:

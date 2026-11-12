@@ -6,7 +6,7 @@ outcome: You have chosen one or two niches and listed the products you already o
 estMinutes: 30
 difficulty: medium
 estCostText: Free
-accessTier: premium
+accessTier: free
 reviewDueAt: 2027-02-06
 verifyNotes: Niche criteria are our guidelines. Restricted categories are general; each ad platform has its own detailed policy. Reviewed 2026-11-07.
 sources:

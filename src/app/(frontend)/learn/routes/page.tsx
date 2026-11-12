@@ -26,12 +26,12 @@ export default function RoutesPage() {
 async function Catalog() {
   const { routes } = await loadCatalog();
   return (
-    <Screen title="Choose your route" search>
+    <Screen title="Choose your route" search wide>
       <p className="text-muted-foreground mt-2 text-base leading-relaxed">
         Each route is one online business, from zero to your first launch. Pick
         one and follow it step by step. You can switch any time.
       </p>
-      <ul className="mt-6 space-y-4">
+      <ul className="mt-6 space-y-4 lg:grid lg:grid-cols-2 lg:gap-5 lg:space-y-0 xl:grid-cols-3">
         {routes.map((r) => (
           <li key={r.slug}>
             <RouteCard route={r} />
@@ -70,7 +70,7 @@ function RouteCard({ route }: { route: RouteNode }) {
   return (
     <Link
       href={`/learn/routes/${route.slug}`}
-      className="group bg-card focus-visible:ring-ring/50 block rounded-3xl border p-5 transition-shadow duration-200 ease-out outline-none hover:shadow-md focus-visible:ring-[3px]"
+      className="group bg-card focus-visible:ring-ring/50 flex h-full flex-col rounded-3xl border p-5 transition-shadow duration-200 ease-out outline-none hover:shadow-md focus-visible:ring-[3px]"
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
         {route.track && (
@@ -97,7 +97,7 @@ function RouteCard({ route }: { route: RouteNode }) {
           </div>
         ))}
       </dl>
-      <span className="text-primary-ink mt-4 inline-flex h-11 items-center gap-2 text-sm font-semibold">
+      <span className="text-primary-ink mt-auto inline-flex h-11 items-center gap-2 self-start pt-4 text-sm font-semibold lg:h-auto lg:pt-6">
         See the roadmap
         <ArrowRight
           className="size-4 transition-transform duration-200 ease-out group-hover:translate-x-0.5"
