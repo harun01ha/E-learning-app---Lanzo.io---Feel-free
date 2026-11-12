@@ -122,6 +122,13 @@ function toPlayerStep(s: StepSpec, lesson: Lesson): PlayerStep {
         ...s,
         body: <RichText nodes={s.instructions} />,
       };
+    case "check":
+      return {
+        kind: "check",
+        title: s.title,
+        minutes: s.minutes,
+        check: { question: s.question, hint: s.hint, options: s.options },
+      };
   }
 }
 

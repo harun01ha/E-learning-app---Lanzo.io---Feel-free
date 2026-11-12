@@ -41,6 +41,14 @@ export type StepSpec =
       minutes: number;
       proof: "none" | "note" | "link";
       instructions: RichNode[];
+    }
+  | {
+      kind: "check";
+      title: string;
+      minutes: number;
+      question: string;
+      hint: string | null;
+      options: { text: string; correct: boolean; feedback: string | null }[];
     };
 
 const LONG_STEP_WORDS = 320;
@@ -122,6 +130,21 @@ export function buildSteps(
         });
         current = null;
         break;
+      case "knowledgeCheck":
+        steps.push({
+          kind: "check",
+          title: "Quick check",
+          minutes: 0,
+          question: block.question,
+          hint: block.hint ?? null,
+          options: (block.options ?? []).map((o) => ({
+            text: o.text,
+            correct: Boolean(o.correct),
+            feedback: o.feedback ?? null,
+          })),
+        });
+        current = null;
+        break;
       default:
         (current ?? startContent("Good to know")).parts.push({
           kind: "block",
@@ -178,6 +201,8 @@ function weight(step: StepSpec): number {
       return 60;
     case "checklist":
       return 40 + 30 * step.items.length;
+    case "check":
+      return 60;
     case "task":
       return 200 + wordCount(step.instructions);
     case "content":

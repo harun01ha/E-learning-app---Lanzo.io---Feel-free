@@ -25,6 +25,7 @@ import {
 import type { RouteCardData, RouteOutline } from "@/lib/learn/types";
 
 import { LevelCard, WeekCard } from "./dashboard-cards";
+import { MomentumRow } from "./momentum";
 import { saveAnswer, useJourney } from "./journey";
 import { type LastLesson, type Progress, useProgress } from "./progress";
 
@@ -179,8 +180,16 @@ export function HomeDashboard({
           </div>
         </section>
 
+        <QuickTime
+          route={main}
+          done={progress.done}
+          skip={target?.slug ?? null}
+          phase={targetPhase}
+        />
+
         {/* Phone: right under the main card. Laptop: in the right column. */}
         <div className="lg:hidden">
+          <MomentumRow routes={routes} setup={setup} className="mt-6" />
           <WeekCard week={week} />
           <LevelCard level={level} routeName={main.name} />
         </div>
@@ -252,10 +261,61 @@ export function HomeDashboard({
         )}
       </div>
       <aside aria-label="Your week and level" className="hidden lg:block">
+        <MomentumRow routes={routes} setup={setup} className="mt-6" />
         <WeekCard week={week} />
         <LevelCard level={level} routeName={main.name} />
       </aside>
     </div>
+  );
+}
+
+/**
+ * "Have 5 minutes?": up to two short lessons still open in the current
+ * phase, so a spare moment still moves the learner forward in order.
+ */
+function QuickTime({
+  route,
+  done,
+  skip,
+  phase,
+}: {
+  route: RouteOutline;
+  done: Record<string, string>;
+  skip: string | null;
+  phase: number;
+}) {
+  if (phase < 0) return null;
+  const short = route.phases[phase].lessons
+    .filter((l) => !done[l.slug] && l.slug !== skip && l.minutes <= 10)
+    .slice(0, 2);
+  if (!short.length) return null;
+  return (
+    <section aria-labelledby="quick" className="mt-6">
+      <h2 id="quick" className="font-display text-lg font-bold">
+        Have 5 minutes?
+      </h2>
+      <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+        {short.map((l) => (
+          <li key={l.slug}>
+            <Link
+              href={lessonHref(route.slug, l.slug)}
+              className="group bg-card focus-visible:ring-ring/50 flex min-h-14 items-center gap-3 rounded-2xl border px-4 py-3 transition-shadow duration-200 outline-none hover:shadow-md focus-visible:ring-[3px]"
+            >
+              <span className="bg-primary-soft text-primary-ink flex size-10 shrink-0 items-center justify-center rounded-full text-xs font-bold tabular-nums">
+                {l.minutes}m
+              </span>
+              <span className="min-w-0 flex-1 leading-snug font-medium">
+                {l.title}
+              </span>
+              <ArrowRight
+                className="text-muted-foreground size-4 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
+                aria-hidden="true"
+              />
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 

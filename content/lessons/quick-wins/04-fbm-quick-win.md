@@ -59,6 +59,18 @@ The calculator gives estimates. It doesn't include everything, such as returns, 
 Try a second product that is bigger or heavier but sells at a similar price. Watch how the fees change. Size and weight matter a lot on Amazon.
 :::
 
+::: check With FBM, who packs and ships each order?
+
+- [ ] Amazon :: That's FBA, Fulfilled by Amazon.
+- [x] You do :: That's why your own shipping cost per order matters so much.
+      :::
+
+::: check The Revenue Calculator shows a profit. Is that your real profit?
+
+- [ ] Yes, it includes every cost :: It doesn't. Returns and ads, for example, are not in it.
+- [x] No, real profit is lower than what it shows :: It's an estimate. Your profit sheet comes later in the route.
+      :::
+
 ::: checklist Quick win done
 
 - I picked one simple, real product between $20 and $50

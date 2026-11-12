@@ -12,7 +12,7 @@ export function Screen({
   wide = false,
   children,
 }: {
-  title: string;
+  title: ReactNode;
   eyebrow?: ReactNode;
   search?: boolean;
   /** Laptop only: use the full width (for grids and two columns). */

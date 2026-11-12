@@ -89,6 +89,7 @@ export async function loadCatalog(): Promise<Catalog> {
         title: p.title,
         outcome: p.outcome ?? "",
         milestone: p.milestone?.title ?? "",
+        free: p.accessTier !== "premium",
         modules: ids(p.modules)
           .map((id) => moduleById.get(id))
           .filter((x): x is ModuleNode => Boolean(x && x.lessons.length)),

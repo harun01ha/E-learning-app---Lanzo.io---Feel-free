@@ -2,6 +2,7 @@ import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { HomeDashboard } from "@/components/app/home-dashboard";
+import { Greeting } from "@/components/app/greeting";
 import { Screen } from "@/components/app/screen";
 import { loadCatalog } from "@/lib/learn/catalog";
 import { cardData, outline } from "@/lib/learn/route-math";
@@ -21,7 +22,7 @@ async function Home({ viewer }: { viewer: Viewer }) {
   const { routes, setup } = await loadCatalog();
   const first = viewer.name?.split(" ")[0];
   return (
-    <Screen title={first ? `Hi ${first}` : "Welcome"} search wide>
+    <Screen title={<Greeting name={first ?? null} />} search wide>
       <HomeDashboard
         routes={routes.map(outline)}
         cards={routes.map(cardData)}

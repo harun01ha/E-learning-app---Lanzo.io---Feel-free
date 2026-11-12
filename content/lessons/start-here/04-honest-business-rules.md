@@ -70,6 +70,19 @@ These rules are not legal advice, and laws differ by country. Before you sell, c
 Honest selling also gets better results over time. Ad platforms reward ads people don't report, and customers who trust you come back.
 :::
 
+::: check Your product never sold for $99. Can you show it as "was $99, now $39"?
+
+- [ ] Yes, if it makes the deal look better :: That is a fake discount. In the EU the "was" price must be your lowest price in the last 30 days.
+- [x] No, a "was" price must be a price you really charged :: Fake discounts break consumer rules and lose trust.
+      :::
+
+::: check Which of these is allowed?
+
+- [ ] Paying friends for 5-star reviews :: In the US the FTC rule bans buying reviews that ask for a particular opinion and undisclosed insider reviews.
+- [ ] A countdown timer that restarts for every visitor :: That is fake urgency.
+- [x] Asking real customers for an honest review :: You can ask, as long as you don't control what they say or pay for a positive one.
+      :::
+
 ::: checklist My business rules
 
 - I will not use fake, bought or copied reviews

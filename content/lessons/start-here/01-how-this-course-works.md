@@ -51,6 +51,13 @@ Facts that change often, like prices or platform rules, are checked and dated. I
 Nobody can promise you an income, and we won't. Be careful with anyone who does, especially if they are selling you something.
 :::
 
+::: check What is the goal at the end of a route?
+
+- [ ] A guaranteed monthly income :: No course can promise income, and we never will. Be careful with anyone who does.
+- [x] A real first attempt, done properly, with numbers that tell you what to change :: You keep the skills, the tools and the numbers, whatever the first result.
+- [ ] Watching every lesson before you start :: The opposite: each lesson ends with one task you do the same day.
+      :::
+
 ::: assignment note Why are you doing this?
 Write two or three sentences: why you want to build this business, and what result at the end of this route would make you proud. Keep it short and honest. You will read it again when things get hard.
 :::

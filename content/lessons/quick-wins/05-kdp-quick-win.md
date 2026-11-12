@@ -56,6 +56,19 @@ A good sign is when **several** books, not just one famous one, have a rank unde
 Rank changes every day, and each format (Kindle, paperback) has its own. Amazon itself says it isn't an exact way to track sales. Use it to compare, never to predict income.
 :::
 
+::: check On amazon.com, what does a Best Sellers Rank of 30,000 in Books usually mean?
+Hint: A lower number means more recent sales.
+
+- [x] The book sells regularly, likely several copies a day :: As a rough guide. Ranks change daily, so compare several books.
+- [ ] The book rarely sells :: That would be a rank above about 500,000.
+      :::
+
+::: check Which is the better sign that a topic sells?
+
+- [ ] One famous book with a great rank :: One bestseller can be a famous author. It doesn't prove the topic sells.
+- [x] Several books on the first page with ranks under about 100,000 :: Many books selling means buyers want this kind of book.
+      :::
+
 ::: checklist Quick win done
 
 - I picked one specific topic

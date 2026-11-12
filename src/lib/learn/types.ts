@@ -14,6 +14,8 @@ export type PhaseNode = {
   title: string;
   outcome: string;
   milestone: string;
+  /** Free plan: phases up to the route's first real milestone. */
+  free: boolean;
   modules: ModuleNode[];
 };
 
@@ -45,6 +47,7 @@ export type RouteOutline = {
     title: string;
     outcome: string;
     milestone: string;
+    free?: boolean;
     lessons: { slug: string; title: string; minutes: number }[];
   }[];
 };
@@ -56,4 +59,6 @@ export type RouteCardData = {
   summary: string;
   track: string;
   lessons: number;
+  /** Lessons in the free plan. */
+  freeLessons?: number;
 };

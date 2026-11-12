@@ -48,6 +48,13 @@ You will miss some sessions. That's normal. Don't try to "catch up" with a huge 
 End each session by reading the title of the next lesson. Your brain starts working on it before you sit down again.
 :::
 
+::: check You missed a whole week. What should you do?
+
+- [ ] Catch up with one very long weekend :: Big catch-up days burn people out. Steady weeks matter more.
+- [x] Go back to your normal sessions and do the next lesson :: The app shows where you left off, and your weekly streak has a rest week for this.
+- [ ] Start the route again from the beginning :: No need. Your progress is saved.
+      :::
+
 ::: assignment note Book your sessions
 Add your weekly sessions to your calendar for the next four weeks. Write down the days and times here.
 :::

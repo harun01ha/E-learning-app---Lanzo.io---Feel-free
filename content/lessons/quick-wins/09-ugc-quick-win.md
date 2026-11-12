@@ -54,6 +54,18 @@ Check three things: you can hear every word, the product is clearly visible, and
 Only say what is true for you. Don't invent discounts, deadlines or results you didn't get. Honest videos are what brands want, and what the platforms' rules require.
 :::
 
+::: check In a 15-second UGC video, when should the hook come?
+
+- [x] In the first 2 seconds :: That's when people decide to keep watching or scroll.
+- [ ] At the end, as a surprise :: Most viewers will have scrolled away by then.
+      :::
+
+::: check The brand didn't mention a discount. Can you say "50% off today only"?
+
+- [ ] Yes, it makes the video more exciting :: Never invent discounts or deadlines. It's dishonest and can break platform rules.
+- [x] No, only say what is true and what the brand gave you :: Honest videos are what brands want.
+      :::
+
 ::: checklist Quick win done
 
 - I wrote a script with hook, problem, solution and call to action

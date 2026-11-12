@@ -238,6 +238,11 @@ function Phase({
           Phase {phase.n}
           {phase.state === "done" && " · Done"}
           {current && " · You're here"}
+          {phase.free && phase.state !== "done" && (
+            <span className="bg-success-soft text-success-ink ml-2 rounded-full px-2 py-0.5 align-middle text-[0.7rem] tracking-normal normal-case">
+              Free
+            </span>
+          )}
         </p>
         <h2
           className={cn(

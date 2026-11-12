@@ -92,6 +92,18 @@ describe("content folder", () => {
     expect(mismatched).toEqual([]);
   });
 
+  it("has quick checks in every Quick win and setup lesson", () => {
+    const missing = lessons
+      .filter(
+        (l, i) =>
+          (l.slug.startsWith("quick-win-") ||
+            lessonFiles[i].includes(`${path.sep}start-here${path.sep}`)) &&
+          !l.blocks.some((b) => b.blockType === "knowledgeCheck"),
+      )
+      .map((l) => l.slug);
+    expect(missing).toEqual([]);
+  });
+
   it("gives every lesson a summary, an outcome and a why block", () => {
     const incomplete = lessons
       .filter((l) => !l.summary || !l.outcome || !l.whyItMatters)

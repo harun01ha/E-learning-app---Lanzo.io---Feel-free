@@ -401,6 +401,25 @@ export interface Lesson {
             blockType: 'assignment';
           }
         | {
+            question: string;
+            /**
+             * Optional. Shown only if the learner asks.
+             */
+            hint?: string | null;
+            options: {
+              text: string;
+              correct?: boolean | null;
+              /**
+               * Why this answer is right or not.
+               */
+              feedback?: string | null;
+              id?: string | null;
+            }[];
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'knowledgeCheck';
+          }
+        | {
             body: {
               root: {
                 type: string;
@@ -851,6 +870,22 @@ export interface LessonsSelect<T extends boolean = true> {
               instructions?: T;
               proofType?: T;
               required?: T;
+              id?: T;
+              blockName?: T;
+            };
+        knowledgeCheck?:
+          | T
+          | {
+              question?: T;
+              hint?: T;
+              options?:
+                | T
+                | {
+                    text?: T;
+                    correct?: T;
+                    feedback?: T;
+                    id?: T;
+                  };
               id?: T;
               blockName?: T;
             };

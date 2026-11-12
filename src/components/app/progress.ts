@@ -31,6 +31,8 @@ export type Progress = {
    * action"), by lesson. Never filled in just because a lesson was read.
    */
   built: Record<string, BuiltThing>;
+  /** Quick checks answered right: "<lesson>#<step>" → XP earned. */
+  checks?: Record<string, number>;
 };
 
 export type BuiltThing = {
@@ -79,6 +81,13 @@ export function setBuilt(lesson: string, thing: BuiltThing | null) {
   writeJson(PROGRESS_KEY, { ...p, built });
 }
 
+/** Records a quick check's XP the first time it is answered right. */
+export function setCheckXp(key: string, xp: number) {
+  const p = readProgress();
+  if (p.checks?.[key] !== undefined) return;
+  writeJson(PROGRESS_KEY, { ...p, checks: { ...p.checks, [key]: xp } });
+}
+
 /** What the learner ticked and wrote in one lesson, by step number. */
 export type LessonWork = {
   checked: Record<number, boolean[]>;
@@ -88,6 +97,8 @@ export type LessonWork = {
   step: number;
   /** Furthest step reached, so earlier steps can be revisited. */
   maxStep: number;
+  /** Knowledge checks: answers tapped, in order, by step number. */
+  answers?: Record<number, number[]>;
 };
 
 const emptyWork: LessonWork = {

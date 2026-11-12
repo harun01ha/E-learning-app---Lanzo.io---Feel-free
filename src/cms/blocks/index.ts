@@ -130,6 +130,39 @@ export const RichTextBlock: Block = {
   fields: [{ name: "body", type: "richText", required: true }],
 };
 
+/**
+ * A quick question inside a lesson. The learner taps an answer and sees
+ * right away why it is right or not. Exactly one answer is correct.
+ */
+export const KnowledgeCheckBlock: Block = {
+  slug: "knowledgeCheck",
+  labels: { singular: "Knowledge check", plural: "Knowledge checks" },
+  fields: [
+    { name: "question", type: "text", required: true },
+    {
+      name: "hint",
+      type: "text",
+      admin: { description: "Optional. Shown only if the learner asks." },
+    },
+    {
+      name: "options",
+      type: "array",
+      minRows: 2,
+      maxRows: 4,
+      required: true,
+      fields: [
+        { name: "text", type: "text", required: true },
+        { name: "correct", type: "checkbox", defaultValue: false },
+        {
+          name: "feedback",
+          type: "textarea",
+          admin: { description: "Why this answer is right or not." },
+        },
+      ],
+    },
+  ],
+};
+
 export const lessonBlocks: Block[] = [
   InstructionStepBlock,
   ImageBlock,
@@ -138,5 +171,6 @@ export const lessonBlocks: Block[] = [
   ToolBlock,
   ChecklistBlock,
   AssignmentBlock,
+  KnowledgeCheckBlock,
   RichTextBlock,
 ];
