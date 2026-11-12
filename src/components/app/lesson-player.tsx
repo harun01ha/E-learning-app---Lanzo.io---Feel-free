@@ -12,7 +12,14 @@ import {
   VolumeX,
 } from "lucide-react";
 import Link from "next/link";
-import { useEffect, useId, useRef, useState, type ReactNode } from "react";
+import {
+  useEffect,
+  useEffectEvent,
+  useId,
+  useRef,
+  useState,
+  type ReactNode,
+} from "react";
 
 import {
   chime,
@@ -196,6 +203,27 @@ export function LessonPlayer(p: Props) {
     window.scrollTo({ top: 0 });
   };
 
+  // Laptop: the left and right arrow keys move between steps. Never while
+  // typing, and never past the last step (finishing stays a click).
+  const onKey = useEffectEvent((e: KeyboardEvent) => {
+    if (finished || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const t = e.target as HTMLElement | null;
+    if (t?.closest("input, textarea, select, [contenteditable]")) return;
+    if (document.querySelector("dialog[open]")) return;
+    if (e.key === "ArrowRight" && step < p.steps.length - 1) {
+      e.preventDefault();
+      go(step + 1);
+    } else if (e.key === "ArrowLeft" && step > 0) {
+      e.preventDefault();
+      go(step - 1);
+    }
+  });
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => onKey(e);
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+  }, []);
+
   if (finished)
     return (
       <Completion
@@ -211,8 +239,8 @@ export function LessonPlayer(p: Props) {
   const last = step === p.steps.length - 1;
 
   return (
-    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pb-32">
-      <header className="bg-background/95 sticky top-0 z-10 -mx-4 px-4 pt-1 pb-3 backdrop-blur">
+    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pb-32 lg:max-w-2xl">
+      <header className="bg-background/95 sticky top-0 z-10 -mx-4 px-4 pt-1 pb-3 backdrop-blur lg:pt-4">
         <div className="flex items-center justify-between gap-2">
           <Link
             href={p.backHref}
@@ -337,7 +365,7 @@ export function LessonPlayer(p: Props) {
         aria-label="Lesson steps"
         className="bg-background/95 fixed inset-x-0 bottom-0 z-10 border-t px-4 pt-2.5 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur"
       >
-        <div className="mx-auto flex max-w-xl gap-3">
+        <div className="mx-auto flex max-w-xl gap-3 lg:max-w-2xl">
           {step > 0 && (
             <button
               type="button"
@@ -360,6 +388,9 @@ export function LessonPlayer(p: Props) {
             )}
           </button>
         </div>
+        <p className="text-muted-foreground mt-1.5 hidden text-center text-xs lg:block">
+          Tip: the ← and → keys move between steps.
+        </p>
       </nav>
     </div>
   );
@@ -568,7 +599,7 @@ function Completion({
   }, []);
 
   return (
-    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-10 pb-10">
+    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-10 pb-10 lg:pt-16">
       {/* A small burst only when a whole phase is done; never with reduced motion. */}
       {milestone && <Confetti fire />}
       <div className="animate-rise-in">

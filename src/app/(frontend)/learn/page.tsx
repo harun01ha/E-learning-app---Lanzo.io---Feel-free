@@ -21,13 +21,13 @@ async function Home({ viewer }: { viewer: Viewer }) {
   const { routes, setup } = await loadCatalog();
   const first = viewer.name?.split(" ")[0];
   return (
-    <Screen title={first ? `Hi ${first}` : "Welcome"} search>
+    <Screen title={first ? `Hi ${first}` : "Welcome"} search wide>
       <HomeDashboard
         routes={routes.map(outline)}
         cards={routes.map(cardData)}
         setup={setup && outline(setup)}
       />
-      <p className="text-muted-foreground mt-10 text-center text-sm">
+      <p className="text-muted-foreground mt-10 text-center text-sm lg:hidden">
         Private beta · your progress is saved on this device for now.
       </p>
     </Screen>
