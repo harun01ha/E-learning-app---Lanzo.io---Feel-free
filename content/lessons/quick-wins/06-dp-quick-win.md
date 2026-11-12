@@ -43,6 +43,18 @@ Write one sentence: **"A [format] that helps [who] [get one result]."** For exam
 Don't ask AI to "find a product that makes money". It will invent numbers. Use it to brainstorm from your own knowledge, and check demand with real evidence later in the route.
 :::
 
+::: check Which promise is clearest?
+
+- [ ] "A useful planner for everyone" :: Who is it for, and what result do they get? Too vague to sell.
+- [x] "A budget spreadsheet that helps students stop running out of money before the end of the month" :: One person, one problem, one result.
+      :::
+
+::: check What should you use AI for here?
+
+- [ ] Telling you which product will make the most money :: AI can invent numbers. Check demand with real evidence later.
+- [x] Brainstorming ideas from your own skills and experience :: AI brainstorms, you choose and check.
+      :::
+
 ::: checklist Quick win done
 
 - I wrote my three lists

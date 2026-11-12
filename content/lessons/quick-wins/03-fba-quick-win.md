@@ -59,6 +59,18 @@ The calculator gives estimates. It doesn't include everything, such as returns, 
 Try a second product that is bigger or heavier but sells at a similar price. Watch how the fees change. Size and weight matter a lot on Amazon.
 :::
 
+::: check The Revenue Calculator shows a profit. Is that your real profit?
+
+- [ ] Yes, it includes every cost :: It doesn't. Returns, long-term storage and ads are not in it.
+- [x] No, real profit is lower than what it shows :: It's an estimate. You'll build a full profit sheet before ordering stock.
+      :::
+
+::: check Two products sell at the same price. One is bigger and heavier. What usually happens?
+
+- [x] Amazon's fees are higher for the bigger one, so less is left :: Size and weight change fees a lot on Amazon.
+- [ ] Fees are the same because the price is the same :: Fulfilment fees depend on size and weight, not only price.
+      :::
+
 ::: checklist Quick win done
 
 - I picked one simple, real product between $20 and $50

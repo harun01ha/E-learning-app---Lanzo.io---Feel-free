@@ -48,6 +48,18 @@ Copy the client's own words into your offer. If posts say "SEO-friendly descript
 Never agree to free "test" work to win a client. Real clients pay for real work. The course shows you how to prove your skill with your own samples instead.
 :::
 
+::: check Which offer is easier for a client to say yes to?
+
+- [ ] "Writing, $25 an hour" :: The client can't tell what they get or what it costs in total.
+- [x] "10 product descriptions for small online shops, ready in 3 working days" :: A clear client, result and finish line.
+      :::
+
+::: check A client asks for a free test task before hiring you. What do you do?
+
+- [ ] Do it, to show goodwill :: Free work is a common trap, and it teaches clients your time is free.
+- [x] Politely offer your samples instead, and keep work paid :: Samples prove your skill without free work.
+      :::
+
 ::: checklist Quick win done
 
 - I picked one skill

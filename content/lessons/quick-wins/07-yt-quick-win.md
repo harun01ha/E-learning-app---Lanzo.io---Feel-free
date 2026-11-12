@@ -43,6 +43,19 @@ For each outlier, note the title, its views, the channel's usual views, and one 
 You're studying topics, not copying videos. Never reuse someone's video, script or thumbnail. In the course you'll learn to make your own original version of what works.
 :::
 
+::: check A channel's videos usually get about 4,000 views. Which video is an outlier?
+Hint: Our guideline is 3 times or more the usual views.
+
+- [ ] One with 6,000 views :: That's 1.5 times. Normal ups and downs.
+- [x] One with 20,000 views :: 5 times the usual: the topic pulled viewers in.
+      :::
+
+::: check Why are small channels best for finding outliers?
+
+- [x] Their views can't come from a big subscriber base, so the topic did the work :: That makes the topic itself the signal.
+- [ ] They are easier to copy :: Never copy. You study topics, then make your own original version.
+      :::
+
 ::: checklist Quick win done
 
 - I searched a topic I'd enjoy

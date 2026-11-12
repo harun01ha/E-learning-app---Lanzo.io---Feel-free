@@ -62,6 +62,7 @@ export function outline(route: RouteNode): RouteOutline {
       title: p.title,
       outcome: p.outcome,
       milestone: p.milestone,
+      free: p.free,
       lessons: phaseLessons(p).map(({ slug, title, minutes }) => ({
         slug,
         title,
@@ -119,5 +120,8 @@ export function cardData(route: RouteNode): RouteCardData {
     summary: route.summary,
     track: route.track,
     lessons: lessonsOf(route).length,
+    freeLessons: route.phases
+      .filter((p) => p.free)
+      .reduce((t, p) => t + phaseLessons(p).length, 0),
   };
 }

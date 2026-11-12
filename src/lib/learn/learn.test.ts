@@ -102,6 +102,7 @@ const route: RouteNode = {
       title: "One",
       outcome: "",
       milestone: "M1",
+      free: true,
       modules: [
         {
           slug: "m1",
@@ -118,6 +119,7 @@ const route: RouteNode = {
       title: "Two",
       outcome: "",
       milestone: "M2",
+      free: false,
       modules: [
         {
           slug: "m2",

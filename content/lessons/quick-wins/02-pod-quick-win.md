@@ -50,6 +50,19 @@ Use the editor's mockup or preview option and download one picture of your desig
 Don't use a stock graphic or a Canva template as your whole design. Canva's rules say a design you sell must be your own work. Combine and change things so the result is clearly yours.
 :::
 
+::: check Which design is safe to sell?
+
+- [ ] A famous cartoon character with your phrase :: Someone else owns that character. Selling it is infringement.
+- [ ] A Canva template downloaded and used as it is :: Canva's rules say a design you sell must be your own work.
+- [x] Your own short phrase in a bold font, made for one group of people :: Original, simple and made for a clear buyer.
+      :::
+
+::: check What is a mockup?
+
+- [x] A picture of your design placed on a product, made before anything is printed :: Print companies make them free in their editors.
+- [ ] A printed sample you order to check quality :: That is a sample. A mockup is only a picture.
+      :::
+
 ::: checklist Quick win done
 
 - I picked one group of people and a short, original phrase

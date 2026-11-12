@@ -44,6 +44,12 @@ export type LessonBlockSpec =
       title: string;
       instructions: string;
       proofType: "none" | "note" | "link";
+    }
+  | {
+      blockType: "knowledgeCheck";
+      question: string;
+      hint?: string;
+      options: { text: string; correct: boolean; feedback?: string }[];
     };
 
 export type LessonSpec = {
@@ -240,6 +246,49 @@ function toBlock(
           proofType: proofType ?? "none",
         },
       ];
+    }
+    case "check": {
+      // ::: check Question?
+      // - [x] Right answer :: why it's right
+      // - [ ] Wrong answer :: why not
+      // Hint: optional nudge
+      if (!args) throw new LessonParseError(file, "a check needs a question");
+      let hint: string | undefined;
+      const options: { text: string; correct: boolean; feedback?: string }[] =
+        [];
+      for (const line of content.split("\n")) {
+        const h = line.match(/^\s*hint:\s*(.+)$/i);
+        if (h) {
+          hint = h[1].trim();
+          continue;
+        }
+        const m = line.match(/^\s*[-*]\s+\[( |x|X)\]\s+(.+)$/);
+        if (!m) {
+          if (line.trim())
+            throw new LessonParseError(
+              file,
+              `check "${args}": each answer starts with "- [x]" or "- [ ]"`,
+            );
+          continue;
+        }
+        const [text, feedback] = m[2].split(/\s+::\s+/, 2);
+        options.push({
+          text: text.trim(),
+          correct: m[1].toLowerCase() === "x",
+          feedback: feedback?.trim() || undefined,
+        });
+      }
+      if (options.length < 2 || options.length > 4)
+        throw new LessonParseError(
+          file,
+          `check "${args}" needs 2 to 4 answers`,
+        );
+      if (options.filter((o) => o.correct).length !== 1)
+        throw new LessonParseError(
+          file,
+          `check "${args}" needs exactly one right answer`,
+        );
+      return [{ blockType: "knowledgeCheck", question: args, hint, options }];
     }
     default:
       throw new LessonParseError(file, `unknown block "::: ${kind}"`);

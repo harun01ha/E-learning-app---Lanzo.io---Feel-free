@@ -64,6 +64,20 @@ If both are yes, it passes the quick filter.
 The quick filter is not your real profit. Fees, refunds and ads come out of the gap. In the course you will build a profit sheet that shows the real number before you spend anything.
 :::
 
+::: check Which ad is the stronger sign that a product sells?
+Hint: Look at the "Started running on" date.
+
+- [ ] An ad that started yesterday :: Too new to tell. Anyone can try an ad for a day.
+- [x] An ad that has run for several weeks, with several versions :: Sellers rarely keep paying for an ad that loses money, so it's a good sign, not proof.
+      :::
+
+::: check A product sells for $29.99. It costs $12 plus $4 shipping. Does it pass the quick 3 times filter?
+Hint: 3 × ($12 + $4) = ?
+
+- [ ] Yes :: 3 times $16 is $48, which is more than $29.99.
+- [x] No, it would need to sell for about $48 or more :: The gap is too small to pay for fees, refunds and ads.
+      :::
+
 ::: checklist Quick win done
 
 - I found 3 products with ads running for weeks

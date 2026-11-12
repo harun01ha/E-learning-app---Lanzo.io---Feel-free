@@ -59,6 +59,20 @@ Don't borrow money, use a credit card you can't pay off in full, or take a loan 
 If your budget turns out to be very small, that is fine. Several routes, and the free parts of every route, can be done with little or no money. A small budget just means slower, more careful tests.
 :::
 
+::: check Which money is OK to use for your first attempt?
+Hint: Plan as if every dollar is gone.
+
+- [ ] Your emergency savings :: Your safety net should never be part of a business budget.
+- [ ] A loan or a credit card you can't pay off in full :: If the test fails, you would still owe the money plus interest.
+- [x] Money you could lose completely without it changing your life :: That is your total budget, and your hard stop protects it.
+      :::
+
+::: check Which part of your budget are you most likely to lose, and control the most?
+
+- [ ] Set-up costs, like a store plan or a domain :: These are known costs you pay to get started.
+- [x] Test costs, like ads :: Tests find out if an idea works, so keep them small and stop at your limit.
+      :::
+
 ::: checklist My money plan
 
 - I know my monthly income and essential costs

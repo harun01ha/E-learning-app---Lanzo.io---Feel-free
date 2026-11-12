@@ -29,29 +29,37 @@ import {
 } from "@/components/learn/celebrate";
 import { Confetti } from "@/components/learn/confetti";
 import { NoteBox } from "@/components/learn/note-box";
+import { XP, lessonXp } from "@/lib/learn/rewards";
 import { cn } from "@/lib/utils";
 
 import { useJourney } from "./journey";
+import { type CheckOption, KnowledgeCheck } from "./knowledge-check";
 import { LessonChecklist } from "./lesson-checklist";
 import {
   type LessonWork,
   markDone,
+  readProgress,
   readWork,
   saveWork,
   setBuilt,
+  setCheckXp,
   setLast,
   useProgress,
 } from "./progress";
 import { updateSettings, useSettings } from "./settings";
 
 export type PlayerStep = {
-  kind: "intro" | "content" | "checklist" | "task";
+  kind: "intro" | "content" | "checklist" | "task" | "check";
   title: string;
   minutes: number;
   body?: ReactNode;
   items?: string[];
   proof?: "none" | "note" | "link";
+  /** Knowledge checks only. */
+  check?: { question: string; hint: string | null; options: CheckOption[] };
 };
+
+type Earned = { total: number; parts: { label: string; xp: number }[] };
 
 export type NextLesson = {
   slug: string;
@@ -113,6 +121,7 @@ export function LessonPlayer(p: Props) {
   const [work, setWork] = useState<LessonWork>(emptyWork);
   const [loaded, setLoaded] = useState(false);
   const [finished, setFinished] = useState(false);
+  const [earned, setEarned] = useState<Earned | null>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const settings = useSettings();
   const focus = settings?.focus ?? false;
@@ -183,6 +192,30 @@ export function LessonPlayer(p: Props) {
   };
 
   const finish = () => {
+    // What this finish earned, worked out before the lesson is marked done.
+    const firstTime = !readProgress().done[p.lesson.slug];
+    const checks = Object.entries(readProgress().checks ?? {})
+      .filter(([k]) => k.startsWith(`${p.lesson.slug}#`))
+      .reduce((t, [, n]) => t + n, 0);
+    const action = lastTask >= 0 && Boolean(work.actions[lastTask]);
+    setEarned(
+      firstTime
+        ? {
+            total: lessonXp({
+              firstTime,
+              action,
+              checks,
+              endsPhase: Boolean(p.milestone),
+            }),
+            parts: [
+              { label: "Lesson", xp: XP.lesson },
+              ...(action ? [{ label: "Action done", xp: XP.action }] : []),
+              ...(checks ? [{ label: "Quick checks", xp: checks }] : []),
+              ...(p.milestone ? [{ label: "Phase", xp: XP.phase }] : []),
+            ],
+          }
+        : null,
+    );
     markDone(p.lesson.slug);
     store({ ...work, step: 0 });
     setLast(
@@ -232,6 +265,7 @@ export function LessonPlayer(p: Props) {
         after={after}
         quizDone={Boolean(journey?.quizDone)}
         actionOpen={lastTask >= 0 && !work.actions[lastTask]}
+        earned={earned}
       />
     );
 
@@ -348,6 +382,26 @@ export function LessonPlayer(p: Props) {
           </ActionCard>
         ) : (
           s.body
+        )}
+
+        {s.kind === "check" && loaded && s.check && (
+          <KnowledgeCheck
+            key={step}
+            {...s.check}
+            picks={work.answers?.[step] ?? []}
+            onPick={(i) => {
+              const before = work.answers?.[step] ?? [];
+              if (s.check!.options[i]?.correct)
+                setCheckXp(
+                  `${p.lesson.slug}#${step}`,
+                  before.length === 0 ? XP.checkFirstTry : XP.checkLater,
+                );
+              store({
+                ...work,
+                answers: { ...work.answers, [step]: [...before, i] },
+              });
+            }}
+          />
         )}
 
         {s.kind === "checklist" && loaded && s.items && (
@@ -583,10 +637,12 @@ function Completion({
   routeStarts,
   after,
   quizDone,
+  earned,
 }: Props & {
   actionOpen: boolean;
   after: RouteStart | null;
   quizDone: boolean;
+  earned: Earned | null;
 }) {
   const isSetup = Boolean(routeStarts);
   const backText = `Back to ${backLabel === "Home" ? "Home" : "the roadmap"}`;
@@ -629,6 +685,31 @@ function Completion({
           )
         )}
       </div>
+
+      {earned && earned.total > 0 && (
+        <section
+          aria-label="XP earned"
+          className="bg-reward-soft animate-rise-in mt-6 flex items-center gap-4 rounded-2xl p-4"
+        >
+          <span className="bg-reward text-reward-foreground font-display flex h-12 min-w-16 shrink-0 items-center justify-center rounded-xl px-3 text-xl font-bold tabular-nums">
+            +{earned.total}
+          </span>
+          <div className="min-w-0">
+            <p className="text-reward-ink text-xs font-bold tracking-wide uppercase">
+              XP earned
+            </p>
+            <p className="text-sm leading-snug">
+              {earned.parts.map((x) => `${x.label} +${x.xp}`).join(" · ")}
+            </p>
+          </div>
+          <Link
+            href="/learn/achievements"
+            className="text-reward-ink focus-visible:ring-ring/50 ml-auto inline-flex h-11 shrink-0 items-center rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+          >
+            Badges
+          </Link>
+        </section>
+      )}
 
       {milestone && (
         <section className="bg-reward-soft mt-6 rounded-2xl p-4">

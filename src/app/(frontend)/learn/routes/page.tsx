@@ -1,14 +1,16 @@
-import { ArrowRight, Clock, Layers, Wallet } from "lucide-react";
+import { ArrowRight, Clock, Gift, Layers, Wallet } from "lucide-react";
 import Link from "next/link";
 import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
+import { RouteArt } from "@/components/app/route-art";
 import { RouteProgressChip } from "@/components/app/route-progress";
 import { Screen } from "@/components/app/screen";
 import { loadCatalog } from "@/lib/learn/catalog";
 import {
   formatDuration,
   lessonsOf,
+  phaseLessons,
   totalMinutes,
 } from "@/lib/learn/route-math";
 import type { RouteNode } from "@/lib/learn/types";
@@ -66,12 +68,22 @@ function RouteCard({ route }: { route: RouteNode }) {
   ];
   if (budget)
     facts.push({ Icon: Wallet, label: "Start budget", value: budget });
+  const free = route.phases
+    .filter((p) => p.free)
+    .reduce((t, p) => t + phaseLessons(p).length, 0);
+  if (free)
+    facts.push({
+      Icon: Gift,
+      label: "Free to start",
+      value: `${free} lessons`,
+    });
 
   return (
     <Link
       href={`/learn/routes/${route.slug}`}
       className="group bg-card focus-visible:ring-ring/50 flex h-full flex-col rounded-3xl border p-5 transition-shadow duration-200 ease-out outline-none hover:shadow-md focus-visible:ring-[3px]"
     >
+      <RouteArt slug={route.slug} className="mb-4 h-24" />
       <div className="flex flex-wrap items-center justify-between gap-2">
         {route.track && (
           <span className="bg-muted text-muted-foreground rounded-full px-2.5 py-0.5 text-xs font-semibold">

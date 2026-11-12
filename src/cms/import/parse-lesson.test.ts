@@ -136,6 +136,40 @@ describe("parseLesson", () => {
     ]);
   });
 
+  it("reads a knowledge check with feedback and a hint", () => {
+    const md = `---
+slug: s
+title: T
+---
+
+::: check Which is right?
+Hint: Think about it.
+
+- [ ] Wrong one :: Not this.
+- [x] Right one :: Because.
+      :::
+`;
+    expect(parseLesson(md).blocks).toEqual([
+      {
+        blockType: "knowledgeCheck",
+        question: "Which is right?",
+        hint: "Think about it.",
+        options: [
+          { text: "Wrong one", correct: false, feedback: "Not this." },
+          { text: "Right one", correct: true, feedback: "Because." },
+        ],
+      },
+    ]);
+  });
+
+  it("rejects a knowledge check without exactly one right answer", () => {
+    const md = (answers: string) =>
+      `---\nslug: s\ntitle: T\n---\n\n::: check Q?\n${answers}\n:::\n`;
+    expect(() => parseLesson(md("- [ ] a\n- [ ] b"))).toThrow(LessonParseError);
+    expect(() => parseLesson(md("- [x] a\n- [x] b"))).toThrow(LessonParseError);
+    expect(() => parseLesson(md("- [x] a"))).toThrow(LessonParseError);
+  });
+
   it("rejects a source note split by an unquoted comma", () => {
     expect(() =>
       parseLesson(
