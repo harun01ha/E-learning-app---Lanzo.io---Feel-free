@@ -12,8 +12,8 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 
-import { lessonHref } from "@/lib/learn/route-math";
-import type { PackData, PackItem } from "@/lib/learn/types";
+import { lessonHref, outlineSlugs } from "@/lib/learn/route-math";
+import type { PackData, PackItem, RouteOutline } from "@/lib/learn/types";
 
 const kindIcon: Record<PackItem["kind"], LucideIcon> = {
   spreadsheet: Sheet,
@@ -45,6 +45,32 @@ export const isUnlocked = (pack: PackData, built: Record<string, unknown>) =>
   Boolean(built[pack.unlockedBy.slug]);
 
 /**
+ * Where "Go to the lesson" leads: the route that really contains the lesson
+ * (its own route first). If the lesson isn't in any published route yet, the
+ * pack's route roadmap instead, so the link never ends on "page not found".
+ */
+export function packLink(
+  pack: PackData,
+  routes?: RouteOutline[],
+): { href: string; label: string } | null {
+  const slug = pack.unlockedBy.slug;
+  if (!routes) {
+    return pack.route
+      ? { href: lessonHref(pack.route, slug), label: "Go to the lesson" }
+      : null;
+  }
+  const holder =
+    routes.find(
+      (r) => r.slug === pack.route && outlineSlugs(r).includes(slug),
+    ) ?? routes.find((r) => outlineSlugs(r).includes(slug));
+  if (holder)
+    return { href: lessonHref(holder.slug, slug), label: "Go to the lesson" };
+  if (pack.route && routes.some((r) => r.slug === pack.route))
+    return { href: `/learn/routes/${pack.route}`, label: "Go to the route" };
+  return null;
+}
+
+/**
  * "Your toolkit": the packs a learner unlocks by doing real steps. Unlocked
  * packs list their files to download; locked ones say exactly which step
  * opens them.
@@ -53,8 +79,11 @@ export function Toolkit({
   packs,
   built,
   route,
+  routes,
 }: {
   packs: PackData[];
+  /** Published routes, to link each locked pack to where its lesson is. */
+  routes?: RouteOutline[];
   built: Record<string, unknown>;
   /** The learner's main route: its packs come first. */
   route?: string | null;
@@ -83,7 +112,12 @@ export function Toolkit({
       </p>
       <ul className="mt-3 space-y-3">
         {[...unlocked, ...mine].map((p) => (
-          <PackCard key={p.slug} pack={p} open={isUnlocked(p, built)} />
+          <PackCard
+            key={p.slug}
+            pack={p}
+            open={isUnlocked(p, built)}
+            routes={routes}
+          />
         ))}
       </ul>
       {others.length > 0 && (
@@ -97,7 +131,7 @@ export function Toolkit({
           </summary>
           <ul className="space-y-3 px-3 pb-3">
             {others.map((p) => (
-              <PackCard key={p.slug} pack={p} open={false} />
+              <PackCard key={p.slug} pack={p} open={false} routes={routes} />
             ))}
           </ul>
         </details>
@@ -107,7 +141,16 @@ export function Toolkit({
 }
 
 /** One pack: its files to download once unlocked, or what unlocks it. */
-function PackCard({ pack: p, open }: { pack: PackData; open: boolean }) {
+function PackCard({
+  pack: p,
+  open,
+  routes,
+}: {
+  pack: PackData;
+  open: boolean;
+  routes?: RouteOutline[];
+}) {
+  const link = open ? null : packLink(p, routes);
   if (open)
     return (
       <li className="bg-card rounded-2xl border p-4">
@@ -177,12 +220,12 @@ function PackCard({ pack: p, open }: { pack: PackData; open: boolean }) {
           {p.items.length} file{p.items.length === 1 ? "" : "s"}. Unlock it:
           confirm the action in &ldquo;{p.unlockedBy.title}&rdquo;.
         </p>
-        {p.route && (
+        {link && (
           <Link
-            href={lessonHref(p.route, p.unlockedBy.slug)}
+            href={link.href}
             className="text-primary-ink focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]"
           >
-            Go to the lesson
+            {link.label}
             <ArrowRight className="size-4" aria-hidden="true" />
           </Link>
         )}

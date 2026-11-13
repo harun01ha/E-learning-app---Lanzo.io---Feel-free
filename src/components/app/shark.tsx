@@ -19,7 +19,7 @@ const SIZES = { sm: 72, md: 112, lg: 168 } as const;
 
 /**
  * The shark with one short line. It pops in, floats gently, and reacts when
- * tapped (a wiggle, a swoosh and its next line). Hidden when the learner
+ * tapped (a wiggle, a soft bubble and its next line). Hidden when the learner
  * turns the shark off in Settings; no animation with reduced motion.
  *
  * - `moment` picks the pose, the lines and the sound from MOMENTS.

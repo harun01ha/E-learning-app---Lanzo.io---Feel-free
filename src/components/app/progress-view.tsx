@@ -134,7 +134,12 @@ export function ProgressView({
         </section>
       )}
 
-      <Toolkit packs={packs} built={r.built} route={journey?.chosen} />
+      <Toolkit
+        packs={packs}
+        built={r.built}
+        route={journey?.chosen}
+        routes={routes}
+      />
 
       <section aria-labelledby="badges" className="mt-8">
         <h2 id="badges" className="font-display text-lg font-bold">
