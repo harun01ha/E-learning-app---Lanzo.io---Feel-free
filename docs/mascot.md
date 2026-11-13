@@ -16,8 +16,10 @@ choice), so the shark lives only inside the app.
 
 ## Poses and where they appear
 
-Files: `public/mascot/shark-<pose>.webp` (700 px, transparent, same scale in
-every pose, about 35 KB each).
+Files: `public/mascot/shark-<pose>.webp` (1024 px, transparent, same scale in
+every pose, 65 to 90 KB each). Cut from the founder's 2K Google Flow exports
+(kept in project files under `brand/mascot/originals-2k`), so they stay sharp
+on 3x phone screens.
 
 | Pose           | Moment (code)                    | Screen                                                                             |
 | -------------- | -------------------------------- | ---------------------------------------------------------------------------------- |
