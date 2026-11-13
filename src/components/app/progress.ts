@@ -4,11 +4,11 @@ import { JOURNEY_KEY } from "./journey";
 import { readJson, removeKeys, useStored, writeJson } from "./local-store";
 
 /**
- * The learner's progress, kept on this device for now. Saving it to the
- * learner's account comes with sign-in.
+ * The learner's progress. Saved on this device first (fast, works offline);
+ * ProgressSync copies it to the learner's account.
  */
 export const PROGRESS_KEY = "obapp:progress:v1";
-const WORK_PREFIX = "obapp:work:";
+export const WORK_PREFIX = "obapp:work:";
 
 export type LastLesson = {
   route: string;

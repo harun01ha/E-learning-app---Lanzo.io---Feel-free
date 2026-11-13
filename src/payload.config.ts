@@ -10,6 +10,7 @@ import sharp from "sharp";
 import { BusinessModels } from "@/cms/collections/business-models";
 import { editorFeatures } from "@/cms/editor";
 import { Categories } from "@/cms/collections/categories";
+import { LearnerProgress } from "@/cms/collections/learner-progress";
 import { Lessons } from "@/cms/collections/lessons";
 import { Media } from "@/cms/collections/media";
 import { Modules } from "@/cms/collections/modules";
@@ -53,6 +54,7 @@ export default buildConfig({
     Tools,
     Media,
     Testers,
+    LearnerProgress,
     Users,
   ],
   // English first; the other languages are ready for later translations.

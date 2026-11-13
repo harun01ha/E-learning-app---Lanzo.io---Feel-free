@@ -78,6 +78,7 @@ export interface Config {
     tools: Tool;
     media: Media;
     testers: Tester;
+    'learner-progress': LearnerProgress;
     users: User;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -97,6 +98,7 @@ export interface Config {
     tools: ToolsSelect<false> | ToolsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     testers: TestersSelect<false> | TestersSelect<true>;
+    'learner-progress': LearnerProgressSelect<false> | LearnerProgressSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -654,6 +656,34 @@ export interface Tester {
   createdAt: string;
 }
 /**
+ * How far each tester got. Filled in by the app; private notes stay on their phone.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "learner-progress".
+ */
+export interface LearnerProgress {
+  id: number;
+  name?: string | null;
+  owner: string;
+  tester?: (number | null) | Tester;
+  route?: string | null;
+  lessonsDone?: number | null;
+  actionsDone?: number | null;
+  checksRight?: number | null;
+  lastActive?: string | null;
+  data?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
@@ -747,6 +777,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'testers';
         value: number | Tester;
+      } | null)
+    | ({
+        relationTo: 'learner-progress';
+        value: number | LearnerProgress;
       } | null)
     | ({
         relationTo: 'users';
@@ -1139,6 +1173,23 @@ export interface TestersSelect<T extends boolean = true> {
   newLink?: T;
   token?: T;
   lastSignIn?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "learner-progress_select".
+ */
+export interface LearnerProgressSelect<T extends boolean = true> {
+  name?: T;
+  owner?: T;
+  tester?: T;
+  route?: T;
+  lessonsDone?: T;
+  actionsDone?: T;
+  checksRight?: T;
+  lastActive?: T;
+  data?: T;
   updatedAt?: T;
   createdAt?: T;
 }
