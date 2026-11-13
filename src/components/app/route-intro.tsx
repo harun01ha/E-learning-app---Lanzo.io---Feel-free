@@ -44,6 +44,8 @@ export function RouteIntro({
   route,
   setup,
   onStart,
+  auto = true,
+  openCount = 0,
 }: {
   data: RouteIntroData;
   /** The route and the one-time setup, to send "Start" to the next lesson. */
@@ -51,6 +53,10 @@ export function RouteIntro({
   setup: RouteOutline | null;
   /** What "Start the route" does instead (the quiz also picks the route). */
   onStart?: () => void;
+  /** Open by itself the first time (the roadmap). Off on the quiz result. */
+  auto?: boolean;
+  /** Opens the intro each time this goes up (the quiz result's Start). */
+  openCount?: number;
 }) {
   const progress = useProgress();
   const [open, setOpen] = useState(false);
@@ -64,8 +70,13 @@ export function RouteIntro({
 
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- whether it was seen is only known in the browser
-    if (!introSeen(data.slug)) setOpen(true);
-  }, [data.slug]);
+    if (auto && !introSeen(data.slug)) setOpen(true);
+  }, [data.slug, auto]);
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- opened from the parent's button
+    if (openCount > 0) setOpen(true);
+  }, [openCount]);
 
   useEffect(() => {
     const d = dialog.current;

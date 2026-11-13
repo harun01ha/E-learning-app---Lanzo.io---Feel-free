@@ -34,21 +34,14 @@ import {
 } from "./journey";
 import { feedback } from "./feedback";
 import { useProgress } from "./progress";
-import { RouteIntro } from "./route-intro";
+import { calm } from "./motion";
+import { introSeen, RouteIntro } from "./route-intro";
 import { Shark } from "./shark";
 
 const primaryButton =
   "bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-5 text-base font-semibold outline-none focus-visible:ring-[3px]";
 const secondaryButton =
   "bg-card focus-visible:ring-ring/50 inline-flex min-h-12 w-full py-2 text-center items-center justify-center gap-2 rounded-full border px-5 font-semibold outline-none focus-visible:ring-[3px]";
-
-/** True when the learner asked for less motion (system or app setting). */
-function calm() {
-  return (
-    document.documentElement.dataset.motion === "reduce" ||
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches
-  );
-}
 
 /**
  * "Which business fits you?": one question per screen, tap an answer to
@@ -234,6 +227,7 @@ function QuizResult({
 }) {
   const router = useRouter();
   const progress = useProgress();
+  const [introOpens, setIntroOpens] = useState(0);
   const done = progress?.done ?? {};
   const [best, second] = rankRoutes(
     answers,
@@ -333,7 +327,8 @@ function QuizResult({
           </p>
         )}
         {intro && topOutline && (
-          // Opens by itself the first time: what the business is and the path.
+          // Opens when the learner chooses to start this route (first time
+          // only), or from "About this route". Closing it stays here.
           <div className="mt-2">
             <RouteIntro
               key={intro.slug}
@@ -341,6 +336,8 @@ function QuizResult({
               route={topOutline}
               setup={setup}
               onStart={() => start(intro.slug)}
+              auto={false}
+              openCount={introOpens}
             />
           </div>
         )}
@@ -408,7 +405,11 @@ function QuizResult({
 
       <button
         type="button"
-        onClick={() => start(top.slug)}
+        onClick={() =>
+          intro && !introSeen(intro.slug)
+            ? setIntroOpens((n) => n + 1)
+            : start(top.slug)
+        }
         className={cn(primaryButton, "mt-6")}
       >
         {setupLeft.length ? "Start with the setup" : `Start ${top.name}`}

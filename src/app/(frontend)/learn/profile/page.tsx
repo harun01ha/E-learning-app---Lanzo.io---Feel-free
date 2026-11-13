@@ -1,6 +1,7 @@
 import {
   ArrowRight,
   Handshake,
+  Lock,
   LogOut,
   ShieldCheck,
   Sparkles,
@@ -10,6 +11,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
+import { InstallCard } from "@/components/app/install-card";
 import { Screen } from "@/components/app/screen";
 import { SettingsPanel } from "@/components/app/settings-panel";
 import { TourButton } from "@/components/app/walkthrough";
@@ -58,6 +60,11 @@ export default function ProfilePage() {
                   Icon: Handshake,
                   label: "How affiliate links work",
                 },
+                {
+                  href: "/privacy",
+                  Icon: Lock,
+                  label: "Privacy: what we save",
+                },
               ].map(({ href, Icon, label }) => (
                 <li key={href}>
                   <Link
@@ -77,6 +84,7 @@ export default function ProfilePage() {
                 </li>
               ))}
             </ul>
+            <InstallCard always />
             <div className="mt-8">
               <SettingsPanel />
             </div>
