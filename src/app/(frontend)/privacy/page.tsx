@@ -21,7 +21,7 @@ const sections: { title: string; points: string[] }[] = [
     title: "What stays on your phone only",
     points: [
       "Your notes in lessons. They are never sent to us.",
-      "Your settings, like text size, sounds and the shark.",
+      "Your settings, like text size, sounds and Lanzo the shark.",
     ],
   },
   {

@@ -2,7 +2,6 @@
 
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import Image from "next/image";
-import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
 import { type Pose, poseSrc } from "@/lib/mascot/mascot";
@@ -16,13 +15,13 @@ const TOUR_KEY = "obapp:tour";
 export const TOUR: { pose: Pose; title: string; text: string }[] = [
   {
     pose: "hello",
-    title: "Hey, I'm your shark",
+    title: "Hey, I'm Lanzo",
     text: "I'll take you from zero to your first online business. Less reading, more doing.",
   },
   {
     pose: "thinking",
     title: "First, find your business",
-    text: "Answer 8 quick questions. You get the route that fits your money, time and skills.",
+    text: "Take the 8-question quiz on Home to find the route that fits you, or pick a route yourself.",
   },
   {
     pose: "go",
@@ -77,7 +76,6 @@ export function Walkthrough({
   const dialog = useRef<HTMLDialogElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const touch = useRef<number | null>(null);
-  const router = useRouter();
   const journey = useJourney();
   const open = openProp ?? autoOpen;
 
@@ -115,8 +113,9 @@ export function Walkthrough({
   const last = i === TOUR.length - 1;
   const finish = () => {
     feedback("complete");
+    // Back to Home, where the quiz card and the routes are (no separate
+    // quiz screen: founder's call, 2026-11-13).
     close();
-    if (!journey?.quizDone) router.push("/learn/quiz");
   };
   const s = TOUR[i];
 
@@ -219,7 +218,7 @@ export function Walkthrough({
             {last
               ? journey?.quizDone
                 ? "Let's build"
-                : "Find my business"
+                : "Let's start"
               : "Next"}
             <ArrowRight className="size-5" aria-hidden="true" />
           </button>

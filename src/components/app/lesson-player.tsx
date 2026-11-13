@@ -829,7 +829,7 @@ function Completion({
             : isSetup
               ? quizDone
                 ? "/learn/routes"
-                : "/learn/quiz"
+                : "/learn"
               : backHref
         }
         className={cn(primaryButton, "mt-8 h-14 text-base")}
