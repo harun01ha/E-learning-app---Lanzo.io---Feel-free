@@ -1,11 +1,20 @@
 "use client";
 
-import { ArrowRight, Footprints, ShieldCheck, Sparkles } from "lucide-react";
+import {
+  ArrowRight,
+  Award,
+  Check,
+  Footprints,
+  Gift,
+  Hammer,
+  ShieldCheck,
+  Sparkles,
+} from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 
-import { weekStats } from "@/lib/learn/dashboard";
+import { type NextReward, nextReward, weekStats } from "@/lib/learn/dashboard";
 import { QUIZ, rankRoutes } from "@/lib/learn/quiz";
 import { weeklyQuests, weeklyStreak } from "@/lib/learn/rewards";
 import {
@@ -17,13 +26,20 @@ import {
   startHref,
   totalMinutes,
 } from "@/lib/learn/route-math";
-import type { RouteCardData, RouteOutline } from "@/lib/learn/types";
+import type { PackData, RouteCardData, RouteOutline } from "@/lib/learn/types";
 import { isWelcomeBack } from "@/lib/mascot/mascot";
+import { cn } from "@/lib/utils";
 
 import { WeekCard } from "./dashboard-cards";
 import { feedback } from "./feedback";
 import { saveAnswer, useJourney } from "./journey";
-import { type LastLesson, type Progress, useProgress } from "./progress";
+import {
+  confirmOpenAction,
+  type LastLesson,
+  type OpenAction,
+  type Progress,
+  useProgress,
+} from "./progress";
 import { Shark } from "./shark";
 
 const SEEN_KEY = "obapp:seen";
@@ -88,10 +104,13 @@ export function HomeDashboard({
   routes,
   cards,
   setup,
+  packs = [],
 }: {
   routes: RouteOutline[];
   cards: RouteCardData[];
   setup: RouteOutline | null;
+  /** Reward packs, for "Next pack" on Home. */
+  packs?: PackData[];
 }) {
   const progress = useProgress();
   const journey = useJourney();
@@ -147,18 +166,7 @@ export function HomeDashboard({
 
   if (!main) return <Welcome cards={cards} answered={journey.answers} />;
 
-  const state = routeState(main, progress);
-  const resume = last && last.route === main.slug ? last : null;
-  const target = resume
-    ? { slug: resume.lesson, title: resume.title, minutes: resume.minutesLeft }
-    : state.next;
-  // The phase of the lesson in the big button, so both always agree.
-  const targetPhase = target
-    ? main.phases.findIndex((p) =>
-        p.lessons.some((l) => l.slug === target.slug),
-      )
-    : -1;
-  const others = followed.filter((r) => r.slug !== main.slug);
+  const ordered = [main, ...followed.filter((r) => r.slug !== main.slug)];
   const today = new Date().toISOString().slice(0, 10);
   const week = weekStats(progress.done, today, journey.weeklyGoal);
   const quests = weeklyQuests(
@@ -176,6 +184,10 @@ export function HomeDashboard({
     journey.weeklyGoal,
   ).weeks;
   const back = isWelcomeBack(previousVisit, today);
+  const openAction = Object.entries(progress.open ?? {})
+    .filter(([slug]) => !progress.built[slug])
+    .sort((a, b) => b[1].day.localeCompare(a[1].day))[0];
+  const reward = nextReward(main, packs, progress.done, progress.built);
 
   return (
     <div className="lg:max-w-2xl">
@@ -188,64 +200,15 @@ export function HomeDashboard({
             className="mt-6"
           />
         )}
-        <section aria-labelledby="continue" className="mt-6">
-          <div className={heroCard}>
-            <h2
-              id="continue"
-              className="text-xs font-bold tracking-wide uppercase opacity-85"
-            >
-              Continue building
-            </h2>
-            {target ? (
-              <>
-                <p className="mt-1 text-sm opacity-90">
-                  {main.name}
-                  {targetPhase >= 0 &&
-                    ` · Phase ${targetPhase + 1} of ${main.phases.length}`}
-                </p>
-                <p className="font-display mt-0.5 text-2xl leading-tight font-bold lg:text-3xl">
-                  {target.title}
-                </p>
-                <p className="mt-1 text-sm opacity-90">
-                  About {target.minutes} min
-                  {resume && resume.step > 0 && resume.steps
-                    ? ` · you stopped at step ${resume.step + 1} of ${resume.steps}`
-                    : ""}
-                </p>
-                <Link
-                  href={lessonHref(main.slug, target.slug)}
-                  className={heroButton}
-                >
-                  {resume && resume.step > 0 ? "Continue" : "Start lesson"}
-                  <ArrowRight className="size-5" aria-hidden="true" />
-                </Link>
-              </>
-            ) : (
-              <p className="font-display mt-1 text-2xl leading-tight font-bold">
-                You finished every lesson in {main.name}
-              </p>
-            )}
-          </div>
-        </section>
+        <RouteCards routes={ordered} progress={progress} last={progress.last} />
+
+        {openAction && (
+          <OpenActionCard slug={openAction[0]} action={openAction[1]} />
+        )}
 
         <WeekCard week={week} quests={quests} streak={streakWeeks} />
 
-        {others.length > 0 && (
-          <p className="text-muted-foreground mt-4 text-sm">
-            Also following:{" "}
-            {others.map((r, i) => (
-              <span key={r.slug}>
-                {i > 0 && ", "}
-                <Link
-                  href={`/learn/routes/${r.slug}`}
-                  className="text-primary-ink font-medium underline-offset-4 hover:underline"
-                >
-                  {r.name}
-                </Link>
-              </span>
-            ))}
-          </p>
-        )}
+        {reward && <RewardCard reward={reward} />}
 
         <Link
           href="/learn/progress"
@@ -256,6 +219,208 @@ export function HomeDashboard({
         </Link>
       </div>
     </div>
+  );
+}
+
+/**
+ * One "Continue building" card per route the learner follows, the latest
+ * first. With more than one they sit side by side: swipe to switch route.
+ */
+function RouteCards({
+  routes,
+  progress,
+  last,
+}: {
+  routes: RouteOutline[];
+  progress: Progress;
+  last: LastLesson | null;
+}) {
+  const many = routes.length > 1;
+  const [at, setAt] = useState(0);
+  return (
+    <section aria-labelledby="continue" className="mt-6">
+      <h2 id="continue" className="sr-only">
+        Continue building
+      </h2>
+      <ul
+        onScroll={(e) => {
+          const el = e.currentTarget;
+          const w = el.firstElementChild?.clientWidth ?? el.clientWidth;
+          setAt(Math.round(el.scrollLeft / (w + 12)));
+        }}
+        className={cn(
+          many &&
+            "-mx-4 flex snap-x snap-mandatory scroll-px-4 [scrollbar-width:none] gap-3 overflow-x-auto px-4 [&::-webkit-scrollbar]:hidden",
+        )}
+      >
+        {routes.map((r) => (
+          <li
+            key={r.slug}
+            className={cn(many && "w-[86%] shrink-0 snap-start")}
+          >
+            <RouteCard
+              route={r}
+              progress={progress}
+              resume={last && last.route === r.slug ? last : null}
+            />
+          </li>
+        ))}
+      </ul>
+      {many && (
+        <p
+          className="text-muted-foreground mt-2 flex items-center justify-center gap-1.5 text-xs"
+          aria-hidden="true"
+        >
+          {routes.map((r, k) => (
+            <span
+              key={r.slug}
+              className={cn(
+                "block h-1.5 rounded-full transition-all",
+                k === at ? "bg-primary w-4" : "bg-muted-foreground/30 w-1.5",
+              )}
+            />
+          ))}
+          <span className="ml-1">Swipe for your other routes</span>
+        </p>
+      )}
+    </section>
+  );
+}
+
+function RouteCard({
+  route,
+  progress,
+  resume,
+}: {
+  route: RouteOutline;
+  progress: Progress;
+  resume: LastLesson | null;
+}) {
+  const state = routeState(route, progress);
+  const target = resume
+    ? { slug: resume.lesson, title: resume.title, minutes: resume.minutesLeft }
+    : state.next;
+  // The phase of the lesson in the big button, so both always agree.
+  const targetPhase = target
+    ? route.phases.findIndex((p) =>
+        p.lessons.some((l) => l.slug === target.slug),
+      )
+    : -1;
+  return (
+    <div className={cn(heroCard, "flex h-full flex-col")}>
+      <p className="text-xs font-bold tracking-wide uppercase opacity-85">
+        Continue building
+      </p>
+      <p className="mt-1 text-sm opacity-90">
+        {route.name}
+        {targetPhase >= 0 &&
+          ` · Phase ${targetPhase + 1} of ${route.phases.length}`}
+      </p>
+      {target ? (
+        <>
+          <p className="font-display mt-0.5 text-2xl leading-tight font-bold lg:text-3xl">
+            {target.title}
+          </p>
+          <p className="mt-1 text-sm opacity-90">
+            About {target.minutes} min
+            {resume && resume.step > 0 && resume.steps
+              ? ` · you stopped at step ${resume.step + 1} of ${resume.steps}`
+              : ""}
+          </p>
+          <Link
+            href={lessonHref(route.slug, target.slug)}
+            className={cn(heroButton, "mt-auto")}
+          >
+            {resume && resume.step > 0 ? "Continue" : "Start lesson"}
+            <ArrowRight className="size-5" aria-hidden="true" />
+          </Link>
+        </>
+      ) : (
+        <p className="font-display mt-1 text-2xl leading-tight font-bold">
+          You finished every lesson in {route.name}
+        </p>
+      )}
+    </div>
+  );
+}
+
+/** A finished lesson whose real action is still to do: one tap to confirm. */
+function OpenActionCard({
+  slug,
+  action,
+}: {
+  slug: string;
+  action: OpenAction;
+}) {
+  return (
+    <section
+      aria-labelledby="open-action"
+      className="bg-card mt-4 rounded-3xl border p-5"
+    >
+      <h2
+        id="open-action"
+        className="text-muted-foreground flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase"
+      >
+        <Hammer className="size-4" aria-hidden="true" />
+        Your open action
+      </h2>
+      <p className="font-display mt-2 text-lg leading-snug font-bold">
+        {action.action}
+      </p>
+      <p className="text-muted-foreground mt-1 text-sm">
+        From &ldquo;{action.title}&rdquo;
+      </p>
+      <div className="mt-4 flex gap-3">
+        <button
+          type="button"
+          onClick={() => {
+            confirmOpenAction(slug);
+            feedback("correct");
+          }}
+          className="bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full font-semibold outline-none focus-visible:ring-[3px]"
+        >
+          <Check className="size-5" aria-hidden="true" />
+          Did it
+        </button>
+        <Link
+          href={lessonHref(action.route, slug)}
+          className="bg-card focus-visible:ring-ring/50 inline-flex h-12 items-center justify-center rounded-full border px-5 font-semibold outline-none focus-visible:ring-[3px]"
+        >
+          Open lesson
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+/** The pack or badge the learner is closest to on their main route. */
+function RewardCard({ reward }: { reward: NextReward }) {
+  const Icon = reward.kind === "pack" ? Gift : Award;
+  return (
+    <Link
+      href={reward.href}
+      className="bg-reward-soft focus-visible:ring-ring/50 mt-4 flex items-center gap-3 rounded-2xl p-4 outline-none focus-visible:ring-[3px]"
+    >
+      <span
+        aria-hidden="true"
+        className="bg-reward text-reward-foreground flex size-10 shrink-0 items-center justify-center rounded-full"
+      >
+        <Icon className="size-5" />
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="text-reward-ink block text-xs font-bold tracking-wide uppercase">
+          Next {reward.kind}
+        </span>
+        <span className="block font-semibold">{reward.title}</span>
+        <span className="text-muted-foreground block text-sm leading-snug">
+          {reward.left}
+        </span>
+      </span>
+      <ArrowRight
+        className="text-muted-foreground size-4 shrink-0"
+        aria-hidden="true"
+      />
+    </Link>
   );
 }
 

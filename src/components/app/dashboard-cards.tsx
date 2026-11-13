@@ -58,7 +58,7 @@ function GoalRing({ count, goal }: { count: number; goal: number }) {
         aria-hidden="true"
         className="font-display absolute inset-0 flex items-center justify-center text-lg font-bold tabular-nums"
       >
-        {count}/{goal}
+        {count > goal ? count : `${count}/${goal}`}
       </span>
     </div>
   );
@@ -106,7 +106,9 @@ export function WeekCard({
         <GoalRing count={week.count} goal={week.goal} />
         <div className="min-w-0">
           <p className="font-semibold">
-            {week.count} of {week.goal} lessons
+            {week.count > week.goal
+              ? `${week.count} lessons this week`
+              : `${week.count} of ${week.goal} lessons`}
             <span className="sr-only"> done this week</span>
           </p>
           <p className="text-muted-foreground text-base leading-snug">

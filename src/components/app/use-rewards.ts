@@ -6,6 +6,7 @@ import {
   weeklyQuests,
   weeklyStreak,
   builderRecord,
+  routeBadges,
 } from "@/lib/learn/rewards";
 import type { RouteOutline } from "@/lib/learn/types";
 
@@ -39,5 +40,14 @@ export function useRewards(routes: RouteOutline[], setup: RouteOutline | null) {
     everMetGoal(progress.done, goal),
   );
   const quests = weeklyQuests(input, today);
-  return { record, streak, badges: list, goal, quests, built: progress.built };
+  const byRoute = routeBadges(routes, progress.routes, progress.done);
+  return {
+    record,
+    streak,
+    badges: list,
+    routeBadges: byRoute,
+    goal,
+    quests,
+    built: progress.built,
+  };
 }

@@ -7,7 +7,8 @@
  *
  * Dates are YYYY-MM-DD strings, as progress stores them.
  */
-import type { RouteOutline } from "./types";
+import { lessonHref } from "./route-math";
+import type { PackData, RouteOutline } from "./types";
 
 export const LEVELS = [
   { name: "Explorer", about: "You've started your route." },
@@ -138,4 +139,50 @@ export function weekMessage(w: WeekStats) {
       ? `New week. Your goal: ${lessons}.`
       : `${lessons} to go, ${w.daysLeft} day${w.daysLeft === 1 ? "" : "s"} left. Short ones count too.`;
   return `${lessons} to go, ${w.daysLeft} day${w.daysLeft === 1 ? "" : "s"} left.`;
+}
+
+export type NextReward = {
+  kind: "pack" | "badge";
+  /** The pack's or the badge's name. */
+  title: string;
+  /** What's left to do, in plain words. */
+  left: string;
+  href: string;
+};
+
+/**
+ * The reward closest to the learner on a route: its starter pack while it's
+ * locked, otherwise the badge for the phase they're in.
+ */
+export function nextReward(
+  route: RouteOutline,
+  packs: PackData[],
+  done: Record<string, unknown>,
+  built: Record<string, unknown>,
+): NextReward | null {
+  const lessons = route.phases.flatMap((p) => p.lessons);
+  const pack = packs.find(
+    (p) =>
+      p.route === route.slug &&
+      !built[p.unlockedBy.slug] &&
+      lessons.some((l) => l.slug === p.unlockedBy.slug),
+  );
+  if (pack)
+    return {
+      kind: "pack",
+      title: pack.title,
+      left: `Do the action in “${pack.unlockedBy.title}” to unlock it.`,
+      href: lessonHref(route.slug, pack.unlockedBy.slug),
+    };
+  const phase = route.phases.find(
+    (p) => p.lessons.length > 0 && !p.lessons.every((l) => done[l.slug]),
+  );
+  if (!phase) return null;
+  const left = phase.lessons.filter((l) => !done[l.slug]);
+  return {
+    kind: "badge",
+    title: phase.title,
+    left: `${left.length} lesson${left.length === 1 ? "" : "s"} left to earn this badge.`,
+    href: lessonHref(route.slug, left[0].slug),
+  };
 }
