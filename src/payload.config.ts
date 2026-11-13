@@ -31,7 +31,7 @@ export default buildConfig({
   admin: {
     user: Users.slug,
     importMap: { baseDir: path.resolve(dirname) },
-    meta: { titleSuffix: " | Online Business App" },
+    meta: { titleSuffix: " | Lanzo" },
     // No Gravatar: it would send a hash of the admin email to a third party.
     avatar: "default",
     components: {

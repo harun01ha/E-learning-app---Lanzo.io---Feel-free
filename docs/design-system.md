@@ -21,7 +21,19 @@ passes WCAG AA on that fill.
 | `card`, `border`               | Content containers                                       |
 | `destructive`                  | Errors and irreversible actions only                     |
 
-No gradients, no neon.
+No gradients, no neon. The one exception is the app icon (below).
+
+## Name and icon
+
+- Name: **Lanzo**. Tagline: "Stop consuming content. Start building."
+- App icon: white 3D letter L that climbs one step and ends in a gold shark
+  fin, on an indigo gradient (#5677F2 to #2238A8). Files in `public/brand`
+  (`lanzo-icon.svg` is the master; PNGs at 192 and 512, plus a maskable
+  version with a safe zone for Android). The favicon and the Apple touch icon
+  are made from the same master. The 1024 px App Store version is in the
+  project files under `brand/icon`.
+- The icon may use the gradient and gold because it stands alone on a home
+  screen; inside the app the colour rules above still apply.
 
 ## Type
 
