@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 
+import { ProgressSync } from "@/components/app/progress-sync";
 import { TabBar } from "@/components/app/tab-bar";
 
 export const metadata: Metadata = {
@@ -17,6 +18,7 @@ export default function LearnLayout({ children }: LayoutProps<"/learn">) {
   return (
     <div className="flex flex-1 flex-col lg:[&:has(>[data-sidebar])]:pl-64">
       {children}
+      <ProgressSync />
       {/* The tab bar reads the URL, which is only known at request time. */}
       <Suspense fallback={null}>
         <TabBar />

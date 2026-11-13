@@ -175,19 +175,18 @@ export function SettingsPanel() {
           Your progress
         </h2>
         <p className="text-muted-foreground text-sm">
-          During the private beta your ticks, notes and finished lessons are
-          saved in this browser only. Soon they&apos;ll be saved to your
-          account.
+          Finished lessons, ticks and quick checks are saved to your account, so
+          they follow you to a new phone. Your notes stay on this phone only.
         </p>
         {resetDone ? (
           <p className="text-success-ink text-sm font-semibold" role="status">
-            Progress cleared on this device.
+            Progress cleared.
           </p>
         ) : confirmReset ? (
           <div className="bg-mistake-soft space-y-3 rounded-2xl p-4">
             <p className="text-mistake-ink text-sm font-semibold">
-              Clear all finished lessons, ticks and notes on this device? This
-              can&apos;t be undone.
+              Clear all finished lessons, ticks and notes? This also clears them
+              from your account and can&apos;t be undone.
             </p>
             <div className="flex gap-2">
               <button
@@ -216,7 +215,7 @@ export function SettingsPanel() {
             onClick={() => setConfirmReset(true)}
             className="focus-visible:ring-ring/50 h-11 rounded-full border px-4 text-sm font-semibold outline-none focus-visible:ring-[3px]"
           >
-            Clear progress on this device
+            Clear my progress
           </button>
         )}
       </section>

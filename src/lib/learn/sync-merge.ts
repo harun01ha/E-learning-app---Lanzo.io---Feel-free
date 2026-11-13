@@ -1,0 +1,117 @@
+import type { Journey } from "@/components/app/journey";
+import type { LessonWork, Progress } from "@/components/app/progress";
+
+/**
+ * Everything about a learner's progress that is copied to their account.
+ * Settings (sounds, shark, theme) stay per device. Notes stay on the phone
+ * only: they are private, and the team can read what the server keeps.
+ */
+export type SyncData = {
+  progress: Progress | null;
+  journey: Journey | null;
+  /** Lesson slug → what was ticked and answered in it (no notes). */
+  work: Record<string, LessonWork>;
+};
+
+export const emptySync: SyncData = { progress: null, journey: null, work: {} };
+
+/** True when there is nothing worth keeping yet. */
+export function isEmpty(data: SyncData) {
+  return !data.progress && !data.journey && !Object.keys(data.work).length;
+}
+
+function laterDays(a: Record<string, string>, b: Record<string, string>) {
+  const out = { ...b };
+  for (const [k, day] of Object.entries(a))
+    if (!out[k] || day > out[k]) out[k] = day;
+  return out;
+}
+
+/**
+ * Joins two copies of progress (this phone and the account) without losing
+ * anything: a lesson finished, an action confirmed or a check answered on
+ * either side counts. Where only one value can win, this phone wins.
+ */
+export function mergeProgress(
+  local: Progress | null,
+  remote: Progress | null,
+): Progress | null {
+  if (!local || !remote) return local ?? remote;
+  const built = { ...remote.built, ...local.built };
+  const open = { ...remote.open, ...local.open };
+  for (const lesson of Object.keys(built)) delete open[lesson];
+  return {
+    done: { ...remote.done, ...local.done },
+    last: local.last ?? remote.last,
+    routes: laterDays(local.routes ?? {}, remote.routes ?? {}),
+    built,
+    checks: { ...remote.checks, ...local.checks },
+    checkDays: { ...remote.checkDays, ...local.checkDays },
+    open,
+  };
+}
+
+/** The quiz and route choice: a finished quiz beats an unfinished one. */
+export function mergeJourney(
+  local: Journey | null,
+  remote: Journey | null,
+): Journey | null {
+  if (!local || !remote) return local ?? remote;
+  const base = local.quizDone || !remote.quizDone ? local : remote;
+  return {
+    ...base,
+    chosen: local.chosen ?? remote.chosen,
+    heardFrom:
+      local.heardFrom !== undefined ? local.heardFrom : remote.heardFrom,
+  };
+}
+
+/** One lesson's ticks and answers; notes always come from this phone. */
+export function mergeWork(
+  local: LessonWork | undefined,
+  remote: LessonWork | undefined,
+): LessonWork {
+  if (!remote) return local!;
+  if (!local) return { ...remote, notes: {} };
+  const base = local.maxStep >= remote.maxStep ? local : remote;
+  return {
+    ...base,
+    checked: { ...remote.checked, ...local.checked },
+    actions: { ...remote.actions, ...local.actions },
+    answers: { ...remote.answers, ...local.answers },
+    notes: local.notes ?? {},
+    maxStep: Math.max(local.maxStep, remote.maxStep),
+  };
+}
+
+export function mergeSync(local: SyncData, remote: SyncData): SyncData {
+  const work: Record<string, LessonWork> = {};
+  for (const lesson of new Set([
+    ...Object.keys(local.work),
+    ...Object.keys(remote.work),
+  ]))
+    work[lesson] = mergeWork(local.work[lesson], remote.work[lesson]);
+  return {
+    progress: mergeProgress(local.progress, remote.progress),
+    journey: mergeJourney(local.journey, remote.journey),
+    work,
+  };
+}
+
+/** The copy sent to the account: the same, minus private notes. */
+export function withoutNotes(data: SyncData): SyncData {
+  const work: Record<string, LessonWork> = {};
+  for (const [lesson, w] of Object.entries(data.work))
+    work[lesson] = { ...w, notes: {} };
+  return { ...data, work };
+}
+
+/** Numbers the team sees in admin for each learner. */
+export function summarize(data: SyncData) {
+  return {
+    route: data.journey?.chosen ?? null,
+    lessonsDone: Object.keys(data.progress?.done ?? {}).length,
+    actionsDone: Object.keys(data.progress?.built ?? {}).length,
+    checksRight: Object.keys(data.progress?.checks ?? {}).length,
+  };
+}

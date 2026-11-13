@@ -60,7 +60,8 @@ export function removeKeys(match: (key: string) => boolean) {
   listeners.forEach((l) => l());
 }
 
-function subscribe(listener: () => void) {
+/** Calls `listener` whenever a stored value changes (here or in another tab). */
+export function subscribe(listener: () => void) {
   listeners.add(listener);
   const onStorage = () => listener();
   window.addEventListener("storage", onStorage);
