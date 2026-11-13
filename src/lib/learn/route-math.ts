@@ -133,3 +133,45 @@ export function budgetText(b: RouteNode["budget"]): string | null {
   if (b.min != null) return `From $${b.min}`;
   return `Up to $${b.max}`;
 }
+
+export type RouteIntroData = {
+  slug: string;
+  name: string;
+  summary: string;
+  /** What the business is, in a few short points. */
+  intro: { title: string; text: string }[];
+  /** Budget, time to a first result, how many lessons... */
+  facts: string[];
+  phases: {
+    title: string;
+    outcome: string;
+    free: boolean;
+    quickWin: boolean;
+  }[];
+};
+
+/** What the route intro shows: the business, the path, the end goal. */
+export function introData(route: RouteNode): RouteIntroData {
+  const lessons = lessonsOf(route);
+  const budget = budgetText(route.budget);
+  return {
+    slug: route.slug,
+    name: route.name,
+    summary: route.summary,
+    intro: route.intro,
+    facts: [
+      `${route.phases.length} phases · ${lessons.length} lessons`,
+      `About ${formatDuration(totalMinutes(lessons))} in all`,
+      budget && `${budget} to start`,
+      route.timeToFirstResult && `First result: ${route.timeToFirstResult}`,
+    ].filter((f): f is string => Boolean(f)),
+    phases: route.phases.map((p) => ({
+      title: p.title,
+      outcome: p.outcome,
+      free: p.free,
+      quickWin: p.modules.some((m) =>
+        m.lessons.some((l) => l.slug.startsWith("quick-win-")),
+      ),
+    })),
+  };
+}

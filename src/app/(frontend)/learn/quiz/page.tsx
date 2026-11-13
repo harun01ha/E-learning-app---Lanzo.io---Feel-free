@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { QuizFlow } from "@/components/app/quiz-flow";
 import { loadCatalog } from "@/lib/learn/catalog";
-import { cardData, outline } from "@/lib/learn/route-math";
+import { cardData, introData, outline } from "@/lib/learn/route-math";
 
 export const metadata = { title: "Which business fits you?" };
 
@@ -17,6 +17,7 @@ export default function QuizPage() {
             <QuizFlow
               cards={routes.map(cardData)}
               outlines={routes.map(outline)}
+              intros={routes.map(introData)}
               setup={setup && outline(setup)}
             />
           );

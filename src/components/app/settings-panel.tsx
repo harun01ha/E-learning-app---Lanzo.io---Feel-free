@@ -127,12 +127,6 @@ export function SettingsPanel() {
           on={s?.font === "easy"}
           onChange={(on) => updateSettings({ font: on ? "easy" : "default" })}
         />
-        <Toggle
-          label="Focus mode in lessons"
-          hint="Hides everything but the current step. You can also switch it in any lesson."
-          on={s?.focus ?? false}
-          onChange={(focus) => updateSettings({ focus })}
-        />
       </section>
 
       <section aria-labelledby="look" className="space-y-5">

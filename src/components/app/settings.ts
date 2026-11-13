@@ -14,7 +14,6 @@ export type Settings = {
   text: "normal" | "large" | "xl";
   font: "default" | "easy";
   motion: "system" | "reduce";
-  focus: boolean;
   /** Show the shark mascot. */
   mascot: boolean;
 };
@@ -24,7 +23,6 @@ export const defaultSettings: Settings = {
   text: "normal",
   font: "default",
   motion: "system",
-  focus: false,
   mascot: true,
 };
 

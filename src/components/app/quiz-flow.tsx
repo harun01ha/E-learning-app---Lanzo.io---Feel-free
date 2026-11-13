@@ -16,6 +16,7 @@ import { ProgressBar } from "@/components/learn/progress";
 import { QUIZ, isComplete, rankRoutes } from "@/lib/learn/quiz";
 import {
   formatDuration,
+  type RouteIntroData,
   startHref,
   totalMinutes,
 } from "@/lib/learn/route-math";
@@ -33,6 +34,7 @@ import {
 } from "./journey";
 import { feedback } from "./feedback";
 import { useProgress } from "./progress";
+import { RouteIntro } from "./route-intro";
 import { Shark } from "./shark";
 
 const primaryButton =
@@ -56,10 +58,13 @@ function calm() {
 export function QuizFlow({
   cards,
   outlines,
+  intros = [],
   setup,
 }: {
   cards: RouteCardData[];
   outlines: RouteOutline[];
+  /** Each route's intro "wall", shown over the result the first time. */
+  intros?: RouteIntroData[];
   setup: RouteOutline | null;
 }) {
   const journey = useJourney();
@@ -97,6 +102,7 @@ export function QuizFlow({
         answers={journey.answers}
         cards={cards}
         outlines={outlines}
+        intros={intros}
         setup={setup}
         headingRef={heading}
         onRetake={() => {
@@ -213,6 +219,7 @@ function QuizResult({
   answers,
   cards,
   outlines,
+  intros,
   setup,
   headingRef,
   onRetake,
@@ -220,6 +227,7 @@ function QuizResult({
   answers: Record<string, string>;
   cards: RouteCardData[];
   outlines: RouteOutline[];
+  intros: RouteIntroData[];
   setup: RouteOutline | null;
   headingRef: React.RefObject<HTMLHeadingElement | null>;
   onRetake: () => void;
@@ -293,6 +301,7 @@ function QuizResult({
 
   if (!best) return null;
   const top = card(best.slug);
+  const intro = intros.find((x) => x.slug === best.slug);
 
   return (
     <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-1 pb-10 lg:pt-8">
@@ -322,6 +331,18 @@ function QuizResult({
           <p className="text-muted-foreground mt-2 text-base leading-relaxed">
             {top.summary}
           </p>
+        )}
+        {intro && topOutline && (
+          // Opens by itself the first time: what the business is and the path.
+          <div className="mt-2">
+            <RouteIntro
+              key={intro.slug}
+              data={intro}
+              route={topOutline}
+              setup={setup}
+              onStart={() => start(intro.slug)}
+            />
+          </div>
         )}
 
         {best.reasons.length > 0 && (
