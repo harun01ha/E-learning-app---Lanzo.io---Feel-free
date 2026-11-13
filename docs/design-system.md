@@ -30,7 +30,9 @@ No gradients, no neon. The one exception is the app icon (below).
   fin, on an indigo gradient (#5677F2 to #2238A8). Files in `public/brand`
   (`lanzo-icon.svg` is the master; PNGs at 192 and 512, plus a maskable
   version with a safe zone for Android). The favicon and the Apple touch icon
-  are made from the same master. The 1024 px App Store version is in the
+  are made from the same master (the browser-tab icon uses
+  `lanzo-icon-rounded.svg`, since browsers do not round corners; phones round
+  the square versions themselves). The 1024 px App Store version is in the
   project files under `brand/icon`.
 - The icon may use the gradient and gold because it stands alone on a home
   screen; inside the app the colour rules above still apply.

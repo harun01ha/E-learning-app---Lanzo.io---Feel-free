@@ -41,7 +41,7 @@ const siteName = "Lanzo";
 export const metadata: Metadata = {
   metadataBase: new URL(publicEnv.NEXT_PUBLIC_SITE_URL),
   title: {
-    default: `${siteName}: start your first online business, step by step`,
+    default: siteName,
     template: `%s | ${siteName}`,
   },
   description:
