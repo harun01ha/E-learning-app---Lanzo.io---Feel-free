@@ -5,8 +5,8 @@ import type { ReactNode } from "react";
 import { getViewer, type Viewer } from "@/lib/learn/viewer";
 
 /**
- * Shows its content only to people allowed into the private beta. Until
- * student sign-in exists, that means people logged in to the content admin.
+ * Shows its content only to people allowed into the private beta: invited
+ * testers and the team.
  */
 export async function Gate({
   children,
@@ -20,30 +20,43 @@ export async function Gate({
   return children(viewer);
 }
 
-function PrivateBeta({ next }: { next: string }) {
+/**
+ * Shown to anyone who isn't signed in. Friends get in through their personal
+ * invite link; the team logs in to the content admin.
+ */
+export function PrivateBeta({
+  next = "/learn",
+  expired = false,
+}: {
+  next?: string;
+  expired?: boolean;
+}) {
   return (
     <main className="mx-auto flex w-full max-w-xl flex-1 flex-col justify-center px-4 py-16">
       <span className="bg-primary-soft text-primary-ink flex size-14 items-center justify-center rounded-2xl">
         <Lock className="size-7" aria-hidden="true" />
       </span>
       <h1 className="font-display mt-5 text-3xl leading-tight font-bold">
-        The app is in private testing
+        {expired
+          ? "This invite link doesn't work"
+          : "Lanzo is in private testing"}
       </h1>
       <p className="text-muted-foreground mt-3 text-lg leading-relaxed">
-        We&apos;re checking every lesson before friends start testing. Testers
-        will get an invite by email.
+        {expired
+          ? "It may have been replaced by a new one. Ask the person who invited you to send your link again."
+          : "Friends who test the app get a personal invite link. Open it on your phone and you're in."}
       </p>
       <Link
-        href={`/admin/login?redirect=${encodeURIComponent(next)}`}
+        href="/"
         className="bg-primary text-primary-foreground focus-visible:ring-ring/50 mt-8 inline-flex h-13 items-center justify-center rounded-full px-6 font-semibold outline-none focus-visible:ring-[3px]"
       >
-        Team login
+        Go to the home page
       </Link>
       <Link
-        href="/"
+        href={`/admin/login?redirect=${encodeURIComponent(next)}`}
         className="text-muted-foreground focus-visible:ring-ring/50 mt-2 inline-flex h-11 items-center justify-center rounded-full text-sm outline-none focus-visible:ring-[3px]"
       >
-        Back to the home page
+        Team login
       </Link>
     </main>
   );

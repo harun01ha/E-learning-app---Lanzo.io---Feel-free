@@ -17,6 +17,7 @@ import { Packs } from "@/cms/collections/packs";
 import { Phases } from "@/cms/collections/phases";
 import { Resources } from "@/cms/collections/resources";
 import { Roadmaps } from "@/cms/collections/roadmaps";
+import { Testers } from "@/cms/collections/testers";
 import { Tools } from "@/cms/collections/tools";
 import { Users } from "@/cms/collections/users";
 import { importContentEndpoint } from "@/cms/endpoints/import-content";
@@ -51,6 +52,7 @@ export default buildConfig({
     Resources,
     Tools,
     Media,
+    Testers,
     Users,
   ],
   // English first; the other languages are ready for later translations.

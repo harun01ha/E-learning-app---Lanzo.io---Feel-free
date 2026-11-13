@@ -1,6 +1,7 @@
 import {
   ArrowRight,
   Handshake,
+  LogOut,
   ShieldCheck,
   Sparkles,
   UserRound,
@@ -27,10 +28,13 @@ export default function ProfilePage() {
               </span>
               <div className="min-w-0">
                 <p className="truncate font-semibold">
-                  {viewer.name ?? "Team member"}
+                  {viewer.name ??
+                    (viewer.kind === "team" ? "Team member" : "Tester")}
                 </p>
                 <p className="text-muted-foreground truncate text-sm">
-                  {viewer.email} · team account
+                  {viewer.kind === "team"
+                    ? `${viewer.email} · team account`
+                    : "Beta tester"}
                 </p>
               </div>
             </div>
@@ -76,6 +80,23 @@ export default function ProfilePage() {
             <div className="mt-8">
               <SettingsPanel />
             </div>
+            {viewer.kind === "tester" && (
+              <form action="/api/sign-out" method="post" className="mt-6">
+                <button
+                  type="submit"
+                  className="focus-visible:ring-ring/50 bg-card flex min-h-12 w-full items-center gap-3 rounded-2xl border px-4 py-2 font-medium outline-none focus-visible:ring-[3px]"
+                >
+                  <LogOut
+                    className="text-muted-foreground size-5 shrink-0"
+                    aria-hidden="true"
+                  />
+                  Sign out on this phone
+                </button>
+                <p className="text-muted-foreground mt-2 px-1 text-sm">
+                  Your invite link signs you back in.
+                </p>
+              </form>
+            )}
           </Screen>
         )}
       </Gate>
