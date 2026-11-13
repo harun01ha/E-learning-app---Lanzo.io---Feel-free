@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
+import { Shark } from "@/components/app/shark";
 import { Screen } from "@/components/app/screen";
 import { loadCatalog } from "@/lib/learn/catalog";
 import { searchLessons } from "@/lib/learn/lesson";
@@ -71,6 +72,10 @@ async function SearchScreen({ searchParams }: { searchParams: SearchParams }) {
                   ? `${found.length} lesson${found.length === 1 ? "" : "s"} found`
                   : "No lessons found. Try a shorter or different word."}
               </p>
+            )}
+
+            {q.length >= 2 && !found.length && (
+              <Shark moment="no-results" size="sm" className="mt-4" />
             )}
 
             <ul className="mt-3 space-y-3">

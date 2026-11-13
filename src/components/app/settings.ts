@@ -15,6 +15,8 @@ export type Settings = {
   font: "default" | "easy";
   motion: "system" | "reduce";
   focus: boolean;
+  /** Show the shark mascot. */
+  mascot: boolean;
 };
 
 export const defaultSettings: Settings = {
@@ -23,6 +25,7 @@ export const defaultSettings: Settings = {
   font: "default",
   motion: "system",
   focus: false,
+  mascot: true,
 };
 
 export function useSettings() {

@@ -3,8 +3,9 @@
 import { Check } from "lucide-react";
 import { useId } from "react";
 
-import { haptic } from "@/components/learn/celebrate";
 import { cn } from "@/lib/utils";
+
+import { feedback } from "./feedback";
 
 /**
  * A checklist with real checkboxes: big rows to tap, a tick mark (not just a
@@ -53,7 +54,7 @@ export function LessonChecklist({
                   onChange={() => {
                     const next = items.map((_, k) => checked[k] ?? false);
                     next[i] = !on;
-                    if (next[i]) haptic(12);
+                    if (next[i]) feedback("tick");
                     onChange(next);
                   }}
                   className="peer sr-only"

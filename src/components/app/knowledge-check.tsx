@@ -3,8 +3,11 @@
 import { Check, Lightbulb, X } from "lucide-react";
 import { useState } from "react";
 
-import { haptic } from "@/components/learn/celebrate";
+import { pickLine } from "@/lib/mascot/mascot";
 import { cn } from "@/lib/utils";
+
+import { feedback } from "./feedback";
+import { SharkPose } from "./shark";
 
 export type CheckOption = {
   text: string;
@@ -53,7 +56,7 @@ export function KnowledgeCheck({
                 disabled={solved || isWrong}
                 aria-pressed={tried}
                 onClick={() => {
-                  haptic(o.correct ? [10, 40, 10] : 20);
+                  feedback(o.correct ? "correct" : "wrong");
                   onPick(i);
                 }}
                 className={cn(
@@ -98,18 +101,25 @@ export function KnowledgeCheck({
               options[last].correct ? "bg-success-soft" : "bg-mistake-soft",
             )}
           >
-            <p
-              className={cn(
-                "font-semibold",
-                options[last].correct ? "text-success-ink" : "text-mistake-ink",
+            <div className="flex items-center gap-3">
+              {!options[last].correct && (
+                <SharkPose pose="encouraging" size={56} />
               )}
-            >
-              {options[last].correct
-                ? firstTry
-                  ? "Right, first try!"
-                  : "Right!"
-                : "Not quite. Have another go."}
-            </p>
+              <p
+                className={cn(
+                  "font-semibold",
+                  options[last].correct
+                    ? "text-success-ink"
+                    : "text-mistake-ink",
+                )}
+              >
+                {options[last].correct
+                  ? firstTry
+                    ? "Right, first try!"
+                    : "Right!"
+                  : pickLine("wrong", question, picks.length)}
+              </p>
+            </div>
             {options[last].feedback && (
               <p className="mt-1 text-base leading-relaxed">
                 {options[last].feedback}
