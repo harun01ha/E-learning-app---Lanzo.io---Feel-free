@@ -18,15 +18,18 @@ export const XP = {
   checkFirstTry: 5,
   checkLater: 2,
   phase: 50,
+  quest: 20,
 } as const;
 
 export type RewardInput = {
   /** Lesson slug → day finished (YYYY-MM-DD). */
   done: Record<string, string>;
-  /** Lesson slug → anything: actions the learner confirmed. */
-  built: Record<string, unknown>;
+  /** Lesson slug → actions the learner confirmed (with the day, if known). */
+  built: Record<string, { day?: string } | unknown>;
   /** "<lesson>#<step>" → XP earned on that quick check. */
   checks: Record<string, number>;
+  /** "<lesson>#<step>" → day the quick check was answered right. */
+  checkDays?: Record<string, string>;
 };
 
 export type XpBreakdown = {
@@ -35,6 +38,7 @@ export type XpBreakdown = {
   actions: number;
   checks: number;
   phases: number;
+  quests: number;
 };
 
 /** Phases where every lesson is done, across the given routes (no repeats). */
@@ -64,12 +68,14 @@ export function xpBreakdown(
   const actions = Object.keys(input.built).length * XP.action;
   const checks = Object.values(input.checks).reduce((t, n) => t + n, 0);
   const phases = phasesDone(routes, input.done) * XP.phase;
+  const quests = questsCompleted(input) * XP.quest;
   return {
-    total: lessons + actions + checks + phases,
+    total: lessons + actions + checks + phases + quests,
     lessons,
     actions,
     checks,
     phases,
+    quests,
   };
 }
 
@@ -247,4 +253,68 @@ export function everMetGoal(done: Record<string, string>, goal: number) {
     perWeek.set(w, (perWeek.get(w) ?? 0) + 1);
   }
   return [...perWeek.values()].some((n) => n >= goal);
+}
+
+export type Quest = {
+  id: "lessons" | "action" | "checks";
+  title: string;
+  count: number;
+  target: number;
+  done: boolean;
+};
+
+const QUEST_TARGETS = { lessons: 2, action: 1, checks: 3 } as const;
+
+/** Days of each kind of real work, for counting quests by week. */
+function activityDays(input: RewardInput) {
+  return {
+    lessons: Object.values(input.done).map((d) => d.slice(0, 10)),
+    action: Object.values(input.built).flatMap((b) => {
+      const day = (b as { day?: unknown } | null)?.day;
+      return typeof day === "string" ? [day.slice(0, 10)] : [];
+    }),
+    checks: Object.values(input.checkDays ?? {}).map((d) => d.slice(0, 10)),
+  };
+}
+
+/**
+ * Three small quests a week, each for real work: finish lessons, confirm a
+ * real-world action, answer quick checks right. They reset every Monday.
+ */
+export function weeklyQuests(input: RewardInput, today: string): Quest[] {
+  const week = weekStart(today);
+  const days = activityDays(input);
+  const inWeek = (list: string[]) =>
+    list.filter((d) => weekStart(d) === week).length;
+  const make = (id: Quest["id"], title: string): Quest => {
+    const count = inWeek(days[id]);
+    const target = QUEST_TARGETS[id];
+    return {
+      id,
+      title,
+      count: Math.min(count, target),
+      target,
+      done: count >= target,
+    };
+  };
+  return [
+    make("lessons", `Finish ${QUEST_TARGETS.lessons} lessons`),
+    make("action", "Confirm 1 real action in a lesson"),
+    make("checks", `Get ${QUEST_TARGETS.checks} quick checks right`),
+  ];
+}
+
+/** Quests completed in every week so far. */
+export function questsCompleted(input: RewardInput): number {
+  const days = activityDays(input);
+  let total = 0;
+  for (const id of Object.keys(QUEST_TARGETS) as Quest["id"][]) {
+    const perWeek = new Map<string, number>();
+    for (const d of days[id]) {
+      const w = weekStart(d);
+      perWeek.set(w, (perWeek.get(w) ?? 0) + 1);
+    }
+    for (const n of perWeek.values()) if (n >= QUEST_TARGETS[id]) total++;
+  }
+  return total;
 }

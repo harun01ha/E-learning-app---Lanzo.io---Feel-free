@@ -13,6 +13,7 @@ import { useRouter } from "next/navigation";
 import { ProgressBar } from "@/components/learn/progress";
 import { routeLevel, weekStats } from "@/lib/learn/dashboard";
 import { QUIZ, rankRoutes } from "@/lib/learn/quiz";
+import { weeklyQuests } from "@/lib/learn/rewards";
 import {
   formatDuration,
   lessonHref,
@@ -139,6 +140,15 @@ export function HomeDashboard({
   const others = followed.filter((r) => r.slug !== main.slug);
   const today = new Date().toISOString().slice(0, 10);
   const week = weekStats(progress.done, today, journey.weeklyGoal);
+  const quests = weeklyQuests(
+    {
+      done: progress.done,
+      built: progress.built,
+      checks: progress.checks ?? {},
+      checkDays: progress.checkDays ?? {},
+    },
+    today,
+  );
   const level = routeLevel(main, progress.done);
 
   return (
@@ -190,7 +200,7 @@ export function HomeDashboard({
         {/* Phone: right under the main card. Laptop: in the right column. */}
         <div className="lg:hidden">
           <MomentumRow routes={routes} setup={setup} className="mt-6" />
-          <WeekCard week={week} />
+          <WeekCard week={week} quests={quests} />
           <LevelCard level={level} routeName={main.name} />
         </div>
 
@@ -262,7 +272,7 @@ export function HomeDashboard({
       </div>
       <aside aria-label="Your week and level" className="hidden lg:block">
         <MomentumRow routes={routes} setup={setup} className="mt-6" />
-        <WeekCard week={week} />
+        <WeekCard week={week} quests={quests} />
         <LevelCard level={level} routeName={main.name} />
       </aside>
     </div>

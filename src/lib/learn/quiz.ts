@@ -28,6 +28,12 @@ export type QuizOption = {
   points: Partial<Record<RouteSlug, number>>;
   /** Shown as "why it fits" for routes this answer gives 2 or more points. */
   reason?: string;
+  /**
+   * Deal-breakers: routes this answer rules out, however well they score
+   * on the other answers (no money rules out buying stock, "never on
+   * camera" rules out UGC). They are ranked after every other route.
+   */
+  rulesOut?: RouteSlug[];
 };
 
 export type QuizQuestion = {
@@ -58,6 +64,7 @@ export const QUIZ: QuizQuestion[] = [
           "amazon-fba": -8,
         },
         reason: "You can start with almost no money",
+        rulesOut: ["amazon-fba", "amazon-fbm", "shopify-dropshipping"],
       },
       {
         id: "low",
@@ -174,6 +181,7 @@ export const QUIZ: QuizQuestion[] = [
         label: "I'd rather not appear at all",
         points: { "ugc-creator": -6, "faceless-youtube": 3 },
         reason: "You never need to show yourself",
+        rulesOut: ["ugc-creator"],
       },
     ],
   },
@@ -280,6 +288,7 @@ export const QUIZ: QuizQuestion[] = [
           "shopify-dropshipping": -2,
         },
         reason: "There's nothing physical to store or ship",
+        rulesOut: ["amazon-fba", "amazon-fbm", "shopify-dropshipping"],
       },
     ],
   },
@@ -339,6 +348,7 @@ export const QUIZ: QuizQuestion[] = [
           "faceless-youtube": 1,
         },
         reason: "Customers find you, so there's no cold messaging",
+        rulesOut: ["freelancing", "ugc-creator"],
       },
     ],
   },
@@ -356,7 +366,8 @@ export type RouteMatch = {
 /**
  * Ranks the routes for a set of answers, best first. Only routes in
  * `available` are ranked (a route not published yet is never suggested).
- * Ties keep the order of `available`.
+ * Routes an answer rules out come after all the others, whatever their
+ * score. Ties keep the order of `available`.
  */
 export function rankRoutes(
   answers: QuizAnswers,
@@ -373,14 +384,18 @@ export function rankRoutes(
         pts: o.points[slug as RouteSlug] ?? 0,
       }));
       const score = scored.reduce((t, x) => t + x.pts, 0);
+      const out = picked.some((o) => o.rulesOut?.includes(slug as RouteSlug));
       const reasons = scored
         .filter((x) => x.pts >= 2 && x.o.reason)
         .sort((a, b) => b.pts - a.pts)
         .slice(0, 3)
         .map((x) => x.o.reason!);
-      return { slug, score, reasons, order };
+      return { slug, score, reasons, order, out };
     })
-    .sort((a, b) => b.score - a.score || a.order - b.order)
+    .sort(
+      (a, b) =>
+        Number(a.out) - Number(b.out) || b.score - a.score || a.order - b.order,
+    )
     .map(({ slug, score, reasons }) => ({ slug, score, reasons }));
 }
 

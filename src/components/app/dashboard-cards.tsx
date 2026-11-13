@@ -1,6 +1,6 @@
 "use client";
 
-import { Award, CalendarCheck, Check } from "lucide-react";
+import { Award, CalendarCheck, Check, Flag } from "lucide-react";
 import { useState } from "react";
 
 import {
@@ -9,6 +9,7 @@ import {
   type WeekStats,
   weekMessage,
 } from "@/lib/learn/dashboard";
+import { type Quest, XP } from "@/lib/learn/rewards";
 import { cn } from "@/lib/utils";
 
 import { setWeeklyGoal } from "./journey";
@@ -72,7 +73,13 @@ function GoalRing({ count, goal }: { count: number; goal: number }) {
  * This week's plan: lessons done against the learner's own goal, which
  * days they worked, and one kind line. No streak to lose.
  */
-export function WeekCard({ week }: { week: WeekStats }) {
+export function WeekCard({
+  week,
+  quests,
+}: {
+  week: WeekStats;
+  quests?: Quest[];
+}) {
   const [editing, setEditing] = useState(false);
   return (
     <section
@@ -143,6 +150,8 @@ export function WeekCard({ week }: { week: WeekStats }) {
         ))}
       </ol>
 
+      {quests && <QuestList quests={quests} className="mt-4 border-t pt-4" />}
+
       {editing && (
         <fieldset className="mt-4">
           <legend className="text-sm font-semibold">Lessons per week</legend>
@@ -175,6 +184,70 @@ export function WeekCard({ week }: { week: WeekStats }) {
         </fieldset>
       )}
     </section>
+  );
+}
+
+/**
+ * This week's three quests, each for real work. They reset on Monday and
+ * each one done is worth a small, fixed amount of XP.
+ */
+export function QuestList({
+  quests,
+  className,
+}: {
+  quests: Quest[];
+  className?: string;
+}) {
+  const done = quests.filter((q) => q.done).length;
+  return (
+    <div className={className}>
+      <p className="text-muted-foreground flex items-center justify-between gap-2 text-xs font-bold tracking-wide uppercase">
+        <span className="flex items-center gap-1.5">
+          <Flag className="size-4" aria-hidden="true" />
+          Weekly quests
+        </span>
+        <span className="tabular-nums">
+          {done} of {quests.length} done
+        </span>
+      </p>
+      <ul className="mt-2 space-y-2">
+        {quests.map((q) => (
+          <li key={q.id} className="flex items-center gap-3">
+            <span
+              aria-hidden="true"
+              className={cn(
+                "flex size-7 shrink-0 items-center justify-center rounded-full",
+                q.done
+                  ? "bg-success text-success-foreground"
+                  : "bg-muted text-muted-foreground",
+              )}
+            >
+              {q.done ? (
+                <Check className="size-4" strokeWidth={3} />
+              ) : (
+                <span className="text-xs font-semibold tabular-nums">
+                  {q.count}/{q.target}
+                </span>
+              )}
+            </span>
+            <span
+              className={cn(
+                "min-w-0 flex-1 text-base leading-snug",
+                q.done && "text-muted-foreground line-through",
+              )}
+            >
+              {q.title}
+              <span className="sr-only">
+                {q.done ? " (done)" : ` (${q.count} of ${q.target})`}
+              </span>
+            </span>
+            <span className="text-reward-ink text-sm font-semibold tabular-nums">
+              +{XP.quest}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
   );
 }
 

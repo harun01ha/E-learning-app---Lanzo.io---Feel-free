@@ -2,13 +2,15 @@ import { describe, expect, it } from "vitest";
 
 import {
   formatDuration,
+  lessonHref,
   lessonsOf,
   nextLessonSlug,
   percentDone,
+  startHref,
 } from "./route-math";
 import { buildSteps, type RichNode } from "./steps";
 import { tableLayout } from "./table-layout";
-import type { RouteNode } from "./types";
+import type { RouteNode, RouteOutline } from "./types";
 
 const text = (t: string): RichNode => ({
   type: "paragraph",
@@ -150,6 +152,58 @@ describe("route maths", () => {
   it("formats durations simply", () => {
     expect(formatDuration(40)).toBe("40 min");
     expect(formatDuration(95)).toBe("1.5 h");
+  });
+});
+
+describe("switching routes", () => {
+  const outline = (slug: string, ...phases: string[][]): RouteOutline => ({
+    slug,
+    name: slug,
+    phases: phases.map((lessons, i) => ({
+      title: `P${i + 1}`,
+      outcome: "",
+      milestone: "",
+      free: true,
+      lessons: lessons.map((l) => ({ slug: l, title: l, minutes: 5 })),
+    })),
+  });
+  const setup = outline("start-here", ["s1", "s2"]);
+  const pod = outline("print-on-demand", ["p1", "p2"], ["p3"]);
+  const kdp = outline("amazon-kdp", ["k1"], ["k2", "k3"]);
+  const day = "2026-11-12";
+
+  it("sends a new learner to setup first, whatever the route", () => {
+    expect(startHref(pod, setup, {})).toBe(lessonHref("start-here", "s1"));
+    expect(startHref(kdp, setup, { s1: day })).toBe(
+      lessonHref("start-here", "s2"),
+    );
+  });
+
+  it("keeps each route's place when the learner switches and comes back", () => {
+    const done = { s1: day, s2: day, p1: day, p2: day };
+    // Switch to KDP: setup is not repeated, KDP starts at its first lesson.
+    expect(startHref(kdp, setup, done)).toBe(lessonHref("amazon-kdp", "k1"));
+    // Some KDP work, then back to print on demand: it resumes where it was.
+    const later = { ...done, k1: day };
+    expect(startHref(pod, setup, later)).toBe(
+      lessonHref("print-on-demand", "p3"),
+    );
+    expect(startHref(kdp, setup, later)).toBe(lessonHref("amazon-kdp", "k2"));
+  });
+
+  it("counts a lesson shared by two routes as done in both", () => {
+    const fba = outline("amazon-fba", ["shared-1", "fba-1"]);
+    const fbm = outline("amazon-fbm", ["shared-1", "fbm-1"]);
+    const done = { s1: day, s2: day, "shared-1": day };
+    expect(startHref(fba, setup, done)).toBe(lessonHref("amazon-fba", "fba-1"));
+    expect(startHref(fbm, setup, done)).toBe(lessonHref("amazon-fbm", "fbm-1"));
+  });
+
+  it("has nowhere to start once a route is finished", () => {
+    const done = Object.fromEntries(
+      ["s1", "s2", "p1", "p2", "p3"].map((s) => [s, day]),
+    );
+    expect(startHref(pod, setup, done)).toBeNull();
   });
 });
 

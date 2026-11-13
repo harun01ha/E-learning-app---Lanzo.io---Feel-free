@@ -5,6 +5,8 @@ import {
   badges,
   everMetGoal,
   lessonXp,
+  questsCompleted,
+  weeklyQuests,
   weeklyStreak,
   xpBreakdown,
 } from "./rewards";
@@ -50,7 +52,9 @@ describe("xpBreakdown", () => {
       actions: 15,
       checks: 7,
       phases: 50,
-      total: 92,
+      // Two lessons this week also complete the "Finish 2 lessons" quest.
+      quests: 20,
+      total: 112,
     });
   });
 
@@ -58,6 +62,42 @@ describe("xpBreakdown", () => {
     expect(
       xpBreakdown({ done: {}, built: {}, checks: {} }, [route]).total,
     ).toBe(0);
+  });
+});
+
+describe("weeklyQuests", () => {
+  it("counts this week's real work and resets on Monday", () => {
+    const input = {
+      done: { a: "2026-11-10", b: "2026-11-11", c: "2026-11-03" },
+      built: { a: { day: "2026-11-10" } },
+      checks: { "a#1": 5, "b#2": 5 },
+      checkDays: { "a#1": "2026-11-10", "b#2": "2026-11-11" },
+    };
+    expect(
+      weeklyQuests(input, today).map((q) => [q.id, q.count, q.done]),
+    ).toEqual([
+      ["lessons", 2, true],
+      ["action", 1, true],
+      ["checks", 2, false],
+    ]);
+    // Next Monday everything starts again.
+    expect(weeklyQuests(input, "2026-11-16").every((q) => q.count === 0)).toBe(
+      true,
+    );
+  });
+
+  it("gives quest XP once per quest per week", () => {
+    const input = {
+      done: {
+        a: "2026-11-03",
+        b: "2026-11-04",
+        c: "2026-11-10",
+        d: "2026-11-11",
+      },
+      built: {},
+      checks: {},
+    };
+    expect(questsCompleted(input)).toBe(2);
   });
 });
 

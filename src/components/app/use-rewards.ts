@@ -3,6 +3,7 @@
 import {
   badges,
   everMetGoal,
+  weeklyQuests,
   weeklyStreak,
   xpBreakdown,
 } from "@/lib/learn/rewards";
@@ -20,6 +21,7 @@ export function useRewards(routes: RouteOutline[], setup: RouteOutline | null) {
     done: progress.done,
     built: progress.built,
     checks: progress.checks ?? {},
+    checkDays: progress.checkDays ?? {},
   };
   const today = new Date().toISOString().slice(0, 10);
   const goal = journey.weeklyGoal;
@@ -33,5 +35,6 @@ export function useRewards(routes: RouteOutline[], setup: RouteOutline | null) {
     streak,
     everMetGoal(progress.done, goal),
   );
-  return { xp, streak, badges: list, goal };
+  const quests = weeklyQuests(input, today);
+  return { xp, streak, badges: list, goal, quests };
 }

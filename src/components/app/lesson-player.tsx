@@ -35,6 +35,7 @@ import { cn } from "@/lib/utils";
 import { useJourney } from "./journey";
 import { type CheckOption, KnowledgeCheck } from "./knowledge-check";
 import { LessonChecklist } from "./lesson-checklist";
+import { ShareButton } from "./share-button";
 import {
   type LessonWork,
   markDone,
@@ -781,6 +782,10 @@ function Completion({
           {backText}
         </Link>
       )}
+      <ShareButton
+        text={`I just finished "${lesson.title}" on my way to starting my first online business.`}
+        className="text-primary-ink mx-auto mt-3"
+      />
       <button
         type="button"
         role="switch"
