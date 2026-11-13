@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 
+import { lessonsDoneIn } from "@/lib/learn/profile";
 import { lessonHref, outlineSlugs } from "@/lib/learn/route-math";
 import type { PackData, PackItem, RouteOutline } from "@/lib/learn/types";
 
@@ -80,8 +81,11 @@ export function Toolkit({
   built,
   route,
   routes,
+  done,
 }: {
   packs: PackData[];
+  /** Lessons done, to put the packs of the most active routes first. */
+  done?: Record<string, unknown>;
   /** Published routes, to link each locked pack to where its lesson is. */
   routes?: RouteOutline[];
   built: Record<string, unknown>;
@@ -93,7 +97,18 @@ export function Toolkit({
   const locked = packs.filter((p) => !isUnlocked(p, built));
   // Locked packs of the learner's own route (and shared ones) first; other
   // routes' packs fold away so the list stays short.
-  const mine = locked.filter((p) => !route || !p.route || p.route === route);
+  // Most active routes first (by lessons done), then the rest.
+  const activity = (p: PackData) => {
+    const r = routes?.find((x) => x.slug === p.route);
+    return r && done ? lessonsDoneIn(r, done) : 0;
+  };
+  const active = locked.filter((p) => activity(p) > 0);
+  const mine = [
+    ...active.sort((a, b) => activity(b) - activity(a)),
+    ...locked.filter(
+      (p) => !active.includes(p) && (!route || !p.route || p.route === route),
+    ),
+  ];
   const others = locked.filter((p) => !mine.includes(p));
   const open = unlocked.length;
   return (

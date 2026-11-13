@@ -4,12 +4,30 @@ import { CalendarCheck, Check, Flag } from "lucide-react";
 import { useState } from "react";
 
 import { type WeekStats, weekMessage } from "@/lib/learn/dashboard";
+import { GOAL_OPTIONS, type GoalSuggestion } from "@/lib/learn/profile";
 import type { Quest } from "@/lib/learn/rewards";
 import { cn } from "@/lib/utils";
 
 import { setWeeklyGoal } from "./journey";
 
-const GOALS = [2, 3, 5, 7];
+const GOALS = GOAL_OPTIONS;
+const HINT_KEY = "obapp:goal-hint";
+
+/** The goal suggestion shows at most once a week once answered. */
+function goalHintDismissed(week: string) {
+  try {
+    return localStorage.getItem(HINT_KEY) === week;
+  } catch {
+    return false;
+  }
+}
+function dismissGoalHint(week: string) {
+  try {
+    localStorage.setItem(HINT_KEY, week);
+  } catch {
+    // Storage blocked: it may show again, which is fine.
+  }
+}
 const fullDay = (i: number) =>
   [
     "Monday",
@@ -72,13 +90,20 @@ export function WeekCard({
   week,
   quests,
   streak = 0,
+  suggestion = null,
 }: {
   week: WeekStats;
   quests?: Quest[];
   /** Weeks in a row on plan. */
   streak?: number;
+  /** A goal that fits the learner's real pace, if theirs doesn't. */
+  suggestion?: GoalSuggestion | null;
 }) {
   const [editing, setEditing] = useState(false);
+  const weekKey = week.days[0]?.date ?? "";
+  const [hidden, setHidden] = useState(false);
+  const showHint =
+    suggestion !== null && !hidden && !goalHintDismissed(weekKey);
   return (
     <section
       aria-labelledby="week"
@@ -154,6 +179,40 @@ export function WeekCard({
           </li>
         ))}
       </ol>
+
+      {showHint && suggestion && (
+        <div className="bg-primary-soft mt-4 rounded-xl p-3">
+          <p className="text-base leading-snug">
+            The last 2 weeks you did about {suggestion.average} lessons a week.
+            {suggestion.direction === "up"
+              ? ` Raise your goal to ${suggestion.goal}?`
+              : ` A goal of ${suggestion.goal} may fit your weeks better.`}
+          </p>
+          <div className="mt-3 flex gap-2">
+            <button
+              type="button"
+              onClick={() => {
+                setWeeklyGoal(suggestion.goal);
+                dismissGoalHint(weekKey);
+                setHidden(true);
+              }}
+              className="bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-4 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+            >
+              Set {suggestion.goal} a week
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                dismissGoalHint(weekKey);
+                setHidden(true);
+              }}
+              className="text-primary-ink focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-3 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+            >
+              Keep {week.goal}
+            </button>
+          </div>
+        </div>
+      )}
 
       {quests && <QuestList quests={quests} className="mt-4 border-t pt-4" />}
 

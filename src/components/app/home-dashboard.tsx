@@ -15,6 +15,8 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 
 import { type NextReward, nextReward, weekStats } from "@/lib/learn/dashboard";
+import { coachLine } from "@/lib/learn/coach";
+import { suggestGoal } from "@/lib/learn/profile";
 import { QUIZ, rankRoutes } from "@/lib/learn/quiz";
 import { weeklyQuests, weeklyStreak } from "@/lib/learn/rewards";
 import {
@@ -188,17 +190,42 @@ export function HomeDashboard({
     .filter(([slug]) => !progress.built[slug])
     .sort((a, b) => b[1].day.localeCompare(a[1].day))[0];
   const reward = nextReward(main, packs, progress.done, progress.built);
+  const coach = coachLine(
+    {
+      today,
+      done: progress.done,
+      openActions: Object.keys(progress.open ?? {}).filter(
+        (s) => !progress.built[s],
+      ).length,
+      routes: progress.routes,
+      checks: progress.checks ?? {},
+      week,
+      reward,
+    },
+    followed,
+  );
 
   return (
     <div className="lg:max-w-2xl">
       <div className="min-w-0">
-        {back && (
+        {back ? (
           <Shark
             moment="welcome-back"
             seed={today}
             size="md"
             className="mt-6"
           />
+        ) : (
+          coach && (
+            <Shark
+              key={coach.id}
+              moment="action"
+              pose={coach.pose}
+              line={coach.line}
+              size="sm"
+              className="mt-6"
+            />
+          )
         )}
         <RouteCards routes={ordered} progress={progress} last={progress.last} />
 
@@ -206,7 +233,12 @@ export function HomeDashboard({
           <OpenActionCard slug={openAction[0]} action={openAction[1]} />
         )}
 
-        <WeekCard week={week} quests={quests} streak={streakWeeks} />
+        <WeekCard
+          week={week}
+          quests={quests}
+          streak={streakWeeks}
+          suggestion={suggestGoal(progress.done, today, journey.weeklyGoal)}
+        />
 
         {reward && <RewardCard reward={reward} />}
 
