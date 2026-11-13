@@ -1,0 +1,15 @@
+slug: starter-amazon-fba
+title: "Amazon FBA starter pack"
+summary: "Score product ideas on profit, margin and ROI, and check each one for Amazon's limits."
+route: amazon-fba
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-amazon-fba
+items:
+  - title: "FBA product scorecard"
+    kind: spreadsheet
+    description: "Fees from the Revenue Calculator in; profit, margin and ROI out."
+    file: fba-product-scorecard.xlsx
+  - title: "Product limits check"
+    kind: checklist
+    description: "Prohibited, restricted, gated and hazmat, with how to check."
+    file: fba-limits-check.pdf

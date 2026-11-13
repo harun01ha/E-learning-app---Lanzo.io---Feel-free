@@ -1,0 +1,15 @@
+slug: starter-amazon-fbm
+title: "Amazon FBM starter pack"
+summary: "Work out billable shipping weight and real profit when you ship orders yourself."
+route: amazon-fbm
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-amazon-fbm
+items:
+  - title: "FBM shipping and profit sheet"
+    kind: spreadsheet
+    description: "Box size in; dimensional weight, billable weight and profit out."
+    file: fbm-shipping-profit-sheet.xlsx
+  - title: "Shipping cost check"
+    kind: checklist
+    description: "The steps to price shipping before you choose a product."
+    file: fbm-shipping-check.pdf

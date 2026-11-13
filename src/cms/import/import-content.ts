@@ -16,6 +16,7 @@ import {
   type PhaseSpec,
   parseOutline,
 } from "./outline";
+import { type PackSpec, parsePack } from "./packs";
 import { type LessonSpec, parseLesson } from "./parse-lesson";
 
 /**
@@ -32,14 +33,23 @@ export type ImportReport = {
 };
 
 const MAX_UPLOADS_PER_RUN = 20;
-const REPO_SOURCE = "Repository: content/images/";
-const repoSource = (file: string) => REPO_SOURCE + file;
+const REPO_SOURCE = "Repository: content/";
+/** Repo folders that Import drafts uploads to Media, by kind of file. */
+const IMAGE_DIR = "images";
+const PACK_DIR = "packs/files";
+const repoSource = (dir: string, file: string) =>
+  `${REPO_SOURCE}${dir}/${file}`;
 
 function mimeType(file: string): string {
   const ext = path.extname(file).toLowerCase();
   if (ext === ".jpg" || ext === ".jpeg") return "image/jpeg";
   if (ext === ".webp") return "image/webp";
   if (ext === ".pdf") return "application/pdf";
+  if (ext === ".csv") return "text/csv";
+  if (ext === ".xlsx")
+    return "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet";
+  if (ext === ".docx")
+    return "application/vnd.openxmlformats-officedocument.wordprocessingml.document";
   return "image/png";
 }
 
@@ -85,6 +95,12 @@ export async function importContent(
     });
   }
 
+  const packs: PackSpec[] = [];
+  for (const file of await listFiles(path.join(contentDir, "packs"), ".yaml"))
+    packs.push(
+      parsePack(await readFile(file, "utf8"), path.relative(contentDir, file)),
+    );
+
   // Resources and tools first, so lessons can point at them.
   const resourceIds = new Map<string, number | string>();
   const toolIds = new Map<string, number | string>();
@@ -112,11 +128,13 @@ export async function importContent(
       if (b.blockType === "instructionStep" && b.screenshotFile && b.title)
         altTexts.set(b.screenshotFile, b.title);
     }
+  for (const pack of packs)
+    for (const item of pack.items) altTexts.set(item.file, item.title);
 
   // Screenshots already uploaded to Media, found by file name, so a
   // re-import keeps them in their step instead of wiping them.
   const mediaIds = new Map<string, number | string>();
-  const wanted = [
+  const images = [
     ...new Set(
       [...lessons.values()].flatMap((l) =>
         l.blocks.flatMap((b) =>
@@ -129,6 +147,15 @@ export async function importContent(
       ),
     ),
   ];
+  const packFiles = [
+    ...new Set(packs.flatMap((p) => p.items.map((i) => i.file))),
+  ];
+  // The repo folder each wanted file comes from.
+  const dirOf = new Map<string, string>([
+    ...images.map((f): [string, string] => [f, IMAGE_DIR]),
+    ...packFiles.map((f): [string, string] => [f, PACK_DIR]),
+  ]);
+  const wanted = [...dirOf.keys()];
   if (wanted.length) {
     // Blob storage adds a random suffix to stored file names, so files
     // uploaded by this import are found by their "source" note instead.
@@ -137,7 +164,11 @@ export async function importContent(
       where: {
         or: [
           { filename: { in: wanted } },
-          { source: { in: wanted.map(repoSource) } },
+          {
+            source: {
+              in: wanted.map((f) => repoSource(dirOf.get(f)!, f)),
+            },
+          },
         ],
       },
       pagination: false,
@@ -145,7 +176,7 @@ export async function importContent(
     });
     for (const m of found.docs) {
       const fromRepo = m.source?.startsWith(REPO_SOURCE)
-        ? m.source.slice(REPO_SOURCE.length)
+        ? path.basename(m.source)
         : undefined;
       if (fromRepo && wanted.includes(fromRepo)) mediaIds.set(fromRepo, m.id);
       else if (m.filename && !mediaIds.has(m.filename))
@@ -153,29 +184,33 @@ export async function importContent(
     }
   }
 
-  // Images that are in the repo (content/images) but not in Media yet are
-  // uploaded here, so nobody has to upload them by hand. Captions become
-  // the alt text. A few per click keeps each import well inside the
-  // server's time limit; clicking again continues where it stopped.
-  const imageDir = path.join(contentDir, "images");
-  const inRepo = new Set(await readdir(imageDir).catch(() => []));
+  // Images (content/images) and pack files (content/packs/files) that are
+  // in the repo but not in Media yet are uploaded here, so nobody has to
+  // upload them by hand. Captions and item titles become the alt text. A
+  // few per click keeps each import well inside the server's time limit;
+  // clicking again continues where it stopped.
+  const inRepo = new Set<string>();
+  for (const dir of [IMAGE_DIR, PACK_DIR])
+    for (const f of await readdir(path.join(contentDir, dir)).catch(() => []))
+      if (dirOf.get(f) === dir) inRepo.add(f);
   const toUpload = wanted.filter(
     (file) => !mediaIds.has(file) && inRepo.has(file),
   );
   for (const [i, file] of toUpload.entries()) {
     if (i >= MAX_UPLOADS_PER_RUN) {
       report.warnings.push(
-        `${toUpload.length - i} images still to upload: click Import drafts again`,
+        `${toUpload.length - i} files still to upload: click Import drafts again`,
       );
       break;
     }
-    const data = await readFile(path.join(imageDir, file));
+    const dir = dirOf.get(file)!;
+    const data = await readFile(path.join(contentDir, dir, file));
     const doc = await payload.create({
       collection: "media",
       data: {
         alt: altTexts.get(file) ?? file,
         rights: "own_screenshot",
-        source: repoSource(file),
+        source: repoSource(dir, file),
       },
       file: { data, mimetype: mimeType(file), name: file, size: data.length },
     });
@@ -371,6 +406,34 @@ export async function importContent(
         version: spec.roadmap.version ?? 1,
         phases,
       },
+      true,
+    );
+  }
+
+  // Reward packs, once their lesson and files exist.
+  for (const pack of packs) {
+    const unlockedBy = lessonIds.get(pack.unlockedBy);
+    if (!unlockedBy) {
+      report.warnings.push(
+        `Pack "${pack.slug}": lesson "${pack.unlockedBy}" not found, skipped`,
+      );
+      continue;
+    }
+    const items = pack.items.flatMap((item) => {
+      const file = mediaIds.get(item.file);
+      if (!file)
+        report.warnings.push(
+          `Pack "${pack.slug}": ${item.file} is not in Media yet, left out`,
+        );
+      return file ? [{ ...item, file }] : [];
+    });
+    if (!items.length) continue;
+    await upsert(
+      payload,
+      report,
+      "packs",
+      { slug: pack.slug },
+      { ...pack, unlockedBy, items },
       true,
     );
   }

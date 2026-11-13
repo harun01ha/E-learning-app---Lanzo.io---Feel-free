@@ -9,7 +9,7 @@ import {
   type WeekStats,
   weekMessage,
 } from "@/lib/learn/dashboard";
-import { type Quest, XP } from "@/lib/learn/rewards";
+import type { Quest } from "@/lib/learn/rewards";
 import { cn } from "@/lib/utils";
 
 import { setWeeklyGoal } from "./journey";
@@ -188,8 +188,7 @@ export function WeekCard({
 }
 
 /**
- * This week's three quests, each for real work. They reset on Monday and
- * each one done is worth a small, fixed amount of XP.
+ * This week's three quests, each for real work. They reset on Monday.
  */
 export function QuestList({
   quests,
@@ -240,9 +239,6 @@ export function QuestList({
               <span className="sr-only">
                 {q.done ? " (done)" : ` (${q.count} of ${q.target})`}
               </span>
-            </span>
-            <span className="text-reward-ink text-sm font-semibold tabular-nums">
-              +{XP.quest}
             </span>
           </li>
         ))}

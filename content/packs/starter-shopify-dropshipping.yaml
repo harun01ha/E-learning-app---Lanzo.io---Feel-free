@@ -1,0 +1,15 @@
+slug: starter-shopify-dropshipping
+title: "Dropshipping starter pack"
+summary: "A tracker for the products you find in ad libraries, and the safety check every product must pass."
+route: shopify-dropshipping
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-dropshipping
+items:
+  - title: "Product research tracker"
+    kind: spreadsheet
+    description: "Log products from ad libraries; it works out profit and margin for you."
+    file: dropshipping-product-tracker.xlsx
+  - title: "The avoid check"
+    kind: checklist
+    description: "Brands, claims, kids, batteries and recalls: run every product through it."
+    file: dropshipping-avoid-check.pdf

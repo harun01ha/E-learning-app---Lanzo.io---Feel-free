@@ -1,0 +1,15 @@
+slug: starter-freelancing
+title: "Freelancing starter pack"
+summary: "Your minimum rate worked out for you, an outreach tracker, and the 4-line offer."
+route: freelancing
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-freelancing
+items:
+  - title: "Minimum rate calculator and outreach tracker"
+    kind: spreadsheet
+    description: "Your lowest price per hour and per piece, plus a follow-up tracker."
+    file: freelance-rate-and-outreach.xlsx
+  - title: "Your first offer"
+    kind: checklist
+    description: "The 4-line offer and how to check it against real jobs."
+    file: freelance-first-offer.pdf

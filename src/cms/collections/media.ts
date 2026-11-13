@@ -2,7 +2,7 @@ import type { CollectionConfig } from "payload";
 
 import { isAdmin } from "../access";
 
-// Images and files used in lessons. Every file records where it came from
+// Images used in lessons, and the files in reward packs. Every file records where it came from
 // and whether we may use it.
 export const Media: CollectionConfig = {
   slug: "media",
@@ -15,7 +15,14 @@ export const Media: CollectionConfig = {
     delete: isAdmin,
   },
   upload: {
-    mimeTypes: ["image/*", "application/pdf"],
+    mimeTypes: [
+      "image/*",
+      "application/pdf",
+      // Reward packs: spreadsheets and documents.
+      "text/csv",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    ],
     imageSizes: [
       { name: "card", width: 640 },
       { name: "content", width: 1280 },
@@ -24,7 +31,7 @@ export const Media: CollectionConfig = {
   fields: [
     {
       name: "alt",
-      label: "Alt text (what the image shows)",
+      label: "Alt text (what the image shows, or the file's title)",
       type: "text",
       required: true,
       localized: true,

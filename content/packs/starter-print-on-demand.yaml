@@ -1,0 +1,15 @@
+slug: starter-print-on-demand
+title: "Print on demand starter pack"
+summary: "A profit calculator with Etsy's fees built in, and the IP check that keeps your shop safe."
+route: print-on-demand
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-print-on-demand
+items:
+  - title: "Print on demand profit calculator"
+    kind: spreadsheet
+    description: "Base price, shipping and Etsy fees in, profit per sale out."
+    file: pod-profit-calculator.xlsx
+  - title: "Before you print: the IP check"
+    kind: checklist
+    description: "What never to print, and how to check any phrase in 2 minutes."
+    file: pod-ip-check.pdf

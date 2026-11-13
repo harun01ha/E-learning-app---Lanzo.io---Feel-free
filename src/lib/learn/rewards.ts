@@ -1,43 +1,42 @@
 /**
- * XP, the weekly streak and badges.
+ * The Builder record, the weekly streak, quests and badges.
  *
- * Everything here is worked out from what the learner actually did
- * (lessons finished, actions confirmed, quick checks answered, phases
- * completed), never from time in the app or taps. Opening the app earns
- * nothing. That keeps the numbers honest and matches our north star:
- * meaningful learning sessions.
+ * Everything here counts what the learner actually did (lessons finished,
+ * real actions confirmed, quick checks answered, phases completed), never
+ * time in the app or taps. There are no points to grind: the record is a
+ * plain count of real work, and milestones unlock useful packs.
  *
  * Pure maths, no React: tested in rewards.test.ts.
  */
 import { addDays, weekStart } from "./dashboard";
 import type { RouteOutline } from "./types";
 
-export const XP = {
-  lesson: 10,
-  action: 15,
-  checkFirstTry: 5,
-  checkLater: 2,
-  phase: 50,
-  quest: 20,
-} as const;
+/**
+ * What a quick check stores when answered right: a first-try answer is
+ * kept apart from one that took another go (for the "Sharp" badge).
+ */
+export const CHECK_SCORE = { firstTry: 5, later: 2 } as const;
 
 export type RewardInput = {
   /** Lesson slug → day finished (YYYY-MM-DD). */
   done: Record<string, string>;
   /** Lesson slug → actions the learner confirmed (with the day, if known). */
   built: Record<string, { day?: string } | unknown>;
-  /** "<lesson>#<step>" → XP earned on that quick check. */
+  /** "<lesson>#<step>" → CHECK_SCORE value for that quick check. */
   checks: Record<string, number>;
   /** "<lesson>#<step>" → day the quick check was answered right. */
   checkDays?: Record<string, string>;
 };
 
-export type XpBreakdown = {
-  total: number;
+export type BuilderRecord = {
   lessons: number;
+  /** Real-world actions confirmed (offer written, shop opened...). */
   actions: number;
+  /** Quick checks answered right. */
   checks: number;
-  phases: number;
+  /** Phases where every lesson is done. */
+  milestones: number;
+  /** Weekly quests completed, in every week so far. */
   quests: number;
 };
 
@@ -60,39 +59,18 @@ export function phasesDone(
   return seen.size;
 }
 
-export function xpBreakdown(
+/** The learner's record of real work. */
+export function builderRecord(
   input: RewardInput,
   routes: RouteOutline[],
-): XpBreakdown {
-  const lessons = Object.keys(input.done).length * XP.lesson;
-  const actions = Object.keys(input.built).length * XP.action;
-  const checks = Object.values(input.checks).reduce((t, n) => t + n, 0);
-  const phases = phasesDone(routes, input.done) * XP.phase;
-  const quests = questsCompleted(input) * XP.quest;
+): BuilderRecord {
   return {
-    total: lessons + actions + checks + phases + quests,
-    lessons,
-    actions,
-    checks,
-    phases,
-    quests,
+    lessons: Object.keys(input.done).length,
+    actions: Object.keys(input.built).length,
+    checks: Object.keys(input.checks).length,
+    milestones: phasesDone(routes, input.done),
+    quests: questsCompleted(input),
   };
-}
-
-/** XP for one lesson's finish, as the finish screen shows it. */
-export function lessonXp(opts: {
-  firstTime: boolean;
-  action: boolean;
-  checks: number;
-  endsPhase: boolean;
-}) {
-  if (!opts.firstTime) return 0;
-  return (
-    XP.lesson +
-    (opts.action ? XP.action : 0) +
-    opts.checks +
-    (opts.endsPhase ? XP.phase : 0)
-  );
 }
 
 export type Streak = {
@@ -174,7 +152,7 @@ export function badges(
     ? setup.phases.flatMap((p) => p.lessons.map((l) => l.slug))
     : [];
   const firstTry = Object.values(input.checks).filter(
-    (n) => n >= XP.checkFirstTry,
+    (n) => n >= CHECK_SCORE.firstTry,
   ).length;
   const phases = phasesDone(routes, input.done);
   const routeDone = routes.some((r) => {

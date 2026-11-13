@@ -29,6 +29,7 @@ This is where your business gets a home. Ten careful minutes now (the right plan
 ## Open the account
 
 ::: step 1. Go to shopify.com and start the trial [screenshot 5-1-a.png]
+Open [shopify.com](https://www.shopify.com) and start the free trial.
 Use a **business email address** you will keep (a new Gmail just for the business is fine for now). Don't use a work email from another job.
 :::
 

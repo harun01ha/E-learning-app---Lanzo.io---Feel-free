@@ -186,4 +186,9 @@ phases:
           - when-to-stop-and-what-you-keep
 
 resources: []
-tools: []
+tools:
+  - {
+      name: Shopify,
+      url: "https://www.shopify.com",
+      costText: "Free trial, then a paid plan [verify]",
+    }

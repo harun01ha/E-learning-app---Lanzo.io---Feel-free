@@ -13,6 +13,7 @@ import { Categories } from "@/cms/collections/categories";
 import { Lessons } from "@/cms/collections/lessons";
 import { Media } from "@/cms/collections/media";
 import { Modules } from "@/cms/collections/modules";
+import { Packs } from "@/cms/collections/packs";
 import { Phases } from "@/cms/collections/phases";
 import { Resources } from "@/cms/collections/resources";
 import { Roadmaps } from "@/cms/collections/roadmaps";
@@ -46,6 +47,7 @@ export default buildConfig({
     Phases,
     Modules,
     Lessons,
+    Packs,
     Resources,
     Tools,
     Media,

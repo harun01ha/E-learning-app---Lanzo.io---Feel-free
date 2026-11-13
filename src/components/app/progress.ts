@@ -31,7 +31,10 @@ export type Progress = {
    * action"), by lesson. Never filled in just because a lesson was read.
    */
   built: Record<string, BuiltThing>;
-  /** Quick checks answered right: "<lesson>#<step>" → XP earned. */
+  /**
+   * Quick checks answered right: "<lesson>#<step>" → CHECK_SCORE value
+   * (first try or later). Saved as "points" before the Builder record.
+   */
   checks?: Record<string, number>;
   /** Day each quick check was answered right, for weekly quests. */
   checkDays?: Record<string, string>;
@@ -83,14 +86,14 @@ export function setBuilt(lesson: string, thing: BuiltThing | null) {
   writeJson(PROGRESS_KEY, { ...p, built });
 }
 
-/** Records a quick check's XP the first time it is answered right. */
-export function setCheckXp(key: string, xp: number) {
+/** Records a quick check the first time it is answered right. */
+export function setCheckResult(key: string, score: number) {
   const p = readProgress();
   if (p.checks?.[key] !== undefined) return;
   const day = new Date().toISOString().slice(0, 10);
   writeJson(PROGRESS_KEY, {
     ...p,
-    checks: { ...p.checks, [key]: xp },
+    checks: { ...p.checks, [key]: score },
     checkDays: { ...p.checkDays, [key]: day },
   });
 }

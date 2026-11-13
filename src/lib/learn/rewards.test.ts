@@ -1,14 +1,13 @@
 import { describe, expect, it } from "vitest";
 
 import {
-  XP,
+  CHECK_SCORE,
   badges,
+  builderRecord,
   everMetGoal,
-  lessonXp,
   questsCompleted,
   weeklyQuests,
   weeklyStreak,
-  xpBreakdown,
 } from "./rewards";
 import type { RouteOutline } from "./types";
 
@@ -37,31 +36,32 @@ const route: RouteOutline = {
 // 2026-11-12 is a Thursday; its week starts Monday 2026-11-09.
 const today = "2026-11-12";
 
-describe("xpBreakdown", () => {
-  it("counts only real learning: lessons, actions, checks and whole phases", () => {
-    const xp = xpBreakdown(
+describe("builderRecord", () => {
+  it("counts only real work: lessons, actions, checks, whole phases and quests", () => {
+    const record = builderRecord(
       {
         done: { "quick-win-r": today, b: today },
         built: { b: {} },
-        checks: { "b#2": XP.checkFirstTry, "b#3": XP.checkLater },
+        checks: { "b#2": CHECK_SCORE.firstTry, "b#3": CHECK_SCORE.later },
       },
       [route],
     );
-    expect(xp).toEqual({
-      lessons: 20,
-      actions: 15,
-      checks: 7,
-      phases: 50,
+    expect(record).toEqual({
+      lessons: 2,
+      actions: 1,
+      checks: 2,
+      milestones: 1,
       // Two lessons this week also complete the "Finish 2 lessons" quest.
-      quests: 20,
-      total: 112,
+      quests: 1,
     });
   });
 
-  it("gives nothing for an empty start", () => {
+  it("is all zeros for an empty start", () => {
     expect(
-      xpBreakdown({ done: {}, built: {}, checks: {} }, [route]).total,
-    ).toBe(0);
+      Object.values(
+        builderRecord({ done: {}, built: {}, checks: {} }, [route]),
+      ),
+    ).toEqual([0, 0, 0, 0, 0]);
   });
 });
 
@@ -86,7 +86,7 @@ describe("weeklyQuests", () => {
     );
   });
 
-  it("gives quest XP once per quest per week", () => {
+  it("counts each quest once per week", () => {
     const input = {
       done: {
         a: "2026-11-03",
@@ -98,17 +98,6 @@ describe("weeklyQuests", () => {
       checks: {},
     };
     expect(questsCompleted(input)).toBe(2);
-  });
-});
-
-describe("lessonXp", () => {
-  it("rewards the first finish only", () => {
-    expect(
-      lessonXp({ firstTime: true, action: true, checks: 5, endsPhase: true }),
-    ).toBe(80);
-    expect(
-      lessonXp({ firstTime: false, action: true, checks: 5, endsPhase: true }),
-    ).toBe(0);
   });
 });
 

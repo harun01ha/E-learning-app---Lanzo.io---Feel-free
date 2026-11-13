@@ -1,58 +1,84 @@
 "use client";
 
-import { Award, CalendarCheck, Lock, Sparkles } from "lucide-react";
+import { Award, CalendarCheck, Flag, Hammer, Lock } from "lucide-react";
 import Link from "next/link";
 
-import { XP } from "@/lib/learn/rewards";
-import type { RouteOutline } from "@/lib/learn/types";
+import type { PackData, RouteOutline } from "@/lib/learn/types";
 import { cn } from "@/lib/utils";
 
 import { QuestList } from "./dashboard-cards";
+import { useJourney } from "./journey";
+import { Toolkit } from "./toolkit";
 import { useRewards } from "./use-rewards";
 
 /**
- * Achievements: XP, the weekly streak and badges. Secondary to learning,
- * so every locked badge says exactly what earns it, and the page always
- * points back to the next lesson.
+ * Rewards: the Builder record (a plain count of real work), the toolkit of
+ * packs unlocked by real steps, weekly quests and badges. Secondary to
+ * learning, so everything locked says exactly what opens it, and the page
+ * always points back to the next lesson.
  */
 export function AchievementsView({
   routes,
   setup,
+  packs,
 }: {
   routes: RouteOutline[];
   setup: RouteOutline | null;
+  packs: PackData[];
 }) {
   const r = useRewards(routes, setup);
+  const journey = useJourney();
   if (!r)
     return <div className="bg-muted mt-6 h-48 animate-pulse rounded-3xl" />;
   const earned = r.badges.filter((b) => b.earned).length;
 
   return (
     <>
-      <dl className="mt-6 grid grid-cols-3 gap-3">
-        <Stat
-          label="XP"
-          value={r.xp.total.toLocaleString("en-US")}
-          tone="reward"
-          Icon={Sparkles}
-        />
-        <Stat
-          label="Streak"
-          value={`${r.streak.weeks} wk`}
-          tone="primary"
-          Icon={CalendarCheck}
-        />
-        <Stat
-          label="Badges"
-          value={`${earned}/${r.badges.length}`}
-          tone="success"
-          Icon={Award}
-        />
-      </dl>
+      <section aria-labelledby="record" className="mt-6">
+        <h2 id="record" className="font-display text-lg font-bold">
+          Your builder record
+        </h2>
+        <p className="text-muted-foreground mt-1 text-base">
+          Real work only. Opening the app counts for nothing.
+        </p>
+        <dl className="mt-3 grid grid-cols-2 gap-3">
+          <Stat
+            label="Real actions done"
+            value={r.record.actions}
+            tone="reward"
+            Icon={Hammer}
+          />
+          <Stat
+            label="Milestones reached"
+            value={r.record.milestones}
+            tone="success"
+            Icon={Flag}
+          />
+          <Stat
+            label="Lessons finished"
+            value={r.record.lessons}
+            tone="primary"
+            Icon={CalendarCheck}
+          />
+          <Stat
+            label="Badges"
+            value={`${earned}/${r.badges.length}`}
+            tone="neutral"
+            Icon={Award}
+          />
+        </dl>
+        <p className="text-muted-foreground mt-3 text-sm">
+          Also: {r.record.checks} quick check{r.record.checks === 1 ? "" : "s"}{" "}
+          right and {r.record.quests} weekly quest
+          {r.record.quests === 1 ? "" : "s"} done.
+        </p>
+      </section>
+
+      <Toolkit packs={packs} built={r.built} route={journey?.chosen} />
 
       <section
         aria-labelledby="streak"
-        className="bg-card mt-4 rounded-2xl border p-4"
+        className="bg-card mt-8 rounded-2xl border p-4"
       >
         <h2 id="streak" className="font-semibold">
           Your weekly streak
@@ -121,35 +147,6 @@ export function AchievementsView({
         </ul>
       </section>
 
-      <section aria-labelledby="how-xp" className="mt-8">
-        <h2 id="how-xp" className="font-display text-lg font-bold">
-          How you earn XP
-        </h2>
-        <p className="text-muted-foreground mt-1 text-base">
-          Only for real learning. Opening the app earns nothing.
-        </p>
-        <ul className="mt-3 divide-y rounded-2xl border">
-          {[
-            ["Finish a lesson", XP.lesson],
-            ["Confirm a lesson's action", XP.action],
-            ["Quick check right first try", XP.checkFirstTry],
-            ["Quick check right after another go", XP.checkLater],
-            ["Finish a whole phase", XP.phase],
-            ["Finish a weekly quest", XP.quest],
-          ].map(([label, xp]) => (
-            <li
-              key={label}
-              className="flex items-center justify-between gap-3 px-4 py-3 text-base"
-            >
-              <span>{label}</span>
-              <span className="text-reward-ink font-semibold tabular-nums">
-                +{xp}
-              </span>
-            </li>
-          ))}
-        </ul>
-      </section>
-
       <Link
         href="/learn"
         className="bg-primary text-primary-foreground focus-visible:ring-ring/50 mt-8 flex h-12 items-center justify-center rounded-full px-5 font-semibold outline-none focus-visible:ring-[3px] lg:inline-flex"
@@ -164,6 +161,7 @@ const tones = {
   reward: "bg-reward-soft text-reward-ink",
   primary: "bg-primary-soft text-primary-ink",
   success: "bg-success-soft text-success-ink",
+  neutral: "bg-card border",
 };
 
 function Stat({
@@ -173,7 +171,7 @@ function Stat({
   Icon,
 }: {
   label: string;
-  value: string;
+  value: string | number;
   tone: keyof typeof tones;
   Icon: typeof Award;
 }) {
