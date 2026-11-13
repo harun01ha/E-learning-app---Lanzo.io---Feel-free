@@ -94,8 +94,10 @@ export default buildConfig({
       // Same database columns with or without the token, so migrations
       // match across local and production.
       alwaysInsertFields: true,
-      // Two files with the same name never overwrite each other.
-      addRandomSuffix: true,
+      // No random suffix: with it, each resized copy got a new name in Blob
+      // but kept its old name in the database, so those links broke. Payload
+      // already renames a file whose name is taken (photo-1.png).
+      addRandomSuffix: false,
       // Upload straight from the browser to Blob, skipping Vercel's 4.5 MB
       // request limit for server functions.
       clientUploads: true,
