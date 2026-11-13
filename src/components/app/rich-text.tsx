@@ -8,7 +8,13 @@ import { plainText, type RichNode } from "@/lib/learn/steps";
 import { tableLayout } from "@/lib/learn/table-layout";
 import { cn } from "@/lib/utils";
 
-type LinkFields = { url?: string; newTab?: boolean; linkType?: string };
+type LinkFields = {
+  url?: string;
+  newTab?: boolean;
+  linkType?: string;
+  /** Set by withAffiliateLinks: the founder's referral link. */
+  affiliate?: boolean;
+};
 type Render = (nodes: RichNode[]) => ReactNode;
 
 const rowsOf = (table: RichNode) =>
@@ -89,6 +95,18 @@ function DataTable({ table, render }: { table: RichNode; render: Render }) {
   );
 }
 
+/** Shown next to every referral link, so it's never hidden. */
+export function AffiliateLabel() {
+  return (
+    <a
+      href="/learn/affiliate-links"
+      className="text-muted-foreground ml-1 text-xs whitespace-nowrap no-underline"
+    >
+      (affiliate link)
+    </a>
+  );
+}
+
 const converters: JSXConvertersFunction = ({ defaultConverters }) => ({
   ...defaultConverters,
   // Links to other sites open in a new tab, so the lesson stays open.
@@ -96,14 +114,17 @@ const converters: JSXConvertersFunction = ({ defaultConverters }) => ({
     const fields = (node as unknown as { fields: LinkFields }).fields;
     const href = fields.url ?? "#";
     const external = /^https?:\/\//.test(href);
+    const rel = fields.affiliate
+      ? "sponsored noopener noreferrer"
+      : "noopener noreferrer";
     return (
-      <a
-        href={href}
-        {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-      >
-        {nodesToJSX({ nodes: node.children })}
-        {external && <span className="sr-only"> (opens in a new tab)</span>}
-      </a>
+      <>
+        <a href={href} {...(external ? { target: "_blank", rel } : {})}>
+          {nodesToJSX({ nodes: node.children })}
+          {external && <span className="sr-only"> (opens in a new tab)</span>}
+        </a>
+        {fields.affiliate && <AffiliateLabel />}
+      </>
     );
   },
   table: ({ node, nodesToJSX }) => {

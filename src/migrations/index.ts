@@ -3,6 +3,7 @@ import * as migration_20261026_072410_content_model from './20261026_072410_cont
 import * as migration_20261026_080000_media_blob_storage from './20261026_080000_media_blob_storage';
 import * as migration_20261026_124232_lesson_order from './20261026_124232_lesson_order';
 import * as migration_20261112_065910_knowledge_check from './20261112_065910_knowledge_check';
+import * as migration_20261113_042759_packs_and_affiliate_links from './20261113_042759_packs_and_affiliate_links';
 
 export const migrations = [
   {
@@ -28,6 +29,11 @@ export const migrations = [
   {
     up: migration_20261112_065910_knowledge_check.up,
     down: migration_20261112_065910_knowledge_check.down,
-    name: '20261112_065910_knowledge_check'
+    name: '20261112_065910_knowledge_check',
+  },
+  {
+    up: migration_20261113_042759_packs_and_affiliate_links.up,
+    down: migration_20261113_042759_packs_and_affiliate_links.down,
+    name: '20261113_042759_packs_and_affiliate_links'
   },
 ];

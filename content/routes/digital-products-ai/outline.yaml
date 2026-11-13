@@ -309,3 +309,9 @@ phases:
           - small-paid-ads-test
           - community-or-coaching-later
           - your-next-90-days
+tools:
+  - {
+      name: Payhip,
+      url: "https://payhip.com",
+      costText: "Free plan with a 5% fee; paid plans lower the fee [verify]",
+    }

@@ -1,0 +1,15 @@
+slug: starter-faceless-youtube
+title: "Faceless YouTube starter pack"
+summary: "Find outlier videos faster and choose your niche with evidence."
+route: faceless-youtube
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-faceless-youtube
+items:
+  - title: "Outlier video tracker"
+    kind: spreadsheet
+    description: "Views in; how many times the usual, and whether it's an outlier."
+    file: youtube-outlier-tracker.xlsx
+  - title: "Niche decision checklist"
+    kind: checklist
+    description: "Score, choose, commit to a 10-video test, and when not to switch."
+    file: youtube-niche-decision.pdf

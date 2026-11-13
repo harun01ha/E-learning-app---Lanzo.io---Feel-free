@@ -8,6 +8,7 @@ import {
   Eye,
   EyeOff,
   Flag,
+  Gift,
   Volume2,
   VolumeX,
 } from "lucide-react";
@@ -29,7 +30,7 @@ import {
 } from "@/components/learn/celebrate";
 import { Confetti } from "@/components/learn/confetti";
 import { NoteBox } from "@/components/learn/note-box";
-import { XP, lessonXp } from "@/lib/learn/rewards";
+import { CHECK_SCORE } from "@/lib/learn/rewards";
 import { cn } from "@/lib/utils";
 
 import { useJourney } from "./journey";
@@ -43,7 +44,7 @@ import {
   readWork,
   saveWork,
   setBuilt,
-  setCheckXp,
+  setCheckResult,
   setLast,
   useProgress,
 } from "./progress";
@@ -60,7 +61,8 @@ export type PlayerStep = {
   check?: { question: string; hint: string | null; options: CheckOption[] };
 };
 
-type Earned = { total: number; parts: { label: string; xp: number }[] };
+/** What this finish added to the Builder record (first finish only). */
+type Earned = { action: boolean; checks: number; milestone: boolean };
 
 export type NextLesson = {
   slug: string;
@@ -96,6 +98,8 @@ type Props = {
    * last setup lesson can lead into the route the learner chose.
    */
   routeStarts?: Record<string, RouteStart>;
+  /** The reward pack this lesson's action unlocks, if any. */
+  unlocks?: { title: string; files: number } | null;
 };
 
 const emptyWork: LessonWork = {
@@ -193,29 +197,15 @@ export function LessonPlayer(p: Props) {
   };
 
   const finish = () => {
-    // What this finish earned, worked out before the lesson is marked done.
+    // What this finish adds to the record, worked out before the lesson
+    // is marked done.
     const firstTime = !readProgress().done[p.lesson.slug];
-    const checks = Object.entries(readProgress().checks ?? {})
-      .filter(([k]) => k.startsWith(`${p.lesson.slug}#`))
-      .reduce((t, [, n]) => t + n, 0);
+    const checks = Object.keys(readProgress().checks ?? {}).filter((k) =>
+      k.startsWith(`${p.lesson.slug}#`),
+    ).length;
     const action = lastTask >= 0 && Boolean(work.actions[lastTask]);
     setEarned(
-      firstTime
-        ? {
-            total: lessonXp({
-              firstTime,
-              action,
-              checks,
-              endsPhase: Boolean(p.milestone),
-            }),
-            parts: [
-              { label: "Lesson", xp: XP.lesson },
-              ...(action ? [{ label: "Action done", xp: XP.action }] : []),
-              ...(checks ? [{ label: "Quick checks", xp: checks }] : []),
-              ...(p.milestone ? [{ label: "Phase", xp: XP.phase }] : []),
-            ],
-          }
-        : null,
+      firstTime ? { action, checks, milestone: Boolean(p.milestone) } : null,
     );
     markDone(p.lesson.slug);
     store({ ...work, step: 0 });
@@ -393,9 +383,11 @@ export function LessonPlayer(p: Props) {
             onPick={(i) => {
               const before = work.answers?.[step] ?? [];
               if (s.check!.options[i]?.correct)
-                setCheckXp(
+                setCheckResult(
                   `${p.lesson.slug}#${step}`,
-                  before.length === 0 ? XP.checkFirstTry : XP.checkLater,
+                  before.length === 0
+                    ? CHECK_SCORE.firstTry
+                    : CHECK_SCORE.later,
                 );
               store({
                 ...work,
@@ -639,6 +631,7 @@ function Completion({
   after,
   quizDone,
   earned,
+  unlocks,
 }: Props & {
   actionOpen: boolean;
   after: RouteStart | null;
@@ -687,29 +680,83 @@ function Completion({
         )}
       </div>
 
-      {earned && earned.total > 0 && (
+      {unlocks && !actionOpen ? (
         <section
-          aria-label="XP earned"
+          aria-label="Pack unlocked"
           className="bg-reward-soft animate-rise-in mt-6 flex items-center gap-4 rounded-2xl p-4"
         >
-          <span className="bg-reward text-reward-foreground font-display flex h-12 min-w-16 shrink-0 items-center justify-center rounded-xl px-3 text-xl font-bold tabular-nums">
-            +{earned.total}
+          <span
+            aria-hidden="true"
+            className="bg-reward text-reward-foreground flex size-12 shrink-0 items-center justify-center rounded-xl"
+          >
+            <Gift className="size-6" />
           </span>
-          <div className="min-w-0">
+          <div className="min-w-0 flex-1">
             <p className="text-reward-ink text-xs font-bold tracking-wide uppercase">
-              XP earned
+              Pack unlocked
             </p>
-            <p className="text-sm leading-snug">
-              {earned.parts.map((x) => `${x.label} +${x.xp}`).join(" · ")}
+            <p className="leading-snug font-semibold">{unlocks.title}</p>
+            <p className="text-muted-foreground text-sm">
+              {unlocks.files} file{unlocks.files === 1 ? "" : "s"} in your
+              toolkit
             </p>
           </div>
           <Link
-            href="/learn/achievements"
-            className="text-reward-ink focus-visible:ring-ring/50 ml-auto inline-flex h-11 shrink-0 items-center rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+            href="/learn/achievements#toolkit"
+            className="text-reward-ink focus-visible:ring-ring/50 inline-flex h-11 shrink-0 items-center rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]"
           >
-            Badges
+            Open
           </Link>
         </section>
+      ) : unlocks ? (
+        <p className="bg-reward-soft mt-6 flex items-start gap-2 rounded-2xl p-4 text-base leading-snug">
+          <Gift
+            className="text-reward-ink mt-0.5 size-5 shrink-0"
+            aria-hidden="true"
+          />
+          <span>
+            Tick the action as done to unlock{" "}
+            <span className="font-semibold">{unlocks.title}</span> (
+            {unlocks.files} file{unlocks.files === 1 ? "" : "s"}).
+          </span>
+        </p>
+      ) : (
+        earned && (
+          <section
+            aria-labelledby="record-added"
+            className="animate-rise-in mt-6 rounded-2xl border p-4"
+          >
+            <h2
+              id="record-added"
+              className="text-muted-foreground text-xs font-bold tracking-wide uppercase"
+            >
+              Added to your builder record
+            </h2>
+            <ul className="mt-2 flex flex-wrap gap-2">
+              {[
+                "Lesson finished",
+                earned.action && "Real action done",
+                earned.checks > 0 &&
+                  `${earned.checks} quick check${earned.checks === 1 ? "" : "s"} right`,
+                earned.milestone && "Milestone reached",
+              ]
+                .filter(Boolean)
+                .map((x) => (
+                  <li
+                    key={String(x)}
+                    className="bg-success-soft text-success-ink flex items-center gap-1 rounded-full px-3 py-1 text-sm font-semibold"
+                  >
+                    <Check
+                      className="size-3.5"
+                      strokeWidth={3}
+                      aria-hidden="true"
+                    />
+                    {x}
+                  </li>
+                ))}
+            </ul>
+          </section>
+        )
       )}
 
       {milestone && (

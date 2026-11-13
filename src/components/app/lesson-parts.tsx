@@ -1,11 +1,12 @@
 import { ExternalLink, PlayCircle, Wrench } from "lucide-react";
 
 import { Callout } from "@/components/learn/callout";
+import { affiliateUrl } from "@/lib/learn/affiliate";
 import type { LessonBlock, Part } from "@/lib/learn/steps";
 import type { Media, Resource, Tool } from "@/payload-types";
 
 import { InstructionalImage } from "./instructional-image";
-import { RichText, rootNodes } from "./rich-text";
+import { AffiliateLabel, RichText, rootNodes } from "./rich-text";
 
 const isDoc = <T extends object>(v: unknown): v is T =>
   Boolean(v) && typeof v === "object";
@@ -35,18 +36,32 @@ function LessonImage({ media, caption }: { media: Media; caption?: string }) {
   );
 }
 
-function OutLink({ href, children }: { href: string; children: string }) {
+function OutLink({
+  href,
+  children,
+  affiliate,
+}: {
+  href: string;
+  children: string;
+  /** The founder's referral link: labelled, and marked for search engines. */
+  affiliate?: boolean;
+}) {
   return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="border-primary text-primary-ink focus-visible:ring-ring/50 inline-flex min-h-11 items-center gap-2 rounded-full border-2 px-4 text-sm font-semibold outline-none focus-visible:ring-[3px]"
-    >
-      {children}
-      <ExternalLink className="size-4" aria-hidden="true" />
-      <span className="sr-only">(opens in a new tab)</span>
-    </a>
+    <span className="inline-flex flex-wrap items-center gap-x-1">
+      <a
+        href={href}
+        target="_blank"
+        rel={
+          affiliate ? "sponsored noopener noreferrer" : "noopener noreferrer"
+        }
+        className="border-primary text-primary-ink focus-visible:ring-ring/50 inline-flex min-h-11 items-center gap-2 rounded-full border-2 px-4 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+      >
+        {children}
+        <ExternalLink className="size-4" aria-hidden="true" />
+        <span className="sr-only">(opens in a new tab)</span>
+      </a>
+      {affiliate && <AffiliateLabel />}
+    </span>
   );
 }
 
@@ -58,7 +73,12 @@ function Block({ block }: { block: LessonBlock }) {
           <RichText nodes={rootNodes(block.body)} />
           {isDoc<Media>(block.image) && <LessonImage media={block.image} />}
           {block.link?.url && (
-            <OutLink href={block.link.url}>
+            <OutLink
+              href={block.link.url}
+              affiliate={Boolean(
+                (block.link as { affiliate?: boolean }).affiliate,
+              )}
+            >
               {block.link.label || "Open the page"}
             </OutLink>
           )}
@@ -122,7 +142,12 @@ function Block({ block }: { block: LessonBlock }) {
               )}
             </div>
           </div>
-          <OutLink href={t.url}>{`Visit ${t.name}`}</OutLink>
+          <OutLink
+            href={affiliateUrl(t) ?? t.url}
+            affiliate={Boolean(affiliateUrl(t))}
+          >
+            {`Visit ${t.name}`}
+          </OutLink>
         </aside>
       );
     }

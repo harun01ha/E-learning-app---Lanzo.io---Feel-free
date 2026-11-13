@@ -39,7 +39,7 @@ Click **Share**, then **Download**, and choose **PNG**. A transparent background
 :::
 
 ::: step Put it on a product
-Create a free account at Printify or Printful. Open a T-shirt or mug in the editor (Printify's **Product Creator** or Printful's **Design Maker**), upload your PNG and place it in the print area.
+Create a free account at [Printify](https://printify.com) or [Printful](https://www.printful.com). Open a T-shirt or mug in the editor (Printify's **Product Creator** or Printful's **Design Maker**), upload your PNG and place it in the print area.
 :::
 
 ::: step Save a mockup

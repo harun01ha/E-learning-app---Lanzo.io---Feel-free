@@ -1,0 +1,15 @@
+slug: starter-ugc-creator
+title: "UGC creator starter pack"
+summary: "Track every brand you pitch, and get phone, light and sound right before you film."
+route: ugc-creator
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-ugc
+items:
+  - title: "Brand outreach tracker"
+    kind: spreadsheet
+    description: "Pitches, follow-up dates, replies and rates in one place."
+    file: ugc-brand-outreach-tracker.xlsx
+  - title: "Phone, light and sound check"
+    kind: checklist
+    description: "Free fixes first, and the one thing worth buying."
+    file: ugc-kit-check.pdf

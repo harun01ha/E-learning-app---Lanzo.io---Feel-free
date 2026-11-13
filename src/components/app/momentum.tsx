@@ -1,13 +1,16 @@
 "use client";
 
-import { Award, CalendarCheck, Sparkles } from "lucide-react";
+import { Award, CalendarCheck, Hammer } from "lucide-react";
 import Link from "next/link";
 
 import type { RouteOutline } from "@/lib/learn/types";
 
 import { useRewards } from "./use-rewards";
 
-/** XP, weekly streak and badges in one small row that opens Achievements. */
+/**
+ * Real actions done, weekly streak and badges in one small row that opens
+ * Rewards.
+ */
 export function MomentumRow({
   routes,
   setup,
@@ -22,9 +25,9 @@ export function MomentumRow({
   const earned = r.badges.filter((b) => b.earned).length;
   const items = [
     {
-      Icon: Sparkles,
-      value: r.xp.total.toLocaleString("en-US"),
-      label: "XP",
+      Icon: Hammer,
+      value: String(r.record.actions),
+      label: r.record.actions === 1 ? "real action" : "real actions",
       ink: "text-reward-ink",
     },
     {
@@ -43,7 +46,7 @@ export function MomentumRow({
   return (
     <Link
       href="/learn/achievements"
-      aria-label={`Achievements: ${items.map((i) => `${i.value} ${i.label}`).join(", ")}`}
+      aria-label={`Rewards: ${items.map((i) => `${i.value} ${i.label}`).join(", ")}`}
       className={`bg-card focus-visible:ring-ring/50 grid grid-cols-3 divide-x rounded-2xl border py-3 transition-shadow duration-200 outline-none hover:shadow-md focus-visible:ring-[3px] ${className ?? ""}`}
     >
       {items.map(({ Icon, value, label, ink }) => (

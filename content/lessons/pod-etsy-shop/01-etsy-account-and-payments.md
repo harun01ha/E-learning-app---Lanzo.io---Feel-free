@@ -35,7 +35,7 @@ A wrong setting now, like the wrong country or currency, can cost you conversion
 - Your **shop name idea** (next lesson) and **one finished design with mockups**, because Etsy needs a first listing before your shop can open
 
 ::: step Create your account on a computer [screenshot pod-etsy-shop-01-a.png]
-Go to etsy.com/sell and choose Get started. Etsy recommends setting up on a desktop browser; afterwards you can manage the shop in the Etsy Seller app.
+Go to [etsy.com/sell](https://www.etsy.com/sell) and choose Get started. Etsy recommends setting up on a desktop browser; afterwards you can manage the shop in the Etsy Seller app.
 :::
 
 ::: step Choose language, country and currency carefully

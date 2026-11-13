@@ -1,4 +1,10 @@
-import { ArrowRight, ShieldCheck, Sparkles, UserRound } from "lucide-react";
+import {
+  ArrowRight,
+  Handshake,
+  ShieldCheck,
+  Sparkles,
+  UserRound,
+} from "lucide-react";
 import Link from "next/link";
 import { Suspense } from "react";
 
@@ -38,6 +44,11 @@ export default function ProfilePage() {
                   href: "/learn/routes/start-here",
                   Icon: ShieldCheck,
                   label: "Setup lessons: money, time and rules",
+                },
+                {
+                  href: "/learn/affiliate-links",
+                  Icon: Handshake,
+                  label: "How affiliate links work",
                 },
               ].map(({ href, Icon, label }) => (
                 <li key={href}>

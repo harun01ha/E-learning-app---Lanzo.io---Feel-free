@@ -73,6 +73,7 @@ export interface Config {
     phases: Phase;
     modules: Module;
     lessons: Lesson;
+    packs: Pack;
     resources: Resource;
     tools: Tool;
     media: Media;
@@ -90,6 +91,7 @@ export interface Config {
     phases: PhasesSelect<false> | PhasesSelect<true>;
     modules: ModulesSelect<false> | ModulesSelect<true>;
     lessons: LessonsSelect<false> | LessonsSelect<true>;
+    packs: PacksSelect<false> | PacksSelect<true>;
     resources: ResourcesSelect<false> | ResourcesSelect<true>;
     tools: ToolsSelect<false> | ToolsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
@@ -555,14 +557,59 @@ export interface Tool {
   name: string;
   url: string;
   /**
+   * Your referral link for this tool. Once "Use my affiliate link" is ticked, lesson links to the tool's home page (or the exact page in Url above) use it. Help pages and articles are never changed.
+   */
+  affiliateUrl?: string | null;
+  /**
    * For example "From $39/month [verify]".
    */
   costText?: string | null;
   freeTier?: boolean | null;
+  /**
+   * When ticked and a link is filled in, lessons send learners through your link, labelled as an affiliate link.
+   */
   affiliate?: boolean | null;
   lastCheckedAt?: string | null;
   updatedAt: string;
   createdAt: string;
+}
+/**
+ * Rewards learners unlock by confirming a lesson's action. Files go in Media.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "packs".
+ */
+export interface Pack {
+  id: number;
+  title: string;
+  /**
+   * One sentence: what's inside and why it helps.
+   */
+  summary?: string | null;
+  /**
+   * The lesson whose action unlocks this pack, when the learner ticks it as done.
+   */
+  unlockedBy: number | Lesson;
+  /**
+   * Route slug, or empty for every route.
+   */
+  route?: string | null;
+  items?:
+    | {
+        title: string;
+        kind: 'spreadsheet' | 'template' | 'checklist' | 'guide';
+        description?: string | null;
+        file: number | Media;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Used in the web address. Filled in from the title if empty.
+   */
+  slug: string;
+  updatedAt: string;
+  createdAt: string;
+  _status?: ('draft' | 'published') | null;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -638,6 +685,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'lessons';
         value: number | Lesson;
+      } | null)
+    | ({
+        relationTo: 'packs';
+        value: number | Pack;
       } | null)
     | ({
         relationTo: 'resources';
@@ -921,6 +972,29 @@ export interface LessonsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "packs_select".
+ */
+export interface PacksSelect<T extends boolean = true> {
+  title?: T;
+  summary?: T;
+  unlockedBy?: T;
+  route?: T;
+  items?:
+    | T
+    | {
+        title?: T;
+        kind?: T;
+        description?: T;
+        file?: T;
+        id?: T;
+      };
+  slug?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "resources_select".
  */
 export interface ResourcesSelect<T extends boolean = true> {
@@ -945,6 +1019,7 @@ export interface ResourcesSelect<T extends boolean = true> {
 export interface ToolsSelect<T extends boolean = true> {
   name?: T;
   url?: T;
+  affiliateUrl?: T;
   costText?: T;
   freeTier?: T;
   affiliate?: T;

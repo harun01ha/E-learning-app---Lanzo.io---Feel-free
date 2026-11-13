@@ -1,7 +1,7 @@
 "use client";
 
 import {
-  Award,
+  Gift,
   BarChart3,
   Compass,
   Home,
@@ -17,7 +17,7 @@ const tabs = [
   { href: "/learn", label: "Home", Icon: Home },
   { href: "/learn/routes", label: "Explore", Icon: Compass },
   { href: "/learn/progress", label: "My learning", Icon: BarChart3 },
-  { href: "/learn/achievements", label: "Badges", Icon: Award },
+  { href: "/learn/achievements", label: "Rewards", Icon: Gift },
   { href: "/learn/profile", label: "Profile", Icon: UserRound },
 ];
 

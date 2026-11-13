@@ -4,6 +4,7 @@ import path from "path";
 import { describe, expect, it } from "vitest";
 
 import { lessonOrder, parseOutline, type PhaseSpec } from "./outline";
+import { parsePack } from "./packs";
 import { parseLesson } from "./parse-lesson";
 
 // Checks the real lesson files in content/, so a broken lesson fails CI
@@ -159,5 +160,31 @@ describe("content folder", () => {
       }
       expect(slugs.find((s) => !done[s])).toBeUndefined();
     }
+  });
+
+  // Reward packs: each opens when a learner confirms a real action, so the
+  // lesson must exist and have one, and every file must be in the repo.
+  it("has reward packs that point at a real lesson action and real files", () => {
+    const packDir = path.join(contentDir, "packs");
+    const packs = listFiles(packDir, ".yaml").map((f) =>
+      parsePack(readFileSync(f, "utf8"), path.relative(contentDir, f)),
+    );
+    const files = new Set(readdirSync(path.join(packDir, "files")));
+    const bySlug = new Map(lessons.map((l) => [l.slug, l]));
+    const problems: string[] = [];
+    for (const p of packs) {
+      const lesson = bySlug.get(p.unlockedBy);
+      if (!lesson) problems.push(`${p.slug}: no lesson ${p.unlockedBy}`);
+      else if (!lesson.blocks.some((b) => b.blockType === "assignment"))
+        problems.push(`${p.slug}: ${p.unlockedBy} has no action to confirm`);
+      for (const i of p.items)
+        if (!files.has(i.file)) problems.push(`${p.slug}: missing ${i.file}`);
+    }
+    expect(problems).toEqual([]);
+    expect(new Set(packs.map((p) => p.slug)).size).toBe(packs.length);
+    // Every route has a starter pack for its Quick win.
+    const routes = outlines.flatMap((o) => (o.route ? [o.route.slug] : []));
+    const withPack = new Set(packs.map((p) => p.route));
+    expect(routes.filter((r) => !withPack.has(r))).toEqual([]);
   });
 });

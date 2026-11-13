@@ -62,3 +62,24 @@ export type RouteCardData = {
   /** Lessons in the free plan. */
   freeLessons?: number;
 };
+
+/** One file in a reward pack, ready to download. */
+export type PackItem = {
+  title: string;
+  kind: "spreadsheet" | "template" | "checklist" | "guide";
+  description: string;
+  url: string;
+  filename: string;
+  /** Bytes, if known. */
+  size: number | null;
+};
+
+/** A reward pack, unlocked by confirming one lesson's action. */
+export type PackData = {
+  slug: string;
+  title: string;
+  summary: string;
+  route: string | null;
+  unlockedBy: { slug: string; title: string };
+  items: PackItem[];
+};

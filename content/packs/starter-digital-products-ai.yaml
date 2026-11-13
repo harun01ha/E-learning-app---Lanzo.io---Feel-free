@@ -1,0 +1,15 @@
+slug: starter-digital-products-ai
+title: "Digital products starter pack"
+summary: "Track your ideas and the real evidence behind them, and test one before you build it."
+route: digital-products-ai
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-digital-products
+items:
+  - title: "Idea and evidence tracker"
+    kind: spreadsheet
+    description: "Who it's for, your promise, the test and what strangers did."
+    file: digital-idea-evidence-tracker.xlsx
+  - title: "Validate before you build"
+    kind: checklist
+    description: "Three ways to test an idea, and how to read the results honestly."
+    file: digital-validate-before-you-build.pdf

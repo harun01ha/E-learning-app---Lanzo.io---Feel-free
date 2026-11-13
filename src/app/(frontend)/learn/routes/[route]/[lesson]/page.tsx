@@ -11,7 +11,9 @@ import {
 } from "@/components/app/lesson-player";
 import { RichText, rootNodes } from "@/components/app/rich-text";
 import { findRoute, loadCatalog } from "@/lib/learn/catalog";
+import { withAffiliateLinks } from "@/lib/learn/affiliate";
 import { loadLesson } from "@/lib/learn/lesson";
+import { loadAffiliateLinks, loadPacks } from "@/lib/learn/packs";
 import { SETUP_SLUG, lessonHref, lessonsOf } from "@/lib/learn/route-math";
 import { buildSteps, type StepSpec } from "@/lib/learn/steps";
 import type { Lesson } from "@/payload-types";
@@ -33,10 +35,16 @@ async function LessonScreen({ params }: { params: Params }) {
   return (
     <Gate next={`/learn/routes/${routeSlug}/${slug}`}>
       {async () => {
-        const [catalog, lesson] = await Promise.all([
+        const [catalog, loaded, packs, affiliates] = await Promise.all([
           loadCatalog(),
           loadLesson(slug),
+          loadPacks(),
+          loadAffiliateLinks(),
         ]);
+        // Links to a tool's website go through the founder's referral link
+        // when it's switched on in the admin, labelled where shown.
+        const lesson = loaded && withAffiliateLinks(loaded, affiliates);
+        const pack = packs.find((p) => p.unlockedBy.slug === slug);
         const route = findRoute(catalog, routeSlug);
         const all = route ? lessonsOf(route) : [];
         const i = all.findIndex((l) => l.slug === slug);
@@ -102,6 +110,9 @@ async function LessonScreen({ params }: { params: Params }) {
                 : null
             }
             milestone={place.endsPhase ? place.phase.milestone || null : null}
+            unlocks={
+              pack ? { title: pack.title, files: pack.items.length } : null
+            }
           />
         );
       }}
