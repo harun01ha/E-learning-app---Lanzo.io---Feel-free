@@ -58,7 +58,12 @@ def mix(parts, total):
 # Loudness of each sound (RMS of its audible part, in dBFS). Small taps are
 # quiet, feedback a bit louder, celebrations loudest, and none of them loud:
 # they play on a phone, often next to music.
-LEVELS={"select":-36,"tick":-37,"correct":-31,"wrong":-33,"complete":-30,"unlock":-31,"milestone":-30,"shark":-34}
+LEVELS={"select":-36,"tick":-37,"correct":-31,"wrong":-33,"complete":-30,"unlock":-31,"milestone":-30,"shark":-42}
+# Founder's request (2026-11-13): everything 5% louder than the balance above
+# (+0.7 dB, about 5% louder to the ear). The shark tap stays its own, softer level.
+LOUDER=0.7
+for k in LEVELS:
+    if k!="shark": LEVELS[k]+=LOUDER
 
 def write(name, s, peak=None):
     s=s/np.max(np.abs(s))
@@ -81,7 +86,8 @@ write("wrong", lowpass(mix([(0,marimba(D4,0.3)),(0.13,marimba(A3,0.45))],0.6),18
 write("complete", mix([(0,whoosh(0.28,500,2600,900,1.8,0.35)),(0.18,marimba(D5,0.4)),(0.27,marimba(A5,0.4)),(0.36,marimba(D6,0.7)),(0.36,bell(D6,0.9,0.25)),(0.62,bubble(700,1600,0.05,0.35))],1.2), 0.65)
 write("unlock", mix([(0,whoosh(0.5,300,3500,2200,2.2,0.5)),(0.42,bell(D6,1.3,0.7)),(0.46,bell(Fs6,1.2,0.5)),(0.50,bell(A6,1.1,0.45)),(0.42,marimba(D5,0.5,0.6))],1.8), 0.65)
 write("milestone", mix([(0,kick(0.3,0.9)),(0.02,whoosh(0.35,400,3000,1200,1.8,0.3)),(0.12,marimba(D5,0.4)),(0.21,marimba(Fs5,0.4)),(0.30,marimba(A5,0.4)),(0.39,marimba(D6,0.8)),(0.39,bell(D6,1.4,0.45)),(0.45,bell(A6,1.2,0.3)),(0.8,bubble(600,1500,0.05,0.3)),(0.9,bubble(800,1900,0.04,0.25))],2.0), 0.7)
-write("shark", mix([(0,whoosh(0.32,350,2400,500,1.4,1.0)),(0.24,bubble(500,1300,0.05,0.35)),(0.30,bubble(700,1700,0.04,0.25))],0.45), 0.5)
+# Tapping the shark: a soft, low "bloop-bloop" (two water bubbles), no hiss.
+write("shark", lowpass(mix([(0,bubble(260,520,0.07,1.0)),(0.075,bubble(340,700,0.06,0.7)),(0.075,marimba(D5,0.16,0.12))],0.22),1400))
 
 for f in os.listdir(OUT):
     if f.endswith(".wav"):

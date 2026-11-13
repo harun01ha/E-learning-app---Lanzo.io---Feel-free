@@ -41,7 +41,7 @@ mentions money, income or getting rich.
 ## Behaviour
 
 - **Pops in** when it appears, then **floats** gently (like it's in water).
-- **Tap it**: it wiggles, plays a swoosh and says its next line.
+- **Tap it**: it wiggles, plays a soft bubble sound and says its next line.
 - The same page always shows the same line (seeded by the lesson or the day).
 - **Focus mode** hides it in lessons. **Settings > Show the shark** turns it off
   everywhere (the finish screen then shows the plain tick again).
@@ -67,7 +67,7 @@ to sit under music. To change one, edit
 | `complete`  | Lesson done, quiz result                                  | Fin swoosh + three-note rise         |
 | `unlock`    | Reward pack unlocked                                      | Rising swoosh into a bright chord    |
 | `milestone` | Phase or route complete                                   | Thump + rising run + shimmer         |
-| `shark`     | Tapping the shark                                         | Water swoosh + bubbles               |
+| `shark`     | Tapping the shark                                         | Two soft low bubbles (quietest)      |
 
 - On by default; **Settings > Sounds** turns them off, with a "Hear them" row
   to preview each one.
