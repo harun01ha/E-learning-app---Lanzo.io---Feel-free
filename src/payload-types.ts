@@ -77,6 +77,7 @@ export interface Config {
     resources: Resource;
     tools: Tool;
     media: Media;
+    testers: Tester;
     users: User;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -95,6 +96,7 @@ export interface Config {
     resources: ResourcesSelect<false> | ResourcesSelect<true>;
     tools: ToolsSelect<false> | ToolsSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
+    testers: TestersSelect<false> | TestersSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -622,6 +624,36 @@ export interface Pack {
   _status?: ('draft' | 'published') | null;
 }
 /**
+ * Add a friend, save, then copy their invite link and send it to them (WhatsApp is fine). Opening the link signs them in to the app.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "testers".
+ */
+export interface Tester {
+  id: number;
+  name: string;
+  /**
+   * Optional. Only for your own records for now.
+   */
+  email?: string | null;
+  /**
+   * Untick to lock this friend out. Their link and their signed-in phones stop working.
+   */
+  active?: boolean | null;
+  /**
+   * Send this link to this friend only: anyone who has it can open the app as them.
+   */
+  inviteLink?: string | null;
+  /**
+   * Tick and save if the link was shared by mistake. The old link and the phones signed in with it stop working.
+   */
+  newLink?: boolean | null;
+  token?: string | null;
+  lastSignIn?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
@@ -711,6 +743,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'media';
         value: number | Media;
+      } | null)
+    | ({
+        relationTo: 'testers';
+        value: number | Tester;
       } | null)
     | ({
         relationTo: 'users';
@@ -1090,6 +1126,21 @@ export interface MediaSelect<T extends boolean = true> {
               filename?: T;
             };
       };
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "testers_select".
+ */
+export interface TestersSelect<T extends boolean = true> {
+  name?: T;
+  email?: T;
+  active?: T;
+  inviteLink?: T;
+  newLink?: T;
+  token?: T;
+  lastSignIn?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

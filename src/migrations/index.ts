@@ -5,6 +5,7 @@ import * as migration_20261026_124232_lesson_order from './20261026_124232_lesso
 import * as migration_20261112_065910_knowledge_check from './20261112_065910_knowledge_check';
 import * as migration_20261113_042759_packs_and_affiliate_links from './20261113_042759_packs_and_affiliate_links';
 import * as migration_20261113_104037_route_intro from './20261113_104037_route_intro';
+import * as migration_20261113_153704_testers from './20261113_153704_testers';
 
 export const migrations = [
   {
@@ -40,6 +41,11 @@ export const migrations = [
   {
     up: migration_20261113_104037_route_intro.up,
     down: migration_20261113_104037_route_intro.down,
-    name: '20261113_104037_route_intro'
+    name: '20261113_104037_route_intro',
+  },
+  {
+    up: migration_20261113_153704_testers.up,
+    down: migration_20261113_153704_testers.down,
+    name: '20261113_153704_testers'
   },
 ];
