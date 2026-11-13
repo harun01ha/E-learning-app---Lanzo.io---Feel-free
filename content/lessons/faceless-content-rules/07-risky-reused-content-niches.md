@@ -59,6 +59,18 @@ The pattern: **your research, your script, your angle**, and visuals you have th
 Picking a niche because a channel in it "made $10,000 last month". You can't verify that, and if it's reused content, you're copying the risk too.
 :::
 
+::: check Why don't we teach movie recaps with film clips?
+
+- [ ] They don't get views :: Some get lots of views.
+- [x] Copyright strikes and reused-content rules can stop the channel overnight :: Right. Choose something that lasts.
+      :::
+
+::: check How can a risky movie-recap idea become original?
+
+- [x] "The real history behind the film", told with public domain material and your own research :: Right. Your story, your sources.
+- [ ] Use shorter film clips :: There's no safe number of seconds.
+      :::
+
 ::: checklist Quick niche risk check
 
 - The main value comes from my script and research, not someone else's footage

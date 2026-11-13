@@ -52,6 +52,18 @@ Don't choose a product because **you** like it. Choose it because it passes the 
 
 You are not looking for a product that will make you rich. You are looking for a product that lets you run a clean test, learn how the whole system works, and get a clear answer: does this make money at my break-even, or not?
 
+::: check What's a healthy price gap for a first test product?
+
+- [ ] Selling price about 1.5× your cost :: Too thin for fees, refunds and ads.
+- [x] Selling price roughly 3× or more of product plus shipping :: Right. Then check it exactly in the profit sheet.
+      :::
+
+::: check Why should the product be easy to show on video?
+
+- [x] You'll film your own videos, and the benefit should be clear in 5 seconds :: Right. Clear videos make clear ads.
+- [ ] Platforms only allow video ads :: That's not the reason.
+      :::
+
 ::: checklist The eight checks
 
 - Solves a clear problem

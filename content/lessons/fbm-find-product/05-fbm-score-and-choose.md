@@ -63,6 +63,18 @@ If your top idea makes more with FBA than FBM, that's useful to know. You can st
 Don't change the scores until your favourite wins. If you notice you want to, write down why you like it, then trust the sheet.
 :::
 
+::: check Why doesn't this route start with reselling other brands?
+
+- [ ] It's illegal :: It's legal with the right paperwork.
+- [x] Brand approval, authenticity complaints, price wars, and nothing of your own to build :: Right. Your own brand takes longer, but it's yours.
+      :::
+
+::: check None of your ideas pass 20% margin after ads and 100% ROI. What now?
+
+- [ ] Pick the best one anyway :: A weak product costs more than more research.
+- [x] Go back to collecting ideas :: Right. That's normal, and cheaper than choosing a weak product.
+      :::
+
 ::: checklist My choice
 
 - I know why this route doesn't start with reselling

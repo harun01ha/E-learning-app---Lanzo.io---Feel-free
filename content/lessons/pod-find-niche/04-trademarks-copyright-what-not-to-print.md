@@ -80,6 +80,18 @@ Don't think "I'll just change a few words." A design that clearly reminds people
 
 This lesson is general information, not legal advice. For anything serious, talk to an IP lawyer in your country.
 
+::: check "Everyone else on Etsy sells this team logo shirt." Is it safe?
+
+- [ ] Yes, if many sell it :: That isn't a defence.
+- [x] No, those listings and shops can be removed at any time :: Right. Never print team names or logos.
+      :::
+
+::: check Before printing a phrase, what do you check in the US?
+
+- [x] The USPTO trademark search for live marks on your product type :: Right. If you find one, drop the phrase.
+- [ ] Google Images :: That won't show trademarks.
+      :::
+
 ::: checklist My IP check
 
 - I know the difference between copyright and trademark

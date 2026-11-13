@@ -71,6 +71,18 @@ Automations touch real customer data and real emails. A mistake can send the wro
 Phase 6 is an optional step-by-step track: you build a practice automation with an AI step and document it for handover.
 :::
 
+::: check In "a customer fills the website form, then they're added to a spreadsheet", what is the trigger?
+
+- [x] The customer filling in the form :: Right. The trigger is what starts the automation.
+- [ ] Adding them to the spreadsheet :: That's a step that follows.
+      :::
+
+::: check What does an AI step add to an automation?
+
+- [ ] Nothing, it just copies data :: Copying data is what normal steps do.
+- [x] Judgement, like sorting an enquiry or drafting a reply :: Right. For example, deciding if a message is sales, a complaint or spam.
+      :::
+
 ::: checklist Before you continue
 
 - I can explain trigger, steps and result

@@ -97,6 +97,18 @@ Stock that doesn't sell isn't always lost. You can lower the price, run a coupon
 Don't order 2,000 units to get a lower unit price. A cheaper unit price is worthless if the product doesn't sell. Order small, prove it sells, then order more.
 :::
 
+::: check Why do most people run out of money on FBA?
+
+- [ ] They buy too much stock :: Usually not the main reason.
+- [x] They forget the smaller costs around stock, or keep spending after a test fails :: Right. A written budget with a hard maximum stops both.
+      :::
+
+::: check What is the buffer line in the budget for?
+
+- [ ] Extra ads :: Ads have their own line.
+- [x] Surprises, like a second sample, a price rise or a missing box :: Right. Our example keeps 10% aside.
+      :::
+
 ::: checklist My start budget
 
 - My "Start budget" tab has every line, including the 10% buffer

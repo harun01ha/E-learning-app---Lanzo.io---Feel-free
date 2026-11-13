@@ -71,6 +71,18 @@ Turn on two-step login for your Google and editing accounts. Your client files a
 Building a whole video around a Pro template, then finding you can't export it. Check for Pro badges before you start editing.
 :::
 
+::: check You used a CapCut template. What do you check before export?
+
+- [x] Delete the CapCut logo clip at the end :: Right. And avoid Pro-only items.
+- [ ] Nothing, free exports are always clean :: Many templates add a logo clip.
+      :::
+
+::: check Can you use any song from your editor's library in a brand ad?
+
+- [ ] Yes, it's in the app :: Not everything is cleared for ads.
+- [x] Not always: check it's cleared for brand or ad use :: Right.
+      :::
+
 ::: checklist My tools
 
 - Video editor installed and tested with one export

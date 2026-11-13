@@ -72,6 +72,18 @@ Labels bought through Amazon's Buy Shipping or a shipping app are usually cheape
 Don't price shipping to the zone next door. Your buyers will be all over the country, so plan with a far zone and treat close orders as a bonus.
 :::
 
+::: check An 11 lb product ships in a big box with a dimensional weight of 14 lb. What are you billed for?
+
+- [ ] 11 lb :: Carriers charge the higher of the two.
+- [x] 14 lb :: Right. A slightly smaller box can save money on every order.
+      :::
+
+::: check Which sets the label price?
+
+- [ ] Only the product's weight :: The box and distance matter too.
+- [x] Billable weight, zone (distance) and service :: Right. Shipping is decided by the box, not just the product.
+      :::
+
 ::: checklist My shipping check
 
 - I estimated packed size and weight for each top idea

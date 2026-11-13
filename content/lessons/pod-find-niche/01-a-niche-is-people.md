@@ -58,6 +58,18 @@ A good test: can you picture one real person in this niche, their day, and what 
 Don't pick a niche only because you saw it "is profitable" in a video. If you don't understand the people, your designs will feel generic and they'll scroll past.
 :::
 
+::: check Which is a niche?
+
+- [ ] T-shirts :: That's a product.
+- [x] Night-shift nurses :: Right. A niche is people, and it tells you what to design.
+      :::
+
+::: check Which niche should a beginner avoid?
+
+- [ ] People proud of their hobby :: Pride makes people buy.
+- [x] Fans of a famous TV show :: Right. It belongs to the show's owner.
+      :::
+
 ::: checklist My niche list
 
 - I wrote 10 niche ideas as groups of people, not products

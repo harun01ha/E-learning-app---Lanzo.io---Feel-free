@@ -53,6 +53,18 @@ Look at what **you** already watch for fun. The best faceless channels are made 
 Picking the type that "pays most" when you have no interest in the topic. You'll run out of ideas and energy within a month.
 :::
 
+::: check What's the biggest factor in whether you keep going?
+
+- [ ] Picking the highest-paying niche :: Money alone won't keep you going for months.
+- [x] Picking a type that fits what you enjoy :: Right. Research, editing or storytelling.
+      :::
+
+::: check Which channel type is built on value you add yourself?
+
+- [x] History stories you research and write :: Right. Your research and storytelling are the value.
+- [ ] Compilations of other people's clips :: That's reused content.
+      :::
+
 ::: checklist Channel types
 
 - I know the main faceless formats

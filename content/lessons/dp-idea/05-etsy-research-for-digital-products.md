@@ -61,6 +61,18 @@ Don't copy what you see. Note what sells and what's missing, then make something
 
 Etsy is crowded with very cheap downloads and charges a listing fee, a 6.5% transaction fee and payment processing on each sale. In this route you sell from your own shop and can add Etsy later as a second channel. The print on demand route teaches Etsy selling in depth.
 
+::: check How accurate are sales numbers from Etsy research tools?
+
+- [ ] Exact, from Etsy :: Etsy doesn't share sales data with these tools.
+- [x] Estimates only :: Right. Use a free trial for one session if you want.
+      :::
+
+::: check Many listings, many reviews, prices $3 to $10. What does that tell you?
+
+- [ ] No demand :: Many reviews show demand.
+- [x] Proven demand, but crowded and cheap: you need a very specific angle :: Right. Make something better and more specific.
+      :::
+
 ::: checklist Before you continue
 
 - I checked the top 20 Etsy results for each idea

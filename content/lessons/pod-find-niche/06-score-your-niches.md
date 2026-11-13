@@ -48,6 +48,18 @@ A score of around 20 or more is a good start. Nobody finds a perfect 30.
 Don't change niche halfway through designing because a new idea looks shinier. Finish your first collection, test it, then decide with real numbers.
 :::
 
+::: check A niche scores 25 in total but only 3 on "Safe". What happens?
+
+- [ ] It wins, the total is high :: Our course rule says no.
+- [x] It's out :: Right. Safe must be 4 or 5.
+      :::
+
+::: check A new niche idea looks shinier halfway through designing. What do you do?
+
+- [ ] Switch straight away :: That's how nothing gets finished.
+- [x] Finish your first collection, test it, then decide :: Right. Decide with real numbers.
+      :::
+
 ::: checklist My niche decision
 
 - I scored every niche on my shortlist

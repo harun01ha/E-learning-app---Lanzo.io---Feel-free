@@ -55,6 +55,18 @@ Our guideline, not a rule: only consider leaving your job when **all** of these 
 Quitting a job after one good freelance month. One month is not a trend. Clients can stop, pause or delay payment.
 :::
 
+::: check Which can you use for your freelance work?
+
+- [ ] Your employer's paid software licence, after hours :: Never use your employer's information, tools, files or licences for freelance work.
+- [x] Your own laptop and tools, in your own hours :: Right. And check your contract for outside-work rules first.
+      :::
+
+::: check Your first freelance month went great. Should you quit your job?
+
+- [ ] Yes, the business works :: One month is not a trend. Clients can stop, pause or pay late.
+- [x] Not yet: wait for at least three months of steady income, repeat clients and savings :: Right. That is our guideline before going full time.
+      :::
+
 ::: checklist Before you continue
 
 - I've read my employment contract for outside-work, non-compete and IP rules

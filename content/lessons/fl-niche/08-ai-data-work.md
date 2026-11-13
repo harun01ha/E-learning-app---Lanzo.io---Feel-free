@@ -64,6 +64,18 @@ The US Federal Trade Commission warns about "task scams" that look like online d
 **Never pay to get paid.** No real employer or platform asks you to deposit money to work or to withdraw earnings. In the US, report scams at ReportFraud.ftc.gov; in the EU, report to your national consumer or police authority.
 :::
 
+::: check A stranger on WhatsApp offers paid "tasks" boosting products, but you must deposit money to unlock them. What is it?
+
+- [ ] A normal AI data job :: Real employers don't ask you to pay to work.
+- [x] A task scam :: Right. The FTC warns about exactly this pattern.
+      :::
+
+::: check What's our view on general AI labelling work?
+
+- [ ] It's the best long-term freelance career :: Projects can stop suddenly, and general labelling often pays less.
+- [x] A good bridge income while you build a client service :: Right. Expert review in your own field can pay well.
+      :::
+
 ::: checklist Before you continue
 
 - I know the types of AI data work

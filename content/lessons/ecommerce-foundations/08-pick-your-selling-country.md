@@ -44,6 +44,18 @@ Your choice isn't forever. Once a product works, Phase 9 shows how to add a seco
 Don't pick a country only because a course or video said it has "the most buyers". A big market where you can't take payments or deliver on time is worse than a smaller one where you can.
 :::
 
+::: check Why sell to one country first?
+
+- [ ] Bigger markets are always worse :: Size isn't the reason.
+- [x] Fewer rules to manage, and clean data on what works :: Right. Several countries split a small budget and your data.
+      :::
+
+::: check Two countries score almost the same. Which do you pick?
+
+- [ ] The one a video said has the most buyers :: A big market you can't deliver to is worse.
+- [x] The one where delivery times and payments are easiest :: Right. Those two cause the most problems for beginners.
+      :::
+
 ::: checklist My country
 
 - I scored two or three countries

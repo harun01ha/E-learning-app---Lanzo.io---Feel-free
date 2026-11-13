@@ -71,6 +71,18 @@ For a **first book on KDP only**, the free KDP ISBN is fine. Buy your own when y
 Only buy ISBNs from your **official national agency** (or a reseller it authorises). Cheap "ISBN" sellers may give you numbers registered to someone else.
 :::
 
+::: check Does your Kindle ebook need an ISBN?
+
+- [x] No, Amazon gives it an ASIN :: Right. Each print format needs its own ISBN.
+- [ ] Yes, the same one as the paperback :: Ebooks don't need one, and each format is separate.
+      :::
+
+::: check You used KDP's free ISBN. Can you use it with another printer later?
+
+- [ ] Yes, ISBNs work everywhere :: The free one is KDP only.
+- [x] No, you'd need a different ISBN :: Right. Buy your own when you plan to sell print outside Amazon.
+      :::
+
 ::: checklist ISBN decision
 
 - I know my ebook needs no ISBN

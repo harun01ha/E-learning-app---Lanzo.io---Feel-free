@@ -84,6 +84,18 @@ Most countries let you register as a sole trader before forming a company, and s
 Don't skip the safety buffer. Something always costs more than planned: a second sample, a paid app, a currency fee.
 :::
 
+::: check An ad says "you only need $100 to start". What's true?
+
+- [ ] Yes, that's the usual cost :: Add the plan, domain, samples, apps, setup and ads, and it's rarely true.
+- [x] Add up every cost category to get your honest number :: Right. Then keep about 20% extra as a safety buffer.
+      :::
+
+::: check Which Shopify plan is enough for a first test?
+
+- [x] Basic :: Right. Check the prices in your own country before you buy.
+- [ ] Advanced :: It costs much more and you don't need its features yet.
+      :::
+
 ::: checklist My start-up costs
 
 - I listed every category above with my own numbers or best guesses

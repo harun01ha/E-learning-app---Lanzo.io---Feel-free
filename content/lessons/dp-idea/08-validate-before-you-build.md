@@ -63,6 +63,19 @@ Rules for a fair pre-sale:
 Friends and family saying "great idea!" is not validation. They're being kind. Count only strangers who match your buyer and take an action (sign up, pay).
 :::
 
+::: check Your friends and family all say "great idea!". Is that validation?
+
+- [ ] Yes, they know you best :: They're being kind.
+- [x] No: count only strangers who match your buyer and take action :: Right. A sign-up or a payment.
+      :::
+
+::: check Which is the strongest proof?
+
+- [ ] Likes on a post :: Liking costs nothing.
+- [ ] A waitlist sign-up :: Useful, but weaker than paying.
+- [x] Pre-orders from strangers :: Right. Even 3 to 5 is strong proof.
+      :::
+
 ::: checklist Before you continue
 
 - I tested one idea with at least one of the three options

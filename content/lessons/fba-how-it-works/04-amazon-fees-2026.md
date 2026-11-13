@@ -144,6 +144,18 @@ Amazon's **New Seller Incentives** include a $400 inbound placement credit, free
 Don't use fee figures from an old guide or video. Amazon changes fees most years, usually in January. Check the Revenue Calculator every time you price a product.
 :::
 
+::: check Which selling plan do you want for private label?
+
+- [ ] Individual :: It costs $0.99 per item and doesn't unlock ads or most new seller incentives.
+- [x] Professional, $39.99 a month :: Right. Ads and most new seller incentives need it.
+      :::
+
+::: check Your product is light but in a big box. What does Amazon charge on?
+
+- [ ] Always the real weight :: For large standard and bigger, not always.
+- [x] Whichever is higher: real weight or dimensional weight :: Right. A light but bulky box can cost much more than you'd think.
+      :::
+
 ::: checklist My fee check
 
 - I know the two selling plans and which one I'll use

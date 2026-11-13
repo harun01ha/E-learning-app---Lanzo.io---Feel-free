@@ -86,6 +86,18 @@ A product sold by many brands in slightly different designs is usually lower ris
 Don't think "I changed it by 10%, so it's mine". Changing the colour doesn't make a patented design yours.
 :::
 
+::: check Does shipping it yourself let you sell gated or hazmat products more easily?
+
+- [ ] Yes, Amazon only checks FBA :: Amazon's rules apply to FBM listings too.
+- [x] No, Amazon's rules still apply, and your carrier has its own :: Right. USPS lists its rules in Publication 52.
+      :::
+
+::: check What should you leave out of a first FBM product?
+
+- [x] Batteries, liquids, sprays and magnets :: Right. They're the most common surprise.
+- [ ] Anything heavier than 5 lb :: Heavy is often fine for FBM.
+      :::
+
 ::: checklist My checks
 
 - I checked each idea for Amazon limits

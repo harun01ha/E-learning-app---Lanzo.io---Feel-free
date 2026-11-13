@@ -73,6 +73,19 @@ These are platform numbers, not the whole market, and a big percentage can start
 Upwork's researchers put it simply: people who can direct and refine AI output will stand out. That's the skill this route builds, whatever niche you choose.
 :::
 
+::: check Which kind of freelance work became harder to start with since AI arrived?
+
+- [x] Plain proofreading and simple logos :: Right. Simple, repeatable tasks that AI does "well enough" are under price pressure.
+- [ ] Ecommerce management :: This grew in Upwork's 2026 report.
+- [ ] AI video editing :: This grew the most in Upwork's 2026 report.
+      :::
+
+::: check Fiverr searches for a skill grew 938%. What does that tell you?
+
+- [ ] You'll earn a lot from it :: Platform numbers can't predict your income.
+- [x] The direction of demand, maybe from a small base :: Right. Use these numbers to see the direction, not to predict your income.
+      :::
+
 ::: checklist Before you continue
 
 - I know which kinds of work are under price pressure from AI

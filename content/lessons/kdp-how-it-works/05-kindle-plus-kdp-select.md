@@ -80,6 +80,18 @@ For a **first book**, KDP Select is the simple choice: one store, one dashboard 
 Publishing the ebook on another site while it's in KDP Select, even a free PDF version on your own website. That breaks the exclusivity rule and can get the book removed from the program.
 :::
 
+::: check Your ebook is in KDP Select. Can you also sell it as a PDF on your website?
+
+- [ ] Yes, your own website is fine :: Even a free PDF breaks the exclusivity rule.
+- [x] No, the ebook must be exclusive to Amazon for the 90 days :: Right. Paperbacks and hardcovers aren't affected.
+      :::
+
+::: check How are you paid for Kindle+ reads?
+
+- [ ] A fixed amount per book :: It's based on pages, not books.
+- [x] A share of a monthly fund, based on pages read :: Right. The per-page rate changes every month.
+      :::
+
 ::: checklist KDP Select
 
 - I know Kindle+ is the new name of Kindle Unlimited

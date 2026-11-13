@@ -60,6 +60,18 @@ Save 3 job posts that you'd love to win. They'll guide your practice projects in
 Choosing a service because a social media video said it pays well, without checking a single real job post.
 :::
 
+::: check How do you know people pay for your service?
+
+- [ ] A social media video said it pays well :: That's opinion, not demand.
+- [x] Recent job posts and gigs with orders for that exact service :: Right. Real listings show what clients pay for.
+      :::
+
+::: check Your service meets only one of the three signals. What do you do?
+
+- [ ] Go ahead anyway :: One signal or none is weak.
+- [x] Try other wording, another client type, or your next service :: Right. Two or three signals means you're good to go.
+      :::
+
 ::: checklist Niche chosen
 
 - I checked job posts, gigs and local businesses for my top service

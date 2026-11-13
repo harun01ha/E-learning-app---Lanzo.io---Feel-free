@@ -70,6 +70,19 @@ The safest first products are **simple, non-electrical, non-body, adult-use** it
 Don't trust "CE" or "certified" written on a supplier page. Ask for the certificate and test report if the product needs one. If the supplier can't show it, assume it doesn't exist.
 :::
 
+::: check Which product do you cut from your list?
+
+- [ ] A sturdy kitchen organiser :: That's a fine type of product.
+- [x] A "fat-burning" belt :: Right. Health claims are restricted on ad platforms and illegal if false.
+- [ ] A car seat gap filler :: Usually fine, if it passes the other checks.
+      :::
+
+::: check You never touch the product. Are you responsible if it hurts someone?
+
+- [ ] No, the supplier is :: You are the seller.
+- [x] Yes, as the seller :: Right. That's why some products are off the list.
+      :::
+
 ::: checklist The avoid check
 
 - No brand, logo or character I don't own

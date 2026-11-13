@@ -68,6 +68,18 @@ Heavy and bulky niches often have more seller-shipped offers, because FBA is exp
 Don't trust one number from a paid tool. Sales estimates are guesses. Use them to compare ideas, never as a forecast of your own sales.
 :::
 
+::: check A product page says "Ships from Amazon". What does that usually mean?
+
+- [x] It's FBA, or Amazon itself :: Right. When "Ships from" matches "Sold by", the seller usually ships it.
+- [ ] The seller ships it themselves :: That's when "Ships from" is the same name as "Sold by".
+      :::
+
+::: check Every seller on page one has Prime and 2-day delivery. Is it a good FBM niche?
+
+- [ ] Yes, lots of demand :: Your offer would look slow next to them.
+- [x] Probably not: buyers there expect fast Prime delivery :: Right. Look for niches where seller-shipped offers are common.
+      :::
+
 ::: checklist My ideas
 
 - I collected at least 20 ideas that pass my rules

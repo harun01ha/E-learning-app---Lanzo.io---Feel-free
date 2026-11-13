@@ -77,6 +77,18 @@ If your channel is refused for the Partner Program, or loses it, because of **in
 Deleting a video the moment a claim appears. Read what the claim actually does first. Many claims only move the ad money and don't hurt the channel.
 :::
 
+::: check You get a Content ID claim on a song. What's the safest fix?
+
+- [ ] Dispute it because you disagree :: If you're wrong, it can become a copyright strike.
+- [x] Swap the song for one from the YouTube Audio Library :: Right. If it works, the claim goes away.
+      :::
+
+::: check Is a Content ID claim a strike?
+
+- [x] No :: Right. The owner can block, earn from or track the video, but it's not a strike.
+- [ ] Yes :: Claims and strikes are different things.
+      :::
+
 ::: checklist If something happens
 
 - I know whether it's a claim, a copyright strike or a guidelines strike

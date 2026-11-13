@@ -91,6 +91,18 @@ EU privacy law applies to the data of people in the EU, including customer detai
 This lesson is general information, not legal or tax advice. VAT and consumer law details differ between EU countries. Ask an accountant in your country before you start selling.
 :::
 
+::: check Can you have a "no returns" policy for EU consumers?
+
+- [ ] Yes, if it's written on the page :: EU consumers have a right to cancel.
+- [x] No, they can cancel within 14 days of delivery, without a reason :: Right. Some goods, like personalised items, are excluded.
+      :::
+
+::: check A product sold to an EU consumer breaks after six months. Whose problem is it?
+
+- [ ] The customer's: the item worked when sent :: Goods carry a legal guarantee of at least 2 years.
+- [x] Yours, as the seller :: Right. Even in dropshipping, the legal guarantee is yours.
+      :::
+
 ::: checklist EU rules
 
 - My return policy will allow cancellation within 14 days of delivery

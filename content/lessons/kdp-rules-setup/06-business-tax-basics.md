@@ -74,6 +74,18 @@ A simple spreadsheet with **date, item, amount, category** is enough at the star
 This lesson is general information, not tax or legal advice. Rules differ by country and change. Check with your tax office or a qualified adviser.
 :::
 
+::: check Your book earned $40 in royalties this year. Do you declare it?
+
+- [ ] No, it's too small :: Tax offices expect to hear about small amounts too.
+- [x] Yes, royalties are income :: Right. Keep your royalty reports and receipts from day one.
+      :::
+
+::: check Which costs can usually count as business costs?
+
+- [x] ISBNs, proof copies, designers and ads :: Right. Keep a receipt for each one.
+- [ ] Only the KDP account :: The KDP account is free. Many real costs count.
+      :::
+
 ::: checklist Tax basics
 
 - I know royalties are income I must declare

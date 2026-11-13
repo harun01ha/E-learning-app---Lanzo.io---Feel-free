@@ -59,6 +59,18 @@ Here the phone holder ranks first. The lamp is also electrical, which lesson 3.4
 Don't change the scores after you see the total because you "prefer" another product. If you really think a criterion is missing, add it for all products and score again.
 :::
 
+::: check Why use a scoring table for your shortlist?
+
+- [ ] It picks the winner for sure :: No table can do that.
+- [x] It compares ideas fairly and records why you chose :: Right. If the test fails, you pick the next one.
+      :::
+
+::: check Which criterion counts double?
+
+- [x] Easy to show on video :: Right. Demand and price gap count double too.
+- [ ] Competition :: Competition counts once.
+      :::
+
 ::: assignment note Your ranked top 3
 Build the scoring table in a new tab called "Scoring". Score your top 3 to 5 ideas and rank them. Write one sentence on why the winner won.
 :::

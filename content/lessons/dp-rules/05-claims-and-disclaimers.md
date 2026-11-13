@@ -48,6 +48,18 @@ If you show a buyer saying "I lost 8 kg", that's a claim about typical results. 
 Promise what the product **is** and **does**, not what the buyer's life will become. "40 budget templates and a 7-day setup guide" is a promise you can keep.
 :::
 
+::: check Your headline says "Make $1,000 your first month". A disclaimer says "results not typical". Is it OK?
+
+- [ ] Yes, the disclaimer covers it :: A disclaimer doesn't make a false claim legal.
+- [x] No, change the headline :: Right. Promise what the product is and does.
+      :::
+
+::: check Which promise can you keep?
+
+- [ ] "Fixes your hormones" :: A health claim you can't prove.
+- [x] "40 budget templates and a 7-day setup guide" :: Right. It says what the product is.
+      :::
+
 ::: checklist Before you continue
 
 - I know claims need evidence before I publish them

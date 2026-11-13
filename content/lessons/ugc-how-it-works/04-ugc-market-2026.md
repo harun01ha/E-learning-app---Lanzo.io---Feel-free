@@ -89,6 +89,18 @@ What that means for you:
 Ignore anyone who promises a set income from UGC. We don't, and the rules in this course don't allow us to. Many beginners take months to land a first paid job, and some don't. Phase 9 helps you decide with real numbers whether to keep going.
 :::
 
+::: check What do reported UGC price ranges tell you?
+
+- [ ] What you'll earn :: Your price depends on skill, niche, portfolio and client.
+- [x] What the market has paid, not what you'll earn :: Right.
+      :::
+
+::: check With many people offering UGC, how do you stand out?
+
+- [x] A clear niche, good sound and light, strong hooks :: Right. Most send generic pitches.
+- [ ] The lowest price :: Someone can always go lower.
+      :::
+
 ::: checklist I understand
 
 - Demand comes from brands constantly testing ads

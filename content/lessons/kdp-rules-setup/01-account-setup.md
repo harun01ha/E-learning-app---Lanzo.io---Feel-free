@@ -75,6 +75,18 @@ This is general information, not tax advice. Treaty rates differ by country. Che
 Entering a pen name as your account name. Your bank won't recognise it, payments fail, and changing it later can take a long time. Pen names go on each book, not the account (lesson 2).
 :::
 
+::: check Which name goes on your KDP account?
+
+- [ ] Your pen name :: The pen name goes on the books.
+- [x] Your legal name, exactly as on your ID :: Right. Payments and tax forms use it.
+      :::
+
+::: check You live in the EU. What happens if you skip the treaty part of the tax interview?
+
+- [ ] Nothing changes :: It does for US royalties.
+- [x] 30% US tax can be withheld from your Amazon.com royalties :: Right. A tax treaty can lower that.
+      :::
+
 ::: checklist My account is ready
 
 - Account created with two-step verification

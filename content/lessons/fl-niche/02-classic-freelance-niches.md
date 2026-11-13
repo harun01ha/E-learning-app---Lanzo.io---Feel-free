@@ -57,6 +57,19 @@ If either interests you more than general freelancing, check those routes.
 The strongest offers in 2026 often mix a classic skill with AI: "I edit your podcast into 10 short clips a week" (video + AI tools), or "I manage your inbox and set up automations so you get 5 hours back a week" (VA + automation).
 :::
 
+::: check Where does most freelance money still go?
+
+- [ ] Only to AI services :: AI services are growing, but they're not most of the volume.
+- [x] Classic work: websites, design, video, admin and marketing :: Right. Many of these get better with AI added.
+      :::
+
+::: check You want to write for clients. Which writing holds up best against AI?
+
+- [ ] Generic blog articles :: Those lost work after ChatGPT.
+- [x] Writing that needs real expertise or research :: Right. Aim for the parts AI does badly.
+- [ ] Basic proofreading :: This is one of the tasks under the most price pressure.
+      :::
+
 ::: checklist Before you continue
 
 - I know the main classic niches and what clients buy

@@ -50,6 +50,18 @@ Give each idea 1 to 3 points per line:
 Keep your other two ideas. If book one does well, they're natural next books. If it doesn't, you'll learn which signal misled you.
 :::
 
+::: check Your best idea scores 10 out of 18. What do you do?
+
+- [ ] Start writing anyway :: Under 12 isn't ready.
+- [x] Keep researching or go narrower :: Right. A total under 12 means keep looking.
+      :::
+
+::: check What do you do with your other two ideas?
+
+- [ ] Throw them away :: They're useful.
+- [x] Keep them as possible next books :: Right. If book one does well, they're natural next books.
+      :::
+
 ::: checklist Book chosen
 
 - I scored my top 3 ideas

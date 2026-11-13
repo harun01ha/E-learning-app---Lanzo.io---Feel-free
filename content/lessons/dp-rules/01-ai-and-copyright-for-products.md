@@ -54,6 +54,18 @@ This is also how you make a better product. Raw AI text reads like everyone else
 AI can reproduce parts of existing books, songs, logos or characters. Never ask it to copy a known work or style "exactly like" a brand, and don't use famous characters or trademarks in your products.
 :::
 
+::: check You pasted an AI-written chapter unchanged. Is it protected by copyright?
+
+- [ ] Yes, you wrote the prompt :: Writing a prompt doesn't make you the author.
+- [x] Probably not :: Right. Your own writing, examples and structure can be protected.
+      :::
+
+::: check How do you make an AI-helped product yours?
+
+- [x] Start from your notes and rewrite drafts in your words, with your examples :: Right. And keep dated drafts as proof.
+- [ ] Ask the AI to write it "exactly like" a famous book :: That risks copying a known work.
+      :::
+
 ::: checklist Before you continue
 
 - I know prompts alone don't make me the author

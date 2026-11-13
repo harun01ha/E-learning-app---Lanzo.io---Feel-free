@@ -89,6 +89,19 @@ Add one honest line to every description where you use AI visuals, for example: 
 Showing an AI-generated "historical photo" as if it were a real archive photo. Label it on screen as an illustration.
 :::
 
+::: check Which needs the AI label?
+
+- [ ] An AI-written script :: Production help doesn't need it.
+- [x] A realistic AI clip of a tornado moving toward a real city :: Right. Viewers could mistake it for something real.
+- [ ] A cartoon fantasy world :: Clearly unrealistic content doesn't need it.
+      :::
+
+::: check Does the AI label reduce your reach or earnings?
+
+- [ ] Yes, so avoid it :: YouTube says it doesn't.
+- [x] No, according to YouTube :: Right. When in doubt, disclose.
+      :::
+
 ::: checklist My AI label check
 
 - Realistic AI people, places or events: AI use = Yes

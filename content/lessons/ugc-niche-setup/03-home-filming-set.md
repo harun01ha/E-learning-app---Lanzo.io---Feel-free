@@ -56,6 +56,18 @@ Keep a "shoot box" with your mic, a cloth to clean the lens, a phone stand and a
 Filming in the same corner for every video. Brands look at many portfolios and notice when every video looks identical.
 :::
 
+::: check Which background is best for UGC?
+
+- [ ] A professional studio :: Brands want a real home.
+- [x] A clean, real spot that fits your niche :: Right. Like a kitchen counter for food and gadgets.
+      :::
+
+::: check What do you remove from the frame?
+
+- [x] Clutter and other brands' logos :: Right.
+- [ ] All plants and books :: One or two simple items can help.
+      :::
+
 ::: checklist My filming spots
 
 - Talking spot set up and tested

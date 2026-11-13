@@ -88,6 +88,18 @@ Add to your "Ideas" tab:
 Don't buy a course or "secret list" of winning products. If a product is on a list sold to thousands of people, thousands of people are launching it.
 :::
 
+::: check How should you use sales estimates from a research tool?
+
+- [ ] As a forecast of what you'll sell :: The tools were often well off from real sales.
+- [x] To compare ideas, using one tool for all of them :: Right. Then the errors are the same for each idea.
+      :::
+
+::: check You need a paid tool for research. What's our tip?
+
+- [ ] Take the yearly plan to save money :: You may not need it for months.
+- [x] Pay for one month, set a reminder, and cancel :: Right. Pay again later if you need it.
+      :::
+
 ::: checklist My research numbers
 
 - I chose a free or paid tool and noted its price and cancel date

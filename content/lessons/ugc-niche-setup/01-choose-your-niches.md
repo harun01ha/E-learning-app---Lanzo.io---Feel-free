@@ -67,6 +67,18 @@ Look around your home. The products you use every day are your first portfolio, 
 Choosing a niche only because it "pays well" when you don't use any of its products. Your videos will feel fake, and you'll have to buy everything to practise.
 :::
 
+::: check Why pick a niche instead of "any brand"?
+
+- [ ] Brands only hire one niche :: It's about who they choose.
+- [x] Brands hire specialists, and a focused portfolio is the obvious choice :: Right.
+      :::
+
+::: check How do you check that brands advertise in a niche?
+
+- [x] Search it in the Meta Ad Library and on TikTok :: Right. Many video ads means demand.
+- [ ] Ask friends :: They don't know what brands spend.
+      :::
+
 ::: checklist My niche choice
 
 - I scored at least three niches on the four questions

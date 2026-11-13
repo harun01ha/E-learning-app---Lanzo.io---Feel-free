@@ -71,6 +71,18 @@ Free tools (for example the BSR calculator from Self-Publishing Titans) turn a r
 Making a book because one competitor has a great rank. If the other 19 results are above #500,000, buyers are choosing that one brand, not the topic.
 :::
 
+::: check One book on page one has a great BSR, the other 19 are above #500,000. Good idea?
+
+- [ ] Yes, one book shows the topic sells :: Buyers are choosing that one book, not the topic.
+- [x] No: look for several page-one books under about #100,000 :: Right. One rank is just one book.
+      :::
+
+::: check What does Amazon say BSR is not?
+
+- [x] An accurate way to track sales :: Right. Use it to compare, and check a few times.
+- [ ] Updated daily :: It does update at least once a day.
+      :::
+
 ::: checklist Reading BSR
 
 - I can find BSR on a book page

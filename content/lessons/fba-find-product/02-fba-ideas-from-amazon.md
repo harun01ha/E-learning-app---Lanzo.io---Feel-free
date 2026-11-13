@@ -68,6 +68,18 @@ Write the **product type**, not the brand. "Silicone food bags" is an idea. "Bra
 Don't skip straight to the first product that looks good. You need many ideas so you can throw most of them away in the checks that follow.
 :::
 
+::: check One product shows "#1,200 in Kitchen & Dining", another "#48,000". Which sells more?
+
+- [x] The #1,200 one :: Right. A lower Best Sellers Rank means more sales.
+- [ ] The #48,000 one :: A higher number means fewer sales.
+      :::
+
+::: check Why go two or three levels down in Best Sellers?
+
+- [ ] The prices are lower there :: Price isn't the reason.
+- [x] Smaller sub-categories show products big sellers miss :: Right. That's where a beginner can find room.
+      :::
+
 ::: checklist My idea list
 
 - I opened Best Sellers, Movers and Shakers, Hot New Releases and Most Wished For

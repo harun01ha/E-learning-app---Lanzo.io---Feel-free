@@ -65,6 +65,18 @@ Long phrases ("gift for balcony vegetable gardener") have fewer searches but buy
 Don't pay for tools before you have a shop. The free plan and Etsy's own search bar are enough until you're listing regularly.
 :::
 
+::: check How should you use eRank's search numbers?
+
+- [ ] As a promise of sales :: They're estimates. Etsy doesn't publish exact numbers.
+- [x] To compare your niches with each other :: Right.
+      :::
+
+::: check A phrase has good searches but very high competition. What does it mean?
+
+- [ ] Perfect, go for it :: You'd fight a crowd.
+- [x] It's crowded: look for longer phrases with less competition :: Right.
+      :::
+
 ::: checklist Demand check
 
 - I opened a free eRank account

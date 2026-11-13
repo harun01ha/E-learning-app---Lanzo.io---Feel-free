@@ -60,6 +60,18 @@ Your angle can evolve. Many channels change after their first 10 to 20 videos on
 An angle that's only "high quality" or "better editing". Every channel thinks that. Name who it's for and what's different.
 :::
 
+::: check How many clear differences do you need to start?
+
+- [x] One :: Right. Audience, depth or style.
+- [ ] Three or more :: One clear difference is enough.
+      :::
+
+::: check Can your angle change later?
+
+- [ ] No, never :: It can evolve.
+- [x] Yes, often after 10 to 20 videos, once the numbers show what viewers prefer :: Right. Start with your best guess.
+      :::
+
 ::: checklist My channel angle
 
 - One sentence with who, what, how and the difference

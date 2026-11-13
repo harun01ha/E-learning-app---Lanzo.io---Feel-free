@@ -71,6 +71,18 @@ FBM isn't all or nothing. Many sellers start with FBM to learn, then send their 
 Don't choose FBM only because it "has no fees". Amazon still charges its referral fee, and you pay for labels, packaging, returns and your own time. FBM wins only when those add up to less than FBA would cost you.
 :::
 
+::: check With FBM, who stores, packs and ships your orders?
+
+- [ ] Amazon :: That's FBA.
+- [x] You :: Right. Amazon finds the buyers, and you do everything after the click.
+      :::
+
+::: check Which product usually suits FBM better than FBA?
+
+- [x] A heavy, bulky item where Amazon's fees climb fast :: Right. That's where shipping it yourself can win.
+- [ ] A small, light item that sells every day :: That usually does better with FBA and the Prime badge.
+      :::
+
 ::: checklist My FBM check
 
 - I know the jobs I'll do every week

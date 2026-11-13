@@ -79,6 +79,18 @@ The 5-star reviews tell you **why** people buy: the words they use and what they
 Don't fight on price alone. A slightly better product with clear photos at the same price usually beats the cheapest copy.
 :::
 
+::: check Which page one is the better sign for a new seller?
+
+- [ ] Every top product has thousands of reviews and 4.7+ stars :: Buyers are already happy, and the leaders are hard to catch.
+- [x] Several sellers under 500 reviews, some at 4.3 stars or below :: Right. Demand that isn't fully served is your way in.
+      :::
+
+::: check What are the 1 to 3 star reviews for?
+
+- [ ] To find which seller to report :: That's not the point.
+- [x] To find complaints you can fix in your version :: Right. "Broke after two weeks" points to stronger material.
+      :::
+
 ::: checklist Competitor check
 
 - I recorded the top 10 organic results for my top 5 ideas

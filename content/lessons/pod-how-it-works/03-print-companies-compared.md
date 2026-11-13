@@ -84,6 +84,18 @@ Don't mix three print companies on day one. Each has its own catalogue, sizes an
 Prices and plans on these sites change several times a year. Always check the company's own pricing page before you decide.
 :::
 
+::: check How does Printify work?
+
+- [x] It's a network of independent print shops, and you choose the provider :: Right. So prices and quality vary by provider.
+- [ ] It prints everything in its own facilities :: That's closer to Printful.
+      :::
+
+::: check Why isn't the cheapest base price always the best choice?
+
+- [ ] It always is :: Not if prints fade or parcels take three weeks.
+- [x] Quality and delivery time reach your customer too :: Right. Your print company makes every item they receive.
+      :::
+
 ::: checklist My print company
 
 - I know the difference between a network and in-house printing

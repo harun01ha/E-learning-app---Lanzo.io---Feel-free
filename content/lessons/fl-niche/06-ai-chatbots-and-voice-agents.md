@@ -66,6 +66,18 @@ General information, not legal advice. Check the rules for your client's country
 Start with a narrow bot: "answers the 20 most common questions for a dental clinic and books appointments". Narrow bots work better and are easier to sell than "an AI that does everything".
 :::
 
+::: check Where should a client's chatbot get its answers from?
+
+- [ ] The AI's general knowledge :: General knowledge can be wrong about this business.
+- [x] The business's own information: pages, FAQs, price lists :: Right. That's the bot's knowledge base.
+      :::
+
+::: check Which voice agent job do we build?
+
+- [x] Answering incoming calls for a clinic :: Right. Only inbound voice agents.
+- [ ] Calling a list of phone numbers with an AI voice :: In the US, AI voices count as artificial voices and need consent. We never build outbound calling to lists.
+      :::
+
 ::: checklist Before you continue
 
 - I know the three types of bots

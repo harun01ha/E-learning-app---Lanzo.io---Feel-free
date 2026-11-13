@@ -66,6 +66,18 @@ This ongoing need is why good creators get repeat work.
 Look at your own phone. Next time you scroll social media, note three ads that look like a normal person talking about a product. Those are often UGC. Look at who made the product.
 :::
 
+::: check Which buyer can become a steady repeat client?
+
+- [x] A marketing agency :: Right. Agencies hire creators who follow briefs and deliver on time.
+- [ ] A random brand you pitched once :: Possible, but agencies have work for many brands.
+      :::
+
+::: check What do app companies usually want in UGC?
+
+- [ ] Unboxing :: There's nothing to unbox.
+- [x] A real person showing the app on screen and one simple benefit :: Right. Screen recordings plus a talking face.
+      :::
+
 ::: checklist I know
 
 - The four main buyer types

@@ -79,6 +79,18 @@ Many experienced Amazon sellers started with a cheaper model first. There's no p
 Don't trust anyone who says FBA is "passive income" or shows screenshots of big sales without showing costs. Sales are not profit. You'll see exactly why in the next lessons.
 :::
 
+::: check What makes FBA different from dropshipping and print on demand?
+
+- [ ] Amazon finds the customers for you for free :: You still pay for ads and fees.
+- [x] You buy the stock before you know it will sell :: Right. If it doesn't sell, the money is already spent.
+      :::
+
+::: check You answered "no" to two lines of the fit check. What's our advice?
+
+- [ ] Start FBA anyway with less stock :: The risk stays, just smaller.
+- [x] Start with dropshipping or print on demand first, then come back :: Right. Everything you learn carries over, with far less money at risk.
+      :::
+
 ::: assignment note My decision
 Write your answers to the six questions, the amount of money you could afford to lose, and your decision: start FBA now, start another route first, or not now.
 :::

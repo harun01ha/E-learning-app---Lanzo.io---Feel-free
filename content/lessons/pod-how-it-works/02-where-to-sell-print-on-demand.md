@@ -77,6 +77,18 @@ Don't open five channels at once. Each one has its own listings, rules and messa
 A marketplace can change its fees or rules, or suspend a shop that breaks them. That's the price of free visitors. Read Etsy's seller rules before you list (Phase 7), and keep your design files backed up so you never depend on one place.
 :::
 
+::: check Why start on a marketplace like Etsy instead of your own store?
+
+- [x] Buyers are already there, searching for gifts and designs :: Right. You can learn with almost no ad money.
+- [ ] It has no fees :: Etsy has listing, transaction and card fees.
+      :::
+
+::: check What's the catch with your own Shopify store at the start?
+
+- [ ] You can't use your own brand :: You can.
+- [x] Nobody visits unless you bring them, usually with ads :: Right. Plus a monthly plan.
+      :::
+
 ::: checklist My sales channel
 
 - I know the difference between a marketplace and my own store

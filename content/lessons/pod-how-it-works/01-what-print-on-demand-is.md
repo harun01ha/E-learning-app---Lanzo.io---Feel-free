@@ -88,6 +88,18 @@ The three biggest risks for beginners: **thin margins** (fees add up quickly on 
 Think of print on demand as a design shop with a factory partner. Your job is to find people who want something specific and make it for them.
 :::
 
+::: check When is a print on demand T-shirt printed?
+
+- [ ] Before you list it, in a batch :: Nothing is printed in advance.
+- [x] After a buyer orders it :: Right. The print company prints that one item and ships it.
+      :::
+
+::: check Who pays the print company for each order?
+
+- [ ] The buyer, directly :: The buyer pays you.
+- [x] You, from your card or balance :: Right. You keep the difference after fees and any ads.
+      :::
+
 ::: checklist I understand the model
 
 - I can describe how one order travels from buyer to printer to buyer

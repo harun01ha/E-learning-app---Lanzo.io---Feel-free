@@ -64,6 +64,18 @@ Read the **3-star reviews** of top books. They show what buyers wanted but didn'
 Keep everything in one sheet with columns: search phrase, where found, rough BSR of top books, notes. You'll add tool data and scores in the next lessons.
 :::
 
+::: check Why search Amazon in a private browser window?
+
+- [ ] To see lower prices :: Prices don't change.
+- [x] So your own history doesn't change the suggestions :: Right. Then each suggestion is a real buyer phrase.
+      :::
+
+::: check Which reviews show what buyers wanted but didn't get?
+
+- [ ] 5-star reviews :: Those buyers are happy.
+- [x] 3-star reviews :: Right. "No answers at the back" is a gap your book can fill.
+      :::
+
 ::: checklist Demand list
 
 - I searched in a private window in the Books department

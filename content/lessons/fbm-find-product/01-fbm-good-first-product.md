@@ -77,6 +77,19 @@ Light, small products that sell every day usually do better with FBA. If your be
 Don't pick a 60 lb product because "nobody else ships it". Very heavy items are hard to lift, store and return, and one damaged parcel can wipe out the profit of ten orders.
 :::
 
+::: check Which is a good first FBM product?
+
+- [ ] Glass vases :: Fragile: damaged parcels and bad reviews.
+- [x] Heavy-duty storage bins :: Right. Tough, bulky enough that FBA fees climb, and one parcel.
+- [ ] Clothing :: Sizes mean many returns.
+      :::
+
+::: check Why avoid products under about $15 with FBM?
+
+- [x] Your shipping label alone can eat the profit :: Right. That's why our range is $15 to $50, or more if heavy.
+- [ ] Amazon doesn't allow them :: It does. They just rarely pay.
+      :::
+
 ::: checklist My product rules
 
 - I wrote my price range

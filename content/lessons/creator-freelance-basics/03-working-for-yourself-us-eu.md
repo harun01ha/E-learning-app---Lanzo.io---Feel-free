@@ -103,6 +103,19 @@ A one-hour paid session with a local accountant before your first job is usually
 Spending all the money from your first jobs, then finding out you owe tax on it. Move your tax set-aside to a separate account on the day you get paid.
 :::
 
+::: check In the US, you earned $1,500 from a client who sent you no tax form. Is it taxable?
+
+- [ ] No, only income on a form counts :: Not true. Forms are just reports.
+- [x] Yes, all your income is taxable, form or not :: Right. Keep your own records of every payment.
+      :::
+
+::: check In most EU countries, when do you register as self-employed?
+
+- [ ] Only once you earn a lot :: Most countries want you registered before or when you start earning.
+- [x] Before or when you start earning :: Right. Many countries have a simple status for small freelancers. Ask your tax office which fits.
+- [ ] Never, if you work online :: Working online doesn't change the rules.
+      :::
+
 ::: checklist Questions for my accountant or tax office
 
 - Do I need to register as self-employed, and when?

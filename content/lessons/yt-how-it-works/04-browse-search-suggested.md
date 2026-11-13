@@ -63,6 +63,18 @@ Type your topic into YouTube search and look at the suggestions that appear as y
 Making only broad videos ("History of the world") with no search demand and no strong hook. They usually get neither search nor browse views.
 :::
 
+::: check Which source helps a new channel most?
+
+- [x] YouTube search :: Right. A new channel can rank for specific questions, and views keep coming for months.
+- [ ] Browse features on the Home page :: Bigger, but harder to reach for a new channel.
+      :::
+
+::: check How do you aim a video at search?
+
+- [ ] A mysterious title :: That's for browse.
+- [x] A clear question, using the words people type, answered well :: Right.
+      :::
+
 ::: checklist Traffic sources
 
 - I know search, browse and suggested

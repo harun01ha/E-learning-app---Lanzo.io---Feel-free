@@ -65,6 +65,20 @@ We don't promise any income. How many clients you win depends on your skill, you
 Spending weeks on logos, websites and paid courses before contacting a single client. A plain portfolio page and a good pitch beat a perfect brand nobody sees.
 :::
 
+::: check What does a service business mostly risk?
+
+- [ ] Money on stock and ads :: That is a product business. You don't buy stock or usually need ads.
+- [x] Your time :: Right. You sell work, so your hours are the main thing you put in, and the main limit.
+- [ ] Nothing at all :: Your time is real. Finding clients is a weekly job, not a one-off.
+      :::
+
+::: check A good client wants the same work every month. Which shape fits best?
+
+- [ ] Per piece, priced again every time :: It works, but you renegotiate every job.
+- [x] A retainer: a monthly price for a set amount of work :: Right. Beginners often start per piece, then move good clients to retainers.
+- [ ] Performance-based only :: Your pay would depend on results you don't fully control.
+      :::
+
 ::: checklist Before you move on
 
 - I understand that I am selling my time and skill

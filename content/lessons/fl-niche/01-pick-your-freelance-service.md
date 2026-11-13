@@ -57,6 +57,20 @@ Look at your past: jobs, studies, hobbies, family businesses. If you worked in a
 Offering "anything digital": websites, logos, videos, social media and data entry. Clients hire specialists. A long list looks like you're not great at any of them.
 :::
 
+::: check Two services score the same total. Which do you test first?
+
+- [x] The one with higher demand :: Right. If two are close, demand decides.
+- [ ] The one that's easiest to learn :: Easy matters, but paid demand matters more.
+- [ ] Both at once :: Clients hire specialists. Test one first.
+      :::
+
+::: check Which offer is easiest to sell?
+
+- [ ] "I build websites" :: Too broad. The client can't tell if you're right for them.
+- [ ] "Anything digital" :: Clients hire specialists, not a long list.
+- [x] "Booking-ready websites for physiotherapy clinics in two weeks" :: Right. Specific about who, what and how fast.
+      :::
+
 ::: checklist Before you continue
 
 - I scored at least three services on the four questions

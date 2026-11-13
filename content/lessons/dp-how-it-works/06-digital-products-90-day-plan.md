@@ -56,6 +56,18 @@ Skip annual plans until you've used a tool for a full month. Videos push "annual
 
 If you have more time, go faster. If you have less, stretch it. The order matters more than the speed.
 
+::: check A tool offers a big annual discount. What's our advice?
+
+- [ ] Take it, it's cheaper :: You may stop using it.
+- [x] Use it month to month for a full month first :: Right. Videos push annual plans because presenters earn a commission.
+      :::
+
+::: check When do paid ads come in this route?
+
+- [ ] From day one :: Not before phase 13.
+- [x] Not before phase 13 :: Right. Grow on one channel first.
+      :::
+
 ::: checklist Before you continue
 
 - I've written my monthly tool budget

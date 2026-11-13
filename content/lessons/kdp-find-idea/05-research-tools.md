@@ -73,6 +73,18 @@ We're not paid by any of these tools. Prices change, so check before you buy.
 Tools sometimes show "opportunity scores" or "hot niches". Everyone who pays for the tool sees the same list, so those niches fill up fast. Use scores as one input, never as the decision.
 :::
 
+::: check When should you pay for a research tool?
+
+- [ ] Before you start researching :: Do the free research first.
+- [x] When you have 3 to 5 promising phrases and need search numbers to decide :: Right. Buy one month, then cancel if you don't need it.
+      :::
+
+::: check A tool marks a niche as "hot". What should you think?
+
+- [ ] Easy money :: Everyone with the tool sees the same label.
+- [x] Everyone using the tool sees it too, so check it yourself :: Right. Tool numbers are estimates.
+      :::
+
 ::: checklist My tools
 
 - I've installed or bookmarked the free tools

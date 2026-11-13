@@ -51,6 +51,18 @@ Platforms that act as the seller for tax purposes (often called "merchant of rec
 Rules change and depend on where you live and sell. If you sell through your own website, coaching calls or physical items, the platform's tax handling may not cover you. Check with a tax adviser when your sales grow.
 :::
 
+::: check On Payhip, who pays the EU VAT on a download sold to an EU consumer?
+
+- [ ] You, after registering in each country :: Payhip takes this off you.
+- [x] Payhip collects, reports and pays it :: Right. That's a big reason we chose Payhip.
+      :::
+
+::: check Which tax is always yours to handle?
+
+- [x] Income tax on your profit, where you live :: Right. Keep records and declare your profit.
+- [ ] EU VAT :: Payhip handles that.
+      :::
+
 ::: checklist Before you continue
 
 - I know EU and UK VAT use the buyer's country rate

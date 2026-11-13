@@ -122,6 +122,19 @@ If you are not sure, wait a day. Real offers don't disappear because you checked
 Trusting an offer because it uses the brand's real logo and mentions your videos. Logos and your public videos are easy to copy.
 :::
 
+::: check A brand sent you a free product to talk about in a video. Do you need to disclose it?
+
+- [ ] No, you weren't paid money :: Free or discounted products count too.
+- [x] Yes, say it and show it in the video :: Right. A line in the description alone is not enough.
+      :::
+
+::: check Which disclosure is clear enough?
+
+- [ ] "#sp" at the end of the hashtags :: Too vague and too hidden.
+- [ ] "collab" in your bio :: The bio is not with the content, and "collab" is vague.
+- [x] "Ad: thanks to [brand] for the free product" in the video :: Right. Clear words, with the content itself.
+      :::
+
 ::: checklist Before I accept paid work
 
 - I know how I'll disclose it, if I post it myself

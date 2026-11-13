@@ -59,6 +59,18 @@ A great book nobody finds sells nothing. Before you choose an idea, you need to 
 Do your research on the store where you expect most buyers: **Amazon.com** for English books aimed at the US, or **Amazon.de, .fr, .es, .it** for books in those languages.
 :::
 
+::: check Where do most first-book sales come from?
+
+- [x] Amazon search :: Right. So people must already search for your kind of book.
+- [ ] "Customers also bought" :: That grows from sales, which a first book doesn't have yet.
+      :::
+
+::: check Which part of how buyers find you can't you set directly?
+
+- [ ] Your title and keywords :: You control those.
+- [x] "Customers also bought" recommendations :: Right. They come from sales.
+      :::
+
 ::: checklist Discovery
 
 - I know the five ways buyers find books

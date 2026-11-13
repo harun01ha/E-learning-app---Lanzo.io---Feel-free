@@ -56,6 +56,18 @@ Different means **your own work**. Copying a competitor's text, page designs or 
 Making the angle so narrow that nobody searches for it ("colouring book for left-handed beekeepers"). Check your new angle still matches search phrases from lesson 3.
 :::
 
+::: check A bestselling book exists. Why not make the same thing?
+
+- [ ] It's always illegal :: Making a similar kind of book isn't illegal. Copying is.
+- [x] Buyers compare and pick the original with more reviews :: Right. You need to be the obvious choice for someone.
+      :::
+
+::: check You can't fill in the "unlike" part of your angle sentence. What does that mean?
+
+- [x] You don't have an angle yet :: Right. Find what the leaders don't do.
+- [ ] Your book is ready :: Without "unlike", it's a copy.
+      :::
+
 ::: checklist My angle
 
 - My idea is different, looks different and is better for one buyer

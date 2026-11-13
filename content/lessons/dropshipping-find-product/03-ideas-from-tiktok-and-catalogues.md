@@ -67,6 +67,18 @@ Don't fall for "trending products" lists that are sold or promoted as "winning p
 
 You now have three sources plus the ad libraries. Aim for **10 ideas** in total. More isn't better: the next lessons cut the list down hard, and you only test one product at a time.
 
+::: check A TikTok video has many views. Which comments show buying interest?
+
+- [ ] "lol" and emojis :: That's just entertainment.
+- [x] "Where can I buy this?" and "link?" :: Right. Buying questions are the signal.
+      :::
+
+::: check Can you reuse a creator's TikTok video in your ads?
+
+- [ ] Yes, if you credit them :: Credit isn't permission.
+- [x] No, film your own :: Right. Reusing it breaks their copyright and platform rules.
+      :::
+
 ::: assignment note Ten ideas
 Complete your "Product ideas" tab to 10 products. For each, add: where you found it (ad library, TikTok, marketplace or catalogue), a link, the selling price you saw, and, if you found it, the supplier cost and shipping time to your country.
 :::

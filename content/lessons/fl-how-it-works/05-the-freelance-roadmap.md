@@ -52,6 +52,19 @@ You can't control when a client says yes. You can control:
 
 Set a weekly activity goal in Phase 9 and Phase 10, and review it every week.
 
+::: check You have no skill yet. What should you work on first?
+
+- [ ] A website about your services :: Work on one step at a time. Step 1 comes first.
+- [x] Learning to deliver one service well, alone :: Right. That is step 1, the skill.
+- [ ] Sending proposals :: Without a skill to deliver, a client can't be served well.
+      :::
+
+::: check What can you control each week?
+
+- [ ] When a client says yes :: You can't control that.
+- [x] How many proposals and follow-ups you send :: Right. Track your activity as well as your results.
+      :::
+
 ::: checklist Before you continue
 
 - I know which step I'm on

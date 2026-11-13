@@ -54,6 +54,18 @@ sources:
 KDP can remove books that "disappoint customers", for example books with mostly blank pages that pretend to be something else, or copied content. Quality matters more than quantity.
 :::
 
+::: check Is a colouring book a low-content book on KDP?
+
+- [ ] Yes, it has little text :: KDP says puzzle and colouring books usually don't count as low-content.
+- [x] No, it's a normal book :: Right. Low-content means mostly blank pages the buyer fills in.
+      :::
+
+::: check Why don't we recommend blank notebooks as a first book?
+
+- [ ] KDP doesn't allow them :: It does, with the low-content box ticked.
+- [x] They're easy to make, so you compete with thousands of copies :: Right. Medium or high content lets you stand out.
+      :::
+
 ::: checklist My content level
 
 - I know KDP's definition of low-content

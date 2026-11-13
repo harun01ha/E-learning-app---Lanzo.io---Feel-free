@@ -73,6 +73,18 @@ You can launch a first book for **under $50** if you do the work yourself, or sp
 Set a limit now: "I'll spend at most X hours and $Y on book one, then review." You'll use this at the 90-day review in Phase 11.
 :::
 
+::: check What's the most common outcome for a book published without research?
+
+- [x] No sales :: Right. Research lowers this risk, it doesn't remove it.
+- [ ] A bestseller :: Rare, and not something to plan on.
+      :::
+
+::: check KDP may not fit you if...
+
+- [ ] You enjoy writing or designing pages :: That's a good sign.
+- [x] You need income in the next few weeks :: Right. Results build over months and several books.
+      :::
+
 ::: checklist Route decision
 
 - I know the time a first book takes

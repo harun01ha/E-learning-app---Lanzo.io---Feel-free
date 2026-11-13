@@ -55,6 +55,18 @@ Keep adding to the list every week. A long ideas list is a sign the niche is rig
 Twenty ideas that are all the same video with one word changed ("Top 10 facts about Mars / Venus / Jupiter..."). That's the template pattern YouTube's rules warn about.
 :::
 
+::: check Why list 20 ideas before you start?
+
+- [ ] YouTube needs 20 videos :: There's no such rule.
+- [x] So you don't run out after five, and you can pick your best first :: Right.
+      :::
+
+::: check Where do you put your 3 strongest ideas?
+
+- [ ] Video 1 :: Your first video is practice.
+- [x] Videos 2, 3 and 4 :: Right. Your first video is practice.
+      :::
+
 ::: checklist My 20 ideas
 
 - 20 ideas, each fitting my angle

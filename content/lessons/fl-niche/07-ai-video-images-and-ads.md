@@ -62,6 +62,18 @@ Our rules:
 The safest and most valuable AI content work mixes AI with real footage: real product shots plus AI backgrounds, real creators plus AI b-roll and editing. Clients get speed without the trust risk.
 :::
 
+::: check A brand asks for an AI avatar saying "I used this cream for a month and my skin cleared up". What do you do?
+
+- [ ] Make it: everyone uses AI UGC :: It's a fake testimonial from a person who doesn't exist.
+- [x] Decline, and offer a labelled AI presenter who explains the product :: Right. AI presenters can explain a product, never claim personal use.
+      :::
+
+::: check An AI product image shows the bag in a nicer colour than the real one. Is that OK?
+
+- [ ] Yes, it's just an ad :: Customers would get something different from what they saw.
+- [x] No, AI images must show the product as it really is :: Right. Same colour, size and details.
+      :::
+
 ::: checklist Before you continue
 
 - I know the five common AI content services

@@ -54,6 +54,18 @@ Write the review date in your calendar now.
 Starting three channels at once "to see which works". Each gets a third of your effort, so none of them gets a fair test.
 :::
 
+::: check Two niches score the same. Which do you pick?
+
+- [x] The one with the higher interest score :: Right. You need to enjoy making 50 videos.
+- [ ] The one with the higher CPM :: Interest keeps you going.
+      :::
+
+::: check How many long videos before you review and decide?
+
+- [ ] 3 :: Not enough data.
+- [x] 10 :: Right. About 10 to 20 weeks, then review.
+      :::
+
 ::: checklist Niche decision
 
 - Each shortlisted niche scored

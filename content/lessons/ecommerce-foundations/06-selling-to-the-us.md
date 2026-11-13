@@ -81,6 +81,18 @@ The FTC's rule against fake reviews (lesson 1.4) applies in full. Ads and produc
 This lesson is general information, not legal or tax advice. If you form a company or pass any threshold, talk to a US accountant.
 :::
 
+::: check Your page says "ships in 2 days". When is that allowed in the US?
+
+- [ ] Always, it's just marketing :: The FTC rule needs a reasonable basis for any delivery time you state.
+- [x] Only if you have good reason to believe it :: Right. If you can't ship on time, you must tell the customer and offer a full refund.
+      :::
+
+::: check A customer cancels a late US order. What counts as a refund?
+
+- [ ] Store credit :: Store credit doesn't count as a refund.
+- [x] Their money back, promptly :: Right. For most payments, within seven working days.
+      :::
+
 ::: checklist US rules
 
 - I will only state delivery times I have a reasonable basis for

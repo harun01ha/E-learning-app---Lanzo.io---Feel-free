@@ -65,6 +65,19 @@ Some buyers will ask for refunds. Plan for it:
 Never count income before it arrives. Payment platforms can hold money for new sellers, and refunds and chargebacks come out later. Spend from money you've received, not from sales you expect.
 :::
 
+::: check You keep about $24.50 per sale and want $500 a month. How many sales a month is that?
+
+- [ ] About 5 :: That's about $122.
+- [x] About 21 :: Right. Now ask how many visitors that needs.
+- [ ] About 100 :: That would be about $2,450.
+      :::
+
+::: check When does Payhip's $29 Plus plan pay for itself?
+
+- [ ] From the first sale :: It costs more than it saves at low sales.
+- [x] Above roughly $970 of sales a month :: Right. Until then, stay on the free plan.
+      :::
+
 ::: checklist Before you continue
 
 - I can calculate what I keep from one sale

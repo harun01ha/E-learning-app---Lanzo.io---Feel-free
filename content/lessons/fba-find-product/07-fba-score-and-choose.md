@@ -73,6 +73,18 @@ Write a short **product brief** for your winner. You'll send it to suppliers in 
 Don't launch three products at once to "spread the risk". It splits your money, your attention and your ad budget. One product, done well.
 :::
 
+::: check Your favourite idea scores 30 out of 55. What's our guideline?
+
+- [ ] Go with it, you like it most :: Liking it isn't a reason.
+- [x] It isn't ready: under 35 needs more work or another idea :: Right. The sheet keeps the choice fair.
+      :::
+
+::: check Two ideas are close. Which do you choose?
+
+- [ ] The one with the bigger profit on paper :: Bigger profit on paper means nothing if it's harder to get right.
+- [x] The smaller and simpler one :: Right. Your first product's job is to teach you the process without big losses.
+      :::
+
 ::: checklist My product choice
 
 - Only Clear and Low-risk ideas are left
