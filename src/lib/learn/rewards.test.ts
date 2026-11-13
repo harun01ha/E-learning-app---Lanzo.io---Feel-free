@@ -196,4 +196,28 @@ describe("routeBadges", () => {
   it("leaves out routes the learner hasn't started", () => {
     expect(routeBadges([r], {}, {})).toEqual([]);
   });
+  it("lists the route with the most lessons done first", () => {
+    const yt = {
+      ...r,
+      slug: "yt",
+      name: "YouTube",
+      phases: [
+        {
+          title: "Basics",
+          outcome: "",
+          milestone: "",
+          lessons: ["y1", "y2"].map((slug) => ({
+            slug,
+            title: slug,
+            minutes: 5,
+          })),
+        },
+      ],
+    };
+    const started = { kdp: "d", yt: "d" };
+    const order = (done: Record<string, string>) =>
+      routeBadges([r, yt], started, done).map((g) => g.route);
+    expect(order({ q: "d" })).toEqual(["kdp", "yt"]);
+    expect(order({ q: "d", y1: "d", y2: "d" })).toEqual(["yt", "kdp"]);
+  });
 });
