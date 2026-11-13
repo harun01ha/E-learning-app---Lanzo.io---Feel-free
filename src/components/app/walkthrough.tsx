@@ -15,7 +15,7 @@ const TOUR_KEY = "obapp:tour";
 export const TOUR: { pose: Pose; title: string; text: string }[] = [
   {
     pose: "hello",
-    title: "Hey, I'm your shark",
+    title: "Hey, I'm Lanzo",
     text: "I'll take you from zero to your first online business. Less reading, more doing.",
   },
   {

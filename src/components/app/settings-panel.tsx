@@ -165,8 +165,8 @@ export function SettingsPanel() {
         />
         {soundIsOn && <SoundSamples />}
         <Toggle
-          label="Show the shark"
-          hint="Your shark guide cheers wins and helps when you're stuck. Turn it off for a plainer look."
+          label="Show Lanzo the shark"
+          hint="Lanzo cheers your wins and helps when you're stuck. Turn it off for a plainer look."
           on={s?.mascot ?? true}
           onChange={(mascot) => updateSettings({ mascot })}
         />
@@ -236,7 +236,7 @@ const SAMPLES: { cue: Cue; label: string }[] = [
   { cue: "complete", label: "Lesson done" },
   { cue: "unlock", label: "Pack unlocked" },
   { cue: "milestone", label: "Phase done" },
-  { cue: "shark", label: "Shark" },
+  { cue: "shark", label: "Lanzo" },
 ];
 
 /** Hear each sound once. */

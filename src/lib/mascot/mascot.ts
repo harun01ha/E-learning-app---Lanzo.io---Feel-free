@@ -1,5 +1,5 @@
 /**
- * The shark: the app's mascot. It is a guide, not a game character: it shows
+ * Lanzo the shark: the app's mascot (same name as the app, 2026-11-13). It is a guide, not a game character: it shows
  * up at a few real moments (a win, a stuck moment, a welcome back) with one
  * short line, then gets out of the way. No points, no outfits.
  *
@@ -59,9 +59,9 @@ export const MOMENTS: Record<Moment, MomentSpec> = {
   welcome: {
     pose: "hello",
     lines: [
-      "Hey. I'm your shark. Two minutes, and we'll find the business that fits you.",
-      "Stop scrolling. Let's find your business.",
-      "No courses to binge here. We build. Ready?",
+      "Hey, I'm Lanzo. Take 2 min to find your business, or scroll down and pick a route.",
+      "Stop scrolling. Take the 2-minute quiz, or pick a route below.",
+      "No courses to binge here. Find your business, or pick a route below.",
     ],
   },
   match: {
