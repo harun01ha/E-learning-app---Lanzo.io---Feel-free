@@ -105,6 +105,18 @@ These are this course's guidelines, not Amazon rules. A product can work outside
 Don't leave out ads or the problem allowance to make the numbers look better. Your sheet is there to protect you, not to please you.
 :::
 
+::: check What is "landed cost"?
+
+- [ ] Only the factory price :: That leaves out freight, duty and inspection.
+- [x] What one unit costs you by the time it arrives at Amazon :: Right. Factory price plus freight, duty and inspection, per unit.
+      :::
+
+::: check How do you work out ROI?
+
+- [ ] Price ÷ landed cost :: Price isn't profit.
+- [x] Profit ÷ landed cost :: Right. It shows how hard each dollar of stock works.
+      :::
+
 ::: checklist My FBA profit sheet
 
 - My FBA tab has all 13 columns

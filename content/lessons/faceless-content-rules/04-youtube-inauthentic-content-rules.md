@@ -86,6 +86,18 @@ If any answer is "no", change the idea before you spend time on it.
 Making 30 videos from the same AI prompt with only the topic word changed. That's the clearest example of template content, and it can block the whole channel.
 :::
 
+::: check You have permission to re-upload another creator's clips. Can that channel earn?
+
+- [ ] Yes, permission solves everything :: Permission solves copyright, not monetization.
+- [x] Not if you add no meaningful commentary or changes :: Right. That's reused content.
+      :::
+
+::: check Which can stay eligible to earn?
+
+- [ ] Many near-identical AI videos made from one template :: That's inauthentic content.
+- [x] AI-assisted videos with your own research, angle and script :: Right. Using AI is fine; replacing your own thinking isn't.
+      :::
+
 ::: checklist Rules check for every video idea
 
 - My own angle and research

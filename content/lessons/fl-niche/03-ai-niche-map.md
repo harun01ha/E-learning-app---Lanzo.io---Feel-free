@@ -55,6 +55,19 @@ Platform numbers show direction, not guaranteed demand. A big percentage can sta
 You don't need to be an AI expert. You need to be the person who gets a specific result for a specific type of business with AI, reliably.
 :::
 
+::: check Which AI service is easy to start but often pays less?
+
+- [ ] AI integration and coding help :: That needs real coding and is advanced.
+- [x] AI data work: labelling and rating AI answers :: Right. Easy to start, often lower pay.
+- [ ] AI chatbots and voice agents :: These are medium to advanced.
+      :::
+
+::: check You have a creative eye and want to start in weeks. Which entry point fits best?
+
+- [x] AI video and image creation :: Right. A good fit if you have an eye for content.
+- [ ] AI integration in existing software :: That needs real coding first.
+      :::
+
 ::: checklist Before you continue
 
 - I know the seven main AI service niches

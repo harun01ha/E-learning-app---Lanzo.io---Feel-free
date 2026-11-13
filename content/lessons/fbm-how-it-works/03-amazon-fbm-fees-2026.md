@@ -73,6 +73,18 @@ Carriers also charge by **dimensional weight** on larger boxes, like Amazon does
 Don't value your own time at zero. If FBM only makes a profit because you work for free, it won't survive the day you need help.
 :::
 
+::: check What is the referral fee based on with FBM?
+
+- [ ] The item price only :: It includes shipping.
+- [x] The total the buyer pays: item plus shipping :: Right. So $5 shipping on a $20 item costs the same fee as $25 with free shipping.
+      :::
+
+::: check Which cost do you pay with FBM instead of Amazon's warehouse fees?
+
+- [ ] The FBA fulfilment fee :: That's not charged on FBM orders.
+- [x] Shipping labels, packaging and return labels :: Right. Count them or your profit sheet will lie.
+      :::
+
 ::: checklist My FBM fees
 
 - I know the two plans and which one I need

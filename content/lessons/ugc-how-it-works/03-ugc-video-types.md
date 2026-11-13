@@ -53,6 +53,18 @@ Start with formats that suit you. If you're nervous on camera, voiceover and B-r
 Making ten videos of the same format for your portfolio. Brands want to see you can do different types. Your portfolio plan in Phase 6 mixes them.
 :::
 
+::: check A brief asks for "product B-roll". What do you film?
+
+- [ ] You talking to camera :: That's a talking head.
+- [x] Close-up clips of the product in use, no talking :: Right. Often with music or captions.
+      :::
+
+::: check Which format shows a real problem, then the product fixing it?
+
+- [x] Problem and solution :: Right. Great for gadgets, cleaning, home and apps.
+- [ ] Unboxing :: That's opening the package.
+      :::
+
 ::: checklist I can recognise
 
 - Testimonial and talking head ad

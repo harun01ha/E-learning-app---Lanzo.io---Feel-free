@@ -49,6 +49,18 @@ A faceless channel is a long game. Deciding honestly now, before you invest mont
 You can combine routes. Many people do freelance work for income while building a channel on the side.
 :::
 
+::: check You need income in the next few months. Which route usually fits better?
+
+- [ ] Faceless YouTube :: It can take many months, and income may never come.
+- [x] A service route like UGC or freelancing :: Right. Services usually pay sooner.
+      :::
+
+::: check How much money do you need to start a faceless channel?
+
+- [x] It can be $0 :: Right. A simple microphone helps if you use your voice.
+- [ ] At least $1,000 for tools :: Tools are optional, only when you need them.
+      :::
+
 ::: checklist My decision
 
 - I can give 5 to 10 hours a week

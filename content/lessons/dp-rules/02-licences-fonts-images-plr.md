@@ -58,6 +58,18 @@ Some sites sell ebooks or courses with "private label rights" so you can rebrand
 
 Use your own work instead. It's the only thing buyers can't get elsewhere.
 
+::: check A font says "free for personal use". Can you use it in a product you sell?
+
+- [ ] Yes, it's free :: Free for personal use only.
+- [x] No :: Right. Use fonts whose licence allows commercial use.
+      :::
+
+::: check Your Canva template uses Pro elements. How do you share it?
+
+- [ ] Export it as a file anyone can use :: That breaks Canva's rules.
+- [x] As a Canva template link :: Right. Buyers then use it inside Canva.
+      :::
+
 ::: checklist Before you continue
 
 - I'll check the licence of every font and image

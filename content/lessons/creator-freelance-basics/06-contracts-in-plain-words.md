@@ -84,6 +84,19 @@ Asking for a change is normal. A good client expects it.
 Agreeing to everything on a call and writing nothing down. After the call, send a short email that lists what you agreed and ask the client to reply "confirmed".
 :::
 
+::: check The client asks for a new script after you delivered. Is it a revision?
+
+- [ ] Yes, any change is a revision :: Revisions are small changes to the same idea.
+- [x] No, it's a new request at an extra price :: Right. Anything not in the scope is extra work at an extra price.
+      :::
+
+::: check A brand wants to run your video as a paid ad. What does the contract need?
+
+- [ ] Nothing: they paid for the video :: Usage rights are a separate thing from the video itself.
+- [x] A usage licence that covers paid ads :: Right. Paid ad use is worth more than a post on the brand's page, so write it out and price it.
+- [ ] Just your portfolio permission :: That covers where you show the work, not where they use it.
+      :::
+
 ::: checklist My agreement template covers
 
 - Names, date and exact scope

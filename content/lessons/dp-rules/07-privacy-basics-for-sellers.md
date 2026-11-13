@@ -60,6 +60,19 @@ Especially if you build an app later:
 Never buy email lists or add people you met online without asking. It breaks the rules and ruins how your emails reach inboxes.
 :::
 
+::: check Who can you add to your email list?
+
+- [ ] Anyone whose email you have :: In the EU you need clear consent for marketing.
+- [ ] A list you bought :: Never buy email lists.
+- [x] People who signed up and know what they'll get :: Right. And put an unsubscribe link in every email.
+      :::
+
+::: check Someone unsubscribes from your EU list. When do you stop emailing them?
+
+- [x] Straight away :: Right. Your email tool does this for you.
+- [ ] After your next launch :: That breaks the rules and their trust.
+      :::
+
 ::: checklist Before you continue
 
 - I'll only email people who signed up

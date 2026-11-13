@@ -76,6 +76,18 @@ We can't promise views, subscribers or income, and nobody honest can. What this 
 Buying an "automation" package, a done-for-you channel or a coaching program before you've made a single video yourself.
 :::
 
+::: check What does "YouTube automation" usually mean in online courses?
+
+- [ ] Software that makes and uploads videos by itself :: Not quite.
+- [x] Paying a team to make the videos for you :: Right. In this route you make your first videos yourself first.
+      :::
+
+::: check What do you need for ad revenue on YouTube in 2026?
+
+- [ ] 100 subscribers :: Much more than that.
+- [x] 1,000 subscribers and 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days :: Right. And you must follow the monetization policies.
+      :::
+
 ::: checklist Before you continue
 
 - I can explain what a faceless channel is

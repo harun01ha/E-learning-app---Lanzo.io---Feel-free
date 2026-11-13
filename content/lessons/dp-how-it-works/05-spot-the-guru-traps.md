@@ -52,6 +52,18 @@ Keep the method. Ignore the income promises and the pressure.
 One AI app builder shown in our research added fake customer reviews to the sales page automatically. If any tool does this for you, delete them before publishing. Fake reviews can break the law and destroy trust.
 :::
 
+::: check A video shows "I made $500k a month" with no detail. What does it usually mean?
+
+- [ ] A method that will work for you :: A number you can't check proves nothing.
+- [x] A number you can't check, often before refunds, fees and ad costs :: Right. Keep the method, ignore the income promise.
+      :::
+
+::: check Should you sell a course about making money online?
+
+- [ ] Yes, that's the easiest product :: That's the "sell the shovels" trap.
+- [x] Only if you've done it yourself and can show honest results :: Right. Only teach what you've done.
+      :::
+
 ::: checklist Before you continue
 
 - I know the "sell the shovels" trap

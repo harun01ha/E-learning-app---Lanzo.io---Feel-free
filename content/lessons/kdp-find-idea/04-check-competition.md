@@ -57,6 +57,18 @@ These are our guidelines, not Amazon rules.
 Counting the total number of search results ("only 300 results, easy!"). Amazon fills results with loosely related items. What matters is the quality and sales of the first page.
 :::
 
+::: check Your phrase has only 300 search results. Is that a good sign?
+
+- [ ] Yes, easy competition :: Amazon fills results with loosely related items.
+- [x] It doesn't tell you much: check the quality and sales of page one :: Right. Page one is what buyers see.
+      :::
+
+::: check Recent books with few reviews sell well on page one. What does it mean?
+
+- [x] Buyers there are open to new authors :: Right. That's a green sign.
+- [ ] The niche is dying :: They're selling, so it isn't.
+      :::
+
 ::: checklist Competition check
 
 - I checked page one without ads

@@ -64,6 +64,18 @@ Record the same 10 seconds three ways: phone mic in a bare room, phone mic in a 
 Buying a camera, studio lights and a big mic kit "to look professional". UGC is meant to look like a phone video. Good light and clean sound matter much more than gear.
 :::
 
+::: check What's the number one reason brands reject beginner videos?
+
+- [x] Bad sound :: Right. A clip-on mic is the one thing worth buying.
+- [ ] An old phone :: Most recent phones film well enough.
+      :::
+
+::: check Where should the window be when you film?
+
+- [x] In front of you :: Right. Soft daylight on your face is the best free light.
+- [ ] Behind you :: You'd become a dark shape.
+      :::
+
 ::: checklist My kit check
 
 - Phone set to 1080p or 4K at 30 fps

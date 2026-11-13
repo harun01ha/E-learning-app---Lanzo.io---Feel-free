@@ -79,6 +79,18 @@ When you find a store you're curious about, search its website name in the Googl
 Don't spend hours scrolling. Set a 30-minute timer, collect, and stop. You can always come back. Ideas are cheap; testing is where the learning happens.
 :::
 
+::: check A seller has run the same ad for weeks. What does it suggest?
+
+- [ ] Proof the product sells :: A sign, not proof.
+- [x] A sign the product may be selling :: Right. Check it with more research.
+      :::
+
+::: check What do you search for in the Meta Ad Library?
+
+- [x] A problem, not a product :: Right. That finds more ideas.
+- [ ] A competitor's store name only :: Too narrow to find new ideas.
+      :::
+
 ::: assignment note Five ideas with links
 In your "Product ideas" tab, add at least 5 ideas from the ad libraries. For each: product name, link to the ad, link to the store, its selling price, and how long the ad has been running.
 :::

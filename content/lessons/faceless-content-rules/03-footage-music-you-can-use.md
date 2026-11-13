@@ -90,6 +90,18 @@ If a claim or question ever comes, you'll have the answer in one minute.
 Searching Google Images and using what you find. Most of those images are protected, and "free" wallpaper sites often host stolen images.
 :::
 
+::: check A video titled "No copyright music" offers a song. Can you use it?
+
+- [ ] Yes, the title says so :: "No copyright" in a title means nothing.
+- [x] No: use the YouTube Audio Library or a paid library :: Right. And keep the licence details.
+      :::
+
+::: check A YouTube Audio Library track is under CC BY. What do you need to do?
+
+- [x] Put the credit text in your description :: Right. Click the track to copy the exact text.
+- [ ] Nothing :: CC BY tracks need the credit.
+      :::
+
 ::: checklist My safe sources
 
 - I've read the licence pages of the stock sites I'll use

@@ -48,6 +48,18 @@ Breaking even pays for nothing: not your time, not the failed tests. Set a **tar
 Your first days of ads usually cost more per sale than later, while the platform learns. Don't panic on day one, and don't ignore it on day ten. Phase 7 gives you clear stop rules.
 :::
 
+::: check Your profit before ads is $20. Ads cost you $25 per sale. What happens?
+
+- [ ] You make $5 a sale :: You pay more for the sale than it earns.
+- [x] You lose about $5 on every sale :: Right. Your break-even cost per purchase is $20.
+      :::
+
+::: check Why set a target cost per purchase below break-even?
+
+- [ ] To get more sales :: It doesn't change sales.
+- [x] Because breaking even pays for nothing: not your time, not failed tests :: Right. Many sellers aim to keep about a third of profit before ads.
+      :::
+
 ::: checklist Break-even
 
 - I added "Break-even cost per purchase" (= profit before ads) to my sheet

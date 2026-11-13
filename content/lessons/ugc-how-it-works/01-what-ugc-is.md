@@ -56,6 +56,18 @@ UGC looks like a normal customer's video, so it can mislead people if done badly
 Thinking you must grow a big account before you can start. Brands hire UGC creators from a portfolio of good sample videos, not from a follower count.
 :::
 
+::: check Do you need followers to be a UGC creator?
+
+- [ ] Yes, at least 10,000 :: That's an influencer.
+- [x] No :: Right. The brand buys the video and the right to use it.
+      :::
+
+::: check Who usually posts a UGC video?
+
+- [x] The brand, on its own pages and ads :: Right.
+- [ ] You, on your account :: That's how influencer posts work.
+      :::
+
 ::: checklist I can explain
 
 - What UGC stands for

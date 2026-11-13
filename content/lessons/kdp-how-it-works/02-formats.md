@@ -67,6 +67,18 @@ Start with **ebook + paperback** for a guide, or **paperback only** for an activ
 Make the paperback interior with the final trim size from day one (Phase 5 or 6). Changing the size later means redoing the whole layout and the cover.
 :::
 
+::: check You're making a puzzle book. Which format do you start with?
+
+- [ ] Ebook only :: People write in puzzle books, so an ebook makes little sense.
+- [x] Paperback only :: Right. Add hardcover later once it sells.
+      :::
+
+::: check Why choose the final trim size from day one?
+
+- [x] Changing it later means redoing the whole layout and the cover :: Right. Pick it before you make the interior.
+- [ ] Amazon charges a fee to change it :: It's the redo work that costs you.
+      :::
+
 ::: checklist My formats
 
 - I know which formats suit my type of book

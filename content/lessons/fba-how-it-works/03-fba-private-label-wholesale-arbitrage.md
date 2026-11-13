@@ -73,6 +73,19 @@ Some sellers design something truly new. It can be great, but it usually needs m
 Don't pick a model because someone online made money with it. Pick it because your budget, your time and your appetite for risk fit it.
 :::
 
+::: check In which model do you create your own listing and brand?
+
+- [x] Private label :: Right. With a registered trademark you can also join Brand Registry.
+- [ ] Wholesale :: You share the brand's existing listing with other sellers.
+- [ ] Arbitrage :: You share listings and build very little of your own.
+      :::
+
+::: check On a shared listing, who gets most of the sales?
+
+- [ ] The seller who joined first :: Joining first doesn't decide it.
+- [x] The seller who wins the Buy Box, usually on price and delivery speed :: Right. That's why wholesale can turn into price wars.
+      :::
+
 ::: checklist I know my model
 
 - I can explain private label, wholesale and arbitrage in one sentence each

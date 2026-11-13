@@ -47,6 +47,18 @@ The buyer pays, gets a download link or a login, and uses it to get a **result**
 Think of your product as a shortcut. The buyer could work it out alone, but your product saves them time, mistakes or stress. If it doesn't save them anything, it won't sell.
 :::
 
+::: check Is a digital product passive income?
+
+- [ ] Yes, make it once and get paid forever :: The work continues after it's made.
+- [x] No, it's less work per sale, not no work :: Right. You still answer buyers, fix mistakes, update it and find new buyers.
+      :::
+
+::: check What does a buyer really pay for?
+
+- [ ] The file :: The file is how it's delivered.
+- [x] A result, like a budget that works :: Right. If it doesn't save them time, mistakes or stress, it won't sell.
+      :::
+
 ::: checklist Before you continue
 
 - I can name three kinds of digital products

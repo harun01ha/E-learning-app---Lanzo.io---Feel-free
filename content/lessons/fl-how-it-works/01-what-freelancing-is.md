@@ -59,6 +59,20 @@ At the start, finding clients takes more time than doing the work. That is norma
 Freelancing is a business, so we treat it like one: a clear offer, a minimum price, a way to find clients, and a process to deliver. Each phase of this course builds one of these.
 :::
 
+::: check In your first months, what takes most of your freelance time?
+
+- [ ] Doing paid work :: That comes later, with repeat clients.
+- [x] Finding clients and learning :: Right. That is normal at the start, not a sign of failure.
+- [ ] Admin :: Admin takes some time, but not most of it.
+      :::
+
+::: check Which is true about freelancing?
+
+- [ ] You must be an expert before your first client :: You need to solve a specific problem well, and be honest about what you can do.
+- [x] Income goes up and down month to month :: Right. Plan for a slow start and an uneven income.
+- [ ] You'll earn more than at a job in the first months :: Some do, many don't. This course makes no income promises.
+      :::
+
 ::: checklist Before you continue
 
 - I can name at least one skill I have or am willing to learn

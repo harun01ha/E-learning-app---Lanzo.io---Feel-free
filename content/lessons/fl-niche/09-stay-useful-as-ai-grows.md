@@ -67,6 +67,18 @@ Once a week, for 30 minutes:
 Ignoring AI because you're worried about it, or using it so much that your quality drops. Use it where it makes your work better, and check everything yourself.
 :::
 
+::: check Which version of a service is at most risk from AI?
+
+- [x] "Blog posts, 1,000 words" :: Right. A client can get an acceptable result from a free AI tool.
+- [ ] "Expert articles for physiotherapists, based on interviews" :: This needs expertise, interviews and judgement.
+      :::
+
+::: check Your service got 4 "yes" answers in the AI risk test. What now?
+
+- [ ] Keep it the same :: Three or four yes answers means high risk.
+- [x] Reposition it to sell a result, with more judgement and responsibility :: Right. For example, "data entry" becomes "automated order processing, set up and maintained".
+      :::
+
 ::: checklist Before you continue
 
 - I ran the AI risk test on my chosen service

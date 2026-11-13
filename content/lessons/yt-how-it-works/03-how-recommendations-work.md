@@ -67,6 +67,18 @@ After each video, ask: would a viewer who clicked feel I kept the promise of the
 Using shocking thumbnails or fake titles ("YouTube deleted this video!") to get clicks. People click, feel tricked, leave, and YouTube shows your channel less.
 :::
 
+::: check What does YouTube's recommendation system mainly try to predict?
+
+- [ ] Clicks :: Clicks alone don't keep viewers coming back.
+- [x] Viewer satisfaction: time well spent :: Right. A misleading title backfires on your next video.
+      :::
+
+::: check High click-through rate, but most viewers leave in the first 30 seconds. What usually happened?
+
+- [x] The title or thumbnail promised something the video didn't deliver :: Right. Fix the hook so it matches the promise.
+- [ ] The video was too short :: Length isn't the problem here.
+      :::
+
 ::: checklist How recommendations work
 
 - I can list the signals YouTube names

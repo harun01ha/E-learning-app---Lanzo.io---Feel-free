@@ -48,6 +48,18 @@ If any answer is no, narrow the person, the problem or the result further.
 You're not stuck with this forever. Start narrow, prove it sells, then widen later with a second product for a nearby group.
 :::
 
+::: check Which product stands out more?
+
+- [ ] "A planner for everyone" :: It speaks to no one.
+- [x] "A planner for nurses on 12-hour night shifts" :: Right. Every night-shift nurse knows instantly it's for them.
+      :::
+
+::: check Your promise fails the "specific?" test. What do you do?
+
+- [x] Narrow the person, the problem or the result :: Right. You can widen later with a second product.
+- [ ] Add more features :: More features don't make it clearer who it's for.
+      :::
+
 ::: checklist Before you continue
 
 - I narrowed each idea to one person and one problem

@@ -55,6 +55,19 @@ Think "boring and useful". Kitchen tools, storage and organising, home and garde
 Don't pick a product because you love it personally. Pick it because the numbers and the rules say yes. You can love your second product.
 :::
 
+::: check Which is the better first FBA product?
+
+- [ ] A $12 phone charger with a battery :: Too cheap for the fees, and batteries are hazmat.
+- [x] A $25 set of kitchen storage containers :: Right. Boring, useful, simple and easy to ship.
+- [ ] A $90 glass lamp :: Fragile, bulky and expensive to return.
+      :::
+
+::: check Why avoid baby products and supplements for a first product?
+
+- [ ] They don't sell :: Some sell very well.
+- [x] They're regulated: they need approvals, testing or certificates :: Right. That turns every mistake into an expensive one.
+      :::
+
 ::: checklist My product rules
 
 - I copied the rules table into my notes

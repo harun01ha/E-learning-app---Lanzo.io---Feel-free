@@ -90,6 +90,18 @@ Weigh and measure the **packed** parcel, mailer and all. A smaller mailer that a
 Don't use the cheapest label price you can find for the closest zone. Use a typical, farther zone, because buyers are spread across the country.
 :::
 
+::: check Why does the FBM sheet have a "your time" column?
+
+- [ ] It's optional decoration :: Your time is a real cost.
+- [x] Packing every order takes your time, which has a value :: Right. Minutes per order × your hourly rate.
+      :::
+
+::: check Why are ads per unit often higher with FBM?
+
+- [x] Without the Prime badge, it can take more ads to win the sale :: Right. That's why the example uses a higher ad cost.
+- [ ] Amazon charges FBM sellers more per click :: The click price isn't different for FBM.
+      :::
+
 ::: checklist My FBM profit sheet
 
 - My FBM tab has all 13 columns

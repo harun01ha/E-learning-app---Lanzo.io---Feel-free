@@ -47,6 +47,18 @@ Before choosing an AI-related idea, answer:
 AI tools change fast. Teach the method ("give the AI your best example, then ask for three versions"), and keep tool-specific screenshots in a short section you can update.
 :::
 
+::: check Which AI product holds value?
+
+- [ ] "1,000 ChatGPT prompts" :: Huge, generic, and free versions are everywhere.
+- [x] A tested AI workflow guide for primary teachers writing report cards :: Right. Specific, tested and saves real time.
+      :::
+
+::: check Before choosing an AI idea, what must be true about the method?
+
+- [ ] It sounds impressive :: That's not enough.
+- [x] You've tested it yourself and seen it work :: Right. With examples, checks and steps, not just prompts.
+      :::
+
 ::: checklist Before you continue
 
 - I know five AI product ideas that hold value

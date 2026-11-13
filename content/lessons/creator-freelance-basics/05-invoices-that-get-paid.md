@@ -59,6 +59,20 @@ Name each file the same way, such as "2026-003 ClientName Invoice.pdf". Always s
 Writing "for services" as the description. The client's finance team can't match that to a job, so it waits in a queue. Name the exact work.
 :::
 
+::: check Your last invoice was 2026-003. What number does the next one get?
+
+- [x] 2026-004 :: Right. Never reuse or skip invoice numbers.
+- [ ] 2026-003 again, for the same client :: Never reuse a number. Each invoice needs its own.
+- [ ] Any number, it doesn't matter :: Clients and tax offices expect numbers in order with no gaps.
+      :::
+
+::: check When do you send the final invoice?
+
+- [ ] At the end of the month :: That only delays your money.
+- [x] On the day you deliver :: Right. The deposit invoice goes when the contract is signed, the final one on delivery day.
+- [ ] When the client asks for it :: Some never will. Send it yourself.
+      :::
+
 ::: checklist My invoice template has
 
 - An invoice number system

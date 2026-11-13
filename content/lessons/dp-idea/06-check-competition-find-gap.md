@@ -49,6 +49,18 @@ Example: _Unlike general meal plans, mine is built around 12-hour night shifts w
 "Cheaper" is a weak difference. Someone can always be cheaper. "More specific" and "easier to use" are hard to copy.
 :::
 
+::: check Which difference is hardest for others to copy?
+
+- [ ] "Cheaper" :: Someone can always be cheaper.
+- [x] "More specific and easier to use" :: Right. That's how a new seller with no reviews wins.
+      :::
+
+::: check Reviews of a competitor say "No actual plan". What gap can you fill?
+
+- [x] A clearer path: steps and a plan instead of a pile of tips :: Right. Build what's missing.
+- [ ] A prettier design :: The complaint is about the plan, not the look.
+      :::
+
 ::: checklist Before you continue
 
 - I compared 3 to 5 competing products

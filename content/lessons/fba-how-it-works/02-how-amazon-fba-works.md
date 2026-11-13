@@ -86,6 +86,18 @@ You pay Amazon in five main ways, all explained in the fee lesson:
 Don't think of Amazon's fees as one number. They add up from several small ones, and some depend on your choices: how you package the product, how you ship it in and how much stock you keep.
 :::
 
+::: check With FBA, who packs and ships each order?
+
+- [ ] You :: That's FBM, where you store and ship orders yourself.
+- [x] Amazon, for a fee per order :: Right. Amazon also handles delivery questions and returns.
+      :::
+
+::: check Who is responsible for product safety and keeping enough stock?
+
+- [ ] Amazon :: Amazon stores and ships, but doesn't own these jobs.
+- [x] You :: Right. Amazon handles the boxes, but you're still the business.
+      :::
+
 ::: checklist I understand FBA
 
 - I can describe the 7 steps from factory to customer

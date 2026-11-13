@@ -61,6 +61,18 @@ Results with brand names, characters or famous phrases in them may be infringing
 
 Add a "Niches" tab to your sheet with these columns: niche, search phrases, results count, price range, signs it sells (labels, reviews), the gap you see.
 
+::: check Why search Etsy in a private browser window?
+
+- [x] So your own history doesn't change the suggestions :: Right. Then you see what other buyers search.
+- [ ] To see cheaper prices :: Prices don't change.
+      :::
+
+::: check What do you do with what you find on Etsy?
+
+- [ ] Copy the best-selling design :: That breaks the seller's copyright.
+- [x] Learn what people want, then make something better and different :: Right. Look for what's missing.
+      :::
+
 ::: checklist Etsy research
 
 - I used a private browser window

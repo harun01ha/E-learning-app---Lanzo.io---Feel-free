@@ -82,6 +82,20 @@ What you should not do is work for months below your minimum without noticing.
 Forgetting unpaid hours. If you price as if every hour is billable, your real hourly pay can end up far lower than you think.
 :::
 
+::: check You can work 10 hours a week. About how many are billable at the start?
+
+- [ ] All 10 :: Pitches, messages, invoices and learning take time too, and nobody pays for them directly.
+- [x] About 6 (about 60%) :: Right. Our starting guideline is that about 60% of your hours are paid client work.
+- [ ] About 1 :: Too low. Plan for about 60%, then check your real numbers after a month.
+      :::
+
+::: check How do you turn your minimum hourly rate into a price per piece?
+
+- [ ] Guess what other freelancers charge :: Copying a price is how beginners end up earning less than they spend.
+- [x] Time one piece from brief to delivery and multiply by your rate :: Right. Include calls, revisions and delivery, not only the making.
+- [ ] Charge your hourly rate once per piece :: A piece usually takes several hours from start to finish.
+      :::
+
 ::: checklist My numbers
 
 - Hours per week I can work

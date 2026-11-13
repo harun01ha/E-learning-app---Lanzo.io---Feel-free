@@ -57,6 +57,19 @@ Your author name is part of your brand for every future book. Changing it later 
 Before you choose, search the name on Amazon and Google. Pick one that's easy to spell, not already used by an author in your area, and available as a simple email address.
 :::
 
+::: check Which author name is allowed?
+
+- [ ] "Anna Smith Keto Cookbook Expert" :: No keywords in the author field.
+- [ ] "Dr. Anna Smith", when you're not a doctor :: Don't invent credentials.
+- [x] "A. J. Rivers", a pen name for privacy :: Right. Pen names are allowed if they don't mislead buyers.
+      :::
+
+::: check Can you use a second pen name to review your own book?
+
+- [ ] Yes, if the review is honest :: It still breaks Amazon's review rules.
+- [x] No, never :: Right. Pen names are for your books, not for promoting them.
+      :::
+
 ::: checklist Author name
 
 - I've chosen real name or pen name

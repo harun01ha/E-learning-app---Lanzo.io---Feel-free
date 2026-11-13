@@ -99,12 +99,13 @@ describe("content folder", () => {
     expect(mismatched).toEqual([]);
   });
 
-  it("has quick checks in every Quick win and setup lesson", () => {
+  // Learn by doing (2026-11-13): every free lesson ends with quick checks,
+  // so a learner tries the checks before deciding to upgrade.
+  it("has quick checks in every free lesson", () => {
     const missing = lessons
       .filter(
-        (l, i) =>
-          (l.slug.startsWith("quick-win-") ||
-            lessonFiles[i].includes(`${path.sep}start-here${path.sep}`)) &&
+        (l) =>
+          l.accessTier === "free" &&
           !l.blocks.some((b) => b.blockType === "knowledgeCheck"),
       )
       .map((l) => l.slug);

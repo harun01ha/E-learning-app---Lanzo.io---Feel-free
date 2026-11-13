@@ -45,6 +45,18 @@ A course or community sounds bigger and more valuable, but it needs you to show 
 
 Apps paid monthly can bring repeat income, which is why many videos push them. They also bring logins, bugs, cancellations, refunds and privacy duties. That's why it sits in its own optional phase later in this route.
 
+::: check A one-page checklist gets the buyer the result. Which format do you sell?
+
+- [x] The checklist :: Right. Pick the smallest format that gets the result.
+- [ ] A 5-video course, because it sounds more valuable :: Bigger formats take longer and need more support.
+      :::
+
+::: check Which format creates the most support emails?
+
+- [ ] A PDF guide :: PDFs create very few.
+- [x] A small app with logins and billing :: Right. That's why apps are an optional, later product.
+      :::
+
 ::: checklist Before you continue
 
 - I know the seven formats

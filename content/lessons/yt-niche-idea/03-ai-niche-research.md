@@ -61,6 +61,18 @@ Use AI to **think wider**, not to copy. Don't ask it to "rewrite this video" or 
 Choosing a niche because the AI said it's "underserved with high CPM" and never checking YouTube. The AI may simply be wrong.
 :::
 
+::: check The AI lists five channels and their view numbers. What do you do?
+
+- [ ] Trust them :: AI can make up channels and numbers.
+- [x] Check them on YouTube yourself :: Right. Use AI to brainstorm, not as proof.
+      :::
+
+::: check What's a good use of AI in niche research?
+
+- [x] Suggesting sub-niches and stress-testing your idea :: Right. It's a fast brainstorming partner.
+- [ ] Deciding your niche for you :: That's your call, based on real research.
+      :::
+
 ::: checklist AI niche research
 
 - I used at least two of the prompts

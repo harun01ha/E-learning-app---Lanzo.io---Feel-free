@@ -75,6 +75,19 @@ Copyright terms differ between countries. A work can be public domain in the US 
 "It's on Pinterest, so it's free to use." Pictures online almost always belong to someone. Use your own, licensed or clearly free-for-commercial-use material, and keep a record of the licence.
 :::
 
+::: check Can you use images you found on Google search in your book?
+
+- [ ] Yes, if you credit the source :: Credit isn't permission.
+- [x] No, you need to own them or have a licence that allows books :: Right. Otherwise Amazon can remove the book and withhold royalties.
+      :::
+
+::: check Which title is safe?
+
+- [ ] "A Journal for Taylor Swift Fans" :: Famous names to attract buyers need permission.
+- [x] "Cosy Cats: A Colouring Book for Adults" :: Right. No brands, characters or famous names.
+- [ ] "Harry Potter Colouring Book" :: Characters from books and films need permission.
+      :::
+
 ::: checklist Rights check
 
 - Everything in my book is mine or properly licensed

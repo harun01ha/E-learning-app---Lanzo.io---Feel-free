@@ -80,6 +80,18 @@ Before you spend anything, write down two numbers:
 Don't order 2,000 units to get a lower unit price. With FBM they'll all be in your home. Order small, prove it sells, then order more.
 :::
 
+::: check Which costs does an FBM budget add that FBA doesn't?
+
+- [ ] A trademark and a barcode :: Both routes need those.
+- [x] Shipping supplies, shelving and a scale :: Right. And a bit more for launch ads without Prime.
+      :::
+
+::: check Your test clearly isn't working. What does the budget's hard maximum do?
+
+- [ ] Nothing, you keep going until it works :: That's how people run out of money.
+- [x] It tells you when to stop spending :: Right. A written budget with a hard maximum protects you.
+      :::
+
 ::: checklist My start budget
 
 - My "Start budget" tab has every line, including the 10% buffer

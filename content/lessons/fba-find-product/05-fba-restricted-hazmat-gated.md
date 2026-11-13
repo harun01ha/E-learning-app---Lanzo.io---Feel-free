@@ -77,6 +77,18 @@ Add a column "Limits" to your "Ideas" tab and give each idea one of three marks:
 Don't trust a supplier who says "it's fine for Amazon". Suppliers sell to many markets and may not know Amazon's rules. It's your account that's at risk.
 :::
 
+::: check In Seller Central you see "Apply to sell" for your product idea. What do you do?
+
+- [ ] Apply and wait for approval :: Possible later, but not for a first product.
+- [x] Skip it for your first product :: Right. Thousands of good products don't need approval.
+      :::
+
+::: check When should you check if a product is gated or hazmat?
+
+- [x] Before you pay a factory :: Right. Checking takes minutes, finding out later can cost your whole budget.
+- [ ] When Amazon receives your stock :: By then the money is spent and Amazon may block it.
+      :::
+
 ::: checklist My limits check
 
 - I know the four kinds of limits

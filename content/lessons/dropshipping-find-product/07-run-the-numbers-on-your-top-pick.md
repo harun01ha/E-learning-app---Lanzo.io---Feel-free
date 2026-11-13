@@ -54,6 +54,18 @@ Why these numbers? On most ad platforms, a new store rarely gets a sale for just
 Don't fix bad numbers by inventing a higher "compare at" price. A crossed-out price you never really charged is a fake discount, which breaks this course's rules and, in the EU, the rule on showing previous prices.
 :::
 
+::: check Which shipping cost do you put in the sheet?
+
+- [ ] The cheapest one you saw once :: That makes the numbers look better than they are.
+- [x] The most expensive realistic option :: Right. Leave room for mistakes.
+      :::
+
+::: check In the EU, what does the price you show include?
+
+- [x] VAT :: Right. Put the VAT part in "tax inside the price".
+- [ ] Nothing extra :: EU consumer prices must include tax.
+      :::
+
 ::: checklist Phase milestone
 
 - My product passed the avoid check (lesson 3.4)

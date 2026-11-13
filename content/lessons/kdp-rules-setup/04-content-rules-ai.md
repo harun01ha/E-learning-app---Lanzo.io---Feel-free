@@ -66,6 +66,18 @@ When you publish (Phase 8), KDP asks whether the book contains AI-generated cont
 Publishing an AI-written book with "No" in the AI question because you "rewrote it a bit". By KDP's definition it's still AI-generated, and a false answer puts your account at risk.
 :::
 
+::: check ChatGPT wrote a chapter and you edited it a lot. Must you disclose it?
+
+- [ ] No, after heavy editing it's yours :: KDP counts it as AI-generated even if you edited it a lot.
+- [x] Yes, it's AI-generated text :: Right. Tell KDP when you publish.
+      :::
+
+::: check You wrote the text yourself and AI suggested clearer sentences. Is that AI-generated?
+
+- [ ] Yes :: You created the content.
+- [x] No, it's AI-assisted, and you don't need to disclose it :: Right. You're still responsible for everything in the book.
+      :::
+
 ::: checklist Content rules
 
 - I know what counts as a poor customer experience

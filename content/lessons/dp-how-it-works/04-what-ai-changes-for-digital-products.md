@@ -48,6 +48,18 @@ Use AI as a fast assistant, not as the author. You decide what goes in, you chec
 
 If a buyer could get the same result by typing one question into a free AI chat, your product isn't worth paying for. Sell something that saves more than one prompt can: a tested system, a finished tool, real examples, or a clear path for one specific person.
 
+::: check A buyer could get the same result by asking a free AI chat one question. Is your product worth paying for?
+
+- [ ] Yes, if it looks nicer :: Looks aren't enough.
+- [x] No, it has to save more than one prompt can :: Right. A tested system, real examples or a clear path for one person.
+      :::
+
+::: check What does AI do badly?
+
+- [x] Facts and real experience :: Right. Check every fact, and add what only you know.
+- [ ] Drafting and structuring :: AI is good at those.
+      :::
+
 ::: checklist Before you continue
 
 - I know three jobs I'll give to AI

@@ -67,6 +67,19 @@ Websites need updates, backups, domain renewals and fixes. Agree in writing who 
 Phase 5 is an optional step-by-step track: you build a practice small-business website with an AI builder and hand it over properly. Do it if this niche scores high for you.
 :::
 
+::: check You built a client's app with an AI builder. Who is responsible for its data being safe?
+
+- [ ] The AI tool maker :: In the 2025 case, the tool maker said each customer is responsible for their app's data.
+- [x] In practice, you, the person who built it :: Right. That's why security checks are part of the job.
+- [ ] Nobody, it's a prototype :: Real users' data is real, even in a first version.
+      :::
+
+::: check Which is "vibe coding"?
+
+- [x] Describing what you want in plain language and letting AI write the code, then testing it :: Right. The term became popular in 2025.
+- [ ] Copying a website template without changes :: That's using a template, not vibe coding.
+      :::
+
 ::: checklist Before you continue
 
 - I can explain vibe coding in one sentence

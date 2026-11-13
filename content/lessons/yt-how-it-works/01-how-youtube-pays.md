@@ -88,6 +88,18 @@ Phase 10 shows how to do these honestly, with the disclosures they need.
 Believing a "monetization in 30 days" promise. The thresholds above are the minimum, then the review takes about a month.
 :::
 
+::: check Where do all of YouTube's own payments to creators go through?
+
+- [ ] AdSense alone, from your first video :: You need to be accepted first.
+- [x] The YouTube Partner Program :: Right. It has two levels: fan funding, then ad revenue.
+      :::
+
+::: check Your channel was refused by the Partner Program. What can you do?
+
+- [ ] Nothing, ever :: You can try again.
+- [x] Appeal within 21 days, or keep uploading and reapply after 30 days :: Right. After a second refusal you wait 90 days.
+      :::
+
 ::: checklist I understand how YouTube pays
 
 - I know the two YPP levels and their thresholds

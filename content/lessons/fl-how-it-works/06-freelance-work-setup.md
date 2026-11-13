@@ -58,6 +58,18 @@ When you have your first paying client, consider your own domain for email (like
 Using your personal email with a nickname, or your employer's email, for freelance work. It looks unprofessional, and with a work email you could break your employment rules.
 :::
 
+::: check A client wants you to work in their website host. How do you get access?
+
+- [ ] Ask them to email you the password :: Never share passwords by email or chat.
+- [x] Ask them to add you as a user :: Right. They keep ownership of their account and their work.
+      :::
+
+::: check Can you paste a client's customer list into an AI tool?
+
+- [ ] Yes, AI tools are private :: Not always. Data settings differ between tools.
+- [x] Only with the client's permission and after checking the tool's data settings :: Right. Client data needs care, especially in AI and automation work.
+      :::
+
 ::: checklist Work setup ready
 
 - Separate work email created

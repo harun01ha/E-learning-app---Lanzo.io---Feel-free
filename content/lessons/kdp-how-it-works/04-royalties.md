@@ -109,6 +109,18 @@ Always confirm your numbers with KDP's **royalty calculator** before you publish
 Pricing a paperback at $9.98 or $8.99 "to look cheap". On Amazon.com you drop to the 50% rate and may earn less than half of what $9.99 would give you.
 :::
 
+::: check A paperback on Amazon.com is priced at $9.98. Which royalty rate applies?
+
+- [x] 50% :: Right. At $9.99 or more it's 60%. One cent can change a lot.
+- [ ] 60% :: 60% starts at $9.99.
+      :::
+
+::: check How is a paperback royalty worked out?
+
+- [ ] Rate × list price :: The printing cost comes off too.
+- [x] Rate × list price − printing cost :: Right. Do this sum before you set your price.
+      :::
+
 ::: checklist Royalty maths
 
 - I know the ebook 70% price band ($2.99 to $12.99)

@@ -56,6 +56,18 @@ Many sellers offer a simple promise, such as "If the product doesn't match its d
 "No refunds, ever" in big letters doesn't override the law, and it scares buyers. Be clear and fair instead.
 :::
 
+::: check An EU buyer downloads your product. When do they lose the 14-day right to cancel?
+
+- [ ] Always, once they download :: Only if the conditions are met.
+- [x] Only if they agreed to instant delivery, accepted losing the right, and you confirmed it in writing :: Right. Otherwise they can still ask for a refund.
+      :::
+
+::: check Does "No refunds, ever" in big letters protect you?
+
+- [ ] Yes, buyers agreed to it :: It doesn't override the law.
+- [x] No, and it scares buyers :: Right. A clear, fair promise builds trust and avoids chargebacks.
+      :::
+
 ::: checklist Before you continue
 
 - I know the EU 14-day rule and the digital exception

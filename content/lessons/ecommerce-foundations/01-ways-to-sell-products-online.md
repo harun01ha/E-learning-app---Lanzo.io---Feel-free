@@ -61,6 +61,19 @@ Many successful sellers use dropshipping to **test** products, then move the win
 Don't think of dropshipping as "passive income". The supplier ships the parcel, but you do the marketing, the customer service and the problem-solving.
 :::
 
+::: check Which model needs the least money up front?
+
+- [ ] Own stock, own store :: You buy the stock first, so it needs the most.
+- [ ] Amazon FBA :: You pay for stock plus Amazon fees up front.
+- [x] Dropshipping or print on demand :: Right. The item is made or shipped only after each order.
+      :::
+
+::: check Your supplier ships late. Who is responsible to the customer?
+
+- [ ] Only the supplier :: The customer bought from you.
+- [x] You, the seller :: Right. In the US, the FTC says sellers are responsible for problems caused by the companies that ship for them.
+      :::
+
 ::: assignment none Quick check
 Without looking back, try to answer: Who pays the supplier? Who is responsible if a parcel is late? What usually costs the most per sale? Then reread the lesson to check.
 :::

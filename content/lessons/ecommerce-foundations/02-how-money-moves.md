@@ -59,6 +59,18 @@ A chargeback costs you the sale **and** usually a fee from the payment provider.
 Use a separate bank card for the business from day one. It makes your numbers, your taxes and your stress much easier to handle.
 :::
 
+::: check Why can a store run out of cash while sales are coming in?
+
+- [ ] Customers pay late :: Customers pay when they order.
+- [x] Ads and suppliers are paid before the payment provider pays you out :: Right. That gap is your cash gap, and it grows when sales grow.
+      :::
+
+::: check What does a chargeback cost you?
+
+- [ ] Nothing, the bank pays :: The money comes out of your balance.
+- [x] The sale, and usually a fee too :: Right. Too many can get your payment account closed.
+      :::
+
 ::: assignment note Draw the flow
 On paper or in a note, draw the six steps above for one imaginary order of $40. Mark which steps take money out and which put money in, and roughly on which day each happens. Write down one sentence on where your cash gap is.
 :::

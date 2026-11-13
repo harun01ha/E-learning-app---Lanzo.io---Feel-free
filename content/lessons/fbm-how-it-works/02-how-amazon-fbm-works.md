@@ -80,6 +80,18 @@ From **29 June 2026**, Amazon checks that your handling time matches how fast yo
 Don't promise faster delivery than you can keep to win sales. A late order hurts your numbers more than a slightly slower promise hurts your sales.
 :::
 
+::: check Where does the delivery date the buyer sees come from?
+
+- [ ] Amazon guesses it :: Amazon builds it from your settings.
+- [x] Your handling time and shipping settings :: Right. So set them to what you can really do.
+      :::
+
+::: check What's the main trade-off of FBM?
+
+- [ ] You can't use ads :: You can, and you'll usually need them.
+- [x] No Prime badge, unless you join Seller Fulfilled Prime :: Right. Some Prime members scroll past offers without it.
+      :::
+
 ::: checklist How FBM works
 
 - I can name the steps of an FBM order

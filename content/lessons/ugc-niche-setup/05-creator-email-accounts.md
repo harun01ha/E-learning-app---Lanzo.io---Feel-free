@@ -56,6 +56,18 @@ If you post, follow the disclosure rules. If you don't want a public account, th
 Using an old personal email like "partyqueen99@..." for pitches. It gets fewer replies and mixes client mail with personal mail.
 :::
 
+::: check Why turn on two-step login on your creator email straight away?
+
+- [x] Creator email accounts are targets for fake brand deals :: Right.
+- [ ] Brands require it :: It's to protect you.
+      :::
+
+::: check Do you need a custom domain email to start?
+
+- [ ] Yes, brands ignore free emails :: A clear, separate free email works.
+- [x] No, it can wait :: Right. A separate work email is what matters.
+      :::
+
 ::: checklist My accounts
 
 - Creator name chosen and checked

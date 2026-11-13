@@ -62,6 +62,18 @@ Save your one-page comparison. You'll come back to it when you write titles, pla
 Deciding to "be like channel X but better" with no specific difference. Viewers already have channel X.
 :::
 
+::: check Where's the best free research on what viewers want?
+
+- [ ] The channel's About page :: It says little about viewers.
+- [x] Comments on their top videos :: Right. Requests, complaints and corrections show the gaps.
+      :::
+
+::: check Why include one small, growing channel in your five?
+
+- [x] It proves a newcomer can grow in this niche :: Right.
+- [ ] Small channels are easy to beat :: That's not the point.
+      :::
+
 ::: checklist Competitor study
 
 - Five channels picked (2 big, 2 mid, 1 small)

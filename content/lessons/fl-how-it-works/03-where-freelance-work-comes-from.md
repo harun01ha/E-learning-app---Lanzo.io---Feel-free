@@ -45,6 +45,19 @@ This course teaches **one marketplace and direct outreach side by side** (Phases
 Relying on one marketplace only. If the platform changes its search, its fees or suspends your account, your income stops overnight. Always keep a second channel.
 :::
 
+::: check Which channel usually brings the best clients with the least selling?
+
+- [ ] Marketplaces :: They bring clients, but with fees and many competitors.
+- [x] Referrals from happy clients :: Right. They only work once you have clients, so they grow later.
+- [ ] Job boards :: Worth a weekly look, but not where the best clients usually come from.
+      :::
+
+::: check How should you start looking for clients?
+
+- [ ] One marketplace only, and wait :: If that channel is slow, you have no other move.
+- [x] Your network, one marketplace and direct outreach together :: Right. That gives you the most chances in the first weeks.
+      :::
+
 ::: checklist Before you continue
 
 - I can name the four client channels

@@ -63,6 +63,18 @@ Avoid topics that are falling fast or only spike for one week a year, unless you
 Paste a batch of comments or reviews into an AI chat and ask it to group them into the main problems. Then read the originals yourself; AI can miss the emotion that sells.
 :::
 
+::: check What does Google Trends show?
+
+- [ ] Exact search numbers :: It shows relative interest, not exact numbers.
+- [x] Whether interest is growing, steady, falling or seasonal :: Right. Avoid topics falling fast.
+      :::
+
+::: check AI grouped your Reddit comments into main problems. What next?
+
+- [ ] Trust the summary and move on :: AI can miss things.
+- [x] Read the originals yourself too :: Right. AI can miss the emotion that sells.
+      :::
+
 ::: checklist Before you continue
 
 - I collected search suggestions on three platforms

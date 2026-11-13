@@ -68,6 +68,19 @@ Keep every message in writing. Stay polite: many late payments are just a busy p
 Starting work on a "we'll pay you after we see it" promise from a brand you have never worked with. A real business is used to paying deposits or using escrow.
 :::
 
+::: check A new direct client wants you to start a $400 job. What's our guideline?
+
+- [ ] Do it all, then invoice :: That is how freelancers end up doing work and never being paid.
+- [x] Ask for 50% before you start, the rest on delivery :: Right. On a marketplace, escrow does this job for you.
+- [ ] Ask for 100% up front :: Many clients won't agree to that on a first job. 50% is a fair balance.
+      :::
+
+::: check Who should pay the payment fees?
+
+- [ ] You, and you just accept the loss :: Fees of 4% or more add up quickly.
+- [x] Build them into your price, or agree that the client pays them :: Right. Check your country's fee page before you choose a method.
+      :::
+
 ::: checklist My payment rules
 
 - My main payment method, and its fee

@@ -57,6 +57,19 @@ Real launch discounts with a real end date, bundles and honest add-on offers are
 Some AI app and website builders add sample reviews automatically. Delete every review that didn't come from a real buyer before you publish.
 :::
 
+::: check Which is allowed?
+
+- [ ] Friends posting reviews as if they were buyers :: That's a fake review.
+- [ ] A countdown timer that restarts for every visitor :: That's fake urgency.
+- [x] A real launch discount with a real end date :: Right. Honest offers are fine.
+      :::
+
+::: check You give your product free to testers. What do you ask for?
+
+- [ ] A 5-star review :: Asking for a positive review isn't allowed.
+- [x] Honest feedback, and you say so if you share their words :: Right. Use their exact words, with permission.
+      :::
+
 ::: checklist Before you continue
 
 - I know our four honest selling rules

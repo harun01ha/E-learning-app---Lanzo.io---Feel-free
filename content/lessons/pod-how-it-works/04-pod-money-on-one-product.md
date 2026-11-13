@@ -97,6 +97,18 @@ Some EU countries (France, Italy and Spain among them) add a small **regulatory 
 Don't price by copying the cheapest shop. Their costs, fees and goals are not yours. Price from your sheet, then check that you're in the normal range for your niche.
 :::
 
+::: check What is Etsy's 6.5% transaction fee charged on?
+
+- [ ] The item price only :: Shipping you charge counts too.
+- [x] The order total: item plus shipping :: Right. Put it in your sheet as 6.5% × order total.
+      :::
+
+::: check Why fill in the profit sheet before you set prices?
+
+- [x] Small fees can turn a "good price" into almost no profit :: Right. Ten minutes now protects every price you set.
+- [ ] Etsy requires it :: It's for you, not Etsy.
+      :::
+
 ::: checklist My Etsy profit sheet
 
 - The new tab has all 13 columns

@@ -66,6 +66,18 @@ You're studying **topics and ideas**, not copying videos. Never re-upload, re-ed
 Only looking at huge channels. A video with 2 million views on a 5-million-subscriber channel tells you little about the topic.
 :::
 
+::: check A channel usually gets 5,000 views. One video got 80,000. What is it?
+
+- [ ] A fluke to ignore :: It's a clue.
+- [x] An outlier: something about that topic, title or thumbnail worked :: Right. Write it down.
+      :::
+
+::: check Why are outliers from small channels most useful?
+
+- [ ] Small channels are easier to copy :: Don't copy.
+- [x] The views can't come from a big subscriber base, so the topic pulled them in :: Right.
+      :::
+
 ::: checklist Outlier research
 
 - I searched at least three broad topics in my niches

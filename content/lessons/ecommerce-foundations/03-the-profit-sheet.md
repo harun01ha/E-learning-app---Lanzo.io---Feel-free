@@ -79,6 +79,19 @@ Selling to customers abroad usually costs more in card fees. On Shopify's US pri
 Don't leave the refund allowance at zero. Some parcels get lost, some customers change their mind and some products break. If you don't plan for it, every problem eats directly into profit you thought you had.
 :::
 
+::: check What do most failed beginner stores forget?
+
+- [ ] The product price :: That's usually the one cost they do count.
+- [x] Fees, refunds and tax :: Right. The sheet makes every cost visible before you test.
+      :::
+
+::: check What is "profit before ads"?
+
+- [x] Revenue minus all costs except ads :: Right. Product, shipping, duties, payment fee, apps and refunds.
+- [ ] The selling price minus the product cost :: That leaves out shipping, fees and refunds.
+- [ ] What's left after ads :: That's your final profit, not profit before ads.
+      :::
+
 ::: checklist My profit sheet
 
 - The sheet has all 13 columns

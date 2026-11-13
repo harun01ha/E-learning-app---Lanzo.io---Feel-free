@@ -78,6 +78,18 @@ Don't skip samples to save money. A sample is the only way to know what your cus
 Listings renew every 4 months for another $0.20 each. With 50 listings that's $10 every 4 months, even if nothing sells. Only keep listings that earn their place (Phase 9).
 :::
 
+::: check Is print on demand free to start?
+
+- [ ] Yes, completely :: Cheap isn't free.
+- [x] No: samples, listings and a small ad test add up :: Right. Know your real number before you start.
+      :::
+
+::: check How often does an Etsy listing fee come back?
+
+- [ ] Once, forever :: Listings renew.
+- [x] Every 4 months, or when it sells :: Right. $0.20 per listing.
+      :::
+
 ::: checklist My start-up budget
 
 - I copied the cost list into my sheet

@@ -59,6 +59,18 @@ When you write a long video script, mark two or three moments that would work al
 Posting five Shorts a day for months and never making a long video. You can get views but no watch hours, no search traffic and very little income.
 :::
 
+::: check What role do Shorts play in this route?
+
+- [ ] The main product :: They earn far less per view.
+- [x] A trailer for your long videos :: Right. Cut one to three Shorts from each long video.
+      :::
+
+::: check Which builds loyal viewers better?
+
+- [x] Long videos :: Right. More trust per viewer, and they build watch hours.
+- [ ] Shorts :: Viewers usually swipe on.
+      :::
+
 ::: checklist Long videos and Shorts
 
 - Long videos are my main product

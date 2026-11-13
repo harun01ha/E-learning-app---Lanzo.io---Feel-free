@@ -72,6 +72,18 @@ This route teaches **non-fiction guides and activity books** step by step. Ficti
 Kindle Unlimited was renamed **Kindle+** in October 2026. Older videos and guides still say Kindle Unlimited or "KU": it's the same reading subscription (lesson 5 of this phase).
 :::
 
+::: check When does Amazon print your paperback?
+
+- [ ] Before launch, in a batch you pay for :: You hold no stock and pay nothing upfront.
+- [x] When a customer orders it :: Right. That's print on demand.
+      :::
+
+::: check What do results on KDP usually come from?
+
+- [ ] One hit book :: Most books sell few copies.
+- [x] Several books in one area, like a series :: Right. A first book is a test that teaches you the process.
+      :::
+
 ::: checklist I understand KDP
 
 - I know the two files a book needs

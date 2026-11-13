@@ -62,6 +62,18 @@ Choose a niche you can make **50 good videos** about. A high-paying niche you ge
 Choosing personal finance only because of its CPM, without knowing the topic. Bad money advice can harm viewers, and AI-persona finance advice isn't eligible to earn at all.
 :::
 
+::: check Which number shows what you earn per 1,000 views?
+
+- [ ] CPM :: CPM is what advertisers pay, before YouTube's share.
+- [x] RPM :: Right. It's always lower than CPM, and only you can see it.
+      :::
+
+::: check A website says gaming CPM is $3 to $8. What will you earn?
+
+- [ ] $3 to $8 per 1,000 views :: That's what advertisers pay, not what you earn.
+- [x] Less, and different: those are advertiser prices, not your RPM :: Right. Don't pick a niche on these numbers alone.
+      :::
+
 ::: checklist RPM and CPM
 
 - I know CPM is what advertisers pay

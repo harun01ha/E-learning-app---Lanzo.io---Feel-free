@@ -70,6 +70,18 @@ List designs for a season **6 to 8 weeks before** the date. Buyers start searchi
 Don't build your whole shop around one holiday. A niche that sells all year, with a few seasonal designs added, is far steadier.
 :::
 
+::: check Google Trends shows one sharp peak, then nothing. What is it?
+
+- [ ] A steady niche :: Steady looks flat or rising.
+- [x] A fad, risky for a beginner :: Right. Steady or growing is better.
+      :::
+
+::: check Your niche peaks every year at the same time. When do you design?
+
+- [x] Before the peak :: Right. Plan around the gifting calendar.
+- [ ] During the peak :: By then buyers have already chosen.
+      :::
+
 ::: checklist Outside Etsy
 
 - I found 5 real phrases per niche on Pinterest or TikTok

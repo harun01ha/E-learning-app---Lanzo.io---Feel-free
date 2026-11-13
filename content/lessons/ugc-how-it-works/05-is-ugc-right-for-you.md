@@ -65,6 +65,18 @@ Answer each question with yes, no or not sure.
 Buying equipment before deciding. Your phone and a window are enough for the first videos.
 :::
 
+::: check You don't want to show your face. Can you still do UGC?
+
+- [ ] No :: You can.
+- [x] Yes: hands-only, voiceover and B-roll videos are real services :: Right. Lean into them.
+      :::
+
+::: check Which part decides most results?
+
+- [x] Contacting brands regularly and following up :: Right. Selling is the part most people avoid.
+- [ ] Having the newest phone :: Most phones film well enough.
+      :::
+
 ::: checklist Before I continue
 
 - I answered every question honestly

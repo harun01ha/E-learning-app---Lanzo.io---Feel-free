@@ -46,6 +46,18 @@ Your product is just the **vehicle** for that move. The format (PDF, template, a
 Competition isn't a bad sign at the start. No competition usually means no buyers. Your job is to find a specific angle inside a market that already exists.
 :::
 
+::: check Which is the better starting question?
+
+- [ ] "What can I make?" :: That leads to products nobody asked for.
+- [x] "What problem do people already want solved?" :: Right. That leads to buyers who are already looking.
+      :::
+
+::: check You find no competition at all for your idea. What does it usually mean?
+
+- [ ] A golden opportunity :: Rarely.
+- [x] Probably no buyers :: Right. Some competition proves demand. Find a specific angle inside it.
+      :::
+
 ::: checklist Before you continue
 
 - I know buyers pay to close a gap, not for a format

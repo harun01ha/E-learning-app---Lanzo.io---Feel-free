@@ -52,6 +52,18 @@ A buyer who liked your first book is the easiest buyer for your second. Planning
 Note the "Customers also bought" books from lesson 3. They show what your future readers already buy next.
 :::
 
+::: check Which series name can you grow into?
+
+- [ ] "Pizza Puns Book 1" :: It locks you into pizza.
+- [x] "Silly Food Colouring" :: Right. It fits animal, plant or holiday puns later.
+      :::
+
+::: check When do you make the follow-up books?
+
+- [ ] All at once, before launching book one :: That's a big bet on an untested idea.
+- [x] After book one shows some sales or good feedback :: Right. Plan them now, make them later.
+      :::
+
 ::: checklist Series plan
 
 - I've listed 2 to 3 follow-up books

@@ -78,6 +78,18 @@ This is general information, not legal advice. If you plan to build a channel ar
 Downloading clips from films, TV or other YouTubers "because they're good B-roll". That's exactly the kind of use that gets claimed and struck.
 :::
 
+::: check You used a film clip and gave credit in the description. Is that permission?
+
+- [ ] Yes, credit makes it OK :: Credit is polite, but it isn't permission.
+- [x] No :: Right. You need a licence, public domain material, or a real legal exception.
+      :::
+
+::: check How many seconds of a song are safe to use?
+
+- [ ] 10 seconds :: That's a myth.
+- [x] There's no safe number :: Right. Even a short clip can be the most important part of a work.
+      :::
+
 ::: checklist Copyright basics
 
 - I know credit isn't permission

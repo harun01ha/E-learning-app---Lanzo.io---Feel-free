@@ -63,6 +63,18 @@ Add two columns to your "Product ideas" tab and give each idea a rating:
 Don't let one viral video fool you. Ten million views on one video can come from people who just found it funny. Look for **many** signals that agree.
 :::
 
+::: check Dozens of stores run the same video for a product. What does it mean?
+
+- [ ] Great demand, jump in :: You'd compete on price.
+- [x] A crowded, copied product :: Right. A few advertisers is healthier.
+      :::
+
+::: check Google Trends shows one huge spike that fell to nothing. What was it?
+
+- [x] A fad :: Right. Steady or rising is good.
+- [ ] A seasonal product :: Seasonal comes back every year.
+      :::
+
 ::: assignment note Rate your ideas
 For every idea left after lesson 3.4, run the five checks and write a demand rating (1 to 3) and a competition rating (1 to 3), with one line of notes for each. Drop any idea that scores 1 on demand.
 :::

@@ -91,6 +91,18 @@ Add a column "Patents and trademarks" to your "Ideas" tab:
 - **Check more:** a patent looks related, or few sellers share one feature.
 - **Out:** a clear patent on the key feature, or the product depends on a brand name.
 
+::: check A patent owner files an APEX complaint about your listing and you do nothing. What happens?
+
+- [ ] Nothing, Amazon ignores it :: You get 3 weeks to respond.
+- [x] Your listing is removed :: Right. That's why you check for patents before you order stock.
+      :::
+
+::: check Which is a warning sign for patent trouble?
+
+- [ ] Many sellers with slightly different designs :: That's usually lower risk.
+- [x] Only one or two brands sell it, all with the same clever feature :: Right. Look for "patented" or a patent number on their listings.
+      :::
+
 ::: checklist My patent and trademark check
 
 - I know the difference between utility and design patents

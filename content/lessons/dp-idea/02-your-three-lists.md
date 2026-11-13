@@ -62,6 +62,18 @@ Ideas that feel "too basic" to you are often the best ones. What's obvious to yo
 Remember the honest selling rule: if your idea is "how to make money online", you need your own real results first. Choose something else for now if you don't have them.
 :::
 
+::: check Do you need to be an expert to make a digital product?
+
+- [ ] Yes, with a qualification :: You don't need to be an expert.
+- [x] No, a few steps ahead of someone, and able to explain them clearly :: Right. What feels "too basic" to you is often what a beginner needs.
+      :::
+
+::: check Where do your best ideas come from?
+
+- [x] Things you know, you've solved, and people pay for :: Right. The overlap of all three lists.
+- [ ] Whatever is trending this week :: Trends without your experience are hard to sell well.
+      :::
+
 ::: checklist Before you continue
 
 - I wrote at least 20 things I know
