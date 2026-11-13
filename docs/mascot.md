@@ -52,12 +52,15 @@ mentions money, income or getting rich.
 ## Sounds
 
 Files: `public/sounds/<cue>.mp3`, made for this app (synthesised, no
-third-party samples), 2 to 25 KB each. To change one, edit
+third-party samples), 2 to 25 KB each. They are balanced by loudness: taps
+quietest, feedback in the middle, celebrations a little louder, all soft enough
+to sit under music. To change one, edit
 `scripts/sounds/make_sounds.py` and run `python3 scripts/sounds/make_sounds.py`
 (needs numpy and ffmpeg).
 
 | Cue         | When                                                      | Feel                                 |
 | ----------- | --------------------------------------------------------- | ------------------------------------ |
+| `select`    | Tapping an answer in the quiz, walkthrough Next           | Soft pop                             |
 | `tick`      | Checklist tick, quiz answer, lesson read with action open | Tiny wooden click with a water drop  |
 | `correct`   | Right answer, action confirmed                            | Bubble + two rising notes            |
 | `wrong`     | Wrong answer                                              | Soft, low two notes down (no buzzer) |

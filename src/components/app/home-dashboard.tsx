@@ -21,6 +21,7 @@ import type { RouteCardData, RouteOutline } from "@/lib/learn/types";
 import { isWelcomeBack } from "@/lib/mascot/mascot";
 
 import { WeekCard } from "./dashboard-cards";
+import { feedback } from "./feedback";
 import { saveAnswer, useJourney } from "./journey";
 import { type LastLesson, type Progress, useProgress } from "./progress";
 import { Shark } from "./shark";
@@ -311,10 +312,11 @@ function Welcome({
                       <button
                         type="button"
                         onClick={() => {
+                          feedback("select");
                           saveAnswer(first.id, o.id);
                           router.push("/learn/quiz");
                         }}
-                        className="bg-card text-foreground focus-visible:ring-ring/50 flex min-h-12 w-full items-center justify-center rounded-2xl px-3 py-2 text-center text-sm font-semibold outline-none focus-visible:ring-[3px]"
+                        className="tap-box bg-card text-foreground focus-visible:ring-ring/50 flex min-h-12 w-full items-center justify-center rounded-2xl px-3 py-2 text-center text-sm font-semibold outline-none [--tap-shade:color-mix(in_oklch,var(--primary)_60%,black)] focus-visible:ring-[3px]"
                       >
                         {o.label}
                       </button>

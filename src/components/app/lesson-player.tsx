@@ -561,8 +561,10 @@ function ActionCard({
         <label
           htmlFor={id}
           className={cn(
-            "flex min-h-14 cursor-pointer items-center gap-3 rounded-2xl border-2 px-4 py-3",
-            confirmed ? "border-success bg-success-soft" : "bg-card",
+            "tap-box flex min-h-14 cursor-pointer items-center gap-3 rounded-2xl border-2 px-4 py-3",
+            confirmed
+              ? "border-success bg-success-soft [--tap-shade:var(--success)]"
+              : "bg-card",
           )}
         >
           <input

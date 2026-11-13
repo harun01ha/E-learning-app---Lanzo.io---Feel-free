@@ -231,6 +231,7 @@ export function SettingsPanel() {
 }
 
 const SAMPLES: { cue: Cue; label: string }[] = [
+  { cue: "select", label: "Select" },
   { cue: "tick", label: "Tick" },
   { cue: "correct", label: "Right answer" },
   { cue: "wrong", label: "Not quite" },

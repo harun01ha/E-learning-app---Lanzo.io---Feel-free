@@ -55,9 +55,18 @@ def mix(parts, total):
     for at,s in parts:
         i=int(SR*at); s=s[:len(out)-i]; out[i:i+len(s)]+=s
     return out
-def write(name, s, peak=0.7):
+# Loudness of each sound (RMS of its audible part, in dBFS). Small taps are
+# quiet, feedback a bit louder, celebrations loudest, and none of them loud:
+# they play on a phone, often next to music.
+LEVELS={"select":-36,"tick":-37,"correct":-31,"wrong":-33,"complete":-30,"unlock":-31,"milestone":-30,"shark":-34}
+
+def write(name, s, peak=None):
+    s=s/np.max(np.abs(s))
+    loud=s[np.abs(s)>0.05]
+    rms=np.sqrt(np.mean(loud**2))
+    s=s*(10**(LEVELS[name]/20)/rms)
+    s=np.clip(s,-0.9,0.9)
     name = os.path.join(OUT, name)
-    s=s/np.max(np.abs(s))*peak
     fade=int(SR*0.01); s[-fade:]*=np.linspace(1,0,fade)
     with wave.open(name+".wav","wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
@@ -65,6 +74,7 @@ def write(name, s, peak=0.7):
 N=lambda m: 440*2**((m-69)/12)  # midi -> Hz
 D5,Fs5,A5,D6,Fs6,A6,E6,G5,D4,A3,Cs6=[N(m) for m in (74,78,81,86,90,93,88,79,62,57,85)]
 
+write("select", mix([(0,bubble(420,780,0.045,1.0)),(0.004,marimba(G5,0.12,0.35))],0.16))
 write("tick", mix([(0,marimba(A5*2,0.09,0.6)),(0,bubble(900,1700,0.035,0.5))],0.12), 0.45)
 write("correct", mix([(0,bubble(500,1500,0.06,0.7)),(0.03,marimba(A5,0.3)),(0.11,marimba(E6,0.45))],0.6), 0.6)
 write("wrong", lowpass(mix([(0,marimba(D4,0.3)),(0.13,marimba(A3,0.45))],0.6),1800), 0.45)

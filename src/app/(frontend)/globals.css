@@ -209,6 +209,27 @@
     transform: none;
   }
 }
+/*
+ * A box you can press: a solid edge under it (like a key), which sinks when
+ * tapped. Set --tap-shade to colour the edge (selected, right, wrong).
+ */
+@layer components {
+  .tap-box {
+    --tap-edge: var(
+      --tap-shade,
+      color-mix(in oklch, var(--border) 82%, var(--foreground))
+    );
+    box-shadow: 0 4px 0 0 var(--tap-edge);
+    transition:
+      transform 80ms ease-out,
+      box-shadow 80ms ease-out;
+  }
+  .tap-box:active:not(:disabled) {
+    transform: translateY(4px);
+    box-shadow: 0 0 0 0 var(--tap-edge);
+  }
+}
+
 /* The shark: pops in, floats like it's in water, wiggles when tapped. */
 @keyframes shark-pop {
   0% {

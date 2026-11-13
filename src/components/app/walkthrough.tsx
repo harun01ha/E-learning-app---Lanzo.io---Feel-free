@@ -108,7 +108,7 @@ export function Walkthrough({
 
   const go = (to: number) => {
     if (to < 0 || to >= TOUR.length) return;
-    feedback("tick");
+    feedback("select");
     setI(to);
   };
 

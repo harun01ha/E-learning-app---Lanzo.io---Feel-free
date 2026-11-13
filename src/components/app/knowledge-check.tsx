@@ -60,9 +60,11 @@ export function KnowledgeCheck({
                   onPick(i);
                 }}
                 className={cn(
-                  "bg-card focus-visible:ring-ring/50 flex min-h-14 w-full items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left text-base font-medium transition-colors duration-150 outline-none focus-visible:ring-[3px] disabled:cursor-default",
-                  isRight && "border-success bg-success-soft",
-                  isWrong && "border-mistake-ink/40 bg-mistake-soft",
+                  "tap-box bg-card focus-visible:ring-ring/50 flex min-h-14 w-full items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left text-base font-medium outline-none focus-visible:ring-[3px] disabled:cursor-default",
+                  isRight &&
+                    "border-success bg-success-soft [--tap-shade:var(--success)]",
+                  isWrong &&
+                    "border-mistake-ink/40 bg-mistake-soft [--tap-shade:color-mix(in_oklch,var(--mistake-ink)_40%,transparent)]",
                   !tried && !solved && "hover:border-primary/50",
                   !tried && solved && "opacity-60",
                 )}
