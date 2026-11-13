@@ -19,19 +19,20 @@ choice), so the shark lives only inside the app.
 Files: `public/mascot/shark-<pose>.webp` (700 px, transparent, same scale in
 every pose, about 35 KB each).
 
-| Pose           | Moment (code)                    | Screen                                                             |
-| -------------- | -------------------------------- | ------------------------------------------------------------------ |
-| `hello`        | `welcome`                        | Home, first visit (above the quiz card)                            |
-| `go`           | `match`, `action`, `action-open` | Quiz result; lesson action step; finish with the action still open |
-| `encouraging`  | `wrong`                          | Quick check, wrong answer                                          |
-| `win`          | `lesson-done`, `route-done`      | Lesson finish                                                      |
-| `pack`         | `pack`                           | Lesson finish when a reward pack unlocks                           |
-| `new-order`    | `milestone`                      | Lesson finish when a phase is complete                             |
-| `welcome-back` | `welcome-back`                   | Home after 7 or more days away                                     |
-| `rest`         | `empty`                          | Empty progress screen                                              |
-| `thinking`     | `no-results`                     | Search with no results                                             |
-| `oops`         | `error`                          | Error screen in the student app                                    |
-| `main`         | (spare)                          | Marketing, store screenshots                                       |
+| Pose           | Moment (code)                    | Screen                                                                             |
+| -------------- | -------------------------------- | ---------------------------------------------------------------------------------- |
+| `hello`        | `welcome`                        | Home, first visit (above the quiz card)                                            |
+| `go`           | `match`, `action`, `action-open` | Quiz result; lesson action step; finish with the action still open                 |
+| `encouraging`  | `wrong`                          | Quick check, wrong answer                                                          |
+| `win`          | `lesson-done`, `route-done`      | Lesson finish                                                                      |
+| `pack`         | `pack`                           | Lesson finish when a reward pack unlocks                                           |
+| `new-order`    | `milestone`                      | Lesson finish when a phase is complete                                             |
+| `welcome-back` | `welcome-back`                   | Home after 7 or more days away                                                     |
+| `rest`         | `empty`                          | Empty progress screen                                                              |
+| `thinking`     | `no-results`                     | Search with no results                                                             |
+| `oops`         | `error`                          | Error screen in the student app                                                    |
+| (walkthrough)  | first visit                      | 5-screen "How the app works" (hello, thinking, go, pack, win), replay from Profile |
+| `main`         | (spare)                          | Marketing, store screenshots                                                       |
 
 All lines, poses and sounds per moment are in `src/lib/mascot/mascot.ts`
 (`MOMENTS`). Change the words there; tests check every line is short and never
@@ -51,12 +52,15 @@ mentions money, income or getting rich.
 ## Sounds
 
 Files: `public/sounds/<cue>.mp3`, made for this app (synthesised, no
-third-party samples), 2 to 25 KB each. To change one, edit
+third-party samples), 2 to 25 KB each. They are balanced by loudness: taps
+quietest, feedback in the middle, celebrations a little louder, all soft enough
+to sit under music. To change one, edit
 `scripts/sounds/make_sounds.py` and run `python3 scripts/sounds/make_sounds.py`
 (needs numpy and ffmpeg).
 
 | Cue         | When                                                      | Feel                                 |
 | ----------- | --------------------------------------------------------- | ------------------------------------ |
+| `select`    | Tapping an answer in the quiz, walkthrough Next           | Soft pop                             |
 | `tick`      | Checklist tick, quiz answer, lesson read with action open | Tiny wooden click with a water drop  |
 | `correct`   | Right answer, action confirmed                            | Bubble + two rising notes            |
 | `wrong`     | Wrong answer                                              | Soft, low two notes down (no buzzer) |

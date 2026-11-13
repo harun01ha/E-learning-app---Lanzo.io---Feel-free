@@ -15,7 +15,9 @@ import { type Cue, HAPTICS } from "@/lib/mascot/mascot";
  */
 
 const SOUND_KEY = "obapp:sound";
-const VOLUME = 0.6;
+// The files are already balanced against each other (see
+// scripts/sounds/make_sounds.py), so they play at their own level.
+const VOLUME = 1;
 
 export function soundOn() {
   try {

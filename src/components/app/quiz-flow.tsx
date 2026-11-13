@@ -114,7 +114,7 @@ export function QuizFlow({
     setPicked(option);
     saveAnswer(q.id, option);
     // Inside the tap, so phones allow the sound.
-    feedback(index === QUIZ.length - 1 ? "complete" : "tick");
+    feedback(index === QUIZ.length - 1 ? "complete" : "select");
     window.setTimeout(
       () => {
         if (index === QUIZ.length - 1) finishQuiz();
@@ -170,9 +170,9 @@ export function QuizFlow({
                 aria-pressed={on}
                 onClick={() => answer(o.id)}
                 className={cn(
-                  "bg-card focus-visible:ring-ring/50 flex min-h-14 w-full items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left text-base font-medium transition-colors duration-150 outline-none focus-visible:ring-[3px]",
+                  "tap-box bg-card focus-visible:ring-ring/50 flex min-h-14 w-full items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left text-base font-medium outline-none focus-visible:ring-[3px]",
                   on
-                    ? "border-primary bg-primary-soft"
+                    ? "border-primary bg-primary-soft [--tap-shade:var(--primary)]"
                     : "hover:border-primary/50",
                 )}
               >

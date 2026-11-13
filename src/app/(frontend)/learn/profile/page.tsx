@@ -11,6 +11,7 @@ import { Suspense } from "react";
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { Screen } from "@/components/app/screen";
 import { SettingsPanel } from "@/components/app/settings-panel";
+import { TourButton } from "@/components/app/walkthrough";
 
 export const metadata = { title: "Profile" };
 
@@ -34,6 +35,9 @@ export default function ProfilePage() {
               </div>
             </div>
             <ul className="mt-4 space-y-2">
+              <li>
+                <TourButton />
+              </li>
               {[
                 {
                   href: "/learn/quiz",

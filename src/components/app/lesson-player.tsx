@@ -561,8 +561,10 @@ function ActionCard({
         <label
           htmlFor={id}
           className={cn(
-            "flex min-h-14 cursor-pointer items-center gap-3 rounded-2xl border-2 px-4 py-3",
-            confirmed ? "border-success bg-success-soft" : "bg-card",
+            "tap-box flex min-h-14 cursor-pointer items-center gap-3 rounded-2xl border-2 px-4 py-3",
+            confirmed
+              ? "border-success bg-success-soft [--tap-shade:var(--success)]"
+              : "bg-card",
           )}
         >
           <input
@@ -731,7 +733,7 @@ function Completion({
             </p>
           </div>
           <Link
-            href="/learn/achievements#toolkit"
+            href="/learn/progress#toolkit"
             className="text-reward-ink focus-visible:ring-ring/50 inline-flex h-11 shrink-0 items-center rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]"
           >
             Open
@@ -759,15 +761,15 @@ function Completion({
               id="record-added"
               className="text-muted-foreground text-xs font-bold tracking-wide uppercase"
             >
-              Added to your builder record
+              Added to your progress
             </h2>
             <ul className="mt-2 flex flex-wrap gap-2">
               {[
                 "Lesson finished",
-                earned.action && "Real action done",
+                earned.action && "Action done",
                 earned.checks > 0 &&
                   `${earned.checks} quick check${earned.checks === 1 ? "" : "s"} right`,
-                earned.milestone && "Milestone reached",
+                earned.milestone && "Phase done",
               ]
                 .filter(Boolean)
                 .map((x) => (
@@ -792,7 +794,7 @@ function Completion({
         <section className="bg-reward-soft mt-6 rounded-2xl p-4">
           <p className="text-reward-ink flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase">
             <Flag className="size-4" aria-hidden="true" />
-            Phase complete
+            Phase done
           </p>
           <p className="mt-1 text-lg font-semibold">{milestone}</p>
         </section>

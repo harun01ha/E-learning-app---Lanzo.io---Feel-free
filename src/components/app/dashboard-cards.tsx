@@ -1,14 +1,9 @@
 "use client";
 
-import { Award, CalendarCheck, Check, Flag } from "lucide-react";
+import { CalendarCheck, Check, Flag } from "lucide-react";
 import { useState } from "react";
 
-import {
-  LEVELS,
-  type RouteLevel,
-  type WeekStats,
-  weekMessage,
-} from "@/lib/learn/dashboard";
+import { type WeekStats, weekMessage } from "@/lib/learn/dashboard";
 import type { Quest } from "@/lib/learn/rewards";
 import { cn } from "@/lib/utils";
 
@@ -76,9 +71,12 @@ function GoalRing({ count, goal }: { count: number; goal: number }) {
 export function WeekCard({
   week,
   quests,
+  streak = 0,
 }: {
   week: WeekStats;
   quests?: Quest[];
+  /** Weeks in a row on plan. */
+  streak?: number;
 }) {
   const [editing, setEditing] = useState(false);
   return (
@@ -114,6 +112,11 @@ export function WeekCard({
           <p className="text-muted-foreground text-base leading-snug">
             {weekMessage(week)}
           </p>
+          {streak > 0 && (
+            <p className="text-reward-ink mt-0.5 text-sm font-semibold">
+              {streak} week{streak === 1 ? "" : "s"} in a row on plan
+            </p>
+          )}
         </div>
       </div>
 
@@ -244,73 +247,5 @@ export function QuestList({
         ))}
       </ul>
     </div>
-  );
-}
-
-/** The learner's level in their main route, and what unlocks the next. */
-export function LevelCard({
-  level,
-  routeName,
-}: {
-  level: RouteLevel;
-  routeName: string;
-}) {
-  return (
-    <section
-      aria-labelledby="level"
-      className="bg-card mt-4 rounded-2xl border p-4"
-    >
-      <div className="flex items-center gap-3">
-        <span
-          aria-hidden="true"
-          className="bg-reward-soft text-reward-ink flex size-12 shrink-0 items-center justify-center rounded-full"
-        >
-          <Award className="size-6" />
-        </span>
-        <div className="min-w-0">
-          <p className="text-muted-foreground text-xs font-bold tracking-wide uppercase">
-            Level {level.level + 1} of {LEVELS.length} · {routeName}
-          </p>
-          <h2
-            id="level"
-            className="font-display text-xl leading-tight font-bold"
-          >
-            {level.name}
-          </h2>
-        </div>
-      </div>
-      <div
-        className="mt-3 grid grid-cols-4 gap-1.5"
-        role="img"
-        aria-label={`Level ${level.level + 1} of ${LEVELS.length}`}
-      >
-        {LEVELS.map((l, i) => (
-          <span
-            key={l.name}
-            className={cn(
-              "h-2 rounded-full",
-              i <= level.level ? "bg-reward" : "bg-muted",
-            )}
-          />
-        ))}
-      </div>
-      <p className="text-muted-foreground mt-3 text-base leading-snug">
-        {level.next ? (
-          <>
-            {level.phasesDone} of {level.phases} phases done.{" "}
-            <span className="text-foreground font-medium">
-              Next: {level.next.name}
-            </span>{" "}
-            after {level.next.phasesNeeded} more phase
-            {level.next.phasesNeeded === 1 ? "" : "s"}
-            {level.next.phaseTitle &&
-              `, starting with "${level.next.phaseTitle}"`}
-            .
-          </>
-        ) : (
-          level.about
-        )}
-      </p>
-    </section>
   );
 }

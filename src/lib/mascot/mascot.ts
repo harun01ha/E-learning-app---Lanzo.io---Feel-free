@@ -25,6 +25,7 @@ export type Pose = (typeof POSES)[number];
 
 /** Sounds the app can play. Files live in /public/sounds/<cue>.mp3. */
 export const CUES = [
+  "select",
   "tick",
   "correct",
   "wrong",
@@ -187,6 +188,7 @@ export function isWelcomeBack(
 
 /** Vibration patterns (Android web now; native haptics in the app later). */
 export const HAPTICS: Record<Cue, number | number[]> = {
+  select: 6,
   tick: 8,
   correct: [10, 40, 10],
   wrong: 20,
