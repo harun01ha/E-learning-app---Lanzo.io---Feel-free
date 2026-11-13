@@ -19,19 +19,20 @@ choice), so the shark lives only inside the app.
 Files: `public/mascot/shark-<pose>.webp` (700 px, transparent, same scale in
 every pose, about 35 KB each).
 
-| Pose           | Moment (code)                    | Screen                                                             |
-| -------------- | -------------------------------- | ------------------------------------------------------------------ |
-| `hello`        | `welcome`                        | Home, first visit (above the quiz card)                            |
-| `go`           | `match`, `action`, `action-open` | Quiz result; lesson action step; finish with the action still open |
-| `encouraging`  | `wrong`                          | Quick check, wrong answer                                          |
-| `win`          | `lesson-done`, `route-done`      | Lesson finish                                                      |
-| `pack`         | `pack`                           | Lesson finish when a reward pack unlocks                           |
-| `new-order`    | `milestone`                      | Lesson finish when a phase is complete                             |
-| `welcome-back` | `welcome-back`                   | Home after 7 or more days away                                     |
-| `rest`         | `empty`                          | Empty progress screen                                              |
-| `thinking`     | `no-results`                     | Search with no results                                             |
-| `oops`         | `error`                          | Error screen in the student app                                    |
-| `main`         | (spare)                          | Marketing, store screenshots                                       |
+| Pose           | Moment (code)                    | Screen                                                                             |
+| -------------- | -------------------------------- | ---------------------------------------------------------------------------------- |
+| `hello`        | `welcome`                        | Home, first visit (above the quiz card)                                            |
+| `go`           | `match`, `action`, `action-open` | Quiz result; lesson action step; finish with the action still open                 |
+| `encouraging`  | `wrong`                          | Quick check, wrong answer                                                          |
+| `win`          | `lesson-done`, `route-done`      | Lesson finish                                                                      |
+| `pack`         | `pack`                           | Lesson finish when a reward pack unlocks                                           |
+| `new-order`    | `milestone`                      | Lesson finish when a phase is complete                                             |
+| `welcome-back` | `welcome-back`                   | Home after 7 or more days away                                                     |
+| `rest`         | `empty`                          | Empty progress screen                                                              |
+| `thinking`     | `no-results`                     | Search with no results                                                             |
+| `oops`         | `error`                          | Error screen in the student app                                                    |
+| (walkthrough)  | first visit                      | 5-screen "How the app works" (hello, thinking, go, pack, win), replay from Profile |
+| `main`         | (spare)                          | Marketing, store screenshots                                                       |
 
 All lines, poses and sounds per moment are in `src/lib/mascot/mascot.ts`
 (`MOMENTS`). Change the words there; tests check every line is short and never

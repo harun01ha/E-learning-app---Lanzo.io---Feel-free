@@ -1,20 +1,13 @@
 "use client";
 
-import {
-  ArrowRight,
-  CircleCheck,
-  Footprints,
-  ShieldCheck,
-  Sparkles,
-} from "lucide-react";
+import { ArrowRight, Footprints, ShieldCheck, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 
-import { ProgressBar } from "@/components/learn/progress";
-import { routeLevel, weekStats } from "@/lib/learn/dashboard";
+import { weekStats } from "@/lib/learn/dashboard";
 import { QUIZ, rankRoutes } from "@/lib/learn/quiz";
-import { weeklyQuests } from "@/lib/learn/rewards";
+import { weeklyQuests, weeklyStreak } from "@/lib/learn/rewards";
 import {
   formatDuration,
   lessonHref,
@@ -27,8 +20,7 @@ import {
 import type { RouteCardData, RouteOutline } from "@/lib/learn/types";
 import { isWelcomeBack } from "@/lib/mascot/mascot";
 
-import { LevelCard, WeekCard } from "./dashboard-cards";
-import { MomentumRow } from "./momentum";
+import { WeekCard } from "./dashboard-cards";
 import { saveAnswer, useJourney } from "./journey";
 import { type LastLesson, type Progress, useProgress } from "./progress";
 import { Shark } from "./shark";
@@ -165,9 +157,6 @@ export function HomeDashboard({
         p.lessons.some((l) => l.slug === target.slug),
       )
     : -1;
-  const built = Object.values(progress.built)
-    .sort((a, b) => b.day.localeCompare(a.day))
-    .slice(0, 3);
   const others = followed.filter((r) => r.slug !== main.slug);
   const today = new Date().toISOString().slice(0, 10);
   const week = weekStats(progress.done, today, journey.weeklyGoal);
@@ -180,11 +169,15 @@ export function HomeDashboard({
     },
     today,
   );
-  const level = routeLevel(main, progress.done);
+  const streakWeeks = weeklyStreak(
+    progress.done,
+    today,
+    journey.weeklyGoal,
+  ).weeks;
   const back = isWelcomeBack(previousVisit, today);
 
   return (
-    <div className={twoColumns}>
+    <div className="lg:max-w-2xl">
       <div className="min-w-0">
         {back && (
           <Shark
@@ -204,7 +197,11 @@ export function HomeDashboard({
             </h2>
             {target ? (
               <>
-                <p className="mt-1 text-sm opacity-90">{main.name}</p>
+                <p className="mt-1 text-sm opacity-90">
+                  {main.name}
+                  {targetPhase >= 0 &&
+                    ` · Phase ${targetPhase + 1} of ${main.phases.length}`}
+                </p>
                 <p className="font-display mt-0.5 text-2xl leading-tight font-bold lg:text-3xl">
                   {target.title}
                 </p>
@@ -230,142 +227,34 @@ export function HomeDashboard({
           </div>
         </section>
 
-        <QuickTime
-          route={main}
-          done={progress.done}
-          skip={target?.slug ?? null}
-          phase={targetPhase}
-        />
+        <WeekCard week={week} quests={quests} streak={streakWeeks} />
 
-        {/* Phone: right under the main card. Laptop: in the right column. */}
-        <div className="lg:hidden">
-          <MomentumRow routes={routes} setup={setup} className="mt-6" />
-          <WeekCard week={week} quests={quests} />
-          <LevelCard level={level} routeName={main.name} />
-        </div>
-
-        <section aria-labelledby="where" className="mt-8">
-          <h2 id="where" className="font-display text-lg font-bold">
-            Your progress
-          </h2>
-          <Link
-            href={`/learn/routes/${main.slug}`}
-            className="focus-visible:ring-ring/50 bg-card mt-3 block space-y-2 rounded-2xl border p-4 outline-none focus-visible:ring-[3px]"
-          >
-            <span className="flex items-baseline justify-between gap-3">
-              <span className="font-semibold">{main.name}</span>
-              <span className="text-muted-foreground text-sm tabular-nums">
-                {state.done} of {state.total} lessons
+        {others.length > 0 && (
+          <p className="text-muted-foreground mt-4 text-sm">
+            Also following:{" "}
+            {others.map((r, i) => (
+              <span key={r.slug}>
+                {i > 0 && ", "}
+                <Link
+                  href={`/learn/routes/${r.slug}`}
+                  className="text-primary-ink font-medium underline-offset-4 hover:underline"
+                >
+                  {r.name}
+                </Link>
               </span>
-            </span>
-            <ProgressBar
-              value={state.percent}
-              label={`${main.name} progress`}
-            />
-            {targetPhase >= 0 && (
-              <span className="text-muted-foreground flex items-center gap-1 text-sm">
-                Phase {targetPhase + 1}: {main.phases[targetPhase].title}
-                <ArrowRight className="size-3.5 shrink-0" aria-hidden="true" />
-              </span>
-            )}
-          </Link>
-          {others.length > 0 && (
-            <ul className="mt-2 space-y-2">
-              {others.map((r) => {
-                const o = routeState(r, progress);
-                return (
-                  <li key={r.slug}>
-                    <Link
-                      href={`/learn/routes/${r.slug}`}
-                      className="focus-visible:ring-ring/50 flex min-h-12 items-center justify-between gap-3 rounded-2xl border px-4 py-2 text-sm outline-none focus-visible:ring-[3px]"
-                    >
-                      <span className="font-medium">{r.name}</span>
-                      <span className="text-muted-foreground tabular-nums">
-                        {o.done} of {o.total}
-                      </span>
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-          )}
-        </section>
-
-        {built.length > 0 && (
-          <section aria-labelledby="built" className="mt-8">
-            <h2 id="built" className="font-display text-lg font-bold">
-              What you&apos;ve built
-            </h2>
-            <ul className="mt-3 space-y-3">
-              {built.map((b) => (
-                <li key={b.title} className="flex items-start gap-2.5">
-                  <CircleCheck
-                    className="text-success-ink mt-0.5 size-5 shrink-0"
-                    aria-hidden="true"
-                  />
-                  <span className="text-base leading-snug">{b.outcome}</span>
-                </li>
-              ))}
-            </ul>
-          </section>
+            ))}
+          </p>
         )}
-      </div>
-      <aside aria-label="Your week and level" className="hidden lg:block">
-        <MomentumRow routes={routes} setup={setup} className="mt-6" />
-        <WeekCard week={week} quests={quests} />
-        <LevelCard level={level} routeName={main.name} />
-      </aside>
-    </div>
-  );
-}
 
-/**
- * "Have 5 minutes?": up to two short lessons still open in the current
- * phase, so a spare moment still moves the learner forward in order.
- */
-function QuickTime({
-  route,
-  done,
-  skip,
-  phase,
-}: {
-  route: RouteOutline;
-  done: Record<string, string>;
-  skip: string | null;
-  phase: number;
-}) {
-  if (phase < 0) return null;
-  const short = route.phases[phase].lessons
-    .filter((l) => !done[l.slug] && l.slug !== skip && l.minutes <= 10)
-    .slice(0, 2);
-  if (!short.length) return null;
-  return (
-    <section aria-labelledby="quick" className="mt-6">
-      <h2 id="quick" className="font-display text-lg font-bold">
-        Have 5 minutes?
-      </h2>
-      <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-        {short.map((l) => (
-          <li key={l.slug}>
-            <Link
-              href={lessonHref(route.slug, l.slug)}
-              className="group bg-card focus-visible:ring-ring/50 flex min-h-14 items-center gap-3 rounded-2xl border px-4 py-3 transition-shadow duration-200 outline-none hover:shadow-md focus-visible:ring-[3px]"
-            >
-              <span className="bg-primary-soft text-primary-ink flex size-10 shrink-0 items-center justify-center rounded-full text-xs font-bold tabular-nums">
-                {l.minutes}m
-              </span>
-              <span className="min-w-0 flex-1 leading-snug font-medium">
-                {l.title}
-              </span>
-              <ArrowRight
-                className="text-muted-foreground size-4 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
-                aria-hidden="true"
-              />
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </section>
+        <Link
+          href="/learn/progress"
+          className="text-primary-ink focus-visible:ring-ring/50 mt-4 inline-flex h-11 items-center gap-1 rounded-full text-sm font-semibold outline-none focus-visible:ring-[3px]"
+        >
+          See everything you&apos;ve built
+          <ArrowRight className="size-4" aria-hidden="true" />
+        </Link>
+      </div>
+    </div>
   );
 }
 

@@ -1,4 +1,4 @@
-import { ArrowRight, Clock, Gift, Layers, Wallet } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { Suspense } from "react";
 
@@ -10,7 +10,6 @@ import { loadCatalog } from "@/lib/learn/catalog";
 import {
   formatDuration,
   lessonsOf,
-  phaseLessons,
   totalMinutes,
 } from "@/lib/learn/route-math";
 import type { RouteNode } from "@/lib/learn/types";
@@ -54,29 +53,14 @@ function budgetText(b: RouteNode["budget"]): string | null {
 function RouteCard({ route }: { route: RouteNode }) {
   const lessons = lessonsOf(route);
   const budget = budgetText(route.budget);
+  const free = route.phases.some((p) => p.free);
+  // One line of facts, the same order on every card.
   const facts = [
-    {
-      Icon: Layers,
-      label: "Plan",
-      value: `${route.phases.length} phases · ${lessons.length} lessons`,
-    },
-    {
-      Icon: Clock,
-      label: "Lesson time",
-      value: formatDuration(totalMinutes(lessons)),
-    },
-  ];
-  if (budget)
-    facts.push({ Icon: Wallet, label: "Start budget", value: budget });
-  const free = route.phases
-    .filter((p) => p.free)
-    .reduce((t, p) => t + phaseLessons(p).length, 0);
-  if (free)
-    facts.push({
-      Icon: Gift,
-      label: "Free to start",
-      value: `${free} lessons`,
-    });
+    `${lessons.length} lessons`,
+    formatDuration(totalMinutes(lessons)),
+    budget && `${budget} to start`,
+    free && "Free to start",
+  ].filter(Boolean);
 
   return (
     <Link
@@ -98,17 +82,9 @@ function RouteCard({ route }: { route: RouteNode }) {
           {route.summary}
         </p>
       )}
-      <dl className="mt-4 grid grid-cols-2 gap-2 text-sm">
-        {facts.map(({ Icon, label, value }) => (
-          <div key={label} className="bg-muted rounded-xl p-2.5">
-            <dt className="text-muted-foreground flex items-center gap-1 text-xs">
-              <Icon className="size-3.5" aria-hidden="true" />
-              {label}
-            </dt>
-            <dd className="mt-0.5 leading-snug font-medium">{value}</dd>
-          </div>
-        ))}
-      </dl>
+      <p className="text-muted-foreground mt-3 text-sm font-medium">
+        {facts.join(" · ")}
+      </p>
       <span className="text-primary-ink mt-auto inline-flex h-11 items-center gap-2 self-start pt-4 text-sm font-semibold lg:h-auto lg:pt-6">
         See the roadmap
         <ArrowRight
