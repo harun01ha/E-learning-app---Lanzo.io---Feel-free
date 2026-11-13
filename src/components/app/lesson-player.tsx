@@ -5,8 +5,6 @@ import {
   ArrowRight,
   Check,
   CircleCheck,
-  Eye,
-  EyeOff,
   Flag,
   Gift,
   Volume2,
@@ -45,7 +43,6 @@ import {
   setLast,
   useProgress,
 } from "./progress";
-import { updateSettings, useSettings } from "./settings";
 import { Shark } from "./shark";
 
 export type PlayerStep = {
@@ -126,8 +123,6 @@ export function LessonPlayer(p: Props) {
   const [finished, setFinished] = useState(false);
   const [earned, setEarned] = useState<Earned | null>(null);
   const heading = useRef<HTMLHeadingElement>(null);
-  const settings = useSettings();
-  const focus = settings?.focus ?? false;
   const progress = useProgress();
   const journey = useJourney();
   // After the last setup lesson, go on to the route the learner chose.
@@ -292,19 +287,6 @@ export function LessonPlayer(p: Props) {
             <ArrowLeft className="size-5" aria-hidden="true" />
             {p.backLabel ?? "Roadmap"}
           </Link>
-          <button
-            type="button"
-            aria-pressed={focus}
-            onClick={() => updateSettings({ focus: !focus })}
-            className="focus-visible:ring-ring/50 text-muted-foreground -mr-2 inline-flex h-11 items-center gap-1.5 rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
-          >
-            {focus ? (
-              <EyeOff className="size-4" aria-hidden="true" />
-            ) : (
-              <Eye className="size-4" aria-hidden="true" />
-            )}
-            {focus ? "Focus on" : "Focus"}
-          </button>
         </div>
         <StepBar
           steps={p.steps}
@@ -320,7 +302,7 @@ export function LessonPlayer(p: Props) {
         aria-labelledby="step-title"
       >
         <div className="space-y-1">
-          {step === 0 && !focus && (
+          {step === 0 && (
             <p className="text-muted-foreground text-sm">{p.phaseLabel}</p>
           )}
           <p
@@ -352,7 +334,7 @@ export function LessonPlayer(p: Props) {
               {s.title}
             </h2>
           )}
-          {step === 0 && doneBefore && !focus && (
+          {step === 0 && doneBefore && (
             <p className="text-success-ink inline-flex items-center gap-1.5 pt-1 text-sm font-semibold">
               <CircleCheck className="size-4" aria-hidden="true" />
               You finished this lesson before
@@ -362,11 +344,7 @@ export function LessonPlayer(p: Props) {
 
         {s.kind === "task" ? (
           <ActionCard
-            shark={
-              focus ? null : (
-                <Shark moment="action" seed={p.lesson.slug} size="sm" />
-              )
-            }
+            shark={<Shark moment="action" seed={p.lesson.slug} size="sm" />}
             doneWhen={step === lastTask ? p.lesson.outcome : ""}
             confirmed={work.actions[step] ?? false}
             onConfirm={(on) => confirmAction(step, on)}

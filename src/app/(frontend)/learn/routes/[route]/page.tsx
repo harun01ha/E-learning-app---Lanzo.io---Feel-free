@@ -5,16 +5,9 @@ import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { RoadmapView } from "@/components/app/roadmap-view";
-import { RouteIntro, type RouteIntroData } from "@/components/app/route-intro";
+import { RouteIntro } from "@/components/app/route-intro";
 import { findRoute, loadCatalog } from "@/lib/learn/catalog";
-import {
-  budgetText,
-  formatDuration,
-  lessonsOf,
-  outline,
-  totalMinutes,
-} from "@/lib/learn/route-math";
-import type { RouteNode } from "@/lib/learn/types";
+import { introData, outline } from "@/lib/learn/route-math";
 
 export const metadata = { title: "Roadmap" };
 
@@ -90,30 +83,4 @@ async function Roadmap({
       }}
     </Gate>
   );
-}
-
-/** What the route intro shows: the business, the path, the end goal. */
-function introData(route: RouteNode): RouteIntroData {
-  const lessons = lessonsOf(route);
-  const budget = budgetText(route.budget);
-  return {
-    slug: route.slug,
-    name: route.name,
-    summary: route.summary,
-    intro: route.intro,
-    facts: [
-      `${route.phases.length} phases · ${lessons.length} lessons`,
-      `About ${formatDuration(totalMinutes(lessons))} in all`,
-      budget && `${budget} to start`,
-      route.timeToFirstResult && `First result: ${route.timeToFirstResult}`,
-    ].filter((f): f is string => Boolean(f)),
-    phases: route.phases.map((p) => ({
-      title: p.title,
-      outcome: p.outcome,
-      free: p.free,
-      quickWin: p.modules.some((m) =>
-        m.lessons.some((l) => l.slug.startsWith("quick-win-")),
-      ),
-    })),
-  };
 }

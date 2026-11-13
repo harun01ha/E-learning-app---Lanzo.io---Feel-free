@@ -5,7 +5,7 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
-import { startHref } from "@/lib/learn/route-math";
+import { type RouteIntroData, startHref } from "@/lib/learn/route-math";
 import type { RouteOutline } from "@/lib/learn/types";
 import { type Pose, poseSrc } from "@/lib/mascot/mascot";
 import { cn } from "@/lib/utils";
@@ -16,21 +16,7 @@ import { useSettings } from "./settings";
 
 const KEY = "obapp:intro:";
 
-export type RouteIntroData = {
-  slug: string;
-  name: string;
-  summary: string;
-  /** What the business is, in a few short points. */
-  intro: { title: string; text: string }[];
-  /** Budget, time to a first result, how many lessons... */
-  facts: string[];
-  phases: {
-    title: string;
-    outcome: string;
-    free: boolean;
-    quickWin: boolean;
-  }[];
-};
+export type { RouteIntroData };
 
 export function introSeen(slug: string) {
   try {
@@ -57,11 +43,14 @@ export function RouteIntro({
   data,
   route,
   setup,
+  onStart,
 }: {
   data: RouteIntroData;
   /** The route and the one-time setup, to send "Start" to the next lesson. */
   route: RouteOutline;
   setup: RouteOutline | null;
+  /** What "Start the route" does instead (the quiz also picks the route). */
+  onStart?: () => void;
 }) {
   const progress = useProgress();
   const [open, setOpen] = useState(false);
@@ -111,6 +100,7 @@ export function RouteIntro({
   const start = () => {
     feedback("complete");
     close();
+    if (onStart) return onStart();
     const href = startHref(route, setup, progress?.done ?? {});
     if (href) router.push(href);
   };
