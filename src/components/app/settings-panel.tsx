@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 
 import { Play } from "lucide-react";
@@ -101,6 +102,7 @@ function Toggle({
 export function SettingsPanel() {
   const s = useSettings();
   const [sound, setSound] = useState<boolean | null>(null);
+  const router = useRouter();
   const [confirmReset, setConfirmReset] = useState(false);
   const [resetDone, setResetDone] = useState(false);
   const soundIsOn = sound ?? (s ? soundOn() : false);
@@ -185,8 +187,9 @@ export function SettingsPanel() {
         ) : confirmReset ? (
           <div className="bg-mistake-soft space-y-3 rounded-2xl p-4">
             <p className="text-mistake-ink text-sm font-semibold">
-              Clear all finished lessons, ticks and notes? This also clears them
-              from your account and can&apos;t be undone.
+              Start over from zero? This clears finished lessons, ticks, notes
+              and your quiz, on this phone and in your account, and shows the
+              welcome again. It can&apos;t be undone.
             </p>
             <div className="flex gap-2">
               <button
@@ -202,10 +205,12 @@ export function SettingsPanel() {
                   resetAllProgress();
                   setConfirmReset(false);
                   setResetDone(true);
+                  // Back to Home, which now shows the first-visit welcome.
+                  router.push("/learn");
                 }}
                 className="focus-visible:ring-ring/50 bg-destructive h-11 flex-1 rounded-full text-sm font-semibold text-white outline-none focus-visible:ring-[3px]"
               >
-                Clear it
+                Start over
               </button>
             </div>
           </div>
@@ -215,7 +220,7 @@ export function SettingsPanel() {
             onClick={() => setConfirmReset(true)}
             className="focus-visible:ring-ring/50 h-11 rounded-full border px-4 text-sm font-semibold outline-none focus-visible:ring-[3px]"
           >
-            Clear my progress
+            Start over from zero
           </button>
         )}
       </section>

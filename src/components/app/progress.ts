@@ -168,8 +168,26 @@ export function saveWork(lesson: string, work: LessonWork) {
   return writeJson(WORK_PREFIX + lesson, work);
 }
 
+/**
+ * Starts over from zero: progress, quiz, lesson work, and the "seen" marks
+ * for the welcome tour, route intros and Home tips, so everything shows
+ * again like on the first visit. Settings (sounds, text size) stay.
+ */
 export function resetAllProgress() {
   removeKeys(
-    (k) => k === PROGRESS_KEY || k === JOURNEY_KEY || k.startsWith(WORK_PREFIX),
+    (k) =>
+      k === PROGRESS_KEY ||
+      k === JOURNEY_KEY ||
+      k.startsWith(WORK_PREFIX) ||
+      FIRST_VISIT_KEYS.some((f) => k === f || k.startsWith(f + ":")) ||
+      k.startsWith("obapp:intro:"),
   );
 }
+
+/** Marks that hide first-visit screens once seen. */
+const FIRST_VISIT_KEYS = [
+  "obapp:tour",
+  "obapp:seen",
+  "obapp:goal-hint",
+  "obapp:install-dismissed",
+];

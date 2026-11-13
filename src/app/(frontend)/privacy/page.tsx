@@ -49,7 +49,7 @@ const sections: { title: string; points: string[] }[] = [
   {
     title: "Your choices",
     points: [
-      'To clear your progress, go to Profile and tap "Clear my progress". It clears it on your phone and in your account.',
+      'To clear your progress, go to Profile and tap "Start over from zero". It clears it on your phone and in your account.',
       "To have your account deleted completely, or to see what we saved, message the person who invited you. We'll do it within 30 days.",
       "When the beta ends, we delete testers' accounts unless you choose to keep yours.",
     ],

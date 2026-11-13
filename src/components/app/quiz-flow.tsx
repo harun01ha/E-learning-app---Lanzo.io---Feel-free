@@ -34,6 +34,7 @@ import {
 } from "./journey";
 import { feedback } from "./feedback";
 import { useProgress } from "./progress";
+import { calm } from "./motion";
 import { introSeen, RouteIntro } from "./route-intro";
 import { Shark } from "./shark";
 
@@ -41,14 +42,6 @@ const primaryButton =
   "bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-5 text-base font-semibold outline-none focus-visible:ring-[3px]";
 const secondaryButton =
   "bg-card focus-visible:ring-ring/50 inline-flex min-h-12 w-full py-2 text-center items-center justify-center gap-2 rounded-full border px-5 font-semibold outline-none focus-visible:ring-[3px]";
-
-/** True when the learner asked for less motion (system or app setting). */
-function calm() {
-  return (
-    document.documentElement.dataset.motion === "reduce" ||
-    window.matchMedia("(prefers-reduced-motion: reduce)").matches
-  );
-}
 
 /**
  * "Which business fits you?": one question per screen, tap an answer to
