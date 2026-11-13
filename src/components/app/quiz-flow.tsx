@@ -34,7 +34,7 @@ import {
 } from "./journey";
 import { feedback } from "./feedback";
 import { useProgress } from "./progress";
-import { RouteIntro } from "./route-intro";
+import { introSeen, RouteIntro } from "./route-intro";
 import { Shark } from "./shark";
 
 const primaryButton =
@@ -234,6 +234,7 @@ function QuizResult({
 }) {
   const router = useRouter();
   const progress = useProgress();
+  const [introOpens, setIntroOpens] = useState(0);
   const done = progress?.done ?? {};
   const [best, second] = rankRoutes(
     answers,
@@ -333,7 +334,8 @@ function QuizResult({
           </p>
         )}
         {intro && topOutline && (
-          // Opens by itself the first time: what the business is and the path.
+          // Opens when the learner chooses to start this route (first time
+          // only), or from "About this route". Closing it stays here.
           <div className="mt-2">
             <RouteIntro
               key={intro.slug}
@@ -341,6 +343,8 @@ function QuizResult({
               route={topOutline}
               setup={setup}
               onStart={() => start(intro.slug)}
+              auto={false}
+              openCount={introOpens}
             />
           </div>
         )}
@@ -408,7 +412,11 @@ function QuizResult({
 
       <button
         type="button"
-        onClick={() => start(top.slug)}
+        onClick={() =>
+          intro && !introSeen(intro.slug)
+            ? setIntroOpens((n) => n + 1)
+            : start(top.slug)
+        }
         className={cn(primaryButton, "mt-6")}
       >
         {setupLeft.length ? "Start with the setup" : `Start ${top.name}`}
