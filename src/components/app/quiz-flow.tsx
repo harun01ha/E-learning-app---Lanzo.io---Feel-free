@@ -31,7 +31,9 @@ import {
   setHeardFrom,
   useJourney,
 } from "./journey";
+import { feedback } from "./feedback";
 import { useProgress } from "./progress";
+import { Shark } from "./shark";
 
 const primaryButton =
   "bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-5 text-base font-semibold outline-none focus-visible:ring-[3px]";
@@ -111,6 +113,8 @@ export function QuizFlow({
     if (picked) return;
     setPicked(option);
     saveAnswer(q.id, option);
+    // Inside the tap, so phones allow the sound.
+    feedback(index === QUIZ.length - 1 ? "complete" : "tick");
     window.setTimeout(
       () => {
         if (index === QUIZ.length - 1) finishQuiz();
@@ -293,6 +297,7 @@ function QuizResult({
       </header>
 
       <div className="animate-rise-in mt-6">
+        <Shark moment="match" seed={best.slug} size="md" className="mb-5" />
         <p className="text-primary-ink text-xs font-bold tracking-wide uppercase">
           Your plan is ready
         </p>

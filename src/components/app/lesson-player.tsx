@@ -22,17 +22,13 @@ import {
   type ReactNode,
 } from "react";
 
-import {
-  chime,
-  haptic,
-  setSoundOn,
-  soundOn,
-} from "@/components/learn/celebrate";
 import { Confetti } from "@/components/learn/confetti";
 import { NoteBox } from "@/components/learn/note-box";
 import { CHECK_SCORE } from "@/lib/learn/rewards";
+import { completionCue, completionMoment } from "@/lib/mascot/mascot";
 import { cn } from "@/lib/utils";
 
+import { feedback, preloadSounds, setSoundOn, soundOn } from "./feedback";
 import { useJourney } from "./journey";
 import { type CheckOption, KnowledgeCheck } from "./knowledge-check";
 import { LessonChecklist } from "./lesson-checklist";
@@ -49,6 +45,7 @@ import {
   useProgress,
 } from "./progress";
 import { updateSettings, useSettings } from "./settings";
+import { Shark } from "./shark";
 
 export type PlayerStep = {
   kind: "intro" | "content" | "checklist" | "task" | "check";
@@ -163,6 +160,7 @@ export function LessonPlayer(p: Props) {
     setStep(start);
     setLoaded(true);
     remember(start);
+    preloadSounds(["tick", "correct", "wrong", "complete"]);
     // eslint-disable-next-line react-hooks/exhaustive-deps -- once per lesson
   }, [p.lesson.slug]);
 
@@ -193,7 +191,7 @@ export function LessonPlayer(p: Props) {
             }
           : null,
       );
-    if (on) haptic(12);
+    if (on) feedback("correct");
   };
 
   const finish = () => {
@@ -223,7 +221,17 @@ export function LessonPlayer(p: Props) {
         : null,
     );
     setFinished(true);
-    chime();
+    // Played here, inside the tap, so phones allow the sound.
+    feedback(
+      completionCue(
+        completionMoment({
+          actionOpen: lastTask >= 0 && !work.actions[lastTask],
+          milestone: Boolean(p.milestone),
+          routeEnd: !next && !p.routeStarts,
+          pack: Boolean(p.unlocks),
+        }),
+      ),
+    );
     window.scrollTo({ top: 0 });
   };
 
@@ -344,6 +352,11 @@ export function LessonPlayer(p: Props) {
 
         {s.kind === "task" ? (
           <ActionCard
+            shark={
+              focus ? null : (
+                <Shark moment="action" seed={p.lesson.slug} size="sm" />
+              )
+            }
             doneWhen={step === lastTask ? p.lesson.outcome : ""}
             confirmed={work.actions[step] ?? false}
             onConfirm={(on) => confirmAction(step, on)}
@@ -509,6 +522,7 @@ function StepBar({
  * an explicit "I've done this" box. Reading the lesson never ticks it.
  */
 function ActionCard({
+  shark,
   doneWhen,
   confirmed,
   onConfirm,
@@ -516,6 +530,7 @@ function ActionCard({
   proof,
   children,
 }: {
+  shark: ReactNode;
   doneWhen: string;
   confirmed: boolean;
   onConfirm: (on: boolean) => void;
@@ -526,6 +541,7 @@ function ActionCard({
   const id = useId();
   return (
     <div className="space-y-4">
+      {shark}
       <div className="border-primary/50 bg-card space-y-4 rounded-2xl border-2 p-4">
         <p className="text-primary-ink text-xs font-bold tracking-wide uppercase">
           Your action
@@ -639,6 +655,12 @@ function Completion({
   earned: Earned | null;
 }) {
   const isSetup = Boolean(routeStarts);
+  const moment = completionMoment({
+    actionOpen,
+    milestone: Boolean(milestone),
+    routeEnd: !next && !isSetup,
+    pack: Boolean(unlocks),
+  });
   const backText = `Back to ${backLabel === "Home" ? "Home" : "the roadmap"}`;
   const [sound, setSound] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
@@ -653,9 +675,16 @@ function Completion({
       {/* A small burst only when a whole phase is done; never with reduced motion. */}
       {milestone && <Confetti fire />}
       <div className="animate-rise-in">
-        <span className="bg-success-soft text-success-ink flex size-14 items-center justify-center rounded-full">
-          <Check className="size-7" strokeWidth={3} aria-hidden="true" />
-        </span>
+        <Shark
+          moment={moment}
+          seed={lesson.slug}
+          size="lg"
+          fallback={
+            <span className="bg-success-soft text-success-ink flex size-14 items-center justify-center rounded-full">
+              <Check className="size-7" strokeWidth={3} aria-hidden="true" />
+            </span>
+          }
+        />
         <p className="text-success-ink mt-5 text-sm font-semibold">
           Lesson {lesson.n} of {lesson.total} done · {route.name}
         </p>
@@ -848,7 +877,7 @@ function Completion({
         ) : (
           <VolumeX className="size-4" aria-hidden="true" />
         )}
-        Celebration sound: {sound ? "on" : "off"}
+        Sounds: {sound ? "on" : "off"}
       </button>
     </div>
   );

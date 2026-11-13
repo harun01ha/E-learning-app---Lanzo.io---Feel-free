@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
 
 import { ProgressBar } from "@/components/learn/progress";
 import { routeLevel, weekStats } from "@/lib/learn/dashboard";
@@ -24,11 +25,40 @@ import {
   totalMinutes,
 } from "@/lib/learn/route-math";
 import type { RouteCardData, RouteOutline } from "@/lib/learn/types";
+import { isWelcomeBack } from "@/lib/mascot/mascot";
 
 import { LevelCard, WeekCard } from "./dashboard-cards";
 import { MomentumRow } from "./momentum";
 import { saveAnswer, useJourney } from "./journey";
 import { type LastLesson, type Progress, useProgress } from "./progress";
+import { Shark } from "./shark";
+
+const SEEN_KEY = "obapp:seen";
+// Read once per app load, so revisiting Home (or React running effects
+// twice in development) doesn't lose the real previous visit.
+let previousVisit: string | null | undefined;
+
+/**
+ * The day the learner last opened the app before today, then set to today.
+ * Only on this device, like the rest of the beta progress.
+ */
+function usePreviousVisit() {
+  const [previous, setPrevious] = useState<string | null>(null);
+  useEffect(() => {
+    if (previousVisit === undefined) {
+      try {
+        previousVisit = localStorage.getItem(SEEN_KEY);
+        localStorage.setItem(SEEN_KEY, new Date().toISOString().slice(0, 10));
+      } catch {
+        // Storage blocked: no welcome back, nothing else changes.
+        previousVisit = null;
+      }
+    }
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the last visit is only known in the browser
+    setPrevious(previousVisit);
+  }, []);
+  return previous;
+}
 
 /** Laptop: main column on the left, a narrower column on the right. */
 const twoColumns =
@@ -72,6 +102,7 @@ export function HomeDashboard({
 }) {
   const progress = useProgress();
   const journey = useJourney();
+  const previousVisit = usePreviousVisit();
   if (!progress || !journey)
     return <div className="bg-muted mt-6 h-48 animate-pulse rounded-3xl" />;
 
@@ -150,10 +181,19 @@ export function HomeDashboard({
     today,
   );
   const level = routeLevel(main, progress.done);
+  const back = isWelcomeBack(previousVisit, today);
 
   return (
     <div className={twoColumns}>
       <div className="min-w-0">
+        {back && (
+          <Shark
+            moment="welcome-back"
+            seed={today}
+            size="md"
+            className="mt-6"
+          />
+        )}
         <section aria-labelledby="continue" className="mt-6">
           <div className={heroCard}>
             <h2
@@ -344,6 +384,7 @@ function Welcome({
   return (
     <div className={twoColumns}>
       <div className="min-w-0">
+        <Shark moment="welcome" size="md" className="mt-6" />
         <section aria-labelledby="quiz" className="mt-6">
           <div className={heroCard}>
             <p className="flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase opacity-85">

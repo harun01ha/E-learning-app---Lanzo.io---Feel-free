@@ -2,8 +2,12 @@
 
 import { useState } from "react";
 
-import { setSoundOn, soundOn } from "@/components/learn/celebrate";
+import { Play } from "lucide-react";
+
+import { type Cue } from "@/lib/mascot/mascot";
 import { cn } from "@/lib/utils";
+
+import { feedback, setSoundOn, soundOn } from "./feedback";
 
 import { resetAllProgress } from "./progress";
 import { type Settings, updateSettings, useSettings } from "./settings";
@@ -155,13 +159,20 @@ export function SettingsPanel() {
           }
         />
         <Toggle
-          label="Celebration sound"
-          hint="A short chime when you finish a lesson. Off unless you switch it on."
+          label="Sounds"
+          hint="Short sounds for ticks, answers and finished lessons. On an iPhone they follow the silent switch."
           on={soundIsOn}
           onChange={(on) => {
             setSoundOn(on);
             setSound(on);
           }}
+        />
+        {soundIsOn && <SoundSamples />}
+        <Toggle
+          label="Show the shark"
+          hint="Your shark guide cheers wins and helps when you're stuck. Turn it off for a plainer look."
+          on={s?.mascot ?? true}
+          onChange={(mascot) => updateSettings({ mascot })}
         />
       </section>
 
@@ -216,5 +227,38 @@ export function SettingsPanel() {
         )}
       </section>
     </div>
+  );
+}
+
+const SAMPLES: { cue: Cue; label: string }[] = [
+  { cue: "tick", label: "Tick" },
+  { cue: "correct", label: "Right answer" },
+  { cue: "wrong", label: "Not quite" },
+  { cue: "complete", label: "Lesson done" },
+  { cue: "unlock", label: "Pack unlocked" },
+  { cue: "milestone", label: "Phase done" },
+  { cue: "shark", label: "Shark" },
+];
+
+/** Hear each sound once. */
+function SoundSamples() {
+  return (
+    <fieldset>
+      <legend className="text-muted-foreground text-sm">Hear them</legend>
+      <ul className="mt-2 flex flex-wrap gap-2">
+        {SAMPLES.map(({ cue, label }) => (
+          <li key={cue}>
+            <button
+              type="button"
+              onClick={() => feedback(cue)}
+              className="focus-visible:ring-ring/50 bg-card inline-flex h-11 items-center gap-1.5 rounded-full border px-3 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+            >
+              <Play className="size-3.5" aria-hidden="true" />
+              {label}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </fieldset>
   );
 }

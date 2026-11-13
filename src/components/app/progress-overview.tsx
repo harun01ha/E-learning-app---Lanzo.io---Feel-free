@@ -8,6 +8,7 @@ import { outlineSlugs, percentDone } from "@/lib/learn/route-math";
 import type { RouteOutline } from "@/lib/learn/types";
 
 import { useProgress } from "./progress";
+import { SharkPose } from "./shark";
 
 /** What the learner has done so far, route by route. */
 export function ProgressOverview({ routes }: { routes: RouteOutline[] }) {
@@ -32,6 +33,7 @@ export function ProgressOverview({ routes }: { routes: RouteOutline[] }) {
   if (!started.length)
     return (
       <div className="mt-6 rounded-3xl border border-dashed p-6 text-center">
+        <SharkPose pose="rest" size={120} className="mx-auto mb-2" />
         <p className="font-display text-lg font-bold">Nothing here yet</p>
         <p className="text-muted-foreground mt-1 text-base">
           Finish your first lesson and your progress shows up here.
