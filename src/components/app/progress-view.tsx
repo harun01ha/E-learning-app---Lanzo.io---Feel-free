@@ -6,6 +6,7 @@ import Link from "next/link";
 import { ProgressBar } from "@/components/learn/progress";
 import { routeLevel } from "@/lib/learn/dashboard";
 import { outlineSlugs, percentDone } from "@/lib/learn/route-math";
+import { builderProfile, lessonsDoneIn } from "@/lib/learn/profile";
 import type { Badge } from "@/lib/learn/rewards";
 import type { PackData, RouteOutline } from "@/lib/learn/types";
 import { cn } from "@/lib/utils";
@@ -37,7 +38,18 @@ export function ProgressView({
     return <div className="bg-muted mt-6 h-48 animate-pulse rounded-3xl" />;
 
   const done = progress.done;
-  const started = routes.filter((x) => progress.routes[x.slug]);
+  // Most active route first.
+  const started = routes
+    .filter((x) => progress.routes[x.slug])
+    .sort((a, b) => lessonsDoneIn(b, done) - lessonsDoneIn(a, done));
+  const profile = builderProfile({
+    done,
+    built: progress.built,
+    open: progress.open ?? {},
+    checks: progress.checks ?? {},
+    routes,
+    today: new Date().toISOString().slice(0, 10),
+  });
   const allBadges = [...r.badges, ...r.routeBadges.flatMap((g) => g.badges)];
   const earned = allBadges.filter((b) => b.earned).length;
   const built = Object.entries(progress.built)
@@ -95,6 +107,22 @@ export function ProgressView({
         )}
       </section>
 
+      {profile.length > 0 && (
+        <section aria-labelledby="how-you-build" className="mt-8">
+          <h2 id="how-you-build" className="font-display text-lg font-bold">
+            How you build
+          </h2>
+          <dl className="bg-card mt-3 divide-y rounded-2xl border">
+            {profile.map((f) => (
+              <div key={f.id} className="px-4 py-3">
+                <dt className="text-muted-foreground text-sm">{f.label}</dt>
+                <dd className="mt-0.5 font-semibold">{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
+
       {started.length > 0 && (
         <section aria-labelledby="routes" className="mt-8">
           <h2 id="routes" className="font-display text-lg font-bold">
@@ -137,6 +165,7 @@ export function ProgressView({
       )}
 
       <Toolkit
+        done={done}
         packs={packs}
         built={r.built}
         route={journey?.chosen}
