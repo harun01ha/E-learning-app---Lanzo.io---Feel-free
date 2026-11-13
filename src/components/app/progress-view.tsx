@@ -6,6 +6,7 @@ import Link from "next/link";
 import { ProgressBar } from "@/components/learn/progress";
 import { routeLevel } from "@/lib/learn/dashboard";
 import { outlineSlugs, percentDone } from "@/lib/learn/route-math";
+import type { Badge } from "@/lib/learn/rewards";
 import type { PackData, RouteOutline } from "@/lib/learn/types";
 import { cn } from "@/lib/utils";
 
@@ -37,7 +38,8 @@ export function ProgressView({
 
   const done = progress.done;
   const started = routes.filter((x) => progress.routes[x.slug]);
-  const earned = r.badges.filter((b) => b.earned).length;
+  const allBadges = [...r.badges, ...r.routeBadges.flatMap((g) => g.badges)];
+  const earned = allBadges.filter((b) => b.earned).length;
   const built = Object.entries(progress.built)
     .sort((a, b) => b[1].day.localeCompare(a[1].day))
     .slice(0, 5);
@@ -73,7 +75,7 @@ export function ProgressView({
           <Stat label="Phases done" value={r.record.milestones} Icon={Flag} />
           <Stat
             label="Badges"
-            value={`${earned} of ${r.badges.length}`}
+            value={`${earned} of ${allBadges.length}`}
             Icon={Award}
           />
         </dl>
@@ -145,44 +147,61 @@ export function ProgressView({
         <h2 id="badges" className="font-display text-lg font-bold">
           Badges
         </h2>
-        <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
-          {r.badges.map((b) => (
-            <li
-              key={b.id}
-              className={cn(
-                "rounded-2xl border p-4",
-                b.earned ? "bg-reward-soft border-transparent" : "bg-card",
-              )}
-            >
-              <span
-                aria-hidden="true"
-                className={cn(
-                  "flex size-10 items-center justify-center rounded-full",
-                  b.earned
-                    ? "bg-reward text-reward-foreground"
-                    : "bg-muted text-muted-foreground",
-                )}
-              >
-                {b.earned ? (
-                  <Award className="size-5" />
-                ) : (
-                  <Lock className="size-4" />
-                )}
+        <BadgeGrid badges={r.badges} />
+        {r.routeBadges.map((g) => (
+          <div key={g.route} className="mt-6">
+            <h3 className="flex items-baseline justify-between gap-3 font-semibold">
+              {g.name}
+              <span className="text-muted-foreground text-sm font-normal tabular-nums">
+                {g.badges.filter((b) => b.earned).length} of {g.badges.length}
               </span>
-              <p className="mt-3 font-semibold">
-                {b.title}
-                <span className="sr-only">
-                  {b.earned ? " (earned)" : " (not yet)"}
-                </span>
-              </p>
-              <p className="text-muted-foreground mt-0.5 text-sm leading-snug">
-                {b.how}
-              </p>
-            </li>
-          ))}
-        </ul>
+            </h3>
+            <BadgeGrid badges={g.badges} />
+          </div>
+        ))}
       </section>
     </>
+  );
+}
+
+function BadgeGrid({ badges }: { badges: Badge[] }) {
+  return (
+    <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+      {badges.map((b) => (
+        <li
+          key={b.id}
+          className={cn(
+            "rounded-2xl border p-4",
+            b.earned ? "bg-reward-soft border-transparent" : "bg-card",
+          )}
+        >
+          <span
+            aria-hidden="true"
+            className={cn(
+              "flex size-10 items-center justify-center rounded-full",
+              b.earned
+                ? "bg-reward text-reward-foreground"
+                : "bg-muted text-muted-foreground",
+            )}
+          >
+            {b.earned ? (
+              <Award className="size-5" />
+            ) : (
+              <Lock className="size-4" />
+            )}
+          </span>
+          <p className="mt-3 font-semibold">
+            {b.title}
+            <span className="sr-only">
+              {b.earned ? " (earned)" : " (not yet)"}
+            </span>
+          </p>
+          <p className="text-muted-foreground mt-0.5 text-sm leading-snug">
+            {b.how}
+          </p>
+        </li>
+      ))}
+    </ul>
   );
 }
 

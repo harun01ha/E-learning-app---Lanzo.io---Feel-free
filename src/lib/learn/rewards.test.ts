@@ -6,6 +6,7 @@ import {
   builderRecord,
   everMetGoal,
   questsCompleted,
+  routeBadges,
   weeklyQuests,
   weeklyStreak,
 } from "./rewards";
@@ -155,5 +156,44 @@ describe("badges", () => {
     const list = badges(input, [route], null, streak, false);
     const earned = list.filter((b) => b.earned).map((b) => b.id);
     expect(earned).toEqual(["first-lesson", "quick-win"]);
+  });
+});
+
+describe("routeBadges", () => {
+  const r = {
+    slug: "kdp",
+    name: "Amazon KDP",
+    phases: [
+      {
+        title: "Your quick win",
+        outcome: "",
+        milestone: "",
+        lessons: [{ slug: "q", title: "q", minutes: 5 }],
+      },
+      {
+        title: "Pick a niche",
+        outcome: "",
+        milestone: "",
+        lessons: [
+          { slug: "a", title: "a", minutes: 5 },
+          { slug: "b", title: "b", minutes: 5 },
+        ],
+      },
+    ],
+  };
+  it("gives a started route one badge per phase plus one for the route", () => {
+    const [kdp] = routeBadges(
+      [r],
+      { kdp: "2026-11-13" },
+      { q: "2026-11-13", a: "2026-11-13" },
+    );
+    expect(kdp.badges.map((b) => [b.title, b.earned])).toEqual([
+      ["Your quick win", true],
+      ["Pick a niche", false],
+      ["Route complete", false],
+    ]);
+  });
+  it("leaves out routes the learner hasn't started", () => {
+    expect(routeBadges([r], {}, {})).toEqual([]);
   });
 });

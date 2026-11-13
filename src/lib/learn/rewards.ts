@@ -296,3 +296,43 @@ export function questsCompleted(input: RewardInput): number {
   }
   return total;
 }
+
+export type RouteBadges = { route: string; name: string; badges: Badge[] };
+
+/**
+ * Each route's own badges, made from its content so a new route brings its
+ * own: one per phase (the Quick win phase counts as one) and one for the
+ * whole route. Only for routes the learner has started, so the list stays
+ * short.
+ */
+export function routeBadges(
+  routes: RouteOutline[],
+  started: Record<string, unknown>,
+  done: Record<string, unknown>,
+): RouteBadges[] {
+  return routes
+    .filter((r) => started[r.slug])
+    .map((r) => {
+      const finished = (lessons: { slug: string }[]) =>
+        lessons.length > 0 && lessons.every((l) => done[l.slug]);
+      const phases = r.phases.filter((p) => p.lessons.length > 0);
+      return {
+        route: r.slug,
+        name: r.name,
+        badges: [
+          ...phases.map((p, i) => ({
+            id: `${r.slug}:phase-${i + 1}`,
+            title: p.title,
+            how: `Finish phase ${i + 1}.`,
+            earned: finished(p.lessons),
+          })),
+          {
+            id: `${r.slug}:route`,
+            title: "Route complete",
+            how: "Finish every lesson in this route.",
+            earned: finished(phases.flatMap((p) => p.lessons)),
+          },
+        ],
+      };
+    });
+}

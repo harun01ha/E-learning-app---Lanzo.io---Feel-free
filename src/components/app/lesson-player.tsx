@@ -40,6 +40,7 @@ import {
   readWork,
   saveWork,
   setBuilt,
+  setOpenAction,
   setCheckResult,
   setLast,
   useProgress,
@@ -206,6 +207,15 @@ export function LessonPlayer(p: Props) {
       firstTime ? { action, checks, milestone: Boolean(p.milestone) } : null,
     );
     markDone(p.lesson.slug);
+    if (lastTask >= 0 && !work.actions[lastTask])
+      setOpenAction(p.lesson.slug, {
+        route: p.route.slug,
+        title: p.lesson.title,
+        action: p.steps[lastTask].title,
+        outcome: p.lesson.outcome || p.lesson.title,
+        step: lastTask,
+        day: new Date().toISOString().slice(0, 10),
+      });
     store({ ...work, step: 0 });
     setLast(
       next

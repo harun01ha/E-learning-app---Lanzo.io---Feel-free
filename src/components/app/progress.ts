@@ -38,6 +38,23 @@ export type Progress = {
   checks?: Record<string, number>;
   /** Day each quick check was answered right, for weekly quests. */
   checkDays?: Record<string, string>;
+  /**
+   * Lessons finished while their real action is still to do, by lesson, so
+   * Home can bring the action back. Removed once the action is confirmed.
+   */
+  open?: Record<string, OpenAction>;
+};
+
+export type OpenAction = {
+  route: string;
+  /** The lesson's title. */
+  title: string;
+  /** The action itself (the task step's title). */
+  action: string;
+  outcome: string;
+  /** Step number of the action in the lesson. */
+  step: number;
+  day: string;
 };
 
 export type BuiltThing = {
@@ -81,9 +98,33 @@ export function setLast(last: LastLesson | null) {
 export function setBuilt(lesson: string, thing: BuiltThing | null) {
   const p = readProgress();
   const built = { ...p.built };
-  if (thing) built[lesson] = thing;
-  else delete built[lesson];
-  writeJson(PROGRESS_KEY, { ...p, built });
+  const open = { ...p.open };
+  if (thing) {
+    built[lesson] = thing;
+    delete open[lesson];
+  } else delete built[lesson];
+  writeJson(PROGRESS_KEY, { ...p, built, open });
+}
+
+/** Remembers a finished lesson whose action is still to do. */
+export function setOpenAction(lesson: string, action: OpenAction) {
+  const p = readProgress();
+  if (p.built[lesson]) return;
+  writeJson(PROGRESS_KEY, { ...p, open: { ...p.open, [lesson]: action } });
+}
+
+/** "Did it" from Home: confirms the action as if ticked in the lesson. */
+export function confirmOpenAction(lesson: string) {
+  const a = readProgress().open?.[lesson];
+  if (!a) return;
+  const work = readWork(lesson);
+  saveWork(lesson, { ...work, actions: { ...work.actions, [a.step]: true } });
+  setBuilt(lesson, {
+    route: a.route,
+    title: a.title,
+    outcome: a.outcome,
+    day: new Date().toISOString().slice(0, 10),
+  });
 }
 
 /** Records a quick check the first time it is answered right. */

@@ -2,12 +2,13 @@ import { describe, expect, it } from "vitest";
 
 import {
   addDays,
+  nextReward,
   routeLevel,
   weekMessage,
   weekStart,
   weekStats,
 } from "./dashboard";
-import type { RouteOutline } from "./types";
+import type { PackData, RouteOutline } from "./types";
 
 const phase = (title: string, slugs: string[]) => ({
   title,
@@ -99,5 +100,55 @@ describe("weekly plan", () => {
     expect(weekMessage(w(3, "2026-11-14"))).toBe(
       "Weekly goal done. Anything more is a bonus.",
     );
+  });
+});
+
+describe("nextReward", () => {
+  const r: RouteOutline = {
+    slug: "kdp",
+    name: "Amazon KDP",
+    phases: [
+      {
+        title: "Your quick win",
+        outcome: "",
+        milestone: "",
+        lessons: [{ slug: "q", title: "Quick win", minutes: 5 }],
+      },
+      {
+        title: "Pick a niche",
+        outcome: "",
+        milestone: "",
+        lessons: [
+          { slug: "a", title: "a", minutes: 5 },
+          { slug: "b", title: "b", minutes: 5 },
+        ],
+      },
+    ],
+  };
+  const pack: PackData = {
+    slug: "starter-kdp",
+    title: "KDP starter pack",
+    summary: "",
+    route: "kdp",
+    unlockedBy: { slug: "q", title: "Quick win" },
+    items: [],
+  };
+  it("points at the locked starter pack first", () => {
+    expect(nextReward(r, [pack], {}, {})).toMatchObject({
+      kind: "pack",
+      title: "KDP starter pack",
+      href: "/learn/routes/kdp/q",
+    });
+  });
+  it("then at the badge of the phase in progress", () => {
+    expect(nextReward(r, [pack], { q: "d", a: "d" }, { q: {} })).toEqual({
+      kind: "badge",
+      title: "Pick a niche",
+      left: "1 lesson left to earn this badge.",
+      href: "/learn/routes/kdp/b",
+    });
+  });
+  it("is empty when the route is finished", () => {
+    expect(nextReward(r, [], { q: "d", a: "d", b: "d" }, {})).toBeNull();
   });
 });
