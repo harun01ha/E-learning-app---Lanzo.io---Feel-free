@@ -1,16 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5677F2"/><stop offset="1" stop-color="#2238A8"/></linearGradient>
- <radialGradient id="glow" cx="0.5" cy="0.3" r="0.62"><stop offset="0" stop-color="#8FA8FF" stop-opacity=".45"/><stop offset="1" stop-color="#8FA8FF" stop-opacity="0"/></radialGradient>
+ <radialGradient id="glow" cx="0.5" cy="0.32" r="0.6"><stop offset="0" stop-color="#8FA8FF" stop-opacity=".45"/><stop offset="1" stop-color="#8FA8FF" stop-opacity="0"/></radialGradient>
  <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4E8F5"/></linearGradient>
  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD369"/><stop offset="1" stop-color="#F2A516"/></linearGradient>
  <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#0B1450" flood-opacity=".45"/></filter>
 </defs>
-<rect width="1024" height="1024" fill="url(#bg)"/><rect width="1024" height="1024" fill="url(#glow)"/>
-<g transform="translate(512 512) scale(0.78) translate(-512 -512) translate(-30 -6)">
-  <g filter="url(#sh)">
-    <path d="M290 260 a40 40 0 0 1 40 -40 h70 a40 40 0 0 1 40 40 v400 h160 v-114 h180 a10 10 0 0 1 10 10 v228 a40 40 0 0 1 -40 40 h-420 a40 40 0 0 1 -40 -40 z" fill="#B6BFDE" transform="translate(0,16)"/>
-    <path d="M290 260 a40 40 0 0 1 40 -40 h70 a40 40 0 0 1 40 40 v400 h160 v-114 h180 a10 10 0 0 1 10 10 v228 a40 40 0 0 1 -40 40 h-420 a40 40 0 0 1 -40 -40 z" fill="url(#w)"/>
-    <path d="M604 546 C 646 486 694 386 788 334 C 764 414 768 486 794 546 Z" fill="url(#g)"/>
-  </g></g>
-</svg>
+<rect width="1024" height="1024" fill="url(#bg)"/><rect width="1024" height="1024" fill="url(#glow)"/><g transform="translate(512 512) scale(0.78) translate(-512 -512)"><g filter="url(#sh)"><path d="M300 250 a40 40 0 0 1 40 -40 h70 a40 40 0 0 1 40 40 v400 h150 v-110 h150 a40 40 0 0 1 40 40 v220 a40 40 0 0 1 -40 40 h-410 a40 40 0 0 1 -40 -40 z" fill="#B9C1DE" transform="translate(0,16)"/><path d="M300 250 a40 40 0 0 1 40 -40 h70 a40 40 0 0 1 40 40 v400 h150 v-110 h150 a40 40 0 0 1 40 40 v220 a40 40 0 0 1 -40 40 h-410 a40 40 0 0 1 -40 -40 z" fill="url(#w)"/></g><g filter="url(#sh)"><path d="M600 500 C 640 440 690 340 785 290 C 760 370 765 440 790 500 Z" fill="#B87700" transform="translate(0,16)"/><path d="M600 500 C 640 440 690 340 785 290 C 760 370 765 440 790 500 Z" fill="url(#g)"/></g></g></svg>
