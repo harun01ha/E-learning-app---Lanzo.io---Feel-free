@@ -13,20 +13,14 @@ const isDoc = <T extends object>(v: unknown): v is T =>
 
 function LessonImage({ media, caption }: { media: Media; caption?: string }) {
   if (!media.url) return null;
-  const big = media.sizes?.content;
-  const small = media.sizes?.card;
-  const srcSet = [
-    small?.url && small.width ? `${small.url} ${small.width}w` : null,
-    big?.url && big.width ? `${big.url} ${big.width}w` : null,
-  ]
-    .filter(Boolean)
-    .join(", ");
+  // Only the main file URL: the resized copies (media.sizes) were stored in
+  // Blob under different names than the database records, so their links
+  // break. See docs/decisions.md (2026-11-13, lesson pictures).
   return (
     <InstructionalImage
       caption={caption}
       image={{
-        src: big?.url ?? media.url,
-        srcSet: srcSet || undefined,
+        src: media.url,
         full: media.url,
         width: media.width ?? undefined,
         height: media.height ?? undefined,

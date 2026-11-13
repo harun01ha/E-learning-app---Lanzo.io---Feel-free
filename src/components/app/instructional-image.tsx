@@ -15,12 +15,13 @@ export type ImageSource = {
 const MAX_ZOOM = 3;
 
 /**
- * The zoom a picture opens at: wide screenshots (a laptop screen on a phone)
- * are unreadable at full width, so they open about twice as big, at their
- * left edge, where reading starts. Everything else opens whole.
+ * The zoom a picture opens at: on a phone, wide screenshots (a laptop
+ * screen) are unreadable at full width, so they open about twice as big, at
+ * their left edge, where reading starts. On a bigger screen, and for every
+ * other picture, it opens whole.
  */
-export function startZoom(width?: number, height?: number) {
-  if (!width || !height) return 1;
+export function startZoom(width?: number, height?: number, screen = 390) {
+  if (!width || !height || screen >= 640) return 1;
   return width / height >= 1.4 && width >= 1000 ? 2 : 1;
 }
 
@@ -58,7 +59,7 @@ export function InstructionalImage({
   };
 
   const open = () => {
-    setZoom(startZoom(image.width, image.height));
+    setZoom(startZoom(image.width, image.height, window.innerWidth));
     dialog.current?.showModal();
     requestAnimationFrame(() => {
       const el = pane.current;
@@ -163,7 +164,11 @@ export function InstructionalImage({
                 width={image.width}
                 height={image.height}
                 alt={image.alt}
-                className="h-auto w-full rounded-lg bg-white shadow-sm"
+                className={`rounded-lg bg-white shadow-sm ${
+                  zoom === 1
+                    ? "h-auto max-h-[calc(100dvh-8rem)] w-auto max-w-full"
+                    : "h-auto w-full"
+                }`}
               />
             </div>
           </div>

@@ -14,4 +14,9 @@ describe("startZoom", () => {
     expect(startZoom(900, 500)).toBe(1);
     expect(startZoom(undefined, 600)).toBe(1);
   });
+
+  it("opens everything whole on a laptop or tablet", () => {
+    expect(startZoom(1350, 640, 1280)).toBe(1);
+    expect(startZoom(1350, 640, 768)).toBe(1);
+  });
 });
