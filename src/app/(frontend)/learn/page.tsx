@@ -1,7 +1,9 @@
+import Link from "next/link";
 import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { HomeDashboard } from "@/components/app/home-dashboard";
+import { InstallCard } from "@/components/app/install-card";
 import { Greeting } from "@/components/app/greeting";
 import { Screen } from "@/components/app/screen";
 import { Walkthrough } from "@/components/app/walkthrough";
@@ -35,8 +37,12 @@ async function Home({ viewer }: { viewer: Viewer }) {
         setup={setup && outline(setup)}
         packs={packs}
       />
+      <InstallCard />
       <p className="text-muted-foreground mt-10 text-center text-sm lg:hidden">
-        Private beta · your progress is saved on this device for now.
+        Private beta ·{" "}
+        <Link href="/privacy" className="underline underline-offset-4">
+          Privacy
+        </Link>
       </p>
     </Screen>
   );

@@ -17,6 +17,7 @@ import {
   Wallet,
   X,
 } from "lucide-react";
+import Link from "next/link";
 
 import { faqs, firstRoute, steps, tracks } from "./content";
 
@@ -395,7 +396,10 @@ export function Landing() {
       <footer className="mt-auto border-t">
         <div className="text-muted-foreground mx-auto w-full max-w-5xl px-4 py-6 text-sm sm:px-6">
           We&apos;re building this now. Lessons teach skills; results depend on
-          your own work and choices.
+          your own work and choices.{" "}
+          <Link href="/privacy" className="underline underline-offset-4">
+            Privacy
+          </Link>
         </div>
       </footer>
     </main>

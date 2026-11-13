@@ -4,6 +4,8 @@ import type { ReactNode } from "react";
 
 import { getViewer, type Viewer } from "@/lib/learn/viewer";
 
+import { InviteLinkForm } from "./invite-link-form";
+
 /**
  * Shows its content only to people allowed into the private beta: invited
  * testers and the team.
@@ -44,20 +46,32 @@ export function PrivateBeta({
       <p className="text-muted-foreground mt-3 text-lg leading-relaxed">
         {expired
           ? "It may have been replaced by a new one. Ask the person who invited you to send your link again."
-          : "Friends who test the app get a personal invite link. Open it on your phone and you're in."}
+          : "Friends who test the app get a personal invite link. Open it, or paste it below, and you're in."}
       </p>
+      <InviteLinkForm />
       <Link
         href="/"
-        className="bg-primary text-primary-foreground focus-visible:ring-ring/50 mt-8 inline-flex h-13 items-center justify-center rounded-full px-6 font-semibold outline-none focus-visible:ring-[3px]"
+        className="text-muted-foreground focus-visible:ring-ring/50 mt-4 inline-flex h-11 items-center justify-center rounded-full text-sm outline-none focus-visible:ring-[3px]"
       >
         Go to the home page
       </Link>
-      <Link
-        href={`/admin/login?redirect=${encodeURIComponent(next)}`}
-        className="text-muted-foreground focus-visible:ring-ring/50 mt-2 inline-flex h-11 items-center justify-center rounded-full text-sm outline-none focus-visible:ring-[3px]"
-      >
-        Team login
-      </Link>
+      <div className="text-muted-foreground flex justify-center gap-2 text-sm">
+        <Link
+          href={`/admin/login?redirect=${encodeURIComponent(next)}`}
+          className="focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-2 outline-none focus-visible:ring-[3px]"
+        >
+          Team login
+        </Link>
+        <span aria-hidden="true" className="self-center">
+          ·
+        </span>
+        <Link
+          href="/privacy"
+          className="focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-2 outline-none focus-visible:ring-[3px]"
+        >
+          Privacy
+        </Link>
+      </div>
     </main>
   );
 }
