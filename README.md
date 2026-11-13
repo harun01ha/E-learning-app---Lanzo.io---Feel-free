@@ -1,4 +1,4 @@
-# Online Business App (working name)
+# Lanzo
 
 A web app (installable on phones) that helps beginners pick the right online
 business for their budget and time, then follow a clear, step-by-step route to

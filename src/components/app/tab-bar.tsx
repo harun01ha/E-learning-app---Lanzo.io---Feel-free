@@ -1,6 +1,7 @@
 "use client";
 
 import { BarChart3, Compass, Home, Search, UserRound } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -95,14 +96,15 @@ function SideMenu({ active, path }: { active: string; path: string }) {
         href="/learn"
         className="focus-visible:ring-ring/50 flex items-center gap-2.5 rounded-xl px-2 py-1 outline-none focus-visible:ring-[3px]"
       >
-        <span
-          aria-hidden="true"
-          className="bg-primary text-primary-foreground font-display flex size-9 items-center justify-center rounded-xl text-lg font-bold"
-        >
-          O
-        </span>
-        <span className="font-display text-base leading-tight font-bold">
-          Online Business App
+        <Image
+          src="/brand/lanzo-icon-192.png"
+          alt=""
+          width={36}
+          height={36}
+          className="size-9 rounded-xl"
+        />
+        <span className="font-display text-lg leading-tight font-bold">
+          Lanzo
         </span>
       </Link>
 

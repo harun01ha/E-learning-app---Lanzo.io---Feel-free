@@ -35,17 +35,19 @@ const easyRead = Lexend({
   preload: false,
 });
 
-// Working name until the brand is decided.
-const siteName = "Online Business App";
+// The brand name, decided 2026-11-13 (see docs/decisions.md).
+const siteName = "Lanzo";
 
 export const metadata: Metadata = {
   metadataBase: new URL(publicEnv.NEXT_PUBLIC_SITE_URL),
   title: {
-    default: `${siteName}: start your first online business, step by step`,
+    default: siteName,
     template: `%s | ${siteName}`,
   },
   description:
     "Find the online business that fits your budget and time, then follow a clear, step-by-step roadmap to your first real launch.",
+  applicationName: siteName,
+  appleWebApp: { title: siteName, capable: true, statusBarStyle: "default" },
 };
 
 export const viewport: Viewport = {
