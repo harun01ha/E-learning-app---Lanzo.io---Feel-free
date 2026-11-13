@@ -6,22 +6,17 @@ route:
   name: UGC creator
   track: { slug: content-creation, name: Content creation }
   summary: Go from zero to your first paid short videos for brands, with a practice portfolio, clear prices and honest, safe ways of working.
+  intro:
+    - title: "What it is"
+      text: "You make short videos for brands to use in their ads and social media. It's your content for their channels, not your own following."
+    - title: "How it earns"
+      text: "Brands pay you per video or per package. Your portfolio and clear prices are what win the work."
+    - title: "What you'll do"
+      text: "Choose a niche, film practice videos, build a portfolio, set your prices, then pitch brands and deliver your first paid videos."
 roadmap:
   title: UGC creator
 phases:
   - ref: start-here
-  - slug: ugc-creator-quick-win
-    title: Your quick win
-    outcome: One real result in about 15 minutes, before the rest of the route.
-    accessTier: free
-    milestone:
-      title: First video filmed
-      description: You wrote a script with the four-part shape and filmed your first short video.
-    modules:
-      - slug: ugc-creator-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-ugc
   - ref: creator-freelance-basics
 
   - slug: ugc-how-it-works
@@ -43,6 +38,19 @@ phases:
         lessons:
           - ugc-market-2026
           - is-ugc-right-for-you
+
+  - slug: ugc-creator-quick-win
+    title: Your quick win
+    outcome: Your first real result in about 15 minutes, using what you just learned.
+    accessTier: free
+    milestone:
+      title: First video filmed
+      description: You wrote a script with the four-part shape and filmed your first short video.
+    modules:
+      - slug: ugc-creator-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-ugc
 
   - slug: ugc-niche-setup
     title: Niche and setup

@@ -71,7 +71,7 @@ describe("content folder", () => {
 
   // Freemium plan (docs/decisions.md, 2026-11-12): every route opens with a
   // free quick win, and a lesson's tier always matches its phase's tier.
-  it("starts every route with a free quick win and keeps lesson tiers in line with their phase", () => {
+  it("has a free quick win after free basics, and keeps lesson tiers in line with their phase", () => {
     const shared = new Map(
       outlines
         .filter((o) => !o.route)
@@ -84,8 +84,14 @@ describe("content folder", () => {
     for (const o of outlines.filter((x) => x.route)) {
       const phases = o.phases.map((e) => ("ref" in e ? shared.get(e.ref)! : e));
       expect(phases[0].slug).toBe("start-here");
-      expect(phases[1].slug).toBe(`${o.route!.slug}-quick-win`);
-      expect(phases[1].accessTier).toBe("free");
+      const qw = phases.findIndex(
+        (p) => p.slug === `${o.route!.slug}-quick-win`,
+      );
+      expect(qw).toBeGreaterThan(1);
+      // Everything up to and including the Quick win is free.
+      expect(
+        phases.slice(0, qw + 1).every((p) => p.accessTier === "free"),
+      ).toBe(true);
       for (const p of phases)
         for (const slug of p.modules.flatMap((m) => m.lessons))
           if (tierOf.get(slug) !== p.accessTier) mismatched.push(slug);
@@ -186,5 +192,28 @@ describe("content folder", () => {
     const routes = outlines.flatMap((o) => (o.route ? [o.route.slug] : []));
     const withPack = new Set(packs.map((p) => p.route));
     expect(routes.filter((r) => !withPack.has(r))).toEqual([]);
+  });
+
+  it("gives every route a short intro: 3 points, each under 200 characters", () => {
+    const bad = outlines.flatMap((o) =>
+      o.route &&
+      (o.route.intro?.length !== 3 ||
+        o.route.intro.some((p) => !p.title || !p.text || p.text.length > 200))
+        ? [o.route.slug]
+        : [],
+    );
+    expect(bad).toEqual([]);
+  });
+
+  it("puts each Quick win after the route's basics, never first", () => {
+    const first = outlines.flatMap((o) => {
+      if (!o.route) return [];
+      const own = o.phases.filter(
+        (p) => !("ref" in p && p.ref === "start-here"),
+      );
+      const slug = "ref" in own[0] ? own[0].ref : own[0].slug;
+      return slug.endsWith("-quick-win") ? [o.route.slug] : [];
+    });
+    expect(first).toEqual([]);
   });
 });

@@ -1,0 +1,306 @@
+"use client";
+
+import { ArrowLeft, ArrowRight, Info, X } from "lucide-react";
+import Image from "next/image";
+import { useRouter } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+
+import { startHref } from "@/lib/learn/route-math";
+import type { RouteOutline } from "@/lib/learn/types";
+import { type Pose, poseSrc } from "@/lib/mascot/mascot";
+import { cn } from "@/lib/utils";
+
+import { feedback } from "./feedback";
+import { useProgress } from "./progress";
+import { useSettings } from "./settings";
+
+const KEY = "obapp:intro:";
+
+export type RouteIntroData = {
+  slug: string;
+  name: string;
+  summary: string;
+  /** What the business is, in a few short points. */
+  intro: { title: string; text: string }[];
+  /** Budget, time to a first result, how many lessons... */
+  facts: string[];
+  phases: {
+    title: string;
+    outcome: string;
+    free: boolean;
+    quickWin: boolean;
+  }[];
+};
+
+export function introSeen(slug: string) {
+  try {
+    return localStorage.getItem(KEY + slug) !== null;
+  } catch {
+    return true;
+  }
+}
+
+function markSeen(slug: string) {
+  try {
+    localStorage.setItem(KEY + slug, new Date().toISOString().slice(0, 10));
+  } catch {
+    // Storage blocked: it may show again, which is fine.
+  }
+}
+
+/**
+ * The route's "wall": the first time a learner opens a route, three short
+ * screens say what the business is, the path through the route, and where
+ * it ends. "About this route" on the roadmap shows it again.
+ */
+export function RouteIntro({
+  data,
+  route,
+  setup,
+}: {
+  data: RouteIntroData;
+  /** The route and the one-time setup, to send "Start" to the next lesson. */
+  route: RouteOutline;
+  setup: RouteOutline | null;
+}) {
+  const progress = useProgress();
+  const [open, setOpen] = useState(false);
+  const [i, setI] = useState(0);
+  const dialog = useRef<HTMLDialogElement>(null);
+  const heading = useRef<HTMLHeadingElement>(null);
+  const touch = useRef<number | null>(null);
+  const router = useRouter();
+  const settings = useSettings();
+  const showShark = !settings || settings.mascot !== false;
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- whether it was seen is only known in the browser
+    if (!introSeen(data.slug)) setOpen(true);
+  }, [data.slug]);
+
+  useEffect(() => {
+    const d = dialog.current;
+    if (!d) return;
+    if (open && !d.open) {
+      setI(0);
+      d.showModal();
+    }
+    if (!open && d.open) d.close();
+  }, [open]);
+
+  useEffect(() => {
+    if (open) heading.current?.focus();
+  }, [i, open]);
+
+  const close = () => {
+    markSeen(data.slug);
+    setOpen(false);
+  };
+
+  const screens: { pose: Pose; title: string }[] = [
+    { pose: "thinking", title: `What is ${data.name}?` },
+    { pose: "go", title: "Your path" },
+    { pose: "win", title: "Where you'll end up" },
+  ];
+  const last = i === screens.length - 1;
+  const go = (to: number) => {
+    if (to < 0 || to >= screens.length) return;
+    feedback("select");
+    setI(to);
+  };
+  const start = () => {
+    feedback("complete");
+    close();
+    const href = startHref(route, setup, progress?.done ?? {});
+    if (href) router.push(href);
+  };
+
+  return (
+    <>
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        className="text-primary-ink focus-visible:ring-ring/50 -ml-1 inline-flex h-11 items-center gap-1.5 rounded-full px-1 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+      >
+        <Info className="size-4" aria-hidden="true" />
+        About this route
+      </button>
+      <dialog
+        ref={dialog}
+        onClose={close}
+        aria-labelledby="route-intro-title"
+        className="bg-background text-foreground m-0 h-dvh max-h-none w-full max-w-none p-0 backdrop:bg-transparent"
+      >
+        <div
+          className="mx-auto flex h-full max-w-md flex-col px-6 pt-[max(1rem,env(safe-area-inset-top))] pb-[max(1.5rem,env(safe-area-inset-bottom))]"
+          onTouchStart={(e) => (touch.current = e.touches[0].clientX)}
+          onTouchEnd={(e) => {
+            if (touch.current === null) return;
+            const dx = e.changedTouches[0].clientX - touch.current;
+            touch.current = null;
+            if (dx < -50) go(i + 1);
+            if (dx > 50) go(i - 1);
+          }}
+        >
+          <div className="flex items-center justify-between">
+            <p className="text-muted-foreground text-sm tabular-nums">
+              {i + 1} of {screens.length}
+            </p>
+            <button
+              type="button"
+              onClick={close}
+              className="focus-visible:ring-ring/50 text-muted-foreground -mr-2 inline-flex h-11 items-center gap-1 rounded-full px-3 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+            >
+              Skip
+              <X className="size-4" aria-hidden="true" />
+            </button>
+          </div>
+
+          <div
+            key={i}
+            className="animate-rise-in -mx-6 flex min-h-0 flex-1 flex-col overflow-y-auto px-6 py-4"
+          >
+            {showShark && (
+              <Image
+                src={poseSrc(screens[i].pose)}
+                alt=""
+                width={112}
+                height={112}
+                unoptimized
+                draggable={false}
+                className="animate-shark-pop mx-auto size-28 shrink-0 select-none"
+              />
+            )}
+            <h2
+              id="route-intro-title"
+              ref={heading}
+              tabIndex={-1}
+              className="font-display mt-3 text-center text-2xl leading-tight font-bold outline-none"
+            >
+              {screens[i].title}
+            </h2>
+
+            {i === 0 && (
+              <ul className="mt-5 space-y-3">
+                {(data.intro.length
+                  ? data.intro
+                  : [{ title: data.name, text: data.summary }]
+                ).map((p) => (
+                  <li key={p.title} className="bg-card rounded-2xl border p-4">
+                    <p className="font-semibold">{p.title}</p>
+                    <p className="text-muted-foreground mt-1 text-base leading-snug">
+                      {p.text}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            {i === 1 && (
+              <ol className="mt-5">
+                {data.phases.map((p, k) => (
+                  <li key={p.title} className="relative flex gap-3 pb-4">
+                    {k < data.phases.length - 1 && (
+                      <span
+                        aria-hidden="true"
+                        className="border-border absolute top-8 bottom-0 left-[13px] border-l-2"
+                      />
+                    )}
+                    <span
+                      aria-hidden="true"
+                      className={cn(
+                        "flex size-7 shrink-0 items-center justify-center rounded-full text-xs font-bold",
+                        p.quickWin
+                          ? "bg-reward text-reward-foreground"
+                          : "bg-primary-soft text-primary-ink",
+                      )}
+                    >
+                      {k + 1}
+                    </span>
+                    <div className="min-w-0">
+                      <p className="leading-snug font-semibold">
+                        {p.title}
+                        {p.free && (
+                          <span className="bg-success-soft text-success-ink ml-2 rounded-full px-2 py-0.5 align-middle text-[0.7rem] font-semibold">
+                            Free
+                          </span>
+                        )}
+                      </p>
+                      {p.outcome && (
+                        <p className="text-muted-foreground mt-0.5 line-clamp-2 text-sm leading-snug">
+                          {p.outcome}
+                        </p>
+                      )}
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            )}
+
+            {i === 2 && (
+              <>
+                <p className="mt-4 text-center text-lg leading-relaxed">
+                  {data.summary}
+                </p>
+                {data.facts.length > 0 && (
+                  <ul className="mt-5 flex flex-wrap justify-center gap-2">
+                    {data.facts.map((f) => (
+                      <li
+                        key={f}
+                        className="bg-muted rounded-full px-3 py-1 text-sm font-medium"
+                      >
+                        {f}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </>
+            )}
+          </div>
+
+          <ol className="flex justify-center gap-2" aria-label="Screens">
+            {screens.map((s, k) => (
+              <li key={s.title}>
+                <button
+                  type="button"
+                  onClick={() => go(k)}
+                  aria-label={`Screen ${k + 1}: ${s.title}`}
+                  aria-current={k === i ? "step" : undefined}
+                  className="focus-visible:ring-ring/50 flex h-11 items-center rounded-full px-1 outline-none focus-visible:ring-[3px]"
+                >
+                  <span
+                    className={cn(
+                      "block h-2 rounded-full transition-all duration-200",
+                      k === i ? "bg-primary w-6" : "bg-muted-foreground/30 w-2",
+                    )}
+                  />
+                </button>
+              </li>
+            ))}
+          </ol>
+
+          <div className="mt-4 flex gap-3">
+            {i > 0 && (
+              <button
+                type="button"
+                onClick={() => go(i - 1)}
+                aria-label="Back"
+                className="bg-card focus-visible:ring-ring/50 inline-flex size-14 shrink-0 items-center justify-center rounded-full border outline-none focus-visible:ring-[3px]"
+              >
+                <ArrowLeft className="size-5" aria-hidden="true" />
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => (last ? start() : go(i + 1))}
+              className="bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 flex-1 items-center justify-center gap-2 rounded-full text-base font-semibold outline-none focus-visible:ring-[3px]"
+            >
+              {last ? "Start the route" : "Next"}
+              <ArrowRight className="size-5" aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+      </dialog>
+    </>
+  );
+}

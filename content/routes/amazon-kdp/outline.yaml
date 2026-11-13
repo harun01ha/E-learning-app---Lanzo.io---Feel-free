@@ -6,23 +6,17 @@ route:
   name: Amazon KDP
   track: { slug: digital-products, name: Digital products }
   summary: Go from zero to one book live on Amazon as an ebook and paperback, launched with honest reviews, a small ads test with stop rules and a clear decision on your next book.
+  intro:
+    - title: "What it is"
+      text: "You publish books on Amazon as ebooks and paperbacks. Amazon prints each paperback only when someone orders it, so there's no stock."
+    - title: "How it earns"
+      text: "Amazon pays you a royalty on every copy sold. Books earn slowly at first: one book is a start, a series or catalogue builds over time."
+    - title: "What you'll do"
+      text: "Find a book idea people search for, write or design it, make a cover, publish it the right way and run a small ads test with stop rules."
 roadmap:
   title: Amazon KDP
 phases:
   - ref: start-here
-  - slug: amazon-kdp-quick-win
-    title: Your quick win
-    outcome: One real result in about 15 minutes, before the rest of the route.
-    accessTier: free
-    milestone:
-      title: One book topic checked
-      description: You checked three real books in one topic and decided if that kind of book sells.
-    modules:
-      - slug: amazon-kdp-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-amazon-kdp
-
   - slug: kdp-how-it-works
     title: How KDP works
     outcome: You know how KDP works, which formats to sell, what each sale earns, what Kindle+ and KDP Select mean, which kind of book to make and whether this route fits you.
@@ -64,6 +58,19 @@ phases:
           - kdp-content-rules-ai
           - kdp-copyright-trademarks
           - kdp-business-tax-basics
+
+  - slug: amazon-kdp-quick-win
+    title: Your quick win
+    outcome: Your first real result in about 15 minutes, using what you just learned.
+    accessTier: free
+    milestone:
+      title: One book topic checked
+      description: You checked three real books in one topic and decided if that kind of book sells.
+    modules:
+      - slug: amazon-kdp-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-amazon-kdp
 
   - slug: kdp-find-idea
     title: Find your book idea

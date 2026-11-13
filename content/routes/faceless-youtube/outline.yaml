@@ -6,22 +6,17 @@ route:
   name: Faceless YouTube
   track: { slug: content-creation, name: Content creation }
   summary: Go from zero to a channel in one niche with at least 10 published videos, a repeatable process to make them, your numbers tracked and a clear decision on what to do next, without showing your face.
+  intro:
+    - title: "What it is"
+      text: "You run a YouTube channel in one niche without showing your face, using your voice, screen recordings, visuals and AI tools."
+    - title: "How it earns"
+      text: "Once a channel qualifies, YouTube shares ad money with you. Many channels also earn from affiliate links and sponsors. It takes many videos first."
+    - title: "What you'll do"
+      text: "Choose a niche with original ideas, set up the channel, make your first 10 videos with a repeatable process and track what works."
 roadmap:
   title: Faceless YouTube
 phases:
   - ref: start-here
-  - slug: faceless-youtube-quick-win
-    title: Your quick win
-    outcome: One real result in about 15 minutes, before the rest of the route.
-    accessTier: free
-    milestone:
-      title: 3 outlier videos found
-      description: You found three videos that beat their channel's usual views and noted why.
-    modules:
-      - slug: faceless-youtube-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-faceless-youtube
   - ref: faceless-content-rules
 
   - slug: yt-how-it-works
@@ -44,6 +39,19 @@ phases:
           - yt-browse-search-suggested
           - yt-long-videos-vs-shorts
           - yt-is-faceless-right-for-you
+
+  - slug: faceless-youtube-quick-win
+    title: Your quick win
+    outcome: Your first real result in about 15 minutes, using what you just learned.
+    accessTier: free
+    milestone:
+      title: 3 outlier videos found
+      description: You found three videos that beat their channel's usual views and noted why.
+    modules:
+      - slug: faceless-youtube-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-faceless-youtube
 
   - slug: yt-niche-idea
     title: Niche and channel idea

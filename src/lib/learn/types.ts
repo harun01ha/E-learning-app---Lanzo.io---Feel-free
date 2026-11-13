@@ -27,6 +27,8 @@ export type RouteNode = {
   difficulty: "easy" | "medium" | "hard" | null;
   timeToFirstResult: string | null;
   budget: { min: number | null; max: number | null } | null;
+  /** What the business is, in a few short points (the route intro). */
+  intro: { title: string; text: string }[];
   phases: PhaseNode[];
 };
 

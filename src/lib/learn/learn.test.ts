@@ -98,6 +98,7 @@ const route: RouteNode = {
   difficulty: null,
   timeToFirstResult: null,
   budget: null,
+  intro: [],
   phases: [
     {
       slug: "p1",

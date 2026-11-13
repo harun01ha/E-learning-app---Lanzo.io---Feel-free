@@ -24,7 +24,7 @@ sources:
 ---
 
 ::: why
-Many new Amazon sellers find out about fees after they've paid for stock. You'll do it the other way round: before you learn anything else, you'll see what Amazon really keeps from one sale, using Amazon's own free tool.
+Many new Amazon sellers find out about fees after they've paid for stock. You'll do it the other way round: before you look for a product, you'll see what Amazon really keeps from one sale, using Amazon's own free tool.
 :::
 
 ## What you'll do

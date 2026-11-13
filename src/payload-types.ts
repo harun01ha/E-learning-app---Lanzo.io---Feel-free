@@ -164,6 +164,16 @@ export interface BusinessModel {
   name: string;
   category: number | Category;
   summary?: string | null;
+  /**
+   * The short screens a learner sees the first time they open the route: what the business is and how it works. One idea per row.
+   */
+  intro?:
+    | {
+        title: string;
+        text: string;
+        id?: string | null;
+      }[]
+    | null;
   budgetMinUsd?: number | null;
   budgetMaxUsd?: number | null;
   hoursMin?: number | null;
@@ -768,6 +778,13 @@ export interface BusinessModelsSelect<T extends boolean = true> {
   name?: T;
   category?: T;
   summary?: T;
+  intro?:
+    | T
+    | {
+        title?: T;
+        text?: T;
+        id?: T;
+      };
   budgetMinUsd?: T;
   budgetMaxUsd?: T;
   hoursMin?: T;
