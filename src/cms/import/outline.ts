@@ -47,6 +47,8 @@ export type OutlineSpec = {
     name: string;
     track: { slug: string; name: string };
     summary?: string;
+    /** What the business is, in a few short points for the route intro. */
+    intro?: { title: string; text: string }[];
   };
   roadmap?: { title: string; version?: number };
   phases: PhaseEntry[];

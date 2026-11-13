@@ -8,6 +8,7 @@ import { RouteProgressChip } from "@/components/app/route-progress";
 import { Screen } from "@/components/app/screen";
 import { loadCatalog } from "@/lib/learn/catalog";
 import {
+  budgetText,
   formatDuration,
   lessonsOf,
   totalMinutes,
@@ -41,13 +42,6 @@ async function Catalog() {
       </ul>
     </Screen>
   );
-}
-
-function budgetText(b: RouteNode["budget"]): string | null {
-  if (!b) return null;
-  if (b.min != null && b.max != null) return `$${b.min} to $${b.max}`;
-  if (b.min != null) return `From $${b.min}`;
-  return `Up to $${b.max}`;
 }
 
 function RouteCard({ route }: { route: RouteNode }) {

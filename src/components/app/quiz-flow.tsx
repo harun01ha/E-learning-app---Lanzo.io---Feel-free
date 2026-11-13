@@ -236,7 +236,17 @@ function QuizResult({
     ? setup.phases.flatMap((p) => p.lessons).filter((l) => !done[l.slug])
     : [];
   const topOutline = outlines.find((o) => o.slug === best?.slug);
-  const quickWin = topOutline?.phases[0]?.lessons[0];
+  // The Quick win comes after the route's basics, before its first real step.
+  const quickWinPhase =
+    topOutline?.phases.findIndex((p) =>
+      p.lessons.some((l) => l.slug.startsWith("quick-win-")),
+    ) ?? -1;
+  const quickWin =
+    quickWinPhase >= 0
+      ? topOutline!.phases[quickWinPhase].lessons.find((l) =>
+          l.slug.startsWith("quick-win-"),
+        )
+      : undefined;
   // The route's first real milestone: the end of its free part.
   const freePhases = topOutline?.phases.filter((p) => p.free) ?? [];
   const milestone = freePhases.at(-1) ?? topOutline?.phases.at(-1) ?? null;
@@ -253,7 +263,7 @@ function QuizResult({
       ? [
           {
             title: `Quick win: ${quickWin.title.replace(/^Quick win:\s*/i, "")}`,
-            text: `One real result in about ${formatDuration(quickWin.minutes)}.`,
+            text: `After the basics: your first real result, in about ${formatDuration(quickWin.minutes)}.`,
             done: Boolean(done[quickWin.slug]),
           },
         ]

@@ -382,6 +382,7 @@ export async function importContent(
         name: spec.route.name,
         category: trackId,
         summary: spec.route.summary,
+        ...(spec.route.intro ? { intro: spec.route.intro } : {}),
       },
       true,
     );

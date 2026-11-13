@@ -6,22 +6,17 @@ route:
   name: Print on demand
   track: { slug: e-commerce, name: E-commerce }
   summary: Go from zero to a live Etsy shop with your own designs, printed and shipped by a print company, and a small test you can learn from.
+  intro:
+    - title: "What it is"
+      text: "You sell your own designs on products like t-shirts, mugs and posters on Etsy. A print company prints and ships each order, so there's no stock."
+    - title: "How it earns"
+      text: "You sell for more than the print company charges plus Etsy's fees. Good designs in a clear niche are what make sales."
+    - title: "What you'll do"
+      text: "Find a niche, make your designs, choose products, open your Etsy shop and run a small test you can learn from."
 roadmap:
   title: Print on demand
 phases:
   - ref: start-here
-  - slug: print-on-demand-quick-win
-    title: Your quick win
-    outcome: One real result in about 15 minutes, before the rest of the route.
-    accessTier: free
-    milestone:
-      title: First design on a product
-      description: You made your first design in Canva and saved a mockup of it on a real product.
-    modules:
-      - slug: print-on-demand-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-print-on-demand
   - ref: ecommerce-foundations
 
   - slug: pod-how-it-works
@@ -43,6 +38,20 @@ phases:
         lessons:
           - pod-money-on-one-product
           - pod-what-it-costs-to-start
+
+  - slug: print-on-demand-quick-win
+    title: Your quick win
+    outcome: Your first real result in about 15 minutes, using what you just learned.
+    accessTier: free
+    milestone:
+      title: First design on a product
+      description: You made your first design in Canva and saved a mockup of it on a real product.
+    modules:
+      - slug: print-on-demand-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-print-on-demand
+
   - slug: pod-find-niche
     title: Find your niche
     outcome: One niche that people search for, that you can design for, and that is safe from trademark trouble.

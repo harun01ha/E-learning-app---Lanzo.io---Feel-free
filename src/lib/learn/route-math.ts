@@ -125,3 +125,11 @@ export function cardData(route: RouteNode): RouteCardData {
       .reduce((t, p) => t + phaseLessons(p).length, 0),
   };
 }
+
+/** A route's start budget in words: "$50 to $300", "From $50"... */
+export function budgetText(b: RouteNode["budget"]): string | null {
+  if (!b) return null;
+  if (b.min != null && b.max != null) return `$${b.min} to $${b.max}`;
+  if (b.min != null) return `From $${b.min}`;
+  return `Up to $${b.max}`;
+}

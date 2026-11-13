@@ -7,13 +7,22 @@ route:
   name: Shopify dropshipping
   track: { slug: e-commerce, name: E-commerce }
   summary: Go from zero to a first test campaign with its numbers tracked, selling one product from a supplier through your own Shopify store.
+  intro:
+    - title: "What it is"
+      text: "You run your own online store on Shopify. A supplier keeps the stock and ships each order straight to your customer, so you never buy stock up front."
+    - title: "How it earns"
+      text: "You sell a product for more than the supplier charges. What's left after the product, shipping, fees and ads is yours. Ads are usually the biggest cost."
+    - title: "What you'll do"
+      text: "Find one product, check it's safe and the numbers work, build the store, then run a small ad test with a budget and stop rules you set first."
 roadmap:
   title: Shopify dropshipping
 phases:
   - ref: start-here
+  - ref: ecommerce-foundations
+
   - slug: shopify-dropshipping-quick-win
     title: Your quick win
-    outcome: One real result in about 15 minutes, before the rest of the route.
+    outcome: Your first real result in about 15 minutes, using what you just learned.
     accessTier: free
     milestone:
       title: 3 real products found and one checked
@@ -23,7 +32,6 @@ phases:
         title: Quick win
         lessons:
           - quick-win-dropshipping
-  - ref: ecommerce-foundations
 
   - slug: dropshipping-find-product
     title: Find a product

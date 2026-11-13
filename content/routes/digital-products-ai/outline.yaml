@@ -7,23 +7,17 @@ route:
   name: Digital products with AI
   track: { slug: digital-products, name: Digital products }
   summary: Make one useful digital product with AI as your helper, sell it from your own Payhip shop, and find buyers through email and one main channel, with honest selling rules and no income promises.
+  intro:
+    - title: "What it is"
+      text: "You make digital products like guides, templates or simple tools, with AI as your helper, and sell them as downloads from your own shop."
+    - title: "How it earns"
+      text: "Each sale costs you almost nothing to deliver, so most of the price is yours after the shop's fees. Finding buyers is the real work."
+    - title: "What you'll do"
+      text: "Pick an idea people need, build one product, open a Payhip shop, start an email list and grow one main channel to bring buyers."
 roadmap:
   title: Digital products with AI
 phases:
   - ref: start-here
-  - slug: digital-products-ai-quick-win
-    title: Your quick win
-    outcome: One real result in about 15 minutes, before the rest of the route.
-    accessTier: free
-    milestone:
-      title: Five ideas and one promise
-      description: You have five product ideas from what you know and a one-sentence promise for the best one.
-    modules:
-      - slug: digital-products-ai-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-digital-products
-
   - slug: dp-how-it-works
     title: How selling digital products works
     outcome: You know what digital products are, which formats suit a first product, how the money really works, and how to spot guru traps.
@@ -69,6 +63,19 @@ phases:
           - claims-and-disclaimers
           - reviews-testimonials-ai-honesty
           - privacy-basics-for-sellers
+
+  - slug: digital-products-ai-quick-win
+    title: Your quick win
+    outcome: Your first real result in about 15 minutes, using what you just learned.
+    accessTier: free
+    milestone:
+      title: Five ideas and one promise
+      description: You have five product ideas from what you know and a one-sentence promise for the best one.
+    modules:
+      - slug: digital-products-ai-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-digital-products
 
   - slug: dp-idea
     title: Find a product people want

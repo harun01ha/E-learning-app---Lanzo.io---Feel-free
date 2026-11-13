@@ -19,7 +19,7 @@ sources:
 ---
 
 ::: why
-Most people spend weeks reading about dropshipping before they look at a single real product. You will do the real thing first: find products that sellers are paying to advertise right now, and check if the numbers could work. It takes 15 minutes and costs nothing.
+You know how an online store makes money. Now use it on real products: find products that sellers are paying to advertise right now, and check if the numbers could work. It takes 15 minutes and costs nothing.
 :::
 
 ## What you'll do

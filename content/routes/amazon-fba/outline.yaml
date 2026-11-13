@@ -6,22 +6,17 @@ route:
   name: Amazon FBA
   track: { slug: e-commerce, name: E-commerce }
   summary: Go from zero to your own branded product selling on Amazon, stored and shipped by Amazon, with a budget and stop rules you set before you spend.
+  intro:
+    - title: "What it is"
+      text: "You sell your own branded product on Amazon. You send stock to Amazon's warehouses, and Amazon stores, packs and ships every order for you."
+    - title: "How it earns"
+      text: "You sell for more than the product, shipping to Amazon and Amazon's fees cost you. You pay for stock before you sell, so the numbers come first."
+    - title: "What you'll do"
+      text: "Learn how Amazon works, find and check a product, order a sample, create your listing, then launch with a budget and stop rules."
 roadmap:
   title: Amazon FBA
 phases:
   - ref: start-here
-  - slug: amazon-fba-quick-win
-    title: Your quick win
-    outcome: One real result in about 15 minutes, before the rest of the route.
-    accessTier: free
-    milestone:
-      title: One real product's fees checked
-      description: You used Amazon's Revenue Calculator on a real product and know what is left after fees.
-    modules:
-      - slug: amazon-fba-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-amazon-fba
   - ref: ecommerce-foundations
 
   - slug: fba-how-it-works
@@ -44,6 +39,20 @@ phases:
           - amazon-fees-2026
           - fba-money-on-one-product
           - fba-what-it-costs-to-start
+
+  - slug: amazon-fba-quick-win
+    title: Your quick win
+    outcome: Your first real result in about 15 minutes, using what you just learned.
+    accessTier: free
+    milestone:
+      title: One real product's fees checked
+      description: You used Amazon's Revenue Calculator on a real product and know what is left after fees.
+    modules:
+      - slug: amazon-fba-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-amazon-fba
+
   - slug: fba-find-product
     title: Find a product
     outcome: One product idea that passed demand, competition, profit, safety and patent checks.

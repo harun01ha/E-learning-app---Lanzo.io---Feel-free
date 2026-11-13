@@ -123,6 +123,7 @@ export async function loadCatalog(): Promise<Catalog> {
         m.budgetMinUsd != null || m.budgetMaxUsd != null
           ? { min: m.budgetMinUsd ?? null, max: m.budgetMaxUsd ?? null }
           : null,
+      intro: (m.intro ?? []).map(({ title, text }) => ({ title, text })),
       phases: own,
     });
   }
@@ -134,6 +135,7 @@ export async function loadCatalog(): Promise<Catalog> {
     difficulty: "easy",
     timeToFirstResult: null,
     budget: null,
+    intro: [],
     phases: [setupPhase],
   };
   return { routes, setup };

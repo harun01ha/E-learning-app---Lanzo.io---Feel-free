@@ -6,22 +6,17 @@ route:
   name: Amazon FBM
   track: { slug: e-commerce, name: E-commerce }
   summary: Sell your own branded product on Amazon and pack and ship each order yourself, from home first, with a budget and stop rules you set before you spend.
+  intro:
+    - title: "What it is"
+      text: "You sell your own branded product on Amazon, but you keep the stock and pack and ship each order yourself, from home at first."
+    - title: "How it earns"
+      text: "You sell for more than the product, your shipping and Amazon's fees cost you. Shipping yourself means less paid to Amazon but more work for you."
+    - title: "What you'll do"
+      text: "Learn how Amazon works, find and check a product, set up shipping that meets Amazon's rules, create your listing, then launch."
 roadmap:
   title: Amazon FBM
 phases:
   - ref: start-here
-  - slug: amazon-fbm-quick-win
-    title: Your quick win
-    outcome: One real result in about 15 minutes, before the rest of the route.
-    accessTier: free
-    milestone:
-      title: One real product's fees checked
-      description: You used Amazon's Revenue Calculator on a real product and know what is left after fees.
-    modules:
-      - slug: amazon-fbm-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-amazon-fbm
   - ref: ecommerce-foundations
 
   - slug: fbm-how-it-works
@@ -43,6 +38,19 @@ phases:
         lessons:
           - fbm-money-on-one-product
           - fbm-what-it-costs-to-start
+
+  - slug: amazon-fbm-quick-win
+    title: Your quick win
+    outcome: Your first real result in about 15 minutes, using what you just learned.
+    accessTier: free
+    milestone:
+      title: One real product's fees checked
+      description: You used Amazon's Revenue Calculator on a real product and know what is left after fees.
+    modules:
+      - slug: amazon-fbm-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-amazon-fbm
 
   - slug: fbm-find-product
     title: Find an FBM-friendly product

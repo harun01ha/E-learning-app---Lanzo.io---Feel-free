@@ -32,6 +32,21 @@ export const BusinessModels: CollectionConfig = {
     },
     { name: "summary", type: "textarea", localized: true },
     {
+      name: "intro",
+      label: "Route intro",
+      type: "array",
+      localized: true,
+      maxRows: 4,
+      admin: {
+        description:
+          "The short screens a learner sees the first time they open the route: what the business is and how it works. One idea per row.",
+      },
+      fields: [
+        { name: "title", type: "text", required: true },
+        { name: "text", type: "textarea", required: true },
+      ],
+    },
+    {
       type: "row",
       fields: [
         {

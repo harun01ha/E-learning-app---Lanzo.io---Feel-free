@@ -6,22 +6,17 @@ route:
   name: Freelancing
   track: { slug: services, name: Services }
   summary: Go from zero to your first paying freelance client and repeat work, with a skill that's in demand in the AI era, a clear offer and price, a labelled practice portfolio and honest, safe ways of working.
+  intro:
+    - title: "What it is"
+      text: "You sell a skill to clients online, by the project or by the hour. This route focuses on skills in demand in the AI era."
+    - title: "How it earns"
+      text: "Clients pay you for finished work. You set your price, and repeat clients are what make it steady."
+    - title: "What you'll do"
+      text: "Pick a skill and a niche, build a practice portfolio, write a clear offer and price, then find, win and keep your first clients."
 roadmap:
   title: Freelancing
 phases:
   - ref: start-here
-  - slug: freelancing-quick-win
-    title: Your quick win
-    outcome: One real result in about 15 minutes, before the rest of the route.
-    accessTier: free
-    milestone:
-      title: First offer written
-      description: You wrote a 4-line offer and found three real job posts that ask for it.
-    modules:
-      - slug: freelancing-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-freelancing
   - ref: creator-freelance-basics
 
   - slug: fl-how-it-works
@@ -44,6 +39,19 @@ phases:
           - start-freelancing-on-the-side
           - the-freelance-roadmap
           - freelance-work-setup
+
+  - slug: freelancing-quick-win
+    title: Your quick win
+    outcome: Your first real result in about 15 minutes, using what you just learned.
+    accessTier: free
+    milestone:
+      title: First offer written
+      description: You wrote a 4-line offer and found three real job posts that ask for it.
+    modules:
+      - slug: freelancing-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-freelancing
 
   - slug: fl-niche
     title: Choose your niche, with AI in mind
