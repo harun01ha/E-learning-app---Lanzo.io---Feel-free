@@ -16,6 +16,8 @@ import { localDay } from "@/lib/learn/local-day";
  */
 export const PROGRESS_KEY = "obapp:progress:v1";
 export const WORK_PREFIX = "obapp:work:";
+/** When "Start over" was last used, so the learner's other phones follow. */
+export const RESET_KEY = "obapp:reset";
 
 export type LastLesson = {
   route: string;
@@ -232,6 +234,12 @@ export function resetAllProgress() {
       FIRST_VISIT_KEYS.some((f) => k === f || k.startsWith(f + ":")) ||
       k.startsWith("obapp:intro:"),
   );
+  writeJson(RESET_KEY, { at: Date.now() });
+}
+
+/** When this phone last learned of a "Start over" (0 = never). */
+export function readResetAt() {
+  return readJson<{ at: number }>(RESET_KEY, { at: 0 }).at;
 }
 
 /** Marks that hide first-visit screens once seen. */
