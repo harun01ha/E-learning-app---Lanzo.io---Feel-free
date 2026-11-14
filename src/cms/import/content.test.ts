@@ -66,7 +66,7 @@ describe("content folder", () => {
     expect(count("faceless-youtube")).toBe(80);
     expect(count("amazon-kdp")).toBe(75);
     expect(count("freelancing")).toBe(151);
-    expect(count("digital-products-ai")).toBe(87);
+    expect(count("digital-products-ai")).toBe(162);
   });
 
   // Freemium plan (docs/decisions.md, 2026-11-12): every route opens with a
