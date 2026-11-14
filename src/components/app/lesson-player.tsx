@@ -692,8 +692,8 @@ function Completion({
         </h1>
         {actionOpen ? (
           <p className="text-muted-foreground mt-2 text-base leading-relaxed">
-            Lesson read. Your action is still open: come back and tick it when
-            you&apos;ve done it.
+            Lesson read. Your action is now on your To-do list: split it into
+            small steps there, and tick it when it&apos;s done.
           </p>
         ) : (
           lesson.outcome && (

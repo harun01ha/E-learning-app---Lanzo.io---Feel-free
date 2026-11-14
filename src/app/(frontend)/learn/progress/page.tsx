@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
+import { MedalUnlock } from "@/components/app/medal-unlock";
 import { ProgressView } from "@/components/app/progress-view";
 import { Screen } from "@/components/app/screen";
 import { loadCatalog } from "@/lib/learn/catalog";
@@ -24,6 +25,10 @@ export default function ProgressPage() {
                 routes={routes.map(outline)}
                 setup={setup && outline(setup)}
                 packs={packs}
+              />
+              <MedalUnlock
+                routes={routes.map(outline)}
+                setup={setup && outline(setup)}
               />
             </Screen>
           );

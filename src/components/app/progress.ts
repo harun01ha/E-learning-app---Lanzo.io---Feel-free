@@ -1,5 +1,11 @@
 "use client";
 
+import {
+  lessonTodoId,
+  type TodoRecord,
+  type TodoStep,
+} from "@/lib/learn/todos";
+
 import { JOURNEY_KEY } from "./journey";
 import { readJson, removeKeys, useStored, writeJson } from "./local-store";
 
@@ -43,6 +49,8 @@ export type Progress = {
    * Home can bring the action back. Removed once the action is confirmed.
    */
   open?: Record<string, OpenAction>;
+  /** The to-do list: small steps, Today or Later, and own to-dos. */
+  todos?: Record<string, TodoRecord>;
 };
 
 export type OpenAction = {
@@ -127,6 +135,49 @@ export function confirmOpenAction(lesson: string) {
   });
 }
 
+const today = () => new Date().toISOString().slice(0, 10);
+
+/** Changes one to-do record, creating it if needed. */
+export function updateTodo(id: string, change: Partial<TodoRecord>) {
+  const p = readProgress();
+  const before = p.todos?.[id] ?? { created: today(), updated: 0 };
+  writeJson(PROGRESS_KEY, {
+    ...p,
+    todos: {
+      ...p.todos,
+      [id]: { ...before, ...change, updated: Date.now() },
+    },
+  });
+}
+
+/** Adds the learner's own to-do. */
+export function addTodo(title: string, when: "today" | "later" = "today") {
+  const id = `own:${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
+  updateTodo(id, { title: title.trim(), when, done: null, created: today() });
+  return id;
+}
+
+/** Ticks a to-do off, or back on. A lesson action counts as done too. */
+export function setTodoDone(id: string, done: boolean) {
+  if (id.startsWith("lesson:")) {
+    const slug = id.slice("lesson:".length);
+    updateTodo(id, {});
+    if (done) confirmOpenAction(slug);
+    return;
+  }
+  updateTodo(id, { done: done ? today() : null });
+}
+
+export function deleteTodo(id: string) {
+  updateTodo(id, { deleted: true });
+}
+
+export function setTodoSteps(id: string, steps: TodoStep[]) {
+  updateTodo(id, { steps });
+}
+
+export { lessonTodoId };
+
 /** Records a quick check the first time it is answered right. */
 export function setCheckResult(key: string, score: number) {
   const p = readProgress();
@@ -190,4 +241,5 @@ const FIRST_VISIT_KEYS = [
   "obapp:seen",
   "obapp:goal-hint",
   "obapp:install-dismissed",
+  "obapp:medals",
 ];

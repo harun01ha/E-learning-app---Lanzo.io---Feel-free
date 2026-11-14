@@ -1,6 +1,6 @@
 "use client";
 
-import { BarChart3, Compass, Home, Search, UserRound } from "lucide-react";
+import { BarChart3, Home, ListChecks, Search, UserRound } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 
 const tabs = [
   { href: "/learn", label: "Home", Icon: Home },
-  { href: "/learn/routes", label: "Explore", Icon: Compass },
+  { href: "/learn/todo", label: "To-do", Icon: ListChecks },
   { href: "/learn/progress", label: "Progress", Icon: BarChart3 },
   { href: "/learn/profile", label: "Profile", Icon: UserRound },
 ];
@@ -23,8 +23,8 @@ export function isLessonPath(path: string) {
 }
 
 function activeTab(path: string) {
-  if (path.startsWith("/learn/routes") || path.startsWith("/learn/search"))
-    return "/learn/routes";
+  // Exploring routes now starts from Home.
+  if (path.startsWith("/learn/todo")) return "/learn/todo";
   if (
     path.startsWith("/learn/progress") ||
     path.startsWith("/learn/achievements")

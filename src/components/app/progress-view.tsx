@@ -1,6 +1,6 @@
 "use client";
 
-import { Award, Check, Compass, Flag, Hammer, Lock } from "lucide-react";
+import { Award, Check, Compass, Flag, Hammer } from "lucide-react";
 import Link from "next/link";
 
 import { ProgressBar } from "@/components/learn/progress";
@@ -13,6 +13,7 @@ import { cn } from "@/lib/utils";
 
 import { useJourney } from "./journey";
 import { useProgress } from "./progress";
+import { Medal } from "./medal";
 import { Shark } from "./shark";
 import { Toolkit } from "./toolkit";
 import { useRewards } from "./use-rewards";
@@ -194,39 +195,31 @@ export function ProgressView({
 }
 
 function BadgeGrid({ badges }: { badges: Badge[] }) {
+  const tierName = ["", "Bronze", "Silver", "Gold"];
   return (
     <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
       {badges.map((b) => (
         <li
           key={b.id}
           className={cn(
-            "rounded-2xl border p-4",
+            "flex flex-col items-center rounded-2xl border p-4 text-center",
             b.earned ? "bg-reward-soft border-transparent" : "bg-card",
           )}
         >
-          <span
-            aria-hidden="true"
-            className={cn(
-              "flex size-10 items-center justify-center rounded-full",
-              b.earned
-                ? "bg-reward text-reward-foreground"
-                : "bg-muted text-muted-foreground",
-            )}
-          >
-            {b.earned ? (
-              <Award className="size-5" />
-            ) : (
-              <Lock className="size-4" />
-            )}
-          </span>
-          <p className="mt-3 font-semibold">
+          <Medal id={b.id} earned={b.earned} tier={b.tier} size={72} />
+          <p className="mt-2 leading-tight font-semibold">
             {b.title}
             <span className="sr-only">
               {b.earned ? " (earned)" : " (not yet)"}
             </span>
           </p>
-          <p className="text-muted-foreground mt-0.5 text-sm leading-snug">
-            {b.how}
+          {b.tier ? (
+            <p className="text-reward-ink mt-0.5 text-xs font-bold tracking-wide uppercase">
+              {tierName[b.tier]}
+            </p>
+          ) : null}
+          <p className="text-muted-foreground mt-1 text-sm leading-snug">
+            {b.earned && b.next ? b.next : b.how}
           </p>
         </li>
       ))}

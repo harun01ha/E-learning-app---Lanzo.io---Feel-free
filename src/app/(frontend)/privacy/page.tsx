@@ -13,7 +13,7 @@ const sections: { title: string; points: string[] }[] = [
     title: "What we save in your account",
     points: [
       "Your name, and your email if you gave it to the person who invited you.",
-      "Your progress: lessons finished, ticks, quick-check answers, actions you confirmed, your quiz answers and the route you chose.",
+      "Your progress: lessons finished, ticks, quick-check answers, actions you confirmed, your to-do list, your quiz answers and the route you chose.",
       "When you last used the app.",
     ],
   },

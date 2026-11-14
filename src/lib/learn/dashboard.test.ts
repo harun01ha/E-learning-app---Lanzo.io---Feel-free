@@ -143,6 +143,7 @@ describe("nextReward", () => {
   it("then at the badge of the phase in progress", () => {
     expect(nextReward(r, [pack], { q: "d", a: "d" }, { q: {} })).toEqual({
       kind: "badge",
+      id: "kdp:phase-2",
       title: "Pick a niche",
       left: "1 lesson left to earn this badge.",
       href: "/learn/routes/kdp/b",
