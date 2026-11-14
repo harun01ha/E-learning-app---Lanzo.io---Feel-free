@@ -1,6 +1,13 @@
 "use client";
 
-import { BarChart3, Home, ListChecks, Search, UserRound } from "lucide-react";
+import {
+  BarChart3,
+  Compass,
+  Home,
+  ListChecks,
+  Search,
+  UserRound,
+} from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -10,6 +17,7 @@ import { cn } from "@/lib/utils";
 const tabs = [
   { href: "/learn", label: "Home", Icon: Home },
   { href: "/learn/todo", label: "To-do", Icon: ListChecks },
+  { href: "/learn/routes", label: "Explore", Icon: Compass },
   { href: "/learn/progress", label: "Progress", Icon: BarChart3 },
   { href: "/learn/profile", label: "Profile", Icon: UserRound },
 ];
@@ -23,8 +31,9 @@ export function isLessonPath(path: string) {
 }
 
 function activeTab(path: string) {
-  // Exploring routes now starts from Home.
   if (path.startsWith("/learn/todo")) return "/learn/todo";
+  if (path.startsWith("/learn/routes") || path.startsWith("/learn/search"))
+    return "/learn/routes";
   if (
     path.startsWith("/learn/progress") ||
     path.startsWith("/learn/achievements")
@@ -35,9 +44,9 @@ function activeTab(path: string) {
 }
 
 /**
- * The same four tabs, in the same place, on every screen. Each has an icon
+ * The same five tabs, in the same place, on every screen. Each has an icon
  * and a word, so nobody has to guess what an icon means. Phones get a bar at
- * the bottom; laptops get the same four as a menu on the left.
+ * the bottom; laptops get the same five as a menu on the left.
  */
 export function TabBar() {
   const path = usePathname();
@@ -82,7 +91,7 @@ export function TabBar() {
   );
 }
 
-/** Laptop and desktop: a fixed menu on the left with the same four tabs. */
+/** Laptop and desktop: a fixed menu on the left with the same five tabs. */
 function SideMenu({ active, path }: { active: string; path: string }) {
   const item =
     "focus-visible:ring-ring/50 flex h-11 items-center gap-3 rounded-xl px-3 text-[0.95rem] font-medium outline-none transition-colors duration-150 focus-visible:ring-[3px]";
