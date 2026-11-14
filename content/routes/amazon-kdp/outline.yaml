@@ -262,8 +262,133 @@ phases:
           - kdp-taxes-royalties
           - kdp-90-day-review
 
+  # Part 2: Run and scale
+  - ref: run-like-a-business
+  - slug: kdp-run-publishing
+    title: Run a publishing business
+    outcome: You track royalties per book, test prices, handle reviews, errors, account notices, copycats and tax forms calmly.
+    accessTier: premium
+    milestone:
+      title: Publishing business organised
+      description: You review profit per book monthly and have checked every book against KDP's content rules.
+    modules:
+      - slug: kx-run
+        title: Run your books
+        lessons:
+          - kx-royalties-every-month
+          - kx-price-tests
+          - kx-reviews-cant-answer
+          - kx-errors-new-edition
+          - kx-content-warnings-account
+          - kx-piracy-copycats
+          - kx-tax-forms-earnings
+  - ref: marketing-that-sells
+  - slug: kdp-ads-scale
+    title: Book ads at scale
+    outcome: Your ads are judged by series profit, with targeting, Sponsored Brands, Meta ads, promo sites and clear budget rules.
+    accessTier: premium
+    milestone:
+      title: Ads run on series profit
+      description: You know your read-through value per book 1 reader and use written budget rules.
+    modules:
+      - slug: kx-ads
+        title: Ads that grow a catalogue
+        lessons:
+          - kx-ads-across-series
+          - kx-targeting-at-scale
+          - kx-sponsored-brands-authors
+          - kx-read-through-profit
+          - kx-facebook-ads-books
+          - kx-promo-sites-bookbub
+          - kx-budget-scaling-rules
+  - slug: kdp-readers
+    title: Readers who come back
+    outcome: A newsletter, reader magnet, back-matter, advance team and community bring readers back for every book.
+    accessTier: premium
+    milestone:
+      title: Reader list growing
+      description: Your reader magnet and newsletter are live, every book has back-matter and you know your series read-through.
+    modules:
+      - slug: kx-readers
+        title: Your readers
+        lessons:
+          - kx-reader-magnet-newsletter
+          - kx-bookfunnel-tools
+          - kx-back-matter-next-book
+          - kx-advance-reader-team
+          - kx-series-read-through
+          - kx-reader-community
+          - kx-selling-books-directly
+  - slug: kdp-author-brand
+    title: You as an author brand
+    outcome: Your website, one social platform, appearances and extra products make you an author readers follow.
+    accessTier: premium
+    milestone:
+      title: Author home live
+      description: Your author website is live and you have a weekly social plan.
+    modules:
+      - slug: kx-author
+        title: Your author brand
+        lessons:
+          - kx-author-website
+          - kx-social-sells-books
+          - kx-podcasts-talks
+          - kx-courses-products-books
+  - slug: kdp-catalogue
+    title: Catalogue strategy
+    outcome: You plan books as a catalogue with series, refreshed covers, box sets, extra formats, seasonal books and translations.
+    accessTier: premium
+    milestone:
+      title: Catalogue mapped
+      description: You have a map of your next 6 books and one slow book refreshed.
+    modules:
+      - slug: kx-cat
+        title: Plan your catalogue
+        lessons:
+          - kx-catalogue-thinking
+          - kx-series-at-scale
+          - kx-new-covers-slow-books
+          - kx-box-sets-bundles
+          - kx-large-print-companions
+          - kx-seasonal-books
+          - kx-translation-foreign-rights
+  - slug: kdp-outsourcing
+    title: Outsourcing books
+    outcome: Ghostwriters, editors, designers and illustrators help you publish more, with clear rights and quality checks.
+    accessTier: premium
+    milestone:
+      title: Outsourcing set up
+      description: You have brief templates, contracts with rights and a pre-publish checklist including AI disclosure.
+    modules:
+      - slug: kx-out
+        title: Your publishing team
+        lessons:
+          - kx-ghostwriters-ethically
+          - kx-editors
+          - kx-cover-designers-scale
+          - kx-illustrator-contracts
+          - kx-formatting-workflow
+          - kx-quality-ai-disclosure
+  - ref: team-systems-automation
+  - slug: kdp-wide-direct
+    title: Wide and direct
+    outcome: You know the stores beyond Amazon and decide between KDP Select and wide with your own numbers.
+    accessTier: premium
+    milestone:
+      title: Distribution decided
+      description: You've made a Select or wide decision per series.
+    modules:
+      - slug: kx-wide
+        title: Beyond Amazon
+        lessons:
+          - kx-kobo-apple-books
+          - kx-google-play-books
+          - kx-draft2digital
+          - kx-ingramspark
+          - kx-wide-or-select-numbers
+
   - slug: kdp-grow
-    title: Grow your catalogue (optional)
+    title: Grow your catalogue
     outcome: You have a plan for book two, know which extra formats, languages and stores fit your books, and decided what to outsource and whether to keep, change or stop.
     accessTier: premium
     milestone:
@@ -285,3 +410,18 @@ phases:
         title: Decide
         lessons:
           - kdp-outsource-keep-stop
+
+  - slug: kdp-long-term-rights
+    title: Long-term rights
+    outcome: Audio, licensing and good records turn your catalogue into a long-term asset.
+    accessTier: premium
+    milestone:
+      title: Long-term plan written
+      description: You've planned audiobooks and written a 3-year catalogue plan.
+    modules:
+      - slug: kx-rights
+        title: Your catalogue as an asset
+        lessons:
+          - kx-audiobooks-at-scale
+          - kx-licensing-rights
+          - kx-catalogue-long-term-value
