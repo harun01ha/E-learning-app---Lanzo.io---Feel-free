@@ -12,7 +12,6 @@ import {
   type LucideIcon,
   Move,
   Palette,
-  Play,
   RotateCcw,
   ShieldCheck,
   Sparkles,
@@ -26,10 +25,10 @@ import { useRouter } from "next/navigation";
 import { type ReactNode, useId, useState } from "react";
 
 import { GOAL_OPTIONS } from "@/lib/learn/profile";
-import { type Cue, poseSrc } from "@/lib/mascot/mascot";
+import { poseSrc } from "@/lib/mascot/mascot";
 import { cn } from "@/lib/utils";
 
-import { feedback, setSoundOn, soundOn } from "./feedback";
+import { setSoundOn, soundOn } from "./feedback";
 import { setWeeklyGoal, useJourney } from "./journey";
 import { resetAllProgress } from "./progress";
 import { type Settings, updateSettings, useSettings } from "./settings";
@@ -368,7 +367,6 @@ export function SettingsPanel({
             setSound(on);
           }}
         />
-        {soundIsOn && <SoundSamples />}
         <button
           type="button"
           role="switch"
@@ -523,42 +521,5 @@ function AccountGroup({ canSignOut }: { canSignOut: boolean }) {
         </form>
       )}
     </Group>
-  );
-}
-
-const SAMPLES: { cue: Cue; label: string }[] = [
-  { cue: "select", label: "Select" },
-  { cue: "tick", label: "Tick" },
-  { cue: "correct", label: "Right answer" },
-  { cue: "wrong", label: "Not quite" },
-  { cue: "complete", label: "Lesson done" },
-  { cue: "unlock", label: "Pack unlocked" },
-  { cue: "milestone", label: "Phase done" },
-  { cue: "shark", label: "Lanzo" },
-];
-
-/** Hear each sound once. */
-function SoundSamples() {
-  return (
-    <fieldset className="px-4 py-3">
-      <legend className="sr-only">Hear the sounds</legend>
-      <p className="text-muted-foreground text-sm" aria-hidden="true">
-        Hear them
-      </p>
-      <ul className="mt-2 flex flex-wrap gap-2">
-        {SAMPLES.map(({ cue, label }) => (
-          <li key={cue}>
-            <button
-              type="button"
-              onClick={() => feedback(cue)}
-              className="focus-visible:ring-ring/50 bg-background inline-flex h-11 items-center gap-1.5 rounded-full border px-3 text-sm font-semibold outline-none focus-visible:ring-[3px]"
-            >
-              <Play className="size-3.5" aria-hidden="true" />
-              {label}
-            </button>
-          </li>
-        ))}
-      </ul>
-    </fieldset>
   );
 }
