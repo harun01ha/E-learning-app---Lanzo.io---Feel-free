@@ -1,0 +1,29 @@
+# Part 2 "Run and scale": customer rules shared by the product routes
+# (dropshipping, print on demand, Amazon FBA, Amazon FBM). Approved 2026-11-14.
+phases:
+  - slug: store-customers-rules
+    title: "Customers, returns and reviews: the rules"
+    outcome: You know the US and EU rules on returns, refunds, reviews, privacy and product safety, and your policies and reply templates follow them.
+    accessTier: premium
+    milestone:
+      title: Policies and reply templates ready
+      description: Your returns policy matches US and EU rules, you have reply templates for late, lost and damaged orders, and you know what to do with a bad review, a chargeback or a safety complaint.
+    modules:
+      - slug: sc-service
+        title: Service
+        lessons:
+          - sc-customer-service-repeat-buyers
+          - sc-damaged-lost-late-orders
+      - slug: sc-law
+        title: The law
+        lessons:
+          - sc-returns-refunds-us
+          - sc-returns-refunds-eu
+          - sc-customer-data-privacy
+      - slug: sc-reputation
+        title: Reputation and risk
+        lessons:
+          - sc-reviews-what-is-legal
+          - sc-answering-bad-reviews
+          - sc-fraud-chargebacks
+          - sc-product-safety-recalls
