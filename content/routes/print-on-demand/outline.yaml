@@ -185,8 +185,94 @@ phases:
         lessons:
           - pod-monthly-numbers-review
           - pod-keep-change-or-stop
+
+  # Part 2: Run and scale
+  - ref: run-like-a-business
+  - slug: pod-daily-operations
+    title: Daily operations
+    outcome: Orders, production delays, personalised orders and holiday cut-offs run on a routine, with a backup printer ready.
+    accessTier: premium
+    milestone:
+      title: Shop runs on a routine
+      description: You follow a daily and weekly routine, have a backup print provider and know your holiday cut-off dates.
+    modules:
+      - slug: pd-ops-routine
+        title: Routine and production
+        lessons:
+          - pd-weekly-routine
+          - pd-production-delays-address-errors
+          - pd-backup-print-provider
+          - pd-holiday-cutoff-dates
+      - slug: pd-ops-etsy
+        title: Etsy standards
+        lessons:
+          - pd-personalised-orders-workflow
+          - pd-purchase-protection-cases
+          - pd-star-seller-badge
+  - slug: pod-etsy-care-reviews
+    title: Customer care, reviews and protection on Etsy
+    outcome: Messages, refunds, returns and reviews are handled fast and honestly, and you know how to protect your shop and designs.
+    accessTier: premium
+    milestone:
+      title: Shop protected
+      description: You have saved replies, a refund and review routine, and a plan for copycats and account problems.
+    modules:
+      - slug: pd-care-service
+        title: Service and reviews
+        lessons:
+          - pd-saved-replies-etsy
+          - pd-etsy-cases-refunds
+          - pd-returns-personalised-eu
+          - pd-replying-reviews-etsy
+          - pd-more-reviews-allowed-way
+      - slug: pd-care-protect
+        title: Protect your shop
+        lessons:
+          - pd-copycats-ip-takedowns
+          - pd-suspensions-appeals
+  - ref: store-customers-rules
+  - ref: marketing-that-sells
+  - slug: pod-etsy-marketing
+    title: Marketing inside Etsy
+    outcome: You use Etsy Ads, Offsite Ads, sales and an allowed email list as one plan alongside your outside marketing.
+    accessTier: premium
+    milestone:
+      title: Etsy promotion plan set
+      description: Your Etsy Ads budget, sales calendar and email list plan are written down for the next three months.
+    modules:
+      - slug: pd-etsy-mk
+        title: Etsy's own tools
+        lessons:
+          - pd-etsy-ads-beyond-test
+          - pd-etsy-offsite-ads
+          - pd-email-list-etsy-rules
+          - pd-sales-promotions-calendar
+  - slug: pod-winning-catalogue
+    title: Build a winning catalogue
+    outcome: You find your winners in the numbers, turn them into more products and keep the catalogue fresh every week.
+    accessTier: premium
+    milestone:
+      title: Catalogue system running
+      description: You review stats monthly, make variations of winners in a weekly design batch and retire listings that don't sell.
+    modules:
+      - slug: pd-cat-winners
+        title: Grow your winners
+        lessons:
+          - pd-find-winners-etsy-stats
+          - pd-variations-winning-designs
+          - pd-winners-new-product-types
+          - pd-seasonal-collections
+      - slug: pd-cat-system
+        title: A catalogue system
+        lessons:
+          - pd-weekly-design-batch
+          - pd-designers-at-scale
+          - pd-refresh-titles-tags
+          - pd-retiring-listings
+  - ref: team-systems-automation
+
   - slug: pod-grow
-    title: Grow (optional)
+    title: Grow
     outcome: You've chosen your next growth step, from more designs to your own store, another marketplace or an email list.
     accessTier: premium
     milestone:
@@ -204,6 +290,29 @@ phases:
           - pod-paid-ads-own-store
           - pod-other-marketplaces
           - pod-email-list-returning-customers
+
+  - slug: pod-beyond-etsy
+    title: Beyond Etsy
+    outcome: You know the bigger next moves, from your own brand store and other marketplaces to bulk orders, printing yourself or selling the shop.
+    accessTier: premium
+    milestone:
+      title: Next big move chosen
+      description: You've compared the options beyond Etsy and picked one with your own numbers.
+    modules:
+      - slug: pd-beyond-channels
+        title: New channels
+        lessons:
+          - pd-own-store-full-brand
+          - pd-amazon-merch-on-demand
+          - pd-other-print-marketplaces
+          - pd-bulk-orders-teams-events
+          - pd-wholesale-local-shops
+      - slug: pd-beyond-bigger
+        title: Bigger decisions
+        lessons:
+          - pd-printing-in-house
+          - pd-selling-the-shop
+
 resources:
   - {
       title: "How to start a print-on-demand business (Printful guide)",
