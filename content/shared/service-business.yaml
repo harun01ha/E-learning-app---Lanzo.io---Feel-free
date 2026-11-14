@@ -1,0 +1,53 @@
+# Part 2 "Run and scale": phases shared by Freelancing and UGC creator.
+# Approved 2026-11-14.
+phases:
+  - slug: run-service-business
+    title: Run a service business
+    outcome: You track every lead and client, forecast income, know your real capacity and protect yourself on ownership, tax and burnout.
+    accessTier: premium
+    milestone:
+      title: Service business organised
+      description: Your pipeline board is live, you have a 3-month income forecast, set working hours and clear client communication rules.
+    modules:
+      - slug: sv-clients
+        title: Clients and capacity
+        lessons:
+          - sv-client-pipeline-crm
+          - sv-forecast-income
+          - sv-capacity-clients
+          - sv-client-communication
+      - slug: sv-protect
+        title: Protect yourself
+        lessons:
+          - sv-confidentiality-ip
+          - sv-cross-border-tax
+          - sv-avoiding-burnout
+  - slug: market-yourself
+    title: "Market yourself: organic, content and paid ads"
+    outcome: Clients find you through content, referrals and small paid tests, and you know what each new client costs to win.
+    accessTier: premium
+    milestone:
+      title: Marketing system running
+      description: Your brand page, a landing page that books calls, a weekly content rhythm, one paid test and a lead tracker are in place.
+    modules:
+      - slug: my-organic
+        title: Organic
+        lessons:
+          - my-personal-brand-one-page
+          - my-linkedin-organic
+          - my-tiktok-instagram-services
+          - my-youtube-podcasts-authority
+          - my-case-studies-content
+          - my-newsletter-clients-read
+      - slug: my-referrals
+        title: Referrals and your page
+        lessons:
+          - my-referral-partner-marketing
+          - my-landing-page-books-calls
+      - slug: my-paid
+        title: Paid ads
+        lessons:
+          - my-meta-lead-ads-services
+          - my-google-search-ads-services
+          - my-retargeting-follow-up
+          - my-measure-leads-cost
