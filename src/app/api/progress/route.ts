@@ -1,7 +1,9 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { z } from "zod";
 
+import { loadCatalog } from "@/lib/learn/catalog";
 import { cms } from "@/lib/learn/payload";
+import { phaseLessons } from "@/lib/learn/route-math";
 import { emptySync, summarize, type SyncData } from "@/lib/learn/sync-merge";
 import { getViewer } from "@/lib/learn/viewer";
 
@@ -10,12 +12,57 @@ import { getViewer } from "@/lib/learn/viewer";
 
 const MAX_BYTES = 512 * 1024;
 
+// The shape a phone sends. Unknown extra fields are kept (older and newer
+// app versions add some), but the parts the admin counts must look real:
+// lesson names, plain dates and sensible numbers. The app has about 600
+// lessons, so far bigger lists are refused.
+const MAX_ITEMS = 3000;
+const key = z.string().min(1).max(200);
+const day = z.string().max(40);
+const text = z.string().max(2000).optional();
+const capped = <T extends z.ZodType>(value: T) =>
+  z
+    .record(key, value)
+    .refine((r) => Object.keys(r).length <= MAX_ITEMS, "Too many items");
+
 const body = z.object({
-  progress: z.record(z.string(), z.unknown()).nullable(),
-  journey: z.record(z.string(), z.unknown()).nullable(),
-  work: z.record(z.string().max(200), z.record(z.string(), z.unknown())),
+  progress: z
+    .looseObject({
+      done: capped(day),
+      routes: capped(day).optional(),
+      built: capped(
+        z.looseObject({ route: text, title: text, outcome: text, day: text }),
+      ).optional(),
+      checks: capped(z.number().min(0).max(1000)).optional(),
+      checkDays: capped(day).optional(),
+      open: capped(z.record(z.string(), z.unknown())).optional(),
+      todos: capped(z.record(z.string(), z.unknown())).optional(),
+    })
+    .nullable(),
+  journey: z
+    .looseObject({
+      chosen: key.nullable().optional(),
+      quizDone: day.nullable().optional(),
+      weeklyGoal: z.number().int().min(1).max(50).optional(),
+    })
+    .nullable(),
+  work: capped(z.record(z.string(), z.unknown())),
   resetAt: z.number().int().nonnegative().optional(),
 });
+
+/** The real lesson and route names, so admin counts only real progress. */
+async function knownNames() {
+  const catalog = await loadCatalog();
+  const routes = [...catalog.routes, ...(catalog.setup ? [catalog.setup] : [])];
+  return {
+    routes: new Set(catalog.routes.map((r) => r.slug)),
+    lessons: new Set(
+      routes.flatMap((r) =>
+        r.phases.flatMap((p) => phaseLessons(p).map((l) => l.slug)),
+      ),
+    ),
+  };
+}
 
 async function current() {
   const viewer = await getViewer();
@@ -70,7 +117,7 @@ export async function PUT(request: NextRequest) {
       { status: 409, headers: noStore },
     );
   const fields = {
-    ...summarize(parsed),
+    ...summarize(parsed, await knownNames().catch(() => undefined)),
     name: me.viewer.name ?? me.viewer.email ?? me.owner,
     lastActive: new Date().toISOString(),
     data: parsed as unknown as Record<string, unknown>,

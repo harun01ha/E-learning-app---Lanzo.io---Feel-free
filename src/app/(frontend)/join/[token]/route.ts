@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 
+import { isLinkPreview } from "@/lib/learn/link-preview";
 import { cms } from "@/lib/learn/payload";
 import {
   sessionValue,
@@ -31,12 +32,17 @@ export async function GET(
   const tester = found?.docs[0];
   if (!tester) return NextResponse.redirect(new URL("/join", request.url));
 
-  await payload.update({
-    collection: "testers",
-    id: tester.id,
-    data: { lastSignIn: new Date().toISOString() },
-    depth: 0,
-  });
+  // A WhatsApp or iMessage preview card loads the link too: only a real
+  // person opening it counts as "Last opened the link" in the admin. The
+  // sign-in below still happens either way, so nobody is ever shut out by
+  // a wrong guess.
+  if (!isLinkPreview(request.headers))
+    await payload.update({
+      collection: "testers",
+      id: tester.id,
+      data: { lastSignIn: new Date().toISOString() },
+      depth: 0,
+    });
 
   const response = NextResponse.redirect(new URL("/learn", request.url));
   response.cookies.set(TESTER_COOKIE, sessionValue(tester.id, token), {

@@ -126,11 +126,21 @@ export function withoutNotes(data: SyncData): SyncData {
 }
 
 /** Numbers the team sees in admin for each learner. */
-export function summarize(data: SyncData) {
+export function summarize(
+  data: SyncData,
+  known?: { lessons: Set<string>; routes: Set<string> },
+) {
+  // With the list of real lessons and routes, the admin columns only count
+  // real ones, so a made-up upload can't inflate them.
+  const real = (keys: string[]) =>
+    known ? keys.filter((k) => known.lessons.has(k)) : keys;
+  const chosen = data.journey?.chosen ?? null;
   return {
-    route: data.journey?.chosen ?? null,
-    lessonsDone: Object.keys(data.progress?.done ?? {}).length,
-    actionsDone: Object.keys(data.progress?.built ?? {}).length,
-    checksRight: Object.keys(data.progress?.checks ?? {}).length,
+    route: chosen && (!known || known.routes.has(chosen)) ? chosen : null,
+    lessonsDone: real(Object.keys(data.progress?.done ?? {})).length,
+    actionsDone: real(Object.keys(data.progress?.built ?? {})).length,
+    checksRight: real(
+      Object.keys(data.progress?.checks ?? {}).map((k) => k.split("#")[0]),
+    ).length,
   };
 }

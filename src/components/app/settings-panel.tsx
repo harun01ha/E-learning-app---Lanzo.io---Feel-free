@@ -22,7 +22,7 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { type ReactNode, useId, useState } from "react";
+import { type ReactNode, useId, useRef, useState } from "react";
 
 import { GOAL_OPTIONS } from "@/lib/learn/profile";
 import { poseSrc } from "@/lib/mascot/mascot";
@@ -31,6 +31,7 @@ import { cn } from "@/lib/utils";
 import { setSoundOn, soundOn } from "./feedback";
 import { setWeeklyGoal, useJourney } from "./journey";
 import { resetAllProgress } from "./progress";
+import { saveAndClearThisPhone } from "./progress-sync";
 import { type Settings, updateSettings, useSettings } from "./settings";
 import { TourButton } from "./walkthrough";
 
@@ -451,6 +452,64 @@ export function SettingsPanel({
   );
 }
 
+/**
+ * Sign out on this phone. Progress is saved to the account first; notes only
+ * live on the phone, so the confirm step says they will be removed.
+ */
+function SignOut() {
+  const [confirm, setConfirm] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const form = useRef<HTMLFormElement>(null);
+  return (
+    <form ref={form} action="/api/sign-out" method="post">
+      {confirm ? (
+        <div className="bg-mistake-soft space-y-3 p-4">
+          <p className="text-mistake-ink text-sm font-semibold">
+            Sign out on this phone? Your lessons, ticks and to-dos stay saved in
+            your account. Your notes are only on this phone and will be removed.
+            Your invite link signs you back in.
+          </p>
+          <div className="flex gap-2">
+            <button
+              type="button"
+              onClick={() => setConfirm(false)}
+              className="focus-visible:ring-ring/50 bg-card h-11 flex-1 rounded-full border text-sm font-semibold outline-none focus-visible:ring-[3px]"
+            >
+              Stay signed in
+            </button>
+            <button
+              type="button"
+              disabled={busy}
+              onClick={async () => {
+                setBusy(true);
+                await saveAndClearThisPhone();
+                form.current?.submit();
+              }}
+              className="focus-visible:ring-ring/50 bg-destructive h-11 flex-1 rounded-full text-sm font-semibold text-white outline-none focus-visible:ring-[3px] disabled:opacity-60"
+            >
+              {busy ? "Signing out…" : "Sign out"}
+            </button>
+          </div>
+        </div>
+      ) : (
+        <button
+          type="button"
+          onClick={() => setConfirm(true)}
+          className={cn(
+            rowBase,
+            "text-destructive focus-visible:ring-ring/50 focus-visible:ring-[3px] focus-visible:ring-inset",
+          )}
+        >
+          <RowIcon Icon={LogOut} tone="bg-red-600" />
+          <span className="min-w-0 flex-1 font-medium">
+            Sign out on this phone
+          </span>
+        </button>
+      )}
+    </form>
+  );
+}
+
 /** Start over and sign out, with a confirm step before anything is lost. */
 function AccountGroup({ canSignOut }: { canSignOut: boolean }) {
   const router = useRouter();
@@ -504,22 +563,7 @@ function AccountGroup({ canSignOut }: { canSignOut: boolean }) {
           </span>
         </button>
       )}
-      {canSignOut && (
-        <form action="/api/sign-out" method="post">
-          <button
-            type="submit"
-            className={cn(
-              rowBase,
-              "text-destructive focus-visible:ring-ring/50 focus-visible:ring-[3px] focus-visible:ring-inset",
-            )}
-          >
-            <RowIcon Icon={LogOut} tone="bg-red-600" />
-            <span className="min-w-0 flex-1 font-medium">
-              Sign out on this phone
-            </span>
-          </button>
-        </form>
-      )}
+      {canSignOut && <SignOut />}
     </Group>
   );
 }

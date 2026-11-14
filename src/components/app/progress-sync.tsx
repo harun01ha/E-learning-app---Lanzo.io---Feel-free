@@ -24,6 +24,8 @@ import {
 /** Whose progress is on this phone, so two accounts never mix. */
 const OWNER_KEY = "obapp:owner";
 const SAVE_AFTER_MS = 3000;
+/** Set while signing out, so the emptied phone is never sent to the account. */
+let signingOut = false;
 
 function storedKeys() {
   try {
@@ -83,6 +85,30 @@ function writeLocal(data: SyncData, replace = false) {
   if (data.resetAt) writeJson(RESET_KEY, { at: data.resetAt });
 }
 
+/** Keys that belong to the person, not the phone: removed on sign-out. */
+const personalKeys = (k: string) =>
+  ownKeys(k) ||
+  k === OWNER_KEY ||
+  k === "obapp:medals" ||
+  k === "obapp:goal-hint" ||
+  k.startsWith("obapp:preview:");
+
+/**
+ * Before signing out: sends the latest progress to the account (without
+ * notes), then removes this person's progress, notes and history from the
+ * phone. Settings like sounds and theme stay, as they belong to the phone.
+ */
+export async function saveAndClearThisPhone() {
+  signingOut = true;
+  await fetch("/api/progress", {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(withoutNotes(readLocal())),
+    keepalive: true,
+  }).catch(() => null);
+  removeKeys(personalKeys);
+}
+
 /**
  * Copies the learner's progress to their account and back. The phone stays
  * the first place everything is saved, so the app is fast and works offline;
@@ -129,6 +155,7 @@ export function ProgressSync() {
     };
 
     const upload = async (keepalive = false): Promise<void> => {
+      if (signingOut) return;
       const res = await fetch("/api/progress", {
         method: "PUT",
         headers: { "Content-Type": "application/json" },

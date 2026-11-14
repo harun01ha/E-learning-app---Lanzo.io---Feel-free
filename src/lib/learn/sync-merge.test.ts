@@ -119,6 +119,10 @@ describe("progress sync merge", () => {
       checksRight: 1,
     });
     expect(isEmpty({ progress: null, journey: null, work: {} })).toBe(true);
+    // Only real lessons and routes count when the lists are known.
+    expect(
+      summarize(data, { lessons: new Set(["a"]), routes: new Set(["pod"]) }),
+    ).toEqual({ route: null, lessonsDone: 1, actionsDone: 1, checksRight: 1 });
   });
 });
 
