@@ -143,6 +143,8 @@ export function weekMessage(w: WeekStats) {
 
 export type NextReward = {
   kind: "pack" | "badge";
+  /** The badge's id, to draw its medal. */
+  id?: string;
   /** The pack's or the badge's name. */
   title: string;
   /** What's left to do, in plain words. */
@@ -174,13 +176,15 @@ export function nextReward(
       left: `Do the action in “${pack.unlockedBy.title}” to unlock it.`,
       href: lessonHref(route.slug, pack.unlockedBy.slug),
     };
-  const phase = route.phases.find(
-    (p) => p.lessons.length > 0 && !p.lessons.every((l) => done[l.slug]),
-  );
-  if (!phase) return null;
+  // Same numbering as the route's badges: phases with lessons only.
+  const phases = route.phases.filter((p) => p.lessons.length > 0);
+  const at = phases.findIndex((p) => !p.lessons.every((l) => done[l.slug]));
+  if (at < 0) return null;
+  const phase = phases[at];
   const left = phase.lessons.filter((l) => !done[l.slug]);
   return {
     kind: "badge",
+    id: `${route.slug}:phase-${at + 1}`,
     title: phase.title,
     left: `${left.length} lesson${left.length === 1 ? "" : "s"} left to earn this badge.`,
     href: lessonHref(route.slug, left[0].slug),

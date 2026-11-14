@@ -137,7 +137,31 @@ export type Badge = {
   /** How it's earned, in plain words. */
   how: string;
   earned: boolean;
+  /** Badges with levels: 1 bronze, 2 silver, 3 gold, 0 not yet. */
+  tier?: number;
+  /** Badges with levels: what the next level needs, in plain words. */
+  next?: string | null;
 };
+
+const TIER_NAMES = ["bronze", "silver", "gold"] as const;
+
+/** A badge with three levels (bronze, silver, gold) at these counts. */
+export function tiered(
+  count: number,
+  steps: [number, number, number],
+  unit: string,
+): Pick<Badge, "earned" | "tier" | "next"> {
+  const tier = steps.filter((n) => count >= n).length;
+  const need = steps[tier];
+  return {
+    earned: tier > 0,
+    tier,
+    next:
+      need === undefined
+        ? null
+        : `${need - count} more ${unit} for ${TIER_NAMES[tier]}.`,
+  };
+}
 
 /** Badges for real milestones, in the order a learner usually earns them. */
 export function badges(
@@ -181,14 +205,14 @@ export function badges(
     {
       id: "first-action",
       title: "Doer",
-      how: "Confirm your first real action in a lesson.",
-      earned: Object.keys(input.built).length >= 1,
+      how: "Confirm real actions: 1 for bronze, 10 silver, 30 gold.",
+      ...tiered(Object.keys(input.built).length, [1, 10, 30], "actions"),
     },
     {
       id: "sharp",
       title: "Sharp",
-      how: "Get 5 quick checks right on the first try.",
-      earned: firstTry >= 5,
+      how: "Quick checks right first try: 5 bronze, 25 silver, 75 gold.",
+      ...tiered(firstTry, [5, 25, 75], "first-try checks"),
     },
     {
       id: "week-goal",
@@ -204,9 +228,9 @@ export function badges(
     },
     {
       id: "ten-lessons",
-      title: "Ten down",
-      how: "Finish 10 lessons.",
-      earned: lessons >= 10,
+      title: "Lessons done",
+      how: "Finish lessons: 10 for bronze, 50 silver, 150 gold.",
+      ...tiered(lessons, [10, 50, 150], "lessons"),
     },
     {
       id: "streak-4",

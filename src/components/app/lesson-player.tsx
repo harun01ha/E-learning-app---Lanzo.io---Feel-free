@@ -81,9 +81,8 @@ type Props = {
     outcome: string;
   };
   phaseLabel: string;
+  /** The roadmap the back link opens. Setup lessons switch to the route the learner chose. */
   backHref: string;
-  /** Words on the back link: "Roadmap" unless set. */
-  backLabel?: string;
   steps: PlayerStep[];
   next: NextLesson | null;
   /** The phase's milestone, when this lesson is the last of its phase. */
@@ -131,6 +130,12 @@ export function LessonPlayer(p: Props) {
       ? (p.routeStarts[journey.chosen] ?? null)
       : null;
   const next: NextLesson | null = p.next ?? after;
+  // Setup lessons are shared by every route: once a route is chosen, "back"
+  // means that route's roadmap.
+  const backHref =
+    p.routeStarts && journey?.chosen
+      ? `/learn/routes/${journey.chosen}`
+      : p.backHref;
   const doneBefore = Boolean(progress?.done[p.lesson.slug]);
   const lastTask = p.steps.findLastIndex((s) => s.kind === "task");
 
@@ -265,6 +270,7 @@ export function LessonPlayer(p: Props) {
     return (
       <Completion
         {...p}
+        backHref={backHref}
         next={next}
         after={after}
         quizDone={Boolean(journey?.quizDone)}
@@ -281,11 +287,11 @@ export function LessonPlayer(p: Props) {
       <header className="bg-background/95 sticky top-0 z-10 -mx-4 px-4 pt-1 pb-3 backdrop-blur lg:pt-4">
         <div className="flex items-center justify-between gap-2">
           <Link
-            href={p.backHref}
+            href={backHref}
             className="focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
           >
             <ArrowLeft className="size-5" aria-hidden="true" />
-            {p.backLabel ?? "Roadmap"}
+            Roadmap
           </Link>
         </div>
         <StepBar
@@ -629,7 +635,6 @@ function Completion({
   lesson,
   route,
   backHref,
-  backLabel,
   next,
   milestone,
   actionOpen,
@@ -651,7 +656,7 @@ function Completion({
     routeEnd: !next && !isSetup,
     pack: Boolean(unlocks),
   });
-  const backText = `Back to ${backLabel === "Home" ? "Home" : "the roadmap"}`;
+  const backText = "Back to the roadmap";
   const [sound, setSound] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
@@ -687,8 +692,8 @@ function Completion({
         </h1>
         {actionOpen ? (
           <p className="text-muted-foreground mt-2 text-base leading-relaxed">
-            Lesson read. Your action is still open: come back and tick it when
-            you&apos;ve done it.
+            Lesson read. Your action is now on your To-do list: split it into
+            small steps there, and tick it when it&apos;s done.
           </p>
         ) : (
           lesson.outcome && (

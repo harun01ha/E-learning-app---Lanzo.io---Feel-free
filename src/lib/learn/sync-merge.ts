@@ -1,6 +1,8 @@
 import type { Journey } from "@/components/app/journey";
 import type { LessonWork, Progress } from "@/components/app/progress";
 
+import { mergeTodos } from "./todos";
+
 /**
  * Everything about a learner's progress that is copied to their account.
  * Settings (sounds, shark, theme) stay per device. Notes stay on the phone
@@ -48,6 +50,7 @@ export function mergeProgress(
     checks: { ...remote.checks, ...local.checks },
     checkDays: { ...remote.checkDays, ...local.checkDays },
     open,
+    todos: mergeTodos(local.todos, remote.todos),
   };
 }
 

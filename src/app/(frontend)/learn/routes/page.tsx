@@ -61,7 +61,7 @@ function RouteCard({ route }: { route: RouteNode }) {
       href={`/learn/routes/${route.slug}`}
       className="group bg-card focus-visible:ring-ring/50 flex h-full flex-col rounded-3xl border p-5 transition-shadow duration-200 ease-out outline-none hover:shadow-md focus-visible:ring-[3px]"
     >
-      <RouteArt slug={route.slug} className="mb-4 h-24" />
+      <RouteArt slug={route.slug} className="mb-4 h-32" />
       <div className="flex flex-wrap items-center justify-between gap-2">
         {route.track && (
           <span className="bg-muted text-muted-foreground rounded-full px-2.5 py-0.5 text-xs font-semibold">

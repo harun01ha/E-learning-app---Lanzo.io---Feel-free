@@ -3,11 +3,12 @@
 import {
   ArrowLeft,
   ArrowRight,
-  Award,
   Check,
+  Compass,
   Footprints,
   Gift,
   Hammer,
+  Search,
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
@@ -36,15 +37,11 @@ import { cn } from "@/lib/utils";
 import { WeekCard } from "./dashboard-cards";
 import { feedback } from "./feedback";
 import { finishQuiz, saveAnswer, useJourney } from "./journey";
-import {
-  confirmOpenAction,
-  type LastLesson,
-  type OpenAction,
-  type Progress,
-  useProgress,
-} from "./progress";
+import { type LastLesson, type Progress, useProgress } from "./progress";
 import { calm } from "./motion";
+import { Medal } from "./medal";
 import { Shark } from "./shark";
+import { TodayTodos } from "./todo-list";
 
 const SEEN_KEY = "obapp:seen";
 // Read once per app load, so revisiting Home (or React running effects
@@ -141,6 +138,7 @@ export function HomeDashboard({
         )[0]?.slug ?? null)
       : null);
   const chosenCard = cards.find((c) => c.slug === chosen) ?? null;
+  const chosenRoute = routes.find((r) => r.slug === chosen) ?? null;
 
   // In the middle of the setup: finish it first.
   if (
@@ -149,14 +147,25 @@ export function HomeDashboard({
     (last?.route === setup.slug || (chosenCard && !followed.length))
   )
     return (
-      <SetupCard
-        setup={setup}
-        lessons={setupLessons}
-        next={setupNext}
-        done={progress.done}
-        resume={last?.route === setup.slug ? last : null}
-        routeName={chosenCard?.name ?? null}
-      />
+      <div className="lg:max-w-2xl">
+        <SetupCard
+          setup={setup}
+          lessons={setupLessons}
+          next={setupNext}
+          done={progress.done}
+          resume={last?.route === setup.slug ? last : null}
+          routeName={chosenCard?.name ?? null}
+        />
+        <FirstMoves
+          found={Boolean(chosenCard || journey.quizDone)}
+          setupDone={setupLessons.filter((l) => progress.done[l.slug]).length}
+          setupTotal={setupLessons.length}
+          routeStarted={false}
+        />
+        <TodayTodos />
+        {chosenRoute && <RoutePath route={chosenRoute} />}
+        <Explore />
+      </div>
     );
 
   const main =
@@ -165,7 +174,20 @@ export function HomeDashboard({
   if (!main && chosenCard) {
     const route = routes.find((r) => r.slug === chosenCard.slug);
     const href = route ? startHref(route, setup, progress.done) : null;
-    return <MatchCard card={chosenCard} href={href} />;
+    return (
+      <div className="lg:max-w-2xl">
+        <MatchCard card={chosenCard} href={href} />
+        <FirstMoves
+          found
+          setupDone={setupLessons.filter((l) => progress.done[l.slug]).length}
+          setupTotal={setupLessons.length}
+          routeStarted={false}
+        />
+        <TodayTodos />
+        {route && <RoutePath route={route} />}
+        <Explore />
+      </div>
+    );
   }
 
   if (!main) return <Welcome cards={cards} answered={journey.answers} />;
@@ -188,9 +210,6 @@ export function HomeDashboard({
     journey.weeklyGoal,
   ).weeks;
   const back = isWelcomeBack(previousVisit, today);
-  const openAction = Object.entries(progress.open ?? {})
-    .filter(([slug]) => !progress.built[slug])
-    .sort((a, b) => b[1].day.localeCompare(a[1].day))[0];
   const reward = nextReward(main, packs, progress.done, progress.built);
   const coach = coachLine(
     {
@@ -231,9 +250,7 @@ export function HomeDashboard({
         )}
         <RouteCards routes={ordered} progress={progress} last={progress.last} />
 
-        {openAction && (
-          <OpenActionCard slug={openAction[0]} action={openAction[1]} />
-        )}
+        <TodayTodos />
 
         <WeekCard
           week={week}
@@ -242,15 +259,11 @@ export function HomeDashboard({
           suggestion={suggestGoal(progress.done, today, journey.weeklyGoal)}
         />
 
+        <BusinessSoFar progress={progress} />
+
         {reward && <RewardCard reward={reward} />}
 
-        <Link
-          href="/learn/progress"
-          className="text-primary-ink focus-visible:ring-ring/50 mt-4 inline-flex h-11 items-center gap-1 rounded-full text-sm font-semibold outline-none focus-visible:ring-[3px]"
-        >
-          See everything you&apos;ve built
-          <ArrowRight className="size-4" aria-hidden="true" />
-        </Link>
+        <Explore />
       </div>
     </div>
   );
@@ -378,69 +391,28 @@ function RouteCard({
   );
 }
 
-/** A finished lesson whose real action is still to do: one tap to confirm. */
-function OpenActionCard({
-  slug,
-  action,
-}: {
-  slug: string;
-  action: OpenAction;
-}) {
-  return (
-    <section
-      aria-labelledby="open-action"
-      className="bg-card mt-4 rounded-3xl border p-5"
-    >
-      <h2
-        id="open-action"
-        className="text-muted-foreground flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase"
-      >
-        <Hammer className="size-4" aria-hidden="true" />
-        Your open action
-      </h2>
-      <p className="font-display mt-2 text-lg leading-snug font-bold">
-        {action.action}
-      </p>
-      <p className="text-muted-foreground mt-1 text-sm">
-        From &ldquo;{action.title}&rdquo;
-      </p>
-      <div className="mt-4 flex gap-3">
-        <button
-          type="button"
-          onClick={() => {
-            confirmOpenAction(slug);
-            feedback("correct");
-          }}
-          className="bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full font-semibold outline-none focus-visible:ring-[3px]"
-        >
-          <Check className="size-5" aria-hidden="true" />
-          Did it
-        </button>
-        <Link
-          href={lessonHref(action.route, slug)}
-          className="bg-card focus-visible:ring-ring/50 inline-flex h-12 items-center justify-center rounded-full border px-5 font-semibold outline-none focus-visible:ring-[3px]"
-        >
-          Open lesson
-        </Link>
-      </div>
-    </section>
-  );
-}
-
 /** The pack or badge the learner is closest to on their main route. */
 function RewardCard({ reward }: { reward: NextReward }) {
-  const Icon = reward.kind === "pack" ? Gift : Award;
   return (
     <Link
       href={reward.href}
       className="bg-reward-soft focus-visible:ring-ring/50 mt-4 flex items-center gap-3 rounded-2xl p-4 outline-none focus-visible:ring-[3px]"
     >
-      <span
-        aria-hidden="true"
-        className="bg-reward text-reward-foreground flex size-10 shrink-0 items-center justify-center rounded-full"
-      >
-        <Icon className="size-5" />
-      </span>
+      {reward.kind === "pack" ? (
+        <span
+          aria-hidden="true"
+          className="bg-reward text-reward-foreground flex size-12 shrink-0 items-center justify-center rounded-full"
+        >
+          <Gift className="size-6" />
+        </span>
+      ) : (
+        <Medal
+          id={reward.id ?? reward.title}
+          earned={false}
+          preview
+          size={52}
+        />
+      )}
       <span className="min-w-0 flex-1">
         <span className="text-reward-ink block text-xs font-bold tracking-wide uppercase">
           Next {reward.kind}
@@ -778,6 +750,227 @@ function SetupCard({
           Then you go straight into {routeName}.
         </p>
       )}
+    </section>
+  );
+}
+
+/**
+ * Before the first route lesson: the three moves that get you going, each
+ * ticked as it's done, so day one already shows progress.
+ */
+function FirstMoves({
+  found,
+  setupDone,
+  setupTotal,
+  routeStarted,
+}: {
+  found: boolean;
+  setupDone: number;
+  setupTotal: number;
+  routeStarted: boolean;
+}) {
+  const moves = [
+    {
+      title: "Find your business",
+      text: "Quiz done or route picked.",
+      done: found,
+    },
+    {
+      title: "Set your limits",
+      text: setupTotal
+        ? `${setupDone} of ${setupTotal} short setup lessons: money, time, rules.`
+        : "Money, time and rules, done once.",
+      done: setupTotal > 0 && setupDone >= setupTotal,
+    },
+    {
+      title: "Take your first real step",
+      text: "Your first route lesson, with one real action.",
+      done: routeStarted,
+    },
+  ];
+  const current = moves.findIndex((m) => !m.done);
+  return (
+    <section
+      aria-labelledby="first-moves"
+      className="bg-card mt-4 rounded-3xl border p-5"
+    >
+      <h2
+        id="first-moves"
+        className="text-muted-foreground flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase"
+      >
+        <Footprints className="size-4" aria-hidden="true" />
+        Your first 3 moves · {moves.filter((m) => m.done).length} of 3
+      </h2>
+      <ol className="mt-3 space-y-3">
+        {moves.map((m, i) => (
+          <li key={m.title} className="flex items-start gap-3">
+            <span
+              aria-hidden="true"
+              className={cn(
+                "flex size-8 shrink-0 items-center justify-center rounded-full text-sm font-bold",
+                m.done
+                  ? "bg-success text-success-foreground"
+                  : i === current
+                    ? "bg-primary text-primary-foreground"
+                    : "bg-muted text-muted-foreground",
+              )}
+            >
+              {m.done ? <Check className="size-4" strokeWidth={3} /> : i + 1}
+            </span>
+            <span className="min-w-0">
+              <span
+                className={cn(
+                  "block font-semibold",
+                  m.done && "text-muted-foreground line-through",
+                )}
+              >
+                {m.title}
+                <span className="sr-only">
+                  {m.done ? " (done)" : i === current ? " (now)" : ""}
+                </span>
+              </span>
+              <span className="text-muted-foreground block text-sm leading-snug">
+                {m.text}
+              </span>
+            </span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
+const PATH_SHOWN = 4;
+
+/** The road ahead in the chosen route: each phase and what it gives you. */
+function RoutePath({ route }: { route: RouteOutline }) {
+  const phases = route.phases.filter((p) => p.lessons.length > 0);
+  const [all, setAll] = useState(false);
+  if (!phases.length) return null;
+  const shown = all ? phases : phases.slice(0, PATH_SHOWN);
+  return (
+    <section aria-labelledby="route-path" className="mt-8">
+      <h2 id="route-path" className="font-display text-lg font-bold">
+        Where {route.name} takes you
+      </h2>
+      <p className="text-muted-foreground mt-1 text-sm">
+        {phases.length} phases, from idea to a real business. Each one ends with
+        a medal.
+      </p>
+      <ol className="mt-4">
+        {shown.map((p, i) => (
+          <li key={p.title} className="relative flex gap-3 pb-5 last:pb-0">
+            {i < shown.length - 1 && (
+              <span
+                aria-hidden="true"
+                className="bg-border absolute top-9 bottom-0 left-[1.125rem] w-0.5"
+              />
+            )}
+            <Medal
+              id={`${route.slug}:phase-${i + 1}`}
+              earned={false}
+              preview
+              size={36}
+            />
+            <span className="min-w-0 pt-1">
+              <span className="text-muted-foreground block text-xs font-bold tracking-wide uppercase">
+                Phase {i + 1}
+                {i === 0 && " · you start here"}
+              </span>
+              <span className="block font-semibold">{p.title}</span>
+              {p.outcome && (
+                <span className="text-muted-foreground block text-sm leading-snug">
+                  {p.outcome}
+                </span>
+              )}
+            </span>
+          </li>
+        ))}
+      </ol>
+      {phases.length > shown.length && (
+        <button
+          type="button"
+          onClick={() => setAll(true)}
+          className="text-primary-ink focus-visible:ring-ring/50 mt-3 inline-flex h-11 items-center gap-1 rounded-full text-sm font-semibold outline-none focus-visible:ring-[3px]"
+        >
+          Show all {phases.length} phases
+        </button>
+      )}
+    </section>
+  );
+}
+
+/** The real things the learner has done, newest first. */
+function BusinessSoFar({ progress }: { progress: Progress }) {
+  const built = Object.entries(progress.built).sort((a, b) =>
+    b[1].day.localeCompare(a[1].day),
+  );
+  return (
+    <section
+      aria-labelledby="so-far"
+      className="bg-card mt-4 rounded-3xl border p-5"
+    >
+      <h2
+        id="so-far"
+        className="text-muted-foreground flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase"
+      >
+        <Hammer className="size-4" aria-hidden="true" />
+        Your business so far{built.length ? ` · ${built.length}` : ""}
+      </h2>
+      {built.length ? (
+        <ul className="mt-3 space-y-2">
+          {built.slice(0, 3).map(([slug, b]) => (
+            <li key={slug} className="flex items-start gap-2.5">
+              <span
+                aria-hidden="true"
+                className="bg-success-soft text-success-ink mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full"
+              >
+                <Check className="size-3.5" strokeWidth={3} />
+              </span>
+              <span className="leading-snug">{b.outcome || b.title}</span>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p className="text-muted-foreground mt-2 text-base leading-snug">
+          Your first real result shows up here when you tick a lesson&apos;s
+          action.
+        </p>
+      )}
+      <Link
+        href="/learn/progress"
+        className="text-primary-ink focus-visible:ring-ring/50 mt-2 -ml-1 inline-flex h-11 items-center gap-1 rounded-full px-1 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+      >
+        See everything you&apos;ve built
+        <ArrowRight className="size-4" aria-hidden="true" />
+      </Link>
+    </section>
+  );
+}
+
+/** Explore used to be a tab: now it lives at the bottom of Home. */
+function Explore() {
+  return (
+    <section aria-labelledby="explore" className="mt-8">
+      <h2 id="explore" className="font-display text-lg font-bold">
+        Explore
+      </h2>
+      <div className="mt-3 grid grid-cols-2 gap-3">
+        <Link
+          href="/learn/routes"
+          className="bg-card focus-visible:ring-ring/50 flex min-h-20 flex-col justify-between gap-2 rounded-2xl border p-4 outline-none focus-visible:ring-[3px]"
+        >
+          <Compass className="text-primary-ink size-6" aria-hidden="true" />
+          <span className="font-semibold">All routes</span>
+        </Link>
+        <Link
+          href="/learn/search"
+          className="bg-card focus-visible:ring-ring/50 flex min-h-20 flex-col justify-between gap-2 rounded-2xl border p-4 outline-none focus-visible:ring-[3px]"
+        >
+          <Search className="text-primary-ink size-6" aria-hidden="true" />
+          <span className="font-semibold">Search lessons</span>
+        </Link>
+      </div>
     </section>
   );
 }

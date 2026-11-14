@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   CHECK_SCORE,
   badges,
+  tiered,
   builderRecord,
   everMetGoal,
   questsCompleted,
@@ -156,6 +157,24 @@ describe("badges", () => {
     const list = badges(input, [route], null, streak, false);
     const earned = list.filter((b) => b.earned).map((b) => b.id);
     expect(earned).toEqual(["first-lesson", "quick-win"]);
+  });
+});
+
+describe("tiered", () => {
+  it("goes bronze, silver, gold", () => {
+    expect(tiered(0, [1, 10, 30], "actions")).toEqual({
+      earned: false,
+      tier: 0,
+      next: "1 more actions for bronze.",
+    });
+    expect(tiered(12, [1, 10, 30], "actions")).toMatchObject({
+      tier: 2,
+      next: "18 more actions for gold.",
+    });
+    expect(tiered(30, [1, 10, 30], "actions")).toMatchObject({
+      tier: 3,
+      next: null,
+    });
   });
 });
 
