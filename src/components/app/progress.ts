@@ -8,6 +8,7 @@ import {
 
 import { JOURNEY_KEY } from "./journey";
 import { readJson, removeKeys, useStored, writeJson } from "./local-store";
+import { localDay } from "@/lib/learn/local-day";
 
 /**
  * The learner's progress. Saved on this device first (fast, works offline);
@@ -84,7 +85,7 @@ export function readProgress() {
 
 export function markDone(lesson: string) {
   const p = readProgress();
-  const day = new Date().toISOString().slice(0, 10);
+  const day = localDay();
   writeJson(PROGRESS_KEY, { ...p, done: { ...p.done, [lesson]: day } });
 }
 
@@ -97,9 +98,7 @@ export function markNotDone(lesson: string) {
 
 export function setLast(last: LastLesson | null) {
   const p = readProgress();
-  const routes = last
-    ? { ...p.routes, [last.route]: new Date().toISOString().slice(0, 10) }
-    : p.routes;
+  const routes = last ? { ...p.routes, [last.route]: localDay() } : p.routes;
   writeJson(PROGRESS_KEY, { ...p, last, routes });
 }
 
@@ -131,11 +130,11 @@ export function confirmOpenAction(lesson: string) {
     route: a.route,
     title: a.title,
     outcome: a.outcome,
-    day: new Date().toISOString().slice(0, 10),
+    day: localDay(),
   });
 }
 
-const today = () => new Date().toISOString().slice(0, 10);
+const today = () => localDay();
 
 /** Changes one to-do record, creating it if needed. */
 export function updateTodo(id: string, change: Partial<TodoRecord>) {
@@ -182,7 +181,7 @@ export { lessonTodoId };
 export function setCheckResult(key: string, score: number) {
   const p = readProgress();
   if (p.checks?.[key] !== undefined) return;
-  const day = new Date().toISOString().slice(0, 10);
+  const day = localDay();
   writeJson(PROGRESS_KEY, {
     ...p,
     checks: { ...p.checks, [key]: score },

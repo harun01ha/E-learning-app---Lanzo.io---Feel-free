@@ -13,6 +13,7 @@ import { cn } from "@/lib/utils";
 import { feedback } from "./feedback";
 import { useProgress } from "./progress";
 import { useSettings } from "./settings";
+import { localDay } from "@/lib/learn/local-day";
 
 const KEY = "obapp:intro:";
 
@@ -28,7 +29,7 @@ export function introSeen(slug: string) {
 
 function markSeen(slug: string) {
   try {
-    localStorage.setItem(KEY + slug, new Date().toISOString().slice(0, 10));
+    localStorage.setItem(KEY + slug, localDay());
   } catch {
     // Storage blocked: it may show again, which is fine.
   }

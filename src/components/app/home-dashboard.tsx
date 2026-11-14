@@ -44,6 +44,7 @@ import { RouteArt } from "./route-art";
 import { Shark } from "./shark";
 import { TodayTodos } from "./todo-list";
 import { previousVisitOnce } from "./visits";
+import { localDay } from "@/lib/learn/local-day";
 
 /** The last day before today the learner opened the app (this device). */
 function usePreviousVisit() {
@@ -180,7 +181,7 @@ export function HomeDashboard({
   if (!main) return <Welcome cards={cards} answered={journey.answers} />;
 
   const ordered = [main, ...followed.filter((r) => r.slug !== main.slug)];
-  const today = new Date().toISOString().slice(0, 10);
+  const today = localDay();
   const week = weekStats(progress.done, today, journey.weeklyGoal);
   const quests = weeklyQuests(
     {

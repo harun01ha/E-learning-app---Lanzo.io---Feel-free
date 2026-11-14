@@ -3,6 +3,7 @@
 import type { QuizAnswers } from "@/lib/learn/quiz";
 
 import { readJson, useStored, writeJson } from "./local-store";
+import { localDay } from "@/lib/learn/local-day";
 
 /**
  * The learner's first steps: their quiz answers and the route they chose
@@ -53,7 +54,7 @@ export function finishQuiz() {
   const j = readJourney();
   writeJson(JOURNEY_KEY, {
     ...j,
-    quizDone: new Date().toISOString().slice(0, 10),
+    quizDone: localDay(),
   });
 }
 

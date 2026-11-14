@@ -12,6 +12,7 @@ import type { RouteOutline } from "@/lib/learn/types";
 
 import { useJourney } from "./journey";
 import { useProgress } from "./progress";
+import { localDay } from "@/lib/learn/local-day";
 
 /**
  * The Builder record, streak, quests and badges for this learner, or null
@@ -27,7 +28,7 @@ export function useRewards(routes: RouteOutline[], setup: RouteOutline | null) {
     checks: progress.checks ?? {},
     checkDays: progress.checkDays ?? {},
   };
-  const today = new Date().toISOString().slice(0, 10);
+  const today = localDay();
   const goal = journey.weeklyGoal;
   const all = setup ? [setup, ...routes] : routes;
   const streak = weeklyStreak(progress.done, today, goal);

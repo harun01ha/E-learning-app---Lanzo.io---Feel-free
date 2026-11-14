@@ -44,6 +44,7 @@ import {
   useProgress,
 } from "./progress";
 import { Shark } from "./shark";
+import { localDay } from "@/lib/learn/local-day";
 
 export type PlayerStep = {
   kind: "intro" | "content" | "checklist" | "task" | "check";
@@ -188,7 +189,7 @@ export function LessonPlayer(p: Props) {
               route: p.route.slug,
               title: p.lesson.title,
               outcome: p.lesson.outcome || p.lesson.title,
-              day: new Date().toISOString().slice(0, 10),
+              day: localDay(),
             }
           : null,
       );
@@ -214,7 +215,7 @@ export function LessonPlayer(p: Props) {
         action: p.steps[lastTask].title,
         outcome: p.lesson.outcome || p.lesson.title,
         step: lastTask,
-        day: new Date().toISOString().slice(0, 10),
+        day: localDay(),
       });
     store({ ...work, step: 0 });
     setLast(

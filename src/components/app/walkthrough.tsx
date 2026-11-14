@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 
 import { feedback } from "./feedback";
 import { useJourney } from "./journey";
+import { localDay } from "@/lib/learn/local-day";
 
 const TOUR_KEY = "obapp:tour";
 
@@ -50,7 +51,7 @@ export function tourSeen() {
 
 function markSeen() {
   try {
-    localStorage.setItem(TOUR_KEY, new Date().toISOString().slice(0, 10));
+    localStorage.setItem(TOUR_KEY, localDay());
   } catch {
     // Storage blocked: it may show again next time, which is fine.
   }
