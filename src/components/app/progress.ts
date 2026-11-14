@@ -9,6 +9,7 @@ import {
 import { JOURNEY_KEY } from "./journey";
 import { readJson, removeKeys, useStored, writeJson } from "./local-store";
 import { localDay } from "@/lib/learn/local-day";
+import { track } from "@/lib/analytics";
 
 /**
  * The learner's progress. Saved on this device first (fast, works offline);
@@ -153,6 +154,7 @@ export function updateTodo(id: string, change: Partial<TodoRecord>) {
 
 /** Adds the learner's own to-do. */
 export function addTodo(title: string, when: "today" | "later" = "today") {
+  track("todo_added", { when });
   const id = `own:${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
   updateTodo(id, { title: title.trim(), when, done: null, created: today() });
   return id;
@@ -226,6 +228,7 @@ export function saveWork(lesson: string, work: LessonWork) {
  * again like on the first visit. Settings (sounds, text size) stay.
  */
 export function resetAllProgress() {
+  track("start_over");
   removeKeys(
     (k) =>
       k === PROGRESS_KEY ||

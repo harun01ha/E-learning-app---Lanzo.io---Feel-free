@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 
+import { OfflineSupport } from "@/components/app/offline-support";
 import { ProgressSync } from "@/components/app/progress-sync";
 import { TabBar } from "@/components/app/tab-bar";
 
@@ -19,6 +20,7 @@ export default function LearnLayout({ children }: LayoutProps<"/learn">) {
     <div className="flex flex-1 flex-col lg:[&:has(>[data-sidebar])]:pl-64">
       {children}
       <ProgressSync />
+      <OfflineSupport />
       {/* The tab bar reads the URL, which is only known at request time. */}
       <Suspense fallback={null}>
         <TabBar />

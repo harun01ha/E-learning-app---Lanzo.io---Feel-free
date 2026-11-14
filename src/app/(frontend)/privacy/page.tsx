@@ -36,7 +36,7 @@ const sections: { title: string; points: string[] }[] = [
     points: [
       "To keep your progress when you change phone or browser.",
       "To see how far testers get, so we can improve the lessons and the app.",
-      "We count page visits without cookies and without saving who you are, and we collect error reports without your IP address, so we can fix bugs.",
+      "We count page visits and the main steps people reach (like finishing the quiz or a lesson) without cookies and without saving who you are, and we collect error reports without your IP address, so we can fix bugs.",
       "We never sell your data and never show you ads.",
     ],
   },
