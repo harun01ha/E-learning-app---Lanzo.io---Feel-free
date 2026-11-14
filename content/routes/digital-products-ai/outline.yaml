@@ -296,6 +296,121 @@ phases:
           - numbers-to-track
           - stop-or-change-rules
 
+  # Part 2: Run and scale
+  - ref: run-like-a-business
+  - slug: dp-run-shop
+    title: Run the shop
+    outcome: Downloads, refunds, updates, piracy, fraud, platform fees and EU VAT are handled calmly and correctly.
+    accessTier: premium
+    milestone:
+      title: Shop runs smoothly
+      description: You have a help page, a legal refund policy, fraud protections and know who collects VAT on your sales.
+    modules:
+      - slug: dx-run-support
+        title: Buyers and support
+        lessons:
+          - dx-download-support
+          - dx-refunds-chargebacks
+          - dx-updating-products
+      - slug: dx-run-protect
+        title: Protect and compare
+        lessons:
+          - dx-piracy-leaked-files
+          - dx-card-testing-fraud
+          - dx-fees-moving-platforms
+          - dx-eu-vat-digital-growth
+  - ref: marketing-that-sells
+  - slug: dp-sales-system
+    title: A sales system
+    outcome: Emails, sales pages, launches, demos, upsells and affiliates sell your products every day, honestly.
+    accessTier: premium
+    milestone:
+      title: Sales system live
+      description: Your welcome sequence runs automatically, your main sales page is rewritten and your launch calendar is set.
+    modules:
+      - slug: dx-sales-auto
+        title: Sell every day
+        lessons:
+          - dx-evergreen-email-sequences
+          - dx-sales-pages-convert
+          - dx-yearly-launch-calendar
+          - dx-live-demos-webinars
+      - slug: dx-sales-more
+        title: Earn more per buyer
+        lessons:
+          - dx-testimonials-honestly
+          - dx-upsells-downsells
+          - dx-price-tests
+          - dx-own-affiliate-program
+  - slug: dp-grow-audience
+    title: Grow your audience
+    outcome: A weekly content engine, collaborations, SEO and creator partnerships grow your audience steadily.
+    accessTier: premium
+    milestone:
+      title: Audience engine running
+      description: You publish one core piece a week with spin-offs and have pitched 5 collaborations.
+    modules:
+      - slug: dx-aud
+        title: Reach more people
+        lessons:
+          - dx-weekly-content-engine
+          - dx-collaborations-podcasts
+          - dx-seo-at-scale
+          - dx-creator-partnerships
+  - slug: dp-bigger-products
+    title: Bigger products
+    outcome: You've planned higher-value products, from a flagship course to memberships and business licences, on a clear product ladder.
+    accessTier: premium
+    milestone:
+      title: Bigger product planned
+      description: Your product ladder is drawn and one bigger product is validated with your audience.
+    modules:
+      - slug: dx-big-courses
+        title: Courses and memberships
+        lessons:
+          - dx-flagship-course
+          - dx-cohort-courses
+          - dx-memberships-communities
+          - dx-template-subscriptions
+      - slug: dx-big-business
+        title: Businesses and your ladder
+        lessons:
+          - dx-team-business-licences
+          - dx-selling-to-companies
+          - dx-product-ladder-updated
+  - slug: dp-customer-success
+    title: Customer success
+    outcome: Buyers start fast, get results and stay subscribed, and their feedback shapes what you build next.
+    accessTier: premium
+    milestone:
+      title: Feedback loop running
+      description: Onboarding emails are live, you've surveyed buyers and written a 6-month roadmap.
+    modules:
+      - slug: dx-cs
+        title: Help buyers succeed
+        lessons:
+          - dx-onboarding-emails
+          - dx-helping-buyers-results
+          - dx-keeping-subscribers
+          - dx-surveys-feedback
+          - dx-roadmap-from-feedback
+  - ref: team-systems-automation
+  - slug: dp-scale-ai
+    title: Scale with AI and helpers
+    outcome: AI and contract designers help you do more, with honest labelling and quality checks on everything.
+    accessTier: premium
+    milestone:
+      title: Helpers in place
+      description: You have an AI repurposing workflow, a tested designer and a quality checklist for every release.
+    modules:
+      - slug: dx-ai
+        title: AI and helpers
+        lessons:
+          - dx-ai-support-assistant
+          - dx-ai-repurposing-pipeline
+          - dx-contract-designers
+          - dx-quality-checks
+
   - slug: dp-grow
     title: Grow and keep going
     outcome: You planned your product ladder, bundles and updates, set up honest affiliates, decided on ads and live offers, and have a sustainable 90-day plan.
@@ -316,6 +431,7 @@ phases:
           - small-paid-ads-test
           - community-or-coaching-later
           - your-next-90-days
+
 tools:
   - {
       name: Payhip,
