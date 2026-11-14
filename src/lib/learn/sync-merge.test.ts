@@ -9,6 +9,7 @@ import {
   mergeSync,
   mergeWork,
   summarize,
+  type SyncData,
   withoutNotes,
 } from "./sync-merge";
 
@@ -118,5 +119,41 @@ describe("progress sync merge", () => {
       checksRight: 1,
     });
     expect(isEmpty({ progress: null, journey: null, work: {} })).toBe(true);
+  });
+});
+
+describe("start over on another phone", () => {
+  const old: SyncData = {
+    progress: progress({ done: { a: "2026-11-10" } }),
+    journey: journey({ chosen: "ugc-creator" }),
+    work: { a: work({ maxStep: 3, notes: { 1: "mine" } }) },
+  };
+  const fresh: SyncData = {
+    progress: null,
+    journey: null,
+    work: {},
+    resetAt: 5,
+  };
+
+  it("drops what this phone kept from before the reset", () => {
+    expect(mergeSync(old, fresh)).toEqual(fresh);
+  });
+
+  it("keeps this phone's reset over the account's older copy", () => {
+    const local = { ...fresh, progress: progress({ done: { b: "x" } }) };
+    expect(mergeSync(local, old)).toEqual(local);
+  });
+
+  it("joins normally when both know the same reset", () => {
+    const merged = mergeSync(
+      { ...old, resetAt: 5 },
+      { ...fresh, progress: progress({ done: { b: "x" } }) },
+    );
+    expect(Object.keys(merged.progress!.done).sort()).toEqual(["a", "b"]);
+    expect(merged.resetAt).toBe(5);
+  });
+
+  it("a reset alone is worth sending", () => {
+    expect(isEmpty(fresh)).toBe(false);
   });
 });

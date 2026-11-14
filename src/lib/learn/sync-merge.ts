@@ -13,13 +13,23 @@ export type SyncData = {
   journey: Journey | null;
   /** Lesson slug → what was ticked and answered in it (no notes). */
   work: Record<string, LessonWork>;
+  /**
+   * When the learner last chose "Start over from zero" (milliseconds since
+   * 1970), on any phone. Anything a phone kept from before that is old.
+   */
+  resetAt?: number;
 };
 
 export const emptySync: SyncData = { progress: null, journey: null, work: {} };
 
 /** True when there is nothing worth keeping yet. */
 export function isEmpty(data: SyncData) {
-  return !data.progress && !data.journey && !Object.keys(data.work).length;
+  return (
+    !data.progress &&
+    !data.journey &&
+    !Object.keys(data.work).length &&
+    !data.resetAt
+  );
 }
 
 function laterDays(a: Record<string, string>, b: Record<string, string>) {
@@ -88,6 +98,11 @@ export function mergeWork(
 }
 
 export function mergeSync(local: SyncData, remote: SyncData): SyncData {
+  // "Start over" on one phone wins over everything kept from before it.
+  const localReset = local.resetAt ?? 0;
+  const remoteReset = remote.resetAt ?? 0;
+  if (remoteReset > localReset) return withoutNotes(remote);
+  if (localReset > remoteReset) return local;
   const work: Record<string, LessonWork> = {};
   for (const lesson of new Set([
     ...Object.keys(local.work),
@@ -98,6 +113,7 @@ export function mergeSync(local: SyncData, remote: SyncData): SyncData {
     progress: mergeProgress(local.progress, remote.progress),
     journey: mergeJourney(local.journey, remote.journey),
     work,
+    ...(localReset ? { resetAt: localReset } : {}),
   };
 }
 

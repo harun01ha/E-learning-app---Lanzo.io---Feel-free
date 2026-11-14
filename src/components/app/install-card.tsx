@@ -3,6 +3,7 @@
 import { MoreVertical, Share, SquarePlus, X } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import { localDay } from "@/lib/learn/local-day";
 
 const DISMISS_KEY = "obapp:install-dismissed";
 
@@ -109,7 +110,7 @@ export function InstallCard({ always = false }: { always?: boolean }) {
 
   const dismiss = () => {
     try {
-      localStorage.setItem(DISMISS_KEY, new Date().toISOString().slice(0, 10));
+      localStorage.setItem(DISMISS_KEY, localDay());
     } catch {
       // Storage blocked: it shows again next time.
     }

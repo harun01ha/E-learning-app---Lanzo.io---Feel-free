@@ -8,6 +8,8 @@ import {
 
 import { JOURNEY_KEY } from "./journey";
 import { readJson, removeKeys, useStored, writeJson } from "./local-store";
+import { localDay } from "@/lib/learn/local-day";
+import { track } from "@/lib/analytics";
 
 /**
  * The learner's progress. Saved on this device first (fast, works offline);
@@ -15,6 +17,8 @@ import { readJson, removeKeys, useStored, writeJson } from "./local-store";
  */
 export const PROGRESS_KEY = "obapp:progress:v1";
 export const WORK_PREFIX = "obapp:work:";
+/** When "Start over" was last used, so the learner's other phones follow. */
+export const RESET_KEY = "obapp:reset";
 
 export type LastLesson = {
   route: string;
@@ -84,7 +88,7 @@ export function readProgress() {
 
 export function markDone(lesson: string) {
   const p = readProgress();
-  const day = new Date().toISOString().slice(0, 10);
+  const day = localDay();
   writeJson(PROGRESS_KEY, { ...p, done: { ...p.done, [lesson]: day } });
 }
 
@@ -97,9 +101,7 @@ export function markNotDone(lesson: string) {
 
 export function setLast(last: LastLesson | null) {
   const p = readProgress();
-  const routes = last
-    ? { ...p.routes, [last.route]: new Date().toISOString().slice(0, 10) }
-    : p.routes;
+  const routes = last ? { ...p.routes, [last.route]: localDay() } : p.routes;
   writeJson(PROGRESS_KEY, { ...p, last, routes });
 }
 
@@ -131,11 +133,11 @@ export function confirmOpenAction(lesson: string) {
     route: a.route,
     title: a.title,
     outcome: a.outcome,
-    day: new Date().toISOString().slice(0, 10),
+    day: localDay(),
   });
 }
 
-const today = () => new Date().toISOString().slice(0, 10);
+const today = () => localDay();
 
 /** Changes one to-do record, creating it if needed. */
 export function updateTodo(id: string, change: Partial<TodoRecord>) {
@@ -152,6 +154,7 @@ export function updateTodo(id: string, change: Partial<TodoRecord>) {
 
 /** Adds the learner's own to-do. */
 export function addTodo(title: string, when: "today" | "later" = "today") {
+  track("todo_added", { when });
   const id = `own:${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
   updateTodo(id, { title: title.trim(), when, done: null, created: today() });
   return id;
@@ -182,7 +185,7 @@ export { lessonTodoId };
 export function setCheckResult(key: string, score: number) {
   const p = readProgress();
   if (p.checks?.[key] !== undefined) return;
-  const day = new Date().toISOString().slice(0, 10);
+  const day = localDay();
   writeJson(PROGRESS_KEY, {
     ...p,
     checks: { ...p.checks, [key]: score },
@@ -225,6 +228,7 @@ export function saveWork(lesson: string, work: LessonWork) {
  * again like on the first visit. Settings (sounds, text size) stay.
  */
 export function resetAllProgress() {
+  track("start_over");
   removeKeys(
     (k) =>
       k === PROGRESS_KEY ||
@@ -233,6 +237,12 @@ export function resetAllProgress() {
       FIRST_VISIT_KEYS.some((f) => k === f || k.startsWith(f + ":")) ||
       k.startsWith("obapp:intro:"),
   );
+  writeJson(RESET_KEY, { at: Date.now() });
+}
+
+/** When this phone last learned of a "Start over" (0 = never). */
+export function readResetAt() {
+  return readJson<{ at: number }>(RESET_KEY, { at: 0 }).at;
 }
 
 /** Marks that hide first-visit screens once seen. */

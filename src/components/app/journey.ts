@@ -3,6 +3,8 @@
 import type { QuizAnswers } from "@/lib/learn/quiz";
 
 import { readJson, useStored, writeJson } from "./local-store";
+import { localDay } from "@/lib/learn/local-day";
+import { track } from "@/lib/analytics";
 
 /**
  * The learner's first steps: their quiz answers and the route they chose
@@ -43,6 +45,7 @@ export function readJourney() {
 
 export function saveAnswer(question: string, option: string) {
   const j = readJourney();
+  if (!Object.keys(j.answers).length) track("quiz_started");
   writeJson(JOURNEY_KEY, {
     ...j,
     answers: { ...j.answers, [question]: option },
@@ -51,9 +54,10 @@ export function saveAnswer(question: string, option: string) {
 
 export function finishQuiz() {
   const j = readJourney();
+  track("quiz_finished");
   writeJson(JOURNEY_KEY, {
     ...j,
-    quizDone: new Date().toISOString().slice(0, 10),
+    quizDone: localDay(),
   });
 }
 
@@ -63,6 +67,7 @@ export function restartQuiz() {
 }
 
 export function chooseRoute(route: string) {
+  if (readJourney().chosen !== route) track("route_chosen", { route });
   writeJson(JOURNEY_KEY, { ...readJourney(), chosen: route });
 }
 
@@ -82,5 +87,6 @@ export const HEARD_FROM = [
 ] as const;
 
 export function setHeardFrom(source: string | null) {
+  track("heard_from", { source });
   writeJson(JOURNEY_KEY, { ...readJourney(), heardFrom: source });
 }

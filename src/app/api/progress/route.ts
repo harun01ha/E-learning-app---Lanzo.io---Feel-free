@@ -14,6 +14,7 @@ const body = z.object({
   progress: z.record(z.string(), z.unknown()).nullable(),
   journey: z.record(z.string(), z.unknown()).nullable(),
   work: z.record(z.string().max(200), z.record(z.string(), z.unknown())),
+  resetAt: z.number().int().nonnegative().optional(),
 });
 
 async function current() {
@@ -60,6 +61,14 @@ export async function PUT(request: NextRequest) {
   const me = await current();
   if (!me)
     return NextResponse.json({ error: "Not signed in" }, { status: 401 });
+  // Another phone chose "Start over" after this phone's copy was made: this
+  // copy is old. The phone reads the account's copy and sends again.
+  const storedReset = (me.doc?.data as SyncData | undefined)?.resetAt ?? 0;
+  if ((parsed.resetAt ?? 0) < storedReset)
+    return NextResponse.json(
+      { error: "Started over on another phone" },
+      { status: 409, headers: noStore },
+    );
   const fields = {
     ...summarize(parsed),
     name: me.viewer.name ?? me.viewer.email ?? me.owner,

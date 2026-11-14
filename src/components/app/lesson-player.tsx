@@ -44,6 +44,8 @@ import {
   useProgress,
 } from "./progress";
 import { Shark } from "./shark";
+import { localDay } from "@/lib/learn/local-day";
+import { track } from "@/lib/analytics";
 
 export type PlayerStep = {
   kind: "intro" | "content" | "checklist" | "task" | "check";
@@ -162,6 +164,11 @@ export function LessonPlayer(p: Props) {
     setLoaded(true);
     remember(start);
     preloadSounds(["tick", "correct", "wrong", "complete"]);
+    track("lesson_started", {
+      lesson: p.lesson.slug,
+      route: p.route.slug,
+      step: start + 1,
+    });
     // eslint-disable-next-line react-hooks/exhaustive-deps -- once per lesson
   }, [p.lesson.slug]);
 
@@ -188,11 +195,14 @@ export function LessonPlayer(p: Props) {
               route: p.route.slug,
               title: p.lesson.title,
               outcome: p.lesson.outcome || p.lesson.title,
-              day: new Date().toISOString().slice(0, 10),
+              day: localDay(),
             }
           : null,
       );
-    if (on) feedback("correct");
+    if (on) {
+      feedback("correct");
+      track("action_confirmed", { lesson: p.lesson.slug, route: p.route.slug });
+    }
   };
 
   const finish = () => {
@@ -207,6 +217,12 @@ export function LessonPlayer(p: Props) {
       firstTime ? { action, checks, milestone: Boolean(p.milestone) } : null,
     );
     markDone(p.lesson.slug);
+    track("lesson_finished", {
+      lesson: p.lesson.slug,
+      route: p.route.slug,
+      firstTime,
+      actionDone: action,
+    });
     if (lastTask >= 0 && !work.actions[lastTask])
       setOpenAction(p.lesson.slug, {
         route: p.route.slug,
@@ -214,7 +230,7 @@ export function LessonPlayer(p: Props) {
         action: p.steps[lastTask].title,
         outcome: p.lesson.outcome || p.lesson.title,
         step: lastTask,
-        day: new Date().toISOString().slice(0, 10),
+        day: localDay(),
       });
     store({ ...work, step: 0 });
     setLast(
@@ -389,6 +405,11 @@ export function LessonPlayer(p: Props) {
             picks={work.answers?.[step] ?? []}
             onPick={(i) => {
               const before = work.answers?.[step] ?? [];
+              track("check_answered", {
+                lesson: p.lesson.slug,
+                right: Boolean(s.check!.options[i]?.correct),
+                firstTry: before.length === 0,
+              });
               if (s.check!.options[i]?.correct)
                 setCheckResult(
                   `${p.lesson.slug}#${step}`,

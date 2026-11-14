@@ -16,6 +16,8 @@ import {
   type LessonWork,
   type Progress,
   PROGRESS_KEY,
+  readResetAt,
+  RESET_KEY,
   WORK_PREFIX,
 } from "./progress";
 
@@ -61,25 +63,24 @@ function readLocal(): SyncData {
         })
       : null,
     work,
+    ...(readResetAt() ? { resetAt: readResetAt() } : {}),
   };
 }
 
-function writeLocal(data: SyncData) {
+const ownKeys = (k: string) =>
+  k === PROGRESS_KEY ||
+  k === JOURNEY_KEY ||
+  k === RESET_KEY ||
+  k.startsWith(WORK_PREFIX);
+
+/** Makes this phone hold exactly `data` (nothing left over from before). */
+function writeLocal(data: SyncData, replace = false) {
+  if (replace) removeKeys(ownKeys);
   if (data.progress) writeJson(PROGRESS_KEY, data.progress);
   if (data.journey) writeJson(JOURNEY_KEY, data.journey);
   for (const [lesson, w] of Object.entries(data.work))
     writeJson(WORK_PREFIX + lesson, w);
-}
-
-function upload(keepalive = false) {
-  return fetch("/api/progress", {
-    method: "PUT",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(withoutNotes(readLocal())),
-    keepalive,
-  }).catch(() => {
-    // Offline: the next change or the next visit sends it again.
-  });
+  if (data.resetAt) writeJson(RESET_KEY, { at: data.resetAt });
 }
 
 /**
@@ -92,6 +93,62 @@ export function ProgressSync() {
     let ready = false;
     let pending = false;
     let timer: ReturnType<typeof setTimeout> | undefined;
+
+    /**
+     * Reads the account's copy and joins it with this phone's. If another
+     * phone chose "Start over" since, the account's copy replaces this one.
+     */
+    const pull = async () => {
+      const res = await fetch("/api/progress", { cache: "no-store" }).catch(
+        () => null,
+      );
+      if (!res?.ok) return null; // Not signed in or offline.
+      const { owner, data } = (await res.json()) as {
+        owner: string;
+        data: SyncData | null;
+      };
+      let before: string | null = null;
+      try {
+        before = localStorage.getItem(OWNER_KEY);
+      } catch {
+        // Storage blocked: nothing to protect.
+      }
+      // Someone else used the app on this phone: their progress is safe in
+      // their own account, so start this person from their own copy.
+      if (before && before !== owner) removeKeys(ownKeys);
+      const local = readLocal();
+      const remote = data ?? emptySync;
+      const merged = mergeSync(local, remote);
+      writeLocal(merged, (remote.resetAt ?? 0) > (local.resetAt ?? 0));
+      try {
+        localStorage.setItem(OWNER_KEY, owner);
+      } catch {
+        // Storage blocked.
+      }
+      return !isEmpty(local);
+    };
+
+    const upload = async (keepalive = false): Promise<void> => {
+      const res = await fetch("/api/progress", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(withoutNotes(readLocal())),
+        keepalive,
+      }).catch(() => null); // Offline: the next change or visit sends it.
+      // Another phone started over since this one last looked: follow it,
+      // then send what is left.
+      if (res?.status === 409) {
+        ready = false;
+        const pulled = await pull();
+        ready = true;
+        if (pulled === null) return;
+        await fetch("/api/progress", {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(withoutNotes(readLocal())),
+        }).catch(() => null);
+      }
+    };
 
     const save = () => {
       pending = false;
@@ -113,39 +170,11 @@ export function ProgressSync() {
     document.addEventListener("visibilitychange", onHide);
 
     (async () => {
-      const res = await fetch("/api/progress", { cache: "no-store" }).catch(
-        () => null,
-      );
-      if (!res?.ok) return; // Not signed in or offline: keep it on the phone.
-      const { owner, data } = (await res.json()) as {
-        owner: string;
-        data: SyncData | null;
-      };
-      let before: string | null = null;
-      try {
-        before = localStorage.getItem(OWNER_KEY);
-      } catch {
-        // Storage blocked: nothing to protect.
-      }
-      // Someone else used the app on this phone: their progress is safe in
-      // their own account, so start this person from their own copy.
-      if (before && before !== owner)
-        removeKeys(
-          (k) =>
-            k === PROGRESS_KEY ||
-            k === JOURNEY_KEY ||
-            k.startsWith(WORK_PREFIX),
-        );
-      const local = readLocal();
-      const remote = data ?? emptySync;
-      writeLocal(mergeSync(local, remote));
-      try {
-        localStorage.setItem(OWNER_KEY, owner);
-      } catch {
-        // Storage blocked.
-      }
+      const hadData = await pull();
+      // Not signed in or offline: keep everything on the phone.
+      if (hadData === null) return;
       ready = true;
-      if (!isEmpty(local)) void upload();
+      if (hadData) void upload();
     })();
 
     return () => {

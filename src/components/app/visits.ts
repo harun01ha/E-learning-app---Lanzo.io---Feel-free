@@ -1,5 +1,7 @@
 "use client";
 
+import { localDay } from "@/lib/learn/local-day";
+
 const SEEN_KEY = "obapp:seen";
 // Read once per app load, so revisiting Home (or React running effects
 // twice in development) doesn't lose the real previous visit.
@@ -24,9 +26,4 @@ export function previousVisitOnce(): string | null {
   return previousVisit;
 }
 
-/** Today in the learner's own time zone, YYYY-MM-DD. */
-export function localDay(d = new Date()) {
-  const m = String(d.getMonth() + 1).padStart(2, "0");
-  const day = String(d.getDate()).padStart(2, "0");
-  return `${d.getFullYear()}-${m}-${day}`;
-}
+export { localDay };
