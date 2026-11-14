@@ -94,8 +94,7 @@ async function LessonScreen({ params }: { params: Params }) {
                 ? "Setup · done once, for every route"
                 : `Phase ${place.phaseIndex + 1} · ${place.phase.title}`
             }
-            backHref={isSetup ? "/learn" : `/learn/routes/${route.slug}`}
-            backLabel={isSetup ? "Home" : undefined}
+            backHref={`/learn/routes/${route.slug}`}
             routeStarts={isSetup ? (routeStarts ?? {}) : undefined}
             steps={buildSteps(lesson).map((s) => toPlayerStep(s, lesson))}
             next={
