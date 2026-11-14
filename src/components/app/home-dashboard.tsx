@@ -476,7 +476,7 @@ function Welcome({
       <div className={cn(twoColumns, "mt-2")}>
         <section aria-labelledby="quiz" className="min-w-0">
           <div className={heroCard}>
-            <div className="flex items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-x-2">
               <p className="flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase opacity-85">
                 <span className="bg-primary-foreground text-primary flex size-5 items-center justify-center rounded-full text-[0.7rem]">
                   1

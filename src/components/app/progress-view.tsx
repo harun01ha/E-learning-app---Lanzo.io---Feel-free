@@ -350,7 +350,7 @@ function LevelCard({
           style={{ width: `${Math.max(4, bar.toNextPercent)}%` }}
         />
       </div>
-      <div className="mt-2 flex items-center justify-between gap-2 text-sm">
+      <div className="mt-2 flex flex-wrap items-center justify-between gap-x-2 text-sm">
         <span className="font-semibold">{level.name}</span>
         <span className="opacity-90">
           {next && bar.toNext !== null
@@ -359,7 +359,7 @@ function LevelCard({
         </span>
       </div>
       <ol
-        className="mt-4 flex items-center justify-between"
+        className="mt-4 flex flex-wrap items-center justify-between gap-y-2"
         aria-label="Levels"
       >
         {LEVELS.map((l, i) => (
@@ -383,7 +383,7 @@ function LevelCard({
             <span
               className={cn(
                 "text-[0.7rem] font-semibold",
-                i > level.level && "opacity-70",
+                i > level.level && "opacity-90",
               )}
             >
               {l.name}

@@ -109,7 +109,7 @@ export function WeekCard({
       aria-labelledby="week"
       className="bg-card mt-4 rounded-3xl border p-5"
     >
-      <div className="flex items-center justify-between gap-2">
+      <div className="flex flex-wrap items-center justify-between gap-x-2">
         <h2
           id="week"
           className="text-muted-foreground flex items-center gap-2 text-xs font-bold tracking-wide uppercase"

@@ -22,9 +22,12 @@ const display = Bricolage_Grotesque({
   weight: ["600", "700"],
 });
 
+// Only for code in a few lessons: not preloaded, so it never competes with
+// the first screen on a slow connection.
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  preload: false,
 });
 
 // "Easy-read font" setting. Lexend was designed to make reading easier,

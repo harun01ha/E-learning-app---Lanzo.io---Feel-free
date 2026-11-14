@@ -317,7 +317,7 @@ export function LessonPlayer(p: Props) {
   return (
     <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pb-32 lg:max-w-2xl">
       <header className="bg-background/95 sticky top-0 z-10 -mx-4 px-4 pt-1 pb-3 backdrop-blur lg:pt-4">
-        <div className="flex items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-x-2">
           <Link
             href={backHref}
             className="focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"

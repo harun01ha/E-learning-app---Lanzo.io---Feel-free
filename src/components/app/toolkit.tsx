@@ -129,7 +129,7 @@ export function Toolkit({
         Real templates and spreadsheets. Each pack opens when you do a real
         step.
       </p>
-      <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+      <ul className="mt-3 grid grid-cols-1 gap-3 min-[300px]:grid-cols-2 sm:grid-cols-3">
         {[...unlocked, ...mine].map((p) => (
           <PackTile
             key={p.slug}
