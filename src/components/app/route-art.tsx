@@ -388,3 +388,9 @@ export function RouteArt({
     </div>
   );
 }
+
+/** A route's two colours (light, dark), for things drawn to match it. */
+export function routeTone(slug: string | null | undefined): [string, string] {
+  const scene = (slug && scenes[slug]) || null;
+  return scene ? [scene.from, scene.to] : ["#A5B4FC", "#4F46E5"];
+}

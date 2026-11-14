@@ -5,16 +5,20 @@ import {
   ClipboardCheck,
   Download,
   FileText,
-  Gift,
   Lock,
   Sheet,
   type LucideIcon,
+  X,
 } from "lucide-react";
 import Link from "next/link";
+import { useEffect, useId, useRef, useState } from "react";
 
 import { lessonsDoneIn } from "@/lib/learn/profile";
 import { lessonHref, outlineSlugs } from "@/lib/learn/route-math";
 import type { PackData, PackItem, RouteOutline } from "@/lib/learn/types";
+import { cn } from "@/lib/utils";
+
+import { routeTone } from "./route-art";
 
 const kindIcon: Record<PackItem["kind"], LucideIcon> = {
   spreadsheet: Sheet,
@@ -122,12 +126,12 @@ export function Toolkit({
         </span>
       </div>
       <p className="text-muted-foreground mt-1 text-base">
-        Templates, spreadsheets and checklists. Each pack opens when you confirm
-        a real step in a lesson.
+        Real templates and spreadsheets. Each pack opens when you do a real
+        step.
       </p>
-      <ul className="mt-3 space-y-3">
+      <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
         {[...unlocked, ...mine].map((p) => (
-          <PackCard
+          <PackTile
             key={p.slug}
             pack={p}
             open={isUnlocked(p, built)}
@@ -144,9 +148,9 @@ export function Toolkit({
               aria-hidden="true"
             />
           </summary>
-          <ul className="space-y-3 px-3 pb-3">
+          <ul className="grid grid-cols-2 gap-3 px-3 pb-3 sm:grid-cols-3">
             {others.map((p) => (
-              <PackCard key={p.slug} pack={p} open={false} routes={routes} />
+              <PackTile key={p.slug} pack={p} open={false} routes={routes} />
             ))}
           </ul>
         </details>
@@ -155,8 +159,76 @@ export function Toolkit({
   );
 }
 
-/** One pack: its files to download once unlocked, or what unlocks it. */
-function PackCard({
+/** A gift box in the route's colours: open with a glow, or shut and grey. */
+function PackBox({ route, open }: { route: string | null; open: boolean }) {
+  const [light, dark] = routeTone(route);
+  const id = useId().replace(/:/g, "");
+  const body = open ? `url(#b${id})` : "var(--muted)";
+  const lid = open ? dark : "var(--border)";
+  const ribbon = open ? "#FBBF24" : "var(--muted-foreground)";
+  return (
+    <svg viewBox="0 0 100 84" className="h-20 w-auto" aria-hidden="true">
+      <defs>
+        <linearGradient id={`b${id}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={light} />
+          <stop offset="1" stopColor={dark} />
+        </linearGradient>
+      </defs>
+      {open && (
+        <>
+          <circle cx={50} cy={34} r={30} fill={light} opacity={0.25} />
+          <path d="M50 4 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z" fill="#FBBF24" />
+          <path
+            d="M80 18 l1.5 4 4 1.5 -4 1.5 -1.5 4 -1.5 -4 -4 -1.5 4 -1.5z"
+            fill="#FBBF24"
+          />
+        </>
+      )}
+      <rect
+        x={22}
+        y={44}
+        width={56}
+        height={36}
+        rx={4}
+        fill={body}
+        opacity={open ? 1 : 0.9}
+      />
+      <g transform={open ? "rotate(-14 22 38)" : undefined}>
+        <rect x={18} y={32} width={64} height={14} rx={3} fill={lid} />
+        <rect x={46} y={32} width={8} height={14} fill={ribbon} />
+      </g>
+      <rect
+        x={46}
+        y={46}
+        width={8}
+        height={34}
+        fill={ribbon}
+        opacity={open ? 1 : 0.6}
+      />
+      {!open && (
+        <g transform="translate(40 52)">
+          <rect
+            x={4}
+            y={8}
+            width={12}
+            height={10}
+            rx={2}
+            fill="var(--muted-foreground)"
+          />
+          <path
+            d="M6.5 8 V5 a3.5 3.5 0 0 1 7 0 V8"
+            fill="none"
+            stroke="var(--muted-foreground)"
+            strokeWidth={2}
+          />
+        </g>
+      )}
+    </svg>
+  );
+}
+
+/** One pack as a tile; tap it to see its files, or how to unlock it. */
+function PackTile({
   pack: p,
   open,
   routes,
@@ -165,86 +237,132 @@ function PackCard({
   open: boolean;
   routes?: RouteOutline[];
 }) {
+  const [show, setShow] = useState(false);
+  const close = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    if (show) close.current?.focus();
+  }, [show]);
   const link = open ? null : packLink(p, routes);
-  if (open)
-    return (
-      <li className="bg-card rounded-2xl border p-4">
-        <p className="text-success-ink flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase">
-          <Gift className="size-4" aria-hidden="true" />
-          Unlocked
-        </p>
-        <h3 className="mt-1 font-semibold">{p.title}</h3>
-        {p.summary && (
-          <p className="text-muted-foreground mt-0.5 text-base leading-snug">
-            {p.summary}
-          </p>
-        )}
-        <ul className="mt-3 divide-y rounded-xl border">
-          {p.items.map((item) => {
-            const Icon = kindIcon[item.kind];
-            const meta = [
-              kindLabel[item.kind],
-              fileType(item.filename),
-              fileSize(item.size),
-            ].filter(Boolean);
-            return (
-              <li key={item.url}>
-                <a
-                  href={item.url}
-                  download={item.filename}
-                  className="focus-visible:ring-ring/50 flex min-h-14 items-center gap-3 px-3 py-2 outline-none focus-visible:ring-[3px]"
-                >
-                  <Icon
-                    className="text-primary-ink size-5 shrink-0"
-                    aria-hidden="true"
-                  />
-                  <span className="min-w-0 flex-1">
-                    <span className="block text-base leading-snug font-medium">
-                      {item.title}
-                    </span>
-                    <span className="text-muted-foreground block text-sm">
-                      {meta.join(" · ")}
-                    </span>
-                  </span>
-                  <Download
-                    className="text-muted-foreground size-5 shrink-0"
-                    aria-hidden="true"
-                  />
-                  <span className="sr-only">Download</span>
-                </a>
-              </li>
-            );
-          })}
-        </ul>
-      </li>
-    );
   return (
-    <li className="flex items-start gap-3 rounded-2xl border border-dashed p-4">
-      <span
-        aria-hidden="true"
-        className="bg-muted text-muted-foreground flex size-10 shrink-0 items-center justify-center rounded-full"
-      >
-        <Lock className="size-4" />
-      </span>
-      <div className="min-w-0 flex-1">
-        <h3 className="font-semibold">
-          {p.title}
-          <span className="sr-only"> (locked)</span>
-        </h3>
-        <p className="text-muted-foreground mt-0.5 text-sm leading-snug">
-          {p.items.length} file{p.items.length === 1 ? "" : "s"}. Unlock it:
-          confirm the action in &ldquo;{p.unlockedBy.title}&rdquo;.
-        </p>
-        {link && (
-          <Link
-            href={link.href}
-            className="text-primary-ink focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]"
-          >
-            {link.label}
-            <ArrowRight className="size-4" aria-hidden="true" />
-          </Link>
+    <li>
+      <button
+        type="button"
+        onClick={() => setShow(true)}
+        className={cn(
+          "focus-visible:ring-ring/50 flex h-full w-full flex-col items-center rounded-2xl border p-3 text-center outline-none focus-visible:ring-[3px]",
+          open ? "bg-card" : "bg-card/60 border-dashed",
         )}
-      </div>
+      >
+        <PackBox route={p.route} open={open} />
+        <span className="mt-1 text-sm leading-snug font-semibold">
+          {p.title}
+        </span>
+        <span
+          className={cn(
+            "mt-1 text-xs font-bold tracking-wide uppercase",
+            open ? "text-success-ink" : "text-muted-foreground",
+          )}
+        >
+          {open
+            ? `Open · ${p.items.length} file${p.items.length === 1 ? "" : "s"}`
+            : "Locked"}
+        </span>
+      </button>
+      {show && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby={`pack-${p.slug}`}
+          onKeyDown={(e) => e.key === "Escape" && setShow(false)}
+          className="bg-background/80 fixed inset-0 z-50 flex items-end justify-center backdrop-blur-sm sm:items-center sm:p-4"
+        >
+          <div className="bg-card animate-rise-in max-h-[85dvh] w-full max-w-md overflow-y-auto rounded-t-3xl border p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] sm:rounded-3xl">
+            <div className="flex items-start justify-between gap-3">
+              <PackBox route={p.route} open={open} />
+              <button
+                ref={close}
+                type="button"
+                onClick={() => setShow(false)}
+                aria-label="Close"
+                className="text-muted-foreground focus-visible:ring-ring/50 -mt-1 -mr-2 flex size-11 items-center justify-center rounded-full outline-none focus-visible:ring-[3px]"
+              >
+                <X className="size-5" aria-hidden="true" />
+              </button>
+            </div>
+            <h3
+              id={`pack-${p.slug}`}
+              className="font-display mt-2 text-xl font-bold"
+            >
+              {p.title}
+            </h3>
+            {p.summary && (
+              <p className="text-muted-foreground mt-1 text-base leading-snug">
+                {p.summary}
+              </p>
+            )}
+            {open ? (
+              <ul className="mt-4 divide-y rounded-xl border">
+                {p.items.map((item) => {
+                  const Icon = kindIcon[item.kind];
+                  const meta = [
+                    kindLabel[item.kind],
+                    fileType(item.filename),
+                    fileSize(item.size),
+                  ].filter(Boolean);
+                  return (
+                    <li key={item.url}>
+                      <a
+                        href={item.url}
+                        download={item.filename}
+                        className="focus-visible:ring-ring/50 flex min-h-14 items-center gap-3 px-3 py-2 outline-none focus-visible:ring-[3px]"
+                      >
+                        <Icon
+                          className="text-primary-ink size-5 shrink-0"
+                          aria-hidden="true"
+                        />
+                        <span className="min-w-0 flex-1">
+                          <span className="block text-base leading-snug font-medium">
+                            {item.title}
+                          </span>
+                          <span className="text-muted-foreground block text-sm">
+                            {meta.join(" · ")}
+                          </span>
+                        </span>
+                        <Download
+                          className="text-muted-foreground size-5 shrink-0"
+                          aria-hidden="true"
+                        />
+                        <span className="sr-only">Download</span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            ) : (
+              <>
+                <p className="bg-muted mt-4 rounded-2xl p-4 text-base leading-snug">
+                  <Lock
+                    className="text-muted-foreground mr-1.5 inline size-4 align-text-bottom"
+                    aria-hidden="true"
+                  />
+                  {p.items.length} file{p.items.length === 1 ? "" : "s"} inside.
+                  To open it, do the real action in &ldquo;
+                  {p.unlockedBy.title}&rdquo; and tick it.
+                </p>
+                {link && (
+                  <Link
+                    href={link.href}
+                    className="bg-primary text-primary-foreground focus-visible:ring-ring/50 mt-4 flex h-12 items-center justify-center gap-2 rounded-full font-semibold outline-none focus-visible:ring-[3px]"
+                  >
+                    {link.label}
+                    <ArrowRight className="size-5" aria-hidden="true" />
+                  </Link>
+                )}
+              </>
+            )}
+          </div>
+        </div>
+      )}
     </li>
   );
 }
