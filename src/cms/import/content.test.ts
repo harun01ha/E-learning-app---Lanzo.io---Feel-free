@@ -60,7 +60,7 @@ describe("content folder", () => {
       ]).size;
     expect(count("shopify-dropshipping")).toBe(152);
     expect(count("print-on-demand")).toBe(148);
-    expect(count("amazon-fba")).toBe(76);
+    expect(count("amazon-fba")).toBe(166);
     expect(count("amazon-fbm")).toBe(78);
     expect(count("ugc-creator")).toBe(57);
     expect(count("faceless-youtube")).toBe(80);

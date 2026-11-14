@@ -1,0 +1,52 @@
+# Part 2 "Run and scale": phases shared by Amazon FBA and Amazon FBM.
+# Approved 2026-11-14.
+phases:
+  - slug: protect-amazon-account
+    title: Protect and grow your Amazon account
+    outcome: Your account stays healthy, your brand is protected from hijackers and fakes, and you use Amazon's own data and programmes to grow safely.
+    accessTier: premium
+    milestone:
+      title: Account protected
+      description: You check account health weekly, have an appeal template and messaging templates ready, and follow a weekly Amazon routine.
+    modules:
+      - slug: aa-account
+        title: Account protection
+        lessons:
+          - aa-account-health-rating
+          - aa-policy-warnings-appeals
+          - aa-ip-complaints-against-you
+          - aa-buyer-seller-messaging-rules
+      - slug: aa-brand
+        title: Brand protection
+        lessons:
+          - aa-hijackers-brand-registry-tools
+          - aa-transparency-counterfeits
+      - slug: aa-grow
+        title: Data and reach
+        lessons:
+          - aa-brand-analytics-sqp
+          - aa-vine-reviews-at-scale
+          - aa-more-marketplaces-vat
+          - aa-weekly-amazon-routine
+  - slug: amazon-ppc-that-scales
+    title: Amazon PPC that scales
+    outcome: Your ads have a clear structure, a weekly harvest and a monthly audit, and you judge them on total profit with TACoS.
+    accessTier: premium
+    milestone:
+      title: Ads run on a system
+      description: Your best product has a four-part campaign structure, you harvest search terms weekly and you've done your first monthly PPC audit.
+    modules:
+      - slug: ap-structure
+        title: Structure and bids
+        lessons:
+          - ap-campaign-structure
+          - ap-keyword-harvesting
+          - ap-bids-and-placements
+          - ap-tacos
+      - slug: ap-more
+        title: More ad tools
+        lessons:
+          - ap-sponsored-display
+          - ap-budget-rules-dayparting
+          - ap-defending-brand-terms
+          - ap-monthly-ppc-audit
