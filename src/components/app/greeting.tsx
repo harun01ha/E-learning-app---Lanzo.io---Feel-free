@@ -2,22 +2,24 @@
 
 import { useEffect, useState } from "react";
 
-/** "Good morning, Harun" in the learner's own time zone. */
+import { greeting, greetingWord } from "@/lib/learn/greeting";
+
+import { localDay, previousVisitOnce } from "./visits";
+
+/** "Good morning, Sara", "What's up, Sara"... in the learner's own time. */
 export function Greeting({ name }: { name: string | null }) {
-  const [part, setPart] = useState<string | null>(null);
+  const [word, setWord] = useState<string | null>(null);
   useEffect(() => {
-    const h = new Date().getHours();
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- the local hour is only known in the browser
-    setPart(
-      h < 5
-        ? "Hi"
-        : h < 12
-          ? "Good morning"
-          : h < 18
-            ? "Good afternoon"
-            : "Good evening",
+    const now = new Date();
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the local time is only known in the browser
+    setWord(
+      greetingWord({
+        hour: now.getHours(),
+        weekday: now.getDay(),
+        today: localDay(now),
+        previous: previousVisitOnce(),
+      }),
     );
   }, []);
-  const hello = part ?? "Hi";
-  return <>{name ? `${hello}, ${name}` : hello === "Hi" ? "Welcome" : hello}</>;
+  return <>{greeting(word ?? "Hello", name)}</>;
 }

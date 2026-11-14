@@ -107,14 +107,19 @@ export function WeekCard({
   return (
     <section
       aria-labelledby="week"
-      className="bg-card mt-4 rounded-2xl border p-4"
+      className="bg-card mt-4 rounded-3xl border p-5"
     >
       <div className="flex items-center justify-between gap-2">
         <h2
           id="week"
-          className="text-muted-foreground flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase"
+          className="text-muted-foreground flex items-center gap-2 text-xs font-bold tracking-wide uppercase"
         >
-          <CalendarCheck className="size-4" aria-hidden="true" />
+          <span
+            aria-hidden="true"
+            className="flex size-7 items-center justify-center rounded-lg bg-sky-500 text-white"
+          >
+            <CalendarCheck className="size-4" />
+          </span>
           This week
         </h2>
         <button
