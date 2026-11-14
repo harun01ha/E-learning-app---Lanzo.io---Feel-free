@@ -3,11 +3,16 @@ import { cacheLife, cacheTag } from "next/cache";
 import type { Lesson, Media } from "@/payload-types";
 
 import { type AffiliateLink, affiliateLinks } from "./affiliate";
+import { friendlyFileName } from "./download-key";
 import { cms } from "./payload";
 import type { PackData } from "./types";
 
 const isDoc = <T extends object>(v: unknown): v is T =>
   Boolean(v) && typeof v === "object";
+
+/** Where the app links a pack file: our own signed-in download route. */
+export const downloadHref = (filename: string) =>
+  `/api/download/${encodeURIComponent(filename)}`;
 
 /** Every published reward pack with its files, ready for the app. */
 export async function loadPacks(): Promise<PackData[]> {
@@ -34,14 +39,17 @@ export async function loadPacks(): Promise<PackData[]> {
     if (!isDoc<Lesson>(lesson) || lesson._status !== "published") return [];
     const items = (p.items ?? []).flatMap((i) => {
       const f = i.file;
-      return isDoc<Media>(f) && f.url
+      return isDoc<Media>(f) && f.url && f.filename
         ? [
             {
               title: i.title,
               kind: i.kind,
               description: i.description ?? "",
-              url: f.url,
-              filename: f.filename ?? i.title,
+              // Pack files are only for signed-in learners: our download
+              // route checks the visitor, then hands over the file with a
+              // simple name.
+              url: downloadHref(f.filename),
+              filename: friendlyFileName(i.title, f.filename),
               size: f.filesize ?? null,
             },
           ]

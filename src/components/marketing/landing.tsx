@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 
-import { faqs, firstRoute, steps, tracks } from "./content";
+import { course, faqs, firstRoute, steps, tracks } from "./content";
 
 const stepIcons = [Compass, MapIcon, Flag];
 
@@ -62,17 +62,13 @@ const buttonBase =
   "focus-visible:ring-ring/50 inline-flex h-13 items-center justify-center gap-2 rounded-full px-6 text-base font-semibold outline-none transition-colors duration-200 ease-out focus-visible:ring-[3px]";
 
 export function Landing() {
-  const comingSoon = tracks
-    .flatMap((t) => t.routes.map((route) => ({ track: t.name, route })))
-    .filter((r) => r.route !== firstRoute.name);
-
   return (
     <main className="flex flex-1 flex-col">
       {/* Hero */}
       <section className="mx-auto w-full max-w-5xl px-4 pt-12 pb-10 sm:px-6 sm:pt-20 lg:grid lg:grid-cols-[1.1fr_1fr] lg:items-center lg:gap-12">
         <div className="animate-rise-in flex flex-col items-start gap-5">
           <span className="bg-primary-soft text-primary-ink rounded-full px-3 py-1 text-xs font-semibold">
-            In development · testing with a small group first
+            Private beta · {course.routes} routes · invite only
           </span>
           <h1 className="font-display text-[2.6rem] leading-[1.05] font-bold tracking-tight text-balance sm:text-6xl">
             Stop consuming content. Start building.
@@ -83,25 +79,30 @@ export function Landing() {
             costs, no income hype.
           </p>
           <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
+            <Link
+              href="/learn"
+              className={`${buttonBase} bg-primary text-primary-foreground hover:bg-primary/90`}
+            >
+              Open the app
+              <ArrowRight className="size-4" aria-hidden="true" />
+            </Link>
             <a
               href="#how-it-works"
-              className={`${buttonBase} bg-primary text-primary-foreground hover:bg-primary/90`}
+              className={`${buttonBase} bg-card hover:bg-muted border`}
             >
               See how it works
               <ArrowDown className="size-4" aria-hidden="true" />
             </a>
-            <a
-              href="#first-route"
-              className={`${buttonBase} bg-card hover:bg-muted border`}
-            >
-              Look inside the first route
-            </a>
           </div>
+          <p className="text-muted-foreground -mt-2 text-sm">
+            Got an invite link? Open it on your phone, or tap “Open the app” and
+            paste it.
+          </p>
           <dl className="mt-1 flex flex-wrap gap-x-6 gap-y-2 text-sm">
             {[
-              { value: firstRoute.phases.length, label: "phases" },
-              { value: firstRoute.lessons, label: "lessons" },
-              { value: `~${firstRoute.hours} h`, label: "of learning" },
+              { value: course.routes, label: "business routes" },
+              { value: course.lessons, label: "short lessons" },
+              { value: "US + EU", label: "examples" },
             ].map((s) => (
               <div key={s.label} className="flex items-baseline gap-1.5">
                 <dt className="sr-only">{s.label}</dt>
@@ -160,7 +161,7 @@ export function Landing() {
         className="mx-auto w-full max-w-5xl scroll-mt-6 px-4 py-12 sm:px-6"
       >
         <p className="text-success-ink text-xs font-semibold tracking-wide uppercase">
-          The first route · written and in testing
+          Look inside a route · one of {course.routes}
         </p>
         <h2
           id="first-route-title"
@@ -325,23 +326,31 @@ export function Landing() {
           id="routes-title"
           className="font-display text-3xl font-bold tracking-tight"
         >
-          More routes coming
+          All {course.routes} routes
         </h2>
         <p className="text-muted-foreground mt-2">
           Each one gets the same treatment: real costs, time and risks before
-          you start.
+          you start. A short quiz in the app helps you pick.
         </p>
-        <ul className="mt-5 flex flex-wrap gap-2">
-          {comingSoon.map(({ route, track }) => (
-            <li
-              key={route}
-              className="text-muted-foreground rounded-full border border-dashed px-4 py-2 text-sm"
-            >
-              <span className="text-foreground font-medium">{route}</span>
-              <span className="sr-only"> ({track}, coming soon)</span>
-            </li>
+        <div className="mt-5 grid gap-4 sm:grid-cols-2">
+          {tracks.map((t) => (
+            <div key={t.name}>
+              <h3 className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">
+                {t.name}
+              </h3>
+              <ul className="mt-2 flex flex-wrap gap-2">
+                {t.routes.map((route) => (
+                  <li
+                    key={route}
+                    className="bg-card rounded-full border px-4 py-2 text-sm font-medium"
+                  >
+                    {route}
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
-        </ul>
+        </div>
       </section>
 
       {/* FAQ */}
@@ -380,16 +389,16 @@ export function Landing() {
             Your first business starts with one small step.
           </h2>
           <p className="mx-auto mt-2 max-w-md opacity-90">
-            We&apos;re testing the first route with a small group now. Sign-up
-            opens after that.
+            We&apos;re testing all {course.routes} routes with a small group of
+            invited friends now. Public sign-up opens after that.
           </p>
-          <a
-            href="#first-route"
+          <Link
+            href="/learn"
             className={`${buttonBase} bg-card text-foreground hover:bg-muted mt-5`}
           >
-            See the first route
+            Open the app
             <ArrowRight className="size-4" aria-hidden="true" />
-          </a>
+          </Link>
         </div>
       </section>
 

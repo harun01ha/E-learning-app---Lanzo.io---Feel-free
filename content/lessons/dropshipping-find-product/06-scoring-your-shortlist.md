@@ -20,16 +20,16 @@ After a few hours of research, every idea starts to look good. A simple scoring 
 
 Pick your **top 3** ideas (or up to 5) and score each one from 1 (weak) to 3 (good) on every line. Some lines count double because they matter more for a first test.
 
-| Criterion                     | How to score                                                   | Weight |
-| ----------------------------- | -------------------------------------------------------------- | ------ |
-| Problem is clear              | 3 = one-sentence problem anyone gets; 1 = "it's cool"          | ×1     |
-| Easy to show on video         | 3 = benefit visible in 5 seconds; 1 = needs explaining         | ×2     |
-| Demand (from lesson 3.5)      | Your rating                                                    | ×2     |
-| Competition (from lesson 3.5) | Your rating                                                    | ×1     |
-| Price gap                     | 3 = 4× cost or more; 2 = about 3×; 1 = less than 3×            | ×2     |
-| Ships well                    | 3 = small, light, unbreakable; 1 = big, fragile or heavy       | ×1     |
-| Delivery time to your country | 3 = up to 8 days; 2 = 9 to 14 days; 1 = more than 14 days      | ×1     |
-| Low return risk               | 3 = one size, simple; 1 = sizes, fit or "may not work for you" | ×1     |
+| Criterion                                                       | How to score                                                   | Weight |
+| --------------------------------------------------------------- | -------------------------------------------------------------- | ------ |
+| Problem is clear                                                | 3 = one-sentence problem anyone gets; 1 = "it's cool"          | ×1     |
+| Easy to show on video                                           | 3 = benefit visible in 5 seconds; 1 = needs explaining         | ×2     |
+| Demand (from the "Checking demand and competition" lesson)      | Your rating                                                    | ×2     |
+| Competition (from the "Checking demand and competition" lesson) | Your rating                                                    | ×1     |
+| Price gap                                                       | 3 = 4× cost or more; 2 = about 3×; 1 = less than 3×            | ×2     |
+| Ships well                                                      | 3 = small, light, unbreakable; 1 = big, fragile or heavy       | ×1     |
+| Delivery time to your country                                   | 3 = up to 8 days; 2 = 9 to 14 days; 1 = more than 14 days      | ×1     |
+| Low return risk                                                 | 3 = one size, simple; 1 = sizes, fit or "may not work for you" | ×1     |
 
 The highest possible score is 33 (3 × 11).
 
@@ -53,7 +53,7 @@ Made-up scores to show how the table works:
 | Return risk (×1)  | 3                     | 3                        | 2             |
 | **Total (of 33)** | **28**                | **26**                   | **22**        |
 
-Here the phone holder ranks first. The lamp is also electrical, which lesson 3.4 already warned about.
+Here the phone holder ranks first. The lamp is also electrical, which the "Products to avoid" lesson already warned about.
 
 ::: callout mistake
 Don't change the scores after you see the total because you "prefer" another product. If you really think a criterion is missing, add it for all products and score again.

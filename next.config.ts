@@ -22,6 +22,8 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   poweredByHeader: false,
+  // A Lanzo-styled page for addresses that match nothing (app/global-not-found.tsx).
+  experimental: { globalNotFound: true },
   // Lesson files are read at runtime by the CMS import endpoint.
   outputFileTracingIncludes: {
     "/api/**": ["./content/**/*"],

@@ -47,7 +47,7 @@ These are **made-up numbers** for practice, with break-even cost per purchase (B
 
 How to read it:
 
-- **Ad A:** very low CTR and expensive clicks. The video doesn't stop people. It has spent 2 × BE with no purchase: **turn it off** (lesson 7.2).
+- **Ad A:** very low CTR and expensive clicks. The video doesn't stop people. It has spent 2 × BE with no purchase: **turn it off** (see "Budget and stop rules before you spend").
 - **Ad B:** good CTR, cheap clicks, and a cost per purchase of $15, below BE and close to target. **Keep it running** and don't touch it.
 - **Ad C:** good clicks and adds to cart, but no purchases yet after $38. Close to 2 × BE ($42). Something happens at checkout (shipping cost? trust?). Check checkout on your phone. If it reaches $42 with no purchase, turn it off.
 

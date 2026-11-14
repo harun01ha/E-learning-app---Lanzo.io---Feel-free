@@ -68,7 +68,7 @@ In Shopify's marketing automations, turn on the **abandoned checkout** automatio
 :::
 
 ::: step 4. One email to past buyers
-After their order has arrived, send a short message to buyers who agreed to marketing: how to use the product, and an invitation to leave an honest review (lesson 5.8).
+After their order has arrived, send a short message to buyers who agreed to marketing: how to use the product, and an invitation to leave an honest review (see "Apps: what you need and what you don't").
 :::
 
 ::: callout mistake

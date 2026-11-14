@@ -2,6 +2,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 import { postgresAdapter } from "@payloadcms/db-postgres";
+import { nodemailerAdapter } from "@payloadcms/email-nodemailer";
 import { lexicalEditor } from "@payloadcms/richtext-lexical";
 import { vercelBlobStorage } from "@payloadcms/storage-vercel-blob";
 import { buildConfig } from "payload";
@@ -28,6 +29,22 @@ const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
 
 const db = resolveDbConnection(process.env);
+
+// Admin emails ("forgot password"). Any mail account that offers SMTP works,
+// for example a Gmail address with an app password. Without these settings
+// Payload only writes the email to the server log.
+const smtp = process.env.SMTP_HOST
+  ? nodemailerAdapter({
+      defaultFromAddress: process.env.SMTP_FROM || process.env.SMTP_USER || "",
+      defaultFromName: "Lanzo",
+      transportOptions: {
+        host: process.env.SMTP_HOST,
+        port: Number(process.env.SMTP_PORT || 465),
+        secure: Number(process.env.SMTP_PORT || 465) === 465,
+        auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS },
+      },
+    })
+  : undefined;
 
 export default buildConfig({
   admin: {
@@ -70,6 +87,7 @@ export default buildConfig({
     fallback: true,
   },
   endpoints: [importContentEndpoint],
+  email: smtp,
   editor: lexicalEditor({ features: editorFeatures }),
   secret: process.env.PAYLOAD_SECRET ?? "",
   typescript: { outputFile: path.resolve(dirname, "payload-types.ts") },

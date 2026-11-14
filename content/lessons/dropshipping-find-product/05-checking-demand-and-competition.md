@@ -76,5 +76,5 @@ Don't let one viral video fool you. Ten million views on one video can come from
       :::
 
 ::: assignment note Rate your ideas
-For every idea left after lesson 3.4, run the five checks and write a demand rating (1 to 3) and a competition rating (1 to 3), with one line of notes for each. Drop any idea that scores 1 on demand.
+For every idea left after the "Products to avoid" lesson, run the five checks and write a demand rating (1 to 3) and a competition rating (1 to 3), with one line of notes for each. Drop any idea that scores 1 on demand.
 :::

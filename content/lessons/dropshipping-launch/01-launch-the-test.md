@@ -5,7 +5,7 @@ summary: A final pre-flight check, then switch your campaign on and set up the t
 outcome: Your campaign is live, your tracker is ready, and you know your first check time.
 estMinutes: 30
 difficulty: easy
-estCostText: Your daily ad budget from lesson 7.2 starts being spent
+estCostText: Your daily ad budget from the "Budget and stop rules before you spend" lesson starts being spent
 accessTier: premium
 reviewDueAt: 2027-04-26
 sources:
@@ -26,7 +26,7 @@ This is the moment where your work becomes data. A calm, checked launch means th
 - Payments are live (test mode off)
 - Tracking test showed a purchase on my ad platform (Phase 7)
 - Ads are approved
-- Daily budget and account spending limit are set (lesson 7.2)
+- Daily budget and account spending limit are set (see "Budget and stop rules before you spend")
 - My stop rules are written where I can see them
 - I have time to check the numbers once a day for the next 7 days
 - I have a card with enough money for ads and supplier orders

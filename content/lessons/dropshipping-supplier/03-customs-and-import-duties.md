@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-01-26
-verifyNotes: US rules for low-value imports changed several times in 2025 and 2026 (de minimis suspended for all countries from 29 Aug 2025; CBP rule for mail shipments of 24 Jun 2026; further changes proposed 8 Oct 2026, comments until 7 Dec 2026). EU €3 duty and IOSS as in lesson 2.7. Re-check every 3 months.
+verifyNotes: 'US rules for low-value imports changed several times in 2025 and 2026 (de minimis suspended for all countries from 29 Aug 2025; CBP rule for mail shipments of 24 Jun 2026; further changes proposed 8 Oct 2026, comments until 7 Dec 2026). EU €3 duty and IOSS as in the "Selling to the EU: VAT, the right to cancel and product safety" lesson. Re-check every 3 months.'
 sources:
   - {
       label: "The White House: Suspending Duty-Free De Minimis Treatment for All Countries",
@@ -64,7 +64,7 @@ What to do: don't use a duty number from a video or a course, including this one
 
 ## The EU: IOSS and the €3 duty
 
-From lesson 2.7:
+From the "Selling to the EU: VAT, the right to cancel and product safety" lesson:
 
 - **Import VAT is due on every parcel**, however cheap. For consignments up to **€150**, a seller outside the EU can collect VAT at checkout and pay it through **IOSS**, so the customer pays nothing on delivery.
 - From **1 July 2026 until 1 July 2028**, goods in consignments up to €150 from outside the EU pay a **€3 customs duty per item type**. It's paid by the declarant, usually the seller side, not the customer.
@@ -92,5 +92,5 @@ Don't hide duties in small print and hope. Customers who get a bill they didn't 
 :::
 
 ::: assignment note Who pays, and how much
-For your top supplier, write: shipping method (DDP, IOSS or local warehouse), the duty and tax cost per order that you pay, and who pays if something is not covered. Update the "duties" column in your profit sheet and check that the product still passes (lesson 3.7).
+For your top supplier, write: shipping method (DDP, IOSS or local warehouse), the duty and tax cost per order that you pay, and who pays if something is not covered. Update the "duties" column in your profit sheet and check that the product still passes (see "Run the numbers on your top pick").
 :::

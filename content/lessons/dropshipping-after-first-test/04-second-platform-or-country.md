@@ -21,8 +21,8 @@ Once a product works on one platform in one country, there are two natural ways 
 You keep the same country, store, prices and policies. You add:
 
 - the platform's official Shopify app and tracking (Phase 7),
-- a new test with its own budget and stop rules (lesson 7.2), and
-- videos adapted to that platform (lesson 6.6).
+- a new test with its own budget and stop rules (see "Budget and stop rules before you spend"), and
+- videos adapted to that platform (see "Reuse on Instagram Reels and YouTube Shorts").
 
 | If your first platform was… | A natural second one is…                 | Why                                              |
 | --------------------------- | ---------------------------------------- | ------------------------------------------------ |
@@ -38,8 +38,8 @@ This is more work than it looks. Go back to Phase 2 and check, for the new count
 
 - Selling rules (lessons 2.6 and 2.7): consumer rights, return period, guarantees
 - Tax: sales tax nexus (US) or VAT and OSS/IOSS (EU), confirmed with an accountant
-- Customs and duties for that country (lesson 4.3)
-- Supplier delivery time and tracking to that country (lesson 4.2)
+- Customs and duties for that country (see "Customs and import duties: US and EU")
+- Supplier delivery time and tracking to that country (see "Shipping times and tracking")
 - Payment methods customers there expect
 - Language: product page, policies and customer service in the local language if it isn't English
 - Currency and prices that include all taxes where required
@@ -53,7 +53,7 @@ Moving from the US to the EU, or from the EU to the US, changes a lot: tax, retu
 :::
 
 ::: callout tip
-Within the EU, a second country is usually easier than crossing between the US and the EU: the consumer rules are largely the same, and OSS lets you report VAT for other EU countries in one return (lesson 2.7). Language and delivery are the main new work.
+Within the EU, a second country is usually easier than crossing between the US and the EU: the consumer rules are largely the same, and OSS lets you report VAT for other EU countries in one return (see "Selling to the EU: VAT, the right to cancel and product safety"). Language and delivery are the main new work.
 :::
 
 ::: callout mistake

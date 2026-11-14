@@ -34,7 +34,7 @@ Posting on TikTok costs nothing but time, and it gives you real data before you 
 ## Set up the account
 
 ::: step 1. Create a separate account for the brand
-Use your brand name and support email from lesson 5.2. Keep your personal account separate.
+Use your brand name and support email from the "Brand name and domain" lesson. Keep your personal account separate.
 :::
 
 ::: step 2. Switch to a business account [screenshot 6-4-a.png]
@@ -62,7 +62,7 @@ Being open about it is also part of our honest-selling rules: you're the shop ow
 ## Post your first videos
 
 ::: step Post two videos
-Post two of your finished videos from lesson 6.3. Write a short caption with the problem and 3 to 5 relevant hashtags (for example #carhacks #caraccessories). Turn on the commercial content setting before posting.
+Post two of your finished videos from the "Editing on your phone" lesson. Write a short caption with the problem and 3 to 5 relevant hashtags (for example #carhacks #caraccessories). Turn on the commercial content setting before posting.
 :::
 
 ::: step Reply to every comment

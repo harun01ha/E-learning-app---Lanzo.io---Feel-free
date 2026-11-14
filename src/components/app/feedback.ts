@@ -133,8 +133,21 @@ export function playSound(cue: Cue) {
   });
 }
 
+/**
+ * Phones only allow sound and vibration after the learner has tapped the
+ * page. Before that (a medal shown as Home opens), stay quiet instead of
+ * trying and failing.
+ */
+function mayPlay() {
+  const activation = (
+    navigator as unknown as { userActivation?: { hasBeenActive: boolean } }
+  ).userActivation;
+  return activation ? activation.hasBeenActive : true;
+}
+
 /** A moment: its sound and its vibration together. */
 export function feedback(cue: Cue) {
+  if (typeof window === "undefined" || !mayPlay()) return;
   playSound(cue);
   haptic(cue);
 }

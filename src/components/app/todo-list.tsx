@@ -254,7 +254,7 @@ function TodoRow({ item }: { item: TodoItem }) {
           <span className="min-w-0 flex-1">
             <span
               className={cn(
-                "block text-base leading-snug font-semibold",
+                "block text-base leading-snug font-semibold [overflow-wrap:anywhere]",
                 item.done && "text-muted-foreground line-through",
               )}
             >
@@ -439,7 +439,7 @@ export function TodayTodos({ className }: { className?: string }) {
       aria-labelledby="home-todos"
       className={cn("bg-card mt-4 rounded-3xl border p-5", className)}
     >
-      <div className="flex items-center justify-between gap-2">
+      <div className="flex flex-wrap items-center justify-between gap-x-2">
         <h2
           id="home-todos"
           className="text-muted-foreground flex items-center gap-2 text-xs font-bold tracking-wide uppercase"
@@ -471,7 +471,7 @@ export function TodayTodos({ className }: { className?: string }) {
                 href="/learn/todo"
                 className="focus-visible:ring-ring/50 min-h-11 min-w-0 flex-1 rounded-xl py-1.5 outline-none focus-visible:ring-[3px]"
               >
-                <span className="block leading-snug font-semibold">
+                <span className="block leading-snug font-semibold [overflow-wrap:anywhere]">
                   {i.title}
                 </span>
                 <span className="text-muted-foreground block text-sm">

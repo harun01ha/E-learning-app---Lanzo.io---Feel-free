@@ -55,11 +55,11 @@ The five parts of a short script, with timings and the example lines.
 
 - Say only what you have seen your sample do.
 - No "everyone needs this", "viral", "50% off today only" unless it's true.
-- No income, health or body-shaming claims (lesson 3.4).
+- No income, health or body-shaming claims (see "Products to avoid").
 - Don't pretend to be a random customer if you're the seller. Speaking as the shop owner is fine and honest.
 
 ::: callout tip
-Look at the hooks you saved in lesson 3.2. Notice the **type** of hook that worked, then write your own version. Never copy someone's words or video.
+Look at the hooks you saved in the "Ideas from ad libraries (Meta, TikTok, Google)" lesson. Notice the **type** of hook that worked, then write your own version. Never copy someone's words or video.
 :::
 
 ::: callout mistake

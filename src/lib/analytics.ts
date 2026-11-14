@@ -49,6 +49,9 @@ export function startAnalytics(token: string | undefined, host: string) {
         capture_pageview: "history_change",
         // No cookies or local storage until we add a consent banner.
         persistence: "memory",
+        // A fresh anonymous id per visit, given up front (PostHog warns
+        // otherwise). Nothing links visits together, as the privacy page says.
+        bootstrap: { distinctID: crypto.randomUUID() },
         person_profiles: "identified_only",
         disable_session_recording: true,
       });

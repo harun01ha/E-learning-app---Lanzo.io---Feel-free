@@ -43,30 +43,30 @@ At the time of checking, Shopify's pricing page offered **3 days free, then $1 a
 
 ## The cost categories
 
-| Category        | Paid when         | How to find the real number                       |
-| --------------- | ----------------- | ------------------------------------------------- |
-| Store plan      | Monthly           | Shopify pricing page, in your country             |
-| Domain          | Yearly            | Lesson 5.2                                        |
-| Sample product  | Once per product  | Lesson 4.4, from your supplier                    |
-| Apps            | Monthly           | Lesson 5.8 (many have free plans)                 |
-| Business set-up | Once, then yearly | Lessons 2.6 and 2.7, and a local accountant       |
-| Ad test budget  | During the test   | Lesson 7.2, your own choice                       |
-| Safety buffer   | Kept aside        | About 20% of everything above, to cover surprises |
+| Category        | Paid when         | How to find the real number                                                |
+| --------------- | ----------------- | -------------------------------------------------------------------------- |
+| Store plan      | Monthly           | Shopify pricing page, in your country                                      |
+| Domain          | Yearly            | The "Brand name and domain" lesson                                         |
+| Sample product  | Once per product  | The "Order and check a sample" lesson, from your supplier                  |
+| Apps            | Monthly           | The "Apps: what you need and what you don't" lesson (many have free plans) |
+| Business set-up | Once, then yearly | Lessons 2.6 and 2.7, and a local accountant                                |
+| Ad test budget  | During the test   | The "Budget and stop rules before you spend" lesson, your own choice       |
+| Safety buffer   | Kept aside        | About 20% of everything above, to cover surprises                          |
 
 ## Worked example: a first test of about three months
 
 All non-Shopify numbers are **example figures**.
 
-| Item                                   | Amount   | Note                                               |
-| -------------------------------------- | -------- | -------------------------------------------------- |
-| Shopify Basic, first 3 months          | $3       | $1 a month offer, if it covers your plan (checked) |
-| Shopify Basic, month 4 if you continue | $39      | Monthly billing (checked)                          |
-| Domain                                 | $15      | Example figure                                     |
-| Sample product with shipping           | $25      | Example figure                                     |
-| Apps                                   | $0       | Example: free plans only at first                  |
-| Ad test budget                         | $300     | Example figure; you set yours in lesson 7.2        |
-| Safety buffer (about 20%)              | $76      | 20% of the lines above                             |
-| **Total**                              | **$458** | Before business set-up costs                       |
+| Item                                   | Amount   | Note                                                                                 |
+| -------------------------------------- | -------- | ------------------------------------------------------------------------------------ |
+| Shopify Basic, first 3 months          | $3       | $1 a month offer, if it covers your plan (checked)                                   |
+| Shopify Basic, month 4 if you continue | $39      | Monthly billing (checked)                                                            |
+| Domain                                 | $15      | Example figure                                                                       |
+| Sample product with shipping           | $25      | Example figure                                                                       |
+| Apps                                   | $0       | Example: free plans only at first                                                    |
+| Ad test budget                         | $300     | Example figure; you set yours in the "Budget and stop rules before you spend" lesson |
+| Safety buffer (about 20%)              | $76      | 20% of the lines above                                                               |
+| **Total**                              | **$458** | Before business set-up costs                                                         |
 
 Most of the money is the **ad test budget**, and it's the part you control. A smaller ad budget is possible, but it gives fewer results to judge the product by. Phase 6 shows how to test interest with free organic videos first.
 

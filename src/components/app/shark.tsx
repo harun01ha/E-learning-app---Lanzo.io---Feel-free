@@ -70,7 +70,11 @@ export function Shark({
     <div
       className={cn(
         "flex gap-3",
-        layout === "row" ? "items-end" : "flex-col-reverse items-center",
+        // Very narrow screens (200% zoom): the bubble moves under the shark
+        // instead of squeezing to one letter per line.
+        layout === "row"
+          ? "items-end max-[300px]:flex-col max-[300px]:items-start"
+          : "flex-col-reverse items-center",
         className,
       )}
     >
@@ -104,7 +108,9 @@ export function Shark({
         aria-live="polite"
         className={cn(
           "bg-card animate-rise-in relative min-w-0 rounded-2xl border px-4 py-3 text-base leading-snug font-medium shadow-xs",
-          layout === "row" ? "mb-6 rounded-bl-md" : "rounded-b-md text-center",
+          layout === "row"
+            ? "mb-6 rounded-bl-md max-[300px]:mb-0"
+            : "rounded-b-md text-center",
         )}
       >
         {text}

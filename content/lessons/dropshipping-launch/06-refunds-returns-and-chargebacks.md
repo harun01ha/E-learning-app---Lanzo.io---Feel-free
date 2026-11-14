@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Refunds come out of your balance; chargebacks add a fee
 accessTier: premium
 reviewDueAt: 2027-01-26
-verifyNotes: Shopify chargeback rules checked in the Shopify Help Center on 2026-10-26 - evidence usually due 7 to 21 days after the chargeback; the bank's decision is final; refunds can't be issued while a chargeback is open; a partial refund doesn't stop a full chargeback; the fee is refunded only if you win (depending on country); won disputes still count toward the dispute rate; high rates can lead to payout reserves. EU refund rules as checked for lesson 5.6.
+verifyNotes: Shopify chargeback rules checked in the Shopify Help Center on 2026-10-26 - evidence usually due 7 to 21 days after the chargeback; the bank's decision is final; refunds can't be issued while a chargeback is open; a partial refund doesn't stop a full chargeback; the fee is refunded only if you win (depending on country); won disputes still count toward the dispute rate; high rates can lead to payout reserves. EU refund rules as checked for the "Policy pages" lesson.
 sources:
   - {
       label: "Shopify Help Center: Chargebacks",
@@ -37,16 +37,16 @@ Some orders will go wrong; that's normal. What matters is that you handle them t
 Open the order in Shopify and click **Refund**. Choose the items (and shipping, if your policy or the law says so), enter a reason and confirm. The customer gets an email. Shopify refunds to the original payment method.
 :::
 
-When to refund (from your policy, lesson 5.6):
+When to refund (from your policy, the "Policy pages" lesson):
 
 | Case                 | Typical action                                                                                         |
 | -------------------- | ------------------------------------------------------------------------------------------------------ |
-| Broken or wrong item | Replace or refund after a photo; claim from your supplier (lesson 4.5)                                 |
+| Broken or wrong item | Replace or refund after a photo; claim from your supplier (see "Returns, refunds and defects")         |
 | Lost parcel          | After your lost-parcel deadline, resend or refund                                                      |
 | Change of mind (EU)  | Refund within 14 days of being told; you may wait until the item is back or you have proof it was sent |
 | Change of mind (US)  | As your published policy says                                                                          |
 
-Record every refund in your profit sheet: if your refund rate is higher than your refund allowance (lesson 2.3), your real profit is lower than you thought.
+Record every refund in your profit sheet: if your refund rate is higher than your refund allowance (see "The profit sheet"), your real profit is lower than you thought.
 
 ## Chargebacks
 

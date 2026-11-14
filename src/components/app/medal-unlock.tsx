@@ -23,7 +23,9 @@ type Won = {
 function readSeen(): string[] | null {
   try {
     const raw = localStorage.getItem(MEDALS_KEY);
-    return raw ? (JSON.parse(raw) as string[]) : null;
+    if (!raw) return null;
+    const keys: unknown = JSON.parse(raw);
+    return Array.isArray(keys) ? keys.filter((k) => typeof k === "string") : [];
   } catch {
     return [];
   }

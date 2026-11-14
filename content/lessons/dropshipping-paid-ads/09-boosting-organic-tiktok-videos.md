@@ -28,19 +28,19 @@ A video that already does well organically has passed the hardest test: real peo
 
 ## Two ways to boost
 
-| Tool        | **Promote** (in the TikTok app)                                              | **Spark Ads** (in TikTok Ads Manager)                    |
-| ----------- | ---------------------------------------------------------------------------- | -------------------------------------------------------- |
-| Where       | A few taps on your video in the app                                          | A campaign in Ads Manager (lesson 7.8)                   |
-| Goals       | Views, followers, profile visits, leads, or **website visits and purchases** | Any campaign objective, including Sales                  |
-| Control     | Simple: preset packs or a custom budget and audience                         | Full: pixel, optimisation event, budget rules, reporting |
-| Best for    | A quick small push, or learning how paid reach works                         | Your real paid test                                      |
-| Requirement | You must be 18 or older                                                      | A linked TikTok account (lesson 7.7)                     |
+| Tool        | **Promote** (in the TikTok app)                                              | **Spark Ads** (in TikTok Ads Manager)                           |
+| ----------- | ---------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| Where       | A few taps on your video in the app                                          | A campaign in Ads Manager (see "TikTok: build a test campaign") |
+| Goals       | Views, followers, profile visits, leads, or **website visits and purchases** | Any campaign objective, including Sales                         |
+| Control     | Simple: preset packs or a custom budget and audience                         | Full: pixel, optimisation event, budget rules, reporting        |
+| Best for    | A quick small push, or learning how paid reach works                         | Your real paid test                                             |
+| Requirement | You must be 18 or older                                                      | A linked TikTok account (see "TikTok: ads account and pixel")   |
 
 ## When boosting makes sense
 
 Boost a video when **all** of these are true:
 
-- It did clearly better than your average video (lesson 6.5): higher watch time, more shares or saves.
+- It did clearly better than your average video (see "A posting plan and reading organic numbers"): higher watch time, more shares or saves.
 - People asked where to buy it, or clicked through to your store.
 - Your product page and checkout passed every check (Phase 5).
 

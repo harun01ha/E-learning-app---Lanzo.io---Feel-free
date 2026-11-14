@@ -35,7 +35,7 @@ import {
 import { feedback } from "./feedback";
 import { useProgress } from "./progress";
 import { calm } from "./motion";
-import { introSeen, RouteIntro } from "./route-intro";
+import { markSeen, RouteIntro } from "./route-intro";
 import { Shark } from "./shark";
 
 const primaryButton =
@@ -127,7 +127,7 @@ export function QuizFlow({
 
   return (
     <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-1 pb-10 lg:pt-8">
-      <header className="flex items-center justify-between gap-2">
+      <header className="flex flex-wrap items-center justify-between gap-x-2">
         <Link
           href="/learn"
           className="focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
@@ -227,7 +227,6 @@ function QuizResult({
 }) {
   const router = useRouter();
   const progress = useProgress();
-  const [introOpens, setIntroOpens] = useState(0);
   const done = progress?.done ?? {};
   const [best, second] = rankRoutes(
     answers,
@@ -249,6 +248,15 @@ function QuizResult({
           l.slug.startsWith("quick-win-"),
         )
       : undefined;
+  // Lessons between the setup and the Quick win (the route's basics), so
+  // the plan never promises the first win sooner than it really comes.
+  const basicsLeft =
+    quickWinPhase > 0
+      ? topOutline!.phases
+          .slice(0, quickWinPhase)
+          .flatMap((p) => p.lessons)
+          .filter((l) => !done[l.slug])
+      : [];
   // The route's first real milestone: the end of its free part.
   const freePhases = topOutline?.phases.filter((p) => p.free) ?? [];
   const milestone = freePhases.at(-1) ?? topOutline?.phases.at(-1) ?? null;
@@ -265,7 +273,9 @@ function QuizResult({
       ? [
           {
             title: `Quick win: ${quickWin.title.replace(/^Quick win:\s*/i, "")}`,
-            text: `After the basics: your first real result, in about ${formatDuration(quickWin.minutes)}.`,
+            text: basicsLeft.length
+              ? `After ${basicsLeft.length} short lessons on the basics: your first real result, in about ${formatDuration(quickWin.minutes)}.`
+              : `Your first real result, in about ${formatDuration(quickWin.minutes)}.`,
             done: Boolean(done[quickWin.slug]),
           },
         ]
@@ -282,9 +292,12 @@ function QuizResult({
         ]
       : []),
   ];
+  // Short lessons to go before the first real result (setup, basics and
+  // the Quick win itself), counted rather than timed: reading speeds vary.
   const firstWin =
-    totalMinutes(setupLeft) +
-    (quickWin && !done[quickWin.slug] ? quickWin.minutes : 0);
+    setupLeft.length +
+    basicsLeft.length +
+    (quickWin && !done[quickWin.slug] ? 1 : 0);
 
   const start = (slug: string) => {
     chooseRoute(slug);
@@ -299,7 +312,7 @@ function QuizResult({
 
   return (
     <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-1 pb-10 lg:pt-8">
-      <header className="flex items-center justify-between gap-2">
+      <header className="flex flex-wrap items-center justify-between gap-x-2">
         <Link
           href="/learn"
           className="focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
@@ -327,8 +340,7 @@ function QuizResult({
           </p>
         )}
         {intro && topOutline && (
-          // Opens when the learner chooses to start this route (first time
-          // only), or from "About this route". Closing it stays here.
+          // Opens from "About this route". Closing it stays here.
           <div className="mt-2">
             <RouteIntro
               key={intro.slug}
@@ -337,7 +349,6 @@ function QuizResult({
               setup={setup}
               onStart={() => start(intro.slug)}
               auto={false}
-              openCount={introOpens}
             />
           </div>
         )}
@@ -367,7 +378,8 @@ function QuizResult({
           </h2>
           {firstWin > 0 && (
             <p className="text-success-ink text-sm font-semibold">
-              First win in about {formatDuration(firstWin)}
+              First win in {firstWin} short{" "}
+              {firstWin === 1 ? "lesson" : "lessons"}
             </p>
           )}
         </div>
@@ -405,11 +417,13 @@ function QuizResult({
 
       <button
         type="button"
-        onClick={() =>
-          intro && !introSeen(intro.slug)
-            ? setIntroOpens((n) => n + 1)
-            : start(top.slug)
-        }
+        onClick={() => {
+          // The plan above already says what the route is and where it
+          // goes, so the route's intro screens don't repeat it: straight
+          // into the first lesson. "About this route" still shows them.
+          markSeen(top.slug);
+          start(top.slug);
+        }}
         className={cn(primaryButton, "mt-6")}
       >
         {setupLeft.length ? "Start with the setup" : `Start ${top.name}`}

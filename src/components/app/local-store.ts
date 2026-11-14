@@ -48,6 +48,21 @@ export function writeJson(key: string, value: unknown): boolean {
   return ok;
 }
 
+/** Reads a stored value as it is (not JSON), or null. */
+export function readText(key: string): string | null {
+  return readRaw(key);
+}
+
+/** Stores a value as it is (not JSON) and tells watching screens. */
+export function writeText(key: string, raw: string) {
+  try {
+    localStorage.setItem(key, raw);
+  } catch {
+    memory.set(key, raw);
+  }
+  listeners.forEach((l) => l());
+}
+
 export function removeKeys(match: (key: string) => boolean) {
   try {
     Object.keys(localStorage)

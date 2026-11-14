@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 
 import { feedback } from "./feedback";
 import { useJourney } from "./journey";
+import { useProgress } from "./progress";
 import { localDay } from "@/lib/learn/local-day";
 
 const TOUR_KEY = "obapp:tour";
@@ -17,22 +18,12 @@ export const TOUR: { pose: Pose; title: string; text: string }[] = [
   {
     pose: "hello",
     title: "Hey, I'm Lanzo",
-    text: "I'll take you from zero to your first online business. Less reading, more doing.",
-  },
-  {
-    pose: "thinking",
-    title: "First, find your business",
-    text: "Take the 8-question quiz on Home to find the route that fits you, or pick a route yourself.",
+    text: "I'll take you from zero to your first online business. 8 quick questions find the route that fits you.",
   },
   {
     pose: "go",
     title: "Every lesson ends with a real action",
-    text: "A short lesson, then one thing you do today. Tick it when it's done: that's what counts.",
-  },
-  {
-    pose: "pack",
-    title: "Real work unlocks real tools",
-    text: "Finished actions unlock packs: spreadsheets, templates and checklists for your business.",
+    text: "A short lesson, then one thing you do today. Done actions unlock packs of templates and spreadsheets.",
   },
   {
     pose: "win",
@@ -58,7 +49,7 @@ function markSeen() {
 }
 
 /**
- * "How the app works", told by the shark in 5 short screens. Opens by
+ * "How the app works", told by the shark in 3 short screens. Opens by
  * itself the first time someone lands on Home, and again from Profile.
  * One idea per screen, Skip always there, swipe or buttons to move.
  */
@@ -84,6 +75,21 @@ export function Walkthrough({
     // eslint-disable-next-line react-hooks/set-state-in-effect -- whether it was seen is only known in the browser
     if (auto && !tourSeen()) setAutoOpen(true);
   }, [auto]);
+
+  // On a new phone the account's copy arrives a moment after Home opens. If
+  // it says this learner already saw the tour (or already took the quiz),
+  // close it again before they get past the first screen.
+  const progress = useProgress();
+  useEffect(() => {
+    if (!autoOpen || i > 0) return;
+    if (
+      tourSeen() ||
+      journey?.quizDone ||
+      Object.keys(progress?.done ?? {}).length
+    )
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- reacts to the account's copy arriving
+      setAutoOpen(false);
+  }, [autoOpen, i, journey, progress]);
 
   useEffect(() => {
     const d = dialog.current;

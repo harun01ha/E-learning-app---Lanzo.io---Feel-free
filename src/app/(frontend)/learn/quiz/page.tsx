@@ -14,12 +14,14 @@ export default function QuizPage() {
         {async () => {
           const { routes, setup } = await loadCatalog();
           return (
-            <QuizFlow
-              cards={routes.map(cardData)}
-              outlines={routes.map(outline)}
-              intros={routes.map(introData)}
-              setup={setup && outline(setup)}
-            />
+            <main className="flex flex-1 flex-col">
+              <QuizFlow
+                cards={routes.map(cardData)}
+                outlines={routes.map(outline)}
+                intros={routes.map(introData)}
+                setup={setup && outline(setup)}
+              />
+            </main>
           );
         }}
       </Gate>

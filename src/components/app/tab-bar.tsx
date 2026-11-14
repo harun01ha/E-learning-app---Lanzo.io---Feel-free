@@ -56,30 +56,31 @@ export function TabBar() {
     <>
       <nav
         aria-label="Main"
+        data-tabbar
         className="bg-background/95 fixed inset-x-0 bottom-0 z-20 border-t pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
       >
         <ul className="mx-auto flex max-w-xl">
           {tabs.map(({ href, label, Icon }) => {
             const on = href === active;
             return (
-              <li key={href} className="flex-1">
+              <li key={href} className="min-w-0 flex-1">
                 <Link
                   href={href}
                   aria-current={on ? "page" : undefined}
                   className={cn(
-                    "focus-visible:ring-ring/50 flex h-16 flex-col items-center justify-center gap-1 text-xs font-medium outline-none focus-visible:ring-[3px] focus-visible:ring-inset",
+                    "focus-visible:ring-ring/50 flex h-16 min-w-0 flex-col items-center justify-center gap-1 text-xs font-medium outline-none focus-visible:ring-[3px] focus-visible:ring-inset",
                     on ? "text-primary-ink" : "text-muted-foreground",
                   )}
                 >
                   <span
                     className={cn(
-                      "flex h-7 w-14 items-center justify-center rounded-full transition-colors duration-200",
+                      "flex h-7 w-full max-w-14 items-center justify-center rounded-full transition-colors duration-200",
                       on && "bg-primary-soft",
                     )}
                   >
                     <Icon className="size-5" aria-hidden="true" />
                   </span>
-                  {label}
+                  <span className="max-w-full truncate px-0.5">{label}</span>
                 </Link>
               </li>
             );
@@ -99,6 +100,7 @@ function SideMenu({ active, path }: { active: string; path: string }) {
     <nav
       aria-label="Main"
       data-sidebar
+      data-tabbar
       className="bg-card fixed inset-y-0 left-0 z-20 hidden w-64 flex-col border-r px-4 py-6 lg:flex"
     >
       <Link

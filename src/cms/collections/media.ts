@@ -1,5 +1,7 @@
 import type { CollectionConfig } from "payload";
 
+import { hasDownloadKey } from "../../lib/learn/download-key";
+
 import { isAdmin } from "../access";
 
 // Images used in lessons, and the files in reward packs. Every file records where it came from
@@ -8,8 +10,19 @@ export const Media: CollectionConfig = {
   slug: "media",
   admin: { group: "Library" },
   access: {
-    // Files are served publicly so lesson images load on the site.
-    read: () => true,
+    // The admin sees everything. Everyone else can only open lesson
+    // pictures one file at a time (so images load in lessons), never the
+    // list of files. Toolkit pack files (PDF, spreadsheets) are handed out
+    // by /api/download, which checks the learner is signed in and proves it
+    // to this collection with a key made from the server secret.
+    read: ({ req }) => {
+      if (req.user) return true;
+      if (req.headers && hasDownloadKey(req.headers)) return true;
+      const path = req.url ? new URL(req.url, "http://x").pathname : "";
+      if (path.includes("/api/media/file/"))
+        return { mimeType: { like: "image/" } };
+      return false;
+    },
     create: isAdmin,
     update: isAdmin,
     delete: isAdmin,

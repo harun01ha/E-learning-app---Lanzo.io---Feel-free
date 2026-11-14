@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { type NextReward, nextReward, weekStats } from "@/lib/learn/dashboard";
 import { coachLine } from "@/lib/learn/coach";
@@ -438,6 +438,13 @@ function Welcome({
   const at = index ?? (firstOpen < 0 ? QUIZ.length - 1 : firstOpen);
   const q = QUIZ[at];
   const last = at === QUIZ.length - 1;
+  // After an answer the old buttons disappear, so focus moves to the next
+  // question: keyboard users carry on from there and screen readers read it.
+  const questionRef = useRef<HTMLParagraphElement>(null);
+  const [moves, setMoves] = useState(0);
+  useEffect(() => {
+    if (moves) questionRef.current?.focus({ preventScroll: true });
+  }, [moves]);
 
   const answer = (option: string) => {
     if (picked) return;
@@ -451,7 +458,10 @@ function Welcome({
         if (last) {
           finishQuiz();
           router.push("/learn/quiz");
-        } else setIndex(at + 1);
+        } else {
+          setIndex(at + 1);
+          setMoves((m) => m + 1);
+        }
       },
       calm() ? 0 : 220,
     );
@@ -466,7 +476,7 @@ function Welcome({
       <div className={cn(twoColumns, "mt-2")}>
         <section aria-labelledby="quiz" className="min-w-0">
           <div className={heroCard}>
-            <div className="flex items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-x-2">
               <p className="flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase opacity-85">
                 <span className="bg-primary-foreground text-primary flex size-5 items-center justify-center rounded-full text-[0.7rem]">
                   1
@@ -493,7 +503,12 @@ function Welcome({
                 style={{ width: `${(100 * at) / QUIZ.length}%` }}
               />
             </div>
-            <p className="mt-4 text-base font-semibold" id="quiz-q">
+            <p
+              ref={questionRef}
+              tabIndex={-1}
+              className="mt-4 text-base font-semibold outline-none"
+              id="quiz-q"
+            >
               {q.question}
             </p>
             {q.hint && <p className="mt-1 text-sm opacity-85">{q.hint}</p>}
@@ -525,7 +540,10 @@ function Welcome({
             {at > 0 && (
               <button
                 type="button"
-                onClick={() => setIndex(at - 1)}
+                onClick={() => {
+                  setIndex(at - 1);
+                  setMoves((m) => m + 1);
+                }}
                 className="focus-visible:ring-ring/50 mt-3 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium opacity-90 outline-none focus-visible:ring-[3px]"
               >
                 <ArrowLeft className="size-4" aria-hidden="true" />

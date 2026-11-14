@@ -23,15 +23,15 @@ From one or two supplier catalogues, write down the product cost and the shippin
 :::
 
 ::: step 2. Choose your selling price
-Look at what other stores and marketplaces charge (from lesson 3.5). Pick a price you believe a stranger would pay after watching your video, for example $29.99 or €34.99. In the EU, remember the price you show includes VAT.
+Look at what other stores and marketplaces charge (from the "Checking demand and competition" lesson). Pick a price you believe a stranger would pay after watching your video, for example $29.99 or €34.99. In the EU, remember the price you show includes VAT.
 :::
 
 ::: step 3. Fill a new row in the profit sheet
-Use the same columns as lesson 2.3: revenue, product cost, shipping, duties (put your best estimate; Phase 4 checks it), payment fee, apps per order and a refund allowance.
+Use the same columns as the "The profit sheet" lesson: revenue, product cost, shipping, duties (put your best estimate; Phase 4 checks it), payment fee, apps per order and a refund allowance.
 :::
 
 ::: step 4. Read the result
-Look at **profit before ads**, **margin before ads** and **break-even cost per purchase** (lesson 2.4).
+Look at **profit before ads**, **margin before ads** and **break-even cost per purchase** (see "Your break-even cost per purchase").
 :::
 
 ## Pass or fail
@@ -68,13 +68,13 @@ Don't fix bad numbers by inventing a higher "compare at" price. A crossed-out pr
 
 ::: checklist Phase milestone
 
-- My product passed the avoid check (lesson 3.4)
-- I checked demand and competition (lesson 3.5)
+- My product passed the avoid check (see "Products to avoid")
+- I checked demand and competition (see "Checking demand and competition")
 - It is the top product in my scoring table, or the next one after my top pick failed
 - It passes the profit sheet with my real cost quotes
 - I wrote down its break-even cost per purchase and break-even ROAS
   :::
 
 ::: assignment note Your test product
-Write your chosen product, the selling price, profit before ads, margin before ads, break-even cost per purchase and break-even ROAS. Add one sentence on why it passed. If no product passed, write which one came closest and go back to lesson 3.2 for new ideas.
+Write your chosen product, the selling price, profit before ads, margin before ads, break-even cost per purchase and break-even ROAS. Add one sentence on why it passed. If no product passed, write which one came closest and go back to the "Ideas from ad libraries (Meta, TikTok, Google)" lesson for new ideas.
 :::

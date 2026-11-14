@@ -20,19 +20,19 @@ Your first test is a learning test. You want a product that gives you clean, fas
 
 A good first test product passes **all eight** checks. Keep this list open for the rest of the phase.
 
-| Check                       | What it means                                                                   | Why it matters for you                                            |
-| --------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| 1. Solves a clear problem   | You can say in one sentence what problem it fixes or what it makes easier       | Clear problems make clear ads and clear product pages             |
-| 2. Easy to show on video    | The benefit is visible in 5 seconds on a phone screen                           | You will film your own videos in Phase 6                          |
-| 3. Not easy to find locally | People can't pick it up at the supermarket next door for less                   | Otherwise they have no reason to wait for delivery                |
-| 4. Healthy price gap        | Selling price is roughly 3 times (or more) your product plus shipping cost      | Leaves room for fees, refunds and ads (you will check exactly)    |
-| 5. Selling price $20 to $60 | An impulse price for most people, but high enough to leave real profit per sale | Very cheap products can't pay for ads; expensive ones need trust  |
-| 6. Ships well               | Small, light, not fragile, no liquids, no batteries if you can avoid them       | Cheaper shipping, fewer broken parcels, fewer customs problems    |
-| 7. Safe and allowed         | No safety risk, no health claims, no brands or characters you don't own         | Lesson 3.4 covers this in detail; it can get your accounts banned |
-| 8. One size, few variants   | Ideally one model, or a few colours. No clothing sizes for your first test      | Sizes create returns and stock confusion                          |
+| Check                       | What it means                                                                   | Why it matters for you                                                                |
+| --------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| 1. Solves a clear problem   | You can say in one sentence what problem it fixes or what it makes easier       | Clear problems make clear ads and clear product pages                                 |
+| 2. Easy to show on video    | The benefit is visible in 5 seconds on a phone screen                           | You will film your own videos in Phase 6                                              |
+| 3. Not easy to find locally | People can't pick it up at the supermarket next door for less                   | Otherwise they have no reason to wait for delivery                                    |
+| 4. Healthy price gap        | Selling price is roughly 3 times (or more) your product plus shipping cost      | Leaves room for fees, refunds and ads (you will check exactly)                        |
+| 5. Selling price $20 to $60 | An impulse price for most people, but high enough to leave real profit per sale | Very cheap products can't pay for ads; expensive ones need trust                      |
+| 6. Ships well               | Small, light, not fragile, no liquids, no batteries if you can avoid them       | Cheaper shipping, fewer broken parcels, fewer customs problems                        |
+| 7. Safe and allowed         | No safety risk, no health claims, no brands or characters you don't own         | The "Products to avoid" lesson covers this in detail; it can get your accounts banned |
+| 8. One size, few variants   | Ideally one model, or a few colours. No clothing sizes for your first test      | Sizes create returns and stock confusion                                              |
 
 ::: callout tip
-The "3 times" rule in check 4 is only a quick filter for this phase. Lesson 3.7 replaces it with your real profit sheet. A product can pass the quick filter and still fail the real numbers.
+The "3 times" rule in check 4 is only a quick filter for this phase. The "Run the numbers on your top pick" lesson replaces it with your real profit sheet. A product can pass the quick filter and still fail the real numbers.
 :::
 
 ## Good and bad examples

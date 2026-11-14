@@ -35,7 +35,7 @@ TikTok rewards videos that feel like normal TikToks. Your organic posts from Pha
 
 On 26 October 2026, TikTok's minimums were a daily budget **above $50 per campaign** and **above $20 per ad group**. For new e-commerce stores selling on their own website, TikTok suggests starting with **at least $30 a day** per ad group (outside the Asia-Pacific region).
 
-So a 7-day TikTok test costs at least about $210 to $350. Compare that with your hard stop from lesson 7.2. If it doesn't fit, choose Meta for this first test.
+So a 7-day TikTok test costs at least about $210 to $350. Compare that with your hard stop from the "Budget and stop rules before you spend" lesson. If it doesn't fit, choose Meta for this first test.
 
 ## Build it
 
@@ -48,19 +48,19 @@ In TikTok Ads Manager, click **Create**, choose **Sales**, and choose your **web
 :::
 
 ::: step 3. Ad group: pixel, event and audience
-Choose your pixel (lesson 7.7). For the optimisation event, TikTok suggests **Add to Cart** for new advertisers at first, because it happens more often than a purchase and helps the system learn; you can move to Complete Payment once you have enough purchases. Set location to your selling country, age 18+, and otherwise use **automatic** or broad targeting.
+Choose your pixel (see "TikTok: ads account and pixel"). For the optimisation event, TikTok suggests **Add to Cart** for new advertisers at first, because it happens more often than a purchase and helps the system learn; you can move to Complete Payment once you have enough purchases. Set location to your selling country, age 18+, and otherwise use **automatic** or broad targeting.
 :::
 
 ::: step 4. Budget and schedule
-Ad group daily budget from lesson 7.2 (and at least TikTok's minimum). Start date: the day you launch in Phase 8.
+Ad group daily budget from the "Budget and stop rules before you spend" lesson (and at least TikTok's minimum). Start date: the day you launch in Phase 8.
 :::
 
 ::: step 5. Ads
-Add 3 to 5 videos. Use your organic posts as **Spark Ads** (lesson 7.9) where you can, so likes and comments stay on your account. Write a short ad text, choose **Shop now**, and link to the **product page**.
+Add 3 to 5 videos. Use your organic posts as **Spark Ads** (see "TikTok: boosting your best organic video") where you can, so likes and comments stay on your account. Write a short ad text, choose **Shop now**, and link to the **product page**.
 :::
 
 ::: step 6. Check and submit
-Run the ad check from lesson 7.3. Submit at least a day before launch, because review usually takes about 24 hours.
+Run the ad check from the "Ad rules that apply everywhere" lesson. Submit at least a day before launch, because review usually takes about 24 hours.
 :::
 
 ::: callout tip
@@ -73,9 +73,9 @@ Don't run one video per ad group with $20 each. Spreading a small budget over ma
 
 ::: checklist Phase 7 milestone (if this is your platform)
 
-- I chose one platform for my first test (lesson 7.1)
-- My budget and stop rules are written (lesson 7.2)
-- My ads and product page pass the shared ad rules (lesson 7.3)
+- I chose one platform for my first test (see "How a paid test works, and choosing your first platform")
+- My budget and stop rules are written (see "Budget and stop rules before you spend")
+- My ads and product page pass the shared ad rules (see "Ad rules that apply everywhere")
 - Tracking is set up and a test purchase showed up on my chosen platform
 - My campaign is built and the ads are approved
   :::

@@ -26,7 +26,7 @@ export function Screen({
         wide ? "lg:max-w-6xl" : "lg:max-w-3xl",
       )}
     >
-      <header className="flex items-start justify-between gap-3">
+      <header className="flex flex-wrap items-start justify-between gap-x-3 gap-y-1">
         <div className="min-w-0">
           {eyebrow && (
             <p className="text-muted-foreground text-sm">{eyebrow}</p>

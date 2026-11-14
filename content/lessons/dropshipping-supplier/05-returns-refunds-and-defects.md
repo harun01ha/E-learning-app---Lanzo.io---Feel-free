@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-04-26
-verifyNotes: EU 14-day right to cancel and 2-year legal guarantee as checked for lesson 2.7. AliExpress buyer-protection terms change; students read the current terms.
+verifyNotes: 'EU 14-day right to cancel and 2-year legal guarantee as checked for the "Selling to the EU: VAT, the right to cancel and product safety" lesson. AliExpress buyer-protection terms change; students read the current terms.'
 sources:
   - {
       label: "Your Europe: Returning goods",
@@ -49,7 +49,7 @@ For a cheap test product, a simple approach is often the cheapest:
 Whatever you choose, write it in your refund policy (Phase 5) and follow it every time.
 
 ::: callout tip
-Your refund allowance in the profit sheet (lesson 2.3) is where these costs live. If your supplier won't cover defects, raise the allowance and check the product still passes.
+Your refund allowance in the profit sheet (see "The profit sheet") is where these costs live. If your supplier won't cover defects, raise the allowance and check the product still passes.
 :::
 
 ::: callout mistake

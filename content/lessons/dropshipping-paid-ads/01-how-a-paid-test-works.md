@@ -23,7 +23,7 @@ Your first paid test isn't about getting rich. It's about buying **information**
 
 ## What a test is
 
-You pay a platform to show your videos to people who might want the product. You set a budget and a limit (lesson 7.2). After enough spending, you compare your **cost per purchase** with your **break-even cost per purchase** from lesson 2.4, and decide: stop, change or continue (Phase 8).
+You pay a platform to show your videos to people who might want the product. You set a budget and a limit (see "Budget and stop rules before you spend"). After enough spending, you compare your **cost per purchase** with your **break-even cost per purchase** from the "Your break-even cost per purchase" lesson, and decide: stop, change or continue (Phase 8).
 
 | A test **can** tell you                         | A test **can't** tell you                           |
 | ----------------------------------------------- | --------------------------------------------------- |
@@ -46,11 +46,11 @@ You pay a platform to show your videos to people who might want the product. You
 Answer these three questions:
 
 1. **Did one organic video do clearly better on TikTok or on Instagram (Phase 6)?** Then start on that platform: TikTok, or Meta for Instagram.
-2. **Do people search for this product by name?** If Google Trends and Google searches show steady demand (lesson 3.5) and your product isn't easy to show in a video, start with Google Shopping.
+2. **Do people search for this product by name?** If Google Trends and Google searches show steady demand (see "Checking demand and competition") and your product isn't easy to show in a video, start with Google Shopping.
 3. **Still not sure?** Start with **Meta**. It reaches the widest range of people and its tools are the most complete for small stores.
 
 ::: callout tip
-TikTok's minimum budgets are higher than many beginners expect. Check that your test budget (lesson 7.2) covers the platform's minimum for at least a full week before choosing it.
+TikTok's minimum budgets are higher than many beginners expect. Check that your test budget (see "Budget and stop rules before you spend") covers the platform's minimum for at least a full week before choosing it.
 :::
 
 ::: callout mistake

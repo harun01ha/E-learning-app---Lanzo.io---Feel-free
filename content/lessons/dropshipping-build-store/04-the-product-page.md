@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-04-26
-verifyNotes: FTC reviews rule and EU price-reduction rule as checked for lesson 1.4 (2026-10-26). EU pre-contract information from Your Europe (2026-10-26).
+verifyNotes: FTC reviews rule and EU price-reduction rule as checked for the "How we do business here" lesson (2026-10-26). EU pre-contract information from Your Europe (2026-10-26).
 sources:
   - {
       label: "FTC: Consumer Reviews and Testimonials Rule, questions and answers",
@@ -28,16 +28,16 @@ The ad gets the click; the product page gets the sale. Every unanswered question
 
 ## The parts of the page, top to bottom
 
-| Part                     | What to put there                                                                                                       |
-| ------------------------ | ----------------------------------------------------------------------------------------------------------------------- |
-| **Title**                | What it is, in plain words: "Car vent phone holder, one-hand release". Not "The #1 Viral Gadget".                       |
-| **Photos and video**     | 5 to 8 images: your own photos of the sample from lesson 4.4, the product in use, a size comparison, what's in the box  |
-| **Price**                | Your real price. In the EU, including VAT. No crossed-out price unless you really sold at that price before (see below) |
-| **Delivery line**        | Right under the price: "Delivered in 8 to 14 business days, tracked", using your evidence from lesson 4.2               |
-| **Short description**    | 3 to 5 bullet points: the problem it solves and the main facts (size, material, what it fits)                           |
-| **Details**              | Measurements, materials, compatibility, care instructions, what's included                                              |
-| **FAQ**                  | The questions from your sample report: "Does it fit…?", "How do I clean it?", "What if it arrives broken?"              |
-| **Shipping and returns** | A short summary with links to your shipping and refund policies                                                         |
+| Part                     | What to put there                                                                                                                                 |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Title**                | What it is, in plain words: "Car vent phone holder, one-hand release". Not "The #1 Viral Gadget".                                                 |
+| **Photos and video**     | 5 to 8 images: your own photos of the sample from the "Order and check a sample" lesson, the product in use, a size comparison, what's in the box |
+| **Price**                | Your real price. In the EU, including VAT. No crossed-out price unless you really sold at that price before (see below)                           |
+| **Delivery line**        | Right under the price: "Delivered in 8 to 14 business days, tracked", using your evidence from the "Shipping times and tracking" lesson           |
+| **Short description**    | 3 to 5 bullet points: the problem it solves and the main facts (size, material, what it fits)                                                     |
+| **Details**              | Measurements, materials, compatibility, care instructions, what's included                                                                        |
+| **FAQ**                  | The questions from your sample report: "Does it fit…?", "How do I clean it?", "What if it arrives broken?"                                        |
+| **Shipping and returns** | A short summary with links to your shipping and refund policies                                                                                   |
 
 ## Write honest copy
 
@@ -65,7 +65,7 @@ Use the sample photos and short clips you made. Supplier photos may belong to so
 - **No health or income claims.** Not on the page, not in the images.
 
 ::: callout tip
-A real, specific guarantee builds more trust than fake reviews: "Arrived broken? Send us a photo within 30 days and we'll send a new one or refund you." Only promise what you set up in lesson 4.5.
+A real, specific guarantee builds more trust than fake reviews: "Arrived broken? Send us a photo within 30 days and we'll send a new one or refund you." Only promise what you set up in the "Returns, refunds and defects" lesson.
 :::
 
 ## Set it up in Shopify

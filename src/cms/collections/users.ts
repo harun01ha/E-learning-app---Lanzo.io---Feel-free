@@ -1,5 +1,7 @@
 import type { CollectionConfig } from "payload";
 
+import { throttleLogins } from "../hooks/login-throttle";
+
 // People who can log in to the content admin at /admin.
 export const Users: CollectionConfig = {
   slug: "users",
@@ -8,8 +10,11 @@ export const Users: CollectionConfig = {
     defaultColumns: ["name", "email"],
   },
   auth: {
-    // Lock the account for 10 minutes after 5 wrong passwords.
-    maxLoginAttempts: 5,
+    // Each internet address gets 6 tries per 10 minutes (hooks below), so
+    // one stranger can't lock the admin out. The account itself locks for
+    // 10 minutes only after 30 wrong passwords, which needs many addresses.
+    // "Forgot password" unlocks it straight away (when email is set up).
+    maxLoginAttempts: 30,
     lockTime: 10 * 60 * 1000,
   },
   access: {
@@ -19,5 +24,6 @@ export const Users: CollectionConfig = {
     update: ({ req }) => Boolean(req.user),
     delete: ({ req }) => Boolean(req.user),
   },
+  hooks: { beforeOperation: [throttleLogins] },
   fields: [{ name: "name", type: "text" }],
 };

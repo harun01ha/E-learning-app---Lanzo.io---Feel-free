@@ -60,7 +60,7 @@ Popular songs from the radio or charts are not free to use in ads or business po
 :::
 
 ::: callout tip
-Make **different versions**, not one perfect video. Same clips, different hook: that's how you find out what works in lesson 6.5 and in your paid test.
+Make **different versions**, not one perfect video. Same clips, different hook: that's how you find out what works in the "A posting plan and reading organic numbers" lesson and in your paid test.
 :::
 
 ## Quick quality check

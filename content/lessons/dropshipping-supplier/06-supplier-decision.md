@@ -22,13 +22,13 @@ Your main supplier should pass **all** of these:
 
 ::: checklist Supplier checklist
 
-- The sample passed my sample check (lesson 4.4)
-- I know the real delivery time range to my selling country (lesson 4.2)
+- The sample passed my sample check (see "Order and check a sample")
+- I know the real delivery time range to my selling country (see "Shipping times and tracking")
 - Every order ships with tracking
-- I know who pays duties and import tax, and my customer pays nothing at delivery (lesson 4.3)
-- The supplier answered my questions about defects, lost parcels and returns (lesson 4.5)
+- I know who pays duties and import tax, and my customer pays nothing at delivery (see "Customs and import duties: US and EU")
+- The supplier answered my questions about defects, lost parcels and returns (see "Returns, refunds and defects")
 - No other brand's logo, price or invoice inside the parcel
-- The product still passes my profit sheet with this supplier's real costs (lesson 3.7)
+- The product still passes my profit sheet with this supplier's real costs (see "Run the numbers on your top pick")
 - I have a backup supplier for the same or a very similar product
   :::
 

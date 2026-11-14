@@ -29,7 +29,7 @@ Your store will collect names, addresses and browsing data, and in Phase 7 you'l
 ## Privacy and cookies
 
 ::: step 1. Publish your privacy policy first
-Shopify's cookie banner needs a privacy policy (lesson 5.6).
+Shopify's cookie banner needs a privacy policy (see "Policy pages").
 :::
 
 ::: step 2. Turn on the cookie banner [screenshot 5-9-a.png]
@@ -54,13 +54,13 @@ Go through every line. Fix anything that fails before you continue.
 
 ::: checklist Launch checklist
 
-- Product page complete: own photos, honest copy, real price, delivery range, FAQ (lesson 5.4)
+- Product page complete: own photos, honest copy, real price, delivery range, FAQ (see "The product page")
 - No fake reviews, fake discounts, fake stock counters or countdown timers
-- About and Contact pages with business details (lesson 5.5)
-- Shipping, refund, privacy, terms and contact policies published and in the footer (lesson 5.6)
-- Payments on and test mode off; test order worked end to end (lesson 5.7)
-- Tax settings checked with my accountant's advice (lesson 5.7)
-- Only the apps on the short list (lesson 5.8)
+- About and Contact pages with business details (see "Earning trust without tricks")
+- Shipping, refund, privacy, terms and contact policies published and in the footer (see "Policy pages")
+- Payments on and test mode off; test order worked end to end (see "Payments, tax settings and a test order")
+- Tax settings checked with my accountant's advice (see "Payments, tax settings and a test order")
+- Only the apps on the short list (see "Apps: what you need and what you don't")
 - Cookie banner on for my markets
 - Store address added in Settings → General
 - Every link and button works on my phone

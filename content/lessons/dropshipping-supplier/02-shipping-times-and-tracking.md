@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-04-26
-verifyNotes: FTC Mail Order Rule (lesson 2.6) and the EU 30-day delivery default checked on the official pages below on 2026-10-26.
+verifyNotes: 'FTC Mail Order Rule (see "Selling to the US: sales tax, delivery promises and imports") and the EU 30-day delivery default checked on the official pages below on 2026-10-26.'
 sources:
   - {
       label: "FTC: Business Guide to the Mail, Internet, or Telephone Order Merchandise Rule",
@@ -47,7 +47,7 @@ Many marketplaces show reviews from buyers in your country, some saying how long
 :::
 
 ::: step 3. Measure it yourself
-When you order your sample (lesson 4.4), ship it to an address in your selling country if you can, and note the date ordered, date shipped and date delivered. This is your best evidence.
+When you order your sample (see "Order and check a sample"), ship it to an address in your selling country if you can, and note the date ordered, date shipped and date delivered. This is your best evidence.
 :::
 
 ::: step 4. Add a safety margin
@@ -57,7 +57,7 @@ Take the slowest realistic time and add 2 to 3 days. Show customers a range, for
 ## The law, in short
 
 - **US:** The FTC Mail Order Rule says you must have a **reasonable basis** for the shipping time you state. If you don't state one, you must ship within 30 days. If you can't meet your promise, you must tell the customer and offer the option to cancel with a full refund.
-- **EU:** Unless you agree another time with the customer, you must deliver within **30 days**. You are also responsible for parcels lost or damaged before they reach the customer, and customers can cancel within 14 days after delivery (lesson 2.7).
+- **EU:** Unless you agree another time with the customer, you must deliver within **30 days**. You are also responsible for parcels lost or damaged before they reach the customer, and customers can cancel within 14 days after delivery (see "Selling to the EU: VAT, the right to cancel and product safety").
 
 ::: callout warning
 Don't write "fast shipping" or "3 to 5 days" because competitors do. If your evidence says 8 to 14 days, write 8 to 14 days. A slower honest promise beats a fast broken one.

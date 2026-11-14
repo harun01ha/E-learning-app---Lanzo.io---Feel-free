@@ -18,7 +18,19 @@ export type SyncData = {
    * 1970), on any phone. Anything a phone kept from before that is old.
    */
   resetAt?: number;
+  /**
+   * "Already seen" marks (welcome tour, route intros, medal pop-ups), stored
+   * key → value as on the phone, so a new phone doesn't show them again.
+   */
+  seen?: Record<string, string>;
 };
+
+/** The "already seen" marks that follow the learner to a new phone. */
+export const isSyncedSeenKey = (k: string) =>
+  k === "obapp:tour" ||
+  k === "obapp:medals" ||
+  k === "obapp:goal-hint" ||
+  (k.startsWith("obapp:intro:") && k.length <= 200);
 
 export const emptySync: SyncData = { progress: null, journey: null, work: {} };
 
@@ -109,11 +121,13 @@ export function mergeSync(local: SyncData, remote: SyncData): SyncData {
     ...Object.keys(remote.work),
   ]))
     work[lesson] = mergeWork(local.work[lesson], remote.work[lesson]);
+  const seen = { ...remote.seen, ...local.seen };
   return {
     progress: mergeProgress(local.progress, remote.progress),
     journey: mergeJourney(local.journey, remote.journey),
     work,
     ...(localReset ? { resetAt: localReset } : {}),
+    ...(Object.keys(seen).length ? { seen } : {}),
   };
 }
 
@@ -126,11 +140,21 @@ export function withoutNotes(data: SyncData): SyncData {
 }
 
 /** Numbers the team sees in admin for each learner. */
-export function summarize(data: SyncData) {
+export function summarize(
+  data: SyncData,
+  known?: { lessons: Set<string>; routes: Set<string> },
+) {
+  // With the list of real lessons and routes, the admin columns only count
+  // real ones, so a made-up upload can't inflate them.
+  const real = (keys: string[]) =>
+    known ? keys.filter((k) => known.lessons.has(k)) : keys;
+  const chosen = data.journey?.chosen ?? null;
   return {
-    route: data.journey?.chosen ?? null,
-    lessonsDone: Object.keys(data.progress?.done ?? {}).length,
-    actionsDone: Object.keys(data.progress?.built ?? {}).length,
-    checksRight: Object.keys(data.progress?.checks ?? {}).length,
+    route: chosen && (!known || known.routes.has(chosen)) ? chosen : null,
+    lessonsDone: real(Object.keys(data.progress?.done ?? {})).length,
+    actionsDone: real(Object.keys(data.progress?.built ?? {})).length,
+    checksRight: real(
+      Object.keys(data.progress?.checks ?? {}).map((k) => k.split("#")[0]),
+    ).length,
   };
 }

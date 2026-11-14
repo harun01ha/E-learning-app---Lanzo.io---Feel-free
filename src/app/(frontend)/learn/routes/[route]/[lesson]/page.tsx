@@ -14,7 +14,12 @@ import { findRoute, loadCatalog } from "@/lib/learn/catalog";
 import { withAffiliateLinks } from "@/lib/learn/affiliate";
 import { loadLesson } from "@/lib/learn/lesson";
 import { loadAffiliateLinks, loadPacks } from "@/lib/learn/packs";
-import { SETUP_SLUG, lessonHref, lessonsOf } from "@/lib/learn/route-math";
+import {
+  SETUP_SLUG,
+  lessonHref,
+  lessonsOf,
+  phaseLessons,
+} from "@/lib/learn/route-math";
 import { buildSteps, type StepSpec } from "@/lib/learn/steps";
 import type { Lesson } from "@/payload-types";
 
@@ -80,39 +85,44 @@ async function LessonScreen({ params }: { params: Params }) {
             : undefined;
 
         return (
-          <LessonPlayer
-            route={{ slug: route.slug, name: route.name }}
-            lesson={{
-              slug,
-              title: lesson.title,
-              n: place.n,
-              total: all.length,
-              outcome: lesson.outcome ?? "",
-            }}
-            phaseLabel={
-              isSetup
-                ? "Setup · done once, for every route"
-                : `Phase ${place.phaseIndex + 1} · ${place.phase.title}`
-            }
-            backHref={`/learn/routes/${route.slug}`}
-            routeStarts={isSetup ? (routeStarts ?? {}) : undefined}
-            steps={buildSteps(lesson).map((s) => toPlayerStep(s, lesson))}
-            next={
-              next
-                ? {
-                    slug: next.slug,
-                    href: lessonHref(route.slug, next.slug),
-                    title: next.title,
-                    minutes: next.minutes,
-                    summary: next.summary,
-                  }
-                : null
-            }
-            milestone={place.endsPhase ? place.phase.milestone || null : null}
-            unlocks={
-              pack ? { title: pack.title, files: pack.items.length } : null
-            }
-          />
+          <main className="flex flex-1 flex-col">
+            <LessonPlayer
+              route={{ slug: route.slug, name: route.name }}
+              lesson={{
+                slug,
+                title: lesson.title,
+                n: place.n,
+                total: all.length,
+                outcome: lesson.outcome ?? "",
+              }}
+              phaseLabel={
+                isSetup
+                  ? "Setup · done once, for every route"
+                  : `Phase ${place.phaseIndex + 1} · ${place.phase.title}`
+              }
+              backHref={`/learn/routes/${route.slug}`}
+              routeStarts={isSetup ? (routeStarts ?? {}) : undefined}
+              steps={buildSteps(lesson).map((s) => toPlayerStep(s, lesson))}
+              next={
+                next
+                  ? {
+                      slug: next.slug,
+                      href: lessonHref(route.slug, next.slug),
+                      title: next.title,
+                      minutes: next.minutes,
+                      summary: next.summary,
+                    }
+                  : null
+              }
+              phase={{
+                milestone: place.phase.milestone || null,
+                lessons: phaseLessons(place.phase).map((l) => l.slug),
+              }}
+              unlocks={
+                pack ? { title: pack.title, files: pack.items.length } : null
+              }
+            />
+          </main>
         );
       }}
     </Gate>

@@ -19,7 +19,7 @@ Your videos are your ads and your free posts. Videos you film yourself are yours
 ## What you need
 
 - Your phone, cleaned lens, at least 2 GB of free space
-- Your sample from lesson 4.4
+- Your sample from the "Order and check a sample" lesson
 - Daylight from a window, or one cheap lamp
 - A clean, simple background that fits where the product is used (a car, a kitchen counter, a desk)
 - Optional: a cheap phone stand or tripod
@@ -32,15 +32,15 @@ Film **vertically** (9:16). Use the main (back) camera, 1080p or 4K at 30 frames
 
 ## The five clips to film
 
-Each clip is a few seconds. You'll combine them in lesson 6.3.
+Each clip is a few seconds. You'll combine them in the "Editing on your phone" lesson.
 
-| Clip                  | What it shows                                  | Example (car vent phone holder)                          |
-| --------------------- | ---------------------------------------------- | -------------------------------------------------------- |
-| 1. **The problem**    | The annoying situation before the product      | Phone sliding off the seat at a turn                     |
-| 2. **The fix**        | The product solving it, in one simple movement | Clip it on the vent, drop the phone in                   |
-| 3. **Close-up**       | Material, size, buttons, how it attaches       | Hand pressing the release button                         |
-| 4. **Proof it works** | A real test, not a trick                       | Driving over a bump, phone stays still (passenger films) |
-| 5. **Unboxing**       | What arrives in the box                        | The footage you filmed in lesson 4.4                     |
+| Clip                  | What it shows                                  | Example (car vent phone holder)                                 |
+| --------------------- | ---------------------------------------------- | --------------------------------------------------------------- |
+| 1. **The problem**    | The annoying situation before the product      | Phone sliding off the seat at a turn                            |
+| 2. **The fix**        | The product solving it, in one simple movement | Clip it on the vent, drop the phone in                          |
+| 3. **Close-up**       | Material, size, buttons, how it attaches       | Hand pressing the release button                                |
+| 4. **Proof it works** | A real test, not a trick                       | Driving over a bump, phone stays still (passenger films)        |
+| 5. **Unboxing**       | What arrives in the box                        | The footage you filmed in the "Order and check a sample" lesson |
 
 Film each clip **3 to 5 times** from slightly different angles. Short, steady, clear beats long and fancy.
 

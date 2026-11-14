@@ -1,13 +1,14 @@
-import { ArrowRight, Search } from "lucide-react";
-import Link from "next/link";
+import { Search } from "lucide-react";
 import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { Shark } from "@/components/app/shark";
 import { Screen } from "@/components/app/screen";
+import { type Holder, SearchHitLink } from "@/components/app/search-hit";
 import { loadCatalog } from "@/lib/learn/catalog";
 import { searchLessons } from "@/lib/learn/lesson";
-import { lessonHref, lessonsOf } from "@/lib/learn/route-math";
+import { lessonsOf } from "@/lib/learn/route-math";
+import { normalize, stem } from "@/lib/learn/search";
 
 export const metadata = { title: "Search" };
 
@@ -35,12 +36,30 @@ async function SearchScreen({ searchParams }: { searchParams: SearchParams }) {
           loadCatalog(),
           searchLessons(q),
         ]);
-        // Where each lesson lives: its first route, for the link and label.
-        const home = new Map<string, { route: string; name: string }>();
-        for (const r of setup ? [setup, ...routes] : routes)
-          for (const l of lessonsOf(r))
-            if (!home.has(l.slug))
-              home.set(l.slug, { route: r.slug, name: r.name });
+        // Every route each lesson lives in. Routes whose name matches the
+        // search come first ("dropship" → Shopify dropshipping), so shared
+        // basics open in the route the learner is looking for.
+        const wanted = normalize(q)
+          .split(" ")
+          .filter((w) => w.length >= 3);
+        const matches = (name: string) =>
+          wanted.some((w) => normalize(name).includes(stem(w)));
+        const ordered = (setup ? [setup, ...routes] : routes)
+          .map((r, i) => ({ r, i }))
+          .sort(
+            (a, b) =>
+              Number(matches(b.r.name)) - Number(matches(a.r.name)) ||
+              a.i - b.i,
+          )
+          .map(({ r }) => r);
+        const home = new Map<string, Holder[]>();
+        for (const r of ordered)
+          for (const l of lessonsOf(r)) {
+            const list = home.get(l.slug) ?? [];
+            if (!list.some((h) => h.route === r.slug))
+              list.push({ route: r.slug, name: r.name });
+            home.set(l.slug, list);
+          }
         const found = hits.filter((h) => home.has(h.slug));
 
         return (
@@ -79,33 +98,11 @@ async function SearchScreen({ searchParams }: { searchParams: SearchParams }) {
             )}
 
             <ul className="mt-3 space-y-3">
-              {found.map((h) => {
-                const where = home.get(h.slug)!;
-                return (
-                  <li key={h.slug}>
-                    <Link
-                      href={lessonHref(where.route, h.slug)}
-                      className="bg-card focus-visible:ring-ring/50 flex items-center gap-3 rounded-3xl border p-4 outline-none focus-visible:ring-[3px]"
-                    >
-                      <span className="min-w-0 flex-1">
-                        <span className="text-muted-foreground block text-xs font-semibold">
-                          {where.name}
-                        </span>
-                        <span className="block font-semibold">{h.title}</span>
-                        {h.summary && (
-                          <span className="text-muted-foreground mt-0.5 line-clamp-2 block text-sm">
-                            {h.summary}
-                          </span>
-                        )}
-                      </span>
-                      <ArrowRight
-                        className="text-muted-foreground size-4 shrink-0"
-                        aria-hidden="true"
-                      />
-                    </Link>
-                  </li>
-                );
-              })}
+              {found.map((h) => (
+                <li key={h.slug}>
+                  <SearchHitLink {...h} holders={home.get(h.slug)!} />
+                </li>
+              ))}
             </ul>
           </Screen>
         );

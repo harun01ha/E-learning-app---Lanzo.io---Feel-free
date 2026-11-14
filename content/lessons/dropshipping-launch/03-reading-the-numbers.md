@@ -22,7 +22,7 @@ From your tracker's total row:
 
 **Real cost per purchase = total ad spend ÷ Shopify orders from the test**
 
-Compare it with your break-even (BE) and target from lesson 2.4.
+Compare it with your break-even (BE) and target from the "Your break-even cost per purchase" lesson.
 
 | Result                          | Meaning                                                        |
 | ------------------------------- | -------------------------------------------------------------- |
@@ -35,12 +35,12 @@ Compare it with your break-even (BE) and target from lesson 2.4.
 
 Read the funnel from top to bottom. These are **rough reference ranges** used in this course for small tests of low-cost products, not platform benchmarks; your own results will vary.
 
-| Step                  | Calculate                         | Rough reference for this course | If it's weak, look at…                                          |
-| --------------------- | --------------------------------- | ------------------------------- | --------------------------------------------------------------- |
-| People stop and click | Link CTR                          | About 1% or more                | The video, especially the first 2 seconds (lesson 6.2)          |
-| Page loads            | Landing page views ÷ link clicks  | Most clicks become page views   | Page speed, heavy apps, big images                              |
-| Visitors want it      | Adds to cart ÷ landing page views | A few percent or more           | Price, photos, product page copy, delivery time                 |
-| Buyers finish         | Purchases ÷ adds to cart          | Roughly a third or more         | Shipping cost surprise, trust, payment options, checkout errors |
+| Step                  | Calculate                         | Rough reference for this course | If it's weak, look at…                                                                       |
+| --------------------- | --------------------------------- | ------------------------------- | -------------------------------------------------------------------------------------------- |
+| People stop and click | Link CTR                          | About 1% or more                | The video, especially the first 2 seconds (see "Hooks and short scripts that sell honestly") |
+| Page loads            | Landing page views ÷ link clicks  | Most clicks become page views   | Page speed, heavy apps, big images                                                           |
+| Visitors want it      | Adds to cart ÷ landing page views | A few percent or more           | Price, photos, product page copy, delivery time                                              |
+| Buyers finish         | Purchases ÷ adds to cart          | Roughly a third or more         | Shipping cost surprise, trust, payment options, checkout errors                              |
 
 ## Common patterns
 

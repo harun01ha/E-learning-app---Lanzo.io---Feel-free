@@ -23,9 +23,9 @@ Knowing when to stop is a business skill, not a failure. Stopping at the limit y
 
 ## Signs it's time to stop dropshipping (for now)
 
-- You've reached the **hard limit** in your money plan (lesson 1.2).
+- You've reached the **hard limit** in your money plan (see "Your money plan").
 - You've tested **3 or more products** properly, by the stop rules, and none got close to break-even.
-- The time it takes no longer fits your life (lesson 1.3).
+- The time it takes no longer fits your life (see "Your weekly time plan").
 - You don't enjoy the work, and you've found another route that suits you better.
 
 Any one of these is a good reason. Write down which one applies.

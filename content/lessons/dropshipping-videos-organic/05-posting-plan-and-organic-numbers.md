@@ -18,10 +18,10 @@ One video tells you almost nothing; luck plays a big part. Ten videos over two w
 
 ## The two-week plan
 
-| Week   | Posts                        | What you vary                                                          |
-| ------ | ---------------------------- | ---------------------------------------------------------------------- |
-| Week 1 | 1 video a day, 5 to 7 videos | The **hook**: test at least 3 hook types from lesson 6.2               |
-| Week 2 | 1 video a day, 5 to 7 videos | More of the hook type that worked best, new clips, answers to comments |
+| Week   | Posts                        | What you vary                                                                                         |
+| ------ | ---------------------------- | ----------------------------------------------------------------------------------------------------- |
+| Week 1 | 1 video a day, 5 to 7 videos | The **hook**: test at least 3 hook types from the "Hooks and short scripts that sell honestly" lesson |
+| Week 2 | 1 video a day, 5 to 7 videos | More of the hook type that worked best, new clips, answers to comments                                |
 
 You don't need new filming for every post: new hook + new order of the same clips = a new video. Film new clips only when you run out of combinations.
 

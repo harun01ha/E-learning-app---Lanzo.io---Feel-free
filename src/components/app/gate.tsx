@@ -34,7 +34,10 @@ export function PrivateBeta({
   expired?: boolean;
 }) {
   return (
-    <main className="mx-auto flex w-full max-w-xl flex-1 flex-col justify-center px-4 py-16">
+    <main
+      data-locked
+      className="mx-auto flex w-full max-w-xl flex-1 flex-col justify-center px-4 py-16"
+    >
       <span className="bg-primary-soft text-primary-ink flex size-14 items-center justify-center rounded-2xl">
         <Lock className="size-7" aria-hidden="true" />
       </span>

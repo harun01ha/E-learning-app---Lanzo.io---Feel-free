@@ -38,7 +38,7 @@ Go to TikTok Ads Manager and sign up with your business email. Choose your **sel
 :::
 
 ::: step 2. Business Center and your TikTok account
-Create a **Business Center** (TikTok's container for ad accounts, pixels and people) and link your brand's TikTok account from lesson 6.4. Linking it lets you use your organic posts as ads (lesson 7.9).
+Create a **Business Center** (TikTok's container for ad accounts, pixels and people) and link your brand's TikTok account from the "Organic TikTok: set up and post for free" lesson. Linking it lets you use your organic posts as ads (see "TikTok: boosting your best organic video").
 :::
 
 ::: step 3. Payment and security
@@ -50,7 +50,7 @@ In Shopify, add the **TikTok** app (TikTok's official app) and connect your TikT
 :::
 
 ::: step 5. Turn on the recommended data settings
-TikTok recommends turning on **Automatic Advanced Matching** and **first-party cookies** for the pixel, so more purchases can be matched. Mention TikTok in your privacy policy (lesson 5.6).
+TikTok recommends turning on **Automatic Advanced Matching** and **first-party cookies** for the pixel, so more purchases can be matched. Mention TikTok in your privacy policy (see "Policy pages").
 :::
 
 ## Prove that tracking works

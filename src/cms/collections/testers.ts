@@ -82,6 +82,14 @@ export const Testers: CollectionConfig = {
       },
     },
     {
+      name: "copyInvite",
+      type: "ui",
+      admin: {
+        condition: (data) => Boolean(data?.token),
+        components: { Field: "@/cms/components/copy-invite#CopyInvite" },
+      },
+    },
+    {
       name: "newLink",
       label: "Make a new link",
       type: "checkbox",

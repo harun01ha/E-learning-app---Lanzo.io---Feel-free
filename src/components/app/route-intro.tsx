@@ -27,7 +27,7 @@ export function introSeen(slug: string) {
   }
 }
 
-function markSeen(slug: string) {
+export function markSeen(slug: string) {
   try {
     localStorage.setItem(KEY + slug, localDay());
   } catch {
