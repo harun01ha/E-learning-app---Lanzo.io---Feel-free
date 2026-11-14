@@ -267,6 +267,69 @@ phases:
           - saying-no-and-ending
           - protect-accounts-from-suspension
 
+  # Part 2: Run and scale
+  - ref: run-like-a-business
+  - ref: run-service-business
+  - slug: fl-client-work-scale
+    title: Run client work at scale
+    outcome: Several clients run smoothly on one board, with time tracked, checklists, reports and clean starts and endings.
+    accessTier: premium
+    milestone:
+      title: Client work on a system
+      description: You manage all projects on one board, know your profit per client and use delivery and offboarding checklists.
+    modules:
+      - slug: fr-run-plan
+        title: Plan and track
+        lessons:
+          - fr-project-pipeline
+          - fr-time-tracking-profit-per-client
+          - fr-handling-3-to-6-clients
+          - fr-delivery-checklists
+      - slug: fr-run-clients
+        title: Keep clients happy
+        lessons:
+          - fr-client-reports
+          - fr-change-orders
+          - fr-offboarding-client
+          - fr-satisfaction-check-ins
+  - ref: market-yourself
+  - slug: fl-premium-clients
+    title: Premium clients
+    outcome: You win bigger clients with a specialist position, value-based and productised offers, the right paperwork and calm negotiation.
+    accessTier: premium
+    milestone:
+      title: Ready for bigger clients
+      description: You have a specialist pitch, a productised offer, a supplier pack and a list of 20 target companies.
+    modules:
+      - slug: fr-prem-offer
+        title: Position and price
+        lessons:
+          - fr-moving-to-bigger-clients
+          - fr-value-based-pricing
+          - fr-productised-services
+          - fr-positioning-specialist
+      - slug: fr-prem-deal
+        title: Paperwork and deals
+        lessons:
+          - fr-supplier-forms-insurance
+          - fr-master-agreements-sow
+          - fr-negotiating
+  - slug: fl-recurring-income
+    title: Recurring income
+    outcome: More of your income repeats every month through care plans, subscriptions and growing retainers.
+    accessTier: premium
+    milestone:
+      title: Recurring offer live
+      description: You've offered care plan tiers or a subscription to past clients and proposed one retainer upgrade.
+    modules:
+      - slug: fr-rec
+        title: Monthly income
+        lessons:
+          - fr-maintenance-care-plans
+          - fr-subscription-services
+          - fr-moving-retainers-up
+  - ref: team-systems-automation
+
   - slug: fl-grow
     title: Grow your freelance business
     outcome: You know how to add retainers, raise prices, keep past clients close, work with others, create products and plan the next 90 days without burning out.
@@ -287,3 +350,26 @@ phases:
           - from-freelancer-to-small-team
           - products-from-your-service
           - time-energy-and-90-day-plan
+
+  - slug: fl-agency-path
+    title: The agency path
+    outcome: You know how to grow beyond yourself with subcontractors, good margins, quality control and the right contracts.
+    accessTier: premium
+    milestone:
+      title: Agency path chosen
+      description: You've tested a subcontractor, calculated your margins and have a subcontractor agreement ready.
+    modules:
+      - slug: fr-agency-team
+        title: Build the team
+        lessons:
+          - fr-subcontractors
+          - fr-agency-margins
+          - fr-hiring-vetting
+          - fr-agency-quality-control
+      - slug: fr-agency-run
+        title: Run the agency
+        lessons:
+          - fr-subcontractor-contracts
+          - fr-project-management-team
+          - fr-agency-insurance-legal
+          - fr-white-label-agencies
