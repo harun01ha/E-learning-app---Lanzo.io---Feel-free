@@ -148,8 +148,79 @@ phases:
         lessons:
           - fba-monthly-numbers-review
           - fba-keep-change-or-stop
+
+  # Part 2: Run and scale
+  - ref: run-like-a-business
+  - ref: protect-amazon-account
+  - slug: fba-stock-cash
+    title: Stock and cash at scale
+    outcome: You forecast demand, reorder on time, fit Amazon's capacity limits and keep enough cash to grow without running out.
+    accessTier: premium
+    milestone:
+      title: Stock plan in place
+      description: You have a 6-month forecast, a reorder point per product, a Q4 calendar and a monthly reimbursement audit.
+    modules:
+      - slug: fb-stock-plan
+        title: Plan your stock
+        lessons:
+          - fb-demand-forecasting
+          - fb-reorder-points-lead-times
+          - fb-amazon-capacity-limits
+          - fb-backup-storage-awd-3pl
+      - slug: fb-stock-cash
+        title: Cash and peak season
+        lessons:
+          - fb-cash-conversion-cycle
+          - fb-financing-stock-risks
+          - fb-q4-stock-plan
+          - fb-monthly-reimbursement-audit
+  - ref: store-customers-rules
+  - ref: amazon-ppc-that-scales
+  - ref: marketing-that-sells
+  - slug: fba-conversion-rank
+    title: Conversion and rank
+    outcome: You test images, content and price with real data, plan promotions for the year and bring in outside traffic that Amazon rewards.
+    accessTier: premium
+    milestone:
+      title: Testing habit started
+      description: Your first A/B test is running, your promotions calendar is set and you track rank weekly.
+    modules:
+      - slug: fb-conv-tests
+        title: Test and improve
+        lessons:
+          - fb-manage-your-experiments
+          - fb-main-image-tests
+          - fb-price-tests
+      - slug: fb-conv-traffic
+        title: Promotions and traffic
+        lessons:
+          - fb-coupons-deals-calendar
+          - fb-outside-traffic-brand-referral
+          - fb-tracking-your-rank
+  - slug: fba-product-line
+    title: Product line and brand
+    outcome: You grow from one product to a protected brand, with better products, better supplier terms and a home outside Amazon.
+    accessTier: premium
+    milestone:
+      title: Next product chosen
+      description: You picked your next line extension, sent a version 2 brief and have a backup supplier lined up.
+    modules:
+      - slug: fb-line-products
+        title: More and better products
+        lessons:
+          - fb-line-extensions
+          - fb-variations-bundles-rules
+          - fb-product-version-2
+      - slug: fb-line-supply
+        title: Suppliers and brand
+        lessons:
+          - fb-negotiating-second-order
+          - fb-second-supplier-country
+          - fb-brand-outside-amazon
+  - ref: team-systems-automation
+
   - slug: fba-grow
-    title: Grow (optional)
+    title: Grow
     outcome: A written plan for your next step, based on your numbers, not on hype.
     accessTier: premium
     milestone:
@@ -167,3 +238,18 @@ phases:
           - fba-outside-traffic
           - fba-sponsored-brands-store
           - fba-multi-channel-fulfillment
+
+  - slug: fba-keep-or-sell
+    title: Keep or sell
+    outcome: You know what your brand is worth, your books are ready for anyone to check, and you've made a calm keep-or-sell decision.
+    accessTier: premium
+    milestone:
+      title: Long-term decision made
+      description: You estimated your brand's value, started a due-diligence folder and wrote a keep-or-sell decision with a review date.
+    modules:
+      - slug: fb-exit
+        title: Your brand's future
+        lessons:
+          - fb-how-brands-are-valued
+          - fb-books-ready-for-buyer
+          - fb-keep-or-sell
