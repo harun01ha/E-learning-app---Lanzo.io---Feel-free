@@ -229,14 +229,17 @@ export function Walkthrough({
 }
 
 /** "How the app works" in Profile: replays the walkthrough. */
-export function TourButton() {
+export function TourButton({ className }: { className?: string }) {
   const [open, setOpen] = useState(false);
   return (
     <>
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="focus-visible:ring-ring/50 bg-card flex min-h-12 w-full items-center gap-3 rounded-2xl border px-4 py-2 text-left outline-none focus-visible:ring-[3px]"
+        className={cn(
+          "focus-visible:ring-ring/50 bg-card flex min-h-12 w-full items-center gap-3 rounded-2xl border px-4 py-2 text-left outline-none focus-visible:ring-[3px]",
+          className,
+        )}
       >
         <Image
           src={poseSrc("hello")}

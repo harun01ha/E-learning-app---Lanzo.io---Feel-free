@@ -1,36 +1,228 @@
 "use client";
 
+import {
+  ArrowRight,
+  Bell,
+  BookOpen,
+  Gem,
+  Globe,
+  Handshake,
+  Lock,
+  LogOut,
+  type LucideIcon,
+  Move,
+  Palette,
+  Play,
+  RotateCcw,
+  ShieldCheck,
+  Sparkles,
+  Target,
+  Type,
+  Volume2,
+} from "lucide-react";
+import Image from "next/image";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { type ReactNode, useId, useState } from "react";
 
-import { Play } from "lucide-react";
-
-import { type Cue } from "@/lib/mascot/mascot";
+import { GOAL_OPTIONS } from "@/lib/learn/profile";
+import { type Cue, poseSrc } from "@/lib/mascot/mascot";
 import { cn } from "@/lib/utils";
 
 import { feedback, setSoundOn, soundOn } from "./feedback";
-
+import { setWeeklyGoal, useJourney } from "./journey";
 import { resetAllProgress } from "./progress";
 import { type Settings, updateSettings, useSettings } from "./settings";
+import { TourButton } from "./walkthrough";
 
-function Choice<K extends keyof Settings>({
-  name,
-  label,
-  hint,
-  options,
-  value,
+/**
+ * Settings laid out like the app will have them at launch: grouped lists,
+ * one coloured icon per row. Rows for things that come with the phone app
+ * (reminders, more languages, plans) are already here, marked "Soon".
+ */
+
+const rowBase =
+  "flex min-h-14 w-full items-center gap-3 px-4 py-2 text-left outline-none";
+
+function Group({
+  title,
+  footer,
+  children,
 }: {
-  name: K;
+  title: string;
+  footer?: ReactNode;
+  children: ReactNode;
+}) {
+  const id = useId();
+  return (
+    <section aria-labelledby={id} className="mt-7">
+      <h2
+        id={id}
+        className="text-muted-foreground px-4 text-xs font-bold tracking-wide uppercase"
+      >
+        {title}
+      </h2>
+      <div className="bg-card mt-2 divide-y overflow-hidden rounded-2xl border">
+        {children}
+      </div>
+      {footer && (
+        <p className="text-muted-foreground mt-2 px-4 text-sm leading-snug">
+          {footer}
+        </p>
+      )}
+    </section>
+  );
+}
+
+function RowIcon({ Icon, tone }: { Icon: LucideIcon; tone: string }) {
+  return (
+    <span
+      aria-hidden="true"
+      className={cn(
+        "flex size-8 shrink-0 items-center justify-center rounded-lg text-white",
+        tone,
+      )}
+    >
+      <Icon className="size-[1.1rem]" />
+    </span>
+  );
+}
+
+function LinkRow({
+  href,
+  Icon,
+  tone,
+  label,
+}: {
+  href: string;
+  Icon: LucideIcon;
+  tone: string;
   label: string;
-  hint?: string;
-  options: { value: Settings[K]; label: string }[];
-  value: Settings[K] | undefined;
 }) {
   return (
-    <fieldset className="space-y-2">
-      <legend className="font-semibold">{label}</legend>
-      {hint && <p className="text-muted-foreground text-sm">{hint}</p>}
-      <div className="bg-muted flex gap-1 rounded-full p-1">
+    <Link
+      href={href}
+      className={cn(
+        rowBase,
+        "focus-visible:ring-ring/50 focus-visible:ring-[3px] focus-visible:ring-inset",
+      )}
+    >
+      <RowIcon Icon={Icon} tone={tone} />
+      <span className="min-w-0 flex-1 font-medium">{label}</span>
+      <ArrowRight
+        className="text-muted-foreground size-4 shrink-0"
+        aria-hidden="true"
+      />
+    </Link>
+  );
+}
+
+function InfoRow({
+  Icon,
+  tone,
+  label,
+  value,
+  soon = false,
+}: {
+  Icon: LucideIcon;
+  tone: string;
+  label: string;
+  value: string;
+  soon?: boolean;
+}) {
+  return (
+    <div className={rowBase}>
+      <RowIcon Icon={Icon} tone={tone} />
+      <span className="min-w-0 flex-1 font-medium">{label}</span>
+      <span className="text-muted-foreground text-sm">{value}</span>
+      {soon && (
+        <span className="bg-muted text-muted-foreground rounded-full px-2 py-0.5 text-xs font-semibold">
+          Soon
+        </span>
+      )}
+    </div>
+  );
+}
+
+function Switch({
+  Icon,
+  tone,
+  label,
+  hint,
+  on,
+  onChange,
+  disabled = false,
+}: {
+  Icon: LucideIcon;
+  tone: string;
+  label: string;
+  hint?: string;
+  on: boolean;
+  onChange: (on: boolean) => void;
+  disabled?: boolean;
+}) {
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={on}
+      disabled={disabled}
+      onClick={() => onChange(!on)}
+      className={cn(
+        rowBase,
+        "focus-visible:ring-ring/50 focus-visible:ring-[3px] focus-visible:ring-inset disabled:opacity-60",
+      )}
+    >
+      <RowIcon Icon={Icon} tone={tone} />
+      <span className="min-w-0 flex-1">
+        <span className="block font-medium">{label}</span>
+        {hint && (
+          <span className="text-muted-foreground block text-sm leading-snug">
+            {hint}
+          </span>
+        )}
+      </span>
+      <span
+        aria-hidden="true"
+        className={cn(
+          "flex h-8 w-14 shrink-0 items-center rounded-full p-1 transition-colors duration-200",
+          on ? "bg-success" : "bg-muted border",
+        )}
+      >
+        <span
+          className={cn(
+            "size-6 rounded-full shadow-sm transition-transform duration-200",
+            on ? "translate-x-6 bg-white" : "bg-muted-foreground",
+          )}
+        />
+      </span>
+    </button>
+  );
+}
+
+function Segmented<T extends string | number>({
+  Icon,
+  tone,
+  label,
+  value,
+  options,
+  onChange,
+}: {
+  Icon: LucideIcon;
+  tone: string;
+  label: string;
+  value: T | undefined;
+  options: { value: T; label: string }[];
+  onChange: (value: T) => void;
+}) {
+  return (
+    <fieldset className="px-4 py-3">
+      <legend className="sr-only">{label}</legend>
+      <div className="flex items-center gap-3" aria-hidden="true">
+        <RowIcon Icon={Icon} tone={tone} />
+        <span className="font-medium">{label}</span>
+      </div>
+      <div className="bg-muted mt-2 flex gap-1 rounded-full p-1">
         {options.map((o) => {
           const on = o.value === value;
           return (
@@ -38,11 +230,10 @@ function Choice<K extends keyof Settings>({
               key={String(o.value)}
               type="button"
               aria-pressed={on}
-              onClick={() =>
-                updateSettings({ [name]: o.value } as Partial<Settings>)
-              }
+              aria-label={`${label}: ${o.label}`}
+              onClick={() => onChange(o.value)}
               className={cn(
-                "focus-visible:ring-ring/50 h-11 flex-1 rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]",
+                "focus-visible:ring-ring/50 h-10 flex-1 rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]",
                 on
                   ? "bg-card text-foreground shadow-sm"
                   : "text-muted-foreground",
@@ -57,64 +248,85 @@ function Choice<K extends keyof Settings>({
   );
 }
 
-function Toggle({
-  label,
-  hint,
-  on,
-  onChange,
-}: {
-  label: string;
-  hint: string;
-  on: boolean;
-  onChange: (on: boolean) => void;
-}) {
-  return (
-    <button
-      type="button"
-      role="switch"
-      aria-checked={on}
-      onClick={() => onChange(!on)}
-      className="focus-visible:ring-ring/50 flex w-full items-center gap-4 rounded-2xl py-1 text-left outline-none focus-visible:ring-[3px]"
-    >
-      <span className="min-w-0 flex-1">
-        <span className="block font-semibold">{label}</span>
-        <span className="text-muted-foreground block text-sm">{hint}</span>
-      </span>
-      <span
-        aria-hidden="true"
-        className={cn(
-          "flex h-8 w-14 shrink-0 items-center rounded-full p-1 transition-colors duration-200",
-          on ? "bg-primary" : "bg-muted border",
-        )}
-      >
-        <span
-          className={cn(
-            "size-6 rounded-full shadow-sm transition-transform duration-200",
-            on ? "bg-primary-foreground translate-x-6" : "bg-muted-foreground",
-          )}
-        />
-      </span>
-    </button>
-  );
-}
+const set =
+  <K extends keyof Settings>(key: K) =>
+  (value: Settings[K]) =>
+    updateSettings({ [key]: value } as Partial<Settings>);
 
-/** Reading and comfort settings. They apply straight away and are remembered. */
-export function SettingsPanel() {
+/** Every setting, grouped like the launch app. */
+export function SettingsPanel({
+  canSignOut,
+  install,
+}: {
+  canSignOut: boolean;
+  /** The "Add to home screen" card, shown just before Account. */
+  install?: ReactNode;
+}) {
   const s = useSettings();
+  const journey = useJourney();
   const [sound, setSound] = useState<boolean | null>(null);
-  const router = useRouter();
-  const [confirmReset, setConfirmReset] = useState(false);
-  const [resetDone, setResetDone] = useState(false);
   const soundIsOn = sound ?? (s ? soundOn() : false);
 
   return (
-    <div className="space-y-8">
-      <section aria-labelledby="reading" className="space-y-5">
-        <h2 id="reading" className="font-display text-lg font-bold">
-          Reading
-        </h2>
-        <Choice
-          name="text"
+    <>
+      <Group
+        title="Learning"
+        footer="Your weekly goal sets the ring on Home. Busy week? Lower it any time."
+      >
+        <Segmented
+          Icon={Target}
+          tone="bg-rose-500"
+          label="Lessons per week"
+          value={journey?.weeklyGoal}
+          options={GOAL_OPTIONS.map((g) => ({ value: g, label: String(g) }))}
+          onChange={(g) => setWeeklyGoal(g)}
+        />
+        <LinkRow
+          href="/learn/quiz"
+          Icon={Sparkles}
+          tone="bg-violet-500"
+          label="Retake the business quiz"
+        />
+        <LinkRow
+          href="/learn/routes/start-here"
+          Icon={ShieldCheck}
+          tone="bg-teal-500"
+          label="Setup: money, time and rules"
+        />
+        <TourButton className="min-h-14 rounded-none border-0 px-4 [&>img]:size-8" />
+      </Group>
+
+      <Group
+        title="Notifications"
+        footer="Reminders arrive with the phone app. For now Lanzo nudges you on Home."
+      >
+        <Switch
+          Icon={Bell}
+          tone="bg-red-500"
+          label="Weekly reminder"
+          hint="A gentle nudge on your planned days."
+          on={false}
+          onChange={() => undefined}
+          disabled
+        />
+      </Group>
+
+      <Group title="Appearance">
+        <Segmented
+          Icon={Palette}
+          tone="bg-indigo-500"
+          label="Colours"
+          value={s?.theme}
+          options={[
+            { value: "system", label: "Auto" },
+            { value: "light", label: "Light" },
+            { value: "dark", label: "Dark" },
+          ]}
+          onChange={set("theme")}
+        />
+        <Segmented
+          Icon={Type}
+          tone="bg-sky-500"
           label="Text size"
           value={s?.text}
           options={[
@@ -122,41 +334,34 @@ export function SettingsPanel() {
             { value: "large", label: "Large" },
             { value: "xl", label: "Larger" },
           ]}
+          onChange={set("text")}
         />
-        <Toggle
+        <Switch
+          Icon={BookOpen}
+          tone="bg-amber-500"
           label="Easy-read font"
-          hint="A font made for easier reading, with more space between letters. Many dyslexic readers find it helps."
+          hint="More space between letters. Many dyslexic readers find it helps."
           on={s?.font === "easy"}
           onChange={(on) => updateSettings({ font: on ? "easy" : "default" })}
         />
-      </section>
-
-      <section aria-labelledby="look" className="space-y-5">
-        <h2 id="look" className="font-display text-lg font-bold">
-          Look and feel
-        </h2>
-        <Choice
-          name="theme"
-          label="Colours"
-          hint="Auto follows your phone or computer's light or dark setting."
-          value={s?.theme}
-          options={[
-            { value: "system", label: "Auto" },
-            { value: "light", label: "Light" },
-            { value: "dark", label: "Dark" },
-          ]}
-        />
-        <Toggle
+        <Switch
+          Icon={Move}
+          tone="bg-slate-500"
           label="Reduce motion"
-          hint="Turns off animations and confetti. On automatically if your device asks for less motion."
+          hint="Turns off animations and confetti."
           on={s?.motion === "reduce"}
           onChange={(on) =>
             updateSettings({ motion: on ? "reduce" : "system" })
           }
         />
-        <Toggle
+      </Group>
+
+      <Group title="Sound and Lanzo">
+        <Switch
+          Icon={Volume2}
+          tone="bg-orange-500"
           label="Sounds"
-          hint="Short sounds for ticks, answers and finished lessons. On an iPhone they follow the silent switch."
+          hint="On an iPhone they follow the silent switch."
           on={soundIsOn}
           onChange={(on) => {
             setSoundOn(on);
@@ -164,67 +369,160 @@ export function SettingsPanel() {
           }}
         />
         {soundIsOn && <SoundSamples />}
-        <Toggle
-          label="Show Lanzo the shark"
-          hint="Lanzo cheers your wins and helps when you're stuck. Turn it off for a plainer look."
-          on={s?.mascot ?? true}
-          onChange={(mascot) => updateSettings({ mascot })}
-        />
-      </section>
-
-      <section aria-labelledby="data" className="space-y-3">
-        <h2 id="data" className="font-display text-lg font-bold">
-          Your progress
-        </h2>
-        <p className="text-muted-foreground text-sm">
-          Finished lessons, ticks and quick checks are saved to your account, so
-          they follow you to a new phone. Your notes stay on this phone only.
-        </p>
-        {resetDone ? (
-          <p className="text-success-ink text-sm font-semibold" role="status">
-            Progress cleared.
-          </p>
-        ) : confirmReset ? (
-          <div className="bg-mistake-soft space-y-3 rounded-2xl p-4">
-            <p className="text-mistake-ink text-sm font-semibold">
-              Start over from zero? This clears finished lessons, ticks, notes
-              and your quiz, on this phone and in your account, and shows the
-              welcome again. It can&apos;t be undone.
-            </p>
-            <div className="flex gap-2">
-              <button
-                type="button"
-                onClick={() => setConfirmReset(false)}
-                className="focus-visible:ring-ring/50 bg-card h-11 flex-1 rounded-full border text-sm font-semibold outline-none focus-visible:ring-[3px]"
-              >
-                Keep it
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  resetAllProgress();
-                  setConfirmReset(false);
-                  setResetDone(true);
-                  // Back to Home, which now shows the first-visit welcome.
-                  router.push("/learn");
-                }}
-                className="focus-visible:ring-ring/50 bg-destructive h-11 flex-1 rounded-full text-sm font-semibold text-white outline-none focus-visible:ring-[3px]"
-              >
-                Start over
-              </button>
-            </div>
-          </div>
-        ) : (
-          <button
-            type="button"
-            onClick={() => setConfirmReset(true)}
-            className="focus-visible:ring-ring/50 h-11 rounded-full border px-4 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+        <button
+          type="button"
+          role="switch"
+          aria-checked={s?.mascot ?? true}
+          onClick={() => updateSettings({ mascot: !(s?.mascot ?? true) })}
+          className={cn(
+            rowBase,
+            "focus-visible:ring-ring/50 focus-visible:ring-[3px] focus-visible:ring-inset",
+          )}
+        >
+          <Image
+            src={poseSrc("hello")}
+            alt=""
+            width={32}
+            height={32}
+            unoptimized
+            className="size-8 shrink-0"
+          />
+          <span className="min-w-0 flex-1">
+            <span className="block font-medium">Show Lanzo the shark</span>
+            <span className="text-muted-foreground block text-sm leading-snug">
+              Cheers your wins and helps when you&apos;re stuck.
+            </span>
+          </span>
+          <span
+            aria-hidden="true"
+            className={cn(
+              "flex h-8 w-14 shrink-0 items-center rounded-full p-1 transition-colors duration-200",
+              (s?.mascot ?? true) ? "bg-success" : "bg-muted border",
+            )}
           >
+            <span
+              className={cn(
+                "size-6 rounded-full shadow-sm transition-transform duration-200",
+                (s?.mascot ?? true)
+                  ? "translate-x-6 bg-white"
+                  : "bg-muted-foreground",
+              )}
+            />
+          </span>
+        </button>
+      </Group>
+
+      <Group title="Language and plan">
+        <InfoRow
+          Icon={Globe}
+          tone="bg-blue-500"
+          label="Language"
+          value="English"
+        />
+        <InfoRow
+          Icon={Gem}
+          tone="bg-emerald-500"
+          label="Your plan"
+          value="Free beta"
+        />
+      </Group>
+
+      <Group title="Help and legal">
+        <LinkRow
+          href="/privacy"
+          Icon={Lock}
+          tone="bg-gray-500"
+          label="Privacy: what we save"
+        />
+        <LinkRow
+          href="/learn/affiliate-links"
+          Icon={Handshake}
+          tone="bg-cyan-600"
+          label="How affiliate links work"
+        />
+      </Group>
+
+      {install}
+
+      <AccountGroup canSignOut={canSignOut} />
+
+      <p className="text-muted-foreground mt-8 text-center text-xs">
+        Lanzo · private beta
+      </p>
+    </>
+  );
+}
+
+/** Start over and sign out, with a confirm step before anything is lost. */
+function AccountGroup({ canSignOut }: { canSignOut: boolean }) {
+  const router = useRouter();
+  const [confirmReset, setConfirmReset] = useState(false);
+  return (
+    <Group
+      title="Account"
+      footer="Lessons, ticks and to-dos are saved to your account. Notes stay on this phone only."
+    >
+      {confirmReset ? (
+        <div className="bg-mistake-soft space-y-3 p-4">
+          <p className="text-mistake-ink text-sm font-semibold">
+            Start over from zero? This clears finished lessons, ticks, to-dos,
+            notes and your quiz, on this phone and in your account, and shows
+            the welcome again. It can&apos;t be undone.
+          </p>
+          <div className="flex gap-2">
+            <button
+              type="button"
+              onClick={() => setConfirmReset(false)}
+              className="focus-visible:ring-ring/50 bg-card h-11 flex-1 rounded-full border text-sm font-semibold outline-none focus-visible:ring-[3px]"
+            >
+              Keep it
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                resetAllProgress();
+                setConfirmReset(false);
+                // Back to Home, which now shows the first-visit welcome.
+                router.push("/learn");
+              }}
+              className="focus-visible:ring-ring/50 bg-destructive h-11 flex-1 rounded-full text-sm font-semibold text-white outline-none focus-visible:ring-[3px]"
+            >
+              Start over
+            </button>
+          </div>
+        </div>
+      ) : (
+        <button
+          type="button"
+          onClick={() => setConfirmReset(true)}
+          className={cn(
+            rowBase,
+            "focus-visible:ring-ring/50 focus-visible:ring-[3px] focus-visible:ring-inset",
+          )}
+        >
+          <RowIcon Icon={RotateCcw} tone="bg-amber-600" />
+          <span className="min-w-0 flex-1 font-medium">
             Start over from zero
+          </span>
+        </button>
+      )}
+      {canSignOut && (
+        <form action="/api/sign-out" method="post">
+          <button
+            type="submit"
+            className={cn(
+              rowBase,
+              "text-destructive focus-visible:ring-ring/50 focus-visible:ring-[3px] focus-visible:ring-inset",
+            )}
+          >
+            <RowIcon Icon={LogOut} tone="bg-red-600" />
+            <span className="min-w-0 flex-1 font-medium">
+              Sign out on this phone
+            </span>
           </button>
-        )}
-      </section>
-    </div>
+        </form>
+      )}
+    </Group>
   );
 }
 
@@ -242,15 +540,18 @@ const SAMPLES: { cue: Cue; label: string }[] = [
 /** Hear each sound once. */
 function SoundSamples() {
   return (
-    <fieldset>
-      <legend className="text-muted-foreground text-sm">Hear them</legend>
+    <fieldset className="px-4 py-3">
+      <legend className="sr-only">Hear the sounds</legend>
+      <p className="text-muted-foreground text-sm" aria-hidden="true">
+        Hear them
+      </p>
       <ul className="mt-2 flex flex-wrap gap-2">
         {SAMPLES.map(({ cue, label }) => (
           <li key={cue}>
             <button
               type="button"
               onClick={() => feedback(cue)}
-              className="focus-visible:ring-ring/50 bg-card inline-flex h-11 items-center gap-1.5 rounded-full border px-3 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+              className="focus-visible:ring-ring/50 bg-background inline-flex h-11 items-center gap-1.5 rounded-full border px-3 text-sm font-semibold outline-none focus-visible:ring-[3px]"
             >
               <Play className="size-3.5" aria-hidden="true" />
               {label}

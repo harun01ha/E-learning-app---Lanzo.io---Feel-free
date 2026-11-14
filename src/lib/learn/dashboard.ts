@@ -190,3 +190,62 @@ export function nextReward(
     href: lessonHref(route.slug, left[0].slug),
   };
 }
+
+export type LevelBar = {
+  level: RouteLevel;
+  /** Lessons done in the route, and how many it has. */
+  done: number;
+  total: number;
+  /** Where each level starts on the bar, 0 to 100 (Explorer is 0). */
+  marks: { name: string; at: number }[];
+  /** Lessons still to do to reach the next level, or null at the top. */
+  toNext: number | null;
+  /** Share of the way from this level to the next, 0 to 100. */
+  toNextPercent: number;
+};
+
+/**
+ * The route as one "XP bar": lessons fill it, and each level sits where
+ * its phases end. No points needed, just real lessons done.
+ */
+export function levelBar(
+  route: RouteOutline,
+  done: Record<string, unknown>,
+): LevelBar {
+  const level = routeLevel(route, done);
+  const phases = route.phases;
+  const total = phases.reduce((n, p) => n + p.lessons.length, 0);
+  const doneCount = phases
+    .flatMap((p) => p.lessons)
+    .filter((l) => done[l.slug]).length;
+  const need = [0, 1, Math.max(2, Math.ceil(phases.length / 2)), phases.length];
+  const lessonsTo = (n: number) =>
+    phases.slice(0, n).reduce((s, p) => s + p.lessons.length, 0);
+  const marks = LEVELS.map((l, i) => ({
+    name: l.name,
+    at: total ? Math.round((100 * lessonsTo(need[i])) / total) : 0,
+  }));
+  const nextNeed =
+    level.level < LEVELS.length - 1 ? need[level.level + 1] : null;
+  // Phases are done in any order, so count what's left in the first phases.
+  const toNext =
+    nextNeed === null
+      ? null
+      : Math.max(
+          1,
+          phases
+            .slice(0, nextNeed)
+            .flatMap((p) => p.lessons)
+            .filter((l) => !done[l.slug]).length,
+        );
+  const segment =
+    nextNeed === null ? 0 : lessonsTo(nextNeed) - lessonsTo(need[level.level]);
+  const toNextPercent =
+    toNext === null || !segment
+      ? 100
+      : Math.max(
+          0,
+          Math.min(100, Math.round((100 * (segment - toNext)) / segment)),
+        );
+  return { level, done: doneCount, total, marks, toNext, toNextPercent };
+}

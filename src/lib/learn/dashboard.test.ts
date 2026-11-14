@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import {
   addDays,
+  levelBar,
   nextReward,
   routeLevel,
   weekMessage,
@@ -151,5 +152,34 @@ describe("nextReward", () => {
   });
   it("is empty when the route is finished", () => {
     expect(nextReward(r, [], { q: "d", a: "d", b: "d" }, {})).toBeNull();
+  });
+});
+
+describe("levelBar", () => {
+  const r = {
+    slug: "x",
+    name: "X",
+    phases: [1, 2, 3, 4].map((n) => ({
+      title: `P${n}`,
+      outcome: "",
+      milestone: "",
+      lessons: [
+        { slug: `${n}a`, title: "", minutes: 5 },
+        { slug: `${n}b`, title: "", minutes: 5 },
+      ],
+    })),
+  };
+  it("marks each level where its phases end", () => {
+    const bar = levelBar(r, { "1a": 1 });
+    expect(bar.marks.map((m) => m.at)).toEqual([0, 25, 50, 100]);
+    expect(bar).toMatchObject({ done: 1, total: 8, toNext: 1 });
+    expect(bar.level.name).toBe("Explorer");
+  });
+  it("counts lessons to the next level", () => {
+    const bar = levelBar(r, { "1a": 1, "1b": 1 });
+    expect(bar.level.name).toBe("Builder");
+    expect(bar.toNext).toBe(2);
+    expect(bar.toNextPercent).toBe(0);
+    expect(levelBar(r, { "1a": 1, "1b": 1, "2a": 1 }).toNextPercent).toBe(50);
   });
 });
