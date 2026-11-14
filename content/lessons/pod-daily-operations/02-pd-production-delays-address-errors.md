@@ -1,0 +1,66 @@
+---
+slug: pd-production-delays-address-errors
+title: Production delays and address errors
+summary: Spot and fix delayed production and wrong addresses with Printify or Printful before they become cases and bad reviews.
+outcome: You have steps and message templates for production delays and address problems.
+estMinutes: 25
+difficulty: medium
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-02-14
+verifyNotes: Print provider support processes per Printify and Printful help pages; check current policies. Written 2026-11-14.
+sources:
+  - {
+      label: "Printify Help: How does Printify handle refunds and returns?",
+      url: "https://help.printify.com/hc/en-us/articles/4483630299025",
+      note: Reprints and address errors,
+    }
+  - {
+      label: "Printful Help: How does Printful handle refunds and returns?",
+      url: "https://support.printful.com/hc/en-us/articles/41396595299729",
+      note: Reprints and address errors,
+    }
+---
+
+::: why
+In print on demand, the print company makes and ships each order. When their production slows, or an address is wrong, your buyer only sees your shop. Acting early with a clear message protects your rating; waiting turns it into a case.
+:::
+
+## Production delays
+
+| Step | Action                                                                                     |
+| ---- | ------------------------------------------------------------------------------------------ |
+| 1    | Check orders "in production" longer than the provider's usual time                         |
+| 2    | Open a ticket with the print provider and ask for a date                                   |
+| 3    | Message the buyer first: honest delay, new estimate, option to cancel                      |
+| 4    | If the provider keeps missing dates, switch that product to another provider (next lesson) |
+
+## Address problems
+
+- **Before production:** check addresses on new orders (missing apartment number, postal code, wrong country). Message the buyer before the order goes to print.
+- **Returned to sender:** many providers can reship. If the buyer's address was wrong, the reship is usually at your cost; if the carrier made the mistake, ask the provider for help.
+- **Policy:** say in your shop policies that buyers must check their address.
+
+## Templates
+
+> Hi {name}, thanks for your order! I wanted to let you know our print partner needs a few more days to make your {product}. The new estimate is {date}. If that's too late for you, just reply and I'll cancel with a full refund.
+
+::: step Add a daily check for long production
+:::
+
+::: step Write the delay and address templates
+:::
+
+::: step Note each provider's reprint rules
+:::
+
+::: checklist Delays and addresses
+
+- I check production times daily
+- Templates are saved in Etsy
+- I know each provider's reprint rules
+  :::
+
+::: assignment note My delays
+Write how many orders were delayed last month and your provider's average production time.
+:::
