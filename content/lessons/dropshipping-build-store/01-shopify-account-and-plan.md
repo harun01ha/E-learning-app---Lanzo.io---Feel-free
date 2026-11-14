@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Trial offer, then Basic from $29 a month (yearly) or $39 (monthly), US prices
 accessTier: premium
 reviewDueAt: 2027-01-26
-verifyNotes: Plan prices and the "3 days free, then $1/month for 3 months" offer checked on shopify.com/pricing (US) on 2026-10-26, as in lesson 2.5. Offers change; students check at sign-up.
+verifyNotes: 'Plan prices and the "3 days free, then $1/month for 3 months" offer checked on shopify.com/pricing (US) on 2026-10-26, as in the "What it costs to start: US and EU examples" lesson. Offers change; students check at sign-up.'
 sources:
   - {
       label: Shopify pricing,

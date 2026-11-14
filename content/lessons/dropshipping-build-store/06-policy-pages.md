@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-04-26
-verifyNotes: Shopify policy types and templates checked in the Help Center on 2026-10-26 (Settings > Policies; automated policies for refund, terms, shipping, contact; privacy policy through privacy settings). EU 14-day right to cancel and 2-year guarantee as in lesson 2.7. This lesson is general information, not legal advice.
+verifyNotes: 'Shopify policy types and templates checked in the Help Center on 2026-10-26 (Settings > Policies; automated policies for refund, terms, shipping, contact; privacy policy through privacy settings). EU 14-day right to cancel and 2-year guarantee as in the "Selling to the EU: VAT, the right to cancel and product safety" lesson. This lesson is general information, not legal advice.'
 sources:
   - {
       label: "Shopify Help Center: Adding store policies",
@@ -40,13 +40,13 @@ Policy pages are where you promise customers what will happen. Payment providers
 
 In Shopify, go to **Settings → Policies**. Shopify offers automated policies or templates for refunds, terms of service, shipping and contact information, built from your store settings. The privacy policy is handled through Shopify's privacy settings. Use them as a **starting point**, then edit every line so it matches what you will really do.
 
-| Page                    | What it must say                                                                                                                                             |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Shipping policy**     | Countries you ship to, processing time, delivery range (lesson 4.2), shipping costs, tracking, who pays duties (lesson 4.3), what you do if a parcel is lost |
-| **Refund policy**       | How to ask for a refund or replacement, the time limits, who pays return shipping, how fast refunds are paid, what happens with damaged or wrong items       |
-| **Privacy policy**      | What customer data you collect, why, which services get it (Shopify, your supplier, ad platforms), and how customers can contact you about it                |
-| **Terms of service**    | The rules of buying from your store                                                                                                                          |
-| **Contact information** | Your business details (lesson 5.5)                                                                                                                           |
+| Page                    | What it must say                                                                                                                                                                                                    |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Shipping policy**     | Countries you ship to, processing time, delivery range (see "Shipping times and tracking"), shipping costs, tracking, who pays duties (see "Customs and import duties: US and EU"), what you do if a parcel is lost |
+| **Refund policy**       | How to ask for a refund or replacement, the time limits, who pays return shipping, how fast refunds are paid, what happens with damaged or wrong items                                                              |
+| **Privacy policy**      | What customer data you collect, why, which services get it (Shopify, your supplier, ad platforms), and how customers can contact you about it                                                                       |
+| **Terms of service**    | The rules of buying from your store                                                                                                                                                                                 |
+| **Contact information** | Your business details (see "Earning trust without tricks")                                                                                                                                                          |
 
 ## What changes by country
 
@@ -63,7 +63,7 @@ In the EU, you must tell customers about the 14-day right to cancel **before** t
 
 ## Write it so you can keep it
 
-Use the answers from your supplier (lesson 4.5). For example:
+Use the answers from your supplier (see "Returns, refunds and defects"). For example:
 
 - "If your item arrives damaged or wrong, email us a photo within 30 days of delivery and we'll send a replacement or a full refund. You don't need to send it back."
 - "EU customers: you can cancel within 14 days of delivery without giving a reason. Email us, then send the item to the address we give you. Return shipping is paid by you. We refund the price and the original standard delivery cost within 14 days."
@@ -76,7 +76,7 @@ Don't write "No refunds" or "All sales final". In the EU it's illegal for most p
 
 ## Link them
 
-Shopify shows policies at checkout automatically. Also add all of them to your **footer menu** (lesson 5.3) and link the shipping and refund policies from the product page.
+Shopify shows policies at checkout automatically. Also add all of them to your **footer menu** (see "Free theme set-up") and link the shipping and refund policies from the product page.
 
 ::: assignment link Your policies
 Publish all five pages. Paste the link to your refund policy. Then read your shipping and refund policies out loud and tick each promise you have checked with your supplier.

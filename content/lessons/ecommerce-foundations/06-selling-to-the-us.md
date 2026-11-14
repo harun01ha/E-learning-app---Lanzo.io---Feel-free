@@ -75,7 +75,7 @@ US sales tax is added **on top** of your price at checkout, so it doesn't go in 
 
 ## 4. Honest-selling rules
 
-The FTC's rule against fake reviews (lesson 1.4) applies in full. Ads and product pages must not make claims you can't back up.
+The FTC's rule against fake reviews (see "How we do business here") applies in full. Ads and product pages must not make claims you can't back up.
 
 ::: callout warning
 This lesson is general information, not legal or tax advice. If you form a company or pass any threshold, talk to a US accountant.

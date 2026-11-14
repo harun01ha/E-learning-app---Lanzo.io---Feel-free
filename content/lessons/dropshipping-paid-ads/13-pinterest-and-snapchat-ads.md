@@ -48,7 +48,7 @@ Consider one of them **after** your first test, if:
 
 - your product has a winning video or photo on another platform,
 - your buyers match the platform's audience, and
-- you have budget for a separate test with its own stop rules (lesson 7.2).
+- you have budget for a separate test with its own stop rules (see "Budget and stop rules before you spend").
 
 ::: callout tip
 The same rules apply: one official app for tracking, test events before spending, honest ads that match the product page, and a budget you can afford to lose.

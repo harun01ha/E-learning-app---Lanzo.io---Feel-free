@@ -42,11 +42,11 @@ For most first dropshipping tests, **Shopping beats Search**: Shopping shows the
 
 Your vertical videos from Phase 6 can run as YouTube **Shorts** ads. Google Ads can show Shorts ads through **Demand Gen**, video campaigns and **Performance Max**.
 
-| Fits when…                                                   | Doesn't fit when…                                    |
-| ------------------------------------------------------------ | ---------------------------------------------------- |
-| Your product is easy to demonstrate (like on TikTok)         | You have no videos yet                               |
-| You already know which video works from TikTok or Meta tests | Your budget can't cover a separate campaign          |
-| You want to reach people who use YouTube more than TikTok    | You haven't set up conversion tracking (lesson 7.11) |
+| Fits when…                                                   | Doesn't fit when…                                                               |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------- |
+| Your product is easy to demonstrate (like on TikTok)         | You have no videos yet                                                          |
+| You already know which video works from TikTok or Meta tests | Your budget can't cover a separate campaign                                     |
+| You want to reach people who use YouTube more than TikTok    | You haven't set up conversion tracking (see "Google: a Shopping test campaign") |
 
 ::: callout tip
 Think of YouTube ads as a **second platform**, not part of your first test. If your Meta or TikTok test finds a winning video, a Demand Gen campaign with that video is a natural next step (Phase 9).

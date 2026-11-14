@@ -87,8 +87,12 @@ type Props = {
   backHref: string;
   steps: PlayerStep[];
   next: NextLesson | null;
-  /** The phase's milestone, when this lesson is the last of its phase. */
-  milestone: string | null;
+  /**
+   * This lesson's phase: its milestone and all its lessons. The milestone
+   * is celebrated when finishing this lesson completes the whole phase,
+   * whatever order the lessons were done in.
+   */
+  phase: { milestone: string | null; lessons: string[] };
   /**
    * Only for the setup lessons: the first lesson of every route, so the
    * last setup lesson can lead into the route the learner chose.
@@ -123,6 +127,8 @@ export function LessonPlayer(p: Props) {
   const [loaded, setLoaded] = useState(false);
   const [finished, setFinished] = useState(false);
   const [earned, setEarned] = useState<Earned | null>(null);
+  // The phase milestone this finish reached, if it completed the phase.
+  const [reached, setReached] = useState<string | null>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const progress = useProgress();
   const journey = useJourney();
@@ -213,8 +219,17 @@ export function LessonPlayer(p: Props) {
       k.startsWith(`${p.lesson.slug}#`),
     ).length;
     const action = lastTask >= 0 && Boolean(work.actions[lastTask]);
+    const doneBefore = readProgress().done;
+    const phaseComplete =
+      p.phase.lessons.length > 0 &&
+      p.phase.lessons.every((s) => s === p.lesson.slug || doneBefore[s]);
+    const milestone =
+      firstTime && phaseComplete && p.phase.milestone
+        ? p.phase.milestone
+        : null;
+    setReached(milestone);
     setEarned(
-      firstTime ? { action, checks, milestone: Boolean(p.milestone) } : null,
+      firstTime ? { action, checks, milestone: Boolean(milestone) } : null,
     );
     markDone(p.lesson.slug);
     track("lesson_finished", {
@@ -252,7 +267,7 @@ export function LessonPlayer(p: Props) {
       completionCue(
         completionMoment({
           actionOpen: lastTask >= 0 && !work.actions[lastTask],
-          milestone: Boolean(p.milestone),
+          milestone: Boolean(milestone),
           routeEnd: !next && !p.routeStarts,
           pack: Boolean(p.unlocks),
         }),
@@ -286,6 +301,7 @@ export function LessonPlayer(p: Props) {
     return (
       <Completion
         {...p}
+        milestone={reached}
         backHref={backHref}
         next={next}
         after={after}
@@ -665,6 +681,7 @@ function Completion({
   earned,
   unlocks,
 }: Props & {
+  milestone: string | null;
   actionOpen: boolean;
   after: RouteStart | null;
   quizDone: boolean;
@@ -679,7 +696,14 @@ function Completion({
   });
   const backText = "Back to the roadmap";
   const [sound, setSound] = useState(false);
+  // A quick double tap on "Finish lesson" must not also press the button
+  // that appears under the finger: buttons wake up after a short moment.
+  const [armed, setArmed] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    const t = window.setTimeout(() => setArmed(true), 700);
+    return () => window.clearTimeout(t);
+  }, []);
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- read the saved sound choice after hydration
     setSound(soundOn());
@@ -702,7 +726,7 @@ function Completion({
           }
         />
         <p className="text-success-ink mt-5 text-sm font-semibold">
-          Lesson {lesson.n} of {lesson.total} done · {route.name}
+          Lesson {lesson.n} of {lesson.total} · {route.name}
         </p>
         <h1
           ref={heading}
@@ -848,32 +872,34 @@ function Completion({
       )}
 
       <div className="flex-1" />
-      <Link
-        href={
-          next
-            ? next.href
-            : isSetup
-              ? quizDone
-                ? "/learn/routes"
-                : "/learn"
-              : backHref
-        }
-        className={cn(primaryButton, "mt-8 h-14 text-base")}
-      >
-        {after
-          ? `Start ${after.routeName}`
-          : next
-            ? "Continue to next lesson"
-            : isSetup
-              ? "Choose your route"
-              : backText}
-        <ArrowRight className="size-5" aria-hidden="true" />
-      </Link>
-      {next && (
-        <Link href={backHref} className={cn(secondaryButton, "mt-3")}>
-          {backText}
+      <div className={cn("flex flex-col", !armed && "pointer-events-none")}>
+        <Link
+          href={
+            next
+              ? next.href
+              : isSetup
+                ? quizDone
+                  ? "/learn/routes"
+                  : "/learn"
+                : backHref
+          }
+          className={cn(primaryButton, "mt-8 h-14 text-base")}
+        >
+          {after
+            ? `Start ${after.routeName}`
+            : next
+              ? "Continue to next lesson"
+              : isSetup
+                ? "Choose your route"
+                : backText}
+          <ArrowRight className="size-5" aria-hidden="true" />
         </Link>
-      )}
+        {next && (
+          <Link href={backHref} className={cn(secondaryButton, "mt-3")}>
+            {backText}
+          </Link>
+        )}
+      </div>
       <ShareButton
         text={`I just finished "${lesson.title}" on my way to starting my first online business.`}
         className="text-primary-ink mx-auto mt-3"

@@ -33,12 +33,12 @@ App stores are full of apps promising more sales. Each one adds a monthly cost, 
 
 ## The short list
 
-| Need                                     | App                                                                             | When                               | Cost on 26 Oct 2026              |
-| ---------------------------------------- | ------------------------------------------------------------------------------- | ---------------------------------- | -------------------------------- |
-| Send orders to your supplier             | The supplier app you chose in Phase 4                                           | Now                                | See lesson 4.1                   |
-| Track sales from your ad platform        | The platform's official app (Facebook & Instagram, TikTok, or Google & YouTube) | Phase 7, only your chosen platform | Free to install; you pay for ads |
-| Collect **real** reviews later           | A reviews app with a free plan, for example Judge.me                            | After your first orders            | Free plan available              |
-| Email (order follow-ups, abandoned cart) | Shopify Email                                                                   | Phase 9                            | First 10,000 emails a month free |
+| Need                                     | App                                                                             | When                               | Cost on 26 Oct 2026                        |
+| ---------------------------------------- | ------------------------------------------------------------------------------- | ---------------------------------- | ------------------------------------------ |
+| Send orders to your supplier             | The supplier app you chose in Phase 4                                           | Now                                | See the "Supplier options compared" lesson |
+| Track sales from your ad platform        | The platform's official app (Facebook & Instagram, TikTok, or Google & YouTube) | Phase 7, only your chosen platform | Free to install; you pay for ads           |
+| Collect **real** reviews later           | A reviews app with a free plan, for example Judge.me                            | After your first orders            | Free plan available                        |
+| Email (order follow-ups, abandoned cart) | Shopify Email                                                                   | Phase 9                            | First 10,000 emails a month free           |
 
 That's it. Shopify already includes checkout, order emails, basic analytics, discount codes and policy pages.
 

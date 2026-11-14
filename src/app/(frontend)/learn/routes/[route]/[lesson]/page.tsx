@@ -14,7 +14,12 @@ import { findRoute, loadCatalog } from "@/lib/learn/catalog";
 import { withAffiliateLinks } from "@/lib/learn/affiliate";
 import { loadLesson } from "@/lib/learn/lesson";
 import { loadAffiliateLinks, loadPacks } from "@/lib/learn/packs";
-import { SETUP_SLUG, lessonHref, lessonsOf } from "@/lib/learn/route-math";
+import {
+  SETUP_SLUG,
+  lessonHref,
+  lessonsOf,
+  phaseLessons,
+} from "@/lib/learn/route-math";
 import { buildSteps, type StepSpec } from "@/lib/learn/steps";
 import type { Lesson } from "@/payload-types";
 
@@ -108,7 +113,10 @@ async function LessonScreen({ params }: { params: Params }) {
                   }
                 : null
             }
-            milestone={place.endsPhase ? place.phase.milestone || null : null}
+            phase={{
+              milestone: place.phase.milestone || null,
+              lessons: phaseLessons(place.phase).map((l) => l.slug),
+            }}
             unlocks={
               pack ? { title: pack.title, files: pack.items.length } : null
             }

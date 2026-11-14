@@ -20,13 +20,13 @@ Checking ads every hour makes people nervous and makes them change things too ea
 
 Do it at the same time each day, for example in the morning before work.
 
-| Minutes  | Task                                                                                                  |
-| -------- | ----------------------------------------------------------------------------------------------------- |
-| 0 to 3   | **Shopify:** new orders, revenue, any customer messages                                               |
-| 3 to 7   | **Ad tool:** yesterday's spend, clicks, adds to cart and purchases per ad. Log them in the tracker    |
-| 7 to 10  | **Stop rules:** check each ad against lesson 7.2. Turn off any ad that hit a rule                     |
-| 10 to 13 | **Orders:** send new orders to the supplier; add tracking to orders that shipped (lesson 8.4)         |
-| 13 to 15 | **Notes:** one sentence on anything unusual (rejected ad, supplier delay, a question from a customer) |
+| Minutes  | Task                                                                                                                         |
+| -------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| 0 to 3   | **Shopify:** new orders, revenue, any customer messages                                                                      |
+| 3 to 7   | **Ad tool:** yesterday's spend, clicks, adds to cart and purchases per ad. Log them in the tracker                           |
+| 7 to 10  | **Stop rules:** check each ad against the "Budget and stop rules before you spend" lesson. Turn off any ad that hit a rule   |
+| 10 to 13 | **Orders:** send new orders to the supplier; add tracking to orders that shipped (see "Placing orders and sending tracking") |
+| 13 to 15 | **Notes:** one sentence on anything unusual (rejected ad, supplier delay, a question from a customer)                        |
 
 ## What to look at, and what to ignore
 

@@ -73,7 +73,7 @@ It works without an account, but logging in with a free TikTok For Business acco
 
 ## Google Ads Transparency Center
 
-When you find a store you're curious about, search its website name in the Google Ads Transparency Center. You will see whether it also advertises on Google, and which products it puts in front of people who are searching. That tells you if people search for this product, which is useful in lesson 3.5.
+When you find a store you're curious about, search its website name in the Google Ads Transparency Center. You will see whether it also advertises on Google, and which products it puts in front of people who are searching. That tells you if people search for this product, which is useful in the "Checking demand and competition" lesson.
 
 ::: callout mistake
 Don't spend hours scrolling. Set a 30-minute timer, collect, and stop. You can always come back. Ideas are cheap; testing is where the learning happens.

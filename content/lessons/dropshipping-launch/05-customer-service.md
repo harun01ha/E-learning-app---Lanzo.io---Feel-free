@@ -23,7 +23,7 @@ A worried customer who gets a fast, kind, specific answer usually waits. A custo
 
 ## Your service rules
 
-- **Reply within one working day**, and say so on your Contact page (lesson 5.5).
+- **Reply within one working day**, and say so on your Contact page (see "Earning trust without tricks").
 - **Be specific:** dates, tracking links, what happens next.
 - **You are responsible.** Never tell a customer to contact your supplier. In the EU, consumer authorities have said this directly: in dropshipping, the seller stays responsible.
 - **Be honest.** If a parcel is late, say it's late, and what you'll do.
@@ -57,7 +57,7 @@ Make every repeated question an FAQ on your product page. Three customers asking
 :::
 
 ::: callout warning
-Template 4 must match **your** refund policy and the law where your customer lives. Edit it to match what you published in lesson 5.6, including who pays return shipping.
+Template 4 must match **your** refund policy and the law where your customer lives. Edit it to match what you published in the "Policy pages" lesson, including who pays return shipping.
 :::
 
 ::: callout mistake

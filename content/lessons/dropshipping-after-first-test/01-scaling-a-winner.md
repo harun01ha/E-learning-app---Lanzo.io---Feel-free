@@ -26,8 +26,8 @@ All of these should be true:
 - Real profit after refunds is positive (I checked my refund rate against my allowance)
 - Supplier has stock for 2 to 4 times my current daily orders, and delivery times are holding
 - Customer messages are under control, and my reply time is under one working day
-- I know my cash gap (lesson 2.2) and have money to cover it at a higher spend
-- I have an accountant's answer on tax for higher sales (lesson 2.8)
+- I know my cash gap (see "How money moves, and when you get paid") and have money to cover it at a higher spend
+- I have an accountant's answer on tax for higher sales (see "Pick your one selling country")
   :::
 
 ## Scale in steps
@@ -44,7 +44,7 @@ This course uses small steps, so you can see the effect of each one. These are o
 Write a **cash limit**: the most money that can be "out" at once (ads and supplier orders not yet paid back by payouts). Don't raise budgets past it.
 
 ::: callout warning
-Payment providers can hold back part of your payouts as a reserve, especially for new accounts with fast-growing sales or more disputes (lesson 8.6). Plan your cash as if payouts could arrive later than usual.
+Payment providers can hold back part of your payouts as a reserve, especially for new accounts with fast-growing sales or more disputes (see "Refunds, returns and chargebacks"). Plan your cash as if payouts could arrive later than usual.
 :::
 
 ## Grow the business, not just the budget
@@ -52,7 +52,7 @@ Payment providers can hold back part of your payouts as a reserve, especially fo
 Scaling isn't only spending more:
 
 - **Raise the order value:** honest bundles ("2 for $X") or a useful add-on.
-- **Bring buyers back:** emails to customers who agreed to marketing (lesson 9.3).
+- **Bring buyers back:** emails to customers who agreed to marketing (see "Email and abandoned-cart messages").
 - **Improve the page:** add real reviews from real customers, answer new questions in the FAQ.
 - **Improve the supplier deal:** with steady orders, ask for a better price, faster shipping or a local warehouse.
 

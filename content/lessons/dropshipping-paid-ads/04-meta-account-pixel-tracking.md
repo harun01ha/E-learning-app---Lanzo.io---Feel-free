@@ -28,14 +28,14 @@ Ads only get better if the platform knows **who bought**. The pixel and its serv
 
 ## The pieces
 
-| Piece                  | What it is                                                                                      |
-| ---------------------- | ----------------------------------------------------------------------------------------------- |
-| **Facebook Page**      | Your brand's page. Ads run in its name                                                          |
-| **Instagram account**  | Your brand's professional account from lesson 6.6, connected to the Page                        |
-| **Business portfolio** | Meta's container for your Page, ad account, pixel and people (formerly called Business Manager) |
-| **Ad account**         | Where campaigns live and where your card is charged                                             |
-| **Pixel (dataset)**    | Tracks what visitors do on your store                                                           |
-| **Conversions API**    | Sends the same events from Shopify's servers, so ad blockers can't hide them                    |
+| Piece                  | What it is                                                                                                             |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| **Facebook Page**      | Your brand's page. Ads run in its name                                                                                 |
+| **Instagram account**  | Your brand's professional account from the "Reuse on Instagram Reels and YouTube Shorts" lesson, connected to the Page |
+| **Business portfolio** | Meta's container for your Page, ad account, pixel and people (formerly called Business Manager)                        |
+| **Ad account**         | Where campaigns live and where your card is charged                                                                    |
+| **Pixel (dataset)**    | Tracks what visitors do on your store                                                                                  |
+| **Conversions API**    | Sends the same events from Shopify's servers, so ad blockers can't hide them                                           |
 
 ## Set it up
 
@@ -52,7 +52,7 @@ In Shopify, add the **Facebook & Instagram** sales channel (Meta's official app)
 :::
 
 ::: step 4. Choose the data-sharing level
-In Shopify: **Sales channels → Facebook & Instagram → Settings → Data sharing settings**. Turn on data sharing and pick a level. **Enhanced** or **Maximum** add the Conversions API, which sends purchases from server to server, so browser ad blockers can't block them. Make sure your privacy policy says you share data with Meta (lesson 5.6).
+In Shopify: **Sales channels → Facebook & Instagram → Settings → Data sharing settings**. Turn on data sharing and pick a level. **Enhanced** or **Maximum** add the Conversions API, which sends purchases from server to server, so browser ad blockers can't block them. Make sure your privacy policy says you share data with Meta (see "Policy pages").
 :::
 
 ::: step 5. Verify your domain
@@ -62,7 +62,7 @@ In the business portfolio settings, under brand safety, verify your store's doma
 ## Prove that tracking works
 
 ::: step Test with a real visit
-Open **Events Manager** in Meta and choose your pixel. Use **Test events**: open your store from the link it gives you, view the product, add to cart, start checkout and place a test order (lesson 5.7). Each event should appear within a few minutes.
+Open **Events Manager** in Meta and choose your pixel. Use **Test events**: open your store from the link it gives you, view the product, add to cart, start checkout and place a test order (see "Payments, tax settings and a test order"). Each event should appear within a few minutes.
 :::
 
 | Event            | When it fires       | Must you see it?            |
@@ -78,7 +78,7 @@ Don't install a second Meta pixel by hand or with another app "to be safe". Two 
 :::
 
 ::: callout mistake
-In the EU and UK, the cookie banner (lesson 5.9) means some visitors won't be tracked until they agree. During your test, accept cookies when you check events, or you'll think tracking is broken.
+In the EU and UK, the cookie banner (see "Privacy, cookies and the launch checklist") means some visitors won't be tracked until they agree. During your test, accept cookies when you check events, or you'll think tracking is broken.
 :::
 
 ::: assignment note Tracking proven

@@ -44,7 +44,7 @@ Big marketplaces publish lists of what sells. On Amazon, for example, look at **
 
 Two warnings:
 
-- A product that sells well on Amazon may be cheap there with fast delivery. You will check whether you can compete on price and delivery in lesson 3.5.
+- A product that sells well on Amazon may be cheap there with fast delivery. You will check whether you can compete on price and delivery in the "Checking demand and competition" lesson.
 - Brand-name products are off-limits for you. Look for the **type** of product, not the brand.
 
 ## Source 3: supplier catalogues

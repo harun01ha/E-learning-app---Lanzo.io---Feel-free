@@ -60,7 +60,7 @@ Before you keep any idea, search for the **type** of product on the official saf
 - **US:** [cpsc.gov/Recalls](https://www.cpsc.gov/Recalls)
 - **EU:** [EU Safety Gate](https://ec.europa.eu/safety-gate-alerts/screen/webReport)
 
-If you see alerts for products like yours (for example "magnetic toy", "phone charger", "hair straightener"), drop the idea. In the EU, the General Product Safety Regulation (from lesson 2.7) also means you need a responsible person in the EU for many products, so simple non-electrical products are much easier.
+If you see alerts for products like yours (for example "magnetic toy", "phone charger", "hair straightener"), drop the idea. In the EU, the General Product Safety Regulation (from the "Selling to the EU: VAT, the right to cancel and product safety" lesson) also means you need a responsible person in the EU for many products, so simple non-electrical products are much easier.
 
 ::: callout tip
 The safest first products are **simple, non-electrical, non-body, adult-use** items: organisers, holders, covers, simple kitchen and home tools, pet accessories without a chewing risk. Boring is good for your first test.

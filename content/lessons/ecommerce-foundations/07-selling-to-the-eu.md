@@ -54,7 +54,7 @@ When you sell online to a consumer in the EU, they can cancel and return the ite
 - Some goods are excluded, such as items made to order or clearly personalised.
 - National rules add details, such as how fast you must refund. Check them for your customers' country.
 
-Your refund policy (lesson 5.6) must respect this right. A "no returns" policy is not allowed for EU consumers.
+Your refund policy (see "Policy pages") must respect this right. A "no returns" policy is not allowed for EU consumers.
 
 ## 2. Two years of legal guarantee
 
@@ -81,11 +81,11 @@ Since **13 December 2024**, the General Product Safety Regulation (GPSR) require
 
 ## 6. No fake discounts
 
-When you show a price reduction, the "before" price must be the **lowest price you charged in the 30 days before** the reduction (lesson 1.4).
+When you show a price reduction, the "before" price must be the **lowest price you charged in the 30 days before** the reduction (see "How we do business here").
 
 ## 7. Privacy (GDPR)
 
-EU privacy law applies to the data of people in the EU, including customer details and website tracking. In practice: a clear privacy policy, a cookie banner that asks before tracking, and only collecting what you need. Lesson 5.9 shows how to set this up in Shopify.
+EU privacy law applies to the data of people in the EU, including customer details and website tracking. In practice: a clear privacy policy, a cookie banner that asks before tracking, and only collecting what you need. The "Privacy, cookies and the launch checklist" lesson shows how to set this up in Shopify.
 
 ::: callout warning
 This lesson is general information, not legal or tax advice. VAT and consumer law details differ between EU countries. Ask an accountant in your country before you start selling.

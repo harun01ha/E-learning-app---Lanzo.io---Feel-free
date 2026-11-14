@@ -45,7 +45,7 @@ Shopify's Google & YouTube app sets up **Performance Max** campaigns. For a smal
 ## First: check conversion tracking
 
 ::: step Confirm purchases are tracked
-The Google & YouTube app can set up your **Google tag** and conversion tracking from Shopify. In Google Ads, open **Goals → Conversions** and check that a **Purchase** conversion exists and is active. Place a test order (lesson 5.7) and check it's recorded; it can take a few hours to show.
+The Google & YouTube app can set up your **Google tag** and conversion tracking from Shopify. In Google Ads, open **Goals → Conversions** and check that a **Purchase** conversion exists and is active. Place a test order (see "Payments, tax settings and a test order") and check it's recorded; it can take a few hours to show.
 :::
 
 ## Build the campaign
@@ -59,7 +59,7 @@ Select the account with your product. You **can't change it** after the campaign
 :::
 
 ::: step 3. Country and budget
-Set the country of sale to your selling country. Set a **daily budget** from lesson 7.2. Google also lets you set a total budget with start and end dates.
+Set the country of sale to your selling country. Set a **daily budget** from the "Budget and stop rules before you spend" lesson. Google also lets you set a total budget with start and end dates.
 :::
 
 ::: step 4. Bidding
@@ -84,9 +84,9 @@ Don't set a high maximum cost per click "to get traffic". If your break-even cos
 
 ::: checklist Phase 7 milestone (if this is your platform)
 
-- I chose one platform for my first test (lesson 7.1)
-- My budget and stop rules are written (lesson 7.2)
-- My ads and product page pass the shared ad rules (lesson 7.3)
+- I chose one platform for my first test (see "How a paid test works, and choosing your first platform")
+- My budget and stop rules are written (see "Budget and stop rules before you spend")
+- My ads and product page pass the shared ad rules (see "Ad rules that apply everywhere")
 - Tracking is set up and a test purchase showed up on my chosen platform
 - My campaign is built and the ads are approved
   :::

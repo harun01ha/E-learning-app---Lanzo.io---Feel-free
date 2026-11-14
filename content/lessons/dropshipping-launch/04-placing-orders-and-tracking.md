@@ -28,11 +28,11 @@ In Shopify **Orders**, open the new order. Check the address looks complete (hou
 :::
 
 ::: step 2. Send it to the supplier the same day
-In your supplier app, find the order, check the product, variant and shipping method (the tracked one from lesson 4.2), and place it. Pay the supplier.
+In your supplier app, find the order, check the product, variant and shipping method (the tracked one from the "Shipping times and tracking" lesson), and place it. Pay the supplier.
 :::
 
 ::: step 3. Check no other brand's invoice goes in
-If your supplier offers a note to the supplier, ask for **no invoice or price in the parcel** (lesson 4.4).
+If your supplier offers a note to the supplier, ask for **no invoice or price in the parcel** (see "Order and check a sample").
 :::
 
 ::: step 4. Tracking back to Shopify
@@ -40,16 +40,16 @@ When the supplier ships, the app should add the tracking number to the Shopify o
 :::
 
 ::: step 5. Log it
-Add the order to your order log (lesson 4.2): order date, date sent to supplier, date shipped, tracking number, delivery date.
+Add the order to your order log (see "Shipping times and tracking"): order date, date sent to supplier, date shipped, tracking number, delivery date.
 :::
 
 ## When something goes wrong
 
 | Problem                                   | What to do                                                                                                                                              |
 | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Supplier out of stock                     | Order from your backup supplier (lesson 4.6) if it's the same quality. If not, tell the customer and offer a refund                                     |
+| Supplier out of stock                     | Order from your backup supplier (see "Supplier decision") if it's the same quality. If not, tell the customer and offer a refund                        |
 | Supplier can't ship in your promised time | Tell the customer **before** the promised date with a new date. In the US, the FTC rule says you must also offer the option to cancel for a full refund |
-| Tracking hasn't moved for 7+ days         | Ask the supplier. Tell the customer you're checking. Follow your lost-parcel rule (lesson 4.5)                                                          |
+| Tracking hasn't moved for 7+ days         | Ask the supplier. Tell the customer you're checking. Follow your lost-parcel rule (see "Returns, refunds and defects")                                  |
 | Wrong address entered by the customer     | Contact the customer quickly, before the supplier ships                                                                                                 |
 
 ::: callout tip

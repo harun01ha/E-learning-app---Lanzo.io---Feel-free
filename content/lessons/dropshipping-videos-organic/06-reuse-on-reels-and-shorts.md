@@ -35,7 +35,7 @@ Start with **one**. Two apps done well beat three done badly.
 Videos you download from TikTok carry a TikTok watermark. Other apps may show watermarked videos to fewer people, and it looks careless.
 
 ::: step Use your original export
-Post the file you exported from your editor in lesson 6.3, not the version downloaded from TikTok.
+Post the file you exported from your editor in the "Editing on your phone" lesson, not the version downloaded from TikTok.
 :::
 
 ::: step Adjust the text and sound
@@ -52,7 +52,7 @@ Set up your Instagram profile with your store link and the same logo and bio as 
 
 ## Log the numbers
 
-Add the new app to your "Organic" tab with the same columns. After a week, compare: does the same video do better on one app? That's useful for choosing your paid platform in lesson 7.1.
+Add the new app to your "Organic" tab with the same columns. After a week, compare: does the same video do better on one app? That's useful for choosing your paid platform in the "How a paid test works, and choosing your first platform" lesson.
 
 ::: callout mistake
 Don't post 10 videos in one day to "catch up". Keep the same daily rhythm as on TikTok.

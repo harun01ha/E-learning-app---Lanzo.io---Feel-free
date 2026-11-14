@@ -20,15 +20,15 @@ Selling to several countries at once multiplies the rules, delivery times, langu
 
 Pick two or three candidate countries (for example: where you live, the US, and one EU country). Score each from 1 (bad) to 3 (good):
 
-| Question                                                       | Country A | Country B | Country C |
-| -------------------------------------------------------------- | --------- | --------- | --------- |
-| Can I legally sell there with my current or planned set-up?    |           |           |           |
-| Can I take payments from there (lesson 2.5)?                   |           |           |           |
-| Can my likely suppliers deliver there in a time I can promise? |           |           |           |
-| Do I understand its main rules (lessons 2.6 and 2.7)?          |           |           |           |
-| Do I speak the language well enough for pages and support?     |           |           |           |
-| Is there enough demand? (Phase 3 checks this per product)      |           |           |           |
-| **Total**                                                      |           |           |           |
+| Question                                                                           | Country A | Country B | Country C |
+| ---------------------------------------------------------------------------------- | --------- | --------- | --------- |
+| Can I legally sell there with my current or planned set-up?                        |           |           |           |
+| Can I take payments from there (see "What it costs to start: US and EU examples")? |           |           |           |
+| Can my likely suppliers deliver there in a time I can promise?                     |           |           |           |
+| Do I understand its main rules (lessons 2.6 and 2.7)?                              |           |           |           |
+| Do I speak the language well enough for pages and support?                         |           |           |           |
+| Is there enough demand? (Phase 3 checks this per product)                          |           |           |           |
+| **Total**                                                                          |           |           |           |
 
 ## How to decide
 

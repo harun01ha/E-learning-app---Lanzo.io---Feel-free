@@ -20,19 +20,19 @@ A test only has value if it ends in a decision. Many beginners neither stop nor 
 
 Decide when **one** of these is true:
 
-- you've reached your total test budget or hard stop (lesson 7.2),
+- you've reached your total test budget or hard stop (see "Budget and stop rules before you spend"),
 - every ad has hit a stop rule, or
 - the test has run at least **7 days** and spent at least 3 × your break-even cost per purchase.
 
 ## The decision table
 
-Use your real cost per purchase (CPP) from Shopify orders (lesson 8.3), your break-even (BE) and target.
+Use your real cost per purchase (CPP) from Shopify orders (see "Reading the numbers"), your break-even (BE) and target.
 
-| Your result                                                     | Decision     | Next step                                                                                                        |
-| --------------------------------------------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------- |
-| CPP at or below **target**, with several sales                  | **Continue** | Keep the winning ads running. Read Phase 9, lesson 9.1, before raising the budget                                |
-| CPP between target and **BE**, or one clearly fixable weak step | **Change**   | Fix the **one** weakest step (lesson 8.3) and run a second, smaller test with new budget and the same stop rules |
-| CPP above BE with no fixable weak step, or no sales             | **Stop**     | Stop this product. Go back to Phase 3 and test your next product from the scoring table                          |
+| Your result                                                     | Decision     | Next step                                                                                                                       |
+| --------------------------------------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| CPP at or below **target**, with several sales                  | **Continue** | Keep the winning ads running. Read Phase 9, the "Scaling a winner carefully" lesson, before raising the budget                  |
+| CPP between target and **BE**, or one clearly fixable weak step | **Change**   | Fix the **one** weakest step (see "Reading the numbers") and run a second, smaller test with new budget and the same stop rules |
+| CPP above BE with no fixable weak step, or no sales             | **Stop**     | Stop this product. Go back to Phase 3 and test your next product from the scoring table                                         |
 
 ### What "change" means
 

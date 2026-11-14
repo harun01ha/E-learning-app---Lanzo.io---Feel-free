@@ -28,11 +28,11 @@ A first campaign should be **simple**: one goal, one audience, a few videos and 
 
 ## The structure
 
-| Level        | What you set                                        | Your first test                                                 |
-| ------------ | --------------------------------------------------- | --------------------------------------------------------------- |
-| **Campaign** | The goal and (by default) the budget                | Objective **Sales**; daily budget from lesson 7.2               |
-| **Ad set**   | Who sees the ads, where, and what counts as success | Your selling country, adults 18+, conversion event **Purchase** |
-| **Ads**      | The videos and text                                 | 3 to 5 of your best videos from Phase 6                         |
+| Level        | What you set                                        | Your first test                                                                            |
+| ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| **Campaign** | The goal and (by default) the budget                | Objective **Sales**; daily budget from the "Budget and stop rules before you spend" lesson |
+| **Ad set**   | Who sees the ads, where, and what counts as success | Your selling country, adults 18+, conversion event **Purchase**                            |
+| **Ads**      | The videos and text                                 | 3 to 5 of your best videos from Phase 6                                                    |
 
 ## Build it
 
@@ -41,11 +41,11 @@ In **Ads Manager**, click **Create** and choose **Sales**. Meta now sets up sale
 :::
 
 ::: step 2. Set the budget and a spending limit
-Enter your **daily budget** from lesson 7.2. Also set an account spending limit in your ad account's payment settings, at or below your hard stop.
+Enter your **daily budget** from the "Budget and stop rules before you spend" lesson. Also set an account spending limit in your ad account's payment settings, at or below your hard stop.
 :::
 
 ::: step 3. Conversion settings
-Choose your website (the pixel from lesson 7.4) and the event **Purchase**.
+Choose your website (the pixel from the "Meta: business account, pixel and tracking" lesson) and the event **Purchase**.
 :::
 
 ::: step 4. Audience: your country, adults, otherwise broad
@@ -61,7 +61,7 @@ One ad per video. For each: your Page and Instagram account, the video, a short 
 :::
 
 ::: step 7. Check, then save as draft or schedule
-Go through lesson 7.3's ad check. Check the link opens the right product page. Then **publish with a start date** in Phase 8, or keep it as a draft until you launch.
+Go through the "Ad rules that apply everywhere" lesson's ad check. Check the link opens the right product page. Then **publish with a start date** in Phase 8, or keep it as a draft until you launch.
 :::
 
 ::: callout tip
@@ -80,9 +80,9 @@ Use your own words and your real delivery range.
 
 ::: checklist Phase 7 milestone (if this is your platform)
 
-- I chose one platform for my first test (lesson 7.1)
-- My budget and stop rules are written (lesson 7.2)
-- My ads and product page pass the shared ad rules (lesson 7.3)
+- I chose one platform for my first test (see "How a paid test works, and choosing your first platform")
+- My budget and stop rules are written (see "Budget and stop rules before you spend")
+- My ads and product page pass the shared ad rules (see "Ad rules that apply everywhere")
 - Tracking is set up and a test purchase showed up on my chosen platform
 - My campaign is built and the ads are approved
   :::

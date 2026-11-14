@@ -28,15 +28,15 @@ A new store has no reviews and no reputation. Visitors look for signs that a rea
 
 ## Real trust signals you can add today
 
-| Signal                   | What to do                                                                                                         |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------ |
-| **Contact page**         | Your support email (from lesson 5.2), a contact form, and your reply time ("We reply within 24 hours on weekdays") |
-| **Business details**     | Your business or legal name, address, email and, where you have them, company and VAT numbers                      |
-| **About page**           | Who you are and why you started, in a few honest sentences. No invented founder story                              |
-| **Clear delivery range** | On the product page and in the shipping policy (lessons 4.2 and 5.6)                                               |
-| **Clear guarantee**      | Exactly what happens if it arrives broken, lost or doesn't fit (lesson 4.5)                                        |
-| **Secure checkout**      | Shopify's own checkout. Don't add extra "100% secure" badges; they don't add anything                              |
-| **Consistent brand**     | Same name, logo and email on the store, in emails and on social profiles                                           |
+| Signal                   | What to do                                                                                                                                 |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Contact page**         | Your support email (from the "Brand name and domain" lesson), a contact form, and your reply time ("We reply within 24 hours on weekdays") |
+| **Business details**     | Your business or legal name, address, email and, where you have them, company and VAT numbers                                              |
+| **About page**           | Who you are and why you started, in a few honest sentences. No invented founder story                                                      |
+| **Clear delivery range** | On the product page and in the shipping policy (lessons 4.2 and 5.6)                                                                       |
+| **Clear guarantee**      | Exactly what happens if it arrives broken, lost or doesn't fit (see "Returns, refunds and defects")                                        |
+| **Secure checkout**      | Shopify's own checkout. Don't add extra "100% secure" badges; they don't add anything                                                      |
+| **Consistent brand**     | Same name, logo and email on the store, in emails and on social profiles                                                                   |
 
 ## Business details: what the law asks
 
@@ -44,7 +44,7 @@ A new store has no reviews and no reputation. Visitors look for signs that a rea
 - **US:** There is no single federal list like the EU's, but showing a real contact email and business name is expected by payment providers and ad platforms, and some states have their own rules.
 
 ::: callout warning
-If you don't have a company yet, you may need to show your own name and an address. Think about which address you are comfortable publishing (some people use a business address service). Ask the accountant you listed in lesson 2.8 what applies to you.
+If you don't have a company yet, you may need to show your own name and an address. Think about which address you are comfortable publishing (some people use a business address service). Ask the accountant you listed in the "Pick your one selling country" lesson what applies to you.
 :::
 
 In Shopify, add these in **Settings → General** (business details) and in **Settings → Policies → Contact information**, which Shopify can fill automatically from your store settings.

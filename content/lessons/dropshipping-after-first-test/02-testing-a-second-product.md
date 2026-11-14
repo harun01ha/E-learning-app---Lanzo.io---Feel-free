@@ -22,7 +22,7 @@ Your second test is much cheaper than the first. The store, policies, payments, 
 | ----------------------------------------------- | -------------------------------------------------- |
 | Store, brand, domain, theme, policies (Phase 5) | Product research and scoring (Phase 3)             |
 | Payment and tax settings                        | Supplier check and sample (Phase 4)                |
-| Ad account, pixel and tracking (Phase 7)        | Product page (lesson 5.4)                          |
+| Ad account, pixel and tracking (Phase 7)        | Product page (see "The product page")              |
 | TikTok and Instagram accounts (Phase 6)         | Videos and hooks (Phase 6)                         |
 | Your stop rules and tracker                     | Profit sheet row, break-even and stop rule numbers |
 
@@ -35,7 +35,7 @@ Before choosing, look back at your first test:
 - **What did customers ask?** It tells you what buyers in your niche care about.
 
 ::: step 1. Go back to your scoring table
-Take the next product from your table (lesson 3.6), or collect fresh ideas if the table is old. Run the avoid check and the numbers again with current prices.
+Take the next product from your table (see "Scoring your shortlist"), or collect fresh ideas if the table is old. Run the avoid check and the numbers again with current prices.
 :::
 
 ::: step 2. Order the sample, then build only the product page

@@ -27,7 +27,7 @@ If you live in your selling country, ship it home. If not, ship it to a friend o
 :::
 
 ::: step 3. Write down the dates
-Order date, date the supplier marked it shipped, tracking updates and delivery date. These are the evidence for your delivery promise (lesson 4.2).
+Order date, date the supplier marked it shipped, tracking updates and delivery date. These are the evidence for your delivery promise (see "Shipping times and tracking").
 :::
 
 ::: step 4. Order from your second supplier too, if the budget allows

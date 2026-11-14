@@ -54,8 +54,8 @@ Add **PayPal** as well if it's offered in your country. Many shoppers in the US 
 
 Go to **Settings → Taxes and duties**. What you set depends on your situation from Phase 2, so follow your accountant's advice. In general:
 
-- **US:** you collect sales tax only in states where you have **nexus** and have registered (lesson 2.6). Shopify can calculate the rates; it doesn't file or pay the tax for you.
-- **EU:** register for VAT where you need to, then set up Shopify to charge VAT. In the EU, prices shown to consumers **include VAT**, so turn on "include tax in prices" for EU markets. If you sell across EU countries, ask your accountant about the One Stop Shop (lesson 2.7).
+- **US:** you collect sales tax only in states where you have **nexus** and have registered (see "Selling to the US: sales tax, delivery promises and imports"). Shopify can calculate the rates; it doesn't file or pay the tax for you.
+- **EU:** register for VAT where you need to, then set up Shopify to charge VAT. In the EU, prices shown to consumers **include VAT**, so turn on "include tax in prices" for EU markets. If you sell across EU countries, ask your accountant about the One Stop Shop (see "Selling to the EU: VAT, the right to cancel and product safety").
 
 ::: callout warning
 Don't collect tax you aren't registered to collect, and don't ignore tax you must collect. Both cause problems. If you're not sure, ask before your first real sale.
