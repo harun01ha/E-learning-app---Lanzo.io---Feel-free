@@ -147,3 +147,34 @@ export function lessonOrder(outlines: OutlineSpec[]): Map<string, string> {
   }
   return order;
 }
+
+/**
+ * The phases, modules and lessons that some route's roadmap actually uses.
+ * "Import and publish" publishes only these, so a lesson file that no route
+ * uses yet stays a draft and never shows up in the app or in search.
+ */
+export function usedContent(outlines: OutlineSpec[]): {
+  phases: Set<string>;
+  modules: Set<string>;
+  lessons: Set<string>;
+} {
+  const defined = new Map<string, PhaseSpec>();
+  for (const o of outlines)
+    for (const p of o.phases) if (!("ref" in p)) defined.set(p.slug, p);
+  const phases = new Set<string>();
+  const modules = new Set<string>();
+  const lessons = new Set<string>();
+  for (const o of outlines) {
+    if (!o.route || !o.roadmap) continue;
+    for (const entry of o.phases) {
+      const phase = "ref" in entry ? defined.get(entry.ref) : entry;
+      if (!phase) continue;
+      phases.add(phase.slug);
+      for (const m of phase.modules) {
+        modules.add(m.slug);
+        for (const l of m.lessons) lessons.add(l);
+      }
+    }
+  }
+  return { phases, modules, lessons };
+}

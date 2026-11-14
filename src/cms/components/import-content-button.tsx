@@ -9,19 +9,26 @@ type Report = {
   error?: string;
 };
 
-// Dashboard card: loads lesson drafts written in the repo into the CMS.
+// Dashboard card: loads lessons written in the repo into the CMS, as drafts
+// or published so they show in the app.
 export function ImportContentButton() {
-  const [state, setState] = useState<"idle" | "running" | "done">("idle");
+  const [state, setState] = useState<"idle" | "drafts" | "publish" | "done">(
+    "idle",
+  );
   const [report, setReport] = useState<Report | null>(null);
+  const running = state === "drafts" || state === "publish";
 
-  async function run() {
-    setState("running");
+  async function run(publish: boolean) {
+    setState(publish ? "publish" : "drafts");
     setReport(null);
     try {
-      const res = await fetch("/api/import-content", {
-        method: "POST",
-        credentials: "include",
-      });
+      const res = await fetch(
+        `/api/import-content${publish ? "?publish=1" : ""}`,
+        {
+          method: "POST",
+          credentials: "include",
+        },
+      );
       setReport((await res.json()) as Report);
     } catch {
       setReport({
@@ -43,19 +50,33 @@ export function ImportContentButton() {
         borderRadius: 4,
       }}
     >
-      <h3 style={{ margin: 0 }}>Import lesson drafts</h3>
+      <h3 style={{ margin: 0 }}>Import lessons</h3>
       <p style={{ margin: "0.5rem 0 1rem" }}>
-        Loads the lessons Claude wrote in the repository as drafts. Published
-        lessons are never changed and nothing is deleted.
+        <strong>Import drafts</strong> loads the lessons Claude wrote in the
+        repository as drafts to preview: the app doesn&apos;t change.{" "}
+        <strong>Import and publish</strong> also publishes the routes, phases
+        and lessons, so learners see them in the app within a minute. The
+        repository version replaces edits made here to those lessons. Nothing is
+        deleted.
       </p>
-      <button
-        type="button"
-        className="btn btn--style-primary btn--size-medium"
-        onClick={run}
-        disabled={state === "running"}
-      >
-        {state === "running" ? "Importing…" : "Import drafts"}
-      </button>
+      <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
+        <button
+          type="button"
+          className="btn btn--style-secondary btn--size-medium"
+          onClick={() => run(false)}
+          disabled={running}
+        >
+          {state === "drafts" ? "Importing…" : "Import drafts"}
+        </button>
+        <button
+          type="button"
+          className="btn btn--style-primary btn--size-medium"
+          onClick={() => run(true)}
+          disabled={running}
+        >
+          {state === "publish" ? "Publishing…" : "Import and publish"}
+        </button>
+      </div>
       {report && (
         <div style={{ marginTop: "1rem" }}>
           {report.error ? (

@@ -1,5 +1,6 @@
-// Local use: npm run content:import [folder]
+// Local use: npm run content:import [folder] [--publish]
 // Loads lesson drafts from content/ (or the given folder) into the CMS.
+// --publish also publishes what the routes use, so it shows in the app.
 import path from "path";
 
 import config from "@payload-config";
@@ -7,9 +8,11 @@ import { getPayload } from "payload";
 
 import { importContent } from "@/cms/import/import-content";
 
-const dir = path.resolve(process.argv[2] ?? "content");
+const args = process.argv.slice(2);
+const publish = args.includes("--publish");
+const dir = path.resolve(args.find((a) => !a.startsWith("--")) ?? "content");
 const payload = await getPayload({ config });
-const report = await importContent(payload, dir);
+const report = await importContent(payload, dir, { publish });
 console.log(
   `Created ${report.created.length}, updated ${report.updated.length}, warnings ${report.warnings.length}`,
 );

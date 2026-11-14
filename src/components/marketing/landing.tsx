@@ -227,7 +227,6 @@ export function Landing() {
               <div className="min-w-0">
                 <p className="text-muted-foreground text-xs font-semibold">
                   Phase {p.n} · {p.lessons} lessons
-                  {p.n === 9 && " · optional"}
                 </p>
                 <h3 className="leading-snug font-semibold">{p.title}</h3>
                 <p className="text-muted-foreground mt-0.5 text-sm leading-snug">
