@@ -168,8 +168,105 @@ phases:
         lessons:
           - fbm-keep-change-or-stop
 
+  # Part 2: Run and scale
+  - ref: run-like-a-business
+  - ref: protect-amazon-account
+  - slug: fbm-shipping-scale
+    title: Shipping at scale
+    outcome: Shipping software, cheaper labels and packaging, batch packing and a returns routine let you ship many more orders on time.
+    accessTier: premium
+    milestone:
+      title: Shipping runs on a system
+      description: Orders flow through shipping software, you batch pick, rate shop every label and have a peak-week plan.
+    modules:
+      - slug: fm-ship-tools
+        title: Tools and costs
+        lessons:
+          - fm-shipping-software
+          - fm-rate-shopping-discounts
+          - fm-cutting-packaging-cost
+      - slug: fm-ship-flow
+        title: Daily flow and peaks
+        lessons:
+          - fm-batch-picking
+          - fm-returns-corner
+          - fm-international-fbm-shipping
+          - fm-handling-peak-weeks
+  - slug: fbm-stock-cash
+    title: Stock and cash
+    outcome: You forecast sales, reorder on rules, keep cash moving and know when your stock has outgrown home.
+    accessTier: premium
+    milestone:
+      title: Stock plan in place
+      description: You have a forecast, reorder rules per product, a cash cycle number and a regular stock count.
+    modules:
+      - slug: fm-stock-plan
+        title: Plan your stock
+        lessons:
+          - fm-forecasting
+          - fm-reorder-rules
+          - fm-cash-cycle
+      - slug: fm-stock-space
+        title: Stock and space
+        lessons:
+          - fm-too-much-home-stock
+          - fm-garage-to-warehouse
+          - fm-stock-counts
+  - ref: store-customers-rules
+  - ref: amazon-ppc-that-scales
+  - slug: fbm-conversion
+    title: Conversion and the Featured Offer
+    outcome: You test your listings, keep the Featured Offer on every product and plan promotions you can actually ship.
+    accessTier: premium
+    milestone:
+      title: Listings tested
+      description: You've run a listing test, fixed your weakest Featured Offer product and have a promotions calendar.
+    modules:
+      - slug: fm-conv
+        title: Sell more from the same traffic
+        lessons:
+          - fm-listing-tests
+          - fm-featured-offer-at-scale
+          - fm-deals-calendar
+  - ref: marketing-that-sells
+  - slug: fbm-more-channels
+    title: More channels
+    outcome: You sell the same stock on your own store and another marketplace, with one stock count and profit tracked per channel.
+    accessTier: premium
+    milestone:
+      title: Second channel live
+      description: A second channel is live, stock syncs across channels and you track profit per channel monthly.
+    modules:
+      - slug: fm-chan-add
+        title: Add channels
+        lessons:
+          - fm-own-shopify-store
+          - fm-ebay-walmart
+          - fm-stock-sync-software
+      - slug: fm-chan-manage
+        title: Manage channels
+        lessons:
+          - fm-profit-per-channel
+          - fm-channel-risks
+  - ref: team-systems-automation
+  - slug: fbm-space-people
+    title: Space and people
+    outcome: You set up a professional packing station, bring in help safely, insure your stock and decide on a 3PL with real numbers.
+    accessTier: premium
+    milestone:
+      title: Ready to grow beyond you
+      description: Your packing process is written, insurance is in place and you've made the 3PL decision with numbers.
+    modules:
+      - slug: fm-space
+        title: Space and people
+        lessons:
+          - fm-first-packing-helper
+          - fm-packing-station-process
+          - fm-insurance-stock-space
+          - fm-3pl-decision-numbers
+
   - slug: fbm-grow
-    title: Grow beyond the first product
+    title: Grow
     outcome: You know your next step, whether that's Prime, a 3PL, adding FBA, a second channel or a second product, and you've planned it with real numbers.
     accessTier: premium
     milestone:
