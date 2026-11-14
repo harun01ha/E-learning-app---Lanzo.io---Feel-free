@@ -442,9 +442,14 @@ export function TodayTodos({ className }: { className?: string }) {
       <div className="flex items-center justify-between gap-2">
         <h2
           id="home-todos"
-          className="text-muted-foreground flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase"
+          className="text-muted-foreground flex items-center gap-2 text-xs font-bold tracking-wide uppercase"
         >
-          <ListChecks className="size-4" aria-hidden="true" />
+          <span
+            aria-hidden="true"
+            className="flex size-7 items-center justify-center rounded-lg bg-rose-500 text-white"
+          >
+            <ListChecks className="size-4" />
+          </span>
           Your to-dos{open ? ` · ${open}` : ""}
         </h2>
         <Link

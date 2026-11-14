@@ -40,32 +40,17 @@ import { finishQuiz, saveAnswer, useJourney } from "./journey";
 import { type LastLesson, type Progress, useProgress } from "./progress";
 import { calm } from "./motion";
 import { Medal } from "./medal";
+import { RouteArt } from "./route-art";
 import { Shark } from "./shark";
 import { TodayTodos } from "./todo-list";
+import { previousVisitOnce } from "./visits";
 
-const SEEN_KEY = "obapp:seen";
-// Read once per app load, so revisiting Home (or React running effects
-// twice in development) doesn't lose the real previous visit.
-let previousVisit: string | null | undefined;
-
-/**
- * The day the learner last opened the app before today, then set to today.
- * Only on this device, like the rest of the beta progress.
- */
+/** The last day before today the learner opened the app (this device). */
 function usePreviousVisit() {
   const [previous, setPrevious] = useState<string | null>(null);
   useEffect(() => {
-    if (previousVisit === undefined) {
-      try {
-        previousVisit = localStorage.getItem(SEEN_KEY);
-        localStorage.setItem(SEEN_KEY, new Date().toISOString().slice(0, 10));
-      } catch {
-        // Storage blocked: no welcome back, nothing else changes.
-        previousVisit = null;
-      }
-    }
     // eslint-disable-next-line react-hooks/set-state-in-effect -- the last visit is only known in the browser
-    setPrevious(previousVisit);
+    setPrevious(previousVisitOnce());
   }, []);
   return previous;
 }
@@ -148,6 +133,7 @@ export function HomeDashboard({
   )
     return (
       <div className="lg:max-w-2xl">
+        <Shark moment="match" size="md" className="mt-6" />
         <SetupCard
           setup={setup}
           lessons={setupLessons}
@@ -176,6 +162,7 @@ export function HomeDashboard({
     const href = route ? startHref(route, setup, progress.done) : null;
     return (
       <div className="lg:max-w-2xl">
+        <Shark moment="match" size="md" className="mt-6" />
         <MatchCard card={chosenCard} href={href} />
         <FirstMoves
           found
@@ -243,7 +230,7 @@ export function HomeDashboard({
               moment="action"
               pose={coach.pose}
               line={coach.line}
-              size="sm"
+              size="md"
               className="mt-6"
             />
           )
@@ -355,6 +342,7 @@ function RouteCard({
     : -1;
   return (
     <div className={cn(heroCard, "flex h-full flex-col")}>
+      <RouteArt slug={route.slug} className="-mx-2 -mt-2 mb-4 h-28" />
       <p className="text-xs font-bold tracking-wide uppercase opacity-85">
         Continue building
       </p>
@@ -650,6 +638,7 @@ function MatchCard({
   return (
     <section aria-labelledby="match" className="mt-6 lg:max-w-2xl">
       <div className={heroCard}>
+        <RouteArt slug={card.slug} className="-mx-2 -mt-2 mb-4 h-28" />
         <p className="text-xs font-bold tracking-wide uppercase opacity-85">
           Your route
         </p>
@@ -796,9 +785,14 @@ function FirstMoves({
     >
       <h2
         id="first-moves"
-        className="text-muted-foreground flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase"
+        className="text-muted-foreground flex items-center gap-2 text-xs font-bold tracking-wide uppercase"
       >
-        <Footprints className="size-4" aria-hidden="true" />
+        <span
+          aria-hidden="true"
+          className="flex size-7 items-center justify-center rounded-lg bg-violet-500 text-white"
+        >
+          <Footprints className="size-4" />
+        </span>
         Your first 3 moves · {moves.filter((m) => m.done).length} of 3
       </h2>
       <ol className="mt-3 space-y-3">
@@ -912,9 +906,14 @@ function BusinessSoFar({ progress }: { progress: Progress }) {
     >
       <h2
         id="so-far"
-        className="text-muted-foreground flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase"
+        className="text-muted-foreground flex items-center gap-2 text-xs font-bold tracking-wide uppercase"
       >
-        <Hammer className="size-4" aria-hidden="true" />
+        <span
+          aria-hidden="true"
+          className="flex size-7 items-center justify-center rounded-lg bg-orange-500 text-white"
+        >
+          <Hammer className="size-4" />
+        </span>
         Your business so far{built.length ? ` · ${built.length}` : ""}
       </h2>
       {built.length ? (
@@ -960,14 +959,24 @@ function Explore() {
           href="/learn/routes"
           className="bg-card focus-visible:ring-ring/50 flex min-h-20 flex-col justify-between gap-2 rounded-2xl border p-4 outline-none focus-visible:ring-[3px]"
         >
-          <Compass className="text-primary-ink size-6" aria-hidden="true" />
+          <span
+            aria-hidden="true"
+            className="flex size-10 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-400 to-indigo-600 text-white"
+          >
+            <Compass className="size-5" />
+          </span>
           <span className="font-semibold">All routes</span>
         </Link>
         <Link
           href="/learn/search"
           className="bg-card focus-visible:ring-ring/50 flex min-h-20 flex-col justify-between gap-2 rounded-2xl border p-4 outline-none focus-visible:ring-[3px]"
         >
-          <Search className="text-primary-ink size-6" aria-hidden="true" />
+          <span
+            aria-hidden="true"
+            className="flex size-10 items-center justify-center rounded-xl bg-gradient-to-br from-teal-400 to-teal-600 text-white"
+          >
+            <Search className="size-5" />
+          </span>
           <span className="font-semibold">Search lessons</span>
         </Link>
       </div>
