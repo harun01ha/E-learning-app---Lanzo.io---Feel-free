@@ -223,8 +223,105 @@ phases:
           - yt-own-products
           - yt-monthly-money
 
+  # Part 2: Run and scale
+  - ref: run-like-a-business
+  - slug: yt-run-channel
+    title: Run your channel like a business
+    outcome: You run a steady production pipeline, check your numbers weekly, and protect your channel from claims, strikes and hacks.
+    accessTier: premium
+    milestone:
+      title: Channel runs on a system
+      description: You have a production pipeline, a content calendar, a weekly analytics log and your channel security checked.
+    modules:
+      - slug: yx-run
+        title: Run and protect your channel
+        lessons:
+          - yx-production-pipeline
+          - yx-batching-content-calendar
+          - yx-weekly-analytics
+          - yx-moderating-comments
+          - yx-copyright-claims-scale
+          - yx-community-guidelines-strikes
+          - yx-protect-channel-hacks
+  - slug: yt-grow-views
+    title: Grow your views
+    outcome: You choose proven topics, build series, test thumbnails, edit for retention, collaborate, and use Shorts and other languages to reach more viewers.
+    accessTier: premium
+    milestone:
+      title: Growth system running
+      description: You have a scored topic bank, a planned series, a thumbnail test log and written editing rules.
+    modules:
+      - slug: yx-views
+        title: More views from YouTube
+        lessons:
+          - yx-topic-research-scale
+          - yx-series-playlists
+          - yx-test-compare-scale
+          - yx-deep-retention-editing
+          - yx-collaborations
+          - yx-shorts-funnel
+          - yx-multi-language-audio
+          - yx-trends-evergreen
+  - slug: yt-promote
+    title: "Promote your channel: organic and paid"
+    outcome: You bring viewers from outside the algorithm with shout-outs, posts, communities, a newsletter and small, controlled Google Ads tests.
+    accessTier: premium
+    milestone:
+      title: Promotion plan tested
+      description: You have tested two promotion channels, started a newsletter and know if paid promotion works for you.
+    modules:
+      - slug: yx-promote
+        title: Promote your channel
+        lessons:
+          - yx-promotion-outside-algorithm
+          - yx-google-ads-video
+          - yx-shoutouts-cross-promo
+          - yx-community-posts-shorts-promo
+          - yx-sharing-communities
+          - yx-viewer-newsletter
+  - slug: yt-money
+    title: Earn more from every view
+    outcome: You earn from sponsors, affiliates, memberships and your own products, disclose them correctly, and don't rely on ads alone.
+    accessTier: premium
+    milestone:
+      title: Income spread out
+      description: You have a media kit, disclosure lines, an income map and a plan for your next income source.
+    modules:
+      - slug: yx-sponsors
+        title: Sponsors and affiliates
+        lessons:
+          - yx-media-kit-sponsor-prices
+          - yx-sponsor-contracts
+          - yx-affiliate-scale
+          - yx-disclosure-rules
+      - slug: yx-own-income
+        title: Your own income
+        lessons:
+          - yx-own-digital-products
+          - yx-channel-memberships
+          - yx-raising-rpm
+          - yx-spreading-income
+  - ref: team-systems-automation
+  - slug: yt-team
+    title: Build your channel team
+    outcome: You hire and test writers, editors, designers and voices, run them on one board, pay them safely and own their work.
+    accessTier: premium
+    milestone:
+      title: Team in place
+      description: You have briefs, a production board and signed ownership agreements with your team.
+    modules:
+      - slug: yx-team
+        title: Your team
+        lessons:
+          - yx-hiring-scriptwriters
+          - yx-hiring-editors
+          - yx-hiring-thumbnail-designers
+          - yx-voice-talent
+          - yx-project-management
+          - yx-paying-team-rights
+
   - slug: yt-grow
-    title: Grow and outsource (optional)
+    title: Grow and outsource
     outcome: You can document your process, decide what to outsource, hire and manage helpers safely, keep your channel original, and make a clear decision about its future.
     accessTier: premium
     milestone:
@@ -243,3 +340,20 @@ phases:
         lessons:
           - yt-second-channel
           - yt-keep-change-stop
+
+  - slug: yt-portfolio
+    title: Your channel as an asset
+    outcome: You know when to start a second channel, re-use formats fairly, understand channel deals and value, and run your channel like a business you own.
+    accessTier: premium
+    milestone:
+      title: Channel future planned
+      description: You have estimated your channel's value, set up a business folder and scheduled a yearly review.
+    modules:
+      - slug: yx-portfolio
+        title: Channels as assets
+        lessons:
+          - yx-running-second-channel
+          - yx-reusing-format-ethically
+          - yx-buying-selling-channels
+          - yx-channel-valuation
+          - yx-channel-business-asset

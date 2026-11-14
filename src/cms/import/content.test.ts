@@ -63,7 +63,7 @@ describe("content folder", () => {
     expect(count("amazon-fba")).toBe(166);
     expect(count("amazon-fbm")).toBe(170);
     expect(count("ugc-creator")).toBe(121);
-    expect(count("faceless-youtube")).toBe(80);
+    expect(count("faceless-youtube")).toBe(138);
     expect(count("amazon-kdp")).toBe(161);
     expect(count("freelancing")).toBe(151);
     expect(count("digital-products-ai")).toBe(162);
