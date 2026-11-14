@@ -164,6 +164,75 @@ phases:
           - ugc-delivering-files
           - ugc-invoice-and-wrap-up
 
+  # Part 2: Run and scale
+  - ref: run-like-a-business
+  - ref: run-service-business
+  - slug: ugc-run-business
+    title: Run a creator business
+    outcome: Shoots, products, files, usage rights and brand communication all run on a simple system.
+    accessTier: premium
+    milestone:
+      title: Creator business organised
+      description: You batch shoots, track products and usage rights, and send every brand your working rules.
+    modules:
+      - slug: ur-run-production
+        title: Production
+        lessons:
+          - ur-batching-shoots-calendar
+          - ur-products-keep-return-tax
+          - ur-file-storage-delivery
+      - slug: ur-run-rights
+        title: Rights and rules
+        lessons:
+          - ur-usage-rights-renewals
+          - ur-brand-communication-rules
+          - ur-raw-footage-policy
+          - ur-gear-upgrades-pay-back
+  - slug: ugc-better-results
+    title: Better results for brands
+    outcome: You understand ad numbers, deliver hook variations and formats brands buy, and add affiliate income on TikTok Shop and Amazon.
+    accessTier: premium
+    milestone:
+      title: Results-focused creator
+      description: You deliver 3 hooks per video, have asked brands for results and written your first creative strategy page.
+    modules:
+      - slug: ur-res-ads
+        title: Ads that perform
+        lessons:
+          - ur-reading-ad-results
+          - ur-hook-variations
+          - ur-iteration-packages
+          - ur-ad-formats-brands-buy
+      - slug: ur-res-more
+        title: More ways to earn
+        lessons:
+          - ur-tiktok-shop-affiliate
+          - ur-amazon-influencer-program
+          - ur-brief-to-creative-strategy
+  - ref: market-yourself
+  - slug: ugc-bigger-clients
+    title: Bigger clients
+    outcome: You win agencies and retainers with real case studies, outreach at scale and fair pricing for paid usage.
+    accessTier: premium
+    milestone:
+      title: Bigger clients pitched
+      description: You've pitched 5 agencies, sent a retainer proposal and have a usage pricing grid and contract checklist.
+    modules:
+      - slug: ur-big-win
+        title: Win bigger clients
+        lessons:
+          - ur-agencies-as-clients
+          - ur-pitching-retainer
+          - ur-case-studies-real-numbers
+          - ur-ugc-platforms-compared
+          - ur-outreach-at-scale
+      - slug: ur-big-deal
+        title: Price and contracts
+        lessons:
+          - ur-pricing-paid-usage
+          - ur-negotiating-contracts
+  - ref: team-systems-automation
+
   - slug: ugc-grow
     title: Grow
     outcome: You know how to win retainers, charge for ads from your account and performance deals, raise your rates, read your monthly numbers and decide your next step.
@@ -184,3 +253,21 @@ phases:
         lessons:
           - ugc-monthly-numbers
           - ugc-keep-change-or-stop
+
+  - slug: ugc-beyond-videos
+    title: Grow beyond your own videos
+    outcome: You've chosen your next path, from a small creator team to editing, strategy or your own channel, with a 12-month plan.
+    accessTier: premium
+    milestone:
+      title: 12-month plan written
+      description: You've mapped your income sources and written a one-page plan for the next 12 months.
+    modules:
+      - slug: ur-beyond
+        title: Your next steps
+        lessons:
+          - ur-small-creator-team
+          - ur-editing-as-a-service
+          - ur-creative-strategist-work
+          - ur-own-organic-channel
+          - ur-mixing-income-sources
+          - ur-next-12-months

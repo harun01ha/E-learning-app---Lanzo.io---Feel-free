@@ -1,0 +1,53 @@
+---
+slug: ur-mixing-income-sources
+title: Mixing income sources
+summary: "Balance paid UGC, retainers, usage fees, affiliates and editing so one slow month doesn't hurt."
+outcome: "You've mapped your income by source and set a target mix."
+estMinutes: 20
+difficulty: easy
+estCostText: Free
+accessTier: premium
+reviewDueAt: 2027-05-14
+verifyNotes: "Written 2026-11-14."
+sources:
+  - {
+      label: "JoinBrands: UGC creator rates",
+      url: "https://joinbrands.com/blog/ugc-creator-rates/",
+      note: Income types,
+    }
+---
+
+::: why
+If all your income comes from one platform or one brand, a single change can halve it. A mix of sources makes your business steadier.
+:::
+
+## Income map
+
+| Source             | Last 3 months | Target share |
+| ------------------ | ------------- | ------------ |
+| One-off videos     |               |              |
+| Retainers          |               |              |
+| Usage renewals     |               |              |
+| Affiliate          |               |              |
+| Editing / strategy |               |              |
+
+Rule of thumb: no single brand above 30% of income.
+
+::: step Fill the map
+:::
+
+::: step Set targets
+:::
+
+::: step Pick one source to grow
+:::
+
+::: checklist Income mix
+
+- Map filled
+- Targets set
+  :::
+
+::: assignment note My mix
+Write your mix and the source you'll grow.
+:::
