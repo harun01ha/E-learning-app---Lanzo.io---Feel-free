@@ -56,6 +56,7 @@ export function TabBar() {
     <>
       <nav
         aria-label="Main"
+        data-tabbar
         className="bg-background/95 fixed inset-x-0 bottom-0 z-20 border-t pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
       >
         <ul className="mx-auto flex max-w-xl">
@@ -99,6 +100,7 @@ function SideMenu({ active, path }: { active: string; path: string }) {
     <nav
       aria-label="Main"
       data-sidebar
+      data-tabbar
       className="bg-card fixed inset-y-0 left-0 z-20 hidden w-64 flex-col border-r px-4 py-6 lg:flex"
     >
       <Link

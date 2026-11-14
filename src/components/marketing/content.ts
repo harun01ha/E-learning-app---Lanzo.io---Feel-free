@@ -19,6 +19,12 @@ export const steps = [
   },
 ] as const;
 
+/**
+ * The whole course as of 14 Nov 2026: 9 routes and 586 published lessons
+ * (counted in the content admin). Update when routes are added.
+ */
+export const course = { routes: 9, lessons: 586 } as const;
+
 /** The first open route. Phase titles, lessons and minutes are the real course. */
 export const firstRoute = (() => {
   const lessons = dropshippingPhases.reduce((s, p) => s + p.lessons, 0);
@@ -60,7 +66,7 @@ export const tracks = [
   },
   {
     name: "Services",
-    routes: ["Freelancing", "Social media management"],
+    routes: ["Freelancing"],
   },
 ] as const;
 
@@ -75,7 +81,7 @@ export const faqs = [
   },
   {
     q: "How much time does it take?",
-    a: `About ${firstRoute.hours} hours of lessons in total, in short steps. Some phases also need waiting time, like samples arriving or two weeks of free videos before you advertise.`,
+    a: `For Shopify dropshipping, about ${firstRoute.hours} hours of lessons in total, in short steps. Some phases also need waiting time, like samples arriving or two weeks of free videos before you advertise.`,
   },
   {
     q: "Do I need any experience?",
@@ -87,6 +93,6 @@ export const faqs = [
   },
   {
     q: "When can I join?",
-    a: "We're testing with a small group first. Sign-up opens after that.",
+    a: "Lanzo is in private testing with invited friends. If you have an invite link, open it on your phone, or tap “Open the app” and paste it. Public sign-up opens after testing.",
   },
 ] as const;

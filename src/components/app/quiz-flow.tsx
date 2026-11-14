@@ -35,7 +35,7 @@ import {
 import { feedback } from "./feedback";
 import { useProgress } from "./progress";
 import { calm } from "./motion";
-import { introSeen, RouteIntro } from "./route-intro";
+import { markSeen, RouteIntro } from "./route-intro";
 import { Shark } from "./shark";
 
 const primaryButton =
@@ -227,7 +227,6 @@ function QuizResult({
 }) {
   const router = useRouter();
   const progress = useProgress();
-  const [introOpens, setIntroOpens] = useState(0);
   const done = progress?.done ?? {};
   const [best, second] = rankRoutes(
     answers,
@@ -341,8 +340,7 @@ function QuizResult({
           </p>
         )}
         {intro && topOutline && (
-          // Opens when the learner chooses to start this route (first time
-          // only), or from "About this route". Closing it stays here.
+          // Opens from "About this route". Closing it stays here.
           <div className="mt-2">
             <RouteIntro
               key={intro.slug}
@@ -351,7 +349,6 @@ function QuizResult({
               setup={setup}
               onStart={() => start(intro.slug)}
               auto={false}
-              openCount={introOpens}
             />
           </div>
         )}
@@ -420,11 +417,13 @@ function QuizResult({
 
       <button
         type="button"
-        onClick={() =>
-          intro && !introSeen(intro.slug)
-            ? setIntroOpens((n) => n + 1)
-            : start(top.slug)
-        }
+        onClick={() => {
+          // The plan above already says what the route is and where it
+          // goes, so the route's intro screens don't repeat it: straight
+          // into the first lesson. "About this route" still shows them.
+          markSeen(top.slug);
+          start(top.slug);
+        }}
         className={cn(primaryButton, "mt-6")}
       >
         {setupLeft.length ? "Start with the setup" : `Start ${top.name}`}

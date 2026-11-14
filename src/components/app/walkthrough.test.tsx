@@ -10,8 +10,8 @@ import { TOUR, tourSeen } from "./walkthrough";
 afterEach(() => localStorage.clear());
 
 describe("first-time walkthrough", () => {
-  it("is 5 short screens, each with a real shark pose", () => {
-    expect(TOUR).toHaveLength(5);
+  it("is 3 short screens, each with a real shark pose", () => {
+    expect(TOUR).toHaveLength(3);
     for (const s of TOUR) {
       expect(
         existsSync(path.join(process.cwd(), "public", poseSrc(s.pose))),

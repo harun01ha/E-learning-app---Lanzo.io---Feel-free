@@ -17,7 +17,7 @@ export const metadata: Metadata = {
  */
 export default function LearnLayout({ children }: LayoutProps<"/learn">) {
   return (
-    <div className="flex flex-1 flex-col lg:[&:has(>[data-sidebar])]:pl-64">
+    <div className="learn-shell flex flex-1 flex-col lg:[&:has(>[data-sidebar])]:pl-64">
       {children}
       <ProgressSync />
       <OfflineSupport />

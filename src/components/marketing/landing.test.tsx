@@ -21,11 +21,18 @@ describe("Landing", () => {
     }
   });
 
-  it("links the main button to the how-it-works section", () => {
+  it("lets invited friends open the app, and explains the rest", () => {
     render(<Landing />);
+    for (const link of screen.getAllByRole("link", { name: /open the app/i }))
+      expect(link).toHaveAttribute("href", "/learn");
     expect(
       screen.getByRole("link", { name: /see how it works/i }),
     ).toHaveAttribute("href", "#how-it-works");
+  });
+
+  it("no longer lists dropped routes", () => {
+    render(<Landing />);
+    expect(screen.queryByText(/social media management/i)).toBeNull();
   });
 
   it("uses the real course size for the first route", () => {

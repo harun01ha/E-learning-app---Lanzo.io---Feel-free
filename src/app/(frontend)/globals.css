@@ -173,6 +173,8 @@
   }
   body {
     @apply bg-background text-foreground;
+    /* A very long word or pasted link wraps instead of widening the page. */
+    overflow-wrap: break-word;
   }
 }
 
@@ -468,4 +470,15 @@
   .data-table tbody tr:last-child td {
     border-bottom: 0;
   }
+}
+
+/*
+ * The locked "private testing" screen: no app tabs, since every tab would
+ * lead back to the same locked screen.
+ */
+.learn-shell:has([data-locked]) [data-tabbar] {
+  display: none !important;
+}
+.learn-shell:has([data-locked]) {
+  padding-left: 0 !important;
 }

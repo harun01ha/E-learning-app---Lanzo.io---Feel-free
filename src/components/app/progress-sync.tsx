@@ -5,13 +5,21 @@ import { useEffect } from "react";
 import {
   emptySync,
   isEmpty,
+  isSyncedSeenKey,
   mergeSync,
   withoutNotes,
   type SyncData,
 } from "@/lib/learn/sync-merge";
 
 import { JOURNEY_KEY, type Journey } from "./journey";
-import { readJson, removeKeys, subscribe, writeJson } from "./local-store";
+import {
+  readJson,
+  readText,
+  removeKeys,
+  subscribe,
+  writeJson,
+  writeText,
+} from "./local-store";
 import {
   type LessonWork,
   type Progress,
@@ -47,7 +55,14 @@ function readLocal(): SyncData {
         step: 0,
         maxStep: 0,
       });
+  const seen: Record<string, string> = {};
+  for (const key of keys)
+    if (isSyncedSeenKey(key)) {
+      const value = readText(key);
+      if (value !== null && value.length <= 2000) seen[key] = value;
+    }
   return {
+    ...(Object.keys(seen).length ? { seen } : {}),
     progress: keys.includes(PROGRESS_KEY)
       ? readJson<Progress>(PROGRESS_KEY, {
           done: {},
@@ -73,7 +88,8 @@ const ownKeys = (k: string) =>
   k === PROGRESS_KEY ||
   k === JOURNEY_KEY ||
   k === RESET_KEY ||
-  k.startsWith(WORK_PREFIX);
+  k.startsWith(WORK_PREFIX) ||
+  isSyncedSeenKey(k);
 
 /** Makes this phone hold exactly `data` (nothing left over from before). */
 function writeLocal(data: SyncData, replace = false) {
@@ -83,6 +99,8 @@ function writeLocal(data: SyncData, replace = false) {
   for (const [lesson, w] of Object.entries(data.work))
     writeJson(WORK_PREFIX + lesson, w);
   if (data.resetAt) writeJson(RESET_KEY, { at: data.resetAt });
+  for (const [key, value] of Object.entries(data.seen ?? {}))
+    if (isSyncedSeenKey(key) && readText(key) !== value) writeText(key, value);
 }
 
 /** Keys that belong to the person, not the phone: removed on sign-out. */
@@ -128,7 +146,8 @@ export function ProgressSync() {
       const res = await fetch("/api/progress", { cache: "no-store" }).catch(
         () => null,
       );
-      if (!res?.ok) return null; // Not signed in or offline.
+      // Not signed in (204) or offline.
+      if (!res?.ok || res.status === 204) return null;
       const { owner, data } = (await res.json()) as {
         owner: string;
         data: SyncData | null;

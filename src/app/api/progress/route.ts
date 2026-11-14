@@ -4,7 +4,12 @@ import { z } from "zod";
 import { loadCatalog } from "@/lib/learn/catalog";
 import { cms } from "@/lib/learn/payload";
 import { phaseLessons } from "@/lib/learn/route-math";
-import { emptySync, summarize, type SyncData } from "@/lib/learn/sync-merge";
+import {
+  emptySync,
+  isSyncedSeenKey,
+  summarize,
+  type SyncData,
+} from "@/lib/learn/sync-merge";
 import { getViewer } from "@/lib/learn/viewer";
 
 // The signed-in learner's progress on their account. The phone reads it when
@@ -48,6 +53,9 @@ const body = z.object({
     .nullable(),
   work: capped(z.record(z.string(), z.unknown())),
   resetAt: z.number().int().nonnegative().optional(),
+  seen: capped(z.string().max(2000))
+    .refine((r) => Object.keys(r).every(isSyncedSeenKey), "Unknown mark")
+    .optional(),
 });
 
 /** The real lesson and route names, so admin counts only real progress. */
@@ -82,8 +90,9 @@ const noStore = { "Cache-Control": "no-store" };
 
 export async function GET() {
   const me = await current();
-  if (!me)
-    return NextResponse.json({ error: "Not signed in" }, { status: 401 });
+  // Not signed in: nothing to sync. A quiet "no content" instead of an
+  // error, so the locked screen doesn't log one in the browser.
+  if (!me) return new Response(null, { status: 204, headers: noStore });
   return NextResponse.json(
     { owner: me.owner, data: (me.doc?.data as SyncData) ?? emptySync },
     { headers: noStore },

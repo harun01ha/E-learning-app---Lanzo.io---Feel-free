@@ -18,7 +18,19 @@ export type SyncData = {
    * 1970), on any phone. Anything a phone kept from before that is old.
    */
   resetAt?: number;
+  /**
+   * "Already seen" marks (welcome tour, route intros, medal pop-ups), stored
+   * key → value as on the phone, so a new phone doesn't show them again.
+   */
+  seen?: Record<string, string>;
 };
+
+/** The "already seen" marks that follow the learner to a new phone. */
+export const isSyncedSeenKey = (k: string) =>
+  k === "obapp:tour" ||
+  k === "obapp:medals" ||
+  k === "obapp:goal-hint" ||
+  (k.startsWith("obapp:intro:") && k.length <= 200);
 
 export const emptySync: SyncData = { progress: null, journey: null, work: {} };
 
@@ -109,11 +121,13 @@ export function mergeSync(local: SyncData, remote: SyncData): SyncData {
     ...Object.keys(remote.work),
   ]))
     work[lesson] = mergeWork(local.work[lesson], remote.work[lesson]);
+  const seen = { ...remote.seen, ...local.seen };
   return {
     progress: mergeProgress(local.progress, remote.progress),
     journey: mergeJourney(local.journey, remote.journey),
     work,
     ...(localReset ? { resetAt: localReset } : {}),
+    ...(Object.keys(seen).length ? { seen } : {}),
   };
 }
 

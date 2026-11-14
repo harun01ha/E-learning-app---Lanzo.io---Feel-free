@@ -4,7 +4,9 @@ import type { Journey } from "@/components/app/journey";
 import type { LessonWork, Progress } from "@/components/app/progress";
 
 import {
+  emptySync,
   isEmpty,
+  isSyncedSeenKey,
   mergeJourney,
   mergeSync,
   mergeWork,
@@ -159,5 +161,28 @@ describe("start over on another phone", () => {
 
   it("a reset alone is worth sending", () => {
     expect(isEmpty(fresh)).toBe(false);
+  });
+});
+
+describe("seen marks follow the learner", () => {
+  it("joins both phones' marks, this phone first", () => {
+    const merged = mergeSync(
+      { ...emptySync, seen: { "obapp:tour": "2026-11-14" } },
+      {
+        ...emptySync,
+        seen: { "obapp:tour": "2026-11-01", "obapp:intro:pod": "2026-11-02" },
+      },
+    );
+    expect(merged.seen).toEqual({
+      "obapp:tour": "2026-11-14",
+      "obapp:intro:pod": "2026-11-02",
+    });
+  });
+
+  it("only syncs known marks", () => {
+    expect(isSyncedSeenKey("obapp:tour")).toBe(true);
+    expect(isSyncedSeenKey("obapp:intro:ugc-creator")).toBe(true);
+    expect(isSyncedSeenKey("obapp:settings")).toBe(false);
+    expect(isSyncedSeenKey("obapp:progress:v1")).toBe(false);
   });
 });
