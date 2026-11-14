@@ -177,8 +177,107 @@ phases:
         lessons:
           - stop-change-or-continue
 
+  # Part 2: Run and scale (approved by Harun on 2026-11-14).
+  - ref: run-like-a-business
+  - slug: dropshipping-daily-operations
+    title: Daily operations
+    outcome: Orders, tracking, stock and suppliers run on a daily and weekly routine, mostly automated, with problems caught early.
+    accessTier: premium
+    milestone:
+      title: Store runs on a routine
+      description: Orders and tracking sync automatically, you have a backup supplier, and you do a daily check and a weekly supplier review.
+    modules:
+      - slug: ds-ops-routine
+        title: Routine and automation
+        lessons:
+          - ds-daily-weekly-routine
+          - ds-order-automation
+          - ds-tracking-page-delivery-emails
+          - ds-shopify-flow-automations
+      - slug: ds-ops-suppliers
+        title: Stock, suppliers and delivery
+        lessons:
+          - ds-stockouts-price-changes
+          - ds-backup-supplier
+          - ds-delivery-problems
+          - ds-weekly-supplier-check
+  - slug: dropshipping-service-returns-reviews
+    title: Customer service, returns and reviews on Shopify
+    outcome: Customer messages, returns, chargebacks and reviews are handled in a clear, fast and honest way inside your store.
+    accessTier: premium
+    milestone:
+      title: Service, returns and reviews running
+      description: One help desk with saved replies, a returns workflow, an evidence pack for chargebacks, and honest reviews collected automatically.
+    modules:
+      - slug: ds-service
+        title: Customer service
+        lessons:
+          - ds-help-desk-setup
+          - ds-saved-replies-top-10
+          - ds-fewer-wismo-messages
+      - slug: ds-returns-disputes
+        title: Returns and disputes
+        lessons:
+          - ds-shopify-returns-workflow
+          - ds-winning-chargebacks
+      - slug: ds-reviews
+        title: Reviews and fixes
+        lessons:
+          - ds-reviews-with-review-app
+          - ds-photo-reviews-product-page
+          - ds-complaints-into-fixes
+  - ref: store-customers-rules
+  - ref: marketing-that-sells
+  - slug: dropshipping-repeat-customers
+    title: Keep customers coming back
+    outcome: Emails, offers and simple programs bring buyers back, and you measure how much repeat customers are worth.
+    accessTier: premium
+    milestone:
+      title: Repeat sales measured and growing
+      description: Welcome, post-purchase and win-back emails run, one bundle or upsell is live, and your dashboard shows repeat rate and 90-day customer value.
+    modules:
+      - slug: ds-retention-email
+        title: Email and SMS
+        lessons:
+          - ds-post-purchase-welcome-winback-emails
+          - ds-sms-consent-rules
+          - ds-segments-who-to-email
+      - slug: ds-retention-value
+        title: Order value and loyalty
+        lessons:
+          - ds-post-purchase-upsells
+          - ds-bundles-order-value
+          - ds-loyalty-referral-programs
+      - slug: ds-retention-numbers
+        title: Numbers
+        lessons:
+          - ds-customer-lifetime-value
+          - ds-retention-numbers
+  - slug: dropshipping-real-brand
+    title: From dropshipping to a real brand
+    outcome: You know when and how to move from marketplace suppliers to an agent, local stock and your own branded product.
+    accessTier: premium
+    milestone:
+      title: Next supply step chosen and tested
+      description: You scored your store, tested a sourcing agent, priced local stock and wrote a branded product plan.
+    modules:
+      - slug: ds-brand-supply
+        title: Better supply
+        lessons:
+          - ds-when-to-leave-aliexpress
+          - ds-private-sourcing-agent
+          - ds-custom-packaging-inserts
+          - ds-negotiating-better-prices
+      - slug: ds-brand-stock
+        title: Own stock and brand
+        lessons:
+          - ds-stock-us-eu-warehouse
+          - ds-quality-control-bulk
+          - ds-own-branded-product
+  - ref: team-systems-automation
+
   - slug: dropshipping-after-first-test
-    title: After your first test (optional)
+    title: Grow after your first test
     outcome: You know how to grow what works, or try again with what you learned.
     accessTier: premium
     milestone:
@@ -192,6 +291,27 @@ phases:
           - email-and-abandoned-cart
           - second-platform-or-country
           - when-to-stop-and-what-you-keep
+
+  - slug: dropshipping-plan-the-year
+    title: Plan the year and the long term
+    outcome: You have a holiday plan, a product line plan, a 12-month plan and know what makes your store valuable.
+    accessTier: premium
+    milestone:
+      title: 12-month plan written
+      description: Your holiday plan, next product line and one-page 12-month plan are written, and you scored your store's value drivers.
+    modules:
+      - slug: ds-year-plan
+        title: Plan the year
+        lessons:
+          - ds-black-friday-holiday-planning
+          - ds-adding-product-line
+          - ds-amazon-tiktok-shop-rules
+          - ds-12-month-plan
+      - slug: ds-year-long-term
+        title: The long term
+        lessons:
+          - ds-store-worth-buying
+          - ds-selling-your-store
 
 resources: []
 tools:

@@ -58,7 +58,7 @@ describe("content folder", () => {
         ...shared,
         ...outlines.filter((o) => o.route?.slug === slug),
       ]).size;
-    expect(count("shopify-dropshipping")).toBe(66);
+    expect(count("shopify-dropshipping")).toBe(152);
     expect(count("print-on-demand")).toBe(66);
     expect(count("amazon-fba")).toBe(76);
     expect(count("amazon-fbm")).toBe(78);

@@ -1,0 +1,55 @@
+# Part 2 "Run and scale", shared by every route (plan approved by Harun on
+# 2026-11-14, course map https://claude.ai/artifact/NxgUeQuaJ1jLvhtqqdzXGc).
+phases:
+  - slug: run-like-a-business
+    title: Run it like a real business
+    outcome: Your business money is separate, your books take 20 minutes a week, you know what you owe in tax, and you review the business on a fixed day.
+    accessTier: premium
+    milestone:
+      title: Books, taxes and weekly review in place
+      description: You have a separate account, a bookkeeping routine, a tax set-aside rule, a company decision and a weekly owner hour in your calendar.
+    modules:
+      - slug: rb-money-admin
+        title: Money admin
+        lessons:
+          - rb-separate-business-money
+          - rb-bookkeeping-20-minutes
+          - rb-monthly-profit-and-loss
+          - rb-cash-flow-and-reserve
+      - slug: rb-tax-legal
+        title: Tax and legal as you grow
+        lessons:
+          - rb-taxes-as-you-grow-us
+          - rb-taxes-as-you-grow-eu
+          - rb-when-to-form-a-company
+          - rb-insurance-and-protection
+      - slug: rb-rhythm
+        title: Your rhythm
+        lessons:
+          - rb-account-security-lockout-plan
+          - rb-weekly-owner-hour
+  - slug: team-systems-automation
+    title: Team, systems and automation
+    outcome: Your repeat tasks are written down, the first one is handed to a helper or a tool, and you check the work on a fixed rhythm.
+    accessTier: premium
+    milestone:
+      title: First task handed off with a written process
+      description: One task you did every week is now done by a helper or an automation, following a written process, and you check it weekly.
+    modules:
+      - slug: ts-systems
+        title: Systems
+        lessons:
+          - ts-write-your-first-sop
+          - ts-what-to-hand-off-first
+          - ts-one-page-dashboard
+      - slug: ts-helpers
+        title: Helpers
+        lessons:
+          - ts-hiring-a-virtual-assistant
+          - ts-contractor-or-employee
+          - ts-giving-access-safely
+          - ts-quality-checks-check-ins
+      - slug: ts-automation
+        title: Automation
+        lessons:
+          - ts-automate-the-boring-parts
