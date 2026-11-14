@@ -441,12 +441,10 @@ function Welcome({
   // After an answer the old buttons disappear, so focus moves to the next
   // question: keyboard users carry on from there and screen readers read it.
   const questionRef = useRef<HTMLParagraphElement>(null);
-  const moved = useRef(false);
+  const [moves, setMoves] = useState(0);
   useEffect(() => {
-    if (!moved.current) return;
-    moved.current = false;
-    questionRef.current?.focus({ preventScroll: true });
-  }, [at]);
+    if (moves) questionRef.current?.focus({ preventScroll: true });
+  }, [moves]);
 
   const answer = (option: string) => {
     if (picked) return;
@@ -461,8 +459,8 @@ function Welcome({
           finishQuiz();
           router.push("/learn/quiz");
         } else {
-          moved.current = true;
           setIndex(at + 1);
+          setMoves((m) => m + 1);
         }
       },
       calm() ? 0 : 220,
@@ -543,8 +541,8 @@ function Welcome({
               <button
                 type="button"
                 onClick={() => {
-                  moved.current = true;
                   setIndex(at - 1);
+                  setMoves((m) => m + 1);
                 }}
                 className="focus-visible:ring-ring/50 mt-3 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium opacity-90 outline-none focus-visible:ring-[3px]"
               >

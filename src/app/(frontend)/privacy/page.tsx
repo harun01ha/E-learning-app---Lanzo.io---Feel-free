@@ -20,7 +20,7 @@ const sections: { title: string; points: string[] }[] = [
   {
     title: "What stays on your phone only",
     points: [
-      "Your notes in lessons. They are never sent to us.",
+      "Your notes in lessons. They are never sent to us, and signing out removes them from the phone.",
       "Your settings, like text size, sounds and Lanzo the shark.",
     ],
   },

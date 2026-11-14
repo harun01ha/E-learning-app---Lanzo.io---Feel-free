@@ -17,11 +17,15 @@ export function RouteProgressChip({ lessons }: { lessons: string[] }) {
       </span>
     );
   return (
-    <span className="flex items-center gap-2">
+    <span className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1">
       <span className="text-success-ink text-xs font-semibold tracking-wide whitespace-nowrap uppercase">
         You&apos;re {percent}% in
       </span>
-      <ProgressBar value={percent} label="Route progress" className="w-20" />
+      <ProgressBar
+        value={percent}
+        label="Route progress"
+        className="w-20 max-w-full"
+      />
     </span>
   );
 }

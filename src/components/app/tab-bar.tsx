@@ -63,24 +63,24 @@ export function TabBar() {
           {tabs.map(({ href, label, Icon }) => {
             const on = href === active;
             return (
-              <li key={href} className="flex-1">
+              <li key={href} className="min-w-0 flex-1">
                 <Link
                   href={href}
                   aria-current={on ? "page" : undefined}
                   className={cn(
-                    "focus-visible:ring-ring/50 flex h-16 flex-col items-center justify-center gap-1 text-xs font-medium outline-none focus-visible:ring-[3px] focus-visible:ring-inset",
+                    "focus-visible:ring-ring/50 flex h-16 min-w-0 flex-col items-center justify-center gap-1 text-xs font-medium outline-none focus-visible:ring-[3px] focus-visible:ring-inset",
                     on ? "text-primary-ink" : "text-muted-foreground",
                   )}
                 >
                   <span
                     className={cn(
-                      "flex h-7 w-14 items-center justify-center rounded-full transition-colors duration-200",
+                      "flex h-7 w-full max-w-14 items-center justify-center rounded-full transition-colors duration-200",
                       on && "bg-primary-soft",
                     )}
                   >
                     <Icon className="size-5" aria-hidden="true" />
                   </span>
-                  {label}
+                  <span className="max-w-full truncate px-0.5">{label}</span>
                 </Link>
               </li>
             );
