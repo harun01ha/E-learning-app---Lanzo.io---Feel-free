@@ -1,8 +1,14 @@
 "use client";
 
-import { ArrowRight, Check, ChevronDown, ShieldCheck } from "lucide-react";
+import {
+  ArrowRight,
+  Check,
+  ChevronDown,
+  Play,
+  ShieldCheck,
+} from "lucide-react";
 import Link from "next/link";
-import { type ReactNode, useState } from "react";
+import { type ReactNode, useEffect, useState } from "react";
 
 import { ProgressBar } from "@/components/learn/progress";
 import {
@@ -17,6 +23,7 @@ import type { RouteOutline } from "@/lib/learn/types";
 import { cn } from "@/lib/utils";
 
 import { chooseRoute } from "./journey";
+import { Medal } from "./medal";
 import { useProgress } from "./progress";
 
 type State = "done" | "current" | "upcoming";
@@ -67,6 +74,16 @@ export function RoadmapView({
   }));
   const currentPhase = phases.find((p) => p.state === "current");
 
+  // Coming back to the map: bring the next lesson into view, like a game
+  // map that opens on your level.
+  const started = doneCount > 0;
+  useEffect(() => {
+    if (!started) return;
+    document
+      .querySelector('[aria-label="Phases"] [aria-current="step"]')
+      ?.scrollIntoView({ block: "center" });
+  }, [started]);
+
   // Setup comes first, once, before any route.
   const setupLessons = setup ? setup.phases.flatMap((p) => p.lessons) : [];
   const setupNext = setupLessons.find((l) => !done[l.slug]);
@@ -114,7 +131,15 @@ export function RoadmapView({
   return (
     <div className="lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] lg:items-start lg:gap-8 xl:grid-cols-[22rem_minmax(0,1fr)] xl:gap-12">
       {/* Laptop: the route, its progress and the start button stay in view. */}
-      <div className="lg:sticky lg:top-8">
+      <div
+        className={cn(
+          "lg:sticky lg:top-8",
+          // Once you're on the route, the map comes first: the long summary
+          // moves behind "About this route".
+          doneCount > 0 &&
+            "[&_[data-summary]]:hidden lg:[&_[data-summary]]:block",
+        )}
+      >
         {header}
         <div className="mt-5 space-y-2">
           <div className="flex items-baseline justify-between gap-3 text-sm">
@@ -152,12 +177,11 @@ export function RoadmapView({
         {startButton("mt-6 hidden lg:flex")}
       </div>
 
-      <ol className="mt-6 lg:mt-1" aria-label="Phases">
-        {phases.map((p, i) => (
+      <ol className="mt-6 space-y-3 lg:mt-1" aria-label="Phases">
+        {phases.map((p) => (
           <Phase
             key={p.n}
             phase={p}
-            last={i === phases.length - 1}
             done={done}
             next={next}
             routeSlug={route.slug}
@@ -174,32 +198,170 @@ export function RoadmapView({
   );
 }
 
-function Marker({ state, n }: { state: State; n: number }) {
+/** How far each lesson dot sits from the left, so the path winds. */
+const BEND = [6, 34, 54, 34];
+const ROW = 76;
+const DOT = 52;
+
+/** A smooth line through the lesson dots (from dot `from` to dot `to`). */
+function pathThrough(from: number, to: number) {
+  const point = (i: number) => ({
+    x: BEND[i % BEND.length] + DOT / 2,
+    y: i * ROW + ROW / 2,
+  });
+  let d = "";
+  for (let i = from; i <= to; i++) {
+    const p = point(i);
+    if (i === from) d += `M${p.x} ${p.y}`;
+    else {
+      const q = point(i - 1);
+      const mid = (q.y + p.y) / 2;
+      d += ` C${q.x} ${mid} ${p.x} ${mid} ${p.x} ${p.y}`;
+    }
+  }
+  return d;
+}
+
+/**
+ * The lessons of one phase as a winding path of dots: green for done, a
+ * big pulsing one for the next lesson, hollow for the ones ahead. The
+ * phase's medal waits at the end of the path.
+ */
+function LessonPath({
+  phase,
+  done,
+  next,
+  routeSlug,
+  listId,
+}: {
+  phase: PhaseView;
+  done: Record<string, unknown>;
+  next: string | null;
+  routeSlug: string;
+  listId: string;
+}) {
+  const lessons = phase.lessons;
+  const doneUpTo = lessons.findLastIndex((l) => done[l.slug]);
+  const end = lessons.length;
   return (
-    <span
-      aria-hidden="true"
-      className={cn(
-        "font-display relative z-[1] flex size-9 shrink-0 items-center justify-center rounded-full text-sm font-bold",
-        state === "done" && "bg-success text-success-foreground",
-        state === "current" && "bg-primary text-primary-foreground",
-        state === "upcoming" &&
-          "bg-background text-muted-foreground border-2 border-dashed",
-      )}
-    >
-      {state === "done" ? <Check className="size-4" strokeWidth={3} /> : n}
-    </span>
+    <div id={listId} className="relative mt-2">
+      <svg
+        aria-hidden="true"
+        className="pointer-events-none absolute top-0 left-0"
+        width={120}
+        height={(end + 1) * ROW}
+        fill="none"
+      >
+        <path
+          d={pathThrough(0, end)}
+          stroke="var(--border)"
+          strokeWidth={6}
+          strokeLinecap="round"
+          strokeDasharray="1 12"
+        />
+        {doneUpTo >= 0 && (
+          <path
+            d={pathThrough(0, Math.min(doneUpTo + 1, end))}
+            stroke="var(--success)"
+            strokeWidth={6}
+            strokeLinecap="round"
+          />
+        )}
+      </svg>
+      <ol className="relative">
+        {lessons.map((l, i) => {
+          const isDone = Boolean(done[l.slug]);
+          const isNext = l.slug === next;
+          return (
+            <li key={l.slug}>
+              <Link
+                href={lessonHref(routeSlug, l.slug)}
+                aria-current={isNext ? "step" : undefined}
+                className="group focus-visible:ring-ring/50 flex items-center gap-3 rounded-2xl outline-none focus-visible:ring-[3px]"
+                style={{
+                  height: ROW,
+                  paddingLeft: BEND[i % BEND.length],
+                }}
+              >
+                <span
+                  aria-hidden="true"
+                  className={cn(
+                    "tap-box font-display relative flex shrink-0 items-center justify-center rounded-full text-base font-bold group-active:translate-y-1 group-active:shadow-none",
+                    isDone &&
+                      "bg-success text-success-foreground [--tap-shade:color-mix(in_oklch,var(--success)_70%,black)]",
+                    isNext &&
+                      "bg-primary text-primary-foreground animate-pulse-ring [--tap-shade:color-mix(in_oklch,var(--primary)_65%,black)]",
+                    !isDone &&
+                      !isNext &&
+                      "bg-card text-muted-foreground border-2",
+                  )}
+                  style={{ width: DOT, height: DOT }}
+                >
+                  {isDone ? (
+                    <Check className="size-6" strokeWidth={3} />
+                  ) : isNext ? (
+                    <Play className="size-5 fill-current" />
+                  ) : (
+                    i + 1
+                  )}
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span
+                    className={cn(
+                      "line-clamp-2 text-base leading-snug",
+                      isDone && "text-muted-foreground",
+                      isNext && "font-semibold",
+                    )}
+                  >
+                    {l.title}
+                    {isDone && <span className="sr-only"> (done)</span>}
+                  </span>
+                  <span
+                    className={cn(
+                      "block text-xs",
+                      isNext
+                        ? "text-primary-ink font-bold tracking-wide uppercase"
+                        : "text-muted-foreground tabular-nums",
+                    )}
+                  >
+                    {isNext ? `Next · ${l.minutes} min` : `${l.minutes} min`}
+                  </span>
+                </span>
+              </Link>
+            </li>
+          );
+        })}
+        <li
+          className="flex items-center gap-3"
+          style={{ height: ROW, paddingLeft: BEND[end % BEND.length] - 2 }}
+        >
+          <Medal
+            id={`${routeSlug}:phase-${phase.n}`}
+            earned={phase.state === "done"}
+            preview
+            size={DOT + 4}
+          />
+          <span className="min-w-0 flex-1">
+            <span className="text-reward-ink block text-xs font-bold tracking-wide uppercase">
+              {phase.state === "done" ? "Medal earned" : "Phase medal"}
+            </span>
+            <span className="line-clamp-2 text-sm leading-snug font-medium">
+              {phase.milestone || phase.outcome || phase.title}
+            </span>
+          </span>
+        </li>
+      </ol>
+    </div>
   );
 }
 
 function Phase({
   phase,
-  last,
   done,
   next,
   routeSlug,
 }: {
   phase: PhaseView;
-  last: boolean;
   done: Record<string, unknown>;
   next: string | null;
   routeSlug: string;
@@ -207,146 +369,95 @@ function Phase({
   const [open, setOpen] = useState<boolean | null>(null);
   const isOpen = open ?? phase.state === "current";
   const count = phase.lessons.filter((l) => done[l.slug]).length;
-  const bySlug = new Map(phase.lessons.map((l) => [l.slug, l]));
   const listId = `phase-${phase.n}-lessons`;
   const current = phase.state === "current";
+  const left = phase.lessons.length - count;
 
   return (
-    <li className="relative flex gap-3 pb-6">
-      {!last && (
-        <span
-          aria-hidden="true"
-          className={cn(
-            "absolute top-9 bottom-0 left-[17px] border-l-2",
-            phase.state === "done" ? "border-success/60" : "border-border",
-          )}
-        />
+    <li
+      className={cn(
+        "bg-card rounded-3xl border",
+        current && "border-primary border-2",
       )}
-      <Marker state={phase.state} n={phase.n} />
-      <div
-        className={cn(
-          "min-w-0 flex-1",
-          current && "border-primary bg-card -mt-1 rounded-2xl border-2 p-4",
-        )}
+    >
+      <button
+        type="button"
+        aria-expanded={isOpen}
+        aria-controls={listId}
+        onClick={() => setOpen(!isOpen)}
+        className="focus-visible:ring-ring/50 flex w-full items-center gap-3 rounded-3xl p-3.5 text-left outline-none focus-visible:ring-[3px]"
       >
-        <p
-          className={cn(
-            "text-xs font-bold tracking-wide uppercase",
-            current ? "text-primary-ink" : "text-muted-foreground",
-          )}
-        >
-          Phase {phase.n}
-          {phase.state === "done" && " · Done"}
-          {current && " · You're here"}
-          {phase.free && phase.state !== "done" && (
-            <span className="bg-success-soft text-success-ink ml-2 rounded-full px-2 py-0.5 align-middle text-[0.7rem] tracking-normal normal-case">
-              Free
+        <Medal
+          id={`${routeSlug}:phase-${phase.n}`}
+          earned={phase.state === "done"}
+          preview
+          size={52}
+        />
+        <span className="min-w-0 flex-1">
+          <span
+            className={cn(
+              "flex flex-wrap items-center gap-x-2 text-xs font-bold tracking-wide uppercase",
+              current ? "text-primary-ink" : "text-muted-foreground",
+            )}
+          >
+            Phase {phase.n}
+            {phase.state === "done" && " · Done"}
+            {current && " · You're here"}
+            {phase.free && phase.state !== "done" && (
+              <span className="bg-success-soft text-success-ink rounded-full px-2 py-0.5 text-[0.7rem] tracking-normal normal-case">
+                Free
+              </span>
+            )}
+          </span>
+          <span className="font-display block text-lg leading-tight font-bold">
+            {phase.title}
+          </span>
+          <span className="text-muted-foreground mt-0.5 block text-sm">
+            {phase.state === "done"
+              ? `${phase.lessons.length} lessons done`
+              : current
+                ? `${left} ${left === 1 ? "lesson" : "lessons"} to the medal`
+                : `${phase.lessons.length} lessons · ${formatDuration(totalMinutes(phase.lessons))}`}
+          </span>
+          {phase.state !== "upcoming" && (
+            <span
+              className="bg-muted mt-2 block h-1.5 overflow-hidden rounded-full"
+              aria-hidden="true"
+            >
+              <span
+                className="bg-success block h-full rounded-full"
+                style={{
+                  width: `${(100 * count) / Math.max(1, phase.lessons.length)}%`,
+                }}
+              />
             </span>
           )}
-        </p>
-        <h2
+        </span>
+        <ChevronDown
           className={cn(
-            "font-display mt-0.5 leading-tight font-bold",
-            current ? "text-xl" : "text-lg",
+            "text-muted-foreground size-5 shrink-0 transition-transform duration-200",
+            isOpen && "rotate-180",
           )}
-        >
-          {phase.title}
-        </h2>
-        {(phase.outcome || phase.milestone) && (
-          <p className="text-muted-foreground mt-1 text-base leading-snug">
-            {phase.outcome || phase.milestone}
-          </p>
-        )}
-        <p className="text-muted-foreground mt-1.5 text-sm">
-          {count} of {phase.lessons.length} lessons done ·{" "}
-          {formatDuration(totalMinutes(phase.lessons))}
-        </p>
+          aria-hidden="true"
+        />
+      </button>
 
-        <button
-          type="button"
-          aria-expanded={isOpen}
-          aria-controls={listId}
-          onClick={() => setOpen(!isOpen)}
-          className="focus-visible:ring-ring/50 text-primary-ink -ml-1 inline-flex h-11 items-center gap-1 rounded-full px-1 text-sm font-semibold outline-none focus-visible:ring-[3px]"
-        >
-          {isOpen ? "Hide lessons" : "Show lessons"}
-          <ChevronDown
-            className={cn(
-              "size-4 transition-transform duration-200",
-              isOpen && "rotate-180",
-            )}
-            aria-hidden="true"
+      {isOpen && (
+        <div className="animate-rise-in px-3.5 pb-3">
+          {(phase.outcome || phase.milestone) && (
+            <p className="text-muted-foreground text-base leading-snug">
+              {phase.outcome || phase.milestone}
+            </p>
+          )}
+          <LessonPath
+            phase={phase}
+            done={done}
+            next={next}
+            routeSlug={routeSlug}
+            listId={listId}
           />
-        </button>
-
-        {isOpen && (
-          <div id={listId} className="space-y-3">
-            {phase.modules.map((m) => (
-              <div key={m.title}>
-                {phase.modules.length > 1 && (
-                  <h3 className="text-muted-foreground pt-1 text-xs font-semibold">
-                    {m.title}
-                  </h3>
-                )}
-                <ul>
-                  {m.lessons.map((slug) => {
-                    const l = bySlug.get(slug);
-                    if (!l) return null;
-                    const isDone = Boolean(done[slug]);
-                    const isNext = slug === next;
-                    return (
-                      <li key={slug}>
-                        <Link
-                          href={lessonHref(routeSlug, slug)}
-                          aria-current={isNext ? "step" : undefined}
-                          className={cn(
-                            "focus-visible:ring-ring/50 -mx-2 flex min-h-12 items-center gap-3 rounded-xl px-2 py-1.5 outline-none focus-visible:ring-[3px]",
-                            isNext && "bg-primary-soft",
-                          )}
-                        >
-                          <span
-                            aria-hidden="true"
-                            className={cn(
-                              "flex size-6 shrink-0 items-center justify-center rounded-full border-2",
-                              isDone &&
-                                "border-success bg-success text-success-foreground",
-                              isNext && "border-primary",
-                              !isDone && !isNext && "border-border",
-                            )}
-                          >
-                            {isDone && (
-                              <Check className="size-3.5" strokeWidth={3} />
-                            )}
-                          </span>
-                          <span
-                            className={cn(
-                              "min-w-0 flex-1 text-base leading-snug",
-                              isDone && "text-muted-foreground",
-                              isNext && "text-primary-ink font-semibold",
-                            )}
-                          >
-                            {l.title}
-                            {isDone && <span className="sr-only"> (done)</span>}
-                          </span>
-                          {isNext ? (
-                            <span className="bg-primary text-primary-foreground shrink-0 rounded-full px-2 py-0.5 text-xs font-semibold">
-                              Next
-                            </span>
-                          ) : (
-                            <span className="text-muted-foreground shrink-0 text-xs tabular-nums">
-                              {l.minutes} min
-                            </span>
-                          )}
-                        </Link>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
-            ))}
-          </div>
-        )}
-      </div>
+        </div>
+      )}
     </li>
   );
 }
