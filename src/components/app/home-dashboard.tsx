@@ -26,6 +26,7 @@ import {
   startHref,
   totalMinutes,
 } from "@/lib/learn/route-math";
+import type { FirstPaint } from "@/lib/learn/first-paint";
 import type { PackData, RouteCardData, RouteOutline } from "@/lib/learn/types";
 import { isWelcomeBack } from "@/lib/mascot/mascot";
 import { cn } from "@/lib/utils";
@@ -83,7 +84,10 @@ export function HomeDashboard({
   cards,
   setup,
   packs = [],
+  first = null,
 }: {
+  /** The account's saved place, drawn before this phone's copy is read. */
+  first?: FirstPaint | null;
   routes: RouteOutline[];
   cards: RouteCardData[];
   setup: RouteOutline | null;
@@ -94,7 +98,7 @@ export function HomeDashboard({
   const journey = useJourney();
   const previousVisit = usePreviousVisit();
   if (!progress || !journey)
-    return <div className="bg-muted mt-6 h-48 animate-pulse rounded-3xl" />;
+    return <FirstPaintView first={first} routes={routes} />;
 
   const followed = routes
     .filter((r) => progress.routes[r.slug])
@@ -248,6 +252,54 @@ export function HomeDashboard({
       </div>
     </div>
   );
+}
+
+/**
+ * Before the app's code has read this phone's storage (the first seconds on
+ * a slow connection): the real next step from the account's saved copy, or
+ * the start screen for someone new. Nothing here depends on today's date,
+ * so the server and the phone draw the same thing.
+ */
+function FirstPaintView({
+  first,
+  routes,
+}: {
+  first: FirstPaint | null;
+  routes: RouteOutline[];
+}) {
+  const skeleton = (
+    <div className="bg-muted mt-6 h-48 animate-pulse rounded-3xl" />
+  );
+  if (!first) return skeleton;
+  const followed = routes
+    .filter((r) => first.routes[r.slug])
+    .sort((a, b) =>
+      (first.routes[b.slug] ?? "").localeCompare(first.routes[a.slug] ?? ""),
+    );
+  const main =
+    followed.find((r) => r.slug === first.last?.route) ?? followed[0];
+  if (main) {
+    const progress = {
+      done: first.done,
+      last: first.last,
+      routes: first.routes,
+      built: {},
+    };
+    return (
+      <div className="lg:max-w-2xl">
+        <div className="mt-6 h-28" aria-hidden="true" />
+        <RouteCards
+          routes={[main, ...followed.filter((r) => r.slug !== main.slug)]}
+          progress={progress}
+          last={first.last}
+        />
+        <div className="bg-muted mt-6 h-40 animate-pulse rounded-3xl" />
+      </div>
+    );
+  }
+  if (!first.started && !Object.keys(first.done).length)
+    return <Welcome started={false} />;
+  return skeleton;
 }
 
 /**

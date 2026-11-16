@@ -7,6 +7,7 @@ import { InstallCard } from "@/components/app/install-card";
 import { MedalUnlock } from "@/components/app/medal-unlock";
 import { Greeting } from "@/components/app/greeting";
 import { Screen } from "@/components/app/screen";
+import { loadFirstPaint } from "@/lib/learn/first-paint";
 import { loadCatalog } from "@/lib/learn/catalog";
 import { loadPacks } from "@/lib/learn/packs";
 import { cardData, outline } from "@/lib/learn/route-math";
@@ -23,9 +24,10 @@ export default function HomePage() {
 }
 
 async function Home({ viewer }: { viewer: Viewer }) {
-  const [{ routes, setup }, packs] = await Promise.all([
+  const [{ routes, setup }, packs, firstPaint] = await Promise.all([
     loadCatalog(),
     loadPacks(),
+    loadFirstPaint(viewer),
   ]);
   const first = viewer.name?.split(" ")[0];
   return (
@@ -45,6 +47,7 @@ async function Home({ viewer }: { viewer: Viewer }) {
         cards={routes.map(cardData)}
         setup={setup && outline(setup)}
         packs={packs}
+        first={firstPaint}
       />
       <InstallCard />
       <MedalUnlock
