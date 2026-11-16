@@ -1,7 +1,6 @@
 "use client";
 
 import {
-  ArrowLeft,
   ArrowRight,
   Check,
   Compass,
@@ -13,13 +12,12 @@ import {
   Sparkles,
 } from "lucide-react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 
 import { type NextReward, nextReward, weekStats } from "@/lib/learn/dashboard";
 import { coachLine } from "@/lib/learn/coach";
 import { suggestGoal } from "@/lib/learn/profile";
-import { QUIZ, rankRoutes } from "@/lib/learn/quiz";
+import { rankRoutes } from "@/lib/learn/quiz";
 import { weeklyQuests, weeklyStreak } from "@/lib/learn/rewards";
 import {
   formatDuration,
@@ -35,13 +33,11 @@ import { isWelcomeBack } from "@/lib/mascot/mascot";
 import { cn } from "@/lib/utils";
 
 import { WeekCard } from "./dashboard-cards";
-import { feedback } from "./feedback";
-import { finishQuiz, saveAnswer, useJourney } from "./journey";
+import { useJourney } from "./journey";
 import { type LastLesson, type Progress, useProgress } from "./progress";
-import { calm } from "./motion";
 import { Medal } from "./medal";
 import { RouteArt } from "./route-art";
-import { Shark } from "./shark";
+import { Shark, SharkPose } from "./shark";
 import { TodayTodos } from "./todo-list";
 import { previousVisitOnce } from "./visits";
 import { localDay } from "@/lib/learn/local-day";
@@ -56,9 +52,6 @@ function usePreviousVisit() {
   return previous;
 }
 
-/** Laptop: main column on the left, a narrower column on the right. */
-const twoColumns =
-  "lg:grid lg:grid-cols-[minmax(0,1fr)_19rem] lg:items-start lg:gap-x-6 xl:grid-cols-[minmax(0,1fr)_22rem] xl:gap-x-8";
 const heroCard = "bg-primary text-primary-foreground rounded-3xl p-5 lg:p-8";
 const heroTitle =
   "font-display mt-1 text-2xl leading-tight font-bold lg:text-3xl";
@@ -178,7 +171,8 @@ export function HomeDashboard({
     );
   }
 
-  if (!main) return <Welcome cards={cards} answered={journey.answers} />;
+  if (!main)
+    return <Welcome started={Object.keys(journey.answers).length > 0} />;
 
   const ordered = [main, ...followed.filter((r) => r.slug !== main.slug)];
   const today = localDay();
@@ -221,6 +215,11 @@ export function HomeDashboard({
           <Shark
             moment="welcome-back"
             seed={today}
+            line={
+              journey.why
+                ? `You're here to: ${journey.why.replace(/[.!]+$/, "")}. No catching up, just the next step.`
+                : undefined
+            }
             size="md"
             className="mt-6"
           />
@@ -424,224 +423,72 @@ function RewardCard({ reward }: { reward: NextReward }) {
  * right inside the blue card (no separate screen until the result). 2) Pick
  * a route yourself. How it works comes last.
  */
-function Welcome({
-  cards,
-  answered,
-}: {
-  cards: RouteCardData[];
-  answered: Record<string, string>;
-}) {
-  const router = useRouter();
-  const firstOpen = QUIZ.findIndex((q) => !answered[q.id]);
-  const [index, setIndex] = useState<number | null>(null);
-  const [picked, setPicked] = useState<string | null>(null);
-  const at = index ?? (firstOpen < 0 ? QUIZ.length - 1 : firstOpen);
-  const q = QUIZ[at];
-  const last = at === QUIZ.length - 1;
-  // After an answer the old buttons disappear, so focus moves to the next
-  // question: keyboard users carry on from there and screen readers read it.
-  const questionRef = useRef<HTMLParagraphElement>(null);
-  const [moves, setMoves] = useState(0);
-  useEffect(() => {
-    if (moves) questionRef.current?.focus({ preventScroll: true });
-  }, [moves]);
-
-  const answer = (option: string) => {
-    if (picked) return;
-    setPicked(option);
-    saveAnswer(q.id, option);
-    // Inside the tap, so phones allow the sound.
-    feedback(last ? "complete" : "select");
-    window.setTimeout(
-      () => {
-        setPicked(null);
-        if (last) {
-          finishQuiz();
-          router.push("/learn/quiz");
-        } else {
-          setIndex(at + 1);
-          setMoves((m) => m + 1);
-        }
-      },
-      calm() ? 0 : 220,
-    );
-  };
-
+function Welcome({ started }: { started: boolean }) {
   return (
     <>
-      <Shark moment="welcome" size="md" className="mt-6" />
-      <p className="text-muted-foreground mt-6 text-sm font-bold tracking-wide uppercase">
-        Two ways to start
-      </p>
-      <div className={cn(twoColumns, "mt-2")}>
-        <section aria-labelledby="quiz" className="min-w-0">
-          <div className={heroCard}>
-            <div className="flex flex-wrap items-center justify-between gap-x-2">
-              <p className="flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase opacity-85">
-                <span className="bg-primary-foreground text-primary flex size-5 items-center justify-center rounded-full text-[0.7rem]">
-                  1
-                </span>
-                Take the quiz · 2 min
-              </p>
-              <span className="text-sm tabular-nums opacity-85">
-                {at + 1} of {QUIZ.length}
-              </span>
-            </div>
-            <h2 id="quiz" className={heroTitle}>
-              Which online business fits you?
-            </h2>
-            <div
-              className="bg-primary-foreground/25 mt-3 h-1.5 overflow-hidden rounded-full"
-              role="progressbar"
-              aria-label="Quiz progress"
-              aria-valuemin={0}
-              aria-valuemax={QUIZ.length}
-              aria-valuenow={at}
-            >
-              <div
-                className="bg-primary-foreground h-full rounded-full transition-[width] motion-reduce:transition-none"
-                style={{ width: `${(100 * at) / QUIZ.length}%` }}
-              />
-            </div>
-            <p
-              ref={questionRef}
-              tabIndex={-1}
-              className="mt-4 text-base font-semibold outline-none"
-              id="quiz-q"
-            >
-              {q.question}
-            </p>
-            {q.hint && <p className="mt-1 text-sm opacity-85">{q.hint}</p>}
-            <ul
-              className="mt-3 grid gap-2 sm:grid-cols-2"
-              aria-labelledby="quiz-q"
-            >
-              {q.options.map((o) => {
-                const on = (picked ?? answered[q.id]) === o.id;
-                return (
-                  <li key={o.id}>
-                    <button
-                      type="button"
-                      aria-pressed={on}
-                      onClick={() => answer(o.id)}
-                      className={cn(
-                        "tap-box focus-visible:ring-ring/50 flex min-h-12 w-full items-center justify-center rounded-2xl px-3 py-2 text-center text-sm font-semibold outline-none [--tap-shade:color-mix(in_oklch,var(--primary)_60%,black)] focus-visible:ring-[3px]",
-                        on
-                          ? "bg-primary-soft text-primary-ink ring-primary-foreground ring-2"
-                          : "bg-card text-foreground",
-                      )}
-                    >
-                      {o.label}
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-            {at > 0 && (
-              <button
-                type="button"
-                onClick={() => {
-                  setIndex(at - 1);
-                  setMoves((m) => m + 1);
-                }}
-                className="focus-visible:ring-ring/50 mt-3 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium opacity-90 outline-none focus-visible:ring-[3px]"
-              >
-                <ArrowLeft className="size-4" aria-hidden="true" />
-                Previous question
-              </button>
-            )}
-          </div>
-        </section>
-
-        <section aria-labelledby="browse" className="mt-6 lg:mt-0">
-          <div
-            aria-hidden="true"
-            className="text-muted-foreground mb-5 flex items-center gap-3 text-sm font-bold uppercase lg:hidden"
-          >
-            <span className="bg-border h-px flex-1" />
-            or
-            <span className="bg-border h-px flex-1" />
-          </div>
-          <h2
-            id="browse"
-            className="font-display flex items-center gap-2 text-lg font-bold"
-          >
-            <span className="bg-primary-soft text-primary-ink flex size-6 items-center justify-center rounded-full text-sm">
-              2
-            </span>
-            Pick a route yourself
-          </h2>
-          <p className="text-muted-foreground mt-1 text-sm">
-            Already know what you want? Go straight to its roadmap.
-          </p>
-          <ul className="mt-3 space-y-2">
-            {cards.map((c) => (
-              <li key={c.slug}>
-                <Link
-                  href={`/learn/routes/${c.slug}`}
-                  className="focus-visible:ring-ring/50 bg-card flex min-h-14 items-center gap-3 rounded-2xl border px-4 py-2 outline-none focus-visible:ring-[3px]"
-                >
-                  <span className="min-w-0 flex-1">
-                    <span className="block font-semibold">{c.name}</span>
-                    {c.track && (
-                      <span className="text-muted-foreground block text-sm">
-                        {c.track} · {c.lessons} lessons
-                      </span>
-                    )}
-                  </span>
-                  <ArrowRight
-                    className="text-muted-foreground size-4 shrink-0"
-                    aria-hidden="true"
-                  />
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      </div>
-
-      <section aria-labelledby="how" className="mt-8">
-        <h2 id="how" className="font-display text-lg font-bold">
-          How it works
+      <section
+        aria-labelledby="start"
+        className={cn(heroCard, "mt-5 text-center")}
+      >
+        <SharkPose pose="hello" size={168} className="mx-auto -mt-1" />
+        <h2 id="start" className={cn(heroTitle, "mt-3 text-[1.7rem]")}>
+          Find the online business that fits you
         </h2>
-        <ol className="mt-3 space-y-3 lg:grid lg:grid-cols-3 lg:gap-4 lg:space-y-0">
-          {[
-            {
-              Icon: Sparkles,
-              title: "Find your business",
-              text: "Take the quiz, or pick a route yourself.",
-            },
-            {
-              Icon: ShieldCheck,
-              title: "Set your limits",
-              text: "4 short setup lessons: money, time and rules. Done once.",
-            },
-            {
-              Icon: Footprints,
-              title: "Build it step by step",
-              text: "Each lesson ends with one real action you take.",
-            },
-          ].map(({ Icon, title, text }, i) => (
-            <li key={title} className="flex items-start gap-3">
-              <span
-                aria-hidden="true"
-                className="bg-primary-soft text-primary-ink flex size-10 shrink-0 items-center justify-center rounded-full"
-              >
-                <Icon className="size-5" />
-              </span>
-              <span className="min-w-0">
-                <span className="block font-semibold">
-                  <span className="sr-only">Step {i + 1}: </span>
-                  {title}
-                </span>
-                <span className="text-muted-foreground block text-base leading-snug">
-                  {text}
-                </span>
-              </span>
-            </li>
-          ))}
-        </ol>
+        <p className="mt-2 text-base opacity-90">
+          8 quick taps. About 2 minutes. Then your first step.
+        </p>
+        <Link href="/learn/quiz" className={cn(heroButton, "h-14 text-lg")}>
+          {started ? "Carry on with the quiz" : "Find my business"}
+          <ArrowRight className="size-5" aria-hidden="true" />
+        </Link>
       </section>
+      <Link
+        href="/learn/routes"
+        className="bg-card focus-visible:ring-ring/50 mt-3 flex min-h-14 items-center justify-center gap-2 rounded-full border px-5 text-base font-semibold outline-none focus-visible:ring-[3px]"
+      >
+        I already know what I want
+      </Link>
+
+      <ol
+        aria-label="How it works"
+        className="mt-7 space-y-3 lg:grid lg:grid-cols-3 lg:gap-4 lg:space-y-0"
+      >
+        {[
+          {
+            Icon: Sparkles,
+            title: "Find your business",
+            text: "A short quiz picks the route that fits your money and time.",
+          },
+          {
+            Icon: Footprints,
+            title: "Build it step by step",
+            text: "Short lessons. Each ends with one real thing you do.",
+          },
+          {
+            Icon: ShieldCheck,
+            title: "Stay safe",
+            text: "You set your money limit first. No income promises, ever.",
+          },
+        ].map(({ Icon, title, text }, i) => (
+          <li key={title} className="flex items-start gap-3">
+            <span
+              aria-hidden="true"
+              className="bg-primary-soft text-primary-ink flex size-10 shrink-0 items-center justify-center rounded-full"
+            >
+              <Icon className="size-5" />
+            </span>
+            <span className="min-w-0">
+              <span className="block font-semibold">
+                <span className="sr-only">Step {i + 1}: </span>
+                {title}
+              </span>
+              <span className="text-muted-foreground block text-base leading-snug">
+                {text}
+              </span>
+            </span>
+          </li>
+        ))}
+      </ol>
     </>
   );
 }

@@ -20,7 +20,11 @@ export type AnalyticsEvent =
   | "action_confirmed"
   | "check_answered"
   | "todo_added"
-  | "start_over";
+  | "start_over"
+  | "plan_committed"
+  | "paywall_viewed"
+  | "trial_started"
+  | "upgrade_tapped";
 
 const MAX_QUEUE = 50;
 let client: PostHog | null = null;

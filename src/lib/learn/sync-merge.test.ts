@@ -93,6 +93,14 @@ describe("progress sync merge", () => {
     expect(merged!.chosen).toBe("amazon-kdp");
   });
 
+  it("keeps the learner's reason from either copy", () => {
+    const merged = mergeJourney(
+      journey({ quizDone: "2026-11-02" }),
+      journey({ why: "Build something that's mine" }),
+    );
+    expect(merged!.why).toBe("Build something that's mine");
+  });
+
   it("keeps notes on this phone and never takes them from the account", () => {
     const local = work({ notes: { 2: "my idea" }, maxStep: 1 });
     const remote = work({ notes: { 2: "x" }, maxStep: 5, step: 5 });
