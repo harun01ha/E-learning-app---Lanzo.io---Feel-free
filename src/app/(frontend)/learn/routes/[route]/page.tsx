@@ -30,7 +30,7 @@ async function Roadmap({
   const { route: slug } = await params;
   return (
     <Gate next={`/learn/routes/${slug}`}>
-      {async () => {
+      {async (viewer) => {
         const catalog = await loadCatalog();
         const route = findRoute(catalog, slug);
         if (!route) notFound();
@@ -76,6 +76,7 @@ async function Roadmap({
               }
               route={outline(route)}
               setup={setup}
+              access={viewer.access}
               modules={route.phases.map((p) =>
                 p.modules.map((m) => ({
                   title: m.title,

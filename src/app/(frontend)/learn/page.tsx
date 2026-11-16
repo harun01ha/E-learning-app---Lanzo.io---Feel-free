@@ -30,6 +30,16 @@ async function Home({ viewer }: { viewer: Viewer }) {
   const first = viewer.name?.split(" ")[0];
   return (
     <Screen title={<Greeting name={first ?? null} />} search wide>
+      {viewer.access.locks && viewer.access.trial === "active" && (
+        <Link
+          href="/learn/premium"
+          className="bg-reward-soft text-reward-ink focus-visible:ring-ring/50 mt-4 flex min-h-11 items-center justify-center rounded-full px-4 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+        >
+          Free trial: {viewer.access.trialDaysLeft}{" "}
+          {viewer.access.trialDaysLeft === 1 ? "day" : "days"} left. Everything
+          is open.
+        </Link>
+      )}
       <HomeDashboard
         routes={routes.map(outline)}
         cards={routes.map(cardData)}

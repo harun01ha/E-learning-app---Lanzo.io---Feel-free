@@ -7,6 +7,7 @@ import * as migration_20261113_042759_packs_and_affiliate_links from './20261113
 import * as migration_20261113_104037_route_intro from './20261113_104037_route_intro';
 import * as migration_20261113_153704_testers from './20261113_153704_testers';
 import * as migration_20261113_155827_learner_progress from './20261113_155827_learner_progress';
+import * as migration_20261116_150657_premium_access from './20261116_150657_premium_access';
 
 export const migrations = [
   {
@@ -52,6 +53,11 @@ export const migrations = [
   {
     up: migration_20261113_155827_learner_progress.up,
     down: migration_20261113_155827_learner_progress.down,
-    name: '20261113_155827_learner_progress'
+    name: '20261113_155827_learner_progress',
+  },
+  {
+    up: migration_20261116_150657_premium_access.up,
+    down: migration_20261116_150657_premium_access.down,
+    name: '20261116_150657_premium_access'
   },
 ];

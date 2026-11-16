@@ -4,6 +4,7 @@ import {
   ArrowRight,
   Check,
   ChevronDown,
+  Lock,
   Play,
   ShieldCheck,
 } from "lucide-react";
@@ -11,6 +12,7 @@ import Link from "next/link";
 import { type ReactNode, useEffect, useState } from "react";
 
 import { ProgressBar } from "@/components/learn/progress";
+import { type Access, canOpen, openAccess } from "@/lib/learn/access";
 import {
   formatDuration,
   lessonHref,
@@ -31,6 +33,10 @@ type PhaseView = RouteOutline["phases"][number] & {
   modules: { title: string; lessons: string[] }[];
   n: number;
   state: State;
+  /** Premium phase and this account is on the free plan. */
+  locked: boolean;
+  /** Show the "Free" label (only when some phases are locked). */
+  showFree: boolean;
 };
 
 /**
@@ -44,6 +50,7 @@ export function RoadmapView({
   route,
   setup,
   modules,
+  access = openAccess,
 }: {
   /** Route name and summary: on a laptop they stay in the left column. */
   header: ReactNode;
@@ -52,6 +59,8 @@ export function RoadmapView({
   setup: RouteOutline | null;
   /** Module titles per phase, with the lesson slugs under each. */
   modules: { title: string; lessons: string[] }[][];
+  /** What this account can open: premium phases show a lock otherwise. */
+  access?: Access;
 }) {
   const progress = useProgress();
   const done = progress?.done ?? {};
@@ -66,6 +75,8 @@ export function RoadmapView({
     ...p,
     modules: modules[i] ?? [],
     n: i + 1,
+    locked: !canOpen(access, p.free !== false),
+    showFree: access.locks && !access.premium && p.free !== false,
     state: p.lessons.every((l) => done[l.slug])
       ? "done"
       : p.lessons.some((l) => l.slug === next)
@@ -96,12 +107,22 @@ export function RoadmapView({
           title: setupNext.title,
           minutes: setupNext.minutes,
         }
-      : nextLesson && {
-          href: lessonHref(route.slug, nextLesson.slug),
-          eyebrow: doneCount ? "Continue" : "Start",
-          title: nextLesson.title,
-          minutes: nextLesson.minutes,
-        };
+      : nextLesson && currentPhase?.locked
+        ? {
+            href: `/learn/premium?route=${route.slug}`,
+            eyebrow: "Free part done",
+            title:
+              access.trial === "none"
+                ? "Try the rest free for 7 days"
+                : "Unlock the rest",
+            minutes: 0,
+          }
+        : nextLesson && {
+            href: lessonHref(route.slug, nextLesson.slug),
+            eyebrow: doneCount ? "Continue" : "Start",
+            title: nextLesson.title,
+            minutes: nextLesson.minutes,
+          };
 
   const startButton = (className: string) =>
     button && (
@@ -117,7 +138,8 @@ export function RoadmapView({
       >
         <span className="flex min-w-0 flex-col leading-tight">
           <span className="text-xs opacity-85">
-            {button.eyebrow} · about {button.minutes} min
+            {button.eyebrow}
+            {button.minutes > 0 && ` · about ${button.minutes} min`}
           </span>
           <span className="truncate font-semibold">{button.title}</span>
         </span>
@@ -301,6 +323,8 @@ function LessonPath({
                     <Check className="size-6" strokeWidth={3} />
                   ) : isNext ? (
                     <Play className="size-5 fill-current" />
+                  ) : phase.locked ? (
+                    <Lock className="size-5" />
                   ) : (
                     i + 1
                   )}
@@ -403,9 +427,15 @@ function Phase({
             Phase {phase.n}
             {phase.state === "done" && " · Done"}
             {current && " · You're here"}
-            {phase.free && phase.state !== "done" && (
+            {phase.showFree && phase.state !== "done" && (
               <span className="bg-success-soft text-success-ink rounded-full px-2 py-0.5 text-[0.7rem] tracking-normal normal-case">
                 Free
+              </span>
+            )}
+            {phase.locked && (
+              <span className="bg-reward-soft text-reward-ink inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[0.7rem] tracking-normal normal-case">
+                <Lock className="size-3" aria-hidden="true" />
+                Premium
               </span>
             )}
           </span>

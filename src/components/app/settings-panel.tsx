@@ -257,8 +257,11 @@ const set =
 export function SettingsPanel({
   canSignOut,
   install,
+  plan = null,
 }: {
   canSignOut: boolean;
+  /** The plan's name when premium locks are on (links to the offer). */
+  plan?: string | null;
   /** The "Add to home screen" card, shown just before Account. */
   install?: ReactNode;
 }) {
@@ -418,12 +421,21 @@ export function SettingsPanel({
           label="Language"
           value="English"
         />
-        <InfoRow
-          Icon={Gem}
-          tone="bg-emerald-500"
-          label="Your plan"
-          value="Free beta"
-        />
+        {plan ? (
+          <LinkRow
+            href="/learn/premium"
+            Icon={Gem}
+            tone="bg-emerald-500"
+            label={`Your plan: ${plan}`}
+          />
+        ) : (
+          <InfoRow
+            Icon={Gem}
+            tone="bg-emerald-500"
+            label="Your plan"
+            value="Free beta"
+          />
+        )}
       </Group>
 
       <Group title="Help and legal">

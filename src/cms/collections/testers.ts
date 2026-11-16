@@ -62,6 +62,29 @@ export const Testers: CollectionConfig = {
       },
     },
     {
+      name: "plan",
+      type: "select",
+      defaultValue: "free",
+      options: [
+        { label: "Free", value: "free" },
+        { label: "Premium", value: "premium" },
+      ],
+      admin: {
+        description:
+          "Premium opens every lesson for this person. Only matters once the premium locks are switched on.",
+      },
+    },
+    {
+      name: "trialStartedAt",
+      label: "Free trial started",
+      type: "date",
+      admin: {
+        date: { pickerAppearance: "dayAndTime" },
+        description:
+          "Set when the person starts their 7-day trial in the app. Clear it to let them try again.",
+      },
+    },
+    {
       name: "inviteLink",
       label: "Invite link",
       type: "text",

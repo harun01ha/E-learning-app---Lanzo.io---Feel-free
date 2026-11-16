@@ -57,7 +57,8 @@ function tabsFor(route: string | null) {
 export function isLessonPath(path: string) {
   return (
     /^\/learn\/routes\/[^/]+\/[^/]+/.test(path) ||
-    path.startsWith("/learn/quiz")
+    path.startsWith("/learn/quiz") ||
+    path.startsWith("/learn/premium")
   );
 }
 

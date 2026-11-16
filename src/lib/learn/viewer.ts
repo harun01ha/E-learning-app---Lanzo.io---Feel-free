@@ -1,6 +1,7 @@
 import { cookies, headers } from "next/headers";
 import { connection } from "next/server";
 
+import { type Access, accessFlags, accessFor } from "./access";
 import { cms } from "./payload";
 import { linkFingerprint, readSession, TESTER_COOKIE } from "./tester-session";
 
@@ -11,6 +12,8 @@ export type Viewer = {
   email: string | null;
   /** "team" = logged in to the content admin; "tester" = invited friend. */
   kind: "team" | "tester";
+  /** What this account can open (free, trial or premium). */
+  access: Access;
 };
 
 /**
@@ -29,6 +32,7 @@ export async function getViewer(): Promise<Viewer | null> {
       name: user.name ?? null,
       email: user.email,
       kind: "team",
+      access: accessFor({ kind: "team" }, accessFlags(process.env)),
     };
 
   const session = readSession((await cookies()).get(TESTER_COOKIE)?.value);
@@ -52,5 +56,13 @@ export async function getViewer(): Promise<Viewer | null> {
     name: tester.name,
     email: tester.email ?? null,
     kind: "tester",
+    access: accessFor(
+      {
+        kind: "tester",
+        plan: tester.plan,
+        trialStartedAt: tester.trialStartedAt,
+      },
+      accessFlags(process.env),
+    ),
   };
 }
