@@ -56,6 +56,26 @@ describe("content folder", () => {
     expect(missing).toEqual([]);
   });
 
+  it("fills every field that publishing requires", () => {
+    // Drafts skip these checks, so an empty one only fails on publish.
+    const empty = lessons.flatMap((l) =>
+      l.blocks.flatMap((b) => {
+        const fields: Record<string, string[]> = {
+          callout: ["body"],
+          assignment: ["title", "instructions"],
+          richText: ["body"],
+        };
+        const bad = (fields[b.blockType] ?? []).filter(
+          (k) => !String((b as Record<string, unknown>)[k] ?? "").trim(),
+        );
+        return bad.length
+          ? [`${l.slug}: ${b.blockType} ${bad.join(", ")}`]
+          : [];
+      }),
+    );
+    expect(empty).toEqual([]);
+  });
+
   it("publishes every lesson file through some route", () => {
     // "Import and publish" only publishes what a roadmap uses.
     const used = usedContent(outlines);

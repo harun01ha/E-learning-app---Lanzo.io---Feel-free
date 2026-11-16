@@ -309,7 +309,7 @@ export interface Lesson {
     | (
         | {
             title: string;
-            body: {
+            body?: {
               root: {
                 type: string;
                 children: {
@@ -323,7 +323,7 @@ export interface Lesson {
                 version: number;
               };
               [k: string]: unknown;
-            };
+            } | null;
             image?: (number | null) | Media;
             link?: {
               label?: string | null;
