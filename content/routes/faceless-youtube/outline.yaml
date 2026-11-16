@@ -5,14 +5,14 @@ route:
   slug: faceless-youtube
   name: Faceless YouTube
   track: { slug: content-creation, name: Content creation }
-  summary: Go from zero to a channel in one niche with at least 10 published videos, a repeatable process to make them, your numbers tracked and a clear decision on what to do next, without showing your face.
+  summary: "Go from zero to a channel in one niche with at least 10 published videos, a repeatable process and your numbers tracked, without showing your face. Then run it as a business: more views, promotion, several income sources, a team and a channel you own as an asset."
   intro:
     - title: "What it is"
       text: "You run a YouTube channel in one niche without showing your face, using your voice, screen recordings, visuals and AI tools."
     - title: "How it earns"
       text: "Once a channel qualifies, YouTube shares ad money with you. Many channels also earn from affiliate links and sponsors. It takes many videos first."
     - title: "What you'll do"
-      text: "Choose a niche with original ideas, set up the channel, make your first 10 videos with a repeatable process and track what works."
+      text: "Choose a niche, set up the channel and make your first 10 videos with a repeatable process. Then grow views, promote the channel, earn from sponsors and products, and build a team."
 roadmap:
   title: Faceless YouTube
 phases:

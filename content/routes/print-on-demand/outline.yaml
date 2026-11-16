@@ -5,14 +5,14 @@ route:
   slug: print-on-demand
   name: Print on demand
   track: { slug: e-commerce, name: E-commerce }
-  summary: Go from zero to a live Etsy shop with your own designs, printed and shipped by a print company, and a small test you can learn from.
+  summary: "Go from zero to a live Etsy shop with your own designs, printed and shipped by a print company, and a small test you can learn from. Then run it like a real business: daily operations, reviews, a winning catalogue, full marketing and more places to sell."
   intro:
     - title: "What it is"
       text: "You sell your own designs on products like t-shirts, mugs and posters on Etsy. A print company prints and ships each order, so there's no stock."
     - title: "How it earns"
       text: "You sell for more than the print company charges plus Etsy's fees. Good designs in a clear niche are what make sales."
     - title: "What you'll do"
-      text: "Find a niche, make your designs, choose products, open your Etsy shop and run a small test you can learn from."
+      text: "Find a niche, make your designs, open your Etsy shop and run a small test. Then handle orders and reviews, grow a winning catalogue, market it and sell beyond Etsy."
 roadmap:
   title: Print on demand
 phases:

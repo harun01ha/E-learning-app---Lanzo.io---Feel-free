@@ -6,14 +6,14 @@ route:
   slug: digital-products-ai
   name: Digital products with AI
   track: { slug: digital-products, name: Digital products }
-  summary: Make one useful digital product with AI as your helper, sell it from your own Payhip shop, and find buyers through email and one main channel, with honest selling rules and no income promises.
+  summary: "Make one useful digital product with AI as your helper, sell it from your own Payhip shop, and find buyers through email and one main channel, with honest selling rules and no income promises. Then run it as a business: a sales system, a bigger audience and bigger products."
   intro:
     - title: "What it is"
       text: "You make digital products like guides, templates or simple tools, with AI as your helper, and sell them as downloads from your own shop."
     - title: "How it earns"
       text: "Each sale costs you almost nothing to deliver, so most of the price is yours after the shop's fees. Finding buyers is the real work."
     - title: "What you'll do"
-      text: "Pick an idea people need, build one product, open a Payhip shop, start an email list and grow one main channel to bring buyers."
+      text: "Pick an idea, build one product, open a Payhip shop and start an email list. Then build a sales system, full marketing, bigger products and happy customers who buy again."
 roadmap:
   title: Digital products with AI
 phases:

@@ -5,14 +5,14 @@ route:
   slug: ugc-creator
   name: UGC creator
   track: { slug: content-creation, name: Content creation }
-  summary: Go from zero to your first paid short videos for brands, with a practice portfolio, clear prices and honest, safe ways of working.
+  summary: "Go from zero to your first paid short videos for brands, with a practice portfolio, clear prices and honest, safe ways of working. Then grow it into a real creator business: better results for clients, bigger clients, monthly deals and income beyond videos."
   intro:
     - title: "What it is"
       text: "You make short videos for brands to use in their ads and social media. It's your content for their channels, not your own following."
     - title: "How it earns"
       text: "Brands pay you per video or per package. Your portfolio and clear prices are what win the work."
     - title: "What you'll do"
-      text: "Choose a niche, film practice videos, build a portfolio, set your prices, then pitch brands and deliver your first paid videos."
+      text: "Choose a niche, film practice videos, build a portfolio and win your first paid videos. Then market yourself, deliver better results, land bigger clients and add monthly deals."
 roadmap:
   title: UGC creator
 phases:
