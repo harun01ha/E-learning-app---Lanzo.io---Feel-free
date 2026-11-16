@@ -3,11 +3,9 @@
 import {
   ArrowRight,
   Check,
-  Compass,
   Footprints,
   Gift,
   Hammer,
-  Search,
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
@@ -144,7 +142,6 @@ export function HomeDashboard({
         />
         <TodayTodos />
         {chosenRoute && <RoutePath route={chosenRoute} />}
-        <Explore />
       </div>
     );
 
@@ -166,7 +163,6 @@ export function HomeDashboard({
         />
         <TodayTodos />
         {route && <RoutePath route={route} />}
-        <Explore />
       </div>
     );
   }
@@ -249,8 +245,6 @@ export function HomeDashboard({
         <BusinessSoFar progress={progress} />
 
         {reward && <RewardCard reward={reward} />}
-
-        <Explore />
       </div>
     </div>
   );
@@ -360,7 +354,9 @@ function RouteCard({
             About {target.minutes} min
             {resume && resume.step > 0 && resume.steps
               ? ` · you stopped at step ${resume.step + 1} of ${resume.steps}`
-              : ""}
+              : target.minutes > 12
+                ? " · stop any time, your place is saved"
+                : ""}
           </p>
           <Link
             href={lessonHref(route.slug, target.slug)}
@@ -809,43 +805,6 @@ function BusinessSoFar({ progress }: { progress: Progress }) {
         See everything you&apos;ve built
         <ArrowRight className="size-4" aria-hidden="true" />
       </Link>
-    </section>
-  );
-}
-
-/** Explore used to be a tab: now it lives at the bottom of Home. */
-function Explore() {
-  return (
-    <section aria-labelledby="explore" className="mt-8">
-      <h2 id="explore" className="font-display text-lg font-bold">
-        Explore
-      </h2>
-      <div className="mt-3 grid grid-cols-2 gap-3">
-        <Link
-          href="/learn/routes"
-          className="bg-card focus-visible:ring-ring/50 flex min-h-20 flex-col justify-between gap-2 rounded-2xl border p-4 outline-none focus-visible:ring-[3px]"
-        >
-          <span
-            aria-hidden="true"
-            className="flex size-10 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-400 to-indigo-600 text-white"
-          >
-            <Compass className="size-5" />
-          </span>
-          <span className="font-semibold">All routes</span>
-        </Link>
-        <Link
-          href="/learn/search"
-          className="bg-card focus-visible:ring-ring/50 flex min-h-20 flex-col justify-between gap-2 rounded-2xl border p-4 outline-none focus-visible:ring-[3px]"
-        >
-          <span
-            aria-hidden="true"
-            className="flex size-10 items-center justify-center rounded-xl bg-gradient-to-br from-teal-400 to-teal-600 text-white"
-          >
-            <Search className="size-5" />
-          </span>
-          <span className="font-semibold">Search lessons</span>
-        </Link>
-      </div>
     </section>
   );
 }

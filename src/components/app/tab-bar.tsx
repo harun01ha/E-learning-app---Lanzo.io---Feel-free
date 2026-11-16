@@ -5,6 +5,7 @@ import {
   Compass,
   Home,
   ListChecks,
+  Map,
   Search,
   UserRound,
 } from "lucide-react";
@@ -12,15 +13,45 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
+import { SETUP_SLUG } from "@/lib/learn/route-math";
 import { cn } from "@/lib/utils";
 
-const tabs = [
-  { href: "/learn", label: "Home", Icon: Home },
-  { href: "/learn/todo", label: "To-do", Icon: ListChecks },
-  { href: "/learn/routes", label: "Explore", Icon: Compass },
-  { href: "/learn/progress", label: "Progress", Icon: BarChart3 },
-  { href: "/learn/profile", label: "Profile", Icon: UserRound },
-];
+import { useJourney } from "./journey";
+import { useProgress } from "./progress";
+
+const ROUTES = "/learn/routes";
+
+/**
+ * The middle of the app is the learner's own route: once they have one, the
+ * second tab opens its map directly ("Route"). Before that it lists all the
+ * routes ("Explore"). All routes stay one tap away from the map.
+ */
+function tabsFor(route: string | null) {
+  return [
+    { key: "/learn", href: "/learn", label: "Home", Icon: Home },
+    route
+      ? { key: ROUTES, href: `${ROUTES}/${route}`, label: "Route", Icon: Map }
+      : { key: ROUTES, href: ROUTES, label: "Explore", Icon: Compass },
+    {
+      key: "/learn/todo",
+      href: "/learn/todo",
+      label: "To-do",
+      Icon: ListChecks,
+    },
+    {
+      key: "/learn/progress",
+      href: "/learn/progress",
+      label: "Progress",
+      Icon: BarChart3,
+    },
+    {
+      key: "/learn/profile",
+      href: "/learn/profile",
+      label: "Profile",
+      Icon: UserRound,
+    },
+  ];
+}
 
 /** Lesson pages and the quiz are focused flows, so they hide the tab bar. */
 export function isLessonPath(path: string) {
@@ -50,8 +81,14 @@ function activeTab(path: string) {
  */
 export function TabBar() {
   const path = usePathname();
+  const journey = useJourney();
+  const progress = useProgress();
   if (isLessonPath(path)) return null;
   const active = activeTab(path);
+  // The route of the last lesson opened (not the setup), else the chosen one.
+  const last = progress?.last?.route;
+  const route = last && last !== SETUP_SLUG ? last : (journey?.chosen ?? null);
+  const tabs = tabsFor(route);
   return (
     <>
       <nav
@@ -60,10 +97,10 @@ export function TabBar() {
         className="bg-background/95 fixed inset-x-0 bottom-0 z-20 border-t pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
       >
         <ul className="mx-auto flex max-w-xl">
-          {tabs.map(({ href, label, Icon }) => {
-            const on = href === active;
+          {tabs.map(({ key, href, label, Icon }) => {
+            const on = key === active;
             return (
-              <li key={href} className="min-w-0 flex-1">
+              <li key={key} className="min-w-0 flex-1">
                 <Link
                   href={href}
                   aria-current={on ? "page" : undefined}
@@ -87,13 +124,21 @@ export function TabBar() {
           })}
         </ul>
       </nav>
-      <SideMenu active={active} path={path} />
+      <SideMenu active={active} path={path} tabs={tabs} />
     </>
   );
 }
 
 /** Laptop and desktop: a fixed menu on the left with the same five tabs. */
-function SideMenu({ active, path }: { active: string; path: string }) {
+function SideMenu({
+  active,
+  path,
+  tabs,
+}: {
+  active: string;
+  path: string;
+  tabs: ReturnType<typeof tabsFor>;
+}) {
   const item =
     "focus-visible:ring-ring/50 flex h-11 items-center gap-3 rounded-xl px-3 text-[0.95rem] font-medium outline-none transition-colors duration-150 focus-visible:ring-[3px]";
   return (
@@ -129,10 +174,10 @@ function SideMenu({ active, path }: { active: string; path: string }) {
       </Link>
 
       <ul className="mt-6 space-y-1">
-        {tabs.map(({ href, label, Icon }) => {
-          const on = href === active && !path.startsWith("/learn/search");
+        {tabs.map(({ key, href, label, Icon }) => {
+          const on = key === active && !path.startsWith("/learn/search");
           return (
-            <li key={href}>
+            <li key={key}>
               <Link
                 href={href}
                 aria-current={on ? "page" : undefined}

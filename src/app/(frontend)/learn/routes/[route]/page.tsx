@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
+import { RouteArt } from "@/components/app/route-art";
 import { RoadmapView } from "@/components/app/roadmap-view";
 import { RouteIntro } from "@/components/app/route-intro";
 import { findRoute, loadCatalog } from "@/lib/learn/catalog";
@@ -49,6 +50,7 @@ async function Roadmap({
             <RoadmapView
               header={
                 <header className="mt-1 space-y-2">
+                  <RouteArt slug={route.slug} className="mb-3 h-32" />
                   {route.track && (
                     <p className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">
                       {route.track}
@@ -58,7 +60,10 @@ async function Roadmap({
                     {route.name}
                   </h1>
                   {route.summary && (
-                    <p className="text-muted-foreground text-base leading-relaxed">
+                    <p
+                      data-summary
+                      className="text-muted-foreground text-base leading-relaxed"
+                    >
                       {route.summary}
                     </p>
                   )}
