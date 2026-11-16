@@ -260,7 +260,7 @@ export function RouteIntro({
             )}
           </div>
 
-          <ol className="flex justify-center gap-2" aria-label="Screens">
+          <ol className="flex justify-center" aria-label="Screens">
             {screens.map((s, k) => (
               <li key={s.title}>
                 <button
@@ -268,7 +268,7 @@ export function RouteIntro({
                   onClick={() => go(k)}
                   aria-label={`Screen ${k + 1}: ${s.title}`}
                   aria-current={k === i ? "step" : undefined}
-                  className="focus-visible:ring-ring/50 flex h-11 items-center rounded-full px-1 outline-none focus-visible:ring-[3px]"
+                  className="focus-visible:ring-ring/50 flex h-11 min-w-11 items-center justify-center rounded-full px-1 outline-none focus-visible:ring-[3px]"
                 >
                   <span
                     className={cn(

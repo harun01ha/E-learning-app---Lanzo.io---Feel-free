@@ -9,9 +9,12 @@ import {
   type PlayerStep,
   type RouteStart,
 } from "@/components/app/lesson-player";
+import { Paywall } from "@/components/app/paywall";
 import { RichText, rootNodes } from "@/components/app/rich-text";
+import { canOpen } from "@/lib/learn/access";
 import { findRoute, loadCatalog } from "@/lib/learn/catalog";
 import { withAffiliateLinks } from "@/lib/learn/affiliate";
+import { paywallData } from "@/lib/learn/paywall";
 import { loadLesson } from "@/lib/learn/lesson";
 import { loadAffiliateLinks, loadPacks } from "@/lib/learn/packs";
 import {
@@ -39,7 +42,7 @@ async function LessonScreen({ params }: { params: Params }) {
   const { route: routeSlug, lesson: slug } = await params;
   return (
     <Gate next={`/learn/routes/${routeSlug}/${slug}`}>
-      {async () => {
+      {async (viewer) => {
         const [catalog, loaded, packs, affiliates] = await Promise.all([
           loadCatalog(),
           loadLesson(slug),
@@ -57,6 +60,16 @@ async function LessonScreen({ params }: { params: Params }) {
         const place = all[i];
         const next = all[i + 1];
         const isSetup = route.slug === SETUP_SLUG;
+        // Premium lessons: the lesson itself is never sent to a free
+        // account. They get the paywall, with the trial if it's unused.
+        if (!isSetup && !canOpen(viewer.access, place.phase.free))
+          return (
+            <Paywall
+              access={viewer.access}
+              data={paywallData(catalog, route, process.env)}
+              backHref={`/learn/routes/${route.slug}`}
+            />
+          );
         // The last setup lesson leads into the first lesson of the chosen
         // route, which only the browser knows.
         const routeStarts =

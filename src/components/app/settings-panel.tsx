@@ -233,7 +233,7 @@ function Segmented<T extends string | number>({
               aria-label={`${label}: ${o.label}`}
               onClick={() => onChange(o.value)}
               className={cn(
-                "focus-visible:ring-ring/50 h-10 flex-1 rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]",
+                "focus-visible:ring-ring/50 h-11 flex-1 rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]",
                 on
                   ? "bg-card text-foreground shadow-sm"
                   : "text-muted-foreground",
@@ -257,8 +257,11 @@ const set =
 export function SettingsPanel({
   canSignOut,
   install,
+  plan = null,
 }: {
   canSignOut: boolean;
+  /** The plan's name when premium locks are on (links to the offer). */
+  plan?: string | null;
   /** The "Add to home screen" card, shown just before Account. */
   install?: ReactNode;
 }) {
@@ -418,12 +421,21 @@ export function SettingsPanel({
           label="Language"
           value="English"
         />
-        <InfoRow
-          Icon={Gem}
-          tone="bg-emerald-500"
-          label="Your plan"
-          value="Free beta"
-        />
+        {plan ? (
+          <LinkRow
+            href="/learn/premium"
+            Icon={Gem}
+            tone="bg-emerald-500"
+            label={`Your plan: ${plan}`}
+          />
+        ) : (
+          <InfoRow
+            Icon={Gem}
+            tone="bg-emerald-500"
+            label="Your plan"
+            value="Free beta"
+          />
+        )}
       </Group>
 
       <Group title="Help and legal">

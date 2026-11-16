@@ -12,6 +12,14 @@ export default function ProfilePage() {
     <Suspense fallback={<ScreenSkeleton />}>
       <Gate next="/learn/profile">
         {(viewer) => {
+          const a = viewer.access;
+          const plan = !a.locks
+            ? null
+            : a.trial === "active"
+              ? `Free trial · ${a.trialDaysLeft} ${a.trialDaysLeft === 1 ? "day" : "days"} left`
+              : a.premium
+                ? "Premium"
+                : "Free";
           const name =
             viewer.name ?? (viewer.kind === "team" ? "Team member" : "Tester");
           return (
@@ -30,11 +38,12 @@ export default function ProfilePage() {
                     : "Beta tester"}
                 </p>
                 <span className="bg-reward-soft text-reward-ink mt-2 rounded-full px-3 py-1 text-xs font-bold tracking-wide uppercase">
-                  Free beta
+                  {plan ?? "Free beta"}
                 </span>
               </div>
               <SettingsPanel
                 canSignOut={viewer.kind === "tester"}
+                plan={plan}
                 install={<InstallCard always />}
               />
             </Screen>

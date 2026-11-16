@@ -16,6 +16,7 @@ import { usePathname } from "next/navigation";
 import { SETUP_SLUG } from "@/lib/learn/route-math";
 import { cn } from "@/lib/utils";
 
+import { haptic } from "./feedback";
 import { useJourney } from "./journey";
 import { useProgress } from "./progress";
 
@@ -57,7 +58,8 @@ function tabsFor(route: string | null) {
 export function isLessonPath(path: string) {
   return (
     /^\/learn\/routes\/[^/]+\/[^/]+/.test(path) ||
-    path.startsWith("/learn/quiz")
+    path.startsWith("/learn/quiz") ||
+    path.startsWith("/learn/premium")
   );
 }
 
@@ -104,6 +106,7 @@ export function TabBar() {
                 <Link
                   href={href}
                   aria-current={on ? "page" : undefined}
+                  onClick={() => !on && haptic("select")}
                   className={cn(
                     "focus-visible:ring-ring/50 flex h-16 min-w-0 flex-col items-center justify-center gap-1 text-xs font-medium outline-none focus-visible:ring-[3px] focus-visible:ring-inset",
                     on ? "text-primary-ink" : "text-muted-foreground",
@@ -112,7 +115,7 @@ export function TabBar() {
                   <span
                     className={cn(
                       "flex h-7 w-full max-w-14 items-center justify-center rounded-full transition-colors duration-200",
-                      on && "bg-primary-soft",
+                      on && "bg-primary-soft animate-tab-pop",
                     )}
                   >
                     <Icon className="size-5" aria-hidden="true" />

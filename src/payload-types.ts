@@ -643,6 +643,14 @@ export interface Tester {
    */
   active?: boolean | null;
   /**
+   * Premium opens every lesson for this person. Only matters once the premium locks are switched on.
+   */
+  plan?: ('free' | 'premium') | null;
+  /**
+   * Set when the person starts their 7-day trial in the app. Clear it to let them try again.
+   */
+  trialStartedAt?: string | null;
+  /**
    * Send this link to this friend only: anyone who has it can open the app as them.
    */
   inviteLink?: string | null;
@@ -1169,6 +1177,8 @@ export interface TestersSelect<T extends boolean = true> {
   name?: T;
   email?: T;
   active?: T;
+  plan?: T;
+  trialStartedAt?: T;
   inviteLink?: T;
   newLink?: T;
   token?: T;
