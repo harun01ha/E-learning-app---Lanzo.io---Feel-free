@@ -7,7 +7,8 @@ export const InstructionStepBlock: Block = {
   labels: { singular: "Instruction step", plural: "Instruction steps" },
   fields: [
     { name: "title", type: "text", required: true },
-    { name: "body", type: "richText", required: true },
+    // Optional: many steps are a short action whose title says it all.
+    { name: "body", type: "richText" },
     { name: "image", type: "upload", relationTo: "media" },
     {
       name: "link",

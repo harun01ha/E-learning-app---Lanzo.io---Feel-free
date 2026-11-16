@@ -5,7 +5,7 @@ import {
   convertMarkdownToLexical,
   editorConfigFactory,
 } from "@payloadcms/richtext-lexical";
-import type { CollectionSlug, Payload } from "payload";
+import { type CollectionSlug, type Payload, ValidationError } from "payload";
 
 import { editorFeatures } from "@/cms/editor";
 
@@ -36,6 +36,10 @@ export type ImportReport = {
 };
 
 const MAX_UPLOADS_PER_RUN = 20;
+/** Stop publishing lessons after this long, well inside the 300 s limit. */
+const PUBLISH_TIME_BUDGET_MS = 200_000;
+/** Lessons published this recently are skipped when a run continues. */
+const RECENT_PUBLISH_MS = 2 * 60 * 60 * 1000;
 const REPO_SOURCE = "Repository: content/";
 /** Repo folders that Import drafts uploads to Media, by kind of file. */
 const IMAGE_DIR = "images";
@@ -64,6 +68,7 @@ export async function importContent(
   contentDir: string,
   options: { publish?: boolean } = {},
 ): Promise<ImportReport> {
+  const started = Date.now();
   const report: ImportReport = { created: [], updated: [], warnings: [] };
   const editorConfig = await editorConfigFactory.fromFeatures({
     config: payload.config,
@@ -229,10 +234,41 @@ export async function importContent(
     report.created.push(`media: ${file}`);
   }
 
-  // Lessons.
+  // Lessons. Publishing all of them can take longer than one server call
+  // allows, so a publish run stops after a time budget and the next click
+  // skips lessons it published in the last two hours.
   const order = lessonOrder(outlines.map((o) => o.spec));
   const lessonIds = new Map<string, number | string>();
+  const recentlyPublished = new Map<string, number | string>();
+  if (options.publish) {
+    const { docs } = await payload.find({
+      collection: "lessons",
+      where: {
+        _status: { equals: "published" },
+        updatedAt: {
+          greater_than: new Date(Date.now() - RECENT_PUBLISH_MS).toISOString(),
+        },
+      },
+      select: { slug: true },
+      depth: 0,
+      pagination: false,
+      limit: 0,
+    });
+    for (const d of docs) if (d.slug) recentlyPublished.set(d.slug, d.id);
+  }
   for (const spec of lessons.values()) {
+    const recentId = recentlyPublished.get(spec.slug);
+    if (recentId !== undefined && used.lessons.has(spec.slug)) {
+      lessonIds.set(spec.slug, recentId);
+      continue;
+    }
+    if (options.publish && Date.now() - started > PUBLISH_TIME_BUDGET_MS) {
+      const left = lessons.size - lessonIds.size;
+      report.warnings.push(
+        `Stopped to stay inside the time limit, ${left} lessons still to publish: click Import and publish again to continue`,
+      );
+      return report;
+    }
     const blocks = spec.blocks.flatMap((b): Record<string, unknown>[] => {
       switch (b.blockType) {
         case "richText":
@@ -461,6 +497,29 @@ export async function importContent(
 }
 
 async function upsert(
+  payload: Payload,
+  report: ImportReport,
+  collection: CollectionSlug,
+  match: Record<string, unknown>,
+  data: Record<string, unknown>,
+  mode: SaveMode,
+): Promise<number | string> {
+  if (mode !== "publish")
+    return save(payload, report, collection, match, data, mode);
+  // Publishing checks required fields that drafts skip. If one document
+  // fails, keep it as a draft and carry on, so the rest still goes live.
+  try {
+    return await save(payload, report, collection, match, data, mode);
+  } catch (error) {
+    if (!(error instanceof ValidationError)) throw error;
+    report.warnings.push(
+      `${collection}: ${String(data.slug ?? data.title ?? "")} kept as a draft, not published: ${error.message}`,
+    );
+    return save(payload, report, collection, match, data, "draft");
+  }
+}
+
+async function save(
   payload: Payload,
   report: ImportReport,
   collection: CollectionSlug,
