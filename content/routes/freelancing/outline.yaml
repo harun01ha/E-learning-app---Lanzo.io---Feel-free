@@ -5,14 +5,14 @@ route:
   slug: freelancing
   name: Freelancing
   track: { slug: services, name: Services }
-  summary: Go from zero to your first paying freelance client and repeat work, with a skill that's in demand in the AI era, a clear offer and price, a labelled practice portfolio and honest, safe ways of working.
+  summary: "Go from zero to your first paying freelance client and repeat work, with a skill in demand in the AI era, a clear offer and price, a labelled practice portfolio and honest, safe ways of working. Then grow it into a real service business: premium clients, monthly income and maybe an agency."
   intro:
     - title: "What it is"
       text: "You sell a skill to clients online, by the project or by the hour. This route focuses on skills in demand in the AI era."
     - title: "How it earns"
       text: "Clients pay you for finished work. You set your price, and repeat clients are what make it steady."
     - title: "What you'll do"
-      text: "Pick a skill and a niche, build a practice portfolio, write a clear offer and price, then find, win and keep your first clients."
+      text: "Pick a skill and niche, build a portfolio, write a clear offer and win your first clients. Then market yourself, raise prices, add monthly retainers and grow into a small agency."
 roadmap:
   title: Freelancing
 phases:

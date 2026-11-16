@@ -5,14 +5,14 @@ route:
   slug: amazon-fbm
   name: Amazon FBM
   track: { slug: e-commerce, name: E-commerce }
-  summary: Sell your own branded product on Amazon and pack and ship each order yourself, from home first, with a budget and stop rules you set before you spend.
+  summary: "Sell your own branded product on Amazon and pack and ship each order yourself, from home first, with a budget and stop rules you set before you spend. Then run it like a real business: faster shipping, ads that scale, more sales channels and help when you need it."
   intro:
     - title: "What it is"
       text: "You sell your own branded product on Amazon, but you keep the stock and pack and ship each order yourself, from home at first."
     - title: "How it earns"
       text: "You sell for more than the product, your shipping and Amazon's fees cost you. Shipping yourself means less paid to Amazon but more work for you."
     - title: "What you'll do"
-      text: "Learn how Amazon works, find and check a product, set up shipping that meets Amazon's rules, create your listing, then launch."
+      text: "Learn how Amazon works, find and check a product, set up shipping, create your listing and launch. Then protect your account, scale ads, sell on more channels and get help with packing."
 roadmap:
   title: Amazon FBM
 phases:

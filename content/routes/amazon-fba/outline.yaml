@@ -5,14 +5,14 @@ route:
   slug: amazon-fba
   name: Amazon FBA
   track: { slug: e-commerce, name: E-commerce }
-  summary: Go from zero to your own branded product selling on Amazon, stored and shipped by Amazon, with a budget and stop rules you set before you spend.
+  summary: "Go from zero to your own branded product selling on Amazon, stored and shipped by Amazon, with a budget and stop rules you set before you spend. Then run it like a real business: stock and cash, ads that scale, a product line and a brand you could one day sell."
   intro:
     - title: "What it is"
       text: "You sell your own branded product on Amazon. You send stock to Amazon's warehouses, and Amazon stores, packs and ships every order for you."
     - title: "How it earns"
       text: "You sell for more than the product, shipping to Amazon and Amazon's fees cost you. You pay for stock before you sell, so the numbers come first."
     - title: "What you'll do"
-      text: "Learn how Amazon works, find and check a product, order a sample, create your listing, then launch with a budget and stop rules."
+      text: "Learn how Amazon works, find and check a product, create your listing and launch with stop rules. Then protect your account, scale ads, grow a product line and build a team."
 roadmap:
   title: Amazon FBA
 phases:

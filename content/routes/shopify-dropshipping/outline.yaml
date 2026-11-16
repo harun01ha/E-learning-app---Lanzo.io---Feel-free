@@ -6,14 +6,14 @@ route:
   slug: shopify-dropshipping
   name: Shopify dropshipping
   track: { slug: e-commerce, name: E-commerce }
-  summary: Go from zero to a first test campaign with its numbers tracked, selling one product from a supplier through your own Shopify store.
+  summary: "Go from zero to a first test campaign with its numbers tracked, selling one product from a supplier through your own Shopify store. Then run it like a real business: daily operations, returns and reviews, full marketing, repeat customers and a real brand."
   intro:
     - title: "What it is"
       text: "You run your own online store on Shopify. A supplier keeps the stock and ships each order straight to your customer, so you never buy stock up front."
     - title: "How it earns"
       text: "You sell a product for more than the supplier charges. What's left after the product, shipping, fees and ads is yours. Ads are usually the biggest cost."
     - title: "What you'll do"
-      text: "Find one product, check it's safe and the numbers work, build the store, then run a small ad test with a budget and stop rules you set first."
+      text: "Find one product, check the numbers, build the store and run a small ad test with stop rules. Then handle orders, returns and reviews, scale your marketing and build a brand."
 roadmap:
   title: Shopify dropshipping
 phases:
