@@ -7,7 +7,6 @@ import { InstallCard } from "@/components/app/install-card";
 import { MedalUnlock } from "@/components/app/medal-unlock";
 import { Greeting } from "@/components/app/greeting";
 import { Screen } from "@/components/app/screen";
-import { Walkthrough } from "@/components/app/walkthrough";
 import { loadCatalog } from "@/lib/learn/catalog";
 import { loadPacks } from "@/lib/learn/packs";
 import { cardData, outline } from "@/lib/learn/route-math";
@@ -31,7 +30,6 @@ async function Home({ viewer }: { viewer: Viewer }) {
   const first = viewer.name?.split(" ")[0];
   return (
     <Screen title={<Greeting name={first ?? null} />} search wide>
-      <Walkthrough auto />
       <HomeDashboard
         routes={routes.map(outline)}
         cards={routes.map(cardData)}

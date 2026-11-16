@@ -35,6 +35,7 @@ import {
 import { feedback } from "./feedback";
 import { useProgress } from "./progress";
 import { calm } from "./motion";
+import { PlanCommit } from "./plan-commit";
 import { markSeen, RouteIntro } from "./route-intro";
 import { Shark } from "./shark";
 
@@ -227,6 +228,8 @@ function QuizResult({
 }) {
   const router = useRouter();
   const progress = useProgress();
+  const journey = useJourney();
+  const [committing, setCommitting] = useState(false);
   const done = progress?.done ?? {};
   const [best, second] = rankRoutes(
     answers,
@@ -422,13 +425,28 @@ function QuizResult({
           // goes, so the route's intro screens don't repeat it: straight
           // into the first lesson. "About this route" still shows them.
           markSeen(top.slug);
-          start(top.slug);
+          // First time: two taps to make the plan theirs, then the lesson.
+          if (journey && journey.why === undefined) {
+            chooseRoute(top.slug);
+            setCommitting(true);
+          } else start(top.slug);
         }}
         className={cn(primaryButton, "mt-6")}
       >
         {setupLeft.length ? "Start with the setup" : `Start ${top.name}`}
         <ArrowRight className="size-5" aria-hidden="true" />
       </button>
+      <PlanCommit
+        open={committing}
+        routeName={top.name}
+        firstLesson={
+          setupLeft.length
+            ? `the setup · ${formatDuration(setupLeft[0].minutes)}`
+            : "my first lesson"
+        }
+        onStart={() => start(top.slug)}
+        onLater={() => router.push("/learn")}
+      />
       <div className="mt-3 grid grid-cols-2 gap-3">
         <Link href={`/learn/routes/${top.slug}`} className={secondaryButton}>
           See the roadmap

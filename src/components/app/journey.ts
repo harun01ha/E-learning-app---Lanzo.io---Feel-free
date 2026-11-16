@@ -26,6 +26,8 @@ export type Journey = {
    * asked yet; null = skipped.
    */
   heardFrom?: string | null;
+  /** Why the learner is building this, in their words (set with the plan). */
+  why?: string | null;
 };
 
 const empty: Journey = {
@@ -73,6 +75,11 @@ export function chooseRoute(route: string) {
 
 export function setWeeklyGoal(goal: number) {
   writeJson(JOURNEY_KEY, { ...readJourney(), weeklyGoal: goal });
+}
+
+export function setWhy(why: string | null) {
+  track("plan_committed");
+  writeJson(JOURNEY_KEY, { ...readJourney(), why });
 }
 
 export const HEARD_FROM = [

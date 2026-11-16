@@ -88,6 +88,7 @@ export function mergeJourney(
     chosen: local.chosen ?? remote.chosen,
     heardFrom:
       local.heardFrom !== undefined ? local.heardFrom : remote.heardFrom,
+    why: local.why ?? remote.why,
   };
 }
 
