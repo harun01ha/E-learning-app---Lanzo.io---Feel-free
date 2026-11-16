@@ -62,17 +62,15 @@ export function ProgressView({
     return (
       <div className="mt-6 rounded-3xl border border-dashed p-6 text-center">
         <Shark moment="empty" size="md" layout="stack" />
-        <p className="font-display mt-4 text-lg font-bold">Nothing here yet</p>
-        <p className="text-muted-foreground mt-1 text-base">
-          Finish your first lesson and your progress, tools and badges show up
-          here.
+        <p className="text-muted-foreground mt-4 text-base">
+          Your level, medals and toolkit show up here after your first lesson.
         </p>
         <Link
-          href="/learn/routes"
+          href="/learn"
           className="bg-primary text-primary-foreground focus-visible:ring-ring/50 mt-5 inline-flex h-12 items-center gap-2 rounded-full px-5 font-semibold outline-none focus-visible:ring-[3px]"
         >
           <Compass className="size-5" aria-hidden="true" />
-          Choose a route
+          Take my first step
         </Link>
       </div>
     );
