@@ -3,7 +3,12 @@ import path from "path";
 
 import { describe, expect, it } from "vitest";
 
-import { lessonOrder, parseOutline, type PhaseSpec } from "./outline";
+import {
+  lessonOrder,
+  parseOutline,
+  type PhaseSpec,
+  usedContent,
+} from "./outline";
 import { parsePack } from "./packs";
 import { parseLesson } from "./parse-lesson";
 
@@ -49,6 +54,13 @@ describe("content folder", () => {
     const order = lessonOrder(outlines);
     const missing = [...order.keys()].filter((s) => !slugs.has(s));
     expect(missing).toEqual([]);
+  });
+
+  it("publishes every lesson file through some route", () => {
+    // "Import and publish" only publishes what a roadmap uses.
+    const used = usedContent(outlines);
+    expect(lessons.filter((l) => !used.lessons.has(l.slug))).toEqual([]);
+    expect(used.lessons.size).toBe(964);
   });
 
   it("has the expected number of lessons per route", () => {

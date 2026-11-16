@@ -1,9 +1,12 @@
 # Course content
 
-Lesson drafts written as files. In the admin, the **Import drafts** card on the
-dashboard (or `npm run content:import` locally) loads them into the CMS as
-drafts. Published lessons are never changed, nothing is deleted, and running
-it again updates the same drafts.
+Lesson drafts written as files. In the admin, the **Import lessons** card on the
+dashboard (or `npm run content:import` locally) loads them into the CMS.
+**Import drafts** saves them as drafts and never changes published lessons.
+**Import and publish** (`npm run content:import -- --publish`) also publishes
+every route, phase, module and lesson that a route outline uses, so the app
+shows them; lesson files no route uses stay drafts. Nothing is ever deleted,
+and running it again updates the same documents.
 
 ```
 content/

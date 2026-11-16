@@ -15,6 +15,7 @@ import {
   type OutlineSpec,
   type PhaseSpec,
   parseOutline,
+  usedContent,
 } from "./outline";
 import { type PackSpec, parsePack } from "./packs";
 import { type LessonSpec, parseLesson } from "./parse-lesson";
@@ -22,9 +23,11 @@ import { type LessonSpec, parseLesson } from "./parse-lesson";
 /**
  * Loads lessons and outlines from the content/ folder into the CMS.
  *
- * Safe by design: everything is saved as a draft (published versions are
- * never changed) and nothing is ever deleted. Running it twice updates the
- * same documents, found by slug, URL or name.
+ * By default everything is saved as a draft (published versions are never
+ * changed). With `publish`, the content that a route's roadmap uses is
+ * published too, so new phases and lessons show in the app; lesson files no
+ * route uses stay drafts. Nothing is ever deleted. Running it twice updates
+ * the same documents, found by slug, URL or name.
  */
 export type ImportReport = {
   created: string[];
@@ -53,9 +56,13 @@ function mimeType(file: string): string {
   return "image/png";
 }
 
+/** How a document is saved: as is (no drafts), as a draft, or published. */
+type SaveMode = "plain" | "draft" | "publish";
+
 export async function importContent(
   payload: Payload,
   contentDir: string,
+  options: { publish?: boolean } = {},
 ): Promise<ImportReport> {
   const report: ImportReport = { created: [], updated: [], warnings: [] };
   const editorConfig = await editorConfigFactory.fromFeatures({
@@ -95,6 +102,10 @@ export async function importContent(
     });
   }
 
+  const used = usedContent(outlines.map((o) => o.spec));
+  const saveAs = (isUsed: boolean): SaveMode =>
+    options.publish && isUsed ? "publish" : "draft";
+
   const packs: PackSpec[] = [];
   for (const file of await listFiles(path.join(contentDir, "packs"), ".yaml"))
     packs.push(
@@ -108,13 +119,13 @@ export async function importContent(
     for (const r of spec.resources) {
       resourceIds.set(
         r.url,
-        await upsert(payload, report, "resources", { url: r.url }, r, false),
+        await upsert(payload, report, "resources", { url: r.url }, r, "plain"),
       );
     }
     for (const t of spec.tools) {
       toolIds.set(
         t.name,
-        await upsert(payload, report, "tools", { name: t.name }, t, false),
+        await upsert(payload, report, "tools", { name: t.name }, t, "plain"),
       );
     }
   }
@@ -303,7 +314,14 @@ export async function importContent(
     };
     lessonIds.set(
       spec.slug,
-      await upsert(payload, report, "lessons", { slug: spec.slug }, data, true),
+      await upsert(
+        payload,
+        report,
+        "lessons",
+        { slug: spec.slug },
+        data,
+        saveAs(used.lessons.has(spec.slug)),
+      ),
     );
   }
 
@@ -335,7 +353,7 @@ export async function importContent(
             outcome: mod.outcome,
             lessons: ids,
           },
-          true,
+          saveAs(used.modules.has(mod.slug)),
         ),
       );
     }
@@ -354,7 +372,7 @@ export async function importContent(
           milestone: phase.milestone,
           modules: moduleIds,
         },
-        true,
+        saveAs(used.phases.has(phase.slug)),
       ),
     );
   }
@@ -370,7 +388,7 @@ export async function importContent(
         slug: spec.route.track.slug,
         name: spec.route.track.name,
       },
-      false,
+      "plain",
     );
     const routeId = await upsert(
       payload,
@@ -384,7 +402,7 @@ export async function importContent(
         summary: spec.route.summary,
         ...(spec.route.intro ? { intro: spec.route.intro } : {}),
       },
-      true,
+      saveAs(Boolean(spec.roadmap)),
     );
     if (!spec.roadmap) continue;
     const phases = spec.phases.flatMap((p) => {
@@ -407,7 +425,7 @@ export async function importContent(
         version: spec.roadmap.version ?? 1,
         phases,
       },
-      true,
+      saveAs(true),
     );
   }
 
@@ -435,7 +453,7 @@ export async function importContent(
       "packs",
       { slug: pack.slug },
       { ...pack, unlockedBy, items },
-      true,
+      saveAs(used.lessons.has(pack.unlockedBy)),
     );
   }
 
@@ -448,8 +466,17 @@ async function upsert(
   collection: CollectionSlug,
   match: Record<string, unknown>,
   data: Record<string, unknown>,
-  drafts: boolean,
+  mode: SaveMode,
 ): Promise<number | string> {
+  const drafts = mode !== "plain";
+  // Publish: saved as the live version. Draft: saved next to the live one.
+  const status = (s: string) => ({ ...data, _status: s }) as never;
+  const save =
+    mode === "publish"
+      ? { data: status("published") }
+      : mode === "draft"
+        ? { data: data as never, draft: true }
+        : { data: data as never };
   const where = Object.fromEntries(
     Object.entries(match).map(([key, value]) => [key, { equals: value }]),
   );
@@ -463,19 +490,14 @@ async function upsert(
   const label = `${collection}: ${String(data.title ?? data.name ?? data.slug ?? Object.values(match)[0])}`;
   const doc = existing.docs[0];
   if (doc) {
-    await payload.update({
-      collection,
-      id: doc.id,
-      data: data as never,
-      ...(drafts ? { draft: true } : {}),
-    });
+    await payload.update({ collection, id: doc.id, ...save });
     report.updated.push(label);
     return doc.id;
   }
   const created = await payload.create({
     collection,
-    data: (drafts ? { ...data, _status: "draft" } : data) as never,
-    ...(drafts ? { draft: true } : {}),
+    ...save,
+    ...(mode === "draft" ? { data: status("draft") } : {}),
   });
   report.created.push(label);
   return created.id;

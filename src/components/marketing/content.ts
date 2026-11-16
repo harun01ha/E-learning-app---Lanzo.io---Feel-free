@@ -20,10 +20,11 @@ export const steps = [
 ] as const;
 
 /**
- * The whole course as of 14 Nov 2026: 9 routes and 586 published lessons
- * (counted in the content admin). Update when routes are added.
+ * The whole course as of 14 Nov 2026: 9 routes and 964 lessons, including
+ * Part 2 "Run and scale" of every route (counted from content/ by a test in
+ * src/cms/import/content.test.ts). Update when routes are added.
  */
-export const course = { routes: 9, lessons: 586 } as const;
+export const course = { routes: 9, lessons: 964 } as const;
 
 /** The first open route. Phase titles, lessons and minutes are the real course. */
 export const firstRoute = (() => {
