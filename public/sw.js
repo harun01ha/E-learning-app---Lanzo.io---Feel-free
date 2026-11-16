@@ -11,7 +11,7 @@
 
 // Bump when a file in public/mascot, public/sounds or public/brand changes
 // under the same name, so phones fetch the new one.
-const VERSION = "v1";
+const VERSION = "v2";
 const FILES = `lanzo-files-${VERSION}`;
 const PAGES = `lanzo-pages-${VERSION}`;
 const OFFLINE_URL = "/offline.html";

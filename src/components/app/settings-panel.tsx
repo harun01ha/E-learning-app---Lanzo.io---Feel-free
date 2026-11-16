@@ -233,7 +233,7 @@ function Segmented<T extends string | number>({
               aria-label={`${label}: ${o.label}`}
               onClick={() => onChange(o.value)}
               className={cn(
-                "focus-visible:ring-ring/50 h-10 flex-1 rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]",
+                "focus-visible:ring-ring/50 h-11 flex-1 rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]",
                 on
                   ? "bg-card text-foreground shadow-sm"
                   : "text-muted-foreground",

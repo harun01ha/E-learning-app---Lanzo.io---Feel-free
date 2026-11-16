@@ -45,7 +45,7 @@ export function Screen({
           </Link>
         )}
       </header>
-      {children}
+      <div className="animate-screen-in">{children}</div>
     </main>
   );
 }
