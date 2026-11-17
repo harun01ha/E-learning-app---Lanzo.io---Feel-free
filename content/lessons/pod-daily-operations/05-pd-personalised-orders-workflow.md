@@ -3,12 +3,12 @@ slug: pd-personalised-orders-workflow
 title: A workflow for personalised orders
 summary: Handle names, dates and custom text without mistakes, using clear fields, a proof step and a checklist.
 outcome: Your personalised listings use clear fields, and every custom order passes a checklist before printing.
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Personalisation fields per Etsy listing tools. EU withdrawal exemption for personalised goods per Consumer Rights Directive. Written 2026-11-14.
+verifyNotes: "Personalisation fields per Etsy listing tools. EU withdrawal exemption for personalised goods per Consumer Rights Directive. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: How to Create a Listing",
@@ -54,10 +54,18 @@ Personalised items are usually exempt from EU change-of-mind returns. Mistakes o
 :::
 
 ::: step Make the checklist part of your daily routine
+
+**You know it worked when** each listing has exact instructions and examples.
 :::
 
 ::: step Track reprints caused by personalisation
 :::
+
+## If something goes wrong
+
+- **Buyers give wrong text:** show examples and limits.
+- **Proofs slow you down:** offer them only for expensive items.
+- **Reprints cost too much:** tighten the instructions.
 
 ::: checklist Personalised orders
 
@@ -68,4 +76,6 @@ Personalised items are usually exempt from EU change-of-mind returns. Mistakes o
 
 ::: assignment note My custom orders
 Write how many personalised orders you made last month and how many needed a reprint.
+
+**You know it worked when** a column records reprints from personalisation.
 :::

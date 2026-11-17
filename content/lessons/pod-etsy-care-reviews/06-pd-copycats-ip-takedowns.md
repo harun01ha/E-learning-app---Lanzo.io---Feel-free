@@ -3,12 +3,12 @@ slug: pd-copycats-ip-takedowns
 title: Copycats and IP takedowns, in both directions
 summary: Protect your designs from copycats with Etsy's IP process, and respond correctly if someone reports your listing.
 outcome: You know how to report a copied design and how to respond to an IP complaint against you.
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: Free to report; legal advice is extra
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Etsy IP policy and report process per etsy.com/legal/ip. Repeated IP strikes can suspend a shop. Not legal advice. Written 2026-11-14.
+verifyNotes: "Etsy IP policy and report process per etsy.com/legal/ip. Repeated IP strikes can suspend a shop. Not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy: Intellectual property policy",
@@ -52,11 +52,19 @@ When a design sells, copycats appear. You can report them. But IP works both way
 :::
 
 ::: step Run the prevention checklist on your top 20 listings
+
+**You know it worked when** a dated folder has your original files and first-listing screenshots.
 :::
 
 ::: callout warning
 Several IP strikes can lead to suspension. When in doubt, take the listing down.
 :::
+
+## If something goes wrong
+
+- **Someone copied you:** report it through Etsy with your dated files.
+- **A complaint arrives:** read it, remove if valid, reply if wrong.
+- **Unsure about a phrase:** search the trademark database.
 
 ::: checklist IP
 

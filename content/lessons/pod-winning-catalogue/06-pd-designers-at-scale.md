@@ -3,12 +3,12 @@ slug: pd-designers-at-scale
 title: Working with designers at scale
 summary: Hire freelance designers with clear briefs, fair pay and full rights, so your catalogue grows faster than your own hours.
 outcome: You have a design brief template, a rights agreement and one test design from a freelancer.
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: Freelance design fees vary, often per design [verify]
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Etsy requires production partners and design help to be disclosed according to its creativity standards. Not legal advice. Written 2026-11-14.
+verifyNotes: "Etsy requires production partners and design help to be disclosed according to its creativity standards. Not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy: Creativity standards",
@@ -51,6 +51,8 @@ Pay for one test design from 2 or 3 designers. Choose by quality, speed and how 
 :::
 
 ::: step Write the rights clause
+
+**You know it worked when** the brief template fits on one page.
 :::
 
 ::: step Order paid test designs
@@ -58,7 +60,15 @@ Pay for one test design from 2 or 3 designers. Choose by quality, speed and how 
 
 ::: callout warning
 Check every delivered design for copied elements (reverse image search). You are responsible for what you sell.
+
+**You know it worked when** two or three test designs arrive and are compared.
 :::
+
+## If something goes wrong
+
+- **Designer copies a design:** reject and ask for a new one.
+- **Rights unclear:** do not pay.
+- **Slow turnaround:** ask for a date upfront.
 
 ::: checklist Designers
 

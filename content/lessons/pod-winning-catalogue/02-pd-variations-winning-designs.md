@@ -3,12 +3,12 @@ slug: pd-variations-winning-designs
 title: Variations of winning designs
 summary: Turn one winning design into a family of designs for nearby buyers, without copying yourself into a corner.
 outcome: You have made 5 variations of your best design, each targeting a slightly different buyer or search.
-estMinutes: 35
+estMinutes: 50
 difficulty: medium
 estCostText: Free to low (design tools)
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Method is our guideline. Written 2026-11-14.
+verifyNotes: "Method is our guideline. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy: Creativity standards",
@@ -42,13 +42,23 @@ A winning design shows a buyer and a feeling that sells. Variations reach more o
 :::
 
 ::: step Write 10 variation ideas
+
+**You know it worked when** your best design is named with its numbers.
 :::
 
 ::: step Check search demand and trademarks
 :::
 
 ::: step Make and list the best 5
+
+**You know it worked when** each idea has a search phrase and a trademark check.
 :::
+
+## If something goes wrong
+
+- **Ideas feel repetitive:** vary the buyer, not only the words.
+- **Trademark risk:** drop that idea.
+- **Few views:** wait 30 days before judging.
 
 ::: checklist Variations
 

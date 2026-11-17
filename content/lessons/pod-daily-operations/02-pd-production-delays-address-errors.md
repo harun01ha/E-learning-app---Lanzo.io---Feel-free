@@ -3,12 +3,12 @@ slug: pd-production-delays-address-errors
 title: Production delays and address errors
 summary: Spot and fix delayed production and wrong addresses with Printify or Printful before they become cases and bad reviews.
 outcome: You have steps and message templates for production delays and address problems.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Print provider support processes per Printify and Printful help pages; check current policies. Written 2026-11-14.
+verifyNotes: "Print provider support processes per Printify and Printful help pages; check current policies. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printify Help: How does Printify handle refunds and returns?",
@@ -49,10 +49,18 @@ In print on demand, the print company makes and ships each order. When their pro
 :::
 
 ::: step Write the delay and address templates
+
+**You know it worked when** a daily check lists orders in production longer than usual.
 :::
 
 ::: step Note each provider's reprint rules
 :::
+
+## If something goes wrong
+
+- **Wrong address:** contact the buyer at once and the provider before shipping.
+- **Long delay:** message the buyer with a new date.
+- **Reprint refused:** check the rule and the deadline.
 
 ::: checklist Delays and addresses
 
@@ -63,4 +71,6 @@ In print on demand, the print company makes and ships each order. When their pro
 
 ::: assignment note My delays
 Write how many orders were delayed last month and your provider's average production time.
+
+**You know it worked when** each provider has its reprint rule written.
 :::

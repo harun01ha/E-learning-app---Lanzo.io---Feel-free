@@ -3,12 +3,12 @@ slug: pod-what-makes-a-design-sell
 title: What makes a design sell
 summary: The five things most selling print-on-demand designs have in common, and the beginner mistakes that make good ideas fail.
 outcome: You have 20 design ideas for your niche, each written as a short brief.
-estMinutes: 15
+estMinutes: 50
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: Method lesson; the five principles are this course's own guidance, not a platform rule. No prices or platform facts.
+verifyNotes: "Method lesson; the five principles are this course's own guidance, not a platform rule. No prices or platform facts.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printify: How to start a print-on-demand business (2026)",
@@ -55,6 +55,44 @@ Tiny text, thin lines and lots of detail look great on your screen and disappear
 ::: callout warning
 Ideas must be your own. Never recreate another seller's design with small changes, even if your version is "better".
 :::
+
+## Do it, step by step
+
+::: step 1. Open your niche notes
+Open the phrases you collected in the niche phase.
+
+**You know it worked when** you have at least 30 phrases in front of you.
+:::
+
+::: step 2. Write 20 briefs
+In a sheet add columns Phrase, For, Product, Style. Fill one row per idea using the example.
+
+**You know it worked when** 20 rows are filled.
+:::
+
+::: step 3. Run the one-idea test
+Read each phrase aloud. If it needs explaining, shorten it or delete the row.
+
+**You know it worked when** every remaining brief is one clear idea.
+:::
+
+::: step 4. Do the phone test on sketches
+Write the phrase large on paper or in Canva and shrink it to thumbnail size.
+
+**You know it worked when** you can read it in one second.
+:::
+
+::: step 5. Choose your top 3
+Mark the three briefs you like most and copy them to your assignment.
+
+**You know it worked when** three are marked.
+:::
+
+## If something goes wrong
+
+- **Too many ideas look the same:** make variations of the best, not copies.
+- **Nothing feels special:** go back to the buyer and use their words.
+- **An idea copies another seller:** delete it.
 
 ::: checklist My design ideas
 

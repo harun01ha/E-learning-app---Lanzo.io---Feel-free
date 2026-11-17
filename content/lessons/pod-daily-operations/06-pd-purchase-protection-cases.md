@@ -3,12 +3,12 @@ slug: pd-purchase-protection-cases
 title: Etsy Purchase Protection and cases
 summary: Understand how Etsy cases work, when Etsy covers the refund, and how to keep your shop eligible.
 outcome: You know the case process, what makes you eligible for Purchase Protection, and how to respond to a case.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Eligibility and rules per Etsy Help; check current terms. Written 2026-11-14.
+verifyNotes: "Eligibility and rules per Etsy Help; check current terms. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: Purchase Protection for sellers",
@@ -53,10 +53,18 @@ Etsy may cover the refund for eligible orders when, for example, a tracked item 
 :::
 
 ::: step Check every order has tracking
+
+**You know it worked when** you have noted the conditions and the date you read them.
 :::
 
 ::: step Add "solve before a case" to your service SOP
 :::
+
+## If something goes wrong
+
+- **A case opens:** reply the same day with facts and an offer.
+- **You are wrong:** refund quickly.
+- **Evidence missing:** keep tracking and messages inside Etsy.
 
 ::: checklist Cases
 
@@ -67,4 +75,6 @@ Etsy may cover the refund for eligible orders when, for example, a tracked item 
 
 ::: assignment note My cases
 Write how many cases you had in the last 90 days and the main reason.
+
+**You know it worked when** your service SOP has the rule.
 :::

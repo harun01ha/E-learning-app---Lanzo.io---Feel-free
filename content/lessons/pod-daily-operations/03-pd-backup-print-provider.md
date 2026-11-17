@@ -3,12 +3,12 @@ slug: pd-backup-print-provider
 title: A backup print provider
 summary: Test a second print provider for your best products, so a slow or out-of-stock printer never stops your sales.
 outcome: Your top 3 products have a tested backup provider with samples approved.
-estMinutes: 30
+estMinutes: 60
 difficulty: medium
 estCostText: Sample costs
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Printify lets you choose between print providers per product; Printful runs its own facilities. Written 2026-11-14.
+verifyNotes: "Printify lets you choose between print providers per product; Printful runs its own facilities. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printify Help: Costs of selling on Etsy",
@@ -42,23 +42,37 @@ Print providers have busy seasons, run out of blank colours, and sometimes chang
 :::
 
 ::: step Order samples from a second provider
+
+**You know it worked when** three products are chosen.
 :::
 
 ::: step Compare samples with your current ones
 Colour, print sharpness, fabric or material, packaging.
+
+**You know it worked when** a table compares print, fabric and delivery with your current ones.
 :::
 
 ::: step Save the backup set-up
 Duplicate the product in your print tool with the backup provider, ready to switch.
+
+**You know it worked when** a backup set-up note exists.
 :::
 
 ::: step Update production partners
 If you switch, make sure your Etsy listing shows the right production partner.
+
+**You know it worked when** the second provider is listed in Etsy partners.
 :::
 
 ::: callout tip
 Switching providers can change colours a little. Update listing photos if the difference is visible.
 :::
+
+## If something goes wrong
+
+- **Samples worse:** try another provider.
+- **Delivery slower:** adjust processing time.
+- **Costs higher:** raise price or choose different products.
 
 ::: checklist Backup provider
 

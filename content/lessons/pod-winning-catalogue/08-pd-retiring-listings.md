@@ -3,12 +3,12 @@ slug: pd-retiring-listings
 title: Retiring listings that don't sell
 summary: Decide when to keep, refresh or deactivate listings, so your shop stays focused and renewal fees go where they pay.
 outcome: You have a rule for retiring listings and applied it to your shop.
-estMinutes: 20
+estMinutes: 45
 difficulty: easy
 estCostText: Saves listing renewal fees
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Listing fee and renewal per Etsy fees help; rule is our guideline. Written 2026-11-14.
+verifyNotes: "Listing fee and renewal per Etsy fees help; rule is our guideline. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: Fees and taxes for selling on Etsy",
@@ -40,10 +40,18 @@ Every listing renews and costs a small fee. More importantly, dozens of dead lis
 :::
 
 ::: step Apply the rule
+
+**You know it worked when** a six-month sheet lists every listing.
 :::
 
 ::: step Save files of retired designs
 :::
+
+## If something goes wrong
+
+- **A listing has favourites:** try a variation before retiring.
+- **You are unsure:** refresh first, then decide.
+- **Auto-renew on a dead listing:** turn it off.
 
 ::: checklist Retire
 
@@ -54,4 +62,6 @@ Every listing renews and costs a small fee. More importantly, dozens of dead lis
 
 ::: assignment note My clean-up
 Write how many listings you kept, refreshed and deactivated.
+
+**You know it worked when** design files and text of retired listings are saved.
 :::

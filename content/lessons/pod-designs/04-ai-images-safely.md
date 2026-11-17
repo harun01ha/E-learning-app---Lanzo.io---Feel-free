@@ -3,12 +3,12 @@ slug: pod-ai-images-safely
 title: Using AI images safely and honestly
 summary: When AI image tools help, what Etsy requires you to disclose, why you may not own pure AI images, and the checks every AI design needs.
 outcome: You know Etsy's AI disclosure rule and have a checklist for any AI-assisted design.
-estMinutes: 20
+estMinutes: 50
 difficulty: medium
 estCostText: Depends on the tool; many have free tiers
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy creativity standards checked 2026-11-05: seller-prompted AI creations fall under 'Designed by a seller' and sellers must disclose AI use in the listing description. US Copyright Office Part 2 report (early 2025), as summarised by Authors Alliance on 2025-02-20: prompts alone don't give enough control for copyright; substantial human edits or selection and arrangement can be protected. EU position not covered here. General information, not legal advice. Each AI tool has its own terms for commercial use."
+verifyNotes: "Etsy creativity standards checked 2026-11-05: seller-prompted AI creations fall under 'Designed by a seller' and sellers must disclose AI use in the listing description. US Copyright Office Part 2 report (early 2025), as summarised by Authors Alliance on 2025-02-20: prompts alone don't give enough control for copyright; substantial human edits or selection and arrangement can be protected. EU position not covered here. General information, not legal advice. Each AI tool has its own terms for commercial use.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy: Creativity standards",
@@ -45,6 +45,50 @@ What this means for you: someone may legally copy a pure AI image you sell, and 
 - **Patterns and backgrounds** you edit and recolour
 
 ## Check every AI design
+
+## Do it, step by step
+
+::: step 1. Decide whether to use AI
+Write yes or no and the tools you will use.
+
+**You know it worked when** your choice is written.
+:::
+
+::: step 2. Read the tool terms
+Open the terms of the tool and find the line on commercial use. Save a screenshot.
+
+**You know it worked when** the terms allow selling on products.
+:::
+
+::: step 3. Generate ideas
+Create 5 images from your own prompts without brands, artists or characters.
+
+**You know it worked when** five drafts are saved.
+:::
+
+::: step 4. Rework each one
+Add your own lettering, layout and colours so the result is clearly yours.
+
+**You know it worked when** each image shows real changes by you.
+:::
+
+::: step 5. Run the AI design check
+Go through the checklist for each design and fix extra fingers, warped letters and lookalike logos.
+
+**You know it worked when** each design passes the six checks.
+:::
+
+::: step 6. Write the disclosure line
+Add the true AI line to your description template.
+
+**You know it worked when** the line is saved.
+:::
+
+## If something goes wrong
+
+- **It looks like a famous logo:** delete it.
+- **Letters are broken:** type the text yourself.
+- **Terms unclear:** choose another tool.
 
 ::: checklist AI design check
 

@@ -3,12 +3,12 @@ slug: pd-replying-reviews-etsy
 title: Replying to reviews on Etsy
 summary: Use Etsy's review replies and messages to calm unhappy buyers, show future buyers you care, and fix the cause.
 outcome: Every 1 to 3 star review has a calm reply, and its cause is on your fix list.
-estMinutes: 20
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Etsy review reply rules per Etsy Help. Written 2026-11-14.
+verifyNotes: "Etsy review reply rules per Etsy Help. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: How the review system works for sellers",
@@ -39,10 +39,18 @@ If a review contains abuse, private information or is about something unrelated,
 :::
 
 ::: step Add each cause to the fix list
+
+**You know it worked when** every open 1 to 3 star review has a calm reply.
 :::
 
 ::: step Check new reviews in your daily routine
 :::
+
+## If something goes wrong
+
+- **You are upset:** wait an hour.
+- **Review breaks rules:** report it.
+- **Same cause again:** fix the product or the listing.
 
 ::: checklist Review replies
 
@@ -52,4 +60,6 @@ If a review contains abuse, private information or is about something unrelated,
 
 ::: assignment note My review replies
 Write the most common cause in your bad reviews and the fix you made.
+
+**You know it worked when** new reviews are in your daily list.
 :::
