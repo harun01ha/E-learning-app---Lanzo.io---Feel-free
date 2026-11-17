@@ -3,12 +3,12 @@ slug: kx-catalogue-thinking
 title: "Think in a catalogue, not one book"
 summary: "Plan your books as a catalogue where each new book helps sell the others."
 outcome: "You have a catalogue map with your next 6 books."
-estMinutes: 30
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "General practice. Written 2026-11-14."
+verifyNotes: "General practice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Book trends data",
@@ -34,7 +34,15 @@ Stay in one genre or topic long enough to build readers.
 :::
 
 ::: step Plan the next 6
+
+**You know it worked when** a table lists each book with sales, pages and series.
 :::
+
+## If something goes wrong
+
+- **No sales data:** wait.
+- **Too many ideas:** pick the best.
+- **Plan too big:** drop to three.
 
 ::: checklist Catalogue
 

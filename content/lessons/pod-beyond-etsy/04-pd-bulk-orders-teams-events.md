@@ -3,12 +3,12 @@ slug: pd-bulk-orders-teams-events
 title: Bulk orders for teams and events
 summary: Sell custom bulk orders for teams, events, families and companies with clear quotes, proofs and timelines.
 outcome: You have a bulk order quote template, a proof process and a minimum order rule.
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Bulk discounts and production limits per print provider; check before quoting. Written 2026-11-14.
+verifyNotes: "Bulk discounts and production limits per print provider; check before quoting. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -46,7 +46,15 @@ One bulk order for a family reunion, a sports team or a small company can equal 
 :::
 
 ::: step Add "custom and bulk orders welcome" to your shop
+
+**You know it worked when** a quote template and a minimum order exist.
 :::
+
+## If something goes wrong
+
+- **Print company has no bulk price:** ask support.
+- **Deadline tight:** quote extra time.
+- **Design needs approval:** send a proof first.
 
 ::: checklist Bulk orders
 

@@ -3,12 +3,12 @@ slug: kx-reader-community
 title: "A reader community"
 summary: "Create a small space where readers talk with you and each other, to build loyal fans."
 outcome: "You've chosen a community format and posted the first prompt."
-estMinutes: 20
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "General practice. Written 2026-11-14."
+verifyNotes: "General practice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "European Commission: Data protection rules for business",
@@ -40,7 +40,15 @@ Fans who feel part of something buy every book, tell friends and join advance te
 :::
 
 ::: step Post the first prompt
+
+**You know it worked when** one format is chosen with a reason.
 :::
+
+## If something goes wrong
+
+- **Nobody replies:** ask a simple question.
+- **Time sink:** limit to 15 minutes a day.
+- **Rules:** write clear community rules.
 
 ::: checklist Community
 

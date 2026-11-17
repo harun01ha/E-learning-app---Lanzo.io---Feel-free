@@ -3,12 +3,12 @@ slug: kdp-edit-proofread
 title: Self-edit, proofread and fact-check
 summary: Turn your draft into a clean, accurate book with a simple three-pass edit, free tools, a fact-check log and an honest look at when to hire help.
 outcome: Your manuscript has been edited, proofread and fact-checked, with a log of your sources.
-estMinutes: 45
+estMinutes: 90
 difficulty: medium
 estCostText: "Free (editor or proofreader optional)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Three-pass method, tools and costs are our guidelines; LanguageTool and Grammarly have free plans (check current plans). KDP Guide to Kindle content quality (G200952510) lists quality issues like typos and formatting that can trigger notices. Checked 2026-11-07."
+verifyNotes: "Three-pass method, tools and costs are our guidelines; LanguageTool and Grammarly have free plans (check current plans). KDP Guide to Kindle content quality (G200952510) lists quality issues like typos and formatting that can trigger notices. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Guide to Kindle content quality",
@@ -62,6 +62,44 @@ For a first short guide, **careful self-editing plus a proofreader** is a good b
 ::: callout mistake
 Proofreading on the screen where you wrote it. Change the font, print it, or listen to it. Fresh eyes find twice as much.
 :::
+
+## Do it, step by step
+
+::: step 1. Wait
+Leave the draft for two days.
+
+**You know it worked when** you did not open it for two days.
+:::
+
+::: step 2. Do pass one: structure
+Check the order, cut repeated chapters and add missing steps.
+
+**You know it worked when** the table of contents makes sense.
+:::
+
+::: step 3. Do pass two: sentences
+Read aloud, shorten long sentences and delete filler.
+
+**You know it worked when** the text reads smoothly.
+:::
+
+::: step 4. Do pass three: typos
+Use a free tool such as LanguageTool or Grammarly and then read backwards.
+
+**You know it worked when** no tool warnings remain.
+:::
+
+::: step 5. Fact-check
+For every claim add the source in a fact-check log.
+
+**You know it worked when** every claim has a source.
+:::
+
+## If something goes wrong
+
+- **You are tired of it:** take another break.
+- **Tools disagree:** trust your ear and a human reader.
+- **Big mistakes remain:** consider a paid editor.
 
 ::: checklist Edit done
 

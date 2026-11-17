@@ -3,12 +3,12 @@ slug: pd-printing-in-house
 title: When printing in-house pays
 summary: Calculate whether buying your own printing equipment makes sense for your volume, and what extra work it brings.
 outcome: You have a break-even calculation for in-house printing and a clear decision.
-estMinutes: 30
+estMinutes: 60
 difficulty: hard
 estCostText: Equipment can cost from hundreds to many thousands [verify]
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Equipment and material costs vary widely; get quotes. Written 2026-11-14.
+verifyNotes: "Equipment and material costs vary widely; get quotes. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -45,7 +45,15 @@ Keep the print provider for most products and print only your top seller in-hous
 :::
 
 ::: step Decide: now, later, or never
+
+**You know it worked when** a table shows cost per item in-house and on demand.
 :::
+
+## If something goes wrong
+
+- **Break-even too far:** stay on demand.
+- **Machine quotes differ:** get three.
+- **Space and time missing:** do not start.
 
 ::: checklist In-house printing
 

@@ -3,12 +3,12 @@ slug: kdp-description
 title: A description that sells, with formatting
 summary: Write a short, scannable book description that turns browsers into buyers, using the formatting KDP allows.
 outcome: Your book description is written, formatted and checked against KDP's rules.
-estMinutes: 40
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP description help (G201189630): max 4,000 characters including HTML; allowed tags br, p, b, i, em, u, h4-h6, ol, ul, li; not allowed: contact details, URLs, reviews/testimonials, review requests, ads, time-sensitive info, price/availability, emojis, keywords. About 150 words recommended. Checked 2026-11-07. Structure is our guideline."
+verifyNotes: "KDP description help (G201189630): max 4,000 characters including HTML; allowed tags br, p, b, i, em, u, h4-h6, ol, ul, li; not allowed: contact details, URLs, reviews/testimonials, review requests, ads, time-sensitive info, price/availability, emojis, keywords. About 150 words recommended. Checked 2026-11-07. Structure is our guideline.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon KDP: Book description"
     url: "https://kdp.amazon.com/en_US/help/topic/G201189630"
@@ -60,6 +60,44 @@ Paste your text into KDP's description box and use the preview. Then look at the
 ::: callout mistake
 Copying reader reviews or "praise" quotes into the description. That is not allowed. In the US, editorial reviews can go in your Author Central page instead (lesson 8).
 :::
+
+## Do it, step by step
+
+::: step 1. Write the hook and promise
+Write 1 to 2 lines about the reader problem in bold and 1 to 2 lines on the promise.
+
+**You know it worked when** two short lines are written.
+:::
+
+::: step 2. Add four to six bullets
+List concrete benefits, not chapter titles. For activity books add counts, large print, solutions and page size.
+
+**You know it worked when** 4 to 6 bullets are written.
+:::
+
+::: step 3. Add who it is for and the call to action
+Add one short line and "Scroll up and get your copy today."
+
+**You know it worked when** the description follows the five parts.
+:::
+
+::: step 4. Check the rules
+Remove links, emails, reviews, prices, emojis, time offers and keyword lists. Count the characters, under 4,000.
+
+**You know it worked when** nothing is on the not-allowed list.
+:::
+
+::: step 5. Add formatting in KDP
+In the KDP details page use the editor buttons for bold, italic, lists and headings, then use Preview.
+
+**You know it worked when** the preview looks clean on a phone.
+:::
+
+## If something goes wrong
+
+- **Formatting breaks:** use the editor buttons, not pasted code.
+- **Description rejected:** remove claims and links.
+- **Too long:** cut to about 150 words.
 
 ::: checklist Description ready
 

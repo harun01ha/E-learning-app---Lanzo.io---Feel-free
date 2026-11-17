@@ -3,12 +3,12 @@ slug: pod-best-first-products
 title: "Best first products: tees, sweatshirts, mugs, posters, totes"
 summary: Which products to start with, why fewer is better, and how to match products to your niche and designs.
 outcome: You have picked 2 or 3 product types for your first collection.
-estMinutes: 15
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: Product examples from Printful's 2026 guide. The "2 or 3 product types" limit is this course's guideline. No prices.
+verifyNotes: "Product examples from Printful's 2026 guide. The '2 or 3 product types' limit is this course's guideline. No prices.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printful: How to start a print-on-demand business (2026)",
@@ -49,6 +49,38 @@ Choose at least one product that leaves a good profit per sale (like a sweatshir
 ::: callout mistake
 Avoid complex products for your first test: all-over-print clothing, shoes, jewellery or items with many sizes and colours. More variants mean more things that can go wrong.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the product table
+Copy the five products into a sheet with columns Product, Why, Watch out, Fits my niche.
+
+**You know it worked when** five rows exist.
+:::
+
+::: step 2. Match them to your niche
+Use the four niche types and mark which products fit your buyer.
+
+**You know it worked when** two or three products are marked.
+:::
+
+::: step 3. Pick two or three
+Choose the product types for your first collection.
+
+**You know it worked when** your choice is written with a reason.
+:::
+
+::: step 4. Check the print company catalogue
+Search each chosen product in Printify or Printful and note the base cost.
+
+**You know it worked when** each product has a base cost written.
+:::
+
+## If something goes wrong
+
+- **You want ten products:** keep to two or three.
+- **A product has high shipping:** check the price sheet.
+- **Design does not fit:** change the product.
 
 ::: checklist My first products
 

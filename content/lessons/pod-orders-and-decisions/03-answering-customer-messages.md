@@ -3,12 +3,12 @@ slug: pod-answering-customer-messages
 title: Answering customer messages
 summary: How fast to reply, saved replies for the questions you'll get most, and how to stay calm and honest with a difficult buyer.
 outcome: You have 5 saved replies ready and a daily habit for checking messages.
-estMinutes: 20
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy Purchase Protection (checked 2026-11-06) requires a reply to a buyer's Help with Order message within 48 hours. Etsy's case guidance asks sellers to keep case communication in the case log and gives tracking or messages as proof of the agreed address. The 24-hour reply goal and the saved-reply templates are this course's guidelines. Whether Etsy calls the feature 'saved replies' was not checked; look for it in Etsy Messages."
+verifyNotes: "Etsy Purchase Protection (checked 2026-11-06) requires a reply to a buyer's Help with Order message within 48 hours. Etsy's case guidance asks sellers to keep case communication in the case log and gives tracking or messages as proof of the agreed address. The 24-hour reply goal and the saved-reply templates are this course's guidelines. Whether Etsy calls the feature 'saved replies' was not checked; look for it in Etsy Messages.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: Purchase Protection for sellers",
@@ -45,14 +45,20 @@ Write these once and save them in Etsy Messages, then adjust the details each ti
 
 ::: step Read it twice, answer once
 Look for the real problem behind the angry words. Usually it's "I'm worried my gift won't arrive".
+
+**You know it worked when** your reply answers the exact question.
 :::
 
 ::: step Offer a solution, not an excuse
 "Your print partner messed up" isn't the buyer's problem. "I'll send a new one today" is a solution.
+
+**You know it worked when** the reply offers one clear solution.
 :::
 
 ::: step Keep it on Etsy
 Answer only through Etsy Messages, and keep the details of any agreement there. If a case is opened, Etsy looks at what's in your messages and the case log.
+
+**You know it worked when** the conversation stays in Etsy messages.
 :::
 
 ::: callout mistake
@@ -62,6 +68,12 @@ Don't ask a buyer to pay you outside Etsy or move the chat to WhatsApp or email.
 ::: callout tip
 Every question a buyer asks is a gap in your listing. If two people ask the same thing, add the answer to the description.
 :::
+
+## If something goes wrong
+
+- **Message is rude:** stay calm and polite.
+- **No answer from the buyer:** follow up once.
+- **Same question repeats:** add it to the listing.
 
 ::: checklist Messages
 

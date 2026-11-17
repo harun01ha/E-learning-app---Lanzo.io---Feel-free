@@ -3,12 +3,12 @@ slug: kdp-keywords
 title: The 7 keyword boxes
 summary: Fill KDP's seven keyword boxes with the phrases real readers type, without wasting space or breaking the rules.
 outcome: Your seven keyword phrases are chosen from your research and ready to paste into KDP.
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Free (paid research tools optional)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP keywords help (G201298500): up to 7 keywords or short phrases; avoid words already in title or categories, quality claims, time-sensitive words, 'book', other authors' names, brands you don't own, quotes, programme names like Kindle+, HTML; can be changed any time. Strategy tips are our guidelines. Checked 2026-11-07."
+verifyNotes: "KDP keywords help (G201298500): up to 7 keywords or short phrases; avoid words already in title or categories, quality claims, time-sensitive words, 'book', other authors' names, brands you don't own, quotes, programme names like Kindle+, HTML; can be changed any time. Strategy tips are our guidelines. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon KDP: Make your book more discoverable with keywords"
     url: "https://kdp.amazon.com/en_US/help/topic/G201298500"
@@ -65,6 +65,44 @@ After 4–6 weeks, check which searches bring buyers (your Amazon Ads search-ter
 ::: callout mistake
 Repeating the same word across boxes ("budget planner", "budget book", "budget journal"). Amazon already combines words, so you waste boxes. Use each box for a new idea.
 :::
+
+## Do it, step by step
+
+::: step 1. Open your demand list
+Open the phrases from the find-your-idea phase.
+
+**You know it worked when** you have at least 20 phrases.
+:::
+
+::: step 2. Check autocomplete
+Type each phrase in the Amazon Books search bar and note the suggestions.
+
+**You know it worked when** each phrase has real suggestions.
+:::
+
+::: step 3. Remove banned words
+Delete words already in the title, subtitle or categories, claims, the word book and brands.
+
+**You know it worked when** no banned words remain.
+:::
+
+::: step 4. Choose seven phrases
+Cover different angles: reader, problem, use. Write each in the order a person types.
+
+**You know it worked when** seven phrases are in a table.
+:::
+
+::: step 5. Enter them in KDP
+On the details page open Keywords and type one phrase per box. Save.
+
+**You know it worked when** KDP accepts all seven without warning.
+:::
+
+## If something goes wrong
+
+- **A box shows an error:** shorten the phrase.
+- **You repeat words:** change the angle.
+- **You can change them later:** revisit after 30 days.
 
 ::: checklist Keywords ready
 

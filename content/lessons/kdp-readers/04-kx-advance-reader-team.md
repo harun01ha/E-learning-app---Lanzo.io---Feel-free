@@ -3,12 +3,12 @@ slug: kx-advance-reader-team
 title: "An advance-reader team"
 summary: "Build a group of readers who get early copies and may leave honest reviews at launch."
 outcome: "You have an advance-reader sign-up and rules."
-estMinutes: 25
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Advance copies are allowed if reviews aren't required or rewarded and reviewers aren't family; Amazon may remove reviews it sees as biased. Disclosure of free copies is recommended. Written 2026-11-14."
+verifyNotes: "Advance copies are allowed if reviews aren't required or rewarded and reviewers aren't family; Amazon may remove reviews it sees as biased. Disclosure of free copies is recommended. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Customer reviews",
@@ -38,7 +38,15 @@ A book with reviews on day one sells better. An advance-reader team (fans who ge
 :::
 
 ::: step Recruit 20 readers
+
+**You know it worked when** an invite explains what you offer and what you ask, with no pressure on stars.
 :::
+
+## If something goes wrong
+
+- **Few readers:** ask your newsletter.
+- **Reviews are not honest:** you must not ask for positive reviews.
+- **Late reading:** send one reminder.
 
 ::: checklist Advance team
 

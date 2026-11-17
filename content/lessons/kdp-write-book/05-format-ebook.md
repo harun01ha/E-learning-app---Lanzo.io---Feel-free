@@ -3,12 +3,12 @@ slug: kdp-format-ebook
 title: "Format your ebook: Kindle Create and other tools"
 summary: Turn your manuscript into a clean Kindle ebook with Word or Kindle Create, check it in Kindle Previewer, and compare paid formatting tools.
 outcome: You have an ebook file that looks right on phone, tablet and Kindle in Kindle Previewer.
-estMinutes: 50
+estMinutes: 75
 difficulty: medium
 estCostText: "Free (paid tools optional)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Ebook formats (G200634390): DOC/DOCX, KPF (Kindle Create), EPUB recommended; HTML, RTF, TXT accepted; PDF only in some languages; MOBI no longer accepted for fixed-layout (March 2025). Kindle Create (G7R2L7V5X6SJH948, GUGQ4WDZ92F733GC): Windows and Mac, imports DOC/DOCX, images JPG/PNG, produces KPF; reflowable, print replica and comics; tables/lists/footnotes edited in source. Kindle Previewer: free (G202131170). Atticus $147 one-time (Windows/Mac/web); Vellum Mac only, Ebooks $199.99, Press $249.99 (inkfluenceai comparison 2026, verify on vendor sites). Checked 2026-11-07."
+verifyNotes: "Ebook formats (G200634390): DOC/DOCX, KPF (Kindle Create), EPUB recommended; HTML, RTF, TXT accepted; PDF only in some languages; MOBI no longer accepted for fixed-layout (March 2025). Kindle Create (G7R2L7V5X6SJH948, GUGQ4WDZ92F733GC): Windows and Mac, imports DOC/DOCX, images JPG/PNG, produces KPF; reflowable, print replica and comics; tables/lists/footnotes edited in source. Kindle Previewer: free (G202131170). Atticus $147 one-time (Windows/Mac/web); Vellum Mac only, Ebooks $199.99, Press $249.99 (inkfluenceai comparison 2026, verify on vendor sites). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Supported ebook manuscript formats",
@@ -81,6 +81,44 @@ Open your KPF, EPUB or DOCX in the free **Kindle Previewer** and check:
 ::: callout mistake
 Uploading a PDF as your ebook. PDFs don't reflow and are only accepted in some languages. Use DOCX, KPF or EPUB.
 :::
+
+## Do it, step by step
+
+::: step 1. Prepare the Word file
+Use heading styles for chapters, one font, no manual page breaks except between chapters.
+
+**You know it worked when** the navigation pane shows chapter headings.
+:::
+
+::: step 2. Install Kindle Create
+Download Kindle Create from Amazon and open your file.
+
+**You know it worked when** the file opens with chapters detected.
+:::
+
+::: step 3. Format the book
+Follow the six steps in the lesson to set the title page, chapters, images and table of contents.
+
+**You know it worked when** the preview shows a clean book.
+:::
+
+::: step 4. Export the file
+Use the export option to save a KPF or EPUB file.
+
+**You know it worked when** a file is saved.
+:::
+
+::: step 5. Check in Kindle Previewer
+Open it in Kindle Previewer and view it as phone and tablet.
+
+**You know it worked when** no layout errors show.
+:::
+
+## If something goes wrong
+
+- **Chapters not detected:** apply heading styles.
+- **Images too big:** resize them.
+- **Fonts odd:** use the default font.
 
 ::: checklist Ebook formatted
 

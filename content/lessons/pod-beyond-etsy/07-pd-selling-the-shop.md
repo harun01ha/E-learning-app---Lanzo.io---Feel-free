@@ -3,12 +3,12 @@ slug: pd-selling-the-shop
 title: Selling the shop
 summary: Understand what makes a print-on-demand business sellable, what can and cannot be transferred, and how to sell safely.
 outcome: You know what a buyer would get, the limits of transferring an Etsy shop, and the safe selling steps.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Marketplace or broker fees if you sell [verify]
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Etsy's terms limit account transfers; check the Seller Policy and terms before any sale. Not legal advice. Written 2026-11-14.
+verifyNotes: "Etsy's terms limit account transfers; check the Seller Policy and terms before any sale. Not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy: Seller Policy",
@@ -50,7 +50,15 @@ Businesses built only on one Etsy account are harder to sell. Own store, brand a
 :::
 
 ::: step Pick one asset to strengthen this year
+
+**You know it worked when** a list names assets: designs, listings, domain, email list.
 :::
+
+## If something goes wrong
+
+- **Buyers want proof:** keep clean records.
+- **Platform rules on transfers:** check them before you promise anything.
+- **Value unclear:** ask an adviser.
 
 ::: checklist Selling
 

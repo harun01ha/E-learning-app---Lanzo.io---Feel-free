@@ -3,12 +3,12 @@ slug: kx-new-covers-slow-books
 title: "New covers for slow books"
 summary: "Refresh covers on books that don't sell, so they match the genre and catch readers' eyes."
 outcome: "You've chosen one slow book for a cover refresh and briefed a designer."
-estMinutes: 25
+estMinutes: 60
 difficulty: easy
 estCostText: Cover design fees
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Cover changes can be uploaded to the same book. Written 2026-11-14."
+verifyNotes: "Cover changes can be uploaded to the same book. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Cover image guidelines for Kindle ebooks",
@@ -31,13 +31,23 @@ Readers judge books by covers, fast. A cover that doesn't look like its genre ge
 :::
 
 ::: step Collect 5 covers in the genre you like
+
+**You know it worked when** one book is chosen based on sales numbers.
 :::
 
 ::: step Brief a designer
 :::
 
 ::: step Track sales before and after
+
+**You know it worked when** a brief is sent with the examples.
 :::
+
+## If something goes wrong
+
+- **Cover cost high:** start with one.
+- **No change:** wait 30 days.
+- **Designer copies:** use references only.
 
 ::: checklist Cover refresh
 

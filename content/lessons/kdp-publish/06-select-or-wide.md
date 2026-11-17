@@ -3,12 +3,12 @@ slug: kdp-select-or-wide
 title: "KDP Select or wide: decide for this book"
 summary: Decide whether this ebook goes exclusive with KDP Select and Kindle+, or is sold wide in other stores too.
 outcome: You have chosen KDP Select or wide for this ebook, with a date to review the choice.
-estMinutes: 25
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "As verified in the How KDP works phase (2026-11-07): KDP Select lasts 90 days and renews automatically unless turned off; exclusivity applies to the ebook only (KDP plus public libraries allowed); paperbacks can be sold anywhere; Kindle Unlimited renamed Kindle+ in October 2026; enrolled books can use Kindle Countdown Deals (Amazon.com and .co.uk) and Free Book Promotion (max 5 free days per 90-day period). Decision table is our guideline."
+verifyNotes: "As verified in the How KDP works phase (2026-11-07): KDP Select lasts 90 days and renews automatically unless turned off; exclusivity applies to the ebook only (KDP plus public libraries allowed); paperbacks can be sold anywhere; Kindle Unlimited renamed Kindle+ in October 2026; enrolled books can use Kindle Countdown Deals (Amazon.com and .co.uk) and Free Book Promotion (max 5 free days per 90-day period). Decision table is our guideline.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon KDP: KDP Select enrollment"
     url: "https://kdp.amazon.com/en_US/help/topic/GD9PMU58BV24QFZ7"
@@ -53,6 +53,44 @@ If your ebook is in KDP Select, it must not be for sale anywhere else, including
 ::: callout tip
 Put a reminder in your calendar 10 days before the 90-day term ends, so you choose on purpose instead of letting it auto-renew.
 :::
+
+## Do it, step by step
+
+::: step 1. Check Kindle+ in your category
+Open the top ten books and note how many show Read for free.
+
+**You know it worked when** you counted how many are in Kindle+.
+:::
+
+::: step 2. Check your outside audience
+Write whether you have an audience outside Amazon.
+
+**You know it worked when** one line is written.
+:::
+
+::: step 3. Decide
+Use the table. For most first books choose Select for 90 days. Write the choice and two reasons.
+
+**You know it worked when** a decision is written.
+:::
+
+::: step 4. Make sure no copy is elsewhere
+If you chose Select check that no other store sells the ebook.
+
+**You know it worked when** no other store lists it.
+:::
+
+::: step 5. Set a reminder
+Create a calendar event 10 days before the 90-day term ends.
+
+**You know it worked when** the reminder shows in your calendar.
+:::
+
+## If something goes wrong
+
+- **Auto-renewed by mistake:** untick before the next term.
+- **Ebook is on your own website:** remove it first.
+- **Unsure:** start with Select and review after 90 days.
 
 ::: checklist Decision made
 

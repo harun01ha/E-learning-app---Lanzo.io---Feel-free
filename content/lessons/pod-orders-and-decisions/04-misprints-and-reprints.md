@@ -3,12 +3,12 @@ slug: pod-misprints-and-reprints
 title: Misprints, returns and reprints with your printer
 summary: What to do step by step when an item arrives wrong, how to claim a reprint from Printify or Printful, and how to handle change-of-mind returns.
 outcome: You know your print company's claim process and have handled (or rehearsed) one problem order from start to finish.
-estMinutes: 20
+estMinutes: 50
 difficulty: medium
 estCostText: Free when the print company accepts the claim; change-of-mind returns cost you
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Printful and Printify refund and reprint policies (checked 2026-11-06): report within 30 days of delivery through the 'Submit issue' form with a clear photo (one photo or video showing all affected items if several share a design); damaged products and manufacturing errors get a free reprint or refund, and the damaged item doesn't need to be returned; customer-chosen wrong size or colour and change of mind are not covered. Printify: DTG print placement within 0.5 inch isn't a defect. EU 14-day withdrawal right from the Open your Etsy shop phase, lesson 8. The problem log is this course's suggestion."
+verifyNotes: "Printful and Printify refund and reprint policies (checked 2026-11-06): report within 30 days of delivery through the 'Submit issue' form with a clear photo (one photo or video showing all affected items if several share a design); damaged products and manufacturing errors get a free reprint or refund, and the damaged item doesn't need to be returned; customer-chosen wrong size or colour and change of mind are not covered. Printify: DTG print placement within 0.5 inch isn't a defect. EU 14-day withdrawal right from the Open your Etsy shop phase, lesson 8. The problem log is this course's suggestion.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printful Help: How does Printful handle refunds and returns?",
@@ -48,18 +48,26 @@ Printify says a print placed up to **0.5 inch** off on DTG products isn't a defe
 
 ::: step 1. Answer the buyer kindly
 Say sorry, ask for a photo, and offer a replacement or refund as your policy says.
+
+**You know it worked when** the buyer has a kind reply that asks for photos.
 :::
 
 ::: step 2. Claim from your print company
 In your print company's dashboard, open the order and use **Submit issue**. Add the buyer's photo and describe the problem in one or two sentences. If several items with the same design are affected, use one photo showing all of them.
+
+**You know it worked when** the claim is sent to the print company with photos inside the limit.
 :::
 
 ::: step 3. Choose reprint or refund
 If the buyer wants a replacement, ask for a reprint to their address. If they want their money back, refund them on Etsy and ask your print company for a refund to you.
+
+**You know it worked when** you chose reprint or refund and the print company accepted.
 :::
 
 ::: step 4. Tell the buyer what happens next
 "Your new T-shirt is being printed and should ship by [date]. You don't need to send the first one back."
+
+**You know it worked when** the buyer knows what happens next and when.
 :::
 
 ## Change-of-mind returns
@@ -78,6 +86,12 @@ Keep a **problem log** in your price sheet: date, order, problem, who paid, and 
 ::: callout mistake
 Don't wait to report a problem. Buyers often message weeks after delivery, and the 30-day clock is counted from delivery, not from when the buyer tells you.
 :::
+
+## If something goes wrong
+
+- **Claim denied:** read the reason and the policy.
+- **Buyer wants a refund:** give it if faster.
+- **Same fault again:** change the file or provider.
 
 ::: checklist Problems
 
