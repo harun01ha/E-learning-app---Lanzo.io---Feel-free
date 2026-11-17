@@ -66,6 +66,7 @@ Shopify's own full walk-through of a new store. Watch the first minutes now to s
 ## Open the account
 
 ::: step 1. Go to shopify.com and start the trial [screenshot 5-1-a.png]
+
 1. Open [shopify.com](https://www.shopify.com) and click **Start free trial** (the button may also read **Start for free**).
 2. Enter your **business email address** and continue.
 3. Create a password you don't use anywhere else. Save it in a password manager or write it down somewhere safe, not in a note on your phone.
@@ -112,6 +113,7 @@ Don't choose SMS (text message) codes if the authenticator app is offered. Phone
 :::
 
 ::: step 4. Fill in store details [screenshot 5-1-c.png]
+
 1. In the admin, click **Settings** at the bottom of the left menu.
 2. Click **General**.
 3. Under the store details, click the pencil to edit and set:
