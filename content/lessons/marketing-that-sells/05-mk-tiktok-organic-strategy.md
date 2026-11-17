@@ -3,12 +3,12 @@ slug: mk-tiktok-organic-strategy
 title: TikTok organic strategy that sells
 summary: Build a TikTok account that sells without ads, using formats, hooks and a posting rhythm that show the product in use.
 outcome: You have a TikTok content plan with 5 formats, 20 hooks and a posting rhythm, plus the rules on music and disclosure.
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Business accounts must use the Commercial Music Library for sounds (TikTok/Soundstripe). Commercial Content Disclosure setting for paid partnerships. Posting frequency is our guideline. Written 2026-11-14."
+verifyNotes: "Business accounts must use the Commercial Music Library for sounds (TikTok/Soundstripe). Commercial Content Disclosure setting for paid partnerships. Posting frequency is our guideline. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "TikTok: How to turn on the Commercial Content Disclosure setting",
@@ -65,21 +65,55 @@ Put text on screen too: many people watch without sound.
 - Turn on **Commercial Content Disclosure** for paid partnerships and brand content when required.
 - No fake claims, no fake before/after, no fake reviews. TikTok removes misleading content.
 
-::: step Choose 3 of the 5 formats
-The ones that fit your product best.
+## Before you start
+
+- **A TikTok business account** (in the app: Profile, Menu, Settings and privacy, Account, Switch to Business Account). Business accounts may only use sounds from the Commercial Music Library.
+- **Your phone**, good light and your product.
+- **A sheet** with a tab named "TikTok".
+
+## Do it, step by step
+
+::: step 1. Choose 3 of the 5 formats
+In the "TikTok" tab write the five formats in column A. Mark the three that fit your product best in column B with yes. Test each: could you film it with the product you have today?
+
+**You know it worked when** exactly three formats show yes and you could film each one tomorrow.
 :::
 
-::: step Write 20 hooks
-Save them in your content plan.
+::: step 2. Write 20 hooks
+In a second tab write 20 hooks in column A, one per row, using the examples as a model. Put the format next to each in column B. Add the text that appears on screen in column C.
+
+**You know it worked when** 20 rows have a hook, a format and on-screen text.
 :::
 
-::: step Batch film 10 videos
-On one day, using your hooks and formats.
+::: step 3. Find sounds you may use
+Open TikTok and search "Commercial Music Library". Pick three tracks or use no music. Save them to your favourites.
+
+**You know it worked when** three allowed sounds are saved, or you decided to use only your voice.
 :::
 
-::: step Review after 2 weeks
-Which hooks and formats got the best watch time and clicks? Make more of those.
+::: step 4. Batch film 10 videos
+On one day film 10 videos using 10 of your hooks and your three formats. Film each hook twice, close up, vertical, in daylight. Name the files with the hook number.
+
+**You know it worked when** 10 files are saved with their hook numbers in the name.
 :::
+
+::: step 5. Post and note
+Post one to three videos a day. Add text on screen and turn on Commercial Content Disclosure for paid partnerships when required. In your sheet note the date of each post.
+
+**You know it worked when** your sheet lists each post with its date and hook number.
+:::
+
+::: step 6. Review after 2 weeks
+After two weeks open each video's analytics (open the video, tap the three dots or the analytics button). Write for each: 2-second view rate (if shown), average watch time, shares, profile visits and link clicks. Sort by watch time.
+
+**You know it worked when** you can name your top two hooks and your top format, and you plan to make more of them.
+:::
+
+## If something goes wrong
+
+- **No views at all.** Check that the video follows the rules (no copied sounds, no watermarks from other apps). Post the same idea with a new hook.
+- **The music is muted.** On a business account only Commercial Music Library sounds are allowed. Replace it.
+- **You are posting 3 a day and feel burnt out.** Drop to one a day. Keep the batch day.
 
 ::: callout mistake
 Deleting videos that "flopped". Leave them up, learn from them, and repost the idea with a new hook.

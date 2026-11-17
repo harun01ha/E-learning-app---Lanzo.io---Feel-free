@@ -3,12 +3,12 @@ slug: mk-organic-ugc-paid-compared
 title: "Organic, UGC and paid ads compared: cost, speed and risk"
 summary: Compare the three ways to market online on cost, speed, skill and risk, so you choose the right mix for your stage.
 outcome: You know what each approach costs in money and time, and which one fits your budget and skills now.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Cost ranges are broad guidelines, not market data. Written 2026-11-14.
+verifyNotes: "Cost ranges are broad guidelines, not market data. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -41,13 +41,42 @@ Organic content, creator content (UGC) and paid ads are not competitors. They ar
 | Small budget, proven product | Organic + a few paid UGC videos + a small paid test      |
 | Profitable ads already       | Organic for ideas, regular creator videos, ads for scale |
 
-::: step Write your weekly hours and monthly budget for marketing
-Be honest. Both numbers decide your mix.
+## Before you start
+
+- **Your profit sheet** with your break-even cost per purchase.
+- **Your calendar**, to count real free hours.
+- **A sheet** with a tab named "My mix".
+
+## Do it, step by step
+
+::: step 1. Write your hours and budget
+In the "My mix" tab type in A1 "Marketing hours per week" and in B1 the real number you can give. In A2 type "Monthly budget I can afford to lose" and put the number in B2. Look at your calendar to be honest about the hours.
+
+**You know it worked when** both cells have a number and you could show your calendar blocks for the hours.
 :::
 
-::: step Choose your current mix
-Use the table above.
+::: step 2. Choose your stage
+Use the "Which mix for which stage" table. Write your stage in A4: No budget, Small budget with a proven product, or Profitable ads.
+
+**You know it worked when** A4 names one of the three stages.
 :::
+
+::: step 3. Set your mix in percentages
+In A6 to A8 type Organic, Creators and Ads. In B6 to B8 type the percentage of your time and money you will give each. In B9 type `=SUM(B6:B8)`.
+
+**You know it worked when** B9 shows 100%.
+:::
+
+::: step 4. Turn the percentages into money and hours
+In C6 to C8 type `=B6*$B$2` (budget per channel) and in D6 to D8 type `=B6*$B$1` (hours per channel).
+
+**You know it worked when** a budget of 300 and 10 hours with a 60/20/20 mix shows 180, 60, 60 and 6, 2, 2.
+:::
+
+## If something goes wrong
+
+- **Your budget is 0.** Put 100% into organic and seeding free products. That is a valid mix.
+- **You want to spend 80% on ads.** Check that your break-even cost per purchase is proven first. Without it, keep ads at 20% or less.
 
 ::: callout tip
 Even with a big ad budget, keep posting organically. It is your free testing lab for ad creative.

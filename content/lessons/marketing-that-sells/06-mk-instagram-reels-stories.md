@@ -3,12 +3,12 @@ slug: mk-instagram-reels-stories
 title: Instagram Reels and Stories
 summary: Use Reels for reach and Stories for trust and sales, reusing your short videos without losing quality.
 outcome: You have a weekly Instagram routine of Reels, Stories and one carousel, and your profile sends people to a clear link.
-estMinutes: 30
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Feature names and limits on Instagram change often; check in the app. Posting rhythm is our guideline. Written 2026-11-14.
+verifyNotes: "Feature names and limits on Instagram change often; check in the app. Posting rhythm is our guideline. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Meta: Advertising Standards",
@@ -53,17 +53,49 @@ Instagram is where many buyers check if a brand is real before they buy, even wh
 - One link (your store or a simple link page)
 - Highlights: Reviews, Shipping, How to use, FAQ
 
-::: step Fix your profile
-Bio, link and four highlights.
+## Before you start
+
+- **An Instagram professional account** (in the app: Settings and privacy, then Account type and tools, then Switch to professional account).
+- **Your best TikTok videos** as clean files without the TikTok watermark.
+- **A sheet** with a tab named "Instagram".
+
+## Do it, step by step
+
+::: step 1. Fix your profile
+Open your profile and tap Edit profile. Write a bio that says what you sell and for whom in one line. Add one link. Save.
+
+**You know it worked when** a stranger could say what you sell after reading your bio for five seconds.
 :::
 
-::: step Plan one week
-3 to 5 Reels, Stories on 3 days, 1 carousel.
+::: step 2. Make four highlights
+Post a Story for each of: Reviews, Shipping, How to use and FAQ. Add each to a Highlight and name it.
+
+**You know it worked when** four named highlights appear under your bio.
 :::
 
-::: step Reuse without watermarks
-Set up your editing so you always keep a clean export.
+::: step 3. Plan one week
+In the "Instagram" tab make a table with the days Monday to Sunday and three columns: Reel, Story, Carousel. Fill 3 to 5 Reels, three days of Stories (question on Monday, behind the scenes on Wednesday, customer photo on Friday) and one carousel.
+
+**You know it worked when** the table shows at least 3 Reels, 3 Stories and 1 carousel with a topic each.
 :::
+
+::: step 4. Reuse a video without a watermark
+Take a clean file of a TikTok. Open Instagram, tap the plus button, choose Reel, pick the file, add text and a caption with the hook as the first line and 3 to 5 hashtags. Post it.
+
+**You know it worked when** the Reel shows on your profile with no TikTok logo on it.
+:::
+
+::: step 5. Label paid partnerships
+If you pay or gift a creator, use the paid partnership label when you post or tag them.
+
+**You know it worked when** you know where the label is in the post settings (Advanced settings or Tag people, then Add paid partnership label).
+:::
+
+## If something goes wrong
+
+- **The video has a TikTok watermark.** Re-export from your editing app, or use the original raw file.
+- **Reels get no reach.** Check the first line of the caption and the first two seconds of the video. Test a new hook.
+- **You have no customer photos yet.** Skip Friday's photo and use a how-to Story.
 
 ::: callout warning
 Paid partnerships must be labelled. Use Instagram's paid partnership label when you pay or gift creators, in the US and the EU.
