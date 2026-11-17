@@ -3,12 +3,12 @@ slug: vibe-coding-as-a-service
 title: "Vibe coding: building websites and tools with AI for clients"
 summary: What vibe coding is, the two kinds of tools (AI app builders and AI code editors), what clients pay for, and the security and maintenance limits you must respect.
 outcome: You know what you could sell with vibe coding, which tools fit which job, and where the risks are.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free plans to about $25 a month per tool
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Tools named as examples; features and prices change monthly, so check each site. CVE-2025-48757 (published 30 May 2025): insufficient row-level security in sites generated with Lovable let attackers read or write database tables; Lovable disputes the description and says customers are responsible for their app's data. Fiverr search data June 2026. Reviewed 2026-11-07."
+verifyNotes: "Tools named as examples; features and prices change monthly, so check each site. CVE-2025-48757 (published 30 May 2025): insufficient row-level security in sites generated with Lovable let attackers read or write database tables; Lovable disputes the description and says customers are responsible for their app's data. Fiverr search data June 2026. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "CVE-2025-48757 record (Intruder CVE monitor)"
     url: https://cvemon.intruder.io/cves/CVE-2025-48757
@@ -46,6 +46,44 @@ Beginners usually start with app builders. As projects grow, many move to code e
 Fiverr reported in June 2026 that searches for "vibe coding" rose 61% and for "Claude Code" specialists 938% over six months. A consultant quoted there made the key point: anyone can spin up a prototype now, but making it reliable takes expertise.
 
 ## The limits you must respect
+
+## Do it, step by step
+
+::: step 1. Open a free AI builder
+Pick one app builder from the table (Lovable, Bolt, Replit or v0). Open its website, look for a free plan and sign up with your work email if you want to try it. If it asks for a card, skip it and read the site's pricing page instead.
+
+**You know it worked when** you see a chat box that can build a website.
+:::
+
+::: step 2. Ask it for a small site
+Type a request such as: "Build a one-page website for a bakery with opening hours, a menu and a contact form." Wait for the result.
+
+**You know it worked when** a preview of a page appears.
+:::
+
+::: step 3. Test it like a client
+Open the preview on your phone or narrow the browser window. Click every link and button. Submit the form with a test message.
+
+**You know it worked when** you listed what works, what looks wrong and what failed.
+:::
+
+::: step 4. Check the safety list
+Go through the five beginner rules. Write whether your test site follows each one (for example: "no personal data stored").
+
+**You know it worked when** five rules each have a yes or no.
+:::
+
+::: step 5. Score the niche
+Add vibe coding to your scorecard. Score demand, head start, learnability and fit using what you saw.
+
+**You know it worked when** vibe coding has a total in your scorecard.
+:::
+
+## If something goes wrong
+
+- **The AI builder shows a paywall.** Use the free credits, or read about it and move to another niche to test.
+- **The site looks right but the form does nothing.** That's the kind of fault clients pay you to find. Note it.
+- **You're tempted to add logins or payments.** Don't, until you complete the optional skill track.
 
 ::: callout warning
 **Security is real.** In 2025, a security flaw (CVE-2025-48757) showed that many sites built with one AI builder had databases that strangers could read or change, because access rules were missing. The tool maker said each customer is responsible for their app's data. If you build it for a client, that responsibility is in practice yours.

@@ -3,12 +3,12 @@ slug: ai-chatbots-and-voice-agents
 title: AI chatbots and voice agents for small businesses
 summary: What chatbots and voice agents do for businesses, the no-code and coded ways to build them, and the legal and quality rules (telling people it's AI, phone call rules, private data).
 outcome: You know what a chatbot or voice agent project involves and the rules you must follow before offering one.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free trials; running costs depend on usage
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "EU AI Act Article 50(1): people must be informed they are interacting with an AI system unless obvious; applies from 2 Aug 2026 (artificialintelligenceact.eu, checked 2026-11-07). FCC Declaratory Ruling (Feb 2024): AI-generated voices in calls count as 'artificial' under the TCPA. Growth: Upwork chatbot development +71% (2025), Fiverr AI voice agents +49% (searches). General information, not legal advice. Reviewed 2026-11-07."
+verifyNotes: "EU AI Act Article 50(1): people must be informed they are interacting with an AI system unless obvious; applies from 2 Aug 2026 (artificialintelligenceact.eu, checked 2026-11-07). FCC Declaratory Ruling (Feb 2024): AI-generated voices in calls count as 'artificial' under the TCPA. Growth: Upwork chatbot development +71% (2025), Fiverr AI voice agents +49% (searches). General information, not legal advice. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: EU AI Act Article 50 (transparency duties)
     url: https://artificialintelligenceact.eu/article/50/
@@ -45,6 +45,44 @@ The key idea: the bot answers **from the business's own information** (website p
 Tools change fast, so compare current options when you start a project, and always check where the tool stores conversations.
 
 ## The rules
+
+## Do it, step by step
+
+::: step 1. Pick a local business type
+Choose a type of business (dentist, gym, restaurant) and open the website of one real example. Read its FAQ, opening hours and price pages.
+
+**You know it worked when** you opened one real business website and found at least ten facts a customer might ask about.
+:::
+
+::: step 2. Write the 20 questions
+Write 20 questions customers probably ask, with the answer from the website next to each. If an answer isn't on the website, mark it "ask the client".
+
+**You know it worked when** 20 questions are written, and you know which ones the site can't answer.
+:::
+
+::: step 3. Choose what the bot must not do
+Write five things the bot must decline (for example medical advice, prices not on the site) and the sentence it should say instead.
+
+**You know it worked when** five declines are written with a polite sentence.
+:::
+
+::: step 4. Test a free chatbot builder
+Search for a no-code chatbot platform with a free plan. Upload the text of your 20 answers and ask it your 20 questions. Count wrong answers.
+
+**You know it worked when** you have a count of wrong answers out of 20, and you can say what to fix.
+:::
+
+::: step 5. Add the AI notice
+Write the first message the bot sends, including that it is an AI assistant and how to reach a person.
+
+**You know it worked when** the first message names AI and a way to reach a human.
+:::
+
+## If something goes wrong
+
+- **The bot makes up answers.** Add a rule: "If the answer isn't in the documents, say you don't know and offer a person."
+- **You can't find a free platform.** Use a trial and cancel before it bills, or write the brief only.
+- **You feel pulled to make outbound calling bots.** Don't. We only build inbound ones.
 
 ::: callout warning
 General information, not legal advice. Check the rules for your client's country.

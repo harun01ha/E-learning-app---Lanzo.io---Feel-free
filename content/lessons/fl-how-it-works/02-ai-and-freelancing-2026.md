@@ -3,12 +3,12 @@ slug: ai-and-freelancing-2026
 title: What AI changed in freelancing, and where the demand is now
 summary: Real data on which freelance work shrank after AI tools arrived, which kinds grew fast in 2025, and what that means for the skill you choose.
 outcome: You know which kinds of freelance work AI is pushing down, which it is creating, and how to position yourself on the right side.
-estMinutes: 20
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Figures from Upwork's In-Demand Skills 2026 release (4 Feb 2026, US demand, 2025 vs 2024 earnings), Fiverr's 2026 Business Trends Index release (June 2026) and the WashU Olin study (Aug 2023). Platform data, not the whole market. Reviewed 2026-11-07."
+verifyNotes: "Figures from Upwork's In-Demand Skills 2026 release (4 Feb 2026, US demand, 2025 vs 2024 earnings), Fiverr's 2026 Business Trends Index release (June 2026) and the WashU Olin study (Aug 2023). Platform data, not the whole market. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Upwork In-Demand Skills 2026 (press release via GlobeNewswire, 4 Feb 2026)"
     url: https://aimagazine.com/globenewswire/3232122
@@ -57,6 +57,37 @@ Fiverr's 2026 Business Trends Index (June 2026) compared searches on Fiverr from
 - n8n AI automation: +125%
 - Vibe coding: +61%
 - AI voice agents: +49%
+
+## Do it, step by step
+
+::: step 1. Mark your current skills
+Write your skills in a list. Next to each mark "shrank", "grew" or "stable" using the two lists in the lesson.
+
+**You know it worked when** every skill has a mark.
+:::
+
+::: step 2. Look at real demand
+Open Upwork or Fiverr and search three skills that interest you. Count how many recent job posts or gigs appear on the first page, and note how many mention AI.
+
+**You know it worked when** you have three counts and a note on AI mentions.
+:::
+
+::: step 3. Pair a classic skill with AI
+For your best skill write one sentence combining it with AI, for example "I edit videos and use AI to add captions faster".
+
+**You know it worked when** the sentence names a skill, an AI use and a benefit for a client.
+:::
+
+::: step 4. Write your shortlist
+List three skills and one reason a business would pay for each.
+
+**You know it worked when** three skills each have a reason.
+:::
+
+## If something goes wrong
+
+- **Your skill is in the "shrank" list.** Pair it with a growing skill, or make your offer a result, not a task.
+- **You can't find any job posts.** Use different words, such as "setup" or "help with".
 
 ::: callout warning
 These are platform numbers, not the whole market, and a big percentage can start from a small base. Use them to see the direction, not to predict your income.

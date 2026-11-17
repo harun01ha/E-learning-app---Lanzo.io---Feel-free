@@ -3,12 +3,12 @@ slug: yt-ai-niche-research
 title: Use AI to research niches without copying
 summary: Use a free AI assistant (ChatGPT, Claude or Gemini) to brainstorm niches, sub-topics and audiences, with copy-ready prompts, then check everything it says against real YouTube data.
 outcome: You have AI-assisted niche notes that you've checked against real videos.
-estMinutes: 30
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Prompts are ours. ChatGPT, Claude and Gemini all have free plans with usage limits (check each site; limits change). AI tools can invent facts, numbers and channels, so all outputs are checked against YouTube. Inauthentic content rule: AI-assisted original work stays eligible; template copies don't (answer 1311392). Checked 2026-11-07."
+verifyNotes: "Prompts are ours. ChatGPT, Claude and Gemini all have free plans with usage limits (check each site; limits change). AI tools can invent facts, numbers and channels, so all outputs are checked against YouTube. Inauthentic content rule: AI-assisted original work stays eligible; template copies don't (answer 1311392). Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube channel monetization policies",
@@ -52,6 +52,44 @@ AI tools can **invent** facts, channels, numbers and trends. For every promising
 1. Search it on YouTube. Do real videos exist? Do some get good views on small channels?
 2. Check any fact or number on a reliable source before you use it.
 3. Ignore any "this niche earns $X" claims from the AI. It can't know that.
+
+## Do it, step by step
+
+::: step 1. Open an AI chat
+Open ChatGPT, Claude or Gemini. A free account is enough. Don't paste any private information.
+
+**You know it worked when** you can type in a chat box.
+:::
+
+::: step 2. Run prompt 1
+Copy prompt 1, fill in your topic and send it. Copy the answer into a note and mark five sub-niches you like.
+
+**You know it worked when** five sub-niches are marked.
+:::
+
+::: step 3. Run prompt 3
+For your best idea paste prompt 3 and read the five risks. Write one way to reduce each risk.
+
+**You know it worked when** five risks have five fixes.
+:::
+
+::: step 4. Run prompt 4 with your outlier log
+Paste ten titles from your log into prompt 4 and read the patterns it finds. Check each pattern against the real videos.
+
+**You know it worked when** you wrote at least two patterns you could see yourself.
+:::
+
+::: step 5. Check on YouTube
+For each promising idea search it on YouTube. Write whether real videos exist and whether small channels get good views.
+
+**You know it worked when** each idea has "checked: yes" or "checked: no" with a finding.
+:::
+
+## If something goes wrong
+
+- **The AI invents channel names.** Search them on YouTube. If they don't exist, ignore the answer.
+- **You hit the free limit.** Wait, or use another assistant.
+- **The answers are generic.** Add more detail about who you are making the videos for.
 
 ::: callout warning
 Use AI to **think wider**, not to copy. Don't ask it to "rewrite this video" or "copy the format of this channel". Your channel needs your own angle (lesson 5).

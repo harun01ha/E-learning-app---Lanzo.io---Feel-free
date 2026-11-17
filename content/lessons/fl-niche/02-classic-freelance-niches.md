@@ -3,12 +3,12 @@ slug: classic-freelance-niches
 title: Classic freelance niches and how AI changes each
 summary: A tour of the main non-AI freelance services (writing, design, video editing, virtual assistance, web, marketing, data) with what clients buy and how AI is changing each one.
 outcome: You know the main classic niches, what clients buy in each, and how to combine them with AI.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Demand notes from Upwork In-Demand Skills 2026 (most in-demand skills lists, 2025 US earnings) and the WashU Olin study. Learn-it notes are our guidance. Reviewed 2026-11-07."
+verifyNotes: "Demand notes from Upwork In-Demand Skills 2026 (most in-demand skills lists, 2025 US earnings) and the WashU Olin study. Learn-it notes are our guidance. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Upwork In-Demand Skills 2026 (press release via GlobeNewswire, 4 Feb 2026)"
     url: https://aimagazine.com/globenewswire/3232122
@@ -52,6 +52,37 @@ Two related services have their own routes in this app:
 - **Social media management:** running a business's social accounts (coming as its own route).
 
 If either interests you more than general freelancing, check those routes.
+
+## Do it, step by step
+
+::: step 1. Pick two classic niches
+From the table choose the two that interest you most. Write them in your scorecard from lesson 1.
+
+**You know it worked when** two classic niches are added to the scorecard with scores.
+:::
+
+::: step 2. Look at real examples
+Search each niche on Fiverr or Upwork and open three gigs or jobs. Write down the price, delivery time and what they promise.
+
+**You know it worked when** six examples are written, three for each niche.
+:::
+
+::: step 3. Find the part AI does badly
+For each niche write one thing in it that needs human judgement, expertise or results (for example "interview-based case studies").
+
+**You know it worked when** each niche has one "hard for AI" part.
+:::
+
+::: step 4. Write the mix
+Write one offer mixing a classic skill with AI, such as "I edit your podcast into 10 clips a week".
+
+**You know it worked when** the offer has a skill, an AI use and a weekly result.
+:::
+
+## If something goes wrong
+
+- **Every example looks cheap.** Look at the top-rated gigs, not the cheapest. Note what they do differently.
+- **You can't find the AI-proof part.** Think about a client's goal (sales, enquiries) and offer a result tied to it.
 
 ::: callout tip
 The strongest offers in 2026 often mix a classic skill with AI: "I edit your podcast into 10 short clips a week" (video + AI tools), or "I manage your inbox and set up automations so you get 5 hours back a week" (VA + automation).

@@ -3,12 +3,12 @@ slug: start-freelancing-on-the-side
 title: Start on the side and keep your job while you test
 summary: Why most people should start freelancing alongside a job or studies, the rules to check in your employment contract, and how to protect your time and energy.
 outcome: You've checked your contract, chosen your weekly freelance hours and set a date to review whether to grow it.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Employment contract points are general information, not legal advice. Savings buffer is our guideline. Reviewed 2026-11-07.
+verifyNotes: "Employment contract points are general information, not legal advice. Savings buffer is our guideline. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -30,6 +30,44 @@ Before you take any client, read your contract and any staff handbook. Look for:
 2. **Non-compete clauses.** Working for your employer's clients or competitors may be forbidden.
 3. **Intellectual property clauses.** Some contracts say work you create, even at home, belongs to the employer if it relates to their business.
 4. **Confidentiality.** Never use your employer's information, tools, files or paid software licences for freelance work.
+
+## Do it, step by step
+
+::: step 1. Find your contract
+Find your employment contract and any staff handbook (on paper, in email or on your company's HR site). Open it and search for the words "outside", "other work", "non-compete", "intellectual property" and "confidential".
+
+**You know it worked when** you found each section, or wrote "not found" next to the word.
+:::
+
+::: step 2. Write down what it says
+In a note write one line for each of the four checks (outside work, non-compete, IP, confidentiality). If a section is unclear, write the question to ask.
+
+**You know it worked when** all four checks have a line.
+:::
+
+::: step 3. Ask if unclear
+If anything is unclear, email HR with the question and keep their written answer. This is general information, not legal advice. If it's complicated, ask an employment adviser.
+
+**You know it worked when** you have an answer or a date by which you will ask.
+:::
+
+::: step 4. Plan your hours
+Open your calendar and add weekly freelance blocks (for example Tuesday and Thursday 19:00 to 21:00 and Saturday 09:00 to 12:00) for the next four weeks. Add one full day with no work.
+
+**You know it worked when** the blocks and the free day are in your calendar.
+:::
+
+::: step 5. Add the review reminder
+Add a calendar entry three months from now named "Review freelancing: income, clients, enjoyment". In the note write the four conditions for going full time.
+
+**You know it worked when** the reminder is set and the four conditions are written.
+:::
+
+## If something goes wrong
+
+- **Your contract bans outside work.** Ask for written permission, or wait. Don't start in secret.
+- **You can't find the contract.** Ask HR for a copy.
+- **You're burnt out.** Cut your hours. A smaller steady habit beats a sprint.
 
 ::: callout warning
 This is general information, not legal advice. Rules differ by country and contract. If anything is unclear, ask HR in writing or speak to an employment adviser before you start.

@@ -3,12 +3,12 @@ slug: where-freelance-work-comes-from
 title: Where freelance work comes from
 summary: The four ways freelancers find clients (marketplaces, direct outreach, their network and referrals), what each costs, and why this course uses two from the start.
 outcome: You know the four client channels and which two you'll start with.
-estMinutes: 15
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Channel comparison is our general guidance. Platform fees are checked in the Getting clients on marketplaces phase. Reviewed 2026-11-07.
+verifyNotes: "Channel comparison is our general guidance. Platform fees are checked in the Getting clients on marketplaces phase. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -30,6 +30,37 @@ Most beginners sit on one marketplace, send proposals and wait. If that channel 
 1. **Start:** network + one marketplace + direct outreach. This gives you the most chances in the first weeks.
 2. **First clients:** do great work and ask for reviews and referrals.
 3. **Later:** referrals and repeat clients become your main source. You keep one other channel running so you never depend on one source.
+
+## Do it, step by step
+
+::: step 1. Write your network list
+Write 20 people you know: friends, family, ex-colleagues, people from school or clubs. In the next column write whether they own or work at a business. Don't message anyone yet.
+
+**You know it worked when** 20 names are listed with a yes or no for business.
+:::
+
+::: step 2. Pick your first marketplace
+Open Upwork and Fiverr in two tabs. Search your skill on both. Write which has more jobs or gigs, and which feels easier for a beginner.
+
+**You know it worked when** you wrote one marketplace choice and a reason.
+:::
+
+::: step 3. Find three outreach targets
+Search Google or LinkedIn for three local businesses that might need your service. Write their names and what you would offer them.
+
+**You know it worked when** three businesses and three offers are written.
+:::
+
+::: step 4. Make your channel plan
+Make a table with the four channels and one action you will take on each in the next two weeks.
+
+**You know it worked when** all four rows have an action with a date.
+:::
+
+## If something goes wrong
+
+- **You don't know 20 people.** Include acquaintances and people from online groups. Start with ten.
+- **You feel awkward about contacting people you know.** Start with the marketplace, and revisit the network when you have a first sample to show.
 
 ::: callout tip
 This course teaches **one marketplace and direct outreach side by side** (the "Getting clients on marketplaces" and "Getting clients directly" phases). You choose which marketplace fits your service.

@@ -3,12 +3,12 @@ slug: quick-win-freelancing
 title: "Quick win: write your first service offer and find 3 clients who want it"
 summary: In 15 to 20 minutes, turn one skill into a short packaged offer, then find three real job posts on a freelance marketplace that ask for it.
 outcome: You have a written first offer and three real job posts that show people pay for it.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-12
-verifyNotes: "Offer template shortened from fl-offer lesson 01 (ours). Upwork job search can be browsed without applying; applying costs Connects (covered in fl-marketplaces). Checked 2026-11-12."
+verifyNotes: "Offer template shortened from fl-offer lesson 01 (ours). Upwork job search can be browsed without applying; applying costs Connects (covered in fl-marketplaces). Checked 2026-11-12.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - { label: Original lesson, note: Written for this course }
 ---
@@ -17,11 +17,21 @@ sources:
 Clients don't buy "I can do anything". They buy a clear result for a clear price. Writing a short offer today, and seeing real people asking for it, turns "maybe I could freelance" into "here is what I sell".
 :::
 
-::: step Pick one skill
+## Before you start
+
+- **A notes app** or paper.
+- **A browser.** You can read Upwork and Fiverr job posts without an account on most pages; if a page asks you to sign up, skip to another search or read it later.
+- **30 minutes.** No money.
+
+## Do it, step by step
+
+::: step 1. Pick one skill
 Choose one thing you can already do, or could do well with AI tools: for example writing product descriptions, editing short videos, making slide decks, building a simple spreadsheet, or setting up a basic automation.
+
+**You know it worked when** one skill is written at the top of your note.
 :::
 
-::: step Write a 4-line offer
+::: step 2. Write a 4-line offer
 Fill in these four lines:
 
 - **For:** one type of client (for example "small online shops")
@@ -30,15 +40,33 @@ Fill in these four lines:
 - **Not included:** one thing you don't do ("photos")
 
 Leave the price empty for now. You'll set it with real numbers in the course.
+
+**You know it worked when** all four lines are filled and the result line includes a number.
 :::
 
-::: step Search for real jobs
-Go to Upwork's job search (or Fiverr's "Browse" if you prefer) and search words from your offer, for example "product descriptions". You can read job posts without applying.
+::: step 3. Search for real jobs
+Go to Upwork's job search (or Fiverr's "Browse" if you prefer) and search words from your offer, for example "product descriptions". Posts show the client's wish, budget and skills wanted.
+
+**You know it worked when** you see a list of recent posts about your skill.
 :::
 
-::: step Save 3 matching posts
-Find three recent posts asking for something close to your offer. Note what they ask for, any budget shown, and words the client uses. Don't apply yet.
+::: step 4. Save 3 matching posts
+Find three recent posts asking for something close to your offer. For each note what they ask for, any budget shown, and words the client uses. Don't apply yet.
+
+**You know it worked when** you have three posts noted with the client's own words.
 :::
+
+::: step 5. Rewrite your result line
+Rewrite the result line of your offer using words you copied from the posts (for example "SEO-friendly").
+
+**You know it worked when** at least one client phrase appears in your result line.
+:::
+
+## If something goes wrong
+
+- **No posts match.** Search with simpler words, such as "writer" or "editor", and read the skills list at the bottom of the posts.
+- **You need an account to see jobs.** Try Fiverr's service pages instead: search your skill and read the titles and prices of the top gigs.
+- **Your offer feels too narrow.** That is good. Narrow offers are easier to sell.
 
 ::: callout tip
 Copy the client's own words into your offer. If posts say "SEO-friendly descriptions", your result line should say that too.

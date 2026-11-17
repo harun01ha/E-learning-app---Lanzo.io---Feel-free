@@ -3,12 +3,12 @@ slug: yt-how-recommendations-work
 title: How YouTube decides who sees your video
 summary: Learn what YouTube says it uses to recommend videos, why viewer satisfaction matters more than tricks, and the two numbers that show whether a video is working.
 outcome: You know the signals behind recommendations and can explain click-through rate and retention in plain words.
-estMinutes: 25
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "How YouTube Works, recommendations page: signals = viewing behaviour (watch and search history), likes, dislikes, subscriptions, feedback incl. satisfaction surveys, channel reputation and quality; appear on Home, Up Next/Watch Next, search ranked by relevance, engagement, quality. SocialPilot 21 Sep 2026 (industry article, used where it agrees with YouTube): satisfaction is the main input, Shorts use a separate recommendation system, public view counts changed to first-frame counting in Aug 2026. Click-through rate and average view duration definitions from YouTube Studio analytics (the Learn from your numbers phase). Checked 2026-11-07."
+verifyNotes: "How YouTube Works, recommendations page: signals = viewing behaviour (watch and search history), likes, dislikes, subscriptions, feedback incl. satisfaction surveys, channel reputation and quality; appear on Home, Up Next/Watch Next, search ranked by relevance, engagement, quality. SocialPilot 21 Sep 2026 (industry article, used where it agrees with YouTube): satisfaction is the main input, Shorts use a separate recommendation system, public view counts changed to first-frame counting in Aug 2026. Click-through rate and average view duration definitions from YouTube Studio analytics (the Learn from your numbers phase). Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "How YouTube Works: Recommendations",
@@ -58,6 +58,43 @@ A video that does well on both, and gets good satisfaction, gets shown to more p
 Industry reports say Shorts are recommended by a **separate system** from long videos. A viral Short doesn't automatically bring viewers to your long videos, so treat Shorts as their own format (lesson 5).
 
 Since August 2026, public view counts count a view from the **first frame** that plays, according to industry reports. Don't compare old and new view counts directly.
+
+## Do it, step by step
+
+::: step 1. Pick a video you liked
+Open a faceless video you enjoyed (a documentary, explainer or list video). Write its title and channel in a note.
+
+**You know it worked when** the title and channel are in your note.
+:::
+
+::: step 2. Study the click
+Look at the title and thumbnail without playing it. Write what made you click, and what it promised.
+
+**You know it worked when** you wrote the promise in one sentence.
+:::
+
+::: step 3. Study the first 30 seconds
+Play the first 30 seconds. Write what happened: a question, a story, a surprise? Note when it first delivered on the promise.
+
+**You know it worked when** you noted what happened in the first 30 seconds and the second when the promise started to be kept.
+:::
+
+::: step 4. Check the end
+Skip to the last minute. Write whether the video kept its promise.
+
+**You know it worked when** you wrote Yes or No, plus one reason.
+:::
+
+::: step 5. Look at your Home page
+Open YouTube's Home page and the Up Next list next to the video. Write three videos YouTube recommends and what they have in common.
+
+**You know it worked when** you listed three videos and one common feature, such as topic or style.
+:::
+
+## If something goes wrong
+
+- **Your Home page shows unrelated videos.** It follows your history. Use a private window and search a topic to see the suggestions for that topic.
+- **You can't tell what worked.** Do the same for a second video and compare.
 
 ::: callout tip
 After each video, ask: would a viewer who clicked feel I kept the promise of the title and thumbnail? If yes, you're working with the system, not against it.

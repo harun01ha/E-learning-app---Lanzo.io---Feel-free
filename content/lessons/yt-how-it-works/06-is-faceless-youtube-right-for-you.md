@@ -3,12 +3,12 @@ slug: yt-is-faceless-right-for-you
 title: Is faceless YouTube right for you?
 summary: Check honestly whether faceless YouTube fits your time, money, skills and patience, compare it with other routes, and decide to continue or switch.
 outcome: You've made a clear decision to continue with this route or try another one.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Self-assessment and time estimates are our guidelines based on the route outline (5-10 hours a week, about 10 to 20 hours for a first long video, many months to YPP). Start cost from the outline: $0 to about $60 one-off for a microphone, optional monthly tools only when needed. No income figures given."
+verifyNotes: "Self-assessment and time estimates are our guidelines based on the route outline (5-10 hours a week, about 10 to 20 hours for a first long video, many months to YPP). Start cost from the outline: $0 to about $60 one-off for a microphone, optional monthly tools only when needed. No income figures given.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -44,6 +44,37 @@ A faceless channel is a long game. Deciding honestly now, before you invest mont
 | Money sooner, using a skill                | Freelancing, social media management  |
 | A long-term asset you build alone          | **Faceless YouTube**                  |
 | To sell physical products                  | Dropshipping, print on demand, Amazon |
+
+## Do it, step by step
+
+::: step 1. Count your hours
+Open your calendar for the next four weeks. Mark the time blocks you can give to the channel, and add them up. In a sheet type the hours per week in B1:B4 and in B5 `=AVERAGE(B1:B4)`.
+
+**You know it worked when** B5 shows a number, and you can say if it is 5 or more.
+:::
+
+::: step 2. Check your money and patience
+Write the most you will spend per month on tools, and the number of months you can work without any income.
+
+**You know it worked when** both numbers are written.
+:::
+
+::: step 3. Compare with another route
+Look at the comparison table and pick the other route that fits you best. Write one reason it might suit you better.
+
+**You know it worked when** you have a second route and a reason.
+:::
+
+::: step 4. Decide and schedule
+Write "continue" or "switch". If you continue, put a repeating weekly work block into your calendar for the next 13 weeks.
+
+**You know it worked when** your decision is written and any work blocks are in your calendar.
+:::
+
+## If something goes wrong
+
+- **You have fewer than 5 hours a week.** Plan fewer videos, such as two a month, and expect it to take longer.
+- **You're unsure.** Choose "continue for 4 weeks", do the next phase, and review your decision then.
 
 ::: callout tip
 You can combine routes. Many people do freelance work for income while building a channel on the side.

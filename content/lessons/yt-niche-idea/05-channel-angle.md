@@ -3,12 +3,12 @@ slug: yt-channel-angle
 title: "Your channel angle: why yours, not theirs"
 summary: Turn your research into a clear channel angle, one sentence that says who it's for, what it gives them and how it's different, and test it before you commit.
 outcome: You have a one-sentence channel angle you can use for every decision.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Angle formula and examples are ours. Linked to YouTube's inauthentic content guidance that AI-assisted original work with the creator's own perspective stays eligible (answer 1311392). Checked 2026-11-07."
+verifyNotes: "Angle formula and examples are ours. Linked to YouTube's inauthentic content guidance that AI-assisted original work with the creator's own perspective stays eligible (answer 1311392). Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube channel monetization policies",
@@ -51,6 +51,37 @@ Answer yes or no:
 - Can I make it with my time and skills, and **visuals I'm allowed to use**?
 
 If you get a "no", adjust the angle.
+
+## Do it, step by step
+
+::: step 1. Collect your gaps
+Open your competitor study and copy the five gaps into a new note titled "Angle".
+
+**You know it worked when** five gaps are in the note.
+:::
+
+::: step 2. Write three versions
+Fill in "My channel helps [who] to [what they get] through [format and style], unlike others that [gap]" three times, each using a different gap or audience.
+
+**You know it worked when** three full sentences are written.
+:::
+
+::: step 3. Run the four tests
+For each version answer the four test questions with yes or no. Count the yes answers.
+
+**You know it worked when** each version has a score from 0 to 4.
+:::
+
+::: step 4. Ask a friend
+Read the best two versions aloud to a friend and ask which they'd rather watch and why. Write the answer.
+
+**You know it worked when** one version is chosen and a reason is written.
+:::
+
+## If something goes wrong
+
+- **Every version scores 2 or less.** Your gap may be too small. Go back to the competitor study and find a bigger one.
+- **You can't fill in "unlike".** You don't have an angle yet. Read the comments on competitors again.
 
 ::: callout tip
 Your angle can evolve. Many channels change after their first 10 to 20 videos once the numbers show what viewers prefer. Start with your best guess.

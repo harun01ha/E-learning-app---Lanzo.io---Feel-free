@@ -3,12 +3,12 @@ slug: freelance-work-setup
 title: Your basic work setup
 summary: The free or low-cost tools every freelancer needs on day one (professional email, calendar, file storage, password manager, two-step login) and how to keep client work separate.
 outcome: You have a professional email, a shared calendar link, a folder system and a password manager, with two-step login turned on.
-estMinutes: 30
+estMinutes: 60
 difficulty: easy
 estCostText: Free to about $10 a month
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Tools named as examples, not endorsements. Prices change, so check each site. Reviewed 2026-11-07.
+verifyNotes: "Tools named as examples, not endorsements. Prices change, so check each site. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -49,6 +49,50 @@ Start each client folder with the year so they sort in order.
 - **Use the client's accounts for their tools** (their website host, their automation account) wherever possible, so they own their work.
 - **Be careful what you paste into AI tools.** Client customer lists, contracts and private data should not go into AI tools without the client's permission and a check of the tool's data settings. The "Delivering great work" phase covers this in detail.
 - **Back up** your work folder automatically (cloud storage does this).
+
+## Do it, step by step
+
+::: step 1. Create a work email
+Create a new Gmail or Outlook address with your name or business name (for example firstname.lastname.work). Use a password you don't use anywhere else.
+
+**You know it worked when** you can send and receive email from the new address.
+:::
+
+::: step 2. Set up a password manager
+Install Bitwarden or 1Password (or use your browser's manager). Create a master password you can remember and write it on paper kept at home. Save your work email in it.
+
+**You know it worked when** the manager has your work email saved and you can open it with the master password.
+:::
+
+::: step 3. Turn on two-step login
+In your work email's security settings, turn on 2-Step Verification using an authenticator app. Do the same on any marketplace or payment account you already have.
+
+**You know it worked when** each account asks for a code when you sign in from a new device.
+:::
+
+::: step 4. Make the folder system
+In Google Drive or OneDrive create the folders: Freelance, with 00-Admin, 01-Portfolio and Clients inside it.
+
+**You know it worked when** the folders show in your drive with the right names.
+:::
+
+::: step 5. Make a booking link
+In Google Calendar choose to create an appointment schedule (or sign up for a free Calendly or Cal.com plan). Set two free slots a week and copy the link.
+
+**You know it worked when** you can open the link in a private window and see your free slots.
+:::
+
+::: step 6. Test it
+From another email address or a friend's phone, book a slot with the link and check the invite arrives with the right time zone.
+
+**You know it worked when** the invite arrived and the time is right.
+:::
+
+## If something goes wrong
+
+- **You forget your master password.** Most managers can't recover it. Keep a paper copy at home.
+- **The booking page shows the wrong time zone.** Check the calendar's time zone setting and set it to your own.
+- **The authenticator app is on a lost phone.** Save your backup codes when you turn on two-step login, and store them in a safe place.
 
 ::: callout tip
 When you have your first paying client, consider your own domain for email (like hello@yourname.com). It costs a little each year and looks more professional. Not needed on day one.

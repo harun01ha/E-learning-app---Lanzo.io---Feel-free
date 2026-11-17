@@ -3,12 +3,12 @@ slug: stay-useful-as-ai-grows
 title: Which tasks AI is replacing, and how to stay useful
 summary: A simple test for whether a service is at risk from AI, the human skills clients keep paying for, and a habit to keep your skills current.
 outcome: You've checked your chosen service against the AI risk test and know how to make it stronger.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Based on the WashU Olin study (2023) and Upwork In-Demand Skills 2026 quotes and survey (77% of 349 business leaders, Oct 2025, say AI increases their need for specialised fractional talent). Risk test is our guidance. Reviewed 2026-11-07."
+verifyNotes: "Based on the WashU Olin study (2023) and Upwork In-Demand Skills 2026 quotes and survey (77% of 349 business leaders, Oct 2025, say AI increases their need for specialised fractional talent). Risk test is our guidance. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Upwork In-Demand Skills 2026 (press release via GlobeNewswire, 4 Feb 2026)"
     url: https://aimagazine.com/globenewswire/3232122
@@ -62,6 +62,37 @@ Once a week, for 30 minutes:
 1. Try one new feature or tool related to your service.
 2. Read the latest job posts in your niche: what are clients asking for now?
 3. Write one line: "What could I now do faster or better for clients?"
+
+## Do it, step by step
+
+::: step 1. Run the risk test
+Write your chosen service. Answer the four questions yes or no. Count yes answers.
+
+**You know it worked when** you have a count from 0 to 4 and a risk level (high, medium, lower).
+:::
+
+::: step 2. Try the one-request check
+Open a free AI chat and ask it to do your service in one request. Read the result and write what is missing.
+
+**You know it worked when** you have three things missing from the AI answer.
+:::
+
+::: step 3. Reposition
+Using the table write a stronger version of your service that sells a result, with human skills (judgement, responsibility, communication, industry knowledge).
+
+**You know it worked when** one stronger sentence is written naming a client type and a result.
+:::
+
+::: step 4. Set the weekly habit
+Add a repeating 30-minute weekly entry to your calendar, "AI and niche update", with the three tasks from the lesson.
+
+**You know it worked when** the entry repeats weekly in your calendar.
+:::
+
+## If something goes wrong
+
+- **Everything scores high risk.** Narrow to one industry and add a part that needs expertise or responsibility.
+- **You're anxious about AI.** Focus on one step. Using AI to improve your work, and checking it yourself, is the skill.
 
 ::: callout mistake
 Ignoring AI because you're worried about it, or using it so much that your quality drops. Use it where it makes your work better, and check everything yourself.
