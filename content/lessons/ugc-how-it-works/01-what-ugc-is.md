@@ -3,12 +3,12 @@ slug: what-ugc-is
 title: What UGC is, and how it differs from influencing
 summary: Understand what brands mean by UGC, why you don't need followers, and how the job differs from being an influencer.
 outcome: You can explain in two sentences what a UGC creator sells and why followers are not the product.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Definitions and comparison are general. No platform facts or prices. Reviewed 2026-11-07.
+verifyNotes: "Definitions and comparison are general. No platform facts or prices. Reviewed 2026-11-07.  Steps added 2026-11-17; TikTok, Instagram and Meta Ad Library screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -51,6 +51,37 @@ Notice that "a lot of followers" is not on the list. Skill, honesty and reliabil
 ## What stays the same: honesty
 
 UGC looks like a normal customer's video, so it can mislead people if done badly. In this course you only show products you have really used, and only say what is true for you. The disclosure rules from the basics phase apply whenever you post paid content yourself.
+
+## Do it, step by step
+
+::: step 1. Find three UGC-style ads
+Open TikTok, Instagram or YouTube. Scroll until you see three videos where a normal person talks about a product. Write the brand and what the person says in the first two seconds.
+
+**You know it worked when** three videos are noted with brand and hook.
+:::
+
+::: step 2. Mark what the brand paid for
+For each video write which of the five things brands pay for you can see (hook, clear message, usable file, usage rights, reliability).
+
+**You know it worked when** each video has at least two of the five marked.
+:::
+
+::: step 3. Find out who posted it
+Look at each post. Was it posted by the brand's page or by the person's own account? Write brand or person.
+
+**You know it worked when** each video has brand or person, and you can say which look like UGC and which like influencing.
+:::
+
+::: step 4. Explain it to a friend
+Write two sentences you could say to a friend explaining what a UGC creator does and why followers are not the product. Say them aloud once.
+
+**You know it worked when** the two sentences are written and you said them aloud.
+:::
+
+## If something goes wrong
+
+- **You can't tell UGC from ads.** Look for the brand's name in the account that posted it, or the word "Sponsored" or "Paid partnership".
+- **Every example is an influencer.** Search the Meta Ad Library for a brand name and look at its ads.
 
 ::: callout mistake
 Thinking you must grow a big account before you can start. Brands hire UGC creators from a portfolio of good sample videos, not from a follower count.

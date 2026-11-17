@@ -3,12 +3,12 @@ slug: ugc-video-types
 title: The UGC video types brands ask for
 summary: Learn the common UGC formats (testimonial, demo, unboxing, problem and solution, and more) so you can read any brief and know what is expected.
 outcome: You can recognise ten common UGC formats and pick three you'll practise first.
-estMinutes: 25
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Format names are common industry terms; names vary between brands. Reviewed 2026-11-07.
+verifyNotes: "Format names are common industry terms; names vary between brands. Reviewed 2026-11-07.  Steps added 2026-11-17; TikTok, Instagram and Meta Ad Library screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -44,6 +44,37 @@ Some formats are easy to fake. Stay honest:
 - **Before and after:** only real results that you filmed, with no editing that changes the result, and no health or body claims. Many ad platforms restrict before-and-after images for health, weight-loss and beauty products. When in doubt, skip it.
 - **Testimonial:** only your real experience, after really using the product.
 - **Comparison:** compare with how you did things before, not with named competitor brands, unless the brand's legal team approves the claims.
+
+## Do it, step by step
+
+::: step 1. Name the format of three ads
+Take the three UGC ads from the last lesson. For each write which of the ten formats it uses.
+
+**You know it worked when** three ads each have a format name.
+:::
+
+::: step 2. Rate each format for you
+Make a table with the ten formats. Next to each write comfortable, nervous or no, and why.
+
+**You know it worked when** every format has a rating.
+:::
+
+::: step 3. Pick your first three
+Choose three formats you will practise first, using your ratings. At least one should be easy for you and one should stretch you.
+
+**You know it worked when** three formats are written with a reason each.
+:::
+
+::: step 4. Write one hook version
+Take your quick win script and write two other opening lines for the same video.
+
+**You know it worked when** you have three hook lines for one video.
+:::
+
+## If something goes wrong
+
+- **You're nervous on camera.** Choose voiceover, B-roll and demo as your first three.
+- **You don't know which format an ad is.** Compare it with the table and pick the closest one.
 
 ::: callout tip
 Start with formats that suit you. If you're nervous on camera, voiceover and B-roll videos are a real service that brands buy. You can add talking videos later.

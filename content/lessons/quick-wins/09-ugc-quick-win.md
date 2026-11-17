@@ -3,12 +3,12 @@ slug: quick-win-ugc
 title: "Quick win: film a 15-second product review with a proven script shape"
 summary: In 15 to 20 minutes, write a short script with a hook, a problem, a solution and a call to action, and film it on your phone with something you already own.
 outcome: You have your first short UGC-style video, filmed with a real script shape.
-estMinutes: 20
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-12
-verifyNotes: "Script shape (hook, problem, solution, call to action) and speaking pace (about 2 to 2.5 words per second) match ugc-first-videos lesson 01. Checked 2026-11-12."
+verifyNotes: "Script shape (hook, problem, solution, call to action) and speaking pace (about 2 to 2.5 words per second) match ugc-first-videos lesson 01. Checked 2026-11-12.  Steps added 2026-11-17; TikTok, Instagram and Meta Ad Library screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - { label: Original lesson, note: Written for this course }
 ---
@@ -28,27 +28,57 @@ Brands pay UGC creators for short, natural videos that show a product working. T
 
 15 seconds holds about **30 to 35 words** at a natural pace.
 
-::: step Pick something you own and use
+## Before you start
+
+- **A smartphone** with a camera.
+- **Something you own and really use** (a bottle, a gadget, a skincare item).
+- **A window with daylight**, or a bright room.
+- **40 minutes.** No money.
+
+## Do it, step by step
+
+::: step 1. Pick something you own and use
 A water bottle, a phone stand, a kitchen gadget, a skincare item you really use. It must be something you actually like: you're giving your honest opinion.
+
+**You know it worked when** one product is chosen and you can name one real thing it does for you.
 :::
 
-::: step Write your script
+::: step 2. Write your script
 Use one of these hook templates:
 
 - "I didn't expect this to fix my [problem]."
 - "If you [have this problem], watch this."
 - "3 reasons I use this every single day."
 
-Then one sentence of problem, one or two sentences showing the product working, and an ending like "Would you try it?"
+Then one sentence of problem, one or two sentences showing the product working, and an ending like "Would you try it?" Count the words: it should be about 30 to 35.
+
+**You know it worked when** your script has four parts (hook, problem, solution, call to action) and about 30 to 35 words.
 :::
 
-::: step Film it
-Use natural light from a window and hold the phone vertical. Film the hook looking at the camera, then show the product **doing** the thing. If you'd rather not show your face, film your hands and record your voice.
+::: step 3. Set up the shot
+Stand next to a window so the light falls on your face or the product, not behind you. Prop your phone upright against something steady. Turn the phone vertical, clean the lens with your sleeve, and turn on Do Not Disturb.
+
+**You know it worked when** you can see the product clearly on the phone screen and the picture is steady.
 :::
 
-::: step Watch it back once
-Check three things: you can hear every word, the product is clearly visible, and the hook comes in the first two seconds. Film again if needed. Two or three takes is normal.
+::: step 4. Film it
+Film the hook looking at the camera, then show the product **doing** the thing. If you'd rather not show your face, film your hands and record your voice. Film two or three takes.
+
+**You know it worked when** you have at least two takes saved in your camera roll.
 :::
+
+::: step 5. Watch it back once
+Check three things: you can hear every word, the product is clearly visible, and the hook comes in the first two seconds. Choose the best take.
+
+**You know it worked when** you picked one take and all three checks are yes.
+:::
+
+## If something goes wrong
+
+- **You can't hear yourself.** Move away from noise and hold the phone closer, or record your voice separately.
+- **The video is dark.** Face the window, or switch on a lamp in front of you.
+- **You freeze on camera.** Film only your hands and the product, and say the script as a voiceover.
+- **It runs longer than 15 seconds.** Cut the script, not the product shot.
 
 ::: callout warning
 Only say what is true for you. Don't invent discounts, deadlines or results you didn't get. Honest videos are what brands want, and what the platforms' rules require.

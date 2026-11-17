@@ -3,12 +3,12 @@ slug: is-ugc-right-for-you
 title: Is UGC right for you?
 summary: Check honestly whether UGC suits your time, personality, home and goals before you invest weeks in it.
 outcome: You have made a clear decision to start this route, or to switch to another one, based on a short self-check.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Self-check questions are our guidelines. Reviewed 2026-11-07.
+verifyNotes: "Self-check questions are our guidelines. Reviewed 2026-11-07.  Steps added 2026-11-17; TikTok, Instagram and Meta Ad Library screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -56,6 +56,43 @@ Answer each question with yes, no or not sure.
 - **No on selling:** this is the part that decides most results. If you can't contact brands, a marketplace helps, but you'll still need some outreach. Think twice.
 - **No on time or patience:** consider a route with less client work, or start later.
 - **No on honesty:** this course isn't for you.
+
+## Do it, step by step
+
+::: step 1. Copy the questions into a sheet
+Open a sheet with columns: Question, Answer (yes, no, not sure), Notes. Copy the eleven questions from the lesson.
+
+**You know it worked when** eleven questions are in the sheet.
+:::
+
+::: step 2. Answer honestly
+Fill the Answer column. If you hesitate, write "not sure" and note why.
+
+**You know it worked when** every row has an answer.
+:::
+
+::: step 3. Count
+In a cell type `=COUNTIF(B2:B12,"yes")` and another with "no" and one with "not sure".
+
+**You know it worked when** three counts add up to 11.
+:::
+
+::: step 4. Read your result and decide
+Use "Reading your answers" in the lesson. Write your decision (continue, continue with a focus, or switch) and your weakest area.
+
+**You know it worked when** a decision and a weakest area are written.
+:::
+
+::: step 5. Write your plan for the weak spot
+Write one action with a number and a day (for example "Selling: I'll send 5 pitches every Tuesday").
+
+**You know it worked when** your action names a number and a day, and it's in your calendar.
+:::
+
+## If something goes wrong
+
+- **You have many "not sure".** Run the first practice video in the next phase, then answer again.
+- **You answered no on honesty.** UGC rules require honesty. Consider another route.
 
 ::: callout tip
 "Not sure" is fine. Try the first practice video in the "Make your first videos" phase. Many people find filming easier than they expected after the third attempt.

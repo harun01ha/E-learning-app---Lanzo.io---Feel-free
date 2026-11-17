@@ -3,12 +3,12 @@ slug: choose-ugc-niches
 title: Choose one or two niches
 summary: Pick one or two product areas to focus on, based on what you really use, what brands advertise and where real use shows on camera.
 outcome: You have chosen one or two niches and listed the products you already own in them.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Niche criteria are our guidelines. Restricted categories are general; each ad platform has its own detailed policy. Reviewed 2026-11-07.
+verifyNotes: "Niche criteria are our guidelines. Restricted categories are general; each ad platform has its own detailed policy. Reviewed 2026-11-07.  Steps added 2026-11-17; TikTok, Instagram and Meta Ad Library screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Meta Ad Library",
@@ -58,6 +58,43 @@ Some products come with strict rules on claims and ads. As a beginner, avoid mak
 - **Anything for children to use** that touches on safety claims.
 
 You can still do these later, with briefs approved by the brand's legal team.
+
+## Do it, step by step
+
+::: step 1. List three niches
+Choose three niches from the list that you might enjoy. Write them in a sheet with columns: Niche, Use it, Real use shows, Brands advertising, Fit, Total.
+
+**You know it worked when** three niches and six headers are there.
+:::
+
+::: step 2. Score the first two questions
+For each niche score "Do I really use these products?" and "Does real use show on camera?" from 1 to 3.
+
+**You know it worked when** two columns have numbers from 1 to 3 for all niches.
+:::
+
+::: step 3. Check the Ad Library
+Open the Meta Ad Library, choose your country (US or an EU country) and search a product word from each niche. Count the number of active video ads on the first screen. Score 1 for few, 2 for some, 3 for many.
+
+**You know it worked when** the third column has a score for every niche, based on what you saw.
+:::
+
+::: step 4. Score fit and total
+Score "Do I fit the buyer?" from 1 to 3. In F2 type `=SUM(B2:E2)` and copy it down.
+
+**You know it worked when** each niche has a total, and the highest total is clear.
+:::
+
+::: step 5. List your products
+For your one or two top niches write at least five products you already own and use.
+
+**You know it worked when** five products are listed for each chosen niche.
+:::
+
+## If something goes wrong
+
+- **All niches score 6 or 7.** Pick the one where you own the most products. It costs nothing to start.
+- **Your top niche is on the careful list.** Choose the next niche as your main one for now.
 
 ::: callout tip
 Look around your home. The products you use every day are your first portfolio, at no cost. A niche you already live in is the cheapest start.

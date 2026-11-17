@@ -3,12 +3,12 @@ slug: who-buys-ugc
 title: Who buys UGC and why
 summary: Meet the businesses that hire UGC creators, where they use the videos, and what problem each one is trying to solve.
 outcome: You can name three types of buyers, where they use UGC, and what each one cares about most.
-estMinutes: 20
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: General description of buyer types and uses; no figures. Reviewed 2026-11-07.
+verifyNotes: "General description of buyer types and uses; no figures. Reviewed 2026-11-07.  Steps added 2026-11-17; TikTok, Instagram and Meta Ad Library screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -61,6 +61,37 @@ Where the video is used changes its value. A video running as a paid ad for a ye
 - Filming in-house takes staff time, and studio shoots look like ads.
 
 This ongoing need is why good creators get repeat work.
+
+## Do it, step by step
+
+::: step 1. Open the Meta Ad Library
+Search the web for "Meta Ad Library" and open the official page. Choose your country (the US or an EU country) and "All ads".
+
+**You know it worked when** you see a search box for ads.
+:::
+
+::: step 2. Search a product type
+Type a product type you like (for example "skincare" or "kitchen gadget") and scroll. Find ads that look like a real person talking.
+
+**You know it worked when** you found at least five ads from different brands.
+:::
+
+::: step 3. Fill the buyer table
+Make a table with columns: Brand, Product, Buyer type (online brand, app, service, agency), Where the video was used. Fill in three rows.
+
+**You know it worked when** three rows have all four columns filled.
+:::
+
+::: step 4. Check how often they post new ads
+In the Ad Library note how many ads each brand runs and the start dates. Write whether they add new ads often.
+
+**You know it worked when** you know which of the three brands adds new ads regularly. Those are the better clients.
+:::
+
+## If something goes wrong
+
+- **The Ad Library page looks different.** Search for "Ad Library" on Facebook or TikTok's Creative Center instead. Use only official pages.
+- **You can't find agencies.** Look for small marketing agencies on LinkedIn that work with online brands.
 
 ::: callout tip
 Look at your own phone. Next time you scroll social media, note three ads that look like a normal person talking about a product. Those are often UGC. Look at who made the product.
