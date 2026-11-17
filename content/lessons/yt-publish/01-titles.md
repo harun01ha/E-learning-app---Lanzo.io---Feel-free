@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Title length guideline (about 60 characters visible on most phones) and patterns are ours/common practice. YouTube A/B testing covers titles, thumbnails or both (answer 16391400). Misleading metadata is covered by YouTube's spam, deceptive practices and scams policy (Help 2801973). Checked 2026-11-07."
+verifyNotes: "Title length guideline (about 60 characters visible on most phones) and patterns are ours/common practice. YouTube A/B testing covers titles, thumbnails or both (answer 16391400). Misleading metadata is covered by YouTube's spam, deceptive practices and scams policy (Help 2801973). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Spam policy",
@@ -58,6 +58,38 @@ Read your title next to your thumbnail on a phone-size preview. If you need both
 ::: callout mistake
 Changing the title five times in the first day. Give a video at least a few days before changing its title, and change one thing at a time.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick the job
+Write what the viewer gets.
+
+**You know it worked when** a sentence is written.
+:::
+
+::: step 2. Write five titles
+Make five versions.
+
+**You know it worked when** five titles exist.
+:::
+
+::: step 3. Check the list
+Use the title checklist.
+
+**You know it worked when** one passes.
+:::
+
+::: step 4. Save it
+Enter it in Studio.
+
+**You know it worked when** the title is saved.
+:::
+
+## If something goes wrong
+
+- **Too long:** keep the start strong.
+- **Misleading:** change it.
+- **Test later.**
 
 ::: checklist Final title
 

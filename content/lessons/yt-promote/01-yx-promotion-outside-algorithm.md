@@ -3,12 +3,12 @@ slug: yx-promotion-outside-algorithm
 title: "How channels get promoted outside the algorithm"
 summary: "Learn the ways to bring viewers to your channel besides waiting for YouTube to recommend you."
 outcome: "You have chosen two promotion channels to test for the next month."
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Promotion options overview is ours. External traffic shows in the Traffic sources report. Written 2026-11-14."
+verifyNotes: "Promotion options overview is ours. External traffic shows in the Traffic sources report. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Traffic sources in YouTube Analytics",
@@ -39,8 +39,37 @@ Don't do everything at once. Pick two ways that fit your niche, test them for a 
 Never buy views, subscribers or likes from sellers. It breaks YouTube's fake engagement rules and can get videos removed or the channel terminated.
 :::
 
-::: step Pick two promotion ways for this month
+## Do it, step by step
+
+::: step 1. List the ways
+Write the options.
+
+**You know it worked when** a list exists.
 :::
+
+::: step 2. Pick two
+Choose two.
+
+**You know it worked when** two are chosen.
+:::
+
+::: step 3. Run them for two weeks
+Do a small test.
+
+**You know it worked when** results are noted.
+:::
+
+::: step 4. Keep what works
+Drop the rest.
+
+**You know it worked when** one remains.
+:::
+
+## If something goes wrong
+
+- **No traffic:** change the place.
+- **Spammy:** stop.
+- **Follow platform rules.**
 
 ::: checklist Promotion plan
 

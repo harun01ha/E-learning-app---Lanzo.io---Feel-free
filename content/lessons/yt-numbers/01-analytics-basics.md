@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Studio Analytics tabs (Overview, Content, Audience, and Revenue for YPP) and metrics (views, watch time, impressions, impressions CTR, average view duration, traffic sources) per YouTube Help (9314486 impressions, 9314355 traffic sources, 9314415 retention). New-channel data is noisy below about 100 views (7628154). Check times (48 hours, 7 days, 28 days) and tracking sheet are our guidelines. Checked 2026-11-07."
+verifyNotes: "YouTube Studio Analytics tabs (Overview, Content, Audience, and Revenue for YPP) and metrics (views, watch time, impressions, impressions CTR, average view duration, traffic sources) per YouTube Help (9314486 impressions, 9314355 traffic sources, 9314415 retention). New-channel data is noisy below about 100 views (7628154). Check times (48 hours, 7 days, 28 days) and tracking sheet are our guidelines. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Impressions and click-through rate FAQ",
@@ -79,6 +79,38 @@ Turn on the Studio phone app's notifications only for comments, not for view mil
 ::: callout mistake
 Deciding a niche is "dead" after two videos with low views. That's not enough data. Finish your 10-video test.
 :::
+
+## Do it, step by step
+
+::: step 1. Open Analytics
+In Studio click Analytics.
+
+**You know it worked when** the overview opens.
+:::
+
+::: step 2. Find the six numbers
+Note views, watch time, impressions, CTR, retention and subscribers.
+
+**You know it worked when** six values are written.
+:::
+
+::: step 3. Create the tracking sheet
+Make a sheet with one row a week.
+
+**You know it worked when** the first row is filled.
+:::
+
+::: step 4. Choose a time to look
+Pick a weekly slot.
+
+**You know it worked when** it is in your calendar.
+:::
+
+## If something goes wrong
+
+- **Numbers jump:** small channels are noisy.
+- **Delayed data:** wait two days.
+- **Do not check hourly.**
 
 ::: checklist Analytics basics
 

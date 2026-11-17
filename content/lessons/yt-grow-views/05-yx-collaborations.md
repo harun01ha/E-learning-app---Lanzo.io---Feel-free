@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Collaboration approach is ours. Collab feature availability changes; check YouTube Studio. Written 2026-11-14."
+verifyNotes: "Collaboration approach is ours. Collab feature availability changes; check YouTube Studio. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Traffic sources in YouTube Analytics",
@@ -41,11 +41,37 @@ A collaboration puts you in front of viewers who already like your type of video
 Agree in writing who uploads what, when, and how each links to the other. Keep it simple and friendly.
 :::
 
-::: step List 10 partner channels
+## Do it, step by step
+
+::: step 1. Find partners
+List 10 channels of a similar size.
+
+**You know it worked when** a list exists.
 :::
 
-::: step Send 3 pitches this week
+::: step 2. Write a short pitch
+Write a short message with the idea.
+
+**You know it worked when** a pitch is ready.
 :::
+
+::: step 3. Send it
+Send to three channels.
+
+**You know it worked when** three messages are sent.
+:::
+
+::: step 4. Plan the collab
+Agree on the format.
+
+**You know it worked when** the plan is written.
+:::
+
+## If something goes wrong
+
+- **No reply:** try others.
+- **Mismatched audiences:** drop.
+- **Be honest about size.**
 
 ::: checklist Collaborations
 

@@ -3,12 +3,12 @@ slug: yt-upload-settings
 title: "Upload settings: AI label, made for kids, paid promotion and more"
 summary: Go through every important setting on the YouTube upload screen, from the audience (made for kids) and AI use to paid promotion, category, licence, comments and visibility, and set each one correctly.
 outcome: Your first video is uploaded with every setting correct and scheduled or published.
-estMinutes: 30
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Made for kids (YouTube Help 9528076): creators must set audience for every video under the FTC agreement and COPPA; creators are responsible; wrong settings can have consequences on YouTube and legal consequences; family-friendly doesn't by itself mean made for kids; cards and end screens unavailable on made-for-kids videos (6140493, 6388789). AI use setting in Attributes (14328491). Paid promotion (154235): tick for branded content, sponsorships, endorsements; adds a label at the start. Thumbnail and captions per the Make your first video phase. Upload order and checks are ours. Checked 2026-11-07."
+verifyNotes: "Made for kids (YouTube Help 9528076): creators must set audience for every video under the FTC agreement and COPPA; creators are responsible; wrong settings can have consequences on YouTube and legal consequences; family-friendly doesn't by itself mean made for kids; cards and end screens unavailable on made-for-kids videos (6140493, 6388789). AI use setting in Attributes (14328491). Paid promotion (154235): tick for branded content, sponsorships, endorsements; adds a label at the start. Thumbnail and captions per the Make your first video phase. Upload order and checks are ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Set your channel or video's audience",
@@ -89,6 +89,38 @@ Don't tick "made for kids" just to look safe. It removes features you need and c
 ::: callout mistake
 Forgetting the paid promotion box on a video with a sponsor or a gifted product. It's required by YouTube, and in many countries by law.
 :::
+
+## Do it, step by step
+
+::: step 1. Start the upload
+Click Create, Upload videos.
+
+**You know it worked when** the details form opens.
+:::
+
+::: step 2. Set the audience
+Choose No, it is not made for kids if true.
+
+**You know it worked when** the setting is saved.
+:::
+
+::: step 3. Set the labels
+Answer the altered or synthetic content question.
+
+**You know it worked when** the answer is saved.
+:::
+
+::: step 4. Publish or schedule
+Choose Schedule and a time.
+
+**You know it worked when** the video shows Scheduled.
+:::
+
+## If something goes wrong
+
+- **Wrong audience choice:** fix in the details.
+- **Copyright notice:** check the Checks tab.
+- **Answer honestly.**
 
 ::: checklist Upload settings
 

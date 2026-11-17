@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "RPM definition per YouTube Help (9314357). Benchmarks by niche from Outlierkit; no earnings are promised. Written 2026-11-14."
+verifyNotes: "RPM definition per YouTube Help (9314357). Benchmarks by niche from Outlierkit; no earnings are promised. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Revenue per mille (RPM)",
@@ -46,11 +46,37 @@ Two channels with the same views can earn very different amounts. RPM (revenue p
 Don't stretch videos just to pass 8 minutes. If retention drops, YouTube shows the video less, and you earn less overall.
 :::
 
-::: step Sort your videos by RPM in Analytics
+## Do it, step by step
+
+::: step 1. Find your RPM
+In Studio open Analytics, Revenue and write RPM.
+
+**You know it worked when** a number is saved.
 :::
 
-::: step Choose two ways to raise RPM
+::: step 2. Compare by video
+Find the high and low videos.
+
+**You know it worked when** the table exists.
 :::
+
+::: step 3. Pick one change
+For example topic or length.
+
+**You know it worked when** one change is chosen.
+:::
+
+::: step 4. Test
+Apply to the next videos.
+
+**You know it worked when** results are checked in a month.
+:::
+
+## If something goes wrong
+
+- **RPM drops in some months:** this is normal.
+- **Never click your own ads.**
+- **Check the policy.**
 
 ::: checklist RPM
 

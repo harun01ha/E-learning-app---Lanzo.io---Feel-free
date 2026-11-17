@@ -3,12 +3,12 @@ slug: yx-channel-valuation
 title: "How channels are valued"
 summary: "Learn how buyers value a channel, so you can build something worth more."
 outcome: "You have estimated your channel's value range and know what would raise it."
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Valuation method (multiple of average monthly profit) is common for small online businesses; multiples vary widely. No values are promised. Written 2026-11-14."
+verifyNotes: "Valuation method (multiple of average monthly profit) is common for small online businesses; multiples vary widely. No values are promised. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Revenue per mille (RPM)",
@@ -38,11 +38,37 @@ Even if you never sell, knowing what makes a channel valuable shows you what to 
 | Evergreen topics                | Fading trends                       |
 | Clean record, no strikes        | Strikes, claims, demonetized videos |
 
-::: step Calculate your average monthly profit
+## Do it, step by step
+
+::: step 1. Collect the numbers
+Write monthly profit.
+
+**You know it worked when** the number is written.
 :::
 
-::: step Score your channel on the table above
+::: step 2. Apply a multiple
+Use a range from the lesson.
+
+**You know it worked when** a value range exists.
 :::
+
+::: step 3. List the raisers
+Note what raises the multiple.
+
+**You know it worked when** a list exists.
+:::
+
+::: step 4. Write an action
+Pick one action.
+
+**You know it worked when** it is dated.
+:::
+
+## If something goes wrong
+
+- **Value is a guess:** treat it as a range.
+- **Income unstable:** the multiple drops.
+- **Not financial advice.**
 
 ::: checklist Value
 

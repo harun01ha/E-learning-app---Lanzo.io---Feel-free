@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Contract points are a practical checklist, not legal advice. For large deals, ask a lawyer. Written 2026-11-14."
+verifyNotes: "Contract points are a practical checklist, not legal advice. For large deals, ask a lawyer. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Add paid product placements, sponsorships and endorsements",
@@ -44,11 +44,37 @@ A vague deal leads to late payments, endless changes and awkward videos. A short
 Don't let a sponsor write your whole script. Viewers can tell, and it hurts trust and retention.
 :::
 
-::: step Save a contract checklist
+## Do it, step by step
+
+::: step 1. List what to agree
+Write deliverables, dates, price, usage and cancellation.
+
+**You know it worked when** the list is written.
 :::
 
-::: step Write a simple template (or use one the sponsor sends and check each point)
+::: step 2. Write the draft
+Put the terms in a simple document.
+
+**You know it worked when** a draft exists.
 :::
+
+::: step 3. Negotiate
+Use the tips in the lesson.
+
+**You know it worked when** terms are agreed.
+:::
+
+::: step 4. Sign and save
+Both parties sign and save a copy.
+
+**You know it worked when** a signed file exists.
+:::
+
+## If something goes wrong
+
+- **Sponsor refuses terms:** walk away.
+- **Late payment:** send a reminder.
+- **Not legal advice; ask a lawyer for large deals.**
 
 ::: checklist Contracts
 

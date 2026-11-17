@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to test; human dubbing costs extra
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Multi-language audio and auto-dubbing per YouTube Help. Availability depends on channel; check Studio. Costs are rough. Written 2026-11-14."
+verifyNotes: "Multi-language audio and auto-dubbing per YouTube Help. Availability depends on channel; check Studio. Costs are rough. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Add multi-language audio tracks",
@@ -40,11 +40,37 @@ Faceless videos are easy to dub because there is no face to lip-sync. One video 
 Don't publish a translation nobody checked. Ask a native speaker to review the first one: wrong words make viewers leave.
 :::
 
-::: step Choose one video and one language
+## Do it, step by step
+
+::: step 1. Pick one language
+Choose one with demand.
+
+**You know it worked when** one is chosen.
 :::
 
-::: step Add the audio track and translated title
+::: step 2. Create the track
+In Studio open the video, Subtitles and add an audio track.
+
+**You know it worked when** the track is added.
 :::
+
+::: step 3. Test on one video
+Do it for one video.
+
+**You know it worked when** one video is live.
+:::
+
+::: step 4. Check the result
+See views by language.
+
+**You know it worked when** a note is saved.
+:::
+
+## If something goes wrong
+
+- **Quality poor:** use a better voice.
+- **No views:** stop.
+- **Check rights for translations.**
 
 ::: checklist Dubbing test
 

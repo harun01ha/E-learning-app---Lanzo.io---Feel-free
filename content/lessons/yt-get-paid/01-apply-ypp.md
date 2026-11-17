@@ -3,12 +3,12 @@ slug: yt-apply-ypp
 title: Apply to the YouTube Partner Program
 summary: Prepare your channel for the Partner Program review, apply step by step in YouTube Studio, link AdSense for YouTube, and know what to do if you're accepted or refused.
 outcome: You know exactly when and how to apply, and your channel passes a self-review against the monetization policies.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help YPP (72851): follow monetization policies, live in an available country, no active Community Guidelines strikes, 2-Step Verification, advanced features, one active AdSense for YouTube account; thresholds; apply via Studio > Earn > Apply Now, accept Base terms, set up or link AdSense for YouTube; decision usually in about 1 month; after first rejection appeal within 21 days or reapply after 30 days; after repeat rejection wait 90 days. Expanded YPP first level (13429240). AdSense for YouTube one account per payee (11602441). Self-review checklist is ours. Checked 2026-11-07."
+verifyNotes: "YouTube Help YPP (72851): follow monetization policies, live in an available country, no active Community Guidelines strikes, 2-Step Verification, advanced features, one active AdSense for YouTube account; thresholds; apply via Studio > Earn > Apply Now, accept Base terms, set up or link AdSense for YouTube; decision usually in about 1 month; after first rejection appeal within 21 days or reapply after 30 days; after repeat rejection wait 90 days. Expanded YPP first level (13429240). AdSense for YouTube one account per payee (11602441). Self-review checklist is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube Partner Program overview and eligibility",
@@ -74,6 +74,38 @@ Never buy subscribers, views or watch hours, or use "sub for sub" groups. It bre
 ::: callout mistake
 Applying the minute you reach the thresholds with a channel full of mixed test videos. Clean up first; a refusal costs you at least 30 days.
 :::
+
+## Do it, step by step
+
+::: step 1. Check the requirements
+In YouTube Studio open Earn and read the current thresholds.
+
+**You know it worked when** you know the numbers you need.
+:::
+
+::: step 2. Self-review
+Go through the checklist in the lesson.
+
+**You know it worked when** every item is yes.
+:::
+
+::: step 3. Apply
+Click Apply in Earn and accept the agreement.
+
+**You know it worked when** the application shows In review.
+:::
+
+::: step 4. Wait for the answer
+Check email and Earn each week.
+
+**You know it worked when** you have a result.
+:::
+
+## If something goes wrong
+
+- **Refused:** read the reason and reapply after fixes.
+- **Waiting long:** wait.
+- **Do not buy views or subscribers.**
 
 ::: checklist Ready to apply
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Decision framework is ours, building on the 90-day review (the Learn from your numbers phase) and monthly money check (the Get paid phase). Skills transfer to other routes (UGC creator, freelancing, digital products) per the course catalogue. No income claims. Checked 2026-11-07."
+verifyNotes: "Decision framework is ours, building on the 90-day review (the Learn from your numbers phase) and monthly money check (the Get paid phase). Skills transfer to other routes (UGC creator, freelancing, digital products) per the course catalogue. No income claims. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -54,6 +54,38 @@ Stopping after a fair test isn't failure. You've learned research, writing, voic
 ::: callout tip
 Whatever you choose, tell your viewers in a short post. Loyal viewers appreciate honesty and often come back when you do.
 :::
+
+## Do it, step by step
+
+::: step 1. Look at four things
+Collect views, subscribers, income and energy.
+
+**You know it worked when** the four are written.
+:::
+
+::: step 2. Choose
+Pick keep, change or stop.
+
+**You know it worked when** the choice is written.
+:::
+
+::: step 3. Plan six months
+Write goals and the main change.
+
+**You know it worked when** a plan exists.
+:::
+
+::: step 4. If stopping
+Wrap up cleanly with a final video or archive.
+
+**You know it worked when** the steps are done.
+:::
+
+## If something goes wrong
+
+- **Burnout:** take a break.
+- **Unclear data:** wait a month.
+- **Skills carry over.**
 
 ::: checklist Route complete
 

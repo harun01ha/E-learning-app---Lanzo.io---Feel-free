@@ -3,12 +3,12 @@ slug: yx-weekly-analytics
 title: "Weekly analytics routine"
 summary: "Check the few numbers that matter each week, and turn them into one decision for next week."
 outcome: "You have a 20-minute weekly analytics routine and a log."
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Metrics in YouTube Studio. Written 2026-11-14."
+verifyNotes: "Metrics in YouTube Studio. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Impressions and click-through rate",
@@ -43,11 +43,37 @@ YouTube Studio has hundreds of numbers. A few tell you almost everything. Checki
 
 Log each week: best video, worst, one decision.
 
-::: step Block 20 minutes weekly
+## Do it, step by step
+
+::: step 1. Open Analytics
+Open the last 7 days.
+
+**You know it worked when** the page shows.
 :::
 
-::: step Start the log
+::: step 2. Write the numbers
+Fill the weekly row.
+
+**You know it worked when** the row is filled.
 :::
+
+::: step 3. Pick one action
+Choose one change.
+
+**You know it worked when** it is written.
+:::
+
+::: step 4. Stop
+Close the page.
+
+**You know it worked when** you are done in 20 minutes.
+:::
+
+## If something goes wrong
+
+- **Numbers confusing:** use the six.
+- **Too much looking:** weekly only.
+- **Act, do not worry.**
 
 ::: checklist Analytics
 

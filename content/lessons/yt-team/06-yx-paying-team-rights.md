@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Tax forms and copyright ownership basics (US circular 30 on works made for hire, IRS W-8BEN for foreign contractors). Not legal or tax advice; ask an accountant. Written 2026-11-14."
+verifyNotes: "Tax forms and copyright ownership basics (US circular 30 on works made for hire, IRS W-8BEN for foreign contractors). Not legal or tax advice; ask an accountant. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "IRS: About Form W-8BEN",
@@ -48,11 +48,37 @@ If you don't own your scripts, edits and thumbnails, a freelancer could later cl
 
 Give team members their own access in YouTube Studio with the lowest role they need. Never share your password.
 
-::: step Send an ownership agreement to each team member
+## Do it, step by step
+
+::: step 1. Write who owns the work
+Put it in the contract.
+
+**You know it worked when** the clause is written.
 :::
 
-::: step Set up payment records
+::: step 2. Choose a pay method
+Pick a safe method.
+
+**You know it worked when** one is chosen.
 :::
+
+::: step 3. Give limited access
+Use roles, not the password.
+
+**You know it worked when** access is set.
+:::
+
+::: step 4. Keep records
+Save contracts and payments.
+
+**You know it worked when** a folder exists.
+:::
+
+## If something goes wrong
+
+- **Dispute:** use the contract.
+- **Payment fees:** compare.
+- **Not legal or tax advice.**
 
 ::: checklist Team admin
 

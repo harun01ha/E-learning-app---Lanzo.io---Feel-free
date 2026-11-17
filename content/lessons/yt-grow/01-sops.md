@@ -3,12 +3,12 @@ slug: yt-sops
 title: "Your process as a checklist (SOPs)"
 summary: Turn the way you make a video into written step-by-step checklists (standard operating procedures), so you work faster, make fewer mistakes and can later hand steps to someone else.
 outcome: You have a written SOP for each stage of making a video, based on what you actually do.
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "SOP approach is common business practice and appears in the 2026 course transcript Harun supplied (team-based automation); written in our own words. Content of each SOP links to earlier phases of this route. Checked 2026-11-07."
+verifyNotes: "SOP approach is common business practice and appears in the 2026 course transcript Harun supplied (team-based automation); written in our own words. Content of each SOP links to earlier phases of this route. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -60,6 +60,38 @@ Record your screen while you do a task (OBS, the "Make your first video" phase) 
 ::: callout mistake
 Writing SOPs for how you **wish** you worked. Write what you actually do, then improve it step by step.
 :::
+
+## Do it, step by step
+
+::: step 1. List your processes
+Write each repeated task, such as script, edit and upload.
+
+**You know it worked when** a list exists.
+:::
+
+::: step 2. Write one SOP
+Write the steps for one task in numbers.
+
+**You know it worked when** one SOP is written.
+:::
+
+::: step 3. Test it
+Ask someone to follow it.
+
+**You know it worked when** they finish without help.
+:::
+
+::: step 4. Store it
+Put SOPs in one folder.
+
+**You know it worked when** the folder exists.
+:::
+
+## If something goes wrong
+
+- **Too long:** shorten.
+- **Steps unclear:** add screenshots.
+- **Review every quarter.**
 
 ::: checklist SOPs
 

@@ -3,12 +3,12 @@ slug: yt-long-to-shorts
 title: Turn long videos into Shorts
 summary: Cut one to three Shorts from each long video, either inside the YouTube app with "Edit into a Short" or in CapCut, reframed for vertical, with a standalone hook and a link back.
 outcome: You've published at least one Short made from your first long video.
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Shorts up to 3 minutes; YouTube app Remix > 'Edit into a Short' takes up to 60 seconds from your own long video and links back to it (1of10, 12 Oct 2026); Shorts remixing setting in Studio. Shorts of 1-3 minutes with a Content ID claim are blocked (6013276). Shorts revenue 2027 threshold (12504220). Vertical 9:16 and editing steps are our guidance. Checked 2026-11-07."
+verifyNotes: "Shorts up to 3 minutes; YouTube app Remix > 'Edit into a Short' takes up to 60 seconds from your own long video and links back to it (1of10, 12 Oct 2026); Shorts remixing setting in Studio. Shorts of 1-3 minutes with a Content ID claim are blocked (6013276). Shorts revenue 2027 threshold (12504220). Vertical 9:16 and editing steps are our guidance. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "1of10: How to make YouTube Shorts, including from a long video",
@@ -70,6 +70,38 @@ Look at the retention graph of your long video (the "Learn from your numbers" ph
 ::: callout mistake
 Cutting a Short that starts with "So, as I was saying...". Without context, viewers swipe away in a second.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick moments
+Choose strong clips.
+
+**You know it worked when** clips are marked.
+:::
+
+::: step 2. Make it
+Use Edit into a Short in Studio or edit in CapCut.
+
+**You know it worked when** the Short is exported.
+:::
+
+::: step 3. Upload
+Upload with a hook title.
+
+**You know it worked when** it is live.
+:::
+
+::: step 4. Check the rules
+Check the Shorts length and music rules.
+
+**You know it worked when** you follow them.
+:::
+
+## If something goes wrong
+
+- **Short removed:** check copyright.
+- **Low views:** change the hook.
+- **Do not repost others.**
 
 ::: checklist Shorts from long videos
 

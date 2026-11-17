@@ -3,12 +3,12 @@ slug: yt-90-day-review
 title: Your 90-day review
 summary: After your first 10 videos or 90 days, review your numbers, retention lessons, workload and costs in a structured way, and decide whether to keep going, change your angle or switch niche.
 outcome: You've completed a 90-day review and written a clear decision with next steps.
-estMinutes: 60
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Review structure and decision rules are our guidelines, tied to the 10-video test (the Niche and channel idea phase lesson 7). Partner Program thresholds (72851). No income or growth benchmarks are given because public data is unreliable. Checked 2026-11-07."
+verifyNotes: "Review structure and decision rules are our guidelines, tied to the 10-video test (the Niche and channel idea phase lesson 7). Partner Program thresholds (72851). No income or growth benchmarks are given because public data is unreliable. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube Partner Program overview and eligibility",
@@ -68,6 +68,38 @@ Share your review with a friend or another creator. Explaining it aloud often ma
 ::: callout mistake
 Skipping the review and just "keeping going" on autopilot, or quitting on a bad week instead of on the data.
 :::
+
+## Do it, step by step
+
+::: step 1. Collect numbers
+Copy 90 days of data into a table.
+
+**You know it worked when** the table is filled.
+:::
+
+::: step 2. Look for patterns
+Find your top 5 videos.
+
+**You know it worked when** the patterns are listed.
+:::
+
+::: step 3. Decide
+Choose keep, change or stop.
+
+**You know it worked when** a decision is written.
+:::
+
+::: step 4. Write the next 90 days
+List goals and videos.
+
+**You know it worked when** a plan exists.
+:::
+
+## If something goes wrong
+
+- **Little data:** extend to 120 days.
+- **Results poor:** change one thing.
+- **Celebrate small wins.**
 
 ::: checklist 90-day review
 

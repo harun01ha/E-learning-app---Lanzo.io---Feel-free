@@ -3,12 +3,12 @@ slug: yt-retention-graphs
 title: Read audience retention graphs
 summary: Read the audience retention graph in YouTube Studio, spot drops, dips, spikes and flat sections, and turn each one into a concrete change for your next script or edit.
 outcome: You've found the three most important moments in your first video's retention graph and written fixes for the next one.
-estMinutes: 40
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help key moments for audience retention (9314415): audience retention report shows where viewers keep watching or leave; key moments include intro, top moments, spikes and dips. Interpretations and fixes are our guidance. Checked 2026-11-07."
+verifyNotes: "YouTube Help key moments for audience retention (9314415): audience retention report shows where viewers keep watching or leave; key moments include intro, top moments, spikes and dips. Interpretations and fixes are our guidance. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Measure key moments for audience retention",
@@ -73,6 +73,38 @@ Do the retention review **before** writing your next script. The lessons are fre
 ::: callout mistake
 Looking only at the average view duration number. The graph shows **where** to fix; the average only shows **that** something's wrong.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the graph
+In Analytics, Engagement, choose a video.
+
+**You know it worked when** the graph shows.
+:::
+
+::: step 2. Name the shape
+Pick one of four shapes.
+
+**You know it worked when** a shape is written.
+:::
+
+::: step 3. Compare
+Open Relative retention if available.
+
+**You know it worked when** you see above or below typical.
+:::
+
+::: step 4. Write a rule
+Turn it into a rule.
+
+**You know it worked when** one rule is written.
+:::
+
+## If something goes wrong
+
+- **Graph flat:** the video is short.
+- **Little data:** wait.
+- **Apply rules to the next video.**
 
 ::: checklist Retention review
 

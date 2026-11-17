@@ -3,12 +3,12 @@ slug: yt-studio-tour
 title: A tour of YouTube Studio
 summary: Find your way around YouTube Studio, the dashboard where you upload, edit details, read analytics, answer comments, manage copyright and later earn money.
 outcome: You know where each main tool in YouTube Studio is and what you'll use it for.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Studio sections as of Nov 2026 (Dashboard, Content, Analytics, Community/Comments, Subtitles, Copyright, Earn, Customization, Audio Library, Settings). Names and positions change; the lesson tells students to check YouTube's help pages. Feature eligibility at Settings > Channel (9890437). Checked 2026-11-07."
+verifyNotes: "YouTube Studio sections as of Nov 2026 (Dashboard, Content, Analytics, Community/Comments, Subtitles, Copyright, Earn, Customization, Audio Library, Settings). Names and positions change; the lesson tells students to check YouTube's help pages. Feature eligibility at Settings > Channel (9890437). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Navigate YouTube Studio",
@@ -70,6 +70,38 @@ Bookmark studio.youtube.com in your browser's bookmarks bar. You'll open it more
 ::: callout mistake
 Uploading from the phone app with no description or custom thumbnail "just to get it out". Fix the details first; the first hours after publishing matter.
 :::
+
+## Do it, step by step
+
+::: step 1. Open Studio
+Go to studio.youtube.com.
+
+**You know it worked when** your dashboard shows.
+:::
+
+::: step 2. Visit each section
+Click Content, Analytics, Comments and Settings once.
+
+**You know it worked when** you can name what each does.
+:::
+
+::: step 3. Set upload defaults
+Open Settings, Upload defaults and set category, language and visibility.
+
+**You know it worked when** the defaults are saved.
+:::
+
+::: step 4. Check feature level
+Open Settings, Channel, Feature eligibility and note what is unlocked.
+
+**You know it worked when** your level is written.
+:::
+
+## If something goes wrong
+
+- **Features locked:** verify your phone number.
+- **Studio in another language:** change in Settings.
+- **Come back monthly.**
 
 ::: checklist Studio ready
 

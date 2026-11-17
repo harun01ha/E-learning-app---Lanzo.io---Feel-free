@@ -3,12 +3,12 @@ slug: yt-what-to-outsource-first
 title: When and what to outsource first
 summary: Decide whether you're ready to pay for help, which task to hand over first based on your time and skills, and how to budget for it without risking money the channel doesn't earn.
 outcome: You know whether to outsource now, which task first, and your maximum budget for it.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free to plan
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Readiness rules and order are our guidelines, consistent with the approved route decision to make videos solo first and hire later (Harun, 2026-11-07). The 2026 course transcript recommends hiring from day one; we deliberately don't. No income claims. Checked 2026-11-07."
+verifyNotes: "Readiness rules and order are our guidelines, consistent with the approved route decision to make videos solo first and hire later (Harun, 2026-11-07). The 2026 course transcript recommends hiring from day one; we deliberately don't. No income claims. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -61,6 +61,38 @@ Never hand over your **script and research** to someone else while also using AI
 ::: callout mistake
 Hiring a full "automation team" (writer, voice, editor, thumbnail designer) at once. Costs multiply, quality is hard to control, and the channel loses its own voice.
 :::
+
+## Do it, step by step
+
+::: step 1. Check readiness
+Answer the readiness questions in the lesson.
+
+**You know it worked when** you know yes or no.
+:::
+
+::: step 2. Choose the first task
+Pick the task you like least or that takes most time.
+
+**You know it worked when** one task is chosen.
+:::
+
+::: step 3. Set a budget
+Write a monthly amount.
+
+**You know it worked when** the budget is written.
+:::
+
+::: step 4. Start small
+Hire for one video.
+
+**You know it worked when** a test is set.
+:::
+
+## If something goes wrong
+
+- **Cash short:** wait.
+- **Quality drops:** add a checklist.
+- **Do not outsource everything.**
 
 ::: checklist Outsourcing decision
 

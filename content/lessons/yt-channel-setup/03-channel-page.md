@@ -3,12 +3,12 @@ slug: yt-channel-page
 title: "Your channel page: description, links and playlists"
 summary: Write a clear channel description, add your links and contact email, and plan the playlists that will organise your videos.
 outcome: Your channel page explains what you offer in seconds and has playlists ready for your first videos.
-estMinutes: 30
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help edit channel basic info (2972003): name, handle, description, links, contact info edited in Studio > Customization. Clickable links in video descriptions need advanced features (9890437). Description template and playlist plan are ours. Menu names change; check YouTube's help page. Checked 2026-11-07."
+verifyNotes: "YouTube Help edit channel basic info (2972003): name, handle, description, links, contact info edited in Studio > Customization. Clickable links in video descriptions need advanced features (9890437). Description template and playlist plan are ours. Menu names change; check YouTube's help page. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Manage your channel's basic info",
@@ -68,6 +68,38 @@ Read your description out loud. If a stranger would know in 5 seconds what your 
 ::: callout mistake
 A blank channel page, or a description full of hashtags and keywords. It looks abandoned or spammy.
 :::
+
+## Do it, step by step
+
+::: step 1. Open Customization
+In YouTube Studio click Customization, Basic info.
+
+**You know it worked when** the editor opens.
+:::
+
+::: step 2. Write the description
+Paste a short description with what viewers get and your upload days.
+
+**You know it worked when** the description is saved.
+:::
+
+::: step 3. Add links and contact
+Add one link and a business email.
+
+**You know it worked when** the links show on the page.
+:::
+
+::: step 4. Create playlists
+Plan playlists and create the first one.
+
+**You know it worked when** a playlist appears on your channel.
+:::
+
+## If something goes wrong
+
+- **Changes not showing:** refresh after a minute.
+- **Too long:** keep the first lines short.
+- **Do not put private details.**
 
 ::: checklist Channel page
 

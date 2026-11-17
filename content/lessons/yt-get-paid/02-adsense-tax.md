@@ -3,12 +3,12 @@ slug: yt-adsense-tax
 title: "Getting paid: AdSense for YouTube and US tax forms"
 summary: Understand how payments flow through AdSense for YouTube, the verification steps and payment schedule, the US tax information every creator must give (W-9 or W-8), and what it means for creators in the EU.
 outcome: You know the payment steps and which tax form applies to you, and you've noted the questions for your accountant.
-estMinutes: 35
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "AdSense for YouTube (11602441): one account per payee; identity and address verification (PIN by post); tax info required; payment threshold example $100; earnings finalised 7th-12th of next month, paid around 21st-26th. AdSense payment timeline (1709858): PIN by post can take 2-3 weeks, 4 months to verify; balances below threshold roll over. US tax (10391362): all monetizing creators give tax info; non-US: 0-30% withholding on US-viewer earnings depending on treaty, claimed via W-8 form; if no info, individuals may face up to 24% backup withholding on worldwide earnings, businesses 30% on US earnings; US creators W-9; update by 10 Dec; forms expire end of third full calendar year. General information, not tax advice. Checked 2026-11-07."
+verifyNotes: "AdSense for YouTube (11602441): one account per payee; identity and address verification (PIN by post); tax info required; payment threshold example $100; earnings finalised 7th-12th of next month, paid around 21st-26th. AdSense payment timeline (1709858): PIN by post can take 2-3 weeks, 4 months to verify; balances below threshold roll over. US tax (10391362): all monetizing creators give tax info; non-US: 0-30% withholding on US-viewer earnings depending on treaty, claimed via W-8 form; if no info, individuals may face up to 24% backup withholding on worldwide earnings, businesses 30% on US earnings; US creators W-9; update by 10 Dec; forms expire end of third full calendar year. General information, not tax advice. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: AdSense for YouTube",
@@ -67,6 +67,38 @@ This is general information, not tax advice. Before your first payment, ask a lo
 ::: callout mistake
 Ignoring the tax info screen "until later" and losing up to 24% of every payment in the meantime.
 :::
+
+## Do it, step by step
+
+::: step 1. Link AdSense
+In Earn follow the prompt to create or link an AdSense account.
+
+**You know it worked when** the account shows linked.
+:::
+
+::: step 2. Verify
+Complete the address PIN and phone steps.
+
+**You know it worked when** the status shows verified.
+:::
+
+::: step 3. Give tax information
+In AdSense open Payments, Manage settings, Tax info and fill the form.
+
+**You know it worked when** the status shows submitted.
+:::
+
+::: step 4. Check payment details
+Add your bank details in AdSense payments.
+
+**You know it worked when** the payment method is verified.
+:::
+
+## If something goes wrong
+
+- **PIN not arrived:** request again after the waiting time.
+- **Tax form rejected:** check the name.
+- **This is not tax advice; ask an accountant.**
 
 ::: checklist Getting paid
 

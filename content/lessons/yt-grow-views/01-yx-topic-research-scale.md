@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Research methods are ours. YouTube search autocomplete and the Research tab in Studio Analytics. Check the Research tab is still in Studio. Written 2026-11-14."
+verifyNotes: "Research methods are ours. YouTube search autocomplete and the Research tab in Studio Analytics. Check the Research tab is still in Studio. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Traffic sources in YouTube Analytics",
@@ -47,15 +47,37 @@ Make the ideas with 12 or more points first.
 Copying a successful video's title and script is not research. Take the topic and make your own angle. Copying the content can lead to a copyright claim and a weak channel.
 :::
 
-::: step Collect 50 ideas in one sheet
-Columns: idea, source, demand, fit, edge, total.
+## Do it, step by step
+
+::: step 1. Find proven topics
+Search your niche on YouTube and note videos with views far above the channel average.
+
+**You know it worked when** ten topics are listed.
 :::
 
-::: step Score them and sort by total
+::: step 2. Score each idea
+Score demand, competition and fit.
+
+**You know it worked when** every idea has a score.
 :::
 
-::: step Add 5 new ideas every week
+::: step 3. Pick the top three
+Choose the three highest.
+
+**You know it worked when** three are chosen.
 :::
+
+::: step 4. Add them to the calendar
+Add dates.
+
+**You know it worked when** they are scheduled.
+:::
+
+## If something goes wrong
+
+- **All scores similar:** pick by interest.
+- **Too competitive:** narrow the topic.
+- **Re-score monthly.**
 
 ::: checklist Topic bank
 

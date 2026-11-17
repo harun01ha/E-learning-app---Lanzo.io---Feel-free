@@ -3,12 +3,12 @@ slug: yt-tools-and-budget
 title: Your tools and budget (free first)
 summary: Choose the tools for each step of making a faceless video, starting with free options, and set a simple monthly budget so paid tools only arrive when they save you real time.
 outcome: You have a tool list for every step and a written monthly budget limit.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: "Free; optional microphone about $30 to $60"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "CapCut (AllAble, 8 Oct 2026): Free includes desktop/mobile/web editing, auto captions (limited minutes), 1080p export; Pro-marked assets add a watermark; Standard about $9.99/month and Pro about $19.99/month on the US App Store (read 28 Sep 2026), prices vary by region. DaVinci Resolve 21 free download, Studio $295 one-off (PetaPixel, Jun 2026). Google Flow: 50 free credits a day without subscription; AI Plus/Pro/Ultra add monthly credits (Flow Help 16526234). Higgsfield: Free plan has no commercial use; Starter $15/month (Higgsfield pricing 24 Oct 2026). vidIQ free plan (the Niche and channel idea phase). Microphone range is our estimate. Budget limits are our guideline. Checked 2026-11-07."
+verifyNotes: "CapCut (AllAble, 8 Oct 2026): Free includes desktop/mobile/web editing, auto captions (limited minutes), 1080p export; Pro-marked assets add a watermark; Standard about $9.99/month and Pro about $19.99/month on the US App Store (read 28 Sep 2026), prices vary by region. DaVinci Resolve 21 free download, Studio $295 one-off (PetaPixel, Jun 2026). Google Flow: 50 free credits a day without subscription; AI Plus/Pro/Ultra add monthly credits (Flow Help 16526234). Higgsfield: Free plan has no commercial use; Starter $15/month (Higgsfield pricing 24 Oct 2026). vidIQ free plan (the Niche and channel idea phase). Microphone range is our estimate. Budget limits are our guideline. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "AllAble: CapCut pricing 2026",
@@ -76,6 +76,38 @@ Before you subscribe to any AI tool, find the **cancel** button and set a calend
 ::: callout mistake
 Buying a year of five AI tools on day one because a course recommended them. Most beginners use one or two.
 :::
+
+## Do it, step by step
+
+::: step 1. List the tool stack
+Write one free tool for each job: script, voice, editing and thumbnails.
+
+**You know it worked when** the stack is written.
+:::
+
+::: step 2. Test the free versions
+Open each tool and make one tiny test.
+
+**You know it worked when** each has a test result.
+:::
+
+::: step 3. Set a monthly budget
+Write a spending limit you can afford.
+
+**You know it worked when** the number is written.
+:::
+
+::: step 4. Review each quarter
+Add a calendar date.
+
+**You know it worked when** the date repeats.
+:::
+
+## If something goes wrong
+
+- **Tool needs a card:** check the free plan first.
+- **Too many tools:** keep three.
+- **Check licences for commercial use.**
 
 ::: checklist Tools and budget
 

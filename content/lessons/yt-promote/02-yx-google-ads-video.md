@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Test budget, for example $5-$10 a day for a week
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Video campaign types (including Demand Gen and video views campaigns) per Google Ads Help. Budgets are examples, not advice. Check campaign names. Written 2026-11-14."
+verifyNotes: "Video campaign types (including Demand Gen and video views campaigns) per Google Ads Help. Budgets are examples, not advice. Check campaign names. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google Ads Help: About Demand Gen campaigns",
@@ -47,14 +47,37 @@ Paid promotion can't save a weak video, but it can give a good video its first a
 Paid views that leave after a few seconds teach YouTube nothing useful. If paid viewers don't watch, stop and change the targeting or the video.
 :::
 
-::: step Choose one proven video and a goal
+## Do it, step by step
+
+::: step 1. Check before you spend
+Confirm the video is final.
+
+**You know it worked when** yes is written.
 :::
 
-::: step Run a 7-day test with a set budget
+::: step 2. Open Google Ads
+Create an account at ads.google.com.
+
+**You know it worked when** the dashboard opens.
 :::
 
-::: step Review and decide: stop, change or scale
+::: step 3. Create the test
+Create a video campaign with a small daily budget.
+
+**You know it worked when** it shows Enabled.
 :::
+
+::: step 4. Check results
+After a week check views and cost.
+
+**You know it worked when** the cost per view is written.
+:::
+
+## If something goes wrong
+
+- **Cost high:** stop.
+- **Wrong audience:** change targeting.
+- **Only spend what you can lose.**
 
 ::: checklist Ads test
 

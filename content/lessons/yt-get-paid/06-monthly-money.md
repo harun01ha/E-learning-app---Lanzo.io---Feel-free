@@ -3,12 +3,12 @@ slug: yt-monthly-money
 title: Your monthly money check
 summary: Track income and costs each month in a simple sheet, from ads, fan funding, affiliates, sponsors and products to tools and AI credits, so you always know whether the channel is paying for itself.
 outcome: You have a monthly money sheet and a 15-minute monthly routine.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Income types (YPP ad revenue, Shorts, Premium, fan funding, affiliate, sponsors, products) and AdSense payment timing (11602441). Tool and AI credit costs from the Set up your channel and Make visuals with AI video: Google Flow and Higgsfield phases. Sheet structure and routine are ours; records kept for tax are general information. No income benchmarks given. Checked 2026-11-07."
+verifyNotes: "Income types (YPP ad revenue, Shorts, Premium, fan funding, affiliate, sponsors, products) and AdSense payment timing (11602441). Tool and AI credit costs from the Set up your channel and Make visuals with AI video: Google Flow and Higgsfield phases. Sheet structure and routine are ours; records kept for tax are general information. No income benchmarks given. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: AdSense for YouTube",
@@ -68,6 +68,38 @@ If costs are more than income for several months, it's fine while you're buildin
 ::: callout mistake
 Never looking at AI tool costs because "it's only $20 here and $15 there". Five small subscriptions add up quickly.
 :::
+
+## Do it, step by step
+
+::: step 1. Make the sheet
+Create a sheet with income sources and costs.
+
+**You know it worked when** the sheet exists.
+:::
+
+::: step 2. Fill it in
+Copy earnings from Studio, Analytics, Revenue and from AdSense.
+
+**You know it worked when** the numbers are in.
+:::
+
+::: step 3. Calculate profit
+Subtract costs.
+
+**You know it worked when** one profit number shows.
+:::
+
+::: step 4. Save records
+Save the statements in a folder.
+
+**You know it worked when** the folder has this month.
+:::
+
+## If something goes wrong
+
+- **Numbers differ:** use AdSense as the truth.
+- **Delayed payouts:** note the date.
+- **Keep records for the tax year.**
 
 ::: checklist Monthly money
 

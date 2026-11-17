@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Readiness rules are our guidelines. Multiple channels can be managed from one Google account via Brand Accounts; check YouTube Help. Written 2026-11-14."
+verifyNotes: "Readiness rules are our guidelines. Multiple channels can be managed from one Google account via Brand Accounts; check YouTube Help. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Manage channel access",
@@ -37,11 +37,37 @@ Say yes to all of these first:
 - Give it 20 to 30 videos before judging it.
 - Track each channel's costs and income separately.
 
-::: step Answer the four readiness questions
+## Do it, step by step
+
+::: step 1. Check readiness
+Answer the questions.
+
+**You know it worked when** you know yes or no.
 :::
 
-::: step If ready, write a one-page launch plan
+::: step 2. Pick a different topic
+Choose a clearly separate topic.
+
+**You know it worked when** one is chosen.
 :::
+
+::: step 3. Create the channel
+Create it as a Brand Account.
+
+**You know it worked when** the channel exists.
+:::
+
+::: step 4. Make a plan
+Write the first ten videos.
+
+**You know it worked when** a list exists.
+:::
+
+## If something goes wrong
+
+- **Time short:** pause.
+- **Content too similar:** change.
+- **Keep each channel original.**
 
 ::: checklist Second channel
 
