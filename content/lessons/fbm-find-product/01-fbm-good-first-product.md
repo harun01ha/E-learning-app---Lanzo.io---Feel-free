@@ -3,12 +3,12 @@ slug: fbm-good-first-product
 title: "What makes a good first FBM product"
 summary: The rules that make a product cheap enough to ship yourself, tough enough to survive the trip and simple enough to sell as a beginner.
 outcome: You have a written checklist your product ideas must pass before you research them further.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Carrier limits: USPS Ground Advantage up to 70 lb and 130 inches length plus girth (Shippo, May 2026); UPS up to 150 lb, 108 inches long, 165 inches length plus girth (ups.com, checked 2026-11-06). Product rules (weight band, price range, no fragile or hazmat first) are this course's guidelines. FBM advantage for heavy, bulky and slow products from SellerSprite and Kase (2026)."
+verifyNotes: "Carrier limits: USPS Ground Advantage up to 70 lb and 130 inches length plus girth (Shippo, May 2026); UPS up to 150 lb, 108 inches long, 165 inches length plus girth (ups.com, checked 2026-11-06). Product rules (weight band, price range, no fragile or hazmat first) are this course's guidelines. FBM advantage for heavy, bulky and slow products from SellerSprite and Kase (2026).  Steps added 2026-11-17; Seller Central and Amazon calculator screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "UPS: Package dimensions, size limits and weight",
@@ -68,6 +68,37 @@ Our guideline: under about **30 lb** and a box you can carry easily on your own.
 | Kettlebell              | Candles in summer (melt, seasonal)  |
 
 These are examples to show the idea, not recommendations to sell.
+
+## Do it, step by step
+
+::: step 1. Make the rules tab
+Open your sheet and add a tab named "Product rules". In A1 to C1 type: Rule, My limit, Why. Copy the seven rules from the table into column A.
+
+**You know it worked when** seven rows are filled in column A.
+:::
+
+::: step 2. Put numbers on each rule
+In column B write your own limits as numbers where you can: price range (for example 15 to 50), maximum weight (30 lb), longest side (for example 24 inches), "no hazmat", "no sizes". Change the guideline if you have a reason, and write the reason in column C.
+
+**You know it worked when** every row has a limit and a reason.
+:::
+
+::: step 3. Practise length plus girth
+Take one product box you own, or a shoebox. Measure the length, width and height in inches. Type them in E2, F2 and G2 and in H2 type `=E2+2*F2+2*G2`. Compare the result with the 130 inch USPS limit.
+
+**You know it worked when** a box of 16 by 12 by 10 gives 60, and you can say why that is far under the limit.
+:::
+
+::: step 4. Test three real ideas
+Write three product ideas in rows 10 to 12. For each, type price, weight and the answer yes or no to each rule. In a final column type `=COUNTIF(B10:H10,"no")` (change the range to your yes or no cells).
+
+**You know it worked when** each idea has a count of broken rules, and ideas with 0 are your keepers.
+:::
+
+## If something goes wrong
+
+- **All your ideas break two or more rules.** Loosen one rule at a time and write why, or move to FBA if your ideas are small and light.
+- **You can't find a product's weight.** Look at the product page's "Product information" section, or the supplier listing. If it's missing, ask the seller.
 
 ::: callout tip
 Light, small products that sell every day usually do better with FBA. If your best idea is small and light, our Amazon FBA route may suit it better, and that's a fine outcome of this lesson.
