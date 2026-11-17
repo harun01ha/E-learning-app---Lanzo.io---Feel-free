@@ -26,6 +26,14 @@ sources:
 A first campaign should be **simple**: one goal, one audience, a few videos and a fixed budget. Simple campaigns are easier to read and give Meta's system the freedom it needs to find buyers. Most mistakes come from building something complicated before you have any data.
 :::
 
+## Before you start
+
+- **Tracking proven:** all five events seen, including Purchase (the "Meta: business account, pixel and tracking" lesson).
+- **Your Test plan tab:** daily budget, number of ads, hard stop and stop rules.
+- **Your three to five best videos**, exported, that passed the ad check.
+- **The link to your product page**, tested on your phone.
+- **30 minutes.**
+
 ## The structure
 
 | Level        | What you set                                        | Your first test                                                                            |
@@ -38,30 +46,44 @@ A first campaign should be **simple**: one goal, one audience, a few videos and 
 
 ::: step 1. Create a Sales campaign [screenshot 7-5-a.png]
 In **Ads Manager**, click **Create** and choose **Sales**. Meta now sets up sales campaigns with its **Advantage+** automation on by default, including a budget at campaign level. For a first test, keep the defaults.
+
+**You know it worked when** you see a new campaign with the objective Sales.
 :::
 
 ::: step 2. Set the budget and a spending limit
 Enter your **daily budget** from the "Budget and stop rules before you spend" lesson. Also set an account spending limit in your ad account's payment settings, at or below your hard stop.
+
+**You know it worked when** the budget on screen equals your Test plan, and a spending limit is set in the account.
 :::
 
 ::: step 3. Conversion settings
 Choose your website (the pixel from the "Meta: business account, pixel and tracking" lesson) and the event **Purchase**.
+
+**You know it worked when** the conversion setting shows your pixel and Purchase, not link clicks or landing page views.
 :::
 
 ::: step 4. Audience: your country, adults, otherwise broad
 Set the **location** to your selling country and the **minimum age** to 18. These are fixed limits. Leave everything else broad. Meta treats extra details (interests, age ranges) as suggestions only, unless you specifically limit them.
+
+**You know it worked when** location and minimum age are the only limits you set.
 :::
 
 ::: step 5. Placements
 Leave **Advantage+ placements** on. Your vertical videos fit Reels and Stories, and Meta uses them in other places too.
+
+**You know it worked when** Advantage+ placements is on and the preview shows your video filling a vertical screen.
 :::
 
 ::: step 6. Add 3 to 5 ads
 One ad per video. For each: your Page and Instagram account, the video, a short primary text (problem + one fact), a headline (product name), the call to action **Shop now**, and your **product page** link (not the home page).
+
+**You know it worked when** each ad opens your product page when you open its preview link.
 :::
 
 ::: step 7. Check, then save as draft or schedule
 Go through the "Ad rules that apply everywhere" lesson's ad check. Check the link opens the right product page. Then **publish with a start date** in the "Launch and read the numbers" phase, or keep it as a draft until you launch.
+
+**You know it worked when** the campaign is saved with all three to five ads and no error flags.
 :::
 
 ::: callout tip
@@ -85,6 +107,24 @@ Use your own words and your real delivery range.
 - My ads and product page pass the shared ad rules (see "Ad rules that apply everywhere")
 - Tracking is set up and a test purchase showed up on my chosen platform
 - My campaign is built and the ads are approved
+  :::
+
+## If something goes wrong
+
+- **An ad is "In review" for a long time.** Reviews can take a day or more. Check back the next day, and submit ads a day before you plan to start.
+- **An ad is rejected.** Read the reason, fix the video, text or page, and request one review. Don't resubmit the same ad again and again.
+- **You can't choose Purchase as the event.** The pixel hasn't recorded a purchase yet. Place a test order, wait a few minutes, and refresh.
+- **The budget is above your plan.** Check whether the budget is set on the campaign or on the ad set, and fix the one that is too high before you publish.
+- **A setting has a different name.** Meta renames and moves settings often. Look for the closest label, or search its Business Help Center.
+
+::: checklist Before you finish building
+
+- Campaign objective is Sales, with my daily budget
+- Account spending limit set at or below my hard stop
+- Conversion event is Purchase on my pixel
+- Location is my selling country, minimum age 18
+- Three to five ads, each opening my product page
+- Ads passed my ad check
   :::
 
 ::: assignment note Campaign built
