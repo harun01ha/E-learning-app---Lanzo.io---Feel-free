@@ -329,6 +329,12 @@ resources:
       kind: video,
       publisher: Shopify Academy (Shopify's own channel),
     }
+  - {
+      title: "How to add a product",
+      url: "https://www.youtube.com/watch?v=r_9qBZUZ_XQ",
+      kind: video,
+      publisher: Shopify Academy (Shopify's own channel),
+    }
 tools:
   - {
       name: Shopify,
