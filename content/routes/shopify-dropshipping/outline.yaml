@@ -313,7 +313,19 @@ phases:
           - ds-store-worth-buying
           - ds-selling-your-store
 
-resources: []
+resources:
+  - {
+      title: "The COMPLETE Shopify Tutorial 2026",
+      url: "https://www.youtube.com/watch?v=_1caEZ7t3UY",
+      kind: video,
+      publisher: Learn With Shopify (Shopify's own channel),
+    }
+  - {
+      title: "How to set up two-factor authentication",
+      url: "https://www.youtube.com/watch?v=qwe9OVvJCGo",
+      kind: video,
+      publisher: Shopify Academy (Shopify's own channel),
+    }
 tools:
   - {
       name: Shopify,
