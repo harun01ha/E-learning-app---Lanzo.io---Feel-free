@@ -3,12 +3,12 @@ slug: fba-patents-trademarks-to-avoid
 title: "Patents and trademarks: how not to copy someone else's product by accident"
 summary: Run a free first check on patents and trademarks for your shortlist, and learn what Amazon does when a patent owner complains.
 outcome: Your shortlist ideas have a basic patent and trademark check written down.
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Free (a patent attorney's opinion costs extra if you want one)
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: "USPTO Patent Public Search and search strategy pages, checked 2026-11-06. APEX details from Mondaq overview (9 Sep 2025): US utility patents only, sellers have 3 weeks to respond, $4,000 deposit each side, listings removed if infringement found. General information, not legal advice."
+verifyNotes: "USPTO Patent Public Search and search strategy pages, checked 2026-11-06. APEX details from Mondaq overview (9 Sep 2025): US utility patents only, sellers have 3 weeks to respond, $4,000 deposit each side, listings removed if infringement found. General information, not legal advice.  Steps expanded 2026-11-17; Amazon, Seller Central and patent search screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "USPTO: Search for patents",
@@ -83,6 +83,32 @@ You can search US trademarks for free on the USPTO's trademark search.
 Don't think "I changed it by 10%, so it's mine". Patents protect ideas and designs, not exact copies. Changing the colour doesn't make a patented product yours.
 :::
 
+## Do it, step by step
+
+::: step 1. Look at competitors for patent words
+Open the top five listings for an idea. Look at titles, bullets, images and the packaging picture for "patented", "patent pending" or a number starting with US. Write what you find.
+
+**You know it worked when** each of the five has a note, even "nothing".
+:::
+
+::: step 2. Search Google Patents
+Open patents.google.com and type simple words for your product and its key feature. Open two results that look similar and look at the drawings. Write the patent number, the owner and whether it is active.
+
+**You know it worked when** you have a number and a note on how close it is.
+:::
+
+::: step 3. Search the USPTO
+Search the same words in the USPTO Patent Public Search. Look up any number you noted.
+
+**You know it worked when** you checked at least one number and noted the expiry or status.
+:::
+
+::: step 4. Check the brand names you will use
+Write your product words. Search the main ones in the USPTO trademark search. Drop any word that is someone's brand.
+
+**You know it worked when** your title words are free of brand names.
+:::
+
 ## Mark every idea
 
 Add a column "Patents and trademarks" to your "Ideas" tab:
@@ -90,6 +116,12 @@ Add a column "Patents and trademarks" to your "Ideas" tab:
 - **Low risk:** many sellers, different designs, nothing found in searches.
 - **Check more:** a patent looks related, or few sellers share one feature.
 - **Out:** a clear patent on the key feature, or the product depends on a brand name.
+
+## If something goes wrong
+
+- **A patent looks close.** Mark it "Check more" and ask a patent attorney for a short opinion before you pay a factory.
+- **You cannot read patent language.** Look at the drawings. If the drawing looks like your product, treat it as a risk.
+- **You find nothing.** That is not proof. Keep a note of what you searched.
 
 ::: check A patent owner files an APEX complaint about your listing and you do nothing. What happens?
 

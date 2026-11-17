@@ -3,12 +3,12 @@ slug: fba-private-label-wholesale-arbitrage
 title: "Private label, wholesale or arbitrage: three ways to sell with FBA"
 summary: Compare the three main FBA models on money, risk and control, and see why this route teaches private label.
 outcome: You know the three FBA models and why private label is the path in this route.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: "Model descriptions from LivePlan (May 2026) and The Selling Guys ungating guide (updated 2026), checked against Amazon's Brand Registry page on 2026-11-06. Cost and risk ratings are our guidelines, not Amazon's."
+verifyNotes: "Model descriptions from LivePlan (May 2026) and The Selling Guys ungating guide (updated 2026), checked against Amazon's Brand Registry page on 2026-11-06. Cost and risk ratings are our guidelines, not Amazon's.  Steps expanded 2026-11-17; Amazon screens (Revenue Calculator, Seller Central) are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "LivePlan: Amazon FBA business plan",
@@ -72,6 +72,31 @@ Some sellers design something truly new. It can be great, but it usually needs m
 ::: callout mistake
 Don't pick a model because someone online made money with it. Pick it because your budget, your time and your appetite for risk fit it.
 :::
+
+## Do it, step by step
+
+::: step 1. Find one example of each
+On Amazon, search a product category. Find a listing with its own brand name and a unique picture (private label). Find a listing with a famous brand sold by several sellers (wholesale or arbitrage). Write both links.
+
+**You know it worked when** you have one link of each type.
+:::
+
+::: step 2. Fill the comparison for your situation
+Copy the three-column table. For each model write your own money (from the previous lesson), the hours you have, and the biggest risk that worries you.
+
+**You know it worked when** each model has your numbers beside it.
+:::
+
+::: step 3. Write your choice
+Write: "I choose ___ because ___." If you pick wholesale or arbitrage, note that those are taught in the Amazon FBM route.
+
+**You know it worked when** you wrote a choice and a reason.
+:::
+
+## If something goes wrong
+
+- **Every model looks risky.** They are. Choose the one where the maximum you can lose fits your limit.
+- **Someone offers you an "ungating" service.** Do not buy it. Only real invoices from real suppliers are allowed.
 
 ::: check In which model do you create your own listing and brand?
 

@@ -3,12 +3,12 @@ slug: amazon-fees-2026
 title: "Every Amazon FBA fee in 2026, explained simply"
 summary: The plan fee, referral fee, fulfilment fee, storage, inbound placement and the fees that only appear when something goes wrong.
 outcome: You can name every FBA fee, roughly what it costs and how to keep it low.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. Plan and referral fees from sell.amazon.com/pricing. 2026 changes from Amazon's Seller Forums announcement (effective 15 Jan 2026, average +$0.08 per unit). Fulfilment fee rows, storage rates and inbound placement ranges are from third-party copies of Amazon's 2026 rate card (FBA Essentials, Fee Math, AMZ Prep) because Amazon's fee page could not be opened; students must confirm in the Revenue Calculator. 3.5% fuel and logistics surcharge from 17 Apr 2026 (Retail Dive). New seller exemptions from sell.amazon.com/incentives."
+verifyNotes: "Checked 2026-11-06. Plan and referral fees from sell.amazon.com/pricing. 2026 changes from Amazon's Seller Forums announcement (effective 15 Jan 2026, average +$0.08 per unit). Fulfilment fee rows, storage rates and inbound placement ranges are from third-party copies of Amazon's 2026 rate card (FBA Essentials, Fee Math, AMZ Prep) because Amazon's fee page could not be opened; students must confirm in the Revenue Calculator. 3.5% fuel and logistics surcharge from 17 Apr 2026 (Retail Dive). New seller exemptions from sell.amazon.com/incentives.  Steps expanded 2026-11-17; Amazon screens (Revenue Calculator, Seller Central) are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: Selling plans and referral fees",
@@ -143,6 +143,37 @@ Amazon's **New Seller Incentives** include a $400 inbound placement credit, free
 ::: callout mistake
 Don't use fee figures from an old guide or video. Amazon changes fees most years, usually in January. Check the Revenue Calculator every time you price a product.
 :::
+
+## Do it, step by step
+
+::: step 1. Check the live fee page
+Search the web for "Amazon seller fees" and open Amazon's own pricing page for your country. Find the Professional plan price, the referral fee for one category, and the FBA fulfilment fee table. Write the date and compare with the numbers here.
+
+**You know it worked when** you have three fee numbers with today's date.
+:::
+
+::: step 2. Build a fee table in a sheet
+In a sheet type headers: Item, Fee, Where I found it. Add one row for each fee type from 1 to 8 with its number for your example product, or "none" if it does not apply.
+
+**You know it worked when** eight rows have a number or "none".
+:::
+
+::: step 3. Work out dimensional weight
+Take your example product's box in inches. In a cell type `=L*W*H/139` (replace with the numbers), for example `=10*8*2/139` which gives 1.15 pounds. Compare with the real weight.
+
+**You know it worked when** your sheet shows both weights and which one Amazon would use.
+:::
+
+::: step 4. Look it up in the Revenue Calculator
+Open the calculator from the quick win and enter your product. Compare its fulfilment fee with the table above.
+
+**You know it worked when** you can say whether the calculator's number is the same as, or different from, this lesson's table.
+:::
+
+## If something goes wrong
+
+- **Fees differ from this lesson.** Use Amazon's page. Fees change most years, often in January.
+- **You are in the EU.** Your fees are in euros and differ. Use your country's Amazon seller page.
 
 ::: check Which selling plan do you want for private label?
 

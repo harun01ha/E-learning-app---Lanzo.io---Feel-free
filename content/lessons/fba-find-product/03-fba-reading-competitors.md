@@ -3,12 +3,12 @@ slug: fba-reading-competitors
 title: "Reading competitors and their reviews to find your way in"
 summary: Study page one of Amazon search for each idea, and mine the 1 to 3 star reviews for problems you can fix.
 outcome: For your top ideas you know how strong the competition is and three improvements buyers are asking for.
-estMinutes: 45
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: "Amazon says high demand with fewer reviews suggests lower competition and recommends reading reviews for pros and cons (sell.amazon.com/blog/product-ideas, 5 Jan 2026). Review count and rating thresholds are our guidelines, close to Brand Builder University's checklist (1,000+ reviews dominating, 4.5 stars or below on page one). Checked 2026-11-06."
+verifyNotes: "Amazon says high demand with fewer reviews suggests lower competition and recommends reading reviews for pros and cons (sell.amazon.com/blog/product-ideas, 5 Jan 2026). Review count and rating thresholds are our guidelines, close to Brand Builder University's checklist (1,000+ reviews dominating, 4.5 stars or below on page one). Checked 2026-11-06.  Steps expanded 2026-11-17; Amazon pages and research tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: Product ideas in 2026",
@@ -25,6 +25,12 @@ sources:
 ::: why
 A product that sells well is only useful if a new seller can get some of those sales. Page one of Amazon search tells you how hard that will be, and the bad reviews tell you exactly what to make better.
 :::
+
+## Before you start
+
+- **Your Ideas tab** with at least five ideas.
+- **A tab "Competitors"** with columns for each of the top 10 results: Price, Reviews, Rating, BSR, Listing quality.
+- **About 90 minutes** for five ideas.
 
 ## Step 1: Search like a buyer
 
@@ -78,6 +84,38 @@ The 5-star reviews tell you **why** people buy: the words they use and what they
 ::: callout mistake
 Don't fight on price alone. A slightly better product with clear photos at the same price usually beats the cheapest copy.
 :::
+
+## Do it, step by step
+
+::: step 1. Record page one
+For one idea type the buyer words into Amazon search. Write the price, number of ratings, stars, BSR and a score from 1 to 5 for listing quality for the top 10 organic results. Count the sponsored results separately.
+
+**You know it worked when** you have ten rows for this idea.
+:::
+
+::: step 2. Mark the signals
+Next to the table write a good sign or warning sign for each of the five signals. Count the good signs.
+
+**You know it worked when** you have a count of good signs between 0 and 5.
+:::
+
+::: step 3. Read 30 bad reviews
+Open the three best sellers. Click the star ratings link on the page and filter to 1, 2 and 3 stars. Read 30 reviews. Make a tally in your sheet of each complaint, such as "broke" or "too small".
+
+**You know it worked when** you have a tally with a count for each complaint and the top three marked.
+:::
+
+::: step 4. Save buyer phrases
+In 5-star reviews copy five phrases buyers repeat.
+
+**You know it worked when** you have five phrases saved.
+:::
+
+## If something goes wrong
+
+- **Reviews load slowly or hide.** Reload the page or open the reviews page directly.
+- **Every top product has thousands of reviews.** Try a narrower product type before you drop the idea.
+- **All reviews are 5 stars.** Read the 3-star ones and look at the review dates.
 
 ::: check Which page one is the better sign for a new seller?
 

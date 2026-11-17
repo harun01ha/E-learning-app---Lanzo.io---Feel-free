@@ -3,12 +3,12 @@ slug: fba-what-it-costs-to-start
 title: "What it really costs to start: a first FBA budget, line by line"
 summary: Build your own start budget from samples to launch ads, add a safety buffer, and set the stop rule that protects your money.
 outcome: You have a written start budget, a buffer and a maximum you won't go past, compared with the money you can afford to lose.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: Free (Google Sheets or Excel)
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. Professional plan $39.99 a month (sell.amazon.com/pricing). USPTO base trademark application $350 per class from 18 Jan 2025, plus surcharges for free-text descriptions (Reed Smith summary of the USPTO rule). GS1 US single GTIN licence $30 with no renewal (barcode.graphics, a GS1 US partner page). New seller ad and Vine credits from sell.amazon.com/incentives. Unit price, freight, samples, inspection, photos and ad budget are example figures; samples about $50 each from Brand Builder University's checklist."
+verifyNotes: "Checked 2026-11-06. Professional plan $39.99 a month (sell.amazon.com/pricing). USPTO base trademark application $350 per class from 18 Jan 2025, plus surcharges for free-text descriptions (Reed Smith summary of the USPTO rule). GS1 US single GTIN licence $30 with no renewal (barcode.graphics, a GS1 US partner page). New seller ad and Vine credits from sell.amazon.com/incentives. Unit price, freight, samples, inspection, photos and ad budget are example figures; samples about $50 each from Brand Builder University's checklist. Steps added 2026-11-17; formulas checked by hand against the worked example ($3,530, $350, $3,880)."
 sources:
   - {
       label: "Amazon: Selling plans and fees",
@@ -71,12 +71,31 @@ Amazon's New Seller Incentives give credits if you act within set time limits, f
 
 Don't count on these to make the budget work. Treat them as a bonus, and claim them at the right time in later phases.
 
-## Build your own budget
+## Build your own budget, step by step
 
-1. Copy the table into a new tab of your profit sheet called "Start budget".
-2. Replace every example price with your own as you get quotes in the phases from "Find a supplier" to "Ship to Amazon". Until then, keep the examples.
-3. Keep the 10% buffer. Always.
-4. Write the money you can afford to lose (from the first lesson of this phase) under the total.
+::: step 1. Copy the table
+Add a tab "Start budget" to your profit sheet. Type headers Item, Cost, Notes. Copy the ten items into rows 2 to 11.
+
+**You know it worked when** ten rows each have a cost.
+:::
+
+::: step 2. Add the subtotal, buffer and total
+In row 12 type "Subtotal" and in B12 `=SUM(B2:B11)`. In row 13 type "Buffer, 10%" and in B13 `=ROUND(B12*0.1,-1)`. In row 14 type "Total" and in B14 `=B12+B13`.
+
+**You know it worked when** the example gives $3,530, $350 and $3,880.
+:::
+
+::: step 3. Replace examples with quotes as you get them
+Each time a later lesson gives you a real price, replace the example and write the date in the Notes column.
+
+**You know it worked when** at least one line shows a real number with a date, or you wrote when you will replace each.
+:::
+
+::: step 4. Write the limit and the stop rule
+Under the total write: "The most I can lose without harm: $_**", "My maximum: $**_" and "My check-in point: after launch ads are spent".
+
+**You know it worked when** three lines are written under the total.
+:::
 
 ::: callout warning
 If your total is **more** than the money you can afford to lose, don't start yet. Lower the order (but not below what the factory accepts), pick a smaller, cheaper product, or save for longer. Don't fill the gap with credit.
@@ -96,6 +115,11 @@ Stock that doesn't sell isn't always lost. You can lower the price, run a coupon
 ::: callout mistake
 Don't order 2,000 units to get a lower unit price. A cheaper unit price is worthless if the product doesn't sell. Order small, prove it sells, then order more.
 :::
+
+## If something goes wrong
+
+- **The total is above your limit.** Do not start yet. Lower the order or pick a cheaper product. Do not fill the gap with credit.
+- **You do not know freight cost.** Keep the example and ask a freight forwarder for a quote in the shipping phase.
 
 ::: check Why do most people run out of money on FBA?
 
