@@ -26,9 +26,15 @@ sources:
 Most beginner stores that fail never knew their real profit per sale. They counted the product price and forgot fees, refunds and tax. This sheet makes every cost visible, so you only test products that can actually make money.
 :::
 
-## Set up the sheet
+## Before you start
 
-Open a new Google Sheet or Excel file and name it "Profit sheet". Make one row per product and these columns:
+- **A free Google account** (for Google Sheets) or Excel. A laptop is easier, but the Google Sheets phone app works.
+- **15 minutes.**
+- No product yet. You build the sheet with an example, and reuse it for every product you ever consider.
+
+## What the sheet holds
+
+One row per product, and these columns:
 
 | Column                    | What goes in it                                                               |
 | ------------------------- | ----------------------------------------------------------------------------- |
@@ -67,6 +73,67 @@ The numbers below are **example figures** to show how the sheet works. Replace t
 
 This product leaves about $21 per sale **before** you pay to find the customer. The next lesson shows how much of that you can spend on ads.
 
+## Build it, click by click
+
+::: step 1. Create the sheet
+
+1. Go to [sheets.google.com](https://sheets.google.com) and click **Blank spreadsheet** (or open a new Excel workbook).
+2. Click the title at the top left and name it **Profit sheet**.
+3. In row 1, type the 13 column names from the table above, from A1 to M1: Product, Selling price, Tax inside the price, Revenue, Product cost, Shipping cost, Duties, Payment fee, Apps per order, Refund allowance, Total cost before ads, Profit before ads, Margin before ads.
+4. Select row 1 and make it **bold**. Then use **View → Freeze → 1 row**, so the names stay visible.
+
+**You know it worked when** row 1 has 13 names and stays in place when you scroll.
+:::
+
+::: step 2. Type the example's numbers
+In row 2, type only the cells you fill by hand:
+
+| Cell | Type    |
+| ---- | ------- |
+| A2   | Example |
+| B2   | 39.99   |
+| C2   | 0       |
+| E2   | 9       |
+| F2   | 6       |
+| G2   | 0       |
+| I2   | 0.5     |
+
+Leave D, H, J, K, L and M empty. The sheet calculates those.
+
+**You know it worked when** row 2 has seven filled cells and six empty ones.
+:::
+
+::: step 3. Add the six formulas
+Click each cell, type the formula exactly, and press Enter.
+
+| Cell | Formula          | What it does                               |
+| ---- | ---------------- | ------------------------------------------ |
+| D2   | `=B2-C2`         | Revenue: the price minus the tax inside it |
+| H2   | `=B2*0.029+0.30` | Payment fee: 2.9% of the price plus $0.30  |
+| J2   | `=B2*0.05`       | Refund allowance: 5% of the price          |
+| K2   | `=SUM(E2:J2)`    | Total cost before ads                      |
+| L2   | `=D2-K2`         | Profit before ads                          |
+| M2   | `=L2/D2`         | Margin before ads                          |
+
+Then click **M2** and choose **Format → Number → Percent**.
+
+The 2.9% and $0.30 in H2 are the example's rate. Replace them with **your** payment provider's rate for your country when you know it.
+
+**You know it worked when** L2 shows **21.03** and M2 shows **53%**. If it does, your sheet is correct. If not, see "If something goes wrong" below.
+:::
+
+::: step 4. Make it reusable
+
+1. Click the row number **2** to select the whole row, and copy it.
+2. Click row **3** and paste. The formulas come with it.
+3. In row 3, replace the name and the numbers in B, C, E, F, G and I with a product you find interesting. Guesses are fine today.
+4. Read L3 and M3.
+
+From now on, every new product is one copied row.
+
+**You know it worked when** row 3 shows a different profit, and it changes when you change the selling price.
+:::
+
 ::: callout warning
 In the EU, prices shown to consumers must include taxes and delivery charges. So if you sell for €39.99 and VAT is included, part of that money is the government's. Put it in column C. (The VAT rate depends on the country; the "Your country's rules" lessons explain this.)
 :::
@@ -78,6 +145,13 @@ Selling to customers abroad usually costs more in card fees. On Shopify's US pri
 ::: callout mistake
 Don't leave the refund allowance at zero. Some parcels get lost, some customers change their mind and some products break. If you don't plan for it, every problem eats directly into profit you thought you had.
 :::
+
+## If something goes wrong
+
+- **L2 is not 21.03.** Check B2 (39.99), then each formula against the table. The usual mistake is a number typed into a formula cell.
+- **A cell shows the formula as text.** It must start with `=`, with no space before it.
+- **Your computer uses commas for decimals.** Type 39,99 and 0,029, and use `;` if your sheet asks for it between formula parts.
+- **M2 shows 0.53 and not 53%.** Format the cell as a percentage.
 
 ::: check What do most failed beginner stores forget?
 
