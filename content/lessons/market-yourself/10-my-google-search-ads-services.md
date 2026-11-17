@@ -3,12 +3,12 @@ slug: my-google-search-ads-services
 title: Google Search ads for services
 summary: "Show up when people search for exactly what you do, and pay only when they click."
 outcome: "You've launched a small Google Search campaign with tight keywords and negatives."
-estMinutes: 45
+estMinutes: 80
 difficulty: medium
 estCostText: Test budget, e.g. $15 to $30 a day
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Use exact and phrase match for control; add negatives like free, jobs, course. Check Google Ads policies. Written 2026-11-14."
+verifyNotes: "Use exact and phrase match for control; add negatives like free, jobs, course. Check Google Ads policies. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google Ads Transparency Center",
@@ -41,18 +41,49 @@ Someone searching "Shopify developer for skincare brand" is ready to hire. Searc
 
 Searches that show buying intent: "hire", "agency", "freelancer", "service", "cost". Avoid "how to" searches; those people want to do it themselves.
 
-::: step Write 20 keywords
+## Before you start
+
+- **A Google Ads account** with billing.
+- **A landing page with a booking button.**
+- **A target cost per call.**
+
+## Do it, step by step
+
+::: step 1. Write 20 keywords
+Open Google Ads, **Tools**, **Keyword Planner**. List 20 phrases with buying intent such as "hire shopify developer", "video editor for hire", "agency". Use phrase and exact match by adding quotes or brackets.
+
+**You know it worked when** 20 keywords with match types are in a sheet.
 :::
 
-::: step Write 20 negatives
+::: step 2. Write 20 negatives
+Add free, jobs, salary, course, how to, template, tutorial and any similar words.
+
+**You know it worked when** 20 negative keywords are listed.
 :::
 
-::: step Launch with a daily budget
+::: step 3. Create the campaign
+Click **Campaigns**, **+**, **New campaign**, choose **Leads**, **Search**. Set your location, language and a daily budget. Turn off display network and search partners.
+
+**You know it worked when** the draft shows Search only and your location.
 :::
 
-::: step Check search terms weekly
-Add negatives, pause wasters.
+::: step 4. Write the ads
+Write 5 headlines with the service, proof and a call to action ("Book a call"), and 2 descriptions. Point the final URL to your booking page.
+
+**You know it worked when** ad strength shows Good or better.
 :::
+
+::: step 5. Publish and review weekly
+Publish. Weekly open **Insights and reports**, **Search terms** and add negatives for irrelevant ones.
+
+**You know it worked when** a weekly reminder exists and you added negatives after week one.
+:::
+
+## If something goes wrong
+
+- **Clicks but no calls:** check the landing page and the keywords.
+- **Spend too high:** lower the budget and use exact match only.
+- **Ad disapproved:** read the policy message and remove claims.
 
 ::: checklist Search ads
 

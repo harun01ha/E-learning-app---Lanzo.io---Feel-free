@@ -3,12 +3,12 @@ slug: aa-brand-analytics-sqp
 title: Brand Analytics and Search Query Performance
 summary: "Use Amazon's free brand data to see which searches bring buyers, where you lose them, and what to fix first."
 outcome: "You've read your Search Query Performance report and picked one search term to improve this month."
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: Free with Brand Registry
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Brand Analytics is for brand-registered sellers. SQP shows the search funnel (impressions, clicks, cart adds, purchases) and brand share per query, for up to your top 1,000 queries. Menu paths change. Written 2026-11-14."
+verifyNotes: "Brand Analytics is for brand-registered sellers. SQP shows the search funnel (impressions, clicks, cart adds, purchases) and brand share per query, for up to your top 1,000 queries. Menu paths change. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Influencer Marketing Hub: Amazon Search Query Performance dashboard",
@@ -51,21 +51,55 @@ Your **share** at each step tells you where you win or lose.
 | Cart adds low vs clicks    | Listing does not convince   | Bullets, A+ content, reviews, photos  |
 | Purchases low vs cart adds | Price or delivery date      | Price, coupon, stock levels           |
 
-::: step Open the report
-Seller Central, Brands, Brand Analytics, Search Query Performance. Choose the last 4 weeks.
+## Before you start
+
+- **Brand Registry** access in Seller Central.
+- **A sheet** named "SQP".
+- **Your top products and their main keywords.**
+
+## Do it, step by step
+
+::: step 1. Open the report
+In Seller Central open the menu, **Brands**, then **Brand Analytics**, then **Search Query Performance**. Choose the last 4 weeks and pick one ASIN.
+
+**You know it worked when** you see a table of search queries with impressions, clicks, cart adds and purchases.
 :::
 
-::: step Sort by purchases
-Look at your top 10 search terms.
+::: step 2. Sort by purchases
+Sort by your purchases and copy your top 10 search terms into the sheet.
+
+**You know it worked when** the sheet has 10 queries.
 :::
 
-::: step Find the biggest gap
-Where does your share drop most between two steps?
+::: step 3. Record your share at each step
+For each query note your share of impressions, clicks, cart adds and purchases. Share is shown as a percentage of all sellers.
+
+**You know it worked when** each of 10 queries has four numbers.
 :::
 
-::: step Pick one test
-Use the table. One change at a time.
+::: step 4. Find the biggest gap
+For each query compare share at each step with the one before. Use the table to name the likely problem.
+
+**You know it worked when** you named one query and one step where share drops most.
 :::
+
+::: step 5. Choose one test
+For example, change the main image if clicks are low. Write the change, the date and the one number you will watch.
+
+**You know it worked when** one test is on your To-do with a date.
+:::
+
+::: step 6. Download monthly
+Click **Download** and keep the file in a folder named by month.
+
+**You know it worked when** you saved this month's file.
+:::
+
+## If something goes wrong
+
+- **No Brand Analytics menu:** you may not be brand registered.
+- **Few queries:** volume is low. Look at fewer terms for longer periods.
+- **Menu path changed:** search Seller Central help for "Search Query Performance".
 
 ::: callout tip
 Download the report monthly and keep the files. Comparing months shows if your changes worked.

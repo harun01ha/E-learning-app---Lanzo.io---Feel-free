@@ -3,12 +3,12 @@ slug: aa-ip-complaints-against-you
 title: IP complaints against you
 summary: "Know what to do when someone says your product breaks their trademark, copyright or patent, and how to stop it happening."
 outcome: "You know the three types of IP complaint, how to respond to each, and you have checked your listings for risky words and images."
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free, or a lawyer if needed
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "IP complaints affect Account Health. Retractions come from the rights owner. Utility patent disputes may go through APEX. Not legal advice. Written 2026-11-14."
+verifyNotes: "IP complaints affect Account Health. Retractions come from the rights owner. Utility patent disputes may go through APEX. Not legal advice. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Mondaq: Amazon's patent evaluation programme (APEX)",
@@ -41,21 +41,51 @@ An IP complaint can remove a listing in hours. Some are fair, some are mistakes,
 
 ## How to respond
 
-::: step Read the complaint and the complainant
-Amazon shows who filed it and how to contact them.
+## Before you start
+
+- **The complaint** from Account Health.
+- **Your own photos, product documents and supplier design files.**
+- **Access to trademark search tools** (USPTO and EUIPO are free).
+
+This is general guidance, not legal advice.
+
+## Do it, step by step
+
+::: step 1. Read who filed it and why
+Open **Account Health**, click the IP complaint and note the ASIN, the type (trademark, copyright, patent), the complainant and contact details.
+
+**You know it worked when** you know the type and who complained.
 :::
 
-::: step Decide: are they right?
-If yes, remove the content or stop selling. Speed matters.
+::: step 2. Check whether they are right
+Compare their claim with your listing. Search their trademark at tmsearch.uspto.gov or euipo.europa.eu.
+
+**You know it worked when** you wrote "valid" or "doubtful" with a reason.
 :::
 
-::: step If they are wrong, ask for a retraction
-Write politely to the rights owner with your evidence: your own photos, your trademark, your supplier's design documents. Only the rights owner can retract.
+::: step 3. Fix what is yours
+If valid, remove the name, photo or text, or stop selling. Take screenshots of the fix.
+
+**You know it worked when** the listing no longer uses what they complain about.
 :::
 
-::: step Appeal in Account Health
-If they will not retract and you have strong proof, appeal with documents. For patent claims, Amazon may offer a neutral review (APEX).
+::: step 4. Contact them if they are wrong
+Send a polite email with your evidence and ask them to retract the complaint in Seller Central. Only the rights owner can retract.
+
+**You know it worked when** your email is sent and the date logged.
 :::
+
+::: step 5. Appeal if needed
+If they will not retract, submit a plan of action with evidence in Account Health. For patents Amazon may offer a neutral review (APEX).
+
+**You know it worked when** your appeal or APEX request is filed.
+:::
+
+## If something goes wrong
+
+- **Serious dispute:** talk to an IP lawyer in the US or EU.
+- **Complaint keeps coming back:** check for hidden brand words in keywords and photos.
+- **Complaint is a competitor attack:** keep records and report abuse through Seller Support.
 
 ::: callout warning
 For patents and serious trademark disputes, speak to an IP lawyer in the US or EU. This lesson is general guidance, not legal advice.
