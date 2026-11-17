@@ -3,12 +3,12 @@ slug: kdp-right-for-you
 title: "Is KDP right for you? Time, costs, risks"
 summary: Weigh the real time, money and risks of a first KDP book and decide whether to continue.
 outcome: You've decided whether this route fits you, with a time and money limit for your first book.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Costs are our examples: KDP account, KDP ISBN and Kindle Create are free; paid tools, editors and designers optional; proof copies cost printing plus shipping. Risks from KDP content guidelines (AI disclosure, poor customer experience removals), review rules. Time estimates are our guidelines. Checked 2026-11-07."
+verifyNotes: "Costs are our examples: KDP account, KDP ISBN and Kindle Create are free; paid tools, editors and designers optional; proof copies cost printing plus shipping. Risks from KDP content guidelines (AI disclosure, poor customer experience removals), review rules. Time estimates are our guidelines. Checked 2026-11-07.  Steps added 2026-11-17; Amazon and KDP screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Content guidelines",
@@ -68,6 +68,37 @@ You can launch a first book for **under $50** if you do the work yourself, or sp
 
 - You need income in the next few weeks.
 - You want to avoid detail work like formatting and proofreading.
+
+## Do it, step by step
+
+::: step 1. Work out your weeks
+Pick your book type, add up the hours from the table (use the middle of each range), and divide by the hours you can give each week. Example: 8 + 55 + 6 + 4 + 8 = 81 hours, divided by 5 hours a week is about 16 weeks.
+
+**You know it worked when** you have a total in hours and a number of weeks.
+:::
+
+::: step 2. Write your money plan
+Make a small table with the money lines from the lesson. Mark each as "must" or "maybe". Add up the "must" lines.
+
+**You know it worked when** you can say your minimum cost in dollars.
+:::
+
+::: step 3. Pick your limit
+Write: "I will spend at most ___ hours and $___ on book one, then I review." Add the date of the review in your calendar.
+
+**You know it worked when** the limit is written and the review is in your calendar.
+:::
+
+::: step 4. Decide
+Look at the "fits you" and "may not fit" lists. Write "continue" or "not now" and one sentence why.
+
+**You know it worked when** your decision is written down.
+:::
+
+## If something goes wrong
+
+- **The weeks look too long.** Pick the activity book path, which is shorter, or raise your weekly hours.
+- **You need money in weeks.** KDP won't pay quickly. Consider freelancing first, then come back.
 
 ::: callout tip
 Set a limit now: "I'll spend at most X hours and $Y on book one, then review." You'll use this at the 90-day review in the "Numbers and money" phase.

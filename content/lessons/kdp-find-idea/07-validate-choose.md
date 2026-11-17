@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Scoring sheet and thresholds are our guidelines, built on lessons 2-6. Royalty check uses KDP calculator (the How KDP works phase). Checked 2026-11-07."
+verifyNotes: "Scoring sheet and thresholds are our guidelines, built on lessons 2-6. Royalty check uses KDP calculator (the How KDP works phase). Checked 2026-11-07.  Steps added 2026-11-17; Amazon and KDP screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Royalty calculator",
@@ -45,6 +45,37 @@ Give each idea 1 to 3 points per line:
 - **Top 3 competitors** (title, BSR, reviews) and what you'll do better
 - **Path:** the "Write a non-fiction book" phase (non-fiction) or the "Make an activity or low-content book" phase (activity book)
 - **Deadline** for a finished interior, based on your weekly hours
+
+## Do it, step by step
+
+::: step 1. Make the scoring tab
+In your research sheet add a tab "Score". In A1 to D1 type: Check, Idea 1, Idea 2, Idea 3. In A2 to A7 type: Demand, Sales, Competition, Angle, Fit, Royalty.
+
+**You know it worked when** six checks and three idea columns are there.
+:::
+
+::: step 2. Score 1 to 3
+Fill B2 to D7 with 1, 2 or 3 using the table. For Sales use your count of page-one books under BSR 100,000. For Royalty use your result from the royalty lesson.
+
+**You know it worked when** every cell has a number between 1 and 3.
+:::
+
+::: step 3. Add up
+In A8 type "Total". In B8 type `=SUM(B2:B7)` and copy to C8 and D8.
+
+**You know it worked when** a test idea with scores 3, 2, 3, 2, 3, 2 shows 15.
+:::
+
+::: step 4. Pick the winner
+Pick the idea with the highest total. If it is under 12, write "keep researching" and name the weakest line to fix. Otherwise write the one-page plan from the lesson: title, angle sentence, formats, pages, price, phrases, competitors, path and deadline.
+
+**You know it worked when** you have a winner with 12 or more, plus the one-page plan saved in the sheet or a document.
+:::
+
+## If something goes wrong
+
+- **Two ideas tie.** Choose the one with the higher Fit score. You'll work on it for months.
+- **All ideas score under 12.** Go narrower or try a new topic. This is cheaper than making a book that doesn't sell.
 
 ::: callout tip
 Keep your other two ideas. If book one does well, they're natural next books. If it doesn't, you'll learn which signal misled you.

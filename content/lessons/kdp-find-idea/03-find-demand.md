@@ -3,12 +3,12 @@ slug: kdp-find-demand
 title: "Find demand: search bar, categories, also-boughts"
 summary: Use free Amazon features to find book ideas that buyers already search for, starting broad and narrowing down.
 outcome: You have a list of at least 10 specific search phrases buyers use in your area.
-estMinutes: 40
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Method (broad term, then search-bar suggestions, bestseller lists, also-bought rows) is general Amazon research practice, written in our words; example niches are ours. Amazon Best Sellers lists by category exist on amazon.com/best-sellers-books-Amazon. Checked 2026-11-07."
+verifyNotes: "Method (broad term, then search-bar suggestions, bestseller lists, also-bought rows) is general Amazon research practice, written in our words; example niches are ours. Amazon Best Sellers lists by category exist on amazon.com/best-sellers-books-Amazon. Checked 2026-11-07.  Steps added 2026-11-17; Amazon and KDP screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: Best Sellers in Books",
@@ -59,6 +59,44 @@ On a successful book's page, scroll to the rows of related books. They show what
 ## Method 4: Reviews (free)
 
 Read the **3-star reviews** of top books. They show what buyers wanted but didn't get: "too small to colour", "no answers at the back", "too basic". These are the gaps your book can fill (lesson 6).
+
+## Do it, step by step
+
+::: step 1. Open a private window
+Open your browser's private (incognito) window and go to amazon.com. In the search menu choose **Books**.
+
+**You know it worked when** the department box says Books and you are in a private window.
+:::
+
+::: step 2. Collect search suggestions
+Type a broad term from your topic slowly, one word at a time, and write every suggestion Amazon shows. Then add each letter of the alphabet after it (term a, term b) for at least five letters. Do this for three broad terms.
+
+**You know it worked when** you have at least 20 phrases written down.
+:::
+
+::: step 3. Save the best ones
+In your research sheet, paste at least 10 specific phrases in column A. In column B write "search bar" next to each.
+
+**You know it worked when** 10 phrases are in the sheet with their source.
+:::
+
+::: step 4. Browse a bestseller list
+Go to Amazon Best Sellers, open Books and click into a category that matches your topic. Look at the top 100 and write down three themes you see repeated, and one theme you expected but didn't see.
+
+**You know it worked when** you have three themes and one gap.
+:::
+
+::: step 5. Read the 3-star reviews
+Open two top books and read their 3-star reviews. Write down three things buyers wished were different, such as "too small" or "no answers at the back".
+
+**You know it worked when** you have three complaints noted. These are ideas for your angle.
+:::
+
+## If something goes wrong
+
+- **You get no suggestions.** Type slower, or use a more common word.
+- **Suggestions look like they're about you.** Use the private window.
+- **Everything seems too broad.** Add "for" and a type of buyer, such as "for beginners" or "for seniors".
 
 ::: callout tip
 Keep everything in one sheet with columns: search phrase, where found, rough BSR of top books, notes. You'll add tool data and scores in the next lessons.

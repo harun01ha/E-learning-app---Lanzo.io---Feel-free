@@ -3,12 +3,12 @@ slug: fbm-restrictions-hazmat-patents
 title: "Restricted, hazmat and patented products: check before you fall in love"
 summary: Check in minutes whether an idea is banned or gated on Amazon, counts as dangerous goods for Amazon or your carrier, or might be covered by someone's patent.
 outcome: Every idea on your shortlist is marked clear, gated, hazmat or patent risk, and only clear ideas stay.
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Restriction types and approval category examples from Amazon's Seller Forums post on restricted products; dangerous goods examples from Amazon's hazmat blog (4 Jan 2025); both apply to all Amazon sellers, not only FBA. Carrier dangerous goods rules: USPS Publication 52 (Hazardous, Restricted and Perishable Mail). APEX: US utility patents, 3 weeks to respond, $4,000 deposit each side (Mondaq, Sep 2025). General information, not legal advice. Checked 2026-11-06."
+verifyNotes: "Restriction types and approval category examples from Amazon's Seller Forums post on restricted products; dangerous goods examples from Amazon's hazmat blog (4 Jan 2025); both apply to all Amazon sellers, not only FBA. Carrier dangerous goods rules: USPS Publication 52 (Hazardous, Restricted and Perishable Mail). APEX: US utility patents, 3 weeks to respond, $4,000 deposit each side (Mondaq, Sep 2025). General information, not legal advice. Checked 2026-11-06.  Steps added 2026-11-17; Seller Central and Amazon calculator screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Navigating restricted products",
@@ -57,6 +57,44 @@ Search the product type with "Amazon restricted" and read only Amazon's own page
 Amazon counts many everyday items as **dangerous goods** (hazmat): aerosol sprays, perfume, nail polish, essential oils, strong glues, and anything with a **lithium battery**. These rules apply to FBM listings too.
 
 Your **carrier** has its own rules. USPS lists them in **Publication 52**: some items can't be posted at all, some only by ground, some need special labels and packaging. UPS and FedEx need a hazmat agreement for many of them.
+
+## Do it, step by step
+
+::: step 1. Make the checks table
+Add a tab named "Checks" with columns: Idea, Amazon limits, Hazmat (Amazon), Hazmat (carrier), Patent signs, Keep. Type your top 5 ideas in column A.
+
+**You know it worked when** five ideas sit in column A with empty cells to the right.
+:::
+
+::: step 2. Check Amazon's limits
+For each idea, search the product type plus "Amazon restricted" and open Amazon's own page. Also open one live product page for the same type and look for a message like "Apply to sell" or "This product requires approval" (it may need a seller account, so if you have none yet write "check later"). Write Clear, Gated or Check later.
+
+**You know it worked when** every idea has one of these three words.
+:::
+
+::: step 3. Check dangerous goods twice
+Look at each idea for batteries, liquids, sprays, magnets or fragrance. Write Yes or No under Amazon. Then open the USPS Publication 52 page from the sources and search the page for the product type. Write Yes or No under carrier.
+
+**You know it worked when** both hazmat columns are filled for every idea.
+:::
+
+::: step 4. Run a first patent search
+Open Google Patents and the USPTO's Patent Public Search. Type two or three simple words for the product and its main feature. Open the top results and look at the drawings. Also look at competitor listings for "patented" or "patent pending".
+
+**You know it worked when** you wrote Clear, Warning or Not sure for each idea, with a one-line reason.
+:::
+
+::: step 5. Mark the keepers
+In the Keep column type `=IF(AND(B2<>"Gated",C2="No",D2="No",E2<>"Warning"),"Keep","Out")` and copy it down.
+
+**You know it worked when** only ideas with no problems show Keep, and you know why each Out idea failed.
+:::
+
+## If something goes wrong
+
+- **You aren't sure about patent results.** Mark it "Not sure" and ask a patent professional before you order stock. This is general information, not legal advice.
+- **Every idea has a hazmat problem.** Go back to the idea list and filter out batteries, liquids and sprays first.
+- **A competitor mentions a patent.** Treat it as a warning and look for a different product.
 
 ::: callout warning
 Products with **batteries, liquids, sprays or magnets** are the most common surprise. For a first FBM product, leave them out completely.

@@ -3,12 +3,12 @@ slug: kdp-plan-series
 title: Plan a series from day one
 summary: Learn why related books sell each other, how KDP series pages work, and how to plan books two and three now.
 outcome: You have a short list of follow-up books that fit your first one.
-estMinutes: 15
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP series: books can be grouped into a series with a series page on Amazon; low-content books without ISBN can't be in a series (GGE5T76TWKA85DJM); series set-up page GMFKBUS43QQ5AJ5A. Series benefit (readers buying related titles) is general observation, not an Amazon guarantee. Checked 2026-11-07."
+verifyNotes: "KDP series: books can be grouped into a series with a series page on Amazon; low-content books without ISBN can't be in a series (GGE5T76TWKA85DJM); series set-up page GMFKBUS43QQ5AJ5A. Series benefit (readers buying related titles) is general observation, not an Amazon guarantee. Checked 2026-11-07.  Steps added 2026-11-17; Amazon and KDP screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Start a book series",
@@ -47,6 +47,37 @@ A buyer who liked your first book is the easiest buyer for your second. Planning
 - Plan **two or three** follow-ups now, but only make them after book one shows some sales or good feedback.
 - Choose a **series name** you can grow into: "Silly Food Colouring" is better than "Pizza Puns Book 1".
 - Keep the same trim size and similar page count so production gets faster each time.
+
+## Do it, step by step
+
+::: step 1. List the follow-ups
+In your plan write two or three follow-up books. Use the "Series ideas" table for inspiration. For each, add the main search phrase and check it in the Amazon search bar.
+
+**You know it worked when** two or three follow-ups are listed, each with a phrase that Amazon suggests.
+:::
+
+::: step 2. Choose a series name
+Write three possible series names. Cross out the ones that lock you into one theme. Check each name in the Amazon search bar to see that no big brand already uses it.
+
+**You know it worked when** one name is left that you could still use for book five.
+:::
+
+::: step 3. Fix the shared rules
+Write the trim size, the page range and the cover style you will reuse for every book.
+
+**You know it worked when** three lines are written: size, pages and cover style.
+:::
+
+::: step 4. Write the go signal
+Write when you'll make book two, for example "after 20 sales or 5 good reviews, or after 90 days".
+
+**You know it worked when** a clear signal and date are written down.
+:::
+
+## If something goes wrong
+
+- **You can't think of follow-ups.** Look at the "Customers also bought" row on your top competitor's page.
+- **Your series name is already used.** Add a word or choose another. Avoid names that include other companies' trademarks.
 
 ::: callout tip
 Note the "Customers also bought" books from lesson 3. They show what your future readers already buy next.

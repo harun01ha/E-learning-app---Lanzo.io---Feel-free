@@ -3,12 +3,12 @@ slug: fbm-what-it-costs-to-start
 title: "What it costs to start: a first FBM budget and your stop rule"
 summary: Build a start budget for FBM, from samples to shipping supplies and launch ads, add a buffer, and set the stop rule that protects your money.
 outcome: You have a written FBM start budget, a buffer and a maximum you won't go past, compared with the money you can afford to lose.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: Free (Google Sheets or Excel)
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. Professional plan $39.99 a month (sell.amazon.com/pricing). USPTO base trademark application $350 per class; GS1 US single GTIN $30 with no renewal (as in the FBA route). Product, freight, sample, inspection, photo, supplies and ad figures are examples. FBM removes FBA-only costs (inbound placement, prep, storage at Amazon). New seller incentives listed on sell.amazon.com/incentives may not all apply to seller-fulfilled offers; told to check."
+verifyNotes: "Checked 2026-11-06. Professional plan $39.99 a month (sell.amazon.com/pricing). USPTO base trademark application $350 per class; GS1 US single GTIN $30 with no renewal (as in the FBA route). Product, freight, sample, inspection, photo, supplies and ad figures are examples. FBM removes FBA-only costs (inbound placement, prep, storage at Amazon). New seller incentives listed on sell.amazon.com/incentives may not all apply to seller-fulfilled offers; told to check.  Steps added 2026-11-17; Seller Central and Amazon calculator screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: Selling plans and fees",
@@ -49,6 +49,44 @@ The same example product as the last lesson, a first order of 400 units. **All p
 | **Total**                                | **about $4,225** |                                                                                              |
 
 Shipping labels aren't in the budget because each one is paid from the sale it ships. Keep at least a month of labels' worth of cash in your account anyway.
+
+## Do it, step by step
+
+::: step 1. Copy the table
+Open your sheet and add a tab named "Start budget". In A1 to C1 type: Item, Example cost, My cost. Copy the 12 item names from the table into A2 to A13 and the example costs into B2 to B13 (numbers only, no dollar signs).
+
+**You know it worked when** 12 rows are filled and B column holds numbers.
+:::
+
+::: step 2. Add the totals with formulas
+In A14 type "Subtotal" and in B14 `=SUM(B2:B13)`. In A15 type "Buffer 10%" and in B15 `=ROUND(B14*0.1,0)`. In A16 type "Total" and in B16 `=B14+B15`. Do the same in column C for your own numbers.
+
+**You know it worked when** B14 shows 3,840, B15 shows 384 and B16 shows 4,224 (the lesson rounds to about $4,225).
+:::
+
+::: step 3. Put in your own prices
+Over the next lessons, replace the example prices in column C with real quotes. For now type a first guess for each line, and write "guess" or "quote" in column D so you can see what is still a guess. Type 0 for anything you already own.
+
+**You know it worked when** every row in column C has a number and column D says "guess" or "quote".
+:::
+
+::: step 4. Write your limit and compare
+In A18 type "Money I can afford to lose" and put your number in B18. In A19 type "Enough?" and in B19 `=IF(C16<=B18,"Yes","No")`.
+
+**You know it worked when** B19 shows Yes or No. If it shows No, change the product, the unit count or your plan before you spend.
+:::
+
+::: step 5. Write the stop rule
+Under the table write two lines: "Maximum: " and the number from C16, and "Check-in point: after my launch ads are spent". Save the sheet.
+
+**You know it worked when** both lines are written in the tab and you could show them to a friend.
+:::
+
+## If something goes wrong
+
+- **The total is far above what you can afford.** Reduce units to the factory minimum, pick a cheaper product, or save for longer. Don't use credit to fill the gap.
+- **You can't price a line yet.** Leave the example number and mark it "guess". A guess in the sheet is better than a blank.
+- **SUM shows 0.** Your numbers may be stored as text. Retype them without symbols.
 
 ::: callout tip
 Compared with FBA you skip Amazon's inbound placement, prep and storage costs, but you pay for supplies and probably more ads. For a small, light product the start budgets end up close. The real difference is in the profit per unit, which you calculated in the last lesson.

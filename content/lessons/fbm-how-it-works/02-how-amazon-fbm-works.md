@@ -3,12 +3,12 @@ slug: how-amazon-fbm-works
 title: "How Amazon FBM works, from order to doorstep"
 summary: Follow one FBM order from the buyer's click to delivery and know which parts Amazon handles and which parts are yours.
 outcome: You can explain each step of an FBM order and the four numbers Amazon checks on every seller-fulfilled order.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Tracking required on seller-fulfilled orders; Buy Shipping confirms the order and uploads tracking automatically (SalesDuo; Aura, Jul 2026). Featured Offer judges total price including shipping (Aura). Prime badge for seller-fulfilled offers only through Seller Fulfilled Prime (StarterX; Kase). Handling time rule from 29 Jun 2026 (ChannelMax). Metric targets: valid tracking 95%+, on-time delivery 90%+ (Aura; Kase), late shipment under 4%, pre-fulfilment cancellation under 2.5% (SalesDuo account health guide, used in the FBA route). Confirm targets in Seller Central. Checked 2026-11-06."
+verifyNotes: "Tracking required on seller-fulfilled orders; Buy Shipping confirms the order and uploads tracking automatically (SalesDuo; Aura, Jul 2026). Featured Offer judges total price including shipping (Aura). Prime badge for seller-fulfilled offers only through Seller Fulfilled Prime (StarterX; Kase). Handling time rule from 29 Jun 2026 (ChannelMax). Metric targets: valid tracking 95%+, on-time delivery 90%+ (Aura; Kase), late shipment under 4%, pre-fulfilment cancellation under 2.5% (SalesDuo account health guide, used in the FBA route). Confirm targets in Seller Central. Checked 2026-11-06.  Steps added 2026-11-17; Seller Central and Amazon calculator screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Aura: Amazon FBM guide (Jul 2026)",
@@ -71,6 +71,37 @@ When several sellers offer the same product, Amazon picks one for the "Add to ca
 | Pre-fulfilment cancel rate | Orders you cancel, usually for no stock   | Under 2.5%  |
 
 You'll learn to keep these healthy in the daily operations phase.
+
+## Do it, step by step
+
+::: step 1. Draw your order path
+On paper or in a note, write the seven steps above as seven lines. Next to each, write who does it (Amazon, you, the carrier) and how long you think it takes in hours.
+
+**You know it worked when** all seven lines have a name and a time.
+:::
+
+::: step 2. Pick your two jobs
+For steps 3 (buy the label) and 4 (pack and hand over), write the person, the place in your home and the time of day. Include your carrier cutoff, for example "drop-off before 17:00".
+
+**You know it worked when** steps 3 and 4 each have a person, a place and a time.
+:::
+
+::: step 3. Make a numbers sheet
+Open a sheet and name a tab "FBM health". In row 1 write: Number, Target, This week. In rows 2 to 5 write the four numbers from the table (valid tracking, on-time delivery, late shipment, pre-fulfilment cancel) and their targets (95%, 90%, 4%, 2.5%). Leave "This week" empty.
+
+**You know it worked when** the tab has four rows with targets and an empty "This week" column ready for the daily operations phase.
+:::
+
+::: step 4. Test a promise
+Write the handling time you can keep today, for example "I ship in 1 working day", and add the carrier time, for example "2 to 4 days". Add them: that is the delivery promise you can keep. Check the Amazon page for a similar product and compare its promise to yours.
+
+**You know it worked when** you have one sentence like "I can promise delivery in 3 to 5 days" and you know whether it is slower than the competitor.
+:::
+
+## If something goes wrong
+
+- **You can't say who does step 3.** Then step 3 will be skipped on busy days. Pick one person, even if it is you with a daily reminder.
+- **Your promise is slower than every competitor.** Don't shorten it to look good. Look at price or a different product instead.
 
 ::: callout warning
 From **29 June 2026**, Amazon checks that your handling time matches how fast you really ship. If a product keeps shipping at least a day faster than the time you set, Amazon flags it and can take over the setting. You'll set this up properly in the account phase.

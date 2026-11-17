@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "USPS: dimensional weight for parcels over 1 cubic foot, divisor 139 from 12 July 2026 (was 166), fractions of an inch now round up (ship.com summary of the USPS change; Shippo, May 2026). UPS: divisor 139 for daily rates, 166 for retail rates (ups.com). Zones run from 1 (close) to 8 (far) in the mainland US. Example box and prices are made up to show the method. Checked 2026-11-06."
+verifyNotes: "USPS: dimensional weight for parcels over 1 cubic foot, divisor 139 from 12 July 2026 (was 166), fractions of an inch now round up (ship.com summary of the USPS change; Shippo, May 2026). UPS: divisor 139 for daily rates, 166 for retail rates (ups.com). Zones run from 1 (close) to 8 (far) in the mainland US. Example box and prices are made up to show the method. Checked 2026-11-06.  Steps added 2026-11-17; Seller Central and Amazon calculator screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Ship.com: New USPS dimensional weight rules (July 2026)",
@@ -63,6 +63,44 @@ USPS also now rounds each side **up** to the next whole inch, so a 14.1 inch sid
 | Idea | Packed size | Real weight | Billable weight | Label, far zone | FBA fee |
 | ---- | ----------- | ----------- | --------------- | --------------- | ------- |
 |      |             |             |                 |                 |         |
+
+## Do it, step by step
+
+::: step 1. Build the shipping tab
+In your sheet add a tab named "Shipping". In row 1 type: Idea, Length, Width, Height, Real weight (lb), Volume, Billable weight, Label far zone, FBA fee, Gap. Type the first example in row 2: `Cookware set`, 16, 12, 10, 11.
+
+**You know it worked when** row 2 holds the name and the four numbers.
+:::
+
+::: step 2. Add the formulas
+In F2 type `=ROUNDUP(B2,0)*ROUNDUP(C2,0)*ROUNDUP(D2,0)`. In G2 type `=IF(F2>1728,MAX(E2,ROUNDUP(F2/139,0)),E2)`. In J2 type `=I2-H2` (FBA fee minus your label: a positive number means FBM is cheaper to ship).
+
+**You know it worked when** F2 shows 1,920 and G2 shows 14 for the cookware example.
+:::
+
+::: step 3. Test the cut-off
+Add a second row with 15, 12, 9 and 11 lb. Check the result.
+
+**You know it worked when** F3 shows 1,620 and G3 shows 11, because the box is under 1 cubic foot of 1,728 cubic inches.
+:::
+
+::: step 4. Get a real label price
+Pick your top idea. Estimate the packed size (product plus 1 inch a side) and weight. Open the website of USPS or UPS and use its online price calculator: type a zip code near you as the origin and a zip code across the country as the destination, then enter size and weight. Write the cheapest ground price in H.
+
+**You know it worked when** H has a price for a far zone, not your own city.
+:::
+
+::: step 5. Get the FBA fee and finish the table
+Open Amazon's Revenue Calculator (you used it in the quick win), find a similar product and write its Amazon Fulfillment fee in I. Repeat steps 4 and 5 for your top 5 ideas.
+
+**You know it worked when** five rows have a label price, an FBA fee and a gap, and you can name the idea with the biggest gap.
+:::
+
+## If something goes wrong
+
+- **The carrier calculator won't take your size.** Round each side up to a whole inch and try again.
+- **A label costs more than the FBA fee for every idea.** Then FBM is not a good fit for these products. Try heavier or bulkier ideas, or move to FBA.
+- **You don't know the packed weight.** Weigh a similar item at home and add 5 to 10 percent for the box.
 
 ::: callout tip
 Labels bought through Amazon's Buy Shipping or a shipping app are usually cheaper than the retail price on a carrier's website. Retail prices are fine for this check: if the idea works at retail, it works better later.

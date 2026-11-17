@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free (paid research tools optional)
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Best Sellers, Movers and Shakers and Best Sellers Rank are public Amazon pages; Product Opportunity Explorer is free in Seller Central for Professional sellers (as in the FBA route, checked 2026-11). 'Ships from' and 'Sold by' lines on the product page show who fulfils an offer. Thresholds (reviews, number of FBM offers) are this course's guidelines. Checked 2026-11-06."
+verifyNotes: "Best Sellers, Movers and Shakers and Best Sellers Rank are public Amazon pages; Product Opportunity Explorer is free in Seller Central for Professional sellers (as in the FBA route, checked 2026-11). 'Ships from' and 'Sold by' lines on the product page show who fulfils an offer. Thresholds (reviews, number of FBM offers) are this course's guidelines. Checked 2026-11-06.  Steps added 2026-11-17; Seller Central and Amazon calculator screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: Best Sellers",
@@ -59,6 +59,44 @@ These are this course's guidelines:
 - **Room to compete:** at least 3 of the top 10 with under about 500 reviews.
 - **FBM is accepted:** at least 2 of the top 10 are shipped by the seller, or delivery dates of 3 to 5 days are common.
 - **A problem to fix:** the same complaint in many low reviews, for example "arrived dented" or "handles broke".
+
+## Do it, step by step
+
+::: step 1. Open the three lists
+Open amazon.com and choose a category that fits your rules (for example Home and Kitchen). Open **Best Sellers**, then **Movers and Shakers**, then **New Releases**. In each, scroll the first two pages.
+
+**You know it worked when** you have three tabs open, one for each list.
+:::
+
+::: step 2. Write 20 ideas in a sheet
+Make a tab "Ideas" with columns: Idea, Price, Weight, Passes rules (yes or no). Add every product that could pass your rules from the last lesson. Stop at 20 ideas.
+
+**You know it worked when** 20 rows are filled and you marked each yes or no.
+:::
+
+::: step 3. Read page one for the best five
+Pick five ideas marked yes. For each, search Amazon with the phrase a buyer would type. In a tab "Page one" write one row per idea with: price, reviews of the top 3 results, how many of the top 10 are shipped by the seller, how many have the Prime badge, and the top complaint from the 1 to 3 star reviews.
+
+**You know it worked when** five ideas have all five values.
+:::
+
+::: step 4. Test delivery dates
+On one idea's search page, type a zip code far from you into the delivery location at the top of Amazon. Look at the delivery dates for seller-shipped offers.
+
+**You know it worked when** you wrote the typical delivery window (for example 3 to 5 days) for seller-shipped offers.
+:::
+
+::: step 5. Mark the winners
+Add a column "Passes" with `=IF(AND(B2>=2,C2>=3),"Yes","No")`, where B2 is the number of seller-shipped offers in the top 10 and C2 is the number of top-10 products under 500 reviews.
+
+**You know it worked when** you can name the ideas that show Yes and keep them for the next lesson.
+:::
+
+## If something goes wrong
+
+- **Every top result says Prime.** Drop this idea and look at heavier or bulkier niches.
+- **You can't see who ships it.** Open the product page and look at "Ships from" and "Sold by" next to the Add to cart button.
+- **You get stuck at 20 ideas.** Stop at 12, and look at another category tomorrow.
 
 ::: callout tip
 Heavy and bulky niches often have more seller-shipped offers, because FBA is expensive there. That's a good sign for you, not a warning.

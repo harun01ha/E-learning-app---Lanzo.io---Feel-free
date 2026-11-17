@@ -3,12 +3,12 @@ slug: kdp-royalties-printing
 title: Royalties and printing costs, with a worked example
 summary: Learn how much you earn per ebook and paperback sale, including the 2026 rules and printing costs, with real numbers.
 outcome: You can work out your royalty for any price before you publish.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Ebook: 35% or 70% of list price without VAT; 70% minus delivery cost (average about $0.06 per unit, by file size); 70% band $2.99-$12.99 on Amazon.com from 7 July 2026 (was $9.99 since 2007). Paperback Amazon.com: 50% at list price $9.98 or less, 60% at $9.99 or more, minus printing; EU stores 9.98/9.99 EUR; UK 7.98/7.99 GBP; Expanded Distribution 40%. Printing (Amazon.com, black ink, white/cream): 24-110 pages $2.30 regular / $2.84 large trim; 110-828 pages $1.00 + $0.012 per page regular, $0.017 large. EU: 0.75 EUR + 0.012. Regular trim up to 6.12 x 9 in. Worked examples are ours. Checked 2026-11-07."
+verifyNotes: "Ebook: 35% or 70% of list price without VAT; 70% minus delivery cost (average about $0.06 per unit, by file size); 70% band $2.99-$12.99 on Amazon.com from 7 July 2026 (was $9.99 since 2007). Paperback Amazon.com: 50% at list price $9.98 or less, 60% at $9.99 or more, minus printing; EU stores 9.98/9.99 EUR; UK 7.98/7.99 GBP; Expanded Distribution 40%. Printing (Amazon.com, black ink, white/cream): 24-110 pages $2.30 regular / $2.84 large trim; 110-828 pages $1.00 + $0.012 per page regular, $0.017 large. EU: 0.75 EUR + 0.012. Regular trim up to 6.12 x 9 in. Worked examples are ours. Checked 2026-11-07.  Steps added 2026-11-17; Amazon and KDP screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: eBook list price requirements",
@@ -100,6 +100,48 @@ Worked example 1 as a picture: one dollar more moves you to the 60% rate and add
 | $9.99      | 60%  | $5.99 − $2.84 = **$3.15** |
 
 Raising the price by $2 almost triples the royalty. This is why many activity books sit at $9.99 or above.
+
+## Do it, step by step
+
+::: step 1. Build the royalty sheet
+Open a sheet and name a tab "Royalty". In row 1 type: Book, Pages, Price, Printing cost, Rate, Royalty. In row 2 type: `Guide`, 120, 8.99.
+
+**You know it worked when** row 2 holds the name, the pages and the price.
+:::
+
+::: step 2. Add the formulas
+For a regular size paperback type these in row 2:
+
+- D2 (printing): `=IF(B2<=110,2.3,1+0.012*B2)`
+- E2 (rate): `=IF(C2>=9.99,0.6,0.5)`
+- F2 (royalty): `=ROUND(E2*C2-D2,2)`
+
+**You know it worked when** D2 shows 2.44, E2 shows 0.5 and F2 shows 2.06.
+:::
+
+::: step 3. Test the price threshold
+Copy row 2 into rows 3 and 4 and change the prices to 9.99 and 12.99.
+
+**You know it worked when** F3 shows 3.55 and F4 shows 5.35, and you can see that one dollar more added about $1.49 per copy.
+:::
+
+::: step 4. Add the ebook line
+In a new row type `Guide ebook` and a price of 4.99. In F5 type `=ROUND(0.7*C5-0.06,2)`.
+
+**You know it worked when** F5 shows 3.43.
+:::
+
+::: step 5. Price your own idea
+Pick your best idea from lesson 1. Type its pages and three prices (for example 8.99, 9.99, 12.99). For a large size such as 8.5 x 11, change D to `=IF(B2<=110,2.84,1+0.017*B2)`. Then open KDP's royalty calculator page (search "KDP royalty calculator") and check one of your rows against it.
+
+**You know it worked when** your sheet and the calculator agree within a few cents, and you can name the price you'd choose.
+:::
+
+## If something goes wrong
+
+- **Your result is a few cents off the calculator.** Prices change, or the calculator rounds differently. Trust the calculator, then update your sheet.
+- **Your royalty is negative.** The price is too low for the page count. Raise the price or cut pages.
+- **Colour pages.** Colour printing costs much more. Don't use these numbers for colour books.
 
 ::: callout tip
 Always confirm your numbers with KDP's **royalty calculator** before you publish. Prices and costs change, and the calculator shows every store.

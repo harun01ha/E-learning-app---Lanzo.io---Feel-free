@@ -3,12 +3,12 @@ slug: fbm-money-on-one-product
 title: "The money on one product: your FBM profit sheet"
 summary: Add an FBM tab to your profit sheet, work through one example product, and compare it with FBA to see when shipping yourself really pays.
 outcome: Your profit sheet shows the profit, margin and return on one example FBM product, next to the FBA result for the same product.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free (Google Sheets or Excel)
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Product, landed cost, shipping label, packaging, time, ads and problem figures are example numbers made up to show the method; real labels come from Buy Shipping or carrier quotes. Referral 15% from sell.amazon.com/pricing. Higher ad cost without the Prime badge is an assumption in line with SellerSprite's 2026 example ($3.00 FBA vs $4.50 FBM ads per unit). Heavy-item comparison quoted from SellerSprite's example (35 lb, $89.99: FBA fees $50+ vs about $34 self-shipped). Margin and ROI guidelines as in the FBA route. Checked 2026-11-06."
+verifyNotes: "Product, landed cost, shipping label, packaging, time, ads and problem figures are example numbers made up to show the method; real labels come from Buy Shipping or carrier quotes. Referral 15% from sell.amazon.com/pricing. Higher ad cost without the Prime badge is an assumption in line with SellerSprite's 2026 example ($3.00 FBA vs $4.50 FBM ads per unit). Heavy-item comparison quoted from SellerSprite's example (35 lb, $89.99: FBA fees $50+ vs about $34 self-shipped). Margin and ROI guidelines as in the FBA route. Checked 2026-11-06.  Steps added 2026-11-17; Seller Central and Amazon calculator screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon FBA vs FBM (2026)",
@@ -81,6 +81,52 @@ Run your own: put your product in both the FBA and FBM tabs. Use Amazon's **Reve
 ## Our guidelines for a first product
 
 The same as the FBA route: **margin of at least 20%** after ads, **ROI of at least 100%**, and a price between about **$15 and $50**. These are this course's guidelines, not Amazon rules. Example 1 fails them with FBM, which is exactly what the sheet is for.
+
+## Do it, step by step
+
+::: step 1. Build the headers
+In your profit sheet add a tab named "FBM". In row 1, cells A1 to M1, type the 13 column names from the table (Product, Price, Landed cost, Referral fee, Shipping label, Packaging, Your time, Ads per unit, Problem allowance, Total costs, Profit, Margin, ROI).
+
+**You know it worked when** all 13 names sit in A1 to M1, one per cell.
+:::
+
+::: step 2. Type example 1 into row 2
+Type the inputs: A2 `Silicone food bags`, B2 `24.99`, C2 `4.20`, E2 `6.50`, F2 `0.40`, H2 `4.50`. Then type the formulas:
+
+- D2: `=MAX(0.3,0.15*B2)`
+- G2: `=5*15/60`
+- I2: `=0.04*B2`
+- J2: `=C2+D2+E2+F2+G2+H2+I2`
+- K2: `=B2-J2`
+- L2: `=K2/B2` (format as a percentage)
+- M2: `=K2/C2` (format as a percentage)
+
+**You know it worked when** J2 shows about 21.60, K2 about 3.39, L2 14% and M2 81%.
+:::
+
+::: step 3. Add the FBA comparison
+Add a row 3 with the same product under FBA: type the profit from the FBA route's example ($7.58) in K3 and 30% in L3, and label A3 "Same product, FBA". Look at the two margins side by side.
+
+**You know it worked when** you can say which is better for this product and by how many percentage points.
+:::
+
+::: step 4. Run your own heavy product
+In row 5 put a heavier product idea (about 10 lb). Get the FBA fee from Amazon's Revenue Calculator (the quick win lesson shows where) and a real label quote for FBM (a carrier's online rate calculator works). Fill the same columns for the FBM row, and write the FBA profit in a second row.
+
+**You know it worked when** both rows have a profit number and you know which is higher.
+:::
+
+::: step 5. Check the guidelines
+In N1 type "Passes?" and in N2 type `=IF(AND(L2>=0.2,M2>=1,B2>=15,B2<=50),"Yes","No")`. Copy it down to your other rows.
+
+**You know it worked when** example 1 shows "No" and you can say which of the three limits it fails (margin and ROI).
+:::
+
+## If something goes wrong
+
+- **Your margin shows as 0.136 and not 14%.** Select the cell and use the percent format button.
+- **ROI is huge or an error.** Check that landed cost is in C and not zero.
+- **Your heavy product loses money in both tabs.** That's useful: reject it and try a different one.
 
 ::: callout tip
 Weigh and measure the **packed** parcel, mailer and all. A smaller mailer that avoids dimensional weight can save more than any discount you'll negotiate.

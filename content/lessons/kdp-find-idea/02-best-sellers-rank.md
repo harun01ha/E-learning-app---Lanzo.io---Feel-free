@@ -3,12 +3,12 @@ slug: kdp-best-sellers-rank
 title: "Best Sellers Rank: what it tells you and what it doesn't"
 summary: Learn how to read a book's Best Sellers Rank (BSR), how to use it to check if a type of book sells, and its limits.
 outcome: You can use BSR to judge whether similar books sell, without over-trusting it.
-estMinutes: 20
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP Sales Ranking (G201648140): rank relative to other books' customer activity; recent activity weighted more, full history considered; updated at least daily, changes can take up to 2 days; each format has its own BSR; Amazon says rank is not an accurate way to track activity or compare across categories; free promo downloads don't count toward paid lists. BSR thresholds (50,000 / 200,000 in Books on Amazon.com) are our rough guidelines; BSR-to-sales calculators are third-party estimates. Checked 2026-11-07."
+verifyNotes: "KDP Sales Ranking (G201648140): rank relative to other books' customer activity; recent activity weighted more, full history considered; updated at least daily, changes can take up to 2 days; each format has its own BSR; Amazon says rank is not an accurate way to track activity or compare across categories; free promo downloads don't count toward paid lists. BSR thresholds (50,000 / 200,000 in Books on Amazon.com) are our rough guidelines; BSR-to-sales calculators are third-party estimates. Checked 2026-11-07.  Steps added 2026-11-17; Amazon and KDP screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Sales ranking",
@@ -66,6 +66,43 @@ Free tools (for example the BSR calculator from Self-Publishing Titans) turn a r
 - One rank is a **snapshot**. A book at #5,000 today might be at #300,000 next week. Check a few times, or use a tool that shows rank history.
 - A big promotion or ad push can make a rank look better than normal sales.
 - A good rank shows that people buy that **book**, not that they'll buy **yours** (lesson 6).
+
+## Do it, step by step
+
+::: step 1. Find a rank
+Open amazon.com, search one of your topic ideas in **Books**, and open the first non-sponsored result. Scroll to **Product details** and find Best Sellers Rank.
+
+**You know it worked when** you see a line like "#16,025 in Books".
+:::
+
+::: step 2. Collect ten ranks
+Do the same for the top 10 non-sponsored results. In your research sheet add the ten ranks in column C of a new tab "BSR", one per row, with the book title in column A.
+
+**You know it worked when** column C has ten numbers (type them without commas).
+:::
+
+::: step 3. Count the strong ones
+In a cell type `=COUNTIF(C2:C11,"<100000")` and in another `=MEDIAN(C2:C11)`.
+
+**You know it worked when** the first cell shows how many books are under 100,000, and you can say if it's 3 or more (a good sign).
+:::
+
+::: step 4. Check a second day
+Open the same ten books again the next day and note the new ranks in column D. Compare.
+
+**You know it worked when** you can see how much ranks moved, and know that one reading is not enough.
+:::
+
+::: step 5. Try a free calculator
+Search "BSR calculator" and open a free one. Type a rank of 30,000 and read the estimate. Write the number and the name of the tool, and note that other tools give other numbers.
+
+**You know it worked when** you have one estimate with a note that it is only a guess.
+:::
+
+## If something goes wrong
+
+- **Ranks are all over 500,000.** The topic may sell little. Try a related, more popular one.
+- **One book has a very low rank and the rest are high.** That is one strong book, not a strong topic. Look at the median and the count.
 
 ::: callout mistake
 Making a book because one competitor has a great rank. If the other 19 results are above #500,000, buyers are choosing that one brand, not the topic.
