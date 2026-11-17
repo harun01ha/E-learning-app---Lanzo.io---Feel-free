@@ -7,6 +7,11 @@ import {
   CircleCheck,
   Flag,
   Gift,
+  ListChecks,
+  MousePointerClick,
+  BookOpen,
+  CircleHelp,
+  Hammer,
   Volume2,
   VolumeX,
 } from "lucide-react";
@@ -43,8 +48,9 @@ import {
   setLast,
   useProgress,
 } from "./progress";
-import { Shark } from "./shark";
+import { Shark, SharkPose } from "./shark";
 import { localDay } from "@/lib/learn/local-day";
+import { formatDuration } from "@/lib/learn/route-math";
 import { track } from "@/lib/analytics";
 
 export type PlayerStep = {
@@ -52,6 +58,8 @@ export type PlayerStep = {
   title: string;
   minutes: number;
   body?: ReactNode;
+  /** A click-by-click instruction step (drawn as a "Do this" card). */
+  how?: boolean;
   items?: string[];
   proof?: "none" | "note" | "link";
   /** Knowledge checks only. */
@@ -72,6 +80,19 @@ export type NextLesson = {
 /** The first lesson of a route, for "what comes after the setup". */
 export type RouteStart = NextLesson & { route: string; routeName: string };
 
+export type LessonPlaceInfo = {
+  phaseN: number;
+  phaseTotal: number;
+  phaseTitle: string;
+  phaseOutcome: string;
+  phaseMinutes: number;
+  /** This lesson's number inside its phase, and how many the phase has. */
+  lessonN: number;
+  lessonTotal: number;
+  /** The phase that starts after this lesson, when this one ends its phase. */
+  nextPhase: { n: number; title: string; outcome: string } | null;
+};
+
 type Props = {
   route: { slug: string; name: string };
   lesson: {
@@ -83,6 +104,8 @@ type Props = {
     outcome: string;
   };
   phaseLabel: string;
+  /** Where this lesson sits in its route. Null for the setup lessons. */
+  place: LessonPlaceInfo | null;
   /** The roadmap the back link opens. Setup lessons switch to the route the learner chose. */
   backHref: string;
   steps: PlayerStep[];
@@ -129,6 +152,8 @@ export function LessonPlayer(p: Props) {
   const [earned, setEarned] = useState<Earned | null>(null);
   // The phase milestone this finish reached, if it completed the phase.
   const [reached, setReached] = useState<string | null>(null);
+  // The "new phase" screen, before the first lesson of a phase.
+  const [phaseIntro, setPhaseIntro] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const progress = useProgress();
   const journey = useJourney();
@@ -167,6 +192,14 @@ export function LessonPlayer(p: Props) {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- read browser storage once after hydration
     setWork({ ...saved, maxStep: Math.max(saved.maxStep ?? 0, start) });
     setStep(start);
+    setPhaseIntro(
+      Boolean(p.place) &&
+        p.place!.lessonN === 1 &&
+        start === 0 &&
+        !saved.maxStep &&
+        !readProgress().done[p.lesson.slug] &&
+        !phaseSeen(p.route.slug, p.place!.phaseN),
+    );
     setLoaded(true);
     remember(start);
     preloadSounds(["tick", "correct", "wrong", "complete"]);
@@ -311,20 +344,54 @@ export function LessonPlayer(p: Props) {
       />
     );
 
+  if (phaseIntro && p.place)
+    return (
+      <PhaseIntro
+        route={p.route.name}
+        place={p.place}
+        milestone={p.phase.milestone}
+        backHref={backHref}
+        onStart={() => {
+          markPhaseSeen(p.route.slug, p.place!.phaseN);
+          feedback("select");
+          setPhaseIntro(false);
+          window.scrollTo({ top: 0 });
+        }}
+      />
+    );
+
   const s = p.steps[step];
   const last = step === p.steps.length - 1;
+  const kind = stepKind(s);
 
   return (
     <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pb-32 lg:max-w-2xl">
       <header className="bg-background/95 sticky top-0 z-10 -mx-4 px-4 pt-1 pb-3 backdrop-blur lg:pt-4">
-        <div className="flex flex-wrap items-center justify-between gap-x-2">
+        <div className="flex items-center gap-1">
           <Link
             href={backHref}
-            className="focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
+            aria-label="Back to the roadmap"
+            className="focus-visible:ring-ring/50 -ml-2 inline-flex size-11 shrink-0 items-center justify-center rounded-full outline-none focus-visible:ring-[3px]"
           >
             <ArrowLeft className="size-5" aria-hidden="true" />
-            Roadmap
           </Link>
+          <Link
+            href={backHref}
+            className="focus-visible:ring-ring/50 min-w-0 flex-1 rounded-lg py-1 outline-none focus-visible:ring-[3px]"
+          >
+            <span className="text-muted-foreground block truncate text-xs font-medium">
+              {p.place
+                ? `Phase ${p.place.phaseN} of ${p.place.phaseTotal} · ${p.route.name}`
+                : "Setup"}
+            </span>
+            <span className="block truncate text-sm font-semibold">
+              {p.place ? p.place.phaseTitle : "Done once, for every route"}
+            </span>
+          </Link>
+          <span className="bg-primary-soft text-primary-ink shrink-0 rounded-full px-2.5 py-1 text-xs font-bold tabular-nums">
+            Lesson {p.place ? p.place.lessonN : p.lesson.n} of{" "}
+            {p.place ? p.place.lessonTotal : p.lesson.total}
+          </span>
         </div>
         <StepBar
           steps={p.steps}
@@ -339,18 +406,32 @@ export function LessonPlayer(p: Props) {
         className="animate-rise-in mt-4 space-y-5"
         aria-labelledby="step-title"
       >
-        <div className="space-y-1">
-          {step === 0 && (
-            <p className="text-muted-foreground text-sm">{p.phaseLabel}</p>
+        <div className="space-y-1.5">
+          {step > 0 && (
+            <p className="text-muted-foreground truncate text-sm">
+              {p.lesson.title}
+            </p>
           )}
           <p
-            className="text-primary-ink text-sm font-semibold"
+            className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm"
             aria-live="polite"
           >
-            Step {step + 1} of {p.steps.length}
-            <span className="text-muted-foreground font-normal">
-              {" "}
-              · about {minutesFrom(step)} min left
+            {step > 0 && (
+              <span
+                className={cn(
+                  "inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-bold tracking-wide uppercase",
+                  kind.tone,
+                )}
+              >
+                <kind.icon className="size-3.5" aria-hidden="true" />
+                {kind.label}
+              </span>
+            )}
+            <span className="text-primary-ink font-semibold">
+              Step {step + 1} of {p.steps.length}
+            </span>
+            <span className="text-muted-foreground">
+              about {minutesFrom(step)} min left
             </span>
           </p>
           {step === 0 ? (
@@ -410,6 +491,10 @@ export function LessonPlayer(p: Props) {
           >
             {s.body}
           </ActionCard>
+        ) : s.how ? (
+          <div className="bg-card rounded-3xl border p-4 shadow-sm">
+            {s.body}
+          </div>
         ) : (
           s.body
         )}
@@ -483,6 +568,171 @@ export function LessonPlayer(p: Props) {
           Tip: the ← and → keys move between steps.
         </p>
       </nav>
+    </div>
+  );
+}
+
+const KINDS = {
+  how: {
+    label: "Do this",
+    icon: MousePointerClick,
+    tone: "bg-primary-soft text-primary-ink",
+  },
+  read: {
+    label: "Read",
+    icon: BookOpen,
+    tone: "bg-muted text-muted-foreground",
+  },
+  checklist: {
+    label: "Checklist",
+    icon: ListChecks,
+    tone: "bg-success-soft text-success-ink",
+  },
+  task: {
+    label: "Your action",
+    icon: Hammer,
+    tone: "bg-reward-soft text-reward-ink",
+  },
+  check: {
+    label: "Quick check",
+    icon: CircleHelp,
+    tone: "bg-primary-soft text-primary-ink",
+  },
+};
+
+/** What kind of step this is, in two words, so the learner knows what's asked. */
+function stepKind(s: PlayerStep) {
+  if (s.kind === "task") return KINDS.task;
+  if (s.kind === "check") return KINDS.check;
+  if (s.kind === "checklist") return KINDS.checklist;
+  return s.how ? KINDS.how : KINDS.read;
+}
+
+const PHASE_SEEN_KEY = "obapp:phase-intro";
+
+function phaseSeen(route: string, n: number) {
+  try {
+    const seen = JSON.parse(localStorage.getItem(PHASE_SEEN_KEY) ?? "[]");
+    return Array.isArray(seen) && seen.includes(`${route}:${n}`);
+  } catch {
+    return false;
+  }
+}
+
+function markPhaseSeen(route: string, n: number) {
+  try {
+    const seen = JSON.parse(localStorage.getItem(PHASE_SEEN_KEY) ?? "[]");
+    const list = Array.isArray(seen) ? seen : [];
+    localStorage.setItem(
+      PHASE_SEEN_KEY,
+      JSON.stringify([...new Set([...list, `${route}:${n}`])]),
+    );
+  } catch {
+    // Private mode: the screen shows again next time, which is harmless.
+  }
+}
+
+/** One dot per phase: done, this one, still to come. */
+function PhaseDots({ n, total }: { n: number; total: number }) {
+  return (
+    <ol
+      className="flex flex-wrap justify-center gap-1.5"
+      aria-label={`Phase ${n} of ${total}`}
+    >
+      {Array.from({ length: total }, (_, i) => (
+        <li
+          key={i}
+          aria-hidden="true"
+          className={cn(
+            "h-2 rounded-full",
+            i + 1 < n && "bg-primary/60 w-2",
+            i + 1 === n && "bg-primary w-6",
+            i + 1 > n && "bg-muted w-2",
+          )}
+        />
+      ))}
+    </ol>
+  );
+}
+
+/**
+ * The first lesson of a phase opens on this: which phase starts, what the
+ * learner will have at the end of it, and how big it is. Shown once.
+ */
+function PhaseIntro({
+  route,
+  place,
+  milestone,
+  backHref,
+  onStart,
+}: {
+  route: string;
+  place: LessonPlaceInfo;
+  milestone: string | null;
+  backHref: string;
+  onStart: () => void;
+}) {
+  const heading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => heading.current?.focus(), []);
+  return (
+    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-8 pb-8 text-center">
+      <div className="animate-rise-in flex flex-1 flex-col items-center">
+        <PhaseDots n={place.phaseN} total={place.phaseTotal} />
+        <SharkPose pose="go" size={128} className="mt-8" />
+        <p className="text-primary-ink mt-6 text-sm font-bold tracking-wide uppercase">
+          {place.phaseN === 1 ? "Your first phase" : "New phase"} ·{" "}
+          {place.phaseN} of {place.phaseTotal}
+        </p>
+        <h1
+          ref={heading}
+          tabIndex={-1}
+          className="font-display mt-1 text-3xl leading-tight font-bold outline-none"
+        >
+          {place.phaseTitle}
+        </h1>
+        <p className="text-muted-foreground mt-1 text-sm">{route}</p>
+        {place.phaseOutcome && (
+          <p className="mt-4 text-lg leading-relaxed">{place.phaseOutcome}</p>
+        )}
+        <dl className="mt-6 grid w-full grid-cols-2 gap-3 text-left">
+          <div className="bg-card rounded-2xl border p-4">
+            <dt className="text-muted-foreground text-xs font-bold tracking-wide uppercase">
+              Lessons
+            </dt>
+            <dd className="font-display mt-1 text-2xl font-bold tabular-nums">
+              {place.lessonTotal}
+            </dd>
+          </div>
+          <div className="bg-card rounded-2xl border p-4">
+            <dt className="text-muted-foreground text-xs font-bold tracking-wide uppercase">
+              Time
+            </dt>
+            <dd className="font-display mt-1 text-2xl font-bold">
+              {formatDuration(place.phaseMinutes)}
+            </dd>
+          </div>
+        </dl>
+        {milestone && (
+          <div className="bg-reward-soft mt-3 w-full rounded-2xl p-4 text-left">
+            <p className="text-reward-ink flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase">
+              <Flag className="size-4" aria-hidden="true" />
+              At the end of this phase
+            </p>
+            <p className="mt-1 text-lg font-semibold">{milestone}</p>
+          </div>
+        )}
+      </div>
+      <button
+        type="button"
+        onClick={onStart}
+        className={cn(primaryButton, "mt-8 h-14 text-base")}
+      >
+        Start phase {place.phaseN}
+        <ArrowRight className="size-5" aria-hidden="true" />
+      </button>
+      <Link href={backHref} className={cn(secondaryButton, "mt-3")}>
+        Back to the roadmap
+      </Link>
     </div>
   );
 }
@@ -680,6 +930,7 @@ function Completion({
   quizDone,
   earned,
   unlocks,
+  place,
 }: Props & {
   milestone: string | null;
   actionOpen: boolean;
@@ -726,7 +977,9 @@ function Completion({
           }
         />
         <p className="text-success-ink mt-5 text-sm font-semibold">
-          Lesson {lesson.n} of {lesson.total} · {route.name}
+          {place
+            ? `${route.name} · Phase ${place.phaseN} · Lesson ${place.lessonN} of ${place.lessonTotal}`
+            : `Lesson ${lesson.n} of ${lesson.total} · ${route.name}`}
         </p>
         <h1
           ref={heading}
@@ -849,9 +1102,19 @@ function Completion({
       )}
       {next ? (
         <section className="mt-6 rounded-2xl border p-4">
+          {place?.nextPhase && (
+            <p className="text-primary-ink mb-2 text-sm font-bold">
+              Next: Phase {place.nextPhase.n} of {place.phaseTotal} ·{" "}
+              {place.nextPhase.title}
+            </p>
+          )}
           <p className="text-muted-foreground text-xs font-bold tracking-wide uppercase">
-            {after ? `Setup done · now ${after.routeName}` : "Up next"} · about{" "}
-            {next.minutes} min
+            {after
+              ? `Setup done · now ${after.routeName}`
+              : place?.nextPhase
+                ? "First lesson"
+                : "Up next"}{" "}
+            · about {next.minutes} min
           </p>
           <h2 className="font-display mt-1 text-lg font-bold">{next.title}</h2>
           {next.summary && (
@@ -888,7 +1151,9 @@ function Completion({
           {after
             ? `Start ${after.routeName}`
             : next
-              ? "Continue to next lesson"
+              ? place?.nextPhase
+                ? `Start phase ${place.nextPhase.n}`
+                : "Continue to next lesson"
               : isSetup
                 ? "Choose your route"
                 : backText}
