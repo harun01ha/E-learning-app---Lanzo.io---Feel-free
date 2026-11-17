@@ -3,12 +3,12 @@ slug: mk-pinterest-search-engine
 title: Pinterest as a free search engine
 summary: Use Pinterest's search and long post life to send steady, free visitors to your products.
 outcome: Your Pinterest business account is set up, your site is claimed and you have a weekly pin plan with keywords.
-estMinutes: 30
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Image specs and features per Pinterest Help; rhythm is our guideline. Written 2026-11-14.
+verifyNotes: "Image specs and features per Pinterest Help; rhythm is our guideline. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Pinterest Help: Get a business account",
@@ -36,18 +36,56 @@ sources:
 A TikTok lives for days. A pin can bring visitors for months, because people search Pinterest like Google when they plan purchases: gifts, home, weddings, printables, outfits, recipes. For many product and digital routes it is the best free traffic source.
 :::
 
-## Set up
+## Before you start
 
-::: step Create or switch to a business account
+- **A Pinterest account** with a business profile (Settings, then Account management, then Convert to a business account).
+- **Your website or shop link.**
+- **Product photos** in portrait format.
+- **A sheet** with a tab named "Pinterest".
+
+## Do it, step by step
+
+::: step 1. Create or switch to a business account
+Log in to Pinterest, open Settings and look for the option to convert to a business account. Fill in the name and your website.
+
+**You know it worked when** your profile shows business tools such as Analytics.
 :::
 
-::: step Claim your website
-So pins show your profile and you see analytics.
+::: step 2. Claim your website
+In Settings choose Claim, then follow the steps for your website. If you use a shop platform, look for its Pinterest connection.
+
+**You know it worked when** your profile shows your website name with a check mark.
 :::
 
-::: step Make 5 to 10 boards with search words in the names
-For example "Minimalist desk setup ideas", not "My stuff".
+::: step 3. Make 5 to 10 boards
+Create boards named with search words, for example "Minimalist desk setup ideas". Write a one-sentence description with the same words.
+
+**You know it worked when** at least five boards exist with keyword names.
 :::
+
+::: step 4. Find keywords
+Type your topic into the Pinterest search bar and write the suggestions. Open Pinterest Trends and search your topic for seasonal peaks. Save the top five keywords in your "Pinterest" tab.
+
+**You know it worked when** five keywords are saved with the month they peak.
+:::
+
+::: step 5. Create and schedule pins
+Make three different vertical pins (2:3) for one product (photo, lifestyle, short video). Put the search words first in the title, add one or two natural sentences in the description and link to the exact product page. Schedule 3 to 10 pins for next week.
+
+**You know it worked when** scheduled pins are listed in your pin planner with links to product pages, not the home page.
+:::
+
+::: step 6. Plan seasonal content
+For anything seasonal write the date it will peak and schedule pins 45 to 60 days before.
+
+**You know it worked when** your sheet lists each seasonal item with a pin date well ahead of the peak.
+:::
+
+## If something goes wrong
+
+- **Pins get few views.** It takes time. Judge after 90 days, and check that titles use words people search.
+- **Your site won't claim.** Check the steps on Pinterest's own page for your platform. If it fails, ask the platform's support.
+- **You have no good photos.** Use a clean photo of the product on a plain background with text over it.
 
 ## Find keywords
 

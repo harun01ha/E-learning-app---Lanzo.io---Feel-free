@@ -3,12 +3,12 @@ slug: mk-google-ads-strategy
 title: "Google ads: Search, Shopping, Performance Max and YouTube"
 summary: Use Google to catch people who are already searching, starting with Shopping or Search and adding automated campaigns later.
 outcome: You know which Google campaign type fits your product and have a first campaign plan with negative keywords and a budget.
-estMinutes: 40
+estMinutes: 65
 difficulty: hard
 estCostText: Your ad budget
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Campaign types per Google Ads Help: Shopping ads need a Merchant Center feed; Performance Max runs across Search, Shopping, YouTube, Display, Discover, Gmail and Maps; Demand Gen for YouTube, Discover and Gmail. Written 2026-11-14."
+verifyNotes: "Campaign types per Google Ads Help: Shopping ads need a Merchant Center feed; Performance Max runs across Search, Shopping, YouTube, Display, Discover, Gmail and Maps; Demand Gen for YouTube, Discover and Gmail. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google Ads Help: About Shopping ads",
@@ -62,18 +62,49 @@ On social media you interrupt people. On Google, people come to you: they type w
 - Your **product feed** is your ad: clear titles with the words people search, correct price, good images.
 - Check the **search terms report** weekly and add negatives.
 
-::: step Check search demand
-Use Google's Keyword Planner or simply search your product and see if ads and shopping results appear.
+## Before you start
+
+- **A Google account** and a Google Ads account (ads.google.com) with billing added.
+- **For physical products:** a Google Merchant Center account with your product feed.
+- **Your break-even cost per purchase.**
+
+## Do it, step by step
+
+::: step 1. Check search demand
+Search your product the way a buyer would. Do ads and shopping results appear? Then open Google Ads, **Tools**, **Keyword Planner**, **Discover new keywords**, paste 3 phrases and read the monthly searches.
+
+**You know it worked when** you have a list of 10 phrases with monthly search numbers, or you know there is no demand and should skip Google.
 :::
 
-::: step Pick one campaign type
+::: step 2. Choose one campaign type
+Use the table: Shopping or Performance Max for physical products with a feed, Search for services and digital products. Write your choice down.
+
+**You know it worked when** you have named one type and a reason.
 :::
 
-::: step Add 20 negative keywords before launch
+::: step 3. Create the campaign
+In Google Ads click **Campaigns**, the blue **+** button, **New campaign**, choose **Sales** and then your campaign type. Set the daily budget from your plan and your selling country.
+
+**You know it worked when** the campaign shows as Enabled or Eligible with a daily budget.
 :::
 
-::: step Review search terms every week
+::: step 4. Add negative keywords
+Open the campaign, then **Keywords**, then **Negative keywords**, and add 20: free, jobs, DIY, used, cheap, template, course, torrent and anything irrelevant you see.
+
+**You know it worked when** the Negative keywords list shows 20 entries.
 :::
+
+::: step 5. Review search terms weekly
+Set a weekly reminder. Open **Insights and reports**, then **Search terms**. Add bad terms as negatives. Note terms that buy.
+
+**You know it worked when** you have a weekly reminder and have added at least 5 negatives after the first week.
+:::
+
+## If something goes wrong
+
+- **Product disapproved:** open Merchant Center, **Diagnostics**, and fix the named issue (price mismatch, missing image).
+- **Clicks but no sales:** check the landing page price and delivery time and review the search terms.
+- **No impressions:** raise the budget or bid and check approval status.
 
 ::: callout tip
 Branded search (people typing your shop name) is usually cheap. Protect it with a small Search campaign once people know your name.

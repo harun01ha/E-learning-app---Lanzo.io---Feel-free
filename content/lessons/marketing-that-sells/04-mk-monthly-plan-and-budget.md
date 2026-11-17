@@ -3,12 +3,12 @@ slug: mk-monthly-plan-and-budget
 title: Your monthly marketing plan and budget
 summary: Turn your mix into a one-page monthly plan with a content calendar, a creator plan, an ad budget and stop rules.
 outcome: You have a one-page marketing plan for next month with a budget you can afford to lose.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Budget rules are our guidelines; no income claims. Written 2026-11-14.
+verifyNotes: "Budget rules are our guidelines; no income claims. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -40,15 +40,55 @@ Marketing without a plan becomes random posting and panic spending. A one-page m
 - **Creator:** stop after 2 videos that clearly underperform your average.
 - **Channel:** review after 90 days. Stop if it brings no sales or useful leads and costs real time.
 
-::: step Copy the plan table
-Into a doc or the dashboard sheet.
+## Before you start
+
+- **Your channel mix** from the last lessons.
+- **Your profit sheet** with the break-even cost per purchase.
+- **A document or sheet tab** named "Marketing plan".
+
+## Do it, step by step
+
+::: step 1. Copy the plan table
+Create the "Marketing plan" tab with two columns: Section and What I will do. Type the seven sections from the lesson in column A (Goal, Main message, Organic, Creators, Paid, Stop rules, Review date).
+
+**You know it worked when** seven sections are listed in column A.
 :::
 
-::: step Fill every section for next month
+::: step 2. Write a measurable goal
+In the Goal row write one number and a date, for example "50 orders by 30 December at a cost per order under $15".
+
+**You know it worked when** the goal has a number, a limit and a date.
 :::
 
-::: step Put the batch day, creator deadlines and review date in your calendar
+::: step 3. Set the budget
+Write the amount you can afford to lose this month in a cell. In the next cell type `=B2*0.2` for the 20% you keep for testing new creatives.
+
+**You know it worked when** a budget of 300 shows 60 for testing.
 :::
+
+::: step 4. Work out the stop rule for an ad
+In a cell type `=2*B5`, where B5 is your break-even cost per purchase. That is the spend at which a sale-less ad stops. For a break-even of 12 it shows 24.
+
+**You know it worked when** you have a stop number in dollars for ads.
+:::
+
+::: step 5. Fill every other section
+Write what you will do for Organic (platforms, posts per week, batch day), Creators (how many, deadlines), Paid (platforms, daily budget, creatives to test) and Main message (the buyer's words).
+
+**You know it worked when** no section is empty.
+:::
+
+::: step 6. Put the dates in your calendar
+Add your batch day (repeating), creator deadlines and the review date to your calendar.
+
+**You know it worked when** three kinds of entries appear in your calendar.
+:::
+
+## If something goes wrong
+
+- **Your plan is longer than one page.** Cut it. Pick one main channel and two creators.
+- **You don't know your break-even.** Go back to the profit sheet lesson and work it out first.
+- **You're tempted to raise the budget mid-month.** Wait for the review date.
 
 ::: callout warning
 Never borrow money for ads, and never spend your tax reserve on marketing.

@@ -3,12 +3,12 @@ slug: mk-find-and-brief-ugc-creators
 title: Find and brief UGC creators (real people only)
 summary: Find creators who make honest product videos for your brand, and write a brief that gets usable videos the first time.
 outcome: You have a shortlist of 10 creators and a one-page brief ready to send.
-estMinutes: 35
+estMinutes: 55
 difficulty: medium
 estCostText: "Creator fees often range from about $50 to $300+ per video in the US and EU [verify]"
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Fee ranges vary widely by platform, niche and usage rights. Written 2026-11-14.
+verifyNotes: "Fee ranges vary widely by platform, niche and usage rights. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -54,15 +54,49 @@ User-generated content (UGC) means videos made by real people, not by the brand.
 | Style references    | 2 or 3 links                                                 |
 | Deadline and rights | Delivery date, usage period and platforms                    |
 
-::: step Shortlist 10 creators
+## Before you start
+
+- **Your product description** and the three hooks you like most.
+- **A sheet** named "Creators" with columns: Name, Handle, Link, Rate, Notes.
+- **A document** named "Creator brief".
+
+## Do it, step by step
+
+::: step 1. Search for creators
+On TikTok and Instagram search "your niche + review", "your niche + unboxing" and "UGC". Open the profiles whose videos match your buyer. Paste each profile link into your sheet. Keep going until you have 10.
+
+**You know it worked when** the sheet has 10 creators with links.
 :::
 
-::: step Write your brief
+::: step 2. Check each shortlisted creator
+Watch 3 to 5 of their videos with the sound on. Write a one-line note: hook strength, light, sound, and whether they look like your buyer. Check whether they label paid posts. Remove any who fail.
+
+**You know it worked when** each of the 10 rows has a short note and weak ones are crossed out.
 :::
 
-::: step Send the product and brief to your first 2 or 3
-Start small, then work again with the best.
+::: step 3. Write the brief
+Create the document. Copy the seven sections of the brief table. Fill each in plain words. In "Must not say" write at least three claims to avoid (income, health, "best in the world").
+
+**You know it worked when** the brief fits on one page and every section has text.
 :::
+
+::: step 4. Message the first two or three
+Send each a short message: who you are, what the product is, the brief link, your deadline, and a clear question: "What are your rates, and what usage rights are included?" Do not send money before an agreement (next lesson).
+
+**You know it worked when** three messages are sent and logged with the date in the sheet.
+:::
+
+::: step 5. Send the product and track it
+When a creator agrees, ship the product with the brief. Add the tracking number to the sheet and set a reminder for the deadline.
+
+**You know it worked when** each creator row shows status "Agreed", a tracking number and a deadline.
+:::
+
+## If something goes wrong
+
+- **No replies:** send 10 more and shorten your message. Offer a free product plus a fee for the best fit.
+- **Video arrives late or is poor:** use your one round of revisions, then stop working with that creator.
+- **A creator wants to pretend to be a customer:** say no. Honest opinions only.
 
 ::: callout warning
 Creators must give their honest opinion. Never script fake results or ask them to pretend they are an ordinary customer who paid.
