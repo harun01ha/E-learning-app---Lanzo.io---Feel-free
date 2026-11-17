@@ -53,14 +53,52 @@ Some products look like easy money and turn into banned ad accounts, closed paym
 "I'll just say it in a different way" doesn't work. Ad platforms review the product page too, not only the ad. If the product is risky, a clever description won't save the account.
 :::
 
-## Check for recalls and safety alerts
+## Check your own list
 
-Before you keep any idea, search for the **type** of product on the official safety sites for your selling country:
+You need your "Product ideas" tab with its 10 ideas, and 20 minutes. Add two columns: **keep or drop** and **reason**.
 
-- **US:** [cpsc.gov/Recalls](https://www.cpsc.gov/Recalls)
-- **EU:** [EU Safety Gate](https://ec.europa.eu/safety-gate-alerts/screen/webReport)
+::: step 1. Run the table over every idea
 
-If you see alerts for products like yours (for example "magnetic toy", "phone charger", "hair straightener"), drop the idea. In the EU, the General Product Safety Regulation (from the "Selling to the EU: VAT, the right to cancel and product safety" lesson) also means you need a responsible person in the EU for many products, so simple non-electrical products are much easier.
+1. Take your first idea and read down the table above, group by group.
+2. If it fits any group, write **drop** and the group's name. Don't argue with the table.
+3. If it fits none, write **keep** for now.
+4. Repeat for all 10.
+
+Be strict with "almost" cases: a massage tool that "relieves pain" is a health claim. A toy "for all ages" is a children's product.
+
+**You know it worked when** every idea says keep or drop, with a reason.
+:::
+
+::: step 2. Search the safety sites
+For every idea you kept, search the **type** of product on the official safety site for your selling country.
+
+**US:**
+
+1. Open [cpsc.gov/Recalls](https://www.cpsc.gov/Recalls).
+2. Type the product type in the search box, for example "phone holder" or "pet brush".
+3. Read the titles of the results from the last two or three years.
+
+**EU:**
+
+1. Open the [EU Safety Gate](https://ec.europa.eu/safety-gate-alerts/screen/webReport).
+2. Type the product type in the search box.
+3. Read the recent alerts and the **risk type** each one names (fire, choking, chemical, injury).
+
+If you see alerts for products like yours, change it to **drop**. One old recall of one brand is not a reason; a pattern of alerts for the type is.
+
+In the EU, many products also need a responsible person in the EU under the General Product Safety Regulation (a later lesson, "Selling to the EU: VAT, the right to cancel and product safety", explains it). Simple non-electrical products are much easier.
+
+**You know it worked when** you searched every kept idea and wrote "no alerts" or the alert you found.
+:::
+
+::: step 3. Count what is left
+
+1. Count the ideas marked **keep**.
+2. **Three or more:** go on to the next lesson.
+3. **Fewer than three:** go back to the lessons "Ideas from ad libraries (Meta, TikTok, Google)" and "Ideas from TikTok, marketplaces and supplier catalogues", and collect more. This time you know what to skip.
+
+**You know it worked when** you have at least three ideas that passed, or you know you are collecting more.
+:::
 
 ::: callout tip
 The safest first products are **simple, non-electrical, non-body, adult-use** items: organisers, holders, covers, simple kitchen and home tools, pet accessories without a chewing risk. Boring is good for your first test.

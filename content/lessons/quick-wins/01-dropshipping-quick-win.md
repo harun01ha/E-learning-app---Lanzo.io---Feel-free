@@ -29,29 +29,59 @@ Start with something real: find products that sellers are paying to advertise ri
 
 You are not choosing your product today. You are learning to see products the way a seller does.
 
-::: step Open the Meta Ad Library
-Go to facebook.com/ads/library. Pick the **United States** or one EU country as the location, and **All ads** as the category. You don't need an account.
+**You need:** your phone or a laptop, and somewhere to write three lines (the note box at the end of this lesson works). No account, no card, no money.
+
+::: step 1. Open the Meta Ad Library
+
+1. Open [facebook.com/ads/library](https://www.facebook.com/ads/library/) in a new tab. You don't need to log in.
+2. Tap the **country** box and pick the **United States** or one EU country.
+3. Tap **Ad category** and pick **All ads**.
+
+**You know it worked when** the search box lets you type.
 :::
 
-::: step Search a problem, not a product
-Type a problem or a use, for example "dog hair", "back pain", "car organiser" or "kitchen hack". Try a few words until you see product ads.
+::: step 2. Search a problem, not a product
+
+1. Type a problem or a use: "dog hair", "back pain", "car organiser" or "messy cables".
+2. Press Enter and scroll the ads.
+3. If you mostly see big brands or services, try another word. Two or three tries is normal.
+
+**You know it worked when** you see ads from small stores, each showing one product.
 :::
 
-::: step Look for ads that have run for weeks
-Each ad shows "Started running on" and a date. A seller who keeps paying for an ad for several weeks is a good sign (not proof) that the product sells. Ignore ads that started this week.
+::: step 3. Find ads that have run for weeks
+Look at the top of each ad. It says **"Started running on"** and a date.
+
+- **Three weeks ago or more:** a seller has kept paying for this ad. That is a good sign (not proof) that the product sells.
+- **This week:** ignore it. Anyone can try an ad for a day.
+
+**You know it worked when** you have spotted three ads that are at least three weeks old.
 :::
 
-::: step Write down 3 products
-For each one, note the product, the store link and the selling price you see on the store. Don't copy anything from the store. You are collecting ideas.
+::: step 4. Write down 3 products
+
+1. Tap the button on the ad (**Shop now**) to open the store.
+2. Write three things: the **product**, the **store link** and the **selling price**.
+3. Go back and do the same for the other two.
+
+Don't copy anything from the store. You are collecting ideas.
+
+**You know it worked when** you have three lines, each with a product, a link and a price.
 :::
 
-::: step Profit-check your favourite
-Search the same product on a supplier site such as AliExpress and note the lowest price **including shipping** to your country. Then do two quick checks:
+::: step 5. Profit-check your favourite
 
-- Is the selling price between **$20 and $60**?
-- Is the selling price about **3 times or more** the product plus shipping?
+1. Open [aliexpress.com](https://www.aliexpress.com) in a new tab.
+2. At the top, set **Ship to** to the country you picked in step 1.
+3. Search the same type of product, and open a listing with good ratings.
+4. Add the **product price** and the **shipping price**. That is what the product would cost you.
+5. Now answer two questions:
+   - Is the store's selling price between **$20 and $60**?
+   - Is the selling price about **3 times or more** your cost?
 
-If both are yes, it passes the quick filter.
+Two yeses: it passes the quick filter. One no: it fails, and you have learned why. Both results count as done.
+
+**You know it worked when** you can say "it passes" or "it fails, because…".
 :::
 
 | Example (made up) | Numbers                        |
@@ -63,6 +93,12 @@ If both are yes, it passes the quick filter.
 ::: callout warning
 The quick filter is not your real profit. Fees, refunds and ads come out of the gap. In the course you will build a profit sheet that shows the real number before you spend anything.
 :::
+
+## What you just did
+
+You found three products that real stores are paying to advertise today, and you checked one the way a seller does. Most people who dream about an online store never do this once.
+
+Next, you learn where the rest of the money goes, with one sheet that shows your real profit on any product before you spend anything.
 
 ::: check Which ad is the stronger sign that a product sells?
 Hint: Look at the "Started running on" date.

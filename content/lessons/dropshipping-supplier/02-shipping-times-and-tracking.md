@@ -38,20 +38,42 @@ sources:
 
 ## Find the real number
 
+You need your "Suppliers" tab and 20 minutes. Add three rows to it: **shipping option**, **promised time** and **what reviews say**.
+
 ::: step 1. Read the supplier's options
-For your country, write down every shipping option, its price and the promised time. Pick the one with tracking that the supplier can deliver reliably, not always the cheapest.
+
+1. Open your first-choice supplier's listing, with **Ship to** set to your selling country.
+2. Open the shipping box and write down **every option**: its name, its price, its promised time, and whether it has **tracking**.
+3. Find the **processing time** on the listing ("ships within 1 to 3 days").
+4. Choose the option with tracking that looks reliable, not always the cheapest.
+
+**You know it worked when** you have one shipping option with a price, a time in days and "tracked: yes".
 :::
 
 ::: step 2. Check buyer reviews
-Many marketplaces show reviews from buyers in your country, some saying how long delivery took. Look at 10 to 20 recent ones.
+
+1. Open the listing's reviews and filter to your country if you can.
+2. Read 10 to 20 **recent** ones. Look for anything about time: "arrived in 9 days", "took a month".
+3. Write the fastest and the slowest you saw.
+
+**You know it worked when** you have two numbers from real buyers, or you wrote "no delivery reviews found".
 :::
 
-::: step 3. Measure it yourself
-When you order your sample (see "Order and check a sample"), ship it to an address in your selling country if you can, and note the date ordered, date shipped and date delivered. This is your best evidence.
+::: step 3. Plan to measure it yourself
+When you order your sample (see "Order and check a sample"), you ship it to an address in your selling country if you can, and note the date ordered, the date shipped and the date delivered. This is your best evidence. Add a line to your tab now: "Sample: ordered …, shipped …, delivered …", to fill in later.
+
+**You know it worked when** the empty line is in your tab.
 :::
 
-::: step 4. Add a safety margin
-Take the slowest realistic time and add 2 to 3 days. Show customers a range, for example "Delivered in 8 to 14 business days".
+::: step 4. Work out your range
+
+1. **Fastest:** processing (shortest) + shipping (shortest).
+2. **Slowest:** your own delay (1 day) + processing (longest) + shipping (longest, or the slowest review if that is worse) + **2 to 3 days** of safety margin.
+3. Write it as a range in business days: "Delivered in 8 to 14 business days".
+
+Example: processing 1 to 3 days, shipping 7 to 10 days. Fastest 8. Slowest 1 + 3 + 10 + 2 = 16. You write "8 to 16 business days".
+
+**You know it worked when** you have a range you could defend with your notes.
 :::
 
 ## The law, in short
@@ -76,6 +98,21 @@ Most supplier apps send the tracking number back to Shopify automatically, and S
 ::: callout tip
 Keep a simple log of every order: order date, date shipped, tracking number, delivery date. After 10 orders you will know your real delivery time far better than any supplier page.
 :::
+
+## If something goes wrong
+
+- **The only tracked option is expensive.** Put its price in your profit sheet and check the product still passes. Untracked shipping is not an option in this course.
+- **The range is longer than 14 business days.** Look at your second supplier, or at a local warehouse option. Long waits cost you in refunds and messages.
+- **Reviews say much slower than the listing.** Believe the reviews.
+
+::: checklist Before you finish
+
+- One tracked shipping option chosen, with its price
+- Processing time and shipping time written down
+- Fastest and slowest delivery from real reviews
+- My delivery range, with a safety margin
+- A line ready for my sample's dates
+  :::
 
 ::: assignment note Your delivery range
 Write your product's delivery time range for your selling country (for example "8 to 14 business days"), with the evidence: supplier options, what reviews say, and your safety margin. Note the shipping option you'll use and whether it has tracking.
