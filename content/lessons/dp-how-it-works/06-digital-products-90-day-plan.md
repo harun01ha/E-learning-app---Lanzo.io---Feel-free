@@ -3,12 +3,12 @@ slug: digital-products-90-day-plan
 title: Your start-up costs and 90-day plan
 summary: An example budget for a first digital product, which costs to avoid, and a 13-week plan from idea to launch.
 outcome: You have a written budget and a week-by-week plan for your first 90 days.
-estMinutes: 20
+estMinutes: 35
 difficulty: easy
 estCostText: "$0 to about $60 a month (example)"
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Example budget uses Payhip's free plan (checked 2026-11-07) and Kit's free plan (up to 10,000 subscribers, per a third-party review updated 2026; confirm on kit.com). AI chat and design tool prices change often and vary by country: labelled as examples. Plan timing is our guideline."
+verifyNotes: "Example budget uses Payhip's free plan (checked 2026-11-07) and Kit's free plan (up to 10,000 subscribers, per a third-party review updated 2026; confirm on kit.com). AI chat and design tool prices change often and vary by country: labelled as examples. Plan timing is our guideline.  Steps added 2026-11-17; Payhip, Etsy and AI chat screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Payhip plans and fees
     url: https://payhip.com/teachable-vs-gumroad
@@ -35,6 +35,37 @@ You can start this business for almost nothing, and that's a trap too: it's easy
 | Paid ads                                | No, not before phase 13 | $0                                          |
 
 **Example total:** $0 to about $60 a month. Check every price yourself; they change often.
+
+## Do it, step by step
+
+::: step 1. Copy the budget
+Open a sheet and name a tab "Tool budget". In A1 to C1 type: Item, Monthly cost, Needed. Copy the seven items from the table into column A.
+
+**You know it worked when** seven rows are there.
+:::
+
+::: step 2. Put in your own prices
+Check each tool's own pricing page and type its monthly price in column B (0 if free or already paid). Write Yes, Helpful or Optional in column C.
+
+**You know it worked when** every row has a number and a label.
+:::
+
+::: step 3. Add the total and the limit
+In A10 type "Total per month" and in B10 `=SUM(B2:B8)`. In A11 type "My maximum" and put a number in B11. In A12 type "OK?" and in B12 `=IF(B10<=B11,"Yes","Too high")`.
+
+**You know it worked when** B12 shows Yes or Too high, and you cut something if it shows Too high.
+:::
+
+::: step 4. Put the 13 weeks in your calendar
+Create eight calendar entries, one per row of the plan table, starting next Monday. Use the "done when" text in each entry's notes.
+
+**You know it worked when** all eight entries are in your calendar.
+:::
+
+## If something goes wrong
+
+- **You can't spend only $0.** That's fine. Start with free plans and pay only when a free plan stops you.
+- **You fall behind.** Move the later entries by one week. The order matters more than the speed.
 
 ::: callout warning
 Skip annual plans until you've used a tool for a full month. Videos push "annual discounts" because the presenter earns a commission. A month-to-month plan you can cancel is safer.

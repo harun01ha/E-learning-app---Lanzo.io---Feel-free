@@ -3,12 +3,12 @@ slug: etsy-research-for-digital-products
 title: Marketplace research on Etsy
 summary: Etsy is the biggest marketplace for digital downloads, which makes it a great place to see what sells and at what price, even if you sell elsewhere.
 outcome: You know the price range, best sellers and gaps for your idea on Etsy.
-estMinutes: 30
+estMinutes: 45
 difficulty: easy
 estCostText: Free (paid research tools optional)
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy used for research only, per the route decision (Harun, 2026-11-07); selling on Etsy is taught in the print on demand route. EverBee prices from a competitor's review page (2026): free plan with limited data, Growth $29.99/month; its sales numbers are estimates, as Etsy doesn't share sales data with third-party tools. Reviewed 2026-11-07."
+verifyNotes: "Etsy used for research only, per the route decision (Harun, 2026-11-07); selling on Etsy is taught in the print on demand route. EverBee prices from a competitor's review page (2026): free plan with limited data, Growth $29.99/month; its sales numbers are estimates, as Etsy doesn't share sales data with third-party tools. Reviewed 2026-11-07.  Steps added 2026-11-17; Payhip, Etsy and AI chat screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: EverBee review (published by a competitor, 2026)
     url: https://ehunt.ai/blog/everbee-review
@@ -52,6 +52,44 @@ Tools such as EverBee estimate sales and revenue for Etsy listings. Two things t
 - Most useful features are on paid plans (about $30 a month in 2026). Use a free trial for one focused research session if you want, then cancel.
 
 You can do this whole lesson without them.
+
+## Do it, step by step
+
+::: step 1. Make the Etsy tab
+In your research sheet add a tab "Etsy". Columns: Idea, Results, Price low, Price high, Typical reviews, Bestsellers, Missing. Type your top three ideas.
+
+**You know it worked when** three ideas and seven headers are there.
+:::
+
+::: step 2. Search in buyer words
+Open etsy.com in a private window. Search each idea in buyer words (for example "night shift meal planner"). Write the number of results shown under the search box in the Results column.
+
+**You know it worked when** each idea has a results number.
+:::
+
+::: step 3. Note the top 20
+For each idea open or scan the top 20 listings. Write the lowest and highest price in the price columns, the review count of the three most reviewed listings, and how many have a "Bestseller" or "Popular now" label.
+
+**You know it worked when** each idea has prices, review counts and a bestseller count.
+:::
+
+::: step 4. Read the 2- and 3-star reviews
+Open the two most reviewed listings and read their 2- and 3-star reviews. Write three things missing or confusing in the "Missing" column.
+
+**You know it worked when** each idea has at least three missing items written.
+:::
+
+::: step 5. Read the signal
+In a new column write one of the three signals: Crowded and cheap, Good prices, or Almost nothing. Choose using the lesson's list.
+
+**You know it worked when** every idea has a signal word, and you can name which idea has the best one.
+:::
+
+## If something goes wrong
+
+- **Etsy shows few reviews.** Many buyers don't review. Count Bestseller labels too.
+- **Prices look too cheap to survive.** That's the market. Plan a bundle or a more specific product.
+- **You're tempted to pay for a research tool.** Do the free version first.
 
 ::: callout warning
 Don't copy what you see. Note what sells and what's missing, then make something better and more specific. Copying designs or text from other sellers breaks their copyright and Etsy's rules.

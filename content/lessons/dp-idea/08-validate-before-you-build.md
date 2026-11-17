@@ -3,12 +3,12 @@ slug: validate-before-you-build
 title: "Validate before you build: conversations, a waitlist or a pre-sale"
 summary: Before spending weeks building, get proof that real people want your product. Three ways, from easiest to strongest.
 outcome: You have real evidence (conversations, sign-ups or pre-orders) for one idea, or a clear reason to switch.
-estMinutes: 30
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Waitlist approach from source video 2 (research only). Thresholds are our guidelines, not rules. Pre-sales must be refundable and delivered on the date promised. Reviewed 2026-11-07."
+verifyNotes: "Waitlist approach from source video 2 (research only). Thresholds are our guidelines, not rules. Pre-sales must be refundable and delivered on the date promised. Reviewed 2026-11-07.  Steps added 2026-11-17; Payhip, Etsy and AI chat screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -58,6 +58,45 @@ Rules for a fair pre-sale:
 | Strong interest                      | Go to phase 4 and build                                                |
 | Interest, but in a different problem | Change your promise to match what people said                          |
 | Little interest                      | Try your second idea. That's a success, not a failure: you saved weeks |
+
+## Do it, step by step
+
+::: step 1. Choose one test
+Pick one of the three options for this week. Ten conversations is the easiest. Write the option and a date by which you will finish.
+
+**You know it worked when** one option and a finish date are written.
+:::
+
+::: step 2. Make your list
+For ten conversations write ten names or groups where you can find them (friends of friends, a hobby group, a forum you already belong to). For a waitlist, write the three places you may share it.
+
+**You know it worked when** ten names or three places are written.
+:::
+
+::: step 3. Prepare the questions
+Copy the four questions from the lesson into a note and add space under each for exact words.
+
+**You know it worked when** you have a note ready to take on every call or chat.
+:::
+
+::: step 4. Run it and count
+Do the test. Make a tab "Evidence" with columns: Person, Problem real? (yes or no), Paid before? (yes or no), Quote. After ten conversations count in a cell `=COUNTIF(B2:B11,"yes")`.
+
+**You know it worked when** you have a number out of ten, and 6 or more is a good sign.
+:::
+
+::: step 5. Decide
+Write your decision: go and build, change the promise, or switch to idea two. Write the main reason.
+
+**You know it worked when** a decision and a reason are written down.
+:::
+
+## If something goes wrong
+
+- **You can't find ten people.** Start with five and ask each for one more introduction.
+- **Everyone is polite but no one acts.** Count that as little interest and try your second idea.
+- **A waitlist gets almost no sign-ups.** Fewer than 25 from strangers is still useful. Change the promise or the audience and test again.
+- **You want to try a pre-sale.** Only if you are sure you can deliver and you understand your local rules for selling online. Ask an accountant or adviser first.
 
 ::: callout warning
 Friends and family saying "great idea!" is not validation. They're being kind. Count only strangers who match your buyer and take an action (sign up, pay).

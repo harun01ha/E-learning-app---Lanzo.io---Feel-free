@@ -3,12 +3,12 @@ slug: what-a-digital-product-is
 title: What a digital product is (and is not)
 summary: A digital product is a file, tool or online access that solves one problem and can be sold many times without making it again.
 outcome: You can explain what you'll sell, how buyers get it, and what work stays after it's made.
-estMinutes: 12
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Definitions written in our own words from the three source videos (research only). Reviewed 2026-11-07.
+verifyNotes: "Definitions written in our own words from the three source videos (research only). Reviewed 2026-11-07.  Steps added 2026-11-17; Payhip, Etsy and AI chat screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -42,6 +42,37 @@ The buyer pays, gets a download link or a login, and uses it to get a **result**
 - **Not passive.** You still answer buyer emails, fix mistakes, update the product when tools change and keep bringing in new buyers. It's _less_ work per sale, not _no_ work.
 - **Not instant.** Most of the effort is finding buyers, not making the file.
 - **Not a way to get rich from teaching others to get rich.** Many "make money online" sellers sell a course about selling courses. We don't teach that, and the lesson on guru traps explains why.
+
+## Do it, step by step
+
+::: step 1. List what you bought
+Open your email, your app store or your bank statement for the past year and find three digital products you bought or downloaded for free (an app, a template, a guide, a course, a printable). Write their names.
+
+**You know it worked when** you have three names written.
+:::
+
+::: step 2. Write the result you wanted
+Next to each name write the result you hoped to get, in one short phrase (for example "stop overspending").
+
+**You know it worked when** each product has a result written, not a feature.
+:::
+
+::: step 3. Grade each one
+For each product write whether you got the result: yes, partly or no. Add one line on why.
+
+**You know it worked when** all three have a grade and a reason, and you can see what made the good ones good.
+:::
+
+::: step 4. Sort the ones you know
+Take the table "Physical product versus digital product" and write one more difference you noticed from your own examples.
+
+**You know it worked when** you have one extra line of your own.
+:::
+
+## If something goes wrong
+
+- **You can't think of any.** Look at your phone's home screen and your downloads folder. Free templates and apps count.
+- **You only bought physical things.** Search your email for "receipt" plus the words "download" or "subscription".
 
 ::: callout tip
 Think of your product as a shortcut. The buyer could work it out alone, but your product saves them time, mistakes or stress. If it doesn't save them anything, it won't sell.
