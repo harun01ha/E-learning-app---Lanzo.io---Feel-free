@@ -103,3 +103,25 @@ Optional note.
 Instructions. Proof: none, note or link.
 :::
 ```
+
+## How deep a lesson goes (standard from 2026-11-17)
+
+The founder's rule: a learner must be able to do the thing with only this
+lesson open. Every how-to lesson has:
+
+1. **"Before you open anything"**: what to have ready (accounts, card, phone).
+2. **Click-by-click steps**: each `::: step` holds a numbered list of single
+   clicks with the exact button name in bold, and ends with
+   **You know it worked when** ...
+3. **The why behind each choice** in one or two lines (and the sum, if money).
+4. **"If something goes wrong"**: the 3 to 5 most common snags and the fix.
+5. **A checklist** before the action.
+6. **Videos**: one or two `::: resource` YouTube links, only from the
+   platform's own channel or a clearly reputable one. Check each link returns
+   a title and channel before adding it
+   (`https://youtube.com/oembed?url=<video url>&format=json`) and list it
+   under `resources` in the route's outline with the channel as `publisher`.
+
+Click paths come from the platform's own help centre, listed under `sources`.
+Button names change: where the help centre shows more than one name, give
+both. Never invent a menu path.

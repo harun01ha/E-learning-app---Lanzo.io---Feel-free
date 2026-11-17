@@ -1,4 +1,4 @@
-// Local use: npm run content:import [folder] [--publish]
+// Local use: PUBLISH=1 npm run content:import [folder]
 // Loads lesson drafts from content/ (or the given folder) into the CMS.
 // --publish also publishes what the routes use, so it shows in the app.
 import path from "path";
@@ -9,7 +9,8 @@ import { getPayload } from "payload";
 import { importContent } from "@/cms/import/import-content";
 
 const args = process.argv.slice(2);
-const publish = args.includes("--publish");
+// `payload run` swallows flags, so PUBLISH=1 works too.
+const publish = args.includes("--publish") || process.env.PUBLISH === "1";
 const dir = path.resolve(args.find((a) => !a.startsWith("--")) ?? "content");
 const payload = await getPayload({ config });
 const report = await importContent(payload, dir, { publish });
