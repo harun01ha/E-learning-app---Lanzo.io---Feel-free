@@ -3,12 +3,12 @@ slug: yt-record-your-voice
 title: Record your own voiceover (phone or mic + Audacity)
 summary: Record a clean voiceover at home with your phone or a simple microphone, and clean it up in the free Audacity editor with a short, repeatable chain.
 outcome: You have a clean recorded voiceover for your first video.
-estMinutes: 60
+estMinutes: 90
 difficulty: medium
 estCostText: "Free; optional microphone about $30 to $60"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Audacity is free and open source (audacityteam.org) with Noise Reduction, Compressor and Normalize/Loudness Normalization effects. Room and mic tips are common practice (our guidance). Loudness target around -14 LUFS for YouTube is a widely used guideline, not an official requirement. YouTube recommends 48 kHz audio for uploads (answer 1722171). Checked 2026-11-07."
+verifyNotes: "Audacity is free and open source (audacityteam.org) with Noise Reduction, Compressor and Normalize/Loudness Normalization effects. Room and mic tips are common practice (our guidance). Loudness target around -14 LUFS for YouTube is a widely used guideline, not an official requirement. YouTube recommends 48 kHz audio for uploads (answer 1722171). Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Audacity: Free audio editor",
@@ -58,6 +58,50 @@ Menu names can change between versions; Audacity's online manual shows the curre
 ## Listen like a viewer
 
 Play it back on your **phone speaker** and with **headphones**. If you hear hiss, echo or clicks, fix them before editing the video.
+
+## Do it, step by step
+
+::: step 1. Prepare the room
+Choose a small, soft room, close windows, turn off fans, and put the mic or phone a hand-width away.
+
+**You know it worked when** a short test sounds clear with no echo.
+:::
+
+::: step 2. Record the silence
+Press record and stay silent for 10 seconds.
+
+**You know it worked when** you have 10 seconds of room tone at the start.
+:::
+
+::: step 3. Record one paragraph at a time
+Read each paragraph. If you stumble, pause and read the whole sentence again.
+
+**You know it worked when** every paragraph has at least one clean take.
+:::
+
+::: step 4. Cut the mistakes in Audacity
+Open the file in Audacity, select bad takes and press Delete.
+
+**You know it worked when** the clip contains only good takes.
+:::
+
+::: step 5. Apply noise reduction
+Select the 10 seconds of silence, open Effect, Noise Removal and Repair, Noise Reduction, click Get Noise Profile. Then select all and apply with gentle settings.
+
+**You know it worked when** the hiss is gone and the voice still sounds natural.
+:::
+
+::: step 6. Compress, normalise and export
+Apply a gentle Compressor and Loudness Normalization (about -14 LUFS), then File, Export as WAV.
+
+**You know it worked when** the exported file plays well on phone speaker and headphones.
+:::
+
+## If something goes wrong
+
+- **Echo:** move to a smaller soft room and record again.
+- **Voice sounds robotic after noise reduction:** lower the settings.
+- **Different loudness in sections:** normalise each section the same way.
 
 ::: callout tip
 Record your voiceover in short sections (one per script section). Re-recording one section is easy; re-recording 12 minutes isn't.

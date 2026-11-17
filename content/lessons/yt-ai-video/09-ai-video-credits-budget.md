@@ -3,12 +3,12 @@ slug: yt-ai-video-credits-budget
 title: "Credits and budget: what a finished minute really costs"
 summary: Work out what your AI visuals will cost in Google Flow and Higgsfield credits, including retries, with a worked example, and use drafting, free credits and smart model choice to cut the bill.
 outcome: You know the credit cost of your shot list and which plan, if any, you need.
-estMinutes: 40
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Flow (Help 16526234, 7 Nov 2026): free 50 credits/day; Omni Flash 1.2 1 cr/s at 360p, 3 cr/s at 720p; Veo 3.1 Lite 10 per clip; AI Pro +1,000/month (US $19.99, Fello AI Sep 2026); upscale to 720p/1080p free for subscribers up to 10 s. Higgsfield (pricing explained 24 Oct 2026; aliteq 7 Nov 2026): Starter $15/200, Plus $49/1,000; Kling 3.0 720p 1.5 cr/s sound off; Seedance 2.5 720p 7 cr/s; Cinema Studio 4.0 10 s 720p with audio 70 credits. Retry factor 2 to 3 is our estimate. Worked example is illustrative, labelled. Checked 2026-11-07."
+verifyNotes: "Flow (Help 16526234, 7 Nov 2026): free 50 credits/day; Omni Flash 1.2 1 cr/s at 360p, 3 cr/s at 720p; Veo 3.1 Lite 10 per clip; AI Pro +1,000/month (US $19.99, Fello AI Sep 2026); upscale to 720p/1080p free for subscribers up to 10 s. Higgsfield (pricing explained 24 Oct 2026; aliteq 7 Nov 2026): Starter $15/200, Plus $49/1,000; Kling 3.0 720p 1.5 cr/s sound off; Seedance 2.5 720p 7 cr/s; Cinema Studio 4.0 10 s 720p with audio 70 credits. Retry factor 2 to 3 is our estimate. Worked example is illustrative, labelled. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google Flow Help: Manage your Flow credits",
@@ -84,6 +84,43 @@ These are examples. Your real cost depends on your shots, your success rate and 
 ## Track it
 
 Add a **credits** column to your shot list. After each video, total it and work out your **cost per finished minute**. It should fall with every video as your prompts improve.
+
+## Do it, step by step
+
+::: step 1. Count your seconds
+From the shot list add up seconds of AI video needed.
+
+**You know it worked when** you have a total in seconds.
+:::
+
+::: step 2. Look up the cost per second
+Read the credits per second for your model and resolution. Check the live cost in the tool.
+
+**You know it worked when** you have a cost per second.
+:::
+
+::: step 3. Apply the formula
+Type =seconds*credits*retries. For 60 seconds at 3 credits with 2.5 retries it shows 450.
+
+**You know it worked when** the example gives 450 and your total shows.
+:::
+
+::: step 4. Convert to money
+Divide by the price per credit on your plan.
+
+**You know it worked when** you know the cost in dollars or euros.
+:::
+
+::: step 5. Pick savings
+Choose three of the seven ways to spend less and write them down.
+
+**You know it worked when** three savings are written.
+:::
+
+## If something goes wrong
+
+- **Cost too high:** use more images with motion and fewer clips.
+- **Retries explode:** write better prompts before generating.
 
 ::: callout warning
 Set a monthly AI budget (the "Set up your channel" phase) and stick to it. Credits, top-ups and "unlimited" offers make it easy to overspend. Never buy yearly AI plans before you've finished at least five videos.

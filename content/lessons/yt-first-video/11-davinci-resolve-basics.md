@@ -3,12 +3,12 @@ slug: yt-davinci-resolve-basics
 title: "The free alternative: DaVinci Resolve basics"
 summary: Learn when to move from CapCut to the free DaVinci Resolve, how its pages are organised, and the basic workflow to edit and export a faceless video in it.
 outcome: You know whether DaVinci Resolve is worth switching to for you, and you can edit and export a simple video in it.
-estMinutes: 60
+estMinutes: 90
 difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "DaVinci Resolve 21 released mid-2026 (PetaPixel, Jun 2026): free download; Studio $295 one-off adds more AI features and higher resolutions. Pages (Media, Cut, Edit, Fusion, Color, Fairlight, Deliver) are long-standing Resolve structure. Fairlight audio tools and Deliver page YouTube preset exist in the free version (Blackmagic Design). System needs vary; check Blackmagic's site. Switching guidance is ours. Checked 2026-11-07."
+verifyNotes: "DaVinci Resolve 21 released mid-2026 (PetaPixel, Jun 2026): free download; Studio $295 one-off adds more AI features and higher resolutions. Pages (Media, Cut, Edit, Fusion, Color, Fairlight, Deliver) are long-standing Resolve structure. Fairlight audio tools and Deliver page YouTube preset exist in the free version (Blackmagic Design). System needs vary; check Blackmagic's site. Switching guidance is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Blackmagic Design: DaVinci Resolve",
@@ -70,6 +70,50 @@ Resolve has **pages**, shown as tabs at the bottom:
 ## Learn it properly
 
 Blackmagic Design offers **free official training** guides and videos on its website. Work through the beginner editing guide before your first full project in Resolve.
+
+## Do it, step by step
+
+::: step 1. Decide whether to switch
+Use the stay or switch lists. Write your choice and the date to review.
+
+**You know it worked when** a decision and date are written.
+:::
+
+::: step 2. Install Resolve
+Download the free version from the Blackmagic Design site and open it.
+
+**You know it worked when** the Resolve project window opens.
+:::
+
+::: step 3. Create the project
+Create a project, open Project Settings and set 1920 x 1080 and your frame rate.
+
+**You know it worked when** the timeline shows 1080p.
+:::
+
+::: step 4. Cut a voiceover
+On the Media page import the voiceover, on the Edit page drag it to the timeline, use the Blade tool to cut mistakes.
+
+**You know it worked when** a one-minute voice clip is clean.
+:::
+
+::: step 5. Add a visual and a title
+Add a clip above and a Titles item from the Effects library.
+
+**You know it worked when** both appear in the preview.
+:::
+
+::: step 6. Export
+On the Deliver page choose the YouTube preset, 1080p, H.264 and click Add to Render Queue, then Render All.
+
+**You know it worked when** a rendered file plays correctly.
+:::
+
+## If something goes wrong
+
+- **Computer is slow:** use CapCut for now.
+- **Tools confuse you:** follow the free official beginner training.
+- **Export fails:** check disk space.
 
 ::: callout tip
 Do your **next** video in Resolve alongside CapCut (same project in both) only if you have time. Otherwise, switch on a short, simple video first.

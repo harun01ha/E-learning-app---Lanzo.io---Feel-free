@@ -3,12 +3,12 @@ slug: yt-script-to-shot-list
 title: "From script to shot list: plan every clip before you generate"
 summary: Turn your two-column script into a numbered shot list with clip lengths, shot types, prompts and models, so you generate only what you need and chain clips into scenes.
 outcome: You have a complete shot list for your video with lengths, prompts and model choices.
-estMinutes: 60
+estMinutes: 90
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Higgsfield short film pipeline (29 Jul 2026): break script into scenes then shots (a 2-minute short runs 15 to 25 shots), map characters and locations, storyboard before generating, generate the hardest shot first, lock settings per scene, chain clips by last frame. Clip lengths in Flow (4-15 s) and Higgsfield (up to 30 s). Narration pace 140-160 words per minute (the Make your first video phase, our estimate). Shot list format is ours. Checked 2026-11-07."
+verifyNotes: "Higgsfield short film pipeline (29 Jul 2026): break script into scenes then shots (a 2-minute short runs 15 to 25 shots), map characters and locations, storyboard before generating, generate the hardest shot first, lock settings per scene, chain clips by last frame. Clip lengths in Flow (4-15 s) and Higgsfield (up to 30 s). Narration pace 140-160 words per minute (the Make your first video phase, our estimate). Shot list format is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Higgsfield: AI short film pipeline",
@@ -63,6 +63,49 @@ Mark shots that must **flow into each other** (the same action continuing). Thos
 - Do all shots of one scene in one session, with the same settings
 - Draft at **low resolution** first, then make final versions only of approved shots (lesson 9)
 - Update the **Status** column: to do, draft OK, final, in edit
+
+## Do it, step by step
+
+::: step 1. Time your script
+Read the script aloud with a timer and note the time per section.
+
+**You know it worked when** each section has a duration.
+:::
+
+::: step 2. Decide the visual per moment
+Mark each moment as stock, screen, graphic, AI image or AI clip.
+
+**You know it worked when** every moment has a type.
+:::
+
+::: step 3. Build the shot list
+Create a sheet with columns Shot, Script line, Type, Prompt, Seconds, Model, Status.
+
+**You know it worked when** each AI shot has a row.
+:::
+
+::: step 4. Group by scene
+Sort rows by scene and write the style, light and camera words once per scene.
+
+**You know it worked when** each scene has its own words.
+:::
+
+::: step 5. Plan the chains
+Mark which clips start from the last frame of another.
+
+**You know it worked when** chains are marked.
+:::
+
+::: step 6. Generate in batches
+Generate one scene at a time at draft quality. Update Status.
+
+**You know it worked when** the first scene has approved clips.
+:::
+
+## If something goes wrong
+
+- **Too many clips:** replace some with stills and slow zooms.
+- **Scenes look different:** reuse the same scene words.
 
 ::: callout tip
 Put the shot list in a spreadsheet next to your sources log. When the video is done, you have a full record of every visual, its prompt and its licence.

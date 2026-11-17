@@ -3,12 +3,12 @@ slug: yt-research-fact-check
 title: Research and fact-checking (with AI as a helper)
 summary: Research your video quickly with an AI assistant, then check every fact against a reliable source and keep a sources list, so your channel is trusted and stays eligible.
 outcome: You have a research document with checked facts and a source for each.
-estMinutes: 45
+estMinutes: 70
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Prompts and method are ours. AI assistants can produce false facts and fake citations ('hallucinations'); every fact must be checked on a primary or reliable source. YouTube's recommendations page mentions extra weight on authoritative sources for news and health topics. Checked 2026-11-07."
+verifyNotes: "Prompts and method are ours. AI assistants can produce false facts and fake citations ('hallucinations'); every fact must be checked on a primary or reliable source. YouTube's recommendations page mentions extra weight on authoritative sources for news and health topics. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "How YouTube Works: Recommendations",
@@ -52,6 +52,44 @@ In your research document, next to each fact: the source name and link. Put the 
 - **Health, money and law:** a mistake can harm someone. Use official sources, say clearly that it's general information, and never present yourself (or an AI voice) as a professional you're not.
 - **Recent events:** facts change fast; date your research.
 - **Numbers:** check the year and the country they refer to.
+
+## Do it, step by step
+
+::: step 1. Open the research document
+Create a document with the headings Key points, Facts with sources, Doubtful and Description sources.
+
+**You know it worked when** the document has four headings.
+:::
+
+::: step 2. Get the overview
+Paste the AI prompt from the lesson with your title and promise. Copy the 6 to 8 key points into Key points. Treat them as a map.
+
+**You know it worked when** the key points are listed and no fact is trusted yet.
+:::
+
+::: step 3. Check every fact
+For each fact find a reliable source (official site, museum, encyclopaedia, original study) and paste the name and link beside it. Delete facts you cannot confirm.
+
+**You know it worked when** every remaining fact has a source link that you opened yourself.
+:::
+
+::: step 4. Ask AI for weak spots
+Paste your checked notes with the second prompt and note what it flags. Check those again yourself.
+
+**You know it worked when** you checked every flagged claim.
+:::
+
+::: step 5. Pick description sources
+Choose the best three sources and save them under Description sources.
+
+**You know it worked when** three links are ready to paste.
+:::
+
+## If something goes wrong
+
+- **AI gives a link that does not open:** treat it as invented and find another source.
+- **Two sources disagree:** say so in the video or leave the fact out.
+- **Health, money or law topic:** use official sources and say it is general information.
 
 ::: callout warning
 Never trust a link, quote or study that an AI gives you without opening it. AI tools sometimes make up sources that look real.

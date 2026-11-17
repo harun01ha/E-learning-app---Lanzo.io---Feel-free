@@ -3,12 +3,12 @@ slug: yt-ai-voice
 title: "AI voices: tools, natural settings and the rules"
 summary: Use an AI voice tool like ElevenLabs when you don't want to use your own voice, choose and tune a voice so it sounds natural, and follow the rules on licences, cloning and disclosure.
 outcome: You've tested an AI voice for your channel and know which plan, settings and rules apply.
-estMinutes: 45
+estMinutes: 70
 difficulty: medium
 estCostText: "Free to test; about $6 a month for a commercial licence (example: ElevenLabs Starter)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "ElevenLabs plans (Dupple, read 14 Oct 2026): Free 10k credits/month without a commercial licence; Starter $6/month with commercial licence and instant voice cloning; Creator $22/month with professional voice cloning. YouTube AI disclosure (14328491): cloning your own voice needs no disclosure; making someone appear to give advice they never gave does. July 2026 guidance: AI personas giving health, money or legal advice not monetizable (Logie, secondary). Google Flow Omni Flash supports voice references inside Flow videos (Flow Help 16353334). Settings advice is ours. Checked 2026-11-07."
+verifyNotes: "ElevenLabs plans (Dupple, read 14 Oct 2026): Free 10k credits/month without a commercial licence; Starter $6/month with commercial licence and instant voice cloning; Creator $22/month with professional voice cloning. YouTube AI disclosure (14328491): cloning your own voice needs no disclosure; making someone appear to give advice they never gave does. July 2026 guidance: AI personas giving health, money or legal advice not monetizable (Logie, secondary). Google Flow Omni Flash supports voice references inside Flow videos (Flow Help 16353334). Settings advice is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Dupple: ElevenLabs pricing (October 2026)",
@@ -65,6 +65,50 @@ A monetized channel is commercial, so you need a plan **with a commercial licenc
 ## AI voices inside AI video
 
 Some AI video tools (Google Flow with the Omni Flash model, for example) can generate speech **inside** a clip. For a faceless narration channel, it's usually better to keep **one consistent voiceover track** and turn off AI speech in clips (the "Make visuals with AI video: Google Flow and Higgsfield" phase shows how).
+
+## Do it, step by step
+
+::: step 1. Decide whether to use an AI voice
+Check the reasons in the lesson. If you can record your own voice, do that.
+
+**You know it worked when** you wrote down your choice.
+:::
+
+::: step 2. Pick a plan with a commercial licence
+Open the tool pricing page and choose a paid plan that allows commercial use. Save a screenshot of the licence line.
+
+**You know it worked when** the plan page says commercial use is allowed.
+:::
+
+::: step 3. Test three voices
+Generate the same 30-second paragraph with three voices. Listen with headphones.
+
+**You know it worked when** you can say which voice fits your channel and why.
+:::
+
+::: step 4. Tune the settings
+Adjust stability and similarity in small steps and write the final values in your brand style page.
+
+**You know it worked when** a settings line is saved.
+:::
+
+::: step 5. Generate section by section
+Generate each script section separately, fix mispronunciations by respelling, and download the files.
+
+**You know it worked when** all sections are downloaded with the same voice and settings.
+:::
+
+::: step 6. Add the disclosure line
+Add "Narration uses an AI voice" to your description and set the YouTube AI label if it applies.
+
+**You know it worked when** the line is in your description template.
+:::
+
+## If something goes wrong
+
+- **Voice sounds flat:** use punctuation for pauses and lower stability a little.
+- **Names are mispronounced:** respell them phonetically.
+- **Tool is free-plan only:** do not publish commercial content with it.
 
 ::: callout mistake
 Using a free-plan AI voice on a monetized channel. Free plans usually don't include commercial rights.

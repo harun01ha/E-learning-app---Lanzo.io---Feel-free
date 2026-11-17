@@ -3,12 +3,12 @@ slug: yt-hooks-first-30-seconds
 title: Hooks and the first 30 seconds
 summary: Write an opening that confirms the click, raises a question the viewer needs answered and starts fast, with hook patterns and an AI prompt to generate and compare options.
 outcome: Your first video has a tested hook that starts delivering within the first few seconds.
-estMinutes: 40
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Hook importance (first 30 seconds) is also stressed in the Faceless YouTube Blueprint starter PDF (2023) Harun supplied; patterns and prompt are ours. Retention graphs in Studio show where viewers leave (the Learn from your numbers phase). Checked 2026-11-07."
+verifyNotes: "Hook importance (first 30 seconds) is also stressed in the Faceless YouTube Blueprint starter PDF (2023) Harun supplied; patterns and prompt are ours. Retention graphs in Studio show where viewers leave (the Learn from your numbers phase). Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -51,6 +51,44 @@ Then **pick and rewrite** the best one in your own words.
 ## After the hook
 
 Right after the hook, give a short **roadmap** in one sentence ("First, the recipe. Then, why it works. And finally, why we stopped using it."), then go straight into section one.
+
+## Do it, step by step
+
+::: step 1. Finish the script first
+Write the hook last, after the script is done, so you know the best moment.
+
+**You know it worked when** the script is complete.
+:::
+
+::: step 2. Generate hook options
+Paste the hook prompt with the title, promise and first section. Ask for 8 hooks in different patterns.
+
+**You know it worked when** eight hooks are in your note.
+:::
+
+::: step 3. Pick and rewrite three
+Choose three that use different patterns and rewrite each in your own words.
+
+**You know it worked when** three hooks are written in your voice.
+:::
+
+::: step 4. Test each hook
+Read each aloud with a timer. It should reach the point in under 20 seconds, and the first sentence should make you curious.
+
+**You know it worked when** your chosen hook passes both checks.
+:::
+
+::: step 5. Add the roadmap line
+Right after the hook write one sentence that tells what is coming.
+
+**You know it worked when** the hook plus roadmap fits in about 30 seconds.
+:::
+
+## If something goes wrong
+
+- **The hook feels boring:** start in the middle of the story or with the surprising fact.
+- **It does not match the title:** change the hook, or the title.
+- **You want a greeting:** delete it. Viewers who do not know you leave.
 
 ::: callout tip
 Write your hook last, after the script is done. You'll know the most interesting moment in the video and can tease it.

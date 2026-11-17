@@ -3,12 +3,12 @@ slug: yt-video-prompt-formula
 title: "The prompt formula, with copy-ready templates for faceless niches"
 summary: Learn a reliable structure for AI video prompts (subject, action, setting, camera, lighting, style, sound, timing and what not to show), how it differs for images, edits and references, and use ready templates for common faceless niches.
 outcome: You can write a clear video prompt for any shot and you have a template library for your niche.
-estMinutes: 60
+estMinutes: 75
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Google AI Studio Gemini Omni docs: describe camera, lighting and mood; say 'single continuous shot' or 'no scene cuts' to avoid extra shots; negatives as plain statements ('No dialogue'); timing with 'After 3 seconds' or [0-3s]; give exact words for on-screen text; keep edit prompts simple and add 'Keep everything else the same'; tags for first/last frame and references; 16:9 or 9:16. Google blog Gemini Omni (19 May 2026): state duration, aspect ratio, frame rate, camera work, sequence and timing, and what not to show. Flow Help (16353334): be specific about subject, action, environment, lighting and style; refer to provided ingredients; Gemini can help write prompts. Higgsfield Cinema Studio 4.0 guide (27 Oct 2026): subject, setting, action, sequence in short sentences in order; don't repeat settings in prose; avoid conflicts; fit action to duration; long form uses labelled sections incl. timed shots and 'positive locks'. Popcorn help: style keywords first for consistency. Templates are ours. Checked 2026-11-07."
+verifyNotes: "Google AI Studio Gemini Omni docs: describe camera, lighting and mood; say 'single continuous shot' or 'no scene cuts' to avoid extra shots; negatives as plain statements ('No dialogue'); timing with 'After 3 seconds' or [0-3s]; give exact words for on-screen text; keep edit prompts simple and add 'Keep everything else the same'; tags for first/last frame and references; 16:9 or 9:16. Google blog Gemini Omni (19 May 2026): state duration, aspect ratio, frame rate, camera work, sequence and timing, and what not to show. Flow Help (16353334): be specific about subject, action, environment, lighting and style; refer to provided ingredients; Gemini can help write prompts. Higgsfield Cinema Studio 4.0 guide (27 Oct 2026): subject, setting, action, sequence in short sentences in order; don't repeat settings in prose; avoid conflicts; fit action to duration; long form uses labelled sections incl. timed shots and 'positive locks'. Popcorn help: style keywords first for consistency. Templates are ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google AI Studio: Generate and edit videos with Gemini Omni Flash",
@@ -114,6 +114,44 @@ You don't need all nine every time, but **subject, action, setting and camera** 
 > I'm making a faceless YouTube video. Here is one line of my script and the visual I want: [paste row from your two-column script]. My channel's visual style: [style from your brand page]. Write a video prompt for [model] using this structure: subject, action, setting, camera, lighting, style, sound, timing and format, what not to show. Keep it under 120 words and make it a single continuous shot of [X] seconds.
 
 Then **edit it yourself**: the AI doesn't know your research (check clothing, objects and places against your facts).
+
+## Do it, step by step
+
+::: step 1. Pick one shot
+Choose one line of your script with a visual marked A.
+
+**You know it worked when** you know the one moment you are prompting.
+:::
+
+::: step 2. Fill the nine parts
+Write subject, action, setting, camera, lighting, style, sound, timing and format, and what not to show, one line each.
+
+**You know it worked when** nine lines are written.
+:::
+
+::: step 3. Join them into one prompt
+Combine the lines into 3 to 6 sentences. Add "single continuous shot" and your negatives, such as "No text, no modern objects".
+
+**You know it worked when** the prompt reads clearly aloud.
+:::
+
+::: step 4. Fit the action to the length
+Check the clip length. Keep to two or three actions for 8 seconds.
+
+**You know it worked when** the action fits the time.
+:::
+
+::: step 5. Save it as a template
+Copy the prompt to a document called "Prompt templates" and mark the words you change per shot.
+
+**You know it worked when** you can reuse it by changing a few words.
+:::
+
+## If something goes wrong
+
+- **The clip adds cuts:** add "single continuous shot, no scene cuts".
+- **Text appears wrong:** remove text from the prompt and add it in your editor.
+- **Too many ideas:** keep one shot, one idea.
 
 ::: callout tip
 Save every prompt that works in a "prompt library" document, with the model, settings and a screenshot. After a few videos, most of your prompts will be quick edits of saved ones.

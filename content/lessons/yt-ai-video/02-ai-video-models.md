@@ -3,12 +3,12 @@ slug: yt-ai-video-models
 title: "The models in plain words: which one for which shot"
 summary: Understand the main AI video and image models available in Google Flow and Higgsfield in late 2026, what each is good at, what it costs, and how to pick one for each shot.
 outcome: You have a model shortlist for your channel and a way to test them fairly.
-estMinutes: 40
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Google Flow (Flow Help 16526234, 7 Nov 2026): current video models Omni Flash 1.2 (360p 1 cr/s, 720p 3 cr/s, up to 10 s free / 15 s subscribers, extend subscribers only) and Veo 3.1 Lite (4/6/8 s 720p, 10 cr; 5 for Ultra); Veo 3.1 Fast, Veo 3.1 Quality and Omni Flash 1.1 retire 5 Dec 2026; Veo Extend retired 5 Nov 2026; Nano Banana Pro default image model. Higgsfield (pricing explained 24 Oct 2026; aliteq Kling vs Seedance 7 Nov 2026; Higgsfield model ranking 20 Oct 2026, vendor source): Kling 3.0 720p 1.5 cr/s sound off, 2 cr/s with sound, up to 15 s, multi-shot; Seedance 2.5 480p 3 cr/s, 720p 7 cr/s, 1080p 16 cr/s, up to 30 s, needs Plus plan; Veo 3 Fast 8 s 720p ~22 cr; WAN multi-character long takes; Grok Imagine talking stills. Sora discontinued (OpenAI). Benchmarks: Tech Insider (Oct 2026) placed Gemini Omni Flash first on the Artificial Analysis video board in late Sep 2026. Strength summaries are reported, not our tests. Checked 2026-11-07."
+verifyNotes: "Google Flow (Flow Help 16526234, 7 Nov 2026): current video models Omni Flash 1.2 (360p 1 cr/s, 720p 3 cr/s, up to 10 s free / 15 s subscribers, extend subscribers only) and Veo 3.1 Lite (4/6/8 s 720p, 10 cr; 5 for Ultra); Veo 3.1 Fast, Veo 3.1 Quality and Omni Flash 1.1 retire 5 Dec 2026; Veo Extend retired 5 Nov 2026; Nano Banana Pro default image model. Higgsfield (pricing explained 24 Oct 2026; aliteq Kling vs Seedance 7 Nov 2026; Higgsfield model ranking 20 Oct 2026, vendor source): Kling 3.0 720p 1.5 cr/s sound off, 2 cr/s with sound, up to 15 s, multi-shot; Seedance 2.5 480p 3 cr/s, 720p 7 cr/s, 1080p 16 cr/s, up to 30 s, needs Plus plan; Veo 3 Fast 8 s 720p ~22 cr; WAN multi-character long takes; Grok Imagine talking stills. Sora discontinued (OpenAI). Benchmarks: Tech Insider (Oct 2026) placed Gemini Omni Flash first on the Artificial Analysis video board in late Sep 2026. Strength summaries are reported, not our tests. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google Flow Help: Manage your Flow credits",
@@ -89,6 +89,43 @@ Strengths above come from published tests and Higgsfield's own guides, not our o
 3. Run the same prompt in **2 or 3 models**, at **draft quality** (low resolution).
 4. Score each on: matches the prompt, looks natural, fits your style, cost.
 5. Choose **one main model** and one backup. Fewer models = more consistent videos.
+
+## Do it, step by step
+
+::: step 1. Pick three shots
+From your script choose three typical shots: an atmosphere shot, an action shot and a close-up.
+
+**You know it worked when** three shots are written down.
+:::
+
+::: step 2. Write one prompt per shot
+Use the formula in the next lesson or a short version. Save the prompts in a document.
+
+**You know it worked when** three prompts are saved.
+:::
+
+::: step 3. Run each in two or three models
+At draft quality (low resolution, one output) run every prompt in the models you can access.
+
+**You know it worked when** you have 6 to 9 clips named by model and shot.
+:::
+
+::: step 4. Score the clips
+In a table score each clip 1 to 5 on matching the prompt, looking natural, fitting your style and cost. Add the totals.
+
+**You know it worked when** one model has the highest total.
+:::
+
+::: step 5. Choose main and backup
+Write one main model and one backup in your brand style page.
+
+**You know it worked when** two models are named.
+:::
+
+## If something goes wrong
+
+- **Results look similar:** choose the cheaper model.
+- **A model is not available in your country:** check the current list in the tool.
 
 ::: callout tip
 Start in Google Flow with the free daily credits. Only add Higgsfield when you need something Flow can't do well for your shots.

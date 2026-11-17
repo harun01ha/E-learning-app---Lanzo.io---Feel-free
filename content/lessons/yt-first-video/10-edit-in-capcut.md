@@ -3,12 +3,12 @@ slug: yt-edit-in-capcut
 title: Edit your video step by step in CapCut
 summary: Edit a full faceless video in CapCut's free desktop app, from import and voiceover to visuals, zooms, transitions, graphics and the right export settings for YouTube.
 outcome: You have a full first cut of your video exported at YouTube's recommended settings.
-estMinutes: 180
+estMinutes: 240
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "CapCut free (AllAble, 8 Oct 2026): desktop/mobile/web, keyframes, chroma key, speed, auto captions with limits, 1080p export; Pro-marked assets add a watermark; 4K/60fps Pro. YouTube recommended settings (1722171): MP4, H.264, AAC, 48 kHz, 16:9, match recorded frame rate, 1080p SDR about 8 Mbps at 24-30 fps. CapCut menu names change; steps described generally. Workflow (voice first) is our guidance. Checked 2026-11-07."
+verifyNotes: "CapCut free (AllAble, 8 Oct 2026): desktop/mobile/web, keyframes, chroma key, speed, auto captions with limits, 1080p export; Pro-marked assets add a watermark; 4K/60fps Pro. YouTube recommended settings (1722171): MP4, H.264, AAC, 48 kHz, 16:9, match recorded frame rate, 1080p SDR about 8 Mbps at 24-30 fps. CapCut menu names change; steps described generally. Workflow (voice first) is our guidance. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "AllAble: CapCut pricing 2026",
@@ -91,6 +91,56 @@ Use these settings (YouTube's recommendations):
 - **Audio:** AAC, 48 kHz
 
 Before you export, check the timeline for anything marked **Pro**: on the free plan it can add a **watermark** to your whole video.
+
+## Do it, step by step
+
+::: step 1. Create the project
+Open CapCut desktop, create a project and set the ratio to 16:9. Import your numbered folder.
+
+**You know it worked when** the media panel shows all files.
+:::
+
+::: step 2. Place the voiceover
+Drag the voiceover to the timeline. Use Split at bad parts, delete and close gaps.
+
+**You know it worked when** the voice runs clean from start to end.
+:::
+
+::: step 3. Lay the visuals
+Drag each visual above the voice, aligned with the words. Trim to sentence length.
+
+**You know it worked when** no part of the timeline is black.
+:::
+
+::: step 4. Add motion and graphics
+Add keyframe zooms to stills and drag your Canva graphics onto a higher track.
+
+**You know it worked when** graphics are readable in a phone-size preview.
+:::
+
+::: step 5. Add music and sound effects
+Add music below the voice and a few sound effects (next lesson).
+
+**You know it worked when** the voice is clear over the music.
+:::
+
+::: step 6. Watch and fix
+Watch the whole video once without stopping and note every boring moment. Fix them.
+
+**You know it worked when** you watched it twice and the second time had no weak spots.
+:::
+
+::: step 7. Export
+Choose 1080p, 30 fps, MP4, H.264, AAC 48 kHz. Check no Pro items remain.
+
+**You know it worked when** the exported file plays with no watermark.
+:::
+
+## If something goes wrong
+
+- **CapCut is slow:** close other apps or work in smaller sections.
+- **Watermark appears:** remove Pro items and export again.
+- **Voice and visuals drift:** re-align after cutting.
 
 ::: callout tip
 Save your finished project as a **template** for next time: intro structure, graphics positions, music levels. Your second video will be much faster.

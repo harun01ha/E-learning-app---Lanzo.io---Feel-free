@@ -3,12 +3,12 @@ slug: yt-higgsfield-step-by-step
 title: "Higgsfield step by step"
 summary: Use Higgsfield safely and well, from choosing a plan and checking billing, to generating with Kling and Seedance, directing shots in Cinema Studio, storyboarding with Popcorn and keeping characters with Soul ID and Elements.
 outcome: You know which Higgsfield plan fits you, and you've directed your first shots in Cinema Studio with references and settings.
-estMinutes: 90
+estMinutes: 120
 difficulty: hard
 estCostText: "From $15 a month (Starter); Seedance and Cinema Studio need Plus at $49 a month"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Higgsfield pricing explained (24 Oct 2026): Free (limited image use, no commercial use), Starter $15/200 credits (commercial, selected models), Plus $49/1,000 (all models, start and end frame), Ultra $129/3,000; credits don't roll over; packs expire after 90 days; failed generations usually refunded. Ownership help page (2 Aug 2026): you own outputs; paid plans download without watermark; don't upload others' likeness without permission. Cinema Studio help (1 Aug 2026) and 4.0 guide (27 Oct 2026): versions 2.5-4.0; 4.0 runs on Seedance 2.5, up to 50 references, up to 30 s, 480p/720p/1080p; settings genre, era, tempo, camera, lens, aperture, movement (30+ presets), emotion, colour, lighting; Auto settings; Extend sequel/prequel; Edit Video; check credits next to Generate; 'May contain protected content' block: remove real faces or IP. Popcorn help: up to 4 image references, Auto up to 8 frames, Manual mode, aspect ratios, style keywords first. Soul ID help: 20-80 photos, varied angles, good light, at least one full-height, train in minutes, only your own photos or with permission; works in Soul models and Seedance via Elements (@). Seedance needs Plus (Higgsfield model ranking Oct 2026). Billing complaints: Dealroom 15 Feb 2026 citing Forbes. Checked 2026-11-07."
+verifyNotes: "Higgsfield pricing explained (24 Oct 2026): Free (limited image use, no commercial use), Starter $15/200 credits (commercial, selected models), Plus $49/1,000 (all models, start and end frame), Ultra $129/3,000; credits don't roll over; packs expire after 90 days; failed generations usually refunded. Ownership help page (2 Aug 2026): you own outputs; paid plans download without watermark; don't upload others' likeness without permission. Cinema Studio help (1 Aug 2026) and 4.0 guide (27 Oct 2026): versions 2.5-4.0; 4.0 runs on Seedance 2.5, up to 50 references, up to 30 s, 480p/720p/1080p; settings genre, era, tempo, camera, lens, aperture, movement (30+ presets), emotion, colour, lighting; Auto settings; Extend sequel/prequel; Edit Video; check credits next to Generate; 'May contain protected content' block: remove real faces or IP. Popcorn help: up to 4 image references, Auto up to 8 frames, Manual mode, aspect ratios, style keywords first. Soul ID help: 20-80 photos, varied angles, good light, at least one full-height, train in minutes, only your own photos or with permission; works in Soul models and Seedance via Elements (@). Seedance needs Plus (Higgsfield model ranking Oct 2026). Billing complaints: Dealroom 15 Feb 2026 citing Forbes. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Higgsfield: Pricing explained",
@@ -60,6 +60,43 @@ Prices as of October 2026; check Higgsfield's pricing page. Key rules:
 - Credits **don't roll over**; extra credit packs expire after 90 days.
 - **Failed** generations are usually refunded; finished ones aren't, even if you don't like them.
 - You **own** what you generate, and paid plans download **without a watermark**.
+
+## Do it, step by step
+
+::: step 1. Choose a plan
+Read the plan table on the pricing page, check what each plan includes and pick the cheapest that fits one video a month.
+
+**You know it worked when** your plan and its credits are noted.
+:::
+
+::: step 2. Open Video and test a model
+Open Video, pick a cheap model, choose a start frame or text, set a low resolution and generate.
+
+**You know it worked when** a draft clip plays and credits are logged.
+:::
+
+::: step 3. Try Cinema Studio
+Open Cinema Studio, add references, set scene controls, pick one camera movement, write the prompt and generate at 480p.
+
+**You know it worked when** the clip uses your reference and one camera move.
+:::
+
+::: step 4. Plan with Popcorn
+Open Image then Popcorn, add up to four references and generate a storyboard.
+
+**You know it worked when** you have a set of frames for your scene.
+:::
+
+::: step 5. Download and organise
+Download approved clips and name them by shot number.
+
+**You know it worked when** a folder holds your named clips.
+:::
+
+## If something goes wrong
+
+- **Generation failed:** failed ones are usually refunded; check your credits.
+- **Cost surprised you:** always read the cost before pressing Generate.
 
 ::: callout warning
 In February 2026, press reports described Higgsfield customers facing surprise charges, hard cancellations and slow refunds; the company said it was clarifying billing. Before paying: choose **monthly** billing, find the **cancel** option in your account first, screenshot your plan, and set a reminder before renewal. Treat "unlimited" offers carefully and read exactly which models and resolutions they cover.

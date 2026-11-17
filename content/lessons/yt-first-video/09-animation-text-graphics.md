@@ -3,12 +3,12 @@ slug: yt-animation-text-graphics
 title: Simple animation and text graphics in Canva and CapCut
 summary: Make clean title cards, number reveals, maps, timelines and lower-thirds in Canva's free plan, and add simple motion in CapCut, in one consistent style.
 outcome: You have a set of reusable graphic templates in your brand style and the graphics for your first video.
-estMinutes: 60
+estMinutes: 90
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Canva free plan includes video and presentation templates, animations and MP4 export; CapCut free includes keyframes and text animations (AllAble Oct 2026); Pro-marked items add a watermark on free CapCut. Map data: OpenStreetMap is free under ODbL with attribution. Techniques are our guidance. Checked 2026-11-07."
+verifyNotes: "Canva free plan includes video and presentation templates, animations and MP4 export; CapCut free includes keyframes and text animations (AllAble Oct 2026); Pro-marked items add a watermark on free CapCut. Map data: OpenStreetMap is free under ODbL with attribution. Techniques are our guidance. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "AllAble: CapCut pricing 2026",
@@ -64,6 +64,44 @@ Graphics are what make a faceless video feel designed instead of thrown together
 - Same colours for "good" and "bad" in comparisons
 
 Consistency is what makes viewers recognise your channel in one frame.
+
+## Do it, step by step
+
+::: step 1. Open your brand style page
+Have your colours and fonts ready.
+
+**You know it worked when** colours and fonts are written down.
+:::
+
+::: step 2. Create the templates in Canva
+Create 1920 x 1080 designs for title card, number reveal, comparison, map, timeline, lower-third and illustration label. Use your brand colours and fonts.
+
+**You know it worked when** seven templates are saved in a Canva folder.
+:::
+
+::: step 3. Add simple animation
+Select each text, click Animate and pick one in and out style.
+
+**You know it worked when** all templates use the same style.
+:::
+
+::: step 4. Make graphics for this video
+Duplicate each template, change the words and export as MP4 or PNG.
+
+**You know it worked when** all graphics for the first video are exported.
+:::
+
+::: step 5. Add motion in CapCut
+On still images add a keyframe zoom over 4 to 8 seconds and check no item is marked Pro.
+
+**You know it worked when** the still image moves slowly with no Pro marker.
+:::
+
+## If something goes wrong
+
+- **Export is watermarked:** remove Pro items.
+- **Text too fast:** keep it on screen for at least 2 seconds.
+- **Map credit missing:** add "© OpenStreetMap contributors".
 
 ::: callout tip
 Keep text on screen long enough to read twice. If it's under 2 seconds, most viewers miss it.

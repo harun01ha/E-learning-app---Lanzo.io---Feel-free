@@ -3,12 +3,12 @@ slug: yt-consistent-characters-style
 title: Keep the same character and style across a whole video
 summary: Keep characters, places and visual style consistent across dozens of AI clips using a style sheet, reference images, Flow Ingredients, Higgsfield Elements and Soul ID, start and end frames, and "keep the same" prompt lines.
 outcome: You have a style sheet and reference set for your video, and your clips look like one film.
-estMinutes: 60
+estMinutes: 90
 difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Flow Help (16353334): Ingredients for characters, objects and style; use clean references on plain backgrounds and keep the look consistent; @ to reference. Gemini Omni (Google blog, AI Studio docs): characters stay consistent across conversational edits; 'Keep everything else the same'. Higgsfield: Soul ID (20+ photos), Elements via @ in Seedance, Popcorn style-first prompts, chain last frame to next first frame, consistency degrades past about 30 s (short film pipeline 29 Jul 2026). Style sheet method is ours. Checked 2026-11-07."
+verifyNotes: "Flow Help (16353334): Ingredients for characters, objects and style; use clean references on plain backgrounds and keep the look consistent; @ to reference. Gemini Omni (Google blog, AI Studio docs): characters stay consistent across conversational edits; 'Keep everything else the same'. Higgsfield: Soul ID (20+ photos), Elements via @ in Seedance, Popcorn style-first prompts, chain last frame to next first frame, consistency degrades past about 30 s (short film pipeline 29 Jul 2026). Style sheet method is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google Flow Help: Create videos in Google Flow",
@@ -87,6 +87,43 @@ Add these to prompts when using references:
 - Apply the **same colour adjustment** (or LUT) to all AI clips in your editor so they match.
 - Cut away to a graphic or stock shot to hide a small mismatch.
 - If a clip breaks consistency badly, **regenerate it**; viewers notice.
+
+## Do it, step by step
+
+::: step 1. Write the style sheet
+Write style, light, camera, characters, places and "never" lines. Save it.
+
+**You know it worked when** the sheet has all six parts.
+:::
+
+::: step 2. Make reference images
+Generate one clean image per character and location on a plain background.
+
+**You know it worked when** each has a saved image.
+:::
+
+::: step 3. Use the consistency tool
+In Flow use Ingredients; in Higgsfield use Elements or Soul ID for your own images. Generate a clip with each.
+
+**You know it worked when** the character looks the same in two clips.
+:::
+
+::: step 4. Chain two clips
+Save the last frame of clip 1 and use it as the start frame of clip 2.
+
+**You know it worked when** clip 2 starts where clip 1 ends.
+:::
+
+::: step 5. Add keep lines
+Add "keep the same face, clothes and background" to each prompt.
+
+**You know it worked when** details stay stable.
+:::
+
+## If something goes wrong
+
+- **The face drifts:** use shorter clips and chain frames.
+- **Style differs:** paste the style sheet into every prompt.
 
 ::: callout tip
 For faceless channels, characters seen from behind, in silhouette or at a distance are much easier to keep consistent than close-up faces, and often look more cinematic.

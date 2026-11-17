@@ -3,12 +3,12 @@ slug: yt-packaging-first
 title: "Packaging first: title and thumbnail before the script"
 summary: Decide the title and thumbnail idea before you write a word, so the whole video is built to keep the promise that makes people click.
 outcome: Your first video has a working title, a thumbnail sketch and a one-line promise.
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Packaging-first approach is common creator practice and appears in the 2026 course transcript Harun supplied; written in our own words. Satisfaction and CTR concepts from the How YouTube works phase lesson 3 (How YouTube Works recommendations page). Prompt is ours. Checked 2026-11-07."
+verifyNotes: "Packaging-first approach is common creator practice and appears in the 2026 course transcript Harun supplied; written in our own words. Satisfaction and CTR concepts from the How YouTube works phase lesson 3 (How YouTube Works recommendations page). Prompt is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "How YouTube Works: Recommendations",
@@ -69,6 +69,43 @@ Show your title and sketch to someone (or ask yourself honestly):
 - Would I click this over the other videos on the page?
 - Is it clear what I'll get?
 - Can my video **deliver it fully**?
+
+## Do it, step by step
+
+::: step 1. Write the promise
+Open a document and finish the sentence: "After watching, the viewer will know, feel or be able to...". Keep it to one line.
+
+**You know it worked when** the sentence is one line and the video can fully deliver it.
+:::
+
+::: step 2. Write ten titles
+Copy the AI prompt from the lesson into your AI assistant, add your promise, and ask for 15 titles. Pick ten and edit them in your own words.
+
+**You know it worked when** you have ten titles of about 60 characters or fewer.
+:::
+
+::: step 3. Choose one title
+Read each aloud. Mark the one that is clear, honest and curious. Circle it.
+
+**You know it worked when** one title is circled.
+:::
+
+::: step 4. Sketch the thumbnail
+On paper or in Canva sketch one subject, strong contrast and up to four words that add to the title. Take a photo.
+
+**You know it worked when** the photo shows one subject and few words.
+:::
+
+::: step 5. Run the package check
+Show the title and sketch to someone and ask the three questions from the lesson.
+
+**You know it worked when** you can answer yes to click, clear and deliverable.
+:::
+
+## If something goes wrong
+
+- **Nothing feels clickable:** change the angle, not only the words.
+- **The title promises too much:** shorten the promise until the video can fully deliver it.
 
 ::: callout mistake
 Writing the full script first and then trying to find a title for it. The video often has no clear promise, and nothing to click on.

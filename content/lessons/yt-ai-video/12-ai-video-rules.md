@@ -3,12 +3,12 @@ slug: yt-ai-video-rules
 title: "Rules for AI video: labels, watermarks, people, brands and plans"
 summary: Bring together every rule for publishing AI video on YouTube, from the AI label and SynthID watermarks to real people, brands, copyright, commercial plans, the inauthentic content rules and safe billing.
 outcome: Every AI clip in your video passes a final rules check before you publish.
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube AI disclosure (14328491): realistic AI people, places, events and AI music need 'AI use: Yes'; auto-labelling via YouTube tools, C2PA metadata or detection; penalties for consistent non-disclosure. SynthID in all Gemini Omni videos (Google blog 19 May 2026; AI Studio docs). Inauthentic content and July 2026 clarification (1311392; Logie, secondary). Higgsfield ownership (2 Aug 2026): you own outputs, paid plans no watermark, don't use others' likeness without permission, Free plan no commercial use (pricing 24 Oct 2026). Flow: realistic depictions of identifiable real people restricted (Simpliaxis Oct 2026, secondary); 18+. EU AI Act Art 50 deepfake disclosure from 2 Aug 2026. Billing complaints (Dealroom Feb 2026). Checked 2026-11-07."
+verifyNotes: "YouTube AI disclosure (14328491): realistic AI people, places, events and AI music need 'AI use: Yes'; auto-labelling via YouTube tools, C2PA metadata or detection; penalties for consistent non-disclosure. SynthID in all Gemini Omni videos (Google blog 19 May 2026; AI Studio docs). Inauthentic content and July 2026 clarification (1311392; Logie, secondary). Higgsfield ownership (2 Aug 2026): you own outputs, paid plans no watermark, don't use others' likeness without permission, Free plan no commercial use (pricing 24 Oct 2026). Flow: realistic depictions of identifiable real people restricted (Simpliaxis Oct 2026, secondary); 18+. EU AI Act Art 50 deepfake disclosure from 2 Aug 2026. Billing complaints (Dealroom Feb 2026). Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Disclosing use of altered or synthetic content",
@@ -99,6 +99,43 @@ From **2 August 2026**, the EU AI Act requires that **deepfakes** are clearly di
 - Generated on a plan that allows commercial use
 - My own script, research and voice are the core
   :::
+
+## Do it, step by step
+
+::: step 1. Open the checklist
+Create a note called "AI rules check" with the eight headings of the lesson.
+
+**You know it worked when** eight headings are listed.
+:::
+
+::: step 2. Fill it for your video
+For each heading write what applies: label, watermarks, people, brands, plan licence, monetization, EU, billing.
+
+**You know it worked when** every heading has an answer.
+:::
+
+::: step 3. Check your plan licence
+Open the tool pricing page and confirm commercial use for your plan. Save a screenshot.
+
+**You know it worked when** the licence line is saved.
+:::
+
+::: step 4. Set the YouTube AI label
+In YouTube Studio under Details, Altered content, choose Yes if the video has realistic AI visuals or audio.
+
+**You know it worked when** the setting matches your note.
+:::
+
+::: step 5. Save the final check
+Keep the note and repeat it for each video.
+
+**You know it worked when** the check exists in your folder.
+:::
+
+## If something goes wrong
+
+- **You are not sure:** disclose.
+- **A tool changed its terms:** re-check the licence.
 
 ::: callout mistake
 Presenting an AI "reconstruction" of a real historical event as authentic footage. Label it, every time.
