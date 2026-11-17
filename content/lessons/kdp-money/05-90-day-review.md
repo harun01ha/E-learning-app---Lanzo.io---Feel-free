@@ -3,12 +3,12 @@ slug: kdp-90-day-review
 title: Your 90-day review
 summary: Ninety days after launch, review your book's numbers and reader feedback and decide what to improve, keep or change.
 outcome: You have a written 90-day review with one decision for your book and one for your next book.
-estMinutes: 40
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "90 days matches the KDP Select term (GD9PMU58BV24QFZ7, renews automatically). Changeable after publishing: keywords any time (G201298500), categories (G200652170), price, description, cover and interior files (re-review applies). Print title/subtitle locked after 72 hours (G200736410). Review framework is our guideline."
+verifyNotes: "90 days matches the KDP Select term (GD9PMU58BV24QFZ7, renews automatically). Changeable after publishing: keywords any time (G201298500), categories (G200652170), price, description, cover and interior files (re-review applies). Print title/subtitle locked after 72 hours (G200736410). Review framework is our guideline.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon KDP: Update your book details"
     url: "https://kdp.amazon.com/en_US/help/topic/G200736410"
@@ -59,6 +59,38 @@ And one lesson for your **next** book.
 ::: callout tip
 Set the KDP Select renewal decision for this same day. Since it renews automatically, you need to untick it before the term ends if you want to go wide.
 :::
+
+## Do it, step by step
+
+::: step 1. Gather the facts
+Collect views, sales, reviews, rank and ad spend for 90 days.
+
+**You know it worked when** a one-page summary exists.
+:::
+
+::: step 2. Run the four questions
+Answer the four diagnosis questions in writing.
+
+**You know it worked when** each question has an answer.
+:::
+
+::: step 3. Pick what to change
+List what you can still change, such as cover, description and price.
+
+**You know it worked when** one change is chosen.
+:::
+
+::: step 4. Decide
+Choose improve, keep or retire and set a date.
+
+**You know it worked when** a decision and date exist.
+:::
+
+## If something goes wrong
+
+- **Not enough data:** extend by 30 days.
+- **Everything weak:** start with the cover.
+- **Feeling bad:** focus on one change.
 
 ::: checklist 90-day review done
 

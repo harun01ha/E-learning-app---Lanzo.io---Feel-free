@@ -3,12 +3,12 @@ slug: kdp-ebook-cover-specs
 title: Ebook cover specs
 summary: Learn the exact size, format and rules for a Kindle ebook cover so it looks sharp on every device.
 outcome: You know the specs your ebook cover file must meet.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Cover image guidelines (G6GTK3T3NUHKLEFX): ideal 2,560 px high x 1,600 px wide (1.6:1); 2,500 px height for HD; minimum 500 px longest side; max 10,000 px per side; JPEG preferred, also PNG, GIF (non-animated), TIFF, no SVG; 300 DPI minimum; max 50 MB; RGB recommended; 3-4 px medium grey border for white/light covers; don't stretch small images; no pricing or promotional offers. Checked 2026-11-07."
+verifyNotes: "Cover image guidelines (G6GTK3T3NUHKLEFX): ideal 2,560 px high x 1,600 px wide (1.6:1); 2,500 px height for HD; minimum 500 px longest side; max 10,000 px per side; JPEG preferred, also PNG, GIF (non-animated), TIFF, no SVG; 300 DPI minimum; max 50 MB; RGB recommended; 3-4 px medium grey border for white/light covers; don't stretch small images; no pricing or promotional offers. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Cover image guidelines for Kindle ebooks",
@@ -46,6 +46,38 @@ KDP adds your cover to the ebook automatically. Don't add an extra cover page in
 ::: callout mistake
 Exporting the paperback's full wrap (back, spine, front) as the ebook cover. The ebook needs only the front, at 1.6 : 1.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the specs
+Write the KDP ebook cover specs from the help page.
+
+**You know it worked when** the specs are in a note.
+:::
+
+::: step 2. Create the file
+Make a file with the right pixel size and JPEG or TIFF format.
+
+**You know it worked when** a file is created.
+:::
+
+::: step 3. Check the size
+Check file size and the dimensions.
+
+**You know it worked when** the numbers match.
+:::
+
+::: step 4. Upload and preview
+Upload to KDP and check the preview.
+
+**You know it worked when** no errors show.
+:::
+
+## If something goes wrong
+
+- **File too big:** compress.
+- **Colours dull:** use RGB.
+- **Wrong ratio:** resize.
 
 ::: checklist Ebook cover file
 

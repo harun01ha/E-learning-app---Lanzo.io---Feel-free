@@ -3,12 +3,12 @@ slug: kdp-outsource-keep-stop
 title: Outsourcing and keep, change or stop
 summary: Decide which tasks to hand to freelancers safely, and make a clear decision on whether to keep growing your KDP business, change direction or stop.
 outcome: "You have a written plan for the next 6 months: what you'll do yourself, what you'll outsource, and whether you keep, change or stop."
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: "Free to plan; freelancers charge per task (get quotes)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Rights and AI disclosure rules from the Rules and set-up phase (G200672390, copyright lesson); you remain responsible for content you publish. Freelance platforms named as examples, no prices quoted. Keep/change/stop framework is our guideline; no income claims."
+verifyNotes: "Rights and AI disclosure rules from the Rules and set-up phase (G200672390, copyright lesson); you remain responsible for content you publish. Freelance platforms named as examples, no prices quoted. Keep/change/stop framework is our guideline; no income claims.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon KDP: Content guidelines"
     url: "https://kdp.amazon.com/en_US/help/topic/G200672390"
@@ -50,6 +50,38 @@ Look at your profit sheet across all books and your time log:
 - **Keep and grow:** books pay back their costs over time, you enjoy it, and you have ideas for more. Plan 2–4 books for the next 6 months.
 - **Change:** some books work, others don't. Focus on the type that works (for example only activity books or only one non-fiction topic).
 - **Stop or pause:** after several well-researched books and fixes, nothing pays back, or you don't enjoy it. That's a valid decision. The skills (research, writing, design, ads) transfer to other routes in this app.
+
+## Do it, step by step
+
+::: step 1. List your tasks
+Write every task you do for a book and the hours.
+
+**You know it worked when** a task list exists.
+:::
+
+::: step 2. Choose what to outsource first
+Pick covers or editing by cost and value.
+
+**You know it worked when** one task is chosen.
+:::
+
+::: step 3. Protect yourself
+Write a contract with rights and deadlines.
+
+**You know it worked when** a contract is saved.
+:::
+
+::: step 4. Decide keep, change or stop
+Use the guideline for each book and write the decision.
+
+**You know it worked when** every book has a decision.
+:::
+
+## If something goes wrong
+
+- **Quality drops:** use paid tests.
+- **Rights unclear:** do not pay in full.
+- **Costs too high:** do less.
 
 ::: checklist 6-month plan
 

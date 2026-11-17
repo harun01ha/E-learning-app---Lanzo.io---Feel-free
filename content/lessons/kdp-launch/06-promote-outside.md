@@ -3,12 +3,12 @@ slug: kdp-promote-outside
 title: "Free promotion outside Amazon: social and communities"
 summary: Bring readers to your book from social media and online communities without spamming, using content that helps first.
 outcome: You have a two-week posting plan for one platform and one community where your readers spend time.
-estMinutes: 40
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP Promote Your Book (G201723090), checked 2026-11-07: authors may promote through third-party sites and services but are responsible for tactics not manipulating Kindle programs; KDP advises against sites that 'guarantee' returns. Instant Book Previews and sample chapters listed as KDP sharing tools. Platform tactics are our guidelines; community self-promotion rules vary by group."
+verifyNotes: "KDP Promote Your Book (G201723090), checked 2026-11-07: authors may promote through third-party sites and services but are responsible for tactics not manipulating Kindle programs; KDP advises against sites that 'guarantee' returns. Instant Book Previews and sample chapters listed as KDP sharing tools. Platform tactics are our guidelines; community self-promotion rules vary by group.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon KDP: Promote your book"
     url: "https://kdp.amazon.com/en_US/help/topic/G201723090"
@@ -52,6 +52,44 @@ Avoid services that promise "guaranteed" sales, rankings or reviews. KDP warns a
 ::: callout mistake
 Posting only "Buy my book!" links. People scroll past ads from strangers. Ten useful posts and one mention of the book work much better than ten links.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick one platform and one community
+Choose one place where your reader hangs out.
+
+**You know it worked when** one platform and one community are written.
+:::
+
+::: step 2. Read the rules
+Read the community rules and note what is allowed.
+
+**You know it worked when** a note exists.
+:::
+
+::: step 3. Help for a week
+Answer questions for seven days without mentioning your book.
+
+**You know it worked when** seven days of helpful replies are logged.
+:::
+
+::: step 4. Share honestly
+Post what the book is and who it is for once.
+
+**You know it worked when** one honest post is live.
+:::
+
+::: step 5. Track results
+Log visits, sign-ups and sales.
+
+**You know it worked when** a log shows what happened.
+:::
+
+## If something goes wrong
+
+- **Post removed:** accept it and read the rules.
+- **No interest:** change the platform.
+- **Never post the same message in many groups.**
 
 ::: checklist Outside promotion ready
 

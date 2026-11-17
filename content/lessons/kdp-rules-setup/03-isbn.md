@@ -3,12 +3,12 @@ slug: kdp-isbn
 title: "ISBNs: free KDP ISBN or your own (US and EU)"
 summary: Understand what an ISBN is, when you need one, and whether to use KDP's free ISBN or buy your own.
 outcome: You've decided which ISBN option to use for your first book.
-estMinutes: 15
+estMinutes: 40
 difficulty: easy
 estCostText: "Free (own ISBNs from $125 in the US)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP ISBN pages (G7DMSKCM9DVS65TC, GTJ8LBXL6Z4WV5QX): eBooks don't need an ISBN (ASIN assigned); paperback and hardcover need one; free KDP ISBN imprint 'Independently published', usable only with KDP; own ISBN usable elsewhere, publisher/imprint must match registration; Bowker is the US agency (KDP mentions discounted rates for KDP authors). Low-content books: no free ISBN, optional own ISBN. Bowker myidentifiers prices 2026-11-07: 1 ISBN $125, 10 for $295, 100 for $575. EU: national agencies, prices vary (some free); find via International ISBN Agency. One ISBN per format is standard ISBN practice. Checked 2026-11-07."
+verifyNotes: "KDP ISBN pages (G7DMSKCM9DVS65TC, GTJ8LBXL6Z4WV5QX): eBooks don't need an ISBN (ASIN assigned); paperback and hardcover need one; free KDP ISBN imprint 'Independently published', usable only with KDP; own ISBN usable elsewhere, publisher/imprint must match registration; Bowker is the US agency (KDP mentions discounted rates for KDP authors). Low-content books: no free ISBN, optional own ISBN. Bowker myidentifiers prices 2026-11-07: 1 ISBN $125, 10 for $295, 100 for $575. EU: national agencies, prices vary (some free); find via International ISBN Agency. One ISBN per format is standard ISBN practice. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: What is an ISBN and imprint name?",
@@ -82,6 +82,38 @@ Only buy ISBNs from your **official national agency** (or a reseller it authoris
 - [ ] Yes, ISBNs work everywhere :: The free one is KDP only.
 - [x] No, you'd need a different ISBN :: Right. Buy your own when you plan to sell print outside Amazon.
       :::
+
+## Do it, step by step
+
+::: step 1. Decide whether you need one
+Use the table: ebooks do not need an ISBN, print books do.
+
+**You know it worked when** you know which formats need one.
+:::
+
+::: step 2. Choose the free or own ISBN
+For a first book on KDP only choose the free ISBN. For other printers buy your own.
+
+**You know it worked when** a choice is written.
+:::
+
+::: step 3. Get the free ISBN
+When you set up the paperback click Get a free KDP ISBN.
+
+**You know it worked when** the ISBN shows on the page.
+:::
+
+::: step 4. Buy your own if needed
+Buy only from your official national agency and note the imprint name.
+
+**You know it worked when** a receipt is saved.
+:::
+
+## If something goes wrong
+
+- **Cheap ISBN reseller:** avoid it.
+- **Imprint mismatch:** enter it exactly as registered.
+- **Changing ISBN later:** it means a new edition.
 
 ::: checklist ISBN decision
 

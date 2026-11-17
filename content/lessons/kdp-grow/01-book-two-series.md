@@ -3,12 +3,12 @@ slug: kdp-book-two-series
 title: Book two and series
 summary: Use what your first book taught you to choose book two, and link related books into a series so readers find the next one.
 outcome: You have chosen your second book and, if it fits, set up a series.
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP series pages (GMFKBUS43QQ5AJ5A): books can be grouped into a series with a series page; low-content books without an ISBN can't be in a series (GGE5T76TWKA85DJM). Author follow (Author Central) from the Publish your book phase. Choice framework is our guideline; no sales predictions."
+verifyNotes: "KDP series pages (GMFKBUS43QQ5AJ5A): books can be grouped into a series with a series page; low-content books without an ISBN can't be in a series (GGE5T76TWKA85DJM). Author follow (Author Central) from the Publish your book phase. Choice framework is our guideline; no sales predictions.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon KDP: Start a book series"
     url: "https://kdp.amazon.com/en_US/help/topic/GMFKBUS43QQ5AJ5A"
@@ -54,6 +54,38 @@ Low-content books (journals, planners) without an ISBN **can't** be added to a s
 - Add a link to book two in book one's back page (the "Reviews and launch" phase, lesson 5) once it's live.
 - Update A+ Content with a **comparison chart** of your books.
 - Readers who follow your author page can be told by Amazon about the new book.
+
+## Do it, step by step
+
+::: step 1. Choose book two
+Use the guideline to pick a book that serves the same reader.
+
+**You know it worked when** book two is written with a reason.
+:::
+
+::: step 2. Set up the series
+In KDP open Series, create or add a series and give each book its number.
+
+**You know it worked when** the series shows on the bookshelf.
+:::
+
+::: step 3. Connect the books
+Add the link to book two in the back matter of book one and update files.
+
+**You know it worked when** new files are uploaded.
+:::
+
+::: step 4. Plan the release date
+Set a date for book two.
+
+**You know it worked when** the date is in your calendar.
+:::
+
+## If something goes wrong
+
+- **Series page missing:** wait a day after linking.
+- **Book two weak:** make it better before launch.
+- **Wrong numbering:** edit the series.
 
 ::: checklist Book two chosen
 

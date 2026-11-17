@@ -3,12 +3,12 @@ slug: kdp-ads-auto-campaign
 title: Your first automatic campaign
 summary: Set up a small automatic Sponsored Products campaign that lets Amazon find searches and books where your ad works.
 outcome: Your first automatic campaign is running with a fixed daily budget and a planned end date.
-estMinutes: 40
+estMinutes: 50
 difficulty: medium
 estCostText: "Your test budget (example only: $5 a day for 14 days = up to $70)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon Ads author guide and targeting guide, checked 2026-11-07: automatic targeting recommended for beginners; four automatic match groups (close match, loose match, substitutes, complements); bidding strategies: dynamic down only, dynamic up and down (up to 100% top of search, up to 50% other placements), fixed; include all formats. Budget, bid and length figures are labelled examples, not Amazon recommendations."
+verifyNotes: "Amazon Ads author guide and targeting guide, checked 2026-11-07: automatic targeting recommended for beginners; four automatic match groups (close match, loose match, substitutes, complements); bidding strategies: dynamic down only, dynamic up and down (up to 100% top of search, up to 50% other placements), fixed; include all formats. Budget, bid and length figures are labelled examples, not Amazon recommendations.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon Ads: The author's guide to Sponsored Products"
     url: "https://advertising.amazon.com/library/guides/authors-guide-to-sponsored-products"
@@ -62,6 +62,44 @@ Always set an **end date** for a test. A forgotten campaign keeps spending every
 ::: callout mistake
 Changing bids every day in the first week. Ads need time to collect clicks. Make changes after about 7 days unless something is clearly wrong (for example spend with zero impressions or a very high cost per click).
 :::
+
+## Do it, step by step
+
+::: step 1. Start a campaign
+From the KDP Bookshelf choose Promote and advertise, then run an ad campaign, and pick the marketplace.
+
+**You know it worked when** the campaign wizard opens.
+:::
+
+::: step 2. Choose Sponsored Products and add formats
+Choose Sponsored Products and add the ebook and the paperback.
+
+**You know it worked when** both formats are listed.
+:::
+
+::: step 3. Set targeting and bidding
+Choose Automatic targeting and Dynamic bids down only. Set a bid near the low end of the suggested range.
+
+**You know it worked when** settings show Automatic and down only.
+:::
+
+::: step 4. Set budget and end date
+Enter a daily budget such as 5 and an end date 14 days away.
+
+**You know it worked when** the total test budget is written.
+:::
+
+::: step 5. Name and launch
+Name it like Calm Budget AUTO US Nov 2026 and click Launch.
+
+**You know it worked when** the campaign shows as In review or Delivering.
+:::
+
+## If something goes wrong
+
+- **No impressions:** raise the bid a little or wait a day.
+- **Spend with no clicks:** check the cover and price.
+- **Do not change bids daily in the first week.**
 
 ::: checklist Campaign live
 

@@ -3,12 +3,12 @@ slug: kx-royalties-every-month
 title: Royalties per book, every month
 summary: "Track what each book really earns each month after ad costs, so you know which books to push and which to fix."
 outcome: "You have a monthly sheet with royalties, ad spend and profit per book."
-estMinutes: 25
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "KDP Reports show royalties and KENP pages read. Royalties are paid about 60 days after month end. Written 2026-11-14."
+verifyNotes: "KDP Reports show royalties and KENP pages read. Royalties are paid about 60 days after month end. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: KDP Reports",
@@ -36,10 +36,18 @@ With several books, total royalties hide the truth. One book may carry the catal
 :::
 
 ::: step Fill last month
+
+**You know it worked when** a sheet has columns for month, book, format, royalties and costs.
 :::
 
 ::: step Mark each book
 :::
+
+## If something goes wrong
+
+- **Numbers do not match:** check dates.
+- **Many books:** use a pivot.
+- **Late data:** update next day.
 
 ::: checklist Royalties
 
@@ -50,4 +58,6 @@ With several books, total royalties hide the truth. One book may carry the catal
 
 ::: assignment note My books
 Write profit per book last month.
+
+**You know it worked when** each book is marked keep, fix or retire.
 :::

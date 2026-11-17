@@ -3,12 +3,12 @@ slug: kdp-business-tax-basics
 title: "Business and tax basics, US and EU (general information)"
 summary: Learn how book royalties are usually taxed, which forms Amazon sends, what records to keep, and when to get professional advice.
 outcome: You know your tax and record-keeping duties and have a simple system for them.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP year-end tax forms (G201990460): Form 1099-MISC to US publishers above $10 global royalty threshold, by 31 January; Form 1042-S to non-US publishers with US-sourced income, threshold $0.49, by 15 March; report payments made Jan-Dec. EU VAT on ebooks: Amazon is the seller to customers and handles VAT on sales (KDP EU VAT invoices page GZU8XMCDUGR6PM7F exists). US: royalties usually self-employment income on Schedule C (IRS general). EU: register self-employment per country. All general information, not tax advice. Checked 2026-11-07."
+verifyNotes: "KDP year-end tax forms (G201990460): Form 1099-MISC to US publishers above $10 global royalty threshold, by 31 January; Form 1042-S to non-US publishers with US-sourced income, threshold $0.49, by 15 March; report payments made Jan-Dec. EU VAT on ebooks: Amazon is the seller to customers and handles VAT on sales (KDP EU VAT invoices page GZU8XMCDUGR6PM7F exists). US: royalties usually self-employment income on Schedule C (IRS general). EU: register self-employment per country. All general information, not tax advice. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Year-end tax forms",
@@ -85,6 +85,44 @@ This lesson is general information, not tax or legal advice. Rules differ by cou
 - [x] ISBNs, proof copies, designers and ads :: Right. Keep a receipt for each one.
 - [ ] Only the KDP account :: The KDP account is free. Many real costs count.
       :::
+
+## Do it, step by step
+
+::: step 1. Write your situation
+Write where you live and whether you are a US or non-US person.
+
+**You know it worked when** two lines are written.
+:::
+
+::: step 2. Open a records folder
+Create folders for royalties, receipts and invoices.
+
+**You know it worked when** the folder has this month files.
+:::
+
+::: step 3. Download your royalty report
+In KDP open Reports, Royalties and download the latest report.
+
+**You know it worked when** a report is saved.
+:::
+
+::: step 4. Set aside tax
+Move a percentage of each payment into a separate pot.
+
+**You know it worked when** a pot exists with the first transfer.
+:::
+
+::: step 5. Book advice
+Book a first call with a tax adviser.
+
+**You know it worked when** a date is in your calendar.
+:::
+
+## If something goes wrong
+
+- **Taxes unclear:** ask an adviser.
+- **Withholding too high:** check treaty options.
+- **Records missing:** rebuild from reports.
 
 ::: checklist Tax basics
 

@@ -3,12 +3,12 @@ slug: kdp-reviews-rules
 title: Why reviews matter and the rules
 summary: Understand why early reviews matter so much for a new book, and exactly what Amazon allows authors to do to get them.
 outcome: You know the review rules well enough to judge any review idea or service in one minute.
-estMinutes: 25
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP Customer Reviews page (G202101910), checked 2026-11-07: authors may give free or discounted copies if they don't require a review or try to influence it; offering anything other than a free or discounted copy (e.g. gift cards) invalidates a review; reviews in exchange for compensation are against the rules and removed. Promote Your Book (G201723090): authors are responsible for promotion tactics not manipulating Kindle programs; manipulation can lead to account termination and loss of royalties. Review-swap and points-site guidance is our cautious reading of these rules, not an Amazon statement about any named service."
+verifyNotes: "KDP Customer Reviews page (G202101910), checked 2026-11-07: authors may give free or discounted copies if they don't require a review or try to influence it; offering anything other than a free or discounted copy (e.g. gift cards) invalidates a review; reviews in exchange for compensation are against the rules and removed. Promote Your Book (G201723090): authors are responsible for promotion tactics not manipulating Kindle programs; manipulation can lead to account termination and loss of royalties. Review-swap and points-site guidance is our cautious reading of these rules, not an Amazon statement about any named service.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon KDP: Customer reviews"
     url: "https://kdp.amazon.com/en_US/help/topic/G202101910"
@@ -54,6 +54,38 @@ Some websites let authors earn points or credits by reviewing other authors' boo
 ::: callout mistake
 Asking close family and friends to review. Amazon may remove reviews it sees as biased, and readers trust them less. Ask them to tell other people about the book instead.
 :::
+
+## Do it, step by step
+
+::: step 1. Run the one-minute test
+Write each review idea you have and ask the three questions: anything besides the book, a required star rating, a stake in your sales.
+
+**You know it worked when** every idea has a pass or a fail.
+:::
+
+::: step 2. Drop the failing ideas
+Delete any idea that fails.
+
+**You know it worked when** only honest ideas remain.
+:::
+
+::: step 3. Write your honest plan
+List the honest ways you will use: advance readers, a review line in the book, your newsletter.
+
+**You know it worked when** three methods are written.
+:::
+
+::: step 4. Add the review line to your book
+Add the one honest line to the back of your file.
+
+**You know it worked when** the line shows in the preview.
+:::
+
+## If something goes wrong
+
+- **A friend wants to swap reviews:** say no.
+- **You are tempted to pay:** do not.
+- **Few reviews:** be patient and improve the book.
 
 ::: checklist Rules clear
 

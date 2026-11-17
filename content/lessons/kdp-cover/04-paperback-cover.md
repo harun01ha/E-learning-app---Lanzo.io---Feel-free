@@ -3,12 +3,12 @@ slug: kdp-paperback-cover
 title: Paperback full-wrap cover and the cover calculator
 summary: Build a print cover with back, spine and front in one PDF, using KDP's cover calculator and template for the exact size.
 outcome: You can create a correctly sized paperback cover PDF for your page count.
-estMinutes: 45
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Create a paperback cover (G201953020): single PDF with back, spine, front; bleed 0.125 in (3.2 mm) top, bottom, outside; width = bleed + back + spine + front + bleed; height = bleed + trim height + bleed; spine width per page: white B&W 0.002252 in, cream 0.0025 in, premium colour 0.002347 in, standard colour 0.002252 in; spine text needs at least 79 pages (Cover Creator 80), 0.0625 in from spine edges; KDP can place barcode; cover calculator and template generator at kdp.amazon.com/cover-calculator. Submission guidelines (G201857950): keep important content at least 0.25 in from edges; fonts embedded. Worked example ours. Checked 2026-11-07."
+verifyNotes: "Create a paperback cover (G201953020): single PDF with back, spine, front; bleed 0.125 in (3.2 mm) top, bottom, outside; width = bleed + back + spine + front + bleed; height = bleed + trim height + bleed; spine width per page: white B&W 0.002252 in, cream 0.0025 in, premium colour 0.002347 in, standard colour 0.002252 in; spine text needs at least 79 pages (Cover Creator 80), 0.0625 in from spine edges; KDP can place barcode; cover calculator and template generator at kdp.amazon.com/cover-calculator. Submission guidelines (G201857950): keep important content at least 0.25 in from edges; fonts embedded. Worked example ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Create a paperback cover",
@@ -71,6 +71,44 @@ KDP's cover calculator: pick paperback, ink, paper, trim size and page count to 
 ::: callout warning
 If your page count changes, the spine changes. Make the cover **after** your interior is final, or regenerate the template.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the cover calculator
+Open the KDP cover calculator and template generator.
+
+**You know it worked when** the tool opens.
+:::
+
+::: step 2. Enter details
+Enter binding, ink, paper, trim size and the final page count.
+
+**You know it worked when** the tool shows spine width.
+:::
+
+::: step 3. Download the template
+Download the PDF and PNG template.
+
+**You know it worked when** files are saved.
+:::
+
+::: step 4. Design on top
+Place the template as the bottom layer and design the front, spine and back.
+
+**You know it worked when** all parts fit the guides.
+:::
+
+::: step 5. Hide the template and export
+Hide the template layer and export the PDF.
+
+**You know it worked when** the Previewer accepts it.
+:::
+
+## If something goes wrong
+
+- **Spine text off-centre:** check the page count.
+- **Barcode area blocked:** keep it clear.
+- **Page count changed:** regenerate the template.
 
 ::: checklist Paperback cover
 

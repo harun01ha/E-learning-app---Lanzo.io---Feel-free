@@ -3,12 +3,12 @@ slug: kdp-content-rules-ai
 title: KDP content rules and the AI disclosure
 summary: Learn what KDP won't accept, what counts as AI-generated versus AI-assisted, and how to answer the AI question when you publish.
 outcome: You know the rules that protect your account, and you'll disclose AI content correctly.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Content guidelines (G200672390): must inform KDP of AI-generated content (text, images, translations) when publishing; AI-assisted not required; AI-generated even if substantially edited; author responsible for all content following guidelines; KDP doesn't allow content typically disappointing to customers, may remove; public domain allowed only if differentiated. Prohibited categories (illegal, infringing, offensive, poor experience) from same page. We recommend disclosing when unsure (our guideline). Checked 2026-11-07."
+verifyNotes: "Content guidelines (G200672390): must inform KDP of AI-generated content (text, images, translations) when publishing; AI-assisted not required; AI-generated even if substantially edited; author responsible for all content following guidelines; KDP doesn't allow content typically disappointing to customers, may remove; public domain allowed only if differentiated. Prohibited categories (illegal, infringing, offensive, poor experience) from same page. We recommend disclosing when unsure (our guideline). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Content guidelines",
@@ -77,6 +77,38 @@ Publishing an AI-written book with "No" in the AI question because you "rewrote 
 - [ ] Yes :: You created the content.
 - [x] No, it's AI-assisted, and you don't need to disclose it :: Right. You're still responsible for everything in the book.
       :::
+
+## Do it, step by step
+
+::: step 1. Read the content guidelines
+Open the KDP content guidelines and note what is not accepted.
+
+**You know it worked when** a short list is saved.
+:::
+
+::: step 2. Check your idea
+Compare your book to the list.
+
+**You know it worked when** your book passes.
+:::
+
+::: step 3. Decide what is AI-generated and AI-assisted
+Write which parts, if any, used AI and how.
+
+**You know it worked when** a note is written.
+:::
+
+::: step 4. Disclose it in KDP
+During publishing answer the AI content question honestly.
+
+**You know it worked when** the answer matches your note.
+:::
+
+## If something goes wrong
+
+- **Unsure:** disclose.
+- **Content flagged:** read the message and fix it.
+- **Rules change:** re-check before each book.
 
 ::: checklist Content rules
 

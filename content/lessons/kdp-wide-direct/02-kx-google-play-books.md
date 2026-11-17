@@ -3,12 +3,12 @@ slug: kx-google-play-books
 title: "Google Play Books"
 summary: "Add your ebooks to Google Play Books for Android readers and Google search visibility."
 outcome: "You've set up Google Play Books for one book."
-estMinutes: 20
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Google may discount prices; check pricing settings. Written 2026-11-14."
+verifyNotes: "Google may discount prices; check pricing settings. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: KDP Select enrollment",
@@ -37,7 +37,15 @@ Many Android readers buy through Google Play. Your books can also show in Google
 :::
 
 ::: step Upload one book
+
+**You know it worked when** the Partner account is active.
 :::
+
+## If something goes wrong
+
+- **Verification slow:** wait.
+- **Price mismatch:** check rules.
+- **File errors:** fix and re-upload.
 
 ::: checklist Google Play
 

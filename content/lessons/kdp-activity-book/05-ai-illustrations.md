@@ -3,12 +3,12 @@ slug: kdp-ai-illustrations
 title: AI illustrations for colouring books, with the disclosure
 summary: "Use AI image tools to create colouring page artwork safely: commercial terms, clean line art, human editing, copyright limits and the KDP disclosure."
 outcome: You have a safe workflow for AI-assisted artwork and know how to disclose it.
-estMinutes: 45
+estMinutes: 75
 difficulty: medium
 estCostText: "Free to about $10 to $30 a month"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP content guidelines (G200672390): AI-generated images must be disclosed when publishing, even if edited. US Copyright Office Part 2 report (2025, summarised by Authors Alliance 2025-02-20): prompt-only images not protected; human edits/selection can be. Each AI tool sets its own commercial-use terms; check the plan. Prompts and line-art workflow are ours. Prices are rough ranges, not quotes. Checked 2026-11-07."
+verifyNotes: "KDP content guidelines (G200672390): AI-generated images must be disclosed when publishing, even if edited. US Copyright Office Part 2 report (2025, summarised by Authors Alliance 2025-02-20): prompt-only images not protected; human edits/selection can be. Each AI tool sets its own commercial-use terms; check the plan. Prompts and line-art workflow are ours. Prices are rough ranges, not quotes. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Content guidelines (AI section)",
@@ -66,6 +66,50 @@ In the US, the Copyright Office said in 2025 that images made from **prompts alo
 ::: callout tip
 Print 3 pages on your home printer and colour them yourself with markers and pencils. You'll quickly see which lines are too thin or details too small.
 :::
+
+## Do it, step by step
+
+::: step 1. Check the tool terms
+Read the commercial use terms of your AI tool and save a screenshot.
+
+**You know it worked when** the terms allow selling.
+:::
+
+::: step 2. Prompt for line art
+Write a prompt with simple lines and generate several images.
+
+**You know it worked when** you have several candidates.
+:::
+
+::: step 3. Pick the cleanest
+Select the best images with closed shapes.
+
+**You know it worked when** a set is chosen.
+:::
+
+::: step 4. Clean up
+Remove stray marks, close gaps and thicken thin lines in an editor.
+
+**You know it worked when** lines are closed and clean.
+:::
+
+::: step 5. Convert and check
+Convert to pure black and white and check at 100% zoom, then prepare 300 DPI.
+
+**You know it worked when** images are sharp.
+:::
+
+::: step 6. Disclose in KDP
+Answer the AI content question honestly.
+
+**You know it worked when** the answer matches your use.
+:::
+
+## If something goes wrong
+
+- **Lines have gaps:** close them manually.
+- **Strange details:** regenerate.
+- **No ownership:** add your own layout.
 
 ::: checklist AI artwork
 

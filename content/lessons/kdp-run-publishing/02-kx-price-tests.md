@@ -3,12 +3,12 @@ slug: kx-price-tests
 title: Price tests
 summary: "Test ebook and paperback prices carefully to find the price that earns most, inside KDP's royalty rules."
 outcome: "You've tested one book's price and chosen the better one."
-estMinutes: 20
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "70% ebook royalty applies within the eligible price band (US $2.99-$9.99) and territories; otherwise 35%. Check current rules. Written 2026-11-14."
+verifyNotes: "70% ebook royalty applies within the eligible price band (US $2.99-$9.99) and territories; otherwise 35%. Check current rules. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Royalty calculator",
@@ -32,10 +32,18 @@ A dollar more or less can change sales a lot, and the royalty rate changes at so
 :::
 
 ::: step Change price and note date
+
+**You know it worked when** one book is chosen.
 :::
 
 ::: step Compare after 2 weeks
 :::
+
+## If something goes wrong
+
+- **Too short:** wait two weeks.
+- **Rank effects:** not only price.
+- **Royalty band changes:** check.
 
 ::: checklist Price test
 
@@ -46,4 +54,6 @@ A dollar more or less can change sales a lot, and the royalty rate changes at so
 
 ::: assignment note My test
 Write both prices and royalties per day.
+
+**You know it worked when** sales and royalties before and after are compared.
 :::

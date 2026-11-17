@@ -3,12 +3,12 @@ slug: kdp-interiors-canva
 title: Build interiors in Canva and other tools
 summary: Design consistent, print-ready interior pages in Canva or a KDP interior tool, export them as one PDF, and stay inside the licence rules.
 outcome: You can build your interior pages from a master template and export a print-ready PDF.
-estMinutes: 60
+estMinutes: 75
 difficulty: medium
 estCostText: "Free (Canva Pro or Book Bolt optional)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Canva licensing article (checked 2026-11-06 for POD route): designs must be your own work, stock content can't be sold unaltered; Canva help pages couldn't be loaded from sandbox (2026-11-07). KDP specs (GVBQ3CMEQW3W2VL6, G201857950): 8.5 x 11 in common; with bleed page 8.625 x 11.25 in; images 300 DPI; fonts embedded; PDF required for bleed. Book Bolt includes an interior designer (RevenueGeeks pricing page, July 2026). Steps are ours; Canva menus change. Checked 2026-11-07."
+verifyNotes: "Canva licensing article (checked 2026-11-06 for POD route): designs must be your own work, stock content can't be sold unaltered; Canva help pages couldn't be loaded from sandbox (2026-11-07). KDP specs (GVBQ3CMEQW3W2VL6, G201857950): 8.5 x 11 in common; with bleed page 8.625 x 11.25 in; images 300 DPI; fonts embedded; PDF required for bleed. Book Bolt includes an interior designer (RevenueGeeks pricing page, July 2026). Steps are ours; Canva menus change. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Canva: Content licensing explained",
@@ -73,6 +73,44 @@ You may use Canva elements in products you sell when they're part of **your own 
 ::: callout mistake
 Designing at the wrong size and "fitting to page" at export. Lines shift, margins break and files get rejected. Set the right page size before page one.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick your tool
+Choose Canva or another tool you know.
+
+**You know it worked when** one tool is chosen.
+:::
+
+::: step 2. Set up the page
+Create a custom page for your trim, with margins and bleed guides.
+
+**You know it worked when** the page shows guides.
+:::
+
+::: step 3. Build a master template
+Make one page layout with fixed positions and fonts.
+
+**You know it worked when** the template is saved.
+:::
+
+::: step 4. Make the pages
+Duplicate the template for each page and add content.
+
+**You know it worked when** all pages are made.
+:::
+
+::: step 5. Export
+Export as PDF Print with the correct size and check the file.
+
+**You know it worked when** the PDF opens at the exact size.
+:::
+
+## If something goes wrong
+
+- **Margins cut content:** shift it inward.
+- **File too large:** compress images.
+- **Licence of elements unclear:** use your own elements.
 
 ::: checklist Interior build
 

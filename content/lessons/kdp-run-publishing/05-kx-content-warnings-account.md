@@ -3,12 +3,12 @@ slug: kx-content-warnings-account
 title: Content warnings and account problems
 summary: "Respond calmly to KDP content quality notices and account warnings, and avoid the common causes."
 outcome: "You know the common causes of KDP notices and how to answer one."
-estMinutes: 25
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Common issues: low-content or duplicate books, misleading metadata, public domain without added value, undisclosed AI content where required. Written 2026-11-14."
+verifyNotes: "Common issues: low-content or duplicate books, misleading metadata, public domain without added value, undisclosed AI content where required. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Content guidelines",
@@ -45,7 +45,15 @@ KDP can block a book or close an account. Most problems come from a few mistakes
 :::
 
 ::: step Fix any risks now
+
+**You know it worked when** each book is checked against the content list.
 :::
+
+## If something goes wrong
+
+- **Warning arrives:** read it and answer once.
+- **Unsure:** unpublish until fixed.
+- **Do not open a second account.**
 
 ::: checklist Account safety
 

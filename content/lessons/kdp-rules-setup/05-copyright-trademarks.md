@@ -3,12 +3,12 @@ slug: kdp-copyright-trademarks
 title: Copyright, trademarks and public domain
 summary: Learn what you can and can't put in a book, how your own copyright works in the US and EU, and the strict rules for public domain books.
 outcome: You know how to keep your book free of rights problems and protect your own work.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP IP FAQ (G200672400): must hold publishing rights; uploading content without rights can lead to rejection/removal, account impact, loss of royalties; author of original work typically owns copyright; Amazon doesn't require a copyright page. Public domain (G200743940): must be translated (original translation), annotated (original annotations) or illustrated (10+ original illustrations); title must include (Translated), (Annotated) or (Illustrated); description starts with bulleted summary of originality; not eligible for all royalty options or KDP Select. Metadata guidelines: no unauthorized references to other titles/authors. US copyright registration optional via copyright.gov; EU has no registration system (Berne, automatic). General information. Checked 2026-11-07."
+verifyNotes: "KDP IP FAQ (G200672400): must hold publishing rights; uploading content without rights can lead to rejection/removal, account impact, loss of royalties; author of original work typically owns copyright; Amazon doesn't require a copyright page. Public domain (G200743940): must be translated (original translation), annotated (original annotations) or illustrated (10+ original illustrations); title must include (Translated), (Annotated) or (Illustrated); description starts with bulleted summary of originality; not eligible for all royalty options or KDP Select. Metadata guidelines: no unauthorized references to other titles/authors. US copyright registration optional via copyright.gov; EU has no registration system (Berne, automatic). General information. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Intellectual property rights FAQ",
@@ -87,6 +87,38 @@ Copyright terms differ between countries. A work can be public domain in the US 
 - [x] "Cosy Cats: A Colouring Book for Adults" :: Right. No brands, characters or famous names.
 - [ ] "Harry Potter Colouring Book" :: Characters from books and films need permission.
       :::
+
+## Do it, step by step
+
+::: step 1. List your sources
+List every text, image and font in your book and where it came from.
+
+**You know it worked when** each item has a source.
+:::
+
+::: step 2. Check each licence
+Open the licence for each and confirm commercial use.
+
+**You know it worked when** every item is allowed.
+:::
+
+::: step 3. Check trademarks
+Search brand names and titles in the trademark databases.
+
+**You know it worked when** no conflict is found.
+:::
+
+::: step 4. Check public domain claims
+For public domain material confirm the status in your country.
+
+**You know it worked when** each claim has evidence.
+:::
+
+## If something goes wrong
+
+- **Unclear source:** remove it.
+- **Brand name in the title:** change it.
+- **Unsure:** ask a lawyer. This is not legal advice.
 
 ::: checklist Rights check
 

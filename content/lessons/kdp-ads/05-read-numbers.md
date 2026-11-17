@@ -3,12 +3,12 @@ slug: kdp-ads-read-numbers
 title: "Read the numbers: ACOS, clicks, pages read"
 summary: Learn what each ad metric means, which ones matter for a small book budget, and how to read the search term report.
 outcome: You can read your campaign dashboard and search term report and say what is working.
-estMinutes: 35
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "ACOS and bid definitions from Amazon Ads FAQ; reporting location ('measurement and reporting', create a report) and two-week review rhythm from the Amazon Ads author guide, checked 2026-11-07. KENP read / estimated KENP royalties ad metrics described by Written Word Media; Amazon labels them estimates. Benchmarks are our guidelines."
+verifyNotes: "ACOS and bid definitions from Amazon Ads FAQ; reporting location ('measurement and reporting', create a report) and two-week review rhythm from the Amazon Ads author guide, checked 2026-11-07. KENP read / estimated KENP royalties ad metrics described by Written Word Media; Amazon labels them estimates. Benchmarks are our guidelines.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon Ads: FAQs"
     url: "https://advertising.amazon.com/resources/faq/"
@@ -65,6 +65,44 @@ Amazon's own guide suggests checking performance about every two weeks. For a sm
 ::: callout mistake
 Judging a campaign on 5 clicks. With so little data, one sale changes everything. Wait until a target has enough clicks to compare with your stop rules.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the campaign report
+In the ads console open Campaign manager and set the date range to the test period.
+
+**You know it worked when** the report shows impressions, clicks, spend, sales and ACOS.
+:::
+
+::: step 2. Record the numbers
+Copy the numbers into a sheet.
+
+**You know it worked when** all metrics are in the sheet.
+:::
+
+::: step 3. Read the story
+Compare impressions, clicks and orders to see where readers drop.
+
+**You know it worked when** you wrote one sentence about the story.
+:::
+
+::: step 4. Open the search term report
+In the report choose Search terms and note terms that sold and terms that wasted spend.
+
+**You know it worked when** two short lists exist.
+:::
+
+::: step 5. Check pages read
+Open KDP Reports and look at estimated pages read.
+
+**You know it worked when** you noted the estimate.
+:::
+
+## If something goes wrong
+
+- **Numbers are too small:** wait longer.
+- **ACOS looks bad:** check pages read.
+- **Search terms are odd:** add negatives.
 
 ::: checklist Numbers read
 

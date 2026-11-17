@@ -3,12 +3,12 @@ slug: kx-wide-or-select-numbers
 title: "Wide or KDP Select, with real numbers"
 summary: "Decide between KDP Select exclusivity and selling wide, using your own Kindle Unlimited and sales data."
 outcome: "You've made a Select or wide decision per series with numbers."
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Select is 90-day terms; ebook only. KU earnings vary monthly (KENP rate). Written 2026-11-14."
+verifyNotes: "Select is 90-day terms; ebook only. KU earnings vary monthly (KENP rate). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: KDP Select enrollment",
@@ -40,10 +40,18 @@ If KU is a large part of income, leaving is risky. If it's small, wide may grow 
 :::
 
 ::: step Decide per series
+
+**You know it worked when** a table shows income per store per series.
 :::
 
 ::: step Set a review date
 :::
+
+## If something goes wrong
+
+- **Not enough data:** wait.
+- **Mixed results:** decide per series.
+- **Do not change too often.**
 
 ::: checklist Decision
 
@@ -54,4 +62,6 @@ If KU is a large part of income, leaving is risky. If it's small, wide may grow 
 
 ::: assignment note My decision
 Write per series.
+
+**You know it worked when** a date is in your calendar.
 :::

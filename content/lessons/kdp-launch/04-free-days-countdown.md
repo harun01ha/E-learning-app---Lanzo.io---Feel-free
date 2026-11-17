@@ -3,12 +3,12 @@ slug: kdp-free-days-countdown
 title: Free days and Countdown Deals
 summary: Use KDP Select's two price promotions, free days and Kindle Countdown Deals, at the right time and without breaking their rules.
 outcome: You have chosen one promotion for your first 90 days and scheduled it.
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Free (you earn no royalty on free downloads)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Free Book Promotions (G201298240), checked 2026-11-07: up to 5 days per 90-day KDP Select period, ebooks only, all marketplaces; schedule at least one day ahead; earliest start day 2 of enrolment; no royalties while free; free downloads don't count toward Paid best seller lists; days don't roll over. Kindle Countdown Deals (G201293780): Amazon.com and .co.uk only; at least 30 days in KDP Select; list price $2.99-$24.99 / GBP 1.99-15.99; price unchanged 30 days before and 14 days after; at least $1/GBP1 discount; 1 hour to 7 days; up to 5 price steps; schedule 24h ahead; royalty rate kept on promo price; one per term; can't combine with Free Book Promotion in the same 90-day period."
+verifyNotes: "Free Book Promotions (G201298240), checked 2026-11-07: up to 5 days per 90-day KDP Select period, ebooks only, all marketplaces; schedule at least one day ahead; earliest start day 2 of enrolment; no royalties while free; free downloads don't count toward Paid best seller lists; days don't roll over. Kindle Countdown Deals (G201293780): Amazon.com and .co.uk only; at least 30 days in KDP Select; list price $2.99-$24.99 / GBP 1.99-15.99; price unchanged 30 days before and 14 days after; at least $1/GBP1 discount; 1 hour to 7 days; up to 5 price steps; schedule 24h ahead; royalty rate kept on promo price; one per term; can't combine with Free Book Promotion in the same 90-day period.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon KDP: Free book promotions"
     url: "https://kdp.amazon.com/en_US/help/topic/G201298240"
@@ -62,6 +62,44 @@ Avoid ending a free promotion on the last day of your KDP Select term, and remem
 ::: callout mistake
 Telling people in a free-day announcement to "grab it free and leave a review". Asking for a review in return for a free copy breaks the rules from lesson 1. Just say it's free for a few days.
 :::
+
+## Do it, step by step
+
+::: step 1. Check you are in Select
+In KDP open the ebook, KDP Select info and check it is enrolled.
+
+**You know it worked when** the page shows Enrolled.
+:::
+
+::: step 2. Compare the two options
+Write one line for Free Book Promotion and one for Countdown Deal.
+
+**You know it worked when** both are described.
+:::
+
+::: step 3. Choose one for the first 90 days
+Use the guideline. Write the choice and dates.
+
+**You know it worked when** a choice and dates are saved.
+:::
+
+::: step 4. Set it up in KDP
+Open Promotions and set up the free days or the deal.
+
+**You know it worked when** the promotion shows as scheduled.
+:::
+
+::: step 5. Announce it
+Tell your list and promo sites a few days before.
+
+**You know it worked when** announcements are scheduled.
+:::
+
+## If something goes wrong
+
+- **You cannot use both together:** follow the rules shown in KDP.
+- **Free days bring few downloads:** promote more.
+- **Not enrolled:** you cannot use these tools.
 
 ::: checklist Promotion chosen
 
