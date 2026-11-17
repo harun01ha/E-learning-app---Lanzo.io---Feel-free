@@ -3,12 +3,12 @@ slug: fba-good-first-product
 title: "What makes a good first FBA product"
 summary: The simple rules that keep a first product cheap to ship, safe to sell and easy to improve.
 outcome: You have a written list of rules your first product must pass.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: "Amazon's own product-idea criteria (easy to ship, long shelf life, brandable, year-round, avoid restricted and hazmat) from sell.amazon.com/blog/product-ideas (5 Jan 2026), checked 2026-11-06. Price and size ranges are our guidelines, based on the fee lesson in the How Amazon FBA works phase."
+verifyNotes: "Amazon's own product-idea criteria (easy to ship, long shelf life, brandable, year-round, avoid restricted and hazmat) from sell.amazon.com/blog/product-ideas (5 Jan 2026), checked 2026-11-06. Price and size ranges are our guidelines, based on the fee lesson in the How Amazon FBA works phase. Steps added 2026-11-17; method only."
 sources:
   - {
       label: "Amazon: Product ideas in 2026",
@@ -54,6 +54,31 @@ Think "boring and useful". Kitchen tools, storage and organising, home and garde
 ::: callout mistake
 Don't pick a product because you love it personally. Pick it because the numbers and the rules say yes. You can love your second product.
 :::
+
+## Do it, step by step
+
+::: step 1. Copy the rules into a sheet
+Open a sheet and make a tab "Rules". Type the ten rules from the table in column A and your own version of each in column B, with a number where there is one (price range, size, weight).
+
+**You know it worked when** all ten rules have a value in column B.
+:::
+
+::: step 2. Test two real products against the rules
+Pick two products from Amazon's Best Sellers in Home and Kitchen. For each, write yes or no for every rule in a new column. Count the "yes" answers.
+
+**You know it worked when** you have two scores out of ten and you can say why one is better.
+:::
+
+::: step 3. Write your avoid list
+Write the categories you will skip for your first product, and one sentence on why: kids, food, electronics, clothing, bulky items, trends.
+
+**You know it worked when** your avoid list has at least five categories.
+:::
+
+## If something goes wrong
+
+- **Every product fails a rule.** Relax one rule at a time, starting with "can be improved", not with safety rules.
+- **You love a product that fails.** Keep it for your second product and use a boring one now.
 
 ::: check Which is the better first FBA product?
 

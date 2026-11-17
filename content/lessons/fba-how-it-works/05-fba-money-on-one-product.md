@@ -3,12 +3,12 @@ slug: fba-money-on-one-product
 title: "The money on one product: landed cost, Amazon fees, ads and your profit"
 summary: Add an FBA tab to your profit sheet and work through one example product line by line.
 outcome: Your profit sheet shows the profit, margin and return on one example FBA product after every fee.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free (Google Sheets or Excel)
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Fee rates checked 2026-11-06 as in the fee lesson: 15% Home and Kitchen referral (sell.amazon.com/pricing); large standard 16 to 20 oz, $10 to $50, $5.22 including the 3.5% surcharge (FBA Essentials copy of the 2026 rate card); storage $0.78 per cubic foot January to September; minimal split placement fee range from AMZ Prep. Product cost, freight, ad cost and price are example figures. Targets (20% margin, 100% return) are our guidelines, in line with Brand Builder University's checklist."
+verifyNotes: "Fee rates checked 2026-11-06 as in the fee lesson: 15% Home and Kitchen referral (sell.amazon.com/pricing); large standard 16 to 20 oz, $10 to $50, $5.22 including the 3.5% surcharge (FBA Essentials copy of the 2026 rate card); storage $0.78 per cubic foot January to September; minimal split placement fee range from AMZ Prep. Product cost, freight, ad cost and price are example figures. Targets (20% margin, 100% return) are our guidelines, in line with Brand Builder University's checklist. Steps added 2026-11-17; formulas checked by hand against the worked example (profit 7.58, margin 30%, ROI 180%)."
 sources:
   - {
       label: "Amazon: Selling plans and referral fees",
@@ -88,6 +88,43 @@ Look at what dimensional weight did: if the box were 1 inch thinner (10 × 8 × 
 ::: image fba-how-it-works-05-d.png
 The worked example as a picture: where each part of the $24.99 price goes. Example numbers.
 :::
+
+## Do it, step by step
+
+::: step 1. Make the tab and headers
+In your profit sheet add a tab "FBA". In row 1 type the 13 headers A to M from the table above.
+
+**You know it worked when** A1 to M1 hold the headers in order.
+:::
+
+::: step 2. Type the example in row 2
+Type A2 "Silicone food bags", B2 24.99, C2 `=2.8+1.4`, E2 5.22, F2 0.35, G2 0.14, H2 3.
+
+**You know it worked when** row 2 shows those values.
+:::
+
+::: step 3. Add the formulas
+Type D2 `=ROUND(0.15*B2,2)`, I2 `=ROUND(0.03*B2,2)`, J2 `=C2+D2+E2+F2+G2+H2+I2`, K2 `=B2-J2`, L2 `=K2/B2`, M2 `=K2/C2`. Format L2 and M2 as percentages.
+
+**You know it worked when** J2 is 17.41, K2 is 7.58, L2 is about 30% and M2 is 180%.
+:::
+
+::: step 4. Test the box size
+Copy row 2 to row 3. Change E3 to 4.35 (the fee if the box is 1 inch thinner). See the new profit.
+
+**You know it worked when** K3 is about $0.87 higher than K2.
+:::
+
+::: step 5. Put in a real product
+Copy row 2 to row 4. Take a product from the quick win, get its fees from the Revenue Calculator, guess the landed cost at about a quarter of the price, and replace the numbers. Check it against the guidelines: margin 20% or more, ROI 100% or more, price $15 to $50.
+
+**You know it worked when** you see whether your product passes the three guidelines.
+:::
+
+## If something goes wrong
+
+- **Your totals differ by a few cents.** Rounding. Check you used the formulas as shown.
+- **The margin is below 20%.** Lower the landed cost, raise the price, or pick a smaller box before you drop the idea.
 
 ## Don't forget the monthly plan
 

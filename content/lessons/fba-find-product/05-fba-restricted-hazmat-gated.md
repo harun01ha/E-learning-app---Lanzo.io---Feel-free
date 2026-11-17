@@ -3,12 +3,12 @@ slug: fba-restricted-hazmat-gated
 title: "Restricted, gated and hazmat products: check before you fall in love"
 summary: Find out in minutes whether a product idea is banned, needs Amazon's approval or counts as dangerous goods.
 outcome: Every idea on your shortlist is marked clear, needs approval or out.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: "Restriction types (prohibited, restricted, regulated, approval categories) and example approval categories from Amazon's Account Alchemy post on restricted products (Seller Forums, about 2025-2026). Dangerous goods examples, SDS and classification steps from Amazon's hazmat post (4 Jan 2025). Checked 2026-11-06. Examples are not a full list: students must check their own product."
+verifyNotes: "Restriction types (prohibited, restricted, regulated, approval categories) and example approval categories from Amazon's Account Alchemy post on restricted products (Seller Forums, about 2025-2026). Dangerous goods examples, SDS and classification steps from Amazon's hazmat post (4 Jan 2025). Checked 2026-11-06. Examples are not a full list: students must check their own product.  Steps expanded 2026-11-17; Amazon, Seller Central and patent search screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Navigating restricted products",
@@ -76,6 +76,37 @@ Add a column "Limits" to your "Ideas" tab and give each idea one of three marks:
 ::: callout mistake
 Don't trust a supplier who says "it's fine for Amazon". Suppliers sell to many markets and may not know Amazon's rules. It's your account that's at risk.
 :::
+
+## Do it, step by step
+
+::: step 1. Add the Limits column
+In your Ideas tab add a column "Limits". For each idea first ask the three quick questions: does it have a battery, a liquid or spray, or a magnet? Is it in the approval list above?
+
+**You know it worked when** every idea has a yes or no for those questions.
+:::
+
+::: step 2. Search Amazon's own pages
+For each idea that is not an obvious "out" search the web for "Amazon restricted products" with the product type, and read only Amazon's own pages. Write the page title and what it says.
+
+**You know it worked when** each doubtful idea has a note from an Amazon page.
+:::
+
+::: step 3. Check Add a Product when you have an account
+If you already have a seller account, open **Catalog**, then **Add Products**, and search a similar product. Write whether you see "Listing limitations apply" or "Apply to sell". If you have no account, mark this check "after account".
+
+**You know it worked when** each idea has a result or the words "after account".
+:::
+
+::: step 4. Mark each idea
+Mark Clear, Needs approval or Out. Remove everything except Clear from your shortlist.
+
+**You know it worked when** your shortlist only has Clear ideas.
+:::
+
+## If something goes wrong
+
+- **A supplier says it is fine.** Ignore it. Check Amazon's pages.
+- **You are unsure if something is hazmat.** Treat it as hazmat and drop it for your first product.
 
 ::: check In Seller Central you see "Apply to sell" for your product idea. What do you do?
 

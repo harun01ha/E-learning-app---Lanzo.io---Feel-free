@@ -3,12 +3,12 @@ slug: fba-is-it-right-for-you
 title: "Is Amazon FBA right for you? An honest check before you start"
 summary: FBA needs more money, more time and more patience than the other routes. Check your fit in ten minutes before you spend anything.
 outcome: You have a clear yes, not yet or no for FBA, based on your money, time and risk.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: "Start budget and timeline are our estimates for one private label product sold in the US, built in the last lesson of this phase. Amazon plan price ($39.99 a month) checked on sell.amazon.com/pricing on 2026-11-06."
+verifyNotes: "Start budget and timeline are our estimates for one private label product sold in the US, built in the last lesson of this phase. Amazon plan price ($39.99 a month) checked on sell.amazon.com/pricing on 2026-11-06. Steps added 2026-11-17; method only."
 sources:
   - {
       label: "Amazon: Selling plans and fees",
@@ -78,6 +78,31 @@ Many experienced Amazon sellers started with a cheaper model first. There's no p
 ::: callout mistake
 Don't trust anyone who says FBA is "passive income" or shows screenshots of big sales without showing costs. Sales are not profit. You'll see exactly why in the next lessons.
 :::
+
+## Do it, step by step
+
+::: step 1. Write your numbers
+Open a note or sheet. Write: the money you could lose without harm, the weeks you could wait for a first sale, and the hours a week you can give. Look at your bank balance and your calendar to check each, not your hopes.
+
+**You know it worked when** you have three numbers from real sources.
+:::
+
+::: step 2. Answer the six lines
+Copy the six lines of the fit check and write yes or no for each. Count the noes.
+
+**You know it worked when** every line has an answer and you have a count.
+:::
+
+::: step 3. Write the decision
+Write one sentence: "I will ___ because ___." Choose from: start FBA now, start another route first, or not now. Put a date on the next time you will check.
+
+**You know it worked when** the sentence and the date are written.
+:::
+
+## If something goes wrong
+
+- **Your money number is below $3,000.** That is not a failure. Pick another route now and revisit FBA when your number grows.
+- **You are torn.** Choose the cheaper route first. Product research, listings and ads carry over.
 
 ::: check What makes FBA different from dropshipping and print on demand?
 

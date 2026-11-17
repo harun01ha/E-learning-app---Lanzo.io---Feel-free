@@ -3,12 +3,12 @@ slug: how-amazon-fba-works
 title: "How Amazon FBA works, from factory to customer"
 summary: Follow one product from the factory to Amazon's warehouse to a customer's door, and see who does what at each step.
 outcome: You can explain the whole FBA journey and which jobs are yours and which are Amazon's.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: "Checked 2026-11-06 against Amazon's FBA handbook chapter 4 (Seller University, 2021) and the Singapore Beginner's Guide to FBA (2022) for the process; plan prices on sell.amazon.com/pricing. Process screens may have changed: check Seller Central when you reach the Ship to Amazon phase."
+verifyNotes: "Checked 2026-11-06 against Amazon's FBA handbook chapter 4 (Seller University, 2021) and the Singapore Beginner's Guide to FBA (2022) for the process; plan prices on sell.amazon.com/pricing. Process screens may have changed: check Seller Central when you reach the Ship to Amazon phase.  Steps expanded 2026-11-17; Amazon screens (Revenue Calculator, Seller Central) are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller University: FBA handbook, chapter 4",
@@ -85,6 +85,31 @@ You pay Amazon in five main ways, all explained in the fee lesson:
 ::: callout mistake
 Don't think of Amazon's fees as one number. They add up from several small ones, and some depend on your choices: how you package the product, how you ship it in and how much stock you keep.
 :::
+
+## Do it, step by step
+
+::: step 1. Look at a real FBA listing
+Open amazon.com and search for any small product. Open a result that shows a Prime badge. Scroll to the delivery area: look for "Ships from Amazon" and "Sold by" and write both. A seller who uses FBA shows "Fulfilled by Amazon" or "Ships from Amazon".
+
+**You know it worked when** you found one listing that is fulfilled by Amazon and noted who sells it.
+:::
+
+::: step 2. Draw the seven steps
+On paper write the seven steps from the lesson in a row. Under each, write who does it (you, a factory, a shipping company or Amazon) and who pays.
+
+**You know it worked when** each of the seven steps has a person and a payer.
+:::
+
+::: step 3. Write the five fees
+List the five ways Amazon charges FBA sellers from memory, then compare with the lesson.
+
+**You know it worked when** you named all five without looking, or you fixed the ones you missed.
+:::
+
+## If something goes wrong
+
+- **You cannot find an FBA listing.** Filter the search for Prime, or open the first three results and look for "Fulfilled by Amazon".
+- **You mix up FBA and FBM.** FBA means Amazon ships. FBM means you ship.
 
 ::: check With FBA, who packs and ships each order?
 
