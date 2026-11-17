@@ -31,18 +31,43 @@ sources:
 Posting on TikTok costs nothing but time, and it gives you real data before you spend money on ads: which hook stops people, what questions they ask, and whether anyone clicks. Some products get their first sales this way. Even if yours doesn't, the videos that perform best become your first paid ads in the "Paid ads on every major platform" phase.
 :::
 
+## Before you start
+
+- **Your brand name, logo and support email** from the "Brand name and domain" lesson.
+- **Two finished videos**, exported, with captions.
+- **A phone with the TikTok app.** If you are new to TikTok, spend 10 minutes watching the app before you post.
+- **30 minutes.**
+
 ## Set up the account
 
 ::: step 1. Create a separate account for the brand
-Use your brand name and support email from the "Brand name and domain" lesson. Keep your personal account separate.
+
+1. Open TikTok and tap **Profile**, then your name at the top, then **Add account** (or log out first).
+2. Choose **Sign up** with your **brand email**, not your personal one.
+3. Pick a username that matches your brand name, with no numbers if you can.
+
+Keep your personal account separate.
+
+**You know it worked when** you are logged in to an account whose name is your brand.
 :::
 
 ::: step 2. Switch to a business account [screenshot 6-4-a.png]
-In **Settings → Account**, switch to a **Business account** and pick the category that fits your store.
+
+1. Tap the three lines at the top right, then **Settings and privacy**.
+2. Tap **Account**, then **Switch to Business Account**.
+3. Choose the category that fits your store, for example "Shopping & Retail".
+
+**You know it worked when** your profile shows business tools such as **Business Suite**.
 :::
 
 ::: step 3. Fill in the profile
-Profile picture: your logo. Name: your brand. Bio: one line on what you sell plus your delivery region ("Simple car accessories. Shipping to the US.").
+
+1. Tap **Edit profile**.
+2. **Photo:** your logo. **Name:** your brand.
+3. **Bio:** one line on what you sell plus your delivery region ("Simple car accessories. Shipping to the US.").
+4. Tap **Save**.
+
+**You know it worked when** a stranger who opens your profile knows what you sell and where you ship.
 :::
 
 ::: step 4. Add your store link (if available)
@@ -61,12 +86,31 @@ Being open about it is also part of our honest-selling rules: you're the shop ow
 
 ## Post your first videos
 
-::: step Post two videos
-Post two of your finished videos from the "Editing on your phone" lesson. Write a short caption with the problem and 3 to 5 relevant hashtags (for example #carhacks #caraccessories). Turn on the commercial content setting before posting.
+::: step 5. Post your first video
+
+1. Tap the **+** at the bottom and choose your **first exported video** from the album.
+2. Tap **Next**.
+3. Write a short caption with the problem, and 3 to 5 relevant hashtags (for example #carhacks #caraccessories).
+4. Find **More options**, then **Disclose post content**, and switch on **Content disclosure setting**. Choose **Your brand**.
+5. Check **Who can watch this video** is set to **Everyone**.
+6. Tap **Post**.
+
+**You know it worked when** your video shows on your profile with a commercial content label.
 :::
 
-::: step Reply to every comment
-Answer questions quickly and honestly. Replies to good questions can become new videos ("Replying to @… yes, it fits round vents too").
+::: step 6. Post the second video
+Wait a few hours, then post your second video the same way, with a different hook.
+
+**You know it worked when** your profile shows two videos with different first seconds.
+:::
+
+::: step 7. Reply to every comment
+
+1. Open your **Inbox** and then **Comments** once in the morning and once in the evening.
+2. Answer every question quickly and honestly. If you don't know, say so and find out.
+3. Tap **Reply with video** on a good question. Replies to good questions can become new videos ("Replying to @… yes, it fits round vents too").
+
+**You know it worked when** no comment is more than a day old without an answer.
 :::
 
 ::: callout tip
@@ -76,6 +120,22 @@ Spend 15 minutes a day watching and commenting on videos in your product's niche
 ::: callout mistake
 Don't buy followers, likes or views, and don't use "engagement groups". Fake numbers break TikTok's rules, confuse the algorithm and make your own data useless.
 :::
+
+## If something goes wrong
+
+- **A setting is not where I wrote it.** TikTok moves things often. Search the settings page for "business" or "disclose", or check TikTok's help page for your country.
+- **The video says "under review".** It usually passes within minutes. If it is removed, read the reason and fix it before posting again.
+- **You can't find the disclosure setting.** It only appears in the post screen, under **More options**. If it is still missing, update the app.
+- **Very few views.** Normal for a new account. Post the second video and keep going; the next lessons give you a plan.
+
+::: checklist Before you finish
+
+- A separate brand account with business mode on
+- Logo, name and a bio with your delivery region
+- Two videos posted with the commercial content disclosure on
+- Every comment answered
+- The profile link ready to paste
+  :::
 
 ::: assignment link First posts
 Set up the business account and post two videos with the commercial content disclosure on. Paste the link to your TikTok profile and note whether you applied for business verification.
