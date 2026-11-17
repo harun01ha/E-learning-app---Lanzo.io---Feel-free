@@ -3,12 +3,12 @@ slug: pod-what-it-costs-to-start
 title: "What it costs to start: an example budget"
 summary: Every cost of opening a print-on-demand shop on Etsy, with checked fees and clearly marked example figures.
 outcome: You have your own start-up budget for print on demand with a total.
-estMinutes: 15
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy listing fee ($0.20) checked on Etsy's Help Center on 2026-11-06. Etsy's shop set-up fee varies by country; Printful's help centre says it is typically around $15 (checked 2026-11-05). Printful Free plan gives 20% off samples (printful.com/pricing, 2026-11-06). Sample, graphics and ad amounts are example figures."
+verifyNotes: "Etsy listing fee ($0.20) checked on Etsy's Help Center on 2026-11-06. Etsy's shop set-up fee varies by country; Printful's help centre says it is typically around $15 (checked 2026-11-05). Printful Free plan gives 20% off samples (printful.com/pricing, 2026-11-06). Sample, graphics and ad amounts are example figures. Steps added 2026-11-17; formulas checked by hand against the worked example."
 sources:
   - {
       label: "Etsy Help: Fees and taxes for selling on Etsy",
@@ -56,19 +56,36 @@ This is **before** any business set-up costs in your country (covered later in t
 Compare this with the dropshipping example budget of about $460. Print on demand is cheaper to start mainly because there's no monthly store plan and the ad test can be much smaller.
 :::
 
-## Your own budget
+## Your own budget, step by step
 
-::: step Copy the table into your sheet
-Add a "Start-up budget" tab to your profit sheet and copy the cost list.
+::: step 1. Copy the table into a sheet
+Open your profit sheet (or a new Google Sheet) and add a tab "Start-up budget". Type headers Item, Amount, Note in row 1. Copy the items from the cost list into rows 2 to 8: shop set-up, 10 listings, print company plan, samples, design tools, fonts and graphics, Etsy Ads test.
+
+**You know it worked when** seven items each have an amount from the example.
 :::
 
-::: step Replace what you already know
-Put in the real base price of your sample product from lesson 3. Leave the rest as examples for now.
+::: step 2. Replace what you already know
+Put in the real base price and shipping of your sample product from the print companies lesson. Change the sample cost to your numbers: for example 3 samples at the real price plus shipping.
+
+**You know it worked when** at least one line shows a real number with a note.
 :::
 
-::: step Check it against what you can afford
-Compare the total with the money you could lose without it hurting your rent or bills. If it's higher, decide what to cut. The ad test is the easiest to reduce or delay.
+::: step 3. Add the buffer and the total
+In row 9 type "Safety buffer (20%)" and in B9 `=ROUND(SUM(B2:B8)*0.2,0)`. In row 10 type "Total" and in B10 `=SUM(B2:B9)`.
+
+**You know it worked when** the example numbers give a buffer of $21 and a total of $128.
 :::
+
+::: step 4. Check it against what you can afford
+Write below the table: "The most I can lose without hurting my rent or bills is $___". If the total is higher, lower a line (the ad test is easiest) and look at the new total.
+
+**You know it worked when** your total is at or under your limit.
+:::
+
+## If something goes wrong
+
+- **The total looks too high.** Delay the ad test. Free visitors from good titles come first in this route.
+- **You do not know the Etsy set-up fee.** Keep the example and replace it when you open your shop.
 
 ::: callout mistake
 Don't skip samples to save money. A sample is the only way to know what your customer will hold in their hands. One bad print that gets reviewed costs you far more than $20.

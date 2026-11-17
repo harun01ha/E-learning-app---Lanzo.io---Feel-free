@@ -3,12 +3,12 @@ slug: ways-to-sell-products-online
 title: Ways to sell products online, and where dropshipping fits
 summary: The five common ways to sell physical products online, and what each one really asks of you.
 outcome: You can explain how dropshipping differs from the other models, including its downsides.
-estMinutes: 10
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-04-26
-verifyNotes: FTC point on drop-shippers checked 2026-10-26 on the FTC business guide linked below.
+verifyNotes: "FTC point on drop-shippers checked 2026-10-26 on the FTC business guide linked below. Steps added 2026-11-17; method only, no screens."
 sources:
   - {
       label: "FTC: Business Guide to the Mail, Internet, or Telephone Order Merchandise Rule",
@@ -73,6 +73,31 @@ Don't think of dropshipping as "passive income". The supplier ships the parcel, 
 - [ ] Only the supplier :: The customer bought from you.
 - [x] You, the seller :: Right. In the US, the FTC says sellers are responsible for problems caused by the companies that ship for them.
       :::
+
+## Do it, step by step
+
+::: step 1. Make your "Models" note
+Open Google Sheets, Excel or a notes app. Copy the table of the five models into it. Add one column at the end called "Money I could put in" and write a number for each model: the most you could spend without hurting your rent or bills.
+
+**You know it worked when** every model has a number next to it, even if it is zero.
+:::
+
+::: step 2. Cross out what does not fit
+Cross out every model where the money up front is above your number. Do the same for models where you do not want the downside (for example, no control over delivery).
+
+**You know it worked when** at least one model is left, and you can say why.
+:::
+
+::: step 3. Write one sentence about who ships
+Write: "If a parcel is late, the customer will blame ___, and the law will treat ___ as responsible." Fill in the blanks for your favourite model.
+
+**You know it worked when** both blanks say "me".
+:::
+
+## If something goes wrong
+
+- **Every model is crossed out.** Your number is very small. That is fine: start with print on demand or dropshipping tests, which need the least money.
+- **You like a model that costs more.** Keep it as a "later" idea and write the date you will look again.
 
 ::: assignment none Quick check
 Without looking back, try to answer: Who pays the supplier? Who is responsible if a parcel is late? What usually costs the most per sale? Then reread the lesson to check.

@@ -3,12 +3,12 @@ slug: pod-score-your-niches
 title: Score your niches and pick one
 summary: Score your shortlist on six simple criteria and commit to one niche for your first collection.
 outcome: You have picked one niche, with its score and the reasons written down.
-estMinutes: 15
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: Scoring criteria and thresholds are this course's own guideline, not an industry standard. No platform facts.
+verifyNotes: "Scoring criteria and thresholds are this course's own guideline, not an industry standard. No platform facts.  Steps expanded 2026-11-17; Etsy, Pinterest, TikTok, Google Trends and eRank screens are from memory and search snippets because help centres could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printful: How to start a print-on-demand business (2026)",
@@ -20,6 +20,12 @@ sources:
 ::: why
 You could research forever. A score turns your notes into a decision. One niche, done well, teaches you more than five half-started ones.
 :::
+
+## Before you start
+
+- **Your Niches sheet** with search notes, gaps, phrases and trademark checks.
+- **Your shortlist** of three to five niches.
+- **About 30 minutes.**
 
 ## Score each niche from 1 to 5
 
@@ -47,6 +53,38 @@ A score of around 20 or more is a good start. Nobody finds a perfect 30.
 ::: callout mistake
 Don't change niche halfway through designing because a new idea looks shinier. Finish your first collection, test it, then decide with real numbers.
 :::
+
+## Do it, step by step
+
+::: step 1. Build the score table
+In your sheet make a new tab "Scores". Put your niches in rows and the six criteria in columns B to G. In H2 type `=SUM(B2:G2)` and copy the formula down.
+
+**You know it worked when** each niche shows a total out of 30.
+:::
+
+::: step 2. Score honestly with evidence
+For each score write one phrase of evidence in a note column, such as "searches high, competition medium". Do not give a 5 without a reason.
+
+**You know it worked when** each score has a reason.
+:::
+
+::: step 3. Apply the Safe rule
+Add a column I with `=IF(G2<4,"OUT","ok")` where G is your Safe score. Any niche showing "OUT" is dropped.
+
+**You know it worked when** only niches showing "ok" remain.
+:::
+
+::: step 4. Pick the winner and runner-up
+Choose the highest total among "ok" niches. Write the second as your runner-up. Write the date and the two best phrases.
+
+**You know it worked when** you have one niche, one runner-up and two phrases.
+:::
+
+## If something goes wrong
+
+- **All niches are "OUT".** Go back to the trademark lesson and find safer phrases, or pick niches that are fully your own ideas.
+- **Totals are equal.** Pick the one you understand better.
+- **You want to keep researching.** Set a date. Decide today with what you have.
 
 ::: check A niche scores 25 in total but only 3 on "Safe". What happens?
 

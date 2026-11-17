@@ -3,12 +3,12 @@ slug: pod-checking-demand-with-search-tools
 title: Checking demand with search tools
 summary: Use a free Etsy keyword tool to estimate how many people search for your niche and how crowded it is.
 outcome: Each niche on your shortlist has a demand and competition note from a keyword tool.
-estMinutes: 25
+estMinutes: 40
 difficulty: medium
 estCostText: Free plan is enough
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "eRank free plan (5 keyword lookups a day, $0) and paid plans from $5.99/month from a third-party review dated 2026-08-24 (revenuegeeks.com), which says it checked erank.com. Confirm on erank.com before publishing. Printful's 2026 guide names eRank and recommends high search volume with low-to-medium competition. Keyword tool numbers are estimates, not Etsy data."
+verifyNotes: "eRank free plan (5 keyword lookups a day, $0) and paid plans from $5.99/month from a third-party review dated 2026-08-24 (revenuegeeks.com), which says it checked erank.com. Confirm on erank.com before publishing. Printful's 2026 guide names eRank and recommends high search volume with low-to-medium competition. Keyword tool numbers are estimates, not Etsy data.  Steps expanded 2026-11-17; Etsy, Pinterest, TikTok, Google Trends and eRank screens are from memory and search snippets because help centres could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printful: How to start a print-on-demand business (2026)",
@@ -26,6 +26,12 @@ sources:
 Your eyes on Etsy show you what exists. A keyword tool adds a rough number: how many people search for a phrase and how many listings fight for it. That helps you avoid a niche nobody searches for, or one with a million listings.
 :::
 
+## Before you start
+
+- **Your shortlist** of three to five niches.
+- **Your Niches sheet**, with columns for Searches, Competition and Long phrases.
+- **About 40 minutes.**
+
 ## The tool: eRank
 
 eRank is a popular Etsy keyword tool with a **free plan** (a few keyword lookups a day, enough for this lesson). Paid plans start at a few dollars a month; you don't need one now.
@@ -36,14 +42,20 @@ Keyword tools **estimate**. Etsy doesn't publish exact search numbers. Use the n
 
 ::: step Create a free eRank account
 Sign up on erank.com with the free plan. You don't need to connect your Etsy shop yet.
+
+**You know it worked when** you can see the eRank keyword tool page without a connected shop.
 :::
 
 ::: step Look up your best phrase for each niche [screenshot pod-find-niche-05-a.png]
 Use the keyword tool to look up one main search phrase per niche, for example "night shift nurse gift". Note the search estimate and the competition (how many listings use it).
+
+**You know it worked when** each niche has a search estimate and a competition level written in your sheet.
 :::
 
 ::: step Look at the related phrases
 The tool shows related searches. Note 3 to 5 longer phrases with decent searches and lower competition. These become your listing titles and tags later.
+
+**You know it worked when** each niche has three to five longer phrases saved.
 :::
 
 ## How to read the numbers
@@ -64,6 +76,12 @@ Long phrases ("gift for balcony vegetable gardener") have fewer searches but buy
 ::: callout mistake
 Don't pay for tools before you have a shop. The free plan and Etsy's own search bar are enough until you're listing regularly.
 :::
+
+## If something goes wrong
+
+- **The free plan stops showing results.** It has a daily limit. Come back tomorrow, and do the rest from Etsy's search suggestions.
+- **A phrase shows no data.** Try a longer or shorter version, or use a related phrase.
+- **The numbers look huge.** Compare them between your niches, not to a number you imagine.
 
 ::: check How should you use eRank's search numbers?
 

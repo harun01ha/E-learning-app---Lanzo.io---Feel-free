@@ -3,12 +3,12 @@ slug: pod-a-niche-is-people
 title: A niche is a group of people, not a product
 summary: Why "T-shirts" is not a niche, how to describe the people you design for, and what makes a niche good for a beginner.
 outcome: You have a list of 10 niche ideas written as groups of people.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: No platform facts in this lesson. Method lesson; review wording only.
+verifyNotes: "No platform facts in this lesson. Method lesson; review wording only.  Steps expanded 2026-11-17; Etsy, Pinterest, TikTok, Google Trends and eRank screens are from memory and search snippets because help centres could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printful: How to start a print-on-demand business (2026)",
@@ -57,6 +57,43 @@ A good test: can you picture one real person in this niche, their day, and what 
 ::: callout mistake
 Don't pick a niche only because you saw it "is profitable" in a video. If you don't understand the people, your designs will feel generic and they'll scroll past.
 :::
+
+## Do it, step by step
+
+::: step 1. Open a "Niches" sheet
+Open Google Sheets or a notes app. Make a tab called "Niches" with columns: Niche, Deeper detail, Phrase or inside joke, Brand risk (yes or no).
+
+**You know it worked when** you see four column headers.
+:::
+
+::: step 2. Write 10 groups of people
+Write 10 groups of people you understand: jobs, hobbies, pets, places, life moments. Write people, not products. Use the table above to check each one: if it ends with "shirts" or "mugs", turn it into a group of people.
+
+**You know it worked when** you have 10 rows, each a group of people.
+:::
+
+::: step 3. Go one level deeper on five
+Pick the five you like most. Add a second detail to each, as in the examples, and write it in the "Deeper detail" column.
+
+**You know it worked when** five rows have a deeper detail.
+:::
+
+::: step 4. Add a phrase for each
+For each group write one phrase or inside joke they would recognise. If you cannot think of one, ask someone in that group, or leave it blank and cross the niche out later.
+
+**You know it worked when** at least 7 rows have a phrase.
+:::
+
+::: step 5. Cross out the brand-owned ones
+Mark "yes" in Brand risk for anything that is really a show, team, brand or famous person, and cross it out.
+
+**You know it worked when** every remaining row has "no" in Brand risk.
+:::
+
+## If something goes wrong
+
+- **You cannot think of 10.** Look at your phone's photos and your contacts: what do your friends and family do for a living or love?
+- **Everything feels broad.** Add where, when or how: "trail runners who run in the rain".
 
 ::: check Which is a niche?
 
