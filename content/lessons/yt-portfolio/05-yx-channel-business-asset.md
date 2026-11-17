@@ -3,12 +3,12 @@ slug: yx-channel-business-asset
 title: "The channel as a business asset"
 summary: "Treat your channel as a business you own: records, ownership, backups and a plan for the future."
 outcome: "You have a business folder and a yearly review for your channel."
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Ownership and backup steps are our guidelines. Partner earnings and payments per YouTube Help (72902). Ask an accountant about business setup in your country. Written 2026-11-14."
+verifyNotes: "Ownership and backup steps are our guidelines. Partner earnings and payments per YouTube Help (72902). Ask an accountant about business setup in your country. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Partner earnings overview",
@@ -44,11 +44,37 @@ A channel that earns money is a business. Run it like one: you'll make better de
 
 Once a year, write: profit, best and worst videos, team, risks, and one big goal for next year. Then decide: grow, keep, change or sell.
 
-::: step Create your business folder
+## Do it, step by step
+
+::: step 1. Create the folder
+Make a folder with records.
+
+**You know it worked when** the folder exists.
 :::
 
-::: step Put the yearly review in your calendar
+::: step 2. Separate money
+Use a separate account.
+
+**You know it worked when** it is open.
 :::
+
+::: step 3. List the assets
+Write the channel, tools and accounts.
+
+**You know it worked when** a list exists.
+:::
+
+::: step 4. Do the yearly review
+Add a date.
+
+**You know it worked when** it repeats.
+:::
+
+## If something goes wrong
+
+- **Records scattered:** gather them.
+- **Mixed money:** separate.
+- **Ask an accountant.**
 
 ::: checklist Business asset
 

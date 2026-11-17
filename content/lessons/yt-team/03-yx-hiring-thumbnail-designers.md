@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Paid test
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Process is ours. Test & Compare per YouTube Help (16391400). Written 2026-11-14."
+verifyNotes: "Process is ours. Test & Compare per YouTube Help (16391400). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: A/B test titles and thumbnails",
@@ -33,11 +33,37 @@ A thumbnail designer's work is easy to measure: CTR. Hiring well here can lift e
 - Share the winner and the CTR with the designer. They learn your viewers.
 - Check that all images are licensed or made by the designer.
 
-::: step Write the thumbnail brief
+## Do it, step by step
+
+::: step 1. Write the brief
+Add examples and text rules.
+
+**You know it worked when** a brief exists.
 :::
 
-::: step Test one designer on 3 videos
+::: step 2. Send a test
+Pay for one.
+
+**You know it worked when** a sample arrives.
 :::
+
+::: step 3. Give feedback
+Be specific.
+
+**You know it worked when** notes are sent.
+:::
+
+::: step 4. Test thumbnails
+Use Test and compare.
+
+**You know it worked when** results are logged.
+:::
+
+## If something goes wrong
+
+- **Too many revisions:** limit to two.
+- **Style drifts:** share the guide.
+- **Check image rights.**
 
 ::: checklist Thumbnails
 

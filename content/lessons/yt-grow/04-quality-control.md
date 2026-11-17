@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube monetization policies (1311392): inauthentic content (template, mass-produced, repetitive) and reused content rules apply to the whole channel; July 2026 clarification (secondary). AI disclosure (14328491). Content ID and strikes (6013276, 2814000). Checklist is ours. The 2026 course transcript ends with the author appealing an inauthentic-content decision. Checked 2026-11-07."
+verifyNotes: "YouTube monetization policies (1311392): inauthentic content (template, mass-produced, repetitive) and reused content rules apply to the whole channel; July 2026 clarification (secondary). AI disclosure (14328491). Content ID and strikes (6013276, 2814000). Checklist is ours. The 2026 course transcript ends with the author appealing an inauthentic-content decision. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube channel monetization policies",
@@ -80,6 +80,38 @@ Keep a "lessons log": each time something slips, add one line to the relevant SO
 ::: callout mistake
 Publishing a helper's edit without watching it in full because "they're good now". One unchecked video can bring a strike.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the helper rules
+Put the rules in every brief.
+
+**You know it worked when** the rules are in a template.
+:::
+
+::: step 2. Create the review checklist
+Write the checks for each video.
+
+**You know it worked when** the checklist exists.
+:::
+
+::: step 3. Review a video
+Use it on one video.
+
+**You know it worked when** the review is done.
+:::
+
+::: step 4. Watch template drift
+Compare the last 5 videos.
+
+**You know it worked when** you note any sameness.
+:::
+
+## If something goes wrong
+
+- **Videos feel samey:** change the format.
+- **Helper breaks a rule:** retrain.
+- **Keep originality.**
 
 ::: checklist Quality control
 

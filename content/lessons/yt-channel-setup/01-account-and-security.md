@@ -3,12 +3,12 @@ slug: yt-account-and-security
 title: "Create your channel the right way: Brand Account and 2-Step Verification"
 summary: Set up a separate Google account and a Brand Account channel for your faceless brand, turn on 2-Step Verification and unlock YouTube's extra features safely.
 outcome: Your channel exists under a Brand Account, protected with 2-Step Verification, with intermediate features unlocked.
-estMinutes: 30
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help create a channel (1646861): personal channel vs channel with a business or other name, which creates a Brand Account that can have several owners and managers and use a different name. Feature eligibility (9890437): standard; intermediate via phone verification (videos over 15 minutes, custom thumbnails, live streaming); advanced via channel history or ID/video verification (clickable description links, pinned comments, chapters, A/B testing, monetization application); check in Studio > Settings > Channel > Feature eligibility. YPP needs 2-Step Verification (72851). Checked 2026-11-07."
+verifyNotes: "YouTube Help create a channel (1646861): personal channel vs channel with a business or other name, which creates a Brand Account that can have several owners and managers and use a different name. Feature eligibility (9890437): standard; intermediate via phone verification (videos over 15 minutes, custom thumbnails, live streaming); advanced via channel history or ID/video verification (clickable description links, pinned comments, chapters, A/B testing, monetization application); check in Studio > Settings > Channel > Feature eligibility. YPP needs 2-Step Verification (72851). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Create a YouTube channel",
@@ -76,6 +76,38 @@ Never give anyone your password or sign-in codes, not even a "YouTube partner ma
 ::: callout mistake
 Building the channel on your personal Google account with your real name, then trying to move it later.
 :::
+
+## Do it, step by step
+
+::: step 1. Create a separate Google account
+Go to accounts.google.com and choose Create account for the channel only.
+
+**You know it worked when** you can sign in to the new account.
+:::
+
+::: step 2. Create the channel
+Sign in at youtube.com, click your profile picture, then Create a channel and choose a custom name.
+
+**You know it worked when** your channel page opens as a Brand Account.
+:::
+
+::: step 3. Turn on 2-Step Verification
+Open myaccount.google.com, Security, 2-Step Verification and follow the steps.
+
+**You know it worked when** the page shows 2-Step Verification is on.
+:::
+
+::: step 4. Save backup codes
+Download the backup codes and store them away from your phone.
+
+**You know it worked when** the codes are saved in a safe place.
+:::
+
+## If something goes wrong
+
+- **Name already used:** choose another.
+- **Phone lost:** use the backup codes.
+- **Never share the password.**
 
 ::: checklist Channel set up safely
 

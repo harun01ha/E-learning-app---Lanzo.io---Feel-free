@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Rhythm, batching and post-upload routine are our guidelines. 10-video test from the Niche and channel idea phase lesson 7. Partner Program first level requires 3 public uploads in 90 days (13429240). Checked 2026-11-07."
+verifyNotes: "Rhythm, batching and post-upload routine are our guidelines. 10-video test from the Niche and channel idea phase lesson 7. Partner Program first level requires 3 public uploads in 90 days (13429240). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Expanded YouTube Partner Program",
@@ -68,6 +68,38 @@ Put your publish dates in your calendar with a reminder 3 days before: "Video X:
 ::: callout mistake
 Uploading daily for two weeks, burning out, and disappearing for two months. Consistency matters more than speed.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose a rhythm
+Write the number of videos per week.
+
+**You know it worked when** the rhythm is written.
+:::
+
+::: step 2. Plan 10 videos
+Write titles and dates.
+
+**You know it worked when** ten rows exist.
+:::
+
+::: step 3. Batch
+Block time for a batch.
+
+**You know it worked when** the time is in your calendar.
+:::
+
+::: step 4. After upload
+Reply to comments in the first hour.
+
+**You know it worked when** you do it.
+:::
+
+## If something goes wrong
+
+- **Falling behind:** reduce the rhythm.
+- **No ideas:** use research.
+- **Consistency beats speed.**
 
 ::: checklist Schedule
 

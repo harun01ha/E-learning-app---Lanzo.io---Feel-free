@@ -3,12 +3,12 @@ slug: yx-shoutouts-cross-promo
 title: "Shout-outs and cross-promotion"
 summary: "Swap mentions with similar channels so each of you reaches the other's viewers."
 outcome: "You have arranged at least one shout-out swap."
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Approach is ours. Paid shout-outs must be disclosed as paid promotion. Written 2026-11-14."
+verifyNotes: "Approach is ours. Paid shout-outs must be disclosed as paid promotion. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Add paid product placements, sponsorships and endorsements",
@@ -34,11 +34,37 @@ A short mention from a trusted channel can send you hundreds of interested viewe
 - If money changes hands, it's paid promotion: tick the paid promotion box and say it out loud.
 - Only recommend channels you'd really watch. Your viewers trust you.
 
-::: step List 5 channels for a swap
+## Do it, step by step
+
+::: step 1. Find swap partners
+List similar channels.
+
+**You know it worked when** a list exists.
 :::
 
-::: step Agree one swap in writing
+::: step 2. Write the offer
+Write the swap.
+
+**You know it worked when** a message is written.
 :::
+
+::: step 3. Agree
+Fix dates.
+
+**You know it worked when** a date is agreed.
+:::
+
+::: step 4. Check results
+See traffic in Analytics, Traffic source.
+
+**You know it worked when** a note exists.
+:::
+
+## If something goes wrong
+
+- **Unequal swap:** be fair.
+- **No reply:** try others.
+- **Disclose paid swaps.**
 
 ::: checklist Shout-outs
 

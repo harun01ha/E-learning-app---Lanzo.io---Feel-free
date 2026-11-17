@@ -3,12 +3,12 @@ slug: yt-hiring-freelancers
 title: "Hiring editors, writers and voice artists: test tasks, fair pay, contracts and access"
 summary: Find freelancers on marketplaces like Upwork or OnlineJobs.ph, write a clear job post, run a paid test task, agree fair pay and a written contract, and give channel access safely with YouTube's permission roles.
 outcome: You have a job post, a paid test task, a contract checklist and a safe access plan ready for your first hire.
-estMinutes: 50
+estMinutes: 40
 difficulty: hard
 estCostText: "Platform fees vary; OnlineJobs.ph needs a paid plan to contact workers"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "OnlineJobs.ph plans (ecommerceparadise, data from OnlineJobs.ph 16 Sep 2026): Free $0 (post jobs, view applications, cannot contact or hire), Pro $69/month, Premium $99/month. Upwork client fees (hireinsouth, 2026): marketplace fee about 3-5% plus a contract initiation fee of $0.99-$14.99; freelancer fee 0-15%. YouTube channel permissions (9481328): Owner, Manager, Editor, Editor (Limited, no revenue), Subtitle editor, Viewer, Viewer (Limited); access without sharing Google credentials; invites expire after 30 days; Brand Accounts must migrate to channel permissions first. Test task, contract and fair-pay guidance are ours; employment status rules are general information. Checked 2026-11-07."
+verifyNotes: "OnlineJobs.ph plans (ecommerceparadise, data from OnlineJobs.ph 16 Sep 2026): Free $0 (post jobs, view applications, cannot contact or hire), Pro $69/month, Premium $99/month. Upwork client fees (hireinsouth, 2026): marketplace fee about 3-5% plus a contract initiation fee of $0.99-$14.99; freelancer fee 0-15%. YouTube channel permissions (9481328): Owner, Manager, Editor, Editor (Limited, no revenue), Subtitle editor, Viewer, Viewer (Limited); access without sharing Google credentials; invites expire after 30 days; Brand Accounts must migrate to channel permissions first. Test task, contract and fair-pay guidance are ours; employment status rules are general information. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Add or remove access to your channel",
@@ -97,6 +97,38 @@ Anyone asking for your login "to upload faster" or "to set up monetization" is a
 ::: callout mistake
 Hiring the cheapest applicant with no test task. You'll spend more time fixing their work than doing it yourself.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the job post
+Write what, when and pay.
+
+**You know it worked when** the post is saved.
+:::
+
+::: step 2. Post it
+Post on a freelance site.
+
+**You know it worked when** applications arrive.
+:::
+
+::: step 3. Run a paid test
+Pay for one small task.
+
+**You know it worked when** you have a sample.
+:::
+
+::: step 4. Agree and give access safely
+Use a short contract and share only the access needed.
+
+**You know it worked when** the contract is signed.
+:::
+
+## If something goes wrong
+
+- **Sample poor:** thank them and test another.
+- **Asked for your password:** never share the main account.
+- **Not legal advice.**
 
 ::: checklist Ready to hire
 

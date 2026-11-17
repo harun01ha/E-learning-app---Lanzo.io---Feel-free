@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Chapters (YouTube Help 9884579): first timestamp 00:00, at least three in ascending order, each at least 10 seconds; manual chapters override automatic ones; automatic chapters setting. Tags (146402): minimal role in discovery except common misspellings; excessive tags in descriptions break spam policy. Clickable links in descriptions need advanced features (9890437). CC BY music credits (Audio Library). Description template is ours. Checked 2026-11-07."
+verifyNotes: "Chapters (YouTube Help 9884579): first timestamp 00:00, at least three in ascending order, each at least 10 seconds; manual chapters override automatic ones; automatic chapters setting. Tags (146402): minimal role in discovery except common misspellings; excessive tags in descriptions break spam policy. Clickable links in descriptions need advanced features (9890437). CC BY music credits (Audio Library). Description template is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Video chapters",
@@ -80,6 +80,38 @@ Save the template in YouTube Studio's **Upload defaults** (the "Set up your chan
 ::: callout mistake
 Leaving the description empty or writing one line. You lose search signals and the trust that sources give.
 :::
+
+## Do it, step by step
+
+::: step 1. Use the template
+Paste the description template.
+
+**You know it worked when** the text is saved.
+:::
+
+::: step 2. Add chapters
+Add timestamps starting at 0:00.
+
+**You know it worked when** chapters show on the player.
+:::
+
+::: step 3. Add tags
+Add a few tags.
+
+**You know it worked when** tags are saved.
+:::
+
+::: step 4. Add links
+Add useful links.
+
+**You know it worked when** links work.
+:::
+
+## If something goes wrong
+
+- **Chapters missing:** need three, starting at 0:00.
+- **Tags matter little:** keep few.
+- **No clickbait.**
 
 ::: checklist Description
 

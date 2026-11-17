@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Channel ownership transfer via Brand Account ownership per YouTube Help. Buying or selling accounts for spam or to fake engagement breaks YouTube rules. Not legal advice; check current YouTube Terms. Written 2026-11-14."
+verifyNotes: "Channel ownership transfer via Brand Account ownership per YouTube Help. Buying or selling accounts for spam or to fake engagement breaks YouTube rules. Not legal advice; check current YouTube Terms. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Manage channel access",
@@ -49,8 +49,37 @@ Channels are bought and sold like small businesses. But the market has many scam
 Never give your password or 2-step codes to a buyer before payment is safely in escrow. Many "buyers" are thieves.
 :::
 
-::: step Read YouTube's channel access help page
+## Do it, step by step
+
+::: step 1. Read the rules
+Check YouTube terms on transfers.
+
+**You know it worked when** you know the limits.
 :::
+
+::: step 2. List the warning signs
+Use the lesson list.
+
+**You know it worked when** a list exists.
+:::
+
+::: step 3. Check the analytics
+Ask for screen sharing proof.
+
+**You know it worked when** the numbers are verified.
+:::
+
+::: step 4. Use a safe process
+Use an escrow service.
+
+**You know it worked when** a plan is written.
+:::
+
+## If something goes wrong
+
+- **Seller refuses proof:** walk away.
+- **Too good to be true:** it is.
+- **Not legal or financial advice.**
 
 ::: checklist Channel deals
 

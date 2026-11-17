@@ -3,12 +3,12 @@ slug: yx-disclosure-rules
 title: "Disclosure rules (US FTC and EU)"
 summary: "Disclose sponsors, affiliate links and free products correctly in the US and EU."
 outcome: "You have a disclosure routine for every type of paid mention."
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "FTC Disclosures 101 and EU influencer legal hub. YouTube paid promotion checkbox (154235). Not legal advice. Written 2026-11-14."
+verifyNotes: "FTC Disclosures 101 and EU influencer legal hub. YouTube paid promotion checkbox (154235). Not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -53,11 +53,37 @@ Use clear words like "ad", "sponsored" or "paid partnership". Short hashtags hid
 The EU and US both expect disclosure to be clear and easy to see. A disclosure only at the end of a long description is not enough.
 :::
 
-::: step Write your standard disclosure lines
+## Do it, step by step
+
+::: step 1. List your income types
+Write ads, affiliate, sponsors.
+
+**You know it worked when** the list exists.
 :::
 
-::: step Add the paid promotion step to your upload checklist
+::: step 2. Write disclosure lines
+Write one per type.
+
+**You know it worked when** lines are saved.
 :::
+
+::: step 3. Add them to uploads
+Use the paid promotion checkbox for sponsors.
+
+**You know it worked when** the checkbox is ticked when needed.
+:::
+
+::: step 4. Review
+Check older videos.
+
+**You know it worked when** gaps are fixed.
+:::
+
+## If something goes wrong
+
+- **Unsure rules:** read FTC and EU guidance.
+- **Old videos without disclosure:** edit them.
+- **Not legal advice.**
 
 ::: checklist Disclosure
 

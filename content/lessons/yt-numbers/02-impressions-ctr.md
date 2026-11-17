@@ -3,12 +3,12 @@ slug: yt-impressions-ctr
 title: Impressions and click-through rate
 summary: Understand what an impression is, what click-through rate measures, YouTube's own typical range, why CTR falls as a video spreads, and what to change when it's low.
 outcome: You can read your impressions and CTR correctly and decide whether your title and thumbnail need work.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help (9314486): impression = thumbnail shown over 1 second with at least half visible on YouTube surfaces (Home, search, feeds, Up Next, playlists); not counted: external embeds, mobile web, YouTube Kids, Music, cards/end screens, notifications, background tabs. CTR FAQ (7628154): half of all channels and videos have impressions CTR between 2% and 10%; new channels and videos under 100 views vary more; CTR naturally drops when a video reaches broader audiences such as Home. Diagnosis table is ours. Checked 2026-11-07."
+verifyNotes: "YouTube Help (9314486): impression = thumbnail shown over 1 second with at least half visible on YouTube surfaces (Home, search, feeds, Up Next, playlists); not counted: external embeds, mobile web, YouTube Kids, Music, cards/end screens, notifications, background tabs. CTR FAQ (7628154): half of all channels and videos have impressions CTR between 2% and 10%; new channels and videos under 100 views vary more; CTR naturally drops when a video reaches broader audiences such as Home. Diagnosis table is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Impressions and click-through rate",
@@ -65,6 +65,38 @@ Never raise CTR with misleading packaging: retention and satisfaction drop, and 
 ::: callout mistake
 Comparing your CTR with numbers in a YouTuber's video ("you need 10%!"). YouTube's own range is wide, and your niche, traffic source and video size all change it.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the data
+In Analytics, Content, Reach see impressions and CTR.
+
+**You know it worked when** both show.
+:::
+
+::: step 2. Compare with your average
+Write your usual CTR.
+
+**You know it worked when** a baseline exists.
+:::
+
+::: step 3. Diagnose
+Use the guide in the lesson.
+
+**You know it worked when** a cause is noted.
+:::
+
+::: step 4. Improve
+Change the title or thumbnail.
+
+**You know it worked when** a change is dated.
+:::
+
+## If something goes wrong
+
+- **CTR very high on few impressions:** wait.
+- **CTR drops with growth:** this can be normal.
+- **No clickbait.**
 
 ::: checklist Impressions and CTR
 

@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free plans available
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Free plans per each tool's site; limits change. Written 2026-11-14."
+verifyNotes: "Free plans per each tool's site; limits change. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - { label: "Trello", url: "https://trello.com/", note: Free boards }
 ---
@@ -42,11 +42,37 @@ Each card is one video, with: owner, due date, links to files, the brief.
 Notion and Trello both have free plans. Pick one and stick with it. The tool matters less than everyone using it.
 :::
 
-::: step Create the board with your stages
+## Do it, step by step
+
+::: step 1. Create the board
+In Notion or Trello create a board.
+
+**You know it worked when** columns exist.
 :::
 
-::: step Add your next 4 videos as cards
+::: step 2. Add video cards
+Add one card per video.
+
+**You know it worked when** cards exist.
 :::
+
+::: step 3. Invite the team
+Share access.
+
+**You know it worked when** members can see it.
+:::
+
+::: step 4. Hold a weekly check
+Add a 15-minute meeting.
+
+**You know it worked when** it repeats.
+:::
+
+## If something goes wrong
+
+- **Board messy:** archive done cards.
+- **People ignore it:** keep it simple.
+- **One place for everything.**
 
 ::: checklist Board
 

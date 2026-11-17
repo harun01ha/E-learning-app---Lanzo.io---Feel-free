@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Affiliate program rules vary; Amazon Associates and others require disclosure. FTC and EU guidance linked. Written 2026-11-14."
+verifyNotes: "Affiliate program rules vary; Amazon Associates and others require disclosure. FTC and EU guidance linked. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -44,11 +44,37 @@ Many faceless videos naturally mention tools, books or gear. Affiliate links tur
 Say clearly that you earn from the links, near the link itself: "I earn a commission if you buy through these links." In the video, say it out loud when you recommend the product.
 :::
 
-::: step Make your affiliate links sheet
+## Do it, step by step
+
+::: step 1. Build the system
+List products for each video type.
+
+**You know it worked when** a list exists.
 :::
 
-::: step Add links to your top 20 videos
+::: step 2. Add links
+Add links to each description.
+
+**You know it worked when** links work.
 :::
+
+::: step 3. Disclose
+Add a disclosure line.
+
+**You know it worked when** it shows.
+:::
+
+::: step 4. Track clicks
+Check the programme dashboard monthly.
+
+**You know it worked when** you have clicks and sales.
+:::
+
+## If something goes wrong
+
+- **No sales:** change the product.
+- **Links dead:** check monthly.
+- **Be honest.**
 
 ::: checklist Affiliates
 

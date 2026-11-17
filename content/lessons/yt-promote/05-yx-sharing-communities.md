@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Each community sets its own self-promotion rules; always read them first. Pinterest website claim per Pinterest Help. Written 2026-11-14."
+verifyNotes: "Each community sets its own self-promotion rules; always read them first. Pinterest website claim per Pinterest Help. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Pinterest Help: Claim your website",
@@ -49,14 +49,37 @@ Give value first. Answer the question in the post itself, and add your video as 
 Never post the same link in many places at once, or use fake accounts to upvote it. That is spam and can get your channel and accounts banned.
 :::
 
-::: step Find 5 communities and read their rules
+## Do it, step by step
+
+::: step 1. Read the rules
+Read each community rules page.
+
+**You know it worked when** you know the limits.
 :::
 
-::: step Help in them for 2 weeks before sharing
+::: step 2. Be helpful first
+Answer questions without links for a week.
+
+**You know it worked when** you have helpful posts.
 :::
 
-::: step Share one video where it truly answers a question
+::: step 3. Share when allowed
+Share only when it helps.
+
+**You know it worked when** one post is made.
 :::
+
+::: step 4. Check results
+Use Analytics traffic sources.
+
+**You know it worked when** a note exists.
+:::
+
+## If something goes wrong
+
+- **Post removed:** accept it.
+- **Banned:** leave.
+- **Never spam.**
 
 ::: checklist Communities
 

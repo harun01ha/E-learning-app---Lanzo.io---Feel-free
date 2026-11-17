@@ -3,12 +3,12 @@ slug: yx-hiring-editors
 title: "Hiring editors"
 summary: "Hire a video editor who follows your style guide and hits your deadlines."
 outcome: "You have an editing style guide and a tested editor."
-estMinutes: 40
+estMinutes: 35
 difficulty: medium
 estCostText: Paid test edit
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Rates vary by region and skill. Process is ours. Written 2026-11-14."
+verifyNotes: "Rates vary by region and skill. Process is ours. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Upwork: Hire freelancers",
@@ -44,11 +44,37 @@ Editing takes the most hours per video. A good editor who knows your style keeps
 Make sure your editor uses only music and footage you have a licence for, and keeps a list of sources for each video. It protects you from copyright claims.
 :::
 
-::: step Write your editing style guide
+## Do it, step by step
+
+::: step 1. Write the style guide
+Add fonts, music and pace.
+
+**You know it worked when** a guide exists.
 :::
 
-::: step Run a paid test with 2 to 3 editors
+::: step 2. Send a test
+Pay for one edit.
+
+**You know it worked when** a sample arrives.
 :::
+
+::: step 3. Review
+Compare with the guide.
+
+**You know it worked when** notes are written.
+:::
+
+::: step 4. Hire
+Agree on rate and turnaround.
+
+**You know it worked when** the terms are written.
+:::
+
+## If something goes wrong
+
+- **Poor sample:** thank and try another.
+- **Files lost:** use shared storage.
+- **Check music licences.**
 
 ::: checklist Editor
 

@@ -3,12 +3,12 @@ slug: yx-own-digital-products
 title: "Your own digital products"
 summary: "Create a simple digital product your viewers want, and sell it from your videos."
 outcome: "You have validated and outlined your first digital product."
-estMinutes: 40
+estMinutes: 35
 difficulty: medium
 estCostText: Free to low cost
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Product ideas and validation method are ours. Digital sales to EU buyers may need VAT handling; many platforms collect it for you. Check your selling platform. Written 2026-11-14."
+verifyNotes: "Product ideas and validation method are ours. Digital sales to EU buyers may need VAT handling; many platforms collect it for you. Check your selling platform. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "European Commission: VAT on digital services (OSS)",
@@ -45,11 +45,37 @@ Use a platform that handles payment and EU VAT for digital goods, link it in des
 Don't build for months before asking anyone. A small, quick product that sells teaches you more than a perfect one that doesn't.
 :::
 
-::: step List 3 product ideas from your comments
+## Do it, step by step
+
+::: step 1. Pick an idea
+Choose one product for your viewers.
+
+**You know it worked when** one is chosen.
 :::
 
-::: step Test demand with a poll or waiting list
+::: step 2. Validate
+Ask viewers if they would buy.
+
+**You know it worked when** you have replies.
 :::
+
+::: step 3. Build a small version
+Make the first version.
+
+**You know it worked when** a file exists.
+:::
+
+::: step 4. Sell it
+Add a link in the description.
+
+**You know it worked when** the link works.
+:::
+
+## If something goes wrong
+
+- **No buyers:** ask why.
+- **Support questions:** write an FAQ.
+- **Check refund rules.**
 
 ::: checklist Product
 

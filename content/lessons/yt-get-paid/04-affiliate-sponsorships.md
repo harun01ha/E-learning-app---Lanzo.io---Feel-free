@@ -3,12 +3,12 @@ slug: yt-affiliate-sponsorships
 title: Affiliate links and sponsorships, with honest disclosure
 summary: Earn from affiliate links and sponsors before or alongside the Partner Program, choose offers that fit your viewers, and disclose them the way the FTC, EU rules and YouTube require.
 outcome: You have an affiliate plan for your niche, a disclosure script, and a checklist for evaluating sponsors.
-estMinutes: 40
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC Endorsement Guides FAQ: disclose affiliate links in the video itself, not only the description, and near the links; 'I get commissions for purchases made through links in this post' is an example; 'affiliate link' alone not adequate; sponsorship disclosure at the beginning, repeated, both spoken and on screen. YouTube paid promotion box (154235). Amazon Associates: 3 qualifying sales within 180 days, no self-purchases, disclosure 'As an Amazon Associate I earn from qualifying purchases' (SellerSprite, May 2026). EU Influencer Legal Hub (shared creator basics). Fake sponsorship scams targeting YouTubers (Help Net Security, 8 Oct 2026). Checked 2026-11-07."
+verifyNotes: "FTC Endorsement Guides FAQ: disclose affiliate links in the video itself, not only the description, and near the links; 'I get commissions for purchases made through links in this post' is an example; 'affiliate link' alone not adequate; sponsorship disclosure at the beginning, repeated, both spoken and on screen. YouTube paid promotion box (154235). Amazon Associates: 3 qualifying sales within 180 days, no self-purchases, disclosure 'As an Amazon Associate I earn from qualifying purchases' (SellerSprite, May 2026). EU Influencer Legal Hub (shared creator basics). Fake sponsorship scams targeting YouTubers (Help Net Security, 8 Oct 2026). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: Endorsement Guides, what people are asking",
@@ -81,6 +81,38 @@ Fake sponsorship emails are one of the most common ways YouTube channels get hac
 ::: callout mistake
 Putting "links may be affiliate" at the very bottom of a long description and never saying it in the video.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose a programme
+Pick one affiliate programme that fits your viewers.
+
+**You know it worked when** you have an approved link.
+:::
+
+::: step 2. Add the link and disclosure
+Paste the link in the description with a disclosure line above it.
+
+**You know it worked when** the line and link are saved.
+:::
+
+::: step 3. Disclose in the video
+Add the disclosure at the start of the video.
+
+**You know it worked when** it is in the script.
+:::
+
+::: step 4. Check a sponsor
+Use the checklist before you accept.
+
+**You know it worked when** you accept or decline.
+:::
+
+## If something goes wrong
+
+- **Link broken:** test it.
+- **Unsure about rules:** read FTC guidance.
+- **Be honest.**
 
 ::: checklist Affiliates and sponsors
 

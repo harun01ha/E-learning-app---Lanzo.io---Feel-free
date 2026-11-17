@@ -3,12 +3,12 @@ slug: yt-comments-community
 title: Comments and community
 summary: Use comments as research and as a way to build loyal viewers, set up moderation and blocked words, handle criticism and spam, and use the Posts tab between videos.
 outcome: Your comment settings are set up, and you have a routine for replying and collecting video ideas from comments.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Comment moderation options (hold potentially inappropriate comments, blocked words, hold links) in YouTube Studio settings; Posts tab available with standard features (9890437); pinned comments need advanced features. Scam comments impersonating creators are a known pattern (YouTube Help spam policy 2801973). Reply routine is our guidance. Checked 2026-11-07."
+verifyNotes: "Comment moderation options (hold potentially inappropriate comments, blocked words, hold links) in YouTube Studio settings; Posts tab available with standard features (9890437); pinned comments need advanced features. Scam comments impersonating creators are a known pattern (YouTube Help spam policy 2801973). Reply routine is our guidance. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Access features on YouTube",
@@ -76,6 +76,38 @@ End your video with a specific question ("Which ancient invention should I cover
 ::: callout mistake
 Deleting every negative comment. Honest corrections, handled well, make your channel look more trustworthy.
 :::
+
+## Do it, step by step
+
+::: step 1. Set moderation
+In Studio open Settings, Community and add blocked words.
+
+**You know it worked when** the settings are saved.
+:::
+
+::: step 2. Reply routine
+Reply to comments for 10 minutes a day.
+
+**You know it worked when** the routine is in your calendar.
+:::
+
+::: step 3. Use comments as research
+Copy questions into your ideas list.
+
+**You know it worked when** three ideas are saved.
+:::
+
+::: step 4. Handle criticism
+Reply calmly or ignore.
+
+**You know it worked when** you have a rule.
+:::
+
+## If something goes wrong
+
+- **Spam:** hold for review.
+- **Abuse:** hide the user.
+- **Do not argue.**
 
 ::: checklist Community
 

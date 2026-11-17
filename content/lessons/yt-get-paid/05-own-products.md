@@ -3,12 +3,12 @@ slug: yt-own-products
 title: Your own products, later
 summary: Explore digital products a faceless channel can sell once it has loyal viewers, such as guides, templates and prompt packs, how to test demand before building, and the basic rules for selling online.
 outcome: You have one product idea and a simple way to test demand before you build it.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: Free to plan
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Product ideas and demand tests are our guidance. YouTube Shopping availability is part of the first YPP level (13429240). EU consumer rules: 14-day withdrawal right for distance sales; for digital content the right can end once download starts with the buyer's express consent and acknowledgement (Consumer Rights Directive 2011/83/EU, general information). Selling digital products is covered in depth in the Digital products route. Checked 2026-11-07."
+verifyNotes: "Product ideas and demand tests are our guidance. YouTube Shopping availability is part of the first YPP level (13429240). EU consumer rules: 14-day withdrawal right for distance sales; for digital content the right can end once download starts with the buyer's express consent and acknowledgement (Consumer Rights Directive 2011/83/EU, general information). Selling digital products is covered in depth in the Digital products route. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "EUR-Lex: Consumer Rights Directive 2011/83/EU",
@@ -67,6 +67,38 @@ Your sources and prompt libraries are already half a product. Viewers often valu
 ::: callout mistake
 Spending two months building a course before you have 1,000 interested viewers. Test demand first.
 :::
+
+## Do it, step by step
+
+::: step 1. List product ideas
+Write three products that fit your channel.
+
+**You know it worked when** three ideas exist.
+:::
+
+::: step 2. Test demand
+Ask viewers in a community post or a comment.
+
+**You know it worked when** you have replies.
+:::
+
+::: step 3. Pick where to sell
+Choose a platform and read its fees.
+
+**You know it worked when** one is chosen.
+:::
+
+::: step 4. Check the basic rules
+Check tax and refund rules with an accountant.
+
+**You know it worked when** you know the basics.
+:::
+
+## If something goes wrong
+
+- **No demand:** change the idea.
+- **Too early:** wait until your audience is larger.
+- **Not legal advice.**
 
 ::: checklist Own products
 

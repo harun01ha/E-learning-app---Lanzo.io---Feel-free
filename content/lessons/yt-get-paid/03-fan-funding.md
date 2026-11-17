@@ -3,12 +3,12 @@ slug: yt-fan-funding
 title: "Fan funding: memberships, Super Thanks and Super Chat"
 summary: Learn how viewers can support your channel directly, what each fan funding tool needs, how faceless channels can offer real value to members, and the rules around kids' content.
 outcome: You know which fan funding tools you can use and have a simple membership idea for later.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Fan funding available from the first YPP level (500 subs, 3 uploads in 90 days, 3,000 hours or 3M Shorts views; 13429240). Channel memberships (7636690): need fan-funding eligibility, available in about 100 countries, channel not set as made for kids and without a significant number of made-for-kids videos; refunds deducted from channel's share. Super Thanks, Super Chat and Super Stickers are fan funding features. US withholding applies to these from US viewers (10391362). Membership perk ideas are ours. Checked 2026-11-07."
+verifyNotes: "Fan funding available from the first YPP level (500 subs, 3 uploads in 90 days, 3,000 hours or 3M Shorts views; 13429240). Channel memberships (7636690): need fan-funding eligibility, available in about 100 countries, channel not set as made for kids and without a significant number of made-for-kids videos; refunds deducted from channel's share. Super Thanks, Super Chat and Super Stickers are fan funding features. US withholding applies to these from US viewers (10391362). Membership perk ideas are ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Expanded YouTube Partner Program",
@@ -66,6 +66,38 @@ Start with **one** membership level. Add more only when members ask.
 ::: callout mistake
 Launching memberships with ten perks in month one and dropping them in month three. Members feel misled and cancel.
 :::
+
+## Do it, step by step
+
+::: step 1. Check eligibility
+In Earn see which fan funding tools are open to you.
+
+**You know it worked when** you know what is available.
+:::
+
+::: step 2. Choose one
+Pick one tool to start.
+
+**You know it worked when** one is chosen.
+:::
+
+::: step 3. Write the perks
+Write simple perks you can deliver.
+
+**You know it worked when** a perks list exists.
+:::
+
+::: step 4. Turn it on
+Switch it on in Earn.
+
+**You know it worked when** the tool shows active.
+:::
+
+## If something goes wrong
+
+- **Not available:** reach the threshold first.
+- **Few supporters:** be patient.
+- **Never promise what you cannot deliver.**
 
 ::: checklist Fan funding
 

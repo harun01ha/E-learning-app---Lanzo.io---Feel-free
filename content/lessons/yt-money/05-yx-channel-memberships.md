@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Channel memberships eligibility and revenue share per YouTube Help (7636690). Check current eligibility thresholds. Written 2026-11-14."
+verifyNotes: "Channel memberships eligibility and revenue share per YouTube Help (7636690). Check current eligibility thresholds. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Channel memberships",
@@ -38,11 +38,37 @@ A small group of fans paying a few dollars a month gives you steady income that 
 Thank members by name (with permission) in a monthly post. Feeling seen keeps people subscribed.
 :::
 
-::: step Check you're eligible in YouTube Studio
+## Do it, step by step
+
+::: step 1. Check eligibility
+In Earn see Memberships.
+
+**You know it worked when** you know yes or no.
 :::
 
-::: step Choose one level and three perks
+::: step 2. Write three perks
+Pick simple perks.
+
+**You know it worked when** three perks are listed.
 :::
+
+::: step 3. Set a price
+Choose a level.
+
+**You know it worked when** the price is saved.
+:::
+
+::: step 4. Announce
+Post in the Community tab.
+
+**You know it worked when** the post is live.
+:::
+
+## If something goes wrong
+
+- **Not eligible:** reach the threshold.
+- **Perks too heavy:** simplify.
+- **Deliver what you promise.**
 
 ::: checklist Memberships
 
