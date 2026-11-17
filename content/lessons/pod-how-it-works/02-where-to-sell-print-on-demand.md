@@ -3,12 +3,12 @@ slug: where-to-sell-print-on-demand
 title: "Where to sell: Etsy, your own store, other marketplaces"
 summary: The main places to sell print-on-demand products, what each costs, and why this course starts on Etsy.
 outcome: You know why you'll start on Etsy and what you'd need for your own store later.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: Etsy fees (listing $0.20 for 4 months, 6.5% transaction fee including shipping) checked on Etsy's Help Center on 2026-11-06. Shopify Basic price from shopify.com/pricing (US) on 2026-10-26. Printify's channel difficulty table from its 2026 guide. Amazon Merch on Demand needs an application to join; check its current status before relying on it.
+verifyNotes: "Etsy fees (listing $0.20 for 4 months, 6.5% transaction fee including shipping) checked on Etsy's Help Center on 2026-11-06. Shopify Basic price from shopify.com/pricing (US) on 2026-10-26. Printify's channel difficulty table from its 2026 guide. Amazon Merch on Demand needs an application to join; check its current status before relying on it. Steps added 2026-11-17; fee example uses checked Etsy numbers, re-check before use."
 sources:
   - {
       label: "Etsy Help: Fees and taxes for selling on Etsy",
@@ -88,6 +88,37 @@ A marketplace can change its fees or rules, or suspend a shop that breaks them. 
 - [ ] You can't use your own brand :: You can.
 - [x] Nobody visits unless you bring them, usually with ads :: Right. Plus a monthly plan.
       :::
+
+## Do it, step by step
+
+::: step 1. Open the Etsy fees page
+Search "Etsy fees and taxes for selling" in your browser and open the official Etsy help page (it is in the sources below). Find the listing fee, how long a listing lasts and the transaction fee. Check each number against this lesson, because fees change.
+
+**You know it worked when** you wrote down the three fees with today's date.
+:::
+
+::: step 2. Work out the fees on one sale
+Open a sheet and type: price 25, shipping 0. In another cell, type the transaction fee as `=25*0.065`, which is $1.63. Add the listing fee of $0.20. Add a card fee by checking Etsy's page for your country. Put the total and see what is left.
+
+**You know it worked when** you have a number for Etsy's cut of a $25 sale.
+:::
+
+::: step 3. Search as a buyer
+Open Etsy and search for a gift idea in a topic you like. Open three shops. For each, write the price, the number of reviews and one thing about the listing that made you want to click.
+
+**You know it worked when** you have three rows of notes.
+:::
+
+::: step 4. Write your decision
+Write one sentence: "I will start on ___ because ___." If you choose something other than Etsy, write what you will do to bring visitors.
+
+**You know it worked when** the sentence names a place and a reason.
+:::
+
+## If something goes wrong
+
+- **Etsy fees differ from this lesson.** Use the numbers on Etsy's page and note the date. They change.
+- **You cannot sell on Etsy in your country.** Check Etsy's list of selling countries. If it is not there, ask in the next lesson about another marketplace and come back to this decision.
 
 ::: checklist My sales channel
 

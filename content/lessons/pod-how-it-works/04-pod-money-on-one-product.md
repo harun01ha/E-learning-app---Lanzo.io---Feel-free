@@ -3,12 +3,12 @@ slug: pod-money-on-one-product
 title: "The money on one product: base price, shipping, Etsy fees, your profit"
 summary: Add an Etsy and print-on-demand tab to your profit sheet and see what one sale really leaves you.
 outcome: Your profit sheet shows the profit on one real product after every Etsy fee.
-estMinutes: 25
+estMinutes: 40
 difficulty: medium
 estCostText: Free (Google Sheets or Excel)
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy fees checked on Etsy's Help Center on 2026-11-06: listing $0.20, transaction 6.5% of the order total including shipping, payment processing 3% + $0.25 (US) and 4% + €0.30 (most EU countries), currency conversion 2.5%, regulatory operating fee in France, Italy and Spain (rate on a separate Etsy page). Offsite Ads 15% (12% above $10,000 a year) from Printify and Printful help centres. Product and shipping costs in the example are example figures."
+verifyNotes: "Etsy fees checked on Etsy's Help Center on 2026-11-06: listing $0.20, transaction 6.5% of the order total including shipping, payment processing 3% + $0.25 (US) and 4% + €0.30 (most EU countries), currency conversion 2.5%, regulatory operating fee in France, Italy and Spain (rate on a separate Etsy page). Offsite Ads 15% (12% above $10,000 a year) from Printify and Printful help centres. Product and shipping costs in the example are example figures. Steps added 2026-11-17; formulas checked by hand against the worked example."
 sources:
   - {
       label: "Etsy Help: Fees and taxes for selling on Etsy",
@@ -71,6 +71,50 @@ The base price, shipping and sale price are **example figures** to show the meth
 | **Margin (M)**             | **26%**                                  |
 
 About $7 a shirt, **before** any ads and before your own time. Printful's guide suggests aiming for a margin of 20 to 50%; this example sits near the bottom of that range.
+
+## Do it, step by step
+
+::: step 1. Make the tab and the headers
+Open your profit sheet (from "The money in plain numbers") or a new Google Sheet. Add a tab called "Etsy POD". In row 1 type the 13 headers A to M from the table above, one per cell.
+
+**You know it worked when** cells A1 to M1 hold the headers in order.
+:::
+
+::: step 2. Type the example numbers in row 2
+In row 2 type: A2 "Cat mom tee", B2 28, C2 0, E2 12, F2 4.75, G2 0.2, J2 `=0.03*B2`. These are the example figures; use your own base price and shipping later.
+
+**You know it worked when** row 2 holds those values and no errors show.
+:::
+
+::: step 3. Add the formulas
+Type: D2 `=B2+C2`, H2 `=0.065*D2`, I2 `=0.03*D2+0.25`, K2 `=E2+F2+G2+H2+I2+J2`, L2 `=D2-K2`, M2 `=L2/D2`. Format M2 as a percentage.
+
+**You know it worked when** K2 shows 20.70, L2 shows 7.30 and M2 shows 26%.
+:::
+
+::: step 4. Add the worst-case row
+Copy row 2 to row 3. Name it "Cat mom tee, Offsite Ads". Add the 15% fee by changing K3 to `=E3+F3+G3+H3+I3+J3+0.15*D3`.
+
+**You know it worked when** L3 shows $3.10.
+:::
+
+::: step 5. Put in your real product
+Copy row 2 to row 4. Replace E and F with the real base price and shipping from your print company, and B with the price you would charge. If you are in the EU, change the card fee to `=0.04*D4+0.3`.
+
+**You know it worked when** you have a profit and a margin for your own product.
+:::
+
+::: step 6. Try three prices
+Change B4 to three different prices (for example 24.99, 27.99 and 31.99) and write the profit and margin for each in a note.
+
+**You know it worked when** you can say which price gives a margin of at least 20%.
+:::
+
+## If something goes wrong
+
+- **K2 does not show 20.70.** Check G2 is 0.2 and J2 is 0.84, and that no cell holds text instead of a number.
+- **The margin shows 0.26 instead of 26%.** Format the cell as a percentage.
+- **Fees on your country's Etsy page differ.** Use your page's numbers and note the date.
 
 ## Two fees that can surprise you
 

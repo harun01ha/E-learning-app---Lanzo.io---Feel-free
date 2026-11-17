@@ -3,12 +3,12 @@ slug: print-companies-compared
 title: Printify, Printful and Gelato compared
 summary: How the three big print companies work, what their free and paid plans cost, and a simple rule for picking one.
 outcome: You have picked one print company to start with and opened a free account.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free plans available
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-05/06 on official pages: Printify Premium $39/month (from 17 Feb 2026) or $299/year, up to 20% off most products (Printify Help Center). Printful free to use; Growth $24.99/month, free from $12K/year in sales, up to 33% off products, 25% off samples; Free plan 20% off samples (printful.com/pricing). Gelato free plan (2 stores); Gelato+ $29.99/month or $239.88/year, local production in 33 countries (Gelato support). Prices change often: review every 3 months."
+verifyNotes: "Checked 2026-11-05/06 on official pages: Printify Premium $39/month (from 17 Feb 2026) or $299/year, up to 20% off most products (Printify Help Center). Printful free to use; Growth $24.99/month, free from $12K/year in sales, up to 33% off products, 25% off samples; Free plan 20% off samples (printful.com/pricing). Gelato free plan (2 stores); Gelato+ $29.99/month or $239.88/year, local production in 33 countries (Gelato support). Prices change often: review every 3 months.  Steps expanded 2026-11-17; Canva, Printify and Printful screens are from memory and search snippets because the help centres could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printify Help: Premium plan changes (Feb 2026)",
@@ -68,13 +68,37 @@ Pick the company that has, in this order:
 
 Price comes fourth. A dollar cheaper is worth nothing if a buyer leaves a 1-star review.
 
-::: step Open a free account
-Create a free account with the company you picked. Don't connect your shop or enter card details yet; you'll do that in the "Open your Etsy shop" phase.
+## Do it, step by step
+
+::: step 1. Check the facts for your country
+Open the pricing pages of the three companies (links below). Write in a sheet: the free plan, the paid plan price, and where the nearest printer is for your main buying country, US or EU. Add the date you checked.
+
+**You know it worked when** you have three rows with a plan, a price and a printer location.
 :::
 
-::: step Find one product in the catalogue
-Look up one product you'd like to sell. Note its base price and the shipping cost to your main buying country. You'll use these in the next lesson.
+::: step 2. Choose using the three-step rule
+Write the product you want, the country of most of your buyers, and which company has a printer there. Pick one company. If two tie, choose the one with a free sample discount.
+
+**You know it worked when** you have one company and one sentence of reason.
 :::
+
+::: step 3. Open a free account
+Go to the company's website, click **Sign up**, and use your email. Choose the free plan. Do not connect your shop or enter card details yet; you will do that in the "Open your Etsy shop" phase.
+
+**You know it worked when** you see the company's dashboard with an empty store list.
+:::
+
+::: step 4. Find one product in the catalogue
+Open the product catalogue and search the product you want, for example "T-shirt". Open one and write the base price and the shipping cost to your main buying country. You will use these in the next lesson.
+
+**You know it worked when** you have a base price and a shipping cost written in your sheet.
+:::
+
+## If something goes wrong
+
+- **The company asks for a card at sign-up.** Close the page and look for the free plan button. If it still asks, pick another company.
+- **The product shows many providers with different prices.** On Printify, pick the one near your buyers with a good rating, and note its name.
+- **Prices differ from this lesson.** Use the website's numbers and write the date.
 
 ::: callout mistake
 Don't mix three print companies on day one. Each has its own catalogue, sizes and colours, and your listings get confusing. Start with one; you can add a second later for a product the first doesn't do well.

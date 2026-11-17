@@ -3,12 +3,12 @@ slug: what-it-costs-to-start
 title: "What it costs to start: US and EU examples"
 summary: A cost breakdown for a first dropshipping test, with checked platform prices and clearly marked example figures.
 outcome: You have your own start-up cost sheet with a total.
-estMinutes: 20
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-01-26
-verifyNotes: Shopify plan prices, trial and card rates checked on shopify.com/pricing (US page, USD) on 2026-10-26. Shopify Payments country list checked on Shopify's help center on 2026-10-26. Domain, sample, app and licence costs are example figures, not checked prices. Review often; prices change.
+verifyNotes: "Shopify plan prices, trial and card rates checked on shopify.com/pricing (US page, USD) on 2026-10-26. Shopify Payments country list checked on Shopify's help center on 2026-10-26. Domain, sample, app and licence costs are example figures, not checked prices. Review often; prices change. Steps added 2026-11-17; formulas checked by hand against the worked example."
 sources:
   - {
       label: Shopify pricing,
@@ -103,6 +103,37 @@ Don't skip the safety buffer. Something always costs more than planned: a second
 - I added a 20% safety buffer
 - My total is an amount I could lose without it hurting my rent or bills
   :::
+
+## Do it, step by step
+
+::: step 1. Build the cost table
+In a new sheet type these headers in row 1: Item, Amount, Note. Copy the worked example lines into rows 2 to 7 in this order: Shopify first 3 months, Shopify month 4, Domain, Sample, Apps, Ad test budget. Use your own numbers where you have them, and keep the example numbers where you do not.
+
+**You know it worked when** six rows have an item and an amount.
+:::
+
+::: step 2. Add the safety buffer and the total
+In row 8 type "Safety buffer (20%)" and in B8 type `=ROUND(SUM(B2:B7)*0.2,0)`. In row 9 type "Total" and in B9 type `=SUM(B2:B8)`.
+
+**You know it worked when** the example numbers give a buffer of $76 and a total of $458.
+:::
+
+::: step 3. Check your country's Shopify price
+Open the Shopify pricing page for your country and compare the Basic plan price with what you typed. Change the amount if it differs, and write the date you checked in the Note column.
+
+**You know it worked when** the plan lines show your own country's price and a date.
+:::
+
+::: step 4. Test it against your own limit
+Write below the table: "The most I can lose without hurting my rent or bills is $___". If the total is above that, change one line, usually the ad test budget, and look at the new total.
+
+**You know it worked when** your total is at or under your limit.
+:::
+
+## If something goes wrong
+
+- **The total is far above your limit.** Lower the ad test budget first. A small paid test gives less proof, so plan to use free organic videos first.
+- **A price is not in dollars.** Write it in your own currency and add a note. Do not mix currencies in one sum.
 
 ::: assignment note Your start-up total
 Copy the worked example into your sheet, replace the example figures with your own, and write your total here. If it's bigger than your budget, write which line you will reduce. The ad test budget is usually the first to adjust.

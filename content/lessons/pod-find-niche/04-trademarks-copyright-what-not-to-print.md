@@ -3,12 +3,12 @@ slug: trademarks-copyright-what-not-to-print
 title: Trademarks, copyright and what you must never print
 summary: The difference between trademark and copyright, the designs that get shops closed, and how to check a phrase for free in the US and the EU.
 outcome: Every phrase on your niche list has been checked for trademarks, and risky ideas are crossed out.
-estMinutes: 25
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy IP policy checked on etsy.com/legal/ip on 2026-11-06: sellers are responsible for not infringing; repeat notices can end selling privileges. USPTO Trademark Search (tmsearch.uspto.gov) replaced TESS in 2023 (uspto.gov). TMview is free and run by EUIPO; it is not an official register (tmdn.org). This lesson is general information, not legal advice."
+verifyNotes: "Etsy IP policy checked on etsy.com/legal/ip on 2026-11-06: sellers are responsible for not infringing; repeat notices can end selling privileges. USPTO Trademark Search (tmsearch.uspto.gov) replaced TESS in 2023 (uspto.gov). TMview is free and run by EUIPO; it is not an official register (tmdn.org). This lesson is general information, not legal advice.  Steps expanded 2026-11-17; Etsy, Pinterest, TikTok, Google Trends and eRank screens are from memory and search snippets because help centres could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy: Intellectual property policy",
@@ -30,6 +30,12 @@ sources:
 ::: why
 This is the lesson that protects your shop. Etsy's policy says sellers are responsible for making sure they aren't infringing, and it can end selling privileges after repeated notices. One careless design can cost you everything you built. The checks take minutes.
 :::
+
+## Before you start
+
+- **Every phrase you plan to use**, in your sheet.
+- **A column called "Checked" with the date.**
+- **About 40 minutes**, two to three minutes per phrase.
 
 ## Two different rights
 
@@ -56,19 +62,55 @@ You need to avoid both.
 
 ::: step US: USPTO Trademark Search
 Go to **tmsearch.uspto.gov** (free). Search your exact phrase. Look for **live** marks covering clothing, mugs or the product you plan to sell. If you find one, drop the phrase.
+
+Open the site, choose the search for all marks, type your exact phrase in quotes, and read the status column: "live" means active.
+
+**You know it worked when** you saw a result page for your phrase, even if it shows no results.
 :::
 
 ::: step EU: TMview
 Go to **TMview** (free, run by the EU's trademark office). Search the same phrase. It covers the EU trademark office, national offices and many others. TMview says it is not an official register, so treat it as a check, not a guarantee.
+
+Open TMview, type the phrase, and filter by the product class you plan to sell (clothing is class 25; mugs and household goods are class 21).
+
+**You know it worked when** you can see whether your phrase appears in the EU or in any country you sell to.
 :::
 
 ::: step Search Etsy and Google too
 Search the phrase in quotes on Google and Etsy. If one company is clearly built around that exact phrase, avoid it even if you can't find a registration.
+
+**You know it worked when** you checked the first page of Google and the first two pages of Etsy for a business built on that phrase.
 :::
 
 ::: callout tip
 Common words used in a normal way are usually fine, for example "World's okayest gardener" is a common style of joke. The risk grows with short, catchy phrases that look like a slogan. When unsure, change the idea or skip it.
 :::
+
+## Write it down, step by step
+
+::: step 1. Add the check columns
+In your Niches sheet add: USPTO result, TMview result, Google or Etsy result, Decision, Date checked.
+
+**You know it worked when** the five columns exist.
+:::
+
+::: step 2. Check every phrase
+Run the three checks above for each phrase on your shortlist. Write what you found, even if it is "nothing". Mark Decision as "use", "change" or "drop".
+
+**You know it worked when** every phrase has all five columns filled and no empty cells.
+:::
+
+::: step 3. Drop or change
+For every "live" mark that covers clothing, mugs or your product, drop the phrase or change the idea so it no longer uses it.
+
+**You know it worked when** no phrase marked "use" has a live mark on your product type.
+:::
+
+## If something goes wrong
+
+- **The search site does not load.** Try again later. Do not skip the check.
+- **You are not sure if two phrases are too similar.** Treat it as a conflict and change your phrase.
+- **A phrase is already common on Etsy.** That does not make it safe. Check the register.
 
 ## If you get a notice
 

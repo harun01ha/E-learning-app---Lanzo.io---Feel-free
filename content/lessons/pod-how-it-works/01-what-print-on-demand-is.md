@@ -3,12 +3,12 @@ slug: what-print-on-demand-is
 title: What print on demand is, and what it isn't
 summary: How an order travels from a buyer to a print company and back, what you do yourself, and the honest downsides.
 outcome: You can explain print on demand in two sentences and name its three biggest risks.
-estMinutes: 12
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: Printful's average fulfilment time (2 to 5 business days, plus shipping) taken from Printful's own 2026 guide on 2026-11-05. Etsy's "production partner" rule checked on etsy.com/new-guidelines on 2026-11-05.
+verifyNotes: "Printful's average fulfilment time (2 to 5 business days, plus shipping) taken from Printful's own 2026 guide on 2026-11-05. Etsy's 'production partner' rule checked on etsy.com/new-guidelines on 2026-11-05. Steps added 2026-11-17; method only plus one Etsy look."
 sources:
   - {
       label: "Printful: How to start a print-on-demand business (2026)",
@@ -99,6 +99,31 @@ Think of print on demand as a design shop with a factory partner. Your job is to
 - [ ] The buyer, directly :: The buyer pays you.
 - [x] You, from your card or balance :: Right. You keep the difference after fees and any ads.
       :::
+
+## Do it, step by step
+
+::: step 1. Follow one real order on paper
+Take a sheet of paper or a note. Draw four boxes: Buyer, Your shop, Print company, Buyer again. Write the five steps from this lesson between them, and write the money moving at each step for an imaginary $25 T-shirt that costs you $12 to make.
+
+**You know it worked when** you can point to who pays whom at each step.
+:::
+
+::: step 2. Write your list of what is yours
+Copy the "Who does what" table into your note and put a tick next to every job in the "You do" column that you are happy to do every week. Put a question mark next to one you are unsure about.
+
+**You know it worked when** you know which job worries you most.
+:::
+
+::: step 3. Look at a real shop
+Open Etsy.com, search "funny gardening shirt", open one listing and scroll to the description. Look for a sentence about a production partner. Write down what it says.
+
+**You know it worked when** you found the sentence or noted that this shop does not show one.
+:::
+
+## If something goes wrong
+
+- **You think it sounds too passive to be true.** It is not passive. Count the hours in your "You do" column.
+- **You cannot find a production partner line.** Try another listing. Not every listing shows it in the same place.
 
 ::: checklist I understand the model
 

@@ -3,12 +3,12 @@ slug: pod-ideas-from-etsy-search
 title: Ideas from Etsy search and best sellers
 summary: Use Etsy's own search bar, filters and listing details to see what buyers look for and what already sells.
 outcome: Your niche list has notes on what already sells on Etsy for each idea.
-estMinutes: 25
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Etsy's search screens (suggestions, results count, listing labels such as bestseller or popular now, review counts) were NOT checked live from the sandbox. Check them on etsy.com before publishing; labels and filters change often.
+verifyNotes: "Etsy's search screens (suggestions, results count, listing labels such as bestseller or popular now, review counts) were NOT checked live from the sandbox. Check them on etsy.com before publishing; labels and filters change often.  Steps expanded 2026-11-17; Etsy, Pinterest, TikTok, Google Trends and eRank screens are from memory and search snippets because help centres could not be opened. Re-check before public launch."
 sources:
   - {
       label: Etsy,
@@ -21,18 +21,31 @@ sources:
 Etsy already shows you what buyers type and what they buy. Five minutes in the search bar beats an hour of guessing. You're not copying anyone; you're learning what a group of people wants so you can make something better and different.
 :::
 
+## Before you start
+
+- **Your 10 niche ideas** from the last lesson.
+- **A private browser window.** In Chrome press Ctrl+Shift+N (Cmd+Shift+N on a Mac).
+- **Your Niches sheet.**
+- **About 45 minutes.** Do five niches, about nine minutes each.
+
 ## Read the search bar
 
 ::: step Type the start of your niche
 Open Etsy in a private browser window (so your own history doesn't change the results) and type the start of a niche idea, for example "nurse gift". Don't press enter yet.
+
+**You know it worked when** you see a list of suggestions under the search box.
 :::
 
 ::: step Write down the suggestions [screenshot pod-find-niche-02-a.png]
 The list that drops down is what other buyers often search for. Write down every suggestion that matches your niche. These are real search phrases you can design for and use as tags later.
+
+**You know it worked when** your Niches tab has at least five real search phrases for this niche.
 :::
 
 ::: step Try the alphabet trick
 Type your niche plus a letter, like "nurse gift a", "nurse gift b", and so on. Each letter shows different suggestions. Stop when ideas repeat.
+
+**You know it worked when** new phrases stop appearing, or you reached the letter m.
 :::
 
 ## Read the results page
@@ -60,6 +73,12 @@ Results with brand names, characters or famous phrases in them may be infringing
 ## Fill in your sheet
 
 Add a "Niches" tab to your sheet with these columns: niche, search phrases, results count, price range, signs it sells (labels, reviews), the gap you see.
+
+## If something goes wrong
+
+- **No suggestions appear.** Check you typed at least four letters and are not logged out of the right country version of Etsy.
+- **Every result is huge and crowded.** Go one level deeper (add a detail) and search again.
+- **You cannot see result counts.** Use the review counts and the first two pages instead.
 
 ::: check Why search Etsy in a private browser window?
 
