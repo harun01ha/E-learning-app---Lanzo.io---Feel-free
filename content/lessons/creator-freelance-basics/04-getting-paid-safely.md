@@ -3,12 +3,12 @@ slug: getting-paid-safely
 title: Getting paid safely
 summary: Compare the common ways clients pay freelancers, what each one costs you, and the simple rules that stop you working for free.
 outcome: You have chosen your main payment method, know its fees, and have written your deposit and payment-term rules.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: "Free to set up; each payment method takes a fee or a currency spread"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "PayPal US merchant fees page dated 1 Sep 2026: invoicing paid from PayPal balance 3.49% + $0.49, cards via invoice 2.99% + $0.49, international +1.50%, currency conversion 4.00% (3.00% for some). Stripe US: cards 2.9% + 30c, international cards +1.5%, conversion +1%, Invoicing Starter 0.4% per paid invoice, ACH 0.8% capped at $5. Fees change often and differ by country: re-check before each review. Deposit and payment-term amounts are our guidelines. Checked 2026-11-07."
+verifyNotes: "PayPal US merchant fees page dated 1 Sep 2026: invoicing paid from PayPal balance 3.49% + $0.49, cards via invoice 2.99% + $0.49, international +1.50%, currency conversion 4.00% (3.00% for some). Stripe US: cards 2.9% + 30c, international cards +1.5%, conversion +1%, Invoicing Starter 0.4% per paid invoice, ACH 0.8% capped at $5. Fees change often and differ by country: re-check before each review. Deposit and payment-term amounts are our guidelines. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "PayPal: US merchant fees (1 September 2026)",
@@ -80,6 +80,32 @@ Starting work on a "we'll pay you after we see it" promise from a brand you have
 - [ ] You, and you just accept the loss :: Fees of 4% or more add up quickly.
 - [x] Build them into your price, or agree that the client pays them :: Right. Check your country's fee page before you choose a method.
       :::
+
+## Do it, step by step
+
+::: step 1. Compare payment methods
+List fees.
+
+**You know it worked when** a table exists.
+:::
+
+::: step 2. Write your five rules
+Deposit first.
+
+**You know it worked when** a page exists.
+:::
+
+::: step 3. Plan for late payment
+Template.
+
+**You know it worked when** saved.
+:::
+
+## If something goes wrong
+
+- **Client wants to pay outside the platform:** decline.
+- **Overpayment scam:** refuse.
+- **Not legal advice.**
 
 ::: checklist My payment rules
 

@@ -3,12 +3,12 @@ slug: your-minimum-rate
 title: Your minimum rate and working hours
 summary: Work out the lowest price you can accept per hour and per piece, based on the money you need, your costs, tax and the hours you can really bill.
 outcome: You have your own minimum hourly rate and minimum price per piece written down, and you know how many billable hours you have each week.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Worked example only, all figures labelled as examples. The 25% tax set-aside is our guideline, not a tax rate. Maths checked 2026-11-07: $1,100 / 0.75 = $1,466.67; 6 h x 4.33 weeks = 25.98 h; $1,466.67 / 25.98 = $56.45 an hour; 3 h x $56.45 = $169.35."
+verifyNotes: "Worked example only, all figures labelled as examples. The 25% tax set-aside is our guideline, not a tax rate. Maths checked 2026-11-07: $1,100 / 0.75 = $1,466.67; 6 h x 4.33 weeks = 25.98 h; $1,466.67 / 25.98 = $56.45 an hour; 3 h x $56.45 = $169.35.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -95,6 +95,32 @@ Forgetting unpaid hours. If you price as if every hour is billable, your real ho
 - [x] Time one piece from brief to delivery and multiply by your rate :: Right. Include calls, revisions and delivery, not only the making.
 - [ ] Charge your hourly rate once per piece :: A piece usually takes several hours from start to finish.
       :::
+
+## Do it, step by step
+
+::: step 1. Count your real hours
+Open a calendar and count the hours you can work each week.
+
+**You know it worked when** a number is written.
+:::
+
+::: step 2. Add the money you need
+Write monthly needs.
+
+**You know it worked when** a number is written.
+:::
+
+::: step 3. Put tax aside
+Add a percentage for tax and ask an accountant what applies.
+
+**You know it worked when** your minimum hourly rate shows.
+:::
+
+## If something goes wrong
+
+- **Rate looks too high:** raise skills or hours.
+- **Tax unclear:** ask an accountant.
+- **Not tax advice.**
 
 ::: checklist My numbers
 

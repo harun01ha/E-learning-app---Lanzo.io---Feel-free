@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC Disclosures 101: disclose any financial, employment, personal or family tie; free products count; in video say and show it; don't rely on platform tools alone; don't talk about products you haven't tried. EU Influencer Legal Hub launched 16 Oct 2023. EU AI Act Article 50 applies from 2 Aug 2026; deepfakes must be disclosed clearly; Commission guidelines 20 Jul 2026 (non-binding), voluntary code of practice. Scam patterns: ESET/Help Net Security 8 Oct 2026 (fake brand deals, fake collaboration platforms, 'Sign in with Google'); FTC fake check scams. Checked 2026-11-07."
+verifyNotes: "FTC Disclosures 101: disclose any financial, employment, personal or family tie; free products count; in video say and show it; don't rely on platform tools alone; don't talk about products you haven't tried. EU Influencer Legal Hub launched 16 Oct 2023. EU AI Act Article 50 applies from 2 Aug 2026; deepfakes must be disclosed clearly; Commission guidelines 20 Jul 2026 (non-binding), voluntary code of practice. Scam patterns: ESET/Help Net Security 8 Oct 2026 (fake brand deals, fake collaboration platforms, 'Sign in with Google'); FTC fake check scams. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -134,6 +134,32 @@ Trusting an offer because it uses the brand's real logo and mentions your videos
 - [ ] "collab" in your bio :: The bio is not with the content, and "collab" is vague.
 - [x] "Ad: thanks to [brand] for the free product" in the video :: Right. Clear words, with the content itself.
       :::
+
+## Do it, step by step
+
+::: step 1. Learn the disclosure rule
+Say when it is paid.
+
+**You know it worked when** you can explain it.
+:::
+
+::: step 2. Learn the scam signs
+List.
+
+**You know it worked when** three are named.
+:::
+
+::: step 3. Write your check
+Per client.
+
+**You know it worked when** a list exists.
+:::
+
+## If something goes wrong
+
+- **Too good to be true:** it is.
+- **Asked to pay first:** decline.
+- **Report scams.**
 
 ::: checklist Before I accept paid work
 

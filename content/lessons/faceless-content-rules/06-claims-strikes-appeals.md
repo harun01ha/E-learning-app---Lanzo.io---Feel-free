@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help: Content ID claims (6013276): block/monetize/track, not a strike, options: leave, remove segment (trim, mute, replace song with Audio Library), dispute; Shorts 1-3 min with active claim blocked; disputes without valid reason can lead to takedown and strike. Copyright strikes (2814000): Copyright School clears so strike expires after 90 days; 3 active strikes = termination; resolve by waiting, retraction or counter notification; scheduled removal gives 7 days to delete; deleting otherwise doesn't remove strike. Community Guidelines strikes (2802032): first violation usually a warning, policy training makes it expire after 90 days; strike 1 = 1 week no uploads, strike 2 within 90 days = 2 weeks, 3 in 90 days = removal; appeals possible; making another channel to get around it can terminate all. Checked 2026-11-07."
+verifyNotes: "YouTube Help: Content ID claims (6013276): block/monetize/track, not a strike, options: leave, remove segment (trim, mute, replace song with Audio Library), dispute; Shorts 1-3 min with active claim blocked; disputes without valid reason can lead to takedown and strike. Copyright strikes (2814000): Copyright School clears so strike expires after 90 days; 3 active strikes = termination; resolve by waiting, retraction or counter notification; scheduled removal gives 7 days to delete; deleting otherwise doesn't remove strike. Community Guidelines strikes (2802032): first violation usually a warning, policy training makes it expire after 90 days; strike 1 = 1 week no uploads, strike 2 within 90 days = 2 weeks, 3 in 90 days = removal; appeals possible; making another channel to get around it can terminate all. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Learn about Content ID claims",
@@ -88,6 +88,32 @@ Deleting a video the moment a claim appears. Read what the claim actually does f
 - [x] No :: Right. The owner can block, earn from or track the video, but it's not a strike.
 - [ ] Yes :: Claims and strikes are different things.
       :::
+
+## Do it, step by step
+
+::: step 1. Learn the three outcomes
+Claim, strike, takedown.
+
+**You know it worked when** named.
+:::
+
+::: step 2. Learn your options
+For a claim.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Write a plan
+If it happens.
+
+**You know it worked when** plan exists.
+:::
+
+## If something goes wrong
+
+- **Strike:** read the notice carefully.
+- **Wrong claim:** dispute with proof.
+- **Not legal advice.**
 
 ::: checklist If something happens
 

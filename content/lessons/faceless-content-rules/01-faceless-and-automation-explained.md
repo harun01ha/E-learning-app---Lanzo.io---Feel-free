@@ -3,12 +3,12 @@ slug: faceless-and-automation-explained
 title: What "faceless" and "YouTube automation" really mean
 summary: Understand what a faceless channel is, what people mean by "YouTube automation", and what the honest odds look like before you invest months of work.
 outcome: You can explain faceless content in your own words and you've decided, with clear eyes, whether to continue.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Partner Program thresholds from YouTube Help (expanded YPP, checked 2026-11-07): 500 subscribers + 3 public uploads in 90 days + 3,000 watch hours in 12 months or 3M Shorts views in 90 days for fan funding; 1,000 subscribers + 4,000 watch hours or 10M Shorts views for ad revenue. Inauthentic content policy renamed 15 Jul 2025. 'Automation' meaning is our summary of common usage in courses (Harun's 2026 course transcript). No success rates are given because no reliable public data exists."
+verifyNotes: "YouTube Partner Program thresholds from YouTube Help (expanded YPP, checked 2026-11-07): 500 subscribers + 3 public uploads in 90 days + 3,000 watch hours in 12 months or 3M Shorts views in 90 days for fan funding; 1,000 subscribers + 4,000 watch hours or 10M Shorts views for ad revenue. Inauthentic content policy renamed 15 Jul 2025. 'Automation' meaning is our summary of common usage in courses (Harun's 2026 course transcript). No success rates are given because no reliable public data exists.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube Partner Program overview and eligibility",
@@ -87,6 +87,32 @@ Buying an "automation" package, a done-for-you channel or a coaching program bef
 - [ ] 100 subscribers :: Much more than that.
 - [x] 1,000 subscribers and 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days :: Right. And you must follow the monetization policies.
       :::
+
+## Do it, step by step
+
+::: step 1. Read the definitions
+Faceless and automation.
+
+**You know it worked when** you can explain both.
+:::
+
+::: step 2. Read how YouTube pays
+Short version.
+
+**You know it worked when** notes exist.
+:::
+
+::: step 3. Write your approach
+Original work.
+
+**You know it worked when** one line is written.
+:::
+
+## If something goes wrong
+
+- **Get-rich-quick claims:** ignore.
+- **Unsure:** re-read the rules.
+- **Be original.**
 
 ::: checklist Before you continue
 

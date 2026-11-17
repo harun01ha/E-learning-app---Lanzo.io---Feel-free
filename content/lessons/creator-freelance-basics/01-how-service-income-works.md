@@ -3,12 +3,12 @@ slug: how-service-income-works
 title: How service income works
 summary: See how earning from a service (videos, writing, design, social media) differs from selling products, and what that means for your first months.
 outcome: You can explain how a service business earns money, what it costs to start, and the main risks you will manage.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: No platform facts or prices in this lesson. Reviewed 2026-11-07.
+verifyNotes: "No platform facts or prices in this lesson. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -78,6 +78,32 @@ Spending weeks on logos, websites and paid courses before contacting a single cl
 - [x] A retainer: a monthly price for a set amount of work :: Right. Beginners often start per piece, then move good clients to retainers.
 - [ ] Performance-based only :: Your pay would depend on results you don't fully control.
       :::
+
+## Do it, step by step
+
+::: step 1. Write what you sell
+One skill and one result.
+
+**You know it worked when** one sentence exists.
+:::
+
+::: step 2. List where money comes from
+Clients, platforms, retainers.
+
+**You know it worked when** three sources are listed.
+:::
+
+::: step 3. Set a first-months goal
+A small number of clients.
+
+**You know it worked when** the goal is written.
+:::
+
+## If something goes wrong
+
+- **Income slow at first:** this is normal.
+- **Unsure what to sell:** pick the skill you use most.
+- **Not financial advice.**
 
 ::: checklist Before you move on
 

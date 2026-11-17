@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Free template; a lawyer's review is optional and paid"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "General explanation of common freelance terms, not legal advice. Kill fee and revision numbers are our guidelines. Checked 2026-11-07."
+verifyNotes: "General explanation of common freelance terms, not legal advice. Kill fee and revision numbers are our guidelines. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -96,6 +96,32 @@ Agreeing to everything on a call and writing nothing down. After the call, send 
 - [x] A usage licence that covers paid ads :: Right. Paid ad use is worth more than a post on the brand's page, so write it out and price it.
 - [ ] Just your portfolio permission :: That covers where you show the work, not where they use it.
       :::
+
+## Do it, step by step
+
+::: step 1. Check if you need one
+Rules in the lesson.
+
+**You know it worked when** yes or no.
+:::
+
+::: step 2. Write the parts
+Scope, price, dates.
+
+**You know it worked when** a draft exists.
+:::
+
+::: step 3. Review the client contract
+Highlight unclear parts.
+
+**You know it worked when** questions are written.
+:::
+
+## If something goes wrong
+
+- **Client refuses a contract:** do smaller work.
+- **Heavy terms:** ask a lawyer.
+- **Not legal advice.**
 
 ::: checklist My agreement template covers
 

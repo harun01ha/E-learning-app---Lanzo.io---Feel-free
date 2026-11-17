@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Free to read; an accountant's advice usually costs money"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US: self-employment tax 15.3% (12.4% Social Security + 2.9% Medicare) on 92.35% of net earnings, owed from $400 net earnings; half deductible; Social Security part stops at the 2026 wage base of $184,500; quarterly estimated payments if you expect to owe $1,000 or more (NerdWallet, updated 14 Oct 2026). 1099-NEC/MISC threshold $2,000 for payments made in 2026, indexed from 2027; 1099-K back to $20,000 and 200 transactions; all income taxable with or without a form (Patriot Software). EU: SME VAT scheme from 1 Jan 2025, national thresholds up to EUR 85,000, cross-border exemption needs EU turnover up to EUR 100,000 (European Commission SME VAT page). B2B services to another EU country usually reverse charge: general rule, check locally. Checked 2026-11-07."
+verifyNotes: "US: self-employment tax 15.3% (12.4% Social Security + 2.9% Medicare) on 92.35% of net earnings, owed from $400 net earnings; half deductible; Social Security part stops at the 2026 wage base of $184,500; quarterly estimated payments if you expect to owe $1,000 or more (NerdWallet, updated 14 Oct 2026). 1099-NEC/MISC threshold $2,000 for payments made in 2026, indexed from 2027; 1099-K back to $20,000 and 200 transactions; all income taxable with or without a form (Patriot Software). EU: SME VAT scheme from 1 Jan 2025, national thresholds up to EUR 85,000, cross-border exemption needs EU turnover up to EUR 100,000 (European Commission SME VAT page). B2B services to another EU country usually reverse charge: general rule, check locally. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "NerdWallet: Self-employment tax, rates and how to calculate",
@@ -115,6 +115,32 @@ Spending all the money from your first jobs, then finding out you owe tax on it.
 - [x] Before or when you start earning :: Right. Many countries have a simple status for small freelancers. Ask your tax office which fits.
 - [ ] Never, if you work online :: Working online doesn't change the rules.
       :::
+
+## Do it, step by step
+
+::: step 1. Read your region
+Choose US or EU.
+
+**You know it worked when** notes exist.
+:::
+
+::: step 2. List what to register
+Check your government site.
+
+**You know it worked when** a list exists.
+:::
+
+::: step 3. Open a records folder
+Receipts and invoices.
+
+**You know it worked when** the folder exists.
+:::
+
+## If something goes wrong
+
+- **Rules differ by country and state:** check the official page.
+- **Unsure:** book an accountant.
+- **Not legal or tax advice.**
 
 ::: checklist Questions for my accountant or tax office
 
