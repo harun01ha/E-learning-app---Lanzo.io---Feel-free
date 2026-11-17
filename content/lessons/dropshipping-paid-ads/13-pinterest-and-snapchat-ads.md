@@ -26,6 +26,11 @@ sources:
 Meta, TikTok and Google are where most small stores start. Pinterest and Snapchat are smaller, but for some products and audiences they can be cheaper or less crowded. This lesson is reading only: don't set them up for your first test.
 :::
 
+## Before you start
+
+- **Your product, your best videos or photos** and your Test plan tab.
+- **10 minutes.**
+
 ## Pinterest
 
 People use Pinterest to **plan**: home ideas, recipes, outfits, gifts, projects. They save ideas for later.
@@ -53,6 +58,17 @@ Consider one of them **after** your first test, if:
 ::: callout tip
 The same rules apply: one official app for tracking, test events before spending, honest ads that match the product page, and a budget you can afford to lose.
 :::
+
+## If something goes wrong
+
+- **You want to try both now.** Don't. A second platform splits your budget and makes both tests unreadable.
+- **You don't know if your product fits.** Write it down and revisit after your first test.
+
+::: checklist Before you finish
+
+- I know when Pinterest or Snapchat might fit my product
+- I wrote down when I will look at them again
+  :::
 
 ::: assignment note Later platforms
 Write one sentence on whether Pinterest or Snapchat could fit your product later, and why.

@@ -36,6 +36,12 @@ sources:
 Every platform reviews your ad **and the page it links to**. A rejected ad costs you days. Several rejections, or one serious violation, can get your ad account restricted, sometimes permanently. The good news: the honest-selling rules you've followed since the "How we do business here" lesson already cover most of what platforms ask.
 :::
 
+## Before you start
+
+- Your **top three finished videos** and your **product page**.
+- **Your chosen platform's ad policy page** (the links under "sources" below).
+- **30 minutes.**
+
 ## Rules all platforms share
 
 | Rule                               | What it means for you                                                                                                   |
@@ -61,6 +67,47 @@ Every platform reviews your ad **and the page it links to**. A rejected ad costs
 - Music is from a commercial library or my own sound
 - No other brand's logo or name in the video
   :::
+
+## Run the check, step by step
+
+::: step 1. Watch your video as a reviewer
+
+1. Play your first video with the sound **off**, then with sound on.
+2. For every claim in the video or text, write where your sample proved it (see your sample report).
+3. Note anything that could look like a health, income or body claim, a before-and-after, or another brand's logo.
+
+**You know it worked when** every claim has evidence and nothing risky is left.
+:::
+
+::: step 2. Match the ad to the page
+
+1. Open your product page on your phone.
+2. Compare, line by line: product, price, offer, delivery time. They must say the same as your ad and caption.
+3. Fix whichever one is wrong, ad or page.
+
+**You know it worked when** the ad and the page say exactly the same thing.
+:::
+
+::: step 3. Test the page like a reviewer
+
+1. In a private window on your phone, open the page. Does it load in about three seconds?
+2. Tap **Add to cart** and go to checkout. Stop before paying.
+3. Find your contact details, shipping policy and refund policy in the footer.
+
+**You know it worked when** a stranger could buy and could find how to reach you.
+:::
+
+::: step 4. Read one policy page
+Open your chosen platform's ad policy page from the sources above. Read for 10 minutes. Write one rule you did not know, and check your ads against it.
+
+**You know it worked when** you wrote down one new rule and checked it.
+:::
+
+::: step 5. Repeat for your other two videos
+Run steps 1 and 2 for your second and third video. Delete or re-edit any video that fails.
+
+**You know it worked when** you have three videos that pass, or you know what to fix in the ones that don't.
+:::
 
 ## If an ad is rejected
 

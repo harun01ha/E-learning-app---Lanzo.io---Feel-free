@@ -26,6 +26,12 @@ sources:
 Google is more than Shopping. Text ads on Search and video ads on YouTube can work well, but for different products and bigger budgets. Knowing when they fit saves you from spending your small test budget in the wrong place.
 :::
 
+## Before you start
+
+- **Your Trends and competition notes** for your product.
+- **Your best videos** and your Test plan tab.
+- **15 minutes.**
+
 ## Search ads (text)
 
 You choose **keywords**. When someone searches them, a text ad can appear with a headline, description and link.
@@ -55,6 +61,19 @@ Think of YouTube ads as a **second platform**, not part of your first test. If y
 ::: callout mistake
 Don't run a Search campaign on broad keywords like "phone holder". Broad keywords bring many clicks from people looking for something else. If you ever test Search, use specific phrases and check the search terms report daily.
 :::
+
+## If something goes wrong
+
+- **Search ads look too expensive.** Common for products with many sellers. Compare the cost per click with your break-even before you decide.
+- **You have no search demand.** Then Search ads won't help. Stay with video platforms.
+- **You want to start YouTube ads right away.** Not before your first platform has finished its test and you have read its numbers.
+
+::: checklist Before you finish
+
+- I wrote whether Search ads fit my product, with a reason
+- I wrote whether YouTube ads are for later
+- I did not start a new platform before my first test was finished
+  :::
 
 ::: assignment note Search and YouTube decision
 For your product, answer: Do people search for the problem it solves (check Google Trends and a few searches)? Is it easy to understand without a picture? Write "Search: later / no" and "YouTube: later / no", with one reason each.
