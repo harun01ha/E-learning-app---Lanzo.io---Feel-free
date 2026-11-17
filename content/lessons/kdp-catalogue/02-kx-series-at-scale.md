@@ -3,12 +3,12 @@ slug: kx-series-at-scale
 title: "Planning series at scale"
 summary: "Plan series with a clear promise, consistent covers and a release rhythm readers can count on."
 outcome: "You have a series plan with promise, books and release dates."
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Rapid release (books a few weeks apart) can help ranking but needs books written ahead. Written 2026-11-14."
+verifyNotes: "Rapid release (books a few weeks apart) can help ranking but needs books written ahead. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Book trends data",
@@ -34,7 +34,15 @@ Series readers buy the next book without thinking. A clear promise, matching cov
 :::
 
 ::: step Plan books and dates
+
+**You know it worked when** a one-line series promise exists.
 :::
+
+## If something goes wrong
+
+- **Series loses focus:** return to the promise.
+- **Dates slip:** move the dates, not the quality.
+- **Only one book works:** adjust.
 
 ::: checklist Series
 

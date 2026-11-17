@@ -3,12 +3,12 @@ slug: pd-other-print-marketplaces
 title: Other print marketplaces
 summary: Compare marketplaces like Redbubble and TikTok Shop with Etsy, and add one only when it fits your designs and time.
 outcome: You compared two more marketplaces and chose to add one, or not, with a reason.
-estMinutes: 25
+estMinutes: 45
 difficulty: easy
 estCostText: Usually free to list; fees or margins per sale [verify]
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Marketplace models change; check each site's seller terms. TikTok Shop availability varies by country. Written 2026-11-14.
+verifyNotes: "Marketplace models change; check each site's seller terms. TikTok Shop availability varies by country. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printify Help: How can I connect TikTok Shop US with Printify?",
@@ -48,7 +48,15 @@ More marketplaces can mean more sales from the same designs. Each one also has i
 :::
 
 ::: step Choose one or none
+
+**You know it worked when** a table compares fees, audience and rules for two marketplaces.
 :::
+
+## If something goes wrong
+
+- **All look similar:** pick none and focus.
+- **Fees eat margin:** check the maths.
+- **Listing takes too long:** test with five listings.
 
 ::: checklist Other marketplaces
 

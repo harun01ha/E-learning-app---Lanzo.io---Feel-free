@@ -3,12 +3,12 @@ slug: pd-wholesale-local-shops
 title: Wholesale to local shops
 summary: Sell your designs to gift shops, cafés and boutiques at wholesale prices, with simple terms and samples.
 outcome: You have a wholesale price list, terms and a pitch, and you have contacted 10 shops.
-estMinutes: 30
+estMinutes: 60
 difficulty: medium
 estCostText: Samples and printing for stock orders
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Wholesale pricing rule (around half of retail) is common practice, not a rule. Written 2026-11-14.
+verifyNotes: "Wholesale pricing rule (around half of retail) is common practice, not a rule. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -44,10 +44,18 @@ For larger orders, print through your provider's bulk options or a local printer
 :::
 
 ::: step Write terms and a pitch
+
+**You know it worked when** a price list shows wholesale and retail prices.
 :::
 
 ::: step Contact 10 shops
 :::
+
+## If something goes wrong
+
+- **Margin too thin:** raise wholesale prices or choose other products.
+- **No replies:** visit in person.
+- **Production lead time:** state it in the terms.
 
 ::: checklist Wholesale
 
@@ -58,4 +66,6 @@ For larger orders, print through your provider's bulk options or a local printer
 
 ::: assignment note My wholesale outreach
 Write how many shops replied and any first order.
+
+**You know it worked when** ten messages or visits are logged.
 :::

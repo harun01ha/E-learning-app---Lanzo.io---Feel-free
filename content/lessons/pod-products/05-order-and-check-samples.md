@@ -3,12 +3,12 @@ slug: pod-order-and-check-samples
 title: Order and check your samples
 summary: Order one sample per product from your chosen provider, and test it like a picky customer before anything goes on sale.
 outcome: You have checked a sample of each product and written your quality notes.
-estMinutes: 30
+estMinutes: 60
 difficulty: easy
 estCostText: About the base price plus shipping per sample (example $20 each)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Printful pricing page (2026-11-06): Free plan gives 20% off sample orders; Growth plan 25% off. Printify's provider Performance Score includes 'Samples and shipping'. Sample cost is an example figure. The wash test is this course's guideline."
+verifyNotes: "Printful pricing page (2026-11-06): Free plan gives 20% off sample orders; Growth plan 25% off. Printify's provider Performance Score includes 'Samples and shipping'. Sample cost is an example figure. The wash test is this course's guideline.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: Printful pricing,
@@ -40,9 +40,43 @@ Printful's free plan includes a discount on sample orders (20% at the time of wr
 
 Order it to your own address, ideally in your main buying country, so you also experience the real delivery time and packaging.
 
-::: step Write down the dates
-Note the day you order, the day it ships and the day it arrives. This is the real delivery time you'll tell buyers.
+## Do it, step by step
+
+::: step 1. Choose what to order
+List one sample per product type from your chosen provider, in your best design and main colour, and one dark colour if possible.
+
+**You know it worked when** your list matches the "What to order" section.
 :::
+
+::: step 2. Place the order
+Open each product in the print company, choose your design, size and colour, add to cart and ship to your own address. Use any sample discount.
+
+**You know it worked when** you receive an order confirmation email.
+:::
+
+::: step 3. Write down the dates
+Note the day you order, the day it ships and the day it arrives.
+
+**You know it worked when** a note shows the three dates and the number of days.
+:::
+
+::: step 4. Run the sample check
+When it arrives go through the sample check list: print, colours, text, material, size, packaging, wash test and the gift test.
+
+**You know it worked when** every line of the checklist has a yes or a note.
+:::
+
+::: step 5. Decide
+Write keep, change blank or change provider for each sample.
+
+**You know it worked when** every sample has a decision.
+:::
+
+## If something goes wrong in this step
+
+- **Order is late:** note it, it tells you the real delivery time.
+- **Sample fails:** fix and reorder before you list.
+- **No time for two washes:** wash once and check again later.
 
 ## The sample check
 

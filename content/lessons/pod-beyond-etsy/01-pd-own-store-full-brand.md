@@ -3,12 +3,12 @@ slug: pd-own-store-full-brand
 title: Your own store with a full brand
 summary: Build your own Shopify store for your print-on-demand brand, with your own customer list, branding and pricing.
 outcome: You have a plan for your own store with brand, products, connection to your print provider and a traffic source.
-estMinutes: 35
+estMinutes: 50
 difficulty: medium
 estCostText: Shopify plan plus apps [verify]
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Shopify pricing per shopify.com/pricing. Print providers connect to Shopify through apps. Written 2026-11-14.
+verifyNotes: "Shopify pricing per shopify.com/pricing. Print providers connect to Shopify through apps. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Shopify pricing",
@@ -50,10 +50,18 @@ Keep Etsy as a source of buyers. Use the store for brand fans, bundles and email
 :::
 
 ::: step Write the set-up plan
+
+**You know it worked when** you wrote yes or not yet next to each sign with your numbers.
 :::
 
 ::: step Pick your traffic source for the first 90 days
 :::
+
+## If something goes wrong
+
+- **Not enough sales on Etsy yet:** wait.
+- **Traffic stays low:** use a single source for 90 days.
+- **Taxes and policies unclear:** use the earlier phases.
 
 ::: checklist Own store
 
@@ -64,4 +72,6 @@ Keep Etsy as a source of buyers. Use the store for brand fans, bundles and email
 
 ::: assignment note My store plan
 Write your decision, the first products and your main traffic source.
+
+**You know it worked when** one traffic source and a 90-day goal are written.
 :::

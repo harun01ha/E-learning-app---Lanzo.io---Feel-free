@@ -3,12 +3,12 @@ slug: kdp-beta-readers
 title: Beta readers
 summary: Get honest feedback from a few real readers before you publish, and handle it without losing your direction.
 outcome: At least three target readers have read your book and you've fixed the issues they found.
-estMinutes: 25
+estMinutes: 60
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Beta reader process is our guideline. Beta readers are separate from review copies: Amazon review rules (G202101910) allow free copies only if no review is required; we keep beta reading separate from asking for reviews. Close friends/family reviews can be removed by Amazon (general community guidelines). Checked 2026-11-07."
+verifyNotes: "Beta reader process is our guideline. Beta readers are separate from review copies: Amazon review rules (G202101910) allow free copies only if no review is required; we keep beta reading separate from asking for reviews. Close friends/family reviews can be removed by Amazon (general community guidelines). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Customer reviews",
@@ -52,6 +52,44 @@ Beta reading is about **improving the book**. Don't make an Amazon review part o
 ::: callout tip
 Ask readers to mark the exact line where they lost interest. That spot is where to cut or add an example.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose 5 to 10 readers
+Pick people who fit your target reader, not only friends.
+
+**You know it worked when** a list with contact details exists.
+:::
+
+::: step 2. Send the file and questions
+Send an ebook or PDF and a short list of questions: what was clear, what was boring, what is missing.
+
+**You know it worked when** each reader has the file and questions.
+:::
+
+::: step 3. Set a deadline
+Give 2 to 3 weeks.
+
+**You know it worked when** the date is in each message.
+:::
+
+::: step 4. Collect the feedback
+Put each answer in a table.
+
+**You know it worked when** a table shows the answers side by side.
+:::
+
+::: step 5. Choose what to change
+Fix problems that more than one reader mentions.
+
+**You know it worked when** a list of changes is done.
+:::
+
+## If something goes wrong
+
+- **Readers do not reply:** send one reminder.
+- **Feedback conflicts:** follow your reader promise.
+- **Do not ask for reviews here:** keep beta reading separate.
 
 ::: checklist Beta reading
 

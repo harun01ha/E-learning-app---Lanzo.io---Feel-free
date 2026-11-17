@@ -3,12 +3,12 @@ slug: kdp-title-subtitle
 title: "Title and subtitle: what's allowed"
 summary: Write a title and subtitle that tell readers exactly what the book is, and stay inside KDP's metadata rules.
 outcome: Your final title and subtitle are written, checked against KDP's rules and matched to your cover.
-estMinutes: 25
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP metadata guidelines (G201097560): title + subtitle under 200 characters combined; no keyword stuffing, no references to rank or 'bestseller', no 'free'; title must match the cover. Update book details (G200736410): print title, subtitle and primary author editable only within 72 hours of first publishing; trim size, ISBN, edition locked. Create a book flow (G202172740). Checked 2026-11-07."
+verifyNotes: "KDP metadata guidelines (G201097560): title + subtitle under 200 characters combined; no keyword stuffing, no references to rank or 'bestseller', no 'free'; title must match the cover. Update book details (G200736410): print title, subtitle and primary author editable only within 72 hours of first publishing; trim size, ISBN, edition locked. Create a book flow (G202172740). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon KDP: Metadata guidelines for books"
     url: "https://kdp.amazon.com/en_US/help/topic/G201097560"
@@ -58,6 +58,44 @@ Use words a reader would actually type, but write a sentence a human wants to re
 ::: callout mistake
 Putting every keyword you found in the subtitle. It looks spammy to readers and can break KDP's rules. Your 7 keyword boxes (next lessons) are the place for extra search phrases.
 :::
+
+## Do it, step by step
+
+::: step 1. Write 5 subtitle options
+Use the formula Result + how or time frame + for whom. Write five versions in a note.
+
+**You know it worked when** five full sentences are written.
+:::
+
+::: step 2. Check the rules
+For each option check the 200-character limit with a counter, no bestseller or free, no other authors, and no keyword list.
+
+**You know it worked when** one option passes every rule.
+:::
+
+::: step 3. Pick the winner
+Read the finalists aloud and choose the one a person would click.
+
+**You know it worked when** one title and subtitle are circled.
+:::
+
+::: step 4. Match the cover
+Open your cover file and check the title is identical, letter for letter.
+
+**You know it worked when** title on cover and in your note match.
+:::
+
+::: step 5. Spell-check three times
+Read it letter by letter, then paste it in a spell checker, then ask someone else.
+
+**You know it worked when** three checks are done before you enter it in KDP.
+:::
+
+## If something goes wrong
+
+- **Subtitle too long:** cut to the result and the reader.
+- **Title locks after 72 hours for paperback:** double-check before publishing.
+- **You want more keywords in it:** put them in the keyword boxes instead.
 
 ::: checklist Title ready
 

@@ -3,12 +3,12 @@ slug: kdp-front-back-matter
 title: Front and back matter that sells the next book
 summary: Add the pages before and after your chapters that make the book look professional and turn happy readers into followers.
 outcome: Your book has complete front matter and back pages with an honest review request and a link to your next step.
-estMinutes: 30
+estMinutes: 50
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP doesn't require a copyright page (IP FAQ G200672400). Review rules (G202101910): you may ask readers to review but may not require one for a free copy or offer anything beyond a free/discounted copy; so a neutral review request without incentives. Email sign-up must follow privacy rules (GDPR in the EU; general information). KDP content guidelines restrict content mainly meant to advertise (G200672390). Checked 2026-11-07."
+verifyNotes: "KDP doesn't require a copyright page (IP FAQ G200672400). Review rules (G202101910): you may ask readers to review but may not require one for a free copy or offer anything beyond a free/discounted copy; so a neutral review request without incentives. Email sign-up must follow privacy rules (GDPR in the EU; general information). KDP content guidelines restrict content mainly meant to advertise (G200672390). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Customer reviews",
@@ -63,6 +63,38 @@ Example disclaimer (ours, adapt it): _"This book is for general information only
 ::: callout mistake
 "Leave a 5-star review and email me the screenshot to get the bonus." That breaks Amazon's review rules and can get reviews removed or your account warned.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the front matter
+Add title page, copyright page, dedication and a short note to the reader.
+
+**You know it worked when** the front matter is in your file.
+:::
+
+::: step 2. Write the back matter
+Add a thank you, a review request that follows KDP rules, an author bio and a link to your next book.
+
+**You know it worked when** the back matter is in your file.
+:::
+
+::: step 3. Check links and sign-ups
+Make sure links follow the KDP rules and that email sign-ups are clearly voluntary.
+
+**You know it worked when** all links work.
+:::
+
+::: step 4. Re-export and check
+Export the ebook and paperback again and check pages.
+
+**You know it worked when** new files open correctly.
+:::
+
+## If something goes wrong
+
+- **A link is not allowed in the ebook:** use plain text or an allowed page.
+- **Front matter too long:** keep it short so the sample shows chapter one.
+- **Forgot to re-upload:** upload the new file.
 
 ::: checklist Front and back matter
 

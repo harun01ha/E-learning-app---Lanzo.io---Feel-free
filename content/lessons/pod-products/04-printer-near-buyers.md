@@ -3,12 +3,12 @@ slug: pod-printer-near-buyers
 title: Choosing a printer near your buyers (US or EU)
 summary: Why printing close to your buyers matters, and how to choose a print provider or facility for the US or the EU.
 outcome: Each product has a chosen print provider or facility close to your main buyers.
-estMinutes: 20
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Printify Help (checked 2026-11-06): providers differ by location, pricing, shipping rates and variants; each has a Performance Score (quality, production speed, samples and shipping); a local provider can lower shipping costs and speed delivery. Printful has fulfilment facilities in the US and Europe (Printful news pages); its country help page could not be loaded from the sandbox. Gelato says it has local production in 33 countries (Gelato support, 2026-11-05). Customs and VAT on imports are covered in the Your country and its rules phase and the Open your Etsy shop phase."
+verifyNotes: "Printify Help (checked 2026-11-06): providers differ by location, pricing, shipping rates and variants; each has a Performance Score (quality, production speed, samples and shipping); a local provider can lower shipping costs and speed delivery. Printful has fulfilment facilities in the US and Europe (Printful news pages); its country help page could not be loaded from the sandbox. Gelato says it has local production in 33 countries (Gelato support, 2026-11-05). Customs and VAT on imports are covered in the Your country and its rules phase and the Open your Etsy shop phase.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printify Help: Print Provider differences",
@@ -46,14 +46,20 @@ A shirt printed in the US and sent to a buyer in Germany costs more to ship, tak
 
 ::: step Filter by your main country
 In your print company's catalogue, find your product and look at which providers or facilities make it in your main buying region.
+
+**You know it worked when** the catalogue filter shows providers in your buyers country.
 :::
 
 ::: step Compare 2 or 3 options
 Note for each: base price, shipping to your main country, production time and any score or reviews.
+
+**You know it worked when** a table shows price, production time and quality score for each.
 :::
 
 ::: step Pick one per product and write it down
 Choose the best balance of quality score, delivery time and price. Note it in your sheet; you'll order samples from exactly this provider.
+
+**You know it worked when** each product has one chosen provider written.
 :::
 
 ::: callout warning
@@ -67,6 +73,12 @@ It's fine to use different providers for different products, for example one for
 ::: callout mistake
 Don't choose a provider only because it's the cheapest. A lower score on quality or speed shows up later as complaints.
 :::
+
+## If something goes wrong
+
+- **Few providers near buyers:** accept longer shipping and say so.
+- **Cheapest is slow:** weigh delivery time.
+- **Quality unknown:** order samples.
 
 ::: checklist My printer choice
 

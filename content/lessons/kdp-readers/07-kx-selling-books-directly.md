@@ -3,12 +3,12 @@ slug: kx-selling-books-directly
 title: "Selling books directly"
 summary: "Sell ebooks and signed paperbacks from your own store for higher margins and direct reader data."
 outcome: "You've compared direct sales with Amazon for one book."
-estMinutes: 30
+estMinutes: 60
 difficulty: medium
 estCostText: Store and delivery fees
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Direct sales need your own VAT/sales tax handling unless a merchant-of-record platform is used. Selling direct ebooks doesn't conflict with KDP Select only if the ebook isn't in Select (exclusivity). Written 2026-11-14."
+verifyNotes: "Direct sales need your own VAT/sales tax handling unless a merchant-of-record platform is used. Selling direct ebooks doesn't conflict with KDP Select only if the ebook isn't in Select (exclusivity). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: KDP Select enrollment",
@@ -41,10 +41,18 @@ Good first direct products: signed paperbacks, box sets, bundles with extras, au
 :::
 
 ::: step Choose a platform
+
+**You know it worked when** one book or bundle is chosen.
 :::
 
 ::: step Announce to your newsletter
 :::
+
+## If something goes wrong
+
+- **Tax and payments:** ask an accountant before you sell.
+- **Low sales:** check price and page.
+- **Fees:** compare with KDP royalties.
 
 ::: checklist Direct
 
@@ -55,4 +63,6 @@ Good first direct products: signed paperbacks, box sets, bundles with extras, au
 
 ::: assignment note My direct sales
 Write product, price and sales.
+
+**You know it worked when** the email is sent and a link works.
 :::
