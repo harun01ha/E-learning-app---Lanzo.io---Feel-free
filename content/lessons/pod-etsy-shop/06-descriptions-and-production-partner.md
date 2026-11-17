@@ -3,12 +3,12 @@ slug: pod-descriptions-and-production-partner
 title: Descriptions, size charts and the "production partner" note
 summary: Write a description that answers buyers' questions, set Etsy's "about this listing" details correctly, and disclose your production partner and any AI use.
 outcome: Each listing has an honest, complete description and the correct "about this listing" details.
-estMinutes: 25
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy Help 'How to Create a Listing' (checked 2026-11-06): the About section asks who made the item, what it is and when it was made; production partners can be added per listing; material and similar details go in Attributes. Etsy creativity standards (checked 2026-11-05): print on demand is 'Designed by a seller'; production partner and AI use must be disclosed. The exact wording of Etsy's 'who made it' options was not checked; confirm in the listing editor."
+verifyNotes: "Etsy Help 'How to Create a Listing' (checked 2026-11-06): the About section asks who made the item, what it is and when it was made; production partners can be added per listing; material and similar details go in Attributes. Etsy creativity standards (checked 2026-11-05): print on demand is 'Designed by a seller'; production partner and AI use must be disclosed. The exact wording of Etsy's 'who made it' options was not checked; confirm in the listing editor.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: How to Create a Listing",
@@ -59,6 +59,38 @@ Only state facts you've checked. If the product page says "100% cotton", say tha
 ::: callout mistake
 Don't leave out the delivery time or bury it at the end. Late-arriving gifts are the top reason for bad reviews in print on demand.
 :::
+
+## Do it, step by step
+
+::: step 1. Set who made it
+In the listing editor open About this listing and choose that you designed it and a production partner made it, a finished product, made to order.
+
+**You know it worked when** the three answers show correctly and your partner is selected.
+:::
+
+::: step 2. Write the description in six parts
+Use the structure: design, product details, sizing, making and delivery, AI note if used, care. Copy product facts from your print company page.
+
+**You know it worked when** all six parts are written and the delivery time uses your sample timing.
+:::
+
+::: step 3. Put the best line first
+Move the most useful line to the top so it shows before the more link on a phone.
+
+**You know it worked when** the first lines answer who it is for and what it is.
+:::
+
+::: step 4. Paste into the listing
+Paste the description into the editor and save a draft.
+
+**You know it worked when** the preview shows the text with no strange characters.
+:::
+
+## If something goes wrong
+
+- **Etsy asks about AI:** add the AI note honestly.
+- **A fact is unclear:** check the print company product page or leave it out.
+- **Late deliveries:** state a realistic delivery time.
 
 ::: checklist My descriptions
 

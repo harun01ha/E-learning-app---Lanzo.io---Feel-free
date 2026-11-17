@@ -3,12 +3,12 @@ slug: fba-choosing-plan-account-type
 title: "Choosing your plan and account type"
 summary: Decide between Individual and Professional, and whether to register as an individual or a business, before you start the form.
 outcome: You know which plan and account type you'll register with, and have the documents to match.
-estMinutes: 15
+estMinutes: 35
 difficulty: easy
 estCostText: "$39.99 a month for Professional"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Plans and the 'None, I am an individual' business type option from sell.amazon.com/pricing and /sell, checked 2026-11-06. New seller incentives require Professional (sell.amazon.com/incentives). Business structure points refer to the Your country and its rules phase and are general information, not legal or tax advice."
+verifyNotes: "Plans and the 'None, I am an individual' business type option from sell.amazon.com/pricing and /sell, checked 2026-11-06. New seller incentives require Professional (sell.amazon.com/incentives). Business structure points refer to the Your country and its rules phase and are general information, not legal or tax advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: How to sell on Amazon",
@@ -68,6 +68,38 @@ Register on **Seller Central for the US (amazon.com)**. Selling in Europe is cov
 ::: callout mistake
 Don't open a second seller account "just in case". Amazon generally allows one account per seller, and extra accounts can get all of them closed.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose the plan
+Write "Professional" in a note with the monthly fee shown on sell.amazon.com. Add the date you expect to start selling.
+
+**You know it worked when** your plan and fee are written.
+:::
+
+::: step 2. Choose the account type
+Decide individual or registered business using the table. List the documents each needs.
+
+**You know it worked when** one type and a document list are written.
+:::
+
+::: step 3. Match every name and address
+Lay out your ID, proof of address, bank statement and business papers. Compare name and address letter by letter.
+
+**You know it worked when** all documents show the same name and address.
+:::
+
+::: step 4. Pick the store
+Decide to register on Seller Central for the US (amazon.com).
+
+**You know it worked when** the choice is written down.
+:::
+
+## If something goes wrong
+
+- **Names do not match:** fix the document (update the bank or get a new statement) before you register.
+- **Unsure about business type:** ask an accountant once.
+- **You already have an account:** do not open another.
 
 ::: checklist My plan and type
 
