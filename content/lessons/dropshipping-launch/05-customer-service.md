@@ -21,6 +21,12 @@ sources:
 A worried customer who gets a fast, kind, specific answer usually waits. A customer who hears nothing opens a chargeback. Good service is the cheapest way to protect your payment account and your profit, and it's where a small store can beat big ones.
 :::
 
+## Before you start
+
+- **Your support email** open on your phone, with notifications on.
+- **Your refund and shipping policies** from the "Policy pages" lesson.
+- **20 minutes** to set up your templates once.
+
 ## Your service rules
 
 - **Reply within one working day**, and say so on your Contact page (see "Earning trust without tricks").
@@ -63,6 +69,41 @@ Template 4 must match **your** refund policy and the law where your customer liv
 ::: callout mistake
 Don't argue, blame the supplier or the post, or go silent. Even when the customer is wrong, a polite, fast answer is cheaper than a dispute.
 :::
+
+## Set up your service, step by step
+
+::: step 1. Save the templates
+
+1. Open your email app (or your support inbox) and find **Templates**, **Canned responses** or **Saved replies**. In Gmail: **Settings → See all settings → Advanced → Templates**, turn it on, then save.
+2. Create one template per reply above and name them: "Where is my order", "Tracking stuck", "Broken or wrong", "Cancel or return", "Question before buying".
+3. Edit each to match your policies, including the return address and who pays return shipping.
+
+**You know it worked when** you can insert any of the five replies in two clicks.
+:::
+
+::: step 2. Make a reply habit
+
+1. Add "Check support inbox" to your daily 15-minute check.
+2. Reply to every message the **same day**, even if it is only "I'm checking, I'll write by [date]".
+3. Write each question in a sheet tab named **Questions**. When one repeats three times, add its answer to your product page.
+
+**You know it worked when** no message is older than one working day.
+:::
+
+## If something goes wrong
+
+- **A customer is angry.** Reply fast, apologise for the experience, state what you will do and by when. Don't argue.
+- **You don't know the answer.** Say so, and say when you will have it. Then ask your supplier through the platform.
+- **A message is in a language you don't read.** Use a translation tool and reply in simple words.
+- **A customer threatens a chargeback.** Offer the refund or replacement your policy allows, today.
+
+::: checklist Before you finish
+
+- Five templates saved and edited to my policies
+- Support inbox is part of my daily check
+- Every message answered within a working day
+- A "Questions" tab started
+  :::
 
 ::: assignment note Templates ready
 Save the five templates in your email tool, edited for your store and policies. Write how many customer messages you've had so far and your average reply time.

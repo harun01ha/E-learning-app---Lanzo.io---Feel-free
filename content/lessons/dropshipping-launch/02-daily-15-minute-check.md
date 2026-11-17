@@ -16,6 +16,12 @@ sources:
 Checking ads every hour makes people nervous and makes them change things too early. Never checking lets a broken ad burn money. Once a day, at the same time, with a fixed routine, is the balance that works for a small test.
 :::
 
+## Before you start
+
+- **Your Test tracker** and **Test plan** tabs.
+- **A fixed time** each day. Put a daily alarm on your phone now, with the name "Ad check".
+- **15 minutes.** If it takes longer, you are changing things, not checking.
+
 ## The routine
 
 Do it at the same time each day, for example in the morning before work.
@@ -48,6 +54,46 @@ Use the **same date range** every day ("yesterday") for logging, and "last 3 day
 ::: callout mistake
 Don't change the budget, the audience or the videos of an ad that's within your rules, just because one day was worse. Let it run. The stop rules decide, not your mood.
 :::
+
+## Do your first check, step by step
+
+::: step 1. Set the alarm and open your tools
+Set a daily alarm at the time you chose. When it rings, open three things: Shopify, your ad tool with the **Test** columns, and your Test tracker tab.
+
+**You know it worked when** you can reach all three in under a minute.
+:::
+
+::: step 2. Log yesterday
+In your tracker, add a row. Date = yesterday. Copy **spend, link clicks, adds to cart and purchases** from the ad tool for "yesterday". Copy **orders and revenue** from Shopify for the same day.
+
+**You know it worked when** the cost per purchase column fills in, or stays empty because there were no orders.
+:::
+
+::: step 3. Check each ad against your stop rules
+Switch the ad tool to "Last 3 days". For each ad, compare its spend and purchases with the rules in your Test plan tab. Write "ok", "off" or "watch" next to it. Turn off only the ads whose rule says "off".
+
+**You know it worked when** every ad has a written decision, and every decision matches a rule.
+:::
+
+::: step 4. Send orders and write one note
+Send new orders to the supplier and add tracking to those that shipped (see the next lessons). Write one sentence in the Notes column.
+
+**You know it worked when** every paid order has been sent to the supplier.
+:::
+
+## If something goes wrong
+
+- **The numbers differ between the ad tool and Shopify.** Normal. Money comes from Shopify; compare ads with each other in the ad tool.
+- **You skipped a day.** Log the missing day when you can. Never skip two days in the first week.
+- **You feel the urge to change things.** Write the idea in Notes and wait for your stop rule.
+
+::: checklist Before you finish
+
+- A daily alarm is set
+- Yesterday is logged in the tracker
+- Each ad has a written decision based on a rule
+- All paid orders are with the supplier
+  :::
 
 ::: assignment note First check
 Do your first 15-minute check. Paste your tracker row (date, spend, clicks, adds to cart, purchases, Shopify orders, revenue) and write which stop rules, if any, you applied.

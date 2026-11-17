@@ -31,10 +31,25 @@ sources:
 Some orders will go wrong; that's normal. What matters is that you handle them the same fair way every time. A quick refund costs you one order. A chargeback costs you the order, a fee, your time, and it counts against your payment account even if you win.
 :::
 
+## Before you start
+
+- **Your refund policy** and the supplier answers you saved.
+- **Your profit sheet**, with the refund allowance.
+- **15 minutes**, and your Shopify admin.
+
 ## Refunds in Shopify
 
-::: step Issue a refund
-Open the order in Shopify and click **Refund**. Choose the items (and shipping, if your policy or the law says so), enter a reason and confirm. The customer gets an email. Shopify refunds to the original payment method.
+::: step 1. Issue a refund
+
+1. In the Shopify admin, open **Orders** and click the order.
+2. Click **Refund**.
+3. Choose the **items**, and the **shipping** if your policy or the law says so.
+4. Type a **reason**.
+5. Tick **Send a notification to the customer**, and click **Refund**.
+
+Shopify refunds to the original payment method.
+
+**You know it worked when** the order shows as refunded and the customer gets an email.
 :::
 
 When to refund (from your policy, the "Policy pages" lesson):
@@ -72,6 +87,32 @@ Shopify counts **every** dispute, including the ones you win. A high rate can le
 ::: callout tip
 Many chargebacks come from customers who couldn't reach the seller. A clear contact page and replies within a day prevent a large share of them.
 :::
+
+## Do it in your sheet and your store
+
+::: step 2. Log every refund
+
+1. Add a tab named **Refunds** with columns: Order, Date, Reason, Amount, Supplier paid back (yes/no).
+2. Add each refund the day it happens.
+3. Every week, divide the total refunded by total revenue and compare it with your refund allowance.
+
+**You know it worked when** you know your real refund rate, not a guess.
+:::
+
+::: step 3. Practise the dispute steps
+
+1. In the Shopify admin, open **Settings → Payments**, then find **Shopify Payments** and its **Disputes** area (or **Orders → Chargebacks** if you see it).
+2. Read the explanation of each stage and where the evidence deadline is shown.
+3. Write on one page what you would upload for a "never arrived" dispute: tracking page showing delivered, your messages with the customer, your shipping policy, and a product page screenshot.
+
+**You know it worked when** you know where the dispute screen is and what evidence you would add.
+:::
+
+## If something goes wrong
+
+- **The refund fails.** Check the original payment is still refundable and try again, or ask Shopify support.
+- **A chargeback arrives.** Check the deadline first, then accept or counter with the evidence above.
+- **You want to refund but the supplier won't pay.** You still owe the customer. Log it as a cost and raise your allowance.
 
 ::: assignment note Problem order handled
 If you've had a refund, return or dispute, write what happened, what you did and which policy line you followed. If you haven't, write the steps you would take for a "never arrived" chargeback with tracking that shows delivered.
