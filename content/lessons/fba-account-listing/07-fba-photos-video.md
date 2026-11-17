@@ -3,12 +3,12 @@ slug: fba-photos-video
 title: "Photos and video that sell"
 summary: Meet Amazon's main image rules and plan a full set of images, from the white-background main photo to infographics and lifestyle shots.
 outcome: You have a shot list and a full image set uploaded that follows Amazon's rules.
-estMinutes: 50
+estMinutes: 90
 difficulty: medium
 estCostText: "Free if you shoot yourself; about $150 to $500 for a freelancer (example range)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Main image rules (pure white RGB 255,255,255, product about 85% of frame, no text, logos, watermarks, borders or props not included; 1,000 px longest side for zoom, 1,600 to 2,000 px recommended; JPEG preferred; sRGB) from BeBold Digital's 2026 guide (updated Aug 2026). Amazon has labelling requirements for AI-generated people in images. Freelancer price range is an example. Checked 2026-11-06."
+verifyNotes: "Main image rules (pure white RGB 255,255,255, product about 85% of frame, no text, logos, watermarks, borders or props not included; 1,000 px longest side for zoom, 1,600 to 2,000 px recommended; JPEG preferred; sRGB) from BeBold Digital's 2026 guide (updated Aug 2026). Amazon has labelling requirements for AI-generated people in images. Freelancer price range is an example. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "BeBold Digital: Amazon image requirements (2026 update)",
@@ -68,6 +68,50 @@ Look at your images **on a phone**. Most Amazon shoppers browse on mobile, so te
 ::: callout mistake
 Don't use AI to invent features, sizes or results your product doesn't have. If you use AI-generated people in lifestyle images, follow Amazon's labelling rules. Every image must show the real product honestly.
 :::
+
+## Do it, step by step
+
+::: step 1. Plan the seven images
+Use the table and your review research to write what each image will show.
+
+**You know it worked when** a list of seven images exists.
+:::
+
+::: step 2. Shoot the main image
+Photograph on pure white, product about 85% of the frame, no text. Remove the background with a free tool.
+
+**You know it worked when** the image is square, at least 1,600 pixels and passes the rules.
+:::
+
+::: step 3. Make the other images
+Shoot or design the infographics, dimensions, box contents, lifestyle, details and care images.
+
+**You know it worked when** all seven files are ready.
+:::
+
+::: step 4. Upload them
+Open the listing, Images tab, and upload in order.
+
+**You know it worked when** each image shows in the preview.
+:::
+
+::: step 5. Check on a phone
+Open the live listing on your phone and read every image.
+
+**You know it worked when** text is readable and nothing is suppressed.
+:::
+
+::: step 6. Add a video if you can
+If you have Brand Registry, add a 30 to 60 second video of use.
+
+**You know it worked when** the video shows on the listing.
+:::
+
+## If something goes wrong
+
+- **Main image suppressed:** read the message and fix the specific rule.
+- **Not enough light:** use a light box or daylight.
+- **AI images:** do not invent features and follow labelling rules.
 
 ::: checklist My images
 

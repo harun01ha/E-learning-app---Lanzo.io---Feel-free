@@ -3,12 +3,12 @@ slug: fba-title-bullets-description
 title: "Title, item highlights, bullets and description under the 2026 rules"
 summary: Write a 75-character title, use the new Item Highlights field, and write bullet points that answer buyers' questions.
 outcome: Your listing has a compliant title, item highlights, five bullet points and a description.
-estMinutes: 50
+estMinutes: 75
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. From 27 Jul 2026 non-media titles are limited to 75 characters including spaces and brand; new Item Highlights attribute adds up to 125 searchable characters, available once the title is 75 or fewer; longer titles are rewritten by Amazon's AI with 14 days for brand owners to review; no promotional phrases; banned special characters; no word more than twice (EcomCrew and My Amazon Guy summaries of Amazon's seller update). Bullet and description advice is this course's own."
+verifyNotes: "Checked 2026-11-06. From 27 Jul 2026 non-media titles are limited to 75 characters including spaces and brand; new Item Highlights attribute adds up to 125 searchable characters, available once the title is 75 or fewer; longer titles are rewritten by Amazon's AI with 14 days for brand owners to review; no promotional phrases; banned special characters; no word more than twice (EcomCrew and My Amazon Guy summaries of Amazon's seller update). Bullet and description advice is this course's own.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "EcomCrew: Amazon will rewrite your product titles after July 27",
@@ -73,6 +73,44 @@ A short paragraph or two repeating the main benefits in a friendly way. If you j
 ::: callout mistake
 Don't copy a competitor's text. Besides being unfair, it doesn't describe your improvements, which are the reason to buy from you.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the title
+Use Brand + what it is + key feature or size, up to 75 characters. Count with a counter.
+
+**You know it worked when** the title is 75 characters or fewer with no banned words.
+:::
+
+::: step 2. Write Item Highlights
+Add the next most important facts, up to 125 characters.
+
+**You know it worked when** the field is under the limit.
+:::
+
+::: step 3. Write five bullets
+One buyer question per bullet, starting with a short benefit. Only claims you can prove.
+
+**You know it worked when** five bullets are written.
+:::
+
+::: step 4. Write the description
+Two short paragraphs repeating the main benefits.
+
+**You know it worked when** the description is saved.
+:::
+
+::: step 5. Enter everything in Seller Central
+Open Manage All Inventory, Edit, and paste title, highlights, bullets and description. Save.
+
+**You know it worked when** the listing preview shows the new text.
+:::
+
+## If something goes wrong
+
+- **Title rewritten by Amazon:** shorten it to 75 characters.
+- **Claim cannot be proven:** remove it.
+- **Keyword stuffing feels unnatural:** read aloud and cut.
 
 ::: checklist My listing text
 

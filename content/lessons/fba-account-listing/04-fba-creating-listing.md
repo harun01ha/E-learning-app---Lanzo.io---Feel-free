@@ -3,12 +3,12 @@ slug: fba-creating-listing
 title: "Creating your listing in Seller Central"
 summary: Create a new product listing with your GTIN, choose how it's fulfilled (FBA or FBM), and, for FBA, get your FNSKU label file for the factory.
 outcome: Your product exists in Seller Central with the right fulfilment method, and, for FBA, its FNSKU label file is saved.
-estMinutes: 40
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Process based on Amazon's FBA handbook chapter 4 (2021) and sell.amazon.com/sell steps (list by matching or creating; choose FBA or FBM), checked 2026-11-06. Screen names change often; follow the current Seller Central wording. Label rules as in the Brand, safety and packaging phase."
+verifyNotes: "Process based on Amazon's FBA handbook chapter 4 (2021) and sell.amazon.com/sell steps (list by matching or creating; choose FBA or FBM), checked 2026-11-06. Screen names change often; follow the current Seller Central wording. Label rules as in the Brand, safety and packaging phase.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller University: FBA handbook, chapter 4",
@@ -75,6 +75,50 @@ Double-check the label matches the **right product and colour** before the facto
 ::: callout mistake
 Don't list your product on an existing listing from another brand to "borrow" its reviews. That's against Amazon's rules for private label and causes problems with brand owners.
 :::
+
+## Do it, step by step
+
+::: step 1. Gather what you need
+Have the GTIN, brand name, packed size and weight, and a first price ready.
+
+**You know it worked when** all four items are in one note.
+:::
+
+::: step 2. Start a new product
+In Seller Central open Catalog, Add products and choose I am adding a product not sold on Amazon.
+
+**You know it worked when** a product type search box appears.
+:::
+
+::: step 3. Choose the type and fill the form
+Pick the product type with simple words, then enter brand, title, GTIN and required details.
+
+**You know it worked when** the form saves without red errors.
+:::
+
+::: step 4. Add the offer
+Enter price, quantity 0 and condition New, and choose Fulfilled by Amazon (FBA) or ship it yourself (FBM).
+
+**You know it worked when** the offer shows the fulfilment you chose.
+:::
+
+::: step 5. Answer dangerous goods honestly
+Complete the batteries, liquids and hazardous questions.
+
+**You know it worked when** Amazon accepts the answers.
+:::
+
+::: step 6. FBA only: download the labels
+Open Manage Inventory, find the item and choose Print item labels. Pick your label size, download the PDF and send it to the supplier.
+
+**You know it worked when** you have a PDF and a sent email with the one-label-per-unit instruction.
+:::
+
+## If something goes wrong
+
+- **GTIN rejected:** check it is yours and matches the brand.
+- **Listing stuck:** check the status in Manage All Inventory and the error text.
+- **Wrong label:** check the product and colour before the factory prints.
 
 ::: checklist My listing
 

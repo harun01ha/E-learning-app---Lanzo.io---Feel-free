@@ -3,12 +3,12 @@ slug: pod-taxes-on-etsy
 title: "Taxes on Etsy: what Etsy collects for you and what you still handle"
 summary: Which sales taxes Etsy collects and pays for you in the US and the EU, and which taxes stay your job.
 outcome: You know which taxes Etsy handles for your shop and which ones you must handle, and your shop tax settings are right.
-estMinutes: 20
+estMinutes: 40
 difficulty: medium
 estCostText: Free (an accountant may cost extra)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy Help checked 2026-11-06. US: Etsy calculates, collects and remits sales tax on orders to buyers in 46 states plus DC and Puerto Rico (not Delaware, Montana, New Hampshire, Oregon on its list); sellers can't opt out; Shop Manager tax settings apply elsewhere. EU: Etsy charges VAT on physical orders dispatched from outside the EU to EU buyers at or under €150, and when a non-EU seller ships goods within the EU; EU sellers charge VAT themselves where obliged, with prices including VAT; €10,000 cross-border threshold and OSS. New EU charges on non-EU imports: €3 customs duty per item under €150 from 1 July 2026 and €2 handling fee per item from 1 November 2026. General information, not tax advice."
+verifyNotes: "Etsy Help checked 2026-11-06. US: Etsy calculates, collects and remits sales tax on orders to buyers in 46 states plus DC and Puerto Rico (not Delaware, Montana, New Hampshire, Oregon on its list); sellers can't opt out; Shop Manager tax settings apply elsewhere. EU: Etsy charges VAT on physical orders dispatched from outside the EU to EU buyers at or under €150, and when a non-EU seller ships goods within the EU; EU sellers charge VAT themselves where obliged, with prices including VAT; €10,000 cross-border threshold and OSS. New EU charges on non-EU imports: €3 customs duty per item under €150 from 1 July 2026 and €2 handling fee per item from 1 November 2026. General information, not tax advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: How US state sales tax applies to Etsy orders",
@@ -64,6 +64,44 @@ Don't add US sales tax to your prices yourself. Etsy adds it at checkout in the 
 :::
 
 This lesson is general information, not tax advice. Rules change and depend on your situation; a local accountant can confirm what applies to you.
+
+## Do it, step by step
+
+::: step 1. Write your situation
+Write where you live, where your items ship from and whether you sell to the EU.
+
+**You know it worked when** three lines are written.
+:::
+
+::: step 2. Find your EU row
+Match your situation to a row in the VAT table. Write which one applies to you.
+
+**You know it worked when** you named one row or "no EU sales yet".
+:::
+
+::: step 3. Download the statement
+In Shop Manager open Finances, Monthly statements, and download the latest.
+
+**You know it worked when** a PDF is saved in a folder named by month.
+:::
+
+::: step 4. Create a records folder
+Make a folder with subfolders: Etsy statements, print company invoices, profit sheet. Save the first files.
+
+**You know it worked when** the folder has files for this month.
+:::
+
+::: step 5. Write one accountant question
+Write one question about your situation.
+
+**You know it worked when** your question is saved for your accountant.
+:::
+
+## If something goes wrong
+
+- **Unsure about VAT:** ask an accountant before you register or sell more.
+- **A tax appears at checkout you did not add:** that is Etsy collecting it.
+- **Duty changes for imports:** read the current notice on Etsy.
 
 ::: checklist My taxes
 

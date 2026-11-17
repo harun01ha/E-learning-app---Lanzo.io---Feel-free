@@ -3,12 +3,12 @@ slug: pod-shop-policies-returns
 title: "Shop policies: returns and misprints"
 summary: Write clear shop policies for returns, exchanges and print problems that are fair to buyers, legal in the EU and workable with your print company.
 outcome: Your shop policies for returns, exchanges and misprints are written and saved in Etsy.
-estMinutes: 25
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Your Europe (checked 2026-11-06): 14-day right of withdrawal for online purchases from traders; exceptions include made-to-order or clearly personalised goods; the buyer pays return postage unless the seller offers to or didn't inform them; the trader pays for returning defective goods. Whether standard print-on-demand designs count as 'made to order' is not settled in this lesson; the course advises accepting EU withdrawals. Etsy shop policies (shipping, returns, payments) from Etsy Help. General information, not legal advice."
+verifyNotes: "Your Europe (checked 2026-11-06): 14-day right of withdrawal for online purchases from traders; exceptions include made-to-order or clearly personalised goods; the buyer pays return postage unless the seller offers to or didn't inform them; the trader pays for returning defective goods. Whether standard print-on-demand designs count as 'made to order' is not settled in this lesson; the course advises accepting EU withdrawals. Etsy shop policies (shipping, returns, payments) from Etsy Help. General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Your Europe: Returning goods",
@@ -55,14 +55,20 @@ Print companies usually do **not** accept returns for a change of mind or a wron
 Set whether you accept returns and exchanges, and within how many days. Make sure your EU rules are covered if you sell there.
 
 **See this screen:** [Etsy Help: How to Set Up Your Shop Policies](https://help.etsy.com/hc/en-us/articles/115014372467-How-to-Set-Up-Your-Shop-Policies)
+
+**You know it worked when** Etsy shows your return and exchange window in Shop Manager under Settings, Policies.
 :::
 
 ::: step Problems with orders
 Add your misprint and damage line, with the photo request and deadline.
+
+**You know it worked when** your policy includes the photo request and deadline.
 :::
 
 ::: step Shipping
 State your processing time and that delivery times are estimates.
+
+**You know it worked when** your processing time is stated and delivery times are described as estimates.
 :::
 
 ::: callout tip
@@ -74,6 +80,12 @@ Don't write "No returns, no refunds, all sales final". It looks unfriendly, and 
 :::
 
 This lesson is general information, not legal advice.
+
+## If something goes wrong
+
+- **Print company will not take returns:** price the risk into your problem allowance.
+- **EU buyer asks to cancel:** accept within 14 days of delivery if the rule applies.
+- **Unsure about law:** this is not legal advice. Ask a professional.
 
 ::: checklist My policies
 
