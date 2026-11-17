@@ -64,7 +64,7 @@ What to do: don't use a duty number from a video or a course, including this one
 
 ## The EU: IOSS and the €3 duty
 
-From the "Selling to the EU: VAT, the right to cancel and product safety" lesson:
+The main points (the "Selling to the EU: VAT, the right to cancel and product safety" lesson has the detail):
 
 - **Import VAT is due on every parcel**, however cheap. For consignments up to **€150**, a seller outside the EU can collect VAT at checkout and pay it through **IOSS**, so the customer pays nothing on delivery.
 - From **1 July 2026 until 1 July 2028**, goods in consignments up to €150 from outside the EU pay a **€3 customs duty per item type**. It's paid by the declarant, usually the seller side, not the customer.
@@ -72,15 +72,61 @@ From the "Selling to the EU: VAT, the right to cancel and product safety" lesson
 
 What to do: ask your supplier whether they ship to your EU country **with IOSS** (or DDP) and whether their price already includes the €3 duty. Put any part you pay in the "duties" column.
 
-## Questions to send your supplier
+## Ask your supplier, step by step
+
+::: step 1. Write the message
+Copy this, and fill in your country and product:
+
+> Hello. I plan to sell [product, with link] to customers in [country]. Before I order, please answer:
+>
+> 1. Do you ship to [country] DDP, so my customer pays nothing at delivery?
+> 2. Is the import duty (and for the EU, the €3 duty) included in your shipping price? If not, how much is it per order?
+> 3. For the EU: do you use IOSS? Whose IOSS number is on the parcel?
+> 4. Who is the importer of record for my parcels?
+> 5. Do you have stock in a warehouse inside [country]? What does it cost, and how fast is delivery?
+>
+> Thank you.
+
+**You know it worked when** the message names your product and your country.
+:::
+
+::: step 2. Send it through the platform
+
+1. On the supplier's listing or store page, tap **Contact** or **Chat** (on AliExpress, **Message** on the store page).
+2. Paste the message and send it.
+3. Send the same message to your second supplier.
+
+Use the platform's own messages, not a private chat app. If there is ever a dispute, the platform can see the conversation.
+
+**You know it worked when** both messages show as sent.
+:::
+
+::: step 3. Read the answers
+
+1. Give them one or two working days.
+2. A good answer names the method (DDP, IOSS or local warehouse) and gives a number.
+3. A bad answer is vague: "no problem, dear", "customers never pay", with no explanation. Ask once more. If it stays vague, that supplier is out.
+4. Save a screenshot of each answer in a folder named "Supplier answers".
+
+**You know it worked when** you have a clear answer and a screenshot for at least one supplier.
+:::
+
+::: step 4. Put the cost in your profit sheet
+
+1. Open the product's row in your profit sheet.
+2. In **Duties**, type the duty and tax cost per order that **you** pay. If the supplier's price already includes it, type 0 and make sure the shipping cost is the DDP price.
+3. Read **profit before ads** again and compare it with the pass rules in "Run the numbers on your top pick".
+
+**You know it worked when** the duties cell is filled from a supplier's written answer, and you know if the product still passes.
+:::
 
 ::: checklist Customs questions
 
-- Do you ship to [my country] DDP, so my customer pays nothing at delivery?
-- Is the import duty (and the EU €3 duty, if EU) included in your shipping price? If not, how much is it per order?
+- Do you ship to my country DDP, so my customer pays nothing at delivery?
+- Is the import duty (and the EU €3 duty, if EU) included in your shipping price?
 - For the EU: do you use IOSS? Whose IOSS number?
 - Who is the importer of record for my parcels?
-- Do you have stock in a warehouse inside [my country]? What does it cost and how fast is it?
+- Do you have stock in a warehouse inside my country?
   :::
 
 ::: callout warning
@@ -90,6 +136,13 @@ If a supplier can't answer these clearly, that's a reason to choose another supp
 ::: callout mistake
 Don't hide duties in small print and hope. Customers who get a bill they didn't expect often refuse the parcel. You then pay for the product, the shipping and the refund.
 :::
+
+## If something goes wrong
+
+- **The supplier doesn't answer in three days.** That is how they will treat your customers' problems too. Use the other supplier.
+- **Neither supplier offers DDP or IOSS.** Look for one with a warehouse inside your selling country, even at a higher product cost.
+- **The duty makes the product fail.** Try a bundle or a higher price in the profit sheet. If it still fails, go to your number 2 product.
+- **You don't understand an answer.** Ask: "So what does my customer pay at delivery, in total?" The only good answer is "nothing".
 
 ::: assignment note Who pays, and how much
 For your top supplier, write: shipping method (DDP, IOSS or local warehouse), the duty and tax cost per order that you pay, and who pays if something is not covered. Update the "duties" column in your profit sheet and check that the product still passes (see "Run the numbers on your top pick").

@@ -38,7 +38,20 @@ Suppliers run out of stock, raise prices, or get slow around holidays (for examp
 
 ## Record the decision
 
-Fill in this short decision record in your sheet:
+::: step 1. Go through the checklist with your notes open
+Open your "Suppliers" tab, your "Supplier answers" folder and your sample report. For each line of the checklist above, find the note or screenshot that proves it. Tick only what you can prove.
+
+**You know it worked when** every line is ticked, or you know exactly which one is missing.
+:::
+
+::: step 2. Fix what is missing
+One missing line: go back to its lesson and finish it. Two or more missing on the main supplier: run the checklist on your backup supplier. It may be the better main supplier.
+
+**You know it worked when** one supplier passes every line.
+:::
+
+::: step 3. Fill in the decision record
+Add a tab named **Decision** to your sheet and copy this table into it. Every answer comes from a tab you already have.
 
 | Field                        | Your answer                       |
 | ---------------------------- | --------------------------------- |
@@ -51,6 +64,21 @@ Fill in this short decision record in your sheet:
 | Backup supplier and link     |                                   |
 | Profit before ads            |                                   |
 | Break-even cost per purchase |                                   |
+
+**You know it worked when** no cell in the record is empty.
+:::
+
+::: step 4. Check the numbers one last time
+Open the profit sheet. The product's row must now show this supplier's **real** product cost, shipping cost, duties and refund allowance. Read **profit before ads** and **break-even cost per purchase**, and copy them into the record.
+
+**You know it worked when** the two numbers in the record are the ones in the profit sheet today.
+:::
+
+## If something goes wrong
+
+- **No supplier passes.** Don't build a store on a supplier you don't trust. Look at one more source from the "Supplier options compared" lesson, or move to your number 2 product.
+- **There is no backup supplier.** Find one that passes the price and delivery checks only. You can order its sample later.
+- **The product no longer passes the profit sheet.** Try a bundle or a price change. If it still fails, this phase did its job: it stopped you before you spent on a store and ads.
 
 ::: callout tip
 Keep chatting with your supplier through the platform's messages (not only private chat apps). If there's ever a dispute, the platform can see the conversation.
