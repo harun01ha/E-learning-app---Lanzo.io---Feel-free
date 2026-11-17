@@ -3,12 +3,12 @@ slug: risky-reused-content-niches
 title: "Niches built on other people's content, and why we don't teach them"
 summary: See why popular faceless formats like movie recaps, compilations, Reddit readings and re-uploaded clips are high risk under YouTube's rules and copyright, and what to do instead.
 outcome: You can spot a high-risk niche quickly and turn a risky idea into an original one.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Based on YouTube reused and inauthentic content rules (answer 1311392: clips with little narrative, compilations from social media, readings of others' text, slideshows, templated AI not allowed; commentary, critical review, new storyline with commentary allowed), Content ID and copyright strike pages (6013276, 2814000). The course transcript Harun supplied ends with its author appealing an inauthentic-content decision. Risk ratings are our guideline. Checked 2026-11-07."
+verifyNotes: "Based on YouTube reused and inauthentic content rules (answer 1311392: clips with little narrative, compilations from social media, readings of others' text, slideshows, templated AI not allowed; commentary, critical review, new storyline with commentary allowed), Content ID and copyright strike pages (6013276, 2814000). The course transcript Harun supplied ends with its author appealing an inauthentic-content decision. Risk ratings are our guideline. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube channel monetization policies",
@@ -70,6 +70,32 @@ Picking a niche because a channel in it "made $10,000 last month". You can't ver
 - [x] "The real history behind the film", told with public domain material and your own research :: Right. Your story, your sources.
 - [ ] Use shorter film clips :: There's no safe number of seconds.
       :::
+
+## Do it, step by step
+
+::: step 1. Read the risky formats
+List.
+
+**You know it worked when** named.
+:::
+
+::: step 2. Pick one idea
+Yours.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Make it original
+Add your work.
+
+**You know it worked when** changed.
+:::
+
+## If something goes wrong
+
+- **Still reused:** change more.
+- **Tempting shortcut:** skip.
+- **Be original.**
 
 ::: checklist Quick niche risk check
 

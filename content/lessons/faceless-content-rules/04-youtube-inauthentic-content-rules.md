@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help monetization policies (answer 1311392): 'repetitious content' renamed 'inauthentic content' on 15 Jul 2025; definitions and allowed/not-allowed examples as summarised; applies to the whole channel; reused content rule applies even with the owner's permission. July 2026 guidance (16 Jul 2026, reported by Logie 30 Jul 2026, secondary source): generic or template content, unsatisfying content and AI personas giving health, money or legal advice not monetizable; AI-assisted original work stays eligible. Checked 2026-11-07."
+verifyNotes: "YouTube Help monetization policies (answer 1311392): 'repetitious content' renamed 'inauthentic content' on 15 Jul 2025; definitions and allowed/not-allowed examples as summarised; applies to the whole channel; reused content rule applies even with the owner's permission. July 2026 guidance (16 Jul 2026, reported by Logie 30 Jul 2026, secondary source): generic or template content, unsatisfying content and AI personas giving health, money or legal advice not monetizable; AI-assisted original work stays eligible. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube channel monetization policies",
@@ -97,6 +97,32 @@ Making 30 videos from the same AI prompt with only the topic word changed. That'
 - [ ] Many near-identical AI videos made from one template :: That's inauthentic content.
 - [x] AI-assisted videos with your own research, angle and script :: Right. Using AI is fine; replacing your own thinking isn't.
       :::
+
+## Do it, step by step
+
+::: step 1. Read the two rules
+Notes.
+
+**You know it worked when** explained.
+:::
+
+::: step 2. Read the July 2026 clarification
+Notes.
+
+**You know it worked when** noted.
+:::
+
+::: step 3. Run the test on an idea
+Your idea.
+
+**You know it worked when** pass or fail.
+:::
+
+## If something goes wrong
+
+- **Fails the test:** add your own work.
+- **Rules change:** re-read the policy page.
+- **Be original.**
 
 ::: checklist Rules check for every video idea
 

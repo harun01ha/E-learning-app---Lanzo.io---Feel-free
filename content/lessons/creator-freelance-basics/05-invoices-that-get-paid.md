@@ -3,12 +3,12 @@ slug: invoices-that-get-paid
 title: Invoices that get paid
 summary: Make a clear, professional invoice with every detail a client needs, using a free template or a payment app.
 outcome: You have an invoice template ready with your details, numbering, payment terms and payment instructions.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Invoice contents are a general list. EU invoices have extra VAT details that depend on the country and on whether the small business exemption or reverse charge applies; we point students to their tax office. Checked 2026-11-07."
+verifyNotes: "Invoice contents are a general list. EU invoices have extra VAT details that depend on the country and on whether the small business exemption or reverse charge applies; we point students to their tax office. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -72,6 +72,32 @@ Writing "for services" as the description. The client's finance team can't match
 - [x] On the day you deliver :: Right. The deposit invoice goes when the contract is signed, the final one on delivery day.
 - [ ] When the client asks for it :: Some never will. Send it yourself.
       :::
+
+## Do it, step by step
+
+::: step 1. List what goes on an invoice
+Number, dates, amount.
+
+**You know it worked when** a list exists.
+:::
+
+::: step 2. Make a template
+Use a free tool.
+
+**You know it worked when** a template exists.
+:::
+
+::: step 3. Send a test invoice
+To yourself.
+
+**You know it worked when** it arrives and looks right.
+:::
+
+## If something goes wrong
+
+- **Invoice ignored:** send a reminder.
+- **Wrong details:** reissue.
+- **Keep copies.**
 
 ::: checklist My invoice template has
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US Copyright Office fair use index: four factors (purpose and character incl. transformative, nature of work, amount and substantiality incl. heart of the work, market effect); no fixed amount or percentage; case by case. EU: Directive 2001/29/EC Art 5(3)(d) quotation and 5(3)(k) caricature, parody or pastiche are optional national exceptions; Directive (EU) 2019/790 Art 17(7) requires member states to let users rely on quotation, criticism, review, caricature, parody and pastiche when uploading to sharing platforms. General information, not legal advice. Checked 2026-11-07."
+verifyNotes: "US Copyright Office fair use index: four factors (purpose and character incl. transformative, nature of work, amount and substantiality incl. heart of the work, market effect); no fixed amount or percentage; case by case. EU: Directive 2001/29/EC Art 5(3)(d) quotation and 5(3)(k) caricature, parody or pastiche are optional national exceptions; Directive (EU) 2019/790 Art 17(7) requires member states to let users rely on quotation, criticism, review, caricature, parody and pastiche when uploading to sharing platforms. General information, not legal advice. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "U.S. Copyright Office: Fair use index",
@@ -89,6 +89,32 @@ Downloading clips from films, TV or other YouTubers "because they're good B-roll
 - [ ] 10 seconds :: That's a myth.
 - [x] There's no safe number :: Right. Even a short clip can be the most important part of a work.
       :::
+
+## Do it, step by step
+
+::: step 1. Read the basic rule
+Notes.
+
+**You know it worked when** explained.
+:::
+
+::: step 2. Check the myths
+List.
+
+**You know it worked when** three named.
+:::
+
+::: step 3. Write your sources rule
+Only licensed.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Unsure:** do not use it.
+- **Fair use:** it is not automatic.
+- **Not legal advice.**
 
 ::: checklist Copyright basics
 
