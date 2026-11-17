@@ -3,12 +3,12 @@ slug: fr-satisfaction-check-ins
 title: Satisfaction check-ins
 summary: "Ask clients how things are going before problems grow, with a short check-in every month or at each milestone."
 outcome: "You've run a satisfaction check-in with every active client."
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google Forms",
@@ -29,14 +29,31 @@ Clients rarely complain. They just don't renew. A short check-in shows problems 
 
 Scores of 9 to 10: ask for a review or referral. Scores below 7: call them this week.
 
-::: step Make a short form or email
+## Do it, step by step
+
+::: step 1. Write three questions
+Short.
+
+**You know it worked when** written.
 :::
 
-::: step Send to every active client
+::: step 2. Send
+At mid-point.
+
+**You know it worked when** sent.
 :::
 
-::: step Act on every answer
+::: step 3. Act on answers
+One fix.
+
+**You know it worked when** done.
 :::
+
+## If something goes wrong
+
+- **No reply:** call.
+- **Bad news:** fix quickly.
+- **Be open.**
 
 ::: checklist Check-ins
 

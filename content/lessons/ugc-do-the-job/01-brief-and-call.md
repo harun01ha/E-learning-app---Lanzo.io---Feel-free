@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Brief contents and questions are our guidelines. Reviewed 2026-11-07.
+verifyNotes: "Brief contents and questions are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -59,6 +59,32 @@ Turn every brief into your own one-page "job sheet": deliverables, deadlines, mu
 ::: callout mistake
 Starting to film as soon as the product arrives, without confirming the brief. If the brand wanted something else, you film everything twice.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the brief
+Highlight goals and must-haves.
+
+**You know it worked when** the highlights exist.
+:::
+
+::: step 2. List missing questions
+Write what is unclear.
+
+**You know it worked when** a list exists.
+:::
+
+::: step 3. Run the call
+Ask the questions in 15 minutes.
+
+**You know it worked when** you have notes.
+:::
+
+## If something goes wrong
+
+- **No call possible:** send questions by email.
+- **Brief changes:** confirm in writing.
+- **Keep a record.**
 
 ::: checklist Before I start
 

@@ -3,12 +3,12 @@ slug: first-zapier-or-make-automation
 title: Your first automation in Zapier or Make
 summary: Build a working form-to-spreadsheet-to-email automation step by step on a free plan, and learn the habits (naming, test data, filters) that make automations reliable.
 outcome: You have a working automation that adds form entries to a spreadsheet and sends an email.
-estMinutes: 60
+estMinutes: 45
 difficulty: medium
 estCostText: Free plans
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Steps are general because each tool's screens change; free plan limits change, so check the pricing page. Reviewed 2026-11-07.
+verifyNotes: "Steps are general because each tool's screens change; free plan limits change, so check the pricing page. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -47,6 +47,38 @@ You'll need: a free Zapier or Make account, a free form tool (Google Forms or si
 ::: callout warning
 An email step sends real emails. Always test with your own address first, and check what happens if a field is empty before turning it on for a client.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the tool
+Create an account on Zapier or Make.
+
+**You know it worked when** dashboard opens.
+:::
+
+::: step 2. Build the trigger and action
+Choose an app trigger and one action.
+
+**You know it worked when** the scenario shows connected.
+:::
+
+::: step 3. Test
+Run it once.
+
+**You know it worked when** the result appears.
+:::
+
+::: step 4. Turn it on
+Switch it on.
+
+**You know it worked when** shows active.
+:::
+
+## If something goes wrong
+
+- **Connection error:** reconnect the app.
+- **Task limit:** check the free plan.
+- **Use test data.**
 
 ::: checklist First automation working
 

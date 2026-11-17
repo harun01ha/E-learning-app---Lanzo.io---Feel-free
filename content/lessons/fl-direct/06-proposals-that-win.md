@@ -3,12 +3,12 @@ slug: proposals-that-win
 title: Proposals that win
 summary: A one- to two-page proposal structure for direct clients, with options, clear terms, and how to send and follow it up.
 outcome: You have a proposal template ready to send after any discovery call.
-estMinutes: 40
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Proposal structure is ours, drawing on the Bonsai and Elon guides (research only). Reviewed 2026-11-07.
+verifyNotes: "Proposal structure is ours, drawing on the Bonsai and Elon guides (research only). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -44,6 +44,32 @@ A good proposal repeats the client's own words back to them, offers a clear solu
 ::: callout tip
 Three options with a recommended middle one usually helps the client choose. Your Premium option also shows what's possible, and some clients take it.
 :::
+
+## Do it, step by step
+
+::: step 1. Use the structure
+Problem, plan, price.
+
+**You know it worked when** draft exists.
+:::
+
+::: step 2. Send well
+Short email and link.
+
+**You know it worked when** sent.
+:::
+
+::: step 3. Follow up
+After three days.
+
+**You know it worked when** done.
+:::
+
+## If something goes wrong
+
+- **No reply:** ask one question.
+- **Price pushback:** adjust scope.
+- **Keep it short.**
 
 ::: checklist Proposal template ready
 

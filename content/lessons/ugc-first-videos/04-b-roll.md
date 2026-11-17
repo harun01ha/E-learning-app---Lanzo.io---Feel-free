@@ -3,12 +3,12 @@ slug: ugc-b-roll
 title: B-roll that shows the product working
 summary: Film the close-up, hands-on clips that make a video believable and that brands also buy on their own.
 outcome: You have filmed a set of at least ten B-roll clips for one product.
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Practical filming guidance; shot list is ours. Reviewed 2026-11-07.
+verifyNotes: "Practical filming guidance; shot list is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -58,6 +58,32 @@ Only film real results. Don't fake a "before" or speed up a result in a way that
 ::: callout mistake
 Only filming your face. A talking-head video with no product shots feels like an opinion; one with B-roll feels like proof.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the shot list
+List shots.
+
+**You know it worked when** list exists.
+:::
+
+::: step 2. Film
+Film each.
+
+**You know it worked when** all shot.
+:::
+
+::: step 3. Check
+Review.
+
+**You know it worked when** shots are steady.
+:::
+
+## If something goes wrong
+
+- **Blurry:** clean the lens.
+- **Dark:** add light.
+- **Show the product working.**
 
 ::: checklist My B-roll set
 

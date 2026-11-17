@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Tracker layout and review rules are ours. Reviewed 2026-11-07.
+verifyNotes: "Tracker layout and review rules are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -64,6 +64,32 @@ Save every reply you get, good or bad. In a month you'll see what brands care ab
 ::: callout warning
 There is no "normal" reply rate we can promise. It depends on your niche, portfolio, targets and the market. Track your own numbers and improve them.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the tracker
+Add status and dates.
+
+**You know it worked when** the tracker is up to date.
+:::
+
+::: step 2. Write weekly numbers
+Sent, replies, calls and jobs.
+
+**You know it worked when** four numbers are written.
+:::
+
+::: step 3. Pick one change
+Apply a guideline.
+
+**You know it worked when** one change is noted.
+:::
+
+## If something goes wrong
+
+- **No data:** keep sending.
+- **Replies low:** change the pitch.
+- **Weekly only.**
 
 ::: checklist My tracker
 

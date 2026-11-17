@@ -3,12 +3,12 @@ slug: ur-amazon-influencer-program
 title: Amazon Influencer program
 summary: "Use your UGC skills to make shoppable videos for Amazon product pages and earn commission."
 outcome: "You know the application steps and have planned your first 3 review videos."
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Approval reviews your social account; after approval, creators submit test videos before earning on-site commissions (per third-party guides). Check Amazon's current rules. Written 2026-11-14."
+verifyNotes: "Approval reviews your social account; after approval, creators submit test videos before earning on-site commissions (per third-party guides). Check Amazon's current rules. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon influencer requirements",
@@ -40,15 +40,31 @@ Amazon shoppers watch videos on product pages before buying. Approved influencer
 - 1 to 3 minutes.
 - Products people search for.
 
-::: step Check requirements
+## Do it, step by step
+
+::: step 1. Check requirements
+Open the Amazon Influencer Program page.
+
+**You know it worked when** you know what accounts it needs.
 :::
 
-::: step Apply
+::: step 2. Apply
+Submit the application with your account.
+
+**You know it worked when** it shows submitted.
 :::
 
-::: step Plan 3 videos
-Products you already own.
+::: step 3. Make a review video
+Film one honest review of a product you have.
+
+**You know it worked when** the video is ready.
 :::
+
+## If something goes wrong
+
+- **Rejected:** grow your account and try later.
+- **Rules change:** re-read the page.
+- **Be honest, no fake reviews.**
 
 ::: checklist Amazon Influencer
 

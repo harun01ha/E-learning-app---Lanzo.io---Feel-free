@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: General outreach guidance; templates are ours. Platforms limit messaging from new accounts in different ways, so we keep volumes low. Reviewed 2026-11-07.
+verifyNotes: "General outreach guidance; templates are ours. Platforms limit messaging from new accounts in different ways, so we keep volumes low. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -46,6 +46,32 @@ Three to four sentences. No links in the very first message on platforms that hi
 ::: callout mistake
 Sending "Hey! Collab?" to fifty brands. It's the message brands ignore most, and it can get your account limited.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick the platform
+Choose Instagram or TikTok.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Write a short DM
+Keep it to three lines.
+
+**You know it worked when** it exists.
+:::
+
+::: step 3. Send five
+Send.
+
+**You know it worked when** five are sent.
+:::
+
+## If something goes wrong
+
+- **Message request hidden:** try email.
+- **Blocked:** stop.
+- **No spam.**
 
 ::: checklist My DMs
 

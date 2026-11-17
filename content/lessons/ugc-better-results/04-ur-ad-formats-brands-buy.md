@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "TikTok: About Creative Center",
@@ -33,15 +33,31 @@ Brands don't just want "a UGC video". They want specific formats that work in ad
 | Green screen        | You over a product page or review  |
 | Street-style or POV | Point-of-view, everyday setting    |
 
-::: step Check which formats you have
+## Do it, step by step
+
+::: step 1. List the formats
+Write the formats in the lesson.
+
+**You know it worked when** a list exists.
 :::
 
-::: step Film the missing ones
-With products you own.
+::: step 2. Study three real ads
+Watch three ads in the TikTok or Meta ad library for a brand.
+
+**You know it worked when** you noted the format of each.
 :::
 
-::: step Label them in your portfolio
+::: step 3. Choose two to offer
+Pick two formats you can make.
+
+**You know it worked when** two are written on your offer.
 :::
+
+## If something goes wrong
+
+- **Library blocked:** search brand pages.
+- **Too many formats:** start with two.
+- **Do not copy ads.**
 
 ::: checklist Formats
 

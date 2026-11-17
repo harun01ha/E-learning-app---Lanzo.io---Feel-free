@@ -3,12 +3,12 @@ slug: ugc-delivering-files
 title: Delivering files like a pro
 summary: Package and send final videos so the brand can find, preview and use them in seconds, and protect yourself until payment.
 outcome: You have a delivery folder structure and a delivery message template.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Delivery approach is ours. Reviewed 2026-11-07.
+verifyNotes: "Delivery approach is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -55,6 +55,32 @@ Restating the **usage terms** in writing on delivery avoids confusion later.
 ::: callout mistake
 Sending a single link with thirty files called "IMG_4532.mov". The brand can't tell which is which and has to ask, which feels unprofessional.
 :::
+
+## Do it, step by step
+
+::: step 1. Make the folder
+Use the folder structure.
+
+**You know it worked when** a folder exists.
+:::
+
+::: step 2. Send a preview
+Send a watermarked preview if unpaid.
+
+**You know it worked when** a preview is sent.
+:::
+
+::: step 3. Send the final
+Send after payment.
+
+**You know it worked when** the message is sent.
+:::
+
+## If something goes wrong
+
+- **File too big:** use a share link.
+- **Wrong format:** re-export.
+- **Keep a copy.**
 
 ::: checklist Delivery
 

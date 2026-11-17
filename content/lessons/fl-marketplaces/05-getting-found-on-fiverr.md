@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Search advice is general good practice; Fiverr doesn't publish its ranking formula. First-order plan is our guidance. Reviewed 2026-11-07.
+verifyNotes: "Search advice is general good practice; Fiverr doesn't publish its ranking formula. First-order plan is our guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -46,6 +46,32 @@ Never buy orders, swap orders with other sellers or ask friends to order and rev
 ::: callout tip
 Fiverr has a paid ads option for gigs. Wait until your gig has real orders and reviews before testing it, and set a small budget limit.
 :::
+
+## Do it, step by step
+
+::: step 1. Find buyer words
+Search.
+
+**You know it worked when** words noted.
+:::
+
+::: step 2. Update the gig
+Title, tags and images.
+
+**You know it worked when** updated.
+:::
+
+::: step 3. Plan first orders
+Steps.
+
+**You know it worked when** plan.
+:::
+
+## If something goes wrong
+
+- **No views:** change title.
+- **Do not buy reviews.**
+- **Be patient.**
 
 ::: checklist Gig optimised
 

@@ -3,12 +3,12 @@ slug: ur-pricing-paid-usage
 title: Pricing paid usage and whitelisting
 summary: "Charge properly when brands run your videos as ads or from your account, based on time, channels and exclusivity."
 outcome: "Your rate card has clear prices for paid usage, whitelisting and exclusivity."
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Common practice: usage priced as a % of the base fee per period; whitelisting and exclusivity cost extra. Builds on Whitelisting and Spark Ads in Grow. Written 2026-11-14."
+verifyNotes: "Common practice: usage priced as a % of the base fee per period; whitelisting and exclusivity cost extra. Builds on Whitelisting and Spark Ads in Grow. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Makeinfluence: Creator whitelisting, Spark Ads and Partnership Ads explained",
@@ -39,11 +39,31 @@ A video used as a paid ad for a year is worth much more than one posted once. Cl
 
 Adjust to your market. Write it on your rate card.
 
-::: step Build your grid
+## Do it, step by step
+
+::: step 1. Read the grid
+Study the example grid.
+
+**You know it worked when** you understand it.
 :::
 
-::: step Add it to your rate card and contracts
+::: step 2. Make your grid
+Add your prices.
+
+**You know it worked when** your grid exists.
 :::
+
+::: step 3. Add to the rate card
+Add the grid.
+
+**You know it worked when** the card is updated.
+:::
+
+## If something goes wrong
+
+- **Brand pushes back:** trade scope, not discount.
+- **Whitelisting limits:** write a time limit.
+- **Not legal advice.**
 
 ::: checklist Usage pricing
 

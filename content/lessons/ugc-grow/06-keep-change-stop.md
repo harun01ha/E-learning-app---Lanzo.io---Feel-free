@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Decision rules are our guidelines. Reviewed 2026-11-07.
+verifyNotes: "Decision rules are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -52,6 +52,32 @@ If you stop, you haven't failed. You've learned to script, film, edit, pitch, pr
 ::: callout warning
 No route in this course promises income. The decision is yours, and it should be based on your numbers and your life, not on someone else's screenshots.
 :::
+
+## Do it, step by step
+
+::: step 1. Look at three things
+Income, joy and time.
+
+**You know it worked when** three written.
+:::
+
+::: step 2. Decide
+Choose.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Plan next
+Add steps.
+
+**You know it worked when** steps exist.
+:::
+
+## If something goes wrong
+
+- **Unsure:** run one more month.
+- **Stopping:** finish jobs.
+- **Skills carry over.**
 
 ::: checklist My decision
 

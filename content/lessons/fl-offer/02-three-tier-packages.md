@@ -3,12 +3,12 @@ slug: three-tier-packages
 title: "Three tiers: starter, standard and premium"
 summary: How to turn one offer into three package levels so clients choose how much to buy, which tier to make your main one, and how marketplaces use tiers.
 outcome: Your offer has three tiers with clear differences.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Tier structure is common practice (Fiverr gigs use Basic/Standard/Premium packages); examples are ours. Reviewed 2026-11-07.
+verifyNotes: "Tier structure is common practice (Fiverr gigs use Basic/Standard/Premium packages); examples are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -40,6 +40,32 @@ Fiverr gigs use three package levels (Basic, Standard, Premium). On Upwork, you 
 ::: callout mistake
 A Starter tier so cheap it loses money, "to get reviews". You get clients who only buy cheap, and you're stuck delivering at a loss.
 :::
+
+## Do it, step by step
+
+::: step 1. Define tiers
+Starter, standard, premium.
+
+**You know it worked when** three defined.
+:::
+
+::: step 2. Set prices
+Each.
+
+**You know it worked when** set.
+:::
+
+::: step 3. Check rules
+Differences clear.
+
+**You know it worked when** checked.
+:::
+
+## If something goes wrong
+
+- **Tiers similar:** differ more.
+- **Middle never sells:** adjust.
+- **Test.**
 
 ::: checklist Tiers ready
 

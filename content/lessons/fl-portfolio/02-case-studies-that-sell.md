@@ -3,12 +3,12 @@ slug: case-studies-that-sell
 title: "Case studies: problem, what you did, result"
 summary: How to turn each project into a short case study that shows your thinking, with a simple structure, honest results and visuals.
 outcome: You have one finished case study for a practice or real project.
-estMinutes: 40
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Structure adapted from the Bonsai guide's portfolio advice (research only), written in our words. Reviewed 2026-11-07.
+verifyNotes: "Structure adapted from the Bonsai guide's portfolio advice (research only), written in our words. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -40,6 +40,32 @@ Ask permission before publishing. Some clients allow it only without their name:
 ::: callout tip
 Include one thing that went wrong and how you fixed it. It shows judgement and makes the story believable.
 :::
+
+## Do it, step by step
+
+::: step 1. Use the structure
+Problem, what, result.
+
+**You know it worked when** written.
+:::
+
+::: step 2. Add honest results
+Real only.
+
+**You know it worked when** added.
+:::
+
+::: step 3. Check length
+Under 300 words.
+
+**You know it worked when** checked.
+:::
+
+## If something goes wrong
+
+- **No numbers:** describe the change.
+- **Client private:** ask permission.
+- **Never invent.**
 
 ::: checklist Case study done
 

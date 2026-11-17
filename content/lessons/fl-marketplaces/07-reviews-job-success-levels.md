@@ -3,12 +3,12 @@ slug: reviews-job-success-levels
 title: Reviews, Job Success Score and seller levels
 summary: How marketplace ratings work in general, what affects them, and how to protect your ratings when a project goes badly.
 outcome: You know what drives your marketplace ratings and how to protect them.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "General description of Upwork Job Success Score and badges and Fiverr levels; exact formulas are not published and change. Students should read current Upwork and Fiverr Help. Reviewed 2026-11-07."
+verifyNotes: "General description of Upwork Job Success Score and badges and Fiverr levels; exact formulas are not published and change. Students should read current Upwork and Fiverr Help. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -50,6 +50,32 @@ Exact formulas aren't published and change. Read your platform's current help pa
 ::: callout tip
 Your first five projects matter most for your score. Pick them carefully: small, clear scope, a client who communicates well.
 :::
+
+## Do it, step by step
+
+::: step 1. Learn how ratings work
+General.
+
+**You know it worked when** understood.
+:::
+
+::: step 2. Plan good habits
+What helps.
+
+**You know it worked when** listed.
+:::
+
+::: step 3. Plan for bad projects
+Steps.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Bad review:** reply calmly.
+- **Score drops:** fix the cause.
+- **Be patient.**
 
 ::: checklist Before you continue
 

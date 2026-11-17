@@ -3,12 +3,12 @@ slug: ur-negotiating-contracts
 title: Negotiating contracts
 summary: "Read brand contracts for the clauses that matter and ask for fair changes."
 outcome: "You have a contract checklist and have used it on one brand contract."
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free, lawyer for big deals
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Not legal advice. Written 2026-11-14."
+verifyNotes: "Not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -37,14 +37,31 @@ Bigger brands send their own contracts. Some clauses quietly give them your face
 | Likeness / AI | Using your face or voice with AI      | Not allowed without consent and pay |
 | Claims        | You must say things you can't confirm | Only true statements                |
 
-::: step Save the checklist
+## Do it, step by step
+
+::: step 1. Read the contract
+Highlight rights, pay and exclusivity.
+
+**You know it worked when** items are marked.
 :::
 
-::: step Use it on the next contract
+::: step 2. List changes
+Write what you want changed.
+
+**You know it worked when** a list exists.
 :::
 
-::: step Ask politely for changes
+::: step 3. Reply
+Send the changes politely.
+
+**You know it worked when** the reply is sent.
 :::
+
+## If something goes wrong
+
+- **Brand refuses everything:** decide if the job is worth it.
+- **Unclear clause:** ask a lawyer.
+- **Not legal advice.**
 
 ::: callout warning
 Never allow a brand to make AI versions of your face or voice without clear limits and payment.

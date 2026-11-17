@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC CAN-SPAM guide (checked 2026-11-07): no B2B exception; accurate headers; non-deceptive subject; disclose it's an ad; physical postal address; opt-out; honour within 10 business days. EU Directive 2002/58/EC Article 13 (EUR-Lex): email marketing to individuals needs prior consent (existing-customer exception); for legal persons, national law decides. General information, not legal advice."
+verifyNotes: "FTC CAN-SPAM guide (checked 2026-11-07): no B2B exception; accurate headers; non-deceptive subject; disclose it's an ad; physical postal address; opt-out; honour within 10 business days. EU Directive 2002/58/EC Article 13 (EUR-Lex): email marketing to individuals needs prior consent (existing-customer exception); for legal persons, national law decides. General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "FTC: CAN-SPAM Act compliance guide for business"
     url: https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business
@@ -55,6 +55,32 @@ What this means in practice for EU leads:
 - Your name, business and address (US email) in your signature.
 - A simple line: "If this isn't relevant, just tell me and I won't contact you again."
 - Two follow-ups maximum.
+
+## Do it, step by step
+
+::: step 1. Read the rules
+CAN-SPAM and EU rules.
+
+**You know it worked when** you can list them.
+:::
+
+::: step 2. Write your rules
+Our outreach rules.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Check a message
+Against the rules.
+
+**You know it worked when** passes.
+:::
+
+## If something goes wrong
+
+- **EU stricter:** use legitimate interest carefully.
+- **Unsubscribe missing:** add.
+- **Not legal advice.**
 
 ::: checklist Rules ready
 

@@ -3,12 +3,12 @@ slug: choose-your-vibe-coding-tool
 title: Choose your tool, builders vs AI code editors
 summary: How to compare AI app builders and AI code editors on ease, control, hosting, ownership of the code and cost, and how to pick one main tool to learn first.
 outcome: You've picked one main tool and opened a free account.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free plans; paid plans about $20 to $25 a month
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Tools and plans change often; students must check current pricing and terms. Comparison criteria are ours. Reviewed 2026-11-07.
+verifyNotes: "Tools and plans change often; students must check current pricing and terms. Comparison criteria are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -47,6 +47,32 @@ Think about the client after handover. A local bakery owner wants to change open
 ::: callout mistake
 Building the client's site on your own personal account and plan. If you stop working together, they lose their site. Build on an account the client owns, or transfer it at handover (lesson 8).
 :::
+
+## Do it, step by step
+
+::: step 1. Ask the five questions
+Per tool.
+
+**You know it worked when** answered.
+:::
+
+::: step 2. Compare the options
+Table.
+
+**You know it worked when** compared.
+:::
+
+::: step 3. Pick one
+Beginner choice.
+
+**You know it worked when** chosen.
+:::
+
+## If something goes wrong
+
+- **Prices change:** check pages.
+- **Hard to use:** switch.
+- **Free trial first.**
 
 ::: checklist Tool chosen
 

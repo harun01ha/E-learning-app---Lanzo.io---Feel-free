@@ -3,12 +3,12 @@ slug: free-portfolio-page
 title: Build a free portfolio page
 summary: Put your best videos, your niche and your contact details on one simple page a brand can understand in 30 seconds.
 outcome: You have a live portfolio page with your practice videos, a short intro and a clear way to contact you.
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: "Free; a custom domain is optional and paid"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Canva lets you publish a one-page website on a free my.canva.site address (Zapier guide, Jan 2025; check Canva's current plan limits). Other free options named generally. Reviewed 2026-11-07."
+verifyNotes: "Canva lets you publish a one-page website on a free my.canva.site address (Zapier guide, Jan 2025; check Canva's current plan limits). Other free options named generally. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Zapier: How to make a website with Canva",
@@ -60,6 +60,32 @@ Use a cover image (thumbnail) for each video that shows the product and your fac
 ::: callout mistake
 Uploading every video you've ever made. One weak video makes a brand doubt the strong ones. Only show your best.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick a tool
+Choose a free page tool.
+
+**You know it worked when** one chosen.
+:::
+
+::: step 2. Add the sections
+Top to bottom.
+
+**You know it worked when** page built.
+:::
+
+::: step 3. Test on phone
+Open on phone.
+
+**You know it worked when** looks fine.
+:::
+
+## If something goes wrong
+
+- **Videos slow:** compress.
+- **Missing contact:** add it.
+- **Use only your work.**
 
 ::: checklist My portfolio page
 

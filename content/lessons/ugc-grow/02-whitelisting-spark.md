@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Spark Ads: creator turns on Ad authorization (Settings > Creator tools > Ad settings), authorises a video, chooses a duration (7, 30, 60 or 365 days per MakeInfluence; Billo uses 30), generates a code; video must stay public while the ad runs. Meta partnership ads (formerly branded content ads): creator approves each post; permission can be withdrawn. Sources: Billo help centre; MakeInfluence (undated). Pricing is our guideline. Menu names change: check current TikTok and Meta help pages. Checked 2026-11-07."
+verifyNotes: "Spark Ads: creator turns on Ad authorization (Settings > Creator tools > Ad settings), authorises a video, chooses a duration (7, 30, 60 or 365 days per MakeInfluence; Billo uses 30), generates a code; video must stay public while the ad runs. Meta partnership ads (formerly branded content ads): creator approves each post; permission can be withdrawn. Sources: Billo help centre; MakeInfluence (undated). Pricing is our guideline. Menu names change: check current TikTok and Meta help pages. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Billo: For creators, how to create and share a TikTok Spark Ad code",
@@ -73,6 +73,32 @@ Give access only through the platform's official tools. Never share your passwor
 ::: callout mistake
 Saying yes to "can we just boost your post?" with no end date and no fee. That's a paid service using your name.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the terms
+Learn the words.
+
+**You know it worked when** you can explain them.
+:::
+
+::: step 2. Set limits
+Add duration and price.
+
+**You know it worked when** terms written.
+:::
+
+::: step 3. Add to your rate card
+Update it.
+
+**You know it worked when** updated.
+:::
+
+## If something goes wrong
+
+- **Brand wants forever:** say no.
+- **Account risk:** limit access.
+- **Not legal advice.**
 
 ::: checklist Before I give ad access
 

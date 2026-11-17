@@ -3,12 +3,12 @@ slug: ugc-monthly-numbers
 title: Your monthly numbers
 summary: A simple monthly review of income, costs, hours and outreach that shows what you really earn per hour and where to improve.
 outcome: You have a monthly numbers sheet and have filled it in for your latest month.
-estMinutes: 30
+estMinutes: 25
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Example figures are ours. Maths checked 2026-11-07: income $1,140; fees $57 + costs $45 = $102; profit before tax $1,038; set-aside 25% = $259.50; after set-aside $778.50; 34 hours → $30.53 before tax, $22.90 after set-aside."
+verifyNotes: "Example figures are ours. Maths checked 2026-11-07: income $1,140; fees $57 + costs $45 = $102; profit before tax $1,038; set-aside 25% = $259.50; after set-aside $778.50; 34 hours → $30.53 before tax, $22.90 after set-aside.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -59,6 +59,32 @@ Use the same sheet each month and keep them all. A three-month view shows trends
 ::: callout mistake
 Only counting money in. Without hours and costs you don't know if you're earning $40 an hour or $8.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the sheet
+Add this month.
+
+**You know it worked when** row exists.
+:::
+
+::: step 2. Fill numbers
+Income, jobs and outreach.
+
+**You know it worked when** filled.
+:::
+
+::: step 3. Answer the questions
+Write answers.
+
+**You know it worked when** answers exist.
+:::
+
+## If something goes wrong
+
+- **Missing data:** estimate.
+- **Mixed months:** compare quarterly.
+- **Do it monthly.**
 
 ::: checklist My monthly review
 

@@ -3,12 +3,12 @@ slug: build-brand-list
 title: Build a list of 50 brands
 summary: Find 50 brands in your niche that use creator videos, check they're a good fit, and find the right person to contact.
 outcome: You have a spreadsheet of 50 brands with a contact route for each.
-estMinutes: 60
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Research methods are general. Meta Ad Library is a free public tool. Reviewed 2026-11-07."
+verifyNotes: "Research methods are general. Meta Ad Library is a free public tool. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Meta Ad Library",
@@ -67,6 +67,32 @@ Do your list in batches: 10 brands per session. Researching 50 in one sitting is
 ::: callout mistake
 Listing 50 famous brands. Large brands mostly hire through agencies and big platforms. Your list should be mainly smaller online brands.
 :::
+
+## Do it, step by step
+
+::: step 1. Create the sheet
+Add columns for brand, contact and status.
+
+**You know it worked when** a sheet exists.
+:::
+
+::: step 2. Fill 50 brands
+Search and add.
+
+**You know it worked when** fifty rows exist.
+:::
+
+::: step 3. Find contacts
+Add an email or page for each.
+
+**You know it worked when** most have contacts.
+:::
+
+## If something goes wrong
+
+- **No contact found:** use DMs.
+- **Brands too big:** pick smaller ones.
+- **Use public emails only.**
 
 ::: checklist My brand list
 

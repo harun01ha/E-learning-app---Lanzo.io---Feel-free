@@ -3,12 +3,12 @@ slug: client-onboarding
 title: "Onboarding: agreement, deposit, kickoff and brief"
 summary: The steps between "yes" and starting work (signed agreement, first payment, access, kickoff call and a confirmed brief) and a welcome email template.
 outcome: You have an onboarding checklist and a welcome email template.
-estMinutes: 30
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Onboarding steps are ours; contract and invoice basics are in the shared lessons. Reviewed 2026-11-07.
+verifyNotes: "Onboarding steps are ours; contract and invoice basics are in the shared lessons. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -49,6 +49,32 @@ The first week sets the tone of the whole project. A smooth, organised start mak
 ::: callout mistake
 Starting "just to get ahead" before the deposit arrives. If the client disappears, you've worked for free. Wait for the payment.
 :::
+
+## Do it, step by step
+
+::: step 1. Send the agreement and invoice
+Use your template.
+
+**You know it worked when** both sent.
+:::
+
+::: step 2. Wait for the deposit
+Check your account.
+
+**You know it worked when** deposit received.
+:::
+
+::: step 3. Hold the kickoff call
+Use the brief form.
+
+**You know it worked when** brief filled.
+:::
+
+## If something goes wrong
+
+- **No deposit:** do not start.
+- **Brief vague:** ask.
+- **Not legal advice.**
 
 ::: checklist Onboarding template ready
 

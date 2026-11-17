@@ -3,12 +3,12 @@ slug: fr-change-orders
 title: Change orders for new requests
 summary: "Handle extra requests with a short change order, so you get paid for new work without arguing."
 outcome: "You have a change order template and a polite script for extra requests."
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Builds on Revisions and scope creep. Written 2026-11-14."
+verifyNotes: "Builds on Revisions and scope creep. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "US Copyright Office: Works made for hire (Circular 30)",
@@ -35,14 +35,31 @@ sources:
 
 > "Happy to add that. It's outside the current scope, so here's a quick change order with the price and timing. Once you approve, I'll add it to the plan."
 
-::: step Make the template
+## Do it, step by step
+
+::: step 1. Spot the new request
+Compare with scope.
+
+**You know it worked when** labelled.
 :::
 
-::: step Save the script
+::: step 2. Write the change order
+Price and time.
+
+**You know it worked when** written.
 :::
 
-::: step Use it on the next extra request
+::: step 3. Send
+Get approval.
+
+**You know it worked when** approved.
 :::
+
+## If something goes wrong
+
+- **Client resists:** explain the scope.
+- **Small tweak:** decide to include.
+- **Write it down.**
 
 ::: checklist Change orders
 

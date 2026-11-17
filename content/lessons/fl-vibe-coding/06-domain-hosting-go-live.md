@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to publish on a tool's address; a domain costs roughly $10 to $20 a year
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Domain price is a rough example range; check registrars. Ownership rule is our guidance. Reviewed 2026-11-07.
+verifyNotes: "Domain price is a rough example range; check registrars. Ownership rule is our guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -50,6 +50,32 @@ Going live is when a project feels real to the client, and also when ownership m
 ::: callout tip
 Make a short "website details" document for the client: where the domain is registered, where the site is hosted, renewal dates, who has access. They'll thank you in a year's time.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick domain and hosting
+Compare.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Connect
+Follow steps.
+
+**You know it worked when** connected.
+:::
+
+::: step 3. Go-live checklist
+Tick.
+
+**You know it worked when** site live.
+:::
+
+## If something goes wrong
+
+- **DNS slow:** wait up to a day.
+- **Client owns domain:** register in their name.
+- **Keep logins.**
 
 ::: checklist Practice site live
 

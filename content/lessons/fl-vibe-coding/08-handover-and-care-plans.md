@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Handover pack, care plan contents and example prices are our guidelines; label prices as examples. Reviewed 2026-11-07.
+verifyNotes: "Handover pack, care plan contents and example prices are our guidelines; label prices as examples. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -50,6 +50,32 @@ Refer the work, or bring in an experienced developer partner, when:
 ::: callout tip
 Find one experienced developer you can refer red projects to. Some will pay a referral fee or subcontract parts back to you. Agree on this in writing.
 :::
+
+## Do it, step by step
+
+::: step 1. Prepare the pack
+Docs.
+
+**You know it worked when** ready.
+:::
+
+::: step 2. Offer a care plan
+Price.
+
+**You know it worked when** offered.
+:::
+
+::: step 3. Know when to call a developer
+Limits.
+
+**You know it worked when** listed.
+:::
+
+## If something goes wrong
+
+- **Client edits break things:** offer care.
+- **Out of depth:** call a developer.
+- **Keep backups.**
 
 ::: checklist Skill track done
 

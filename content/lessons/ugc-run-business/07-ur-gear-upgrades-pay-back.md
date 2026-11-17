@@ -3,12 +3,12 @@ slug: ur-gear-upgrades-pay-back
 title: Gear upgrades that pay back
 summary: "Buy new gear only when it saves time or wins better-paid work, and calculate when it pays for itself."
 outcome: "You've ranked your possible gear upgrades by payback time."
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Varies
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Digital Camera World: Budget wireless lavalier microphones",
@@ -37,14 +37,31 @@ It's tempting to buy a new camera after your first good month. But brands care a
 | --------- | ---- | ------------------- | ------- |
 | Key light | $90  | $60 (faster shoots) | 1.5     |
 
-::: step List upgrades you want
+## Do it, step by step
+
+::: step 1. List upgrades
+Order.
+
+**You know it worked when** list exists.
 :::
 
-::: step Estimate payback
+::: step 2. Work out payback
+Cost divided by extra income.
+
+**You know it worked when** a number exists.
 :::
 
-::: step Buy only under 3 months payback
+::: step 3. Decide
+Buy or wait.
+
+**You know it worked when** decision written.
 :::
+
+## If something goes wrong
+
+- **Payback too long:** wait.
+- **Cheap first:** use light and audio.
+- **Buy used.**
 
 ::: checklist Gear
 

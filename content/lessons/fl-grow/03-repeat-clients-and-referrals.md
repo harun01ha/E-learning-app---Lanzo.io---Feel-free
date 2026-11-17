@@ -3,12 +3,12 @@ slug: repeat-clients-and-referrals
 title: Repeat clients and referrals
 summary: A simple system to stay in touch with past clients, spot their next need, and earn referrals without being pushy.
 outcome: You have a past-client check-in routine and a referral habit.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Routine is ours. Any referral reward must be honest and disclosed where relevant. Reviewed 2026-11-07.
+verifyNotes: "Routine is ours. Any referral reward must be honest and disclosed where relevant. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -43,6 +43,32 @@ Track it in your client tracker with a "next check-in" date.
 ::: callout tip
 A simple, honest referral thank-you (a handwritten note, a small gift or a discount on their next project) is fine. Be open about it, and never tie it to praise or reviews.
 :::
+
+## Do it, step by step
+
+::: step 1. List past clients
+Ten.
+
+**You know it worked when** list.
+:::
+
+::: step 2. Send check-ins
+Short.
+
+**You know it worked when** sent.
+:::
+
+::: step 3. Ask for referrals
+One line.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **No reply:** wait.
+- **Pushy:** soften.
+- **Give first.**
 
 ::: checklist Routine set
 

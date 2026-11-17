@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "LinkedIn: Professional Community Policies",
@@ -36,19 +36,31 @@ Small clients often pay less, need more hand-holding and pay later. Bigger clien
 - Clear process and communication.
 - Contracts, invoices, insurance, tax forms.
 
-::: step Define a "bigger client"
-Size, industry, budget.
+## Do it, step by step
+
+::: step 1. Compare client sizes
+Small vs bigger.
+
+**You know it worked when** table.
 :::
 
-::: step List 20 target companies
+::: step 2. List what they check
+Items.
+
+**You know it worked when** list.
 :::
 
-::: step Find the decision-maker at each
+::: step 3. Prepare one
+Gap.
+
+**You know it worked when** plan.
 :::
 
-::: step Plan your approach
-Referral, content, or a short personal message.
-:::
+## If something goes wrong
+
+- **Slow decisions:** plan cash.
+- **Procurement:** ask early.
+- **Not legal advice.**
 
 ::: checklist Bigger clients
 

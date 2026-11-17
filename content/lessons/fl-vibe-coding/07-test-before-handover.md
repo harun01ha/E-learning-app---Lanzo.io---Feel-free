@@ -3,12 +3,12 @@ slug: test-before-handover
 title: "Test before you hand over: mobile, speed, links, privacy"
 summary: A full pre-handover test of a website, using free tools to check speed, mobile layout, broken links, basic accessibility and that nothing private is exposed.
 outcome: You have a reusable test checklist and your practice site passes it.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Test list is our guidance. PageSpeed Insights is Google's free speed test. Reviewed 2026-11-07.
+verifyNotes: "Test list is our guidance. PageSpeed Insights is Google's free speed test. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -58,6 +58,32 @@ Ask the AI to help test too: "Act as a strict tester. List 20 things that could 
 ::: callout mistake
 Only testing on your own laptop. Most small business website visitors are on phones.
 :::
+
+## Do it, step by step
+
+::: step 1. Test on mobile
+Phone.
+
+**You know it worked when** fine.
+:::
+
+::: step 2. Test speed and links
+Tools.
+
+**You know it worked when** pass.
+:::
+
+::: step 3. Test privacy
+Cookie and policy.
+
+**You know it worked when** done.
+:::
+
+## If something goes wrong
+
+- **Slow:** compress images.
+- **Broken links:** fix.
+- **Retest after edits.**
 
 ::: checklist Practice site passes
 

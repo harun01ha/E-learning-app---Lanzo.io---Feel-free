@@ -3,12 +3,12 @@ slug: upwork-proposals-and-connects
 title: Upwork proposals and Connects without wasting money
 summary: How to pick the right jobs, write short tailored proposals that get replies, and spend Connects carefully.
 outcome: You have a proposal template, a job filter checklist and a weekly proposal goal.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: "Connects at $0.15 each; number needed varies by job"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Upwork Help (checked 2026-11-07): Connects $0.15 each; number needed shown on each job and can change; refunded only if client cancels before hire or Upwork removes the post. Upwork Terms 3.3: clients can't ask for free work in proposals. Weekly goal is our guideline."
+verifyNotes: "Upwork Help (checked 2026-11-07): Connects $0.15 each; number needed shown on each job and can change; refunded only if client cancels before hire or Upwork removes the post. Upwork Terms 3.3: clients can't ask for free work in proposals. Weekly goal is our guideline.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Upwork Help, Understanding and using Connects
     url: https://support.upwork.com/hc/en-us/articles/211062898
@@ -58,6 +58,32 @@ Upwork's Terms of Use say clients can't ask freelancers to submit work for littl
 ::: callout tip
 Our guideline: send 3 to 5 well-chosen proposals a day you work on it, for 4 weeks, then review. If you get no replies after 30 proposals, change your profile, your proposals or your niche, not just the number sent.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick jobs
+Filter.
+
+**You know it worked when** five chosen.
+:::
+
+::: step 2. Write a proposal
+Under 150 words.
+
+**You know it worked when** sent.
+:::
+
+::: step 3. Track Connects
+Spent.
+
+**You know it worked when** tracked.
+:::
+
+## If something goes wrong
+
+- **No replies:** improve first lines.
+- **Connects run out:** pause.
+- **No unpaid work.**
 
 ::: checklist Proposal system ready
 

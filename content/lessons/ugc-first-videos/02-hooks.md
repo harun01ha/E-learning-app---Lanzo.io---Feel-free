@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Hook patterns are general copywriting patterns written in our own words. Reviewed 2026-11-07.
+verifyNotes: "Hook patterns are general copywriting patterns written in our own words. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -80,6 +80,32 @@ Collect hooks. Every time an ad makes you stop scrolling, write down its first l
 ::: callout mistake
 Writing three hooks that say the same thing in slightly different words. Brands test hooks to learn what works; three near-identical lines teach them nothing.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick five patterns
+Choose from the list.
+
+**You know it worked when** five are chosen.
+:::
+
+::: step 2. Write a hook for each
+Use one product.
+
+**You know it worked when** five hooks exist.
+:::
+
+::: step 3. Film the best two
+Film.
+
+**You know it worked when** two clips exist.
+:::
+
+## If something goes wrong
+
+- **Hooks clickbait:** avoid false promises.
+- **Flat:** add a picture.
+- **Test.**
 
 ::: checklist My hooks
 

@@ -3,12 +3,12 @@ slug: time-energy-and-90-day-plan
 title: Time, energy and your 90-day growth plan
 summary: How to avoid burnout as a freelancer (time blocks, boundaries, breaks, money buffers), and how to write a simple 90-day plan to grow your business.
 outcome: You have a weekly time plan and a written 90-day growth plan.
-estMinutes: 40
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Time plan, buffer and goals are our guidelines. No income claims. Reviewed 2026-11-07.
+verifyNotes: "Time plan, buffer and goals are our guidelines. No income claims. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -50,6 +50,32 @@ These goals are yours to choose. We make no promises about income: results depen
 ::: callout tip
 Celebrate progress, not just income: first paid client, first repeat client, first referral, first retainer. Each is a real milestone.
 :::
+
+## Do it, step by step
+
+::: step 1. Plan a week
+Sustainable.
+
+**You know it worked when** plan.
+:::
+
+::: step 2. Protect energy
+Rules.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Write the 90-day plan
+Goals.
+
+**You know it worked when** plan.
+:::
+
+## If something goes wrong
+
+- **Overwhelmed:** cut goals.
+- **Plan unused:** review weekly.
+- **Rest.**
 
 ::: checklist Route complete
 

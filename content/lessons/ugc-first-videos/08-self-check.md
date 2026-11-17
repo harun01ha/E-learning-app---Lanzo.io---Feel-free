@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: The checklist is our own. Reviewed 2026-11-07.
+verifyNotes: "The checklist is our own. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -73,6 +73,32 @@ Keep your scores in a simple table. Watching the number go up over your first fi
 ::: callout mistake
 Only watching your video on a computer. Most viewers will see it on a phone, where small captions and quiet sound get lost.
 :::
+
+## Do it, step by step
+
+::: step 1. Run the 15 points
+Go through each.
+
+**You know it worked when** checks done.
+:::
+
+::: step 2. Ask one person
+Get an opinion.
+
+**You know it worked when** you have feedback.
+:::
+
+::: step 3. Plan the next
+Write the next idea.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Many fails:** fix before sending.
+- **No feedback:** wait.
+- **Be honest.**
 
 ::: checklist Before a video goes in my portfolio
 

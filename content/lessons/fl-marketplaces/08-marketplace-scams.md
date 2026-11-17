@@ -3,12 +3,12 @@ slug: marketplace-scams
 title: Marketplace scams and how to spot them
 summary: The common scams that target freelancers on marketplaces (fake clients, off-platform payment, fake checks, malicious files, account takeovers) and simple rules that stop them.
 outcome: You can recognise the common scams and have a safety checklist.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Scam patterns from FTC consumer alerts on task and job scams (Aug 2025) and the shared disclosure-and-scams lesson; general patterns. Reviewed 2026-11-07."
+verifyNotes: "Scam patterns from FTC consumer alerts on task and job scams (Aug 2025) and the shared disclosure-and-scams lesson; general patterns. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "FTC: How to spot and avoid task scams (Aug 2025)"
     url: https://consumer.ftc.gov/consumer-alerts/2025/08/how-spot-avoid-task-scams
@@ -45,6 +45,32 @@ Scammers target new freelancers because they're eager and inexperienced. Losing 
 ::: callout tip
 Turn on two-step login for your marketplace and email accounts (you did this in the "How freelancing works in 2026" phase). It stops most account takeovers.
 :::
+
+## Do it, step by step
+
+::: step 1. Learn the scams
+Read the list.
+
+**You know it worked when** named.
+:::
+
+::: step 2. Write safety rules
+Yours.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Check an offer
+Against the list.
+
+**You know it worked when** safe or declined.
+:::
+
+## If something goes wrong
+
+- **Suspicious link:** do not click.
+- **Overpayment:** refuse.
+- **Report it.**
 
 ::: checklist the "Getting clients on marketplaces" phase milestone
 

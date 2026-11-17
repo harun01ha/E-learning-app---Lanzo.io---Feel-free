@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Cold email: follow CAN-SPAM in the US (clear sender, opt-out). In the EU, B2B cold email rules vary by country. Written 2026-11-14."
+verifyNotes: "Cold email: follow CAN-SPAM in the US (clear sender, opt-out). In the EU, B2B cold email rules vary by country. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "US FTC: CAN-SPAM Act compliance guide",
@@ -39,15 +39,31 @@ More pitches mean more clients, but copy-paste spam gets ignored. The middle pat
 
 > "Hi [name], I saw your [product] ads on TikTok. I make UGC for [niche] brands; this one [link] for [similar brand] became their top ad. I'd love to make 3 hooks for [product]. Here's my portfolio: [link]."
 
-::: step Build a lead sheet
-Brand, contact, date, status.
+## Do it, step by step
+
+::: step 1. Set the weekly target
+Pick a number of pitches.
+
+**You know it worked when** the number is written.
 :::
 
-::: step Send 20 this week
+::: step 2. Prepare the list
+Fill 20 brands.
+
+**You know it worked when** the list exists.
 :::
 
-::: step Follow up after 5 days
+::: step 3. Send and track
+Send and log.
+
+**You know it worked when** the tracker is updated.
 :::
+
+## If something goes wrong
+
+- **Low replies:** improve the hook line.
+- **Spam risk:** personalise.
+- **Follow email rules.**
 
 ::: checklist Outreach
 

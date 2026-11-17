@@ -3,12 +3,12 @@ slug: first-testimonials-honestly
 title: Getting your first testimonials the honest way
 summary: Who you can honestly ask for testimonials before and after your first clients, how to ask, and the rules against fake or bought reviews.
 outcome: You have a testimonial request template and know what's allowed.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC final rule on consumer reviews and testimonials (announced 14 Aug 2024) bans fake reviews, including by people who don't exist or have no real experience. Marketplace review rules: check each platform. Reviewed 2026-11-07."
+verifyNotes: "FTC final rule on consumer reviews and testimonials (announced 14 Aug 2024) bans fake reviews, including by people who don't exist or have no real experience. Marketplace review rules: check each platform. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "FTC final rule banning fake reviews and testimonials (14 Aug 2024)"
     url: https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials
@@ -45,6 +45,32 @@ Ask permission to show their name, role and photo, or offer to show only first n
 ::: callout tip
 Save every kind message clients send ("This is perfect, thank you!"). With permission, a real message screenshot is a great testimonial.
 :::
+
+## Do it, step by step
+
+::: step 1. List who to ask
+People.
+
+**You know it worked when** list.
+:::
+
+::: step 2. Send the ask
+Template.
+
+**You know it worked when** sent.
+:::
+
+::: step 3. Use with permission
+Display.
+
+**You know it worked when** published.
+:::
+
+## If something goes wrong
+
+- **No reply:** ask once more.
+- **Never write your own.**
+- **Follow rules.**
 
 ::: checklist Testimonials plan
 

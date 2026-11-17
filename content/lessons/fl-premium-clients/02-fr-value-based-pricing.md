@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Value-based pricing needs a clear, measurable outcome and an honest conversation; no guarantees of results. Written 2026-11-14."
+verifyNotes: "Value-based pricing needs a clear, measurable outcome and an honest conversation; no guarantees of results. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC endorsement guides: what people are asking",
@@ -40,14 +40,31 @@ Example: they expect $60,000 more sales a year → price $6,000 to $9,000.
 Never promise a result you can't control. Price on likely value, don't guarantee it.
 :::
 
-::: step Write value questions for calls
+## Do it, step by step
+
+::: step 1. Estimate the value
+Numbers.
+
+**You know it worked when** written.
 :::
 
-::: step Price one offer by value
+::: step 2. Set the price
+Percent.
+
+**You know it worked when** set.
 :::
 
-::: step Check it's above your hourly minimum
+::: step 3. Present
+Use value.
+
+**You know it worked when** presented.
 :::
+
+## If something goes wrong
+
+- **No data:** ask the client.
+- **Hard sell:** offer tiers.
+- **Be honest.**
 
 ::: checklist Value pricing
 

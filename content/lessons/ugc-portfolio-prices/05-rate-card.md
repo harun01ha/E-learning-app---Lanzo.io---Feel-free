@@ -3,12 +3,12 @@ slug: ugc-rate-card
 title: Your rate card with add-ons
 summary: Put your packages, add-ons and terms on one page you can send to brands, so pricing conversations are quick and consistent.
 outcome: You have a one-page rate card with packages, add-ons and key terms, saved as a PDF or image.
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Reported add-on ranges (JoinBrands, 15 Aug 2026): rush +25-50%, extra revisions $50-$200, paid use, perpetual and exclusivity as in the usage rights lesson. Our example amounts for extra hooks and raw footage are examples, not market data. Checked 2026-11-07."
+verifyNotes: "Reported add-on ranges (JoinBrands, 15 Aug 2026): rush +25-50%, extra revisions $50-$200, paid use, perpetual and exclusivity as in the usage rights lesson. Our example amounts for extra hooks and raw footage are examples, not market data. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "JoinBrands: UGC creator rates (August 2026)",
@@ -75,6 +75,32 @@ Make the card in Canva at phone size, export it as PDF and PNG, and keep a "last
 ::: callout mistake
 Giving a different price to every brand without a system. You forget what you quoted and it's hard to raise prices later. Start from your card every time.
 :::
+
+## Do it, step by step
+
+::: step 1. Set base prices
+Add per video.
+
+**You know it worked when** listed.
+:::
+
+::: step 2. Add add-ons
+Raw footage, hooks.
+
+**You know it worked when** listed.
+:::
+
+::: step 3. Decide public or private
+Choose.
+
+**You know it worked when** chosen.
+:::
+
+## If something goes wrong
+
+- **Too low:** raise.
+- **Pushback:** trade scope.
+- **Review quarterly.**
 
 ::: checklist My rate card
 

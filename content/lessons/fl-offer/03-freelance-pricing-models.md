@@ -3,12 +3,12 @@ slug: freelance-pricing-models
 title: "Pricing models: hourly, fixed, value-based and retainer"
 summary: The four ways freelancers charge, when each fits, and why beginners should usually move from hourly to fixed prices quickly.
 outcome: You know which pricing model to use for your first offer and why.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Models and guidance drawn from the Bonsai, Jam Pan, Workhoppers and Elon guides (research only), written in our words. Reviewed 2026-11-07.
+verifyNotes: "Models and guidance drawn from the Bonsai, Jam Pan, Workhoppers and Elon guides (research only), written in our words. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -39,6 +39,32 @@ An automation saves the owner 3 hours a week. If the owner values their time at 
 ::: callout tip
 Milestones protect both sides on bigger fixed-price projects: for example 50% upfront and 50% on delivery, or three milestones for larger work. On marketplaces, each milestone is funded before work starts.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the four models
+Learn.
+
+**You know it worked when** named.
+:::
+
+::: step 2. Choose one
+For your service.
+
+**You know it worked when** chosen.
+:::
+
+::: step 3. Do the value example
+Numbers.
+
+**You know it worked when** done.
+:::
+
+## If something goes wrong
+
+- **Hourly caps income:** consider fixed.
+- **Unsure:** start fixed.
+- **Review.**
 
 ::: checklist Before you continue
 

@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Pitch formula is a common pattern (also in the Elon University guide, research only). Reviewed 2026-11-07.
+verifyNotes: "Pitch formula is a common pattern (also in the Elon University guide, research only). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -38,6 +38,32 @@ If you can't explain what you do in one sentence, clients won't remember you or 
 ## Test it
 
 Say it to three people. Ask them to repeat back what you do. If they can't, simplify.
+
+## Do it, step by step
+
+::: step 1. Use the formula
+I help X do Y.
+
+**You know it worked when** written.
+:::
+
+::: step 2. Make the 30-second version
+Short.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Test on two people
+Ask.
+
+**You know it worked when** feedback.
+:::
+
+## If something goes wrong
+
+- **Confusing:** simplify.
+- **Too general:** niche.
+- **Test again.**
 
 ::: checklist Portfolio and profile done
 

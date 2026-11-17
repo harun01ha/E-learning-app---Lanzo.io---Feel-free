@@ -3,12 +3,12 @@ slug: ugc-raising-rates
 title: When and how to raise your rates
 summary: Signs it's time to charge more, how much to raise, and how to tell existing clients without losing them.
 outcome: You have a rule for when you'll raise your rates and a message for existing clients.
-estMinutes: 20
+estMinutes: 25
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Signals, step size and notice period are our guidelines. Reviewed 2026-11-07.
+verifyNotes: "Signals, step size and notice period are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -52,6 +52,32 @@ Add things that justify higher prices:
 ::: callout mistake
 Keeping beginner prices for loyal clients forever. It feels kind, but over time it pushes out better-paid work.
 :::
+
+## Do it, step by step
+
+::: step 1. Check the signs
+Use the guidelines.
+
+**You know it worked when** you know yes or no.
+:::
+
+::: step 2. Pick the new rates
+Choose a rise.
+
+**You know it worked when** rates written.
+:::
+
+::: step 3. Tell clients
+Use the example.
+
+**You know it worked when** messages sent.
+:::
+
+## If something goes wrong
+
+- **Client leaves:** that is okay.
+- **Too big a jump:** do smaller.
+- **Keep value.**
 
 ::: checklist My rate rule
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Builds on Retainers and care plans in Grow. Written 2026-11-14."
+verifyNotes: "Builds on Retainers and care plans in Grow. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Stripe: Billing for subscriptions",
@@ -31,15 +31,31 @@ After a project, most clients still need small updates, fixes and checks. A care
 
 Unused hours don't roll over. Extra work is billed at your rate.
 
-::: step Define the tiers for your service
+## Do it, step by step
+
+::: step 1. Define three tiers
+Names.
+
+**You know it worked when** defined.
 :::
 
-::: step Set automatic monthly billing
+::: step 2. Price them
+Numbers.
+
+**You know it worked when** set.
 :::
 
-::: step Offer at handover
-And to 3 past clients this week.
+::: step 3. Offer
+To one client.
+
+**You know it worked when** sent.
 :::
+
+## If something goes wrong
+
+- **Nobody buys:** adjust.
+- **Scope creep:** write limits.
+- **Not legal advice.**
 
 ::: checklist Care plans
 

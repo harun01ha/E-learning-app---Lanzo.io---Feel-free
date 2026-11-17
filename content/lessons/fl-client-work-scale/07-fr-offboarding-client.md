@@ -3,12 +3,12 @@ slug: fr-offboarding-client
 title: Offboarding a client well
 summary: "End a project or contract cleanly: files, access, final invoice and a warm goodbye that leaves the door open."
 outcome: "You have an offboarding checklist you use at the end of every client relationship."
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Remove your access to client systems at the end, and hand over passwords safely. Written 2026-11-14."
+verifyNotes: "Remove your access to client systems at the end, and hand over passwords safely. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Bitwarden: Password sharing",
@@ -31,15 +31,31 @@ How you end matters as much as how you start. A clean goodbye brings referrals a
 - Ask for a review or quote
 - Add to your "past clients" list for check-ins
 
-::: step Save the checklist
+## Do it, step by step
+
+::: step 1. Follow the checklist
+Handover and access.
+
+**You know it worked when** ticked.
 :::
 
-::: step Use it on the next project end
+::: step 2. Send the final message
+Thank and next steps.
+
+**You know it worked when** sent.
 :::
 
-::: step Set a check-in in 3 months
-"How's everything going?"
+::: step 3. Ask for feedback
+One question.
+
+**You know it worked when** asked.
 :::
+
+## If something goes wrong
+
+- **Client angry:** stay polite.
+- **Access left open:** remove.
+- **Keep records.**
 
 ::: checklist Offboarding
 

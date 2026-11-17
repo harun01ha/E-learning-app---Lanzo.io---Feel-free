@@ -3,12 +3,12 @@ slug: difficult-clients
 title: Difficult clients
 summary: The common types of difficult clients, the early warning signs, and calm scripts for handling each one without losing your temper or your profit.
 outcome: You have a red-flag list and scripts for the four most common difficult situations.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Types and scripts are ours. Reviewed 2026-11-07.
+verifyNotes: "Types and scripts are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -58,6 +58,32 @@ Two or more: consider saying no (lesson 4).
 ::: callout tip
 Write things down. After any call, send a short summary. Most disagreements are solved by "Here's what we agreed on [date]."
 :::
+
+## Do it, step by step
+
+::: step 1. Spot the type
+Common types.
+
+**You know it worked when** named.
+:::
+
+::: step 2. Use a script
+Calm.
+
+**You know it worked when** used.
+:::
+
+::: step 3. Check red flags next time
+Before starting.
+
+**You know it worked when** list.
+:::
+
+## If something goes wrong
+
+- **Abuse:** end work.
+- **Unclear:** write it down.
+- **Protect yourself.**
 
 ::: checklist Before you continue
 

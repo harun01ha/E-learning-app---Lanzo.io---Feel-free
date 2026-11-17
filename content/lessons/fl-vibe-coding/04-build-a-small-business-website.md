@@ -3,12 +3,12 @@ slug: build-a-small-business-website
 title: Build a small business website step by step
 summary: A step-by-step build of your practice website with an AI tool, from the first prompt to a finished, mobile-friendly site, with the checks to do at each step.
 outcome: You have a finished practice website, clearly labelled as a practice project, ready to test.
-estMinutes: 120
+estMinutes: 50
 difficulty: medium
 estCostText: Free plan of your chosen tool
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Steps are tool-agnostic. Labelling rule follows the route decision (practice projects labelled). Reviewed 2026-11-07.
+verifyNotes: "Steps are tool-agnostic. Labelling rule follows the route decision (practice projects labelled). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -45,6 +45,32 @@ Time yourself. Knowing that a five-page site takes you about 8 hours helps you p
 ::: callout mistake
 Using real business names, logos or reviews for practice sites without permission. It can look like you worked for them. Invent a business name, and label it as practice.
 :::
+
+## Do it, step by step
+
+::: step 1. Start the project
+Open the tool.
+
+**You know it worked when** project opens.
+:::
+
+::: step 2. Build the pages
+Home, services, contact.
+
+**You know it worked when** pages exist.
+:::
+
+::: step 3. Fix problems
+Describe the issue.
+
+**You know it worked when** page looks right.
+:::
+
+## If something goes wrong
+
+- **AI stuck:** simplify the prompt.
+- **Broken layout:** revert.
+- **Save versions.**
 
 ::: checklist Practice site built
 

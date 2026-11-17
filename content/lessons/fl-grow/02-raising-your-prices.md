@@ -3,12 +3,12 @@ slug: raising-your-freelance-prices
 title: Raising your prices
 summary: Signs it's time to raise prices, how much and how often (our guidelines), and how to tell new and existing clients.
 outcome: You have a price-review rule and a message template for existing clients.
-estMinutes: 20
+estMinutes: 25
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Signals, increase ranges and notice periods are our guidelines. Reviewed 2026-11-07.
+verifyNotes: "Signals, increase ranges and notice periods are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -44,6 +44,32 @@ Clear, friendly, with notice, no apology.
 ::: callout mistake
 Raising prices for new clients only while staying stuck at old prices for your biggest clients forever. Give notice and adjust over time.
 :::
+
+## Do it, step by step
+
+::: step 1. Check the signs
+Demand and capacity.
+
+**You know it worked when** decided.
+:::
+
+::: step 2. Choose the rise
+Percent.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Tell clients
+Template.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **Client leaves:** acceptable.
+- **Too big:** step it.
+- **Give notice.**
 
 ::: checklist Price rule set
 

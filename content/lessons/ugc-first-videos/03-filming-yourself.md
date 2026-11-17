@@ -3,12 +3,12 @@ slug: ugc-filming-yourself
 title: Filming yourself talking to camera
 summary: How to look and sound natural on camera, deliver a script without reading it, and film in short takes that are easy to edit.
 outcome: You have filmed your first script as talking-head takes, with all three hooks.
-estMinutes: 40
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Practical filming guidance. Reviewed 2026-11-07.
+verifyNotes: "Practical filming guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -64,6 +64,32 @@ Do three practice sessions before judging yourself. Almost everyone's third vide
 ::: callout mistake
 Reading the script from a screen next to the camera. Viewers can see your eyes move. Learn one sentence, look at the lens, say it.
 :::
+
+## Do it, step by step
+
+::: step 1. Set up
+Face a window and set the phone at eye level.
+
+**You know it worked when** you look good on screen.
+:::
+
+::: step 2. Film short takes
+Film each line.
+
+**You know it worked when** takes exist.
+:::
+
+::: step 3. Check sound
+Play back.
+
+**You know it worked when** sound is clear.
+:::
+
+## If something goes wrong
+
+- **Shadows:** move.
+- **Echo:** add soft items.
+- **Re-film early.**
 
 ::: checklist My filming session
 

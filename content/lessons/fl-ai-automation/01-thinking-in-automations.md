@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Method and "worth automating" rules are our guidance. Reviewed 2026-11-07.
+verifyNotes: "Method and 'worth automating' rules are our guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -54,6 +54,32 @@ You don't need to code these. You need to know they exist, and that each connect
 ::: callout tip
 Before quoting, measure: how many times a week does this happen, and how long does it take each time? "This saves you 3 hours a week" sells better than "I'll build an automation".
 :::
+
+## Do it, step by step
+
+::: step 1. Map a process
+Write each step on paper.
+
+**You know it worked when** steps are listed.
+:::
+
+::: step 2. Mark automatable steps
+Circle repetitive ones.
+
+**You know it worked when** marked.
+:::
+
+::: step 3. Write trigger and result
+One line each.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Too complex:** shrink.
+- **Unclear steps:** watch a person do it.
+- **Start with one.**
 
 ::: checklist Before you continue
 

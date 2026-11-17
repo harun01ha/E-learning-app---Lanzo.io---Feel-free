@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "White-label work usually means no portfolio rights and strict confidentiality; price accordingly. Written 2026-11-14."
+verifyNotes: "White-label work usually means no portfolio rights and strict confidentiality; price accordingly. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "LinkedIn: Professional Community Policies",
@@ -35,14 +35,31 @@ Agencies often need extra hands. If you deliver reliably under their brand, you 
 - White-label promise: no contact with their clients, their branding.
 - Proof: samples you're allowed to show.
 
-::: step Write a white-label offer
+## Do it, step by step
+
+::: step 1. Check fit
+Answer the questions.
+
+**You know it worked when** yes or no.
 :::
 
-::: step List 10 agencies
+::: step 2. Write the offer
+Services and price.
+
+**You know it worked when** written.
 :::
 
-::: step Pitch 5
+::: step 3. Pitch three agencies
+Send.
+
+**You know it worked when** three sent.
 :::
+
+## If something goes wrong
+
+- **Low prices:** set minimums.
+- **Confidentiality:** sign an NDA.
+- **Not legal advice.**
 
 ::: checklist White-label
 

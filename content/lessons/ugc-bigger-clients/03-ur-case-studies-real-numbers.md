@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Only publish numbers with brand permission; don't present your best result as typical (FTC). Written 2026-11-14."
+verifyNotes: "Only publish numbers with brand permission; don't present your best result as typical (FTC). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC endorsement guides: what people are asking",
@@ -29,14 +29,31 @@ sources:
 4. **Result:** the number they shared.
 5. **Video:** the ad, if allowed.
 
-::: step Ask brands for results and permission
+## Do it, step by step
+
+::: step 1. Ask for permission
+Ask the brand if you can share results.
+
+**You know it worked when** you have a yes.
 :::
 
-::: step Write 2 case studies
+::: step 2. Write 150 words
+Add the goal, what you did and the numbers.
+
+**You know it worked when** the text is written.
 :::
 
-::: step Add to portfolio and pitches
+::: step 3. Add it to your page
+Publish it.
+
+**You know it worked when** it shows.
 :::
+
+## If something goes wrong
+
+- **No numbers:** use what you can share.
+- **Brand says no:** do not publish.
+- **Never invent numbers.**
 
 ::: callout warning
 Use only real numbers with permission. Say "for this brand", not "my videos always do this".

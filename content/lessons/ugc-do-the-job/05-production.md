@@ -3,12 +3,12 @@ slug: ugc-production-day
 title: Filming and editing a paid job
 summary: A repeatable workflow for a paid job, from shot list to finished edits, so nothing in the brief gets missed.
 outcome: You have a production checklist you can follow from shot list to export on any job.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Workflow is ours, building on the Make your first videos phase. Reviewed 2026-11-07.
+verifyNotes: "Workflow is ours, building on the Make your first videos phase. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -58,6 +58,32 @@ Keep a production template folder: shot list template, job sheet, edit template 
 ::: callout mistake
 Filming only the exact script and nothing more. Extra B-roll and hook takes cost you minutes now and save a reshoot later.
 :::
+
+## Do it, step by step
+
+::: step 1. Prepare
+Check light, sound and props.
+
+**You know it worked when** the checks are done.
+:::
+
+::: step 2. Film
+Film each part in short takes.
+
+**You know it worked when** all takes exist.
+:::
+
+::: step 3. Edit and self-check
+Edit and run the checklist.
+
+**You know it worked when** the file passes.
+:::
+
+## If something goes wrong
+
+- **Sound bad:** refilm.
+- **Product missing:** ask the brand.
+- **Keep raw files safe.**
 
 ::: checklist Production done
 

@@ -3,12 +3,12 @@ slug: ur-brand-communication-rules
 title: Brand communication rules
 summary: "Agree how briefs, feedback, approvals and changes work with each brand, so projects run smoothly."
 outcome: "You have a one-page 'how we work together' sheet you send to every brand."
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Builds on Client communication rules and tools. Written 2026-11-14."
+verifyNotes: "Builds on Client communication rules and tools. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -33,14 +33,31 @@ Vague briefs and endless feedback rounds are the biggest time-wasters in UGC. A 
 | Claims    | I only say what's true; health claims need proof     |
 | Timeline  | Delivery X days after product arrives                |
 
-::: step Write your sheet
+## Do it, step by step
+
+::: step 1. Write the rules
+Reply time and channels.
+
+**You know it worked when** written.
 :::
 
-::: step Send it with every quote
+::: step 2. Send to a client
+Share.
+
+**You know it worked when** sent.
 :::
 
-::: step Point to it when feedback goes off track
+::: step 3. Follow
+Use for a month.
+
+**You know it worked when** done.
 :::
+
+## If something goes wrong
+
+- **Client ignores:** remind politely.
+- **Too strict:** soften.
+- **Keep it short.**
 
 ::: checklist Rules
 

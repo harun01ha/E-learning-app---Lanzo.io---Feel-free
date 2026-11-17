@@ -3,12 +3,12 @@ slug: ugc-performance-deals
 title: "Performance deals: pay per view and affiliate commission"
 summary: How deals that pay per thousand views or per sale work, when they can make sense, and why a base fee should come first.
 outcome: You can judge a performance-based offer and propose a fair mix of base fee and bonus.
-estMinutes: 25
+estMinutes: 30
 difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "General description of CPM and affiliate structures. Platform affiliate programmes (for example TikTok Shop) set their own entry rules and commissions; we don't quote them because they change often. Disclosure follows FTC Disclosures 101. Example figures are ours. Reviewed 2026-11-07."
+verifyNotes: "General description of CPM and affiliate structures. Platform affiliate programmes (for example TikTok Shop) set their own entry rules and commissions; we don't quote them because they change often. Disclosure follows FTC Disclosures 101. Example figures are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -60,6 +60,32 @@ Rules that always apply:
 ::: callout mistake
 Accepting "commission only" from a brand you've never worked with. If nothing sells, you've made a free ad for them.
 :::
+
+## Do it, step by step
+
+::: step 1. List the types
+Pay per view, commission.
+
+**You know it worked when** list exists.
+:::
+
+::: step 2. Decide fixed first
+Ask for a fixed fee.
+
+**You know it worked when** you have a rule.
+:::
+
+::: step 3. Write a counter
+Use the example.
+
+**You know it worked when** counter written.
+:::
+
+## If something goes wrong
+
+- **Brand only offers commission:** consider small tests.
+- **No tracking:** do not accept.
+- **Know the risk.**
 
 ::: checklist Before a performance deal
 

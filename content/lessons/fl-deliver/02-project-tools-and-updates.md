@@ -3,12 +3,12 @@ slug: project-tools-and-updates
 title: Simple project tools and a weekly update rhythm
 summary: How to plan a project in simple steps, which free tools help, and a short weekly update format that keeps clients calm and informed.
 outcome: You have a project board template and an update message template.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Tools named as examples; update format is ours. Reviewed 2026-11-07.
+verifyNotes: "Tools named as examples; update format is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -42,6 +42,32 @@ If something will be late, tell the client as soon as you know, with a new date 
 ::: callout tip
 For bigger projects, a short screen-recorded video update (2 minutes) showing progress often replaces a call.
 :::
+
+## Do it, step by step
+
+::: step 1. Set the board
+Columns.
+
+**You know it worked when** exists.
+:::
+
+::: step 2. Write the weekly update
+Five minutes.
+
+**You know it worked when** sent.
+:::
+
+::: step 3. Share bad news early
+Explain.
+
+**You know it worked when** done.
+:::
+
+## If something goes wrong
+
+- **Client chases:** send updates earlier.
+- **Tool too complex:** use a sheet.
+- **Keep a rhythm.**
 
 ::: checklist Rhythm set
 

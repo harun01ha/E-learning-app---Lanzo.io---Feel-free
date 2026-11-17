@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Creator fees
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Real people only; no AI-generated people presented as real. Rights must flow from each creator to you to the brand. Written 2026-11-14."
+verifyNotes: "Real people only; no AI-generated people presented as real. Rights must flow from each creator to you to the brand. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC endorsement guides: what people are asking",
@@ -41,14 +41,31 @@ Brands often want different faces: ages, genders, styles. A small team of real c
 - Written agreement: fee, usage rights passed to you, confidentiality.
 - Pay on time, every time.
 
-::: step Decide: solo or team?
+## Do it, step by step
+
+::: step 1. Define the roles
+Write who films, edits and handles clients.
+
+**You know it worked when** roles are written.
 :::
 
-::: step Write a creator brief template
+::: step 2. Write the rules
+Add quality, pay and credits.
+
+**You know it worked when** a rules page exists.
 :::
 
-::: step Set pay rules
+::: step 3. Run a test job
+Give one small job to one creator.
+
+**You know it worked when** the job is delivered.
 :::
+
+## If something goes wrong
+
+- **Quality varies:** add a checklist.
+- **Pay disputes:** use written terms.
+- **Not legal advice.**
 
 ::: checklist Team
 

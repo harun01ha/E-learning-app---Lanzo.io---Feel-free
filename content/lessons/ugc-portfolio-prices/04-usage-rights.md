@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Reported usage add-ons (JoinBrands, 15 Aug 2026): limited use is the base rate; 6-12 months on all paid channels +25-40%; perpetual +50-100%; paid ads/commercial use +20-50%; exclusivity +30-50%. These are reported market ranges, not rules. General information, not legal advice. Checked 2026-11-07."
+verifyNotes: "Reported usage add-ons (JoinBrands, 15 Aug 2026): limited use is the base rate; 6-12 months on all paid channels +25-40%; perpetual +50-100%; paid ads/commercial use +20-50%; exclusivity +30-50%. These are reported market ranges, not rules. General information, not legal advice. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "JoinBrands: UGC creator rates (August 2026)",
@@ -73,6 +73,32 @@ Beginners often include 3 to 12 months of organic use in the base price and char
 ::: callout mistake
 Agreeing to "perpetual, all media, worldwide" at a starter price because it sounds standard. That's the most valuable licence there is; price it as an add-on or decline.
 :::
+
+## Do it, step by step
+
+::: step 1. Learn the words
+Write them.
+
+**You know it worked when** list exists.
+:::
+
+::: step 2. Write your terms
+Add duration and platform.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Add pricing
+Add to the grid.
+
+**You know it worked when** updated.
+:::
+
+## If something goes wrong
+
+- **Brand wants more:** charge more.
+- **Unclear:** ask.
+- **Not legal advice.**
 
 ::: checklist I can explain
 

@@ -3,12 +3,12 @@ slug: your-first-freelance-prices
 title: Your first prices (our guidelines, with US and EU examples)
 summary: Set your first package prices using three inputs (your minimum rate, the time it takes, and what the market pays), with a starter-price rule and a plan to raise it.
 outcome: Your three tiers have prices, and you have a written rule for your first price increase.
-estMinutes: 40
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "All prices are labelled examples; the method and intro-price rule are our guidelines. Uses the minimum rate from the shared lesson. Upwork Terms of Use 3.3 (checked 2026-11-07): clients can't ask freelancers to submit work for little or no payment as part of a proposal. Reviewed 2026-11-07."
+verifyNotes: "All prices are labelled examples; the method and intro-price rule are our guidelines. Uses the minimum rate from the shared lesson. Upwork Terms of Use 3.3 (checked 2026-11-07): clients can't ask freelancers to submit work for little or no payment as part of a proposal. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Upwork Terms of Use (section 3.3)
     url: https://www.upwork.com/legal
@@ -58,6 +58,32 @@ After **three** completed projects with good feedback, raise to your planned pri
 ::: callout warning
 No free work for strangers. Upwork's Terms of Use say clients can't ask freelancers to submit work for little or no payment as part of a proposal, and free work tends to attract clients who don't value it. Build proof with labelled practice projects instead (the "Portfolio and profile" phase).
 :::
+
+## Do it, step by step
+
+::: step 1. Collect the three inputs
+Costs and time.
+
+**You know it worked when** three numbers.
+:::
+
+::: step 2. Do the sum
+Worked example.
+
+**You know it worked when** price shows.
+:::
+
+::: step 3. Apply the intro rule
+Limit.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Too low:** raise.
+- **Too high:** test.
+- **Example figures only.**
 
 ::: checklist Prices set
 

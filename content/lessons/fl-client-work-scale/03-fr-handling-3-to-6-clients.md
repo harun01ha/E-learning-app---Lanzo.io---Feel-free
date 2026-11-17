@@ -3,12 +3,12 @@ slug: fr-handling-3-to-6-clients
 title: Handling 3 to 6 clients
 summary: "Plan your week so several clients each get focused time, without constant switching."
 outcome: "You have a weekly schedule with client blocks and admin time."
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Time-blocking reduces context switching. Written 2026-11-14."
+verifyNotes: "Time-blocking reduces context switching. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Toggl: Time tracking",
@@ -38,15 +38,31 @@ Switching between clients every hour feels productive but wastes a lot of time g
 - Friday updates for every client.
 - A buffer block for surprises.
 
-::: step Draw your week
+## Do it, step by step
+
+::: step 1. Plan a week
+Block time per client.
+
+**You know it worked when** plan exists.
 :::
 
-::: step Give each client fixed blocks
+::: step 2. Set rules
+Reply windows.
+
+**You know it worked when** written.
 :::
 
-::: step Share call slots
-Booking link with only those times.
+::: step 3. Review
+End of week.
+
+**You know it worked when** note exists.
 :::
+
+## If something goes wrong
+
+- **Overload:** pause intake.
+- **Context switching:** batch.
+- **Protect rest.**
 
 ::: checklist Weekly schedule
 
