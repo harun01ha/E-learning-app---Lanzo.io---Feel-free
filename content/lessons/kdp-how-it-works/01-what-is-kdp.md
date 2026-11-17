@@ -3,12 +3,12 @@ slug: kdp-what-is-kdp
 title: What Amazon KDP is (and what it isn't)
 summary: Learn what Kindle Direct Publishing is, how a self-published book reaches a reader, and what Amazon does for you and what you still have to do.
 outcome: You can explain how KDP works from file to sale, and what's realistic for a first book.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP: free to publish ebooks, paperbacks and hardcovers; print on demand (Amazon prints each order); royalties paid monthly about 60 days after the month of sale. Kindle Unlimited renamed Kindle+ (October 2026, reported widely; KDP help pages now say Kindle+). Checked 2026-11-07."
+verifyNotes: "KDP: free to publish ebooks, paperbacks and hardcovers; print on demand (Amazon prints each order); royalties paid monthly about 60 days after the month of sale. Kindle Unlimited renamed Kindle+ (October 2026, reported widely; KDP help pages now say Kindle+). Checked 2026-11-07.  Steps added 2026-11-17; Amazon and KDP screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Self-publishing help",
@@ -67,6 +67,37 @@ This route teaches **non-fiction guides and activity books** step by step. Ficti
 - Most books sell few copies. A first book is a **test** that teaches you research, production and launch.
 - Results usually come from **several books in one area** (a series or catalogue), not one hit.
 - We don't promise income, and you should be careful with courses that do. Big royalty screenshots show results from one person, usually after years and many books.
+
+## Do it, step by step
+
+::: step 1. Open the KDP site as a visitor
+In your browser search for "Kindle Direct Publishing" and open the page on kdp.amazon.com. Read the headline, but don't sign up yet. Find the section that explains print on demand.
+
+**You know it worked when** you can read the KDP front page and find the words "paperback" or "print on demand".
+:::
+
+::: step 2. Make your "Mine or Amazon's" table
+In a note write two columns: "Amazon does" and "I do". Fill the left column with four jobs from the lesson (printing, delivery, payment, customer service) and the right with the six jobs listed under "What you still do".
+
+**You know it worked when** the table has four lines on the left and six on the right.
+:::
+
+::: step 3. Look at one real book
+On amazon.com open one paperback in a topic you like. Find the sentence near the price that says it ships, and scroll to **Product details**. Write the page count, the dimensions and the publisher name. Self-published books often show "Independently published" as publisher.
+
+**You know it worked when** you wrote three facts and know whether the book is independently published.
+:::
+
+::: step 4. Write your three topics
+Write three topics you know or enjoy, and one type of book (guide, activity book, journal) you might like to make. Put a star next to the topic you'd be happy to work on for two months.
+
+**You know it worked when** you have three topics, one book type and one star.
+:::
+
+## If something goes wrong
+
+- **You feel pulled to sign up for KDP now.** You don't need an account yet. Finish the research phase first, then set up the account in the "Rules and setup" part.
+- **You can't tell if a book is self-published.** Look at the publisher line. Large publishers have their own names; many self-published books say "Independently published".
 
 ::: callout warning
 Kindle Unlimited was renamed **Kindle+** in October 2026. Older videos and guides still say Kindle Unlimited or "KU": it's the same reading subscription (lesson 5 of this phase).

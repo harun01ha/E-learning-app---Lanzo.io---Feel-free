@@ -3,12 +3,12 @@ slug: kdp-how-readers-find-books
 title: How people find books on Amazon
 summary: Learn the main ways buyers discover books on Amazon (search, categories, recommendations, ads) and what that means for your research.
 outcome: You know which signals your research must check before you make a book.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP categories (G200652170): 3 categories when creating a book; keywords help placement. Keywords (G201298500) used for discoverability. Book trends data (G3WC49TM63DUM4VW): beta, English only, customers who engaged in last 30 days, not a sales report. Discovery paths are general Amazon store behaviour, described in our words. Checked 2026-11-07."
+verifyNotes: "KDP categories (G200652170): 3 categories when creating a book; keywords help placement. Keywords (G201298500) used for discoverability. Book trends data (G3WC49TM63DUM4VW): beta, English only, customers who engaged in last 30 days, not a sales report. Discovery paths are general Amazon store behaviour, described in our words. Checked 2026-11-07.  Steps added 2026-11-17; Amazon and KDP screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Make your book more discoverable with keywords",
@@ -54,6 +54,37 @@ A great book nobody finds sells nothing. Before you choose an idea, you need to 
 - Reviews: how many, and what readers complain about (free)
 - Estimated search volume from a research tool (optional, paid)
 - On some books, Amazon now shows **book trends data**, a beta number showing how many customers engaged with the title in the last 30 days. It's a useful hint, not a sales report.
+
+## Do it, step by step
+
+::: step 1. Watch yourself shop
+Open amazon.com, choose **Books**, and search for a book you would really buy (a recipe book, a gift, a hobby guide). Write each step: the words you typed, what you clicked, and what made you choose one book over the others.
+
+**You know it worked when** you have at least five steps written, and one sentence on why you clicked the book you chose.
+:::
+
+::: step 2. Label each step
+Next to each step write one of the five paths from the table (search, categories, recommendations, ads, outside Amazon).
+
+**You know it worked when** every step has a label, and you can say which path started your search.
+:::
+
+::: step 3. Spot the ads
+Do the same search again and count how many of the first ten results say **Sponsored**.
+
+**You know it worked when** you wrote a number from 0 to 10 and know which results are ads.
+:::
+
+::: step 4. Make your research sheet
+Open a sheet with columns: Phrase, Where found, BSR of top books, Notes. Add a tab "Competition" with: Phrase, Top 10 BSR under 100k, Fewest reviews, Rating (green, yellow or red). Save it.
+
+**You know it worked when** both tabs exist with their headers.
+:::
+
+## If something goes wrong
+
+- **You can't remember your steps.** Do the search again slowly and write as you go.
+- **The results look different from the lesson.** Amazon changes pages often. Look for the same information under different names.
 
 ::: callout tip
 Do your research on the store where you expect most buyers: **Amazon.com** for English books aimed at the US, or **Amazon.de, .fr, .es, .it** for books in those languages.

@@ -3,12 +3,12 @@ slug: quick-win-amazon-kdp
 title: "Quick win: check if a book idea sells, using Amazon's own numbers"
 summary: In 15 minutes, look up three books in a topic you like and use their Best Sellers Rank, price and reviews to judge if people buy that kind of book.
 outcome: You have notes on three real books in one topic and a first answer to "do these books sell?"
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-12
-verifyNotes: "BSR facts and the rough ranges (under 50,000; 50,000 to 200,000; above about 500,000 in Books on Amazon.com) match kdp-find-idea lesson 02, from Amazon's KDP Sales Ranking help page; ranges are our guidelines. Checked 2026-11-12."
+verifyNotes: "BSR facts and the rough ranges (under 50,000; 50,000 to 200,000; above about 500,000 in Books on Amazon.com) match kdp-find-idea lesson 02, from Amazon's KDP Sales Ranking help page; ranges are our guidelines. Checked 2026-11-12.  Steps added 2026-11-17; Amazon and KDP screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Sales Ranking",
@@ -26,21 +26,49 @@ The biggest KDP mistake is spending weeks on a book nobody searches for. Amazon 
 
 Pick one topic, look at three books in it, and decide if that kind of book sells.
 
-::: step Pick a topic
-Choose something simple and specific, for example "puzzle book for seniors", "gratitude journal for teens" or "beginner sourdough". Search it on amazon.com in the **Books** section.
+## Before you start
+
+- **A laptop or phone** with a browser (no account needed to look).
+- **A place to write** a small table with four columns: Book, Rank, Price, Ratings.
+- **15 minutes.** No money.
+
+## Do it, step by step
+
+::: step 1. Pick a topic
+Choose something simple and specific, for example "puzzle book for seniors", "gratitude journal for teens" or "beginner sourdough". Open amazon.com, choose **Books** in the search menu next to the search box, type your topic and press Enter.
+
+**You know it worked when** you see a page of books about your topic.
 :::
 
-::: step Skip the ads
-Results marked **Sponsored** are ads. Skip them and open three normal results from the first page.
+::: step 2. Skip the ads
+Results marked **Sponsored** are ads. Skip them and open three normal results from the first page, each in its own tab.
+
+**You know it worked when** you have three book pages open and none says Sponsored.
 :::
 
-::: step Find the Best Sellers Rank
-On each book page, scroll to **Product details**. Find **Best Sellers Rank** and write down the number for "in Books". A lower number means more recent sales than other books.
+::: step 3. Find the Best Sellers Rank
+On each book page, scroll down to **Product details** (on a phone it may be under "Product information"). Find **Best Sellers Rank** and write down the number for "in Books". A lower number means more recent sales than other books.
+
+**You know it worked when** you have three rank numbers written down.
 :::
 
-::: step Note price and reviews
-For the same three books, write down the price of the format you looked at (paperback or Kindle) and the number of ratings.
+::: step 4. Note price and reviews
+For the same three books, write down the price of the format you looked at (paperback or Kindle) and the number of ratings, which sits under the title.
+
+**You know it worked when** your table has three rows with Book, Rank, Price and Ratings filled in.
 :::
+
+::: step 5. Give your answer
+Look at the guideline table below. Count how many of your three books have a rank under 100,000. Write one line: "Yes, this kind of book sells" if at least two do, or "Not clear yet" if not.
+
+**You know it worked when** you have a one-line answer and the count that supports it.
+:::
+
+## If something goes wrong
+
+- **No Best Sellers Rank on the page.** The book may be new or sell very little. Skip it and open another one.
+- **The rank appears for Kindle only.** Each format has its own rank. Note which format you used, and compare the same format across books.
+- **Every result is sponsored.** Scroll down, or add a more specific word to the search.
 
 ## Read your numbers (our rough guidelines, Amazon.com Books)
 

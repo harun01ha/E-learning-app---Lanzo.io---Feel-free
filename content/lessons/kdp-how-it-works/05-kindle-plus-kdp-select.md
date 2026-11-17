@@ -3,12 +3,12 @@ slug: kdp-kindle-plus-select
 title: Kindle+ (ex Kindle Unlimited) and KDP Select explained
 summary: Understand Amazon's reading subscription, how KDP Select works, how you're paid for pages read, and what exclusivity means.
 outcome: You know what KDP Select gives and costs you, so you can decide per book in the Publish your book phase.
-estMinutes: 20
+estMinutes: 25
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP Select: free 90-day program for Kindle eBooks and audiobooks; renews automatically unless turned off; eBook may only be distributed through KDP and public libraries during enrollment; print and other formats can be sold elsewhere. Benefits: Kindle+ (renamed from Kindle Unlimited, October 2026) pages-read share of the KDP Select Global Fund (KENP); Kindle Countdown Deals (Amazon.com and .co.uk) and Free Book Promotion (up to 5 free days per 90-day period, page G201298240); whether both can be used in one period not stated on current pages, so we don't claim either way. Per-page rate varies monthly; we don't quote one. Checked 2026-11-07."
+verifyNotes: "KDP Select: free 90-day program for Kindle eBooks and audiobooks; renews automatically unless turned off; eBook may only be distributed through KDP and public libraries during enrollment; print and other formats can be sold elsewhere. Benefits: Kindle+ (renamed from Kindle Unlimited, October 2026) pages-read share of the KDP Select Global Fund (KENP); Kindle Countdown Deals (Amazon.com and .co.uk) and Free Book Promotion (up to 5 free days per 90-day period, page G201298240); whether both can be used in one period not stated on current pages, so we don't claim either way. Per-page rate varies monthly; we don't quote one. Checked 2026-11-07.  Steps added 2026-11-17; Amazon and KDP screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: KDP Select enrollment",
@@ -71,6 +71,37 @@ We use these in the launch phase (the "Reviews and launch" phase).
 | Kindle+ page reads | Yes                          | No                                           |
 | Promo tools        | Free days or Countdown Deals | Each store's own tools                       |
 | Best for           | New authors, fiction, series | Authors with readers on other stores         |
+
+## Do it, step by step
+
+::: step 1. Make the comparison table
+In a note write two columns, "Select" and "Wide", and fill in the rows from the lesson table (ebook stores, Kindle+ reads, promo tools, best for).
+
+**You know it worked when** both columns have four rows.
+:::
+
+::: step 2. Check an example
+On amazon.com open a Kindle book. Look for a "Read for free" or "Kindle+" line near the price. Write whether the book is in the subscription.
+
+**You know it worked when** you found one book that is in Kindle+ and one that is not.
+:::
+
+::: step 3. Write the exclusivity rule in your own words
+Write one sentence saying what you can and cannot do with the ebook during the 90 days, and what is not affected.
+
+**You know it worked when** your sentence mentions the ebook, other sellers and the paperback.
+:::
+
+::: step 4. Decide for your favourite idea
+Write one reason to join Select and one reason to stay wide. Pick one, and write a date 90 days after publishing when you will review it.
+
+**You know it worked when** you have a decision, two reasons and a review date.
+:::
+
+## If something goes wrong
+
+- **You already sold the ebook elsewhere.** Wait until that offer ends, or stay wide. Don't enrol the same ebook while it's on sale elsewhere.
+- **You're unsure.** Choose Select for a first book. You can leave after any 90-day period.
 
 ::: callout tip
 For a **first book**, KDP Select is the simple choice: one store, one dashboard and extra launch tools. You can leave after any 90-day period. We'll make the final decision per book in the "Publish your book" phase.
