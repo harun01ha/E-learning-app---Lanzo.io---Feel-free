@@ -3,12 +3,12 @@ slug: yt-ai-video-2026
 title: "AI video in 2026: what it does well, what it gets wrong, and when it's worth it"
 summary: Get a clear picture of what today's AI video tools can and can't do, how a faceless channel should use them, and why we teach Google Flow and Higgsfield.
 outcome: You know where AI video fits in your channel and where it doesn't.
-estMinutes: 25
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Google Gemini Omni (blog.google, 19 May 2026): video from text, images, audio and video inputs; conversational edits keeping characters consistent; better physics; SynthID on all videos; free in YouTube Shorts and YouTube Create. Flow Help (16526234, 16353334): clips up to 10 s free (15 s subscribers), extend, Scenebuilder. Higgsfield Cinema Studio 4.0 clips up to 30 s (Higgsfield guide 27 Oct 2026). Consistency degrades past about 30 s (Higgsfield short film guide 29 Jul 2026). Sora app closed 26 Apr 2026 and API 24 Sep 2026 (OpenAI help centre). Weak spots (hands, text, physics, faces over time) are common observations; our summary. Checked 2026-11-07."
+verifyNotes: "Google Gemini Omni (blog.google, 19 May 2026): video from text, images, audio and video inputs; conversational edits keeping characters consistent; better physics; SynthID on all videos; free in YouTube Shorts and YouTube Create. Flow Help (16526234, 16353334): clips up to 10 s free (15 s subscribers), extend, Scenebuilder. Higgsfield Cinema Studio 4.0 clips up to 30 s (Higgsfield guide 27 Oct 2026). Consistency degrades past about 30 s (Higgsfield short film guide 29 Jul 2026). Sora app closed 26 Apr 2026 and API 24 Sep 2026 (OpenAI help centre). Weak spots (hands, text, physics, faces over time) are common observations; our summary. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google: Introducing Gemini Omni",
@@ -67,6 +67,37 @@ Our approach:
 - **Higgsfield:** one subscription that gives access to **many models** from different companies (Seedance, Kling, Veo, WAN and others), plus strong camera controls and character tools. Good when you need more control or a specific model.
 
 Other tools exist and new ones appear every month. The **prompting and planning skills** in this phase work in any of them.
+
+## Do it, step by step
+
+::: step 1. List your key moments
+Open your script and mark the five to ten moments that need a visual no camera can record.
+
+**You know it worked when** you have a short list of key moments, not every line.
+:::
+
+::: step 2. Check each against the strengths
+For each moment ask whether it is a simple action, an atmosphere shot or a still turned into motion. Mark the ones AI video does well.
+
+**You know it worked when** each key moment has a yes or no.
+:::
+
+::: step 3. Check against the weaknesses
+Mark moments with hands, readable text, crowds or exact facts. Plan another visual for them.
+
+**You know it worked when** risky moments have a backup visual.
+:::
+
+::: step 4. Choose a tool to test
+Pick Google Flow for free daily credits or Higgsfield for several models. Write your choice and why.
+
+**You know it worked when** one tool is chosen for your first test.
+:::
+
+## If something goes wrong
+
+- **Everything looks like a key moment:** keep only moments where motion adds meaning.
+- **You want long scenes:** plan several 4 to 8 second clips instead.
 
 ::: callout warning
 AI video changes fast. Models are retired with a few weeks' notice: OpenAI closed its Sora app in April 2026 and its API in September 2026, and Google is retiring several Veo 3.1 models in Flow on 5 December 2026. Learn the method, not just one model, and check the tool's help pages before a big project.

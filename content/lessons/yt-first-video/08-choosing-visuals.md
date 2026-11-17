@@ -3,12 +3,12 @@ slug: yt-choosing-visuals
 title: "Choosing visuals: stock, screen, graphics, AI images or AI video"
 summary: Decide which kind of visual fits each moment of your video, balancing cost, time, honesty and how "yours" the video looks, with a simple decision guide.
 outcome: Every line of your script has a visual type chosen, with a plan for how many AI visuals you'll need.
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Decision guide is ours. AI label rules from YouTube Help 14328491; Google Flow free daily credits 50 and Omni Flash 720p costs 3 credits per second (Flow Help 16526234); visuals pacing guideline (a new visual every 3 to 8 seconds) is ours. Checked 2026-11-07."
+verifyNotes: "Decision guide is ours. AI label rules from YouTube Help 14328491; Google Flow free daily credits 50 and Omni Flash 720p costs 3 credits per second (Flow Help 16526234); visuals pacing guideline (a new visual every 3 to 8 seconds) is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Disclosing use of altered or synthetic content",
@@ -62,6 +62,44 @@ So for most faceless videos: **many AI images with gentle motion, a few AI video
 - Never show an AI image as a **real historical photo**. Label it on screen ("Illustration") if it could be mistaken.
 - Realistic AI scenes of real places, events or people need YouTube's **AI label** (the "Faceless content rules" phase).
 - Don't generate **real people**, brands or characters you don't own.
+
+## Do it, step by step
+
+::: step 1. List your script lines
+Open the two-column script and number the lines.
+
+**You know it worked when** every line has a number.
+:::
+
+::: step 2. Choose a type for each line
+Use the decision guide: real material first, graphics for numbers and places, AI images and clips only when nothing real exists. Write the type next to each line.
+
+**You know it worked when** every line has one visual type.
+:::
+
+::: step 3. Count the types
+Count lines per type in a small table.
+
+**You know it worked when** you can see how many AI lines you need.
+:::
+
+::: step 4. Estimate the AI budget
+Multiply AI video seconds by the credits per second shown in the tool. For example 20 seconds at 3 credits is 60 credits.
+
+**You know it worked when** you have a number of credits.
+:::
+
+::: step 5. Plan the labels
+Mark AI lines that need an on-screen illustration label or the YouTube AI label.
+
+**You know it worked when** each realistic AI line is marked.
+:::
+
+## If something goes wrong
+
+- **Too many AI clips:** replace some with graphics or stock.
+- **A visual may mislead:** add an on-screen label.
+- **Budget too high:** use AI images with a slow zoom.
 
 ::: callout mistake
 Making an entire video from AI clips because it looks impressive. It costs far more, takes longer, and viewers of many niches trust real footage more.

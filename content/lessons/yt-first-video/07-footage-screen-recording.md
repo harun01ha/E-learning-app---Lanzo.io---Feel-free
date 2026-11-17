@@ -3,12 +3,12 @@ slug: yt-footage-screen-recording
 title: Free footage and screen recording
 summary: Find and download free stock footage efficiently, search public domain archives, and record clean screen recordings with the free OBS Studio.
 outcome: You've collected the stock clips and screen recordings for your first video, logged in your sources log.
-estMinutes: 60
+estMinutes: 90
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Pexels and Pixabay licences (the Faceless content rules phase lesson 3). OBS Studio is free and open source for Windows, Mac and Linux (obsproject.com). US public domain status (Duke CSPD 2026). Search tips and OBS settings are our guidance; 1080p 30 fps matches YouTube's recommended settings (answer 1722171). Checked 2026-11-07."
+verifyNotes: "Pexels and Pixabay licences (the Faceless content rules phase lesson 3). OBS Studio is free and open source for Windows, Mac and Linux (obsproject.com). US public domain status (Duke CSPD 2026). Search tips and OBS settings are our guidance; 1080p 30 fps matches YouTube's recommended settings (answer 1722171). Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "OBS Studio",
@@ -70,6 +70,44 @@ OBS Studio works on Windows, Mac and Linux.
 5. Record each step **slowly**, pausing a second before and after each click. You can speed it up in the edit.
 
 Never show personal information: emails, bank details, other people's names. Blur anything you miss in the edit.
+
+## Do it, step by step
+
+::: step 1. Mark the visual column
+In your script mark each line S, R, G or A.
+
+**You know it worked when** every line has a letter.
+:::
+
+::: step 2. Download stock clips
+Search a stock site such as Pexels for what is in the shot, download at least 1080p, and rename files like 03-roman-wall-closeup-pexels.mp4.
+
+**You know it worked when** each S line has a clip with a clear name.
+:::
+
+::: step 3. Log each source
+Add the clip name, site, link and licence to your sources log as you download.
+
+**You know it worked when** the log has a row per clip.
+:::
+
+::: step 4. Set up OBS
+Install OBS Studio, add Display Capture or Window Capture, set 1920 x 1080 at 30 fps and MP4.
+
+**You know it worked when** a test recording plays back at 1080p.
+:::
+
+::: step 5. Clean your screen and record
+Close other tabs and notifications, zoom the browser to 125 to 150%, record each step slowly without talking.
+
+**You know it worked when** the recording shows no private information.
+:::
+
+## If something goes wrong
+
+- **Text too small:** zoom more.
+- **Private data shows:** blur it in the edit.
+- **A clip has a watermark:** do not use it unless licensed.
 
 ::: callout tip
 Record screen steps **without** talking. Add your voiceover later; it's much easier to edit.

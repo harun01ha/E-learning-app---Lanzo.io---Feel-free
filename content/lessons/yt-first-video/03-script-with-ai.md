@@ -3,12 +3,12 @@ slug: yt-script-with-ai
 title: Write the script with AI as a helper (copy-ready prompts)
 summary: Write a full video script step by step with an AI assistant, from outline to first draft, rewrite in your own voice, and final fact and pacing pass, using prompts you can copy.
 outcome: You have a finished, checked script for your first video, in your own voice.
-estMinutes: 90
+estMinutes: 120
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Prompts are ours. Speaking pace of about 140 to 160 words per minute for narration is a common guideline (our estimate). YouTube inauthentic content rules: AI-assisted original work stays eligible; generic template AI content without the creator's perspective doesn't (answer 1311392). The 2026 course transcript scripts with AI then edits; we add the own-voice rewrite and fact pass. Checked 2026-11-07."
+verifyNotes: "Prompts are ours. Speaking pace of about 140 to 160 words per minute for narration is a common guideline (our estimate). YouTube inauthentic content rules: AI-assisted original work stays eligible; generic template AI content without the creator's perspective doesn't (answer 1311392). The 2026 course transcript scripts with AI then edits; we add the own-voice rewrite and fact pass. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube channel monetization policies",
@@ -67,6 +67,50 @@ Use two columns (a table in Google Docs or Word works well):
 | He didn't know it, but he'd made it self-healing.                              | Animated diagram of a crack filling (Canva) |
 
 The visual column becomes your edit plan and your shot list for AI visuals (the "Make visuals with AI video: Google Flow and Higgsfield" phase).
+
+## Do it, step by step
+
+::: step 1. Work out the word count
+Read one paragraph aloud with a timer to find your pace. Multiply words per minute by the video length, for example 150 x 8 = 1,200.
+
+**You know it worked when** you have a target number of words.
+:::
+
+::: step 2. Make and edit the outline
+Paste the outline prompt with your checked facts. Reorder, cut and add your own angle.
+
+**You know it worked when** the outline is edited and has your angle.
+:::
+
+::: step 3. Generate the first draft
+Paste the draft prompt with your edited outline. Copy the result into a document.
+
+**You know it worked when** you have a full draft with [VISUAL] notes.
+:::
+
+::: step 4. Rewrite it
+Cut generic sentences, add your examples and comparisons, and read it aloud. Change at least a third of the words.
+
+**You know it worked when** it sounds like your channel and you can read it without stumbling.
+:::
+
+::: step 5. Run the check pass
+Paste the final script and your notes with the check prompt. Fix what it finds, then re-check facts yourself.
+
+**You know it worked when** every claim matches your research notes.
+:::
+
+::: step 6. Format the two columns
+Create a two-column table: Narration and Visual. Paste each sentence with its visual idea.
+
+**You know it worked when** each narration line has a visual note.
+:::
+
+## If something goes wrong
+
+- **It sounds generic:** add more of your own examples and cut the safe sentences.
+- **The script is too long:** cut sections that do not serve the promise.
+- **You trust an AI fact:** check it on a source before it stays.
 
 ::: callout warning
 Never publish an AI draft without your rewrite. Generic AI scripts sound the same across thousands of channels, and YouTube's rules exclude template content without your own perspective.

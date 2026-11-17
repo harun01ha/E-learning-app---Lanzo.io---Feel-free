@@ -3,12 +3,12 @@ slug: yt-camera-lighting-words
 title: Camera, lens and lighting words cheat sheet
 summary: Learn the camera, lens, movement and lighting words that AI video models understand, what each one looks like on screen, and when to use it in a faceless video.
 outcome: You can choose the right shot size, movement and lighting for each AI clip and write it in words the model understands.
-estMinutes: 30
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Standard film terminology. Gemini Omni prompting (Google blog 19 May 2026; AI Studio docs) recommends describing camera movement, angle and framing; Flow camera controls (pan, tilt, zoom, tracking); Higgsfield Cinema Studio offers camera bodies, lenses, aperture, 30+ movement presets (use one per shot), lighting presets and tempo (Higgsfield 4.0 guide 27 Oct 2026). Usage advice is ours. Checked 2026-11-07."
+verifyNotes: "Standard film terminology. Gemini Omni prompting (Google blog 19 May 2026; AI Studio docs) recommends describing camera movement, angle and framing; Flow camera controls (pan, tilt, zoom, tracking); Higgsfield Cinema Studio offers camera bodies, lenses, aperture, 30+ movement presets (use one per shot), lighting presets and tempo (Higgsfield 4.0 guide 27 Oct 2026). Usage advice is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Higgsfield: Cinema Studio 4.0 complete guide",
@@ -93,6 +93,37 @@ Realistic documentary, cinematic, 35mm film, 16mm film grain, 1950s newsreel, wa
 ## In tools with settings
 
 Higgsfield's Cinema Studio and Flow's camera controls let you **choose** some of these as settings instead of writing them. When a setting exists, **use the setting** and leave that part out of your prompt, so they don't conflict.
+
+## Do it, step by step
+
+::: step 1. Copy the cheat sheet
+Copy the shot size, angle, movement, lens, lighting and style words into a note called "Camera words".
+
+**You know it worked when** the note holds the six lists.
+:::
+
+::: step 2. Pick words for your style
+Choose two words from each list that fit your channel and write them as your default camera line.
+
+**You know it worked when** your default line is one sentence.
+:::
+
+::: step 3. Test one shot with and without
+Generate the same prompt with and without the camera words at draft quality.
+
+**You know it worked when** you can see a clear difference.
+:::
+
+::: step 4. Add the words to your style sheet
+Save the default line in your brand style page.
+
+**You know it worked when** the line is saved.
+:::
+
+## If something goes wrong
+
+- **The clip ignores the movement:** use one movement only.
+- **Look is inconsistent:** repeat the same words every time.
 
 ::: callout tip
 Watch 2 minutes of a documentary in your niche with the sound off and name each shot: size, angle, movement, light. You'll build your eye fast.

@@ -3,12 +3,12 @@ slug: yt-thumbnails
 title: Thumbnails in Canva that are honest and clear
 summary: Design a clear, honest thumbnail in Canva's free plan, at YouTube's sizes, using one subject, strong contrast and few words, with AI images as an option.
 outcome: Your first video has a finished thumbnail and a second version ready to test later.
-estMinutes: 60
+estMinutes: 90
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help custom thumbnails (72431): videos 16:9, 3840 x 2160 recommended, minimum width 640 px; JPG or PNG; up to 50 MB on desktop (2 MB on mobile); account must be verified; must follow Community Guidelines (violations can mean removal and a strike). A/B testing of titles and thumbnails covered in the Learn from your numbers phase (answer 16391400). AI image use and label rules (14328491). Design rules are our guidance. Checked 2026-11-07."
+verifyNotes: "YouTube Help custom thumbnails (72431): videos 16:9, 3840 x 2160 recommended, minimum width 640 px; JPG or PNG; up to 50 MB on desktop (2 MB on mobile); account must be verified; must follow Community Guidelines (violations can mean removal and a strike). A/B testing of titles and thumbnails covered in the Learn from your numbers phase (answer 16391400). AI image use and label rules (14328491). Design rules are our guidance. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Add video thumbnails",
@@ -70,6 +70,50 @@ A blank 1280 x 720 design in Canva with big bold words. Effects (top bar) adds a
 ## Make a version B
 
 Make a **second** thumbnail with a different idea (a different subject or different words). YouTube's built-in **A/B testing** can compare them later (the "Learn from your numbers" phase).
+
+## Do it, step by step
+
+::: step 1. Open a blank design
+In Canva create a 1280 x 720 design or use a YouTube thumbnail template.
+
+**You know it worked when** the canvas shows 16:9.
+:::
+
+::: step 2. Add the main image
+Use a frame from your video, a stock photo or an AI image. Remove or simplify the background.
+
+**You know it worked when** one main subject is visible.
+:::
+
+::: step 3. Add words
+Add zero to four large words in your brand font that add to the title.
+
+**You know it worked when** text is readable at a phone-thumbnail size.
+:::
+
+::: step 4. Make it stand out
+Add an outline or glow and check contrast.
+
+**You know it worked when** the subject stands out when shrunk.
+:::
+
+::: step 5. Download thumbnail A and B
+Download both as PNG or JPG. B has a different subject or words.
+
+**You know it worked when** two files are saved.
+:::
+
+::: step 6. Upload
+In YouTube Studio open the video, click Upload thumbnail, and pick A.
+
+**You know it worked when** the thumbnail shows on the video page.
+:::
+
+## If something goes wrong
+
+- **Cannot upload:** verify your account by phone first.
+- **Looks cluttered:** remove elements until it reads in one second.
+- **Misleading:** change it to match the video.
 
 ::: callout mistake
 Fake red arrows and circles around things that aren't in the video, shocked faces or fake "LEAKED" stamps. People click, feel tricked, and leave.

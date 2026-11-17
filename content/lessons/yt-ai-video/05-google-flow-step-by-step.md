@@ -3,12 +3,12 @@ slug: yt-google-flow-step-by-step
 title: "Google Flow step by step"
 summary: Use Google Flow from first login to finished scene, covering plans and free credits, text to video, Frames, Ingredients, voices, the Flow Agent, editing, Extend, Scenebuilder, upscaling and saving frames.
 outcome: You've made, edited and assembled your first AI clips in Google Flow, within the free daily credits.
-estMinutes: 90
+estMinutes: 120
 difficulty: medium
 estCostText: "Free (50 credits a day); Google AI Pro about $19.99 a month for 1,000 extra credits"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Flow Help (16526234, 16353334, 16935718), checked 7 Nov 2026: no subscription = 50 credits/day (refresh after first generation of the day, no rollover); AI Plus +200/month, Pro +1,000, Ultra $100 +10,000, Ultra $200 +25,000; non-subscribers may be blocked from video about 2-5 PM UTC; costs shown in the prompt box settings. Create: Agent toggle; or click model name (Nano Banana Pro default), choose Video; Frames via Video > Frames (start/end); Ingredients via Video > Ingredients, drag files, type @ for project assets, @me for your avatar; voices with Omni Flash: Ingredients > Add > Voices, '@Voice: name'; voice references only work with ingredient generations. Edit: Agent edits; edit uploaded videos (.mov/.mp4/.avi/.wmv, up to 60 s and 1 GB, segments up to 10 s or 15 s for subscribers, up to 3 conversational turns; some regions restricted). Extend: subscribers only, Omni Flash 1.2, 3-10 s, up to 3 image references; insert/remove/camera edits not on extended clips. Save frame; History panel; Scenebuilder: More > Add to Scene, drag to reorder, trim handles, download scene. Upscale: 720p/1080p free up to 10 s for subscribers; 4K Ultra only. Plan prices: Google AI Pro $19.99/month US (Fello AI, checked Sep 2026). Web address flow.google.com (Fello AI, Nov 2026). Age 18+. Checked 2026-11-07."
+verifyNotes: "Flow Help (16526234, 16353334, 16935718), checked 7 Nov 2026: no subscription = 50 credits/day (refresh after first generation of the day, no rollover); AI Plus +200/month, Pro +1,000, Ultra $100 +10,000, Ultra $200 +25,000; non-subscribers may be blocked from video about 2-5 PM UTC; costs shown in the prompt box settings. Create: Agent toggle; or click model name (Nano Banana Pro default), choose Video; Frames via Video > Frames (start/end); Ingredients via Video > Ingredients, drag files, type @ for project assets, @me for your avatar; voices with Omni Flash: Ingredients > Add > Voices, '@Voice: name'; voice references only work with ingredient generations. Edit: Agent edits; edit uploaded videos (.mov/.mp4/.avi/.wmv, up to 60 s and 1 GB, segments up to 10 s or 15 s for subscribers, up to 3 conversational turns; some regions restricted). Extend: subscribers only, Omni Flash 1.2, 3-10 s, up to 3 image references; insert/remove/camera edits not on extended clips. Save frame; History panel; Scenebuilder: More > Add to Scene, drag to reorder, trim handles, download scene. Upscale: 720p/1080p free up to 10 s for subscribers; 4K Ultra only. Plan prices: Google AI Pro $19.99/month US (Fello AI, checked Sep 2026). Web address flow.google.com (Fello AI, Nov 2026). Age 18+. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google Flow Help: Create videos in Google Flow",
@@ -122,6 +122,56 @@ For YouTube videos, you'll usually download the clips and assemble them in your 
 - Subscribers can **upscale** to 720p or 1080p at no extra cost (for clips up to 10 seconds). 4K is Ultra only.
 - **Only upscale clips you'll actually use.**
 - Download and name each file with the script line it belongs to.
+
+## Do it, step by step
+
+::: step 1. Open Flow and create a project
+Go to the Flow site, sign in with your Google account and create a project named after your video.
+
+**You know it worked when** the empty project opens.
+:::
+
+::: step 2. Make key images first
+Click the model name, choose the image model, write an image prompt and generate your start frames, characters and locations.
+
+**You know it worked when** you have at least three images you like.
+:::
+
+::: step 3. Generate a test clip
+Choose Video and the model, set orientation, one output and 360p for tests, paste your prompt and click Generate.
+
+**You know it worked when** a short test clip plays and the cost shows in credits.
+:::
+
+::: step 4. Try Frames
+Choose Video then Frames, drag an image to the start slot, describe the motion and generate.
+
+**You know it worked when** the clip starts from your image.
+:::
+
+::: step 5. Try Ingredients
+Choose Video then Ingredients, add clean reference images, use @ in the prompt and generate.
+
+**You know it worked when** the character looks like your reference.
+:::
+
+::: step 6. Build a scene
+Open More, Add to Scene on each good clip, order them, trim and preview.
+
+**You know it worked when** the scene plays in order.
+:::
+
+::: step 7. Download only what you will use
+Upscale and download approved clips and name them by shot number.
+
+**You know it worked when** your clips are saved with clear names.
+:::
+
+## If something goes wrong
+
+- **Credits run out:** wait for the daily refill or use 360p drafts.
+- **Wrong result:** change one thing in the prompt and run again.
+- **Menu names differ:** look for the same word nearby.
 
 ::: callout tip
 A free-credits routine: each day, spend your 50 credits on that day's planned shots at 360p, pick the winners, and on a paid plan upscale only those.

@@ -3,12 +3,12 @@ slug: yt-fix-bad-generations
 title: "Fixing bad generations: problems, causes and fixes"
 summary: Diagnose the common AI video problems (morphing faces, extra fingers, broken text, strange physics, ignored instructions, unwanted cuts, safety blocks) and fix them with prompt changes, edits, frames or editing tricks instead of endless retries.
 outcome: You have a troubleshooting table and you know when to edit, when to regenerate and when to change the shot.
-estMinutes: 40
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Gemini Omni docs: request 'single continuous shot' to avoid extra cuts; give exact on-screen words; keep edit prompts simple with 'Keep everything else the same'; negative statements in plain words; safety filters vary by region. Flow: edits up to 3 conversational turns; History panel. Higgsfield: Edit Video for regional changes; 'May contain protected content' block fixed by removing real faces or copyrighted IP; failed generations usually refunded; avoid conflicting settings; consistency drops past about 30 s. Troubleshooting table is ours, based on these guides. Checked 2026-11-07."
+verifyNotes: "Gemini Omni docs: request 'single continuous shot' to avoid extra cuts; give exact on-screen words; keep edit prompts simple with 'Keep everything else the same'; negative statements in plain words; safety filters vary by region. Flow: edits up to 3 conversational turns; History panel. Higgsfield: Edit Video for regional changes; 'May contain protected content' block fixed by removing real faces or copyrighted IP; failed generations usually refunded; avoid conflicting settings; consistency drops past about 30 s. Troubleshooting table is ours, based on these guides. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google AI Studio: Generate and edit videos with Gemini Omni Flash",
@@ -64,6 +64,43 @@ Every AI video creator gets bad clips. The beginners press "generate" again and 
 ## Keep notes
 
 When a fix works, write it in your prompt library ("Hands: always medium shot, hands holding tools, not gesturing"). You'll stop making the same mistakes.
+
+## Do it, step by step
+
+::: step 1. Name the problem
+Look at the bad clip and match it to a row in the troubleshooting table.
+
+**You know it worked when** you wrote the problem and likely cause.
+:::
+
+::: step 2. Choose edit, regenerate or change the shot
+Use the three-step rule from the lesson.
+
+**You know it worked when** you picked one action.
+:::
+
+::: step 3. Make one change
+Change one thing in the prompt or use the edit tool with "Change only X. Keep everything else the same."
+
+**You know it worked when** a new draft clip is made.
+:::
+
+::: step 4. Rescue in the editor
+Trim, slow, cover, crop or colour match to hide small flaws.
+
+**You know it worked when** the flaw is no longer visible.
+:::
+
+::: step 5. Write a note
+Add the fix to a notes file for future prompts.
+
+**You know it worked when** the note is saved.
+:::
+
+## If something goes wrong
+
+- **Failed twice:** change the shot.
+- **Credits drain:** stop and use stock or an image.
 
 ::: callout tip
 Look at a failed clip frame by frame before regenerating. Often only the last second is broken, and you can simply trim it.
