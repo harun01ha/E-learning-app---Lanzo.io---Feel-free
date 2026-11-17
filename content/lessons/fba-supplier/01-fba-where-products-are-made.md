@@ -3,12 +3,12 @@ slug: fba-where-products-are-made
 title: "Where products are made: China, other countries, or closer to home"
 summary: Understand factories versus trading companies, and how country choice changes price, tariffs and delivery time.
 outcome: You know which countries and supplier types you'll look at, and why.
-estMinutes: 15
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Supplier directories named are real public sites (Alibaba, Global Sources, Made-in-China, Thomasnet), checked 2026-11-06. US tariff levels on goods from China have changed many times since 2025; this lesson gives no rates on purpose and points to the shipping phase and the official tariff lookup. End of US de minimis for all countries from 29 Aug 2025 (White House order linked in the Your country and its rules phase)."
+verifyNotes: "Supplier directories named are real public sites (Alibaba, Global Sources, Made-in-China, Thomasnet), checked 2026-11-06. US tariff levels on goods from China have changed many times since 2025; this lesson gives no rates on purpose and points to the shipping phase and the official tariff lookup. End of US de minimis for all countries from 29 Aug 2025 (White House order linked in the Your country and its rules phase).  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "The White House: Suspending duty-free de minimis treatment for all countries",
@@ -63,6 +63,38 @@ Ask every supplier: "Where exactly is this product made?" The country of manufac
 ::: callout mistake
 Don't choose a supplier only because their unit price is lowest. A slightly higher price from a reliable supplier is cheaper than a failed order.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose where to look
+Compare the places in the lesson (China, other countries, nearer to the US) for your product and write your pick with a reason.
+
+**You know it worked when** your choice and reason are written.
+:::
+
+::: step 2. Learn the supplier types
+Write the difference between a factory and a trading company in your own words.
+
+**You know it worked when** a short note exists.
+:::
+
+::: step 3. Decide which type you want
+Write factory, trader or either, and why.
+
+**You know it worked when** one type is written.
+:::
+
+::: step 4. Open your supplier sheet
+Create a sheet with columns Name, Link, Type, Country, MOQ, Price, Notes.
+
+**You know it worked when** the sheet is ready for the next lesson.
+:::
+
+## If something goes wrong
+
+- **Cannot tell the type:** ask the supplier directly.
+- **Everything looks cheap:** check quality with samples.
+- **Nearby options cost more:** compare landed costs.
 
 ::: checklist Where I'll look
 

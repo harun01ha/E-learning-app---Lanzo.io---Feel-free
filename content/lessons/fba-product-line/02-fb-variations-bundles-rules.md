@@ -3,12 +3,12 @@ slug: fb-variations-bundles-rules
 title: Variations and bundles rules
 summary: "Learn when to group products as variations or sell them as bundles, and the Amazon rules that apply to each."
 outcome: "You know if your next product should be a variation, a bundle or a separate listing."
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Variations must be the same product differing only in attributes like size or colour. Bundles need their own GTIN/listing and must be complementary items. Merging unrelated products into a variation family is a policy violation. Written 2026-11-14."
+verifyNotes: "Variations must be the same product differing only in attributes like size or colour. Bundles need their own GTIN/listing and must be complementary items. Merging unrelated products into a variation family is a policy violation. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Central: Account Health Rating FAQ",
@@ -42,19 +42,31 @@ Variations put sizes and colours on one page and share reviews. Bundles raise th
 
 ::: step Write your product family
 All current and planned products.
+
+**You know it worked when** a product family is written.
 :::
 
 ::: step Use the table
 Mark each: variation, bundle, separate.
+
+**You know it worked when** a rule table is filled.
 :::
 
 ::: step Check the variation theme
 Seller Central shows allowed themes for your category.
+
+**You know it worked when** a theme is chosen.
 :::
 
 ::: callout warning
 Changing variation families on an established listing can lose reviews or rank for a while. Plan before you launch, not after.
 :::
+
+## If something goes wrong
+
+- **Variation rejected:** read the rule.
+- **Bundle rules:** check.
+- **Wrong ASIN merges:** open a case.
 
 ::: checklist Family plan
 

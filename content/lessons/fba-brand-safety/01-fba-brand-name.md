@@ -3,12 +3,12 @@ slug: fba-brand-name
 title: "Choosing a brand name and a simple logo"
 summary: Pick a short brand name that can grow beyond one product, check it's free, and make a simple logo.
 outcome: You have a brand name that passed the availability checks and a simple logo file.
-estMinutes: 40
+estMinutes: 60
 difficulty: easy
 estCostText: Free to about $15 a year for a domain
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Brand Registry needs the brand name in a logo permanently on the product or packaging (sell.amazon.com/brand-registry, checked 2026-11-06). Naming advice is this course's own. Domain price is an example."
+verifyNotes: "Brand Registry needs the brand name in a logo permanently on the product or packaging (sell.amazon.com/brand-registry, checked 2026-11-06). Naming advice is this course's own. Domain price is an example.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Brand Registry",
@@ -65,6 +65,44 @@ Only use fonts and icons you have the right to use commercially. Check the licen
 ::: callout mistake
 Don't print 400 boxes before you've filed your trademark application. If someone else has the name, you'd have to redo everything.
 :::
+
+## Do it, step by step
+
+::: step 1. Write ten names
+Write ten names that are short and easy to say.
+
+**You know it worked when** ten names are listed.
+:::
+
+::: step 2. Check each name
+Search USPTO, Amazon, Google, domains and social handles.
+
+**You know it worked when** each name has five checks.
+:::
+
+::: step 3. Pick one
+Choose the cleanest.
+
+**You know it worked when** one name is chosen.
+:::
+
+::: step 4. Make a simple logo
+Make a text logo in Canva with one font and two colours.
+
+**You know it worked when** a logo file exists.
+:::
+
+::: step 5. Save the files
+Save PNG and SVG with a transparent background.
+
+**You know it worked when** files are saved.
+:::
+
+## If something goes wrong
+
+- **Name taken:** try a new one.
+- **Too similar to a brand:** drop it.
+- **Domain taken:** use another ending or a variation.
 
 ::: checklist My brand name
 

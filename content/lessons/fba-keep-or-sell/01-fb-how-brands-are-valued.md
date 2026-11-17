@@ -3,12 +3,12 @@ slug: fb-how-brands-are-valued
 title: How Amazon brands are valued
 summary: "Understand how buyers put a price on an Amazon business, and what makes your brand worth more."
 outcome: "You can estimate your brand's value range and know the three things that would raise it most."
-estMinutes: 25
+estMinutes: 55
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Small Amazon brands are usually valued as a multiple of yearly seller's discretionary earnings (SDE). 2026 marketplace data shows wide ranges, roughly 1.5x to 4x SDE depending on defensibility, trend and channel mix. No promises on value. Written 2026-11-14."
+verifyNotes: "Small Amazon brands are usually valued as a multiple of yearly seller's discretionary earnings (SDE). 2026 marketplace data shows wide ranges, roughly 1.5x to 4x SDE depending on defensibility, trend and channel mix. No promises on value. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Flippa: Amazon FBA valuation multiples in 2026",
@@ -55,15 +55,27 @@ These are market ranges, not a promise. Real offers depend on the buyer, the mar
 
 ::: step Calculate your last 12 months' SDE
 From your monthly profit and loss.
+
+**You know it worked when** SDE is calculated.
 :::
 
 ::: step Estimate a range
 Low and high multiple.
+
+**You know it worked when** a range is written.
 :::
 
 ::: step Score yourself on the table
 Pick the three weakest points to work on.
+
+**You know it worked when** a table is filled.
 :::
+
+## If something goes wrong
+
+- **Numbers unclear:** use ranges.
+- **Tax questions:** ask an adviser.
+- **Do not rely on one estimate.**
 
 ::: checklist Value
 

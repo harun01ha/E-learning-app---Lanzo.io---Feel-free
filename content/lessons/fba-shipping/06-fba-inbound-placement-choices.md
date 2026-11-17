@@ -3,12 +3,12 @@ slug: fba-inbound-placement-choices
 title: "Inbound placement: one warehouse or several?"
 summary: Understand how Amazon's inbound placement fee works and pick the cheapest option that suits your shipment.
 outcome: You chose a placement option for your shipment, knowing its fee and its extra shipping cost.
-estMinutes: 20
+estMinutes: 40
 difficulty: medium
 estCostText: "From $0 to about $0.68 per unit for standard-size items, depending on your choice and size (2026 ranges)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "2026 US inbound placement fee ranges from AMZ Prep (Jan 2026 tables): small standard minimal split about $0.21 to $0.30, partial $0.12 to $0.21, Amazon-optimised $0; large standard up to 20 lb minimal $0.23 to $0.68; Amazon-optimised split needs eligible shipments (about 5 identical cartons or pallets per item); fee charged about 45 days after receipt. New seller $400 inbound placement credit within 90 days of listing (sell.amazon.com/incentives). Checked 2026-11-06; confirm in Send to Amazon."
+verifyNotes: "2026 US inbound placement fee ranges from AMZ Prep (Jan 2026 tables): small standard minimal split about $0.21 to $0.30, partial $0.12 to $0.21, Amazon-optimised $0; large standard up to 20 lb minimal $0.23 to $0.68; Amazon-optimised split needs eligible shipments (about 5 identical cartons or pallets per item); fee charged about 45 days after receipt. New seller $400 inbound placement credit within 90 days of listing (sell.amazon.com/incentives). Checked 2026-11-06; confirm in Send to Amazon.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "AMZ Prep: Inbound placement fees in 2026",
@@ -69,6 +69,38 @@ The placement fee is charged after your stock is received, usually some weeks la
 ::: callout mistake
 Don't pick Amazon-optimised just because it says $0. If your forwarder charges per delivery, several small deliveries can cost more than the fee.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the three options
+Write one line for each option.
+
+**You know it worked when** three lines are written.
+:::
+
+::: step 2. Choose for your first shipment
+Use the guideline and the cost shown in Send to Amazon.
+
+**You know it worked when** one option is chosen.
+:::
+
+::: step 3. Check the new seller credit
+Check if a credit applies to your account.
+
+**You know it worked when** you wrote yes or no.
+:::
+
+::: step 4. Check when the fee is charged
+Note the fee timing.
+
+**You know it worked when** the timing is written.
+:::
+
+## If something goes wrong
+
+- **Fees surprise you:** read the preview.
+- **Several warehouses:** expect separate boxes.
+- **Delivery date moves:** check weekly.
 
 ::: checklist My placement choice
 

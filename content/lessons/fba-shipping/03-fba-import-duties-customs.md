@@ -3,12 +3,12 @@ slug: fba-import-duties-customs
 title: "Import duties, tariffs and US customs in 2026"
 summary: Find your product's tariff code, understand the layers of duty that apply in 2026, and get the customs paperwork right as the importer.
 outcome: You know your product's HTS code, an estimated duty rate confirmed by a broker, and who handles your customs bond and filings.
-estMinutes: 45
+estMinutes: 75
 difficulty: hard
 estCostText: "Duties depend on your product; a customs bond and broker fees are often a few hundred dollars per shipment (ask your forwarder)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. US Supreme Court struck down IEEPA tariffs on 20 Feb 2026 (Learning Resources v. Trump; Ropes & Gray alert). A temporary Section 122 baseline tariff ran from Mar to 24 Jul 2026; Section 301 tariffs on many Chinese goods (25% on Lists 1-3, 7.5% on List 4A, higher on some sectors) remain (TariffTax tracker, Sep 2026). De minimis duty-free entry suspended for all countries from 29 Aug 2025. ISF for ocean shipments and bond rules from CBP. CPSC eFiling from 8 Jul 2026. Tariffs change often: students must confirm with HTS and a licensed customs broker. General information, not legal advice."
+verifyNotes: "Checked 2026-11-06. US Supreme Court struck down IEEPA tariffs on 20 Feb 2026 (Learning Resources v. Trump; Ropes & Gray alert). A temporary Section 122 baseline tariff ran from Mar to 24 Jul 2026; Section 301 tariffs on many Chinese goods (25% on Lists 1-3, 7.5% on List 4A, higher on some sectors) remain (TariffTax tracker, Sep 2026). De minimis duty-free entry suspended for all countries from 29 Aug 2025. ISF for ocean shipments and bond rules from CBP. CPSC eFiling from 8 Jul 2026. Tariffs change often: students must confirm with HTS and a licensed customs broker. General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "USITC: Harmonized Tariff Schedule search",
@@ -106,6 +106,38 @@ Since **29 August 2025**, even low-value shipments (the old "de minimis" rule) p
 ::: callout mistake
 Don't use last year's duty rate in your sheet. Check the rate for each new order, especially before re-ordering.
 :::
+
+## Do it, step by step
+
+::: step 1. Find your HTS code
+Search the USITC HTS website with simple words and ask the supplier and forwarder to confirm the 10-digit code.
+
+**You know it worked when** a code is written and confirmed.
+:::
+
+::: step 2. Know the duty layers
+Write the base duty and any added tariffs for your country of origin.
+
+**You know it worked when** a table lists the layers.
+:::
+
+::: step 3. Update landed cost
+Add duties to your cost sheet.
+
+**You know it worked when** profit per unit changes.
+:::
+
+::: step 4. Prepare the paperwork
+Ask your forwarder what documents are needed.
+
+**You know it worked when** a checklist is saved.
+:::
+
+## If something goes wrong
+
+- **Duties change:** recheck before each order.
+- **Code unclear:** ask a broker.
+- **Low-value duty-free parcels are gone.**
 
 ::: checklist My customs check
 

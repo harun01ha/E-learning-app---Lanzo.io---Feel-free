@@ -3,12 +3,12 @@ slug: fba-honest-reviews-vine
 title: "Honest reviews: Request a Review and Amazon Vine"
 summary: Get your first reviews the honest way, with Amazon's own tools, and stay well clear of everything Amazon bans.
 outcome: You use Request a Review on every eligible order and have enrolled in Vine if eligible.
-estMinutes: 25
+estMinutes: 50
 difficulty: easy
 estCostText: "Vine: $0 for up to 2 units, $75 for 3 to 10, $200 for 11 to 30 (per parent product, US), plus the units themselves"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. Vine: Professional plan, Brand Registry, FBA, fewer than 30 reviews; fees $0 / $75 / $200 by units; up to 30 units; billed only after the first Vine review and 30 days after enrolment, not billed if no review within 90 days; reviews can be negative (SellerSprite, Aug 2026). $200 Vine credit for new brands (sell.amazon.com/incentives). Banned practices from Amazon's Seller Forums product reviews policy post. FTC rule on fake reviews as in the POD route."
+verifyNotes: "Checked 2026-11-06. Vine: Professional plan, Brand Registry, FBA, fewer than 30 reviews; fees $0 / $75 / $200 by units; up to 30 units; billed only after the first Vine review and 30 days after enrolment, not billed if no review within 90 days; reviews can be negative (SellerSprite, Aug 2026). $200 Vine credit for new brands (sell.amazon.com/incentives). Banned practices from Amazon's Seller Forums product reviews policy post. FTC rule on fake reviews as in the POD route.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon Vine for sellers in 2026",
@@ -79,6 +79,44 @@ If an early review complains about something real, fix it: improve the listing, 
 ::: callout mistake
 Don't put a card in the box offering a gift "for your honest review". Even "honest" reviews in exchange for a gift are banned.
 :::
+
+## Do it, step by step
+
+::: step 1. Know what is banned
+Write the banned practices.
+
+**You know it worked when** a list exists.
+:::
+
+::: step 2. Use Request a Review
+Open Orders, an order and click Request a Review.
+
+**You know it worked when** the request shows as sent.
+:::
+
+::: step 3. Check Vine eligibility
+In Seller Central open Advertising, Vine and check if you qualify.
+
+**You know it worked when** you know yes or no.
+:::
+
+::: step 4. Enrol in Vine if eligible
+Choose units and confirm the fee.
+
+**You know it worked when** enrolment shows pending or active.
+:::
+
+::: step 5. Answer problems quickly
+Check messages daily and fix problems.
+
+**You know it worked when** messages are answered within 24 hours.
+:::
+
+## If something goes wrong
+
+- **No reviews yet:** be patient.
+- **Negative review:** fix the cause.
+- **Never pay for reviews.**
 
 ::: checklist My reviews plan
 

@@ -3,12 +3,12 @@ slug: fba-monthly-numbers-review
 title: "Your monthly numbers review"
 summary: Turn Amazon's payments report into a one-page monthly profit check, so you know what you really earned.
 outcome: You've completed a monthly review of sales, costs, profit, ad share and stock.
-estMinutes: 40
+estMinutes: 55
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Example month is an illustration using the How Amazon FBA works phase per-unit costs, not a typical or expected result. Payments report and Business Reports are standard Seller Central reports. Checked 2026-11-06."
+verifyNotes: "Example month is an illustration using the How Amazon FBA works phase per-unit costs, not a typical or expected result. Payments report and Business Reports are standard Seller Central reports. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: How to sell on Amazon",
@@ -79,6 +79,44 @@ Do the review on the same day each month, for example the 5th. It takes 30 minut
 ::: callout mistake
 Don't count stock you've bought as a cost of this month. Only the units you **sold** this month count as cost of goods. Stock still at Amazon is money you'll get back when it sells.
 :::
+
+## Do it, step by step
+
+::: step 1. Gather the numbers
+Download the payments report, ad report and inventory report.
+
+**You know it worked when** three files are saved.
+:::
+
+::: step 2. Fill the one-page review
+Fill revenue, fees, ads, cost of goods, returns and profit.
+
+**You know it worked when** the page is complete.
+:::
+
+::: step 3. Compare with the sheet
+Check profit per unit against your profit sheet.
+
+**You know it worked when** differences are explained.
+:::
+
+::: step 4. Answer the four questions
+Write the answers.
+
+**You know it worked when** four answers are written.
+:::
+
+::: step 5. Choose one change
+Write the single change for next month.
+
+**You know it worked when** a decision is written.
+:::
+
+## If something goes wrong
+
+- **Numbers do not match:** check dates.
+- **Fees unexpected:** read the fee report.
+- **Keep a record.**
 
 ::: checklist My monthly review
 

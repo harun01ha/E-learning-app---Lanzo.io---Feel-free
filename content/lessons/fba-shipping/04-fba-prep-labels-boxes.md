@@ -3,12 +3,12 @@ slug: fba-prep-labels-boxes
 title: "Prep, labels and boxes: getting units and cartons Amazon-ready"
 summary: Make sure every unit is labelled and every carton meets Amazon's size, weight and labelling rules before it leaves the factory.
 outcome: Your supplier has a written carton and labelling spec, and your inspector checks it.
-estMinutes: 25
+estMinutes: 60
 difficulty: medium
 estCostText: Usually included by the supplier; a prep company charges per unit if needed
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US FBA cartons: generally at most 50 lb and 25 inches on any side unless the item itself is bigger; over 50 lb needs Team Lift labels (AccelerList help article). Amazon US prep and item labelling services ended 1 Jan 2026 (SP-API changelog). Unit label rules from the Brand, safety and packaging phase (commingling end 31 Mar 2026). Box content information and FBA box ID labels are generated in Send to Amazon. Checked 2026-11-06."
+verifyNotes: "US FBA cartons: generally at most 50 lb and 25 inches on any side unless the item itself is bigger; over 50 lb needs Team Lift labels (AccelerList help article). Amazon US prep and item labelling services ended 1 Jan 2026 (SP-API changelog). Unit label rules from the Brand, safety and packaging phase (commingling end 31 Mar 2026). Box content information and FBA box ID labels are generated in Send to Amazon. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "AccelerList: Amazon FBA box weight and dimension requirements (US)",
@@ -67,6 +67,38 @@ And add to your **inspection checklist**: unit labels correct and scannable, car
 ::: callout mistake
 Don't let the factory print box labels before your shipment plan is final. Box labels are specific to each shipment and destination. Send them only after Send to Amazon creates them.
 :::
+
+## Do it, step by step
+
+::: step 1. Check unit prep
+Check unit requirements such as bags, labels and sealing for your product.
+
+**You know it worked when** a list exists.
+:::
+
+::: step 2. Check carton rules
+Check carton size and weight limits.
+
+**You know it worked when** limits are noted.
+:::
+
+::: step 3. Prepare box content information
+Choose to enter the box content information in Send to Amazon.
+
+**You know it worked when** you know the method.
+:::
+
+::: step 4. Write it into the order
+Add the prep and label rules to the order with the supplier.
+
+**You know it worked when** the order includes them.
+:::
+
+## If something goes wrong
+
+- **Labels covering barcodes:** cover old barcodes.
+- **Box too heavy:** reduce units.
+- **Wrong prep:** Amazon may charge or reject.
 
 ::: checklist My prep plan
 

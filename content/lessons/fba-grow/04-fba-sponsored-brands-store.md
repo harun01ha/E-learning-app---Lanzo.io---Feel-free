@@ -3,12 +3,12 @@ slug: fba-sponsored-brands-store
 title: "Sponsored Brands and your Amazon Store"
 summary: Build a free Brand Store, then test Sponsored Brands ads that show your logo and products at the top of search, using the same break-even rules as your first ads.
 outcome: Your Brand Store is live and you've run a small Sponsored Brands test with a clear stop rule.
-estMinutes: 35
+estMinutes: 70
 difficulty: medium
 estCostText: "Store is free; the example test below budgets $140"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Stores and Sponsored Brands are available to sellers enrolled in Brand Registry; Sponsored Brands formats are collection, Store spotlight (up to three Store pages) and video (6 to 45 seconds); new-to-brand covers first-time brand buyers over 12 months; Stores are free and reviewed before going live (Amazon Ads). Break-even ACoS about 42% from the How Amazon FBA works phase example. Test budget and stop rules are this course's guidelines and an example, not a recommendation for every product. Checked 2026-11-06."
+verifyNotes: "Stores and Sponsored Brands are available to sellers enrolled in Brand Registry; Sponsored Brands formats are collection, Store spotlight (up to three Store pages) and video (6 to 45 seconds); new-to-brand covers first-time brand buyers over 12 months; Stores are free and reviewed before going live (Amazon Ads). Break-even ACoS about 42% from the How Amazon FBA works phase example. Test budget and stop rules are this course's guidelines and an example, not a recommendation for every product. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Ads: Sponsored Brands",
@@ -78,6 +78,44 @@ Video ads work with simple footage: 15 to 30 seconds, product in use, no sound n
 ::: callout mistake
 Don't bid on your own brand name with a big budget before you need to. If nobody else bids on it, your listing already shows first, and you pay for clicks you'd get free.
 :::
+
+## Do it, step by step
+
+::: step 1. Create the store
+In Seller Central choose Stores, Manage Stores, Create Store.
+
+**You know it worked when** a store draft opens.
+:::
+
+::: step 2. Choose a template
+Pick a simple template.
+
+**You know it worked when** the template loads.
+:::
+
+::: step 3. Add logo, banner and grid
+Add your logo, a banner photo and a product grid.
+
+**You know it worked when** the preview looks complete.
+:::
+
+::: step 4. Submit
+Submit the store.
+
+**You know it worked when** the status shows In review.
+:::
+
+::: step 5. Run a small test
+Create a Sponsored Brands campaign with a small budget.
+
+**You know it worked when** the campaign is enabled.
+:::
+
+## If something goes wrong
+
+- **Store rejected:** read the reason.
+- **Ads rejected:** edit text.
+- **Small budget:** keep stop rules.
 
 ::: checklist My brand ads
 

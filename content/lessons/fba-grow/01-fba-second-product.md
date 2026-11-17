@@ -3,12 +3,12 @@ slug: fba-second-product
 title: "Your second product: when and how"
 summary: Decide if you're ready for a second product, pick one your current buyers also want, and plan the cash so your first product never runs out of stock.
 outcome: You've written whether you're ready for a second product, three ideas for the same buyers, and a cash plan for both.
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: "Free to plan; a new product costs about as much as your first, less the one-off setup costs"
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Readiness rules are this course's guidelines, consistent with the keep decision in the Run the business phase. Variation rules (same product, differing only in things like size, colour or count) follow Amazon's variation policy; confirm the allowed themes for your category in Seller Central. One-off costs already paid (trademark, barcodes from GS1, plan) as in the Brand, safety and packaging and Seller account and listing phases. Checked 2026-11-06."
+verifyNotes: "Readiness rules are this course's guidelines, consistent with the keep decision in the Run the business phase. Variation rules (same product, differing only in things like size, colour or count) follow Amazon's variation policy; confirm the allowed themes for your category in Seller Central. One-off costs already paid (trademark, barcodes from GS1, plan) as in the Brand, safety and packaging and Seller account and listing phases. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: New seller incentives",
@@ -73,6 +73,38 @@ Ask your current supplier first. You already trust their quality and they know y
 ::: callout mistake
 Don't launch the second product with the money for the first product's reorder. A stock-out on a product that sells costs you ranking that takes weeks to win back.
 :::
+
+## Do it, step by step
+
+::: step 1. Check the four readiness points
+Check each of the four points in the lesson.
+
+**You know it worked when** all four have a yes.
+:::
+
+::: step 2. Pick a product for the same buyers
+List five ideas for the same buyer.
+
+**You know it worked when** five ideas exist.
+:::
+
+::: step 3. Run the checks
+Run the same checks you used before.
+
+**You know it worked when** each idea has a score.
+:::
+
+::: step 4. Plan the cash
+Plan the cash for the new product without touching reorder money.
+
+**You know it worked when** a cash plan exists.
+:::
+
+## If something goes wrong
+
+- **Not ready:** wait.
+- **Cash tight:** start small.
+- **Too many ideas:** pick one.
 
 ::: checklist Ready for product 2
 

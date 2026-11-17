@@ -3,12 +3,12 @@ slug: fb-outside-traffic-brand-referral
 title: Outside traffic and Brand Referral Bonus
 summary: "Send buyers from social media, Google or email to your Amazon listing, track it, and earn back part of the fee."
 outcome: "You have attribution links set up and know your bonus rate."
-estMinutes: 30
+estMinutes: 55
 difficulty: medium
 estCostText: Free to set up
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Amazon Attribution links track non-Amazon traffic. Brand Referral Bonus gives brand-registered sellers a bonus (on average around 10% of sales) on sales driven by attributed traffic. Check current terms. Written 2026-11-14."
+verifyNotes: "Amazon Attribution links track non-Amazon traffic. Brand Referral Bonus gives brand-registered sellers a bonus (on average around 10% of sales) on sales driven by attributed traffic. Check current terms. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: Brand Referral Bonus",
@@ -44,23 +44,37 @@ Outside traffic brings buyers your competitors can't reach. Amazon rewards it: w
 
 ::: step Enrol in Brand Referral Bonus
 Brand Registry needed.
+
+**You know it worked when** you are enrolled.
 :::
 
 ::: step Create one link per channel
 Clear names: TikTok, Instagram, Email.
+
+**You know it worked when** links exist per channel.
 :::
 
 ::: step Run one test
 A creator post or a small Google campaign.
+
+**You know it worked when** a test runs.
 :::
 
 ::: step Compare channels after 30 days
 Cost per order including the bonus.
+
+**You know it worked when** a table compares them.
 :::
 
 ::: callout warning
 Never send fake or bot traffic, or pay people to buy and review. Use real marketing to real people.
 :::
+
+## If something goes wrong
+
+- **No traffic:** change the channel.
+- **Mixed links:** keep one per channel.
+- **Check bonus rules.**
 
 ::: checklist Outside traffic
 

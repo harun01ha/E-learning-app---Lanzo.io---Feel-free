@@ -3,12 +3,12 @@ slug: fba-inspection-before-shipping
 title: "Quality inspection before shipping: your last chance to fix problems"
 summary: Book a pre-shipment inspection, tell the inspector exactly what to check, and decide what to do with the report.
 outcome: Your order has passed (or been fixed after) a pre-shipment inspection before you pay the balance.
-estMinutes: 30
+estMinutes: 60
 difficulty: medium
 estCostText: About $250 to $350 for a one-day inspection in China (example price)
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "V-Trust lists $268 per man-day, all-inclusive, in major Asian manufacturing areas; inspection needs production finished and at least 80% packed; book at least 3 days ahead; report within 24 hours; default AQL General Level II, major 2.5, minor 4.0 (v-trust.com, checked 2026-11-06). Other firms price differently. Named as an example, not a recommendation."
+verifyNotes: "V-Trust lists $268 per man-day, all-inclusive, in major Asian manufacturing areas; inspection needs production finished and at least 80% packed; book at least 3 days ahead; report within 24 hours; default AQL General Level II, major 2.5, minor 4.0 (v-trust.com, checked 2026-11-06). Other firms price differently. Named as an example, not a recommendation.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "V-Trust: Pre-shipment inspection service",
@@ -70,6 +70,44 @@ Agree in your purchase agreement that **the supplier pays for re-inspection** if
 ::: callout mistake
 Don't skip inspection because "the sample was perfect". Samples are often made more carefully than full production runs.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose an inspection company
+Search for an inspection service with US experience and request quotes.
+
+**You know it worked when** two quotes are saved.
+:::
+
+::: step 2. Set the AQL
+Choose the AQL level for your product from the lesson table.
+
+**You know it worked when** a level is written.
+:::
+
+::: step 3. Write the check list
+List what the inspector must check: size, colour, function, packaging, labels, barcode.
+
+**You know it worked when** a checklist is sent.
+:::
+
+::: step 4. Book the inspection
+Book it for when about 80 to 100% is ready.
+
+**You know it worked when** a date is booked.
+:::
+
+::: step 5. Read the report and decide
+Compare with the AQL limits and decide ship, fix or reject.
+
+**You know it worked when** a decision is written before you pay the balance.
+:::
+
+## If something goes wrong
+
+- **Inspection fails:** ask for a fix and reinspect.
+- **Supplier objects:** it is in the contract.
+- **Do not pay the balance until you decide.**
 
 ::: checklist My inspection
 

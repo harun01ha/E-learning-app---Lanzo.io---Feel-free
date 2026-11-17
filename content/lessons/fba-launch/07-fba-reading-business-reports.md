@@ -3,12 +3,12 @@ slug: fba-reading-business-reports
 title: "Reading Business Reports: sessions, conversion and what to fix"
 summary: Find your sessions and conversion rate in Seller Central, and use them to tell whether the problem is traffic, the listing or the product.
 outcome: You track sessions, conversion and profit weekly and know which problem to fix first.
-estMinutes: 25
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Business Reports (Detail Page Sales and Traffic by ASIN: sessions, page views, units ordered, unit session percentage) are standard Seller Central reports. Conversion benchmarks are this course's rough guidelines, not Amazon data. Checked 2026-11-06."
+verifyNotes: "Business Reports (Detail Page Sales and Traffic by ASIN: sessions, page views, units ordered, unit session percentage) are standard Seller Central reports. Conversion benchmarks are this course's rough guidelines, not Amazon data. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: How to sell on Amazon",
@@ -68,6 +68,44 @@ Amazon's **Manage Your Experiments** tool (for Brand Registry) lets you test two
 ::: callout mistake
 Don't look at a single day. Daily numbers jump around. Weekly numbers show the real picture.
 :::
+
+## Do it, step by step
+
+::: step 1. Open Business Reports
+In Seller Central open Reports, Business Reports, Detail Page Sales and Traffic.
+
+**You know it worked when** the report opens.
+:::
+
+::: step 2. Record the numbers
+Copy sessions, units and conversion for the week.
+
+**You know it worked when** a row is in your sheet.
+:::
+
+::: step 3. Diagnose
+Use the table to find if traffic, conversion or both are the problem.
+
+**You know it worked when** you wrote the problem.
+:::
+
+::: step 4. Run the weekly review
+Follow the five steps of the weekly 15 minutes.
+
+**You know it worked when** the five lines are filled.
+:::
+
+::: step 5. Choose one change
+Write one change or no change.
+
+**You know it worked when** a decision is written.
+:::
+
+## If something goes wrong
+
+- **Numbers jumpy:** compare weeks.
+- **Few sessions:** work on traffic.
+- **Low conversion:** work on listing and price.
 
 ::: checklist My reports
 

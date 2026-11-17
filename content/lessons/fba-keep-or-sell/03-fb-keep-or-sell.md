@@ -3,12 +3,12 @@ slug: fb-keep-or-sell
 title: Keep or sell
 summary: "Decide calmly whether to keep growing your Amazon brand or sell it, based on your numbers and your life goals."
 outcome: "You have a written keep-or-sell decision with the reasons and a date to review it."
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Sales usually go through brokers or marketplaces taking a commission; deals often include earn-outs and handover periods. Get legal and tax advice before selling. Written 2026-11-14."
+verifyNotes: "Sales usually go through brokers or marketplaces taking a commission; deals often include earn-outs and handover periods. Get legal and tax advice before selling. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Flippa: Amazon FBA valuation multiples in 2026",
@@ -46,15 +46,27 @@ Rule of thumb: if 2 to 3 years of profit is about what you'd get from selling, k
 
 ::: step Fill the table
 Honest numbers.
+
+**You know it worked when** the table is filled.
 :::
 
 ::: step Talk to someone you trust
 Partner, mentor or advisor.
+
+**You know it worked when** you spoke to someone.
 :::
 
 ::: step Decide and date it
 Keep, sell, or review again in 6 months.
+
+**You know it worked when** a decision and date are written.
 :::
+
+## If something goes wrong
+
+- **Unsure:** wait a month.
+- **Pressure:** do not decide in a hurry.
+- **Ask an adviser.**
 
 ::: checklist Decision
 

@@ -3,12 +3,12 @@ slug: fba-send-to-amazon
 title: "Send to Amazon, step by step"
 summary: Create your first shipment in Seller Central, from choosing inventory to printing box labels and adding tracking.
 outcome: Your shipment is created in Send to Amazon, box labels are with your supplier and tracking is added.
-estMinutes: 40
+estMinutes: 90
 difficulty: medium
 estCostText: Free (inbound placement fees are covered in the next lesson)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Workflow steps from Amazon's Beginner's Guide to FBA (Singapore, Feb 2022) and FBA handbook ch. 4 (2021): choose inventory, pack, confirm shipping and placement, print labels, add tracking. Screen names change; follow Seller Central's current wording. Checked 2026-11-06."
+verifyNotes: "Workflow steps from Amazon's Beginner's Guide to FBA (Singapore, Feb 2022) and FBA handbook ch. 4 (2021): choose inventory, pack, confirm shipping and placement, print labels, add tracking. Screen names change; follow Seller Central's current wording. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: The Beginner's Guide to FBA (Singapore)",
@@ -64,6 +64,50 @@ For sea freight, your forwarder usually delivers to Amazon after customs. Share 
 ::: callout mistake
 Don't change quantities or cartons at the factory after you've created the shipment without updating Send to Amazon. Mismatches are a common reason units go "missing".
 :::
+
+## Do it, step by step
+
+::: step 1. Choose inventory
+In Seller Central open Send to Amazon and pick your product and quantity.
+
+**You know it worked when** the product shows with the quantity.
+:::
+
+::: step 2. Confirm prep and labels
+State who preps and download unit labels.
+
+**You know it worked when** labels are downloaded.
+:::
+
+::: step 3. Pack individual units
+Enter units per carton, carton sizes and weights.
+
+**You know it worked when** the box details are saved.
+:::
+
+::: step 4. Confirm placement and shipping
+Choose the inbound placement option and shipping method.
+
+**You know it worked when** fees and dates show.
+:::
+
+::: step 5. Print box labels
+Download the box ID labels and send them to the supplier or forwarder.
+
+**You know it worked when** box labels are sent.
+:::
+
+::: step 6. Add tracking
+Enter tracking numbers or freight details after pick up.
+
+**You know it worked when** tracking shows in the shipment.
+:::
+
+## If something goes wrong
+
+- **Error messages:** read the text and fix the field.
+- **Label mismatch:** reprint.
+- **Shipment stuck:** contact Seller Support.
 
 ::: checklist My first shipment
 

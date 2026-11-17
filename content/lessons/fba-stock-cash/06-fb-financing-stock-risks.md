@@ -3,12 +3,12 @@ slug: fb-financing-stock-risks
 title: Financing stock and its risks
 summary: "Understand the ways to borrow money for inventory, what they really cost, and when borrowing is a bad idea."
 outcome: "You know the real yearly cost of each finance option and your own rule for when to borrow."
-estMinutes: 30
+estMinutes: 45
 difficulty: hard
 estCostText: Interest and fees
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Options: own profit, supplier terms, revenue-based finance, marketplace lending, bank loans, credit cards. Compare by total cost and repayment method. Not financial advice. Written 2026-11-14."
+verifyNotes: "Options: own profit, supplier terms, revenue-based finance, marketplace lending, bank loans, credit cards. Compare by total cost and repayment method. Not financial advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Sellerboard: Amazon FBA reimbursements",
@@ -50,11 +50,21 @@ Never sign a personal guarantee without understanding it. If the business fails,
 
 ::: step List your options
 With total repayment and time.
+
+**You know it worked when** options are listed.
 :::
 
 ::: step Run the three-question test
 For your next order.
+
+**You know it worked when** each option has three answers.
 :::
+
+## If something goes wrong
+
+- **High cost:** avoid.
+- **Personal risk:** avoid personal guarantees.
+- **Ask an adviser.**
 
 ::: checklist Finance
 

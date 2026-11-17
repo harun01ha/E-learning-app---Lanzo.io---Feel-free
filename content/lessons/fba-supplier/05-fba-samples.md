@@ -3,12 +3,12 @@ slug: fba-samples
 title: "Samples: order, test and compare them fairly"
 summary: Order samples from your best 2 or 3 suppliers and test them with one scorecard, like a picky customer would.
 outcome: You've tested samples side by side and chosen your supplier.
-estMinutes: 40
+estMinutes: 75
 difficulty: medium
 estCostText: About $100 to $200 for 2 to 3 samples with express shipping (example)
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Sample cost of about $50 each with shipping from China is Brand Builder University's estimate (checklist updated Jul 2024); prices vary. Scorecard is this course's own. Checked 2026-11-06."
+verifyNotes: "Sample cost of about $50 each with shipping from China is Brand Builder University's estimate (checklist updated Jul 2024); prices vary. Scorecard is this course's own. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Brand Builder University: Amazon FBA checklist",
@@ -67,6 +67,44 @@ Keep your approved sample. It's your **golden sample**: the standard the full or
 ::: callout mistake
 Don't approve a sample that's "nearly right" to save time. Small faults in one sample become hundreds of returns in a full order.
 :::
+
+## Do it, step by step
+
+::: step 1. Order from two or three suppliers
+Ask for samples close to your version and pay through Alibaba.
+
+**You know it worked when** two or three payments show in your account.
+:::
+
+::: step 2. Get tracking numbers
+Ask each supplier for the tracking number.
+
+**You know it worked when** each sample has a number in your sheet.
+:::
+
+::: step 3. Test like a picky customer
+Check materials, finish, size, smell, strength and packaging.
+
+**You know it worked when** a checklist is filled per sample.
+:::
+
+::: step 4. Use it for a week
+Use the product daily and note problems.
+
+**You know it worked when** a week of notes exists.
+:::
+
+::: step 5. Choose and list changes
+Pick one supplier and write what to change.
+
+**You know it worked when** a list of changes is sent.
+:::
+
+## If something goes wrong
+
+- **Sample differs from photos:** reject the supplier.
+- **Sample late:** note it as a warning.
+- **Take photos of defects.**
 
 ::: checklist My samples
 

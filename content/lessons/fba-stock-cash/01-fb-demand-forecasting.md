@@ -3,12 +3,12 @@ slug: fb-demand-forecasting
 title: Demand forecasting
 summary: "Forecast how many units you'll sell each month using your own sales history, seasons and planned promotions."
 outcome: "You have a 6-month unit forecast for your best product in a simple sheet."
-estMinutes: 35
+estMinutes: 55
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Method: recent daily sales average adjusted for trend, season and promotions. Amazon's Restock tool gives its own suggestion to compare. Written 2026-11-14."
+verifyNotes: "Method: recent daily sales average adjusted for trend, season and promotions. Amazon's Restock tool gives its own suggestion to compare. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: New FBA capacity management system",
@@ -42,23 +42,37 @@ Forecast = base × days × season factor + plan extra.
 
 ::: step Export your sales
 Business Reports, by ASIN, by day, last 60 days.
+
+**You know it worked when** a sales export is saved.
 :::
 
 ::: step Remove stock-out days
 They hide real demand.
+
+**You know it worked when** stock-out days are marked and removed.
 :::
 
 ::: step Fill the 6-month table
 Use 1.0 as season factor when you don't know.
+
+**You know it worked when** the six-month table has units per month.
 :::
 
 ::: step Compare with Amazon's Restock suggestion
 If yours is very different, ask why.
+
+**You know it worked when** you noted the difference from Amazon suggestion.
 :::
 
 ::: callout tip
 Update the forecast every month. A forecast you update is worth more than a perfect one you never touch.
 :::
+
+## If something goes wrong
+
+- **Few sales:** use a wider range.
+- **Seasonality:** adjust months.
+- **Always keep a buffer.**
 
 ::: checklist Forecast
 

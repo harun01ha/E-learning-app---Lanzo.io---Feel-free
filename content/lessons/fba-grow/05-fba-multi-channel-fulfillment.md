@@ -3,12 +3,12 @@ slug: fba-multi-channel-fulfillment
 title: "Selling beyond Amazon with Multi-Channel Fulfillment"
 summary: Use the stock you already have at Amazon to ship orders from your own Shopify store or other marketplaces, and check the fees before you switch it on.
 outcome: You know what MCF costs for your product and whether a second sales channel makes sense now.
-estMinutes: 25
+estMinutes: 60
 difficulty: medium
 estCostText: "Free to set up; MCF fees are charged per order"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "MCF ships orders from other channels using FBA stock, with its own rate card (supplychain.amazon.com). Unbranded packaging is free and on by default; in the US it excludes items over 56 inches on the longest side or over 49.9 lb. The 3.5% fuel and logistics surcharge applies to US MCF from 2 May 2026. New-seller MCF discount (25% off the first 100 units) as listed on sell.amazon.com/incentives; confirm it still applies to you. Checked 2026-11-06."
+verifyNotes: "MCF ships orders from other channels using FBA stock, with its own rate card (supplychain.amazon.com). Unbranded packaging is free and on by default; in the US it excludes items over 56 inches on the longest side or over 49.9 lb. The 3.5% fuel and logistics surcharge applies to US MCF from 2 May 2026. New-seller MCF discount (25% off the first 100 units) as listed on sell.amazon.com/incentives; confirm it still applies to you. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon MCF: Rate card",
@@ -71,6 +71,44 @@ Keep enough stock for both channels. MCF orders use the same stock as your Amazo
 ::: callout mistake
 Don't price your own store below Amazon to avoid fees. Amazon checks prices elsewhere, and a much lower price outside Amazon can cost you the Buy Box.
 :::
+
+## Do it, step by step
+
+::: step 1. Look up the MCF fee
+Open the MCF rate card and find your product.
+
+**You know it worked when** a fee is written.
+:::
+
+::: step 2. Compare with your own shipping
+Write your current cost per order.
+
+**You know it worked when** a comparison exists.
+:::
+
+::: step 3. Connect your store
+Install Amazon MCF app or use an integration.
+
+**You know it worked when** the integration shows connected.
+:::
+
+::: step 4. Check packaging
+Decide plain or branded packaging.
+
+**You know it worked when** a decision is written.
+:::
+
+::: step 5. Place a test order
+Place an order from your other channel.
+
+**You know it worked when** the order shows in Seller Central.
+:::
+
+## If something goes wrong
+
+- **Fees higher:** keep own shipping.
+- **Stock not synced:** check the settings.
+- **Delivery slow:** check the option.
 
 ::: checklist My MCF check
 

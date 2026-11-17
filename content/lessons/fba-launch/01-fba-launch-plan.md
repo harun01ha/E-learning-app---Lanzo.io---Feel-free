@@ -3,12 +3,12 @@ slug: fba-launch-plan
 title: "Your launch plan: the first 30 days"
 summary: A simple week-by-week plan for the weeks before and after your stock goes live, so nothing important is forgotten.
 outcome: You have a dated launch plan from three weeks before stock arrives to day 30.
-estMinutes: 20
+estMinutes: 60
 difficulty: easy
 estCostText: Free (the ad budget is set in lesson 4)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Vine: Amazon recommends enrolling with stock in the network at least three weeks before launch (SellerSprite summary of Amazon pages, Aug 2026). New seller ad and coupon credits must be started within 90 days of listing (sell.amazon.com/incentives). Plan structure is this course's own. Checked 2026-11-06."
+verifyNotes: "Vine: Amazon recommends enrolling with stock in the network at least three weeks before launch (SellerSprite summary of Amazon pages, Aug 2026). New seller ad and coupon credits must be started within 90 days of listing (sell.amazon.com/incentives). Plan structure is this course's own. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon Vine for sellers in 2026",
@@ -66,6 +66,38 @@ Change **one thing at a time**, and give it a week. If you change price, photos 
 ::: callout mistake
 Don't launch with very little stock. If you run out in week two, you lose the sales history you were building and Amazon may show your listing less afterwards.
 :::
+
+## Do it, step by step
+
+::: step 1. Create the Launch tab
+Add a tab with days 1 to 30 and columns Action, Done, Sales, Spend.
+
+**You know it worked when** the tab exists.
+:::
+
+::: step 2. Fill the plan
+Write the actions for the first 30 days from the lesson.
+
+**You know it worked when** each week has actions.
+:::
+
+::: step 3. Add the numbers sheet
+Add starting stock, price, break-even and goals.
+
+**You know it worked when** the numbers are filled.
+:::
+
+::: step 4. Mark the deadlines
+Add key dates to your calendar.
+
+**You know it worked when** events show in the calendar.
+:::
+
+## If something goes wrong
+
+- **Stock late:** move the dates.
+- **Plan too big:** cut tasks.
+- **Do not skip the review.**
 
 ::: checklist My launch plan
 
