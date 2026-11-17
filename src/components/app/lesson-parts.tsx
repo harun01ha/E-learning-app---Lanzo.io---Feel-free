@@ -59,6 +59,14 @@ function OutLink({
   );
 }
 
+function hostOf(url: string) {
+  try {
+    return new URL(url).hostname;
+  } catch {
+    return "";
+  }
+}
+
 function Block({ block }: { block: LessonBlock }) {
   switch (block.blockType) {
     case "instructionStep":
@@ -91,6 +99,8 @@ function Block({ block }: { block: LessonBlock }) {
     case "resource": {
       const r = block.resource;
       if (!isDoc<Resource>(r)) return null;
+      const video = r.kind === "video";
+      const youtube = /(^|\.)(youtube\.com|youtu\.be)$/.test(hostOf(r.url));
       return (
         <aside className="bg-card space-y-3 rounded-2xl border p-4">
           <div className="flex items-start gap-3">
@@ -100,7 +110,7 @@ function Block({ block }: { block: LessonBlock }) {
             />
             <div className="min-w-0">
               <p className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">
-                Worth your time{r.kind ? ` · ${r.kind}` : ""}
+                {video ? "Watch how it's done" : "Go deeper"}
               </p>
               <p className="font-semibold">{r.title}</p>
               {r.publisher && (
@@ -109,7 +119,9 @@ function Block({ block }: { block: LessonBlock }) {
               <p className="mt-1 text-base leading-relaxed">{block.why}</p>
             </div>
           </div>
-          <OutLink href={r.url}>Open</OutLink>
+          <OutLink href={r.url}>
+            {youtube ? "Watch on YouTube" : video ? "Watch the video" : "Open"}
+          </OutLink>
         </aside>
       );
     }

@@ -22,6 +22,7 @@ import {
   lessonHref,
   lessonsOf,
   phaseLessons,
+  totalMinutes,
 } from "@/lib/learn/route-math";
 import { buildSteps, type StepSpec } from "@/lib/learn/steps";
 import type { Lesson } from "@/payload-types";
@@ -60,6 +61,7 @@ async function LessonScreen({ params }: { params: Params }) {
         const place = all[i];
         const next = all[i + 1];
         const isSetup = route.slug === SETUP_SLUG;
+        const inPhase = phaseLessons(place.phase);
         // Premium lessons: the lesson itself is never sent to a free
         // account. They get the paywall, with the trial if it's unused.
         if (!isSetup && !canOpen(viewer.access, place.phase.free))
@@ -113,6 +115,27 @@ async function LessonScreen({ params }: { params: Params }) {
                   ? "Setup · done once, for every route"
                   : `Phase ${place.phaseIndex + 1} · ${place.phase.title}`
               }
+              place={
+                isSetup
+                  ? null
+                  : {
+                      phaseN: place.phaseIndex + 1,
+                      phaseTotal: route.phases.length,
+                      phaseTitle: place.phase.title,
+                      phaseOutcome: place.phase.outcome,
+                      phaseMinutes: totalMinutes(inPhase),
+                      lessonN: inPhase.findIndex((l) => l.slug === slug) + 1,
+                      lessonTotal: inPhase.length,
+                      nextPhase:
+                        place.endsPhase && next
+                          ? {
+                              n: next.phaseIndex + 1,
+                              title: next.phase.title,
+                              outcome: next.phase.outcome,
+                            }
+                          : null,
+                    }
+              }
               backHref={`/learn/routes/${route.slug}`}
               routeStarts={isSetup ? (routeStarts ?? {}) : undefined}
               steps={buildSteps(lesson).map((s) => toPlayerStep(s, lesson))}
@@ -146,8 +169,16 @@ function toPlayerStep(s: StepSpec, lesson: Lesson): PlayerStep {
   switch (s.kind) {
     case "intro":
       return { ...s, body: <Intro lesson={lesson} /> };
-    case "content":
-      return { ...s, body: <StepBody parts={s.parts} /> };
+    case "content": {
+      const first = s.parts[0];
+      return {
+        ...s,
+        how:
+          first?.kind === "block" &&
+          first.block.blockType === "instructionStep",
+        body: <StepBody parts={s.parts} />,
+      };
+    }
     case "checklist":
       return { ...s };
     case "task":
