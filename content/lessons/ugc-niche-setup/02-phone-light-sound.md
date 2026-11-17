@@ -3,12 +3,12 @@ slug: phone-light-sound-kit
 title: "Phone, light and sound for under about $50"
 summary: What you really need to film good UGC, what to skip, and the one small purchase most worth making.
 outcome: You have tested your phone's camera settings and decided what, if anything, to buy first.
-estMinutes: 25
+estMinutes: 40
 difficulty: easy
 estCostText: "Free to about $50, optional"
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Equipment prices vary by country and shop and are rough examples only. Example: a basic wireless clip-on mic kit listed at $29 (Digital Camera World, Nov 2025). The $50 limit is our guideline. Reviewed 2026-11-07."
+verifyNotes: "Equipment prices vary by country and shop and are rough examples only. Example: a basic wireless clip-on mic kit listed at $29 (Digital Camera World, Nov 2025). The $50 limit is our guideline. Reviewed 2026-11-07.  Steps added 2026-11-17; TikTok, Instagram and Meta Ad Library screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Digital Camera World: a budget wireless clip-on mic kit",
@@ -55,6 +55,44 @@ Your phone's built-in mic picks up the room's echo. A **clip-on (lavalier) micro
 | Phone stand or small tripod | $10 to $20                                                        | When holding the phone gets tiring     |
 | Small LED light             | $15 to $30                                                        | Only if you must film without daylight |
 | **Total**                   | **Up to about $50** to start, more only when a client pays for it |
+
+## Do it, step by step
+
+::: step 1. Check your phone settings
+Open the camera settings. Set video to 1080p at 30 fps (the setting is usually called "Record Video" or "Video Quality"). Clean the lens with a soft cloth.
+
+**You know it worked when** the screen shows 1080p 30 or similar, and the lens is clean.
+:::
+
+::: step 2. Test the focus lock
+Open the camera, tap on your face or product and hold until "AE/AF Lock" or a lock icon appears. Move a little and watch whether the brightness stays steady.
+
+**You know it worked when** the picture does not pump brighter or darker as you move.
+:::
+
+::: step 3. Find your best window light
+At two times of day, stand facing a window and film a 5-second clip of your face. Watch both clips and write which time and spot looks best.
+
+**You know it worked when** one time and one place are written as your best light.
+:::
+
+::: step 4. Do the three-way sound test
+Record the same 10 seconds three ways: phone mic in a bare room, phone mic in a soft room (with a sofa or curtains), and a clip-on mic if you have one. Listen with headphones and write which you prefer.
+
+**You know it worked when** you wrote the order of the three clips from best to worst.
+:::
+
+::: step 5. Decide what to buy
+Write what you will buy, if anything, and the total. Stay within about $50 until a client pays.
+
+**You know it worked when** a short list with prices is written, or "nothing yet".
+:::
+
+## If something goes wrong
+
+- **Your voice echoes.** Move to a room with soft things, or record under a blanket for a voiceover.
+- **The clip-on mic doesn't connect.** Check the plug type and adapter for your phone, then re-test.
+- **The picture is yellow.** Turn off lamps and use daylight only.
 
 ::: callout tip
 Record the same 10 seconds three ways: phone mic in a bare room, phone mic in a soft room, clip-on mic. Listen with headphones. You'll hear what brands hear.

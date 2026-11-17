@@ -3,12 +3,12 @@ slug: ugc-market-2026
 title: "The UGC market in 2026, including AI avatar videos"
 summary: An honest look at the UGC market today, what brands pay, how much competition there is, and what AI avatar videos mean for human creators.
 outcome: You understand the current price ranges, the competition and the role of AI avatars, and you have decided how you'll position yourself.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Rate ranges from JoinBrands (15 Aug 2026): beginner about $150-$400 per video, intermediate $400-$1,000, experienced $1,000-$3,000+. Marketplace prices from SideShift (Oct 2025): Trend about $69-$91 a video brand-side, Billo from $99. AI UGC costs from eCommerce Fastlane via Pulse (25 Mar 2026): about $2.50 per AI video, cited without data. TikTok AIGC labelling and ad rules from Cinerads (21 Jul 2026), a third-party summary: check TikTok's own policy pages. FTC Consumer Reviews rule (in force 21 Oct 2024) bans fake testimonials including from people who don't exist. These are reported ranges, not promises. Checked 2026-11-07."
+verifyNotes: "Rate ranges from JoinBrands (15 Aug 2026): beginner about $150-$400 per video, intermediate $400-$1,000, experienced $1,000-$3,000+. Marketplace prices from SideShift (Oct 2025): Trend about $69-$91 a video brand-side, Billo from $99. AI UGC costs from eCommerce Fastlane via Pulse (25 Mar 2026): about $2.50 per AI video, cited without data. TikTok AIGC labelling and ad rules from Cinerads (21 Jul 2026), a third-party summary: check TikTok's own policy pages. FTC Consumer Reviews rule (in force 21 Oct 2024) bans fake testimonials including from people who don't exist. These are reported ranges, not promises. Checked 2026-11-07.  Steps added 2026-11-17; TikTok, Instagram and Meta Ad Library screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "JoinBrands: UGC creator rates (August 2026)",
@@ -84,6 +84,37 @@ What that means for you:
 1. Pick a niche where real use shows (the "Niche and setup" phase).
 2. Make your portfolio show products working in real life (the "Portfolio and prices" phase).
 3. Sell outcomes brands care about (hooks to test, ad-ready files) rather than "a video".
+
+## Do it, step by step
+
+::: step 1. Check a real price
+Search Google for "UGC creator rates 2026" and open two articles. Write the beginner, intermediate and experienced ranges each gives and note whether it explains where the numbers come from.
+
+**You know it worked when** two sources are noted with their ranges.
+:::
+
+::: step 2. Look at a cheap marketplace
+Search for a UGC marketplace (for example Fiverr, Billo or Insense) and read what brands pay per video on the cheapest listing. Write the number and how much the creator gets.
+
+**You know it worked when** you wrote one price and what a creator keeps after fees.
+:::
+
+::: step 3. Find AI avatar ads
+Search the Meta Ad Library for a product and find an ad with an AI-looking presenter. Write how you can tell (smooth face, odd mouth movement, AI label).
+
+**You know it worked when** you wrote at least one sign of AI in the video.
+:::
+
+::: step 4. Write your edge
+Write one sentence: "I show [products] really working in [real place]". This is how you stand out from AI avatar videos.
+
+**You know it worked when** one edge sentence names a product type and a real setting.
+:::
+
+## If something goes wrong
+
+- **Prices differ a lot between sources.** That is normal. Use ranges and pick a safe starting price later, in the pricing phase.
+- **You can't spot AI videos.** Look for labels like "AI generated" or ask the brand. Don't guess in public.
 
 ::: callout warning
 Ignore anyone who promises a set income from UGC. We don't, and the rules in this course don't allow us to. Many beginners take months to land a first paid job, and some don't. The "Run it like a real business" phase helps you decide with real numbers whether to keep going.

@@ -3,12 +3,12 @@ slug: home-filming-set
 title: Set up a filming spot at home
 summary: Turn a corner of your home into two or three reliable filming spots that look natural, clean and on-brand for your niche.
 outcome: You have two or three filming spots set up and photographed, with notes on the best time of day for each.
-estMinutes: 30
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Practical guidance only. Reviewed 2026-11-07.
+verifyNotes: "Practical guidance only. Reviewed 2026-11-07.  Steps added 2026-11-17; TikTok, Instagram and Meta Ad Library screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -47,6 +47,43 @@ For each spot:
 - **Eye level:** the camera at the height of your eyes, not below your chin.
 - **Leave space** above your head and at the sides, as captions and app buttons will cover parts of the screen.
 - **Background depth:** sit or stand a little away from the wall so the background is softer.
+
+## Do it, step by step
+
+::: step 1. Choose your spots
+Walk through your home and choose two or three spots that fit your niche: one for talking, one for products and optionally one for routines.
+
+**You know it worked when** two or three spots are named.
+:::
+
+::: step 2. Clear each spot
+For each spot remove clutter and anything with a logo. Add one or two simple items (a plant, a towel, a book).
+
+**You know it worked when** each spot has no logos in the frame.
+:::
+
+::: step 3. Test at the right time
+Film a 5-second test in each spot at the time of day you'll usually film. Watch each one for light, noise and background.
+
+**You know it worked when** you have a test clip for each spot and wrote one fix for each.
+:::
+
+::: step 4. Check the framing
+For the talking spot, place the phone at eye level, vertical, with space above your head and at the sides. Film 5 seconds and check that the top and bottom stay empty enough for captions.
+
+**You know it worked when** your head is not touching the top of the frame and there is space around you.
+:::
+
+::: step 5. Photograph the setups
+Take a photo of each setup and save them in a folder named "Spots". Make a shoot box with your mic, cloth, stand and props.
+
+**You know it worked when** the folder holds one photo per spot and the box is ready.
+:::
+
+## If something goes wrong
+
+- **Your home is small.** Use one spot with two angles, and change the props.
+- **Light changes during the day.** Pick a fixed time, or add a small LED for evenings.
 
 ::: callout tip
 Keep a "shoot box" with your mic, a cloth to clean the lens, a phone stand and a few neutral props, so you can start filming in two minutes.

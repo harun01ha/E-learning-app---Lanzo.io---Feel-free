@@ -3,12 +3,12 @@ slug: ugc-free-tools
 title: Free tools for editing, design and files
 summary: Set up the free apps you need to edit videos, make portfolio graphics and send files to clients, and know what free plans don't include.
 outcome: You have installed a free video editor and a design tool, and set up cloud folders for your work.
-estMinutes: 25
+estMinutes: 40
 difficulty: easy
 estCostText: "Free; paid plans optional later"
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "CapCut Free costs $0; Pro $19.99 a month or $179.99 a year (CapCut pricing page as reported by Dupple, checked 10 Oct 2026). No app watermark on normal free exports, but some templates, effects and stock items are Pro-only and some carry watermarks. Canva has a free plan. Google accounts include 15 GB of free storage shared across Gmail, Drive and Photos. Re-check prices and plan limits before each review. Checked 2026-11-07."
+verifyNotes: "CapCut Free costs $0; Pro $19.99 a month or $179.99 a year (CapCut pricing page as reported by Dupple, checked 10 Oct 2026). No app watermark on normal free exports, but some templates, effects and stock items are Pro-only and some carry watermarks. Canva has a free plan. Google accounts include 15 GB of free storage shared across Gmail, Drive and Photos. Re-check prices and plan limits before each review. Checked 2026-11-07.  Steps added 2026-11-17; TikTok, Instagram and Meta Ad Library screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Dupple: Is CapCut free in 2026? Free plan limits",
@@ -62,6 +62,43 @@ Clients receive large video files through a link. A Google account includes **15
 Example: `BrandName_ProductName_Hook1_v1_2026-11-07.mp4`
 
 Clear names stop you sending the wrong version, and clients notice the care.
+
+## Do it, step by step
+
+::: step 1. Install the editor
+Install CapCut from the official site or your phone's app store. Open it and create a new project with your 10-second kit test clip.
+
+**You know it worked when** the clip shows on the timeline.
+:::
+
+::: step 2. Trim, caption and export
+Trim the start and end of the clip. Add one text caption. Choose export, vertical (9:16), 1080p, 30 fps. Before exporting, look for a Pro badge on anything you used and remove it. If the end shows a CapCut logo clip, delete it.
+
+**You know it worked when** the exported file plays on your phone with no logo, no watermark and no Pro error.
+:::
+
+::: step 3. Create a Canva account
+Open canva.com and sign up with your work email. Make a simple design, such as a name card, using only free elements (paid ones show a crown).
+
+**You know it worked when** you can download a design without being asked to pay.
+:::
+
+::: step 4. Make the folder structure
+In Google Drive create a folder named "UGC" and inside it a folder named "Clients". For a test client, create folders: Brief, Raw, Edits and Final.
+
+**You know it worked when** the folders appear in your Drive.
+:::
+
+::: step 5. Write your naming rule
+Write the file naming rule, for example `BrandName_ProductName_Hook1_v1_YYYY-MM-DD.mp4`, and rename your exported test file with it.
+
+**You know it worked when** the exported file uses your naming rule.
+:::
+
+## If something goes wrong
+
+- **Export is blocked for a Pro item.** Remove the item (look for a crown or "Pro" label) or pick a free version.
+- **Drive is almost full.** Delete raw clips after each job and keep only final files.
 
 ::: callout tip
 Turn on two-step login for your Google and editing accounts. Your client files and your portfolio live there.
