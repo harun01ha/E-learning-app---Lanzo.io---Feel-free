@@ -26,6 +26,12 @@ sources:
 A video that already does well organically has passed the hardest test: real people chose to watch it. Paying to show it to more of the right people is often the cheapest paid test on TikTok, as long as you pay for **sales**, not just views.
 :::
 
+## Before you start
+
+- **Your Organic tab** with the best videos and their numbers.
+- **Your Test plan tab.**
+- **10 minutes.**
+
 ## Two ways to boost
 
 | Tool        | **Promote** (in the TikTok app)                                              | **Spark Ads** (in TikTok Ads Manager)                           |
@@ -59,6 +65,19 @@ Once you authorise a post for Spark Ads, you **can't edit its caption**. Fix the
 ::: callout tip
 Spark Ads keep the likes, comments and follows on your own post and account, so a good ad also grows your organic profile.
 :::
+
+## If something goes wrong
+
+- **You can't find "Promote" on a video.** It may not be available for that video, account or country. Check TikTok's help page for your country.
+- **A boosted video gets views but no store visits.** Choose a goal that sends people to your store, and check that your link works.
+- **You are tempted to boost every video.** Don't. Boost the one or two with the best watch time and buying comments.
+
+::: checklist Before you finish
+
+- I know which video I would boost, and why
+- The goal I chose sends people to my store
+- The budget is inside my Test plan
+  :::
 
 ::: assignment note Your boost pick
 Name your best organic video and give three numbers that show it's the best (for example average watch time, shares, "where to buy" comments). Write whether you'd use Promote or Spark Ads for it, and why.

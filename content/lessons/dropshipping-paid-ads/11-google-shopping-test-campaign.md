@@ -31,6 +31,14 @@ sources:
 On Google, people are already **searching** for something. If they search for exactly what you sell, a Shopping ad puts your photo and price in front of them at the moment they want it. A small, controlled campaign shows you whether that search demand turns into sales at your price.
 :::
 
+## Before you start
+
+- **An approved product** in Merchant Center (the "Google Merchant Center and your product feed" lesson).
+- **Your Test plan tab:** daily budget, hard stop and stop rules.
+- **A Google Ads account** linked to Merchant Center.
+- **Conversion tracking** that records purchases.
+- **30 minutes.**
+
 ## Standard Shopping or Performance Max?
 
 | Type                | **Standard Shopping**                                                                  | **Performance Max**                                                       |
@@ -52,26 +60,38 @@ The Google & YouTube app can set up your **Google tag** and conversion tracking 
 
 ::: step 1. New campaign with the Sales objective [screenshot 7-11-a.png]
 In Google Ads, click the **plus button → New campaign**, choose **Sales**, then campaign type **Shopping**.
+
+**You know it worked when** you see a new Sales campaign with the Shopping type.
 :::
 
 ::: step 2. Choose your Merchant Center account
 Select the account with your product. You **can't change it** after the campaign is created.
+
+**You know it worked when** your Merchant Center account and your selling country are shown.
 :::
 
 ::: step 3. Country and budget
 Set the country of sale to your selling country. Set a **daily budget** from the "Budget and stop rules before you spend" lesson. Google also lets you set a total budget with start and end dates.
+
+**You know it worked when** the country and daily budget match your Test plan.
 :::
 
 ::: step 4. Bidding
 Google suggests automated bidding for Shopping. With no sales history yet, a simple start is to let Google maximise clicks with a **maximum cost per click** you choose (for example a fraction of your break-even cost per purchase), or use **Manual CPC**. Write down your choice.
+
+**You know it worked when** the bidding setting is the one chosen for a first test, and you know why.
 :::
 
 ::: step 5. Turn off extras for a clean test
 For your first test, leave **search partners** off and stay in your selling country only, so the results are easier to read.
+
+**You know it worked when** the extras you turned off are off, so the results come from your test only.
 :::
 
 ::: step 6. Publish with a start date
 Review the summary and publish when you're ready to launch in the "Launch and read the numbers" phase.
+
+**You know it worked when** the campaign is published with your start date, no error flags, and a spending cap in line with your hard stop.
 :::
 
 ::: callout tip
@@ -89,6 +109,22 @@ Don't set a high maximum cost per click "to get traffic". If your break-even cos
 - My ads and product page pass the shared ad rules (see "Ad rules that apply everywhere")
 - Tracking is set up and a test purchase showed up on my chosen platform
 - My campaign is built and the ads are approved
+  :::
+
+## If something goes wrong
+
+- **No impressions on day one.** New Shopping campaigns can take a day or two to start. Check that the product is approved and the budget is on.
+- **Your product doesn't appear in the campaign.** It is not approved, or the Merchant Center account isn't the one linked. Check both.
+- **Spend is higher than your plan.** Check the daily budget and the bid settings. Pause the campaign and fix them before the next day.
+- **Purchases aren't recorded.** Place a test order and check the conversion in Google Ads after a few hours. Don't judge the test until purchases show.
+
+::: checklist Before you finish building
+
+- Sales campaign, Shopping type
+- Merchant Center linked, one product
+- Daily budget and hard stop match my Test plan
+- Extras turned off for a clean test
+- Published with a start date
   :::
 
 ::: assignment note Campaign built
