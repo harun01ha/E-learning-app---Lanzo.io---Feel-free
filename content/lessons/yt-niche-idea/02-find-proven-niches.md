@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Outlier method (video views compared with the channel's typical views) is common creator practice and appears in the 2026 course transcript Harun supplied; written in our own words. vidIQ: free plan with 150 monthly AI credits and core tools; Boost $19/month or $199/year, Max $49/month or $468/year (vidIQ comparison page, US pricing checked 26 Oct 2026). The free extension shows views per hour and channel stats (1of10 review, Aug 2026). 3x threshold is our guideline. Checked 2026-11-07."
+verifyNotes: "Outlier method (video views compared with the channel's typical views) is common creator practice and appears in the 2026 course transcript Harun supplied; written in our own words. vidIQ: free plan with 150 monthly AI credits and core tools; Boost $19/month or $199/year, Max $49/month or $468/year (vidIQ comparison page, US pricing checked 26 Oct 2026). The free extension shows views per hour and channel stats (1of10 review, Aug 2026). 3x threshold is our guideline. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "vidIQ: vidIQ vs OutlierKit (plans and prices)",
@@ -57,6 +57,44 @@ Keep a simple table:
 | (title)     | (name, 40k)    | 210,000 | 15,000      | 14x          | Curious question, simple thumbnail |
 
 The last column is the most important. You're learning **why** things work.
+
+## Do it, step by step
+
+::: step 1. Build the outlier log
+Open a sheet with columns: Video title, Channel, Subscribers, Views, Usual views, Times normal, Why. In F2 type `=D2/E2`.
+
+**You know it worked when** the sheet has seven headers and a formula in F2.
+:::
+
+::: step 2. Search three topics
+Search three broad topics from your shortlist. For each open five to ten channels with under 100,000 subscribers.
+
+**You know it worked when** you have at least 15 channels open or noted.
+:::
+
+::: step 3. Use the Popular sort
+On each channel open **Videos** and choose **Popular**. Compare the top video with the recent normal ones. When the ratio is 3 or more, add a row to the log with its numbers and a guess on why it worked.
+
+**You know it worked when** your log has at least 10 rows with a ratio of 3 or more.
+:::
+
+::: step 4. Install the free extension
+In the Chrome Web Store search for vidIQ and install the official extension. Open a channel page and find the views per hour number on a recent video.
+
+**You know it worked when** you can see extra numbers on a YouTube page.
+:::
+
+::: step 5. Find repeats
+Look at your log. Highlight any topic that appears more than once.
+
+**You know it worked when** three topics are highlighted.
+:::
+
+## If something goes wrong
+
+- **You can't find outliers.** Move to another topic. Some niches are flat.
+- **You don't use Chrome.** Skip the extension and use the manual method, which gives the same result.
+- **The extension asks you to upgrade.** You can ignore it. The free plan is enough.
 
 ::: callout warning
 You're studying **topics and ideas**, not copying videos. Never re-upload, re-edit or closely copy someone's script. The "Faceless content rules" phase explains why that's both a copyright and a monetization risk.

@@ -3,12 +3,12 @@ slug: ai-data-work
 title: "AI data work: labelling, testing and rating AI"
 summary: What AI data annotation and evaluation work is, who pays for it, how to judge offers, and how to avoid the "task job" scams that copy it.
 outcome: You know whether AI data work fits you as a bridge income, and how to spot fake offers.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Upwork: AI data annotation and labelling +154% (2025 US earnings). FTC task scam alert (Aug 2025): unsolicited WhatsApp/Telegram/text offers, 'optimization' tasks, fake earnings, deposit to unlock, never pay to get paid, report at ReportFraud.ftc.gov. Pay levels not stated because they vary widely. Reviewed 2026-11-07."
+verifyNotes: "Upwork: AI data annotation and labelling +154% (2025 US earnings). FTC task scam alert (Aug 2025): unsolicited WhatsApp/Telegram/text offers, 'optimization' tasks, fake earnings, deposit to unlock, never pay to get paid, report at ReportFraud.ftc.gov. Pay levels not stated because they vary widely. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Upwork In-Demand Skills 2026 (press release via GlobeNewswire, 4 Feb 2026)"
     url: https://aimagazine.com/globenewswire/3232122
@@ -59,6 +59,37 @@ The US Federal Trade Commission warns about "task scams" that look like online d
 - "Tasks" like "optimising" or "boosting" products by clicking, paid by "commission".
 - An app showing growing earnings; maybe a small real payment to build trust.
 - Then you must **deposit your own money** (often crypto) to unlock tasks or withdraw. That money is gone.
+
+## Do it, step by step
+
+::: step 1. List your expertise
+Write every field where you have real knowledge: a profession, a language, a technical skill.
+
+**You know it worked when** at least three fields are written.
+:::
+
+::: step 2. Read about the work type
+Search Upwork for "AI data annotation" and "AI training" and open three jobs. Write the task, the pay and what they ask for.
+
+**You know it worked when** three jobs are noted with task and pay.
+:::
+
+::: step 3. Check for scam signs
+For each job and for any message offering tasks, check the four scam signs (unexpected message, clicking tasks for commission, growing earnings app, deposit requests). Write yes or no.
+
+**You know it worked when** every opportunity has a scam check, and any deposit request means you stop.
+:::
+
+::: step 4. Decide its role
+Write whether AI data work would be a bridge income for you or not, and one condition (hours, minimum pay).
+
+**You know it worked when** a decision and condition are written.
+:::
+
+## If something goes wrong
+
+- **You get a message offering easy tasks.** Don't reply. Block it and report it at ReportFraud.ftc.gov (US) or to your national authority.
+- **Pay is very low.** Treat it as a bridge only, or look for expert review projects in your field.
 
 ::: callout warning
 **Never pay to get paid.** No real employer or platform asks you to deposit money to work or to withdraw earnings. In the US, report scams at ReportFraud.ftc.gov; in the EU, report to your national consumer or police authority.

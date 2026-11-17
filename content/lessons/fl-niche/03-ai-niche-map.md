@@ -3,12 +3,12 @@ slug: ai-niche-map
 title: "The AI niche map: what businesses pay for now"
 summary: An overview of the AI services businesses buy in 2026, grouped from beginner-friendly to advanced, with what each takes to learn and the risks to know.
 outcome: You can name the main AI service niches and which ones suit a beginner.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Growth figures from Upwork In-Demand Skills 2026 (US, 2025 vs 2024) and Fiverr Business Trends Index 2026 (searches, May-Oct 2025 vs Nov 2025-Apr 2026). Difficulty ratings are our guidance. Reviewed 2026-11-07."
+verifyNotes: "Growth figures from Upwork In-Demand Skills 2026 (US, 2025 vs 2024) and Fiverr Business Trends Index 2026 (searches, May-Oct 2025 vs Nov 2025-Apr 2026). Difficulty ratings are our guidance. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Upwork In-Demand Skills 2026 (press release via GlobeNewswire, 4 Feb 2026)"
     url: https://aimagazine.com/globenewswire/3232122
@@ -50,6 +50,37 @@ Platform numbers show direction, not guaranteed demand. A big percentage can sta
 - **Quality is your job.** AI makes confident mistakes. You check everything before a client sees it.
 - **Client data.** Never paste private client data into AI tools without permission and a check of the tool's data settings.
 - **Honesty.** Tell clients when AI does a meaningful part of the work (the "Delivering great work" phase shows how). Follow each marketplace's AI rules.
+
+## Do it, step by step
+
+::: step 1. Mark your interests
+Copy the seven AI services into a sheet. Next to each write "creative eye", "build", "puzzles", "technical", "teach" or "none" to say which skill type it needs and whether you have it.
+
+**You know it worked when** seven rows are marked.
+:::
+
+::: step 2. Check demand
+On Upwork or Fiverr search the words for two services (for example "AI video ads" and "n8n automation") and note how many results appear and the price of the top three.
+
+**You know it worked when** two searches are written with counts and prices.
+:::
+
+::: step 3. Choose two to explore
+Choose two services with the best match and write one reason for each.
+
+**You know it worked when** two services are chosen with reasons.
+:::
+
+::: step 4. Write the risks
+Write the four risks (tools change, quality, client data, honesty) in your own words, with one action for each.
+
+**You know it worked when** four risks each have an action.
+:::
+
+## If something goes wrong
+
+- **You're drawn to the technical ones but lack coding.** Start with a beginner-friendly one and move up later.
+- **Nothing fits.** Return to the classic niches lesson and mix a classic skill with AI.
 
 ::: callout tip
 You don't need to be an AI expert. You need to be the person who gets a specific result for a specific type of business with AI, reliably.

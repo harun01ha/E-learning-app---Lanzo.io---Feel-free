@@ -3,12 +3,12 @@ slug: pick-your-freelance-service
 title: How to pick your freelance service
 summary: A simple scoring method to choose your first service from your current skills, what clients pay for, how fast you can learn it, and whether you'll enjoy it.
 outcome: You have scored three possible services and picked one to test.
-estMinutes: 25
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Scoring method is ours. Reviewed 2026-11-07.
+verifyNotes: "Scoring method is ours. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -48,6 +48,43 @@ A service becomes easier to sell when it is **specific**:
 - Best: "I build booking-ready websites for physiotherapy clinics in two weeks."
 
 You don't have to pick the client type today. Lesson 10 helps you test it.
+
+## Do it, step by step
+
+::: step 1. Make the scorecard
+Open a sheet with columns: Service, Demand, Head start, Learnability, Fit, Total. In F2 type `=SUM(B2:E2)` and copy it down.
+
+**You know it worked when** a row with 4, 2, 4, 4 shows a total of 14.
+:::
+
+::: step 2. List three services
+Write three services you could offer in column A. Include one from your own past work or hobbies.
+
+**You know it worked when** three services are in column A.
+:::
+
+::: step 3. Score honestly
+For each service type a score from 1 to 5 in each of the four columns, using the "What a 5 looks like" column. For Demand, use your guess for now. You'll check it with real job posts in lesson 10.
+
+**You know it worked when** all twelve cells have a number from 1 to 5.
+:::
+
+::: step 4. Pick your first test
+Choose the service with the highest total. If two are within 1 point, choose the one with the higher Demand score.
+
+**You know it worked when** one service is marked as your first test.
+:::
+
+::: step 5. Make it specific
+Write three versions of the service: broad, better and best, as in the lesson.
+
+**You know it worked when** you have three lines, with the best naming a client type, a result and a time.
+:::
+
+## If something goes wrong
+
+- **You score everything 3.** Be harsh: give some a 1 or 2 and some a 5. A scorecard where all are equal tells you nothing.
+- **You have no past experience.** Use hobbies, studies or things friends ask you for.
 
 ::: callout tip
 Look at your past: jobs, studies, hobbies, family businesses. If you worked in a restaurant, you know what restaurant owners struggle with. That knowledge is a real advantage, even if your service is technical.

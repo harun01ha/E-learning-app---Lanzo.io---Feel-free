@@ -3,12 +3,12 @@ slug: yt-browse-search-suggested
 title: "Where views come from: browse, search and suggested"
 summary: Learn the main traffic sources on YouTube, how a faceless video can be found through search, the Home page or next to other videos, and how to plan for each.
 outcome: You know the main traffic sources and you've decided which one your first videos will aim for.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help traffic sources (9314355): browse features (Home, subscriptions, Watch Later and similar), suggested videos (next to or after other videos, and description links), YouTube search, Shorts, channel pages, playlists, notifications, end screens, external, direct or unknown. Pros and cons of search vs browse are our guidance, informed by the Faceless YouTube Blueprint starter PDF (2023) Harun supplied. Checked 2026-11-07."
+verifyNotes: "YouTube Help traffic sources (9314355): browse features (Home, subscriptions, Watch Later and similar), suggested videos (next to or after other videos, and description links), YouTube search, Shorts, channel pages, playlists, notifications, end screens, external, direct or unknown. Pros and cons of search vs browse are our guidance, informed by the Faceless YouTube Blueprint starter PDF (2023) Harun supplied. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Traffic sources in YouTube Analytics",
@@ -54,6 +54,37 @@ These depend on YouTube deciding your video will satisfy people who didn't ask f
 - Make **about half** your first videos answer **specific searches** in your niche.
 - Make the other half **interesting stories or explainers** aimed at browse and suggested.
 - After 10 videos, look at the traffic sources (the "Learn from your numbers" phase) and do more of what works.
+
+## Do it, step by step
+
+::: step 1. Collect five real searches
+Open YouTube in a private window. Type a topic from your niche slowly and write the suggestions that appear. Add letters (a, b, c) to see more. Choose five that are clear questions.
+
+**You know it worked when** you have five questions written.
+:::
+
+::: step 2. Test the competition for one
+Search one question and open the top three results. Write each video's views, upload date and channel subscriber count.
+
+**You know it worked when** you have three rows. If a small channel ranks near the top, that is a good sign for a new channel.
+:::
+
+::: step 3. Write two browse ideas
+Write two story or explainer ideas that would be interesting even if nobody searched for them (for example "The town that disappeared overnight").
+
+**You know it worked when** two ideas are written, each with a curiosity title.
+:::
+
+::: step 4. Plan your first ten
+Make a table with ten rows. Mark 5 as "search" and 5 as "browse". Write your five questions and two story ideas into it.
+
+**You know it worked when** you have ten rows with a type next to each and at least seven titles filled in.
+:::
+
+## If something goes wrong
+
+- **Suggestions look too broad.** Add a word like "for beginners", "in 5 minutes", or a specific year or place.
+- **Only big channels show up.** Choose a narrower question and test again.
 
 ::: callout tip
 Type your topic into YouTube search and look at the suggestions that appear as you type. Those are real searches people make.

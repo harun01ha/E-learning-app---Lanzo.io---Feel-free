@@ -3,12 +3,12 @@ slug: yt-faceless-channel-types
 title: The main types of faceless channels
 summary: Explore the faceless channel formats that let you add your own value, what each one needs in skills and visuals, and which are safest under YouTube's rules.
 outcome: You've shortlisted two or three channel types that fit your interests and skills.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Channel types and effort ratings are our guidelines, informed by the niche guide and blueprint PDFs and the 2026 course transcript Harun supplied, filtered by YouTube's reused and inauthentic content rules (answer 1311392). Checked 2026-11-07."
+verifyNotes: "Channel types and effort ratings are our guidelines, informed by the niche guide and blueprint PDFs and the 2026 course transcript Harun supplied, filtered by YouTube's reused and inauthentic content rules (answer 1311392). Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube channel monetization policies",
@@ -44,6 +44,37 @@ sources:
 ## Formats we don't teach
 
 Movie recaps, compilations, reading Reddit or news posts, re-uploaded clips and mass-produced AI videos (the "Faceless content rules" phase explains why). They depend on other people's work and often lose monetization.
+
+## Do it, step by step
+
+::: step 1. Rate each type
+Open a sheet with the eight channel types in column A and the columns: Would I watch it?, Would I enjoy making it?, Skill I have. Fill each cell with yes, maybe or no (or the skill).
+
+**You know it worked when** all eight rows are filled in.
+:::
+
+::: step 2. Count the yes answers
+In E2 type `=COUNTIF(B2:C2,"yes")` and copy it down. Highlight the three types with the highest count.
+
+**You know it worked when** three types have the top counts.
+:::
+
+::: step 3. Find one example for each
+For each of the three, search YouTube for a real faceless channel of that type. Write the channel name and one video you liked.
+
+**You know it worked when** three channels are written, one per type.
+:::
+
+::: step 4. Name a topic
+For each of your top types write one topic you'd enjoy researching for a year.
+
+**You know it worked when** three topics are written.
+:::
+
+## If something goes wrong
+
+- **All types look the same to you.** Choose the type with the lowest copyright risk: how-to, original stories or data explainers.
+- **You only like types we don't teach.** Re-read "Formats we don't teach", then pick a format where you add original value.
 
 ::: callout tip
 Look at what **you** already watch for fun. The best faceless channels are made by people who'd watch that channel themselves.

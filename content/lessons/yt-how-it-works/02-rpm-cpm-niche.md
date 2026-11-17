@@ -3,12 +3,12 @@ slug: yt-rpm-cpm-niche
 title: RPM vs CPM, and why your niche matters
 summary: Understand the two numbers people quote about YouTube money, which one you actually earn, and why the topic and audience country change it so much.
 outcome: You can read an RPM figure correctly and you won't choose a niche from a made-up earnings table.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help (9314357): RPM = creator revenue per 1,000 views after YouTube's share, incl. all revenue types and all views; CPM = advertiser cost per 1,000 ad impressions before revenue share. Reported CPM ranges from OutlierKit RPM benchmarks page (compiling Virlo Apr/Jul 2026 and OutlierKit's own figures): personal finance $15-25 (Virlo) or $18-45 (OutlierKit), tech reviews $10-18, gaming $3-6 / $3-8. Methods undisclosed; used only as illustration, labelled. Checked 2026-11-07."
+verifyNotes: "YouTube Help (9314357): RPM = creator revenue per 1,000 views after YouTube's share, incl. all revenue types and all views; CPM = advertiser cost per 1,000 ad impressions before revenue share. Reported CPM ranges from OutlierKit RPM benchmarks page (compiling Virlo Apr/Jul 2026 and OutlierKit's own figures): personal finance $15-25 (Virlo) or $18-45 (OutlierKit), tech reviews $10-18, gaming $3-6 / $3-8. Methods undisclosed; used only as illustration, labelled. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: Revenue per mille (RPM) vs cost per mille (CPM)",
@@ -53,6 +53,37 @@ Remember: these are **advertiser** prices from websites that don't show their me
 - **Video length.** Longer videos can show more ads.
 - **Time of year.** Ad prices usually rise before the end-of-year holidays and drop in January.
 - **Shorts vs long videos.** Shorts pay much less per view.
+
+## Do it, step by step
+
+::: step 1. Pick three niches
+Write three niches you're considering, for example "space facts", "personal finance", "history".
+
+**You know it worked when** three niches are written.
+:::
+
+::: step 2. Answer the three questions
+For each niche write who watches it, whether advertisers would want to reach them, and whether you could make 50 videos about it. Put yes, maybe or no for the last two.
+
+**You know it worked when** each niche has a viewer description and two answers.
+:::
+
+::: step 3. Do the RPM sums
+Open a sheet and type in A1 "Views", B1 "RPM", C1 "Earnings". In A2 type 100000 and B2 type 3. In C2 type `=A2/1000*B2`. Change B2 to 1, 3 and 8.
+
+**You know it worked when** 100,000 views at an RPM of 3 shows 300, and you can see how the RPM changes the result.
+:::
+
+::: step 4. Check one number in the wild
+Search for "YouTube CPM by niche" and open two articles. Write down what each says for your best niche and whether it explains where the number comes from.
+
+**You know it worked when** you have two numbers for one niche and a note on whether the source explains its method.
+:::
+
+## If something goes wrong
+
+- **A high-paying niche feels boring.** Choose a niche you can make 50 videos about. Interest matters more than CPM.
+- **You can't find RPM data.** You'll see your own RPM in YouTube Studio once you're in the Partner Program. Plan without it for now.
 
 ::: callout tip
 Choose a niche you can make **50 good videos** about. A high-paying niche you get bored of after five videos will earn less than a medium-paying one you keep going with.

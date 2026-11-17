@@ -3,12 +3,12 @@ slug: yt-study-competitors
 title: Study five channels in your niche
 summary: Analyse five channels in your niche in a structured way, their best videos, length, style, upload rhythm and weak spots, so you can find the gap your channel will fill.
 outcome: You have a one-page comparison of five channels and a list of gaps you could fill.
-estMinutes: 45
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Method is ours (common creator practice), written in our own words; the 2026 course transcript describes studying channels' top videos and gaps. Uses only public information on YouTube channel pages. Checked 2026-11-07."
+verifyNotes: "Method is ours (common creator practice), written in our own words; the 2026 course transcript describes studying channels' top videos and gaps. Uses only public information on YouTube channel pages. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -53,6 +53,37 @@ After the five channels, write a list:
 - **Depth gaps:** topics covered only shallowly
 - **Style gaps:** everyone is loud and fast; maybe calm and detailed is missing (or the reverse)
 - **Audience gaps:** everyone targets experts; nobody explains for beginners (or the reverse)
+
+## Do it, step by step
+
+::: step 1. Pick five channels
+Find five channels in your niche: two over 500,000 subscribers, two between 50,000 and 500,000, and one under 50,000 with a recent outlier. Write each name and link.
+
+**You know it worked when** five channels are listed with subscriber counts.
+:::
+
+::: step 2. Fill in the table
+Open a sheet with one row per channel and columns: Top 5 videos, Length, Upload rhythm, Style, Titles and thumbnails, Complaints, Missing topics. Fill them in from the channel pages.
+
+**You know it worked when** no cell is empty for the five channels.
+:::
+
+::: step 3. Read 30 comments
+Open the top video of three channels and read about 10 comments each. Write down every request, complaint and correction.
+
+**You know it worked when** you wrote at least 10 comments in the Complaints column.
+:::
+
+::: step 4. Write the gaps
+Under the table write at least five gaps, using the four types in the lesson (topic, depth, style, audience).
+
+**You know it worked when** five gaps are written and each says which type it is.
+:::
+
+## If something goes wrong
+
+- **There are no comments.** Open another video on the same channel, or choose another channel.
+- **All channels look the same.** Then the style is a gap: write what a calmer, clearer or more beginner-friendly version would look like.
 
 ::: callout tip
 Save your one-page comparison. You'll come back to it when you write titles, plan thumbnails and set your channel style.

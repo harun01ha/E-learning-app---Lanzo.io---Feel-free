@@ -3,12 +3,12 @@ slug: the-freelance-roadmap
 title: "The freelance roadmap: from skill to repeat client"
 summary: The six steps from no clients to steady repeat work, what "done" looks like at each step, and how this course maps onto them.
 outcome: You know which roadmap step you're on now and what finishes it.
-estMinutes: 10
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Roadmap is our course structure. Reviewed 2026-11-07.
+verifyNotes: "Roadmap is our course structure. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -36,6 +36,37 @@ The six steps of the roadmap, from skill to steady business.
 - Work on **one step at a time**. If you have no skill yet, don't build a website about your services.
 - If you already have a skill (for example you're a designer), start at step 2.
 - Steps 3 and 4 overlap: start proposals and outreach as soon as you have one good portfolio piece.
+
+## Do it, step by step
+
+::: step 1. Copy the six steps
+In a note or sheet write the six steps with their "done when" line, one per row, and add a column "Status" with Not started, In progress or Done.
+
+**You know it worked when** six rows have a status.
+:::
+
+::: step 2. Mark where you are
+Be honest: if you cannot yet deliver a service on your own, step 1 is "In progress". If you can, mark it Done and move on.
+
+**You know it worked when** exactly one step is "In progress".
+:::
+
+::: step 3. Write this week's activities
+For your current step write three activities for this week, with numbers (for example "finish 1 practice project" or "send 5 messages").
+
+**You know it worked when** three activities with numbers are written.
+:::
+
+::: step 4. Put the review in your calendar
+Add a weekly 15-minute entry to review the roadmap and update the status.
+
+**You know it worked when** the repeating entry exists.
+:::
+
+## If something goes wrong
+
+- **You want to jump to step 4.** Without a skill or proof, clients will say no. Finish the earlier steps first.
+- **You're stuck on one step.** Cut the step in smaller parts and finish one this week.
 
 ::: callout tip
 Our guideline for pace with 8 to 10 hours a week: steps 1 to 3 often take 4 to 10 weeks depending on your starting skill. There's no fixed time for step 4. It depends on your niche, your proposals and some luck. That's why you track your activity, not only results.

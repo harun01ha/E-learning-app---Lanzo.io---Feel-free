@@ -3,12 +3,12 @@ slug: yt-long-videos-vs-shorts
 title: Long videos vs Shorts
 summary: Compare long videos and Shorts for a faceless channel, what each is good for, how each earns, and how to use Shorts without letting them take over.
 outcome: You've decided the role of long videos and Shorts on your channel.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Shorts revenue sharing (YouTube Help 12504220): pool, 45% creator share, from 1 Feb 2027 10M qualified Shorts views in 90 days needed to earn Shorts revenue. YPP thresholds via long-form hours or Shorts views (72851). Shorts separate recommendation system (SocialPilot 21 Sep 2026, secondary). Shorts length up to 3 minutes; 1-3 minute Shorts with an active Content ID claim are blocked (6013276). Mix ratio is our guideline. Checked 2026-11-07."
+verifyNotes: "Shorts revenue sharing (YouTube Help 12504220): pool, 45% creator share, from 1 Feb 2027 10M qualified Shorts views in 90 days needed to earn Shorts revenue. YPP thresholds via long-form hours or Shorts views (72851). Shorts separate recommendation system (SocialPilot 21 Sep 2026, secondary). Shorts length up to 3 minutes; 1-3 minute Shorts with an active Content ID claim are blocked (6013276). Mix ratio is our guideline. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube Shorts monetization policies and revenue sharing",
@@ -50,6 +50,37 @@ From **1 February 2027**, YouTube says creators need **10 million qualified Shor
 - A Short of **1 to 3 minutes** with a copyright claim is **blocked**. Use only music and footage you're allowed to use.
 - Compilations and clips from others are **not eligible** for Shorts revenue.
 - Shorts are vertical (9:16). Plan shots for vertical if you'll cut Shorts from them.
+
+## Do it, step by step
+
+::: step 1. Compare two real channels
+Find one faceless channel that mostly posts long videos and one that mostly posts Shorts in the same niche. Write each channel's subscribers and the views of the last five videos.
+
+**You know it worked when** two rows with five view numbers each are written.
+:::
+
+::: step 2. Work out the average
+In a sheet type the views and use `=AVERAGE(B2:B6)` for each channel.
+
+**You know it worked when** you have two averages and can see how the formats differ.
+:::
+
+::: step 3. Plan your Shorts source
+Write how you'll make Shorts: by cutting 1 to 3 moments from each long video. Mark in your plan the type of moment that works alone (a surprising fact, a story twist).
+
+**You know it worked when** one sentence names where Shorts come from.
+:::
+
+::: step 4. Set your numbers
+Write how many long videos and how many Shorts you'll publish each month.
+
+**You know it worked when** both numbers are written, and long videos come first.
+:::
+
+## If something goes wrong
+
+- **You want to start with Shorts only.** Add one long video every month, even if it's short. Without long videos you don't build watch hours.
+- **You can't find a faceless long-video channel.** Try searching "documentary", "explained" or "top 10" plus your topic.
 
 ::: callout tip
 When you write a long video script, mark two or three moments that would work alone in under a minute. Those are your Shorts.

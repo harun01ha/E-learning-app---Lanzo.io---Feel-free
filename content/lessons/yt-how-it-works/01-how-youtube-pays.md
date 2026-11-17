@@ -3,12 +3,12 @@ slug: yt-how-youtube-pays
 title: How YouTube pays creators
 summary: Learn every way a YouTube channel can earn in 2026, from the Partner Program and ads to Shorts, Premium, fan funding and outside deals, and what each one needs.
 outcome: You can explain each income stream, what it requires and which ones a new faceless channel can realistically use first.
-estMinutes: 25
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help YPP overview (72851): 1,000 subs + 4,000 watch hours/12 months or 10M Shorts views/90 days for ads; 2-Step Verification, one AdSense for YouTube account, no active Community Guidelines strikes, advanced features; review about 1 month; reapply after 30 days, or 90 days after a repeat rejection; appeal within 21 days. Expanded YPP (13429240): 500 subs, 3 uploads in 90 days, 3,000 hours or 3M Shorts views for fan funding. Long-form ad share 55% of net (widely reported, YouTube partner earnings overview 72902). Shorts (12504220): pooled revenue, creators keep 45% of allocation; from 1 Feb 2027 at least 10M qualified Shorts views in last 90 days needed to earn Shorts ad and Premium revenue. Checked 2026-11-07."
+verifyNotes: "YouTube Help YPP overview (72851): 1,000 subs + 4,000 watch hours/12 months or 10M Shorts views/90 days for ads; 2-Step Verification, one AdSense for YouTube account, no active Community Guidelines strikes, advanced features; review about 1 month; reapply after 30 days, or 90 days after a repeat rejection; appeal within 21 days. Expanded YPP (13429240): 500 subs, 3 uploads in 90 days, 3,000 hours or 3M Shorts views for fan funding. Long-form ad share 55% of net (widely reported, YouTube partner earnings overview 72902). Shorts (12504220): pooled revenue, creators keep 45% of allocation; from 1 Feb 2027 at least 10M qualified Shorts views in last 90 days needed to earn Shorts ad and Premium revenue. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube Partner Program overview and eligibility",
@@ -63,6 +63,43 @@ If you're refused, you can appeal within 21 days, or keep uploading and reapply 
 | **Shorts ads**                            | Shorts ad money goes into a pool, split by each creator's share of views         | Creators keep 45% of their part of the pool       |
 | **YouTube Premium**                       | Premium members don't see ads; part of their fee goes to the creators they watch | A share based on watch time                       |
 | **Memberships, Super Thanks, Super Chat** | Viewers pay you directly                                                         | Creator gets most of it (YouTube keeps a share)   |
+
+## Do it, step by step
+
+::: step 1. Read YouTube's own page
+Search the web for "YouTube Partner Program eligibility" and open the page on support.google.com or youtube.com. Find the two levels and check whether the numbers match the lesson. Write the date you checked.
+
+**You know it worked when** you wrote the thresholds from YouTube's page and the date, and noted any difference from this lesson.
+:::
+
+::: step 2. Check your country
+On that page find the list of countries where the program is available. Write whether yours is on it.
+
+**You know it worked when** you wrote Yes or No for your country.
+:::
+
+::: step 3. Turn the threshold into a plan
+Open a sheet. In A1 type "Watch hours needed" and in B1 `4000`. In A2 type "Average minutes watched per view" and in B2 `4`. In A3 type "Views needed" and in B3 `=B1*60/B2`.
+
+**You know it worked when** B3 shows 60,000 views.
+:::
+
+::: step 4. Test other numbers
+Change B2 to 8 and then to 2 and look at B3. Note how much the average watch time changes the views needed.
+
+**You know it worked when** you can say that 8 minutes needs 30,000 views and 2 minutes needs 120,000.
+:::
+
+::: step 5. Write your income map
+Write which income streams you'd aim for in months 1 to 6, 6 to 12 and after 12 months.
+
+**You know it worked when** three periods each have at least one stream and a reason.
+:::
+
+## If something goes wrong
+
+- **The numbers on YouTube's page differ.** Trust YouTube's page and update your notes. Rules change.
+- **Your country is not on the list.** Plan income from affiliate links, sponsors or your own products instead, and read the later phase on getting paid.
 
 ::: callout warning
 **Change coming for Shorts:** from **1 February 2027**, YouTube says creators need at least **10 million qualified Shorts views in the last 90 days** to earn from Shorts ads and Premium each month. For most new channels, long videos will be the main ad income.

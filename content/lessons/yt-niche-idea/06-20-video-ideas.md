@@ -3,12 +3,12 @@ slug: yt-20-video-ideas
 title: Build a list of 20 video ideas
 summary: Build a list of 20 video ideas that fit your angle, mixing search ideas and curiosity ideas, with a working title for each, using your research and an AI brainstorm prompt.
 outcome: You have 20 video ideas with working titles, each tagged as search or browse.
-estMinutes: 40
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Method and prompt are ours. Search vs browse mix follows the How YouTube works phase lesson 4 (our guideline). Checked 2026-11-07."
+verifyNotes: "Method and prompt are ours. Search vs browse mix follows the How YouTube works phase lesson 4 (our guideline). Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -46,6 +46,43 @@ For your first 10 videos (our guideline):
 - About **half** should be **search** ideas
 - About **half** should be **browse** ideas
 - Put your **3 strongest** ideas in positions 2, 3 and 4. Your very first video is practice; don't waste your best idea on it.
+
+## Do it, step by step
+
+::: step 1. Set up the ideas sheet
+Open a sheet with columns: #, Idea, Working title, Type (search or browse), Rank. Number rows 1 to 20.
+
+**You know it worked when** you have a sheet with 20 numbered rows.
+:::
+
+::: step 2. Brainstorm with AI
+Copy the AI prompt, fill in your angle and ten titles from your outlier log, and send it. Copy the 30 ideas into a note.
+
+**You know it worked when** you have a list of about 30 ideas.
+:::
+
+::: step 3. Cut the list
+Delete ideas that don't fit your angle, that you can't research properly or that need footage you can't use legally. Move the best 20 into your sheet.
+
+**You know it worked when** 20 rows are filled with ideas that fit.
+:::
+
+::: step 4. Write the titles and types
+Write a working title for each idea, saying what the viewer gets, and mark it search or browse. Count them with `=COUNTIF(D2:D21,"search")`.
+
+**You know it worked when** about half are search and half browse.
+:::
+
+::: step 5. Rank your first ten
+Put your three strongest ideas at positions 2, 3 and 4 and number the first ten.
+
+**You know it worked when** positions 1 to 10 have a number, with your best in 2, 3 and 4.
+:::
+
+## If something goes wrong
+
+- **You only have 12 ideas.** Read comments on competitors and YouTube search suggestions for more, or ask the AI for 30 more.
+- **Your ideas are all the same format.** Change the structure of some (story, how-to, comparison, map) so they don't look like a template.
 
 ::: callout tip
 Keep adding to the list every week. A long ideas list is a sign the niche is right for you.

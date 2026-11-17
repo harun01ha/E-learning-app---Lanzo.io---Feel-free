@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Method and thresholds are our guidelines. Marketplace search features change, so steps are general. Reviewed 2026-11-07.
+verifyNotes: "Method and thresholds are our guidelines. Marketplace search features change, so steps are general. Reviewed 2026-11-07.  Steps added 2026-11-17; Upwork, Fiverr and LinkedIn screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -51,6 +51,50 @@ These numbers are our guidelines for a quick check, not proof of income.
 ## Use the words clients use
 
 Clients rarely say "AI automation". They say "connect my Shopify orders to Google Sheets" or "stop copying leads by hand". Write down their exact phrases. You'll use them in your offer, profile and proposals.
+
+## Do it, step by step
+
+::: step 1. Open the job tab
+Create a tab "Niche test" in your sheet. In A1 to D1 type: Date, Source, What the client wants, Budget. Add ten rows below.
+
+**You know it worked when** the tab has four headers.
+:::
+
+::: step 2. Collect ten job posts
+On Upwork search your service in plain words. Filter to jobs posted in the last 7 days. Write ten posts in the tab with the client's own words and budget.
+
+**You know it worked when** ten rows are filled. In a cell type `=COUNTA(A2:A11)` to see 10.
+:::
+
+::: step 3. Collect ten gigs
+On Fiverr search the same service and open ten gigs on the first page. Make a second tab with: Starter price, What's included, Delivery, Reviews.
+
+**You know it worked when** ten gigs are noted, and you marked the ones with few reviews but recent orders.
+:::
+
+::: step 4. Check ten local businesses
+Search Google Maps for ten businesses of your target type and open their websites. Mark whether each one has the problem you'd solve.
+
+**You know it worked when** you have a count out of ten, and four or more is a good sign.
+:::
+
+::: step 5. Decide with the three signals
+Count the signals met: five job posts a week, two or three newer-seller gigs, four of ten businesses with the problem. Write your decision: "My first service is ..." if you meet two or three.
+
+**You know it worked when** your decision is written with the count of signals.
+:::
+
+::: step 6. Save client phrases
+Copy three job posts you would love to win and list the client's phrases.
+
+**You know it worked when** three posts are saved and at least five client phrases are listed.
+:::
+
+## If something goes wrong
+
+- **Few posts for your exact service.** Try other words the client might use, or a nearby service.
+- **Upwork needs a profile to view jobs.** Create a free profile, or use Fiverr and Google for the same test.
+- **Only one signal is met.** Choose the next service on your scorecard and test it.
 
 ::: callout tip
 Save 3 job posts that you'd love to win. They'll guide your practice projects in the "Portfolio and profile" phase: build something that would answer exactly those posts.
