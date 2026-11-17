@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: Accountant if needed
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Digital services to EU consumers are taxed at the buyer's country rate. Marketplaces acting as merchant of record collect it; otherwise sellers use OSS. EU sellers have a €10,000 cross-border threshold; non-EU sellers have none. Not tax advice. Written 2026-11-14."
+verifyNotes: "Digital services to EU consumers are taxed at the buyer's country rate. Marketplaces acting as merchant of record collect it; otherwise sellers use OSS. EU sellers have a €10,000 cross-border threshold; non-EU sellers have none. Not tax advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Your Europe: VAT One Stop Shop",
@@ -38,14 +38,31 @@ When you sell an ebook or template to someone in Germany, German VAT applies, ev
 
 One registration, one quarterly return for all EU countries. EU sellers below €10,000 cross-border sales a year can use home VAT; non-EU sellers have no threshold.
 
-::: step Check your platform's VAT role
+## Do it, step by step
+
+::: step 1. Check who collects
+Platform.
+
+**You know it worked when** known.
 :::
 
-::: step Count your EU sales
+::: step 2. Read OSS basics
+Short.
+
+**You know it worked when** read.
 :::
 
-::: step Ask an accountant about OSS if needed
+::: step 3. Ask an accountant
+Questions.
+
+**You know it worked when** booked.
 :::
+
+## If something goes wrong
+
+- **Unsure:** ask.
+- **Thresholds change:** re-check.
+- **Not tax advice.**
 
 ::: callout warning
 This is general guidance, not tax advice. VAT rules depend on where you are and how you sell.

@@ -3,12 +3,12 @@ slug: dx-updating-products
 title: Updating products and telling buyers
 summary: "Improve your products over time and send updates to past buyers, so they stay happy and come back."
 outcome: "You've planned your next product update and the email to past buyers."
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Most platforms let you replace the file and notify past buyers. Written 2026-11-14."
+verifyNotes: "Most platforms let you replace the file and notify past buyers. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Payhip: What's new at Payhip",
@@ -35,14 +35,31 @@ Keep a short changelog: **v1.2 (March): added 10 new templates, fixed links.**
 
 > "Good news: [product] just got an update. New: [3 bullets]. Download the new version here: [link]. Thanks for being a customer."
 
-::: step List 3 improvements
+## Do it, step by step
+
+::: step 1. Choose updates
+List.
+
+**You know it worked when** list.
 :::
 
-::: step Update the file and changelog
+::: step 2. Write version notes
+Short.
+
+**You know it worked when** notes.
 :::
 
-::: step Email past buyers
+::: step 3. Send the email
+Buyers.
+
+**You know it worked when** sent.
 :::
+
+## If something goes wrong
+
+- **Buyers miss emails:** repeat.
+- **Breaking change:** warn.
+- **Keep old files.**
 
 ::: checklist Updates
 

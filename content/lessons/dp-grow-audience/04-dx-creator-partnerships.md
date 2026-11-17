@@ -3,12 +3,12 @@ slug: dx-creator-partnerships
 title: Partnerships with creators
 summary: "Work with creators who use your products, through affiliate deals, sponsored posts or co-created products."
 outcome: "You've set up one creator partnership."
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Commission or fee
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Disclosure required (FTC, EU). Put terms in writing. Written 2026-11-14."
+verifyNotes: "Disclosure required (FTC, EU). Put terms in writing. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "European Commission: Influencer Legal Hub",
@@ -29,15 +29,31 @@ A creator who genuinely uses your planner can sell more in one video than months
 | Sponsored post     | A fee               | Reach                      |
 | Co-created product | Revenue share       | Their audience + expertise |
 
-::: step Find 5 creators who fit
+## Do it, step by step
+
+::: step 1. Choose a type
+One.
+
+**You know it worked when** chosen.
 :::
 
-::: step Offer one partnership type
+::: step 2. Pitch a creator
+Message.
+
+**You know it worked when** sent.
 :::
 
-::: step Agree in writing
-Including disclosure.
+::: step 3. Agree terms
+Writing.
+
+**You know it worked when** agreed.
 :::
+
+## If something goes wrong
+
+- **No fit:** try another.
+- **Unclear terms:** write.
+- **Disclose.**
 
 ::: checklist Partnerships
 

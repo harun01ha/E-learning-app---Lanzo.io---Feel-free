@@ -3,12 +3,12 @@ slug: claims-and-disclaimers
 title: "Claims and disclaimers for health, money and results"
 summary: What you say about results must be true and backed up. Health, weight loss and money products carry the most risk. A disclaimer helps, but it never fixes a false promise.
 outcome: Your product page and posts make only claims you can support.
-estMinutes: 15
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC: ads must be truthful and not misleading, and claims need evidence; health claims need competent and reliable scientific evidence (FTC Advertising FAQs; Health Products Compliance Guidance, Dec 2022). EU: Unfair Commercial Practices rules have the same spirit. Examples are ours. General information, not legal advice. Reviewed 2026-11-07."
+verifyNotes: "FTC: ads must be truthful and not misleading, and claims need evidence; health claims need competent and reliable scientific evidence (FTC Advertising FAQs; Health Products Compliance Guidance, Dec 2022). EU: Unfair Commercial Practices rules have the same spirit. Examples are ours. General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "FTC, Advertising FAQs: a guide for small business"
     url: https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business
@@ -59,6 +59,32 @@ Promise what the product **is** and **does**, not what the buyer's life will bec
 - [ ] "Fixes your hormones" :: A health claim you can't prove.
 - [x] "40 budget templates and a 7-day setup guide" :: Right. It says what the product is.
       :::
+
+## Do it, step by step
+
+::: step 1. List your claims
+Page.
+
+**You know it worked when** list.
+:::
+
+::: step 2. Soften risky ones
+Edit.
+
+**You know it worked when** edited.
+:::
+
+::: step 3. Add disclaimers
+Where needed.
+
+**You know it worked when** added.
+:::
+
+## If something goes wrong
+
+- **Health or money topics:** get advice.
+- **Testimonials count as claims.**
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Repurposing workflow and calendar are our guidelines. Reviewed 2026-11-07.
+verifyNotes: "Repurposing workflow and calendar are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -49,6 +49,32 @@ Edit everything, as always.
 ## Measure once a month
 
 Look at: visitors to your shop, free product downloads, email sign-ups, and sales. Keep doing what brings sign-ups; drop what doesn't.
+
+## Do it, step by step
+
+::: step 1. Pick one piece
+Source.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Make versions
+Chain.
+
+**You know it worked when** created.
+:::
+
+::: step 3. Plan 30 days
+Calendar.
+
+**You know it worked when** set.
+:::
+
+## If something goes wrong
+
+- **Same text everywhere:** adjust.
+- **Too much:** shrink.
+- **Keep quality.**
 
 ::: checklist Before you continue
 

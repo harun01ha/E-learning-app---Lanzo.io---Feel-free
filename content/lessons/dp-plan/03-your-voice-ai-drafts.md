@@ -3,12 +3,12 @@ slug: your-voice-ai-drafts
 title: "Your experience, AI's drafts: keep your own voice"
 summary: How to give AI enough of your style and stories that its drafts sound like you, and how to edit what it writes so the product feels personal.
 outcome: You have a short style guide and a method for turning AI drafts into your own words.
-estMinutes: 20
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Method and prompts are ours. Reviewed 2026-11-07.
+verifyNotes: "Method and prompts are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -46,6 +46,32 @@ Never ask for the whole product at once. For each section:
 ::: callout tip
 A good mix to aim for: your structure, your examples and your final words; AI's speed for first drafts, wording options and catching gaps.
 :::
+
+## Do it, step by step
+
+::: step 1. Write a style guide
+One page.
+
+**You know it worked when** guide.
+:::
+
+::: step 2. Draft a section
+AI.
+
+**You know it worked when** draft.
+:::
+
+::: step 3. Edit in your voice
+Yes.
+
+**You know it worked when** edited.
+:::
+
+## If something goes wrong
+
+- **Robotic:** rewrite.
+- **Claims:** check.
+- **Keep stories.**
 
 ::: checklist Before you continue
 

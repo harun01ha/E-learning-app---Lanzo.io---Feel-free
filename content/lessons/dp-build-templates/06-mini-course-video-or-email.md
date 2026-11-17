@@ -3,12 +3,12 @@ slug: mini-course-video-or-email
 title: Mini-courses by video or email
 summary: A short course of 5 to 7 lessons, by video or by email, teaches one skill step by step. Keep it short, practical and finished.
 outcome: You know how to plan, record or write and deliver a short course.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free to about $15 a month
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Course length and structure are our guidelines. Payhip offers course hosting and Kit's free plan lists one automated email sequence (third-party review 2026); check current features on each site before choosing. Reviewed 2026-11-07."
+verifyNotes: "Course length and structure are our guidelines. Payhip offers course hosting and Kit's free plan lists one automated email sequence (third-party review 2026); check current features on each site before choosing. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Kit free plan review (2026)
     url: https://marcandrews.com/kit-free-plan-2026-is-10000-subscribers-really-free/
@@ -51,6 +51,32 @@ Our guideline for a first course:
 ::: callout tip
 Record lesson 1 first and show it to someone from your validation step before recording the rest. It's much easier to fix the style on one video than on seven.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick the format
+Video or email.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Outline lessons
+Short.
+
+**You know it worked when** outline.
+:::
+
+::: step 3. Produce lesson one
+Make it.
+
+**You know it worked when** done.
+:::
+
+## If something goes wrong
+
+- **Too long:** keep small.
+- **Audio poor:** re-record.
+- **Deliver on a schedule.**
 
 ::: checklist Before you continue
 

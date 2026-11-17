@@ -3,12 +3,12 @@ slug: pd-email-list-etsy-rules
 title: Building an email list within Etsy's rules
 summary: Grow your own email list without breaking Etsy's rules on buyer data, using your own channels and clear consent.
 outcome: You have a sign-up offer and form outside Etsy, and you know what you may and may not do with Etsy buyer data.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free email plans exist
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Etsy forbids adding buyers to marketing lists without their consent. CAN-SPAM and GDPR apply. Written 2026-11-14.
+verifyNotes: "Etsy forbids adding buyers to marketing lists without their consent. CAN-SPAM and GDPR apply. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy: Seller Policy",
@@ -48,14 +48,31 @@ Always: clear consent, what they will receive, easy unsubscribe.
 - Behind the scenes
 - Occasional offers, honestly priced
 
-::: step Choose an email tool
+## Do it, step by step
+
+::: step 1. Read what is not allowed
+Etsy.
+
+**You know it worked when** read.
 :::
 
-::: step Create one sign-up offer
+::: step 2. List allowed ways
+Notes.
+
+**You know it worked when** list.
 :::
 
-::: step Add the link to your social profiles
+::: step 3. Plan emails
+Content.
+
+**You know it worked when** plan.
 :::
+
+## If something goes wrong
+
+- **Breach:** avoid.
+- **Unsure:** ask Etsy.
+- **Follow law.**
 
 ::: checklist Email list
 

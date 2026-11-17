@@ -3,12 +3,12 @@ slug: sign-up-forms-and-consent
 title: Sign-up forms and consent, done right
 summary: Set up sign-up forms that say clearly what people get, collect proper consent for EU subscribers, and include everything US email rules require.
 outcome: Your sign-up form, confirmation email and email footer meet EU and US rules.
-estMinutes: 20
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Applies phase 2 privacy rules: EU ePrivacy Directive Article 13 (consent; soft opt-in for existing customers with similar products), GDPR transparency; FTC CAN-SPAM guide (no deceptive headers or subject lines, physical postal address, opt-out honoured within 10 business days). Double opt-in is good practice, not always required. General information, not legal advice. Reviewed 2026-11-07."
+verifyNotes: "Applies phase 2 privacy rules: EU ePrivacy Directive Article 13 (consent; soft opt-in for existing customers with similar products), GDPR transparency; FTC CAN-SPAM guide (no deceptive headers or subject lines, physical postal address, opt-out honoured within 10 business days). Double opt-in is good practice, not always required. General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: EU ePrivacy Directive 2002/58/EC
     url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32002L0058
@@ -57,6 +57,32 @@ Your email tool adds most of this to the footer. Check it's filled in.
 ::: callout warning
 Don't add people from your phone contacts, LinkedIn or a group just because you have their email. They must sign up themselves.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the form text
+Clear.
+
+**You know it worked when** done.
+:::
+
+::: step 2. Add consent
+Checkbox if needed.
+
+**You know it worked when** present.
+:::
+
+::: step 3. Test double opt-in
+Sign up.
+
+**You know it worked when** confirmation arrives.
+:::
+
+## If something goes wrong
+
+- **No confirmation email:** check spam.
+- **EU rules:** consent needed.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

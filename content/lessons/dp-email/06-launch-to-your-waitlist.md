@@ -3,12 +3,12 @@ slug: launch-to-your-waitlist
 title: Launch to a waitlist
 summary: Build a waitlist before your product is ready, keep it warm with useful emails, and open sales to them first with a real early-access offer.
 outcome: You have a waitlist page and a 3-email launch plan ready for phase 12.
-estMinutes: 25
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Waitlist launch approach from source video 2 (research only). Its scarcity and limited-availability tactics are replaced with real deadlines only, per the route's honest selling rules. Reviewed 2026-11-07."
+verifyNotes: "Waitlist launch approach from source video 2 (research only). Its scarcity and limited-availability tactics are replaced with real deadlines only, per the route's honest selling rules. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -45,6 +45,32 @@ After the end date, the price goes up as you said. Keeping that promise builds t
 ::: callout warning
 Don't invent scarcity ("only 20 copies") for a digital file, and don't extend a "final" deadline. If you need to change plans, say so honestly.
 :::
+
+## Do it, step by step
+
+::: step 1. Set up waitlist
+Form.
+
+**You know it worked when** form works.
+:::
+
+::: step 2. Write warm-up emails
+Short.
+
+**You know it worked when** drafted.
+:::
+
+::: step 3. Plan launch emails
+Dates.
+
+**You know it worked when** calendar set.
+:::
+
+## If something goes wrong
+
+- **Small list:** still launch.
+- **Low opens:** change subject.
+- **Be honest.**
 
 ::: checklist Before you continue
 

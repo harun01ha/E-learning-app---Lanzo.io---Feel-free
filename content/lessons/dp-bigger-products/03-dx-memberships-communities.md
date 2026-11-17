@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Platform fees
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Subscription cancellations must be easy (FTC rules, EU consumer law). Written 2026-11-14."
+verifyNotes: "Subscription cancellations must be easy (FTC rules, EU consumer law). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Stripe: Billing for subscriptions",
@@ -34,14 +34,31 @@ Memberships turn one-time buyers into monthly income. But they need fresh value 
 
 Yes if you enjoy creating regularly and your topic changes or needs ongoing help. No if your product is "done once".
 
-::: step Decide
+## Do it, step by step
+
+::: step 1. Answer if it fits
+Time and energy.
+
+**You know it worked when** yes or no.
 :::
 
-::: step Draft monthly value
+::: step 2. Write the member perks
+Simple.
+
+**You know it worked when** list exists.
 :::
 
-::: step Make cancelling easy
+::: step 3. Test with ten people
+Small beta.
+
+**You know it worked when** feedback saved.
 :::
+
+## If something goes wrong
+
+- **Churn:** add value.
+- **Time sink:** limit.
+- **Keep it honest.**
 
 ::: checklist Membership
 

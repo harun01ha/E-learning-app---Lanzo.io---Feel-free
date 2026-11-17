@@ -3,12 +3,12 @@ slug: logins-payments-subscriptions
 title: "Logins, payments and subscriptions"
 summary: Connect payments safely, usually through Stripe, test them in test mode, and decide how subscriptions start, renew and end. With your own Stripe account, sales tax and VAT become your job.
 outcome: Your app takes test payments and gives or removes access correctly.
-estMinutes: 45
+estMinutes: 40
 difficulty: hard
 estCostText: "Builder plan with payments (about $20 to $50 a month) plus Stripe fees per payment"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Base44 Stripe docs (checked 2026-11-07): Builder plan or higher, test mode first, checkout only works in the published app, subscriptions supported, don't sell digital content inside App Store or Google Play apps (in-app purchase rules). Tax: unlike Payhip, payments through your own Stripe account leave VAT and sales tax to you; Stripe offers paid tax tools. General information, not tax advice."
+verifyNotes: "Base44 Stripe docs (checked 2026-11-07): Builder plan or higher, test mode first, checkout only works in the published app, subscriptions supported, don't sell digital content inside App Store or Google Play apps (in-app purchase rules). Tax: unlike Payhip, payments through your own Stripe account leave VAT and sales tax to you; Stripe offers paid tax tools. General information, not tax advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Base44 docs, Stripe integration
     url: https://docs.base44.com/Integrations/Stripe-integration
@@ -53,6 +53,32 @@ If you later publish to the Apple App Store or Google Play, their in-app purchas
 ::: callout warning
 Never paste secret payment keys into chat messages, public pages or the app's front end. Let the builder's integration store them, and only use restricted keys where the docs say so.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose login and payment services
+Use trusted services.
+
+**You know it worked when** both are chosen.
+:::
+
+::: step 2. Set test mode
+Switch the payment provider to test mode.
+
+**You know it worked when** test mode shows on.
+:::
+
+::: step 3. Test each case
+Sign up, pay, cancel and refund with test cards.
+
+**You know it worked when** each case works.
+:::
+
+## If something goes wrong
+
+- **Payment fails:** check the keys.
+- **Tax unclear:** ask an accountant.
+- **Not tax advice.**
 
 ::: checklist Before you continue
 

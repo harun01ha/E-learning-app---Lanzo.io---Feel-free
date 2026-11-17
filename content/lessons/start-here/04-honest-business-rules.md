@@ -3,12 +3,12 @@ slug: honest-business-rules
 title: How we do business here
 summary: The honest-selling rules this course follows, and why they also protect you.
 outcome: You know which common tricks are banned here, and often illegal, and you agree to the rules.
-estMinutes: 12
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-04-26
-verifyNotes: FTC rule details and EU price-reduction rule checked on 2026-10-26 on the official pages linked below.
+verifyNotes: "FTC rule details and EU price-reduction rule checked on 2026-10-26 on the official pages linked below.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: Consumer Reviews and Testimonials Rule, questions and answers",
@@ -82,6 +82,32 @@ Honest selling also gets better results over time. Ad platforms reward ads peopl
 - [ ] A countdown timer that restarts for every visitor :: That is fake urgency.
 - [x] Asking real customers for an honest review :: You can ask, as long as you don't control what they say or pay for a positive one.
       :::
+
+## Do it, step by step
+
+::: step 1. Read the rules
+All.
+
+**You know it worked when** read.
+:::
+
+::: step 2. Pick the one you will watch
+Most.
+
+**You know it worked when** chosen.
+:::
+
+::: step 3. Write it
+Note.
+
+**You know it worked when** saved.
+:::
+
+## If something goes wrong
+
+- **Pressure to bend rules:** do not.
+- **Unsure:** ask.
+- **Be honest.**
 
 ::: checklist My business rules
 

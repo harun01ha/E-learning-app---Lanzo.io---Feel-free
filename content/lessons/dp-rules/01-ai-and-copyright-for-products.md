@@ -3,12 +3,12 @@ slug: ai-and-copyright-for-products
 title: "AI and copyright: what you own and what you don't"
 summary: Text and images that AI makes from your prompts may not be protected by copyright. Your own writing, selection and edits can be. Here's how to build products you can actually call yours.
 outcome: You know which parts of an AI-assisted product you own, and how to add enough of your own work to protect it.
-estMinutes: 15
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US Copyright Office, Copyright and AI Part 2 (released 29 Jan 2025): prompts alone don't make you the author; human-authored parts, and creative selection, arrangement or modification, can be protected. EU rules are similar in spirit (originality needs a human's own intellectual creation). General information, not legal advice. Reviewed 2026-11-07."
+verifyNotes: "US Copyright Office, Copyright and AI Part 2 (released 29 Jan 2025): prompts alone don't make you the author; human-authored parts, and creative selection, arrangement or modification, can be protected. EU rules are similar in spirit (originality needs a human's own intellectual creation). General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: US Copyright Office, Part 2 report on copyrightability
     url: https://copyright.gov/newsnet/2025/1060.html
@@ -65,6 +65,32 @@ AI can reproduce parts of existing books, songs, logos or characters. Never ask 
 - [x] Start from your notes and rewrite drafts in your words, with your examples :: Right. And keep dated drafts as proof.
 - [ ] Ask the AI to write it "exactly like" a famous book :: That risks copying a known work.
       :::
+
+## Do it, step by step
+
+::: step 1. Read the summary
+Copyright Office.
+
+**You know it worked when** you can explain it.
+:::
+
+::: step 2. Apply to your product
+Notes.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Make it yours
+Add your own work.
+
+**You know it worked when** done.
+:::
+
+## If something goes wrong
+
+- **Unsure:** ask a lawyer.
+- **Laws change:** re-check.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

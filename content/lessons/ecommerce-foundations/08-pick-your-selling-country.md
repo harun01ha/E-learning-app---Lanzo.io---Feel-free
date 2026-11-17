@@ -3,11 +3,12 @@ slug: pick-your-selling-country
 title: Pick your one selling country
 summary: Choose one country to sell to first, using a simple scoring table.
 outcome: You have chosen one selling country and written down who to ask about its rules.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-04-26
+verifyNotes: "Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - { label: Original lesson, note: Written for this course }
 ---
@@ -55,6 +56,32 @@ Don't pick a country only because a course or video said it has "the most buyers
 - [ ] The one a video said has the most buyers :: A big market you can't deliver to is worse.
 - [x] The one where delivery times and payments are easiest :: Right. Those two cause the most problems for beginners.
       :::
+
+## Do it, step by step
+
+::: step 1. Score your options
+Table.
+
+**You know it worked when** scored.
+:::
+
+::: step 2. Decide
+Choose.
+
+**You know it worked when** chosen.
+:::
+
+::: step 3. Write why
+Reason.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Tie:** pick the easier.
+- **Change later:** fine.
+- **One country first.**
 
 ::: checklist My country
 

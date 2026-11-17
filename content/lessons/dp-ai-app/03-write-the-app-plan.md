@@ -3,12 +3,12 @@ slug: write-the-app-plan
 title: Write the app plan before you build
 summary: A one-page plan, covering who it's for, the one main task, the screens, the data and what's out, makes AI builders produce a much better first version and saves credits.
 outcome: You have a one-page app plan ready to paste into your builder.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: 'Plan template is ours. Source video 1 used a long prompt describing the app; we add data, privacy and "not in version 1" sections. Reviewed 2026-11-07.'
+verifyNotes: "'Plan template is ours. Source video 1 used a long prompt describing the app; we add data, privacy and 'not in version 1' sections. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -54,6 +54,32 @@ Paste the whole plan into your builder with: _"Build version 1 of this app. Foll
 ::: callout tip
 Draw the main screen on paper first. Photograph it and give it to the builder too; many builders can read images.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the one-page plan
+Who, problem, three features.
+
+**You know it worked when** a page exists.
+:::
+
+::: step 2. Cut to the minimum
+Remove everything not needed in version 1.
+
+**You know it worked when** three features remain.
+:::
+
+::: step 3. Turn it into a build prompt
+Paste the plan with a request to build it.
+
+**You know it worked when** the prompt is saved.
+:::
+
+## If something goes wrong
+
+- **Plan too big:** halve it.
+- **Prompt vague:** add examples.
+- **Keep versions.**
 
 ::: checklist Before you continue
 

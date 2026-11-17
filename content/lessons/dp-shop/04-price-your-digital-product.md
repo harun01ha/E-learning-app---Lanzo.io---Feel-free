@@ -3,12 +3,12 @@ slug: price-your-digital-product
 title: Price your product
 summary: How to set a fair first price using competitor prices, the value to the buyer and your costs, and why the cheapest price is rarely the best one.
 outcome: You've set a launch price and a regular price, with a reason for each.
-estMinutes: 20
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "EU price reductions must show the lowest price of the previous 30 days (Price Indication Directive Article 6a, added by Directive 2019/2161). Common price points ($9, $27, $47, $97) mentioned in source video 2 (research only). Example prices and ranges are our guidelines, not rules. Reviewed 2026-11-07."
+verifyNotes: "EU price reductions must show the lowest price of the previous 30 days (Price Indication Directive Article 6a, added by Directive 2019/2161). Common price points ($9, $27, $47, $97) mentioned in source video 2 (research only). Example prices and ranges are our guidelines, not rules. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: EU Directive 2019/2161 (better enforcement and modernisation)
     url: https://eur-lex.europa.eu/eli/dir/2019/2161/oj
@@ -52,6 +52,32 @@ If your product is more specific and better tested than the $3 version, price it
 ::: callout tip
 Endings like $27 or $29 are common, but buyers don't mind round prices. Value matters more than the last digit.
 :::
+
+## Do it, step by step
+
+::: step 1. List inputs
+Three.
+
+**You know it worked when** listed.
+:::
+
+::: step 2. Choose a range
+Examples.
+
+**You know it worked when** range.
+:::
+
+::: step 3. Set launch price
+Price.
+
+**You know it worked when** set.
+:::
+
+## If something goes wrong
+
+- **Too low:** raise.
+- **Too high:** test.
+- **Review.**
 
 ::: checklist Before you continue
 

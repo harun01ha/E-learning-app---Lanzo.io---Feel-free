@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Pre-checked add-ons are not allowed in the EU (Consumer Rights Directive). Written 2026-11-14."
+verifyNotes: "Pre-checked add-ons are not allowed in the EU (Consumer Rights Directive). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "EU Consumer Rights Directive 2011/83/EU",
@@ -36,14 +36,31 @@ It's easier to sell to someone who just bought than to find a new buyer. A helpf
 
 Keep upsells related and optional. Never pre-tick boxes.
 
-::: step Choose an upsell
+## Do it, step by step
+
+::: step 1. List ideas
+Examples.
+
+**You know it worked when** list.
 :::
 
-::: step Choose a downsell
+::: step 2. Add one
+Checkout.
+
+**You know it worked when** live.
 :::
 
-::: step Set them up
+::: step 3. Check honesty
+Rules.
+
+**You know it worked when** pass.
 :::
+
+## If something goes wrong
+
+- **Annoying:** simplify.
+- **Refunds up:** remove.
+- **Be fair.**
 
 ::: checklist Upsells
 

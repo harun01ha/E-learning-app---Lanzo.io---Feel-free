@@ -3,12 +3,12 @@ slug: set-up-your-payhip-store
 title: Set up your Payhip store
 summary: Create your Payhip account, connect payments, set your tax options, add the EU consent checkbox and your policies, and upload your product.
 outcome: Your Payhip store is set up with payments, tax settings, consent checkbox and policies, ready for your product page.
-estMinutes: 45
+estMinutes: 40
 difficulty: easy
 estCostText: Free (Payhip free plan)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip help (checked 2026-11-07): connect a payment processor before selling (13 processors, typically PayPal plus one other); US sales tax categories under Advanced options; custom checkout questions for a required consent checkbox; online withdrawal option from 19 June 2026 (Google Form suggested until Payhip builds one). Menu names may change. Reviewed 2026-11-07."
+verifyNotes: "Payhip help (checked 2026-11-07): connect a payment processor before selling (13 processors, typically PayPal plus one other); US sales tax categories under Advanced options; custom checkout questions for a required consent checkbox; online withdrawal option from 19 June 2026 (Google Form suggested until Payhip builds one). Menu names may change. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Payhip help, how do I get paid
     url: https://help.payhip.com/article/173-how-do-i-get-paid
@@ -50,6 +50,32 @@ Payhip > Account settings > Taxes: what Payhip handles for US sales tax and EU/U
 ::: callout warning
 Payment providers may hold money or ask for documents, especially for new accounts. Use your real details, a business description that matches what you sell, and keep records. Never describe your product differently to get approved.
 :::
+
+## Do it, step by step
+
+::: step 1. Create an account
+payhip.com.
+
+**You know it worked when** account.
+:::
+
+::: step 2. Add the store details
+Name.
+
+**You know it worked when** saved.
+:::
+
+::: step 3. Add a product
+Upload.
+
+**You know it worked when** product.
+:::
+
+## If something goes wrong
+
+- **Payout setup:** follow prompts.
+- **Tax settings:** ask an accountant.
+- **Buy your own product as a test.**
 
 ::: checklist Before you continue
 

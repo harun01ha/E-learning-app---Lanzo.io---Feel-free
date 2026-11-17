@@ -3,11 +3,12 @@ slug: good-first-test-product
 title: What makes a good first test product
 summary: The eight checks a product should pass before you spend a single dollar testing it.
 outcome: You know the first-product checklist and can explain each check in your own words.
-estMinutes: 12
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-04-26
+verifyNotes: "Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - { label: Original lesson, note: Written for this course }
 ---
@@ -63,6 +64,32 @@ You are not looking for a product that will make you rich. You are looking for a
 - [x] You'll film your own videos, and the benefit should be clear in 5 seconds :: Right. Clear videos make clear ads.
 - [ ] Platforms only allow video ads :: That's not the reason.
       :::
+
+## Do it, step by step
+
+::: step 1. Use the checklist
+Product.
+
+**You know it worked when** scored.
+:::
+
+::: step 2. Compare examples
+Good and bad.
+
+**You know it worked when** compared.
+:::
+
+::: step 3. Write what winning means
+Numbers.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **All fail:** look at more.
+- **Hype:** ignore.
+- **Keep cost low.**
 
 ::: checklist The eight checks
 

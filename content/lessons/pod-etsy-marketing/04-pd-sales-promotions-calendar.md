@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Etsy sales and coupon tools per Shop Manager. EU price-reduction rule: the previous price shown must be the lowest in the prior 30 days. Written 2026-11-14."
+verifyNotes: "Etsy sales and coupon tools per Shop Manager. EU price-reduction rule: the previous price shown must be the lowest in the prior 30 days. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "EU Directive 2019/2161 (better enforcement and modernisation)",
@@ -45,14 +45,31 @@ Add your niche's own days (for example nurses' week, teacher appreciation, pet d
 - Price each offer in your profit sheet including fees and Offsite Ads.
 - In the EU, a "was" price must be your lowest price in the 30 days before the sale.
 
-::: step Fill the calendar for the next 12 months
+## Do it, step by step
+
+::: step 1. Make the calendar
+Dates.
+
+**You know it worked when** calendar.
 :::
 
-::: step Add design deadlines to your calendar
+::: step 2. Plan honest promos
+Rules.
+
+**You know it worked when** list.
 :::
 
-::: step Price one offer per big moment
+::: step 3. Check margins
+Profit.
+
+**You know it worked when** positive.
 :::
+
+## If something goes wrong
+
+- **Margin negative:** skip.
+- **Fake discounts:** never.
+- **Review.**
 
 ::: checklist Promotions
 

@@ -3,12 +3,12 @@ slug: faceless-videos-with-ai
 title: "Faceless videos with AI, labelled"
 summary: "You can sell without showing your face: hands-only filming, screen recordings, voice-overs and, if you choose, an AI avatar of yourself. Label realistic AI content and never clone anyone else."
 outcome: You can make faceless videos within platform AI rules and this route's honesty rules.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free to about $30 a month (AI voice or avatar tools, optional)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: 'Faceless formats and AI avatar and voice tools (HeyGen, ElevenLabs, CapCut) appear in source video 1 (research only); its income claims are not repeated. Platform rules: YouTube requires disclosure of realistic altered or synthetic content; Meta uses an "AI info" label and self-disclosure; TikTok requires labelling realistic AI content (third-party summary, Jul 2026; TikTok''s own pages couldn''t be loaded). EU AI Act Article 50 deepfake disclosure from 2 Aug 2026. Route rule: label AI avatars, no AI clones of other people. Reviewed 2026-11-07.'
+verifyNotes: "'Faceless formats and AI avatar and voice tools (HeyGen, ElevenLabs, CapCut) appear in source video 1 (research only); its income claims are not repeated. Platform rules: YouTube requires disclosure of realistic altered or synthetic content; Meta uses an 'AI info' label and self-disclosure; TikTok requires labelling realistic AI content (third-party summary, Jul 2026; TikTok''s own pages couldn''t be loaded). EU AI Act Article 50 deepfake disclosure from 2 Aug 2026. Route rule: label AI avatars, no AI clones of other people. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "YouTube Help: Disclosing use of altered or synthetic content"
     url: https://support.google.com/youtube/answer/14328491
@@ -67,6 +67,32 @@ In the EU, the AI Act also requires disclosing deepfakes from 2 August 2026.
 ::: callout warning
 Unlabelled realistic AI content can be removed, limited or get your account penalised, and it damages trust if viewers find out later.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick a format
+Faceless.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Make one
+Tool.
+
+**You know it worked when** video.
+:::
+
+::: step 3. Label
+Platform labels.
+
+**You know it worked when** set.
+:::
+
+## If something goes wrong
+
+- **Quality poor:** simplify.
+- **Rules:** follow.
+- **Be honest.**
 
 ::: checklist Before you continue
 

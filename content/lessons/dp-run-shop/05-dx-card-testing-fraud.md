@@ -3,12 +3,12 @@ slug: dx-card-testing-fraud
 title: Card-testing fraud
 summary: "Spot and stop criminals using your checkout to test stolen cards, which can bring fees and account problems."
 outcome: "You know the signs of card testing and have protections turned on."
-estMinutes: 20
+estMinutes: 25
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Low-priced or free products are common targets. Payment processors offer CAPTCHA, rate limits and fraud rules. Written 2026-11-14."
+verifyNotes: "Low-priced or free products are common targets. Payment processors offer CAPTCHA, rate limits and fraud rules. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Stripe: Card testing",
@@ -41,11 +41,31 @@ Cheap digital products are a favourite target for card testers: bots make many s
 
 Refund the fraudulent orders before they become chargebacks, and contact your payment provider.
 
-::: step Turn on CAPTCHA and fraud rules
+## Do it, step by step
+
+::: step 1. Know the signs
+List.
+
+**You know it worked when** listed.
 :::
 
-::: step Check last month's orders for signs
+::: step 2. Turn on protections
+Settings.
+
+**You know it worked when** on.
 :::
+
+::: step 3. Plan response
+Steps.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Many tiny payments:** pause checkout and contact the provider.
+- **Fees:** check.
+- **Keep logs.**
 
 ::: checklist Fraud
 

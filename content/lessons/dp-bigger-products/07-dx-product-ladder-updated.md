@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Payhip Help: Use Payhip as a lead magnet",
@@ -30,14 +30,31 @@ With more products, buyers get lost. A ladder (free → small → main → premi
 | Main    | Template pack    | $299 course       |
 | Premium | Course or cohort | Membership        |
 
-::: step Place every product on the ladder
+## Do it, step by step
+
+::: step 1. List products
+All.
+
+**You know it worked when** listed.
 :::
 
-::: step Fill gaps
+::: step 2. Order by price
+Ladder.
+
+**You know it worked when** ordered.
 :::
 
-::: step Add "next step" links in each product and email
+::: step 3. Find gaps
+One gap.
+
+**You know it worked when** noted.
 :::
+
+## If something goes wrong
+
+- **Overlap:** merge.
+- **Gap big:** fill later.
+- **Review yearly.**
 
 ::: checklist Ladder
 

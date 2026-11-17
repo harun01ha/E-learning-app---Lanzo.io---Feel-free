@@ -3,12 +3,12 @@ slug: ap-keyword-harvesting
 title: Keyword harvesting
 summary: "Each week, move winning search terms into exact campaigns and block the ones that waste money."
 outcome: "You've done your first harvest: winners moved, wasters blocked, and a weekly rule written."
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Thresholds are examples; adjust to your break-even ACoS and conversion rate. Written 2026-11-14."
+verifyNotes: "Thresholds are examples; adjust to your break-even ACoS and conversion rate. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Ads: A guide to targeting with Sponsored Products",
@@ -32,21 +32,31 @@ Your research campaigns find terms shoppers really use. Harvesting means taking 
 
 Change the numbers to your own conversion rate. If 1 in 10 clicks usually buys, 15 clicks with no sale is a clear signal.
 
-::: step Download the search term report
-Last 14 days, Research campaigns.
+## Do it, step by step
+
+::: step 1. Download the search term report
+In Campaign Manager, Reports.
+
+**You know it worked when** file saved.
 :::
 
-::: step Apply the table
-Mark each term: move, block, keep.
+::: step 2. Apply the weekly rules
+Move winners.
+
+**You know it worked when** keywords moved.
 :::
 
-::: step Make the changes
-Move winners to exact; add negatives in Research.
+::: step 3. Add negatives
+Losers.
+
+**You know it worked when** added.
 :::
 
-::: step Log it
-Date, terms moved, terms blocked. You'll see your account get cleaner.
-:::
+## If something goes wrong
+
+- **Too little data:** wait.
+- **Wrong match type:** check.
+- **Record changes.**
 
 ::: callout tip
 Check product targets too. ASINs that bring sales become their own product-targeting ads.

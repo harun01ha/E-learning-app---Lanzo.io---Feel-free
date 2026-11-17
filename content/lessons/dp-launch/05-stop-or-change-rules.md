@@ -3,12 +3,12 @@ slug: stop-or-change-rules
 title: When to change, and when to stop
 summary: Use simple, pre-decided rules to know whether to fix the page, the product, the channel or the idea, so you don't quit too early or keep going forever.
 outcome: You have written your own change-or-stop rules and a date for your 90-day decision.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "All thresholds are our guidelines for beginners, not industry rules. No income claims. Reviewed 2026-11-07."
+verifyNotes: "All thresholds are our guidelines for beginners, not industry rules. No income claims. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -60,6 +60,32 @@ Then decide: **keep going**, **change one big thing**, or **start a new idea** w
 ::: callout warning
 Don't spend money to fix a problem you haven't found yet. Paid ads won't save a page that doesn't sell.
 :::
+
+## Do it, step by step
+
+::: step 1. Change one thing
+First.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Check the guidelines
+Bigger changes.
+
+**You know it worked when** read.
+:::
+
+::: step 3. Decide dates
+Review.
+
+**You know it worked when** dated.
+:::
+
+## If something goes wrong
+
+- **Unsure:** wait a month.
+- **Stopping:** finish well.
+- **Learn.**
 
 ::: checklist Before you continue
 

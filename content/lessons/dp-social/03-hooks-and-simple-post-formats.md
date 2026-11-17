@@ -3,12 +3,12 @@ slug: hooks-and-simple-post-formats
 title: Hooks and simple post formats
 summary: The first line decides whether anyone watches. Learn four hook types and five simple formats you can film in minutes, with or without your face.
 outcome: You've written hooks for your 10 ideas and filmed your first 3 videos.
-estMinutes: 45
+estMinutes: 30
 difficulty: easy
 estCostText: Free (phone and a free editing app)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: 'Hook types (problem, result, mistake, curiosity) and "creative + copy" framing from source video 1 (research only); examples are ours. Result hooks follow the route''s claims rules. Reviewed 2026-11-07.'
+verifyNotes: "'Hook types (problem, result, mistake, curiosity) and 'creative + copy' framing from source video 1 (research only); examples are ours. Result hooks follow the route''s claims rules. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -52,6 +52,32 @@ Keep result hooks honest: show _your_ real result, never a promise to the viewer
 ::: callout tip
 Write 3 different hooks for each idea and pick the clearest. Ask an AI chat for more options, then choose the one that sounds like you.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick hook types
+Four.
+
+**You know it worked when** list.
+:::
+
+::: step 2. Write ten hooks
+Page.
+
+**You know it worked when** ten.
+:::
+
+::: step 3. Film one
+Post.
+
+**You know it worked when** live.
+:::
+
+## If something goes wrong
+
+- **Flat:** change the hook.
+- **Too long:** cut.
+- **Be honest.**
 
 ::: checklist Before you continue
 

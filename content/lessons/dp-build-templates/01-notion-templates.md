@@ -3,12 +3,12 @@ slug: notion-templates
 title: Notion templates
 summary: Build a Notion template that solves one job, add a start page and examples, and deliver it as a duplicate link inside a short PDF.
 outcome: You can build, package and deliver a Notion template that buyers can set up in minutes.
-estMinutes: 45
+estMinutes: 40
 difficulty: medium
 estCostText: Free (Notion free plan)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Delivery steps (Publish, Allow duplicate as template, link inside a PDF) per Payhip's blog, updated 13 May 2026. Notion Marketplace fees (10% + $0.40 with Stripe, per the same Payhip article) are a competitor's claim; check Notion's own seller page before listing there. Reviewed 2026-11-07."
+verifyNotes: "Delivery steps (Publish, Allow duplicate as template, link inside a PDF) per Payhip's blog, updated 13 May 2026. Notion Marketplace fees (10% + $0.40 with Stripe, per the same Payhip article) are a competitor's claim; check Notion's own seller page before listing there. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Payhip blog, how to sell Notion templates (2026)
     url: https://payhip.com/blog/how-to-sell-notion-templates/
@@ -54,6 +54,32 @@ Buyers open the PDF, click the link and press **Duplicate** to copy it into thei
 ::: callout warning
 Anyone with your public link can duplicate the template, so only share it inside the paid PDF. If it leaks widely, make a new copy with a new link for future buyers.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick one job
+Single use.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Build the structure
+Pages and databases.
+
+**You know it worked when** built.
+:::
+
+::: step 3. Share as a template
+Duplicate link.
+
+**You know it worked when** link works.
+:::
+
+## If something goes wrong
+
+- **Link needs login:** set public.
+- **Too complex:** simplify.
+- **Test on a free account.**
 
 ::: checklist Before you continue
 

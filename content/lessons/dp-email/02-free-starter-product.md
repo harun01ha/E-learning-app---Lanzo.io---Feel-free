@@ -3,12 +3,12 @@ slug: free-starter-product
 title: A free starter product that leads to your paid one
 summary: Make a small free product that gives a quick win on one part of the problem and leads naturally to your paid product, then deliver it through Payhip so sign-ups go to your email list.
 outcome: Your free starter product is made and set up as a $0 product on Payhip, connected to your email tool.
-estMinutes: 45
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Freebie criteria adapted from source video 3's framework (goal-specific, linked, outcome-focused, worth paying for), research only. Payhip lead magnet steps per Payhip help (create product, upload file, price $0, connect email provider), checked 2026-11-07."
+verifyNotes: "Freebie criteria adapted from source video 3's framework (goal-specific, linked, outcome-focused, worth paying for), research only. Payhip lead magnet steps per Payhip help (create product, upload file, price $0, connect email provider), checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Payhip help, use Payhip as a lead magnet
     url: https://help.payhip.com/article/311-use-payhip-as-lead-magnet
@@ -56,6 +56,32 @@ The sign-up must make clear they're joining your email list (next lessons cover 
 ::: callout tip
 Use your best research phrase in the free product's title. _"Stop eating vending machine snacks at 3 a.m.: 5 meals for your next night shift"_ gets more sign-ups than _"Free recipe guide"_.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick the free product
+One page.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Make it
+Create.
+
+**You know it worked when** file exists.
+:::
+
+::: step 3. Add it on Payhip
+Set price zero.
+
+**You know it worked when** download works.
+:::
+
+## If something goes wrong
+
+- **Too big:** shrink.
+- **Link broken:** retest.
+- **Do not give away your paid product.**
 
 ::: checklist Before you continue
 

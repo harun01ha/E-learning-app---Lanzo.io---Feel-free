@@ -3,12 +3,12 @@ slug: comments-messages-keyword-replies
 title: "Comments, messages and keyword replies"
 summary: Comments and messages are where viewers become subscribers and buyers. Reply like a person, point people to your free product, and use automated keyword replies carefully.
 outcome: You have a daily reply routine and, if you want, one keyword reply that sends your free product.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free to about $15 a month (automation tool, optional)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Replying to comments and messages from source video 1 (research only). Keyword auto-reply tools exist for Instagram and others through platform-approved integrations; features and rules change, so students must check. Email consent rules from phase 2. Reviewed 2026-11-07."
+verifyNotes: "Replying to comments and messages from source video 1 (research only). Keyword auto-reply tools exist for Instagram and others through platform-approved integrations; features and rules change, so students must check. Email consent rules from phase 2. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -47,6 +47,32 @@ Keep a note of questions people ask again and again. They're your next videos, y
 ::: callout warning
 Never message people who didn't contact you first with a sales pitch, and never send links that look like spam. Platforms can restrict accounts for this.
 :::
+
+## Do it, step by step
+
+::: step 1. Set the routine
+15 minutes.
+
+**You know it worked when** calendar.
+:::
+
+::: step 2. Point to your free product
+Reply.
+
+**You know it worked when** posted.
+:::
+
+::: step 3. Set keyword replies
+Option.
+
+**You know it worked when** on.
+:::
+
+## If something goes wrong
+
+- **Spam:** hide.
+- **Too many replies:** batch.
+- **Follow platform rules.**
 
 ::: checklist Before you continue
 

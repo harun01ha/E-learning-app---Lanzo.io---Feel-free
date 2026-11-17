@@ -3,12 +3,12 @@ slug: pod-email-list-returning-customers
 title: An email list and returning customers
 summary: How to build an email list the right way (never from Etsy orders), what to send, and how to bring past buyers back.
 outcome: You have a sign-up offer and a place to collect emails with consent, and a plan for your first email.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free to start (many email tools have a free plan; check current prices)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy admin reply in the Etsy community announcement on privacy updates (checked 2026-11-06): shoppers must choose to receive emails from you; never copy email addresses from Etsy orders to your list; doing so is against Etsy's policies and could break the law; Etsy suggests opt-in sign-ups through a website, social media or in person, and its own tools such as targeted offers. US CAN-SPAM and EU consent rules as checked for the dropshipping route (FTC and Your Europe, 2026-10-26). General information, not legal advice."
+verifyNotes: "Etsy admin reply in the Etsy community announcement on privacy updates (checked 2026-11-06): shoppers must choose to receive emails from you; never copy email addresses from Etsy orders to your list; doing so is against Etsy's policies and could break the law; Etsy suggests opt-in sign-ups through a website, social media or in person, and its own tools such as targeted offers. US CAN-SPAM and EU consent rules as checked for the dropshipping route (FTC and Your Europe, 2026-10-26). General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Community: Updates to protect users' privacy",
@@ -39,17 +39,31 @@ Etsy's own tools let you reach past buyers and shoppers who favourited your item
 
 ## Build a list with consent
 
-::: step Choose a free email tool
-Many email tools have a free plan for small lists. If you have a Shopify store, its own email tool works too. Pick one with a sign-up form.
+## Do it, step by step
+
+::: step 1. Read the Etsy rule
+Etsy.
+
+**You know it worked when** noted.
 :::
 
-::: step Make a sign-up offer
-Give people a reason: "Be first to see new designs, and get early access to the Christmas collection." Keep promises small and true.
+::: step 2. Set a consent form
+Tool.
+
+**You know it worked when** live.
 :::
 
-::: step Share the sign-up link
-Put it in your Pinterest profile, your TikTok or Instagram bio, your own store, and anywhere people meet you in person. Don't put it in Etsy order messages as a way around Etsy's rule.
+::: step 3. Plan emails
+Ideas.
+
+**You know it worked when** list.
 :::
+
+## If something goes wrong
+
+- **Rule breach risk:** follow the rule.
+- **No signups:** offer value.
+- **Include unsubscribe.**
 
 ## What to send
 

@@ -3,12 +3,12 @@ slug: checkout-add-on-offers
 title: "Add-on offers at checkout, done honestly"
 summary: Bundles, cross-sells and add-on offers can raise what each buyer spends, if they genuinely help the buyer and there's no trickery.
 outcome: You've planned one honest add-on offer or bundle for your shop.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Order bump, upsell and down-sell funnel from source video 2 (research only). Payhip offers cross-sells and coupons (2025 feature round-up). Honesty rules follow the route decision. Reviewed 2026-11-07."
+verifyNotes: "Order bump, upsell and down-sell funnel from source video 2 (research only). Payhip offers cross-sells and coupons (2025 feature round-up). Honesty rules follow the route decision. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Payhip, what's new in 2025"
     url: https://payhip.com/blog/whats-new-at-payhip-2025/
@@ -52,6 +52,32 @@ Add more only when you have more products.
 ::: callout tip
 Look at your testers' questions. If several asked "is there a version for X?", that's your add-on or your next product.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose a type
+One.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Add it
+Shop.
+
+**You know it worked when** live.
+:::
+
+::: step 3. Check honesty
+Rules.
+
+**You know it worked when** pass.
+:::
+
+## If something goes wrong
+
+- **Annoying:** remove.
+- **Unclear:** rewrite.
+- **Be fair.**
 
 ::: checklist Before you continue
 

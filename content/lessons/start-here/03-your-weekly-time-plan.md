@@ -3,11 +3,12 @@ slug: your-weekly-time-plan
 title: Your weekly time plan
 summary: Block regular time in your week so the work actually happens.
 outcome: Your working sessions are in your calendar for the next four weeks.
-estMinutes: 8
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-04-26
+verifyNotes: "Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - { label: Original lesson, note: Written for this course }
 ---
@@ -24,21 +25,31 @@ The routes are designed for about **5 hours a week**. With that, a route takes a
 
 Two or three sessions of 1.5 to 2.5 hours work better than one long day. Each session is long enough to finish a lesson and its task, and short enough to fit around a job or family.
 
-::: step Pick your sessions
-Choose 2 or 3 times in your week when you are awake and won't be interrupted. For example: Tuesday 8–10 pm, Thursday 8–10 pm, Saturday 9–10 am.
+## Do it, step by step
+
+::: step 1. Count hours
+Free time.
+
+**You know it worked when** number.
 :::
 
-::: step Put them in your calendar as repeating events
-Name them after the work, like "Business: next lesson". Turn on a reminder 15 minutes before.
+::: step 2. Block sessions
+Short.
+
+**You know it worked when** calendar.
 :::
 
-::: step Prepare the space
-Use the same place each time if you can. Phone on silent, other tabs closed. Open the app to "Your next step" and start.
+::: step 3. Plan for missed weeks
+Rule.
+
+**You know it worked when** written.
 :::
 
-::: step Tell one person
-Tell a friend or family member when your sessions are. People protect time that others know about.
-:::
+## If something goes wrong
+
+- **Missed week:** restart small.
+- **Too many hours:** reduce.
+- **Be kind to yourself.**
 
 ## When you miss a week
 

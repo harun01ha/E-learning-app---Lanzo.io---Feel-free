@@ -3,12 +3,12 @@ slug: ap-bids-and-placements
 title: Bids and placements
 summary: "Set bids with a simple formula and decide where your ads show: top of search, rest of search or product pages."
 outcome: "You use a target-ACoS bid formula and have placement adjustments based on your own data."
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Bidding strategies: dynamic down only, up and down, fixed. Placement adjustments raise bids by a percentage on top of search or product pages. Written 2026-11-14."
+verifyNotes: "Bidding strategies: dynamic down only, up and down, fixed. Placement adjustments raise bids by a percentage on top of search or product pages. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Ads: A guide to targeting with Sponsored Products",
@@ -46,17 +46,31 @@ Use each keyword's own numbers once it has 20+ clicks.
 
 Check the placement report per campaign. If top of search has a much better ACoS, add a top-of-search adjustment (for example +20%) and lower the base bid a little.
 
-::: step Calculate bids
-For your top 10 exact terms.
+## Do it, step by step
+
+::: step 1. Calculate bids
+Formula.
+
+**You know it worked when** number.
 :::
 
-::: step Read the placement report
-Last 30 days.
+::: step 2. Set strategy
+Campaign settings.
+
+**You know it worked when** saved.
 :::
 
-::: step Adjust one campaign
-Change, then wait 7 to 14 days before judging.
+::: step 3. Adjust placements
+Percent.
+
+**You know it worked when** set.
 :::
+
+## If something goes wrong
+
+- **Overspend:** lower.
+- **No impressions:** raise.
+- **One change at a time.**
 
 ::: callout mistake
 Changing bids every day. Ads need time and data. Weekly changes of 10 to 20% are enough.

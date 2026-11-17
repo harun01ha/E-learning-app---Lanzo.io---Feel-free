@@ -3,12 +3,12 @@ slug: design-with-canva-and-gamma
 title: Design with Canva and Gamma
 summary: Lay out your guide so it's clean and easy to read, using Canva or Gamma and their AI features, without spending weeks on design.
 outcome: Your guide has a clean, consistent layout and a simple cover.
-estMinutes: 45
+estMinutes: 40
 difficulty: medium
 estCostText: "$0 (free plans) to about $15 a month"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Gamma plans per a third-party pricing page that read gamma.app on 14 Oct 2026: Free (400 credits at signup, PDF export), Plus about €8 to €10 a month, Pro about €18 to €24. Canva licence summary from the licences lesson. Prices vary by country; students must check. Reviewed 2026-11-07."
+verifyNotes: "Gamma plans per a third-party pricing page that read gamma.app on 14 Oct 2026: Free (400 credits at signup, PDF export), Plus about €8 to €10 a month, Pro about €18 to €24. Canva licence summary from the licences lesson. Prices vary by country; students must check. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Gamma pricing (third-party, read from gamma.app 14 Oct 2026)
     url: https://dupple.com/pricing/gamma
@@ -56,6 +56,32 @@ Your cover is mostly seen as a small image in your shop. Keep it simple:
 ::: callout warning
 If you start from a Canva template, change it substantially: your text, layout and colours. Canva's rules don't allow reselling existing templates as they are.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick one tool
+Canva or Gamma.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Set the design system
+Colours and fonts.
+
+**You know it worked when** set.
+:::
+
+::: step 3. Design the cover
+One cover.
+
+**You know it worked when** done.
+:::
+
+## If something goes wrong
+
+- **Looks busy:** reduce.
+- **Licence limits:** read terms.
+- **Use few fonts.**
 
 ::: checklist Before you continue
 

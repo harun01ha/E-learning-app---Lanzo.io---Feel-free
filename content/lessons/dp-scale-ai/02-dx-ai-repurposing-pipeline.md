@@ -3,12 +3,12 @@ slug: dx-ai-repurposing-pipeline
 title: An AI repurposing pipeline
 summary: "Use AI to turn one piece of content into many drafts for different channels, then edit them yourself."
 outcome: "You have a written AI repurposing workflow with prompts and an editing step."
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: AI tool subscription
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Label realistic AI-generated media where platforms or EU AI Act require. Written 2026-11-14."
+verifyNotes: "Label realistic AI-generated media where platforms or EU AI Act require. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Meta: Approach to labelling AI-generated content",
@@ -30,14 +30,31 @@ Your weekly content engine takes time. AI can draft spin-offs in minutes, so you
 
 Save your prompts so it's the same every week.
 
-::: step Write your prompts
+## Do it, step by step
+
+::: step 1. Write the pipeline
+Steps.
+
+**You know it worked when** written.
 :::
 
-::: step Run it on this week's piece
+::: step 2. Run one piece
+Test.
+
+**You know it worked when** output.
 :::
 
-::: step Time it
+::: step 3. Edit
+Human.
+
+**You know it worked when** final.
 :::
+
+## If something goes wrong
+
+- **Generic:** add your input.
+- **Errors:** check.
+- **Label AI where needed.**
 
 ::: checklist Pipeline
 

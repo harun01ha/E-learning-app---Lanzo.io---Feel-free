@@ -3,12 +3,12 @@ slug: why-an-email-list-matters
 title: Why an email list matters
 summary: Social platforms can hide your posts or close your account. An email list is the one audience you own, and people who read your emails are far more likely to buy than people scrolling past a post.
 outcome: You understand why every student in this route builds an email list from day one.
-estMinutes: 10
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: 'Email-first approach from source videos 2 and 3 (research only). We don''t repeat the video''s "email converts 40 times better" figure, which we couldn''t verify. Route decision: email list for everyone (Harun, 2026-11-07).'
+verifyNotes: "'Email-first approach from source videos 2 and 3 (research only). We don''t repeat the video''s 'email converts 40 times better' figure, which we couldn''t verify. Route decision: email list for everyone (Harun, 2026-11-07).'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -51,6 +51,32 @@ Not big. A small list of the right people beats a big list of random ones. Even 
 ::: callout warning
 Never buy email lists or add people without their permission (phase 2). It breaks the law in the EU, annoys people, and damages how your emails reach inboxes.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the reasons
+Short.
+
+**You know it worked when** you can say three.
+:::
+
+::: step 2. Write your goal
+List size.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Plan where it fits
+Your route.
+
+**You know it worked when** plan.
+:::
+
+## If something goes wrong
+
+- **Slow growth:** normal.
+- **Low open rates:** improve subject.
+- **Own the list.**
 
 ::: checklist Before you continue
 

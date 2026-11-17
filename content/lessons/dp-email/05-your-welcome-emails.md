@@ -3,12 +3,12 @@ slug: your-welcome-emails
 title: Your welcome emails
 summary: Write a short automated series of five or six emails that welcomes new subscribers, delivers value, tells your story and introduces your paid product, without pressure tactics.
 outcome: Your welcome sequence is written and switched on in your email tool.
-estMinutes: 60
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: 'Six-email structure adapted from source video 3 (research only). We replaced its "create urgency" step with a real, time-limited welcome discount only if true, per the route''s honest selling rules. Reviewed 2026-11-07.'
+verifyNotes: "'Six-email structure adapted from source video 3 (research only). We replaced its 'create urgency' step with a real, time-limited welcome discount only if true, per the route''s honest selling rules. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -44,6 +44,32 @@ Give it your style guide, your story notes, your product page and this table. As
 ## After the welcome sequence
 
 Send a regular email (weekly or every two weeks) with one helpful idea and, sometimes, a mention of your products. Keep roughly the same balance as your content: mostly help, sometimes an ask.
+
+## Do it, step by step
+
+::: step 1. Plan the six emails
+Outline.
+
+**You know it worked when** six titles.
+:::
+
+::: step 2. Write them
+Draft.
+
+**You know it worked when** six drafts.
+:::
+
+::: step 3. Schedule
+In your tool.
+
+**You know it worked when** automation on.
+:::
+
+## If something goes wrong
+
+- **Sounds robotic:** edit.
+- **Too salesy:** help first.
+- **Include unsubscribe.**
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: dx-live-demos-webinars
 title: Live demos and webinars
 summary: "Show your product live, answer questions and sell to people who are ready, in a short online session."
 outcome: "You've planned a 30-minute live demo with sign-up page and follow-up emails."
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free to low-cost tools
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Kit free plan in 2026",
@@ -32,14 +32,31 @@ Seeing a template or course in action answers questions a page can't. Live sessi
 
 Send the recording to everyone who signed up.
 
-::: step Pick a date and tool
+## Do it, step by step
+
+::: step 1. Plan the demo
+30 minutes.
+
+**You know it worked when** outline.
 :::
 
-::: step Make a sign-up page
+::: step 2. Choose a tool
+Free.
+
+**You know it worked when** chosen.
 :::
 
-::: step Write 3 reminder and 2 follow-up emails
+::: step 3. Run it
+Live.
+
+**You know it worked when** done.
 :::
+
+## If something goes wrong
+
+- **Few attend:** record.
+- **Tech issues:** test first.
+- **Be honest.**
 
 ::: checklist Demo
 

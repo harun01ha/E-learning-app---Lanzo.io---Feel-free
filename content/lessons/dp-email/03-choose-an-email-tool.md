@@ -3,12 +3,12 @@ slug: choose-an-email-tool
 title: Choose an email tool
 summary: Compare free email tools by how many subscribers they allow, whether they include automated welcome emails, and how they connect to Payhip.
 outcome: You've chosen an email tool, created an account and connected it to Payhip.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free to start
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Kit free plan: up to 10,000 subscribers, one sequence and one automation listed (third-party review, 2026; the reviewer found conflicting in-app labels). MailerLite free plan: 250 subscribers and 2,500 emails a month in 2026, down from 500 and 12,000 in 2025 (third-party, Sept 2026). Free plans change often: students must check. Reviewed 2026-11-07."
+verifyNotes: "Kit free plan: up to 10,000 subscribers, one sequence and one automation listed (third-party review, 2026; the reviewer found conflicting in-app labels). MailerLite free plan: 250 subscribers and 2,500 emails a month in 2026, down from 500 and 12,000 in 2025 (third-party, Sept 2026). Free plans change often: students must check. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Kit free plan review (2026)
     url: https://marcandrews.com/kit-free-plan-2026-is-10000-subscribers-really-free/
@@ -53,6 +53,32 @@ Start with a tool whose free plan includes at least **one automated welcome sequ
 ::: callout tip
 Tag subscribers by how they joined (free product, buyer, waitlist). Later you can send buyers different emails from people who only took the freebie.
 :::
+
+## Do it, step by step
+
+::: step 1. Compare
+Table.
+
+**You know it worked when** done.
+:::
+
+::: step 2. Pick one
+Start free.
+
+**You know it worked when** account.
+:::
+
+::: step 3. Connect
+Shop link.
+
+**You know it worked when** connected.
+:::
+
+## If something goes wrong
+
+- **Plan limits:** check.
+- **Prices change:** page.
+- **Check data location.**
 
 ::: checklist Before you continue
 

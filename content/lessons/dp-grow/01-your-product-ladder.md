@@ -3,12 +3,12 @@ slug: your-product-ladder
 title: Your product ladder
 summary: Plan a small set of products that help the same person step by step, from a free starter to a bigger paid product, instead of starting from zero each time.
 outcome: You have a written product ladder with your next product chosen from real buyer feedback.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Product ladder concept from source videos (research only), rewritten. Prices are labelled examples. Reviewed 2026-11-07."
+verifyNotes: "Product ladder concept from source videos (research only), rewritten. Prices are labelled examples. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -52,6 +52,32 @@ The answer that comes up most is usually your next product.
 ::: callout mistake
 Making a completely different product for a completely different audience. Your list, content and reviews then don't help you.
 :::
+
+## Do it, step by step
+
+::: step 1. Draw the ladder
+Levels.
+
+**You know it worked when** drawn.
+:::
+
+::: step 2. Choose the next step
+From feedback.
+
+**You know it worked when** chosen.
+:::
+
+::: step 3. Check the rules
+Healthy ladder.
+
+**You know it worked when** checked.
+:::
+
+## If something goes wrong
+
+- **Too many products:** cut.
+- **Unclear:** ask buyers.
+- **Review.**
 
 ::: checklist Before you continue
 

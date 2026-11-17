@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to about $15 a month (Canva)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Licence points from a third-party summary (licenseorg.com, Feb 2026) because Canva's help pages couldn't be loaded from our research tool: designs must be original compositions, existing Canva templates can't be resold as-is, Pro content is shared via template links. Students must read Canva's own licence before selling. Reviewed 2026-11-07."
+verifyNotes: "Licence points from a third-party summary (licenseorg.com, Feb 2026) because Canva's help pages couldn't be loaded from our research tool: designs must be original compositions, existing Canva templates can't be resold as-is, Pro content is shared via template links. Students must read Canva's own licence before selling. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Canva licence explained (third-party summary, Feb 2026)
     url: https://licenseorg.com/blog/canva-license-explained
@@ -57,6 +57,32 @@ In Canva: **Share → template link** (the menu name may change). Put the link i
 ::: callout tip
 Make a short video (or a few screenshots) showing how to change the brand colours and logo across all templates. It's the question you'll get most.
 :::
+
+## Do it, step by step
+
+::: step 1. Design the template
+From scratch.
+
+**You know it worked when** done.
+:::
+
+::: step 2. Check licence rules
+Read.
+
+**You know it worked when** allowed.
+:::
+
+::: step 3. Make the template link
+Share.
+
+**You know it worked when** link works.
+:::
+
+## If something goes wrong
+
+- **Licence not allowed:** change elements.
+- **Fonts:** use Canva fonts.
+- **Test the link.**
 
 ::: checklist Before you continue
 

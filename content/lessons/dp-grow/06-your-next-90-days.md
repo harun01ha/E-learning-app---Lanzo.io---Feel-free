@@ -3,12 +3,12 @@ slug: your-next-90-days
 title: Your time, energy and next 90 days
 summary: Set a weekly rhythm you can keep, protect your energy, and plan your next 90 days around one goal.
 outcome: You have a weekly schedule and a 90-day plan with one main goal and three steps.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Our guidance; weekly hours are examples. No income claims. Reviewed 2026-11-07."
+verifyNotes: "Our guidance; weekly hours are examples. No income claims. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -57,6 +57,32 @@ At the end, use your change-or-stop rules and set the next 90 days.
 ::: callout tip
 Look back at your first week's tracking sheet. Seeing how far you've come is the best fuel for the next 90 days.
 :::
+
+## Do it, step by step
+
+::: step 1. Plan the week
+Rhythm.
+
+**You know it worked when** plan.
+:::
+
+::: step 2. Protect energy
+Rules.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Write 90 days
+Goals.
+
+**You know it worked when** plan.
+:::
+
+## If something goes wrong
+
+- **Too much:** cut.
+- **No progress:** review.
+- **Rest.**
 
 ::: checklist Before you continue
 

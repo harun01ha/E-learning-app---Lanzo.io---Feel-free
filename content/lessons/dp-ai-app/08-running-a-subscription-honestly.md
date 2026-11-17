@@ -3,12 +3,12 @@ slug: running-a-subscription-honestly
 title: "Running a subscription honestly: cancellations, refunds and support"
 summary: Monthly income only lasts if people want to stay. Make cancelling easy, be clear about renewals, answer support quickly and plan for people leaving every month.
 outcome: You have clear subscription terms, an easy cancellation path and a support routine.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: 'FTC''s updated Negative Option ("click to cancel") rule was vacated by the US Eighth Circuit on 8 July 2025, but ROSCA, the FTC Act and state auto-renewal laws still apply (Womble Bond Dickinson alert, 2025). EU: 14-day withdrawal rules apply to subscriptions too. Practices beyond the law are this route''s honest selling rules. General information, not legal advice. Reviewed 2026-11-07.'
+verifyNotes: "'FTC''s updated Negative Option ('click to cancel') rule was vacated by the US Eighth Circuit on 8 July 2025, but ROSCA, the FTC Act and state auto-renewal laws still apply (Womble Bond Dickinson alert, 2025). EU: 14-day withdrawal rules apply to subscriptions too. Practices beyond the law are this route''s honest selling rules. General information, not legal advice. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "FTC click-to-cancel rule vacated, other laws still apply (law firm alert)"
     url: https://www.womblebonddickinson.com/us/insights/alerts/ftcs-click-cancel-rule-vacated-remember-it-was-not-alone
@@ -53,6 +53,32 @@ If you start a month with 40 subscribers and 4 cancel, churn is 10%. At that rat
 ::: callout tip
 Offer a yearly plan with a fair discount once people like the app. It reduces churn and gives you a steadier income, as long as renewal reminders are clear.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the rules
+Cancellation and refunds.
+
+**You know it worked when** a page exists.
+:::
+
+::: step 2. Make cancelling easy
+One clear button.
+
+**You know it worked when** a test cancel works.
+:::
+
+::: step 3. Write the support routine
+Reply times.
+
+**You know it worked when** a routine is written.
+:::
+
+## If something goes wrong
+
+- **Chargebacks:** respond with evidence.
+- **Many cancels:** ask why.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

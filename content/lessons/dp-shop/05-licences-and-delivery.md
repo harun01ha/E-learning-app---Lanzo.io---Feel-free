@@ -3,12 +3,12 @@ slug: licences-and-delivery
 title: "Licences and delivery: personal vs commercial use"
 summary: Tell buyers clearly what they may and may not do with your product, deliver it smoothly, and decide whether to offer a commercial licence at a higher price.
 outcome: Your product has a clear licence, a delivery file and a plan for lost-link emails.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Licence wording is ours; not a legal template. Payhip supports product variants and license keys (Payhip 2025 feature round-up); check current features. General information, not legal advice. Reviewed 2026-11-07."
+verifyNotes: "Licence wording is ours; not a legal template. Payhip supports product variants and license keys (Payhip 2025 feature round-up); check current features. General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Payhip, what's new in 2025"
     url: https://payhip.com/blog/whats-new-at-payhip-2025/
@@ -59,6 +59,32 @@ Buyers lose emails. Decide how you'll handle "I can't find my download" (Payhip 
 ::: callout warning
 If your template links leak online, create new copies with new links for future buyers. Don't try to punish everyone; most buyers are honest.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the licence
+Personal.
+
+**You know it worked when** written.
+:::
+
+::: step 2. Set delivery
+Shop.
+
+**You know it worked when** set.
+:::
+
+::: step 3. Plan lost links
+Reply.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Lost links:** resend.
+- **Sharing:** state the licence.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

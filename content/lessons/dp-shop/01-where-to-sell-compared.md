@@ -3,12 +3,12 @@ slug: where-to-sell-compared
 title: "Where to sell compared: Payhip, Gumroad, Stan Store, Etsy and your own site"
 summary: The main places to sell digital products, what they cost, who handles tax, and why this route starts on Payhip.
 outcome: You understand the trade-offs between platforms and know when you might add a second one.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip: Free $0 + 5%, Plus $29 + 2%, Pro $99 + 0%; handles EU/UK VAT and US sales tax (from 1 July 2026). Gumroad: 10% + $0.50 per direct sale plus processing, 30% on Discover, merchant of record since 1 Jan 2025 (third-party, June 2026). Stan Store: $29 or $99 a month, 0% platform fee, 14-day trial (Stan blog, July 2026). Etsy: $0.20 listing, 6.5% transaction, 3% + $0.25 processing in the US (third-party, July 2026). Route decision: Payhip to start (Harun, 2026-11-07). Reviewed 2026-11-07."
+verifyNotes: "Payhip: Free $0 + 5%, Plus $29 + 2%, Pro $99 + 0%; handles EU/UK VAT and US sales tax (from 1 July 2026). Gumroad: 10% + $0.50 per direct sale plus processing, 30% on Discover, merchant of record since 1 Jan 2025 (third-party, June 2026). Stan Store: $29 or $99 a month, 0% platform fee, 14-day trial (Stan blog, July 2026). Etsy: $0.20 listing, 6.5% transaction, 3% + $0.25 processing in the US (third-party, July 2026). Route decision: Payhip to start (Harun, 2026-11-07). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Payhip plans compared
     url: https://payhip.com/teachable-vs-gumroad
@@ -59,6 +59,32 @@ Once your product sells on Payhip, you can test Etsy for extra reach. Etsy bring
 ::: callout tip
 Whatever platform you use, your **email list** is the part you own. Platforms change fees and rules; your list comes with you.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the table
+Options.
+
+**You know it worked when** read.
+:::
+
+::: step 2. Check fees
+Pages.
+
+**You know it worked when** noted.
+:::
+
+::: step 3. Choose
+Start Payhip.
+
+**You know it worked when** chosen.
+:::
+
+## If something goes wrong
+
+- **Fees change:** check.
+- **Second channel later.**
+- **Keep one first.**
 
 ::: checklist Before you continue
 

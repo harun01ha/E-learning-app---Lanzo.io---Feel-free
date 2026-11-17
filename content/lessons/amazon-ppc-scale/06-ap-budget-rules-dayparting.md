@@ -3,12 +3,12 @@ slug: ap-budget-rules-dayparting
 title: Budget rules and dayparting
 summary: "Use budget rules and time-of-day patterns so your money goes to the days and hours when shoppers buy."
 outcome: "You've checked your sales by hour and day and set one budget rule."
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free, or a tool for full dayparting
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Amazon Ads offers schedule-based and performance-based budget rules. Hour-by-hour bidding usually needs third-party tools. Written 2026-11-14."
+verifyNotes: "Amazon Ads offers schedule-based and performance-based budget rules. Hour-by-hour bidding usually needs third-party tools. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Ads: FAQs",
@@ -32,17 +32,31 @@ If your campaign runs out of budget at 2 pm, you miss the evening when many peop
 
 Dayparting means changing bids by hour. Check if your sales clearly peak at some hours first. Many small products don't show a strong pattern, and then it's not worth the effort.
 
-::: step Check out-of-budget times
-Campaign manager shows when campaigns ran out. Raise the budget on profitable ones.
+## Do it, step by step
+
+::: step 1. Create a rule
+Campaign Manager.
+
+**You know it worked when** rule shows.
 :::
 
-::: step Look at sales by day and hour
-Business Reports or your ads tool.
+::: step 2. Set dayparting
+Hours.
+
+**You know it worked when** saved.
 :::
 
-::: step Add one schedule rule
-For your next big event (Prime Day, Black Friday).
+::: step 3. Check results
+Week.
+
+**You know it worked when** noted.
 :::
+
+## If something goes wrong
+
+- **Rule misfires:** edit.
+- **Missed sales:** loosen.
+- **Test.**
 
 ::: callout mistake
 Raising budgets on campaigns that lose money. A rule should only push more money into campaigns already below your break-even ACoS.

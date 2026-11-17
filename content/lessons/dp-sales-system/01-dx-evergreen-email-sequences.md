@@ -3,12 +3,12 @@ slug: dx-evergreen-email-sequences
 title: Evergreen email sequences
 summary: "Set up an automatic email series that welcomes new subscribers, builds trust and sells your products every day."
 outcome: "You have a 5-email welcome sequence running automatically."
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free to start on most email tools
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Follow CAN-SPAM (US) and consent rules (EU). Written 2026-11-14."
+verifyNotes: "Follow CAN-SPAM (US) and consent rules (EU). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Kit free plan in 2026",
@@ -36,18 +36,31 @@ A launch sells once. An evergreen sequence sells every day, to every new subscri
 | 6   | Customer story    | Proof                                        |
 | 8   | Offer             | Sale, with a clear reason to buy now if real |
 
-::: step Write the 5 emails
+## Do it, step by step
+
+::: step 1. Write five emails
+Sequence.
+
+**You know it worked when** written.
 :::
 
-::: step Set up the automation
+::: step 2. Set the automation
+Tool.
+
+**You know it worked when** on.
 :::
 
-::: step Test it with your own email
+::: step 3. Test
+New address.
+
+**You know it worked when** arrives.
 :::
 
-::: step Check results after 30 days
-Open rate, clicks, sales.
-:::
+## If something goes wrong
+
+- **Low clicks:** change subject.
+- **Too salesy:** add help.
+- **Unsubscribe link.**
 
 ::: checklist Sequence
 

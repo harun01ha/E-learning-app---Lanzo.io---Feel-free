@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "EU: 14-day withdrawal right for digital content is lost only if the buyer gives express consent to immediate delivery and acknowledges losing the right (Directive 2011/83/EU art. 16(m)). US: no general federal right; your posted policy applies. Written 2026-11-14."
+verifyNotes: "EU: 14-day withdrawal right for digital content is lost only if the buyer gives express consent to immediate delivery and acknowledges losing the right (Directive 2011/83/EU art. 16(m)). US: no general federal right; your posted policy applies. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "EU Consumer Rights Directive 2011/83/EU",
@@ -46,14 +46,31 @@ sources:
 - Your policy as shown at checkout
 - Messages with the buyer
 
-::: step Update your policy
+## Do it, step by step
+
+::: step 1. Write the policy
+Fair.
+
+**You know it worked when** published.
 :::
 
-::: step Turn on the consent checkbox
+::: step 2. Prepare evidence
+Order data.
+
+**You know it worked when** folder.
 :::
 
-::: step Save the evidence checklist
+::: step 3. Respond
+Per dispute.
+
+**You know it worked when** sent.
 :::
+
+## If something goes wrong
+
+- **Chargeback:** reply before deadline.
+- **Pattern of refunds:** fix product.
+- **Not legal advice.**
 
 ::: checklist Refunds
 
