@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-01-26
-verifyNotes: Checked on TikTok's help pages on 2026-10-26 - Commercial Content Disclosure must be on when promoting a brand, product or service; choose "Your brand" for your own business; a website link shows publicly on a Verified Business Account; verification is open to business accounts of all sizes in listed markets. Features vary by country.
+verifyNotes: 'Checked on TikTok''s help pages on 2026-10-26 - Commercial Content Disclosure must be on when promoting a brand, product or service; choose "Your brand" for your own business; a website link shows publicly on a Verified Business Account; verification is open to business accounts of all sizes in listed markets. Features vary by country. The click paths for creating the account, switching to business and posting (2026-11-17) were written from general knowledge and not re-checked on TikTok help pages; steps name the closest button. Re-check before launch.'
 sources:
   - {
       label: "TikTok: How to turn on the Commercial Content Disclosure setting",
