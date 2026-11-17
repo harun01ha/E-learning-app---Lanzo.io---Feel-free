@@ -3,12 +3,12 @@ slug: ugc-script-to-brief
 title: Write a script to a brief and get it approved
 summary: Turn a brand's brief into scripts and hooks that hit every must-say, avoid every must-not-say, and get approved the first time.
 outcome: You can write a brief-matched script with hooks and send it for approval in a clear format.
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Script format is ours. Reviewed 2026-11-07.
+verifyNotes: "Script format is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -53,6 +53,32 @@ You're the one saying it on camera. If a script asks you to make a false or unpr
 ::: callout mistake
 Skipping script approval to save time, then reshooting because the brand wanted a different angle.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the script
+Follow the four parts.
+
+**You know it worked when** the script exists.
+:::
+
+::: step 2. Use the approval format
+Add hook, lines and shots.
+
+**You know it worked when** one document exists.
+:::
+
+::: step 3. Send
+Send for approval.
+
+**You know it worked when** approved or noted.
+:::
+
+## If something goes wrong
+
+- **Brand wants its own script:** follow it.
+- **Delays:** set a deadline.
+- **Do not film before approval.**
 
 ::: checklist My script is ready to send
 

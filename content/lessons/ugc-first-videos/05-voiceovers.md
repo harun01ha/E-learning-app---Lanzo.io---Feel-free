@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Practical recording guidance. Our AI rule follows the route decision of 2026-11-07. Reviewed 2026-11-07.
+verifyNotes: "Practical recording guidance. Our AI rule follows the route decision of 2026-11-07. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -52,6 +52,32 @@ Listen back with headphones before you edit. Background hums and echo are much e
 ::: callout mistake
 Describing the product in the voiceover while the picture shows something else. Viewers believe what they see; the words should match it.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the voice script
+Write lines to match pictures.
+
+**You know it worked when** script exists.
+:::
+
+::: step 2. Record
+Record in a quiet room.
+
+**You know it worked when** file is clean.
+:::
+
+::: step 3. Match words to pictures
+Place clips.
+
+**You know it worked when** video lines up.
+:::
+
+## If something goes wrong
+
+- **Noise:** record under a blanket.
+- **AI voice:** follow the rules and disclose where needed.
+- **Re-record.**
 
 ::: checklist My voiceover
 

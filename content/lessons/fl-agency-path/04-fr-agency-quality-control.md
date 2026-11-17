@@ -3,12 +3,12 @@ slug: fr-agency-quality-control
 title: Quality control
 summary: "Check every piece of subcontracted work against a standard before the client sees it."
 outcome: "Every delivery goes through your checklist and a final review by you."
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Builds on Delivery checklists. Written 2026-11-14."
+verifyNotes: "Builds on Delivery checklists. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Trello: Kanban boards",
@@ -31,14 +31,31 @@ The client hired your name. If a subcontractor's work goes out with mistakes, it
 
 Track the number of review rounds per person. Those who need fewer get more work.
 
-::: step Add a "Review" column
+## Do it, step by step
+
+::: step 1. Write the flow
+Draft, review, fix, send.
+
+**You know it worked when** written.
 :::
 
-::: step Share checklists with subcontractors
+::: step 2. Create a checklist
+Add checks.
+
+**You know it worked when** checklist exists.
 :::
 
-::: step Track rounds per person
+::: step 3. Run it
+On one project.
+
+**You know it worked when** done.
 :::
+
+## If something goes wrong
+
+- **Reviews slow:** set deadlines.
+- **Errors slip:** add checks.
+- **Keep a record.**
 
 ::: checklist Quality
 

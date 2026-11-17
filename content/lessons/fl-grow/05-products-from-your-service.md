@@ -3,12 +3,12 @@ slug: products-from-your-service
 title: "Products from your service: templates and mini courses"
 summary: How to turn what you've learned from client work into digital products (templates, automation blueprints, checklists, mini courses) that sell without your time, and the honesty rules.
 outcome: You have one product idea based on your service and a plan to test it.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free to start
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Product ideas are ours; no income claims. Links to other routes in this app. Reviewed 2026-11-07.
+verifyNotes: "Product ideas are ours; no income claims. Links to other routes in this app. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -45,6 +45,32 @@ This app's **Digital products** track (Amazon KDP, and Digital products with AI)
 ::: callout tip
 Products and services feed each other: DIY buyers who struggle often hire you for the done-for-you version.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick an idea
+By service.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Check the rules
+Rules in the lesson.
+
+**You know it worked when** read.
+:::
+
+::: step 3. Test small
+One version.
+
+**You know it worked when** published.
+:::
+
+## If something goes wrong
+
+- **No buyers:** change.
+- **Support load:** write FAQ.
+- **Test before building more.**
 
 ::: checklist Product idea
 

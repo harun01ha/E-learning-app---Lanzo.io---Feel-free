@@ -3,12 +3,12 @@ slug: where-brands-find-creators
 title: Where brands find UGC creators
 summary: The main ways brands hire creators, from marketplaces to direct pitches, and how you'll use two of them together.
 outcome: "You know the main channels brands use to hire creators and have chosen your two: one marketplace plus direct pitching."
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Route decision (Harun, 2026-11-07): first jobs from one marketplace plus direct pitching. Channel descriptions are general. Reviewed 2026-11-07."
+verifyNotes: "Route decision (Harun, 2026-11-07): first jobs from one marketplace plus direct pitching. Channel descriptions are general. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -48,6 +48,32 @@ Adjust to your hours, but keep it **every week**. Outreach is the part that gets
 ::: callout mistake
 Only using a marketplace and waiting. Marketplaces are busy, and a creator with no reviews gets few invitations. Direct pitching gives you a second chance every week.
 :::
+
+## Do it, step by step
+
+::: step 1. List the channels
+Write the main channels.
+
+**You know it worked when** a list exists.
+:::
+
+::: step 2. Pick two
+Choose two.
+
+**You know it worked when** two are chosen.
+:::
+
+::: step 3. Set a weekly rhythm
+Add the time slots.
+
+**You know it worked when** they are in your calendar.
+:::
+
+## If something goes wrong
+
+- **Too many channels:** focus.
+- **No time:** shorten.
+- **Review monthly.**
 
 ::: checklist I know
 

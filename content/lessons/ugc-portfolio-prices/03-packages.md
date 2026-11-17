@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Package examples and prices are our examples, checked against the student's minimum-rate method and the reported beginner range of about $150-$400 per video (JoinBrands, Aug 2026). Reviewed 2026-11-07."
+verifyNotes: "Package examples and prices are our examples, checked against the student's minimum-rate method and the reported beginner range of about $150-$400 per video (JoinBrands, Aug 2026). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "JoinBrands: UGC creator rates (August 2026)",
@@ -65,6 +65,32 @@ Time yourself on your practice videos. If the Test pack takes 12 hours in total,
 ::: callout mistake
 Offering "unlimited revisions" to seem friendly. It's the fastest way to lose money on a job.
 :::
+
+## Do it, step by step
+
+::: step 1. List includes
+Videos, hooks and revisions.
+
+**You know it worked when** list exists.
+:::
+
+::: step 2. Make three packages
+Name and price.
+
+**You know it worked when** three exist.
+:::
+
+::: step 3. Check rules
+Follow the rules.
+
+**You know it worked when** checked.
+:::
+
+## If something goes wrong
+
+- **Prices too low:** raise.
+- **Too many options:** keep three.
+- **Check your costs.**
 
 ::: checklist My packages
 

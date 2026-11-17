@@ -3,12 +3,12 @@ slug: ugc-handling-revisions
 title: Handling revisions calmly
 summary: Tell revisions from new requests, respond professionally, and keep your time protected without upsetting the client.
 outcome: You have message templates for accepting a revision, clarifying vague feedback and quoting for a new request.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Templates are ours. Reviewed 2026-11-07.
+verifyNotes: "Templates are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -56,6 +56,32 @@ Anything that goes against the **approved script** is a new request.
 ::: callout mistake
 Doing every new request for free to keep the client happy. It teaches the client that briefs don't matter, and the next job takes twice as long.
 :::
+
+## Do it, step by step
+
+::: step 1. Sort the request
+Decide revision or new request.
+
+**You know it worked when** it is labelled.
+:::
+
+::: step 2. Reply calmly
+Use the example text.
+
+**You know it worked when** the reply is sent.
+:::
+
+::: step 3. Deliver the change
+Send the new file.
+
+**You know it worked when** the brand confirms.
+:::
+
+## If something goes wrong
+
+- **Endless revisions:** limit rounds.
+- **Unclear feedback:** ask for examples.
+- **Stay polite.**
 
 ::: checklist I can
 

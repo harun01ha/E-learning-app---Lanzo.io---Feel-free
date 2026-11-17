@@ -3,12 +3,12 @@ slug: ugc-working-terms
 title: Your working terms
 summary: Decide your standard rules for products, delivery, revisions, approvals and communication, so every job starts with clear expectations.
 outcome: You have a one-page list of working terms that you'll attach to every quote and contract.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Terms are our recommended defaults, not legal advice. Reviewed 2026-11-07.
+verifyNotes: "Terms are our recommended defaults, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -70,6 +70,32 @@ Write your terms in a friendly tone. "So we're on the same page" reads better th
 ::: callout mistake
 Starting work on a WhatsApp voice message like "just make something nice". Ask for the brief in writing. It protects both of you.
 :::
+
+## Do it, step by step
+
+::: step 1. Copy the defaults
+Paste.
+
+**You know it worked when** document exists.
+:::
+
+::: step 2. Adapt
+Edit to fit.
+
+**You know it worked when** edited.
+:::
+
+::: step 3. Attach to quotes
+Add to template.
+
+**You know it worked when** attached.
+:::
+
+## If something goes wrong
+
+- **Client ignores:** point to the line.
+- **Unsure:** ask a lawyer.
+- **Not legal advice.**
 
 ::: checklist My working terms cover
 

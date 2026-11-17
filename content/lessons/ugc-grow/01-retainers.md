@@ -3,12 +3,12 @@ slug: ugc-retainers
 title: Turn good clients into monthly retainers
 summary: Offer a monthly video pack to brands that keep testing ads, so you have steadier work and spend less time pitching.
 outcome: You have a monthly retainer offer with clear terms and you know when to pitch it.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Retainer structure and example prices are ours, labelled as examples. Reviewed 2026-11-07.
+verifyNotes: "Retainer structure and example prices are ours, labelled as examples. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -55,6 +55,32 @@ A retainer isn't guaranteed income. Brands can end it with notice, and budgets c
 ::: callout mistake
 Pricing a retainer so low that it fills your month but pays less than your minimum. You lose the time to find better clients.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick a client
+Choose one with repeat work.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Write the offer
+Use the example.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Pitch
+Send.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **Declined:** offer smaller.
+- **Unclear scope:** write numbers.
+- **Not legal advice.**
 
 ::: checklist My retainer offer
 

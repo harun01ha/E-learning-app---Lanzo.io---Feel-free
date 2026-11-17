@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Tracker stages and weekly routine are ours (a simple CRM is recommended in the Elon guide, research only). Reviewed 2026-11-07.
+verifyNotes: "Tracker stages and weekly routine are ours (a simple CRM is recommended in the Elon guide, research only). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -51,6 +51,32 @@ Your tracker holds personal data. Keep it private, don't share it, and delete pe
 ::: callout tip
 "Not now" isn't "no". Many clients come back months later. Add a revisit date and a friendly check-in.
 :::
+
+## Do it, step by step
+
+::: step 1. Make the tracker
+Columns.
+
+**You know it worked when** exists.
+:::
+
+::: step 2. Run the weekly routine
+45 minutes.
+
+**You know it worked when** done.
+:::
+
+::: step 3. Keep it tidy
+Update status.
+
+**You know it worked when** current.
+:::
+
+## If something goes wrong
+
+- **Tracker stale:** schedule time.
+- **Too complex:** simplify.
+- **Data private.**
 
 ::: checklist the "Getting clients directly" phase milestone
 

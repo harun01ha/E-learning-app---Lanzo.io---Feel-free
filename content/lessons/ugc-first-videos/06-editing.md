@@ -3,12 +3,12 @@ slug: ugc-editing-basics
 title: Editing a UGC video step by step
 summary: Turn your raw takes and B-roll into a tight 30-second video with a free editor, using a simple order you can repeat for every job.
 outcome: You have edited your first complete practice video, including three hook versions.
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Steps written for any free editor; menu names in CapCut and other apps change often, so we describe actions rather than exact buttons. Reviewed 2026-11-07.
+verifyNotes: "Steps written for any free editor; menu names in CapCut and other apps change often, so we describe actions rather than exact buttons. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "CapCut",
@@ -76,6 +76,32 @@ Make a template project once: correct size, caption style, text style. Copy it f
 ::: callout mistake
 Changing the product's colour with a filter so it "looks nicer". The buyer receives a different-looking product and the brand gets complaints.
 :::
+
+## Do it, step by step
+
+::: step 1. Import clips
+Open CapCut and import.
+
+**You know it worked when** clips are in.
+:::
+
+::: step 2. Follow the seven steps
+Cut, order, trim.
+
+**You know it worked when** the video flows.
+:::
+
+::: step 3. Export
+Export 1080p.
+
+**You know it worked when** a file exists.
+:::
+
+## If something goes wrong
+
+- **Export fails:** restart.
+- **Too long:** cut.
+- **Save a project copy.**
 
 ::: checklist My edit
 

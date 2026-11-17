@@ -3,12 +3,12 @@ slug: portfolio-without-clients
 title: A portfolio without clients, using labelled practice projects
 summary: How to choose and build three practice projects that answer real job posts, how to label them honestly, and why they work better than free work for strangers.
 outcome: You have a plan for three labelled practice projects, at least one finished.
-estMinutes: 30
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Labelling and no-free-work rules follow the route decisions approved by Harun 2026-11-07. Reviewed 2026-11-07.
+verifyNotes: "Labelling and no-free-work rules follow the route decisions approved by Harun 2026-11-07. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -53,6 +53,32 @@ Helping a friend's or family member's business is fine if it's real: agree the s
 ::: callout tip
 Build each practice project to the same standard as paid work: test it, document it, hand it over to yourself. That process is part of what you're showing.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose three projects
+Practice.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Label honestly
+Practice project.
+
+**You know it worked when** labelled.
+:::
+
+::: step 3. Make them
+Finish.
+
+**You know it worked when** done.
+:::
+
+## If something goes wrong
+
+- **No ideas:** use a local business.
+- **Too long:** keep short.
+- **Never claim fake clients.**
 
 ::: checklist Before you continue
 

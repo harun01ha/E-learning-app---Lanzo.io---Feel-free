@@ -3,12 +3,12 @@ slug: the-discovery-call
 title: The discovery call
 summary: How to run a 20-minute first call that uncovers the client's real problem, budget and timeline, and ends with a clear next step.
 outcome: You have a discovery call script and know how to end the call with a next step.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Call structure is ours, informed by negotiation and client communication sections of the Workhoppers and Bonsai guides (research only). Reviewed 2026-11-07.
+verifyNotes: "Call structure is ours, informed by negotiation and client communication sections of the Workhoppers and Bonsai guides (research only). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -55,6 +55,32 @@ If they won't share a budget: "Projects like this are usually between X and Y de
 ::: callout tip
 Send a short summary email within 24 hours: what you heard, the goal, and the next step. Clients notice.
 :::
+
+## Do it, step by step
+
+::: step 1. Prepare
+Research the lead.
+
+**You know it worked when** notes exist.
+:::
+
+::: step 2. Run the 20-minute call
+Use the structure.
+
+**You know it worked when** notes taken.
+:::
+
+::: step 3. Send a summary
+Within 24 hours.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **Budget silent:** ask ranges.
+- **Red flags:** decline.
+- **Take notes.**
 
 ::: checklist Call script ready
 

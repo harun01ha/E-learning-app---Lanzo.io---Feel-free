@@ -3,12 +3,12 @@ slug: plan-practice-videos
 title: Plan four to six practice videos
 summary: Plan a small set of practice videos with products you own, mixing formats so brands see your range, and label them honestly.
 outcome: You have a plan for four to six practice videos, each with a product, a format and a hook idea, and you know how to label them.
-estMinutes: 30
+estMinutes: 25
 difficulty: medium
 estCostText: "Free with products you own"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Route rule (Harun, 2026-11-07): practice videos only with products the student owns, clearly labelled as practice and not paid by the brand. Portfolio size is our guideline. Reviewed 2026-11-07."
+verifyNotes: "Route rule (Harun, 2026-11-07): practice videos only with products the student owns, clearly labelled as practice and not paid by the brand. Portfolio size is our guideline. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -58,6 +58,32 @@ Choose products from brands that advertise a lot (check the Meta Ad Library). La
 ::: callout mistake
 Using famous brands only (big global names). They rarely hire beginner creators directly. Smaller online brands are more likely to reply, and your practice video shows them exactly what you'd make.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the rules
+Label practice clearly.
+
+**You know it worked when** you know them.
+:::
+
+::: step 2. Choose 4 to 6
+Pick products.
+
+**You know it worked when** list exists.
+:::
+
+::: step 3. Fill the sheet
+Plan each.
+
+**You know it worked when** rows filled.
+:::
+
+## If something goes wrong
+
+- **No product:** use items you own.
+- **Too ambitious:** start small.
+- **Label as practice.**
 
 ::: checklist My practice plan
 

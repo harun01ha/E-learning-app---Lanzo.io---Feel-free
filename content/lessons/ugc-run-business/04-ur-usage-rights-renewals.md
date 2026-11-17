@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Usage rights are set by contract: channels (organic, paid), duration, territory. Written 2026-11-14."
+verifyNotes: "Usage rights are set by contract: channels (organic, paid), duration, territory. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Makeinfluence: Creator whitelisting, Spark Ads and Partnership Ads explained",
@@ -36,15 +36,31 @@ Your face in someone's ad is worth money every month it runs. If you don't track
 
 > "Hi [name], the paid usage for the videos we made in January ends on 31 March. If you'd like to keep running them, renewal for 3 months is $X. Shall I send the invoice?"
 
-::: step List all active usage
+## Do it, step by step
+
+::: step 1. Make the tracker
+Add dates.
+
+**You know it worked when** tracker exists.
 :::
 
-::: step Add end dates to your calendar
-2 weeks before.
+::: step 2. Fill jobs
+Add each job.
+
+**You know it worked when** rows exist.
 :::
 
-::: step Send renewals on time
+::: step 3. Set reminders
+Add calendar alerts.
+
+**You know it worked when** alerts set.
 :::
+
+## If something goes wrong
+
+- **Brand keeps using:** invoice.
+- **Date missed:** message them.
+- **Not legal advice.**
 
 ::: callout tip
 Check the Meta Ad Library and TikTok's ad library for your face. If a brand runs your video past the end date, send the renewal message politely.

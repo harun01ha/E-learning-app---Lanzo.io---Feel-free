@@ -3,12 +3,12 @@ slug: fr-project-pipeline
 title: Managing your project pipeline
 summary: "See every active project, its deadline and next step on one board, so nothing slips when you have several clients."
 outcome: "All active projects are on one board with deadlines, owners and next steps."
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Tool-agnostic (Trello, Notion, Asana, a sheet). Written 2026-11-14."
+verifyNotes: "Tool-agnostic (Trello, Notion, Asana, a sheet). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Trello: Kanban boards",
@@ -33,20 +33,31 @@ With one client, you remember everything. With four, you won't. A single project
 
 Each card: client, deliverable, **deadline**, **next step**.
 
-::: step Create the board
+## Do it, step by step
+
+::: step 1. Make the board
+Columns.
+
+**You know it worked when** exists.
 :::
 
-::: step Add every active project
-Split big projects into deliverables.
+::: step 2. Add projects
+All current.
+
+**You know it worked when** listed.
 :::
 
-::: step Plan Monday morning
-10 minutes: what must move this week?
+::: step 3. Review weekly
+Move cards.
+
+**You know it worked when** updated.
 :::
 
-::: step Chase "waiting on client" cards
-A friendly nudge after 2 days.
-:::
+## If something goes wrong
+
+- **Too many in progress:** limit.
+- **Stuck cards:** note why.
+- **Keep it simple.**
 
 ::: callout tip
 Cards stuck in "Waiting on client" for a week are a risk to your deadline. Agree in your contract that deadlines move if feedback is late.

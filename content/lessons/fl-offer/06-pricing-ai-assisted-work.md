@@ -3,12 +3,12 @@ slug: pricing-ai-assisted-work
 title: "Pricing AI-assisted work: charge for the result"
 summary: How to price fairly when AI makes you faster, how to handle AI tool costs, and how to talk honestly with clients about using AI without lowering your value.
 outcome: You know how to price and explain AI-assisted work honestly.
-estMinutes: 20
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Guidance follows the route decision on honest AI use (approved by Harun 2026-11-07). Example wording is ours. Reviewed 2026-11-07.
+verifyNotes: "Guidance follows the route decision on honest AI use (approved by Harun 2026-11-07). Example wording is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -49,6 +49,32 @@ What to avoid:
 ::: callout tip
 Some clients ask for "no AI" (for example, for copyright reasons). Respect it, and price the work accordingly, since it'll take longer.
 :::
+
+## Do it, step by step
+
+::: step 1. Price the result
+Not minutes.
+
+**You know it worked when** set.
+:::
+
+::: step 2. Add tool costs
+Include.
+
+**You know it worked when** included.
+:::
+
+::: step 3. Be honest about AI
+Line in the agreement.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Client wants lower price:** explain value.
+- **Clients forbid AI:** respect.
+- **Review.**
 
 ::: checklist Offer and price done
 

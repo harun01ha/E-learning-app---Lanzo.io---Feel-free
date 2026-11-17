@@ -3,12 +3,12 @@ slug: fr-positioning-specialist
 title: Positioning as a specialist
 summary: "Narrow your focus to a type of client or problem, so you stand out and can charge more."
 outcome: "You've chosen a specialist position and updated your profiles to match."
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google Search Central: Creating helpful content",
@@ -34,14 +34,31 @@ sources:
 
 Look at your best clients (effective rate, enjoyment, results). What do they have in common?
 
-::: step Review your best 3 clients
+## Do it, step by step
+
+::: step 1. List ways to specialise
+Options.
+
+**You know it worked when** listed.
 :::
 
-::: step Choose one focus
+::: step 2. Use your data
+Pick.
+
+**You know it worked when** chosen.
 :::
 
-::: step Update your one-line pitch and profiles
+::: step 3. Update your pitch
+New line.
+
+**You know it worked when** updated.
 :::
+
+## If something goes wrong
+
+- **Too narrow:** broaden slightly.
+- **Unsure:** test.
+- **Review.**
 
 ::: callout tip
 You can still accept other work. Specialising is about how you market, not a rule against everything else.

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US Copyright Office Part 2 report (Jan 2025, summarised by Authors Alliance 20 Feb 2025): purely AI-generated material without sufficient human control is not protected; human selection, arrangement and modification can be. EU AI Act Article 50 disclosure for deepfakes from 2 Aug 2026. Policy wording follows the route decision on honest AI use (Harun, 2026-11-07). General information, not legal advice."
+verifyNotes: "US Copyright Office Part 2 report (Jan 2025, summarised by Authors Alliance 20 Feb 2025): purely AI-generated material without sufficient human control is not protected; human selection, arrangement and modification can be. EU AI Act Article 50 disclosure for deepfakes from 2 Aug 2026. Policy wording follows the route decision on honest AI use (Harun, 2026-11-07). General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Authors Alliance: the US Copyright Office report on AI and copyrightability (Feb 2025)"
     url: "https://www.authorsalliance.org/2025/02/20/copyrightability-and-artificial-intelligence-a-new-report-from-the-u-s-copyright-office/"
@@ -57,6 +57,32 @@ And for content for the public: label realistic AI images, video and voices wher
 ::: callout tip
 Some clients ban AI completely in their contracts. Read contracts carefully and follow them. If AI is banned, price for the extra time.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the confidentiality rule
+What may go into AI tools.
+
+**You know it worked when** rule written.
+:::
+
+::: step 2. Check the copyright point
+What the client owns.
+
+**You know it worked when** noted.
+:::
+
+::: step 3. Add the disclosure line
+To your agreement.
+
+**You know it worked when** added.
+:::
+
+## If something goes wrong
+
+- **Client forbids AI:** respect it.
+- **Unsure:** ask a lawyer.
+- **Not legal advice.**
 
 ::: checklist AI policy ready
 

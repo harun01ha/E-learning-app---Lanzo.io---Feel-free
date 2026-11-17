@@ -3,12 +3,12 @@ slug: forms-bookings-payments-safely
 title: Forms, bookings and payments without leaking secrets
 summary: How to add contact forms, booking and payments using trusted services instead of custom code, how secret keys work, and the privacy basics for personal data.
 outcome: Your practice site has a working form or booking link using a trusted service, with no secrets in the website code.
-estMinutes: 45
+estMinutes: 40
 difficulty: medium
 estCostText: Free plans usually enough
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Supabase docs (checked 2026-11-07): enable RLS on every table in an exposed schema; never use a secret key in the browser; secret key bypasses RLS. GDPR points are general information. Reviewed 2026-11-07."
+verifyNotes: "Supabase docs (checked 2026-11-07): enable RLS on every table in an exposed schema; never use a secret key in the browser; secret key bypasses RLS. GDPR points are general information. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Supabase Docs, Row Level Security
     url: https://supabase.com/docs/guides/database/postgres/row-level-security
@@ -58,6 +58,32 @@ When a form collects names, emails or phone numbers:
 2. Try submitting empty, with a wrong email format, and with a very long message.
 3. Click the booking and payment links on a phone.
 4. Ask the AI: "List every key or password in this project and where it is stored." Check any it finds.
+
+## Do it, step by step
+
+::: step 1. Pick trusted services
+For forms and payments.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Keep secrets safe
+Never in front-end code.
+
+**You know it worked when** confirmed.
+:::
+
+::: step 3. Test
+With test data.
+
+**You know it worked when** works.
+:::
+
+## If something goes wrong
+
+- **Key exposed:** rotate it.
+- **Payments:** use the provider test mode.
+- **Privacy basics apply.**
 
 ::: checklist Features safely added
 

@@ -3,12 +3,12 @@ slug: scope-revisions-exclusions
 title: Scope, revisions and what isn't included
 summary: How to write a scope of work that stops endless changes, set a fair revision limit, and price extra work politely.
 outcome: You have a scope-of-work template with revision limits and an extras price list.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Template draws on contract checklists in the LCF and Elon guides (research only). General information, not legal advice. Reviewed 2026-11-07.
+verifyNotes: "Template draws on contract checklists in the LCF and Elon guides (research only). General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -53,6 +53,32 @@ Keep a short extras list, for example (example prices):
 ::: callout tip
 Delays by the client matter too. Write: "If content or feedback arrives late, the delivery date moves by the same number of days."
 :::
+
+## Do it, step by step
+
+::: step 1. Write the scope page
+One page.
+
+**You know it worked when** exists.
+:::
+
+::: step 2. Define revisions
+Number.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Add extras
+Prices.
+
+**You know it worked when** listed.
+:::
+
+## If something goes wrong
+
+- **Client pushes:** point to scope.
+- **Unclear:** rewrite.
+- **Not legal advice.**
 
 ::: checklist Scope template ready
 

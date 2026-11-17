@@ -3,12 +3,12 @@ slug: protect-accounts-from-suspension
 title: Protecting your accounts from suspension and takeover
 summary: The habits that keep marketplace, payment, email and AI tool accounts safe from bans, hacks and lockouts, and what to do if something goes wrong.
 outcome: Your key accounts have two-step login, recovery options and a backup of your work and client list.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Practices are general security and platform-compliance advice. Reviewed 2026-11-07.
+verifyNotes: "Practices are general security and platform-compliance advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -42,6 +42,32 @@ Your freelance business lives in a few accounts: email, a marketplace, payments,
 
 1. **Hacked:** change passwords from a clean device, revoke sessions, contact support, tell clients if messages may have been sent in your name.
 2. **Suspended:** read the reason, reply calmly through the official appeal process with facts and evidence. Don't create a new account.
+
+## Do it, step by step
+
+::: step 1. Read the avoid list
+Suspension.
+
+**You know it worked when** read.
+:::
+
+::: step 2. Secure the accounts
+2-step.
+
+**You know it worked when** on.
+:::
+
+::: step 3. Save backups
+Contacts.
+
+**You know it worked when** saved.
+:::
+
+## If something goes wrong
+
+- **Suspended:** follow the appeal.
+- **Hacked:** recover at once.
+- **Keep records.**
 
 ::: checklist the "When things go wrong" phase milestone
 

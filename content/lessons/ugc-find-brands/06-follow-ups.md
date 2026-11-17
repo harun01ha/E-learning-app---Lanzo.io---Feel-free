@@ -3,12 +3,12 @@ slug: ugc-follow-ups
 title: Follow-ups that aren't annoying
 summary: When and how to follow up on pitches, what to add each time, and when to stop.
 outcome: You have two follow-up templates and a schedule for every pitch you send.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Follow-up timing is our guideline. Reviewed 2026-11-07.
+verifyNotes: "Follow-up timing is our guideline. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -53,6 +53,32 @@ Don't just write "Just checking in!". Give a reason to reply:
 ::: callout mistake
 Following up five or six times. After two follow-ups, more emails hurt your reputation and break the opt-out spirit of email rules.
 :::
+
+## Do it, step by step
+
+::: step 1. Set the schedule
+Add follow-up dates.
+
+**You know it worked when** dates are in the tracker.
+:::
+
+::: step 2. Add something new
+Add a new idea.
+
+**You know it worked when** the text is written.
+:::
+
+::: step 3. Send
+Send follow-ups.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **Still no reply:** stop after two.
+- **Annoying:** be brief.
+- **Be polite.**
 
 ::: checklist My follow-ups
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Hook rate ≈ 3-second views ÷ impressions; hold rate ≈ views to 15s or ThruPlays ÷ impressions. Definitions vary by brand. Written 2026-11-14."
+verifyNotes: "Hook rate ≈ 3-second views ÷ impressions; hold rate ≈ views to 15s or ThruPlays ÷ impressions. Definitions vary by brand. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "TikTok: About Creative Center",
@@ -40,15 +40,31 @@ Brands judge your videos by numbers. Creators who understand them and ask for th
 
 > "If you can share how the videos performed (hook rate, CTR or CPA), I'll use it to make the next batch even stronger."
 
-::: step Learn the five terms
+## Do it, step by step
+
+::: step 1. Ask the brand for numbers
+Message the brand and ask for views, click-through rate and cost per sale of your video.
+
+**You know it worked when** you have at least two numbers.
 :::
 
-::: step Ask your last 3 brands for results
+::: step 2. Compare with the brand average
+Ask what the usual numbers are for their ads.
+
+**You know it worked when** you can say better, same or worse.
 :::
 
-::: step Note what worked
-Which hooks, which formats.
+::: step 3. Write one lesson
+Note what the numbers say about your hook or script.
+
+**You know it worked when** one lesson is saved.
 :::
+
+## If something goes wrong
+
+- **Brand will not share:** ask for a screenshot of the top line only.
+- **Little data:** wait a week.
+- **Never claim results you were not given.**
 
 ::: checklist Ad results
 

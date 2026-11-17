@@ -3,12 +3,12 @@ slug: personal-outreach-with-ai
 title: Personal outreach with AI help, without sounding like a robot
 summary: A short outreach message structure, how to use AI to research and draft without losing the personal touch, and how to measure what works.
 outcome: You have an outreach template and have sent your first 20 personal messages.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Message structure and metrics are our guidelines. Reviewed 2026-11-07.
+verifyNotes: "Message structure and metrics are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -46,6 +46,32 @@ Track per 20 messages: replies, positive replies, calls booked. Our guideline: a
 ::: callout mistake
 "Hi, I'm a freelancer offering web design, SEO, social media, apps and more. Let me know if you need anything!" No research, no reason, no specific offer.
 :::
+
+## Do it, step by step
+
+::: step 1. Draft the message
+Under 100 words.
+
+**You know it worked when** drafted.
+:::
+
+::: step 2. Add the free insight
+One real observation.
+
+**You know it worked when** added.
+:::
+
+::: step 3. Check and send
+Edit by hand.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **Sounds robotic:** rewrite.
+- **Facts wrong:** verify.
+- **Do not send in bulk.**
 
 ::: checklist Outreach running
 

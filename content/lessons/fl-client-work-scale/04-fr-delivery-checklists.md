@@ -3,12 +3,12 @@ slug: fr-delivery-checklists
 title: Delivery checklists
 summary: "Write a checklist for each service you deliver, so quality stays high whether you're rushed, tired or have help."
 outcome: "Your main service has a written delivery checklist used on every project."
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Builds on Quality checks before delivery. Written 2026-11-14."
+verifyNotes: "Builds on Quality checks before delivery. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Trello: Kanban boards",
@@ -32,18 +32,31 @@ Pilots use checklists not because they forget how to fly, but because small slip
 - Backup set
 - Handover video recorded
 
-::: step Pick your main service
+## Do it, step by step
+
+::: step 1. Copy the example
+Adapt it.
+
+**You know it worked when** checklist exists.
 :::
 
-::: step Write 8 to 15 checks
-From past mistakes and client feedback.
+::: step 2. Add your checks
+Per service.
+
+**You know it worked when** added.
 :::
 
-::: step Add it to every project card
+::: step 3. Use it
+On a delivery.
+
+**You know it worked when** ticked.
 :::
 
-::: step Improve it after each project
-:::
+## If something goes wrong
+
+- **Checklist ignored:** shorten.
+- **Missed items:** add them.
+- **Review quarterly.**
 
 ::: checklist Delivery checklist
 

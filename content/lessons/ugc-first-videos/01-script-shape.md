@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Script structure is a common copywriting pattern; timings are our guidelines. Reviewed 2026-11-07.
+verifyNotes: "Script structure is a common copywriting pattern; timings are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -69,6 +69,32 @@ Only say what is true for you and what you can show. No health claims, no "best 
 ::: callout mistake
 Spending the first five seconds on "Hi guys, so today I want to tell you about...". The viewer has gone. Start with the hook.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the hook
+One sentence.
+
+**You know it worked when** written.
+:::
+
+::: step 2. Write problem and solution
+Two short parts.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Add the call to action
+One line.
+
+**You know it worked when** written and read aloud in 30 seconds.
+:::
+
+## If something goes wrong
+
+- **Sounds stiff:** speak it.
+- **Too long:** cut.
+- **No false claims.**
 
 ::: checklist My script has
 

@@ -3,12 +3,12 @@ slug: project-handover-and-close
 title: Handover and the end of a project
 summary: How to deliver final files and access, get sign-off, send the final invoice, remove your access and close the project cleanly.
 outcome: You have a project close checklist.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checklist is ours; ties to handover lessons in the Skill track: vibe coding websites and tools (optional) and Skill track: AI automation (optional) phases. Reviewed 2026-11-07."
+verifyNotes: "Checklist is ours; ties to handover lessons in the Skill track: vibe coding websites and tools (optional) and Skill track: AI automation (optional) phases. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -35,6 +35,32 @@ How a project ends is what clients remember. A clean handover with everything or
 ::: callout tip
 Put a reminder in your calendar 30 days after delivery to check in: "How's everything working?" This is often where the next project starts.
 :::
+
+## Do it, step by step
+
+::: step 1. Use the close checklist
+Tick.
+
+**You know it worked when** done.
+:::
+
+::: step 2. Send the sign-off message
+Template.
+
+**You know it worked when** sent.
+:::
+
+::: step 3. Send the final invoice
+Due date.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **No sign-off:** set a deadline.
+- **Files missing:** send again.
+- **Keep a copy.**
 
 ::: checklist Close checklist ready
 

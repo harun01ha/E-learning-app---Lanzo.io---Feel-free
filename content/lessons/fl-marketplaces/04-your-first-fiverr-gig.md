@@ -3,12 +3,12 @@ slug: your-first-fiverr-gig
 title: Your first Fiverr gig
 summary: Turn your three-tier offer into a Fiverr gig, with a clear title, packages, description, requirements and FAQ.
 outcome: Your first gig is published with three packages.
-estMinutes: 60
+estMinutes: 40
 difficulty: easy
 estCostText: Free to list; Fiverr keeps 20% of each order
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Fiverr guide (3 Aug 2026): 20% commission including extras; funds held 14 days after completion (7 for some levels). Gig sections general; check Fiverr Help for current gig editor steps. Reviewed 2026-11-07."
+verifyNotes: "Fiverr guide (3 Aug 2026): 20% commission including extras; funds held 14 days after completion (7 for some levels). Gig sections general; check Fiverr Help for current gig editor steps. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Fiverr: Fiverr vs Upwork guide (3 Aug 2026)"
     url: https://www.fiverr.com/resources/guides/business/fiverr-vs-upwork
@@ -44,6 +44,32 @@ Set times you can always meet, even with a busy week. Late deliveries hurt your 
 ::: callout warning
 Only show real work in gig images. Practice projects must be labelled. No fake stats, borrowed screenshots or other sellers' work.
 :::
+
+## Do it, step by step
+
+::: step 1. Open Fiverr seller
+Create gig.
+
+**You know it worked when** editor opens.
+:::
+
+::: step 2. Fill sections
+Title, packages.
+
+**You know it worked when** saved.
+:::
+
+::: step 3. Publish
+Click.
+
+**You know it worked when** gig live.
+:::
+
+## If something goes wrong
+
+- **Gig not approved:** edit.
+- **Prices too low:** raise.
+- **Read rules.**
 
 ::: checklist Gig published
 

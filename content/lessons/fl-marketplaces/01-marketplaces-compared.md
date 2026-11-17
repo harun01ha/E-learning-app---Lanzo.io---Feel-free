@@ -3,12 +3,12 @@ slug: marketplaces-compared
 title: "Marketplaces compared: Upwork, Fiverr, Contra and others"
 summary: How the main freelance marketplaces work, what they charge freelancers in 2026, who they suit, and how to choose one to focus on first.
 outcome: You've chosen one marketplace to start with, and you know its fees.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free to join; fees taken from earnings; Upwork Connects cost extra
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-07: Upwork Help (service fee 0-15% per contract, locked when proposal/offer/contract is sent; Connects $0.15 each). Fiverr guide dated 3 Aug 2026 (20% commission incl. extras; funds held 14 days, 7 for Top Rated, Seller Plus Premium and Pro). Contra (free profile, commission-free payments). Freelancer.com and PeoplePerHour fees not checked: students must check their fee pages. Fees change; recheck before teaching."
+verifyNotes: "Checked 2026-11-07: Upwork Help (service fee 0-15% per contract, locked when proposal/offer/contract is sent; Connects $0.15 each). Fiverr guide dated 3 Aug 2026 (20% commission incl. extras; funds held 14 days, 7 for Top Rated, Seller Plus Premium and Pro). Contra (free profile, commission-free payments). Freelancer.com and PeoplePerHour fees not checked: students must check their fee pages. Fees change; recheck before teaching.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Upwork Help, Freelancer Service Fee
     url: https://support.upwork.com/hc/en-us/articles/211062538
@@ -67,6 +67,32 @@ Start with **one**. Add a second only when the first is running smoothly.
 ::: callout tip
 Fees feel high, but marketplaces bring clients, payment protection and trust. Count the fee as part of your cost of finding clients, and include it in your prices.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the comparison
+Table.
+
+**You know it worked when** you read it.
+:::
+
+::: step 2. Check current fees
+Open each fee page.
+
+**You know it worked when** fees noted.
+:::
+
+::: step 3. Choose one
+Pick one.
+
+**You know it worked when** chosen.
+:::
+
+## If something goes wrong
+
+- **Fees changed:** use the page.
+- **Too many:** one first.
+- **Read terms.**
 
 ::: checklist Marketplace chosen
 

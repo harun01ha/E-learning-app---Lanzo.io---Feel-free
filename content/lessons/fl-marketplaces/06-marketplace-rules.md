@@ -3,12 +3,12 @@ slug: marketplace-rules
 title: "Marketplace rules: payments on platform, no unpaid tests, one account"
 summary: The rules that get freelancers banned, what Upwork's terms say about going around the platform and free work, and how to keep your account safe.
 outcome: You know the main marketplace rules and have a list of things you'll never do.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Upwork Terms of Use (checked 2026-11-07): 3.3 no asking for free work in proposals; 3.5 'You can't go around us', no sharing contact details before a contract. Fiverr has similar rules; check its Terms of Service and Community Standards. Reviewed 2026-11-07."
+verifyNotes: "Upwork Terms of Use (checked 2026-11-07): 3.3 no asking for free work in proposals; 3.5 'You can't go around us', no sharing contact details before a contract. Fiverr has similar rules; check its Terms of Service and Community Standards. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Upwork Terms of Use
     url: https://www.upwork.com/legal
@@ -47,6 +47,32 @@ Many scams start with a "client" asking to move to WhatsApp, Telegram or email (
 ::: callout warning
 Using a VPN to pretend to be in another country, or letting someone else use your account, is a fast way to be banned on most platforms.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the rules
+Key ones.
+
+**You know it worked when** listed.
+:::
+
+::: step 2. Write your replies
+Off-platform requests.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Check your account
+One account only.
+
+**You know it worked when** confirmed.
+:::
+
+## If something goes wrong
+
+- **Client asks to pay outside:** decline.
+- **Duplicate account:** close.
+- **Read terms.**
 
 ::: checklist My never list
 

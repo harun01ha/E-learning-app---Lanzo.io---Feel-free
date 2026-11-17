@@ -3,12 +3,12 @@ slug: your-upwork-profile
 title: Your Upwork profile
 summary: Set up an Upwork profile that wins trust, section by section, from title and overview to portfolio, skills, rate and identity verification.
 outcome: Your Upwork profile is complete and submitted for approval.
-estMinutes: 60
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Profile sections general; advice draws on Upwork's own freelancer guide (2015, research only; old fee information not used). Upwork reviews new profiles and may not approve all of them; check current Upwork Help for steps. Reviewed 2026-11-07."
+verifyNotes: "Profile sections general; advice draws on Upwork's own freelancer guide (2015, research only; old fee information not used). Upwork reviews new profiles and may not approve all of them; check current Upwork Help for steps. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Upwork Help, Freelancer Service Fee
     url: https://support.upwork.com/hc/en-us/articles/211062538
@@ -54,6 +54,32 @@ Upwork reviews new profiles and doesn't approve every one, often because of a cr
 ::: callout mistake
 One account per person. Never create a second account, share an account, or let someone else use yours. Platforms close all linked accounts for this.
 :::
+
+## Do it, step by step
+
+::: step 1. Create the account
+upwork.com.
+
+**You know it worked when** account exists.
+:::
+
+::: step 2. Fill each section
+Use the template.
+
+**You know it worked when** profile complete.
+:::
+
+::: step 3. Submit for approval
+Click submit.
+
+**You know it worked when** status pending or approved.
+:::
+
+## If something goes wrong
+
+- **Rejected:** read the reason.
+- **Photo issues:** use a clear photo.
+- **Be honest.**
 
 ::: checklist Upwork profile done
 

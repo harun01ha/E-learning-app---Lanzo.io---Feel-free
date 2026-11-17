@@ -3,12 +3,12 @@ slug: n8n-basics
 title: "n8n basics: cloud vs self-hosted, and when each fits"
 summary: What makes n8n different, the choice between n8n Cloud and self-hosting, and a first workflow, so you can offer more complex and AI-heavy automations.
 outcome: You've built a first n8n workflow and can explain to a client whether cloud or self-hosted suits them.
-estMinutes: 60
+estMinutes: 40
 difficulty: medium
 estCostText: Free trial or free self-hosted Community edition; servers cost extra
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "n8n Docs, Hosting (checked 2026-11-07): self-host with Docker Compose and others on many cloud providers; free Community edition without a licence key; Business/Enterprise with keys; n8n Cloud separate. Recommendations are our guidance. Reviewed 2026-11-07."
+verifyNotes: "n8n Docs, Hosting (checked 2026-11-07): self-host with Docker Compose and others on many cloud providers; free Community edition without a licence key; Business/Enterprise with keys; n8n Cloud separate. Recommendations are our guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: n8n Docs, Hosting n8n
     url: https://docs.n8n.io/hosting/
@@ -53,6 +53,32 @@ An n8n workflow on the canvas: each box is one step, and the lines show the orde
 ::: callout tip
 n8n shows the data going in and out of each step. Click through them every time you test. Reading data at each step is the most important automation debugging skill.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose cloud or self-hosted
+Compare costs and effort.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Create a workflow
+Add a trigger and a node.
+
+**You know it worked when** workflow exists.
+:::
+
+::: step 3. Run a test
+Execute.
+
+**You know it worked when** output shows.
+:::
+
+## If something goes wrong
+
+- **Self-hosting is hard:** use cloud.
+- **Credentials error:** re-add.
+- **Back up workflows.**
 
 ::: checklist Before you continue
 

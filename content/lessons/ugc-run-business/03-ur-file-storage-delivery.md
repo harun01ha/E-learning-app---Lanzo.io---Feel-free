@@ -3,12 +3,12 @@ slug: ur-file-storage-delivery
 title: File storage and delivery system
 summary: "Organise your raw and final files so you can deliver fast, find old work and never lose a project."
 outcome: "You have a folder system, a backup and a delivery template."
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Cloud storage from a few dollars a month
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google Drive",
@@ -41,14 +41,31 @@ Two copies: one on a drive, one in the cloud. Delete raw files only after the ti
 
 > "Hi [name], here are the final videos: [link]. Included: 3 videos, 2 hooks each, 9:16 and 1:1. Usage: [terms]. Invoice attached."
 
-::: step Create the folder template
+## Do it, step by step
+
+::: step 1. Set the folders
+Create them.
+
+**You know it worked when** exist.
 :::
 
-::: step Set up a backup
+::: step 2. Back up
+Use two places.
+
+**You know it worked when** backup is done.
 :::
 
-::: step Save the delivery message
+::: step 3. Write the message
+Save template.
+
+**You know it worked when** saved.
 :::
+
+## If something goes wrong
+
+- **Lost file:** restore.
+- **Storage full:** archive.
+- **Test backups.**
 
 ::: checklist Files
 

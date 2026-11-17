@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Subscription offers need clear limits (one active request, response times). Consumer cancellation rules apply if you sell to individuals (FTC, EU). Written 2026-11-14."
+verifyNotes: "Subscription offers need clear limits (one active request, response times). Consumer cancellation rules apply if you sell to individuals (FTC, EU). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Stripe: Billing for subscriptions",
@@ -35,17 +35,31 @@ Some clients need a steady flow of small tasks: social posts, design requests, e
 
 Price ÷ realistic hours per month ≥ your hourly minimum.
 
-::: step Choose the service
+## Do it, step by step
+
+::: step 1. Design it
+Deliverables.
+
+**You know it worked when** designed.
 :::
 
-::: step Set limits and speed
+::: step 2. Check it pays
+Math.
+
+**You know it worked when** positive.
 :::
 
-::: step Check the hourly maths
+::: step 3. Offer
+To one client.
+
+**You know it worked when** sent.
 :::
 
-::: step Offer to one client
-:::
+## If something goes wrong
+
+- **Churn:** check value.
+- **Time exceeds price:** reprice.
+- **Track hours.**
 
 ::: checklist Subscription
 

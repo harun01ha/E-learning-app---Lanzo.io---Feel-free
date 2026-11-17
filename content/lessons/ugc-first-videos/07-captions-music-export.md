@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "TikTok Commercial Music Library: free for TikTok Business Accounts, over 1 million tracks; licence covers TikTok posts and ads only; General Sound Library is for personal, non-commercial use (Soundstripe, updated 16 Sep 2026). Export settings and caption safe area are our guidelines. Checked 2026-11-07."
+verifyNotes: "TikTok Commercial Music Library: free for TikTok Business Accounts, over 1 million tracks; licence covers TikTok posts and ads only; General Sound Library is for personal, non-commercial use (Soundstripe, updated 16 Sep 2026). Export settings and caption safe area are our guidelines. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Soundstripe: TikTok music library for creators and brands (2026)",
@@ -73,6 +73,32 @@ Play every file to the end on your phone before sending.
 ::: callout mistake
 Adding a trending song because it makes the video feel alive. The brand can't run it as an ad, and the platform may mute it or reject it.
 :::
+
+## Do it, step by step
+
+::: step 1. Add captions
+Use auto captions and fix errors.
+
+**You know it worked when** captions are correct.
+:::
+
+::: step 2. Pick safe music
+Use licensed music only.
+
+**You know it worked when** track is licensed.
+:::
+
+::: step 3. Export
+Use the settings.
+
+**You know it worked when** file ready.
+:::
+
+## If something goes wrong
+
+- **Music muted:** swap it.
+- **Caption errors:** fix.
+- **Check licence.**
 
 ::: checklist Before export
 

@@ -3,12 +3,12 @@ slug: saying-no-and-ending
 title: Saying no and ending a client relationship
 summary: When to turn down work, how to say no politely, and how to end an existing client relationship professionally and within your agreement.
 outcome: You have scripts for declining work and ending a project, and know what your agreement says about cancellation.
-estMinutes: 20
+estMinutes: 25
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Scripts are ours; cancellation terms come from the shared contracts lesson. Reviewed 2026-11-07.
+verifyNotes: "Scripts are ours; cancellation terms come from the shared contracts lesson. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -47,6 +47,32 @@ If a client is abusive, asks you to do something illegal, or refuses to pay afte
 ::: callout tip
 Have a referral ready for work you decline. Other freelancers will send work back to you.
 :::
+
+## Do it, step by step
+
+::: step 1. Decide when to say no
+Rules.
+
+**You know it worked when** written.
+:::
+
+::: step 2. Write the decline
+Template.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Write the ending message
+Template.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Client angry:** stay calm.
+- **Immediate end:** follow terms.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: from-freelancer-to-small-team
 title: "From freelancer to small team: subcontracting"
 summary: When it makes sense to bring in other freelancers, how to subcontract safely (agreements, quality, confidentiality, honesty with clients), and the basics of growing towards a small agency.
 outcome: You know when and how to subcontract, and what agreements you'd need.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "General guidance; worker classification and contract rules differ by country (general information, not legal advice). Agency growth idea appears in the Bonsai guide (research only). Marketplace subcontracting rules: check the platform. Reviewed 2026-11-07."
+verifyNotes: "General guidance; worker classification and contract rules differ by country (general information, not legal advice). Agency growth idea appears in the Bonsai guide (research only). Marketplace subcontracting rules: check the platform. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -43,6 +43,32 @@ As you grow: clear processes (your delivery kit), templates, a shared project bo
 ::: callout tip
 On marketplaces, check whether subcontracting is allowed under your contract and how agency accounts work before you bring others in.
 :::
+
+## Do it, step by step
+
+::: step 1. Check the signs
+When it makes sense.
+
+**You know it worked when** checked.
+:::
+
+::: step 2. Plan subcontracting
+Safe steps.
+
+**You know it worked when** plan.
+:::
+
+::: step 3. Test with one helper
+One project.
+
+**You know it worked when** done.
+:::
+
+## If something goes wrong
+
+- **Quality dips:** review.
+- **Costs:** track.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

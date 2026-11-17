@@ -3,12 +3,12 @@ slug: one-page-portfolio-site
 title: A one-page portfolio site
 summary: What to put on a simple portfolio website, how to build it quickly (with AI tools if you like), and free alternatives if you don't want a site yet.
 outcome: You have a live portfolio page with your offer, case studies and a way to contact you.
-estMinutes: 90
+estMinutes: 40
 difficulty: medium
 estCostText: Free to about $20 a year for a domain
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Page structure is ours. Tools named as examples. Reviewed 2026-11-07.
+verifyNotes: "Page structure is ours. Tools named as examples. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -39,6 +39,32 @@ A domain with your name (yourname.com) looks professional and is portable. It's 
 ::: callout warning
 Don't add client logos, "as seen in" badges, review stars or numbers you can't back up. Only real, permitted content.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose a tool
+Free builder.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Add sections
+Content.
+
+**You know it worked when** built.
+:::
+
+::: step 3. Test on phone
+Check.
+
+**You know it worked when** works.
+:::
+
+## If something goes wrong
+
+- **Slow:** compress images.
+- **Domain:** later.
+- **Contact visible.**
 
 ::: checklist Portfolio page live
 

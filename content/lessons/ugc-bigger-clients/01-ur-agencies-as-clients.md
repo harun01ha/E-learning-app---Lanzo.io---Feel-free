@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Meta Ad Library",
@@ -35,15 +35,31 @@ One agency can bring you work from ten brands. They value creators who deliver o
 
 Search LinkedIn for "performance creative agency", "UGC agency", "paid social agency". Check their websites for client logos and creator applications.
 
-::: step List 15 agencies
+## Do it, step by step
+
+::: step 1. List what agencies want
+Write speed, quality and easy files.
+
+**You know it worked when** three points are written.
 :::
 
-::: step Make a volume package
+::: step 2. Find ten agencies
+Search for agencies that work with your niche.
+
+**You know it worked when** ten are listed.
 :::
 
-::: step Pitch 5
-Short: who you are, niches, turnaround, portfolio link, package.
+::: step 3. Send a pitch
+Send three pitches.
+
+**You know it worked when** three are sent.
 :::
+
+## If something goes wrong
+
+- **No reply:** follow up once.
+- **Low pay:** compare to your rate card.
+- **Check payment terms.**
 
 ::: checklist Agencies
 

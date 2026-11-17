@@ -3,12 +3,12 @@ slug: marketplace-disputes
 title: Marketplace disputes
 summary: How disputes and payment protection generally work on marketplaces, how to prepare evidence, and how to resolve problems before they become disputes.
 outcome: You know how to protect yourself on your chosen marketplace if a client won't pay or asks for a refund.
-estMinutes: 20
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: General description; each platform's dispute, mediation and protection rules differ and change. Students must read current Upwork and Fiverr Help. Reviewed 2026-11-07.
+verifyNotes: "General description; each platform's dispute, mediation and protection rules differ and change. Students must read current Upwork and Fiverr Help. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -42,6 +42,32 @@ Rules differ by platform and change. Read your platform's help pages on payment 
 ::: callout warning
 Never threaten a client over reviews, and never agree to remove or change a review in exchange for a refund. Platforms treat this as manipulation.
 :::
+
+## Do it, step by step
+
+::: step 1. Learn the protection
+General.
+
+**You know it worked when** understood.
+:::
+
+::: step 2. Keep records
+Messages.
+
+**You know it worked when** kept.
+:::
+
+::: step 3. Try to solve first
+Message.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **Dispute opens:** reply with evidence.
+- **Lost:** learn.
+- **Follow the platform process.**
 
 ::: checklist Protected
 

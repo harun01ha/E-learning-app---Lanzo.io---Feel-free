@@ -3,12 +3,12 @@ slug: linkedin-profile-for-clients
 title: Your LinkedIn profile for clients
 summary: How to turn a job-seeker LinkedIn profile into one that attracts clients, section by section, plus a simple posting habit.
 outcome: Your LinkedIn profile speaks to clients, and you've planned your first three posts.
-estMinutes: 45
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Profile sections general; LinkedIn Help has an article 'Create a LinkedIn Service Page' (page could not be opened from our tools on 2026-11-07, so steps are not repeated here). Posting habit is our guidance. Reviewed 2026-11-07."
+verifyNotes: "Profile sections general; LinkedIn Help has an article 'Create a LinkedIn Service Page' (page could not be opened from our tools on 2026-11-07, so steps are not repeated here). Posting habit is our guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -52,6 +52,32 @@ Comment thoughtfully on posts from people in your target client group. It's ofte
 ::: callout mistake
 Posting AI-written generic content with no personal experience. People scroll past it, and it can make you look like everyone else.
 :::
+
+## Do it, step by step
+
+::: step 1. Update each section
+Template.
+
+**You know it worked when** done.
+:::
+
+::: step 2. Add a headline
+Value.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Post weekly
+Habit.
+
+**You know it worked when** scheduled.
+:::
+
+## If something goes wrong
+
+- **No views:** post consistently.
+- **Profile mismatch:** align.
+- **Be honest.**
 
 ::: checklist Profile ready
 

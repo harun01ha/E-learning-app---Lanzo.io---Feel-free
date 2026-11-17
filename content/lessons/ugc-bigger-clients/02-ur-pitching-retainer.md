@@ -3,12 +3,12 @@ slug: ur-pitching-retainer
 title: Pitching a retainer
 summary: "Turn a happy one-off brand into a monthly retainer with a clear proposal."
 outcome: "You've sent a retainer proposal to one brand."
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Builds on Retainers in Grow. Written 2026-11-14."
+verifyNotes: "Builds on Retainers in Grow. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "JoinBrands: UGC creator rates",
@@ -35,14 +35,31 @@ Brands that run ads need new creatives every month because ads get tired. A reta
 
 Right after a brand says a video performed well, or orders a second time.
 
-::: step Pick a brand
+## Do it, step by step
+
+::: step 1. Write the proposal
+Add videos per month, price and term.
+
+**You know it worked when** a proposal exists.
 :::
 
-::: step Write the proposal
+::: step 2. Choose a client
+Pick one who liked your work.
+
+**You know it worked when** one is chosen.
 :::
 
-::: step Send it
+::: step 3. Send it
+Send after a good delivery.
+
+**You know it worked when** the message is sent.
 :::
+
+## If something goes wrong
+
+- **Client declines:** offer a smaller package.
+- **Unclear scope:** write numbers.
+- **Not legal advice.**
 
 ::: checklist Retainer
 

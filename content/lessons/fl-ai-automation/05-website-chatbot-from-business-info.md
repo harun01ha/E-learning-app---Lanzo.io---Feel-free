@@ -3,12 +3,12 @@ slug: website-chatbot-from-business-info
 title: A website chatbot that answers from the business's own information
 summary: Build a practice chatbot that answers only from a business's FAQ and pages, says it's an AI, hands over to a person, and refuses topics it shouldn't touch.
 outcome: You have a working practice chatbot that passes a 30-question test.
-estMinutes: 90
+estMinutes: 45
 difficulty: medium
 estCostText: Free trials; small AI usage costs
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "EU AI Act Article 50(1): people must be informed they are interacting with an AI system unless obvious; applies from 2 Aug 2026. Build steps are tool-agnostic. General information, not legal advice. Reviewed 2026-11-07."
+verifyNotes: "EU AI Act Article 50(1): people must be informed they are interacting with an AI system unless obvious; applies from 2 Aug 2026. Build steps are tool-agnostic. General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: EU AI Act Article 50 (transparency duties)
     url: https://artificialintelligenceact.eu/article/50/
@@ -54,6 +54,32 @@ Our guideline: launch only at 28 or more out of 30, and with zero invented facts
 ::: callout warning
 Tell users it's an AI. In the EU, the AI Act requires this from 2 August 2026 unless it's obvious. Everywhere, it's the honest thing to do and it builds trust.
 :::
+
+## Do it, step by step
+
+::: step 1. Collect the information
+Gather FAQs and policies.
+
+**You know it worked when** a document exists.
+:::
+
+::: step 2. Build the bot
+Use a chatbot tool.
+
+**You know it worked when** bot answers.
+:::
+
+::: step 3. Run the 30-question test
+Ask 30 questions.
+
+**You know it worked when** results are scored.
+:::
+
+## If something goes wrong
+
+- **Wrong answers:** add info.
+- **Made-up facts:** restrict to the document.
+- **Add a human contact.**
 
 ::: checklist Practice chatbot ready
 

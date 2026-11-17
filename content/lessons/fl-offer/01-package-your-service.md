@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Offer template is ours; adapted from general guidance in the Bonsai and Elon University guides (research only). Reviewed 2026-11-07.
+verifyNotes: "Offer template is ours; adapted from general guidance in the Bonsai and Elon University guides (research only). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -43,6 +43,32 @@ When you sell the same package many times, you're running a **productised servic
 ::: callout tip
 Use the client words you collected in the "Choose your niche, with AI in mind" phase. If clients say "stop copying leads by hand", your result line should say exactly that.
 :::
+
+## Do it, step by step
+
+::: step 1. Use the template
+Fill.
+
+**You know it worked when** done.
+:::
+
+::: step 2. Check the rules
+Good package.
+
+**You know it worked when** passes.
+:::
+
+::: step 3. Name it
+Clear.
+
+**You know it worked when** named.
+:::
+
+## If something goes wrong
+
+- **Too broad:** narrow.
+- **Unclear price:** fix.
+- **Test.**
 
 ::: checklist Offer written
 

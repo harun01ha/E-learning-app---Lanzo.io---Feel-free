@@ -3,12 +3,12 @@ slug: ai-steps-costs-and-keys
 title: "Adding AI steps: model costs, API keys and keeping them safe"
 summary: How to add an AI step to an automation (sorting, summarising, drafting), write instructions that give reliable results, estimate the cost, and handle API keys safely.
 outcome: Your practice automation has an AI step with clear instructions, a cost estimate and a safely stored key.
-estMinutes: 45
+estMinutes: 40
 difficulty: medium
 estCostText: A few dollars of AI usage for testing
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: AI providers price per amount of text (tokens) and change prices often; students must check the provider's pricing page. Key-handling rules are standard practice. Reviewed 2026-11-07.
+verifyNotes: "AI providers price per amount of text (tokens) and change prices often; students must check the provider's pricing page. Key-handling rules are standard practice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -56,6 +56,32 @@ To estimate:
 ::: callout warning
 **Client data and AI.** Before sending customer data to an AI provider, check the provider's data settings (for example whether data is used for training) and get the client's written approval. In the EU, the client's privacy policy must cover it.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick an AI step
+Choose a simple task.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Store the key safely
+Use the tool secret store.
+
+**You know it worked when** key is not in text.
+:::
+
+::: step 3. Estimate cost
+Price per run times volume.
+
+**You know it worked when** number written.
+:::
+
+## If something goes wrong
+
+- **Key leaked:** revoke and create a new one.
+- **Costs rise:** set a limit.
+- **Never share keys.**
 
 ::: checklist AI step added
 

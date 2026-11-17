@@ -3,12 +3,12 @@ slug: quality-checks-before-delivery
 title: Quality checks before you deliver
 summary: A three-pass quality check (brief, function, polish) for any deliverable, with special checks for AI-assisted work.
 outcome: You have a quality checklist you run before every delivery.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Checklist is ours. Reviewed 2026-11-07.
+verifyNotes: "Checklist is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -49,6 +49,32 @@ Clients judge you on the first version they see. Small errors (a typo, a broken 
 ::: callout tip
 Wait a few hours (or overnight) before your final pass. Fresh eyes catch more.
 :::
+
+## Do it, step by step
+
+::: step 1. Do three passes
+Content, detail, final.
+
+**You know it worked when** passes done.
+:::
+
+::: step 2. Check AI parts
+Facts and tone.
+
+**You know it worked when** checked.
+:::
+
+::: step 3. Deliver
+Send.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **Rushed:** schedule review time.
+- **Facts wrong:** verify.
+- **Sleep on it.**
 
 ::: checklist Quality routine ready
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Hooks must stay truthful; no fake claims or fake results (FTC, EU unfair practices). Written 2026-11-14."
+verifyNotes: "Hooks must stay truthful; no fake claims or fake results (FTC, EU unfair practices). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "TikTok: Misleading and false content (ad policy)",
@@ -39,15 +39,31 @@ The first 2 seconds decide if anyone sees the rest. Brands test many hooks with 
 
 Film 3 hooks, one body, and deliver them as separate files.
 
-::: step Write 20 hooks for your niche
+## Do it, step by step
+
+::: step 1. Pick one video
+Choose a finished script with a clear point.
+
+**You know it worked when** one script is chosen.
 :::
 
-::: step Film 3 per video
+::: step 2. Write five hooks
+Use five hook styles from the lesson on the same script.
+
+**You know it worked when** five hooks are written.
 :::
 
-::: step Price it
-Included, or a small add-on.
+::: step 3. Film and export
+Film each hook as a separate take.
+
+**You know it worked when** five files are exported.
 :::
+
+## If something goes wrong
+
+- **Hooks sound alike:** change the style.
+- **Too long:** keep under 3 seconds.
+- **Do not make false claims.**
 
 ::: callout warning
 Hooks must be honest. Don't say "I lost 5 kg" if you didn't, or promise results the product can't prove.

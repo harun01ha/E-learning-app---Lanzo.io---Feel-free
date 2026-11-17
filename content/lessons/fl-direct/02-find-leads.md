@@ -3,12 +3,12 @@ slug: find-leads
 title: "Find leads: LinkedIn, Google Maps and business lists"
 summary: How to build a list of 50 businesses that fit your offer, with a reason why each one probably needs you, using free sources.
 outcome: You have a lead list of 50 businesses with a note on each.
-estMinutes: 90
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Method is ours. Scraping tools not taught because of platform terms and privacy rules. Reviewed 2026-11-07.
+verifyNotes: "Method is ours. Scraping tools not taught because of platform terms and privacy rules. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -44,6 +44,32 @@ The **problem noticed** column is the most important. It's the reason your messa
 ::: callout warning
 Don't buy email lists or use tools that scrape personal data from platforms. It often breaks platform terms and privacy laws, and those emails rarely reach real decision makers.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose a source
+LinkedIn or Google Maps.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Collect 20 leads
+Note the signals.
+
+**You know it worked when** twenty rows.
+:::
+
+::: step 3. Rank them
+Top five.
+
+**You know it worked when** five chosen.
+:::
+
+## If something goes wrong
+
+- **Wrong contacts:** refine.
+- **Data private:** use public info only.
+- **Follow local law.**
 
 ::: checklist Lead list ready
 

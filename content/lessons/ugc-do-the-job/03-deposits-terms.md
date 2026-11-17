@@ -3,12 +3,12 @@ slug: ugc-deposits-and-terms
 title: Deposits and payment terms in practice
 summary: How to ask for a deposit without awkwardness, what to do with products and refunds, and when to start work.
 outcome: You have the exact messages you'll send to ask for a deposit and confirm payment terms on a new job.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Builds on the basics-phase payment lesson; amounts are our guidelines. Reviewed 2026-11-07.
+verifyNotes: "Builds on the basics-phase payment lesson; amounts are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -47,6 +47,32 @@ After two or three jobs paid on time, you can relax terms: for example no deposi
 ::: callout mistake
 Filming before the deposit arrives "to save time". If the brand disappears, you've lost the time and may have bought the product too.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the order of a job
+Quote, contract, deposit, work, balance.
+
+**You know it worked when** the order is written.
+:::
+
+::: step 2. Ask for the deposit
+Use the example text.
+
+**You know it worked when** the message is sent.
+:::
+
+::: step 3. Set the product rules
+Agree on products and refunds.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Deposit refused:** do a smaller job first.
+- **Late payment:** send a reminder.
+- **Not legal advice.**
 
 ::: checklist On every new job
 

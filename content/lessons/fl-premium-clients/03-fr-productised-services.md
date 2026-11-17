@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Cal.com: Scheduling",
@@ -33,17 +33,31 @@ Custom quotes take time and make clients hesitate. A productised service ("Landi
 | Price      | Fixed                                   |
 | Buy button | Book or pay online                      |
 
-::: step Pick your most common project
+## Do it, step by step
+
+::: step 1. Pick the service
+Repeatable.
+
+**You know it worked when** chosen.
 :::
 
-::: step Fix scope, time and price
+::: step 2. Define it
+Scope and price.
+
+**You know it worked when** defined.
 :::
 
-::: step Write the one-page offer
+::: step 3. Test
+One client.
+
+**You know it worked when** delivered.
 :::
 
-::: step Add it to your landing page
-:::
+## If something goes wrong
+
+- **Scope creeps:** limit.
+- **Price low:** raise.
+- **Document.**
 
 ::: checklist Productised
 

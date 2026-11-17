@@ -3,12 +3,12 @@ slug: ur-batching-shoots-calendar
 title: Batching shoots with a content calendar
 summary: "Film several brands' videos in planned shoot days, so you deliver on time and spend less time setting up."
 outcome: "You have a monthly content calendar with shoot days, edit days and delivery dates."
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "General workflow practice. Written 2026-11-14."
+verifyNotes: "General workflow practice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - { label: "CapCut", url: "https://www.capcut.com/", note: Editing }
 ---
@@ -34,15 +34,31 @@ Setting up lights, cleaning the space and getting camera-ready takes time. Doing
 - Outfits and backgrounds planned
 - Batteries, storage space, light checked
 
-::: step Make a calendar
-Shoot, edit and delivery days.
+## Do it, step by step
+
+::: step 1. Plan the month
+Add shoot days.
+
+**You know it worked when** dates are set.
 :::
 
-::: step Put all deadlines in
+::: step 2. Use the checklist
+On shoot day.
+
+**You know it worked when** checked.
 :::
 
-::: step Run your first batch day
+::: step 3. Review
+End of month.
+
+**You know it worked when** note written.
 :::
+
+## If something goes wrong
+
+- **Shoot delayed:** move.
+- **Too many:** reduce.
+- **Rest.**
 
 ::: checklist Batching
 

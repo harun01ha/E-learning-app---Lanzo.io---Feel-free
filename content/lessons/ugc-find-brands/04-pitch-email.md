@@ -3,12 +3,12 @@ slug: ugc-pitch-email
 title: Write a pitch email that gets replies
 summary: Write a short, personal pitch email that shows a brand what you'd make for them, and follow the basic email rules.
 outcome: You have a pitch email template and have sent your first ten personalised pitches.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC CAN-SPAM guide: applies to business-to-business commercial email; accurate headers and honest subject; identify as an ad; valid postal address; clear opt-out honoured within 10 business days; penalties up to $53,088 per email. EU rules on unsolicited marketing email differ by country (general information). Example template is ours. Checked 2026-11-07."
+verifyNotes: "FTC CAN-SPAM guide: applies to business-to-business commercial email; accurate headers and honest subject; identify as an ad; valid postal address; clear opt-out honoured within 10 business days; penalties up to $53,088 per email. EU rules on unsolicited marketing email differ by country (general information). Example template is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: CAN-SPAM Act compliance guide for business",
@@ -71,6 +71,32 @@ Send pitches on weekday mornings in the brand's time zone. Keep a log of what yo
 ::: callout mistake
 Attaching large video files. Send links. Attachments can land in spam, and unknown attachments look like the scams from the basics phase.
 :::
+
+## Do it, step by step
+
+::: step 1. Use the template
+Copy the template.
+
+**You know it worked when** a draft exists.
+:::
+
+::: step 2. Personalise
+Add one specific line.
+
+**You know it worked when** it is personal.
+:::
+
+::: step 3. Send ten
+Send to ten brands.
+
+**You know it worked when** ten are sent.
+:::
+
+## If something goes wrong
+
+- **No replies:** shorten.
+- **Bounce:** check the address.
+- **Follow email rules.**
 
 ::: checklist My pitch email
 

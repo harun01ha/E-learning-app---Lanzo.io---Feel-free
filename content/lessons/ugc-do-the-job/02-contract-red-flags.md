@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: "Free; a lawyer's review is optional and paid"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: General information about common contract terms, not legal advice. Red-flag list and wording are ours. Reviewed 2026-11-07.
+verifyNotes: "General information about common contract terms, not legal advice. Red-flag list and wording are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -68,6 +68,32 @@ Most brands accept reasonable changes. If they refuse everything, that tells you
 ::: callout mistake
 Signing because "everyone signs this". The creator is the one whose face is in the ad. Read every line about usage and likeness.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the eight red flags
+List them.
+
+**You know it worked when** you can name them.
+:::
+
+::: step 2. Check a contract
+Mark any in a real or sample contract.
+
+**You know it worked when** flags are marked.
+:::
+
+::: step 3. Ask for changes
+Use the example wording.
+
+**You know it worked when** a reply is drafted.
+:::
+
+## If something goes wrong
+
+- **Brand refuses:** walk away.
+- **Unclear:** ask a lawyer.
+- **Not legal advice.**
 
 ::: checklist Before I sign
 

@@ -3,12 +3,12 @@ slug: fr-master-agreements-sow
 title: Master agreements and statements of work
 summary: "Use a master agreement for the legal terms and short statements of work for each project, so repeat work is quick to start."
 outcome: "You understand MSA and SOW and have a SOW template."
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: Free, lawyer for the master agreement
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "MSA holds terms (payment, IP, liability, confidentiality); each SOW holds scope, timeline, price. Not legal advice. Written 2026-11-14."
+verifyNotes: "MSA holds terms (payment, IP, liability, confidentiality); each SOW holds scope, timeline, price. Not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "US Copyright Office: Works made for hire (Circular 30)",
@@ -35,15 +35,31 @@ With repeat clients, writing a full contract each time is slow. A master agreeme
 
 Big clients send their own. Watch for: payment in 60 to 90 days, unlimited liability, non-compete clauses, owning your tools. Ask for changes; it's normal.
 
-::: step Make a SOW template
+## Do it, step by step
+
+::: step 1. Learn MSA and SOW
+Difference.
+
+**You know it worked when** explained.
 :::
 
-::: step List your must-have MSA terms
+::: step 2. Read one carefully
+Highlight.
+
+**You know it worked when** marked.
 :::
 
-::: step Get a lawyer to check your MSA
-Once.
+::: step 3. Write a comment list
+Questions.
+
+**You know it worked when** sent.
 :::
+
+## If something goes wrong
+
+- **Terms heavy:** ask a lawyer.
+- **Payment terms long:** adjust.
+- **Not legal advice.**
 
 ::: checklist Agreements
 

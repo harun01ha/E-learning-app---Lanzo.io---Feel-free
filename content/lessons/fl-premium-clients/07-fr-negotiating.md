@@ -3,12 +3,12 @@ slug: fr-negotiating
 title: Negotiating
 summary: "Negotiate price, scope and terms calmly, by trading rather than discounting."
 outcome: "You have a list of trades you can offer and a script for price pushback."
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Cal.com: Scheduling",
@@ -34,14 +34,31 @@ Bigger clients negotiate as a habit. If you drop your price at the first push, t
 
 > "I understand. To reach that budget, we could remove X and Y and keep the core. Or keep everything and spread payments over 3 months. Which works better?"
 
-::: step Write your trade list
+## Do it, step by step
+
+::: step 1. Prepare trades
+What you give.
+
+**You know it worked when** list.
 :::
 
-::: step Set your walk-away price
+::: step 2. Use the pushback script
+Practice.
+
+**You know it worked when** used.
 :::
 
-::: step Practise the script
+::: step 3. Record the result
+Notes.
+
+**You know it worked when** written.
 :::
+
+## If something goes wrong
+
+- **Pressure:** pause.
+- **Discount asked:** trade scope.
+- **Walk away if needed.**
 
 ::: checklist Negotiation
 

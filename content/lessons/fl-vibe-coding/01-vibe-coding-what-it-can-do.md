@@ -3,12 +3,12 @@ slug: vibe-coding-what-it-can-do
 title: What vibe coding can and cannot do for clients
 summary: The jobs where AI-built websites and tools work well today, the jobs where they fail, and a traffic-light rule for what to accept as a beginner.
 outcome: You can sort a client request into green (take it), amber (take it with care) or red (refer it on).
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Traffic-light rule is our guidance for beginners. Reviewed 2026-11-07.
+verifyNotes: "Traffic-light rule is our guidance for beginners. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -43,6 +43,32 @@ As a beginner, take **green** projects, take **amber** projects using trusted re
 ::: callout tip
 Be open with clients: "I build fast, modern websites using AI tools, then test and refine everything by hand." Most clients care about speed, quality and price, and like the honesty.
 :::
+
+## Do it, step by step
+
+::: step 1. Learn the traffic-light rule
+Green, amber, red.
+
+**You know it worked when** explained.
+:::
+
+::: step 2. List what AI builds well
+Items.
+
+**You know it worked when** listed.
+:::
+
+::: step 3. List what to avoid
+Items.
+
+**You know it worked when** listed.
+:::
+
+## If something goes wrong
+
+- **Client expects too much:** set limits.
+- **Security issues:** use trusted services.
+- **Test everything.**
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: fr-subcontractor-contracts
 title: "Subcontractor contracts: IP and non-solicit"
 summary: "Use a contract that makes sure the work is yours to pass on to clients, and that subcontractors don't take your clients."
 outcome: "You have a subcontractor agreement covering IP, confidentiality, payment and non-solicitation."
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: Lawyer review recommended
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "IP must be assigned to you so you can assign it to the client. Non-solicit and non-compete enforceability varies by US state and EU country. Not legal advice. Written 2026-11-14."
+verifyNotes: "IP must be assigned to you so you can assign it to the client. Non-solicit and non-compete enforceability varies by US state and EU country. Not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "US Copyright Office: Works made for hire (Circular 30)",
@@ -36,14 +36,31 @@ You promise clients they'll own the work. But if a subcontractor made it and nev
 Non-solicit and non-compete rules differ by country and US state. Have a local lawyer review your template. This is general guidance, not legal advice.
 :::
 
-::: step Draft the agreement
+## Do it, step by step
+
+::: step 1. List clauses
+Scope, pay, IP and non-solicit.
+
+**You know it worked when** list exists.
 :::
 
-::: step Get it reviewed
+::: step 2. Draft the contract
+Use a template.
+
+**You know it worked when** draft exists.
 :::
 
-::: step Sign before the first task
+::: step 3. Ask a lawyer to review
+Before use.
+
+**You know it worked when** review is booked.
 :::
+
+## If something goes wrong
+
+- **They refuse IP clause:** do not hire.
+- **Local law differs:** ask a lawyer.
+- **Not legal advice.**
 
 ::: checklist Contract
 

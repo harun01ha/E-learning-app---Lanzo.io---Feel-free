@@ -3,12 +3,12 @@ slug: brief-to-build-plan
 title: Turn a client brief into a build plan and good prompts
 summary: How to turn a client's wishes into a one-page build plan (pages, sections, content, features), and how to write prompts that get good results from AI builders in fewer tries.
 outcome: You have a build plan template and a set of prompt patterns you can reuse on every project.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Templates and prompt patterns are ours. Reviewed 2026-11-07.
+verifyNotes: "Templates and prompt patterns are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -47,6 +47,32 @@ Never let the AI invent facts for a client: prices, qualifications, reviews, ope
 ## Keep a project prompt file
 
 Keep a document per project with the context prompt, the style rules and the plan. Paste the context at the start of each new session so the AI stays consistent.
+
+## Do it, step by step
+
+::: step 1. Write the plan
+One page.
+
+**You know it worked when** exists.
+:::
+
+::: step 2. Write prompts
+Patterns.
+
+**You know it worked when** saved.
+:::
+
+::: step 3. Keep a project prompt file
+Notes.
+
+**You know it worked when** file exists.
+:::
+
+## If something goes wrong
+
+- **AI ignores rules:** shorten prompts.
+- **Plan changes:** update.
+- **Version your work.**
 
 ::: checklist Before you continue
 

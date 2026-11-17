@@ -3,12 +3,12 @@ slug: automation-testing-error-alerts
 title: Testing, error alerts and what happens when something breaks
 summary: How to test an automation properly, set up alerts so failures are noticed, handle apps that change, and plan what the client does when something stops.
 outcome: Your practice automation has an error alert and a written "if it breaks" plan.
-estMinutes: 40
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Testing and alert practices are general; tool menus differ. Reviewed 2026-11-07.
+verifyNotes: "Testing and alert practices are general; tool menus differ. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -54,6 +54,32 @@ Write this for every client automation:
 ::: callout mistake
 Building an automation and never looking at it again. Check every client automation's run history at least once a month, or offer it as part of a care plan.
 :::
+
+## Do it, step by step
+
+::: step 1. Test properly
+Use edge cases.
+
+**You know it worked when** tests recorded.
+:::
+
+::: step 2. Add an alert
+Send an email on error.
+
+**You know it worked when** alert tested.
+:::
+
+::: step 3. Write the plan
+What if it breaks.
+
+**You know it worked when** plan written.
+:::
+
+## If something goes wrong
+
+- **Alerts spam:** filter.
+- **App changes:** retest monthly.
+- **Keep logs.**
 
 ::: checklist Ready for real use
 

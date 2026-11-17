@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "EU Directive 2011/7/EU (EUR-Lex, checked 2026-11-07): B2B interest from 30 days after invoice receipt if no date agreed; rate at least reference rate + 8 points; at least EUR 40 recovery compensation; contractual periods normally not over 60 days. NYC DCWP Freelance Isn't Free page: contracts of $800+ (incl. within 120 days) in writing; pay within 30 days of completion if no date; anti-retaliation. NY State expanded protections announced 22 Nov 2023. General information, not legal advice."
+verifyNotes: "EU Directive 2011/7/EU (EUR-Lex, checked 2026-11-07): B2B interest from 30 days after invoice receipt if no date agreed; rate at least reference rate + 8 points; at least EUR 40 recovery compensation; contractual periods normally not over 60 days. NYC DCWP Freelance Isn't Free page: contracts of $800+ (incl. within 120 days) in writing; pay within 30 days of completion if no date; anti-retaliation. NY State expanded protections announced 22 Nov 2023. General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "EUR-Lex: Directive 2011/7/EU on late payment"
     url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011L0007
@@ -65,6 +65,32 @@ General information, not legal advice. Rules differ by country, state and contra
 **Elsewhere in the US:** small claims court is a common route for smaller amounts. Limits and processes differ by state.
 
 **Marketplaces:** use the platform's payment protection and dispute process (lesson 3).
+
+## Do it, step by step
+
+::: step 1. Prevent first
+Deposit.
+
+**You know it worked when** in terms.
+:::
+
+::: step 2. Send a reminder
+Template.
+
+**You know it worked when** sent.
+:::
+
+::: step 3. Send final notice
+Template.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **No reply:** next steps in the lesson.
+- **Disputed:** talk.
+- **Not legal advice.**
 
 ::: checklist Late payment kit
 

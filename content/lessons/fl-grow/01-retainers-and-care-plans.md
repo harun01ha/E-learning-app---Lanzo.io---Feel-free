@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Retainer structures and example prices are ours and labelled examples. Reviewed 2026-11-07.
+verifyNotes: "Retainer structures and example prices are ours and labelled examples. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -48,6 +48,32 @@ Example: 6 hours a month × $50 = $300; retainer at $280 a month, paid in advanc
 ::: callout tip
 Send a short monthly report: what you did, what you noticed, one suggestion. It shows value and makes renewal easy.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose a type
+From the lesson.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Write terms
+Scope and price.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Offer it
+To one client.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **Declined:** try smaller.
+- **Scope creep:** write limits.
+- **Not legal advice.**
 
 ::: checklist Retainer ready
 

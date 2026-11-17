@@ -3,12 +3,12 @@ slug: document-and-hand-over-automation
 title: Documenting and handing over an automation
 summary: The one-page automation document, account ownership, a handover call, and how to turn automation projects into monthly support.
 outcome: You have an automation handover template and your practice project is fully documented.
-estMinutes: 30
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Template and support plan structure are ours; any prices are examples. Reviewed 2026-11-07.
+verifyNotes: "Template and support plan structure are ours; any prices are examples. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -46,6 +46,32 @@ An undocumented automation is a black box. If you're unavailable, the client is 
 ## Monthly support
 
 Automation clients often need small changes and checks. Offer a support plan (the "Run it like a real business" phase covers retainers): monthly run-history check, fixes after app changes, and a set number of hours for improvements.
+
+## Do it, step by step
+
+::: step 1. Write the one pager
+Purpose, steps and owner.
+
+**You know it worked when** document exists.
+:::
+
+::: step 2. Agree ownership
+Who owns accounts.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Hold the handover call
+20 minutes.
+
+**You know it worked when** done.
+:::
+
+## If something goes wrong
+
+- **Client ignores docs:** record a video.
+- **Accounts in your name:** move them.
+- **Offer monthly support.**
 
 ::: checklist Skill track done
 

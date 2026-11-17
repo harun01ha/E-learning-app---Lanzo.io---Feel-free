@@ -3,12 +3,12 @@ slug: ugc-invoice-and-wrap-up
 title: Invoice, wrap up and ask for more
 summary: Close each job properly with an invoice, a short thank-you, a request for a testimonial and an offer for the next round.
 outcome: You have a wrap-up routine that turns finished jobs into testimonials and repeat work.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Testimonial guidance follows the FTC rule on reviews and testimonials (in force 21 Oct 2024): real, unedited in meaning, not bought. Templates are ours. Reviewed 2026-11-07."
+verifyNotes: "Testimonial guidance follows the FTC rule on reviews and testimonials (in force 21 Oct 2024): real, unedited in meaning, not bought. Templates are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: Consumer Reviews and Testimonials Rule, questions and answers",
@@ -58,6 +58,32 @@ In your tracker: date, client, package, value, hours spent, usage end date, test
 ::: callout mistake
 Disappearing after delivery. Brands work with many creators; the one who checks in with fresh ideas gets the next brief.
 :::
+
+## Do it, step by step
+
+::: step 1. Send the invoice
+Send with the due date.
+
+**You know it worked when** it is sent.
+:::
+
+::: step 2. Record the job
+Add it to your tracker.
+
+**You know it worked when** a row exists.
+:::
+
+::: step 3. Ask for more
+Send the follow-up message.
+
+**You know it worked when** the message is sent.
+:::
+
+## If something goes wrong
+
+- **Late payment:** send reminders.
+- **No reply:** wait a week.
+- **Keep invoices.**
 
 ::: checklist Job closed
 
