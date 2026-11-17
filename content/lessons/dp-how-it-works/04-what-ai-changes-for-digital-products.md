@@ -3,12 +3,12 @@ slug: what-ai-changes-for-digital-products
 title: What AI changes, and why it makes standing out harder
 summary: AI makes products faster to build, so the market fills with similar products. Your edge is a specific buyer, real experience and careful checking.
 outcome: You know what to use AI for and where your own work makes the difference.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Our analysis; the source videos argue AI removes the "building wall" (research only). Reviewed 2026-11-07.
+verifyNotes: "Our analysis; the source videos argue AI removes the 'building wall' (research only). Reviewed 2026-11-07.  Steps added 2026-11-17; Payhip, Etsy and AI chat screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -39,6 +39,37 @@ All three videos say AI makes building easy. That's true, and it cuts both ways.
 | Generic tips                   | Your own steps, examples, mistakes and photos                      |
 | A pretty PDF                   | A product tested with five real buyers and improved                |
 | A sales page with big promises | A page with clear limits, real samples and honest reviews          |
+
+## Do it, step by step
+
+::: step 1. Run the one-prompt test
+Open a free AI chat and type: "Give me a [your product idea] for [who it's for]." Read the full answer. Copy it into a note.
+
+**You know it worked when** you have the AI's answer saved in a note.
+:::
+
+::: step 2. Mark what is missing
+Under the answer write three things your product would have that this answer does not: your own examples, tested steps, a finished spreadsheet, real photos, or checked facts.
+
+**You know it worked when** you have three things written, and each one is something only you can add.
+:::
+
+::: step 3. Pick jobs for AI
+Write three jobs you will give to AI (for example first drafts, outlines, spreadsheet formulas) and three that stay with you (facts, examples, final choices).
+
+**You know it worked when** two lists of three are written.
+:::
+
+::: step 4. Check one fact
+Take one fact, number or price from the AI answer. Search for it on an official or trusted site and write whether it was right.
+
+**You know it worked when** you have checked one fact and noted right or wrong.
+:::
+
+## If something goes wrong
+
+- **The AI answer is already good enough.** Then your product needs to be narrower, tested or more personal. Go back to the "Easy to copy / Hard to copy" table.
+- **You can't think of three things.** Talk to one person who has the problem and write what they say.
 
 ::: callout tip
 Use AI as a fast assistant, not as the author. You decide what goes in, you check every fact, and you add what only you know.

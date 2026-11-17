@@ -3,12 +3,12 @@ slug: digital-product-money
 title: "How the money works: fees, refunds and honest numbers"
 summary: Where each dollar of a sale goes, why low prices need many buyers, and how refunds and taxes change what you keep.
 outcome: You can work out what you keep from one sale and how many sales a month your goal really needs.
-estMinutes: 20
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip fees checked on payhip.com on 2026-11-07 (Free 5%, Plus $29/month + 2%, Pro $99/month + 0%). Card processing of about 2.9% + $0.30 is an example; check your payment provider. All sale numbers are examples, not predictions."
+verifyNotes: "Payhip fees checked on payhip.com on 2026-11-07 (Free 5%, Plus $29/month + 2%, Pro $99/month + 0%). Card processing of about 2.9% + $0.30 is an example; check your payment provider. All sale numbers are examples, not predictions.  Steps added 2026-11-17; Payhip, Etsy and AI chat screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Payhip plans compared with Teachable and Gumroad
     url: https://payhip.com/teachable-vs-gumroad
@@ -60,6 +60,43 @@ Some buyers will ask for refunds. Plan for it:
 - Set a clear refund policy before your first sale (phase 8 shows how).
 - In the EU, buyers can usually cancel within 14 days unless they agreed, at checkout, to get the download straight away and lose that right (phase 2 explains this).
 - A product that's clear and does what the page says gets very few refund requests.
+
+## Do it, step by step
+
+::: step 1. Build the sale sheet
+Open a sheet and name a tab "One sale". In A1 to B1 type: Item, Amount. In A2 type "Price" and B2 `27`. In A3 "Platform fee 5%" and in B3 `=-0.05*B2`. In A4 "Card fee" and in B4 `=-(0.029*B2+0.3)`. In A5 "I keep" and in B5 `=SUM(B2:B4)`.
+
+**You know it worked when** B5 shows about 24.57.
+:::
+
+::: step 2. Use your own price
+Change B2 to a price you might charge. Write down what you keep.
+
+**You know it worked when** you know your take-home per sale in dollars.
+:::
+
+::: step 3. Work out your sales goal
+In A8 type "Goal per month" with 500 in B8. In A9 type "Sales needed" and in B9 `=ROUNDUP(B8/B5,0)`. Do it again with a goal of 100.
+
+**You know it worked when** a goal of 500 at a price of 27 shows 21 sales, and 100 shows 5 sales.
+:::
+
+::: step 4. Work out the visitors
+In A10 type "Visitors at 1 in 100" and in B10 `=B9*100`. In A11 type "Visitors at 3 in 100" and in B11 `=ROUNDUP(B9/0.03,0)`.
+
+**You know it worked when** you see 2,100 and 700 visitors for 21 sales.
+:::
+
+::: step 5. Check the Plus plan
+In A13 type "Plus plan break-even sales per month" and in B13 `=29/0.03`.
+
+**You know it worked when** B13 shows about 967 and you can say you'll stay on the free plan until your sales reach that.
+:::
+
+## If something goes wrong
+
+- **Your numbers look too small.** They are real. Raise the price, add a second product, or work on how people find you.
+- **Fees differ on your platform.** Replace 5% and 2.9% + $0.30 with the fees your platform shows on its pricing page.
 
 ::: callout warning
 Never count income before it arrives. Payment platforms can hold money for new sellers, and refunds and chargebacks come out later. Spend from money you've received, not from sales you expect.

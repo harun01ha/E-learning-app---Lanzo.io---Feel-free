@@ -3,12 +3,12 @@ slug: free-demand-research
 title: "Free demand research: search suggestions, Reddit, reviews and trends"
 summary: Five free ways to see what real people search for and complain about, so your product answers questions people are already asking.
 outcome: You have a research sheet with real searches, questions and complaints for each of your three ideas.
-estMinutes: 40
+estMinutes: 60
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube autocomplete and comment research from source video 2 (research only). Pinterest Trends features per Pinterest Help (needs a Pinterest account; top weekly trends visible without one). Google Trends shows relative interest, not search numbers. Reviewed 2026-11-07."
+verifyNotes: "YouTube autocomplete and comment research from source video 2 (research only). Pinterest Trends features per Pinterest Help (needs a Pinterest account; top weekly trends visible without one). Google Trends shows relative interest, not search numbers. Reviewed 2026-11-07.  Steps added 2026-11-17; Payhip, Etsy and AI chat screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Pinterest Help, Pinterest Trends
     url: https://help.pinterest.com/en/business/article/pinterest-trends
@@ -58,6 +58,44 @@ Avoid topics that are falling fast or only spike for one week a year, unless you
 | Idea                  | Searches I found                                         | Questions and complaints                    | Existing products        | Trend  |
 | --------------------- | -------------------------------------------------------- | ------------------------------------------- | ------------------------ | ------ |
 | Night-shift meal prep | "meal prep for night shift nurses", "night shift snacks" | "I eat junk at 3am", "no microwave at work" | 2 books, a few templates | Steady |
+
+## Do it, step by step
+
+::: step 1. Make the research sheet
+Open a sheet with columns: Idea, Searches I found, Questions and complaints, Existing products, Trend. Type your top three ideas in column A.
+
+**You know it worked when** three ideas and five headers are there.
+:::
+
+::: step 2. Collect search suggestions
+For each idea open YouTube, Google and Pinterest. Type the topic slowly and write the suggestions. Add letters (a, b, c) to reveal more. Paste the ones that match your person into column B.
+
+**You know it worked when** each idea has at least five suggestions.
+:::
+
+::: step 3. Read comments and Reddit
+Open the most-watched video for each idea and read 20 comments. Then search Reddit with your topic plus "help" or "struggling" and read two popular posts. Write three questions or complaints in column C, in the buyers' own words.
+
+**You know it worked when** column C has three quotes for each idea.
+:::
+
+::: step 4. Check Google Trends
+Open Google Trends, type each idea's main phrase, set the time range to the past five years and the region to your main market. Write Growing, Steady, Falling or Seasonal in column E.
+
+**You know it worked when** every idea has a trend word.
+:::
+
+::: step 5. Count existing products
+Search each idea on Etsy and Google with "template" or "guide". Write how many products you see on the first page in column D.
+
+**You know it worked when** column D has a number for every idea.
+:::
+
+## If something goes wrong
+
+- **Google Trends shows "not enough data".** The phrase is too narrow. Try a more general phrase from the same topic.
+- **No comments or posts.** Use a related broader topic to find the same audience.
+- **You feel lost in the research.** Limit yourself to 15 minutes per idea and write what you have.
 
 ::: callout tip
 Paste a batch of comments or reviews into an AI chat and ask it to group them into the main problems. Then read the originals yourself; AI can miss the emotion that sells.

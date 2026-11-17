@@ -3,12 +3,12 @@ slug: one-person-one-problem
 title: One person, one problem, one result
 summary: Narrow your idea to one specific type of person with one problem and one clear result. Specific products are easier to make, easier to find and easier to buy.
 outcome: You have a one-sentence promise for each idea on your shortlist.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: '"I help [person] get [result] without [obstacle]" formula and the HIT test (hyper-specific, intriguing, transformation) adapted from source video 3 (research only). Reviewed 2026-11-07.'
+verifyNotes: "''I help [person] get [result] without [obstacle]' formula and the HIT test (hyper-specific, intriguing, transformation) adapted from source video 3 (research only). Reviewed 2026-11-07.'  Steps added 2026-11-17; Payhip, Etsy and AI chat screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -43,6 +43,37 @@ Examples:
 3. **A clear change?** Is the "before" and "after" obvious, not just "more information"?
 
 If any answer is no, narrow the person, the problem or the result further.
+
+## Do it, step by step
+
+::: step 1. Narrow each idea
+Take your three ideas. For each, write the broad version and then a specific version with one person and one problem. Use the examples in the table as a model.
+
+**You know it worked when** each idea has a broad and a specific line.
+:::
+
+::: step 2. Write the promise
+Fill in the sentence "This helps [person] to [result] without [obstacle]" for each idea.
+
+**You know it worked when** three sentences are written and none says "everyone".
+:::
+
+::: step 3. Run the three questions
+For each promise answer: Specific? Interesting? A clear change? Write yes or no. If a promise has a no, narrow it once and test again.
+
+**You know it worked when** at least two promises have three yes answers.
+:::
+
+::: step 4. Ask a friend
+Read the three promises aloud to one friend and ask which they would click on, and why. Write their answer without arguing.
+
+**You know it worked when** you have a friend's choice and one reason.
+:::
+
+## If something goes wrong
+
+- **A promise is too long.** Cut it to one result and one person.
+- **A friend says they would click none.** Ask what they'd need to see, and rewrite.
 
 ::: callout tip
 You're not stuck with this forever. Start narrow, prove it sells, then widen later with a second product for a nearby group.

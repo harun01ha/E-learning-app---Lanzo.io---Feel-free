@@ -3,12 +3,12 @@ slug: spot-the-guru-traps
 title: Spot the guru traps
 summary: How to recognise income claims, fake proof and "sell the shovels" pitches, so you learn from free content without being pulled into bad decisions.
 outcome: You can watch any "make money with digital products" video and separate useful methods from sales tactics.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Patterns observed across the three source videos (research only). FTC guidance on earnings claims linked below; re-check the page before each review."
+verifyNotes: "Patterns observed across the three source videos (research only). FTC guidance on earnings claims linked below; re-check the page before each review.  Steps added 2026-11-17; Payhip, Etsy and AI chat screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: FTC rule on fake reviews and testimonials (2024)
     url: https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials
@@ -47,6 +47,37 @@ Free videos still contain good methods. From the ones that shaped this route we 
 - collect emails from day one
 
 Keep the method. Ignore the income promises and the pressure.
+
+## Do it, step by step
+
+::: step 1. Pick a video
+Search YouTube for "how to sell digital products" and open one popular video. Open a note and write its title and the channel name.
+
+**You know it worked when** the title and channel are in your note.
+:::
+
+::: step 2. Count the red flags
+While you watch, tick each red flag from the table you hear or see (income numbers, "passive", discount links, countdown timers, payment screenshots, "afternoon"). Write the time in the video where each appears.
+
+**You know it worked when** you have a list of red flags with times, or a note saying none appeared.
+:::
+
+::: step 3. Check the description
+Open the video description and look for "affiliate", "commission" or links with a code. Write whether the presenter earns from tools they recommend.
+
+**You know it worked when** you wrote yes, no or not stated.
+:::
+
+::: step 4. Keep one method
+Write one method from the video worth trying, with the income promises removed.
+
+**You know it worked when** one method is written in a plain sentence.
+:::
+
+## If something goes wrong
+
+- **The video seems honest.** Good. Write what makes it honest, such as showing real numbers with fees and refunds, and use it as your standard.
+- **You feel pressure to buy a course.** Wait seven days before buying anything. If it still seems useful, check reviews from independent places.
 
 ::: callout warning
 One AI app builder shown in our research added fake customer reviews to the sales page automatically. If any tool does this for you, delete them before publishing. Fake reviews can break the law and destroy trust.

@@ -3,12 +3,12 @@ slug: your-three-lists
 title: "Your three lists: what you know, what you've solved, what people pay for"
 summary: A simple exercise to find product ideas in your own experience. Where the three lists overlap is where your first product should come from.
 outcome: You have a shortlist of three product ideas based on your own knowledge and experience.
-estMinutes: 25
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Based on the three-circle method in source video 3 (research only), adapted and written in our words. Reviewed 2026-11-07."
+verifyNotes: "Based on the three-circle method in source video 3 (research only), adapted and written in our words. Reviewed 2026-11-07.  Steps added 2026-11-17; Payhip, Etsy and AI chat screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -53,6 +53,38 @@ Your best ideas appear on all three lists: **you know it, you've solved it, and 
 | Meal prep for shift workers | Yes       | Yes (3 years of night shifts) | Yes (books, apps, templates) | Yes   |
 | Rock collecting             | Yes       | No                            | No                           | No    |
 | Etsy shop setup             | Some      | Yes (my own shop)             | Yes                          | Yes   |
+
+## Do it, step by step
+
+::: step 1. Set a timer and write list 1
+Set a 10-minute timer. In a sheet or note write everything you know: work skills, tools, life experience, hobbies. Don't judge. Stop only at the timer.
+
+**You know it worked when** you have at least 20 items.
+:::
+
+::: step 2. Write list 2
+Answer the four questions in the lesson and write the problems you solved. Aim for at least 8 items.
+
+**You know it worked when** you have at least 8 problems solved, in plain words.
+:::
+
+::: step 3. Mark list 3
+Open a sheet with columns: Idea, I know it, I solved it, People pay, Keep?. Type your best 8 to 10 ideas. For "People pay", search each idea on Etsy or Google with the word "template" or "guide" and write yes, maybe or no.
+
+**You know it worked when** every idea has yes, maybe or no in all three columns.
+:::
+
+::: step 4. Find the overlap
+In E2 type `=COUNTIF(B2:D2,"Yes")` and copy it down. Keep the three ideas with the highest count.
+
+**You know it worked when** a row with three Yes shows 3 and you have circled three ideas.
+:::
+
+## If something goes wrong
+
+- **Your list is stuck at 10.** Ask two friends what they would ask you for help with.
+- **Your best ideas are all about making money online.** Without real results of your own, choose another topic for now.
+- **You have too many 3s.** Choose the three you would enjoy working on for two months.
 
 ::: callout tip
 Ideas that feel "too basic" to you are often the best ones. What's obvious to you after years of doing it is exactly what a beginner needs.
