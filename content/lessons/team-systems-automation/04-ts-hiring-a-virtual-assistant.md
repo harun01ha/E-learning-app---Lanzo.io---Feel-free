@@ -3,12 +3,12 @@ slug: ts-hiring-a-virtual-assistant
 title: "Hiring a virtual assistant: where, cost and a paid test task"
 summary: Find, test and start working with a remote assistant safely, using a paid trial before any longer commitment.
 outcome: You have a job post, a paid test task and a shortlist of candidates for your first helper.
-estMinutes: 35
+estMinutes: 60
 difficulty: medium
 estCostText: "Rates vary widely by country and skill, from about $5 to $40+ an hour [verify]"
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Rates are broad ranges from marketplace listings; check current rates. Platform fees change. Written 2026-11-14.
+verifyNotes: "Rates are broad ranges from marketplace listings; check current rates. Platform fees change. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Upwork Help: Freelancer Service Fee",
@@ -35,21 +35,55 @@ Include: the exact tasks (copy from your SOP), hours per week, time zone overlap
 
 ## Always use a paid test
 
-::: step Create a small real task
-Something that takes 1 to 3 hours and has a clear right answer. Example: "Answer these 10 sample customer messages using our SOP."
+## Before you start
+
+- **An SOP** for the task you want to hand off.
+- **A budget** per month you can afford.
+- **An account** on a marketplace such as Upwork.
+
+## Do it, step by step
+
+::: step 1. Write the job post
+Include the exact tasks copied from your SOP, hours per week, time zone, tools used, how you pay, and the proof question: "Start your reply with your favourite tool for X". Keep it to one screen.
+
+**You know it worked when** a stranger knows exactly what the job is.
 :::
 
-::: step Pay 2 or 3 candidates for the test
-Pay their normal rate. A paid test respects their time and attracts better people.
+::: step 2. Post it
+On Upwork choose **Post a job**, paste the text, set fixed price or hourly, add skills and publish. Invite 5 people you like from the search.
+
+**You know it worked when** the post is live and invitations are sent.
 :::
 
-::: step Score the results
-Accuracy, following the SOP, writing quality, questions asked, deadline kept.
+::: step 3. Create the paid test
+Write a small real task of 1 to 3 hours with a clear right answer, for example "Answer these 10 sample messages using the SOP".
+
+**You know it worked when** the test has a deadline and an answer key.
 :::
 
-::: step Start small
-Hire the best for a 30-day trial with limited hours and limited access (next lessons).
+::: step 4. Pay 2 or 3 candidates
+Create a separate small contract for each and pay their normal rate for the test through the marketplace.
+
+**You know it worked when** each test has a funded contract.
 :::
+
+::: step 5. Score the results
+In a sheet score accuracy, SOP following, writing, questions asked and deadline, each 1 to 5, and add the total with `=SUM(B2:F2)`.
+
+**You know it worked when** one candidate has the highest total and you know why.
+:::
+
+::: step 6. Start a 30-day trial
+Hire the best on a limited number of hours and limited access, with a review at day 30.
+
+**You know it worked when** the contract states hours, access and the review date.
+:::
+
+## If something goes wrong
+
+- **Nobody applies:** raise the rate a bit, simplify the job or invite more people.
+- **A candidate asks to pay outside the platform:** say no.
+- **The test result is poor:** check whether your SOP was unclear before blaming the person.
 
 ## Budget honestly
 

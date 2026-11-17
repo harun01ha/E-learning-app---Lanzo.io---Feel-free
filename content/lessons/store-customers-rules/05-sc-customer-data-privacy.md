@@ -3,12 +3,12 @@ slug: sc-customer-data-privacy
 title: Customer data and privacy as you grow
 summary: Handle customer names, addresses and emails safely under GDPR and US state privacy laws as your list and team grow.
 outcome: You know what customer data you hold, who can see it, how long you keep it, and your privacy policy matches.
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "GDPR applies when you offer goods or services to people in the EU. Several US states (for example California) have privacy laws with size thresholds; small sellers may fall below them but marketplace and email rules still apply. Written 2026-11-14."
+verifyNotes: "GDPR applies when you offer goods or services to people in the EU. Several US states (for example California) have privacy laws with size thresholds; small sellers may fall below them but marketplace and email rules still apply. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "European Commission: Data protection rules for businesses",
@@ -49,17 +49,51 @@ At the start, customer data is a few orders. As you grow, it becomes thousands o
 - Have one email address for privacy requests and answer within one month (GDPR).
 - Report a data breach quickly: under GDPR, within 72 hours to your data protection authority when it is a risk to people.
 
-::: step Make your data map
-Fill the table for your business.
+## Before you start
+
+- **Your store, email tool and help desk** logins.
+- **Your computer's Downloads folder.**
+- **Your privacy policy** page.
+
+This is general information, not legal advice.
+
+## Do it, step by step
+
+::: step 1. Build the data map
+Create a table with four columns: Data, Where stored, Who can see it, Kept for. Fill rows for order details, email list, support messages and exports, using the table in the lesson.
+
+**You know it worked when** every place customer data lives is listed.
 :::
 
-::: step Check your privacy policy
-It should list what you collect, why, which tools receive it, and how to contact you.
+::: step 2. Check the privacy policy
+Open your privacy page. Check it lists what you collect, why, which tools receive it, how long you keep it and how to contact you. Add anything missing. Shopify has a policy generator under **Settings**, **Policies**.
+
+**You know it worked when** the policy matches your data map line by line.
 :::
 
-::: step Clean up
-Delete old exports and remove apps you no longer use.
+::: step 3. Turn on cookie consent
+In Shopify open **Settings**, **Customer privacy** and enable the banner for EU and UK visitors.
+
+**You know it worked when** a visitor from a private browser window sees the consent banner.
 :::
+
+::: step 4. Set up a privacy contact
+Create an address such as privacy@yourshop.com or use your support address. Add it to the policy and note that you answer within one month.
+
+**You know it worked when** a test email arrives in your inbox.
+:::
+
+::: step 5. Clean up
+Delete old CSV exports from your computer and drive. Remove unused apps from your store admin (**Apps**, then **Delete**).
+
+**You know it worked when** your Downloads folder has no customer lists and unused apps are gone.
+:::
+
+## If something goes wrong
+
+- **A customer asks for their data:** collect it from your tools and reply within one month.
+- **You suspect a leak:** change passwords, note the date and ask a lawyer about the 72-hour rule for a data protection authority.
+- **Marketplace buyers in your list:** remove them unless they signed up themselves.
 
 ::: callout warning
 Never copy marketplace buyer emails into your newsletter. It breaks platform rules and privacy law.

@@ -3,12 +3,12 @@ slug: sc-reviews-what-is-legal
 title: "Reviews in the US and EU: what is legal"
 summary: Know exactly what you may and may not do to get reviews under the US FTC rule and EU consumer law.
 outcome: Your review requests follow US and EU rules, and you know which tactics can get you fined or banned.
-estMinutes: 25
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "FTC final rule (effective October 2024) bans fake reviews, buying positive or negative reviews, undisclosed insider reviews, review suppression and fake social media indicators; civil penalties per violation. EU Directive 2019/2161 requires sellers who show reviews to say whether and how they check them are from real buyers and bans fake reviews. Written 2026-11-14."
+verifyNotes: "FTC final rule (effective October 2024) bans fake reviews, buying positive or negative reviews, undisclosed insider reviews, review suppression and fake social media indicators; civil penalties per violation. EU Directive 2019/2161 requires sellers who show reviews to say whether and how they check them are from real buyers and bans fake reviews. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC final rule banning fake reviews and testimonials",
@@ -54,17 +54,51 @@ Reviews sell. That is why rules around them are strict, and getting stricter. In
 
 If you show reviews on your own store, the EU requires you to say whether and how you make sure they come from real buyers. One line on your page is enough, for example: "Reviews are collected only from verified buyers after delivery."
 
-::: step Audit your review requests
-Check every automatic email or insert. Remove any reward linked to a star rating.
+## Before you start
+
+- **Your review request emails, inserts and app settings.**
+- **Your product pages** with the reviews section.
+- **Your Service SOP.**
+
+This is general information, not legal advice.
+
+## Do it, step by step
+
+::: step 1. List every way you ask for reviews
+Write each: post-purchase email, package insert, review app, marketplace request, social post. For each note who gets it and what it says.
+
+**You know it worked when** you have a list of every request with its text.
 :::
 
-::: step Add the EU line
-Under your reviews section, state how reviews are collected and checked.
+::: step 2. Remove rewards tied to stars
+Open each message and delete any gift, discount or promise connected to a rating or to leaving a review only if it is positive. Check that every buyer receives the request, not only happy ones.
+
+**You know it worked when** no message mentions stars with a reward and no filter sends requests only to happy customers.
 :::
 
-::: step Brief your team
-Add "never ask for 5 stars, never write or buy reviews" to your service SOP.
+::: step 3. Use the platform's own tools
+On Amazon open the order in Seller Central and choose **Request a Review**. On Etsy requests are automatic. On your own store use a review app that sends to all verified buyers.
+
+**You know it worked when** requests go out from the platform tool or review app.
 :::
+
+::: step 4. Add the EU line
+Under your reviews section add a line such as "Reviews are collected only from verified buyers after delivery." Edit it in the theme editor as a text block.
+
+**You know it worked when** the line shows under the reviews on a phone.
+:::
+
+::: step 5. Add the rule to your SOP
+In your Service SOP write "never ask for 5 stars, never write or buy reviews, never hide genuine negative reviews, tell any helper".
+
+**You know it worked when** the rule is written and each helper has read it.
+:::
+
+## If something goes wrong
+
+- **A friend wrote a review:** if the platform allows, ask them to delete it or disclose the relationship.
+- **A fake negative review:** report through the platform's tool with proof.
+- **A review app hides negatives:** turn off that setting.
 
 ::: callout mistake
 An insert card saying "Leave 5 stars and get a free gift". It breaks platform rules and the law. A neutral card asking for honest feedback is fine where the platform allows inserts.

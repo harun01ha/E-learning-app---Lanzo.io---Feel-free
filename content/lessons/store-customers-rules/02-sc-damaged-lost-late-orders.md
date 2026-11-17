@@ -3,12 +3,12 @@ slug: sc-damaged-lost-late-orders
 title: "Damaged, lost and late orders: who pays"
 summary: Decide in advance how you handle damaged, lost and late parcels, and when the supplier, carrier or platform pays instead of you.
 outcome: You have a written rule for damaged, lost and late orders and know how to claim costs back.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "FTC Mail Order Rule: ship within the stated time or within 30 days if no time is given, and offer a refund if you cannot (FTC). EU: risk passes to the consumer only when they receive the goods (Consumer Rights Directive art. 20). Written 2026-11-14."
+verifyNotes: "FTC Mail Order Rule: ship within the stated time or within 30 days if no time is given, and offer a refund if you cannot (FTC). EU: risk passes to the consumer only when they receive the goods (Consumer Rights Directive art. 20). Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: Business Guide to the Mail, Internet, or Telephone Order Merchandise Rule",
@@ -46,17 +46,49 @@ Parcels get lost, crushed and delayed. It is part of selling physical products. 
 
 Carriers, suppliers and print companies only accept claims within a set number of days. Write each partner's limit in your SOP and claim weekly.
 
-::: step Write your rules
-Copy the table into your service SOP and adjust it to your route.
+## Before you start
+
+- **Your supplier, printer or fulfilment partner's claim pages.**
+- **Your carriers' claim pages.**
+- **Your Service SOP** document.
+
+## Do it, step by step
+
+::: step 1. Copy the rules table
+In your Service SOP paste the problem table. Change each line to your route, for example drop "Supplier or printer" if you ship yourself.
+
+**You know it worked when** each problem has a customer remedy and a claim source.
 :::
 
-::: step Collect partner claim rules
-For each supplier, printer and carrier, note how to claim, what proof is needed and the time limit.
+::: step 2. Collect each partner's claim process
+For each supplier, printer and carrier, open its help page or contract and note: how to claim, what proof is needed, and the time limit in days. If you cannot find it, send a short email asking.
+
+**You know it worked when** every partner has a line with method, proof and days.
 :::
 
-::: step Track claims monthly
-A simple sheet: order, problem, cost, claimed from, recovered yes or no.
+::: step 3. Build the claims sheet
+Create a sheet with columns: Order, Problem, Cost, Claimed from, Date claimed, Recovered (yes or no), Amount.
+
+**You know it worked when** the sheet is ready and linked from your SOP.
 :::
+
+::: step 4. Set a weekly claim reminder
+Create a weekly calendar event "Claims" at 15 minutes. File claims before each partner's time limit.
+
+**You know it worked when** the event repeats weekly.
+:::
+
+::: step 5. Test with the next problem
+When the next damaged or lost order arrives, follow your table, send the customer the fix, then file the claim. Record the result.
+
+**You know it worked when** the sheet has one completed row.
+:::
+
+## If something goes wrong
+
+- **Claim rejected:** ask for the reason in writing and check the proof you sent.
+- **Customer says delivered but not received:** wait 2 days, then replace or refund per your rule.
+- **A cheap damaged item:** replace it and do not ask for a return.
 
 ::: callout mistake
 Asking a customer to send back a damaged cheap item. Return postage often costs more than the item. Ask for a photo and replace it.

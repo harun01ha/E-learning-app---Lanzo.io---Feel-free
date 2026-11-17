@@ -3,12 +3,12 @@ slug: rb-taxes-as-you-grow-eu
 title: "Taxes as income grows: the EU"
 summary: Learn when you must register a business, when VAT starts, and how small-business VAT schemes and the One Stop Shop work.
 outcome: You know your registration duty, your VAT threshold, and how much to set aside each month.
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free to learn; an accountant (gestor, Steuerberater, expert-comptable) is a paid option
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "VAT One Stop Shop: €10,000 EU-wide threshold for cross-border B2C distance sales and digital services (EC). SME scheme since 1 January 2025: national exemption thresholds set by each country (up to €85,000) and an optional cross-border exemption if total EU turnover is under €100,000 (EC SME VAT rules). Income tax and social contributions differ by country. Written 2026-11-14."
+verifyNotes: "VAT One Stop Shop: €10,000 EU-wide threshold for cross-border B2C distance sales and digital services (EC). SME scheme since 1 January 2025: national exemption thresholds set by each country (up to €85,000) and an optional cross-border exemption if total EU turnover is under €100,000 (EC SME VAT rules). Income tax and social contributions differ by country. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "European Commission: SME VAT rules",
@@ -47,17 +47,51 @@ This is general information, not tax advice. Rules differ a lot between, for exa
 
 Our guideline while you learn your real rate: **30% of profit** for income tax and contributions, plus **all VAT you collect** in a separate pot (VAT is never your money).
 
-::: step Check your registration duty
-Search your country's tax office site for "register as self-employed" and note the trigger.
+## Before you start
+
+- **Your country's tax office website** open in a tab.
+- **Your sales to other EU countries** so far this year.
+- **Your bank app** with savings pots.
+
+This is general information, not tax advice. Ask a local accountant to confirm.
+
+## Do it, step by step
+
+::: step 1. Check your registration duty
+On your tax office's site search "register as self-employed" (in your own language). Read when you must register and write the trigger and the form name.
+
+**You know it worked when** you know whether you must register now, and have the form or page link saved.
 :::
 
-::: step Note your VAT threshold
-Write your country's threshold and your cross-border sales so far this year.
+::: step 2. Find your VAT threshold
+Search "VAT small business threshold" plus your country. Write the amount. Then add your cross-border sales to consumers and check against the EU's EUR 10,000 limit.
+
+**You know it worked when** two numbers are written: your country's threshold and your cross-border total.
 :::
 
-::: step Open two pots
-One "Tax" pot (share of profit) and one "VAT" pot (all VAT collected).
+::: step 3. Open two pots
+In your bank app create pots named "Tax" and "VAT". Put all VAT you collect into the VAT pot and about 30% of profit into the Tax pot.
+
+**You know it worked when** both pots exist and you made the first transfer.
 :::
+
+::: step 4. Keep VAT out of sales
+In your bookkeeping sheet add a column "VAT". Record the net price in Sales and the VAT here. Check that the P&L uses only net sales.
+
+**You know it worked when** your Sales line excludes VAT.
+:::
+
+::: step 5. Pick an accountant to ask
+Ask for two names from other sellers or search for an accountant who works with online sellers. Write the question list: registration, VAT, OSS, social contributions.
+
+**You know it worked when** you have a name and a list of questions for a first call.
+:::
+
+## If something goes wrong
+
+- **Marketplace collects VAT:** check which sales it covers and record only the rest yourself.
+- **You passed EUR 10,000 cross-border:** register for OSS in your country and ask your accountant.
+- **Rules unclear in your language:** ask the tax office by phone or email and save the answer.
 
 ::: callout warning
 Do not count VAT you collected as sales in your P&L. Record it separately. It goes to the tax office.

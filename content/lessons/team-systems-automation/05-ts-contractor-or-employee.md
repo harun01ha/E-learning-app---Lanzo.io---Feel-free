@@ -3,12 +3,12 @@ slug: ts-contractor-or-employee
 title: "Contractor or employee: US and EU rules"
 summary: Understand the difference between hiring a freelancer and an employee, and the basic paperwork for each in the US and EU.
 outcome: You know whether your first helper is a contractor or an employee, and which forms or contract you need.
-estMinutes: 25
+estMinutes: 40
 difficulty: medium
 estCostText: Free to learn; payroll services cost extra if you hire employees
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "US: Form W-9 for US contractors, W-8BEN for non-US contractors, 1099-NEC when paying a US contractor $600+ (threshold may change; check the current year). EU: false self-employment rules differ by country. Written 2026-11-14."
+verifyNotes: "US: Form W-9 for US contractors, W-8BEN for non-US contractors, 1099-NEC when paying a US contractor $600+ (threshold may change; check the current year). EU: false self-employment rules differ by country. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "IRS: About Form W-9",
@@ -54,17 +54,51 @@ No single row decides it. Tax offices look at the whole picture.
 
 For most small online businesses, the first helper is a **contractor** with a written agreement covering: tasks, rates, invoicing, confidentiality, who owns the work, and how either side can end it.
 
-::: step Decide the type
-Use the table. If most rows point to employee, talk to an accountant first.
+## Before you start
+
+- **Your helper's planned tasks, hours and tools.**
+- **A contractor agreement** template.
+- **An accountant's contact** for doubts.
+
+This is general information, not legal or tax advice.
+
+## Do it, step by step
+
+::: step 1. Score the table
+Copy the contractor-versus-employee table into a note. For each row mark which column fits your plan.
+
+**You know it worked when** every row is marked and you can count the rows on each side.
 :::
 
-::: step Collect the right form
-W-9 or W-8BEN in the US; an invoice with tax details in the EU.
+::: step 2. Decide the type
+If most rows point to employee, ask an accountant before hiring. Otherwise plan a contractor with a written agreement.
+
+**You know it worked when** you wrote "contractor" or "ask accountant" with a reason.
 :::
 
-::: step Sign a simple contractor agreement
-Reuse the contract lesson from your route basics and adapt it.
+::: step 3. Collect the tax form
+For a US contractor ask for a Form W-9 from irs.gov. For a non-US contractor ask for a Form W-8BEN. For EU contractors ask for an invoice with name, address, tax number and VAT line. Save it in a private folder.
+
+**You know it worked when** the form or invoice details are on file before the first payment.
 :::
+
+::: step 4. Sign the agreement
+Fill your agreement with tasks, rates, invoicing, confidentiality, who owns the work and how either side ends it. Send it for a reply of "Agreed" or an e-signature.
+
+**You know it worked when** you hold a signed or confirmed copy with a date.
+:::
+
+::: step 5. Note the year-end duty
+Add a calendar reminder in January to check whether you need to file a 1099-NEC for US contractors paid at or above the current threshold.
+
+**You know it worked when** the reminder is in your calendar.
+:::
+
+## If something goes wrong
+
+- **Helper works only for you, full time, on your schedule:** treat it as possible employment and talk to an accountant.
+- **Helper refuses to give a form:** do not pay until you have it.
+- **EU helper in another country:** check the local rules and VAT reverse charge with an accountant.
 
 ::: checklist Paperwork
 

@@ -3,12 +3,12 @@ slug: rb-taxes-as-you-grow-us
 title: "Taxes as income grows: the US"
 summary: Understand self-employment tax, quarterly estimated payments and the forms platforms send you, so a tax bill never surprises you.
 outcome: You know which taxes apply to your US business, how much to set aside, and your quarterly payment dates.
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free to learn; a tax professional is a paid option
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Self-employment tax 15.3% (12.4% Social Security up to the yearly wage base + 2.9% Medicare). Estimated tax generally required if you expect to owe $1,000 or more; quarterly due dates usually mid-April, mid-June, mid-September and mid-January (IRS). Form 1099-K reporting thresholds changed several times; check the current year. State taxes differ. Written 2026-11-14."
+verifyNotes: "Self-employment tax 15.3% (12.4% Social Security up to the yearly wage base + 2.9% Medicare). Estimated tax generally required if you expect to owe $1,000 or more; quarterly due dates usually mid-April, mid-June, mid-September and mid-January (IRS). Form 1099-K reporting thresholds changed several times; check the current year. State taxes differ. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "IRS: Estimated taxes",
@@ -50,17 +50,51 @@ Our simple guideline while you learn your real rate: move **25 to 30% of profit*
 - **1099-NEC** from US clients who paid you as a contractor.
 - **Schedule C** is where you report the business profit on your own return (if you have no company or a single-member LLC).
 
-::: step Open a tax pot
-A separate savings pot inside your business bank, named "Tax".
+## Before you start
+
+- **Last month's P&L** with net profit.
+- **Your business bank account** with access to savings pots.
+- **A calendar** on your phone or computer.
+
+This is general information, not tax advice. A US tax professional (an enrolled agent or CPA) should confirm your numbers.
+
+## Do it, step by step
+
+::: step 1. Open the tax pot
+In your bank app open **Savings pots** (names vary: Pots, Spaces, Goals) and create one named "Tax".
+
+**You know it worked when** a pot named Tax shows with a zero balance.
 :::
 
-::: step Set the monthly move
-After each monthly P&L, move your chosen share of net profit into it.
+::: step 2. Choose your set-aside share
+Pick a percentage between 25 and 30% of profit, as the lesson guideline. Write it in your notes.
+
+**You know it worked when** your percentage is written next to today's date.
 :::
 
-::: step Put the four dates in your calendar
-Add each quarterly due date with a reminder one week before.
+::: step 3. Calculate this month's amount
+In your sheet type `=B10*0.28`, where B10 is net profit from the P&L. For a profit of 750 it shows 210. Move that amount into the Tax pot.
+
+**You know it worked when** the example shows 210 and your real transfer appears in the Tax pot.
 :::
+
+::: step 4. Add the four dates
+Create four calendar events at about 15 April, 15 June, 15 September and 15 January, each with a reminder one week before. Check the exact dates on irs.gov for the year.
+
+**You know it worked when** all four events show in your calendar.
+:::
+
+::: step 5. Find your forms
+Log in to each payment platform and open its tax or reports page (for example Stripe, PayPal, Etsy, Amazon Seller Central, Upwork). Note whether a 1099-K or 1099-NEC is offered and when.
+
+**You know it worked when** you have a note listing each platform and where its tax form lives.
+:::
+
+## If something goes wrong
+
+- **Profit is negative this month:** move nothing, but keep tracking. The year total is what counts.
+- **A 1099-K total looks higher than your profit:** that is gross sales. Use your own bookkeeping.
+- **Unsure whether to pay quarterly:** ask a tax professional, especially if you expect to owe about $1,000 or more.
 
 ::: callout mistake
 Spending the 1099-K total as if it were profit. It shows gross sales, before fees, refunds and product costs. Your bookkeeping shows the real profit you pay tax on.

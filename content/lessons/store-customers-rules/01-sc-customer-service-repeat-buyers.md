@@ -3,12 +3,12 @@ slug: sc-customer-service-repeat-buyers
 title: Customer service that brings buyers back
 summary: Set reply times, a friendly tone and ready-made templates, so every customer message builds trust instead of costing you sales.
 outcome: You have a reply-time promise, a tone guide and templates for your five most common questions.
-estMinutes: 30
+estMinutes: 50
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Marketplace response-time expectations differ (Amazon expects replies within 24 hours; see the Amazon lessons). Written 2026-11-14.
+verifyNotes: "Marketplace response-time expectations differ (Amazon expects replies within 24 hours; see the Amazon lessons). Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Central: Communication guidelines",
@@ -47,17 +47,49 @@ Most messages fall into the same groups. Write a template for each, then persona
 | Product question before buying | Clear answer, link to the right product, no pressure              |
 | Cancel my order                | Whether it can still be cancelled, and how fast                   |
 
-::: step Write your promises
-Put your reply time and tone rules at the top of your service SOP.
+## Before you start
+
+- **Your support inbox** and the last 20 customer messages.
+- **Your store or marketplace admin** (for saved replies).
+- **A sheet** named "Message reasons".
+
+## Do it, step by step
+
+::: step 1. Write your three promises
+At the top of a document named "Service SOP" write your reply time (for example within 24 hours on working days), your tone rules and "fix first".
+
+**You know it worked when** the three promises are on one page.
 :::
 
-::: step Write five templates
-Use the reply shape. Save them in your help desk, email tool or platform's saved replies.
+::: step 2. Write five templates
+Use the reply shape (thank, understand, solve, next step, sign). Write one template for each type in the table: where is my order, damaged or wrong, return or exchange, product question, cancel order. Each has a [name] and [order] placeholder.
+
+**You know it worked when** you have five templates ready to paste.
 :::
 
-::: step Track the reasons
-Each week, count messages per type. The biggest group shows what to fix on your page or process.
+::: step 3. Save them in your tool
+In Shopify Inbox or your email, create saved replies or templates. In Gmail open **Settings**, **See all settings**, **Advanced** and turn on **Templates**. On marketplaces use the message templates section in the seller area.
+
+**You know it worked when** you can insert each template with two clicks.
 :::
+
+::: step 4. Count the reasons
+Create a sheet with the five types as columns. Each week add a tick for each message. Add `=SUM(B2:B50)` under each column.
+
+**You know it worked when** the sheet shows which type is biggest.
+:::
+
+::: step 5. Fix the biggest cause
+For the biggest type, change the page, the confirmation email or the process that triggers it, for example add tracking info to the confirmation email.
+
+**You know it worked when** you wrote one change next to the biggest type and put it on your To-do.
+:::
+
+## If something goes wrong
+
+- **A very angry message:** reply once, calmly, apologise, offer a fix and a deadline.
+- **You miss the 24 hours:** reply today anyway and say sorry in one line.
+- **Repeated questions:** add the answer to your product page or FAQ.
 
 ::: callout tip
 Every "where is my order" message is a sign that your delivery information is unclear. Fixing your product page and emails reduces them more than faster replies do.
