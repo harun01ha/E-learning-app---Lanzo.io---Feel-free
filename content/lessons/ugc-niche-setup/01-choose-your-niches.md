@@ -88,5 +88,5 @@ Choosing a niche only because it "pays well" when you don't use any of its produ
   :::
 
 ::: assignment note Your niches
-Write your one or two niches, their scores, and at least five products you already own and use in them. You will use these for practice videos in Phase 5.
+Write your one or two niches, their scores, and at least five products you already own and use in them. You will use these for practice videos in the "Make your first videos" phase.
 :::

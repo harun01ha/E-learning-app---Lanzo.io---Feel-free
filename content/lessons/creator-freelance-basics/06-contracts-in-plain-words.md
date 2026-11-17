@@ -6,7 +6,7 @@ outcome: You have a one-page agreement template with the key terms filled in for
 estMinutes: 30
 difficulty: medium
 estCostText: "Free template; a lawyer's review is optional and paid"
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "General explanation of common freelance terms, not legal advice. Kill fee and revision numbers are our guidelines. Checked 2026-11-07."
 sources: []

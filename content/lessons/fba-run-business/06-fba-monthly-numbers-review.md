@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Example month is an illustration using the Phase 3 per-unit costs, not a typical or expected result. Payments report and Business Reports are standard Seller Central reports. Checked 2026-11-06."
+verifyNotes: "Example month is an illustration using the How Amazon FBA works phase per-unit costs, not a typical or expected result. Payments report and Business Reports are standard Seller Central reports. Checked 2026-11-06."
 sources:
   - {
       label: "Amazon: How to sell on Amazon",
@@ -49,7 +49,7 @@ Add a tab "Monthly" and fill one column per month:
 
 ## An example month
 
-**This is an illustration** using the example product's per-unit costs from Phase 3, not a typical or expected result.
+**This is an illustration** using the example product's per-unit costs from the "How Amazon FBA works" phase, not a typical or expected result.
 
 | Line                                                        | Example     |
 | ----------------------------------------------------------- | ----------- |

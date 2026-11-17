@@ -31,7 +31,7 @@ General information, not legal advice. Rules differ by country, state and contra
 
 ## Prevent it first
 
-- Deposits or milestones before work (Phase 11)
+- Deposits or milestones before work (the "Delivering great work" phase)
 - Clear payment terms on every invoice (shared lesson "Invoices that get paid")
 - Final files or full access handed over after the final payment, where your agreement says so
 

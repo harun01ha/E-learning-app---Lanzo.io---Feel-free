@@ -35,7 +35,7 @@ Brands also use **app screen recordings** (for software), **green screen** (you 
 
 ## Hooks and versions
 
-Many briefs ask for **one video with several hooks**: the same video with two or three different opening lines. Brands test them in ads to see which stops more people. Phase 5 has a full lesson on hooks.
+Many briefs ask for **one video with several hooks**: the same video with two or three different opening lines. Brands test them in ads to see which stops more people. The "Make your first videos" phase has a full lesson on hooks.
 
 ## Honest formats only
 
@@ -50,7 +50,7 @@ Start with formats that suit you. If you're nervous on camera, voiceover and B-r
 :::
 
 ::: callout mistake
-Making ten videos of the same format for your portfolio. Brands want to see you can do different types. Your portfolio plan in Phase 6 mixes them.
+Making ten videos of the same format for your portfolio. Brands want to see you can do different types. Your portfolio plan in the "Portfolio and prices" phase mixes them.
 :::
 
 ::: check A brief asks for "product B-roll". What do you film?

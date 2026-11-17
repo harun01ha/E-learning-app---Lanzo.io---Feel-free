@@ -2,7 +2,7 @@
 slug: tiktok-test-campaign
 title: "TikTok: build a test campaign"
 summary: Build a simple website sales campaign on TikTok with your best videos, inside the platform's minimum budgets and your stop rules.
-outcome: Your TikTok test campaign is built, checked and ready to turn on in Phase 8.
+outcome: Your TikTok test campaign is built, checked and ready to turn on in the Launch and read the numbers phase.
 estMinutes: 45
 difficulty: medium
 estCostText: Free to build; TikTok's minimum budgets apply when it runs
@@ -28,7 +28,7 @@ sources:
 ---
 
 ::: why
-TikTok rewards videos that feel like normal TikToks. Your organic posts from Phase 6 are exactly that. A simple campaign with 3 to 5 of them, a broad audience and a budget TikTok accepts is the cleanest first test you can run there.
+TikTok rewards videos that feel like normal TikToks. Your organic posts from the "Videos and organic TikTok" phase are exactly that. A simple campaign with 3 to 5 of them, a broad audience and a budget TikTok accepts is the cleanest first test you can run there.
 :::
 
 ## Check the budget first
@@ -52,7 +52,7 @@ Choose your pixel (see "TikTok: ads account and pixel"). For the optimisation ev
 :::
 
 ::: step 4. Budget and schedule
-Ad group daily budget from the "Budget and stop rules before you spend" lesson (and at least TikTok's minimum). Start date: the day you launch in Phase 8.
+Ad group daily budget from the "Budget and stop rules before you spend" lesson (and at least TikTok's minimum). Start date: the day you launch in the "Launch and read the numbers" phase.
 :::
 
 ::: step 5. Ads
@@ -71,7 +71,7 @@ Optimising for Add to Cart means TikTok looks for people who add to cart, not ne
 Don't run one video per ad group with $20 each. Spreading a small budget over many ad groups gives each one too little to learn. One ad group, several videos.
 :::
 
-::: checklist Phase 7 milestone (if this is your platform)
+::: checklist the "Paid ads on every major platform" phase milestone (if this is your platform)
 
 - I chose one platform for my first test (see "How a paid test works, and choosing your first platform")
 - My budget and stop rules are written (see "Budget and stop rules before you spend")
@@ -81,5 +81,5 @@ Don't run one video per ad group with $20 each. Spreading a small budget over ma
   :::
 
 ::: assignment note Campaign built
-If this is your test platform, tick the Phase 7 milestone above; that completes "One platform ready, stop rules written". Then write: objective and destination, Smart+ or Manual, optimisation event, daily budget, number of videos, and whether they are Spark Ads. Confirm the total for 7 days fits in your hard stop.
+If this is your test platform, tick the "Paid ads on every major platform" phase milestone above; that completes "One platform ready, stop rules written". Then write: objective and destination, Smart+ or Manual, optimisation event, daily budget, number of videos, and whether they are Spark Ads. Confirm the total for 7 days fits in your hard stop.
 :::

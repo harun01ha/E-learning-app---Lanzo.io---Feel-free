@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Your launch ad budget, for example $600 over 30 days (example)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Campaign set-up and stop rules are this course's own guidelines, using the Phase 3 example (break-even ACoS about 42%) and the $600 launch ad line in the Phase 3 budget. Sponsored Products credits from sell.amazon.com/incentives, checked 2026-11-06."
+verifyNotes: "Campaign set-up and stop rules are this course's own guidelines, using the How Amazon FBA works phase example (break-even ACoS about 42%) and the $600 launch ad line in the How Amazon FBA works phase budget. Sponsored Products credits from sell.amazon.com/incentives, checked 2026-11-06."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -23,7 +23,7 @@ A test with no limits isn't a test, it's spending. Writing the budget, the revie
 
 ## The test in one table
 
-These are this course's guidelines, using the example budget from Phase 3.
+These are this course's guidelines, using the example budget from the "How Amazon FBA works" phase.
 
 | Item                     | Example                                   |
 | ------------------------ | ----------------------------------------- |
@@ -61,7 +61,7 @@ Write these down before you start. Our guidelines:
 
 - **Hard stop:** total ad spend reaches your budget ($600). No top-ups during the test.
 - **Week 2 check:** if you have **zero** orders from ads after about $280 spent, pause and check the listing (price, main image, reviews) before spending more.
-- **End of test:** ACoS above break-even is OK for a launch, but **total profit after ads** across the 30 days shouldn't be worse than the loss you accepted in your stop rule (Phase 3).
+- **End of test:** ACoS above break-even is OK for a launch, but **total profit after ads** across the 30 days shouldn't be worse than the loss you accepted in your stop rule (the "How Amazon FBA works" phase).
 
 ::: callout tip
 New seller credits are matched to spend: $50 after $50, $200 after $200, $1,000 after $1,000, up to $1,000 total. Spending your $600 test can earn back part of it as credits for the next round. Check the credits in Campaign Manager.
@@ -69,11 +69,11 @@ New seller credits are matched to spend: $50 after $50, $200 after $200, $1,000 
 
 ## At day 30: keep, change or stop the ads
 
-| Result                                           | Decision                                                       |
-| ------------------------------------------------ | -------------------------------------------------------------- |
-| ACoS near or below break-even, sales growing     | **Keep**: move budget to the best keywords                     |
-| ACoS high but conversion good and reviews coming | **Change**: lower bids, cut weak keywords, run another 2 weeks |
-| Few sales, low conversion, even with fixes       | **Stop** ads and fix the listing or product first (Phase 10)   |
+| Result                                           | Decision                                                                         |
+| ------------------------------------------------ | -------------------------------------------------------------------------------- |
+| ACoS near or below break-even, sales growing     | **Keep**: move budget to the best keywords                                       |
+| ACoS high but conversion good and reviews coming | **Change**: lower bids, cut weak keywords, run another 2 weeks                   |
+| Few sales, low conversion, even with fixes       | **Stop** ads and fix the listing or product first (the "Run the business" phase) |
 
 ::: callout mistake
 Don't raise the budget in week one because "ads aren't spending". Amazon needs time. And don't add 200 keywords at once; you won't be able to read the results.

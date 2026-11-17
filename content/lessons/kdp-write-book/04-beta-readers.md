@@ -47,7 +47,7 @@ You know your topic too well to see where a beginner gets lost. Three to five re
 
 ## Keep it separate from reviews
 
-Beta reading is about **improving the book**. Don't make an Amazon review part of the deal. Under Amazon's rules you may give a free copy, but you may **not require a review** in exchange. Reviews from close friends and family can also be removed by Amazon. We cover allowed review methods in Phase 9.
+Beta reading is about **improving the book**. Don't make an Amazon review part of the deal. Under Amazon's rules you may give a free copy, but you may **not require a review** in exchange. Reviews from close friends and family can also be removed by Amazon. We cover allowed review methods in the "Reviews and launch" phase.
 
 ::: callout tip
 Ask readers to mark the exact line where they lost interest. That spot is where to cut or add an example.

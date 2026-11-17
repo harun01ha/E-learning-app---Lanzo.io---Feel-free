@@ -38,11 +38,11 @@ Amazon Ads charges your card after your first $1 of clicks, then each time your 
 
 Ads send people to your page. If the page doesn't convince them, you pay for nothing. Before ads, check:
 
-- Cover tested and looks good as a thumbnail (Phase 7)
-- Clear title, subtitle and description (Phase 8)
+- Cover tested and looks good as a thumbnail (the "Cover design" phase)
+- Clear title, subtitle and description (the "Publish your book" phase)
 - Look Inside is showing
 - Ideally **at least a few honest reviews**
-- Price in a sensible range with a royalty per sale you know (Phase 8)
+- Price in a sensible range with a royalty per sale you know (the "Publish your book" phase)
 
 ::: callout tip
 Ads amplify what's already there. A great book page with ads sells more. A weak page with ads just loses money faster.

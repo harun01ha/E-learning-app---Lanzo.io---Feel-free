@@ -2,7 +2,7 @@
 slug: kdp-kindle-plus-select
 title: Kindle+ (ex Kindle Unlimited) and KDP Select explained
 summary: Understand Amazon's reading subscription, how KDP Select works, how you're paid for pages read, and what exclusivity means.
-outcome: You know what KDP Select gives and costs you, so you can decide per book in Phase 8.
+outcome: You know what KDP Select gives and costs you, so you can decide per book in the Publish your book phase.
 estMinutes: 20
 difficulty: medium
 estCostText: Free
@@ -61,7 +61,7 @@ Enrolled ebooks get two promotion tools:
 - **Free Book Promotion:** your ebook free for up to **5 days** in each 90-day period.
 - **Kindle Countdown Deal:** a time-limited discount on Amazon.com or Amazon.co.uk.
 
-We use these in the launch phase (Phase 9).
+We use these in the launch phase (the "Reviews and launch" phase).
 
 ## Exclusive or "wide"?
 
@@ -73,7 +73,7 @@ We use these in the launch phase (Phase 9).
 | Best for           | New authors, fiction, series | Authors with readers on other stores         |
 
 ::: callout tip
-For a **first book**, KDP Select is the simple choice: one store, one dashboard and extra launch tools. You can leave after any 90-day period. We'll make the final decision per book in Phase 8.
+For a **first book**, KDP Select is the simple choice: one store, one dashboard and extra launch tools. You can leave after any 90-day period. We'll make the final decision per book in the "Publish your book" phase.
 :::
 
 ::: callout mistake

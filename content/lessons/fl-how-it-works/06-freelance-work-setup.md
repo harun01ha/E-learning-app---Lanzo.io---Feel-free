@@ -47,7 +47,7 @@ Start each client folder with the year so they sort in order.
 
 - **Never share passwords by email or chat.** Ask clients to add you as a user to their tools, or use their password manager's sharing.
 - **Use the client's accounts for their tools** (their website host, their automation account) wherever possible, so they own their work.
-- **Be careful what you paste into AI tools.** Client customer lists, contracts and private data should not go into AI tools without the client's permission and a check of the tool's data settings. Phase 11 covers this in detail.
+- **Be careful what you paste into AI tools.** Client customer lists, contracts and private data should not go into AI tools without the client's permission and a check of the tool's data settings. The "Delivering great work" phase covers this in detail.
 - **Back up** your work folder automatically (cloud storage does this).
 
 ::: callout tip

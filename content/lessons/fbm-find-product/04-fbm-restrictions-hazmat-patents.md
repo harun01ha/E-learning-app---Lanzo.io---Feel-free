@@ -72,7 +72,7 @@ A free first check:
 1. Look for "patented" or a patent number on competitors' listings and packaging.
 2. Search **Google Patents** and the USPTO's **Patent Public Search** with simple words for the product and its key feature.
 3. Look at the drawings, not just the words.
-4. Ask your future supplier (Phase 5) whether the design is theirs or common.
+4. Ask your future supplier (the "Find a supplier" phase) whether the design is theirs or common.
 
 A product sold by many brands in slightly different designs is usually lower risk. One that only one or two brands sell, all with the same clever feature, is a warning sign. This is general information, not legal advice.
 

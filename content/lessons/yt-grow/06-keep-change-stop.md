@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Decision framework is ours, building on the 90-day review (Phase 9) and monthly money check (Phase 10). Skills transfer to other routes (UGC creator, freelancing, digital products) per the course catalogue. No income claims. Checked 2026-11-07."
+verifyNotes: "Decision framework is ours, building on the 90-day review (the Learn from your numbers phase) and monthly money check (the Get paid phase). Skills transfer to other routes (UGC creator, freelancing, digital products) per the course catalogue. No income claims. Checked 2026-11-07."
 sources: []
 ---
 
@@ -18,7 +18,7 @@ Every business needs moments where you step back and choose deliberately. Keepin
 
 ## Look at four things
 
-1. **Direction of your numbers** over the last 3 to 6 months: views, watch hours, subscribers, income (Phase 9 and 10 sheets)
+1. **Direction of your numbers** over the last 3 to 6 months: views, watch hours, subscribers, income (the "Learn from your numbers" and "Get paid" phases sheets)
 2. **Money:** income vs costs per month; is the gap closing?
 3. **Time:** hours per video; is it sustainable with the rest of your life?
 4. **Enjoyment and learning:** do you still want to make these videos?

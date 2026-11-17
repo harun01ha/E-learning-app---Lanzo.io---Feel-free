@@ -55,7 +55,7 @@ With FBM, Amazon judges you on how well you ship, not just on what you sell. Kno
 
 ## The Prime badge
 
-An FBM offer doesn't show the Prime badge unless you're accepted into **Seller Fulfilled Prime**, which has strict speed rules (optional Phase 12). Without the badge, some Prime members scroll past you. That's the main trade-off of FBM, and why your ads and price matter more.
+An FBM offer doesn't show the Prime badge unless you're accepted into **Seller Fulfilled Prime**, which has strict speed rules (optional the "Run it like a real business" phase). Without the badge, some Prime members scroll past you. That's the main trade-off of FBM, and why your ads and price matter more.
 
 ## The Featured Offer
 

@@ -31,7 +31,7 @@ Quotes say **where the price stops**. These are standard trade terms called Inco
 | FOB (Free On Board) + port | The product delivered onto the ship at their port | Sea freight, import, delivery to Amazon         |
 | DDP (Delivered Duty Paid)  | Everything to your address, duties included       | Nothing extra, but check what's really included |
 
-For a first order, ask for **FOB** prices so suppliers are easy to compare. You'll get freight prices separately in Phase 8.
+For a first order, ask for **FOB** prices so suppliers are easy to compare. You'll get freight prices separately in the shipping phase.
 
 ## The quote request
 
@@ -71,7 +71,7 @@ Add a tab "Quotes":
 
 ## Update your profit sheet
 
-Take the price at your planned quantity and put it into the landed cost on your profit sheet. Add a rough freight estimate for now (you'll get real freight quotes in Phase 8). Does the product still meet 20% margin and 100% ROI?
+Take the price at your planned quantity and put it into the landed cost on your profit sheet. Add a rough freight estimate for now (you'll get real freight quotes in the shipping phase). Does the product still meet 20% margin and 100% ROI?
 
 ::: callout mistake
 Don't send your request to 50 suppliers at once. You'll drown in replies. Three to five well-checked suppliers are enough.

@@ -6,7 +6,7 @@ outcome: You have an invoice template ready with your details, numbering, paymen
 estMinutes: 20
 difficulty: easy
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "Invoice contents are a general list. EU invoices have extra VAT details that depend on the country and on whether the small business exemption or reverse charge applies; we point students to their tax office. Checked 2026-11-07."
 sources: []

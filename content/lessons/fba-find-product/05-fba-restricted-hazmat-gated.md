@@ -40,7 +40,7 @@ Categories and product types that commonly need approval include: automotive and
 ## How to check a product idea
 
 **See this screen:** [Amazon: Sell on Amazon FAQ](https://sell.amazon.com/learn/faq)
-You'll need a seller account for the exact check. If you don't have one yet, do the first two steps now and the third after Phase 7.
+You'll need a seller account for the exact check. If you don't have one yet, do the first two steps now and the third after the "Seller account and listing" phase.
 
 1. **Ask: does it fit my product rules?** Most gated categories are already on your "avoid" list from lesson 1.
 2. **Search the product type with "Amazon restricted" or "Amazon approval"**, and read only Amazon's own pages or Seller Forums posts by Amazon staff.

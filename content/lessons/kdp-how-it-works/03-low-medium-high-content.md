@@ -47,8 +47,8 @@ sources:
 ## Which level for your first book?
 
 - **Plain low-content (blank notebooks):** we don't recommend it. It's easy to make, which is exactly the problem: you compete with thousands of copies.
-- **Medium-content (Phase 6):** a good first book if you like design. Your value is the theme, quality and age fit.
-- **High-content non-fiction (Phase 5):** a good first book if you know a topic well. Your value is useful, checked information.
+- **Medium-content (the "Make an activity or low-content book" phase):** a good first book if you like design. Your value is the theme, quality and age fit.
+- **High-content non-fiction (the "Write a non-fiction book" phase):** a good first book if you know a topic well. Your value is useful, checked information.
 
 ::: callout warning
 KDP can remove books that "disappoint customers", for example books with mostly blank pages that pretend to be something else, or copied content. Quality matters more than quantity.
@@ -74,5 +74,5 @@ KDP can remove books that "disappoint customers", for example books with mostly 
   :::
 
 ::: assignment note Choose your path
-Write whether you'll follow Phase 5 (non-fiction) or Phase 6 (activity book), and one sentence on why it fits your skills.
+Write whether you'll follow the "Write a non-fiction book" phase (non-fiction) or the "Make an activity or low-content book" phase (activity book), and one sentence on why it fits your skills.
 :::

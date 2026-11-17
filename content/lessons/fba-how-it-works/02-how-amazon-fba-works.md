@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: "Checked 2026-11-06 against Amazon's FBA handbook chapter 4 (Seller University, 2021) and the Singapore Beginner's Guide to FBA (2022) for the process; plan prices on sell.amazon.com/pricing. Process screens may have changed: check Seller Central when you reach Phase 8."
+verifyNotes: "Checked 2026-11-06 against Amazon's FBA handbook chapter 4 (Seller University, 2021) and the Singapore Beginner's Guide to FBA (2022) for the process; plan prices on sell.amazon.com/pricing. Process screens may have changed: check Seller Central when you reach the Ship to Amazon phase."
 sources:
   - {
       label: "Amazon Seller University: FBA handbook, chapter 4",
@@ -34,9 +34,9 @@ The other way to sell on Amazon is **FBM** (Fulfilled by Merchant): you store an
 
 ## The journey of one product
 
-1. **You choose a product** and find a factory to make it with your brand on it (Phases 4 to 6).
-2. **You create a listing** on Amazon: photos, title, description and price (Phase 7).
-3. **The factory makes your order** and a shipping company brings it into the US, through customs (Phase 8).
+1. **You choose a product** and find a factory to make it with your brand on it (the phases from "Find a product" to "Brand, safety and packaging").
+2. **You create a listing** on Amazon: photos, title, description and price (the "Seller account and listing" phase).
+3. **The factory makes your order** and a shipping company brings it into the US, through customs (the "Ship to Amazon" phase).
 4. **Amazon receives it** in one or more warehouses, which Amazon calls fulfilment centres, and counts it.
 5. **A customer orders.** Amazon picks the item, packs it and ships it, often with Prime delivery.
 6. **Amazon pays you** the sale price minus its fees, usually every two weeks.
@@ -70,7 +70,7 @@ Amazon handles the boxes, but **you're still the business owner**. If a product 
 - **Prime badge.** FBA products can show fast Prime delivery, which many Amazon shoppers filter for.
 - **No packing at home.** You never touch individual orders.
 - **Amazon's customer service** handles delivery problems and returns.
-- **Multi-Channel Fulfilment.** Amazon can also ship orders from your own website using the same stock (Phase 11).
+- **Multi-Channel Fulfilment.** Amazon can also ship orders from your own website using the same stock (the "Run it like a real business" phase).
 
 ## What it costs you
 

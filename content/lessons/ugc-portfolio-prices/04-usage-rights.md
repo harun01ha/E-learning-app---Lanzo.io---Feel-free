@@ -34,7 +34,7 @@ This is general information, not legal advice. Laws on copyright and the use of 
 | Duration                 | How long the brand may use it: for example 3, 6 or 12 months                                           |
 | Perpetual                | Forever. The brand can use it with no end date                                                         |
 | Exclusivity              | You agree not to make videos for competing brands for a set time                                       |
-| Whitelisting / Spark Ads | The brand runs ads through **your** social account (Phase 9)                                           |
+| Whitelisting / Spark Ads | The brand runs ads through **your** social account (the "Run it like a real business" phase)           |
 | Raw footage              | Your unedited clips, which the brand can re-edit into new ads                                          |
 
 ## How usage changes the price

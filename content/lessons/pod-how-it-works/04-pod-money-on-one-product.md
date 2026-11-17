@@ -33,7 +33,7 @@ On a $28 T-shirt, a handful of small fees can turn a "good price" into almost no
 
 ## Add a new tab to your profit sheet
 
-Open the profit sheet you built in Phase 2 and add a tab called "Etsy POD". Make one row per product with these columns:
+Open the profit sheet you built in the "The money in plain numbers" phase and add a tab called "Etsy POD". Make one row per product with these columns:
 
 | Column                    | What goes in it                                            |
 | ------------------------- | ---------------------------------------------------------- |
@@ -83,7 +83,7 @@ About $7 a shirt, **before** any ads and before your own time. Printful's guide 
 :::
 
 ::: callout tip
-Some EU countries (France, Italy and Spain among them) add a small **regulatory operating fee** on each sale. Check Etsy's page for your country before you finalise prices. Taxes such as VAT and US sales tax are covered in Phase 7.
+Some EU countries (France, Italy and Spain among them) add a small **regulatory operating fee** on each sale. Check Etsy's page for your country before you finalise prices. Taxes such as VAT and US sales tax are covered in the "Open your Etsy shop" phase.
 :::
 
 ## How to raise your profit

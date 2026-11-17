@@ -19,7 +19,7 @@ Every bad-fit project takes time from good clients and from finding better ones.
 ## When to say no
 
 - Two or more red flags (lesson 2)
-- The work is outside your skill (red projects from Phase 5)
+- The work is outside your skill (red projects from the "Skill track: vibe coding websites and tools (optional)" phase)
 - The price is below your floor
 - You don't have time to do it well
 - It conflicts with your rules (fake reviews, misleading ads, deepfakes of real people, scraping personal data)

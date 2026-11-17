@@ -28,7 +28,7 @@ sources:
 ---
 
 ::: why
-Posting on TikTok costs nothing but time, and it gives you real data before you spend money on ads: which hook stops people, what questions they ask, and whether anyone clicks. Some products get their first sales this way. Even if yours doesn't, the videos that perform best become your first paid ads in Phase 7.
+Posting on TikTok costs nothing but time, and it gives you real data before you spend money on ads: which hook stops people, what questions they ask, and whether anyone clicks. Some products get their first sales this way. Even if yours doesn't, the videos that perform best become your first paid ads in the "Paid ads on every major platform" phase.
 :::
 
 ## Set up the account

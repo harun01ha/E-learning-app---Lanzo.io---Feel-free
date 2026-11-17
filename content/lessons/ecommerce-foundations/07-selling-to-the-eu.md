@@ -6,7 +6,7 @@ outcome: You know which EU rules apply to you and what to ask an accountant.
 estMinutes: 18
 difficulty: medium
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-01-26
 verifyNotes: Checked 2026-10-26 on the official EU pages linked below. The €3 duty runs from 1 July 2026 to 1 July 2028; a separate EU handling fee was still being decided in autumn 2026. Privacy (GDPR) section is general and not yet checked against an official page.
 sources:

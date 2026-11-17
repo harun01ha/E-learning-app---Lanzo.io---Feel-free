@@ -43,10 +43,10 @@ Scammers target new freelancers because they're eager and inexperienced. Losing 
 7. **Report** scams to the platform. In the US, also at ReportFraud.ftc.gov.
 
 ::: callout tip
-Turn on two-step login for your marketplace and email accounts (you did this in Phase 3). It stops most account takeovers.
+Turn on two-step login for your marketplace and email accounts (you did this in the "How freelancing works in 2026" phase). It stops most account takeovers.
 :::
 
-::: checklist Phase 9 milestone
+::: checklist the "Getting clients on marketplaces" phase milestone
 
 - One marketplace profile or gig live
 - Proposal or gig system with weekly goals

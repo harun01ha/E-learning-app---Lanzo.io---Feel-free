@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Usually included by the supplier; a prep company charges per unit if needed
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US FBA cartons: generally at most 50 lb and 25 inches on any side unless the item itself is bigger; over 50 lb needs Team Lift labels (AccelerList help article). Amazon US prep and item labelling services ended 1 Jan 2026 (SP-API changelog). Unit label rules from Phase 6 (commingling end 31 Mar 2026). Box content information and FBA box ID labels are generated in Send to Amazon. Checked 2026-11-06."
+verifyNotes: "US FBA cartons: generally at most 50 lb and 25 inches on any side unless the item itself is bigger; over 50 lb needs Team Lift labels (AccelerList help article). Amazon US prep and item labelling services ended 1 Jan 2026 (SP-API changelog). Unit label rules from the Brand, safety and packaging phase (commingling end 31 Mar 2026). Box content information and FBA box ID labels are generated in Send to Amazon. Checked 2026-11-06."
 sources:
   - {
       label: "AccelerList: Amazon FBA box weight and dimension requirements (US)",
@@ -28,7 +28,7 @@ Amazon's warehouses process millions of boxes a day with scanners and strict rul
 
 ## Unit level (each product)
 
-- One scannable barcode per unit: your GTIN (brand owners in Brand Registry) or an FNSKU label covering any other barcode (Phase 6)
+- One scannable barcode per unit: your GTIN (brand owners in Brand Registry) or an FNSKU label covering any other barcode (the "Brand, safety and packaging" phase)
 - Packaging that survives a drop, poly bags with the right warning
 - Sets marked "Sold as set, do not separate"
 

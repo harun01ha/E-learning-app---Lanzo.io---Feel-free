@@ -26,8 +26,8 @@ Clients judge you on the first version they see. Small errors (a typo, a broken 
 
 ### Pass 2: Function
 
-- Websites: your Phase 5 test checklist.
-- Automations: your Phase 6 tests.
+- Websites: your the "Skill track: vibe coding websites and tools (optional)" phase test checklist.
+- Automations: your the "Skill track: AI automation (optional)" phase tests.
 - Content: right formats, sizes and lengths for where it will be used.
 - Files open, links work, permissions are set.
 

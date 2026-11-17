@@ -34,7 +34,7 @@ Compare the real delivery time with the transit time in your shipping template. 
 ## Switch the listing on
 
 **See this screen:** [Amazon: Inventory management techniques](https://sell.amazon.com/learn/inventory-management)
-Your listing already exists (Phase 7) with a quantity of 0. When stock is in place and the test parcel arrived well:
+Your listing already exists (the "Seller account and listing" phase) with a quantity of 0. When stock is in place and the test parcel arrived well:
 
 1. In **Inventory → Manage All Inventory**, set the **quantity** to your counted stock minus your buffer.
 2. Check the listing shows your **price**, **free shipping** and the **delivery date** you expect.

@@ -31,16 +31,16 @@ From your Monthly tab, for the last three months:
 - Hours per week
 - Account Health and returns
 
-And from your start budget: **how much have you spent in total**, compared with your **maximum** (Phase 3)?
+And from your start budget: **how much have you spent in total**, compared with your **maximum** (the "How Amazon FBM works" phase)?
 
 ## The decision (our guidelines)
 
-| What you see                                                                              | Decision                                                                               |
-| ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| Margin around 20% or more, sales steady or growing, Account Health green                  | **Keep.** Reorder, keep ads near break-even, and look at Phase 12                      |
-| Sales are real but one thing holds it back: price, photos, label cost, ads, delivery date | **Change** that one thing. Review again after 4 to 6 weeks                             |
-| Sales are fine but margin is thin because shipping costs too much                         | **Change how you ship:** a smaller mailer, a different service, or test FBA (Phase 12) |
-| Few sales after fixes, losses every month, or you've reached your maximum                 | **Stop.** No more stock, no more ads. Sell through what you have                       |
+| What you see                                                                              | Decision                                                                                                              |
+| ----------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Margin around 20% or more, sales steady or growing, Account Health green                  | **Keep.** Reorder, keep ads near break-even, and look at the "Run it like a real business" phase                      |
+| Sales are real but one thing holds it back: price, photos, label cost, ads, delivery date | **Change** that one thing. Review again after 4 to 6 weeks                                                            |
+| Sales are fine but margin is thin because shipping costs too much                         | **Change how you ship:** a smaller mailer, a different service, or test FBA (the "Run it like a real business" phase) |
+| Few sales after fixes, losses every month, or you've reached your maximum                 | **Stop.** No more stock, no more ads. Sell through what you have                                                      |
 
 ## If you keep or change
 
@@ -58,7 +58,7 @@ Stock at home isn't lost. Options, roughly from most to least money back:
 When the stock is gone, you can switch to the **Individual** plan or pause your listings, so you stop paying $39.99 a month while you plan the next product.
 
 ::: callout tip
-Stopping one product isn't stopping the business. You now know how to source, list, ship and advertise. The second product starts from much further ahead (Phase 12).
+Stopping one product isn't stopping the business. You now know how to source, list, ship and advertise. The second product starts from much further ahead (the "Run it like a real business" phase).
 :::
 
 ::: callout mistake

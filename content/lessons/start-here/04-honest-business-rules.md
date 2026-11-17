@@ -6,7 +6,7 @@ outcome: You know which common tricks are banned here, and often illegal, and yo
 estMinutes: 12
 difficulty: easy
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-04-26
 verifyNotes: FTC rule details and EU price-reduction rule checked on 2026-10-26 on the official pages linked below.
 sources:

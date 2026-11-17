@@ -41,9 +41,9 @@ What to know about the free plan:
 
 - Normal exports don't add an app watermark, but many **templates end with a CapCut logo clip**. Delete it before export.
 - Some **templates, effects and stock clips are Pro-only**. If you use one, you may not be able to export without paying. Look for the Pro badge and avoid those items.
-- **Music and sound effects:** not everything in an editing app's library is cleared for brand or ad use. Phase 5 explains how to handle music safely.
+- **Music and sound effects:** not everything in an editing app's library is cleared for brand or ad use. The "Make your first videos" phase explains how to handle music safely.
 
-Prefer another editor? Any free editor that can cut clips, add captions and export vertical 1080p video works. Phase 5 teaches the steps in CapCut, but the ideas apply everywhere.
+Prefer another editor? Any free editor that can cut clips, add captions and export vertical 1080p video works. The "Make your first videos" phase teaches the steps in CapCut, but the ideas apply everywhere.
 
 ### 2. A design tool: Canva
 

@@ -20,7 +20,7 @@ A difficult client can take more time and energy than three good ones. Most prob
 
 | Type                   | Sign                                                 | What to do                                                      |
 | ---------------------- | ---------------------------------------------------- | --------------------------------------------------------------- |
-| The scope stretcher    | "While you're at it, could you also..."              | Change request (Phase 11)                                       |
+| The scope stretcher    | "While you're at it, could you also..."              | Change request (the "Delivering great work" phase)              |
 | The ghost              | Disappears for weeks, then wants everything tomorrow | Written timeline: "Delivery moves by the days feedback is late" |
 | The midnight messenger | Messages at all hours, expects instant replies       | State your hours and reply time; don't reply out of hours       |
 | The committee          | Feedback from five people that contradicts itself    | One feedback person, agreed at kickoff                          |

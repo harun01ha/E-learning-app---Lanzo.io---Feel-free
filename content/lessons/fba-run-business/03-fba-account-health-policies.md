@@ -63,7 +63,7 @@ Never open a second account to keep selling during a suspension, and never pay "
 :::
 
 ::: callout tip
-Keep your safety folder, invoices and trademark documents organised (Phases 5 and 6). Most account problems are solved faster when you can send proof in minutes.
+Keep your safety folder, invoices and trademark documents organised (the "Find a supplier" and "Brand, safety and packaging" phases). Most account problems are solved faster when you can send proof in minutes.
 :::
 
 ::: callout mistake

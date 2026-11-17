@@ -42,17 +42,16 @@ Skip annual plans until you've used a tool for a full month. Videos push "annual
 
 ## Your 90-day plan (example, 5 hours a week)
 
-| Weeks    | Phase                     | Done when                                    |
-| -------- | ------------------------- | -------------------------------------------- |
-| 1        | Start here, phase 1       | Budget and plan written                      |
-| 2        | Phase 2: rules            | Rules checklist done                         |
-| 3 to 4   | Phase 3: find the idea    | One idea with real evidence                  |
-| 5        | Phase 4: plan with AI     | Outline approved                             |
-| 6 to 8   | Phase 5 or 6: build       | First version tested by 3 people             |
-| 9        | Phase 8: shop             | Shop live                                    |
-| 10       | Phase 9: email            | Free starter product and welcome emails live |
-| 10 to 12 | Phase 10 or 11: get found | Posting on one channel every week            |
-| 13       | Phase 12: launch          | Launch done, first numbers reviewed          |
+| Weeks    | What you do                     | Done when                                    |
+| -------- | ------------------------------- | -------------------------------------------- |
+| 1 to 3   | Find the idea                   | One idea with real evidence                  |
+| 4        | Your plan, budget and the rules | Budget written, rules checklist done         |
+| 5        | Plan with AI                    | Outline approved                             |
+| 6 to 8   | Build                           | First version tested by 3 people             |
+| 9        | Shop                            | Shop live                                    |
+| 10       | Email                           | Free starter product and welcome emails live |
+| 10 to 12 | Get found                       | Posting on one channel every week            |
+| 13       | Launch                          | Launch done, first numbers reviewed          |
 
 If you have more time, go faster. If you have less, stretch it. The order matters more than the speed.
 

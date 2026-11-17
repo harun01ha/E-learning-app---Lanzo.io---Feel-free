@@ -6,7 +6,7 @@ outcome: You know when and how to disclose paid work, and you have a scam check 
 estMinutes: 30
 difficulty: medium
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "FTC Disclosures 101: disclose any financial, employment, personal or family tie; free products count; in video say and show it; don't rely on platform tools alone; don't talk about products you haven't tried. EU Influencer Legal Hub launched 16 Oct 2023. EU AI Act Article 50 applies from 2 Aug 2026; deepfakes must be disclosed clearly; Commission guidelines 20 Jul 2026 (non-binding), voluntary code of practice. Scam patterns: ESET/Help Net Security 8 Oct 2026 (fake brand deals, fake collaboration platforms, 'Sign in with Google'); FTC fake check scams. Checked 2026-11-07."
 sources:

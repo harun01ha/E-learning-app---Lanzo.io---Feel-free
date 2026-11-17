@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Printify Help (checked 2026-11-06): providers differ by location, pricing, shipping rates and variants; each has a Performance Score (quality, production speed, samples and shipping); a local provider can lower shipping costs and speed delivery. Printful has fulfilment facilities in the US and Europe (Printful news pages); its country help page could not be loaded from the sandbox. Gelato says it has local production in 33 countries (Gelato support, 2026-11-05). Customs and VAT on imports are covered in Phase 2 and Phase 7."
+verifyNotes: "Printify Help (checked 2026-11-06): providers differ by location, pricing, shipping rates and variants; each has a Performance Score (quality, production speed, samples and shipping); a local provider can lower shipping costs and speed delivery. Printful has fulfilment facilities in the US and Europe (Printful news pages); its country help page could not be loaded from the sandbox. Gelato says it has local production in 33 countries (Gelato support, 2026-11-05). Customs and VAT on imports are covered in the Your country and its rules phase and the Open your Etsy shop phase."
 sources:
   - {
       label: "Printify Help: Print Provider differences",
@@ -33,7 +33,7 @@ A shirt printed in the US and sent to a buyer in Germany costs more to ship, tak
 
 ## The rule
 
-**Print in the same region as your buyers.** You picked one main selling country in Phase 2. Choose a printer there or close to it:
+**Print in the same region as your buyers.** You picked one main selling country in the "Your country and its rules" phase. Choose a printer there or close to it:
 
 - Selling mostly to the **US**: a printer in the US.
 - Selling mostly to the **EU**: a printer inside the EU.
@@ -57,7 +57,7 @@ Choose the best balance of quality score, delivery time and price. Note it in yo
 :::
 
 ::: callout warning
-Selling from the EU and using a printer outside the EU? Your buyer may face customs charges or delays, which leads to refunds and bad reviews. The lessons "Selling to the EU" (Phase 2) and "Taxes on Etsy" (Phase 7) explain the rules.
+Selling from the EU and using a printer outside the EU? Your buyer may face customs charges or delays, which leads to refunds and bad reviews. The lessons "Selling to the EU" (the "Your country and its rules" phase) and "Taxes on Etsy" (the "Open your Etsy shop" phase) explain the rules.
 :::
 
 ::: callout tip

@@ -45,7 +45,7 @@ Lower margins need much higher ROAS. A product with $8 profit before ads on a $4
 Breaking even pays for nothing: not your time, not the failed tests. Set a **target cost per purchase** below break-even. Many sellers aim to keep a part of the profit before ads, for example a third. In the example, that would be a target of about $14 per sale. Pick your own and write it down.
 
 ::: callout warning
-Your first days of ads usually cost more per sale than later, while the platform learns. Don't panic on day one, and don't ignore it on day ten. Phase 7 gives you clear stop rules.
+Your first days of ads usually cost more per sale than later, while the platform learns. Don't panic on day one, and don't ignore it on day ten. A later phase gives you clear stop rules.
 :::
 
 ::: check Your profit before ads is $20. Ads cost you $25 per sale. What happens?

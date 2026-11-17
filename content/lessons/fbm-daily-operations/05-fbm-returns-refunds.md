@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free (returned items that can't be resold are a cost)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "From 26 Jan 2026, US seller-fulfilled returns must be refunded within 4 calendar days of the return arriving (was 2 business days), or Amazon may refund automatically, which usually can't be recovered with a SAFE-T claim; Refund at First Scan unchanged; Guided Refund Workflow for condition and restocking fees (EcomCrew; Amazon Seller Forums announcement). Restocking fees only for damaged, materially different or out-of-policy returns; prepaid label or refund within 7 days of request from 18 Dec 2026 (see Phase 8 returns lesson sources). Checked 2026-11-06."
+verifyNotes: "From 26 Jan 2026, US seller-fulfilled returns must be refunded within 4 calendar days of the return arriving (was 2 business days), or Amazon may refund automatically, which usually can't be recovered with a SAFE-T claim; Refund at First Scan unchanged; Guided Refund Workflow for condition and restocking fees (EcomCrew; Amazon Seller Forums announcement). Restocking fees only for damaged, materially different or out-of-policy returns; prepaid label or refund within 7 days of request from 18 Dec 2026 (see the Get your stock in and set up shipping phase returns lesson sources). Checked 2026-11-06."
 sources:
   - {
       label: "EcomCrew: FBM refund rules from 26 January 2026",
@@ -33,7 +33,7 @@ Returns are normal: some buyers change their minds whatever you do. What matters
 
 ## The return, from start to finish
 
-1. **Request.** The buyer asks for a return in their Amazon orders. Requests your return settings cover (Phase 8) are approved automatically, with a prepaid label. Others need your answer within **24 hours**.
+1. **Request.** The buyer asks for a return in their Amazon orders. Requests your return settings cover (the "Get your stock in and set up shipping" phase) are approved automatically, with a prepaid label. Others need your answer within **24 hours**.
 2. **Watch the tracking.** Note the return in your sheet with its expected date.
 3. **Inspect** the item the day it arrives. Take photos of the parcel and the item before and after opening.
 4. **Refund within 4 calendar days** of the return arriving, weekends included. Use the refund steps on the order page (Amazon's guided refund), which ask about the item's condition.
@@ -63,7 +63,7 @@ Restocking fees are only allowed in these cases. A buyer who simply changed thei
 
 ## Coming in December 2026
 
-From **18 December 2026**, within 7 calendar days of a US return request you'll need to upload a prepaid return label in **Manage seller-fulfilled returns** or give a full refund. Heavy and bulky items are excluded for now. Being enrolled in Amazon's prepaid returns (Phase 8) covers this.
+From **18 December 2026**, within 7 calendar days of a US return request you'll need to upload a prepaid return label in **Manage seller-fulfilled returns** or give a full refund. Heavy and bulky items are excluded for now. Being enrolled in Amazon's prepaid returns (the "Get your stock in and set up shipping" phase) covers this.
 
 ::: callout tip
 Keep a "Returns" tab: order number, reason, date arrived, date refunded, condition and what you did. After 20 returns, the reasons tell you what to fix in your listing or packaging.

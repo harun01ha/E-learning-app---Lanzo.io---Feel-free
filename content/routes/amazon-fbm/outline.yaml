@@ -16,9 +16,20 @@ route:
 roadmap:
   title: Amazon FBM
 phases:
-  - ref: start-here
-  - ref: ecommerce-foundations
+  - slug: amazon-fbm-quick-win
+    title: Your quick win
+    outcome: Your first real result, in about 15 minutes.
+    accessTier: free
+    milestone:
+      title: One real product's fees checked
+      description: You used Amazon's Revenue Calculator on a real product and know what is left after fees.
+    modules:
+      - slug: amazon-fbm-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-amazon-fbm
 
+  - ref: ecommerce-money
   - slug: fbm-how-it-works
     title: How Amazon FBM works
     outcome: You know what shipping orders yourself involves, every fee and cost, and whether one example product makes money with FBM.
@@ -39,19 +50,6 @@ phases:
           - fbm-money-on-one-product
           - fbm-what-it-costs-to-start
 
-  - slug: amazon-fbm-quick-win
-    title: Your quick win
-    outcome: Your first real result in about 15 minutes, using what you just learned.
-    accessTier: free
-    milestone:
-      title: One real product's fees checked
-      description: You used Amazon's Revenue Calculator on a real product and know what is left after fees.
-    modules:
-      - slug: amazon-fbm-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-amazon-fbm
-
   - slug: fbm-find-product
     title: Find an FBM-friendly product
     outcome: One product idea that ships well, makes money with FBM and passed demand, competition, safety and patent checks.
@@ -71,7 +69,12 @@ phases:
         lessons:
           - fbm-restrictions-hazmat-patents
           - fbm-score-and-choose
-
+      - slug: fbm-find-product-ground-rules
+        title: Before you go on
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: ecommerce-country-rules
   - ref: fba-supplier # shared with Amazon FBA (content/shared/amazon-seller-basics.yaml)
   - ref: fba-brand-safety
   - ref: fba-account-listing

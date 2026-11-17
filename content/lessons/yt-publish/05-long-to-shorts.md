@@ -28,7 +28,7 @@ Shorts reach people who'd never find your long videos. Cutting them from work yo
 
 ## Pick the moments
 
-You marked two or three standalone moments in your script (Phase 3). A good Short moment:
+You marked two or three standalone moments in your script (the "How YouTube works" phase). A good Short moment:
 
 - Makes sense **without** the rest of the video
 - Has a **hook** in the first second
@@ -64,7 +64,7 @@ Downside: your 16:9 video is placed inside a vertical frame, which can look smal
 - From **1 February 2027**, Shorts revenue needs 10 million qualified Shorts views in 90 days, so treat Shorts as **discovery**, not income.
 
 ::: callout tip
-Look at the retention graph of your long video (Phase 9). The moments where retention **rises** are often your best Shorts.
+Look at the retention graph of your long video (the "Learn from your numbers" phase). The moments where retention **rises** are often your best Shorts.
 :::
 
 ::: callout mistake

@@ -6,7 +6,7 @@ outcome: You know which taxes apply to your sales and which ones your platform h
 estMinutes: 18
 difficulty: medium
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "EU OSS page (Your Europe): non-EU businesses selling services such as digital services to EU consumers can use the non-Union OSS scheme and must apply the customer's country VAT rate. Payhip: collects, reports and pays digital EU and UK VAT, and collects and remits US sales tax from 1 July 2026 (Payhip help). Gumroad acts as merchant of record since 1 Jan 2025 (third-party page, June 2026). General information, not tax advice. Reviewed 2026-11-07."
 sources:

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "ACOS definition from Amazon Ads FAQ (spend divided by sales, as a percentage), checked 2026-11-07. Break-even maths uses Phase 8 royalty examples. All stop rules, budgets and thresholds are our guidelines and examples, not Amazon rules; they do not predict results."
+verifyNotes: "ACOS definition from Amazon Ads FAQ (spend divided by sales, as a percentage), checked 2026-11-07. Break-even maths uses the Publish your book phase royalty examples. All stop rules, budgets and thresholds are our guidelines and examples, not Amazon rules; they do not predict results."
 sources:
   - label: "Amazon Ads: FAQs"
     url: "https://advertising.amazon.com/resources/faq/"
@@ -30,11 +30,11 @@ Ad reports count **sales at the price readers paid**, not your royalty. So you b
 
 **Break-even ACOS = royalty per sale ÷ price × 100**
 
-| Example (from Phase 8)   | Price  | Royalty | Break-even ACOS |
-| ------------------------ | ------ | ------- | --------------- |
-| Ebook                    | $4.99  | $3.45   | about 69%       |
-| Paperback, 200 pages     | $12.99 | $4.39   | about 34%       |
-| Activity book, 100 pages | $9.99  | $3.15   | about 32%       |
+| Example (from the "Publish your book" phase) | Price  | Royalty | Break-even ACOS |
+| -------------------------------------------- | ------ | ------- | --------------- |
+| Ebook                                        | $4.99  | $3.45   | about 69%       |
+| Paperback, 200 pages                         | $12.99 | $4.39   | about 34%       |
+| Activity book, 100 pages                     | $9.99  | $3.15   | about 32%       |
 
 Below break-even, ads earn more than they cost (before Kindle+ page reads). Above it, you're paying to sell.
 

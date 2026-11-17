@@ -47,6 +47,6 @@ Say it to three people. Ask them to repeat back what you do. If they can't, simp
 - Three labelled practice projects (or real ones) with case studies
   :::
 
-::: assignment note Phase 8 milestone
-Check: portfolio page with three labelled projects, LinkedIn updated, pitch tested. When all three are done, you're ready to find clients in Phases 9 and 10.
+::: assignment note the "Portfolio and profile" phase milestone
+Check: portfolio page with three labelled projects, LinkedIn updated, pitch tested. When all three are done, you're ready to find clients in the "Getting clients on marketplaces" and "Getting clients directly" phases.
 :::

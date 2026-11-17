@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Free to plan; freight is quoted per order"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Transit times are typical ranges, as in the FBA route's freight lesson, not quotes. Residential delivery and liftgate service are common extra charges for pallet deliveries; forwarders quote them separately. Receiving checks are this course's guidelines. Incoterms as in Phase 5 (ICC). Checked 2026-11-06."
+verifyNotes: "Transit times are typical ranges, as in the FBA route's freight lesson, not quotes. Residential delivery and liftgate service are common extra charges for pallet deliveries; forwarders quote them separately. Receiving checks are this course's guidelines. Incoterms as in the Find a supplier phase (ICC). Checked 2026-11-06."
 sources:
   - {
       label: "ICC: Incoterms rules",

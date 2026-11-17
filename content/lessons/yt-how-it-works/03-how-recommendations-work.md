@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "How YouTube Works, recommendations page: signals = viewing behaviour (watch and search history), likes, dislikes, subscriptions, feedback incl. satisfaction surveys, channel reputation and quality; appear on Home, Up Next/Watch Next, search ranked by relevance, engagement, quality. SocialPilot 21 Sep 2026 (industry article, used where it agrees with YouTube): satisfaction is the main input, Shorts use a separate recommendation system, public view counts changed to first-frame counting in Aug 2026. Click-through rate and average view duration definitions from YouTube Studio analytics (Phase 9). Checked 2026-11-07."
+verifyNotes: "How YouTube Works, recommendations page: signals = viewing behaviour (watch and search history), likes, dislikes, subscriptions, feedback incl. satisfaction surveys, channel reputation and quality; appear on Home, Up Next/Watch Next, search ranked by relevance, engagement, quality. SocialPilot 21 Sep 2026 (industry article, used where it agrees with YouTube): satisfaction is the main input, Shorts use a separate recommendation system, public view counts changed to first-frame counting in Aug 2026. Click-through rate and average view duration definitions from YouTube Studio analytics (the Learn from your numbers phase). Checked 2026-11-07."
 sources:
   - {
       label: "How YouTube Works: Recommendations",
@@ -46,7 +46,7 @@ That's good news for honest channels: a misleading title might get a click, but 
 
 ## Two numbers that show if a video works
 
-You'll see these in YouTube Studio (Phase 9 explains them in detail):
+You'll see these in YouTube Studio (the "Learn from your numbers" phase explains them in detail):
 
 1. **Click-through rate (CTR):** out of the people who saw your thumbnail, how many clicked. This is about your **title and thumbnail**.
 2. **Retention (average view duration):** once people click, how long they keep watching. This is about your **hook, script and editing**.

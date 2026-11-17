@@ -56,6 +56,6 @@ Fill in this short decision record in your sheet:
 Keep chatting with your supplier through the platform's messages (not only private chat apps). If there's ever a dispute, the platform can see the conversation.
 :::
 
-::: assignment note Phase 4 milestone
+::: assignment note the "Supplier and delivery" phase milestone
 Complete the decision record and tick every item on the supplier checklist. Write one sentence on why you chose this supplier. This completes the milestone "Sample checked, supplier chosen".
 :::

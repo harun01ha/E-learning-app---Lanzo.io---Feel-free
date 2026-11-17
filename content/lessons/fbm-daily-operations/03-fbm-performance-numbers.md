@@ -56,7 +56,7 @@ The numbers are percentages. With 20 orders in the period, **one** late parcel i
 ## How to keep them green
 
 - **Buy every label in Buy Shipping.** Tracking is uploaded for you, and with labels Amazon marks as protected, a late delivery caused by the carrier doesn't count against you if you handed the parcel over on time.
-- **Keep a handling time you can always meet** (Phase 8). Faster is better only if it's every day.
+- **Keep a handling time you can always meet** (the "Get your stock in and set up shipping" phase). Faster is better only if it's every day.
 - **Set quantity to 0** the moment stock runs out, so you never cancel.
 - **Hand over before the cutoff.** The carrier's first scan decides "on time".
 

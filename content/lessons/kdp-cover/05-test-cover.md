@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Testing methods are our guidelines. Covers can be updated after publishing via Edit content (KDP bookshelf); changes go through review again. Amazon Ads later give click data (Phase 10). Checked 2026-11-07."
+verifyNotes: "Testing methods are our guidelines. Covers can be updated after publishing via Edit content (KDP bookshelf); changes go through review again. Amazon Ads later give click data (the Amazon Ads phase). Checked 2026-11-07."
 sources:
   - {
       label: "Amazon KDP: Update your book details and content",
@@ -47,11 +47,11 @@ Don't ask "which one do you like?". Clicks matter, not taste.
 - Spelling of title, subtitle and author name (check three times).
 - Title matches your KDP listing exactly.
 - Paperback: nothing important in the bleed or barcode area, spine centred.
-- Print colours: screens are brighter than paper. Very dark covers can print darker; your proof copy will show this (Phase 8).
+- Print colours: screens are brighter than paper. Very dark covers can print darker; your proof copy will show this (the "Publish your book" phase).
 
 ## After launch
 
-You can **update a cover** after publishing if it's not working. Amazon Ads (Phase 10) give real click data to compare. Change one thing at a time and give it a few weeks.
+You can **update a cover** after publishing if it's not working. Amazon Ads (the "Amazon Ads" phase) give real click data to compare. Change one thing at a time and give it a few weeks.
 
 ::: callout mistake
 Asking only family and friends who say "they're both lovely". Ask people who would actually buy this kind of book, and ask which one they'd click.

@@ -32,20 +32,20 @@ For ebooks you can set up a **pre-order** instead. Readers can order early and t
 
 ## The 14-day plan (our guideline)
 
-| Day  | Action                                                                  |
-| ---- | ----------------------------------------------------------------------- |
-| 0    | Book is live and linked. Check the page on a phone.                     |
-| 1    | Message advance readers: "It's live, here's the link."                  |
-| 1–3  | Share with your email list and social channels (lessons 5–6).           |
-| 2–6  | Optional: free days or a Countdown Deal (lesson 4)                      |
-| 5    | Check A+ Content and Look Inside are showing.                           |
-| 7    | One friendly reminder to advance readers. Note reviews so far.          |
-| 8–14 | Start your first small ads test (Phase 10) once you have a few reviews. |
-| 14   | Write down: sales, page reads, reviews, what worked.                    |
+| Day  | Action                                                                                |
+| ---- | ------------------------------------------------------------------------------------- |
+| 0    | Book is live and linked. Check the page on a phone.                                   |
+| 1    | Message advance readers: "It's live, here's the link."                                |
+| 1–3  | Share with your email list and social channels (lessons 5–6).                         |
+| 2–6  | Optional: free days or a Countdown Deal (lesson 4)                                    |
+| 5    | Check A+ Content and Look Inside are showing.                                         |
+| 7    | One friendly reminder to advance readers. Note reviews so far.                        |
+| 8–14 | Start your first small ads test (the "Amazon Ads" phase) once you have a few reviews. |
+| 14   | Write down: sales, page reads, reviews, what worked.                                  |
 
 ## Keep a launch log
 
-A simple sheet with one row per day: units sold (ebook, paperback), Kindle+ pages read, reviews, actions taken. You'll use it in Phase 11.
+A simple sheet with one row per day: units sold (ebook, paperback), Kindle+ pages read, reviews, actions taken. You'll use it in the "Numbers and money" phase.
 
 ::: callout mistake
 Starting ads on day 1 with zero reviews. Many shoppers skip a book with no reviews, so you pay for clicks that don't buy. Wait until a few honest reviews are in, unless your category has very few reviews overall.

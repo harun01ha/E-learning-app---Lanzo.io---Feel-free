@@ -41,7 +41,7 @@ A short agreement, signed by both sides, avoids most arguments. Include:
 2. **Quality standard:** "The order must match the approved sample. Defects above the agreed inspection limit will be reworked or replaced at the supplier's cost."
 3. **Inspection:** "Buyer will arrange a pre-shipment inspection. The balance is paid only after the inspection passes."
 4. **Delivery date** and what happens if it's late.
-5. **Packaging and labels** as agreed (Phase 6).
+5. **Packaging and labels** as agreed (the "Brand, safety and packaging" phase).
 6. **Your design and logo belong to you.** The supplier won't sell your branded version to anyone else.
 7. **Compliance:** the supplier will provide test reports needed for US sale.
 

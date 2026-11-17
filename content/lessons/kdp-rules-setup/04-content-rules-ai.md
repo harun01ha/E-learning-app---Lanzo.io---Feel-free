@@ -6,7 +6,7 @@ outcome: You know the rules that protect your account, and you'll disclose AI co
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "Content guidelines (G200672390): must inform KDP of AI-generated content (text, images, translations) when publishing; AI-assisted not required; AI-generated even if substantially edited; author responsible for all content following guidelines; KDP doesn't allow content typically disappointing to customers, may remove; public domain allowed only if differentiated. Prohibited categories (illegal, infringing, offensive, poor experience) from same page. We recommend disclosing when unsure (our guideline). Checked 2026-11-07."
 sources:
@@ -53,12 +53,12 @@ Important details from KDP's rules:
 
 ## How to disclose
 
-When you publish (Phase 8), KDP asks whether the book contains AI-generated content. If yes, you tell KDP which parts: **text, images and/or translations**. Answer honestly for every format (ebook and paperback are separate).
+When you publish (the "Publish your book" phase), KDP asks whether the book contains AI-generated content. If yes, you tell KDP which parts: **text, images and/or translations**. Answer honestly for every format (ebook and paperback are separate).
 
 ## Our rules for this course
 
 - AI is allowed as a **helper** and for **illustrations**, always with the disclosure when it's AI-generated.
-- Every fact a reader relies on is **checked by you** (Phase 5).
+- Every fact a reader relies on is **checked by you** (the "Write a non-fiction book" phase).
 - No mass-produced books: one good book beats ten weak ones, and weak books bring bad reviews.
 - **If you're unsure, disclose.** An honest "yes" is far safer than a wrong "no" (our guideline).
 

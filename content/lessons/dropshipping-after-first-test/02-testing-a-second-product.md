@@ -18,19 +18,19 @@ Your second test is much cheaper than the first. The store, policies, payments, 
 
 ## What you reuse, and what you redo
 
-| Reuse (no work)                                 | Redo for the new product                           |
-| ----------------------------------------------- | -------------------------------------------------- |
-| Store, brand, domain, theme, policies (Phase 5) | Product research and scoring (Phase 3)             |
-| Payment and tax settings                        | Supplier check and sample (Phase 4)                |
-| Ad account, pixel and tracking (Phase 7)        | Product page (see "The product page")              |
-| TikTok and Instagram accounts (Phase 6)         | Videos and hooks (Phase 6)                         |
-| Your stop rules and tracker                     | Profit sheet row, break-even and stop rule numbers |
+| Reuse (no work)                                                               | Redo for the new product                                      |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| Store, brand, domain, theme, policies (the "Build the store" phase)           | Product research and scoring (the "Find a product" phase)     |
+| Payment and tax settings                                                      | Supplier check and sample (the "Supplier and delivery" phase) |
+| Ad account, pixel and tracking (the "Paid ads on every major platform" phase) | Product page (see "The product page")                         |
+| TikTok and Instagram accounts (the "Videos and organic TikTok" phase)         | Videos and hooks (the "Videos and organic TikTok" phase)      |
+| Your stop rules and tracker                                                   | Profit sheet row, break-even and stop rule numbers            |
 
 ## Use what you learned
 
 Before choosing, look back at your first test:
 
-- **What was the weak step?** If clicks were weak, pick a product that's easier to show on video. If checkout was weak, check delivery time and price harder in Phase 3.
+- **What was the weak step?** If clicks were weak, pick a product that's easier to show on video. If checkout was weak, check delivery time and price harder in the "Find a product" phase.
 - **Which hook type worked best?** Plan the new product's videos around it.
 - **What did customers ask?** It tells you what buyers in your niche care about.
 

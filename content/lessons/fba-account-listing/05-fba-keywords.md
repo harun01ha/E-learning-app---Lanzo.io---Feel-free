@@ -5,7 +5,7 @@ summary: Build a keyword list from Amazon's own search, competitors and tools, s
 outcome: You have a sorted keyword list and your back-end search terms filled in.
 estMinutes: 45
 difficulty: medium
-estCostText: "Free (or a research tool from Phase 4)"
+estCostText: "Free (or a research tool from the phase where you found your product)"
 accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "US back-end search terms limit 250 bytes, spaces count; exclude competitor brands, repeats and filler words (SellerSprite guide, Jun 2026). Product Opportunity Explorer and Brand Analytics as in earlier lessons. Checked 2026-11-06."
@@ -32,7 +32,7 @@ Aim for 30 to 50 phrases in a new tab "Keywords":
 
 - **Amazon's search bar.** Type your main term ("silicone food bags") and write down every suggestion. Then add a letter after it ("silicone food bags a", "b"...) to see more.
 - **Competitor titles and bullets.** The top 10 listings show which words sellers think matter.
-- **Your 5-star review phrases** from Phase 4. Buyers' own words.
+- **Your 5-star review phrases** from the phase where you found your product. Buyers' own words.
 - **Product Opportunity Explorer** (in Seller Central): search terms and their volume.
 - **A research tool**, if you have one: "reverse ASIN" shows which searches a competitor appears for.
 

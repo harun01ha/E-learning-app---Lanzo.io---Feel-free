@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Kindle Translate: free (beta). Human translators: paid per word; get quotes"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Kindle Translate (About Amazon, first published 6 Nov 2025, updated 30 June 2026, checked 2026-11-07): beta for KDP authors, free, English <-> Spanish, German, French, Italian, Portuguese; translated titles clearly labelled in the store; eligible for KDP Select; preview or auto-publish. AI disclosure: KDP requires disclosure for AI-generated translations (Phase 3, G200672390). Market-choice guidance is our guideline; we quote no translator prices."
+verifyNotes: "Kindle Translate (About Amazon, first published 6 Nov 2025, updated 30 June 2026, checked 2026-11-07): beta for KDP authors, free, English <-> Spanish, German, French, Italian, Portuguese; translated titles clearly labelled in the store; eligible for KDP Select; preview or auto-publish. AI disclosure: KDP requires disclosure for AI-generated translations (the Rules and set-up phase, G200672390). Market-choice guidance is our guideline; we quote no translator prices."
 sources:
   - label: "About Amazon: Kindle Translate"
     url: "https://www.aboutamazon.com/md/news/books-and-authors/amazon-kindle-translate-books-authors"
@@ -50,7 +50,7 @@ KDP requires you to **disclose AI-generated translations** when you publish. Thi
 
 ## Don't forget the listing
 
-A translation needs its own **title, description, keywords and categories in that language**, and a cover with the translated title. Research the local Amazon store (Amazon.de, Amazon.es…) like you did in Phase 4.
+A translation needs its own **title, description, keywords and categories in that language**, and a cover with the translated title. Research the local Amazon store (Amazon.de, Amazon.es…) like you did in the "Find your book idea" phase.
 
 ::: callout mistake
 Publishing a machine translation nobody has read. One review saying "bad translation" can stop sales in that market.

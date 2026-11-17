@@ -54,17 +54,17 @@ Fiverr reported in June 2026 that searches for "vibe coding" rose 61% and for "C
 Our rules for beginners:
 
 1. **Start with sites that store little or no personal data** (information sites, landing pages with a form that sends an email).
-2. **Don't build logins, payments or databases of customer data** until you understand how access rules and secrets work (Phase 5 covers the basics).
+2. **Don't build logins, payments or databases of customer data** until you understand how access rules and secrets work (the "Skill track: vibe coding websites and tools (optional)" phase covers the basics).
 3. **Never put secret keys in the website code** that visitors' browsers download.
 4. **Test on a phone, test every form, and test what a stranger can see.**
 5. **Say what you can't do.** For complex apps, partner with or refer to an experienced developer.
 
 ## Maintenance
 
-Websites need updates, backups, domain renewals and fixes. Agree in writing who looks after the site after delivery. A monthly care plan is a good repeat service (Phase 13).
+Websites need updates, backups, domain renewals and fixes. Agree in writing who looks after the site after delivery. A monthly care plan is a good repeat service (the "Run it like a real business" phase).
 
 ::: callout tip
-Phase 5 is an optional step-by-step track: you build a practice small-business website with an AI builder and hand it over properly. Do it if this niche scores high for you.
+The "Skill track: vibe coding websites and tools (optional)" phase is an optional step-by-step track: you build a practice small-business website with an AI builder and hand it over properly. Do it if this niche scores high for you.
 :::
 
 ::: check You built a client's app with an AI builder. Who is responsible for its data being safe?

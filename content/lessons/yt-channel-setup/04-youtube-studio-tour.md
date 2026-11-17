@@ -31,18 +31,18 @@ Go to **studio.youtube.com** on a computer, signed in with your channel account.
 The YouTube Studio dashboard with the left menu.
 :::
 
-| Section                  | What it's for                                                                | When you'll use it |
-| ------------------------ | ---------------------------------------------------------------------------- | ------------------ |
-| **Dashboard**            | Summary of your latest video and channel                                     | Every visit        |
-| **Content**              | All your videos, Shorts and playlists; edit titles, descriptions, thumbnails | Every upload       |
-| **Analytics**            | Views, click-through rate, retention, traffic sources, audience              | Phase 9            |
-| **Community / Comments** | Read and reply to comments                                                   | After each upload  |
-| **Subtitles**            | Check and edit captions                                                      | Phase 6            |
-| **Copyright**            | Removal requests you've made                                                 | Rarely             |
-| **Earn**                 | Partner Program application and income                                       | Phase 10           |
-| **Customization**        | Name, handle, description, banner, layout                                    | Set-up             |
-| **Audio Library**        | Free music and sound effects                                                 | Every video        |
-| **Settings**             | Upload defaults, channel settings, Feature eligibility                       | Set-up             |
+| Section                  | What it's for                                                                | When you'll use it                  |
+| ------------------------ | ---------------------------------------------------------------------------- | ----------------------------------- |
+| **Dashboard**            | Summary of your latest video and channel                                     | Every visit                         |
+| **Content**              | All your videos, Shorts and playlists; edit titles, descriptions, thumbnails | Every upload                        |
+| **Analytics**            | Views, click-through rate, retention, traffic sources, audience              | The "Learn from your numbers" phase |
+| **Community / Comments** | Read and reply to comments                                                   | After each upload                   |
+| **Subtitles**            | Check and edit captions                                                      | The "Make your first video" phase   |
+| **Copyright**            | Removal requests you've made                                                 | Rarely                              |
+| **Earn**                 | Partner Program application and income                                       | The "Get paid" phase                |
+| **Customization**        | Name, handle, description, banner, layout                                    | Set-up                              |
+| **Audio Library**        | Free music and sound effects                                                 | Every video                         |
+| **Settings**             | Upload defaults, channel settings, Feature eligibility                       | Set-up                              |
 
 Menu names move around occasionally. If something isn't where this table says, search YouTube's help pages.
 

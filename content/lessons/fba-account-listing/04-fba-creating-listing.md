@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Process based on Amazon's FBA handbook chapter 4 (2021) and sell.amazon.com/sell steps (list by matching or creating; choose FBA or FBM), checked 2026-11-06. Screen names change often; follow the current Seller Central wording. Label rules as in Phase 6."
+verifyNotes: "Process based on Amazon's FBA handbook chapter 4 (2021) and sell.amazon.com/sell steps (list by matching or creating; choose FBA or FBM), checked 2026-11-06. Screen names change often; follow the current Seller Central wording. Label rules as in the Brand, safety and packaging phase."
 sources:
   - {
       label: "Amazon Seller University: FBA handbook, chapter 4",
@@ -30,7 +30,7 @@ Your listing is your shop window and the record Amazon uses for every order. Cre
 
 Have these ready:
 
-- Your GTIN (from Phase 6)
+- Your GTIN (from the "Brand, safety and packaging" phase)
 - Your brand name (exactly as on your trademark and packaging)
 - Your packed unit's size and weight
 - Your price (lesson 9 of this phase; a first guess is fine)
@@ -57,7 +57,7 @@ If you sell more than one colour or size, you can group them under one "parent" 
 
 ## Dangerous goods questions
 
-Amazon asks whether the product contains batteries, liquids or hazardous materials. Answer honestly. If you followed Phase 4, the answer should be "no". If unsure, say so and provide a safety data sheet; a wrong answer can block your listing or your stock later.
+Amazon asks whether the product contains batteries, liquids or hazardous materials. Answer honestly. If you followed the phase where you found your product, the answer should be "no". If unsure, say so and provide a safety data sheet; a wrong answer can block your listing or your stock later.
 
 ## Get your FNSKU label file (FBA only)
 

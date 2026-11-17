@@ -43,7 +43,7 @@ sources:
 
 ## Formats we don't teach
 
-Movie recaps, compilations, reading Reddit or news posts, re-uploaded clips and mass-produced AI videos (Phase 2, lesson 7). They depend on other people's work and often lose monetization.
+Movie recaps, compilations, reading Reddit or news posts, re-uploaded clips and mass-produced AI videos (the "Faceless content rules" phase explains why). They depend on other people's work and often lose monetization.
 
 ::: callout tip
 Look at what **you** already watch for fun. The best faceless channels are made by people who'd watch that channel themselves.

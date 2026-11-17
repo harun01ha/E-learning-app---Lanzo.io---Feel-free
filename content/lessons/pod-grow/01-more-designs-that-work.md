@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free (your time; design tools you already use)
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Uses the Etsy Stats metrics from Phase 8, lesson 2 (Etsy Help, checked 2026-11-06). The variation types, the 10-design list and the weekly rhythm are this course's guidelines. Trademark and copyright checks from Phase 4 still apply to every new design."
+verifyNotes: "Uses the Etsy Stats metrics from the Get your first visitors phase, lesson 2 (Etsy Help, checked 2026-11-06). The variation types, the 10-design list and the weekly rhythm are this course's guidelines. Trademark and copyright checks from the Find your niche phase still apply to every new design."
 sources:
   - {
       label: "Etsy Help: How to use Etsy Stats for your shop",
@@ -41,7 +41,7 @@ From your weekly stats log and monthly reviews, write:
 | **Personalised version**     | "Grandma's garden" with the buyer's name, if your print company supports it |
 
 ::: callout warning
-Every new design still needs the checks from Phase 4: no trademarks, no brands, no copied artwork. A best-seller makes you a target for copycats, and checking your own designs keeps you on the right side.
+Every new design still needs the checks from the "Find your niche" phase: no trademarks, no brands, no copied artwork. A best-seller makes you a target for copycats, and checking your own designs keeps you on the right side.
 :::
 
 ## Plan the next 10
@@ -70,7 +70,7 @@ Don't copy another shop's best-seller and call it a variation. Variations come f
 
 - I know my 3 best sellers and 3 most-favourited listings
 - I wrote 10 variation ideas
-- Every new design passes the Phase 4 checks
+- Every new design passes the "Find your niche" phase checks
 - I have a weekly listing rhythm
   :::
 

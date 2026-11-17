@@ -42,7 +42,7 @@ Boost a video when **all** of these are true:
 
 - It did clearly better than your average video (see "A posting plan and reading organic numbers"): higher watch time, more shares or saves.
 - People asked where to buy it, or clicked through to your store.
-- Your product page and checkout passed every check (Phase 5).
+- Your product page and checkout passed every check (the "Build the store" phase).
 
 Don't boost a video only because it got many views. Views without buying signals usually mean entertainment, not demand.
 

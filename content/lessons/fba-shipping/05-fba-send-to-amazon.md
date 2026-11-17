@@ -30,7 +30,7 @@ Send to Amazon is the form that tells Amazon what's coming, from where, in how m
 
 Have ready:
 
-- Your listing (Phase 7), set to Fulfilled by Amazon
+- Your listing (the "Seller account and listing" phase), set to Fulfilled by Amazon
 - The **ship-from address**: the factory, or your forwarder's warehouse if they collect first
 - Carton details: number of cartons, units per carton, carton size and weight
 - Your inbound placement choice (next lesson)

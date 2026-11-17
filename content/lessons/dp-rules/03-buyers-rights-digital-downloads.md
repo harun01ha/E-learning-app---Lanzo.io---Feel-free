@@ -6,7 +6,7 @@ outcome: Your checkout and refund policy respect EU and US buyer rules.
 estMinutes: 15
 difficulty: medium
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "EU Consumer Rights Directive 2011/83/EU, Article 16(m): no withdrawal right for digital content not on a tangible medium if performance began with the consumer's prior express consent and acknowledgement that they lose the right. Directive (EU) 2023/2673 adds an online withdrawal function from 19 June 2026 (per Payhip help; EUR-Lex text not loadable from our research tool). Payhip: add a required consent checkbox with custom checkout questions; Payhip suggests a form for withdrawals until it builds one in. US: no general federal refund right; state rules and platform policies apply. General information, not legal advice. Reviewed 2026-11-07."
 sources:
@@ -50,7 +50,7 @@ There's no general federal law giving buyers a refund on digital products. What 
 
 ## A fair policy for beginners
 
-Many sellers offer a simple promise, such as "If the product doesn't match its description, email me within 14 days for a refund." It costs little, builds trust, and avoids chargebacks. Phase 8 helps you write yours.
+Many sellers offer a simple promise, such as "If the product doesn't match its description, email me within 14 days for a refund." It costs little, builds trust, and avoids chargebacks. The "Optional track: build a small AI app" phase helps you write yours.
 
 ::: callout warning
 "No refunds, ever" in big letters doesn't override the law, and it scares buyers. Be clear and fair instead.

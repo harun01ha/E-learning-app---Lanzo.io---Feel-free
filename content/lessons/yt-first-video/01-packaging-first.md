@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Packaging-first approach is common creator practice and appears in the 2026 course transcript Harun supplied; written in our own words. Satisfaction and CTR concepts from Phase 3 lesson 3 (How YouTube Works recommendations page). Prompt is ours. Checked 2026-11-07."
+verifyNotes: "Packaging-first approach is common creator practice and appears in the 2026 course transcript Harun supplied; written in our own words. Satisfaction and CTR concepts from the How YouTube works phase lesson 3 (How YouTube Works recommendations page). Prompt is ours. Checked 2026-11-07."
 sources:
   - {
       label: "How YouTube Works: Recommendations",

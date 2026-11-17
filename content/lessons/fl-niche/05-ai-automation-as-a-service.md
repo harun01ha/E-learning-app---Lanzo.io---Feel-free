@@ -59,7 +59,7 @@ Time saved figures are examples, not measurements. Always measure the real time 
 ## What you need to learn
 
 - Logical thinking: "if this, then that, otherwise this".
-- How apps share data (Phase 6 explains APIs and webhooks in plain words).
+- How apps share data (the "Skill track: AI automation (optional)" phase explains APIs and webhooks in plain words).
 - Testing and error alerts: an automation that fails silently is worse than none.
 - Keeping API keys and client data safe.
 
@@ -68,7 +68,7 @@ Automations touch real customer data and real emails. A mistake can send the wro
 :::
 
 ::: callout tip
-Phase 6 is an optional step-by-step track: you build a practice automation with an AI step and document it for handover.
+The "Skill track: AI automation (optional)" phase is an optional step-by-step track: you build a practice automation with an AI step and document it for handover.
 :::
 
 ::: check In "a customer fills the website form, then they're added to a spreadsheet", what is the trigger?

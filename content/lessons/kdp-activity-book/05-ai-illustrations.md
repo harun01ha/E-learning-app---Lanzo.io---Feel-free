@@ -28,7 +28,7 @@ AI can produce colouring page ideas in seconds, which is why so many colouring b
 
 ## Rule 1: Disclose
 
-Pages drawn by an AI image tool are **AI-generated images** under KDP's rules, even after you clean them up. When you publish, answer **yes** for AI-generated images (Phase 3).
+Pages drawn by an AI image tool are **AI-generated images** under KDP's rules, even after you clean them up. When you publish, answer **yes** for AI-generated images (the "Rules and set-up" phase).
 
 ## Rule 2: Check the tool's terms
 

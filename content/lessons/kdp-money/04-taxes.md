@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free (an adviser costs extra if you need one)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "As verified in Phase 3 (2026-11-07): Form 1099-MISC to US publishers over $10, by 31 January; Form 1042-S to non-US publishers with US-sourced income, by 15 March; non-US default 30% withholding on US royalties unless a treaty rate is claimed via W-8; expired W-8 reverts to 30%. Payment thresholds apply after withholding (GK2MKZUL6U3SFBPZ). IRS estimated taxes page: generally required if you expect to owe $1,000 or more; four payment periods a year. Set-aside percentage is our example. General information only, not tax advice."
+verifyNotes: "As verified in the Rules and set-up phase (2026-11-07): Form 1099-MISC to US publishers over $10, by 31 January; Form 1042-S to non-US publishers with US-sourced income, by 15 March; non-US default 30% withholding on US royalties unless a treaty rate is claimed via W-8; expired W-8 reverts to 30%. Payment thresholds apply after withholding (GK2MKZUL6U3SFBPZ). IRS estimated taxes page: generally required if you expect to owe $1,000 or more; four payment periods a year. Set-aside percentage is our example. General information only, not tax advice."
 sources:
   - label: "Amazon KDP: Year-end tax forms"
     url: "https://kdp.amazon.com/help?topicId=G201990460"
@@ -25,7 +25,7 @@ sources:
 ---
 
 ::: why
-In Phase 3 you set up your tax profile. Now real money is arriving. A few small habits now (checking withholding, setting money aside, keeping receipts) prevent a surprise tax bill later.
+In the "Rules and set-up" phase you set up your tax profile. Now real money is arriving. A few small habits now (checking withholding, setting money aside, keeping receipts) prevent a surprise tax bill later.
 :::
 
 ## Check your withholding (non-US authors)

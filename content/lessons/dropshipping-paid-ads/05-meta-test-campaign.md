@@ -2,7 +2,7 @@
 slug: meta-test-campaign
 title: "Meta: build a test campaign"
 summary: Build a simple Sales campaign with your best videos, broad targeting in your selling country and your budget limits, ready to launch.
-outcome: Your Meta test campaign is built, reviewed against your stop rules, and saved ready to turn on in Phase 8.
+outcome: Your Meta test campaign is built, reviewed against your stop rules, and saved ready to turn on in the Launch and read the numbers phase.
 estMinutes: 45
 difficulty: medium
 estCostText: Free to build; you pay only when ads run
@@ -32,7 +32,7 @@ A first campaign should be **simple**: one goal, one audience, a few videos and 
 | ------------ | --------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | **Campaign** | The goal and (by default) the budget                | Objective **Sales**; daily budget from the "Budget and stop rules before you spend" lesson |
 | **Ad set**   | Who sees the ads, where, and what counts as success | Your selling country, adults 18+, conversion event **Purchase**                            |
-| **Ads**      | The videos and text                                 | 3 to 5 of your best videos from Phase 6                                                    |
+| **Ads**      | The videos and text                                 | 3 to 5 of your best videos from the "Videos and organic TikTok" phase                      |
 
 ## Build it
 
@@ -61,7 +61,7 @@ One ad per video. For each: your Page and Instagram account, the video, a short 
 :::
 
 ::: step 7. Check, then save as draft or schedule
-Go through the "Ad rules that apply everywhere" lesson's ad check. Check the link opens the right product page. Then **publish with a start date** in Phase 8, or keep it as a draft until you launch.
+Go through the "Ad rules that apply everywhere" lesson's ad check. Check the link opens the right product page. Then **publish with a start date** in the "Launch and read the numbers" phase, or keep it as a draft until you launch.
 :::
 
 ::: callout tip
@@ -78,7 +78,7 @@ Don't set narrow interests ("people who like car magazines, 25 to 34") on your f
 
 Use your own words and your real delivery range.
 
-::: checklist Phase 7 milestone (if this is your platform)
+::: checklist the "Paid ads on every major platform" phase milestone (if this is your platform)
 
 - I chose one platform for my first test (see "How a paid test works, and choosing your first platform")
 - My budget and stop rules are written (see "Budget and stop rules before you spend")
@@ -88,5 +88,5 @@ Use your own words and your real delivery range.
   :::
 
 ::: assignment note Campaign built
-If this is your test platform, tick the Phase 7 milestone above; that completes "One platform ready, stop rules written". Then write: objective, daily budget, account spending limit, location and age, number of ads, and which videos you used. Take a screenshot of the campaign summary (keep it for yourself).
+If this is your test platform, tick the "Paid ads on every major platform" phase milestone above; that completes "One platform ready, stop rules written". Then write: objective, daily budget, account spending limit, location and age, number of ads, and which videos you used. Take a screenshot of the campaign summary (keep it for yourself).
 :::

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "As verified in Phase 2 (2026-11-07): KDP Select lasts 90 days and renews automatically unless turned off; exclusivity applies to the ebook only (KDP plus public libraries allowed); paperbacks can be sold anywhere; Kindle Unlimited renamed Kindle+ in October 2026; enrolled books can use Kindle Countdown Deals (Amazon.com and .co.uk) and Free Book Promotion (max 5 free days per 90-day period). Decision table is our guideline."
+verifyNotes: "As verified in the How KDP works phase (2026-11-07): KDP Select lasts 90 days and renews automatically unless turned off; exclusivity applies to the ebook only (KDP plus public libraries allowed); paperbacks can be sold anywhere; Kindle Unlimited renamed Kindle+ in October 2026; enrolled books can use Kindle Countdown Deals (Amazon.com and .co.uk) and Free Book Promotion (max 5 free days per 90-day period). Decision table is our guideline."
 sources:
   - label: "Amazon KDP: KDP Select enrollment"
     url: "https://kdp.amazon.com/en_US/help/topic/GD9PMU58BV24QFZ7"

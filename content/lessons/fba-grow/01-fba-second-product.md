@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Free to plan; a new product costs about as much as your first, less the one-off setup costs"
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Readiness rules are this course's guidelines, consistent with the keep decision in Phase 10. Variation rules (same product, differing only in things like size, colour or count) follow Amazon's variation policy; confirm the allowed themes for your category in Seller Central. One-off costs already paid (trademark, barcodes from GS1, plan) as in Phases 6 and 7. Checked 2026-11-06."
+verifyNotes: "Readiness rules are this course's guidelines, consistent with the keep decision in the Run the business phase. Variation rules (same product, differing only in things like size, colour or count) follow Amazon's variation policy; confirm the allowed themes for your category in Seller Central. One-off costs already paid (trademark, barcodes from GS1, plan) as in the Brand, safety and packaging and Seller account and listing phases. Checked 2026-11-06."
 sources:
   - {
       label: "Amazon: New seller incentives",
@@ -25,7 +25,7 @@ A second product spreads your risk: if one listing has a problem, you still have
 
 These are this course's guidelines. Say yes to all four before you order:
 
-1. Your first product got a **keep** decision (Phase 10) and has stayed there for at least a month.
+1. Your first product got a **keep** decision (the "Run the business" phase) and has stayed there for at least a month.
 2. You can pay for its **next reorder** without touching the money for the new product.
 3. Your monthly review takes you under an hour and nothing is on fire (account health green, stock in place).
 4. You have the time: a new product means research, samples, a listing and a launch again.
@@ -49,7 +49,7 @@ The easiest second product is one your current buyers would also buy. You alread
 
 ## Run it through the same checks
 
-Use the Phase 4 and 5 lessons again: demand, competition, profit sheet, restrictions, hazmat, patents, samples and inspection. Being on Amazon already doesn't make a weak idea strong.
+Use the "Find a product" and "Find a supplier" phases lessons again: demand, competition, profit sheet, restrictions, hazmat, patents, samples and inspection. Being on Amazon already doesn't make a weak idea strong.
 
 ## Plan the cash
 

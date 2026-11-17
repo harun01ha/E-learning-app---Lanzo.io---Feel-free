@@ -6,7 +6,7 @@ outcome: You've decided which ISBN option to use for your first book.
 estMinutes: 15
 difficulty: easy
 estCostText: "Free (own ISBNs from $125 in the US)"
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "KDP ISBN pages (G7DMSKCM9DVS65TC, GTJ8LBXL6Z4WV5QX): eBooks don't need an ISBN (ASIN assigned); paperback and hardcover need one; free KDP ISBN imprint 'Independently published', usable only with KDP; own ISBN usable elsewhere, publisher/imprint must match registration; Bowker is the US agency (KDP mentions discounted rates for KDP authors). Low-content books: no free ISBN, optional own ISBN. Bowker myidentifiers prices 2026-11-07: 1 ISBN $125, 10 for $295, 100 for $575. EU: national agencies, prices vary (some free); find via International ISBN Agency. One ISBN per format is standard ISBN practice. Checked 2026-11-07."
 sources:

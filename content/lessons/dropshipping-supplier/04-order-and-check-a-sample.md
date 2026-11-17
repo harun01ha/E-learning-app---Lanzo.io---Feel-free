@@ -13,7 +13,7 @@ sources:
 ---
 
 ::: why
-You can't honestly describe a product you have never held. The sample tells you the real quality, the real delivery time and the real packaging. You also need it to film your own videos in Phase 6. Skipping the sample is the most common reason first stores get bad reviews and refunds.
+You can't honestly describe a product you have never held. The sample tells you the real quality, the real delivery time and the real packaging. You also need it to film your own videos in the "Videos and organic TikTok" phase. Skipping the sample is the most common reason first stores get bad reviews and refunds.
 :::
 
 ## Order it like a customer
@@ -35,7 +35,7 @@ Two samples let you compare quality side by side. If money is tight, order only 
 :::
 
 ::: callout tip
-While you wait, carry on with Phase 5 (building the store). Just don't publish the product page until the sample has passed.
+While you wait, carry on with the "Build the store" phase (building the store). Just don't publish the product page until the sample has passed.
 :::
 
 ## Check it when it arrives
@@ -55,7 +55,7 @@ Open the parcel on video. That footage is useful for your own ads later, and it 
   :::
 
 ::: callout warning
-If the sample fails a check that matters (broken, unsafe, very different from the photos, or much slower than promised), don't "hope the next ones are better". Try your second supplier, or go back to Phase 3 and pick your next product.
+If the sample fails a check that matters (broken, unsafe, very different from the photos, or much slower than promised), don't "hope the next ones are better". Try your second supplier, or go back to the "Find a product" phase and pick your next product.
 :::
 
 ## Note what you learned

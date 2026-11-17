@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: Channel comparison is our general guidance. Platform fees are checked in Phase 9. Reviewed 2026-11-07.
+verifyNotes: Channel comparison is our general guidance. Platform fees are checked in the Getting clients on marketplaces phase. Reviewed 2026-11-07.
 sources: []
 ---
 
@@ -32,12 +32,12 @@ Most beginners sit on one marketplace, send proposals and wait. If that channel 
 3. **Later:** referrals and repeat clients become your main source. You keep one other channel running so you never depend on one source.
 
 ::: callout tip
-This course teaches **one marketplace and direct outreach side by side** (Phases 9 and 10). You choose which marketplace fits your service.
+This course teaches **one marketplace and direct outreach side by side** (the "Getting clients on marketplaces" and "Getting clients directly" phases). You choose which marketplace fits your service.
 :::
 
 ## Other places you'll hear about
 
-- **LinkedIn:** a profile and posts that show your work. Great for business clients. Covered in Phase 8.
+- **LinkedIn:** a profile and posts that show your work. Great for business clients. Covered in the "Portfolio and profile" phase.
 - **Communities:** online groups where your ideal clients hang out (industry forums, Slack and Discord groups, local business groups). Help first, sell later. Many groups ban selling, so read the rules.
 - **Job boards:** some companies post freelance or contract roles on normal job sites. Worth a weekly look in tech and marketing.
 
@@ -66,5 +66,5 @@ Relying on one marketplace only. If the platform changes its search, its fees or
   :::
 
 ::: assignment note Your network list
-Write down 20 people you know: friends, family, ex-colleagues, people from school or clubs. Next to each, note whether they own a business or work at one. Don't message anyone yet. You'll use this list in Phase 10.
+Write down 20 people you know: friends, family, ex-colleagues, people from school or clubs. Next to each, note whether they own a business or work at one. Don't message anyone yet. You'll use this list in the "Getting clients directly" phase.
 :::

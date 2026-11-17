@@ -57,7 +57,7 @@ These are **reported ranges from industry sources**, not what you will earn. You
 
 On the cheapest marketplaces, **brands** pay from about **$69 to $99 a video**, and the creator receives less than that after the platform's cut. That is the low end you will compete with when you start.
 
-Extras such as ad usage rights, more hooks, raw footage, exclusivity and rush delivery are often charged on top. Phase 6 covers them.
+Extras such as ad usage rights, more hooks, raw footage, exclusivity and rush delivery are often charged on top. The "Portfolio and prices" phase covers them.
 
 ## The competition is real too
 
@@ -81,12 +81,12 @@ What that means for you:
 
 ## What this means for your plan
 
-1. Pick a niche where real use shows (Phase 4).
-2. Make your portfolio show products working in real life (Phase 6).
+1. Pick a niche where real use shows (the "Niche and setup" phase).
+2. Make your portfolio show products working in real life (the "Portfolio and prices" phase).
 3. Sell outcomes brands care about (hooks to test, ad-ready files) rather than "a video".
 
 ::: callout warning
-Ignore anyone who promises a set income from UGC. We don't, and the rules in this course don't allow us to. Many beginners take months to land a first paid job, and some don't. Phase 9 helps you decide with real numbers whether to keep going.
+Ignore anyone who promises a set income from UGC. We don't, and the rules in this course don't allow us to. Many beginners take months to land a first paid job, and some don't. The "Run it like a real business" phase helps you decide with real numbers whether to keep going.
 :::
 
 ::: check What do reported UGC price ranges tell you?

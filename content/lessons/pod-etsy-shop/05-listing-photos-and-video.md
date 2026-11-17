@@ -38,7 +38,7 @@ On Etsy, the first photo decides if someone clicks, and the others decide if the
 | 5        | Size chart (clothing) or dimensions            | Fewer wrong-size returns        |
 | 6+       | Your own sample photos, details, gift idea     | Builds trust                    |
 
-Use the mockups you made in Phase 5 and the sample photos from Phase 6.
+Use the mockups you made in the "Make designs that sell" phase and the sample photos from the "Products, printers and samples" phase.
 
 ## Add a short video
 

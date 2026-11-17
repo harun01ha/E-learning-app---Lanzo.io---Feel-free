@@ -44,12 +44,12 @@ Then you add a title, description, keywords and a price. Within about 72 hours y
 
 ## What you still do
 
-- Find a book idea that people already search for (Phase 4).
-- Write or create the book (Phases 5 and 6).
-- Make a cover that fits the category (Phase 7).
-- Write a listing that helps people find and choose it (Phase 8).
-- Get first readers and honest reviews (Phase 9).
-- Decide whether to advertise (Phase 10).
+- Find a book idea that people already search for (the "Find your book idea" phase).
+- Write or create the book (the "Write a non-fiction book" and "Make an activity or low-content book" phases).
+- Make a cover that fits the category (the "Cover design" phase).
+- Write a listing that helps people find and choose it (the "Publish your book" phase).
+- Get first readers and honest reviews (the "Reviews and launch" phase).
+- Decide whether to advertise (the "Amazon Ads" phase).
 
 ## The kinds of books people publish
 
@@ -93,5 +93,5 @@ Kindle Unlimited was renamed **Kindle+** in October 2026. Older videos and guide
   :::
 
 ::: assignment note Your first thoughts
-Write three topics you know well or enjoy, and one type of book (guide, activity book, journal) you might like to make. You'll test these ideas in Phase 4.
+Write three topics you know well or enjoy, and one type of book (guide, activity book, journal) you might like to make. You'll test these ideas in the "Find your book idea" phase.
 :::

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Review structure and decision rules are our guidelines, tied to the 10-video test (Phase 4 lesson 7). Partner Program thresholds (72851). No income or growth benchmarks are given because public data is unreliable. Checked 2026-11-07."
+verifyNotes: "Review structure and decision rules are our guidelines, tied to the 10-video test (the Niche and channel idea phase lesson 7). Partner Program thresholds (72851). No income or growth benchmarks are given because public data is unreliable. Checked 2026-11-07."
 sources:
   - {
       label: "YouTube Help: YouTube Partner Program overview and eligibility",
@@ -40,16 +40,16 @@ Answer in writing:
 4. Which **traffic source** is growing?
 5. What do **comments** ask for most?
 6. Is my **time per video** falling?
-7. Is my **cost per video** falling (Phase 7)?
+7. Is my **cost per video** falling (the "Make visuals with AI video: Google Flow and Higgsfield" phase)?
 
 ## Step 3: decide (our guideline)
 
-| Situation                                                                         | Decision                                                       |
-| --------------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| Views and subscribers growing, even slowly; a few videos clearly beat the rest    | **Keep going.** Make more of what works                        |
-| Some videos work, most don't, and they share a pattern                            | **Change the angle** toward what works                         |
-| Very little traction after 10 good videos, no pattern, and you're losing interest | **Switch niche** using your Phase 4 research, keep your skills |
-| Workload or costs aren't sustainable                                              | **Simplify:** fewer AI clips, shorter videos, a lower rhythm   |
+| Situation                                                                         | Decision                                                                                  |
+| --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Views and subscribers growing, even slowly; a few videos clearly beat the rest    | **Keep going.** Make more of what works                                                   |
+| Some videos work, most don't, and they share a pattern                            | **Change the angle** toward what works                                                    |
+| Very little traction after 10 good videos, no pattern, and you're losing interest | **Switch niche** using your the "Niche and channel idea" phase research, keep your skills |
+| Workload or costs aren't sustainable                                              | **Simplify:** fewer AI clips, shorter videos, a lower rhythm                              |
 
 Growth on YouTube is often uneven: one video can change a channel months later. Don't judge only by the latest upload.
 

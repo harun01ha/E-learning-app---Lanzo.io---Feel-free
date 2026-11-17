@@ -6,7 +6,7 @@ outcome: You know, for each AI tool you use, whether your video needs the AI dis
 estMinutes: 25
 difficulty: easy
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "YouTube Help (answer 14328491): disclose realistic AI content or meaningful AI changes (examples: AI music, AI footage of a real place, realistic AI match of real players, making someone appear to give advice, realistic fake weather event in a real city); no disclosure for non-realistic content, minor edits, production help (outline, script, thumbnail, title, infographic, ideas), cloning your own voice, gameplay. Set in Studio, Attributes, 'AI use' Yes/No. Label on player for photorealistic or AI music; in expanded description for other cases. YouTube may auto-label (own GenAI tools, C2PA metadata, detection). Disclosure alone doesn't limit reach or earning; consistent non-disclosure can lead to removal or YPP suspension. EU AI Act Art 50 from 2 Aug 2026: deepfakes must be disclosed. Google Gemini Omni videos carry SynthID (Google blog 19 May 2026). Checked 2026-11-07."
 sources:

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Business Reports (Detail Page Sales and Traffic) shows sessions, units ordered, unit session percentage and Featured Offer percentage; Account Health targets as in the Phase 9 lesson (GeekSeller; Webbee, 2026). Decision table and thresholds are this course's guidelines, using the Phase 3 FBM example and stop rule. Checked 2026-11-06."
+verifyNotes: "Business Reports (Detail Page Sales and Traffic) shows sessions, units ordered, unit session percentage and Featured Offer percentage; Account Health targets as in the Run your daily operations phase lesson (GeekSeller; Webbee, 2026). Decision table and thresholds are this course's guidelines, using the How Amazon FBM works phase FBM example and stop rule. Checked 2026-11-06."
 sources:
   - {
       label: "Webbee: Amazon seller performance metrics in 2026",
@@ -38,7 +38,7 @@ From your **sheet**: real label costs, packaging, returns, and the hours you spe
 
 ## Work out the real profit
 
-Recalculate your FBM tab with **real** numbers, not the estimates from Phase 3:
+Recalculate your FBM tab with **real** numbers, not the estimates from the "How Amazon FBM works" phase:
 
 - Average label price you actually paid
 - Ad spend ÷ units sold (it's usually high in month one)
@@ -55,14 +55,14 @@ Recalculate your FBM tab with **real** numbers, not the estimates from Phase 3:
 
 ## Decide (our guidelines)
 
-| What you see                                                        | Decision                                                                     |
-| ------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| Conversion fine, shipping green, profit before ads healthy          | **Keep.** Move ad budget to the best keywords and plan a re-order (Phase 11) |
-| Sales coming but one weak point (photos, price, delivery date, ads) | **Change** that one thing and review again in 2 weeks                        |
-| Very few sales after fixes, or losses beyond your stop rule         | **Stop** buying stock and ads. Sell through what you have (Phase 11)         |
+| What you see                                                        | Decision                                                                                                        |
+| ------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Conversion fine, shipping green, profit before ads healthy          | **Keep.** Move ad budget to the best keywords and plan a re-order (the "Run the business month by month" phase) |
+| Sales coming but one weak point (photos, price, delivery date, ads) | **Change** that one thing and review again in 2 weeks                                                           |
+| Very few sales after fixes, or losses beyond your stop rule         | **Stop** buying stock and ads. Sell through what you have (the "Run the business month by month" phase)         |
 
 ::: callout tip
-Compare with your stop rule from Phase 3 before anything else. If you've reached your maximum, the decision is already made, however promising things feel.
+Compare with your stop rule from the "How Amazon FBM works" phase before anything else. If you've reached your maximum, the decision is already made, however promising things feel.
 :::
 
 ::: callout mistake

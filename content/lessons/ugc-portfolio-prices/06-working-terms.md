@@ -27,7 +27,7 @@ Most problems in UGC jobs come from things nobody decided: who pays for the prod
 
 ### Brief and approval
 
-- You need a written brief before filming (Phase 8 shows what's in a good brief).
+- You need a written brief before filming (the "Do the job" phase shows what's in a good brief).
 - If the brief needs a script approval, the brand approves within a set time, for example 2 working days.
 - Big changes to the brief after filming count as a new job.
 

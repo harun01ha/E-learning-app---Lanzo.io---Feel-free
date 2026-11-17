@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payments date range report, Business Reports and Campaign Manager are the standard Seller Central sources. Shipping label charges for Buy Shipping appear in payments. Example month uses the Phase 3 FBM per-unit example (referral $3.75, label $6.50, packaging $0.40, problem allowance $1.00, landed $4.20, time $1.25) and is an illustration, not an expected result. Professional plan $39.99 (sell.amazon.com/pricing). Checked 2026-11-06."
+verifyNotes: "Payments date range report, Business Reports and Campaign Manager are the standard Seller Central sources. Shipping label charges for Buy Shipping appear in payments. Example month uses the How Amazon FBM works phase FBM per-unit example (referral $3.75, label $6.50, packaging $0.40, problem allowance $1.00, landed $4.20, time $1.25) and is an illustration, not an expected result. Professional plan $39.99 (sell.amazon.com/pricing). Checked 2026-11-06."
 sources:
   - {
       label: "Amazon: Selling plans and fees",
@@ -51,7 +51,7 @@ Add a tab "Monthly", one column per month:
 
 ## An example month
 
-**This is an illustration** using the per-unit example from Phase 3, not a typical or expected result.
+**This is an illustration** using the per-unit example from the "How Amazon FBM works" phase, not a typical or expected result.
 
 | Line                                                 | Example     |
 | ---------------------------------------------------- | ----------- |
@@ -68,7 +68,7 @@ Add a tab "Monthly", one column per month:
 | Margin                                               | 15%         |
 | TACoS                                                | 15%         |
 
-The same month with FBA, in the FBA route's example, made about $780 before your time, against $607 here. That gap is why Phase 12 looks at moving a light product to FBA once it sells.
+The same month with FBA, in the FBA route's example, made about $780 before your time, against $607 here. That gap is why the "Run it like a real business" phase looks at moving a light product to FBA once it sells.
 
 ## Five questions each month
 

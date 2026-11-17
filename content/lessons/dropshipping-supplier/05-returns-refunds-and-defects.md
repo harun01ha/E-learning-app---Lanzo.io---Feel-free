@@ -46,7 +46,7 @@ For a cheap test product, a simple approach is often the cheapest:
 - **Lost:** after the supplier's "lost" deadline, resend or refund.
 - **Change of mind (EU):** accept the return as the law requires. Decide whether you give a local return address, or let the customer keep the item and refund it if return shipping would cost more than the item.
 
-Whatever you choose, write it in your refund policy (Phase 5) and follow it every time.
+Whatever you choose, write it in your refund policy (the "Build the store" phase) and follow it every time.
 
 ::: callout tip
 Your refund allowance in the profit sheet (see "The profit sheet") is where these costs live. If your supplier won't cover defects, raise the allowance and check the product still passes.

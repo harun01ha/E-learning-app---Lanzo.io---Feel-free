@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Summary of Phases 5 and 6. Checked against the lessons' sources on 2026-11-06."
+verifyNotes: "Summary of the Find a supplier and Brand, safety and packaging phases. Checked against the lessons' sources on 2026-11-06."
 sources:
   - {
       label: "Brand Builder University: Amazon FBA checklist",

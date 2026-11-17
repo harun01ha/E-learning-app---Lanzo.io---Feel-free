@@ -95,5 +95,5 @@ Don't trust "CE" or "certified" written on a supplier page. Ask for the certific
   :::
 
 ::: assignment note Cut your list
-Go through your 10 ideas with the avoid check. Mark each one "keep" or "drop" with the reason. Write down how many you have left. If fewer than 3 are left, go back to lessons 3.2 and 3.3 and collect more.
+Go through your 10 ideas with the avoid check. Mark each one "keep" or "drop" with the reason. Write down how many you have left. If fewer than 3 are left, go back to the lessons "Ideas from ad libraries (Meta, TikTok, Google)" and "Ideas from TikTok, marketplaces and supplier catalogues" and collect more.
 :::

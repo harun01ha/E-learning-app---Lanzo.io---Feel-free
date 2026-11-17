@@ -28,13 +28,13 @@ A 10-minute faceless video can need 100 or more visuals. Choosing the right type
 
 ## The five visual types
 
-| Type                  | Best for                                                    | Cost and time                | Watch out                                                    |
-| --------------------- | ----------------------------------------------------------- | ---------------------------- | ------------------------------------------------------------ |
-| **Stock footage**     | General scenes: nature, cities, hands at work               | Free, fast                   | Generic; others use the same clips                           |
-| **Screen recording**  | Tutorials, apps, websites, data                             | Free, fast                   | Privacy; readability on phones                               |
-| **Graphics and text** | Numbers, comparisons, maps, timelines, key words            | Free (Canva, CapCut), medium | Keep them simple and consistent                              |
-| **AI images**         | Things no camera recorded: the past, ideas, imagined scenes | Low cost, fast               | Label realistic ones; keep a consistent style                |
-| **AI video clips**    | Moments that need motion and don't exist on stock           | Credits, slower              | Cost per second; label realistic ones; consistency (Phase 7) |
+| Type                  | Best for                                                    | Cost and time                | Watch out                                                                                                               |
+| --------------------- | ----------------------------------------------------------- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| **Stock footage**     | General scenes: nature, cities, hands at work               | Free, fast                   | Generic; others use the same clips                                                                                      |
+| **Screen recording**  | Tutorials, apps, websites, data                             | Free, fast                   | Privacy; readability on phones                                                                                          |
+| **Graphics and text** | Numbers, comparisons, maps, timelines, key words            | Free (Canva, CapCut), medium | Keep them simple and consistent                                                                                         |
+| **AI images**         | Things no camera recorded: the past, ideas, imagined scenes | Low cost, fast               | Label realistic ones; keep a consistent style                                                                           |
+| **AI video clips**    | Moments that need motion and don't exist on stock           | Credits, slower              | Cost per second; label realistic ones; consistency (the "Make visuals with AI video: Google Flow and Higgsfield" phase) |
 
 ## A simple decision guide
 
@@ -52,15 +52,15 @@ Our guideline: a **new visual every 3 to 8 seconds** for most faceless videos. A
 
 Count your **A** lines from the previous lesson.
 
-- **AI images** are cheap: many tools include free images, and Google Flow's image generation is free (Phase 7).
+- **AI images** are cheap: many tools include free images, and Google Flow's image generation is free (the "Make visuals with AI video: Google Flow and Higgsfield" phase).
 - **AI video** costs credits per second. For example, in Google Flow, a 720p clip with the Omni Flash model costs **3 credits per second**, and everyone gets **50 free credits a day**. That's roughly 15 seconds of 720p clips a day for free, or more at the lower 360p draft quality.
 
-So for most faceless videos: **many AI images with gentle motion, a few AI video clips** for key moments. Phase 7 teaches the full AI video method.
+So for most faceless videos: **many AI images with gentle motion, a few AI video clips** for key moments. The "Make visuals with AI video: Google Flow and Higgsfield" phase teaches the full AI video method.
 
 ## Honesty rules
 
 - Never show an AI image as a **real historical photo**. Label it on screen ("Illustration") if it could be mistaken.
-- Realistic AI scenes of real places, events or people need YouTube's **AI label** (Phase 2).
+- Realistic AI scenes of real places, events or people need YouTube's **AI label** (the "Faceless content rules" phase).
 - Don't generate **real people**, brands or characters you don't own.
 
 ::: callout mistake

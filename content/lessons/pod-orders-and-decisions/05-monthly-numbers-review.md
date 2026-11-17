@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Etsy shows fees, ad spend and earnings in the Payment account and monthly statements (Etsy Help on Etsy Ads, checked 2026-11-06). The review structure and example figures are this course's own; example numbers are made up for illustration and are not typical results. Example Etsy fees use the US rates from Phase 3, lesson 4: 6.5% transaction (24.96), 3% + $0.25 processing on 12 orders (14.52), 32 listing fees at $0.20 (6.40), one Offsite Ads sale at 15% of $32 (4.80)."
+verifyNotes: "Etsy shows fees, ad spend and earnings in the Payment account and monthly statements (Etsy Help on Etsy Ads, checked 2026-11-06). The review structure and example figures are this course's own; example numbers are made up for illustration and are not typical results. Example Etsy fees use the US rates from the How print on demand works phase, lesson 4: 6.5% transaction (24.96), 3% + $0.25 processing on 12 orders (14.52), 32 listing fees at $0.20 (6.40), one Offsite Ads sale at 15% of $32 (4.80)."
 sources:
   - {
       label: "Etsy Help: Fees and taxes for selling on Etsy",
@@ -48,7 +48,7 @@ Add a "Monthly review" tab with these rows:
 These numbers are **made up for illustration**. They aren't typical results; yours will be different.
 
 ::: callout warning
-Don't count sales tax or VAT that Etsy collects for you (Phase 7, lesson 9) as your money. It goes to the tax authority, not to you.
+Don't count sales tax or VAT that Etsy collects for you (the "Open your Etsy shop" phase, lesson 9) as your money. It goes to the tax authority, not to you.
 :::
 
 ## Compare with your price sheet

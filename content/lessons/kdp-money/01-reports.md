@@ -39,7 +39,7 @@ In your first weeks you'll refresh the dashboard often. Knowing what each number
 - Different marketplaces use their own time zones, so "today" can look different from your local day.
 
 ::: callout tip
-Check reports **once a week**, not once an hour. Copy the weekly numbers into your launch log (Phase 9) or profit sheet (lesson 3).
+Check reports **once a week**, not once an hour. Copy the weekly numbers into your launch log (the "Reviews and launch" phase) or profit sheet (lesson 3).
 :::
 
 ::: callout mistake

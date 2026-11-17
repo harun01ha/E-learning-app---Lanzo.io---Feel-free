@@ -23,7 +23,7 @@ sources:
 ---
 
 ::: why
-Most Etsy buyers find items by searching. If your title and tags don't use the words they type, your design is invisible, however good it is. You already collected those words in Phase 4; now you put them to work.
+Most Etsy buyers find items by searching. If your title and tags don't use the words they type, your design is invisible, however good it is. You already collected those words in the "Find your niche" phase; now you put them to work.
 :::
 
 ## Etsy's limits
@@ -48,7 +48,7 @@ Read your title out loud. If it sounds like a pile of keywords, cut it back. Ets
 ## Fill all 13 tags
 
 ::: step Start with your main phrases
-Use the phrases from your Phase 4 research and keyword tool, for example "plant lover mug", "gift for gardener".
+Use the phrases from your the "Find your niche" phase research and keyword tool, for example "plant lover mug", "gift for gardener".
 :::
 
 ::: step Add who it's for and the occasion

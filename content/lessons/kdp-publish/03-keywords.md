@@ -38,7 +38,7 @@ Don't use:
 
 ## How to choose (our guideline)
 
-1. Go back to the demand list you made in Phase 4.
+1. Go back to the demand list you made in the "Find your book idea" phase.
 2. Type each phrase into Amazon's search bar (in the **Books** or **Kindle Store** department) and note the autocomplete suggestions. Those are phrases people actually search.
 3. Pick **phrases, not single words.** "budget planner for couples" is more specific than "budget".
 4. Cover **different angles**: the reader (beginners, seniors), the problem (debt, overspending), the use (gift, daily, travel).
@@ -59,7 +59,7 @@ Don't use:
 _Example only. Use phrases from your own research._
 
 ::: callout tip
-After 4–6 weeks, check which searches bring buyers (your Amazon Ads search-term report in Phase 10 is the best source) and swap weak phrases for better ones.
+After 4–6 weeks, check which searches bring buyers (your Amazon Ads search-term report in the "Amazon Ads" phase is the best source) and swap weak phrases for better ones.
 :::
 
 ::: callout mistake

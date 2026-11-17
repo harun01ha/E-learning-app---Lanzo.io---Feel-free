@@ -38,7 +38,7 @@ People use Pinterest to **plan**: home ideas, recipes, outfits, gifts, projects.
 
 Snapchat is a camera and messaging app with a younger audience in many countries.
 
-- **Good for:** fun, visual products for a younger audience, short vertical videos (yours from Phase 6 fit).
+- **Good for:** fun, visual products for a younger audience, short vertical videos (yours from the "Videos and organic TikTok" phase fit).
 - **Less good for:** products for older buyers, or ones that need long explanations.
 - **Shopify app:** the **Snapchat Ads** app syncs your catalogue for dynamic ads and installs the **Snap Pixel** in one click. It's free to install; you pay for ads.
 

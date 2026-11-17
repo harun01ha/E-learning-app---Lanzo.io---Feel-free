@@ -163,6 +163,12 @@ export function tiered(
   };
 }
 
+const PLAN_SLUGS = [
+  "your-money-plan",
+  "your-weekly-time-plan",
+  "honest-business-rules",
+];
+
 /** Badges for real milestones, in the order a learner usually earns them. */
 export function badges(
   input: RewardInput,
@@ -172,9 +178,11 @@ export function badges(
   everMetGoal: boolean,
 ): Badge[] {
   const lessons = Object.keys(input.done).length;
+  // Since 2026-11-17 the money plan, time plan and rules are a phase inside
+  // each route, not a separate setup; older saved content may still have it.
   const setupSlugs = setup
     ? setup.phases.flatMap((p) => p.lessons.map((l) => l.slug))
-    : [];
+    : PLAN_SLUGS;
   const firstTry = Object.values(input.checks).filter(
     (n) => n >= CHECK_SCORE.firstTry,
   ).length;
@@ -193,7 +201,7 @@ export function badges(
     {
       id: "setup",
       title: "Ground rules set",
-      how: "Finish the short setup: money, time and rules.",
+      how: "Finish your money plan, your time plan and the business rules.",
       earned: setupSlugs.length > 0 && setupSlugs.every((s) => input.done[s]),
     },
     {

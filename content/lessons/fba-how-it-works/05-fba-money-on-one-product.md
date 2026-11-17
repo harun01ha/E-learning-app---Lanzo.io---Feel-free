@@ -28,7 +28,7 @@ sources:
 ---
 
 ::: why
-A product that sells for $25 and costs $4 to make looks like a great deal. After Amazon's fees, shipping and ads it can leave $5, or less. This sheet is the tool you'll use to accept or reject every product idea in Phase 4, so it's worth getting right once.
+A product that sells for $25 and costs $4 to make looks like a great deal. After Amazon's fees, shipping and ads it can leave $5, or less. This sheet is the tool you'll use to accept or reject every product idea in the "Find a product" phase, so it's worth getting right once.
 :::
 
 ## Two words you need
@@ -38,7 +38,7 @@ A product that sells for $25 and costs $4 to make looks like a great deal. After
 
 ## Add an FBA tab to your profit sheet
 
-Open the profit sheet from Phase 2 and add a tab called "FBA". One row per product, with these columns:
+Open the profit sheet from the "The money in plain numbers" phase and add a tab called "FBA". One row per product, with these columns:
 
 | Column               | What goes in it                                                  |
 | -------------------- | ---------------------------------------------------------------- |

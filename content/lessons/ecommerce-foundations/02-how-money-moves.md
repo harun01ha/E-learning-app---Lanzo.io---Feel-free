@@ -49,7 +49,7 @@ Money out (orange) happens before the payout (green). The dashed box is your cas
 
 ## Your cash gap
 
-For a while, money goes out (ads, supplier) before money comes in (payouts). That difference is your **cash gap**. If sales grow quickly, the gap grows too. This is why your budget from "Your money plan" has to cover spending for several days ahead, not just one order.
+For a while, money goes out (ads, supplier) before money comes in (payouts). That difference is your **cash gap**. If sales grow quickly, the gap grows too. This is why your budget has to cover spending for several days ahead, not just one order.
 
 ::: callout warning
 A chargeback costs you the sale **and** usually a fee from the payment provider. Too many of them can get your payment account closed. Clear product pages, honest delivery times and fast replies are the best protection, and later lessons cover them.

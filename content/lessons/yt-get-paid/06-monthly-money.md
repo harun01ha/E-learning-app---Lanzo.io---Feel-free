@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Income types (YPP ad revenue, Shorts, Premium, fan funding, affiliate, sponsors, products) and AdSense payment timing (11602441). Tool and AI credit costs from Phases 5 and 7. Sheet structure and routine are ours; records kept for tax are general information. No income benchmarks given. Checked 2026-11-07."
+verifyNotes: "Income types (YPP ad revenue, Shorts, Premium, fan funding, affiliate, sponsors, products) and AdSense payment timing (11602441). Tool and AI credit costs from the Set up your channel and Make visuals with AI video: Google Flow and Higgsfield phases. Sheet structure and routine are ours; records kept for tax are general information. No income benchmarks given. Checked 2026-11-07."
 sources:
   - {
       label: "YouTube Help: AdSense for YouTube",

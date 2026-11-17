@@ -23,17 +23,17 @@ On Upwork, clients see your profile next to your proposal and decide in seconds.
 
 **See this screen:** [Upwork Help: How to build your freelancer profile](https://support.upwork.com/hc/en-us/articles/360016252373-How-to-build-your-freelancer-profile-the-essentials)
 
-| Section            | What to write                                                                              |
-| ------------------ | ------------------------------------------------------------------------------------------ |
-| Photo              | Clear, professional, friendly, your real face                                              |
-| Title              | Your specific service: "AI Automation Specialist, Make & n8n, Lead and Order Workflows"    |
-| Overview           | First 2 lines: who you help and the result. Then how you work, proof, and a call to action |
-| Skills             | The specific skills clients search, matching your service (not every skill you have)       |
-| Portfolio          | Your labelled practice projects and case studies from Phase 8                              |
-| Hourly rate        | Shown on your profile even if you mostly do fixed prices. Use your Phase 7 numbers         |
-| Project catalog    | Your packaged offer, if available for your category                                        |
-| Video introduction | Optional: 60 seconds, your face, your pitch                                                |
-| Identity           | Complete identity verification when asked                                                  |
+| Section            | What to write                                                                                               |
+| ------------------ | ----------------------------------------------------------------------------------------------------------- |
+| Photo              | Clear, professional, friendly, your real face                                                               |
+| Title              | Your specific service: "AI Automation Specialist, Make & n8n, Lead and Order Workflows"                     |
+| Overview           | First 2 lines: who you help and the result. Then how you work, proof, and a call to action                  |
+| Skills             | The specific skills clients search, matching your service (not every skill you have)                        |
+| Portfolio          | Your labelled practice projects and case studies from the "Portfolio and profile" phase                     |
+| Hourly rate        | Shown on your profile even if you mostly do fixed prices. Use your the "Your offer and price" phase numbers |
+| Project catalog    | Your packaged offer, if available for your category                                                         |
+| Video introduction | Optional: 60 seconds, your face, your pitch                                                                 |
+| Identity           | Complete identity verification when asked                                                                   |
 
 ## Overview template
 
@@ -60,7 +60,7 @@ One account per person. Never create a second account, share an account, or let 
 - Specific title and overview
 - Portfolio with labelled practice projects
 - Skills match my service
-- Rate set from my Phase 7 numbers
+- Rate set from my the "Your offer and price" phase numbers
 - Identity verification completed if asked
   :::
 

@@ -101,9 +101,10 @@ describe("content folder", () => {
     expect(count("digital-products-ai")).toBe(162);
   });
 
-  // Freemium plan (docs/decisions.md, 2026-11-12): every route opens with a
-  // free quick win, and a lesson's tier always matches its phase's tier.
-  it("has a free quick win after free basics, and keeps lesson tiers in line with their phase", () => {
+  // Freemium plan (docs/decisions.md, 2026-11-12 and 2026-11-17): every route
+  // opens with its free Quick win, the free part is one unbroken run that ends
+  // with the ground rules page, and a lesson's tier matches its phase's tier.
+  it("opens with a free quick win, and keeps lesson tiers in line with their phase", () => {
     const shared = new Map(
       outlines
         .filter((o) => !o.route)
@@ -115,15 +116,18 @@ describe("content folder", () => {
     const mismatched: string[] = [];
     for (const o of outlines.filter((x) => x.route)) {
       const phases = o.phases.map((e) => ("ref" in e ? shared.get(e.ref)! : e));
-      expect(phases[0].slug).toBe("start-here");
-      const qw = phases.findIndex(
-        (p) => p.slug === `${o.route!.slug}-quick-win`,
-      );
-      expect(qw).toBeGreaterThan(1);
-      // Everything up to and including the Quick win is free.
+      expect(phases[0].slug).toBe(`${o.route!.slug}-quick-win`);
+      expect(phases[0].accessTier).toBe("free");
+      // Free phases come first, then the lock: no free phase after a paid one.
+      const lock = phases.findIndex((p) => p.accessTier !== "free");
+      expect(lock).toBeGreaterThan(1);
       expect(
-        phases.slice(0, qw + 1).every((p) => p.accessTier === "free"),
+        phases.slice(lock).every((p) => p.accessTier === "premium"),
+        `${o.route!.slug}: a free phase sits behind the lock`,
       ).toBe(true);
+      // The do's and don'ts are the last free lesson.
+      const lastFree = phases[lock - 1].modules.flatMap((m) => m.lessons);
+      expect(lastFree.at(-1)).toBe("ground-rules");
       for (const p of phases)
         for (const slug of p.modules.flatMap((m) => m.lessons))
           if (tierOf.get(slug) !== p.accessTier) mismatched.push(slug);
@@ -177,10 +181,7 @@ describe("content folder", () => {
         .map((p) => [p.slug, p]),
     );
     for (const o of outlines.filter((x) => x.route)) {
-      const phases = o.phases
-        .map((p) => ("ref" in p ? shared.get(p.ref) : p))
-        // The setup is shown once, apart from the route.
-        .filter((p) => p?.slug !== "start-here");
+      const phases = o.phases.map((p) => ("ref" in p ? shared.get(p.ref) : p));
       expect(
         phases,
         `${o.route!.slug}: a shared phase is missing`,
@@ -238,15 +239,12 @@ describe("content folder", () => {
     expect(bad).toEqual([]);
   });
 
-  it("puts each Quick win after the route's basics, never first", () => {
-    const first = outlines.flatMap((o) => {
-      if (!o.route) return [];
-      const own = o.phases.filter(
-        (p) => !("ref" in p && p.ref === "start-here"),
-      );
-      const slug = "ref" in own[0] ? own[0].ref : own[0].slug;
-      return slug.endsWith("-quick-win") ? [o.route.slug] : [];
-    });
-    expect(first).toEqual([]);
+  it("has no route that still starts with the old setup", () => {
+    const old = outlines.flatMap((o) =>
+      o.route && o.phases.some((p) => "ref" in p && p.ref === "start-here")
+        ? [o.route.slug]
+        : [],
+    );
+    expect(old).toEqual([]);
   });
 });

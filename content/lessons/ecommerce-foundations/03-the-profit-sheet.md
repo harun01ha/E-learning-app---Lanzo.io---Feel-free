@@ -30,21 +30,21 @@ Most beginner stores that fail never knew their real profit per sale. They count
 
 Open a new Google Sheet or Excel file and name it "Profit sheet". Make one row per product and these columns:
 
-| Column                    | What goes in it                                                         |
-| ------------------------- | ----------------------------------------------------------------------- |
-| A. Product                | Its name                                                                |
-| B. Selling price          | What the customer pays, including shipping if shipping is "free"        |
-| C. Tax inside the price   | Only if your prices include VAT (EU). Otherwise 0                       |
-| D. Revenue                | B − C. The money that is really yours                                   |
-| E. Product cost           | What the supplier charges for the item                                  |
-| F. Shipping cost          | What the supplier charges to ship to your customer                      |
-| G. Duties and import fees | If you or your supplier pay them for your country (Phase 4 covers this) |
-| H. Payment fee            | Your provider's percentage × B, plus its fixed fee                      |
-| I. Apps per order         | Monthly app costs ÷ the orders you expect per month                     |
-| J. Refund allowance       | A share of the price you expect to lose to refunds and problems         |
-| K. Total cost before ads  | E + F + G + H + I + J                                                   |
-| L. Profit before ads      | D − K                                                                   |
-| M. Margin before ads      | L ÷ D, as a percentage                                                  |
+| Column                    | What goes in it                                                               |
+| ------------------------- | ----------------------------------------------------------------------------- |
+| A. Product                | Its name                                                                      |
+| B. Selling price          | What the customer pays, including shipping if shipping is "free"              |
+| C. Tax inside the price   | Only if your prices include VAT (EU). Otherwise 0                             |
+| D. Revenue                | B − C. The money that is really yours                                         |
+| E. Product cost           | What the supplier charges for the item                                        |
+| F. Shipping cost          | What the supplier charges to ship to your customer                            |
+| G. Duties and import fees | If you or your supplier pay them for your country (a later phase covers this) |
+| H. Payment fee            | Your provider's percentage × B, plus its fixed fee                            |
+| I. Apps per order         | Monthly app costs ÷ the orders you expect per month                           |
+| J. Refund allowance       | A share of the price you expect to lose to refunds and problems               |
+| K. Total cost before ads  | E + F + G + H + I + J                                                         |
+| L. Profit before ads      | D − K                                                                         |
+| M. Margin before ads      | L ÷ D, as a percentage                                                        |
 
 ## A worked example
 

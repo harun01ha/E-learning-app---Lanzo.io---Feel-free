@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Printing cost + shipping + any taxes per proof (example: about $3–$6 plus shipping for a 100–200 page black-ink book)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Proof and author copies (G7BBN68RYX5UMDZF): proofs carry a 'Not for Resale' mark and can't be resold; author copies have no mark, can be resold; you pay printing cost + shipping + taxes; neither earns royalties. Cost page G2MYNEKHT443C2H2. Timelines (G202173620): live in up to 72 hours; ebook Look Inside 7-8 business days, print 9-10 business days; formats link 48 hours to 1 week after both are live. Create a book (G202172740): 2 new titles per format per week limit; pre-order for ebooks only. Example cost range derived from Phase 2 printing-cost figures. Checked 2026-11-07."
+verifyNotes: "Proof and author copies (G7BBN68RYX5UMDZF): proofs carry a 'Not for Resale' mark and can't be resold; author copies have no mark, can be resold; you pay printing cost + shipping + taxes; neither earns royalties. Cost page G2MYNEKHT443C2H2. Timelines (G202173620): live in up to 72 hours; ebook Look Inside 7-8 business days, print 9-10 business days; formats link 48 hours to 1 week after both are live. Create a book (G202172740): 2 new titles per format per week limit; pre-order for ebooks only. Example cost range derived from the How KDP works phase printing-cost figures. Checked 2026-11-07."
 sources:
   - label: "Amazon KDP: Proof and author copies"
     url: "https://kdp.amazon.com/en_US/help/topic/G7BBN68RYX5UMDZF"
@@ -76,7 +76,7 @@ KDP's set-up has three steps per format: **details, content, rights and pricing*
 | Paperback Look Inside                  | 9–10 business days                     |
 
 ::: callout tip
-Publish the ebook and paperback in the same week so they link quickly and your launch (Phase 9) shows both formats on one page.
+Publish the ebook and paperback in the same week so they link quickly and your launch (the "Reviews and launch" phase) shows both formats on one page.
 :::
 
 ::: callout mistake

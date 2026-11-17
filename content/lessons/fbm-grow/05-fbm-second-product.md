@@ -25,7 +25,7 @@ A second product spreads your risk and makes better use of what you've built: yo
 
 Say yes to all four first:
 
-1. Product 1 got a **keep** decision (Phase 11) and has stayed there for at least a month.
+1. Product 1 got a **keep** decision (the "Run the business month by month" phase) and has stayed there for at least a month.
 2. You can pay for product 1's **next reorder** without touching money for product 2.
 3. Your daily routine is calm: shipping numbers green, no backlog.
 4. You have **space and time** for a second product's stock and orders, or a 3PL plan.
@@ -46,7 +46,7 @@ A variation is the **same product** in a different size, colour or count, sharin
 
 ## Check it like the first one
 
-Use the Phase 4 lessons again: demand, competition, the shipping cost check, restrictions, hazmat and patents. Then the supplier and brand phases: samples, inspection, barcodes and safety. Being an Amazon seller already doesn't make a weak idea strong.
+Use the "Find an FBM-friendly product" phase lessons again: demand, competition, the shipping cost check, restrictions, hazmat and patents. Then the supplier and brand phases: samples, inspection, barcodes and safety. Being an Amazon seller already doesn't make a weak idea strong.
 
 ## Plan the cash and the space
 
@@ -74,7 +74,7 @@ Don't fund product 2 with product 1's reorder money. If product 1 runs out, you 
 
 - I answered yes to all four readiness checks
 - I listed ideas for the same buyers that suit FBM
-- I ran my best idea through the Phase 4 checks
+- I ran my best idea through the "Find an FBM-friendly product" phase checks
 - My Two products tab shows cash and space for both
   :::
 

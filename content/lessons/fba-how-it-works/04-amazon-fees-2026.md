@@ -115,7 +115,7 @@ When you send stock, you choose how many warehouses it goes to. Fewer locations 
 | Two or three locations (partial split)    | About $0.12 to $0.21 per unit                            |
 | Four or more locations (Amazon-optimised) | No placement fee, but you ship more boxes to more places |
 
-Amazon charges this after the stock is received. Phase 8 shows how to pick.
+Amazon charges this after the stock is received. The "Ship to Amazon" phase shows how to pick.
 
 ### 7. Low-inventory-level fee
 

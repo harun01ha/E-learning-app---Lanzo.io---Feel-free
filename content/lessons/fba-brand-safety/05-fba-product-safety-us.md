@@ -56,7 +56,7 @@ This lesson is general information, not legal advice. Rules depend on the exact 
 
 ### New in 2026: eFiling
 
-From **8 July 2026**, importers of most regulated consumer products must **file their certificate data electronically** with US Customs when the goods enter, including the product ID, the rules it meets, where and when it was made and tested, and who keeps the records. Your customs broker will ask for this information (Phase 8), so have it ready.
+From **8 July 2026**, importers of most regulated consumer products must **file their certificate data electronically** with US Customs when the goods enter, including the product ID, the rules it meets, where and when it was made and tested, and who keeps the records. Your customs broker will ask for this information (the shipping phase), so have it ready.
 
 ## Food contact products
 

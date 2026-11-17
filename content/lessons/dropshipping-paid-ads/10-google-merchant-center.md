@@ -33,7 +33,7 @@ sources:
 ---
 
 ::: why
-Google Shopping ads aren't built from videos or keywords but from your **product data**: title, photo, price, shipping. Merchant Center is where that data lives and where Google checks your store. Many new stores get suspended here for "misrepresentation" because of missing contact details or policies. Phase 5 prepared you for exactly this.
+Google Shopping ads aren't built from videos or keywords but from your **product data**: title, photo, price, shipping. Merchant Center is where that data lives and where Google checks your store. Many new stores get suspended here for "misrepresentation" because of missing contact details or policies. The "Build the store" phase prepared you for exactly this.
 :::
 
 ## Set it up
@@ -43,7 +43,7 @@ Add the **Google & YouTube** channel (Google's official app). Connect your Googl
 :::
 
 ::: step 2. Check the store requirements
-The app checks your store. Google expects your **contact details** (business name, address, phone, email) visible and matching Merchant Center, **refund, shipping and privacy policies** linked, a working **secure checkout**, and no placeholder text or broken links. Lessons 5.5 to 5.9 covered all of these.
+The app checks your store. Google expects your **contact details** (business name, address, phone, email) visible and matching Merchant Center, **refund, shipping and privacy policies** linked, a working **secure checkout**, and no placeholder text or broken links. The lessons from "Earning trust without tricks" to "Privacy, cookies and the launch checklist" covered all of these.
 :::
 
 ::: step 3. Choose which products to sync

@@ -34,7 +34,7 @@ A faceless channel is a long game. Deciding honestly now, before you invest mont
 
 - Need **income in the next few months**. A service route (UGC, freelancing) usually pays sooner.
 - Don't enjoy writing or research at all
-- Want to copy other channels' content to save time (that path is high risk, as Phase 2 showed)
+- Want to copy other channels' content to save time (that path is high risk, as the "Faceless content rules" phase shows later)
 
 ## Compare with the other routes
 

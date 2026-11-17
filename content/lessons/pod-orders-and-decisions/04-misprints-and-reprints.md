@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free when the print company accepts the claim; change-of-mind returns cost you
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Printful and Printify refund and reprint policies (checked 2026-11-06): report within 30 days of delivery through the 'Submit issue' form with a clear photo (one photo or video showing all affected items if several share a design); damaged products and manufacturing errors get a free reprint or refund, and the damaged item doesn't need to be returned; customer-chosen wrong size or colour and change of mind are not covered. Printify: DTG print placement within 0.5 inch isn't a defect. EU 14-day withdrawal right from Phase 7, lesson 8. The problem log is this course's suggestion."
+verifyNotes: "Printful and Printify refund and reprint policies (checked 2026-11-06): report within 30 days of delivery through the 'Submit issue' form with a clear photo (one photo or video showing all affected items if several share a design); damaged products and manufacturing errors get a free reprint or refund, and the damaged item doesn't need to be returned; customer-chosen wrong size or colour and change of mind are not covered. Printify: DTG print placement within 0.5 inch isn't a defect. EU 14-day withdrawal right from the Open your Etsy shop phase, lesson 8. The problem log is this course's suggestion."
 sources:
   - {
       label: "Printful Help: How does Printful handle refunds and returns?",
@@ -23,7 +23,7 @@ sources:
 ---
 
 ::: why
-In Phase 7 you wrote your policy. This lesson is about doing it: what you say to the buyer, what you send to your print company, and how to make sure you aren't the one paying for their mistake.
+In the "Open your Etsy shop" phase you wrote your policy. This lesson is about doing it: what you say to the buyer, what you send to your print company, and how to make sure you aren't the one paying for their mistake.
 :::
 
 ## What your print company covers
@@ -64,7 +64,7 @@ If the buyer wants a replacement, ask for a reprint to their address. If they wa
 
 ## Change-of-mind returns
 
-If you sell to EU buyers as a business, Phase 7 advised accepting returns within **14 days of delivery**. Your print company won't take these back, so:
+If you sell to EU buyers as a business, the "Open your Etsy shop" phase advised accepting returns within **14 days of delivery**. Your print company won't take these back, so:
 
 - Give the buyer a **return address** you can use (often your own).
 - The buyer usually pays the return postage, if your policy said so before they bought.

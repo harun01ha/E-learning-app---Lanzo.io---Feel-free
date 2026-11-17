@@ -23,7 +23,7 @@ A+ Content replaces the plain description with a designed section of images and 
 
 ## What you need
 
-- **Brand Registry** approved for your brand (Phase 6)
+- **Brand Registry** approved for your brand (the "Brand, safety and packaging" phase)
 - Images designed for A+ (wide banners and smaller module images)
 - Short, clear text
 

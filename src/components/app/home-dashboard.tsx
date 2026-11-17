@@ -690,7 +690,8 @@ function FirstMoves({
       text: "Your first route lesson, with one real action.",
       done: routeStarted,
     },
-  ];
+    // No separate setup any more: the route itself opens with the Quick win.
+  ].filter((m) => setupTotal > 0 || m.title !== "Set your limits");
   const current = moves.findIndex((m) => !m.done);
   return (
     <section
@@ -707,7 +708,8 @@ function FirstMoves({
         >
           <Footprints className="size-4" />
         </span>
-        Your first 3 moves · {moves.filter((m) => m.done).length} of 3
+        Your first {moves.length} moves · {moves.filter((m) => m.done).length}{" "}
+        of {moves.length}
       </h2>
       <ol className="mt-3 space-y-3">
         {moves.map((m, i) => (

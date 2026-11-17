@@ -66,7 +66,7 @@ Use two columns (a table in Google Docs or Word works well):
 | Two thousand years ago, a Roman engineer mixed volcanic ash into his concrete. | Close-up of Roman wall texture (Pexels)     |
 | He didn't know it, but he'd made it self-healing.                              | Animated diagram of a crack filling (Canva) |
 
-The visual column becomes your edit plan and your shot list for AI visuals (Phase 7).
+The visual column becomes your edit plan and your shot list for AI visuals (the "Make visuals with AI video: Google Flow and Higgsfield" phase).
 
 ::: callout warning
 Never publish an AI draft without your rewrite. Generic AI scripts sound the same across thousands of channels, and YouTube's rules exclude template content without your own perspective.

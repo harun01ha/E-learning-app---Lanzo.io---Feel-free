@@ -51,7 +51,7 @@ Save at least three per design: `plant-mug-main.jpg`, `plant-mug-close.jpg`, `pl
 :::
 
 ::: callout tip
-Once your samples arrive (Phase 6), take your own photos in daylight. Real photos of the real product build trust and show buyers exactly what they'll get.
+Once your samples arrive (the "Products, printers and samples" phase), take your own photos in daylight. Real photos of the real product build trust and show buyers exactly what they'll get.
 :::
 
 ::: callout mistake

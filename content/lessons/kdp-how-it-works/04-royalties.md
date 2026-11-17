@@ -72,7 +72,7 @@ Copies sold through **Expanded Distribution** (bookshops and libraries outside A
 | 24 to 110  | $2.30 flat                       | $2.84 flat              |
 | 110 to 828 | $1.00 + $0.012 per page          | $1.00 + $0.017 per page |
 
-EU stores: €0.75 + €0.012 per page for regular sizes. Colour ink costs much more (Phase 6).
+EU stores: €0.75 + €0.012 per page for regular sizes. Colour ink costs much more (the "Make an activity or low-content book" phase).
 
 ## Worked example 1: a 120-page guide (our example)
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Free to plan; freelancers charge per task (get quotes)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Rights and AI disclosure rules from Phase 3 (G200672390, copyright lesson); you remain responsible for content you publish. Freelance platforms named as examples, no prices quoted. Keep/change/stop framework is our guideline; no income claims."
+verifyNotes: "Rights and AI disclosure rules from the Rules and set-up phase (G200672390, copyright lesson); you remain responsible for content you publish. Freelance platforms named as examples, no prices quoted. Keep/change/stop framework is our guideline; no income claims."
 sources:
   - label: "Amazon KDP: Content guidelines"
     url: "https://kdp.amazon.com/en_US/help/topic/G200672390"

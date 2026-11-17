@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Scoring sheet and thresholds are our guidelines, built on lessons 2-6. Royalty check uses KDP calculator (Phase 2). Checked 2026-11-07."
+verifyNotes: "Scoring sheet and thresholds are our guidelines, built on lessons 2-6. Royalty check uses KDP calculator (the How KDP works phase). Checked 2026-11-07."
 sources:
   - {
       label: "Amazon KDP: Royalty calculator",
@@ -39,11 +39,11 @@ Give each idea 1 to 3 points per line:
 ## Write your one-page plan
 
 - **Working title** and angle sentence
-- **Format(s)** and trim size (Phase 2)
+- **Format(s)** and trim size (the "How KDP works" phase)
 - **Page count** estimate and planned **price**, with royalty from the KDP calculator
 - **Main search phrase** and 5 related phrases
 - **Top 3 competitors** (title, BSR, reviews) and what you'll do better
-- **Path:** Phase 5 (non-fiction) or Phase 6 (activity book)
+- **Path:** the "Write a non-fiction book" phase (non-fiction) or the "Make an activity or low-content book" phase (activity book)
 - **Deadline** for a finished interior, based on your weekly hours
 
 ::: callout tip

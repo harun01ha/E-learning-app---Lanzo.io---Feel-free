@@ -39,7 +39,7 @@ Lovable: your prompt and the AI's reply on the left, the live preview of the pra
 - If you have code access, ask the AI to explain the code for the broken part in simple words. You'll learn fast this way.
 
 ::: callout tip
-Time yourself. Knowing that a five-page site takes you about 8 hours helps you price it properly in Phase 7.
+Time yourself. Knowing that a five-page site takes you about 8 hours helps you price it properly in the "Your offer and price" phase.
 :::
 
 ::: callout mistake
@@ -55,5 +55,5 @@ Using real business names, logos or reviews for practice sites without permissio
   :::
 
 ::: assignment note Record the build
-Take a screen recording or screenshots of the site on phone and desktop. Write three lines: what went well, what was hard, what you'd do differently. This becomes a portfolio case study in Phase 8.
+Take a screen recording or screenshots of the site on phone and desktop. Write three lines: what went well, what was hard, what you'd do differently. This becomes a portfolio case study in the "Portfolio and profile" phase.
 :::

@@ -56,7 +56,7 @@ Score each idea that passed every check from 1 (weak) to 5 (strong):
 4. If none pass, go back to idea collection. That's normal, and cheaper than choosing a weak product.
 
 ::: callout tip
-If your top idea makes more with FBA than FBM, that's useful to know. You can still sell it, through our Amazon FBA route or later as a hybrid (Phase 12).
+If your top idea makes more with FBA than FBM, that's useful to know. You can still sell it, through our Amazon FBA route or later as a hybrid (the "Run it like a real business" phase).
 :::
 
 ::: callout mistake

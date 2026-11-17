@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Scoring sheet and 10-video test are our guidelines. Earning potential uses reported ranges only (Phase 3 lesson 2). Checked 2026-11-07."
+verifyNotes: "Scoring sheet and 10-video test are our guidelines. Earning potential uses reported ranges only (the How YouTube works phase lesson 2). Checked 2026-11-07."
 sources: []
 ---
 
@@ -44,7 +44,7 @@ Our guideline: 10 long videos over about **10 to 20 weeks** (one a week or one e
 - A friend said the niche is "saturated"
 - You saw a new "highest paying niches" list
 
-Stick to the test. Phase 9 shows you how to review it properly.
+Stick to the test. The "Learn from your numbers" phase shows you how to review it properly.
 
 ::: callout tip
 Write the review date in your calendar now.

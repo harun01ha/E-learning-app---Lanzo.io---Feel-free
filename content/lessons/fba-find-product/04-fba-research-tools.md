@@ -42,7 +42,7 @@ Amazon's own research tool lives in **Seller Central → Growth → Product Oppo
 - What buyers praise and complain about in reviews
 - Why buyers return products in that niche
 
-You need a seller account to open it. If you don't have one yet, use option 2 now and come back to it after Phase 7, or start your registration early: identity checks can take a while (Phase 7 explains how).
+You need a seller account to open it. If you don't have one yet, use option 2 now and come back to it after the "Seller account and listing" phase, or start your registration early: identity checks can take a while (the "Seller account and listing" phase explains how).
 
 ## Option 2: A paid research tool
 

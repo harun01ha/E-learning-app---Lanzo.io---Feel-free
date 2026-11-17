@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Virtual voice: free (beta). Narrated: royalty share or a per-finished-hour fee to a producer"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Virtual voice (GHJW2N8GLTQLK9TY, Phase 2 check 2026-11-07): invite-only beta, US only, $3.99-$14.99, 40% royalty. ACX (help.acx.com, checked 2026-11-07): new royalty model from 26 May 2026: exclusive 50%, non-exclusive 30%, Royalty Share 25% to rights holder + 25% to producer (exclusive only); legacy model (40%/25%) ends at year-end 2026; distribution term seven years; exclusive means Audible/Amazon/Apple Books only; ACX doesn't distribute to libraries. Fit guidance is our guideline."
+verifyNotes: "Virtual voice (GHJW2N8GLTQLK9TY, the How KDP works phase check 2026-11-07): invite-only beta, US only, $3.99-$14.99, 40% royalty. ACX (help.acx.com, checked 2026-11-07): new royalty model from 26 May 2026: exclusive 50%, non-exclusive 30%, Royalty Share 25% to rights holder + 25% to producer (exclusive only); legacy model (40%/25%) ends at year-end 2026; distribution term seven years; exclusive means Audible/Amazon/Apple Books only; ACX doesn't distribute to libraries. Fit guidance is our guideline."
 sources:
   - label: "Amazon KDP: Pricing, royalties and reports for audiobooks"
     url: "https://kdp.amazon.com/en_US/help/topic/GHJW2N8GLTQLK9TY"

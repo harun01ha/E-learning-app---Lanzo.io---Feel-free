@@ -23,7 +23,7 @@ Your first paid test isn't about getting rich. It's about buying **information**
 
 ## What a test is
 
-You pay a platform to show your videos to people who might want the product. You set a budget and a limit (see "Budget and stop rules before you spend"). After enough spending, you compare your **cost per purchase** with your **break-even cost per purchase** from the "Your break-even cost per purchase" lesson, and decide: stop, change or continue (Phase 8).
+You pay a platform to show your videos to people who might want the product. You set a budget and a limit (see "Budget and stop rules before you spend"). After enough spending, you compare your **cost per purchase** with your **break-even cost per purchase** from the "Your break-even cost per purchase" lesson, and decide: stop, change or continue (the "Launch and read the numbers" phase).
 
 | A test **can** tell you                         | A test **can't** tell you                           |
 | ----------------------------------------------- | --------------------------------------------------- |
@@ -33,19 +33,19 @@ You pay a platform to show your videos to people who might want the product. You
 
 ## The three big platforms
 
-| Platform               | **Meta** (Facebook, Instagram)                            | **TikTok**                                                                                  | **Google** (Search, Shopping, YouTube)                               |
-| ---------------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| How people find you    | You interrupt their scrolling with a video                | You interrupt their scrolling with a video                                                  | They **search** for something, or watch YouTube                      |
-| Best for               | Products that need a short demonstration, many age groups | Products that are fun to watch, younger audiences, videos that already did well organically | Products people already search for by name ("car vent phone holder") |
-| What you need          | Videos from Phase 6, a Facebook page                      | Videos from Phase 6, your TikTok account                                                    | A Merchant Center product feed; for YouTube, videos                  |
-| Minimum budget         | Set in the ad tool; varies by currency                    | Campaign daily budget above $50 and ad group above $20 (TikTok help, 26 Oct 2026)           | Set in the ad tool; you choose a daily budget                        |
-| Data you'll learn from | Detailed, fast                                            | Detailed, fast                                                                              | Search terms people used; slower to collect                          |
+| Platform               | **Meta** (Facebook, Instagram)                                     | **TikTok**                                                                                  | **Google** (Search, Shopping, YouTube)                               |
+| ---------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| How people find you    | You interrupt their scrolling with a video                         | You interrupt their scrolling with a video                                                  | They **search** for something, or watch YouTube                      |
+| Best for               | Products that need a short demonstration, many age groups          | Products that are fun to watch, younger audiences, videos that already did well organically | Products people already search for by name ("car vent phone holder") |
+| What you need          | Videos from the "Videos and organic TikTok" phase, a Facebook page | Videos from the "Videos and organic TikTok" phase, your TikTok account                      | A Merchant Center product feed; for YouTube, videos                  |
+| Minimum budget         | Set in the ad tool; varies by currency                             | Campaign daily budget above $50 and ad group above $20 (TikTok help, 26 Oct 2026)           | Set in the ad tool; you choose a daily budget                        |
+| Data you'll learn from | Detailed, fast                                                     | Detailed, fast                                                                              | Search terms people used; slower to collect                          |
 
 ## How to choose
 
 Answer these three questions:
 
-1. **Did one organic video do clearly better on TikTok or on Instagram (Phase 6)?** Then start on that platform: TikTok, or Meta for Instagram.
+1. **Did one organic video do clearly better on TikTok or on Instagram (the "Videos and organic TikTok" phase)?** Then start on that platform: TikTok, or Meta for Instagram.
 2. **Do people search for this product by name?** If Google Trends and Google searches show steady demand (see "Checking demand and competition") and your product isn't easy to show in a video, start with Google Shopping.
 3. **Still not sure?** Start with **Meta**. It reaches the widest range of people and its tools are the most complete for small stores.
 
@@ -59,7 +59,7 @@ Don't pick the platform with "the cheapest clicks". Cheap clicks from people who
 
 ## You'll still learn all three
 
-The next lessons teach Meta, TikTok and Google in full, and Pinterest and Snapchat in short. Read all of them: understanding the others helps you later (Phase 9). But **set up and run only your chosen platform** for this first test.
+The next lessons teach Meta, TikTok and Google in full, and Pinterest and Snapchat in short. Read all of them: understanding the others helps you later (the "Run it like a real business" phase). But **set up and run only your chosen platform** for this first test.
 
 ::: assignment note Your platform
 Write which platform you chose for your first test and answer the three questions above in one line each.

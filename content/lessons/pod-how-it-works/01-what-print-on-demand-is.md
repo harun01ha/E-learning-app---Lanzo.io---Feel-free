@@ -49,7 +49,7 @@ The item is printed and sent to your buyer. Printful's own guide says its averag
 :::
 
 ::: step You keep the difference
-What's left after the print company, the marketplace fees and any ads is your profit. Phase 3, lesson 4 shows how to work it out.
+What's left after the print company, the marketplace fees and any ads is your profit. The "How print on demand works" phase, lesson 4 shows how to work it out.
 :::
 
 ::: image pod-how-it-works-01-d.png
@@ -76,12 +76,12 @@ One print on demand order, from your shop to the print company and back to the b
 ## What it isn't
 
 - **Not passive.** Designs, listings, photos and customer messages all take your time, especially at the start.
-- **Not a licence to print anything.** Using a brand name, a film quote or someone else's art can get your shop closed. Phase 4 covers what's safe.
+- **Not a licence to print anything.** Using a brand name, a film quote or someone else's art can get your shop closed. The "Find your niche" phase covers what's safe.
 - **Not "no customer service".** If a print is wrong, the buyer contacts you, not the print company.
 - **Not hidden from buyers.** On Etsy you must say that a production partner makes your items.
 
 ::: callout warning
-The three biggest risks for beginners: **thin margins** (fees add up quickly on a $25 product), **copyright and trademark problems** (the fastest way to lose a shop), and **quality you haven't seen** (always order a sample first, Phase 6).
+The three biggest risks for beginners: **thin margins** (fees add up quickly on a $25 product), **copyright and trademark problems** (the fastest way to lose a shop), and **quality you haven't seen** (always order a sample first, the "Products, printers and samples" phase).
 :::
 
 ::: callout tip

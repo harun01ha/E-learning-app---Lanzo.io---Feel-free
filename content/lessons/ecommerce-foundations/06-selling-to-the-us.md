@@ -6,7 +6,7 @@ outcome: You know which US rules apply to you and what to ask an accountant.
 estMinutes: 15
 difficulty: medium
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-01-26
 verifyNotes: Checked 2026-10-26 on the pages linked below. Sales tax thresholds are examples from Shopify's US tax reference and change by state. US import duty rules for low-value parcels have changed often since 2025; recheck before each review.
 sources:
@@ -47,7 +47,7 @@ This is exactly why this course shows **real** delivery times on your product pa
 
 Until August 2025, many parcels worth under $800 entered the US duty-free. A presidential order suspended that duty-free treatment for **all countries**, for goods entered from **29 August 2025**. Low-value parcels from abroad can now owe import duties, and the rules for postal and courier shipments differ.
 
-What this means for you: if your supplier ships from outside the US, ask exactly who pays duties and whether the customer could get a bill on delivery. A surprise bill on the doorstep leads to refused parcels, refunds and chargebacks. Phase 4 covers this in detail.
+What this means for you: if your supplier ships from outside the US, ask exactly who pays duties and whether the customer could get a bill on delivery. A surprise bill on the doorstep leads to refused parcels, refunds and chargebacks. A later phase covers this in detail.
 
 ::: callout warning
 US import rules have changed several times since 2025. Treat this section as a starting point and check the current rules with your supplier and the US Customs and Border Protection (CBP) website before you choose a product.

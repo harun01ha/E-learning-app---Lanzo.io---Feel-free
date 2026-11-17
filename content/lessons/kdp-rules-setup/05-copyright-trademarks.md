@@ -6,7 +6,7 @@ outcome: You know how to keep your book free of rights problems and protect your
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "KDP IP FAQ (G200672400): must hold publishing rights; uploading content without rights can lead to rejection/removal, account impact, loss of royalties; author of original work typically owns copyright; Amazon doesn't require a copyright page. Public domain (G200743940): must be translated (original translation), annotated (original annotations) or illustrated (10+ original illustrations); title must include (Translated), (Annotated) or (Illustrated); description starts with bulleted summary of originality; not eligible for all royalty options or KDP Select. Metadata guidelines: no unauthorized references to other titles/authors. US copyright registration optional via copyright.gov; EU has no registration system (Berne, automatic). General information. Checked 2026-11-07."
 sources:
@@ -55,7 +55,7 @@ KDP requires that you **own or have permission for everything** in the book: tex
 - **US and EU:** you own the copyright in your original work **automatically** when you create it.
 - **US:** registering with the **US Copyright Office** is optional and costs a fee. It helps if you ever need to sue for infringement.
 - **EU:** there is no official registration system. Keep dated drafts as proof.
-- A **copyright page** is not required by Amazon, but it's common and looks professional (Phase 5).
+- A **copyright page** is not required by Amazon, but it's common and looks professional (the "Write a non-fiction book" phase).
 
 ## Public domain books
 

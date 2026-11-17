@@ -26,7 +26,7 @@ AI can save you many hours, but a book that reads like generic AI text gets bad 
 - **AI-assisted** (no disclosure needed): you write, AI helps you brainstorm, outline, edit, shorten, check clarity or suggest titles.
 - **AI-generated** (disclosure required): AI writes the actual text, even if you edit it afterwards.
 
-You can choose either, but you must **answer the KDP question honestly** (Phase 3). This lesson focuses on the AI-assisted way, which also gives better books.
+You can choose either, but you must **answer the KDP question honestly** (the "Rules and set-up" phase). This lesson focuses on the AI-assisted way, which also gives better books.
 
 ## A writing routine that works
 

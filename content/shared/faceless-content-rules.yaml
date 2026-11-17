@@ -4,7 +4,7 @@ phases:
   - slug: faceless-content-rules
     title: Faceless content rules
     outcome: You know the copyright basics, where to get material you're allowed to use, YouTube's monetization and AI rules, and what to do if a claim or strike arrives.
-    accessTier: free
+    accessTier: premium
     milestone:
       title: Rules ready
       description: You have a list of safe sources, a sources log template, an AI tools list with label decisions and a response plan for claims and strikes.

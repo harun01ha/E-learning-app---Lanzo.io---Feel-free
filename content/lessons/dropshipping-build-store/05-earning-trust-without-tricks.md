@@ -33,7 +33,7 @@ A new store has no reviews and no reputation. Visitors look for signs that a rea
 | **Contact page**         | Your support email (from the "Brand name and domain" lesson), a contact form, and your reply time ("We reply within 24 hours on weekdays") |
 | **Business details**     | Your business or legal name, address, email and, where you have them, company and VAT numbers                                              |
 | **About page**           | Who you are and why you started, in a few honest sentences. No invented founder story                                                      |
-| **Clear delivery range** | On the product page and in the shipping policy (lessons 4.2 and 5.6)                                                                       |
+| **Clear delivery range** | On the product page and in the shipping policy (the lessons "Shipping times and tracking" and "Policy pages")                              |
 | **Clear guarantee**      | Exactly what happens if it arrives broken, lost or doesn't fit (see "Returns, refunds and defects")                                        |
 | **Secure checkout**      | Shopify's own checkout. Don't add extra "100% secure" badges; they don't add anything                                                      |
 | **Consistent brand**     | Same name, logo and email on the store, in emails and on social profiles                                                                   |

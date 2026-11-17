@@ -38,7 +38,7 @@ To qualify, Etsy lists conditions, including:
 - You replied to the buyer's **"Help with order"** message **within 48 hours**.
 - Your shop meets Etsy's customer service standards and is in good standing.
 
-This is why honest processing times (Phase 7, lesson 7) and quick replies matter so much.
+This is why honest processing times (the "Open your Etsy shop" phase, lesson 7) and quick replies matter so much.
 
 ## When buyers can open a case
 

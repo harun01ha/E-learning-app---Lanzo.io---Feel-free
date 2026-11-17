@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Workflow is ours, building on Phase 5. Reviewed 2026-11-07.
+verifyNotes: Workflow is ours, building on the Make your first videos phase. Reviewed 2026-11-07.
 sources: []
 ---
 
@@ -20,7 +20,7 @@ On a paid job, missing one required shot or one hook can mean a reshoot. A simpl
 
 - **Shot list** from the approved script: every line, every hook, every B-roll shot.
 - **Product ready:** unpacked, clean, labels facing the right way, any setup done.
-- **Spot ready:** light, sound and framing checked (Phase 4).
+- **Spot ready:** light, sound and framing checked (the "Niche and setup" phase).
 - **Your look:** what the brand asked for, if anything (for example "casual, at home").
 - **Phone ready:** storage free, do not disturb on.
 
@@ -34,7 +34,7 @@ On a paid job, missing one required shot or one hook can mean a reshoot. A simpl
 
 ## Editing
 
-Follow the Phase 5 edit steps. On paid jobs also:
+Follow the "Make your first videos" phase edit steps. On paid jobs also:
 
 - Keep the brand's **exact CTA wording**.
 - Show the product **accurately**: real colours, no filter that changes it.
@@ -44,7 +44,7 @@ Follow the Phase 5 edit steps. On paid jobs also:
 
 ## Self-check before sending
 
-Use the Phase 5 self-check, plus:
+Use the "Make your first videos" phase self-check, plus:
 
 - Everything on the job sheet delivered?
 - Brand and product names spelled right?

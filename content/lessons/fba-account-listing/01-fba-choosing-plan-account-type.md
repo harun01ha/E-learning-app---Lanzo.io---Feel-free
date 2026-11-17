@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: "$39.99 a month for Professional"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Plans and the 'None, I am an individual' business type option from sell.amazon.com/pricing and /sell, checked 2026-11-06. New seller incentives require Professional (sell.amazon.com/incentives). Business structure points refer to Phase 2 and are general information, not legal or tax advice."
+verifyNotes: "Plans and the 'None, I am an individual' business type option from sell.amazon.com/pricing and /sell, checked 2026-11-06. New seller incentives require Professional (sell.amazon.com/incentives). Business structure points refer to the Your country and its rules phase and are general information, not legal or tax advice."
 sources:
   - {
       label: "Amazon: How to sell on Amazon",
@@ -55,7 +55,7 @@ When Amazon asks for your business type, you'll see options such as a company ty
 | Good for  | Starting small and testing                               | Separating business and personal money, liability protection            |
 | Later     | You can move to a business later, but it takes paperwork | —                                                                       |
 
-Phase 2 explains business structures. If you've already registered a business, use it here.
+The "Your country and its rules" phase explains business structures. If you've already registered a business, use it here.
 
 ::: callout warning
 Whichever you choose, **every detail must match your documents exactly**: the name on your ID, the address on your proof of address, the name on your bank account. Mismatches are the most common reason verification fails.

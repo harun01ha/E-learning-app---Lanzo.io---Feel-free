@@ -1,13 +1,17 @@
 # Shared by the e-commerce routes (dropshipping, Amazon FBA, Amazon FBM,
-# print on demand). Free.
+# print on demand). Split in two on 2026-11-17 (founder: courses open with the
+# Quick win; rules move to just before they are needed):
+# - ecommerce-money: free, right after the Quick win (the profit sheet is used
+#   when choosing a product).
+# - ecommerce-country-rules: premium, right before the learner builds and sells.
 phases:
-  - slug: ecommerce-foundations
-    title: Foundations and your country
-    outcome: You understand how an online sale makes or loses money, what it costs to start, and the rules of the country you will sell to.
+  - slug: ecommerce-money
+    title: The money in plain numbers
+    outcome: You understand how an online sale makes or loses money, and what it costs to start.
     accessTier: free
     milestone:
-      title: Profit sheet, start-up costs and country chosen
-      description: Your profit sheet works with a sample product, you know your start-up costs, and you have picked one country to sell to.
+      title: Profit sheet ready and start-up costs known
+      description: Your profit sheet works with a sample product and you know your start-up costs.
     modules:
       - slug: ecommerce-money
         title: How the money works
@@ -17,6 +21,14 @@ phases:
           - the-profit-sheet
           - break-even-cost-per-purchase
           - what-it-costs-to-start
+  - slug: ecommerce-country-rules
+    title: Your country and its rules
+    outcome: You know the rules of the country you will sell to, and you have picked one country.
+    accessTier: premium
+    milestone:
+      title: Selling country chosen, its rules known
+      description: You have picked one country to sell to and you know its main tax, delivery and consumer rules.
+    modules:
       - slug: ecommerce-country-rules
         title: Your country's rules
         lessons:

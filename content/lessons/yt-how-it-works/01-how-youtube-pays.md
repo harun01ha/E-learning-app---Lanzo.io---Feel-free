@@ -51,7 +51,7 @@ All YouTube's own payments go through the **YouTube Partner Program**. In 2026 i
 - 1,000 subscribers
 - 4,000 watch hours on long videos in 12 months, **or** 10 million Shorts views in 90 days
 
-For both levels you also need: 2-Step Verification on your Google account, one **AdSense for YouTube** account, no active Community Guidelines strikes, a country where YPP is available, and a channel that follows the monetization policies (Phase 2). The review usually takes **about a month**.
+For both levels you also need: 2-Step Verification on your Google account, one **AdSense for YouTube** account, no active Community Guidelines strikes, a country where YPP is available, and a channel that follows the monetization policies (covered later, in the "Faceless content rules" phase). The review usually takes **about a month**.
 
 If you're refused, you can appeal within 21 days, or keep uploading and reapply after 30 days. After a second refusal you wait 90 days.
 
@@ -76,7 +76,7 @@ These don't need the Partner Program at all:
 - **Sponsorships:** a brand pays you to mention its product
 - **Your own products:** a guide, template, course or merchandise
 
-Phase 10 shows how to do these honestly, with the disclosures they need.
+The "Get paid" phase shows how to do these honestly, with the disclosures they need.
 
 ## What this means for a new faceless channel
 

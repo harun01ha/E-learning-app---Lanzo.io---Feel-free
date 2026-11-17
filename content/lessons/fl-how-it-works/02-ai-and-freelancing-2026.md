@@ -94,5 +94,5 @@ Upwork's researchers put it simply: people who can direct and refine AI output w
   :::
 
 ::: assignment note Your shortlist
-Write down three skills from this lesson or the Upwork "most in-demand" lists that interest you. For each, write one sentence on why a business would pay for it. You'll test them in Phase 4.
+Write down three skills from this lesson or the Upwork "most in-demand" lists that interest you. For each, write one sentence on why a business would pay for it. You'll test them in the "Choose your niche, with AI in mind" phase.
 :::

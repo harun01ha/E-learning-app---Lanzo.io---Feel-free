@@ -34,7 +34,7 @@ For the top 3 to 5 books in your niche:
 1. Use **Look Inside** to read each table of contents.
 2. List topics **all of them** cover (readers expect these).
 3. Read their **2- and 3-star reviews**: what was missing, confusing or outdated?
-4. Mark the gaps your book will fill (your angle from Phase 4).
+4. Mark the gaps your book will fill (your angle from the "Find your book idea" phase).
 
 ## Step 3: Build the chapters
 

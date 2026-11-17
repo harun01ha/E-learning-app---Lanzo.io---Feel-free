@@ -6,7 +6,7 @@ outcome: Your product page and posts make only claims you can support.
 estMinutes: 15
 difficulty: medium
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "FTC: ads must be truthful and not misleading, and claims need evidence; health claims need competent and reliable scientific evidence (FTC Advertising FAQs; Health Products Compliance Guidance, Dec 2022). EU: Unfair Commercial Practices rules have the same spirit. Examples are ours. General information, not legal advice. Reviewed 2026-11-07."
 sources:

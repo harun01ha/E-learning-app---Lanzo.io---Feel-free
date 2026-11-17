@@ -18,7 +18,7 @@ Clients want proof before they pay, but you need paid work to get proof. Practic
 
 ## Choose three projects
 
-Use the three job posts you saved in Phase 4. Build something that would answer each one.
+Use the three job posts you saved in the "Choose your niche, with AI in mind" phase. Build something that would answer each one.
 
 | Project                            | Answers this kind of post                                |
 | ---------------------------------- | -------------------------------------------------------- |
@@ -62,5 +62,5 @@ Build each practice project to the same standard as paid work: test it, document
   :::
 
 ::: assignment note Finish one this week
-Finish one practice project fully, including tests and a short recording. If you did the Phase 5 or Phase 6 track, you already have one.
+Finish one practice project fully, including tests and a short recording. If you did the "Skill track: vibe coding websites and tools (optional)" phase or the "Skill track: AI automation (optional)" phase track, you already have one.
 :::

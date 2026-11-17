@@ -23,7 +23,7 @@ sources:
 ---
 
 ::: why
-Your store will collect names, addresses and browsing data, and in Phase 7 you'll send some of that to ad platforms. In the EU and UK, you need visitors' consent before non-essential tracking. The launch checklist then catches the small mistakes that cost sales and trust on day one.
+Your store will collect names, addresses and browsing data, and in the "Paid ads on every major platform" phase you'll send some of that to ad platforms. In the EU and UK, you need visitors' consent before non-essential tracking. The launch checklist then catches the small mistakes that cost sales and trust on day one.
 :::
 
 ## Privacy and cookies
@@ -41,7 +41,7 @@ The banner isn't active outside those regions by default, but you can turn it on
 :::
 
 ::: step 4. Check what the banner controls
-In regions where the banner is on, Shopify only collects non-essential data after the visitor agrees. This covers Shopify's own tools and **Shopify-managed pixels** (like the official ad platform apps). Pixels added by hand or by some other apps may **not** be controlled by the banner, which is another reason to use only the official apps in Phase 7.
+In regions where the banner is on, Shopify only collects non-essential data after the visitor agrees. This covers Shopify's own tools and **Shopify-managed pixels** (like the official ad platform apps). Pixels added by hand or by some other apps may **not** be controlled by the banner, which is another reason to use only the official apps in the "Paid ads on every major platform" phase.
 :::
 
 ::: callout warning
@@ -73,9 +73,9 @@ Go through every line. Fix anything that fails before you continue.
 A new store starts with a **password page**. When everything passes, remove it: go to **Online Store → Preferences** and turn off the password (Shopify may call it "Store access" or "Private mode"), or use **Launch store** if Shopify shows it.
 
 ::: callout tip
-Opening the store doesn't mean anyone will come. No visitors arrive until you post videos (Phase 6) or run ads (Phase 7). That's fine: it gives you time to check everything once more with fresh eyes.
+Opening the store doesn't mean anyone will come. No visitors arrive until you post videos (the "Videos and organic TikTok" phase) or run ads (the "Paid ads on every major platform" phase). That's fine: it gives you time to check everything once more with fresh eyes.
 :::
 
-::: assignment link Phase 5 milestone
+::: assignment link the "Build the store" phase milestone
 Tick every line of the launch checklist, remove the password page, and paste your store's public link. This completes the milestone "Launch checklist passed, test order works".
 :::

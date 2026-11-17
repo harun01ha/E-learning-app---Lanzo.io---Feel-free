@@ -23,14 +23,14 @@ A good supplier relationship lasts for years and many re-orders. Pushing for the
 
 ## What to agree
 
-| Term                 | What to aim for (our guideline)                                         |
-| -------------------- | ----------------------------------------------------------------------- |
-| First order quantity | The smallest the supplier will accept, often 300 to 500 units           |
-| Unit price           | Fair, within your profit sheet's targets                                |
-| Payment split        | A common split is 30% deposit, 70% after inspection and before shipping |
-| Production time      | Written in days, starting from the deposit                              |
-| Packaging            | Exact box, insert and carton details (Phase 6)                          |
-| Quality standard     | Matches your golden sample                                              |
+| Term                 | What to aim for (our guideline)                                                |
+| -------------------- | ------------------------------------------------------------------------------ |
+| First order quantity | The smallest the supplier will accept, often 300 to 500 units                  |
+| Unit price           | Fair, within your profit sheet's targets                                       |
+| Payment split        | A common split is 30% deposit, 70% after inspection and before shipping        |
+| Production time      | Written in days, starting from the deposit                                     |
+| Packaging            | Exact box, insert and carton details (the "Brand, safety and packaging" phase) |
+| Quality standard     | Matches your golden sample                                                     |
 
 ## How to ask for a lower minimum order
 

@@ -42,14 +42,14 @@ Click a single video in **Content** and choose **Analytics** for its own numbers
 
 ## The six numbers that matter now
 
-| Number                                               | What it tells you                            | Lesson  |
-| ---------------------------------------------------- | -------------------------------------------- | ------- |
-| **Impressions**                                      | How often YouTube showed your thumbnail      | 2       |
-| **Impressions click-through rate (CTR)**             | How often people clicked when they saw it    | 2       |
-| **Average view duration** and **audience retention** | How long people watched, and where they left | 3       |
-| **Traffic sources**                                  | Search, browse, suggested, Shorts...         | Phase 3 |
-| **Watch time (hours)**                               | Progress toward the Partner Program          | Phase 3 |
-| **Subscribers gained per video**                     | Which videos turn viewers into followers     |         |
+| Number                                               | What it tells you                            | Lesson                        |
+| ---------------------------------------------------- | -------------------------------------------- | ----------------------------- |
+| **Impressions**                                      | How often YouTube showed your thumbnail      | 2                             |
+| **Impressions click-through rate (CTR)**             | How often people clicked when they saw it    | 2                             |
+| **Average view duration** and **audience retention** | How long people watched, and where they left | 3                             |
+| **Traffic sources**                                  | Search, browse, suggested, Shorts...         | The "How YouTube works" phase |
+| **Watch time (hours)**                               | Progress toward the Partner Program          | The "How YouTube works" phase |
+| **Subscribers gained per video**                     | Which videos turn viewers into followers     |                               |
 
 ## When to look (our guideline)
 

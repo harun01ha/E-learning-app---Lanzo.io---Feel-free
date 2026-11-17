@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon handles FBA returns; shoppers generally have 30 days (Teikametrics ebook, 2023, in the project sources folder). Returns processing fee applies only when a category's return-rate threshold is exceeded (Acadia, 2026). Refund administration fee keeps part of the referral fee (Amazon fee schedule; see Phase 3). Customer-return reimbursement window about 60 to 120 days after refund (Sellerboard, Jul 2026). Product Opportunity Explorer shows return reasons by niche. Checked 2026-11-06."
+verifyNotes: "Amazon handles FBA returns; shoppers generally have 30 days (Teikametrics ebook, 2023, in the project sources folder). Returns processing fee applies only when a category's return-rate threshold is exceeded (Acadia, 2026). Refund administration fee keeps part of the referral fee (Amazon fee schedule; see the How Amazon FBA works phase). Customer-return reimbursement window about 60 to 120 days after refund (Sellerboard, Jul 2026). Product Opportunity Explorer shows return reasons by niche. Checked 2026-11-06."
 sources:
   - {
       label: "Acadia: Amazon US fees in 2026",

@@ -52,7 +52,7 @@ Your tracker holds personal data. Keep it private, don't share it, and delete pe
 "Not now" isn't "no". Many clients come back months later. Add a revisit date and a friendly check-in.
 :::
 
-::: checklist Phase 10 milestone
+::: checklist the "Getting clients directly" phase milestone
 
 - Tracker set up with all leads
 - 50-business lead list built
@@ -61,5 +61,5 @@ Your tracker holds personal data. Keep it private, don't share it, and delete pe
   :::
 
 ::: assignment note Your pipeline
-Put every person and business from Phases 9 and 10 in your tracker. Count how many are at each stage. That's your pipeline.
+Put every person and business from the "Getting clients on marketplaces" and "Getting clients directly" phases in your tracker. Count how many are at each stage. That's your pipeline.
 :::

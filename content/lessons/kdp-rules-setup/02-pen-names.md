@@ -6,7 +6,7 @@ outcome: You've chosen the author name for your first book and know where it goe
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "KDP metadata guidelines (G201097560): pen names allowed as long as they don't impair customers' ability to make good buying decisions; if similar to popular author consider pen name, middle name or initial; contributors must have worked on the book; no keywords or HTML in author fields. Account must use legal name (G200620010). Strategy advice is ours. Checked 2026-11-07."
 sources:
@@ -44,7 +44,7 @@ Your author name is part of your brand for every future book. Changing it later 
 ## Where the pen name goes
 
 - **On each book** (author field and cover). Not on your KDP account, which uses your legal name (lesson 1).
-- On your **Author Central** page later (Phase 8), where readers see all your books.
+- On your **Author Central** page later (the "Publish your book" phase), where readers see all your books.
 
 ## Keep it honest (our rules)
 

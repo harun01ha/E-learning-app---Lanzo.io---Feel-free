@@ -29,7 +29,7 @@ Amazon keeps its search ranking secret and changes it often. Anyone who claims t
 
 **1. Relevance: does your product match the search?**
 
-- Your title, item highlights, bullets and back-end search terms (Phase 7)
+- Your title, item highlights, bullets and back-end search terms (the "Seller account and listing" phase)
 - Your product type and category
 - Words in your A+ Content and reviews
 

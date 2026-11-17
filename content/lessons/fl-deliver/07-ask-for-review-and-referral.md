@@ -29,7 +29,7 @@ Right after sign-off, when the client has said they're happy. If they're not hap
 
 > "Thanks so much! If you have a moment, an honest review on [platform] really helps freelancers like me."
 
-**Testimonial for your site** (template from Phase 8), asking permission for name and photo.
+**Testimonial for your site** (template from the "Portfolio and profile" phase), asking permission for name and photo.
 
 **Referral:**
 
@@ -45,7 +45,7 @@ Right after sign-off, when the client has said they're happy. If they're not hap
 Give before you ask: share a useful tip for their business, or recommend them to someone. Relationships grow referrals.
 :::
 
-::: checklist Phase 11 milestone
+::: checklist the "Delivering great work" phase milestone
 
 - Onboarding, update, quality, change request and close templates ready
 - AI policy written
@@ -53,5 +53,5 @@ Give before you ask: share a useful tip for their business, or recommend them to
   :::
 
 ::: assignment note Your delivery kit
-Put all Phase 11 templates in one "Delivery kit" folder. You'll use it for every client from now on.
+Put all the "Delivering great work" phase templates in one "Delivery kit" folder. You'll use it for every client from now on.
 :::

@@ -28,7 +28,7 @@ Short videos are free and can reach people who would never search Etsy for your 
 
 ## Pick one app to start
 
-Start with **TikTok** or **Instagram Reels**, not both. Pick the one your niche uses most (you saw this in Phase 4 when you looked for phrases).
+Start with **TikTok** or **Instagram Reels**, not both. Pick the one your niche uses most (you saw this in the "Find your niche" phase when you looked for phrases).
 
 ## Set up the account
 
@@ -47,7 +47,7 @@ On TikTok, turn on **Commercial Content Disclosure** for posts that promote your
 ## Video ideas that suit print on demand
 
 1. **The reveal:** "Made this for every gardener who says 'just one more plant'", then show the T-shirt or mug.
-2. **The sample unboxing:** film opening your own sample order from Phase 6. It's real and it's yours.
+2. **The sample unboxing:** film opening your own sample order from the "Products, printers and samples" phase. It's real and it's yours.
 3. **The joke in real life:** act out the situation your design is about, then show the design.
 4. **Design to product:** a screen recording of the design in Canva, then the finished item.
 5. **Which one?** Show two colours or two designs and ask viewers to choose in the comments.

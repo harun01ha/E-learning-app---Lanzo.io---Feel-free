@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Uses the Etsy fee columns from Phase 3, lesson 4 (fees checked 2026-11-06). Printful's 2026 guide suggests a 20 to 50% profit margin. The 'at least 20% margin before ads' minimum is this course's guideline. Prices in examples are example figures."
+verifyNotes: "Uses the Etsy fee columns from the How print on demand works phase, lesson 4 (fees checked 2026-11-06). Printful's 2026 guide suggests a 20 to 50% profit margin. The 'at least 20% margin before ads' minimum is this course's guideline. Prices in examples are example figures."
 sources:
   - {
       label: "Printful: How to start a print-on-demand business (2026)",
@@ -23,7 +23,7 @@ Pricing by gut feeling is how sellers end up busy but broke. With your real samp
 
 ## Build the sheet
 
-Use your "Etsy POD" tab from Phase 3. Add one row per **product and size group** (larger sizes often cost more), with these extra columns at the start:
+Use your "Etsy POD" tab from the "How print on demand works" phase. Add one row per **product and size group** (larger sizes often cost more), with these extra columns at the start:
 
 - Product and blank model
 - Provider and location
@@ -35,7 +35,7 @@ Then fill in the base price and shipping from your provider for your main countr
 ## Set your prices
 
 ::: step Start from what similar items sell for
-From your Etsy research (Phase 4), note the usual price range for similar items in your niche.
+From your Etsy research (the "Find your niche" phase), note the usual price range for similar items in your niche.
 :::
 
 ::: step Check your margin at that price
@@ -52,7 +52,7 @@ If 2XL and up cost you more, charge a little more for them. Buyers are used to t
 
 ## Free shipping or not?
 
-You can build shipping into the price ("free shipping") or charge it separately. Free shipping is simpler for buyers. Either way, the transaction fee applies to the whole order total, shipping included. Phase 7 covers shipping profiles in Etsy.
+You can build shipping into the price ("free shipping") or charge it separately. Free shipping is simpler for buyers. Either way, the transaction fee applies to the whole order total, shipping included. The "Open your Etsy shop" phase covers shipping profiles in Etsy.
 
 ::: callout tip
 End prices in .99 or .00 consistently, and keep similar products at similar prices. A tidy price list looks more professional.

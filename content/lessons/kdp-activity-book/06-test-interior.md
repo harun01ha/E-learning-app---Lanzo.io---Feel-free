@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: "Free (home printing optional)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP online previewer flags issues after upload; proof copies ordered in Phase 8 (KDP proof copies help). Checklist is ours. Paperback submission guidelines (G201857950) cover page size, fonts, 300 DPI, blank pages. Checked 2026-11-07."
+verifyNotes: "KDP online previewer flags issues after upload; proof copies ordered in the Publish your book phase (KDP proof copies help). Checklist is ours. Paperback submission guidelines (G201857950) cover page size, fonts, 300 DPI, blank pages. Checked 2026-11-07."
 sources:
   - {
       label: "Amazon KDP: Paperback submission guidelines",
@@ -55,7 +55,7 @@ Give printed pages to someone in your target audience: a child, a parent, a seni
 
 ## Then: upload and preview
 
-In Phase 8 you'll upload the PDF and use KDP's **online previewer**, which flags issues like content in the margins, then order a **proof copy** to hold the real book in your hands.
+In the "Publish your book" phase you'll upload the PDF and use KDP's **online previewer**, which flags issues like content in the margins, then order a **proof copy** to hold the real book in your hands.
 
 ::: callout mistake
 Skipping the user test because "it looks good to me". You know where everything is. A first-time user shows you what's confusing in five minutes.

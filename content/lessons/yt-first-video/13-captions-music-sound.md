@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help automatic captions (6373554): machine-generated, quality varies, review and edit in Studio > Subtitles; recommends adding your own captions. CapCut free auto captions limited to about 10 minutes per video (AllAble, Oct 2026). YouTube Audio Library licences (Phase 2 lesson 3). Music level guideline (about 20 to 30 dB below voice / -20 to -30 dB) is ours. Checked 2026-11-07."
+verifyNotes: "YouTube Help automatic captions (6373554): machine-generated, quality varies, review and edit in Studio > Subtitles; recommends adding your own captions. CapCut free auto captions limited to about 10 minutes per video (AllAble, Oct 2026). YouTube Audio Library licences (the Faceless content rules phase lesson 3). Music level guideline (about 20 to 30 dB below voice / -20 to -30 dB) is ours. Checked 2026-11-07."
 sources:
   - {
       label: "YouTube Help: Use automatic captioning",
@@ -51,7 +51,7 @@ CapCut's free plan includes **auto captions** with a monthly or per-video limit.
 
 ## Music
 
-- Use the **YouTube Audio Library** or another source you're licensed for (Phase 2). Check if the track needs a **credit** in the description.
+- Use the **YouTube Audio Library** or another source you're licensed for (the "Faceless content rules" phase). Check if the track needs a **credit** in the description.
 - Choose music for **mood**, not because it's popular: calm piano for history, light electronic for tech, warm acoustic for how-tos.
 - Keep music **well below the voice**. A common starting point is about 20 to 30 dB lower than the voice (our guideline); lower it further whenever someone is speaking.
 - **Change the track** at major sections, or drop it out entirely for a dramatic moment.
@@ -65,7 +65,7 @@ CapCut's free plan includes **auto captions** with a monthly or per-video limit.
 
 ## If you get a music claim
 
-Open the claim in Studio. You can **replace the song** with an Audio Library track, **mute** that part, or dispute only if you're sure of your licence (Phase 2).
+Open the claim in Studio. You can **replace the song** with an Audio Library track, **mute** that part, or dispute only if you're sure of your licence (the "Faceless content rules" phase).
 
 ::: callout mistake
 Music so loud that the voice is hard to follow. Test on a phone speaker: if you have to strain, lower the music.
