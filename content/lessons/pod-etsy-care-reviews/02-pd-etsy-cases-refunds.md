@@ -3,12 +3,12 @@ slug: pd-etsy-cases-refunds
 title: Refunds on Etsy and claiming from your printer
 summary: Issue full and partial refunds in Etsy the right way, and claim misprints and damage back from your print provider.
 outcome: You know how to refund in Etsy and how to claim from Printify or Printful, with time limits noted.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Refund and claim rules per Etsy, Printify and Printful help pages; claim windows can change. Written 2026-11-14.
+verifyNotes: "Refund and claim rules per Etsy, Printify and Printful help pages; claim windows can change. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: How to resolve a case from a buyer",
@@ -53,11 +53,21 @@ Write each provider's **claim time limit** in your SOP and claim weekly.
 :::
 
 ::: step Claim from the provider within the limit
+
+**You know it worked when** your damage reply asks for photos and gives a deadline.
 :::
 
 ::: step Track refunds and claims
 Sheet: order, problem, refund, claimed, recovered.
+
+**You know it worked when** a sheet shows order, cause, cost, claim and recovered amount.
 :::
+
+## If something goes wrong
+
+- **Provider rejects the claim:** check the photo and the deadline.
+- **Partial refund unclear:** offer a reprint.
+- **Fees not returned:** check your payment account.
 
 ::: checklist Refunds and claims
 

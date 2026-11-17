@@ -3,12 +3,12 @@ slug: pod-fonts-and-graphics-licences
 title: "Fonts and graphics: what you're allowed to use"
 summary: How licences work for fonts and graphics, where to find ones you may use on products you sell, and how to keep proof.
 outcome: Every font and graphic in your designs has a licence that allows selling on products, saved in a licence log.
-estMinutes: 20
+estMinutes: 45
 difficulty: medium
 estCostText: Free options available
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Canva licensing article checked 2026-11-06. Google Fonts: each font has its own licence shown on its page; many use the SIL Open Font License, which allows commercial use. Google's FAQ could not be loaded from the sandbox; confirm on fonts.google.com before publishing. This lesson is general information, not legal advice."
+verifyNotes: "Canva licensing article checked 2026-11-06. Google Fonts: each font has its own licence shown on its page; many use the SIL Open Font License, which allows commercial use. Google's FAQ could not be loaded from the sandbox; confirm on fonts.google.com before publishing. This lesson is general information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Canva: Content licensing explained",
@@ -60,6 +60,44 @@ Don't trust "free for commercial use" claims on random font sites. Many re-uploa
 :::
 
 This lesson is general information, not legal advice.
+
+## Do it, step by step
+
+::: step 1. Create the Licences tab
+In your sheet add a tab Licences with columns Design, Font or graphic, Source, Licence type, Link, Date checked.
+
+**You know it worked when** the tab has six columns.
+:::
+
+::: step 2. List what you used
+Add every font and graphic in your designs, one per row.
+
+**You know it worked when** each design has rows.
+:::
+
+::: step 3. Check each licence
+Open the licence page for each and read whether commercial use and merchandise are allowed. Paste the link.
+
+**You know it worked when** every row says allowed or not allowed.
+:::
+
+::: step 4. Screenshot the licence
+Take a screenshot of each licence page and save it in a folder.
+
+**You know it worked when** a screenshot exists per source.
+:::
+
+::: step 5. Replace the not allowed
+Swap any font or graphic that is not allowed for one from Google Fonts or Canva.
+
+**You know it worked when** every row now says allowed.
+:::
+
+## If something goes wrong
+
+- **Licence unclear:** do not use it.
+- **Font looks like a brand:** avoid it.
+- **You lose a link later:** the screenshot is your proof.
 
 ::: checklist My licences
 

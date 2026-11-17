@@ -3,12 +3,12 @@ slug: pd-saved-replies-etsy
 title: Saved replies for Etsy messages
 summary: Write saved replies for the questions Etsy buyers ask most, and set up Etsy's automatic messages.
 outcome: You have eight saved replies in Etsy and your automatic messages set up.
-estMinutes: 30
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Saved replies and automatic messages are Etsy inbox features; check current options. Written 2026-11-14.
+verifyNotes: "Saved replies and automatic messages are Etsy inbox features; check current options. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy: Seller Policy",
@@ -48,10 +48,18 @@ Set up Etsy's automatic messages for order confirmation and shipping, with your 
 :::
 
 ::: step Save them in Etsy messages
+
+**You know it worked when** eight replies are written in a document.
 :::
 
 ::: step Set up automatic order and shipping messages
 :::
+
+## If something goes wrong
+
+- **Replies sound cold:** add the name of the buyer.
+- **Automatic message repeats:** check each trigger once.
+- **Menu differs:** search Saved replies in Etsy help.
 
 ::: checklist Saved replies
 
@@ -61,4 +69,6 @@ Set up Etsy's automatic messages for order confirmation and shipping, with your 
 
 ::: assignment note My saved replies
 Paste your saved reply for "Will it arrive by {date}?".
+
+**You know it worked when** order and shipping messages are active and a test order shows them.
 :::

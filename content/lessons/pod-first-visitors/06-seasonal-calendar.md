@@ -3,12 +3,12 @@ slug: pod-seasonal-calendar
 title: Your seasonal calendar
 summary: Turn the gifting dates from the Find your niche phase into a 12-month plan with dates to design, list, pin and adjust processing times.
 outcome: You have a 12-month calendar with a design date, a listing date and a printer check for each season you'll sell in.
-estMinutes: 25
+estMinutes: 50
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "2027 dates computed from standard rules: US Mother's Day = second Sunday of May (9 May 2027), US Father's Day = third Sunday of June (20 June 2027), US Thanksgiving = fourth Thursday of November (25 November 2027), Black Friday the day after. Many EU countries use other dates for Mother's and Father's Day. The 'list 6 to 8 weeks before' rule is this course's guideline (the Find your niche phase, lesson 3). Print companies' holiday deadlines vary; check your own print company."
+verifyNotes: "2027 dates computed from standard rules: US Mother's Day = second Sunday of May (9 May 2027), US Father's Day = third Sunday of June (20 June 2027), US Thanksgiving = fourth Thursday of November (25 November 2027), Black Friday the day after. Many EU countries use other dates for Mother's and Father's Day. The 'list 6 to 8 weeks before' rule is this course's guideline (the Find your niche phase, lesson 3). Print companies' holiday deadlines vary; check your own print company.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printify: How to start a print-on-demand business (2026)",
@@ -51,19 +51,31 @@ Christmas is the biggest season, and the busiest one for print companies and pos
 
 ::: step Pick your seasons
 Choose only the dates that fit your niches. A gardening shop might pick Mother's Day, Father's Day and Christmas; it can skip Halloween.
+
+**You know it worked when** a list of seasons that fit your niches exists.
 :::
 
 ::: step Add three dates for each season
 In a calendar app or a tab in your price sheet, add for each season: design ready, list by, and printer check.
+
+**You know it worked when** each season has design date, list-by date and printer check.
 :::
 
 ::: step Plan the number of designs
 Our guideline: **3 to 5 new designs** per season you choose. Few enough to finish, enough to learn what works.
+
+**You know it worked when** each season has 3 to 5 designs planned.
 :::
 
 ::: callout mistake
 Don't remove a seasonal listing after the date. Deactivate or keep it, and reuse it next year with what you learned. A listing with sales history is worth keeping.
 :::
+
+## If something goes wrong
+
+- **Dates differ by country:** check each buying country.
+- **Too late for this year:** plan the next one.
+- **Printer slower in peak season:** move the dates earlier.
 
 ::: checklist My calendar
 

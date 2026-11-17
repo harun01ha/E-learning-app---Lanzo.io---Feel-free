@@ -3,12 +3,12 @@ slug: pd-suspensions-appeals
 title: Suspensions and how to appeal
 summary: Understand why Etsy shops get suspended or have payments held, and how to respond calmly and completely.
 outcome: You know the main suspension causes, how to check your shop's risk and how to write an appeal.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Causes and processes per Etsy Seller Policy and Creativity Standards; outcomes are Etsy's decision. Written 2026-11-14.
+verifyNotes: "Causes and processes per Etsy Seller Policy and Creativity Standards; outcomes are Etsy's decision. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy: Seller Policy",
@@ -52,7 +52,15 @@ Etsy may hold part of your funds as a reserve, for example for new shops or afte
 :::
 
 ::: step Write a one-page "if suspended" plan
+
+**You know it worked when** all partners are listed in Shop Manager.
 :::
+
+## If something goes wrong
+
+- **Suspended:** follow your plan and appeal once with clear evidence.
+- **Payment reserve:** read the reason and wait the stated time.
+- **Do not open a new shop:** it can make things worse.
 
 ::: checklist Suspension safety
 

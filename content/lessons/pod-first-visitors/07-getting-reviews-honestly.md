@@ -3,12 +3,12 @@ slug: pod-getting-reviews-honestly
 title: Getting reviews the honest way
 summary: How Etsy reviews work, what you may and may not do to get them, and how to answer a bad review calmly.
 outcome: You have an honest thank-you message ready and a plan for answering bad reviews.
-estMinutes: 20
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy Help (checked 2026-11-06): buyers have 100 days to review, starting on the delivery or estimated delivery date; overall rating 1 to 5 stars plus item quality, shipping and customer service ratings; shop rating weights the past 12 months most; sellers can respond, and a response locks the review from further edits; Etsy may remove reviews that break its policies. Etsy Seller Policy (updated 2026-10-05) forbids falsely inflating a shop's review score. FTC rule on fake reviews (announced August 2024) bans fake reviews and incentives conditioned on a review expressing a particular sentiment. 'No rewards for reviews at all' is this course's stricter rule. General information, not legal advice."
+verifyNotes: "Etsy Help (checked 2026-11-06): buyers have 100 days to review, starting on the delivery or estimated delivery date; overall rating 1 to 5 stars plus item quality, shipping and customer service ratings; shop rating weights the past 12 months most; sellers can respond, and a response locks the review from further edits; Etsy may remove reviews that break its policies. Etsy Seller Policy (updated 2026-10-05) forbids falsely inflating a shop's review score. FTC rule on fake reviews (announced August 2024) bans fake reviews and incentives conditioned on a review expressing a particular sentiment. 'No rewards for reviews at all' is this course's stricter rule. General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: How the review system works for sellers",
@@ -66,19 +66,31 @@ Notice the order: first offer help, then ask for a review, with no mention of st
 
 ::: step Wait an hour
 Don't answer angry. Read it again later.
+
+**You know it worked when** you have waited and written the facts only.
 :::
 
 ::: step Fix the problem first
 Message the buyer privately and offer what your policy promises: a reprint or a refund for a misprint, damage or wrong item.
+
+**You know it worked when** the buyer has a fix offered by message.
 :::
 
 ::: step Then respond publicly, short and calm
 "I'm sorry the print arrived faded. I've sent a replacement and checked the issue with my print partner." Future buyers read your answer more than the complaint. Remember: once you respond, the buyer can't edit the review, so fix the problem before you respond.
+
+**You know it worked when** a short calm reply is posted.
 :::
 
 ::: callout mistake
 Don't argue, blame the buyer or share their order details in a public response. If a review breaks Etsy's rules (for example, harassment or private information), report it to Etsy instead.
 :::
+
+## If something goes wrong
+
+- **Review is unfair:** reply with facts and report it if it breaks the rules.
+- **You feel angry:** wait a day.
+- **Buyer asks to change it:** do not offer money.
 
 ::: checklist Reviews
 

@@ -3,12 +3,12 @@ slug: pod-hiring-a-designer
 title: Hiring a designer without trouble
 summary: When paying a designer makes sense, how to brief them, and how to make sure you get full rights and real original work.
 outcome: You can write a clear design brief and know which rights to ask for if you hire someone.
-estMinutes: 15
+estMinutes: 60
 difficulty: easy
 estCostText: Optional; you set the budget
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: Printify and Printful 2026 guides name Fiverr, Upwork and Behance for finding designers. No prices given on purpose; rates vary widely. Rights advice is general information, not legal advice.
+verifyNotes: "Printify and Printful 2026 guides name Fiverr, Upwork and Behance for finding designers. No prices given on purpose; rates vary widely. Rights advice is general information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printify: How to start a print-on-demand business (2026)",
@@ -39,6 +39,50 @@ For a first test, it's fine to do everything yourself in Canva. Spend money on a
 Marketplaces like **Fiverr** and **Upwork** and portfolio sites like **Behance**. Look at a designer's past work for the style you want, and read reviews from other buyers.
 
 ## Write a clear brief
+
+## Do it, step by step
+
+::: step 1. Decide if it is worth it
+Check the three cases in the lesson. If unsure, do text designs yourself first.
+
+**You know it worked when** you wrote yes or not yet.
+:::
+
+::: step 2. Write the brief
+Use the checklist: phrase, buyer, feeling, product size, colours, file type, style references.
+
+**You know it worked when** the brief fits on one page.
+:::
+
+::: step 3. Find 2 or 3 designers
+On Fiverr, Upwork or Behance look at past work in your style and read reviews.
+
+**You know it worked when** three names are shortlisted.
+:::
+
+::: step 4. Ask the three questions
+Message each: commercial rights in writing, original work with or without AI or stock, source files.
+
+**You know it worked when** each answer is saved.
+:::
+
+::: step 5. Order a paid test
+Pay for one design from each through the platform.
+
+**You know it worked when** three test designs arrive.
+:::
+
+::: step 6. Check the deliveries
+Run a reverse image search with Google Lens on each file.
+
+**You know it worked when** no design is copied.
+:::
+
+## If something goes wrong
+
+- **Price too good to be true:** the work may be copied. Check it.
+- **Designer refuses rights in writing:** do not pay.
+- **Style is off:** send one round of notes.
 
 ::: checklist My brief includes
 

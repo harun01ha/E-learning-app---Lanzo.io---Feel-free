@@ -3,12 +3,12 @@ slug: pd-winners-new-product-types
 title: Winners on new product types
 summary: Put your best designs on new products, like mugs, totes, posters or hoodies, when buyers would want them there.
 outcome: Your top design is on 2 new product types with samples checked and listings live.
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: Sample costs
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Product availability per print provider catalogues. Written 2026-11-14.
+verifyNotes: "Product availability per print provider catalogues. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printify Help: Costs of selling on Etsy",
@@ -41,10 +41,18 @@ A buyer who loves a design on a T-shirt might buy it as a mug for a friend, a po
 :::
 
 ::: step Order samples
+
+**You know it worked when** two product types are chosen for your top design.
 :::
 
 ::: step List with honest photos
 :::
+
+## If something goes wrong
+
+- **Margin is thin:** change price or product.
+- **Print looks different:** adjust the design size.
+- **Shipping cost high:** show it clearly in the price.
 
 ::: checklist New product types
 
@@ -56,4 +64,6 @@ A buyer who loves a design on a T-shirt might buy it as a mug for a friend, a po
 
 ::: assignment note My new products
 Write the product types, their margins and first-month sales.
+
+**You know it worked when** the new listings are live with real photos.
 :::

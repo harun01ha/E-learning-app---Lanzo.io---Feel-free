@@ -3,12 +3,12 @@ slug: pd-find-winners-etsy-stats
 title: Find your winners in Etsy stats
 summary: Use Etsy Stats to find the listings, search terms and traffic sources that make money, so you make more of what works.
 outcome: You have a winners list with your top 5 listings and top 10 search terms.
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Report names per Etsy Stats; layouts change. Written 2026-11-14.
+verifyNotes: "Report names per Etsy Stats; layouts change. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: How to use Etsy Stats for your shop",
@@ -44,11 +44,21 @@ In most print-on-demand shops, a few designs bring most of the sales. Finding th
 :::
 
 ::: step Sort listings into the four groups
+
+**You know it worked when** a sheet lists each listing with visits, favourites and orders for 90 days.
 :::
 
 ::: step Write your winners list
 Top 5 listings and top 10 search terms.
+
+**You know it worked when** your top 5 listings and top 10 search terms are written.
 :::
+
+## If something goes wrong
+
+- **Stats are thin:** use a longer period or wait for more data.
+- **All listings look equal:** focus on search terms.
+- **Etsy menu differs:** search Shop Manager for Stats.
 
 ::: checklist Winners
 

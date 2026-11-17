@@ -3,12 +3,12 @@ slug: pd-star-seller-badge
 title: Getting the Star Seller badge
 summary: Understand the Star Seller criteria and run your shop so you meet them every month.
 outcome: You know your current Star Seller scores and the one you need to improve.
-estMinutes: 20
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Star Seller criteria (message replies, on-time shipping with tracking, average rating) and thresholds per Etsy Help; check the current numbers in your Shop Manager. Written 2026-11-14.
+verifyNotes: "Star Seller criteria (message replies, on-time shipping with tracking, average rating) and thresholds per Etsy Help; check the current numbers in your Shop Manager. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Seller Handbook: The ultimate guide to Etsy search",
@@ -41,11 +41,21 @@ Find your current numbers in Shop Manager. Etsy shows the thresholds and your pr
 :::
 
 ::: step Find your weakest criterion
+
+**You know it worked when** you see your scores for each criterion.
 :::
 
 ::: step Fix the cause
 Faster replies (notifications, saved replies), realistic processing times, better products.
+
+**You know it worked when** one concrete change is written and done.
 :::
+
+## If something goes wrong
+
+- **Not enough orders:** the badge needs a minimum.
+- **Response time low:** use saved replies.
+- **Shipping delays:** adjust processing time.
 
 ::: checklist Star Seller
 

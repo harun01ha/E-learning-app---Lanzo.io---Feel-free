@@ -3,12 +3,12 @@ slug: pod-print-files
 title: "Print files: size, resolution, transparent background"
 summary: What a print company needs from your file, how to check it, and how to avoid blurry or boxed prints.
 outcome: Your designs are saved as print-ready files that meet your print company's requirements.
-estMinutes: 20
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Printify and Printful help centres checked 2026-11-06: JPEG, PNG and SVG accepted; 300 DPI recommended for JPEG/PNG; 120 to 150 DPI for large products like leggings and blankets; max 100 MB (JPEG/PNG) and 20 MB (SVG). Exact print area sizes vary by product: shown in each company's design editor. The 4500 x 5400 px T-shirt size is an example, not a requirement."
+verifyNotes: "Printify and Printful help centres checked 2026-11-06: JPEG, PNG and SVG accepted; 300 DPI recommended for JPEG/PNG; 120 to 150 DPI for large products like leggings and blankets; max 100 MB (JPEG/PNG) and 20 MB (SVG). Exact print area sizes vary by product: shown in each company's design editor. The 4500 x 5400 px T-shirt size is an example, not a requirement.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printify Help: What type of print files does Printify require?",
@@ -47,18 +47,26 @@ Both say requirements vary by product. The exact print area for each product is 
 
 ::: step Find the print area for your product
 Open your product in your print company's editor. Note the print area size in pixels, or in inches at 300 DPI.
+
+**You know it worked when** you wrote the print area in pixels for each product.
 :::
 
 ::: step Design at that size or bigger
 Make your canvas the print area size. Designing small and stretching it later makes it blurry.
+
+**You know it worked when** your canvas matches the print area size.
 :::
 
 ::: step Save as PNG with a transparent background
 Use PNG for designs on fabric or anything with a coloured background. JPEG can't be transparent.
+
+**You know it worked when** the file is a PNG that shows a checkerboard or see-through background in your viewer.
 :::
 
 ::: step Upload and check the preview [screenshot pod-designs-05-a.png]
 Upload to the editor. If it warns about low resolution, fix the file rather than ignoring it. Check the design isn't touching the edges of the print area.
+
+**You know it worked when** the editor shows no low-resolution warning and nothing touches the edge.
 :::
 
 ::: callout tip
@@ -68,6 +76,12 @@ Name files clearly: `plant-mug-black-v1.png`, `plant-tee-white-v1.png`. With 10 
 ::: callout mistake
 Don't download a small image and "upscale" it in a basic editor. It gets bigger but not sharper. Recreate it at the right size.
 :::
+
+## If something goes wrong
+
+- **Low-resolution warning:** recreate the design larger.
+- **White box on the shirt:** re-export with a transparent background.
+- **Blurry print:** never upscale a small file.
 
 ::: checklist My print files
 

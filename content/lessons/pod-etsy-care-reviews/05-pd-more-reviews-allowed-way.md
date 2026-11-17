@@ -3,12 +3,12 @@ slug: pd-more-reviews-allowed-way
 title: More reviews the allowed way
 summary: Get more honest Etsy reviews with great products, good timing and a friendly note, within Etsy and FTC rules.
 outcome: You use three allowed ways to get more reviews and avoid the banned ones.
-estMinutes: 20
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Etsy sends automatic review requests to buyers. Incentivised reviews are against Etsy policy and the FTC rule. Written 2026-11-14.
+verifyNotes: "Etsy sends automatic review requests to buyers. Incentivised reviews are against Etsy policy and the FTC rule. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: How to leave a review on Etsy",
@@ -43,11 +43,21 @@ Etsy already asks buyers for reviews. Most never leave one unless the experience
 :::
 
 ::: step Add an insert if your provider supports it
+
+**You know it worked when** your shipping message asks for honest feedback without mentioning stars.
 :::
 
 ::: step Track your review rate monthly
 Reviews ÷ delivered orders.
+
+**You know it worked when** a monthly line shows orders and reviews and the percentage.
 :::
+
+## If something goes wrong
+
+- **Few reviews:** be patient and improve the product.
+- **Insert asks for 5 stars:** rewrite it.
+- **Tempted to offer a discount:** do not.
 
 ::: checklist Reviews
 

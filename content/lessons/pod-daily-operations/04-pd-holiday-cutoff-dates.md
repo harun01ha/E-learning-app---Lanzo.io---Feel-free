@@ -3,12 +3,12 @@ slug: pd-holiday-cutoff-dates
 title: Holiday production cut-off dates
 summary: Plan for the holiday rush with your print provider's cut-off dates, longer processing times and clear buyer messages.
 outcome: Your shop shows correct holiday cut-off dates and your processing times are set for the season.
-estMinutes: 25
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Print providers publish holiday cut-off dates each year (usually in October). Written 2026-11-14.
+verifyNotes: "Print providers publish holiday cut-off dates each year (usually in October). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Seller Handbook: The ultimate guide to Etsy search",
@@ -42,10 +42,18 @@ For many print-on-demand shops, November and December bring a big share of yearl
 :::
 
 ::: step Update processing times
+
+**You know it worked when** a table lists each provider and country with a date.
 :::
 
 ::: step Add dates to the shop announcement and a saved reply
 :::
+
+## If something goes wrong
+
+- **Provider dates change:** check weekly in season.
+- **Buyers order late:** answer honestly.
+- **Gift cards:** only if you sell them.
 
 ::: checklist Holiday dates
 
@@ -56,4 +64,6 @@ For many print-on-demand shops, November and December bring a big share of yearl
 
 ::: assignment note My holiday dates
 Write your cut-off dates for the US and EU and your holiday processing time.
+
+**You know it worked when** the announcement and a saved reply show the dates.
 :::
