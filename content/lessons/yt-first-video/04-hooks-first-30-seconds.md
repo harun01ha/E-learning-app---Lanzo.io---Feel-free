@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Hook importance (first 30 seconds) is also stressed in the Faceless YouTube Blueprint starter PDF (2023) Harun supplied; patterns and prompt are ours. Retention graphs in Studio show where viewers leave (Phase 9). Checked 2026-11-07."
+verifyNotes: "Hook importance (first 30 seconds) is also stressed in the Faceless YouTube Blueprint starter PDF (2023) Harun supplied; patterns and prompt are ours. Retention graphs in Studio show where viewers leave (the Learn from your numbers phase). Checked 2026-11-07."
 sources: []
 ---
 

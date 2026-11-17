@@ -70,7 +70,7 @@ Every few weeks, watch **five of your latest videos in a row**. Ask: would a vie
 
 ## If something goes wrong
 
-- A **claim** or **strike** on a video someone else edited: follow Phase 2, then find out which asset caused it and update the rules.
+- A **claim** or **strike** on a video someone else edited: follow the "Faceless content rules" phase, then find out which asset caused it and update the rules.
 - A **monetization review** problem: fix the pattern across the channel, not only one video.
 
 ::: callout tip

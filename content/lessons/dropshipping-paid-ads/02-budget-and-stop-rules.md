@@ -18,7 +18,7 @@ Ads spend money while you sleep. Without rules written in advance, beginners do 
 
 ## Three numbers to set
 
-You need your **break-even cost per purchase** (BE) from the "Your break-even cost per purchase" lesson. In the example from Phase 2, BE was about $21.
+You need your **break-even cost per purchase** (BE) from the "Your break-even cost per purchase" lesson. In the example from the "The money in plain numbers" phase, BE was about $21.
 
 | Number                | Rule of thumb in this course                                                           | Example (BE = $21)               |
 | --------------------- | -------------------------------------------------------------------------------------- | -------------------------------- |

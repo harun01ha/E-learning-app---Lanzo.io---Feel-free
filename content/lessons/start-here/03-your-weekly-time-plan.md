@@ -6,7 +6,7 @@ outcome: Your working sessions are in your calendar for the next four weeks.
 estMinutes: 8
 difficulty: easy
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-04-26
 sources:
   - { label: Original lesson, note: Written for this course }

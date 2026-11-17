@@ -18,7 +18,7 @@ sources:
 ---
 
 ::: why
-You drafted titles in Phase 6. Now, at upload, you make the final choice. The title has to do two jobs at once: tell YouTube and searchers what the video is about, and make the right person want to click.
+You drafted titles in the "Make your first video" phase. Now, at upload, you make the final choice. The title has to do two jobs at once: tell YouTube and searchers what the video is about, and make the right person want to click.
 :::
 
 ## Pick your title's job
@@ -49,7 +49,7 @@ Titles that promise something the video doesn't contain can count as **malicious
 
 ## Test later
 
-Once your channel has advanced features, YouTube's built-in **A/B testing** can compare up to three titles, thumbnails or both. Phase 9 shows how.
+Once your channel has advanced features, YouTube's built-in **A/B testing** can compare up to three titles, thumbnails or both. The "Learn from your numbers" phase shows how.
 
 ::: callout tip
 Read your title next to your thumbnail on a phone-size preview. If you need both to understand the video, that's fine. If either is confusing alone, simplify it.

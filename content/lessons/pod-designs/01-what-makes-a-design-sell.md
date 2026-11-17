@@ -35,7 +35,7 @@ Shrink your design to the size of a thumbnail on your phone. Can you still read 
 
 ## Turn phrases into ideas
 
-From your niche notes (Phase 4), take your best phrases and write each as a short brief:
+From your niche notes (the "Find your niche" phase), take your best phrases and write each as a short brief:
 
 - **Phrase:** "Just one more plant"
 - **For:** balcony gardeners buying for themselves

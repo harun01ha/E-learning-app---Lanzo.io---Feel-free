@@ -60,7 +60,7 @@ Note the day you order, the day it ships and the day it arrives. This is the rea
 
 ## If something is wrong
 
-- **The print is blurry:** check your file resolution (Phase 5, lesson 5).
+- **The print is blurry:** check your file resolution (the "Make designs that sell" phase, lesson 5).
 - **The print is crooked or damaged:** contact the print company with photos. Ask how they handle this for real orders.
 - **The blank feels cheap:** try a different blank or provider and order another sample.
 - **Delivery was very slow:** compare another provider's production and shipping times.

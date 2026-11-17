@@ -25,7 +25,7 @@ On Fiverr, your gig is your shop window. Clients compare gigs side by side and b
 | -------------- | --------------------------------------------------------------------------------- |
 | Title          | Starts with "I will": "I will automate your website leads into your CRM with n8n" |
 | Category       | The most specific category that matches                                           |
-| Packages       | Your three tiers from Phase 7, adjusted for the 20% fee                           |
+| Packages       | Your three tiers from the "Your offer and price" phase, adjusted for the 20% fee  |
 | Description    | Problem, what you deliver, how you work, honest AI line, what you need from them  |
 | Requirements   | Questions the buyer answers after ordering (access, examples, goals)              |
 | FAQ            | 4 to 6 real questions: timeline, revisions, tools, what's not included            |
@@ -35,7 +35,7 @@ On Fiverr, your gig is your shop window. Clients compare gigs side by side and b
 
 **See this screen:** [Fiverr Help: Creating and managing Gig packages](https://help.fiverr.com/hc/en-us/articles/360010559138-Creating-and-managing-Gig-packages)
 
-Fiverr uses three packages (Basic, Standard, Premium). Use your tier table. Remember Fiverr keeps 20% of each order, including extras, so check your Phase 7 floor still holds.
+Fiverr uses three packages (Basic, Standard, Premium). Use your tier table. Remember Fiverr keeps 20% of each order, including extras, so check your the "Your offer and price" phase floor still holds.
 
 ## Delivery time
 

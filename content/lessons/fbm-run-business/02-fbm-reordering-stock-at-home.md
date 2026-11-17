@@ -49,11 +49,11 @@ With a first order of 400 units, that's about two weeks after launch. Decide ear
 
 Three limits, and the smallest one wins:
 
-| Limit     | Question                                                       |
-| --------- | -------------------------------------------------------------- |
-| **Sales** | How many will I sell in the next 3 to 4 months, honestly?      |
-| **Space** | How many cartons fit in my space, with room to pack? (Phase 8) |
-| **Cash**  | Can I pay for it and still keep my buffer, without credit?     |
+| Limit     | Question                                                                                                 |
+| --------- | -------------------------------------------------------------------------------------------------------- |
+| **Sales** | How many will I sell in the next 3 to 4 months, honestly?                                                |
+| **Space** | How many cartons fit in my space, with room to pack? (the "Get your stock in and set up shipping" phase) |
+| **Cash**  | Can I pay for it and still keep my buffer, without credit?                                               |
 
 ## Step 4: if you'll run out anyway
 

@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: "Free; optional microphone about $30 to $60"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "CapCut (AllAble, 8 Oct 2026): Free includes desktop/mobile/web editing, auto captions (limited minutes), 1080p export; Pro-marked assets add a watermark; Standard about $9.99/month and Pro about $19.99/month on the US App Store (read 28 Sep 2026), prices vary by region. DaVinci Resolve 21 free download, Studio $295 one-off (PetaPixel, Jun 2026). Google Flow: 50 free credits a day without subscription; AI Plus/Pro/Ultra add monthly credits (Flow Help 16526234). Higgsfield: Free plan has no commercial use; Starter $15/month (Higgsfield pricing 24 Oct 2026). vidIQ free plan (Phase 4). Microphone range is our estimate. Budget limits are our guideline. Checked 2026-11-07."
+verifyNotes: "CapCut (AllAble, 8 Oct 2026): Free includes desktop/mobile/web editing, auto captions (limited minutes), 1080p export; Pro-marked assets add a watermark; Standard about $9.99/month and Pro about $19.99/month on the US App Store (read 28 Sep 2026), prices vary by region. DaVinci Resolve 21 free download, Studio $295 one-off (PetaPixel, Jun 2026). Google Flow: 50 free credits a day without subscription; AI Plus/Pro/Ultra add monthly credits (Flow Help 16526234). Higgsfield: Free plan has no commercial use; Starter $15/month (Higgsfield pricing 24 Oct 2026). vidIQ free plan (the Niche and channel idea phase). Microphone range is our estimate. Budget limits are our guideline. Checked 2026-11-07."
 sources:
   - {
       label: "AllAble: CapCut pricing 2026",
@@ -38,17 +38,17 @@ Tool lists online make faceless YouTube look expensive. It doesn't need to be. S
 
 ## Your tool stack, step by step
 
-| Step                    | Free option                                        | Paid option, only later                        |
-| ----------------------- | -------------------------------------------------- | ---------------------------------------------- |
-| Research and script     | ChatGPT, Claude or Gemini free plans               | A paid AI plan if you hit limits daily         |
-| Niche research          | vidIQ free extension                               | vidIQ paid plans                               |
-| Voice                   | Your own voice + phone or mic, **Audacity** (free) | AI voice subscription (e.g. ElevenLabs)        |
-| Stock visuals           | Pexels, Pixabay, public domain archives            | Paid stock library                             |
-| Screen recording        | **OBS Studio** (free)                              |                                                |
-| AI images and video     | **Google Flow** free daily credits                 | Google AI plan, or a Higgsfield plan (Phase 7) |
-| Editing                 | **CapCut** free, or **DaVinci Resolve** free       | CapCut Pro                                     |
-| Music and sound         | YouTube Audio Library                              | Paid music library                             |
-| Thumbnails and branding | **Canva** free                                     | Canva Pro                                      |
+| Step                    | Free option                                        | Paid option, only later                                                                                   |
+| ----------------------- | -------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| Research and script     | ChatGPT, Claude or Gemini free plans               | A paid AI plan if you hit limits daily                                                                    |
+| Niche research          | vidIQ free extension                               | vidIQ paid plans                                                                                          |
+| Voice                   | Your own voice + phone or mic, **Audacity** (free) | AI voice subscription (e.g. ElevenLabs)                                                                   |
+| Stock visuals           | Pexels, Pixabay, public domain archives            | Paid stock library                                                                                        |
+| Screen recording        | **OBS Studio** (free)                              |                                                                                                           |
+| AI images and video     | **Google Flow** free daily credits                 | Google AI plan, or a Higgsfield plan (the "Make visuals with AI video: Google Flow and Higgsfield" phase) |
+| Editing                 | **CapCut** free, or **DaVinci Resolve** free       | CapCut Pro                                                                                                |
+| Music and sound         | YouTube Audio Library                              | Paid music library                                                                                        |
+| Thumbnails and branding | **Canva** free                                     | Canva Pro                                                                                                 |
 
 Prices change often, and some differ by country. Always check the tool's own pricing page before you pay.
 
@@ -56,7 +56,7 @@ Prices change often, and some differ by country. Always check the tool's own pri
 
 - **CapCut free** exports up to 1080p and includes auto captions (with limits). Some effects and templates are marked **Pro**: using one can add a **watermark** to your whole export. Avoid Pro-marked items on the free plan.
 - **DaVinci Resolve** has a powerful free version. It's harder to learn than CapCut and needs a reasonably strong computer.
-- **Google Flow** gives everyone **50 free credits a day**, enough for a few short AI clips daily (Phase 7).
+- **Google Flow** gives everyone **50 free credits a day**, enough for a few short AI clips daily (the "Make visuals with AI video: Google Flow and Higgsfield" phase).
 - **Higgsfield's free plan doesn't allow commercial use.** A monetized channel counts as commercial, so you'd need a paid plan for anything you publish.
 
 ## One-off purchase worth considering

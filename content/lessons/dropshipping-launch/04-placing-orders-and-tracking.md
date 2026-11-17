@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: The supplier cost of each order
 accessTier: premium
 reviewDueAt: 2027-04-26
-verifyNotes: FTC Mail Order Rule (delay notice and option to cancel) as checked for lessons 2.6 and 4.2.
+verifyNotes: "FTC Mail Order Rule (delay notice and option to cancel) as checked for the lessons Selling to the US: sales tax, delivery promises and imports and Shipping times and tracking."
 sources:
   - {
       label: "FTC: Business Guide to the Mail, Internet, or Telephone Order Merchandise Rule",

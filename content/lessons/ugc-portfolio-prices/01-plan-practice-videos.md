@@ -69,5 +69,5 @@ Using famous brands only (big global names). They rarely hire beginner creators 
   :::
 
 ::: assignment note Your practice plan
-Fill in the planning sheet for four to six videos. Then film and edit them over the next weeks using Phase 5, scoring each with the self-check.
+Fill in the planning sheet for four to six videos. Then film and edit them over the next weeks using the "Make your first videos" phase, scoring each with the self-check.
 :::

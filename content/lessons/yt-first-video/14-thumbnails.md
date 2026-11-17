@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help custom thumbnails (72431): videos 16:9, 3840 x 2160 recommended, minimum width 640 px; JPG or PNG; up to 50 MB on desktop (2 MB on mobile); account must be verified; must follow Community Guidelines (violations can mean removal and a strike). A/B testing of titles and thumbnails covered in Phase 9 (answer 16391400). AI image use and label rules (14328491). Design rules are our guidance. Checked 2026-11-07."
+verifyNotes: "YouTube Help custom thumbnails (72431): videos 16:9, 3840 x 2160 recommended, minimum width 640 px; JPG or PNG; up to 50 MB on desktop (2 MB on mobile); account must be verified; must follow Community Guidelines (violations can mean removal and a strike). A/B testing of titles and thumbnails covered in the Learn from your numbers phase (answer 16391400). AI image use and label rules (14328491). Design rules are our guidance. Checked 2026-11-07."
 sources:
   - {
       label: "YouTube Help: Add video thumbnails",
@@ -49,7 +49,7 @@ A blank 1280 x 720 design in Canva with big bold words. Effects (top bar) adds a
 :::
 
 1. Start from a **YouTube thumbnail** template or a blank 1280 x 720 design.
-2. Add your **main image**: a frame from your video, a stock photo, or an **AI image** (Phase 7).
+2. Add your **main image**: a frame from your video, a stock photo, or an **AI image** (the "Make visuals with AI video: Google Flow and Higgsfield" phase).
 3. Remove or simplify the background if needed. (Some background tools are Pro; a solid colour background works fine.)
 4. Add a subtle **outline or glow** so the subject stands out.
 5. Add your **words** in your brand font, large.
@@ -69,7 +69,7 @@ A blank 1280 x 720 design in Canva with big bold words. Effects (top bar) adds a
 
 ## Make a version B
 
-Make a **second** thumbnail with a different idea (a different subject or different words). YouTube's built-in **A/B testing** can compare them later (Phase 9).
+Make a **second** thumbnail with a different idea (a different subject or different words). YouTube's built-in **A/B testing** can compare them later (the "Learn from your numbers" phase).
 
 ::: callout mistake
 Fake red arrows and circles around things that aren't in the video, shocked faces or fake "LEAKED" stamps. People click, feel tricked, and leave.

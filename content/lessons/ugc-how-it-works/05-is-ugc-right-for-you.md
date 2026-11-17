@@ -58,7 +58,7 @@ Answer each question with yes, no or not sure.
 - **No on honesty:** this course isn't for you.
 
 ::: callout tip
-"Not sure" is fine. Try the first practice video in Phase 5. Many people find filming easier than they expected after the third attempt.
+"Not sure" is fine. Try the first practice video in the "Make your first videos" phase. Many people find filming easier than they expected after the third attempt.
 :::
 
 ::: callout mistake

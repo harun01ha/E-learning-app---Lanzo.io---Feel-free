@@ -40,7 +40,7 @@ In a manual campaign you choose where your ad shows. Good targets are searches a
 ## Where to find good targets
 
 - Search terms that brought **sales** in your automatic campaign (Search term report)
-- Your 7 KDP keywords and your Phase 4 research
+- Your 7 KDP keywords and your the "Find your book idea" phase research
 - Amazon autocomplete
 - Top books in your categories (their ASIN is in Product details)
 

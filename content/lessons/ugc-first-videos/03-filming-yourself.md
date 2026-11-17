@@ -18,7 +18,7 @@ Most people feel awkward on camera at first. That's normal and it fades with pra
 
 ## Before you press record
 
-- **Set up your talking spot** (Phase 4): window in front, mic clipped on, phone at eye level, lens clean.
+- **Set up your talking spot** (the "Niche and setup" phase): window in front, mic clipped on, phone at eye level, lens clean.
 - **Check framing:** head and shoulders, some space above your head, vertical 9:16.
 - **Look at the lens**, not at yourself on the screen. Put a small sticker next to the lens if it helps.
 - **Have the product in reach** and clean.

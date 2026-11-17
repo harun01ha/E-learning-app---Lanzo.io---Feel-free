@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Your launch ad budget, for example $750 over 30 days (example)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Sponsored Products is cost per click and needs the Professional plan; new seller credits matched to spend up to $1,000 if a campaign starts within 90 days of listing (sell.amazon.com/incentives). Ads generally need the listing to have the Featured Offer, and Prime badge status affects Sponsored Products visibility and conversion (PPC Land, Jul 2026). Break-even ACoS uses the Phase 3 FBM example ($3.39 profit + $4.50 ads = $7.89 before ads, ÷ $24.99 = about 32%). Campaign set-up and stop rules are this course's guidelines. Checked 2026-11-06."
+verifyNotes: "Sponsored Products is cost per click and needs the Professional plan; new seller credits matched to spend up to $1,000 if a campaign starts within 90 days of listing (sell.amazon.com/incentives). Ads generally need the listing to have the Featured Offer, and Prime badge status affects Sponsored Products visibility and conversion (PPC Land, Jul 2026). Break-even ACoS uses the How Amazon FBM works phase FBM example ($3.39 profit + $4.50 ads = $7.89 before ads, ÷ $24.99 = about 32%). Campaign set-up and stop rules are this course's guidelines. Checked 2026-11-06."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -48,7 +48,7 @@ A new product with no reviews and no Prime badge is almost invisible in search. 
 
 **Break-even ACoS = profit before ads ÷ price**
 
-Using the FBM example from Phase 3: profit $3.39 + ads $4.50 = **$7.89 before ads**. $7.89 ÷ $24.99 = **about 32%**. (The same product with FBA had about 42%.)
+Using the FBM example from the "How Amazon FBM works" phase: profit $3.39 + ads $4.50 = **$7.89 before ads**. $7.89 ÷ $24.99 = **about 32%**. (The same product with FBA had about 42%.)
 
 Above 32%, every ad sale loses money. Running a bit above it for a few weeks at launch is normal, to build sales and reviews. The stop rules below set the limit.
 
@@ -90,7 +90,7 @@ What helps: a delivery date as fast as you can **always** keep, free shipping in
 
 - **Hard stop:** total spend reaches your budget. No top-ups during the test.
 - **Week 2 check:** zero ad orders after about half the budget? Pause and check the listing (price, main photo, delivery date, Featured Offer) before spending more.
-- **Day 30:** total profit after ads must not be worse than the loss you accepted in your stop rule (Phase 3).
+- **Day 30:** total profit after ads must not be worse than the loss you accepted in your stop rule (the "How Amazon FBM works" phase).
 
 ::: callout tip
 New seller credits are matched to what you spend, up to **$1,000**, if you start a campaign within **90 days** of listing. Your test can earn back part of its cost for the next round.

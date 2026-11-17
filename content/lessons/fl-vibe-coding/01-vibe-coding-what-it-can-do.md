@@ -35,7 +35,7 @@ As a beginner, take **green** projects, take **amber** projects using trusted re
 
 ## Where they struggle
 
-- **Security rules** for databases and logins (remember CVE-2025-48757 from Phase 4).
+- **Security rules** for databases and logins (remember CVE-2025-48757 from the "Choose your niche, with AI in mind" phase).
 - **Large projects:** the AI forgets earlier decisions and breaks working parts.
 - **Exact designs:** matching a designer's file pixel for pixel takes many tries.
 - **Long-term updates:** code you don't understand is hard to fix later.

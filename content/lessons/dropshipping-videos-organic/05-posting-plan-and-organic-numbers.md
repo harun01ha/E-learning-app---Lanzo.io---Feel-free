@@ -13,7 +13,7 @@ sources:
 ---
 
 ::: why
-One video tells you almost nothing; luck plays a big part. Ten videos over two weeks start to show a pattern: which hook types hold attention and whether people want the product. That pattern is worth more than any guess, and it picks your first ads for Phase 7.
+One video tells you almost nothing; luck plays a big part. Ten videos over two weeks start to show a pattern: which hook types hold attention and whether people want the product. That pattern is worth more than any guess, and it picks your first ads for the "Paid ads on every major platform" phase.
 :::
 
 ## The two-week plan
@@ -48,7 +48,7 @@ After **48 hours**, open each video's analytics in the app (where to find them c
 - **High views, low watch time:** the first second works, the rest doesn't. Cut it shorter.
 - **Low views, high watch time:** good video, weak hook. Keep the body, try a new first second.
 - **Good watch time and "where can I buy?" comments:** a strong candidate for your paid test.
-- **Many clicks but no sales:** check the product page, price and delivery time (lessons 5.4 and 4.2).
+- **Many clicks but no sales:** check the product page, price and delivery time (the lessons "The product page" and "Shipping times and tracking").
 
 ::: callout warning
 Organic numbers jump around. A video can get 200 views one day and 20,000 the next for no clear reason. Look at **averages across many videos** and at buying signals, not at one viral hit.
@@ -60,7 +60,7 @@ Don't delete videos that "flopped". Deleting doesn't help the account, and an ol
 
 ::: checklist Phase milestone
 
-- At least 5 finished videos made (lessons 6.1 to 6.3)
+- At least 5 finished videos made (the lessons from "Film your own videos with the sample" to "Editing on your phone")
 - Posted for 2 weeks with commercial content disclosure on
 - Numbers logged for every video after 48 hours
 - My 2 best videos and best hook type written down

@@ -16,7 +16,19 @@ route:
 roadmap:
   title: Amazon KDP
 phases:
-  - ref: start-here
+  - slug: amazon-kdp-quick-win
+    title: Your quick win
+    outcome: Your first real result, in about 15 minutes.
+    accessTier: free
+    milestone:
+      title: One book topic checked
+      description: You checked three real books in one topic and decided if that kind of book sells.
+    modules:
+      - slug: amazon-kdp-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-amazon-kdp
+
   - slug: kdp-how-it-works
     title: How KDP works
     outcome: You know how KDP works, which formats to sell, what each sale earns, what Kindle+ and KDP Select mean, which kind of book to make and whether this route fits you.
@@ -37,40 +49,6 @@ phases:
           - kdp-royalties-printing
           - kdp-kindle-plus-select
           - kdp-right-for-you
-
-  - slug: kdp-rules-setup
-    title: Rules and set-up
-    outcome: Your KDP account, tax profile and bank are ready, and you know the content, AI, copyright, author name, ISBN and tax rules that keep your books and account safe.
-    accessTier: free
-    milestone:
-      title: Account ready, rules understood
-      description: Your KDP account is set up with tax and bank details, you have a rights sheet, an AI plan, an author name and an ISBN decision for book one.
-    modules:
-      - slug: kdp-setup
-        title: Set up your account
-        lessons:
-          - kdp-account-setup
-          - kdp-pen-names
-          - kdp-isbn
-      - slug: kdp-rules
-        title: Rules that protect you
-        lessons:
-          - kdp-content-rules-ai
-          - kdp-copyright-trademarks
-          - kdp-business-tax-basics
-
-  - slug: amazon-kdp-quick-win
-    title: Your quick win
-    outcome: Your first real result in about 15 minutes, using what you just learned.
-    accessTier: free
-    milestone:
-      title: One book topic checked
-      description: You checked three real books in one topic and decided if that kind of book sells.
-    modules:
-      - slug: amazon-kdp-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-amazon-kdp
 
   - slug: kdp-find-idea
     title: Find your book idea
@@ -97,6 +75,31 @@ phases:
           - kdp-find-your-angle
           - kdp-validate-choose
           - kdp-plan-series
+      - slug: kdp-find-idea-ground-rules
+        title: Before you go on
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - slug: kdp-rules-setup
+    title: Rules and set-up
+    outcome: Your KDP account, tax profile and bank are ready, and you know the content, AI, copyright, author name, ISBN and tax rules that keep your books and account safe.
+    accessTier: premium
+    milestone:
+      title: Account ready, rules understood
+      description: Your KDP account is set up with tax and bank details, you have a rights sheet, an AI plan, an author name and an ISBN decision for book one.
+    modules:
+      - slug: kdp-setup
+        title: Set up your account
+        lessons:
+          - kdp-account-setup
+          - kdp-pen-names
+          - kdp-isbn
+      - slug: kdp-rules
+        title: Rules that protect you
+        lessons:
+          - kdp-content-rules-ai
+          - kdp-copyright-trademarks
+          - kdp-business-tax-basics
 
   - slug: kdp-write-book
     title: Write a non-fiction book

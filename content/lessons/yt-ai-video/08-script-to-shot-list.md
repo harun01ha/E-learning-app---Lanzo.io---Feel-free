@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Higgsfield short film pipeline (29 Jul 2026): break script into scenes then shots (a 2-minute short runs 15 to 25 shots), map characters and locations, storyboard before generating, generate the hardest shot first, lock settings per scene, chain clips by last frame. Clip lengths in Flow (4-15 s) and Higgsfield (up to 30 s). Narration pace 140-160 words per minute (Phase 6, our estimate). Shot list format is ours. Checked 2026-11-07."
+verifyNotes: "Higgsfield short film pipeline (29 Jul 2026): break script into scenes then shots (a 2-minute short runs 15 to 25 shots), map characters and locations, storyboard before generating, generate the hardest shot first, lock settings per scene, chain clips by last frame. Clip lengths in Flow (4-15 s) and Higgsfield (up to 30 s). Narration pace 140-160 words per minute (the Make your first video phase, our estimate). Shot list format is ours. Checked 2026-11-07."
 sources:
   - {
       label: "Higgsfield: AI short film pipeline",
@@ -27,7 +27,7 @@ Using your voiceover (or about **150 words a minute**, our estimate), note the s
 
 ## Step 2: decide the visual for each moment
 
-From Phase 6, each line already has a type: stock, screen recording, graphic, AI image or AI video. Now give **AI video** lines a length:
+From the "Make your first video" phase, each line already has a type: stock, screen recording, graphic, AI image or AI video. Now give **AI video** lines a length:
 
 - Most AI clips: **4 to 8 seconds**
 - Key moments: up to 10 to 15 seconds

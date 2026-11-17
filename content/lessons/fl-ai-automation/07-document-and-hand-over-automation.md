@@ -45,16 +45,16 @@ An undocumented automation is a black box. If you're unavailable, the client is 
 
 ## Monthly support
 
-Automation clients often need small changes and checks. Offer a support plan (Phase 13 covers retainers): monthly run-history check, fixes after app changes, and a set number of hours for improvements.
+Automation clients often need small changes and checks. Offer a support plan (the "Run it like a real business" phase covers retainers): monthly run-history check, fixes after app changes, and a set number of hours for improvements.
 
 ::: checklist Skill track done
 
 - I have the one-page document template
 - My practice automation is documented
 - I know accounts must be in the client's name
-- I have a support plan idea ready for Phase 7
+- I have a support plan idea ready for the "Your offer and price" phase
   :::
 
 ::: assignment note Package your portfolio piece
-Put your practice automation's document, the test results and your 2-minute video together. Label it as practice. That's one complete portfolio piece for Phase 8.
+Put your practice automation's document, the test results and your 2-minute video together. Label it as practice. That's one complete portfolio piece for the "Portfolio and profile" phase.
 :::

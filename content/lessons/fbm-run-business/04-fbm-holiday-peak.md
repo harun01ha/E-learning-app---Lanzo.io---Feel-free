@@ -59,7 +59,7 @@ Carriers publish their last dates for Christmas delivery. Check them, and plan y
 
 ### January: returns
 
-Expect more returns until 31 January. Keep the 4-day refund rule (Phase 9) even when returns pile up, and keep packing time free for them.
+Expect more returns until 31 January. Keep the 4-day refund rule (the "Run your daily operations" phase) even when returns pile up, and keep packing time free for them.
 
 ::: callout tip
 Look at your sales from Black Friday week each year and write them down. Next year's peak plan starts from real numbers.

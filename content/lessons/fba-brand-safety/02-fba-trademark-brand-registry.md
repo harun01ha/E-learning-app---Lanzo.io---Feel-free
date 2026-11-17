@@ -68,7 +68,7 @@ Brand Registry is **free**. You'll need:
 - Your trademark number (a **pending** application is accepted in some cases, for example through IP Accelerator)
 - A photo of your logo **on the product or packaging**
 - A list of the product categories you'll sell in
-- Your Seller Central login (Phase 7)
+- Your Seller Central login (the "Seller account and listing" phase)
 
 The trademark text must match your brand name exactly.
 

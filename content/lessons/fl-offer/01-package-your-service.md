@@ -41,7 +41,7 @@ Clients struggle to buy "web design, $30 an hour" because they can't tell what t
 When you sell the same package many times, you're running a **productised service**. You get faster each time, you can make templates, and your profit per hour rises without raising the price.
 
 ::: callout tip
-Use the client words you collected in Phase 4. If clients say "stop copying leads by hand", your result line should say exactly that.
+Use the client words you collected in the "Choose your niche, with AI in mind" phase. If clients say "stop copying leads by hand", your result line should say exactly that.
 :::
 
 ::: checklist Offer written

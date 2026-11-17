@@ -33,13 +33,13 @@ A great book nobody finds sells nothing. Before you choose an idea, you need to 
 
 ## The main ways buyers find books
 
-| Path                | How it works                                                          | What you control                            |
-| ------------------- | --------------------------------------------------------------------- | ------------------------------------------- |
-| **Search**          | Buyer types words like "food colouring book for adults"               | Title, subtitle, 7 keywords (Phase 8)       |
-| **Categories**      | Buyer browses a bestseller list, e.g. "Colouring books for grown-ups" | Your 3 categories                           |
-| **Recommendations** | "Customers also bought", "Frequently bought together"                 | Comes from sales: you can't set it directly |
-| **Ads**             | Sponsored books in search and on other books' pages                   | Your Amazon Ads (Phase 10)                  |
-| **Outside Amazon**  | Social media, email lists, websites                                   | Your own promotion (Phase 9)                |
+| Path                | How it works                                                          | What you control                                            |
+| ------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------- |
+| **Search**          | Buyer types words like "food colouring book for adults"               | Title, subtitle, 7 keywords (the "Publish your book" phase) |
+| **Categories**      | Buyer browses a bestseller list, e.g. "Colouring books for grown-ups" | Your 3 categories                                           |
+| **Recommendations** | "Customers also bought", "Frequently bought together"                 | Comes from sales: you can't set it directly                 |
+| **Ads**             | Sponsored books in search and on other books' pages                   | Your Amazon Ads (the "Amazon Ads" phase)                    |
+| **Outside Amazon**  | Social media, email lists, websites                                   | Your own promotion (the "Reviews and launch" phase)         |
 
 ## What this means for research
 

@@ -86,7 +86,7 @@ These are examples. Your real cost depends on your shots, your success rate and 
 Add a **credits** column to your shot list. After each video, total it and work out your **cost per finished minute**. It should fall with every video as your prompts improve.
 
 ::: callout warning
-Set a monthly AI budget (Phase 5) and stick to it. Credits, top-ups and "unlimited" offers make it easy to overspend. Never buy yearly AI plans before you've finished at least five videos.
+Set a monthly AI budget (the "Set up your channel" phase) and stick to it. Credits, top-ups and "unlimited" offers make it easy to overspend. Never buy yearly AI plans before you've finished at least five videos.
 :::
 
 ::: callout mistake

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Retention (average view duration, audience retention graph) is shown in YouTube Studio Analytics (Phase 9). Techniques and timings (pattern break every 20 to 40 seconds, cut pauses over about 0.5 seconds) are our guidelines based on common creator practice. Checked 2026-11-07."
+verifyNotes: "Retention (average view duration, audience retention graph) is shown in YouTube Studio Analytics (the Learn from your numbers phase). Techniques and timings (pattern break every 20 to 40 seconds, cut pauses over about 0.5 seconds) are our guidelines based on common creator practice. Checked 2026-11-07."
 sources:
   - {
       label: "YouTube Help: Measure key moments for audience retention",
@@ -66,7 +66,7 @@ Use one or two per video. Too many feels like a trick.
 
 ## Read your retention later
 
-After publishing, YouTube Studio shows an **audience retention** graph for each video. Dips show where people left. Phase 9 explains how to read it and fix the next video.
+After publishing, YouTube Studio shows an **audience retention** graph for each video. Dips show where people left. The "Learn from your numbers" phase explains how to read it and fix the next video.
 
 ::: callout mistake
 Adding loud whooshes, flashes and zooms everywhere to "boost retention". It tires viewers. Change things for a reason.

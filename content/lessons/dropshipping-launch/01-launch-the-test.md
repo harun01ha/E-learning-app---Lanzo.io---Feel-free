@@ -24,7 +24,7 @@ This is the moment where your work becomes data. A calm, checked launch means th
 - Product page price, delivery range and offer match the ads exactly
 - Supplier has stock and my supplier app is connected
 - Payments are live (test mode off)
-- Tracking test showed a purchase on my ad platform (Phase 7)
+- Tracking test showed a purchase on my ad platform (the "Paid ads on every major platform" phase)
 - Ads are approved
 - Daily budget and account spending limit are set (see "Budget and stop rules before you spend")
 - My stop rules are written where I can see them

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Coupons: $5 per coupon plus 2.5% of coupon sales (US); deals cost more"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US coupon fees $5 per coupon and 2.5% of coupon sales since 2 Jun 2025 (eStore Factory, 2026). Coupons need the Professional plan and a seller rating of at least 3.5 stars; Seller Central flags ineligible products when you create one (RepricerExpress). Prime Exclusive Discounts need a nationally Prime-eligible FBA item; Prime member coupons need Prime-eligible products (eStore Factory deals guide). $50 coupon credit within 90 days of listing (sell.amazon.com/incentives). Coupon profit example uses the Phase 3 FBM example. Checked 2026-11-06."
+verifyNotes: "US coupon fees $5 per coupon and 2.5% of coupon sales since 2 Jun 2025 (eStore Factory, 2026). Coupons need the Professional plan and a seller rating of at least 3.5 stars; Seller Central flags ineligible products when you create one (RepricerExpress). Prime Exclusive Discounts need a nationally Prime-eligible FBA item; Prime member coupons need Prime-eligible products (eStore Factory deals guide). $50 coupon credit within 90 days of listing (sell.amazon.com/incentives). Coupon profit example uses the How Amazon FBM works phase FBM example. Checked 2026-11-06."
 sources:
   - {
       label: "eStore Factory: Amazon coupon fees 2026",
@@ -46,20 +46,20 @@ A small coupon badge in search gives buyers a reason to try a new product. But s
 | Lightning Deals, Best Deals   | Rarely at launch: need sales history, good ratings and Amazon's approval |
 | Promo codes and "buy 2, save" | Yes, set in Promotions                                                   |
 
-Coupons need the Professional plan and a seller rating of at least 3.5 stars. Seller Central tells you if a product isn't eligible when you create one. With Seller Fulfilled Prime (Phase 12), the Prime options open up.
+Coupons need the Professional plan and a seller rating of at least 3.5 stars. Seller Central tells you if a product isn't eligible when you create one. With Seller Fulfilled Prime (the "Run it like a real business" phase), the Prime options open up.
 
 ## What a 10% coupon costs per sale (example)
 
 US coupon fees: **$5 per coupon** plus **2.5% of sales** made with it.
 
-| Item                                                        | Example         |
-| ----------------------------------------------------------- | --------------- |
-| Price                                                       | $24.99          |
-| Profit per sale without coupon (Phase 3)                    | $3.39           |
-| 10% discount                                                | −$2.50          |
-| 2.5% fee on the discounted price                            | −$0.56          |
-| Lower referral fee and problem allowance on the lower price | +$0.48          |
-| **Profit per sale with coupon**                             | **about $0.81** |
+| Item                                                              | Example         |
+| ----------------------------------------------------------------- | --------------- |
+| Price                                                             | $24.99          |
+| Profit per sale without coupon (the "How Amazon FBM works" phase) | $3.39           |
+| 10% discount                                                      | −$2.50          |
+| 2.5% fee on the discounted price                                  | −$0.56          |
+| Lower referral fee and problem allowance on the lower price       | +$0.48          |
+| **Profit per sale with coupon**                                   | **about $0.81** |
 
 Plus $5 once per coupon. With FBM margins, a 10% coupon can wipe out almost all your profit. A 5% coupon for two or three weeks is often enough to show the badge.
 

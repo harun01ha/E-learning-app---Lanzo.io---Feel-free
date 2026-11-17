@@ -81,5 +81,5 @@ Freelancing is a business, so we treat it like one: a clear offer, a minimum pri
   :::
 
 ::: assignment note Your first sentence
-Finish this sentence in your notes: "I want to help [type of client] with [problem] by [service]." It's fine if it changes later. Phase 4 will help you sharpen it.
+Finish this sentence in your notes: "I want to help [type of client] with [problem] by [service]." It's fine if it changes later. The "Choose your niche, with AI in mind" phase will help you sharpen it.
 :::

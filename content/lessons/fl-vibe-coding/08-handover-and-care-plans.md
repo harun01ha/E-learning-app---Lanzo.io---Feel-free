@@ -35,7 +35,7 @@ A monthly care plan covers ongoing work. Example (our example, not a price rule)
 | Standard | Basic plus up to 2 hours of changes, monthly speed check, short report        | 150 to 300 a month         |
 | Growth   | Standard plus a new section or landing page each month, simple results report | 400+ a month               |
 
-Prices depend on your market and skill. Phase 7 shows how to set yours.
+Prices depend on your market and skill. The "Your offer and price" phase shows how to set yours.
 
 ## When to call a developer
 

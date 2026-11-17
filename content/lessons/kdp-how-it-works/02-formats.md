@@ -64,7 +64,7 @@ We cover both in the optional last phase.
 Start with **ebook + paperback** for a guide, or **paperback only** for an activity book. Add hardcover and audio once the book has proven it sells.
 
 ::: callout tip
-Make the paperback interior with the final trim size from day one (Phase 5 or 6). Changing the size later means redoing the whole layout and the cover.
+Make the paperback interior with the final trim size from day one (the "Write a non-fiction book" or "Make an activity or low-content book" phases). Changing the size later means redoing the whole layout and the cover.
 :::
 
 ::: check You're making a puzzle book. Which format do you start with?

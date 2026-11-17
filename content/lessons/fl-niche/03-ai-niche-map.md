@@ -39,8 +39,8 @@ Platform numbers show direction, not guaranteed demand. A big percentage can sta
 ## How to choose
 
 1. **Have a creative eye?** Start with AI video and images (lesson 7).
-2. **Like building and seeing results quickly?** Vibe coding websites (lesson 4 and the Phase 5 track).
-3. **Like solving puzzles and saving people time?** AI automation (lesson 5 and the Phase 6 track).
+2. **Like building and seeing results quickly?** Vibe coding websites (lesson 4 and the "Skill track: vibe coding websites and tools (optional)" phase track).
+3. **Like solving puzzles and saving people time?** AI automation (lesson 5 and the "Skill track: AI automation (optional)" phase track).
 4. **Already technical?** Chatbots, voice agents and AI integration (lesson 6).
 5. **Need a first income while you learn?** AI data work (lesson 8) can be a bridge, not the final goal.
 
@@ -49,7 +49,7 @@ Platform numbers show direction, not guaranteed demand. A big percentage can sta
 - **Tools change monthly.** Learn the ideas (planning, testing, clear instructions), not only one tool's buttons.
 - **Quality is your job.** AI makes confident mistakes. You check everything before a client sees it.
 - **Client data.** Never paste private client data into AI tools without permission and a check of the tool's data settings.
-- **Honesty.** Tell clients when AI does a meaningful part of the work (Phase 11 shows how). Follow each marketplace's AI rules.
+- **Honesty.** Tell clients when AI does a meaningful part of the work (the "Delivering great work" phase shows how). Follow each marketplace's AI rules.
 
 ::: callout tip
 You don't need to be an AI expert. You need to be the person who gets a specific result for a specific type of business with AI, reliably.

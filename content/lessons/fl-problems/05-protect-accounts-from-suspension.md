@@ -18,7 +18,7 @@ Your freelance business lives in a few accounts: email, a marketplace, payments,
 
 ## Avoid suspension
 
-- Follow platform rules (Phase 9): payments on platform, one account, honest profile, no fake reviews.
+- Follow platform rules (the "Getting clients on marketplaces" phase): payments on platform, one account, honest profile, no fake reviews.
 - Keep your identity details current and matching your real ID.
 - Don't log in from many countries quickly or use VPNs to change location in ways the platform forbids.
 - Don't let anyone else use your account.
@@ -36,14 +36,14 @@ Your freelance business lives in a few accounts: email, a marketplace, payments,
 - Recovery email and phone up to date.
 - Save backup codes for two-step login somewhere safe and offline.
 - Keep your own copies: client list (your tracker), contracts, invoices, portfolio, case studies.
-- Keep a second client channel (Phase 3), so a locked account doesn't stop everything.
+- Keep a second client channel (the "How freelancing works in 2026" phase), so a locked account doesn't stop everything.
 
 ## If it happens
 
 1. **Hacked:** change passwords from a clean device, revoke sessions, contact support, tell clients if messages may have been sent in your name.
 2. **Suspended:** read the reason, reply calmly through the official appeal process with facts and evidence. Don't create a new account.
 
-::: checklist Phase 12 milestone
+::: checklist the "When things go wrong" phase milestone
 
 - Late-payment process and templates ready
 - Red-flag list and scripts saved

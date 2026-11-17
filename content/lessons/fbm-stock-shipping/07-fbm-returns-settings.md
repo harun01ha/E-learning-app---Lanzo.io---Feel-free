@@ -52,7 +52,7 @@ In **Settings → Return settings**:
 | A return request needs your review | Reply within 24 hours                                     |
 | The returned item reaches you      | Refund within **4 calendar days** (since 26 January 2026) |
 
-If you miss the 4 days, Amazon may **refund automatically**, and an automatic refund usually can't be claimed back through SAFE-T later (Phase 9).
+If you miss the 4 days, Amazon may **refund automatically**, and an automatic refund usually can't be claimed back through SAFE-T later (the "Run your daily operations" phase).
 
 You can apply a **restocking fee** in Manage Returns only in certain cases: the item came back damaged or materially different, or the return was outside the policy.
 

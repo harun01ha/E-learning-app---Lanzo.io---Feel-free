@@ -29,7 +29,7 @@ From your profit sheet and reports:
 - Units sold per format, per month
 - Kindle+ pages read (if in Select)
 - Reviews: number and average, plus what readers praise or complain about
-- Ad results and your ads decision (Phase 10)
+- Ad results and your ads decision (the "Amazon Ads" phase)
 - Running total: has the book paid back its costs?
 
 ## Diagnose with four questions (our guideline)

@@ -39,7 +39,7 @@ Go to [etsy.com/sell](https://www.etsy.com/sell) and choose Get started. Etsy re
 :::
 
 ::: step Choose language, country and currency carefully
-Etsy says the shop **language can't be changed later**. Choose the **currency of your bank account**: if they differ, Etsy charges a 2.5% conversion fee on your earnings (Phase 3, lesson 4).
+Etsy says the shop **language can't be changed later**. Choose the **currency of your bank account**: if they differ, Etsy charges a 2.5% conversion fee on your earnings (the "How print on demand works" phase, lesson 4).
 :::
 
 ::: step Pick your shop name
@@ -67,7 +67,7 @@ Use your **real details**. Etsy pays out to the bank name that matches your ID, 
 :::
 
 ::: callout tip
-Your country's rules for running a small business still apply (Phase 2: "Selling to the US" or "Selling to the EU"). Opening an Etsy shop doesn't register a business for you.
+Your country's rules for running a small business still apply (the "Your country and its rules" phase: "Selling to the US" or "Selling to the EU"). Opening an Etsy shop doesn't register a business for you.
 :::
 
 ::: checklist My Etsy account

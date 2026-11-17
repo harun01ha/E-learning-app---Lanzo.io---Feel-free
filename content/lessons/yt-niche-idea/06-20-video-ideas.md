@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-02-06
-verifyNotes: "Method and prompt are ours. Search vs browse mix follows Phase 3 lesson 4 (our guideline). Checked 2026-11-07."
+verifyNotes: "Method and prompt are ours. Search vs browse mix follows the How YouTube works phase lesson 4 (our guideline). Checked 2026-11-07."
 sources: []
 ---
 
@@ -32,7 +32,7 @@ Then **cut** the list: remove ideas that don't fit your angle, that you can't re
 
 ## Write a working title for each
 
-A working title is a first draft, not the final one (Phase 8 covers titles in depth). It should say **what the viewer gets**.
+A working title is a first draft, not the final one (the "Upload and publish" phase covers titles in depth). It should say **what the viewer gets**.
 
 | #   | Idea        | Working title                                      | Type   |
 | --- | ----------- | -------------------------------------------------- | ------ |

@@ -65,7 +65,7 @@ These are this course's guidelines. It's worth trying when:
 If not, it's fine to stay on Amazon only. Our dropshipping route covers building a Shopify store in detail.
 
 ::: callout tip
-Keep enough stock for both channels. MCF orders use the same stock as your Amazon orders, so update your reorder point (Phase 10) to include them.
+Keep enough stock for both channels. MCF orders use the same stock as your Amazon orders, so update your reorder point (the "Run the business" phase) to include them.
 :::
 
 ::: callout mistake

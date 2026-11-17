@@ -38,7 +38,7 @@ Notice what it does: free copy, no requirement, honest review mentioned as an op
 ## How to send copies
 
 - **Ebook file:** send a PDF or EPUB directly, or use a file-delivery service for authors.
-- **Paperback:** order author copies (Phase 8) and post them. More expensive, but useful for activity books.
+- **Paperback:** order author copies (the "Publish your book" phase) and post them. More expensive, but useful for activity books.
 
 ## Timing (our guideline)
 

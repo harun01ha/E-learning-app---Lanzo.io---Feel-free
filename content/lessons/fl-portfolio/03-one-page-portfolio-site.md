@@ -28,7 +28,7 @@ Marketplace profiles belong to the marketplace. Your own page is where direct cl
 
 ## How to build it
 
-- **If you did Phase 5:** build it with the same tool. It's a live sample.
+- **If you did the "Skill track: vibe coding websites and tools (optional)" phase:** build it with the same tool. It's a live sample.
 - **Simple option:** a website builder template, or a free portfolio platform for your field (Behance or Dribbble for design, GitHub for code, a free page on a link-in-bio tool).
 - **A shared document** (Google Docs or Notion page) is fine at first if it's well organised.
 

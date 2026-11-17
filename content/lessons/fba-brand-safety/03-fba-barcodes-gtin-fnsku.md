@@ -72,7 +72,7 @@ You need the **GTIN** only. FNSKU labels and the 2026 commingling and prep chang
 | Not sure                                     | FNSKU label on every unit (always accepted) |
 
 ::: callout tip
-The simplest safe choice for a first order: **print the GTIN on the box, and have the factory stick the FNSKU label over it** so only one barcode can be scanned. Send the supplier the FNSKU label file from Seller Central once your listing exists (Phase 7), and make "correct label on every unit" part of your inspection checklist.
+The simplest safe choice for a first order: **print the GTIN on the box, and have the factory stick the FNSKU label over it** so only one barcode can be scanned. Send the supplier the FNSKU label file from Seller Central once your listing exists (the "Seller account and listing" phase), and make "correct label on every unit" part of your inspection checklist.
 :::
 
 ::: callout mistake

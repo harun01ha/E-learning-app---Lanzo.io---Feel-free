@@ -78,7 +78,7 @@ These are **minimums**. Many books use more (for example 0.75 in outside) becaus
 - Avoid many empty pages: "excessive blank pages" is a common reason for rejection.
 
 ::: callout tip
-When you upload, KDP's **online previewer** flags problems like text in the margins. Fix every flag before ordering a proof copy (Phase 8).
+When you upload, KDP's **online previewer** flags problems like text in the margins. Fix every flag before ordering a proof copy (the "Publish your book" phase).
 :::
 
 ::: checklist Print-ready interior

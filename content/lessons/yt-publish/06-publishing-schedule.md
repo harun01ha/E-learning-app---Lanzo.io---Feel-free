@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Rhythm, batching and post-upload routine are our guidelines. 10-video test from Phase 4 lesson 7. Partner Program first level requires 3 public uploads in 90 days (13429240). Checked 2026-11-07."
+verifyNotes: "Rhythm, batching and post-upload routine are our guidelines. 10-video test from the Niche and channel idea phase lesson 7. Partner Program first level requires 3 public uploads in 90 days (13429240). Checked 2026-11-07."
 sources:
   - {
       label: "YouTube Help: Expanded YouTube Partner Program",
@@ -28,11 +28,11 @@ Our guideline for 5 to 10 hours a week:
 - **One long video every 1 to 2 weeks**
 - **1 to 3 Shorts** from each long video, spread over the following days
 
-Same **day and time** each week helps you and returning viewers. Pick a time when your audience is likely free (evenings or weekends in their main time zone); Phase 9 shows when your viewers are actually online.
+Same **day and time** each week helps you and returning viewers. Pick a time when your audience is likely free (evenings or weekends in their main time zone); the "Learn from your numbers" phase shows when your viewers are actually online.
 
 ## Your first 10 videos calendar
 
-From your 20-ideas list (Phase 4), with your strongest ideas in positions 2 to 4:
+From your 20-ideas list (the "Niche and channel idea" phase), with your strongest ideas in positions 2 to 4:
 
 | #   | Working title    | Type   | Script by | Visuals by | Publish |
 | --- | ---------------- | ------ | --------- | ---------- | ------- |
@@ -59,7 +59,7 @@ Keep one video **ahead** of schedule as a buffer for busy weeks.
 1. Watch the public video once on your phone. Fix anything broken right away (title typos, wrong thumbnail).
 2. Reply to early **comments**; pin a helpful comment (sources, a question to viewers) once you have advanced features.
 3. Share it where it genuinely fits (a relevant community, your newsletter), not spam.
-4. Don't refresh analytics every 10 minutes. Check after 48 hours and after 7 days (Phase 9).
+4. Don't refresh analytics every 10 minutes. Check after 48 hours and after 7 days (the "Learn from your numbers" phase).
 
 ::: callout tip
 Put your publish dates in your calendar with a reminder 3 days before: "Video X: final check and schedule".

@@ -1,14 +1,14 @@
 ---
 slug: pod-seasonal-calendar
 title: Your seasonal calendar
-summary: Turn the gifting dates from Phase 4 into a 12-month plan with dates to design, list, pin and adjust processing times.
+summary: Turn the gifting dates from the Find your niche phase into a 12-month plan with dates to design, list, pin and adjust processing times.
 outcome: You have a 12-month calendar with a design date, a listing date and a printer check for each season you'll sell in.
 estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "2027 dates computed from standard rules: US Mother's Day = second Sunday of May (9 May 2027), US Father's Day = third Sunday of June (20 June 2027), US Thanksgiving = fourth Thursday of November (25 November 2027), Black Friday the day after. Many EU countries use other dates for Mother's and Father's Day. The 'list 6 to 8 weeks before' rule is this course's guideline (Phase 4, lesson 3). Print companies' holiday deadlines vary; check your own print company."
+verifyNotes: "2027 dates computed from standard rules: US Mother's Day = second Sunday of May (9 May 2027), US Father's Day = third Sunday of June (20 June 2027), US Thanksgiving = fourth Thursday of November (25 November 2027), Black Friday the day after. Many EU countries use other dates for Mother's and Father's Day. The 'list 6 to 8 weeks before' rule is this course's guideline (the Find your niche phase, lesson 3). Print companies' holiday deadlines vary; check your own print company."
 sources:
   - {
       label: "Printify: How to start a print-on-demand business (2026)",
@@ -18,7 +18,7 @@ sources:
 ---
 
 ::: why
-In Phase 4 you listed the dates when your niche buys gifts. Now you turn them into a plan. Seasonal designs sell only for a few weeks, so listing late means missing the season completely.
+In the "Find your niche" phase you listed the dates when your niche buys gifts. Now you turn them into a plan. Seasonal designs sell only for a few weeks, so listing late means missing the season completely.
 :::
 
 ## Work backwards from each date
@@ -27,7 +27,7 @@ For each date, count back:
 
 1. **Design ready:** 10 weeks before.
 2. **Listed on Etsy and first pins:** 6 to 8 weeks before (our guideline).
-3. **Check your print company's holiday deadlines and production times:** 4 weeks before. Update your processing time if needed (Phase 7, lesson 7).
+3. **Check your print company's holiday deadlines and production times:** 4 weeks before. Update your processing time if needed (the "Open your Etsy shop" phase, lesson 7).
 4. **Last day to order for delivery in time:** from your print company's deadline plus shipping time. Say it in your listing and shop announcement.
 
 ## Example: US dates in 2027

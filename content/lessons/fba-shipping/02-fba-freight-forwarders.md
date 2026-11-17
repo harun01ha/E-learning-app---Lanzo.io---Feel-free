@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Depends on your shipment; compare 2 to 3 quotes"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon Global Logistics $200 fulfilment credit and Partner Carrier $100 inbound credit for new sellers sending eligible products within 90 days of listing (sell.amazon.com/incentives, checked 2026-11-06). Incoterms as in Phase 5 (ICC). Forwarder questions are this course's own."
+verifyNotes: "Amazon Global Logistics $200 fulfilment credit and Partner Carrier $100 inbound credit for new sellers sending eligible products within 90 days of listing (sell.amazon.com/incentives, checked 2026-11-06). Incoterms as in the Find a supplier phase (ICC). Forwarder questions are this course's own."
 sources:
   - {
       label: "Amazon: New Seller Incentives",

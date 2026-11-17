@@ -79,7 +79,7 @@ Only watching your video on a computer. Most viewers will see it on a phone, whe
 - Scored 26 or more out of 30
 - One outside person understood the product and what it does
 - Biggest issue fixed
-- Labelled as a practice video (Phase 6)
+- Labelled as a practice video (the "Portfolio and prices" phase)
   :::
 
 ::: assignment note Score your first video

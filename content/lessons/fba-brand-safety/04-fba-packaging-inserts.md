@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Usually included in the unit price, or a few cents more per unit (ask your supplier)"
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Poly bags at least 1.5 mil, suffocation warning on bags with an opening of 5 inches or more (Stratosphere Prep, Feb 2026, matching Amazon's long-standing rule in its 2016 prep guide). Amazon's US prep service ended 1 Jan 2026 (SP-API changelog). Country-of-origin marking is a US Customs requirement. Review-request rules: Amazon bans asking for positive reviews or offering anything for a review (Amazon customer product reviews policy, see Phase 9). Checked 2026-11-06."
+verifyNotes: "Poly bags at least 1.5 mil, suffocation warning on bags with an opening of 5 inches or more (Stratosphere Prep, Feb 2026, matching Amazon's long-standing rule in its 2016 prep guide). Amazon's US prep service ended 1 Jan 2026 (SP-API changelog). Country-of-origin marking is a US Customs requirement. Review-request rules: Amazon bans asking for positive reviews or offering anything for a review (Amazon customer product reviews policy, see the launch phase). Checked 2026-11-06."
 sources:
   - {
       label: "Stratosphere Prep: Amazon poly bag rules 2026",
@@ -29,7 +29,7 @@ Packaging decides three things at once: what you pay to fulfil each order (throu
 ## Small and strong
 
 - **Measure the packed unit**, not the product. FBA fees and carrier prices both use the outside size of the box or bag.
-- **Remove air.** A box 1 cm smaller on one side can drop your product into a cheaper size band (remember the dimensional weight example in Phase 3).
+- **Remove air.** A box 1 cm smaller on one side can drop your product into a cheaper size band (remember the dimensional weight example in the phase on how Amazon FBA and FBM work).
 - **Survive a drop.** Warehouses, carriers and delivery vans are rough. Ask your inspector to drop a few packed units.
 - **One unit, one package.** Every sellable unit must be its own closed package with its barcode.
 

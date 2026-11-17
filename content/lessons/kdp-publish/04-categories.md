@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP categories help (G200652170): choose up to 3 categories per book; can be changed; changes can take up to 72 hours to show. BSR note from Phase 4: each format has its own rank. Strategy is our guideline. Checked 2026-11-07."
+verifyNotes: "KDP categories help (G200652170): choose up to 3 categories per book; can be changed; changes can take up to 72 hours to show. BSR note from the Find your book idea phase: each format has its own rank. Strategy is our guideline. Checked 2026-11-07."
 sources:
   - label: "Amazon KDP: Choosing categories"
     url: "https://kdp.amazon.com/en_US/help/topic/G200652170"
@@ -31,7 +31,7 @@ Choosing categories in KDP: tick the ones that fit your book.
 
 ## How to pick (our guideline)
 
-1. Open the top 5 books from your competition check (Phase 4). Scroll to **Product details** and note the categories under their Best Sellers Rank.
+1. Open the top 5 books from your competition check (the "Find your book idea" phase). Scroll to **Product details** and note the categories under their Best Sellers Rank.
 2. Write down every category that appears more than once.
 3. For each one, open its bestseller list and look at the **#1 and #20 books**. Check their ranks. If even #20 sells a lot, it's a crowded shelf. If #20 has a very high (weak) rank, it's a quieter shelf where a new book can show up sooner.
 4. Choose **accurate** categories first. A book in the wrong shelf gets clicks but no sales, and readers who feel misled leave bad reviews.

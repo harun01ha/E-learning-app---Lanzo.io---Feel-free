@@ -23,7 +23,7 @@ Beginners usually underprice from fear, then burn out or quit. Others copy exper
 
 1. **Your minimum hourly rate** from the "Your minimum rate" lesson in Creator and freelance basics.
 2. **Your real time per package**, including calls, changes and admin. Use your timed practice projects, then add 30% for client communication (our guideline).
-3. **Market range:** the prices you noted in your Phase 4 niche test.
+3. **Market range:** the prices you noted in your the "Choose your niche, with AI in mind" phase niche test.
 
 ## The sum
 
@@ -56,7 +56,7 @@ Your first three paid clients can get an **intro price** up to 20% below your pl
 After **three** completed projects with good feedback, raise to your planned price. After every further **five**, review and raise again if you're busy.
 
 ::: callout warning
-No free work for strangers. Upwork's Terms of Use say clients can't ask freelancers to submit work for little or no payment as part of a proposal, and free work tends to attract clients who don't value it. Build proof with labelled practice projects instead (Phase 8).
+No free work for strangers. Upwork's Terms of Use say clients can't ask freelancers to submit work for little or no payment as part of a proposal, and free work tends to attract clients who don't value it. Build proof with labelled practice projects instead (the "Portfolio and profile" phase).
 :::
 
 ::: checklist Prices set

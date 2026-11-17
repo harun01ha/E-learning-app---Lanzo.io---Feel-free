@@ -73,7 +73,7 @@ Fees feel high, but marketplaces bring clients, payment protection and trust. Co
 - I know how job boards and service shops differ
 - I've chosen one marketplace to start
 - I've checked its current fees on its own help pages
-- My prices from Phase 7 still work after the fee
+- My prices from the "Your offer and price" phase still work after the fee
   :::
 
 ::: assignment note Price after fees

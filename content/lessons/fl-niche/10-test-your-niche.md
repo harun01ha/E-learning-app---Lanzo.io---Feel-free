@@ -53,7 +53,7 @@ These numbers are our guidelines for a quick check, not proof of income.
 Clients rarely say "AI automation". They say "connect my Shopify orders to Google Sheets" or "stop copying leads by hand". Write down their exact phrases. You'll use them in your offer, profile and proposals.
 
 ::: callout tip
-Save 3 job posts that you'd love to win. They'll guide your practice projects in Phase 8: build something that would answer exactly those posts.
+Save 3 job posts that you'd love to win. They'll guide your practice projects in the "Portfolio and profile" phase: build something that would answer exactly those posts.
 :::
 
 ::: callout mistake
@@ -81,5 +81,5 @@ Choosing a service because a social media video said it pays well, without check
   :::
 
 ::: assignment note Your niche decision
-Write one sentence: "My first service is [service] for [client type]. Clients describe the problem as [their words]. Typical budgets I saw: [range]." This is your Phase 4 milestone.
+Write one sentence: "My first service is [service] for [client type]. Clients describe the problem as [their words]. Typical budgets I saw: [range]." This is your the "Choose your niche, with AI in mind" phase milestone.
 :::

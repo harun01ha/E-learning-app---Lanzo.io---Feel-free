@@ -29,7 +29,7 @@ At some point you'll have more work than hours. Saying no to good clients means 
 3. **Check your client agreement** allows subcontracting. Some ban it or require permission.
 4. **Be honest with clients:** "I work with a small trusted team; I manage and check everything."
 5. **You check all work** before the client sees it. You're responsible.
-6. **Data rules:** subcontractors follow the same AI and data rules as you (Phase 11).
+6. **Data rules:** subcontractors follow the same AI and data rules as you (the "Delivering great work" phase).
 7. **Pay on time,** even if the client pays late. Your reputation depends on it.
 
 ::: callout warning

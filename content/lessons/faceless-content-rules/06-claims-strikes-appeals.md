@@ -6,7 +6,7 @@ outcome: If your channel gets a claim, warning or strike, you know exactly what 
 estMinutes: 30
 difficulty: medium
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "YouTube Help: Content ID claims (6013276): block/monetize/track, not a strike, options: leave, remove segment (trim, mute, replace song with Audio Library), dispute; Shorts 1-3 min with active claim blocked; disputes without valid reason can lead to takedown and strike. Copyright strikes (2814000): Copyright School clears so strike expires after 90 days; 3 active strikes = termination; resolve by waiting, retraction or counter notification; scheduled removal gives 7 days to delete; deleting otherwise doesn't remove strike. Community Guidelines strikes (2802032): first violation usually a warning, policy training makes it expire after 90 days; strike 1 = 1 week no uploads, strike 2 within 90 days = 2 weeks, 3 in 90 days = removal; appeals possible; making another channel to get around it can terminate all. Checked 2026-11-07."
 sources:
@@ -71,7 +71,7 @@ Note for Shorts: a Short between 1 and 3 minutes with an active claim is **block
 
 ## Monetization reviews are separate
 
-If your channel is refused for the Partner Program, or loses it, because of **inauthentic or reused content**, that's not a strike. You usually can **reapply** after a waiting period, once you've fixed the channel. Phase 10 covers this.
+If your channel is refused for the Partner Program, or loses it, because of **inauthentic or reused content**, that's not a strike. You usually can **reapply** after a waiting period, once you've fixed the channel. The "Get paid" phase covers this.
 
 ::: callout mistake
 Deleting a video the moment a claim appears. Read what the claim actually does first. Many claims only move the ad money and don't hurt the channel.

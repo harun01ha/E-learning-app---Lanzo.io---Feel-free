@@ -1,17 +1,19 @@
-# Shared by every route. Free.
+# Shared by every route. Until 2026-11-17 this was "Start here", the first
+# thing in every course. The founder moved it: courses open with the Quick
+# win, and this plan comes right before the learner starts spending money.
+# "How this course works" is no longer used (the app explains itself).
 phases:
-  - slug: start-here
-    title: Start here
-    outcome: You know how the course works, how much money and time you will put in, and the rules you will follow.
-    accessTier: free
+  - slug: plan-and-ground-rules
+    title: Your plan and the ground rules
+    outcome: You know how much money and time you will put in, and the rules you will follow.
+    accessTier: premium
     milestone:
       title: Budget limit and weekly time set
       description: You have written down the most money you can afford to lose and blocked your weekly working time.
     modules:
-      - slug: start-here-basics
-        title: Before you begin
+      - slug: plan-and-ground-rules
+        title: Before you spend
         lessons:
-          - how-this-course-works
           - your-money-plan
           - your-weekly-time-plan
           - honest-business-rules

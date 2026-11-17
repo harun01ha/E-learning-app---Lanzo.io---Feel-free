@@ -54,7 +54,7 @@ Put it in your Pinterest profile, your TikTok or Instagram bio, your own store, 
 ## What to send
 
 - **New designs** in the niche people signed up for.
-- **Seasonal reminders**, with the last day to order in time (Phase 8, lesson 6).
+- **Seasonal reminders**, with the last day to order in time (the "Get your first visitors" phase, lesson 6).
 - **Behind the scenes:** how a design was made, a sample unboxing.
 
 Our guideline: **one or two emails a month**. Enough to be remembered, not so many that people unsubscribe.

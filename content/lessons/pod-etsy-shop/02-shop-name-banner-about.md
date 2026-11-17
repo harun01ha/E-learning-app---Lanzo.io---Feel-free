@@ -30,7 +30,7 @@ Your shop name and front page are the first signs that you're a real, careful se
 - Hint at the niche without locking you in: "PlantyMornings" rather than "SucculentMugs4U"
 - Easy to say and spell
 - Not a brand, character or famous name, even partly
-- Checked on the USPTO and TMview (Phase 4, lesson 4) and on a Google search
+- Checked on the USPTO and TMview (the "Find your niche" phase, lesson 4) and on a Google search
 
 ::: callout tip
 Use capital letters to make a joined name readable: "NightShiftNest" is easier to read than "nightshiftnest".

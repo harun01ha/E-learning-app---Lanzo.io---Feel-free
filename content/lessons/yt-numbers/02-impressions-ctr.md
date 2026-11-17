@@ -55,7 +55,7 @@ So always read **CTR together with impressions**.
 
 ## Improving CTR
 
-- Make the **thumbnail** simpler and readable at phone size (Phase 6)
+- Make the **thumbnail** simpler and readable at phone size (the "Make your first video" phase)
 - Make the **title** clearer or more specific
 - Check the thumbnail and title **match the topic** your viewers wanted
 - Test versions with YouTube's A/B testing (lesson 4)

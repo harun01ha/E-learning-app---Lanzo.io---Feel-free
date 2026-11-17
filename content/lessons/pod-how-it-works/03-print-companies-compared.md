@@ -64,12 +64,12 @@ Pick the company that has, in this order:
 
 1. **The product you want**, for example a heavyweight T-shirt or a ceramic mug.
 2. **A printer near your buyers.** Selling mostly to the US? Choose a US printer. Mostly to the EU? Choose one inside the EU, so buyers avoid customs charges and long delivery.
-3. **A sample you're happy with.** You'll order samples in Phase 6. If the sample disappoints, switch.
+3. **A sample you're happy with.** You'll order samples in the "Products, printers and samples" phase. If the sample disappoints, switch.
 
 Price comes fourth. A dollar cheaper is worth nothing if a buyer leaves a 1-star review.
 
 ::: step Open a free account
-Create a free account with the company you picked. Don't connect your shop or enter card details yet; you'll do that in Phase 7.
+Create a free account with the company you picked. Don't connect your shop or enter card details yet; you'll do that in the "Open your Etsy shop" phase.
 :::
 
 ::: step Find one product in the catalogue

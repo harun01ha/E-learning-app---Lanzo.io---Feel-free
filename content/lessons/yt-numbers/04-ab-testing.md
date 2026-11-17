@@ -27,7 +27,7 @@ You can guess which thumbnail is better, or you can let real viewers decide. You
 - Up to **3 options**
 - On long videos (not Shorts), on new or existing uploads
 
-You need **advanced features** (Phase 5) and YouTube Studio on a **computer**. Tests aren't available for made-for-kids, mature-audience or private videos.
+You need **advanced features** (the "Set up your channel" phase) and YouTube Studio on a **computer**. Tests aren't available for made-for-kids, mature-audience or private videos.
 
 ## How YouTube picks the winner
 
@@ -67,7 +67,7 @@ After each test, write in your tracking sheet:
 After several tests, these notes become your **thumbnail and title rules**.
 
 ::: callout tip
-Make version B when you make version A (Phase 6). Testing is then a one-minute job at upload.
+Make version B when you make version A (the "Make your first video" phase). Testing is then a one-minute job at upload.
 :::
 
 ::: callout mistake

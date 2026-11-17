@@ -32,12 +32,12 @@ The graph shows, for each moment of the video, what share of viewers were still 
 
 ## The four shapes to look for
 
-| Shape              | What it looks like                 | Usually means                                       | Fix next time                                           |
-| ------------------ | ---------------------------------- | --------------------------------------------------- | ------------------------------------------------------- |
-| **The intro drop** | Steep fall in the first 30 seconds | Hook didn't confirm the click, or it started slowly | Stronger hook, match title and thumbnail, cut the intro |
-| **A dip**          | A sudden drop in the middle        | A boring, confusing or off-topic moment             | Cut or rewrite that kind of section                     |
-| **A spike**        | The line goes up                   | People rewatched or skipped to here                 | That moment is gold: more of it, and a Short candidate  |
-| **A slow slide**   | Gentle constant decline            | Normal; steeper = pacing too slow                   | Pattern breaks, tighter edit (Phase 6)                  |
+| Shape              | What it looks like                 | Usually means                                       | Fix next time                                                    |
+| ------------------ | ---------------------------------- | --------------------------------------------------- | ---------------------------------------------------------------- |
+| **The intro drop** | Steep fall in the first 30 seconds | Hook didn't confirm the click, or it started slowly | Stronger hook, match title and thumbnail, cut the intro          |
+| **A dip**          | A sudden drop in the middle        | A boring, confusing or off-topic moment             | Cut or rewrite that kind of section                              |
+| **A spike**        | The line goes up                   | People rewatched or skipped to here                 | That moment is gold: more of it, and a Short candidate           |
+| **A slow slide**   | Gentle constant decline            | Normal; steeper = pacing too slow                   | Pattern breaks, tighter edit (the "Make your first video" phase) |
 
 A drop near the end is normal: people leave when the video is clearly finishing. Keep endings short.
 

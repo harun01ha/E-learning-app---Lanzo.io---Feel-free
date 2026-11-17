@@ -6,7 +6,7 @@ outcome: You have a list of safe sources for footage, images and music, and a "s
 estMinutes: 35
 difficulty: easy
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "Pexels licence: free, attribution not required, modification allowed; not allowed: identifiable people in a bad light, selling unaltered copies, implying endorsement, redistributing on stock sites, trademark use. Pixabay Content License summary: free, no attribution, modify allowed; not allowed: standalone resale, commercial use of content with recognisable brands, misleading use; third-party rights may apply. YouTube Audio Library: in Studio, Audio Library tab; YouTube Audio Library License tracks need no attribution, CC BY tracks need credit text in description (vidIQ, updated 16 Feb 2026). Content ID: replacing a song with an Audio Library track clears a claim (YouTube Help 6013276). US public domain: works published in 1930 entered on 1 Jan 2026 (Duke Center for the Study of the Public Domain), sound recordings from 1925. NASA media guidelines: generally not copyrighted, no endorsement, logos protected, third-party items marked. Checked 2026-11-07."
 sources:
@@ -52,7 +52,7 @@ A faceless video can need 50 to 150 visuals and several pieces of music. If you 
 Licences change. Before you rely on a site, **read its licence page yourself** and save a copy or screenshot with the date.
 
 ::: callout tip
-Free stock is used by thousands of channels, so it can look generic. Mix it with your own screen recordings, maps, diagrams and AI visuals (Phases 6 and 7) so your videos look like **yours**.
+Free stock is used by thousands of channels, so it can look generic. Mix it with your own screen recordings, maps, diagrams and AI visuals (the "Make your first video" and "Make visuals with AI video: Google Flow and Higgsfield" phases) so your videos look like **yours**.
 :::
 
 ## Music and sound effects

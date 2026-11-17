@@ -68,9 +68,9 @@ Keep orders, invoices, ad receipts and tax records. Ask your accountant how long
 | Brand, social accounts and email list (with consent) | A future store in the same niche                  |
 
 ::: callout tip
-Look at the other routes in this app. Many of them reuse Phase 1 and the skills above, so you won't start from zero.
+Look at the other routes in this app. Many of them reuse the "Your plan and the ground rules" phase and the skills above, so you won't start from zero.
 :::
 
 ::: assignment note What you keep
-Write: whether you continue or stop (and why), the top 3 skills you've gained, the assets you keep, and if you stop, the date you'll finish closing down. If you continue, write your next step from Phase 9. This completes the milestone "Next step planned".
+Write: whether you continue or stop (and why), the top 3 skills you've gained, the assets you keep, and if you stop, the date you'll finish closing down. If you continue, write your next step from the "Run it like a real business" phase. This completes the milestone "Next step planned".
 :::

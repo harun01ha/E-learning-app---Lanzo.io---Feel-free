@@ -53,7 +53,7 @@ If your ebook is in KDP Select, you get two promotion tools. Used once, at the r
 
 - **Non-fiction or activity ebook, no reviews yet:** a 2–3 day free promotion in launch week (days 2–6) can bring first readers. Remind them honestly that reviews help.
 - **Book with 5+ reviews and a price of $2.99 or more:** a Countdown Deal later in the term often fits better.
-- **Paperback-led activity books:** these promotions only affect the ebook. Many activity-book sellers skip them and focus on ads (Phase 10).
+- **Paperback-led activity books:** these promotions only affect the ebook. Many activity-book sellers skip them and focus on ads (the "Amazon Ads" phase).
 
 ::: callout warning
 Avoid ending a free promotion on the last day of your KDP Select term, and remember a Countdown Deal must end at least 14 days before your term ends.

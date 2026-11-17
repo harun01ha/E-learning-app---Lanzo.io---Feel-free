@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Supplier directories named are real public sites (Alibaba, Global Sources, Made-in-China, Thomasnet), checked 2026-11-06. US tariff levels on goods from China have changed many times since 2025; this lesson gives no rates on purpose and points to Phase 8 and the official tariff lookup. End of US de minimis for all countries from 29 Aug 2025 (White House order linked in Phase 2)."
+verifyNotes: "Supplier directories named are real public sites (Alibaba, Global Sources, Made-in-China, Thomasnet), checked 2026-11-06. US tariff levels on goods from China have changed many times since 2025; this lesson gives no rates on purpose and points to the shipping phase and the official tariff lookup. End of US de minimis for all countries from 29 Aug 2025 (White House order linked in the Your country and its rules phase)."
 sources:
   - {
       label: "The White House: Suspending duty-free de minimis treatment for all countries",
@@ -53,7 +53,7 @@ Where to search:
 - **Thomasnet**: a directory of US manufacturers.
 
 ::: callout warning
-**Check the tariff before you choose a country.** Since 29 August 2025 even low-value parcels pay US import duty, and the rate for your product can depend on the country it's made in. A product that's cheap in one country can end up dearer than one made elsewhere. You'll look up your product's exact rate in Phase 8; for now, note that it can change your landed cost a lot.
+**Check the tariff before you choose a country.** Since 29 August 2025 even low-value parcels pay US import duty, and the rate for your product can depend on the country it's made in. A product that's cheap in one country can end up dearer than one made elsewhere. You'll look up your product's exact rate in the shipping phase; for now, note that it can change your landed cost a lot.
 :::
 
 ::: callout tip

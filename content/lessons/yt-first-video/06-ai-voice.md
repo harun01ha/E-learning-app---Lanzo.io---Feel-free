@@ -64,7 +64,7 @@ A monetized channel is commercial, so you need a plan **with a commercial licenc
 
 ## AI voices inside AI video
 
-Some AI video tools (Google Flow with the Omni Flash model, for example) can generate speech **inside** a clip. For a faceless narration channel, it's usually better to keep **one consistent voiceover track** and turn off AI speech in clips (Phase 7 shows how).
+Some AI video tools (Google Flow with the Omni Flash model, for example) can generate speech **inside** a clip. For a faceless narration channel, it's usually better to keep **one consistent voiceover track** and turn off AI speech in clips (the "Make visuals with AI video: Google Flow and Higgsfield" phase shows how).
 
 ::: callout mistake
 Using a free-plan AI voice on a monetized channel. Free plans usually don't include commercial rights.

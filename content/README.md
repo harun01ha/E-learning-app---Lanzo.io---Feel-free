@@ -25,7 +25,7 @@ route:
 roadmap:
   title: Shopify dropshipping
 phases:
-  - ref: start-here # a phase defined in content/shared
+  - ref: plan-and-ground-rules # a phase defined in content/shared
   - slug: dropshipping-build-store
     title: Build your store
     accessTier: premium

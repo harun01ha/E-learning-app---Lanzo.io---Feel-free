@@ -34,7 +34,7 @@ Order an **Amazon competitor's product** too, the best seller you're trying to b
 
 ## Test like a picky customer
 
-Use the complaints you collected in Phase 4. For example, if buyers said "lid doesn't seal", fill it with water and shake it.
+Use the complaints you collected in the phase where you found your product. For example, if buyers said "lid doesn't seal", fill it with water and shake it.
 
 Make a scorecard and give each sample a score from 1 to 5:
 

@@ -6,7 +6,7 @@ outcome: You know when you need permission to use someone else's material and wh
 estMinutes: 30
 difficulty: medium
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "US Copyright Office fair use index: four factors (purpose and character incl. transformative, nature of work, amount and substantiality incl. heart of the work, market effect); no fixed amount or percentage; case by case. EU: Directive 2001/29/EC Art 5(3)(d) quotation and 5(3)(k) caricature, parody or pastiche are optional national exceptions; Directive (EU) 2019/790 Art 17(7) requires member states to let users rely on quotation, criticism, review, caricature, parody and pastiche when uploading to sharing platforms. General information, not legal advice. Checked 2026-11-07."
 sources:

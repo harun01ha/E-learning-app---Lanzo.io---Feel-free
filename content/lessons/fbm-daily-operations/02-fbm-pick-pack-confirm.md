@@ -25,7 +25,7 @@ A wrong item, wrong address or missing tracking turns a good order into a return
 
 1. **Print the packing slip** from Manage Orders. It shows the item, quantity and address.
 2. **Pick** the item from the shelf. Check the product and colour against the slip.
-3. **Pack** it as in your packing steps (Phase 8). Add the packing slip if you like; it helps the buyer if they return it.
+3. **Pack** it as in your packing steps (the "Get your stock in and set up shipping" phase). Add the packing slip if you like; it helps the buyer if they return it.
 4. **Buy the label** in Buy Shipping with the **real packed weight and size**, print it and stick it flat on the top.
 5. **Hand over the parcel** the same day. Shipment is confirmed and tracking sent when you buy the label, but "on time" is judged by the **carrier's first scan**.
 

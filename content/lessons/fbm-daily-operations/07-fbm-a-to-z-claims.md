@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Free (a granted claim is taken from your balance)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Claim types (not received; damaged, defective or materially different; return or refund problems), buyer must contact the seller first, claims count in order defect rate unless withdrawn, a refund closes the claim but still counts, 30 days to appeal with new information, granted claims debited from the seller (eComEngine, updated 12 Jan 2026). Buy Shipping Claims Protection: Claims Protected service, on-time first carrier scan, reply to delivery questions within 48 hours (see Phase 8 Buy Shipping lesson sources). Exact reply deadlines shown on each claim. Checked 2026-11-06."
+verifyNotes: "Claim types (not received; damaged, defective or materially different; return or refund problems), buyer must contact the seller first, claims count in order defect rate unless withdrawn, a refund closes the claim but still counts, 30 days to appeal with new information, granted claims debited from the seller (eComEngine, updated 12 Jan 2026). Buy Shipping Claims Protection: Claims Protected service, on-time first carrier scan, reply to delivery questions within 48 hours (see the Get your stock in and set up shipping phase Buy Shipping lesson sources). Exact reply deadlines shown on each claim. Checked 2026-11-06."
 sources:
   - {
       label: "Amazon Seller Central: A-to-z Guarantee claims",

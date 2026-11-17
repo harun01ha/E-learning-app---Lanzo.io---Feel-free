@@ -42,7 +42,7 @@ When a seller keeps paying for an ad week after week, it is a sign (not proof) t
 ## Meta Ad Library, step by step
 
 ::: step 1. Open the library
-Go to facebook.com/ads/library. Choose your selling country (from Phase 2) and the category **All ads**.
+Go to facebook.com/ads/library. Choose the country you plan to sell in (the US or one EU country) and the category **All ads**.
 :::
 
 ::: step 2. Search a problem, not a product

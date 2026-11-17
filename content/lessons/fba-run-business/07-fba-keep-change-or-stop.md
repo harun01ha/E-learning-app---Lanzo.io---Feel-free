@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Decision thresholds are this course's guidelines, consistent with the Phase 3 profit targets and stop rules. Wind-down options (price, coupon, removal, liquidation with 15% referral fee from 2026, disposal) as in lesson 2. Checked 2026-11-06."
+verifyNotes: "Decision thresholds are this course's guidelines, consistent with the How Amazon FBA works phase profit targets and stop rules. Wind-down options (price, coupon, removal, liquidation with 15% referral fee from 2026, disposal) as in lesson 2. Checked 2026-11-06."
 sources:
   - {
       label: "Acadia: Amazon US fees in 2026",
@@ -23,7 +23,7 @@ After all the work, it's hard to admit a product isn't working, and just as hard
 
 ## When to decide
 
-After at least **two full months** of sales following your launch, or sooner if your stop rule from Phase 3 is reached.
+After at least **two full months** of sales following your launch, or sooner if your stop rule from the "How Amazon FBA works" phase is reached.
 
 ## The decision table
 
@@ -39,7 +39,7 @@ These are this course's guidelines:
 
 - Reorder before your reorder point.
 - Negotiate a better price for a bigger order, but don't overstock (capacity limits, storage fees).
-- Start thinking about a second product for the same buyers (Phase 11).
+- Start thinking about a second product for the same buyers (the "Run it like a real business" phase).
 
 ## If you change
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Royalty and printing figures as verified in Phase 2 (2026-11-07): ebook 70% band $2.99-$12.99 since 7 July 2026, delivery cost ~ $0.06 average; paperback Amazon.com 50% at $9.98 or less, 60% at $9.99 or more (EU 9.98/9.99 EUR, UK 7.98/7.99 GBP); Expanded Distribution 40%; black ink 24-110 pages $2.30 regular / $2.84 large trim, 110+ pages $1 + $0.012/page regular. Price change timing (G202173620): ebook up to 24h, print 72h to 5 business days. Worked examples are illustrations, not predictions."
+verifyNotes: "Royalty and printing figures as verified in the How KDP works phase (2026-11-07): ebook 70% band $2.99-$12.99 since 7 July 2026, delivery cost ~ $0.06 average; paperback Amazon.com 50% at $9.98 or less, 60% at $9.99 or more (EU 9.98/9.99 EUR, UK 7.98/7.99 GBP); Expanded Distribution 40%; black ink 24-110 pages $2.30 regular / $2.84 large trim, 110+ pages $1 + $0.012/page regular. Price change timing (G202173620): ebook up to 24h, print 72h to 5 business days. Worked examples are illustrations, not predictions."
 sources:
   - label: "Amazon KDP: eBook royalties"
     url: "https://kdp.amazon.com/en_US/help/topic/G200644210"

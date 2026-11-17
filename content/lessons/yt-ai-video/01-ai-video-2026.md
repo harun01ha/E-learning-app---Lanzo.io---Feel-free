@@ -57,7 +57,7 @@ AI video went from strange to stunning in two years. It can now show things no c
 Our approach:
 
 1. **Your voice and script carry the video.** AI video is a visual, like stock footage.
-2. Use AI video for **key moments**, not every second (Phase 6, lesson 8). Many AI images with gentle motion plus a handful of AI clips usually works best.
+2. Use AI video for **key moments**, not every second (the "Make your first video" phase, lesson 8). Many AI images with gentle motion plus a handful of AI clips usually works best.
 3. Every AI clip must **serve a line of your script**. No "cool shots" for their own sake.
 4. **Plan before you generate** (lesson 8). Random prompting is the fastest way to waste credits.
 

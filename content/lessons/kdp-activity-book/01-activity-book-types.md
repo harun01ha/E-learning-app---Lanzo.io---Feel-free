@@ -48,7 +48,7 @@ Activity books look easy, so many sellers rush out low-quality copies. Buyers no
 ## Our advice for a first activity book
 
 - Pick a type you'd enjoy checking 100 pages of.
-- Choose **one audience and one theme** from your Phase 4 research.
+- Choose **one audience and one theme** from your the "Find your book idea" phase research.
 - Aim to beat the leaders' most common complaints, which you found in their reviews.
 
 ::: callout warning

@@ -27,7 +27,7 @@ Look at what other stores and marketplaces charge (from the "Checking demand and
 :::
 
 ::: step 3. Fill a new row in the profit sheet
-Use the same columns as the "The profit sheet" lesson: revenue, product cost, shipping, duties (put your best estimate; Phase 4 checks it), payment fee, apps per order and a refund allowance.
+Use the same columns as the "The profit sheet" lesson: revenue, product cost, shipping, duties (put your best estimate; the "Supplier and delivery" phase checks it), payment fee, apps per order and a refund allowance.
 :::
 
 ::: step 4. Read the result

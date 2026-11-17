@@ -44,7 +44,7 @@ What to avoid:
 
 - Saying work is "100% handmade" when AI did a lot of it.
 - Delivering AI output without checking it.
-- Putting client private data into AI tools without permission (Phase 11 covers this).
+- Putting client private data into AI tools without permission (the "Delivering great work" phase covers this).
 
 ::: callout tip
 Some clients ask for "no AI" (for example, for copyright reasons). Respect it, and price the work accordingly, since it'll take longer.

@@ -16,8 +16,18 @@ route:
 roadmap:
   title: Faceless YouTube
 phases:
-  - ref: start-here
-  - ref: faceless-content-rules
+  - slug: faceless-youtube-quick-win
+    title: Your quick win
+    outcome: Your first real result, in about 15 minutes.
+    accessTier: free
+    milestone:
+      title: 3 outlier videos found
+      description: You found three videos that beat their channel's usual views and noted why.
+    modules:
+      - slug: faceless-youtube-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-faceless-youtube
 
   - slug: yt-how-it-works
     title: How YouTube works
@@ -40,19 +50,6 @@ phases:
           - yt-long-videos-vs-shorts
           - yt-is-faceless-right-for-you
 
-  - slug: faceless-youtube-quick-win
-    title: Your quick win
-    outcome: Your first real result in about 15 minutes, using what you just learned.
-    accessTier: free
-    milestone:
-      title: 3 outlier videos found
-      description: You found three videos that beat their channel's usual views and noted why.
-    modules:
-      - slug: faceless-youtube-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-faceless-youtube
-
   - slug: yt-niche-idea
     title: Niche and channel idea
     outcome: You've chosen one niche and a clear channel angle, backed by real outlier research, a five-channel study and 20 video ideas.
@@ -74,6 +71,12 @@ phases:
           - yt-channel-angle
           - yt-20-video-ideas
           - yt-validate-and-choose
+      - slug: yt-niche-idea-ground-rules
+        title: Before you go on
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: faceless-content-rules
 
   - slug: yt-channel-setup
     title: Set up your channel

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "About $30 for the test at $1 a day (example; Etsy recommends $3 to $5 a day)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy Help 'How to Set Up and Manage an Etsy Ads Campaign' (checked 2026-11-06): pay per click, never more than the daily budget, minimum daily budget $1, set up in Shop Manager > Marketing > Etsy Ads, ads can be paused and listings switched on or off, new shops wait 15 days before they can start a campaign. Etsy Seller Handbook 'Getting Started With Etsy Ads' (dated 2026-06-01): recommends $3 to $5 a day for a useful test, promoting all active listings, no changes for at least 30 days, and counts sales within 30 days of an ad click. The $1-a-day example and the stop rules are this course's guidelines. Offsite Ads are a separate programme (Phase 3, lesson 4)."
+verifyNotes: "Etsy Help 'How to Set Up and Manage an Etsy Ads Campaign' (checked 2026-11-06): pay per click, never more than the daily budget, minimum daily budget $1, set up in Shop Manager > Marketing > Etsy Ads, ads can be paused and listings switched on or off, new shops wait 15 days before they can start a campaign. Etsy Seller Handbook 'Getting Started With Etsy Ads' (dated 2026-06-01): recommends $3 to $5 a day for a useful test, promoting all active listings, no changes for at least 30 days, and counts sales within 30 days of an ad click. The $1-a-day example and the stop rules are this course's guidelines. Offsite Ads are a separate programme (the How print on demand works phase, lesson 4)."
 sources:
   - {
       label: "Etsy Help: How to set up and manage an Etsy Ads campaign",
@@ -39,7 +39,7 @@ Etsy Ads put your listings higher in Etsy search, marked as ads. It's the simple
 
 ## Plan your test
 
-Etsy recommends **$3 to $5 a day** for a useful test, running for **at least 30 days** without changes. Our start-up cost example in Phase 3 planned **$30**, which is **$1 a day for 30 days**. Pick what you can afford to lose completely:
+Etsy recommends **$3 to $5 a day** for a useful test, running for **at least 30 days** without changes. Our start-up cost example in the "How print on demand works" phase planned **$30**, which is **$1 a day for 30 days**. Pick what you can afford to lose completely:
 
 | Daily budget | 30-day maximum | Note                                                   |
 | ------------ | -------------- | ------------------------------------------------------ |
@@ -78,7 +78,7 @@ Our stop rules, decided before you see any results:
 3. **Early warning:** if a shop problem appears during the test (a bad review, a misprint, a late order), pause the ads and fix it first.
 
 ::: callout tip
-Even a test that loses money teaches you something: which listings get clicks. Note them. Those designs are your best candidates for more variations in Phase 10.
+Even a test that loses money teaches you something: which listings get clicks. Note them. Those designs are your best candidates for more variations in the "Run it like a real business" phase.
 :::
 
 ::: callout mistake

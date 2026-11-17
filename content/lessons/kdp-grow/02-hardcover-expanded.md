@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Free to set up; an own ISBN for the hardcover if you don't use KDP's free one"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Hardcover (GAVW3FZZAKA2KY3B), checked 2026-11-07: 75-550 pages, five trim sizes, case laminate only (no dust jacket or cloth), marketplaces incl. Amazon.com and main EU stores, 50%/60% royalty like paperback, needs its own ISBN, not eligible for Expanded Distribution. Hardcover printing cost black ink 110+ pages $5.65 + $0.012/page (Phase 2). Expanded Distribution (GQTT4W3T5AYK7L45): paperbacks only, US and UK distributors, 40% royalty minus printing, no guarantee of orders, distributors may reject journals, planners, colouring books, public domain; trim size limits. Worked example is an illustration."
+verifyNotes: "Hardcover (GAVW3FZZAKA2KY3B), checked 2026-11-07: 75-550 pages, five trim sizes, case laminate only (no dust jacket or cloth), marketplaces incl. Amazon.com and main EU stores, 50%/60% royalty like paperback, needs its own ISBN, not eligible for Expanded Distribution. Hardcover printing cost black ink 110+ pages $5.65 + $0.012/page (the How KDP works phase). Expanded Distribution (GQTT4W3T5AYK7L45): paperbacks only, US and UK distributors, 40% royalty minus printing, no guarantee of orders, distributors may reject journals, planners, colouring books, public domain; trim size limits. Worked example is an illustration."
 sources:
   - label: "Amazon KDP: Hardcover"
     url: "https://kdp.amazon.com/en_US/help/topic/GAVW3FZZAKA2KY3B"
@@ -48,7 +48,7 @@ Printing ≈ $5.65 + 200 × $0.012 = **$8.05**. At $22.99 and 60%: 13.79 − 8.0
 - Free to enrol, but there's **no guarantee** anyone will order.
 - Distributors may **reject** journals, planners, calendars, colouring books and public-domain works.
 - Some **trim size / paper** combinations aren't eligible. Check KDP's chart before you pick a size.
-- Paid about **90 days** after the month of sale (Phase 11).
+- Paid about **90 days** after the month of sale (the "Numbers and money" phase).
 
 **Example:** paperback at $12.99 with $3.40 printing. Through Expanded Distribution: 0.40 × 12.99 − 3.40 = **about $1.80** (vs $4.39 on Amazon).
 

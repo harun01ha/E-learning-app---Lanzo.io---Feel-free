@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Free to set up; any ads you run outside Amazon are paid separately"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Brand Referral Bonus: averages 10% of qualifying sales, rate varies by price and category, US store, Professional plan and Brand Registry, measured through Amazon Attribution, off-Amazon traffic only, paid after a waiting period of about two months (sell.amazon.com blog; Amazon Ads). This is a separate programme from the new-seller Brand Registry bonus covered in Phase 7. Channel choice is this course's guideline. Checked 2026-11-06."
+verifyNotes: "Brand Referral Bonus: averages 10% of qualifying sales, rate varies by price and category, US store, Professional plan and Brand Registry, measured through Amazon Attribution, off-Amazon traffic only, paid after a waiting period of about two months (sell.amazon.com blog; Amazon Ads). This is a separate programme from the new-seller Brand Registry bonus covered in the Seller account and listing phase. Channel choice is this course's guideline. Checked 2026-11-06."
 sources:
   - {
       label: "Amazon: Brand Referral Bonus",
@@ -35,7 +35,7 @@ Most of your sales come from Amazon search. Outside traffic adds buyers your com
 
 You need the **Professional plan** and **Brand Registry**, and the bonus is for Amazon's **US store**. Both are free to join.
 
-The bonus is a credit, paid after a waiting period of about two months. It's not the same as the new-seller Brand Registry bonus from Phase 7: you can have both.
+The bonus is a credit, paid after a waiting period of about two months. It's not the same as the new-seller Brand Registry bonus from the "Seller account and listing" phase: you can have both.
 
 ## Set it up
 
@@ -68,7 +68,7 @@ Never send outside traffic with a request for reviews, a refund-after-review off
 :::
 
 ::: callout tip
-Film your product in use while you prepare listing photos (Phase 7). Short, honest "how I use it" clips are cheap to make and work well for kitchen and home products.
+Film your product in use while you prepare listing photos (the "Seller account and listing" phase). Short, honest "how I use it" clips are cheap to make and work well for kitchen and home products.
 :::
 
 ::: callout mistake

@@ -16,9 +16,20 @@ route:
 roadmap:
   title: Amazon FBA
 phases:
-  - ref: start-here
-  - ref: ecommerce-foundations
+  - slug: amazon-fba-quick-win
+    title: Your quick win
+    outcome: Your first real result, in about 15 minutes.
+    accessTier: free
+    milestone:
+      title: One real product's fees checked
+      description: You used Amazon's Revenue Calculator on a real product and know what is left after fees.
+    modules:
+      - slug: amazon-fba-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-amazon-fba
 
+  - ref: ecommerce-money
   - slug: fba-how-it-works
     title: How Amazon FBA works
     outcome: You know how FBA works, every fee it charges, what one sale leaves you and whether your budget is enough to start.
@@ -39,19 +50,6 @@ phases:
           - amazon-fees-2026
           - fba-money-on-one-product
           - fba-what-it-costs-to-start
-
-  - slug: amazon-fba-quick-win
-    title: Your quick win
-    outcome: Your first real result in about 15 minutes, using what you just learned.
-    accessTier: free
-    milestone:
-      title: One real product's fees checked
-      description: You used Amazon's Revenue Calculator on a real product and know what is left after fees.
-    modules:
-      - slug: amazon-fba-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-amazon-fba
 
   - slug: fba-find-product
     title: Find a product
@@ -74,6 +72,12 @@ phases:
           - fba-restricted-hazmat-gated
           - fba-patents-trademarks-to-avoid
           - fba-score-and-choose
+      - slug: fba-find-product-ground-rules
+        title: Before you go on
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: ecommerce-country-rules
   - ref: fba-supplier # shared with Amazon FBM (content/shared/amazon-seller-basics.yaml)
   - ref: fba-brand-safety
 

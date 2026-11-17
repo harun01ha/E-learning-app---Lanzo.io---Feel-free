@@ -25,13 +25,13 @@ Most Etsy buyers find items by typing into the search bar. If your listing doesn
 
 Etsy doesn't publish a full list of how it ranks listings, and it changes search often. Its own guide names these:
 
-| What Etsy looks at                                           | What you can do                                                      |
-| ------------------------------------------------------------ | -------------------------------------------------------------------- |
-| **Keywords** in your titles and tags                         | Use the words buyers type (Phase 7, lesson 4)                        |
-| **Category and attributes**                                  | Pick the most exact category and fill in every attribute that's true |
-| **Conversion**: how often visitors buy                       | Strong first photo, clear price, size chart, honest delivery time    |
-| **Reviews and your About section**                           | Complete About section; good service (lesson 7)                      |
-| **Problems** such as intellectual property reports and cases | Don't copy designs or brands; solve order problems fast              |
+| What Etsy looks at                                           | What you can do                                                       |
+| ------------------------------------------------------------ | --------------------------------------------------------------------- |
+| **Keywords** in your titles and tags                         | Use the words buyers type (the "Open your Etsy shop" phase, lesson 4) |
+| **Category and attributes**                                  | Pick the most exact category and fill in every attribute that's true  |
+| **Conversion**: how often visitors buy                       | Strong first photo, clear price, size chart, honest delivery time     |
+| **Reviews and your About section**                           | Complete About section; good service (lesson 7)                       |
+| **Problems** such as intellectual property reports and cases | Don't copy designs or brands; solve order problems fast               |
 
 ::: callout tip
 Etsy's guide points to a **Search visibility** page in Shop Manager with suggestions for your own listings. Open it once a week and work through what it says.

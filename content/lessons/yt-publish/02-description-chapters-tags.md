@@ -47,7 +47,7 @@ The description helps viewers, helps YouTube understand the video, and is where 
 >
 > AI use: Some scenes are AI-generated illustrations. [Narration uses an AI voice.] [Only what's true.]
 >
-> [Affiliate or sponsor disclosure, if any, Phase 10]
+> [Affiliate or sponsor disclosure, if any, the "Get paid" phase]
 >
 > Business: [email]
 
@@ -71,10 +71,10 @@ YouTube says tags play a **minimal role**. They help mainly when your topic is o
 
 ## Links
 
-Clickable links in descriptions need **advanced features** (Phase 5). Until you have them, links may show as plain text.
+Clickable links in descriptions need **advanced features** (the "Set up your channel" phase). Until you have them, links may show as plain text.
 
 ::: callout tip
-Save the template in YouTube Studio's **Upload defaults** (Phase 5) so the credits, AI line and business email are always there.
+Save the template in YouTube Studio's **Upload defaults** (the "Set up your channel" phase) so the credits, AI line and business email are always there.
 :::
 
 ::: callout mistake

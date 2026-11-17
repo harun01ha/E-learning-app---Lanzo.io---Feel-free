@@ -59,7 +59,7 @@ Keep a simple table:
 The last column is the most important. You're learning **why** things work.
 
 ::: callout warning
-You're studying **topics and ideas**, not copying videos. Never re-upload, re-edit or closely copy someone's script. Phase 2 explained why that's both a copyright and a monetization risk.
+You're studying **topics and ideas**, not copying videos. Never re-upload, re-edit or closely copy someone's script. The "Faceless content rules" phase explains why that's both a copyright and a monetization risk.
 :::
 
 ::: callout mistake

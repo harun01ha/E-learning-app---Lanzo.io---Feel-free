@@ -60,7 +60,7 @@ You share a link to a product; if a viewer buys, you get a commission.
 
 A brand pays you to mention or feature its product.
 
-1. **Tick the paid promotion box** on upload (Phase 8). YouTube shows a label.
+1. **Tick the paid promotion box** on upload (the "Upload and publish" phase). YouTube shows a label.
 2. **Disclose at the start** of the sponsored part, **both spoken and on screen**, and ideally again during it ("This video is sponsored by...").
 3. In the **EU**, the same idea applies: commercial content must be clearly identifiable (EU Influencer Legal Hub).
 4. Have a **written agreement**: what you'll say, what you won't say, payment, deadlines, usage rights.

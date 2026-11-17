@@ -51,7 +51,7 @@ Example disclaimer (ours, adapt it): _"This book is for general information only
    > _If this book helped you, a short review on Amazon helps other readers find it. Thank you for reading._
    > No rewards, no "5 stars please", no free gifts for reviews. Amazon doesn't allow incentives for reviews.
 3. **Your other books** (or "coming next" with the series name).
-4. **A free bonus** (optional): a printable checklist or worksheet on your website in exchange for an email address. This builds your own reader list (Phase 9).
+4. **A free bonus** (optional): a printable checklist or worksheet on your website in exchange for an email address. This builds your own reader list (the "Reviews and launch" phase).
 5. **About the author:** 3 to 5 lines, true facts only.
 
 ## Rules for links and email sign-ups

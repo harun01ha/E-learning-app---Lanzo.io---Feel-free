@@ -47,13 +47,13 @@ At 5 hours a week, a first guide can take **2 to 4 months**, and an activity boo
 | Optional research tool (one month)               | about $10 to $30             |
 | Optional cover designer                          | from about $50               |
 | Optional editor or proofreader                   | from about $100              |
-| Optional ad test (Phase 10)                      | your fixed budget, e.g. $100 |
+| Optional ad test (the "Amazon Ads" phase)        | your fixed budget, e.g. $100 |
 
 You can launch a first book for **under $50** if you do the work yourself, or spend a few hundred dollars for help.
 
 ## The risks
 
-- **No sales.** The most common outcome for a book without research. Phase 4 lowers this risk, it doesn't remove it.
+- **No sales.** The most common outcome for a book without research. The "Find your book idea" phase lowers this risk, it doesn't remove it.
 - **Ads cost more than they earn.** That's why we test with stop rules.
 - **Account trouble.** Breaking the rules (copied content, fake reviews, undisclosed AI content) can lead to removed books or a closed account.
 - **Copycats.** Others can copy your idea (not your exact content). Your edge is quality and a series.
@@ -70,7 +70,7 @@ You can launch a first book for **under $50** if you do the work yourself, or sp
 - You want to avoid detail work like formatting and proofreading.
 
 ::: callout tip
-Set a limit now: "I'll spend at most X hours and $Y on book one, then review." You'll use this at the 90-day review in Phase 11.
+Set a limit now: "I'll spend at most X hours and $Y on book one, then review." You'll use this at the 90-day review in the "Numbers and money" phase.
 :::
 
 ::: check What's the most common outcome for a book published without research?

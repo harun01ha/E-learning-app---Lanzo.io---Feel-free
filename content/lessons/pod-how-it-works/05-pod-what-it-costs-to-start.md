@@ -38,19 +38,19 @@ Print on demand is one of the cheapest ways to start selling online, but "cheap"
 
 ## The cost list
 
-| Item                 | Paid when        | Example                                                           | Where you'll get the real number |
-| -------------------- | ---------------- | ----------------------------------------------------------------- | -------------------------------- |
-| Etsy shop set-up fee | Once             | $15 (it varies by country; Etsy shows it when you open your shop) | Phase 7                          |
-| 10 listings          | Every 4 months   | 10 × $0.20 = $2                                                   | Phase 7                          |
-| Print company plan   | Monthly          | $0 (free plan)                                                    | Lesson 3                         |
-| Samples              | Once per product | 3 samples at about $20 each with shipping = $60                   | Phase 6                          |
-| Design tools         | Monthly          | $0 (Canva's free plan)                                            | Phase 5                          |
-| Fonts and graphics   | Once             | $0 if you use free ones with a commercial licence                 | Phase 5                          |
-| Etsy Ads test        | During the test  | $30                                                               | Phase 8                          |
-| Safety buffer        | Kept aside       | 20% of the above = $21                                            |                                  |
-| **Total**            |                  | **About $128**                                                    |                                  |
+| Item                 | Paid when        | Example                                                           | Where you'll get the real number           |
+| -------------------- | ---------------- | ----------------------------------------------------------------- | ------------------------------------------ |
+| Etsy shop set-up fee | Once             | $15 (it varies by country; Etsy shows it when you open your shop) | The "Open your Etsy shop" phase            |
+| 10 listings          | Every 4 months   | 10 × $0.20 = $2                                                   | The "Open your Etsy shop" phase            |
+| Print company plan   | Monthly          | $0 (free plan)                                                    | Lesson 3                                   |
+| Samples              | Once per product | 3 samples at about $20 each with shipping = $60                   | The "Products, printers and samples" phase |
+| Design tools         | Monthly          | $0 (Canva's free plan)                                            | The "Make designs that sell" phase         |
+| Fonts and graphics   | Once             | $0 if you use free ones with a commercial licence                 | The "Make designs that sell" phase         |
+| Etsy Ads test        | During the test  | $30                                                               | The "Get your first visitors" phase        |
+| Safety buffer        | Kept aside       | 20% of the above = $21                                            |                                            |
+| **Total**            |                  | **About $128**                                                    |                                            |
 
-This is **before** any business set-up costs in your country (see "Selling to the US" and "Selling to the EU" in Phase 2) and before paid design help, if you choose it.
+This is **before** any business set-up costs in your country (covered later in the "Your country and its rules" phase) and before paid design help, if you choose it.
 
 ::: callout tip
 Compare this with the dropshipping example budget of about $460. Print on demand is cheaper to start mainly because there's no monthly store plan and the ad test can be much smaller.
@@ -66,8 +66,8 @@ Add a "Start-up budget" tab to your profit sheet and copy the cost list.
 Put in the real base price of your sample product from lesson 3. Leave the rest as examples for now.
 :::
 
-::: step Check it against your money plan
-Compare the total with the budget limit you set in "Your money plan". If it's higher, decide what to cut. The ad test is the easiest to reduce or delay.
+::: step Check it against what you can afford
+Compare the total with the money you could lose without it hurting your rent or bills. If it's higher, decide what to cut. The ad test is the easiest to reduce or delay.
 :::
 
 ::: callout mistake
@@ -75,7 +75,7 @@ Don't skip samples to save money. A sample is the only way to know what your cus
 :::
 
 ::: callout warning
-Listings renew every 4 months for another $0.20 each. With 50 listings that's $10 every 4 months, even if nothing sells. Only keep listings that earn their place (Phase 9).
+Listings renew every 4 months for another $0.20 each. With 50 listings that's $10 every 4 months, even if nothing sells. Only keep listings that earn their place (the "Orders, customers and decisions" phase).
 :::
 
 ::: check Is print on demand free to start?
@@ -94,9 +94,9 @@ Listings renew every 4 months for another $0.20 each. With 50 listings that's $1
 
 - I copied the cost list into my sheet
 - I replaced at least one example with a real number
-- My total fits inside my money plan
+- My total is an amount I can afford to lose
   :::
 
 ::: assignment note Your start-up total
-Write your start-up total here. If it's above your budget limit, write which line you will reduce.
+Write your start-up total here. If it's more than you can afford to lose, write which line you will reduce.
 :::

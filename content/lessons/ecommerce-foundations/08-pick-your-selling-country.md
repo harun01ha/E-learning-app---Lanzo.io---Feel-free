@@ -6,7 +6,7 @@ outcome: You have chosen one selling country and written down who to ask about i
 estMinutes: 15
 difficulty: easy
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-04-26
 sources:
   - { label: Original lesson, note: Written for this course }
@@ -20,15 +20,15 @@ Selling to several countries at once multiplies the rules, delivery times, langu
 
 Pick two or three candidate countries (for example: where you live, the US, and one EU country). Score each from 1 (bad) to 3 (good):
 
-| Question                                                                           | Country A | Country B | Country C |
-| ---------------------------------------------------------------------------------- | --------- | --------- | --------- |
-| Can I legally sell there with my current or planned set-up?                        |           |           |           |
-| Can I take payments from there (see "What it costs to start: US and EU examples")? |           |           |           |
-| Can my likely suppliers deliver there in a time I can promise?                     |           |           |           |
-| Do I understand its main rules (lessons 2.6 and 2.7)?                              |           |           |           |
-| Do I speak the language well enough for pages and support?                         |           |           |           |
-| Is there enough demand? (Phase 3 checks this per product)                          |           |           |           |
-| **Total**                                                                          |           |           |           |
+| Question                                                                                                                                                                         | Country A | Country B | Country C |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- | --------- | --------- |
+| Can I legally sell there with my current or planned set-up?                                                                                                                      |           |           |           |
+| Can I take payments from there (see "What it costs to start: US and EU examples")?                                                                                               |           |           |           |
+| Can my likely suppliers deliver there in a time I can promise?                                                                                                                   |           |           |           |
+| Do I understand its main rules (the lessons "Selling to the US: sales tax, delivery promises and imports" and "Selling to the EU: VAT, the right to cancel and product safety")? |           |           |           |
+| Do I speak the language well enough for pages and support?                                                                                                                       |           |           |           |
+| Is there enough demand? (a later phase checks this per product)                                                                                                                  |           |           |           |
+| **Total**                                                                                                                                                                        |           |           |           |
 
 ## How to decide
 
@@ -37,7 +37,7 @@ Pick two or three candidate countries (for example: where you live, the US, and 
 - If you live in the country with the best score, even better: you understand its customers, and support is easier.
 
 ::: callout tip
-Your choice isn't forever. Once a product works, Phase 9 shows how to add a second country.
+Your choice isn't forever. Once a product works, a later phase shows how to add a second country.
 :::
 
 ::: callout mistake

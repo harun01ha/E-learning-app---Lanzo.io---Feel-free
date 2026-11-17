@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Templates are ours; ties to the scope-of-work lesson in Phase 7. Reviewed 2026-11-07.
+verifyNotes: Templates are ours; ties to the scope-of-work lesson in the Your offer and price phase. Reviewed 2026-11-07.
 sources: []
 ---
 

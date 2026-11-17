@@ -51,7 +51,7 @@ Send them a one-page checklist:
 - Your specification: size, material, colour, logo position
 - Your 3 improvements and how to test each one
 - Function tests (for example "fill with water, close, shake 10 times, no leaks")
-- Packaging and labels as agreed, including barcodes (Phase 6)
+- Packaging and labels as agreed, including barcodes (the "Brand, safety and packaging" phase)
 - Carton count, size, weight and carton labels
 - Drop test of one full carton
 
@@ -59,7 +59,7 @@ Send them a one-page checklist:
 
 | Result                 | What to do                                                                                                            |
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| Pass                   | Pay the balance and book shipping (Phase 8)                                                                           |
+| Pass                   | Pay the balance and book shipping (the shipping phase)                                                                |
 | Pass with small faults | Ask the supplier to remove faulty units, then pay                                                                     |
 | Fail                   | Don't pay. Ask the supplier to rework or replace, then book a re-inspection (often at the supplier's cost, if agreed) |
 

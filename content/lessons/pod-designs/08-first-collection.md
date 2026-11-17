@@ -58,5 +58,5 @@ Don't wait for 50 designs before opening your shop. Ten is enough to start learn
 :::
 
 ::: assignment note Your collection
-List your 10 designs by name, the product each goes on, and which ones are variations. Write which one you think will do best, so you can compare with the real results in Phase 8.
+List your 10 designs by name, the product each goes on, and which ones are variations. Write which one you think will do best, so you can compare with the real results in the "Get your first visitors" phase.
 :::

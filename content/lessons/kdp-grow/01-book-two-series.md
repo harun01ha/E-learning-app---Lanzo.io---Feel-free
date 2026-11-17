@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP series pages (GMFKBUS43QQ5AJ5A): books can be grouped into a series with a series page; low-content books without an ISBN can't be in a series (GGE5T76TWKA85DJM). Author follow (Author Central) from Phase 8. Choice framework is our guideline; no sales predictions."
+verifyNotes: "KDP series pages (GMFKBUS43QQ5AJ5A): books can be grouped into a series with a series page; low-content books without an ISBN can't be in a series (GGE5T76TWKA85DJM). Author follow (Author Central) from the Publish your book phase. Choice framework is our guideline; no sales predictions."
 sources:
   - label: "Amazon KDP: Start a book series"
     url: "https://kdp.amazon.com/en_US/help/topic/GMFKBUS43QQ5AJ5A"
@@ -24,13 +24,13 @@ Your second book is easier: you know the tools, the rules and the steps. And rea
 
 ## Choose book two (our guideline)
 
-Use your 90-day review (Phase 11):
+Use your 90-day review (the "Numbers and money" phase):
 
-| What happened with book one                      | Good choice for book two                                |
-| ------------------------------------------------ | ------------------------------------------------------- |
-| Sold steadily, good reviews                      | **Same readers, next need** (volume 2, a related topic) |
-| Some sales, readers asked for something specific | Write **that** (reviews often tell you)                 |
-| Few sales, but you learned the process           | **New idea**, validated with Phase 4 before writing     |
+| What happened with book one                      | Good choice for book two                                                    |
+| ------------------------------------------------ | --------------------------------------------------------------------------- |
+| Sold steadily, good reviews                      | **Same readers, next need** (volume 2, a related topic)                     |
+| Some sales, readers asked for something specific | Write **that** (reviews often tell you)                                     |
+| Few sales, but you learned the process           | **New idea**, validated with the "Find your book idea" phase before writing |
 
 Examples of natural "next books":
 
@@ -51,14 +51,14 @@ Low-content books (journals, planners) without an ISBN **can't** be added to a s
 
 ## Connect your books
 
-- Add a link to book two in book one's back page (Phase 9, lesson 5) once it's live.
+- Add a link to book two in book one's back page (the "Reviews and launch" phase, lesson 5) once it's live.
 - Update A+ Content with a **comparison chart** of your books.
 - Readers who follow your author page can be told by Amazon about the new book.
 
 ::: checklist Book two chosen
 
 - Choice based on my 90-day review
-- Idea validated (Phase 4) if it's a new topic
+- Idea validated (the "Find your book idea" phase) if it's a new topic
 - Series set up if the books belong together
 - Plan to link the books together
   :::

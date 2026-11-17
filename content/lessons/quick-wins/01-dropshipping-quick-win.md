@@ -19,7 +19,7 @@ sources:
 ---
 
 ::: why
-You know how an online store makes money. Now use it on real products: find products that sellers are paying to advertise right now, and check if the numbers could work. It takes 15 minutes and costs nothing.
+Start with something real: find products that sellers are paying to advertise right now, and check if the numbers could work. It takes 15 minutes and costs nothing.
 :::
 
 ## What you'll do

@@ -56,7 +56,7 @@ The biggest risk: one unit left, sold on two channels at once.
 
 ## Keep your Amazon price safe
 
-Since July 2026, Amazon ranks offers partly on a competitive price, including prices elsewhere. Selling **cheaper** on another site can cost you the Featured Offer on Amazon (Phase 10). Keep your price the same or higher elsewhere.
+Since July 2026, Amazon ranks offers partly on a competitive price, including prices elsewhere. Selling **cheaper** on another site can cost you the Featured Offer on Amazon (the "Launch your product" phase). Keep your price the same or higher elsewhere.
 
 ::: callout tip
 Add one channel at a time, and only once your Amazon routine runs smoothly. A second channel doubles your messages, returns and rules.

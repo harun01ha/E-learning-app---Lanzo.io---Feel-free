@@ -6,7 +6,7 @@ outcome: You have your own minimum hourly rate and minimum price per piece writt
 estMinutes: 25
 difficulty: medium
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "Worked example only, all figures labelled as examples. The 25% tax set-aside is our guideline, not a tax rate. Maths checked 2026-11-07: $1,100 / 0.75 = $1,466.67; 6 h x 4.33 weeks = 25.98 h; $1,466.67 / 25.98 = $56.45 an hour; 3 h x $56.45 = $169.35."
 sources: []

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to learn (ads cost money in the next lesson)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Sponsored Products is cost per click and needs the Professional plan; new sellers can get up to $1,000 in credits matched to spend if a campaign starts within 90 days of listing (sell.amazon.com/incentives, checked 2026-11-06). Break-even ACoS uses the Phase 3 example figures. Match types and campaign types are standard Amazon Ads features."
+verifyNotes: "Sponsored Products is cost per click and needs the Professional plan; new sellers can get up to $1,000 in credits matched to spend if a campaign starts within 90 days of listing (sell.amazon.com/incentives, checked 2026-11-06). Break-even ACoS uses the How Amazon FBA works phase example figures. Match types and campaign types are standard Amazon Ads features."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -48,7 +48,7 @@ This is the most important number. It's the ACoS at which an ad sale makes **zer
 
 **Break-even ACoS = profit before ads ÷ price**
 
-Using the Phase 3 example: profit before ads $10.58 ÷ price $24.99 = **about 42%**.
+Using the "How Amazon FBA works" phase example: profit before ads $10.58 ÷ price $24.99 = **about 42%**.
 
 - ACoS under 42%: ad sales make money
 - ACoS over 42%: ad sales lose money

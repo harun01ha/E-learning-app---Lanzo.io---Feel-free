@@ -34,7 +34,7 @@ Pick your **top 3** ideas (or up to 5) and score each one from 1 (weak) to 3 (go
 The highest possible score is 33 (3 × 11).
 
 ::: callout tip
-The delivery bands above are this course's choice for a first test, not an official rule. Longer delivery means more "where is my order?" messages and more refunds, so it costs you even when the law allows it. You will confirm real delivery times in Phase 4.
+The delivery bands above are this course's choice for a first test, not an official rule. Longer delivery means more "where is my order?" messages and more refunds, so it costs you even when the law allows it. You will confirm real delivery times in the "Supplier and delivery" phase.
 :::
 
 ## Example

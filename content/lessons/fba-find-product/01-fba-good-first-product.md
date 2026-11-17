@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: "Amazon's own product-idea criteria (easy to ship, long shelf life, brandable, year-round, avoid restricted and hazmat) from sell.amazon.com/blog/product-ideas (5 Jan 2026), checked 2026-11-06. Price and size ranges are our guidelines, based on the fee lesson in Phase 3."
+verifyNotes: "Amazon's own product-idea criteria (easy to ship, long shelf life, brandable, year-round, avoid restricted and hazmat) from sell.amazon.com/blog/product-ideas (5 Jan 2026), checked 2026-11-06. Price and size ranges are our guidelines, based on the fee lesson in the How Amazon FBA works phase."
 sources:
   - {
       label: "Amazon: Product ideas in 2026",

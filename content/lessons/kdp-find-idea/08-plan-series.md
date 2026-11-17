@@ -30,8 +30,8 @@ A buyer who liked your first book is the easiest buyer for your second. Planning
 
 - Happy readers look for "more like this" from the **same author**.
 - Amazon can show a **series page** and link the books together.
-- Each book's back pages can point to the others (Phase 5).
-- A consistent cover style makes your books recognisable in search (Phase 7).
+- Each book's back pages can point to the others (the "Write a non-fiction book" phase).
+- A consistent cover style makes your books recognisable in search (the "Cover design" phase).
 
 ## Series ideas for each path
 

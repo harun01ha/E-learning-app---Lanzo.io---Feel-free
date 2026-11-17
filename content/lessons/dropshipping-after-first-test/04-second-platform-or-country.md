@@ -20,7 +20,7 @@ Once a product works on one platform in one country, there are two natural ways 
 
 You keep the same country, store, prices and policies. You add:
 
-- the platform's official Shopify app and tracking (Phase 7),
+- the platform's official Shopify app and tracking (the "Paid ads on every major platform" phase),
 - a new test with its own budget and stop rules (see "Budget and stop rules before you spend"), and
 - videos adapted to that platform (see "Reuse on Instagram Reels and YouTube Shorts").
 
@@ -32,11 +32,11 @@ You keep the same country, store, prices and policies. You add:
 
 ## Option B: a second country
 
-This is more work than it looks. Go back to Phase 2 and check, for the new country:
+This is more work than it looks. Go back to the "Your country and its rules" phase and check, for the new country:
 
 ::: checklist New country check
 
-- Selling rules (lessons 2.6 and 2.7): consumer rights, return period, guarantees
+- Selling rules (the lessons "Selling to the US: sales tax, delivery promises and imports" and "Selling to the EU: VAT, the right to cancel and product safety"): consumer rights, return period, guarantees
 - Tax: sales tax nexus (US) or VAT and OSS/IOSS (EU), confirmed with an accountant
 - Customs and duties for that country (see "Customs and import duties: US and EU")
 - Supplier delivery time and tracking to that country (see "Shipping times and tracking")

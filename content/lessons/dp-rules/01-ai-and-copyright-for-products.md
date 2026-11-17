@@ -6,7 +6,7 @@ outcome: You know which parts of an AI-assisted product you own, and how to add 
 estMinutes: 15
 difficulty: medium
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "US Copyright Office, Copyright and AI Part 2 (released 29 Jan 2025): prompts alone don't make you the author; human-authored parts, and creative selection, arrangement or modification, can be protected. EU rules are similar in spirit (originality needs a human's own intellectual creation). General information, not legal advice. Reviewed 2026-11-07."
 sources:

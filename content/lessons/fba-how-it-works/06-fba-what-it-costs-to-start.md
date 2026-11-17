@@ -45,21 +45,21 @@ Most people who run out of money on FBA didn't spend too much on stock. They for
 
 This uses the same example product as the last lesson: silicone food bags with a **landed cost of $4.20** ($2.80 factory + $1.40 freight and duty). A first order of 400 units. **All product, freight and service prices are examples**; Amazon, USPTO and GS1 prices are real 2026 prices.
 
-| Item                                     | Example cost     | Notes                                                             |
-| ---------------------------------------- | ---------------- | ----------------------------------------------------------------- |
-| Samples from 3 suppliers                 | $150             | About $50 each with express shipping                              |
-| First order: 400 units × $2.80           | $1,120           | Many factories accept 300 to 500 units for a first order          |
-| Freight and import duty: 400 × $1.40     | $560             | Depends heavily on size, air or sea, and tariffs (Phase 8)        |
-| Quality inspection                       | $300             | A check at the factory before you pay the balance                 |
-| Barcode (one GS1 US GTIN)                | $30              | One-time, no renewal                                              |
-| Product photos                           | $200             | Or less if you learn to shoot your own                            |
-| Packaging and label design               | $100             | Can be $0 with free tools                                         |
-| Trademark application (USPTO, one class) | $350             | Needed for Brand Registry; more if you write a custom description |
-| Professional plan, 3 months              | $120             | $39.99 a month                                                    |
-| Launch ads                               | $600             | Your first ad test (Phase 9)                                      |
-| **Subtotal**                             | **$3,530**       |                                                                   |
-| Buffer, 10%                              | $350             | For surprises: a second sample, a price rise, a missing box       |
-| **Total**                                | **about $3,880** |                                                                   |
+| Item                                     | Example cost     | Notes                                                                         |
+| ---------------------------------------- | ---------------- | ----------------------------------------------------------------------------- |
+| Samples from 3 suppliers                 | $150             | About $50 each with express shipping                                          |
+| First order: 400 units × $2.80           | $1,120           | Many factories accept 300 to 500 units for a first order                      |
+| Freight and import duty: 400 × $1.40     | $560             | Depends heavily on size, air or sea, and tariffs (the "Ship to Amazon" phase) |
+| Quality inspection                       | $300             | A check at the factory before you pay the balance                             |
+| Barcode (one GS1 US GTIN)                | $30              | One-time, no renewal                                                          |
+| Product photos                           | $200             | Or less if you learn to shoot your own                                        |
+| Packaging and label design               | $100             | Can be $0 with free tools                                                     |
+| Trademark application (USPTO, one class) | $350             | Needed for Brand Registry; more if you write a custom description             |
+| Professional plan, 3 months              | $120             | $39.99 a month                                                                |
+| Launch ads                               | $600             | Your first ad test (the "Launch" phase)                                       |
+| **Subtotal**                             | **$3,530**       |                                                                               |
+| Buffer, 10%                              | $350             | For surprises: a second sample, a price rise, a missing box                   |
+| **Total**                                | **about $3,880** |                                                                               |
 
 ## Credits that can lower the bill
 
@@ -74,7 +74,7 @@ Don't count on these to make the budget work. Treat them as a bonus, and claim t
 ## Build your own budget
 
 1. Copy the table into a new tab of your profit sheet called "Start budget".
-2. Replace every example price with your own as you get quotes in Phases 5 to 8. Until then, keep the examples.
+2. Replace every example price with your own as you get quotes in the phases from "Find a supplier" to "Ship to Amazon". Until then, keep the examples.
 3. Keep the 10% buffer. Always.
 4. Write the money you can afford to lose (from the first lesson of this phase) under the total.
 
@@ -87,7 +87,7 @@ If your total is **more** than the money you can afford to lose, don't start yet
 Before you spend anything, write down two numbers:
 
 - **Your maximum.** The most you'll spend on this first product, ever, including fixes and re-orders. Our guideline: your total budget plus the buffer, no more.
-- **Your check-in point.** After your launch ads are spent (Phase 9), you'll decide: keep, change or stop. You won't buy more stock or ads before that decision.
+- **Your check-in point.** After your launch ads are spent (the "Launch" phase), you'll decide: keep, change or stop. You won't buy more stock or ads before that decision.
 
 ::: callout tip
 Stock that doesn't sell isn't always lost. You can lower the price, run a coupon, sell it through Amazon's liquidation programme or have it sent back to you. You'll usually get some money back, though rarely all of it.

@@ -50,7 +50,7 @@ You can't control when a client says yes. You can control:
 - Follow-ups sent
 - Hours spent improving your skill
 
-Set a weekly activity goal in Phase 9 and Phase 10, and review it every week.
+Set a weekly activity goal in the "Getting clients on marketplaces" phase and the "Getting clients directly" phase, and review it every week.
 
 ::: check You have no skill yet. What should you work on first?
 

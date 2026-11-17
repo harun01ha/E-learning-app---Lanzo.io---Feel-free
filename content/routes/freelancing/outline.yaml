@@ -16,8 +16,18 @@ route:
 roadmap:
   title: Freelancing
 phases:
-  - ref: start-here
-  - ref: creator-freelance-basics
+  - slug: freelancing-quick-win
+    title: Your quick win
+    outcome: Your first real result, in about 15 minutes.
+    accessTier: free
+    milestone:
+      title: First offer written
+      description: You wrote a 4-line offer and found three real job posts that ask for it.
+    modules:
+      - slug: freelancing-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-freelancing
 
   - slug: fl-how-it-works
     title: How freelancing works in 2026
@@ -39,19 +49,6 @@ phases:
           - start-freelancing-on-the-side
           - the-freelance-roadmap
           - freelance-work-setup
-
-  - slug: freelancing-quick-win
-    title: Your quick win
-    outcome: Your first real result in about 15 minutes, using what you just learned.
-    accessTier: free
-    milestone:
-      title: First offer written
-      description: You wrote a 4-line offer and found three real job posts that ask for it.
-    modules:
-      - slug: freelancing-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-freelancing
 
   - slug: fl-niche
     title: Choose your niche, with AI in mind
@@ -80,6 +77,12 @@ phases:
         lessons:
           - stay-useful-as-ai-grows
           - test-your-niche
+      - slug: fl-niche-ground-rules
+        title: Before you go on
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: creator-freelance-basics
 
   - slug: fl-vibe-coding
     title: "Skill track: vibe coding websites and tools (optional)"

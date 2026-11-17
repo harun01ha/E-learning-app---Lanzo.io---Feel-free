@@ -25,7 +25,7 @@ Good editing makes an average take look professional, and bad editing ruins a gr
 
 - New project, **vertical 9:16**, 1080 × 1920.
 - Import your talking takes, hook clips, B-roll and voiceover (if any).
-- Name the project the same way as your files (Phase 4).
+- Name the project the same way as your files (the "Niche and setup" phase).
 
 ## The edit in seven steps
 

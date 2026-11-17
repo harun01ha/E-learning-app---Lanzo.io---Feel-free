@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Pexels and Pixabay licences (Phase 2 lesson 3). OBS Studio is free and open source for Windows, Mac and Linux (obsproject.com). US public domain status (Duke CSPD 2026). Search tips and OBS settings are our guidance; 1080p 30 fps matches YouTube's recommended settings (answer 1722171). Checked 2026-11-07."
+verifyNotes: "Pexels and Pixabay licences (the Faceless content rules phase lesson 3). OBS Studio is free and open source for Windows, Mac and Linux (obsproject.com). US public domain status (Duke CSPD 2026). Search tips and OBS settings are our guidance; 1080p 30 fps matches YouTube's recommended settings (answer 1722171). Checked 2026-11-07."
 sources:
   - {
       label: "OBS Studio",
@@ -38,7 +38,7 @@ Open your two-column script. For each line, the visual column tells you what you
 - **S** = stock footage
 - **R** = screen recording
 - **G** = graphic or animation (lesson 9)
-- **A** = AI image or video (Phase 7)
+- **A** = AI image or video (the "Make visuals with AI video: Google Flow and Higgsfield" phase)
 
 Then collect all the **S** clips first, then all the **R**, and so on.
 
@@ -55,7 +55,7 @@ Name files so you can find them: "03-roman-wall-closeup-pexels.mp4" (section num
 
 ## Public domain archives
 
-For history and science channels: national archives, the Library of Congress, NASA and Wikimedia Commons. Check the licence on **each item**, and remember a work can be public domain in the US but not in the EU (Phase 2).
+For history and science channels: national archives, the Library of Congress, NASA and Wikimedia Commons. Check the licence on **each item**, and remember a work can be public domain in the US but not in the EU (the "Faceless content rules" phase).
 
 ## Screen recordings with OBS Studio (free)
 

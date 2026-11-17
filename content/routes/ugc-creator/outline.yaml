@@ -16,8 +16,18 @@ route:
 roadmap:
   title: UGC creator
 phases:
-  - ref: start-here
-  - ref: creator-freelance-basics
+  - slug: ugc-creator-quick-win
+    title: Your quick win
+    outcome: Your first real result, in about 15 minutes.
+    accessTier: free
+    milestone:
+      title: First video filmed
+      description: You wrote a script with the four-part shape and filmed your first short video.
+    modules:
+      - slug: ugc-creator-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-ugc
 
   - slug: ugc-how-it-works
     title: How UGC works
@@ -39,19 +49,6 @@ phases:
           - ugc-market-2026
           - is-ugc-right-for-you
 
-  - slug: ugc-creator-quick-win
-    title: Your quick win
-    outcome: Your first real result in about 15 minutes, using what you just learned.
-    accessTier: free
-    milestone:
-      title: First video filmed
-      description: You wrote a script with the four-part shape and filmed your first short video.
-    modules:
-      - slug: ugc-creator-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-ugc
-
   - slug: ugc-niche-setup
     title: Niche and setup
     outcome: You have one or two niches, a tested phone setup, home filming spots, free tools and a professional creator identity.
@@ -71,6 +68,12 @@ phases:
           - home-filming-set
           - ugc-free-tools
           - creator-email-and-accounts
+      - slug: ugc-niche-setup-ground-rules
+        title: Before you go on
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: creator-freelance-basics
 
   - slug: ugc-first-videos
     title: Make your first videos

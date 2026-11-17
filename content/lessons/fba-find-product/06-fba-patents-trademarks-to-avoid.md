@@ -63,7 +63,7 @@ Design patent and trademark complaints go through Amazon's other reporting tools
 2. **Search Google Patents** (patents.google.com) with simple words describing your product and its key feature, for example "silicone food storage bag seal".
 3. **Search the USPTO's Patent Public Search** with the same words, and look up any patent numbers you noted.
 4. **Look at the pictures**, not only the words. Drawings show quickly whether a patent is about something like your product.
-5. **Ask your future supplier** (Phase 5) whether the design is theirs or a common one, and whether they know of patents in the US.
+5. **Ask your future supplier** (the "Find a supplier" phase) whether the design is theirs or a common one, and whether they know of patents in the US.
 
 ::: callout tip
 Common products with many different sellers and slightly different designs are usually lower risk. A product that only one or two brands sell, all with the same clever feature, is a warning sign.
@@ -75,7 +75,7 @@ A trademark protects a **brand name or logo**, not the product type. Risks for y
 
 - **Don't use another brand's name** in your product, your brand name or your listing.
 - **Watch out for product names that are trademarks**, for example a brand name that people use for a whole product type. Check before you use a word in your title.
-- **Check your own brand name** isn't taken. You'll do this properly in Phase 6.
+- **Check your own brand name** isn't taken. You'll do this properly in the "Brand, safety and packaging" phase.
 
 You can search US trademarks for free on the USPTO's trademark search.
 

@@ -59,7 +59,7 @@ Amazon Author Central is free. Sign in with the same account you use for KDP.
 3. **Add a photo** (or a simple logo/illustration for a pen name).
 4. On Amazon.com you can add **editorial reviews**: quotes from editors, experts or publications (not customer reviews).
 
-Readers can **follow** your author page and be told by Amazon when you publish a new book. That matters once you write a series (Phase 12).
+Readers can **follow** your author page and be told by Amazon when you publish a new book. That matters once you write a series (the "Run it like a real business" phase).
 
 ::: callout tip
 Write the bio about the reader, not just yourself: "I write simple puzzle books for people who want large, clear print without ads or clutter."

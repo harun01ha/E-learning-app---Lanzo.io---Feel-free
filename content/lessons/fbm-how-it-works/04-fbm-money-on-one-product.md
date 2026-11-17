@@ -23,7 +23,7 @@ sources:
 ---
 
 ::: why
-FBM is right for some products and wrong for others, and the only way to know is the numbers. This sheet is the tool you'll use to accept or reject every product idea in Phase 4.
+FBM is right for some products and wrong for others, and the only way to know is the numbers. This sheet is the tool you'll use to accept or reject every product idea in the "Find an FBM-friendly product" phase.
 :::
 
 ## Two words you need
@@ -33,7 +33,7 @@ FBM is right for some products and wrong for others, and the only way to know is
 
 ## Add an FBM tab
 
-Open the profit sheet from Phase 2 and add a tab called "FBM":
+Open the profit sheet from the "The money in plain numbers" phase and add a tab called "FBM":
 
 | Column               | What goes in it                                          |
 | -------------------- | -------------------------------------------------------- |

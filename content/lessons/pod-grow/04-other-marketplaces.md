@@ -44,7 +44,7 @@ Lets people buy without leaving TikTok, straight from your videos or profile:
 
 - You need a **TikTok Shop seller account**, available only in some countries.
 - **Printify** connects to TikTok Shop US. Its help page lists: choose **"Seller shipping"** in TikTok Shop settings, submit your **tax information** in TikTok Seller Center, then authorise the Printify app.
-- It suits you if your **organic TikTok videos** (Phase 8) already get views.
+- It suits you if your **organic TikTok videos** (the "Get your first visitors" phase) already get views.
 
 ::: callout warning
 Each marketplace has its own content rules, fees, delivery standards and tax details. Read them before you list, and add the marketplace's fees to a new column in your price sheet.

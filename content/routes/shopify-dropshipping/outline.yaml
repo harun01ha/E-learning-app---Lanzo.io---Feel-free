@@ -17,12 +17,9 @@ route:
 roadmap:
   title: Shopify dropshipping
 phases:
-  - ref: start-here
-  - ref: ecommerce-foundations
-
   - slug: shopify-dropshipping-quick-win
     title: Your quick win
-    outcome: Your first real result in about 15 minutes, using what you just learned.
+    outcome: Your first real result, in about 15 minutes.
     accessTier: free
     milestone:
       title: 3 real products found and one checked
@@ -33,6 +30,7 @@ phases:
         lessons:
           - quick-win-dropshipping
 
+  - ref: ecommerce-money
   - slug: dropshipping-find-product
     title: Find a product
     outcome: One product that is safe to sell and passes your profit sheet.
@@ -53,7 +51,12 @@ phases:
           - checking-demand-and-competition
           - scoring-your-shortlist
           - run-the-numbers-on-your-top-pick
-
+      - slug: dropshipping-find-product-ground-rules
+        title: Before you go on
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: ecommerce-country-rules
   - slug: dropshipping-supplier
     title: Supplier and delivery
     outcome: A checked sample and a supplier you trust, with real delivery times.
@@ -323,6 +326,12 @@ resources:
   - {
       title: "How to set up two-factor authentication",
       url: "https://www.youtube.com/watch?v=qwe9OVvJCGo",
+      kind: video,
+      publisher: Shopify Academy (Shopify's own channel),
+    }
+  - {
+      title: "How to add a product",
+      url: "https://www.youtube.com/watch?v=r_9qBZUZ_XQ",
       kind: video,
       publisher: Shopify Academy (Shopify's own channel),
     }

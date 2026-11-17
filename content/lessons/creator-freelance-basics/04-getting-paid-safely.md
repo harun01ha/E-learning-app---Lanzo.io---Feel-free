@@ -6,7 +6,7 @@ outcome: You have chosen your main payment method, know its fees, and have writt
 estMinutes: 25
 difficulty: medium
 estCostText: "Free to set up; each payment method takes a fee or a currency spread"
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-02-06
 verifyNotes: "PayPal US merchant fees page dated 1 Sep 2026: invoicing paid from PayPal balance 3.49% + $0.49, cards via invoice 2.99% + $0.49, international +1.50%, currency conversion 4.00% (3.00% for some). Stripe US: cards 2.9% + 30c, international cards +1.5%, conversion +1%, Invoicing Starter 0.4% per paid invoice, ACH 0.8% capped at $5. Fees change often and differ by country: re-check before each review. Deposit and payment-term amounts are our guidelines. Checked 2026-11-07."
 sources:

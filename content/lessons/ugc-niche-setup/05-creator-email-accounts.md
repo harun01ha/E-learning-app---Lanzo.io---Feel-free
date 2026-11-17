@@ -42,10 +42,10 @@ Turn on **two-step login** straight away. The basics phase explained why: creato
 
 You don't need followers, but a public account can act as a second portfolio:
 
-- **TikTok or Instagram:** post your practice videos (labelled as practice, see Phase 6) and set your profile to a business or creator profile with your email.
-- **LinkedIn:** useful for reaching marketing managers and agencies in Phase 7.
+- **TikTok or Instagram:** post your practice videos (labelled as practice, see the "Portfolio and prices" phase) and set your profile to a business or creator profile with your email.
+- **LinkedIn:** useful for reaching marketing managers and agencies in the "Find brands and pitch" phase.
 
-If you post, follow the disclosure rules. If you don't want a public account, that's fine: your portfolio page (Phase 6) is the one thing you must have.
+If you post, follow the disclosure rules. If you don't want a public account, that's fine: your portfolio page (the "Portfolio and prices" phase) is the one thing you must have.
 
 ## Keep your private life separate
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Tax interview forms (W-9 for US persons, W-8BEN or W-8BEN-E for non-US persons) are standard IRS forms; IRS pages checked 2026-11-06. Amazon collects and remits sales tax as a marketplace facilitator in US states with marketplace facilitator laws (see Phase 2 US lesson). Payout timing is Amazon's standard settlement cycle; check Seller Central. General information, not tax advice."
+verifyNotes: "Tax interview forms (W-9 for US persons, W-8BEN or W-8BEN-E for non-US persons) are standard IRS forms; IRS pages checked 2026-11-06. Amazon collects and remits sales tax as a marketplace facilitator in US states with marketplace facilitator laws (see the Your country and its rules phase US lesson). Payout timing is Amazon's standard settlement cycle; check Seller Central. General information, not tax advice."
 sources:
   - {
       label: "IRS: About Form W-9",

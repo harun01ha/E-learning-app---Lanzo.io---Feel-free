@@ -6,7 +6,7 @@ outcome: You have a written budget limit and a hard stop amount.
 estMinutes: 12
 difficulty: easy
 estCostText: Free
-accessTier: free
+accessTier: premium
 reviewDueAt: 2027-04-26
 sources:
   - { label: Original lesson, note: Written for this course }

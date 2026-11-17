@@ -23,15 +23,15 @@ An FBM launch has two jobs at once: getting buyers to find a new product with no
 
 ## The plan
 
-| When                     | What to do                                                                                                            |
-| ------------------------ | --------------------------------------------------------------------------------------------------------------------- |
-| 1 week before going live | Listing complete with photos and A+ (if in Brand Registry). Test parcel arrived (Phase 8). Price set.                 |
-| Day 1                    | Set your real quantity. Check the listing shows **Add to Cart** and your delivery date. Start the ad test (lesson 2). |
-| Days 1 to 7              | Ship every order the same day if you can. Answer every message within 24 hours. Change nothing else.                  |
-| End of week 1            | First weekly review: ads, sales, shipping numbers.                                                                    |
-| Days 8 to 21             | Use **Request a Review** on delivered orders (lesson 3). Consider a small coupon if conversion is low (lesson 4).     |
-| End of weeks 2 and 3     | Weekly reviews. Add negative keywords, adjust bids. Check the Featured Offer (lesson 5).                              |
-| Day 30                   | Ad test ends. Full 30-day review and keep, change or stop decision (lesson 6).                                        |
+| When                     | What to do                                                                                                                                      |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1 week before going live | Listing complete with photos and A+ (if in Brand Registry). Test parcel arrived (the "Get your stock in and set up shipping" phase). Price set. |
+| Day 1                    | Set your real quantity. Check the listing shows **Add to Cart** and your delivery date. Start the ad test (lesson 2).                           |
+| Days 1 to 7              | Ship every order the same day if you can. Answer every message within 24 hours. Change nothing else.                                            |
+| End of week 1            | First weekly review: ads, sales, shipping numbers.                                                                                              |
+| Days 8 to 21             | Use **Request a Review** on delivered orders (lesson 3). Consider a small coupon if conversion is low (lesson 4).                               |
+| End of weeks 2 and 3     | Weekly reviews. Add negative keywords, adjust bids. Check the Featured Offer (lesson 5).                                                        |
+| Day 30                   | Ad test ends. Full 30-day review and keep, change or stop decision (lesson 6).                                                                  |
 
 ## Your Launch tab
 
@@ -51,7 +51,7 @@ Many of Amazon's new seller incentives start counting when you **first list**, n
 - Sponsored Products credits: start a campaign within **90 days** of listing
 - Coupon credit: create a coupon within **90 days** of listing
 
-The credits for sending stock to Amazon's warehouses are for FBA, so they don't apply to you unless you later add FBA (Phase 12).
+The credits for sending stock to Amazon's warehouses are for FBA, so they don't apply to you unless you later add FBA (the "Run it like a real business" phase).
 
 ::: callout tip
 Change **one thing a week**. If you change the price, the main photo and your bids on the same day, you won't know which one worked.

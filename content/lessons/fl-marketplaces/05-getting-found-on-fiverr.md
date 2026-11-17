@@ -19,7 +19,7 @@ A great gig nobody finds earns nothing. Buyers search with simple words and choo
 ## Use buyer words
 
 - Search your service on Fiverr and note the search suggestions that appear as you type.
-- Use the exact phrases from Phase 4 ("connect Shopify to Google Sheets").
+- Use the exact phrases from the "Choose your niche, with AI in mind" phase ("connect Shopify to Google Sheets").
 - Put the main phrase in your title, the first lines of your description and your tags.
 
 ## What helps (general good practice)
@@ -33,7 +33,7 @@ Fiverr doesn't publish its ranking formula. Things sellers generally find help:
 
 ## First orders plan
 
-1. Tell your network (Phase 10) that your gig is live, without asking for fake orders.
+1. Tell your network (the "Getting clients directly" phase) that your gig is live, without asking for fake orders.
 2. Share the gig link in your LinkedIn and portfolio page.
 3. Reply to every message within a few hours during your work hours.
 4. Over-deliver on quality (not on scope) for your first buyers.

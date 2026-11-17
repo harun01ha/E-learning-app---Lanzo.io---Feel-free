@@ -13,7 +13,6 @@ import {
   Move,
   Palette,
   RotateCcw,
-  ShieldCheck,
   Sparkles,
   Target,
   Type,
@@ -289,12 +288,6 @@ export function SettingsPanel({
           Icon={Sparkles}
           tone="bg-violet-500"
           label="Retake the business quiz"
-        />
-        <LinkRow
-          href="/learn/routes/start-here"
-          Icon={ShieldCheck}
-          tone="bg-teal-500"
-          label="Setup: money, time and rules"
         />
         <TourButton className="min-h-14 rounded-none border-0 px-4 [&>img]:size-8" />
       </Group>

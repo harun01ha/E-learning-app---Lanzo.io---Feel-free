@@ -23,7 +23,7 @@ sources:
 ---
 
 ::: why
-"You only need $100 to start" is one of the most common lines in online business ads. It's rarely true once you add everything up. Here you build your own honest number, so your budget from "Your money plan" matches reality.
+"You only need $100 to start" is one of the most common lines in online business ads. It's rarely true once you add everything up. Here you build your own honest number, so the budget you set later, in "Your money plan", matches reality.
 :::
 
 ## What is checked and what is an example
@@ -43,15 +43,15 @@ At the time of checking, Shopify's pricing page offered **3 days free, then $1 a
 
 ## The cost categories
 
-| Category        | Paid when         | How to find the real number                                                |
-| --------------- | ----------------- | -------------------------------------------------------------------------- |
-| Store plan      | Monthly           | Shopify pricing page, in your country                                      |
-| Domain          | Yearly            | The "Brand name and domain" lesson                                         |
-| Sample product  | Once per product  | The "Order and check a sample" lesson, from your supplier                  |
-| Apps            | Monthly           | The "Apps: what you need and what you don't" lesson (many have free plans) |
-| Business set-up | Once, then yearly | Lessons 2.6 and 2.7, and a local accountant                                |
-| Ad test budget  | During the test   | The "Budget and stop rules before you spend" lesson, your own choice       |
-| Safety buffer   | Kept aside        | About 20% of everything above, to cover surprises                          |
+| Category        | Paid when         | How to find the real number                                                                                                                                            |
+| --------------- | ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Store plan      | Monthly           | Shopify pricing page, in your country                                                                                                                                  |
+| Domain          | Yearly            | The "Brand name and domain" lesson                                                                                                                                     |
+| Sample product  | Once per product  | The "Order and check a sample" lesson, from your supplier                                                                                                              |
+| Apps            | Monthly           | The "Apps: what you need and what you don't" lesson (many have free plans)                                                                                             |
+| Business set-up | Once, then yearly | The lessons "Selling to the US: sales tax, delivery promises and imports" and "Selling to the EU: VAT, the right to cancel and product safety", and a local accountant |
+| Ad test budget  | During the test   | The "Budget and stop rules before you spend" lesson, your own choice                                                                                                   |
+| Safety buffer   | Kept aside        | About 20% of everything above, to cover surprises                                                                                                                      |
 
 ## Worked example: a first test of about three months
 
@@ -68,7 +68,7 @@ All non-Shopify numbers are **example figures**.
 | Safety buffer (about 20%)              | $76      | 20% of the lines above                                                               |
 | **Total**                              | **$458** | Before business set-up costs                                                         |
 
-Most of the money is the **ad test budget**, and it's the part you control. A smaller ad budget is possible, but it gives fewer results to judge the product by. Phase 6 shows how to test interest with free organic videos first.
+Most of the money is the **ad test budget**, and it's the part you control. A smaller ad budget is possible, but it gives fewer results to judge the product by. A later phase shows how to test interest with free organic videos first.
 
 ## How it changes where you live
 
@@ -101,7 +101,7 @@ Don't skip the safety buffer. Something always costs more than planned: a second
 - I listed every category above with my own numbers or best guesses
 - I checked the Shopify price for my country
 - I added a 20% safety buffer
-- My total fits inside the budget from "Your money plan"
+- My total is an amount I could lose without it hurting my rent or bills
   :::
 
 ::: assignment note Your start-up total

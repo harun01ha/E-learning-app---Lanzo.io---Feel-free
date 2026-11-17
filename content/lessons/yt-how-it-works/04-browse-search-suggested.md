@@ -53,7 +53,7 @@ These depend on YouTube deciding your video will satisfy people who didn't ask f
 
 - Make **about half** your first videos answer **specific searches** in your niche.
 - Make the other half **interesting stories or explainers** aimed at browse and suggested.
-- After 10 videos, look at the traffic sources (Phase 9) and do more of what works.
+- After 10 videos, look at the traffic sources (the "Learn from your numbers" phase) and do more of what works.
 
 ::: callout tip
 Type your topic into YouTube search and look at the suggestions that appear as you type. Those are real searches people make.

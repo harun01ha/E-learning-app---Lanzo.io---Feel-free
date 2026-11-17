@@ -46,19 +46,19 @@ On **Performance > Account Health** you'll see a score from 0 to 1,000:
 | 100 to 199   | At risk                           |
 | Below 100    | Your account can be deactivated   |
 
-The score drops when you break a policy and goes back up when the problem is solved. Your shipping numbers (Phase 9) are shown on the same page.
+The score drops when you break a policy and goes back up when the problem is solved. Your shipping numbers (the "Run your daily operations" phase) are shown on the same page.
 
 ## Rules that most often catch FBM sellers
 
-| Rule                   | What it asks of you                                                                       |
-| ---------------------- | ----------------------------------------------------------------------------------------- |
-| On-time delivery       | 90% or more; since Feb 2026 Amazon can switch off the listings that cause late deliveries |
-| Handling time accuracy | Since 29 June 2026, your set handling time should match how fast you really ship          |
-| Valid tracking         | Every order has tracking the carrier recognises                                           |
-| Returns                | Refund within 4 calendar days; from 18 Dec 2026, prepaid label or refund within 7 days    |
-| Listing accuracy       | The product matches the photos and description; complaints count against you              |
-| Product safety         | Required warnings, certificates and documents (Brand and safety phase)                    |
-| Communication          | Messages only through Amazon, no review requests in your own words (Phase 9)              |
+| Rule                   | What it asks of you                                                                                        |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------- |
+| On-time delivery       | 90% or more; since Feb 2026 Amazon can switch off the listings that cause late deliveries                  |
+| Handling time accuracy | Since 29 June 2026, your set handling time should match how fast you really ship                           |
+| Valid tracking         | Every order has tracking the carrier recognises                                                            |
+| Returns                | Refund within 4 calendar days; from 18 Dec 2026, prepaid label or refund within 7 days                     |
+| Listing accuracy       | The product matches the photos and description; complaints count against you                               |
+| Product safety         | Required warnings, certificates and documents (Brand and safety phase)                                     |
+| Communication          | Messages only through Amazon, no review requests in your own words (the "Run your daily operations" phase) |
 
 ## When a warning arrives
 

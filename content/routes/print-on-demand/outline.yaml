@@ -16,9 +16,20 @@ route:
 roadmap:
   title: Print on demand
 phases:
-  - ref: start-here
-  - ref: ecommerce-foundations
+  - slug: print-on-demand-quick-win
+    title: Your quick win
+    outcome: Your first real result, in about 15 minutes.
+    accessTier: free
+    milestone:
+      title: First design on a product
+      description: You made your first design in Canva and saved a mockup of it on a real product.
+    modules:
+      - slug: print-on-demand-quick-win-module
+        title: Quick win
+        lessons:
+          - quick-win-print-on-demand
 
+  - ref: ecommerce-money
   - slug: pod-how-it-works
     title: How print on demand works
     outcome: You know where you'll sell, which print company fits you, and what one sale really leaves you.
@@ -38,19 +49,6 @@ phases:
         lessons:
           - pod-money-on-one-product
           - pod-what-it-costs-to-start
-
-  - slug: print-on-demand-quick-win
-    title: Your quick win
-    outcome: Your first real result in about 15 minutes, using what you just learned.
-    accessTier: free
-    milestone:
-      title: First design on a product
-      description: You made your first design in Canva and saved a mockup of it on a real product.
-    modules:
-      - slug: print-on-demand-quick-win-module
-        title: Quick win
-        lessons:
-          - quick-win-print-on-demand
 
   - slug: pod-find-niche
     title: Find your niche
@@ -72,6 +70,12 @@ phases:
           - trademarks-copyright-what-not-to-print
           - pod-checking-demand-with-search-tools
           - pod-score-your-niches
+      - slug: pod-find-niche-ground-rules
+        title: Before you go on
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: ecommerce-country-rules
   - slug: pod-designs
     title: Make designs that sell
     outcome: Ten original, print-ready designs for your niche, with every font and graphic licence checked.

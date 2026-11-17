@@ -35,7 +35,7 @@ Change **scope**, not quality. Every tier must be done well.
 
 ## On marketplaces
 
-Fiverr gigs use three package levels (Basic, Standard, Premium). On Upwork, you can offer packaged services in your project catalog or describe tiers in proposals. Phase 9 covers both.
+Fiverr gigs use three package levels (Basic, Standard, Premium). On Upwork, you can offer packaged services in your project catalog or describe tiers in proposals. The "Getting clients on marketplaces" phase covers both.
 
 ::: callout mistake
 A Starter tier so cheap it loses money, "to get reviews". You get clients who only buy cheap, and you're stuck delivering at a loss.

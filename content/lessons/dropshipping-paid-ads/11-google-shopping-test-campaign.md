@@ -2,7 +2,7 @@
 slug: google-shopping-test-campaign
 title: "Google: a Shopping test campaign"
 summary: Build a small Shopping campaign for your product, with conversion tracking checked and a budget that follows your stop rules.
-outcome: Your Google Shopping test campaign is built and ready to turn on in Phase 8.
+outcome: Your Google Shopping test campaign is built and ready to turn on in the Launch and read the numbers phase.
 estMinutes: 45
 difficulty: hard
 estCostText: Free to build; you pay per click when it runs
@@ -71,7 +71,7 @@ For your first test, leave **search partners** off and stay in your selling coun
 :::
 
 ::: step 6. Publish with a start date
-Review the summary and publish when you're ready to launch in Phase 8.
+Review the summary and publish when you're ready to launch in the "Launch and read the numbers" phase.
 :::
 
 ::: callout tip
@@ -82,7 +82,7 @@ After a few days, open the **search terms** report. It shows what people actuall
 Don't set a high maximum cost per click "to get traffic". If your break-even cost per purchase is $21 and only 1 in 50 visitors buys, you can afford about $0.42 per click. Do this sum before you set a bid.
 :::
 
-::: checklist Phase 7 milestone (if this is your platform)
+::: checklist the "Paid ads on every major platform" phase milestone (if this is your platform)
 
 - I chose one platform for my first test (see "How a paid test works, and choosing your first platform")
 - My budget and stop rules are written (see "Budget and stop rules before you spend")
@@ -92,5 +92,5 @@ Don't set a high maximum cost per click "to get traffic". If your break-even cos
   :::
 
 ::: assignment note Campaign built
-If this is your test platform, tick the Phase 7 milestone above; that completes "One platform ready, stop rules written". Then write: campaign type, country, daily budget, bidding choice and maximum cost per click (if any), and the result of your conversion tracking check.
+If this is your test platform, tick the "Paid ads on every major platform" phase milestone above; that completes "One platform ready, stop rules written". Then write: campaign type, country, daily budget, bidding choice and maximum cost per click (if any), and the result of your conversion tracking check.
 :::

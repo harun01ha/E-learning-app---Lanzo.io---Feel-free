@@ -28,16 +28,16 @@ The first weeks decide how quickly Amazon learns what your product is and who wa
 
 ## The plan
 
-| When                         | What to do                                                                                        |
-| ---------------------------- | ------------------------------------------------------------------------------------------------- |
-| 3 weeks before stock is live | Listing complete (Phase 7). A+ submitted if in Brand Registry. Prices set.                        |
-| When stock is received       | Enrol in **Vine** (lesson 5). Check the listing shows "In stock" and Prime.                       |
-| Day 1                        | Start your **first ad test** (lesson 4). Note your starting numbers.                              |
-| Days 1 to 7                  | Don't change anything except obvious mistakes. Use **Request a Review** on orders after delivery. |
-| End of week 1                | First weekly review (lesson 7). Small ad changes only.                                            |
-| Days 8 to 21                 | Consider a small **coupon** (lesson 6) if conversion is low. Keep the price steady.               |
-| End of weeks 2 and 3         | Weekly reviews. Add negative keywords, adjust bids.                                               |
-| Day 30                       | Ad test ends. **Keep, change or stop** decision for ads. Check stock for restocking (Phase 10).   |
+| When                         | What to do                                                                                                          |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| 3 weeks before stock is live | Listing complete (the "Seller account and listing" phase). A+ submitted if in Brand Registry. Prices set.           |
+| When stock is received       | Enrol in **Vine** (lesson 5). Check the listing shows "In stock" and Prime.                                         |
+| Day 1                        | Start your **first ad test** (lesson 4). Note your starting numbers.                                                |
+| Days 1 to 7                  | Don't change anything except obvious mistakes. Use **Request a Review** on orders after delivery.                   |
+| End of week 1                | First weekly review (lesson 7). Small ad changes only.                                                              |
+| Days 8 to 21                 | Consider a small **coupon** (lesson 6) if conversion is low. Keep the price steady.                                 |
+| End of weeks 2 and 3         | Weekly reviews. Add negative keywords, adjust bids.                                                                 |
+| Day 30                       | Ad test ends. **Keep, change or stop** decision for ads. Check stock for restocking (the "Run the business" phase). |
 
 ## Your launch numbers sheet
 

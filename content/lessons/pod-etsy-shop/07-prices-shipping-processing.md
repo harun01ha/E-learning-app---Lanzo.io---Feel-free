@@ -52,7 +52,7 @@ Start with your main country, or your main region (the US, or the EU). Add other
 :::
 
 ::: step Set shipping prices or free shipping
-Either charge what your print company charges you, or build it into the price and offer free shipping. Your price sheet from Phase 6 already shows which you chose.
+Either charge what your print company charges you, or build it into the price and offer free shipping. Your price sheet from the "Products, printers and samples" phase already shows which you chose.
 :::
 
 ::: callout warning
@@ -61,7 +61,7 @@ Etsy's 6.5% transaction fee applies to the whole order, **including shipping you
 
 ## Set the prices
 
-Copy each product's price from your Phase 6 price sheet. If bigger sizes cost more, set them as variations with their own price.
+Copy each product's price from your the "Products, printers and samples" phase price sheet. If bigger sizes cost more, set them as variations with their own price.
 
 ::: callout mistake
 Don't offer worldwide shipping on day one "to get more buyers". Every far-away order risks long delays, customs charges for the buyer and refunds for you.

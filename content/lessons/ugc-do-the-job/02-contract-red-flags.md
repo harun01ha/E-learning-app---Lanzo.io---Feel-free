@@ -24,7 +24,7 @@ This is general information, not legal advice. For big deals or anything you don
 
 ### 1. Perpetual, all-media rights at a basic price
 
-"Worldwide, in perpetuity, in all media now known or later developed." That's the biggest licence there is. Ask for a set period (for example 12 months) or price it as an add-on (Phase 6).
+"Worldwide, in perpetuity, in all media now known or later developed." That's the biggest licence there is. Ask for a set period (for example 12 months) or price it as an add-on (the "Portfolio and prices" phase).
 
 ### 2. Paid ad use not mentioned in the price
 
@@ -36,7 +36,7 @@ Watch for wording that lets the brand use your face, voice or "likeness" to **tr
 
 ### 4. Whitelisting or Spark Ads without a separate fee
 
-Running ads through **your** account is a separate service (Phase 9). If the contract includes it, it should have a fee and a time limit.
+Running ads through **your** account is a separate service (the "Run it like a real business" phase). If the contract includes it, it should have a fee and a time limit.
 
 ### 5. Unlimited revisions or "until satisfied"
 

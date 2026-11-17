@@ -20,7 +20,7 @@ Paid jobs are different from practice: the brand's message comes first, and ever
 
 1. **List the must-says and must-not-says** from your job sheet.
 2. **Pick one problem** that matches the target buyer.
-3. **Write the four parts** (Phase 5): hook, problem, solution, CTA, with the brand's CTA.
+3. **Write the four parts** (the "Make your first videos" phase): hook, problem, solution, CTA, with the brand's CTA.
 4. **Write the hooks** asked for, using different patterns.
 5. **Check every claim** against the brief's approved claims. If a claim isn't in the brief, ask or remove it.
 6. **Read it out loud** and time it.

@@ -23,7 +23,7 @@ A good first test product passes **all eight** checks. Keep this list open for t
 | Check                       | What it means                                                                   | Why it matters for you                                                                |
 | --------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
 | 1. Solves a clear problem   | You can say in one sentence what problem it fixes or what it makes easier       | Clear problems make clear ads and clear product pages                                 |
-| 2. Easy to show on video    | The benefit is visible in 5 seconds on a phone screen                           | You will film your own videos in Phase 6                                              |
+| 2. Easy to show on video    | The benefit is visible in 5 seconds on a phone screen                           | You will film your own videos in the "Videos and organic TikTok" phase                |
 | 3. Not easy to find locally | People can't pick it up at the supermarket next door for less                   | Otherwise they have no reason to wait for delivery                                    |
 | 4. Healthy price gap        | Selling price is roughly 3 times (or more) your product plus shipping cost      | Leaves room for fees, refunds and ads (you will check exactly)                        |
 | 5. Selling price $20 to $60 | An impulse price for most people, but high enough to leave real profit per sale | Very cheap products can't pay for ads; expensive ones need trust                      |

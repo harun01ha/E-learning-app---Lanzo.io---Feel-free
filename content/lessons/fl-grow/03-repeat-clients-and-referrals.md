@@ -35,7 +35,7 @@ Track it in your client tracker with a "next check-in" date.
 
 ## Referrals
 
-- Ask after each successful project (Phase 11).
+- Ask after each successful project (the "Delivering great work" phase).
 - Make it easy: give them a sentence they can forward.
 - Thank every referrer, whether or not the referral becomes a client.
 - Refer good clients to other freelancers you trust. They often return the favour.

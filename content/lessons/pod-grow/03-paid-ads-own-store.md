@@ -53,7 +53,7 @@ Pick **one** platform for your first test:
 The **Shopify dropshipping route** in this app has a full paid ads phase: budget and stop rules, ad policies, and step-by-step test campaigns on Meta, TikTok, Google and Pinterest. Follow it with your print-on-demand numbers.
 
 ::: callout warning
-Ad platforms have strict rules on claims, copyrighted material and trademarks. Your design must pass the Phase 4 checks, and your ad must show the real product.
+Ad platforms have strict rules on claims, copyrighted material and trademarks. Your design must pass the "Find your niche" phase checks, and your ad must show the real product.
 :::
 
 ::: callout mistake

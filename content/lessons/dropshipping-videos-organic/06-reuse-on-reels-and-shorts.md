@@ -18,15 +18,15 @@ sources:
 ---
 
 ::: why
-You already did the hard part: the videos. Posting them on a second app costs a few minutes and reaches different people. It also prepares you for Phase 7: Reels is one of the places Meta ads appear, and YouTube Shorts is one of the places Google ads can appear.
+You already did the hard part: the videos. Posting them on a second app costs a few minutes and reaches different people. It also prepares you for the "Paid ads on every major platform" phase: Reels is one of the places Meta ads appear, and YouTube Shorts is one of the places Google ads can appear.
 :::
 
 ## Pick one more app
 
-| App                 | Good fit if…                                                       | Account to use                                   |
-| ------------------- | ------------------------------------------------------------------ | ------------------------------------------------ |
-| **Instagram Reels** | You may test Meta ads in Phase 7; your product suits a visual feed | A professional (business) account for your brand |
-| **YouTube Shorts**  | Your product is something people search for ("how to…", reviews)   | A YouTube channel for your brand                 |
+| App                 | Good fit if…                                                                                            | Account to use                                   |
+| ------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
+| **Instagram Reels** | You may test Meta ads in the "Paid ads on every major platform" phase; your product suits a visual feed | A professional (business) account for your brand |
+| **YouTube Shorts**  | Your product is something people search for ("how to…", reviews)                                        | A YouTube channel for your brand                 |
 
 Start with **one**. Two apps done well beat three done badly.
 

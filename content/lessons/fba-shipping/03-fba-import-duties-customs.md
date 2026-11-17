@@ -72,7 +72,7 @@ The total duty can be several layers added together:
 New tariffs can be announced at any time. That's why the broker's confirmation matters.
 
 ::: callout tip
-Some products made outside China pay no Section 301 tariff. That's one reason to compare suppliers in other countries (Phase 5), but check the full picture for each country.
+Some products made outside China pay no Section 301 tariff. That's one reason to compare suppliers in other countries (the "Find a supplier" phase), but check the full picture for each country.
 :::
 
 ## Step 3: Update your landed cost
@@ -87,13 +87,13 @@ Put your real duty into your profit sheet. Does the product still meet your targ
 
 ## Step 4: The paperwork
 
-| Item                                | What it is                                                                                  | Who handles it                         |
-| ----------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------- |
-| Commercial invoice and packing list | From your supplier: what's in the shipment and its value                                    | Supplier, checked by you               |
-| Customs bond                        | A guarantee that duties will be paid; single-entry (one shipment) or continuous (a year)    | Broker or forwarder arranges it        |
-| ISF ("10+2")                        | Security filing for **sea** shipments, due **at least 24 hours before** loading on the ship | Forwarder or broker, with your details |
-| CPSC certificate data               | Electronic filing for regulated products, from 8 July 2026 (Phase 6)                        | Broker, with data from you             |
-| Country of origin marking           | "Made in China" (or similar) on the product or package                                      | Supplier                               |
+| Item                                | What it is                                                                                           | Who handles it                         |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------- | -------------------------------------- |
+| Commercial invoice and packing list | From your supplier: what's in the shipment and its value                                             | Supplier, checked by you               |
+| Customs bond                        | A guarantee that duties will be paid; single-entry (one shipment) or continuous (a year)             | Broker or forwarder arranges it        |
+| ISF ("10+2")                        | Security filing for **sea** shipments, due **at least 24 hours before** loading on the ship          | Forwarder or broker, with your details |
+| CPSC certificate data               | Electronic filing for regulated products, from 8 July 2026 (the "Brand, safety and packaging" phase) | Broker, with data from you             |
+| Country of origin marking           | "Made in China" (or similar) on the product or package                                               | Supplier                               |
 
 ::: callout warning
 **Never under-declare** the value of your goods to pay less duty, even if a forwarder suggests it. Penalties can be far higher than the duty saved, and they fall on you as the importer.

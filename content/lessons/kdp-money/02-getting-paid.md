@@ -57,7 +57,7 @@ Amounts below a threshold roll over to the next month.
 If you're paid in a different currency from the sale, Amazon converts it at its own exchange rate. Getting paid in the **sale currency** (for example a USD account for Amazon.com) avoids this conversion, if your bank can receive it.
 
 ::: callout tip
-Check that your bank details and tax interview (Phase 3) are complete before launch. Payments can be held if something is missing.
+Check that your bank details and tax interview (the "Rules and set-up" phase) are complete before launch. Payments can be held if something is missing.
 :::
 
 ::: checklist Payments ready

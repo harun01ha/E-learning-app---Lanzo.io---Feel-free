@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Checklist is ours; ties to handover lessons in Phases 5 and 6. Reviewed 2026-11-07.
+verifyNotes: "Checklist is ours; ties to handover lessons in the Skill track: vibe coding websites and tools (optional) and Skill track: AI automation (optional) phases. Reviewed 2026-11-07."
 sources: []
 ---
 
@@ -26,7 +26,7 @@ How a project ends is what clients remember. A clean handover with everything or
 6. **Remove your access** to their tools, unless you have an ongoing agreement.
 7. **Archive:** keep a copy of your work and agreement for your records (and for your portfolio, if permitted).
 8. **Close the contract** on the marketplace, if used.
-9. **Next step:** offer the care plan or next project (Phase 13).
+9. **Next step:** offer the care plan or next project (the "Run it like a real business" phase).
 
 ## Sign-off message
 

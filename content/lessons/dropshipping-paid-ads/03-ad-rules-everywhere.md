@@ -38,16 +38,16 @@ Every platform reviews your ad **and the page it links to**. A rejected ad costs
 
 ## Rules all platforms share
 
-| Rule                               | What it means for you                                                                                          |
-| ---------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| **No exaggerated claims**          | Don't promise results the product can't deliver. TikTok's policy bans ads that "promise or exaggerate results" |
-| **No misleading before-and-after** | Before-and-after that exaggerates results is banned; for health and body products, often any before-and-after  |
-| **Ad and page must match**         | Same product, same price, same offer. An ad saying "50% off" when the page says 30% gets rejected              |
-| **No restricted products**         | The product groups from the "Products to avoid" lesson are restricted or banned on every platform              |
-| **No personal attacks or shaming** | Don't suggest the viewer has a problem with their body, money or life ("Are you overweight?")                  |
-| **Working, honest landing page**   | The page must load, work on phones, show contact details and policies, and have a working checkout             |
-| **No fake buttons or tricks**      | No fake "play" or "close" buttons in the video, no misleading pop-ups                                          |
-| **Own your content**               | Use your own videos and licensed music (lessons 6.1 and 6.3)                                                   |
+| Rule                               | What it means for you                                                                                                   |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| **No exaggerated claims**          | Don't promise results the product can't deliver. TikTok's policy bans ads that "promise or exaggerate results"          |
+| **No misleading before-and-after** | Before-and-after that exaggerates results is banned; for health and body products, often any before-and-after           |
+| **Ad and page must match**         | Same product, same price, same offer. An ad saying "50% off" when the page says 30% gets rejected                       |
+| **No restricted products**         | The product groups from the "Products to avoid" lesson are restricted or banned on every platform                       |
+| **No personal attacks or shaming** | Don't suggest the viewer has a problem with their body, money or life ("Are you overweight?")                           |
+| **Working, honest landing page**   | The page must load, work on phones, show contact details and policies, and have a working checkout                      |
+| **No fake buttons or tricks**      | No fake "play" or "close" buttons in the video, no misleading pop-ups                                                   |
+| **Own your content**               | Use your own videos and licensed music (the lessons "Film your own videos with the sample" and "Editing on your phone") |
 
 ## Check your ad before you submit it
 
@@ -57,7 +57,7 @@ Every platform reviews your ad **and the page it links to**. A rejected ad costs
 - No health, income or body-shaming claim
 - The price and any offer in the ad match the product page exactly
 - The product page loads fast on a phone and checkout works
-- Contact details, shipping and refund policies are visible (lessons 5.5 and 5.6)
+- Contact details, shipping and refund policies are visible (the lessons "Earning trust without tricks" and "Policy pages")
 - Music is from a commercial library or my own sound
 - No other brand's logo or name in the video
   :::

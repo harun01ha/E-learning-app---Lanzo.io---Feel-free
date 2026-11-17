@@ -30,7 +30,7 @@ A chatbot for an imaginary business (label it as practice) that:
 
 ## Steps
 
-1. **Write the knowledge base:** a clear document with the 20 to 30 questions from your Phase 4 assignment and their answers. Keep facts in one place.
+1. **Write the knowledge base:** a clear document with the 20 to 30 questions from your the "Choose your niche, with AI in mind" phase assignment and their answers. Keep facts in one place.
 2. **Choose a build method:** a no-code chatbot platform, or an n8n or Make workflow with a chat trigger and an AI step.
 3. **Write the instructions:**
    - "You are the AI assistant for [business]. Say you are an AI assistant in your first message."
@@ -39,7 +39,7 @@ A chatbot for an imaginary business (label it as practice) that:
    - "Keep answers under 80 words."
 4. **Connect the knowledge base** using the tool's document or knowledge feature.
 5. **Add handover:** a contact link, or a step that emails the team with the user's question and contact.
-6. **Embed** it on your practice website from Phase 5, if you did that track.
+6. **Embed** it on your practice website from the "Skill track: vibe coding websites and tools (optional)" phase, if you did that track.
 
 ## The 30-question test
 

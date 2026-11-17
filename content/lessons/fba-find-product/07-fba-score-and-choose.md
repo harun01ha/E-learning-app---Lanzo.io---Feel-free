@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: "Scoring weights and pass marks are this course's guidelines. Profit targets (20% margin after ads, 100% ROI) as in Phase 3, in line with Brand Builder University's checklist. Checked 2026-11-06."
+verifyNotes: "Scoring weights and pass marks are this course's guidelines. Profit targets (20% margin after ads, 100% ROI) as in the How Amazon FBA works phase, in line with Brand Builder University's checklist. Checked 2026-11-06."
 sources:
   - {
       label: "Brand Builder University: Amazon FBA checklist",
@@ -46,10 +46,10 @@ Multiply each score by its weight and add them up. The best possible score is 55
 
 ## Step 3: Run the profit sheet
 
-For your top 2 or 3 ideas, fill in a row on your FBA profit sheet from Phase 3:
+For your top 2 or 3 ideas, fill in a row on your FBA profit sheet from the "How Amazon FBA works" phase:
 
 - **Price:** the typical page-one price you'll match.
-- **Landed cost:** a rough guess for now. A common rule of thumb is that the factory price is often about 10% to 25% of the Amazon price, but it varies a lot. You'll replace it with real quotes in Phase 5.
+- **Landed cost:** a rough guess for now. A common rule of thumb is that the factory price is often about 10% to 25% of the Amazon price, but it varies a lot. You'll replace it with real quotes in the "Find a supplier" phase.
 - **Fees:** from the Revenue Calculator, using a similar competitor's size and weight.
 
 Keep only ideas with at least **20% margin after ads** and **100% ROI**.
@@ -60,7 +60,7 @@ If two ideas are close, choose the **smaller and simpler** one. Your first produ
 
 ## Step 4: Choose and write it down
 
-Write a short **product brief** for your winner. You'll send it to suppliers in Phase 5:
+Write a short **product brief** for your winner. You'll send it to suppliers in the "Find a supplier" phase:
 
 - Product type and main search term
 - Target price

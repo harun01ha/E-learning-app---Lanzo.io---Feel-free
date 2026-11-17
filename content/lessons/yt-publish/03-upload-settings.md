@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Made for kids (YouTube Help 9528076): creators must set audience for every video under the FTC agreement and COPPA; creators are responsible; wrong settings can have consequences on YouTube and legal consequences; family-friendly doesn't by itself mean made for kids; cards and end screens unavailable on made-for-kids videos (6140493, 6388789). AI use setting in Attributes (14328491). Paid promotion (154235): tick for branded content, sponsorships, endorsements; adds a label at the start. Thumbnail and captions per Phase 6. Upload order and checks are ours. Checked 2026-11-07."
+verifyNotes: "Made for kids (YouTube Help 9528076): creators must set audience for every video under the FTC agreement and COPPA; creators are responsible; wrong settings can have consequences on YouTube and legal consequences; family-friendly doesn't by itself mean made for kids; cards and end screens unavailable on made-for-kids videos (6140493, 6388789). AI use setting in Attributes (14328491). Paid promotion (154235): tick for branded content, sponsorships, endorsements; adds a label at the start. Thumbnail and captions per the Make your first video phase. Upload order and checks are ours. Checked 2026-11-07."
 sources:
   - {
       label: "YouTube Help: Set your channel or video's audience",
@@ -48,7 +48,7 @@ In YouTube Studio, click **Create > Upload video** and pick your exported file. 
 **Show more**
 
 - **Paid promotion:** tick if the video has a sponsor, a paid mention or a free product you were given in exchange for a mention. YouTube shows a label at the start.
-- **AI use** (in the attributes area): Yes if there's realistic AI content or AI music (Phase 2 and Phase 7).
+- **AI use** (in the attributes area): Yes if there's realistic AI content or AI music (the "Faceless content rules" phase and the "Make visuals with AI video: Google Flow and Higgsfield" phase).
 - **Automatic chapters:** leave on, or off if you wrote your own
 - **Tags:** a few
 - **Language** and **caption certification:** your video's language
@@ -62,7 +62,7 @@ Under Show more: paid promotion and altered or synthetic (AI) content.
 
 **Video elements:** captions, end screen and cards (next lesson).
 
-**Checks:** YouTube scans for **copyright** matches before you publish. If something is found, fix it now (Phase 2).
+**Checks:** YouTube scans for **copyright** matches before you publish. If something is found, fix it now (the "Faceless content rules" phase).
 
 **Visibility:** Private, Unlisted, Public or **Schedule**.
 

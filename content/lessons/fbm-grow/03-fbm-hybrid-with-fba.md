@@ -40,7 +40,7 @@ You can have an **FBA offer** and an **FBM offer** for the same product, each wi
 | Seasonal, big peak                 | FBA for the peak, FBM the rest of the year |
 | Needs Vine for first reviews       | A small FBA batch                          |
 
-Put each product in both tabs of your sheet (Phase 3) with real numbers before you decide.
+Put each product in both tabs of your sheet (the "How Amazon FBM works" phase) with real numbers before you decide.
 
 ## Three common ways to combine them
 

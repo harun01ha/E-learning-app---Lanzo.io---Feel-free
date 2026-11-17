@@ -38,7 +38,7 @@ Add up the scores. The maximum is 30.
 
 - **Pick the highest total.** If two are tied, pick the one you understand better.
 - **Safe must be 4 or 5.** Any niche that scores 3 or less on Safe is out, whatever its total. This is our course rule.
-- **Keep your runner-up.** Write it down. If your first niche gets no views after your visitor test (Phase 8), it's your next try.
+- **Keep your runner-up.** Write it down. If your first niche gets no views after your visitor test (the "Get your first visitors" phase), it's your next try.
 
 ::: callout tip
 A score of around 20 or more is a good start. Nobody finds a perfect 30.

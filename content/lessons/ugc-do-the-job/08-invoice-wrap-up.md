@@ -45,7 +45,7 @@ Rules for testimonials:
 
 Brands test ads, then need new ones. A good moment to follow up:
 
-> Hi [name], hope the videos are doing well! If you're planning new ads, I have ideas for three new hooks for [product], and I can offer a monthly pack (Phase 9). Want me to send them?
+> Hi [name], hope the videos are doing well! If you're planning new ads, I have ideas for three new hooks for [product], and I can offer a monthly pack (the "Run it like a real business" phase). Want me to send them?
 
 ### 5. Ask how the videos performed
 
@@ -53,7 +53,7 @@ Brands don't always share, but when they do, you learn what works. Never publish
 
 ## Record the job
 
-In your tracker: date, client, package, value, hours spent, usage end date, testimonial yes/no. Phase 9 uses these numbers.
+In your tracker: date, client, package, value, hours spent, usage end date, testimonial yes/no. The "Run it like a real business" phase uses these numbers.
 
 ::: callout mistake
 Disappearing after delivery. Brands work with many creators; the one who checks in with fresh ideas gets the next brief.

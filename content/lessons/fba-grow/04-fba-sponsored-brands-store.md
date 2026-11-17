@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Store is free; the example test below budgets $140"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Stores and Sponsored Brands are available to sellers enrolled in Brand Registry; Sponsored Brands formats are collection, Store spotlight (up to three Store pages) and video (6 to 45 seconds); new-to-brand covers first-time brand buyers over 12 months; Stores are free and reviewed before going live (Amazon Ads). Break-even ACoS about 42% from the Phase 3 example. Test budget and stop rules are this course's guidelines and an example, not a recommendation for every product. Checked 2026-11-06."
+verifyNotes: "Stores and Sponsored Brands are available to sellers enrolled in Brand Registry; Sponsored Brands formats are collection, Store spotlight (up to three Store pages) and video (6 to 45 seconds); new-to-brand covers first-time brand buyers over 12 months; Stores are free and reviewed before going live (Amazon Ads). Break-even ACoS about 42% from the How Amazon FBA works phase example. Test budget and stop rules are this course's guidelines and an example, not a recommendation for every product. Checked 2026-11-06."
 sources:
   - {
       label: "Amazon Ads: Sponsored Brands",
@@ -23,12 +23,12 @@ sources:
 ---
 
 ::: why
-Sponsored Products (Phase 9) shows one product at a time. Sponsored Brands shows your **brand**: logo, headline and several products or a video, often at the top of search. With a second product or variations, it helps shoppers see a range instead of a single listing.
+Sponsored Products (the "Launch" phase) shows one product at a time. Sponsored Brands shows your **brand**: logo, headline and several products or a video, often at the top of search. With a second product or variations, it helps shoppers see a range instead of a single listing.
 :::
 
 ## Before you start
 
-- You're enrolled in **Brand Registry** (Phase 7). Both Stores and Sponsored Brands need it.
+- You're enrolled in **Brand Registry** (the "Seller account and listing" phase). Both Stores and Sponsored Brands need it.
 - Your Sponsored Products campaigns are profitable or close to it.
 - You know your **break-even ACoS**. For the example product it's about **42%**.
 

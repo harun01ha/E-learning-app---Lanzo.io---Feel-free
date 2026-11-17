@@ -44,7 +44,7 @@ KDP's link rules don't mention author websites or newsletters directly. To stay 
 2. **Honest review line:** _"If this book helped you, a short review on Amazon helps other readers find it."_
 3. **Next step that fits the rules:**
    - Your next or related book on Amazon (link it), and
-   - **Follow the author** on Amazon (your Author Central page, Phase 8) so Amazon tells them about new books, and
+   - **Follow the author** on Amazon (your Author Central page, the "Publish your book" phase) so Amazon tells them about new books, and
    - Your book's social page, where you can mention your newsletter.
 4. **Printable extras:** if your book has worksheets, link to a page where readers can download them **without giving an email address**.
 

@@ -18,7 +18,7 @@ For many freelancers the first client comes from someone they already know, or s
 
 ## Who to tell first
 
-Use your network list from Phase 3. Start with:
+Use your network list from the "How freelancing works in 2026" phase. Start with:
 
 1. People who own or run a business in your target niche
 2. Former colleagues and managers

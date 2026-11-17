@@ -71,7 +71,7 @@ Choose a shipping option **with tracking** for every order. With tracking you ca
 - prove delivery if a customer opens a chargeback, and
 - spot a supplier that is getting slower.
 
-Most supplier apps send the tracking number back to Shopify automatically, and Shopify emails it to the customer. Check that this happens on your test order in Phase 5.
+Most supplier apps send the tracking number back to Shopify automatically, and Shopify emails it to the customer. Check that this happens on your test order in the "Build the store" phase.
 
 ::: callout tip
 Keep a simple log of every order: order date, date shipped, tracking number, delivery date. After 10 orders you will know your real delivery time far better than any supplier page.

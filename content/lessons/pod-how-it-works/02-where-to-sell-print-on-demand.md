@@ -74,7 +74,7 @@ Don't open five channels at once. Each one has its own listings, rules and messa
 :::
 
 ::: callout warning
-A marketplace can change its fees or rules, or suspend a shop that breaks them. That's the price of free visitors. Read Etsy's seller rules before you list (Phase 7), and keep your design files backed up so you never depend on one place.
+A marketplace can change its fees or rules, or suspend a shop that breaks them. That's the price of free visitors. Read Etsy's seller rules before you list (the "Open your Etsy shop" phase), and keep your design files backed up so you never depend on one place.
 :::
 
 ::: check Why start on a marketplace like Etsy instead of your own store?

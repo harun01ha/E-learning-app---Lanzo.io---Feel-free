@@ -36,7 +36,7 @@ Running out of stock stops sales, loses your ranking and can trigger a fee. Too 
 **Reorder point (units) = daily sales × total lead time (days) + safety stock**
 
 - **Daily sales:** average of the last 30 days
-- **Total lead time:** production + shipping + customs + Amazon check-in. From Phase 5 and 8, often 60 to 90 days for sea freight
+- **Total lead time:** production + shipping + customs + Amazon check-in. From the "Find a supplier" and "Ship to Amazon" phases, often 60 to 90 days for sea freight
 - **Safety stock:** a buffer for delays, our guideline: 2 to 3 weeks of sales
 
 ### Example (example numbers)

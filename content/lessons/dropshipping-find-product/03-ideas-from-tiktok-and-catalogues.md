@@ -49,7 +49,7 @@ Two warnings:
 
 ## Source 3: supplier catalogues
 
-Supplier platforms list thousands of products with prices and shipping times. You will compare suppliers properly in Phase 4. For now, browse one or two catalogues (for example AliExpress or a dropshipping supplier app) to:
+Supplier platforms list thousands of products with prices and shipping times. You will compare suppliers properly in the "Supplier and delivery" phase. For now, browse one or two catalogues (for example AliExpress or a dropshipping supplier app) to:
 
 - find ideas in your chosen categories,
 - see the **product cost** and **shipping cost to your country**, and

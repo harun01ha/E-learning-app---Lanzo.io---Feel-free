@@ -52,7 +52,7 @@ Have these four things next to you. With them, the sign-up takes about ten minut
 
 - **A business email address** you will keep. A new Gmail made only for the business is fine for now. Don't use a work email from another job.
 - **Your phone**, with an authenticator app installed (Google Authenticator and Microsoft Authenticator are both free). You need it in step 3.
-- **Your selling country** from Phase 2. It decides your currency.
+- **Your selling country** from the "Your country and its rules" phase. It decides your currency.
 - **A payment card.** Shopify asks for it when you pick a plan, even while the trial is running.
 
 ::: callout tip
@@ -79,7 +79,7 @@ Shopify asks a few questions to prepare your store. None of them locks you in.
 
 1. **What do you plan to sell?** Choose physical products. If dropshipping is offered as an option, tick it.
 2. **Where will you sell?** Choose an online store. Skip social media and in-person selling for now.
-3. **Where is your business located?** Pick your **selling country** from Phase 2. This sets your default currency and taxes, so get this one right.
+3. **Where is your business located?** Pick your **selling country** from the "Your country and its rules" phase. This sets your default currency and taxes, so get this one right.
 4. Any other question: choose **Skip**. You can set everything later.
 
 **You know it worked when** you land in the Shopify admin: a page with a menu on the left that starts with **Home**, **Orders** and **Products**.

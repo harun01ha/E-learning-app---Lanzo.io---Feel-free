@@ -23,7 +23,7 @@ sources:
 ---
 
 ::: why
-Taxes sound scary, but on Etsy a big part is handled for you. The trick is knowing exactly which part, so you don't pay twice or miss what's yours. This lesson builds on "Selling to the US" and "Selling to the EU" from Phase 2.
+Taxes sound scary, but on Etsy a big part is handled for you. The trick is knowing exactly which part, so you don't pay twice or miss what's yours. This lesson builds on "Selling to the US" and "Selling to the EU" from the "Your country and its rules" phase.
 :::
 
 ## US sales tax
@@ -42,10 +42,10 @@ It depends on **where your item ships from** and **where you're based**.
 | You're based **outside the EU**, item ships from **inside the EU** to an EU buyer | **Etsy** charges and pays the VAT                   |
 | You're based **in the EU** and must charge VAT                                    | **You**: prices must include VAT, and you report it |
 
-If you're an EU seller and your sales to other EU countries stay **below €10,000 a year**, you may be able to charge your home country's VAT. Above that, the One-Stop Shop (OSS) lets you pay other EU countries' VAT in one return. Phase 2's "Selling to the EU" explains registering for VAT.
+If you're an EU seller and your sales to other EU countries stay **below €10,000 a year**, you may be able to charge your home country's VAT. Above that, the One-Stop Shop (OSS) lets you pay other EU countries' VAT in one return. The "Your country and its rules" phase's "Selling to the EU" explains registering for VAT.
 
 ::: callout warning
-**New EU charges on imports.** For packages coming from **outside the EU**, Etsy lists a €3 customs duty per item on orders under €150 from 1 July 2026, and a €2 handling fee per item from 1 November 2026. This is one more reason to print **inside the EU** for EU buyers (Phase 6, lesson 4).
+**New EU charges on imports.** For packages coming from **outside the EU**, Etsy lists a €3 customs duty per item on orders under €150 from 1 July 2026, and a €2 handling fee per item from 1 November 2026. This is one more reason to print **inside the EU** for EU buyers (the "Products, printers and samples" phase, lesson 4).
 :::
 
 ## What's always your job

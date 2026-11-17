@@ -26,7 +26,7 @@ The most common beginner mistake is to see a bestselling book and make the same 
 The leaders prove that buyers want this **kind** of book. Your job is to serve part of that demand in a way the leaders don't. Three questions:
 
 1. **Is it different?** A new theme, audience, format or promise.
-2. **Does it look different?** Next to the others in search results, does your cover stand out (Phase 7)?
+2. **Does it look different?** Next to the others in search results, does your cover stand out (the "Cover design" phase)?
 3. **Is it better?** For the buyer you chose, is it clearly more useful, fun or complete?
 
 ## Ways to find an angle

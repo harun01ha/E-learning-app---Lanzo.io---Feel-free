@@ -18,7 +18,7 @@ sources:
 ---
 
 ::: why
-Your product package (Phase 6) protects the product on a shelf. The shipping package protects it in a carrier's network, where parcels are thrown, stacked and dropped. Too little protection means damage and returns; too much box means paying to ship air.
+Your product package (the "Brand, safety and packaging" phase) protects the product on a shelf. The shipping package protects it in a carrier's network, where parcels are thrown, stacked and dropped. Too little protection means damage and returns; too much box means paying to ship air.
 :::
 
 ## Mailer or box?

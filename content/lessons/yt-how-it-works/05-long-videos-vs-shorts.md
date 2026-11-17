@@ -42,7 +42,7 @@ From **1 February 2027**, YouTube says creators need **10 million qualified Shor
 ## Our approach for this route
 
 1. **Long videos are the main product.** They build watch hours, trust and income.
-2. **Shorts are a trailer.** Cut one to three Shorts from each long video (Phase 8 shows how), each with a strong standalone point.
+2. **Shorts are a trailer.** Cut one to three Shorts from each long video (the "Upload and publish" phase shows how), each with a strong standalone point.
 3. **Don't judge your channel by Shorts views.** A Short with 50,000 views may bring very few people to your long videos.
 
 ## Shorts rules to know
