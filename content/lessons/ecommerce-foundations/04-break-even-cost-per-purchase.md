@@ -44,6 +44,47 @@ Lower margins need much higher ROAS. A product with $8 profit before ads on a $4
 
 Breaking even pays for nothing: not your time, not the failed tests. Set a **target cost per purchase** below break-even. Many sellers aim to keep a part of the profit before ads, for example a third. In the example, that would be a target of about $14 per sale. Pick your own and write it down.
 
+## Add them to your sheet
+
+You need your profit sheet from the last lesson, and five minutes.
+
+::: step 1. Add three columns
+
+1. Open your profit sheet.
+2. In row 1, type three new names: **N1** Break-even cost per purchase, **O1** Break-even ROAS, **P1** Target cost per purchase.
+
+**You know it worked when** row 1 has 16 column names.
+:::
+
+::: step 2. Add the three formulas
+In the example row (row 2), click each cell, type the formula and press Enter.
+
+| Cell | Formula   | What it does                                           |
+| ---- | --------- | ------------------------------------------------------ |
+| N2   | `=L2`     | The most you can pay in ads for one sale               |
+| O2   | `=B2/L2`  | The ROAS at which you neither win nor lose             |
+| P2   | `=L2*2/3` | Your target: you keep a third of the profit before ads |
+
+If you chose a different target than "keep a third", change the formula in P2. To keep half, type `=L2/2`.
+
+**You know it worked when** N2 shows **21.03**, O2 shows about **1.9** and P2 shows about **14.02**.
+:::
+
+::: step 3. Copy them to your own product
+
+1. Select N2, O2 and P2 and copy them.
+2. Paste them into the same columns of row 3, the product you added in the last lesson.
+3. Read the three numbers, and say them as sentences: "I can pay up to $… for a sale. Below a ROAS of … I lose money. I aim to pay $… or less."
+
+**You know it worked when** you can say those three sentences for your own product.
+:::
+
+## If something goes wrong
+
+- **O2 shows an error.** L2 is empty or zero. Fix the profit before ads first.
+- **Your break-even ROAS is above 3.** The margin is thin. That product is hard to make work with ads; keep it in mind when you choose a product.
+- **Your break-even cost per purchase is under $10.** Very few stores get a sale that cheaply. Look for a higher price, a bundle or a different product.
+
 ::: callout warning
 Your first days of ads usually cost more per sale than later, while the platform learns. Don't panic on day one, and don't ignore it on day ten. A later phase gives you clear stop rules.
 :::
