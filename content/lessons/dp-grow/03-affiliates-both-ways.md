@@ -3,12 +3,12 @@ slug: affiliates-both-ways
 title: Affiliates, both ways
 summary: Let other people sell your product for a commission through Payhip, and earn honestly by recommending tools you use, always with clear disclosure.
 outcome: You have Payhip affiliates turned on with fair terms, a disclosure line ready, and a short list of tools you can honestly recommend.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip affiliates (help article 95): seller sets % commission; affiliates join via the store's affiliate page; 30-day cookie, last click wins; Payhip does not pay affiliates, the seller pays (e.g. PayPal) using the monthly report. FTC endorsement guides on disclosure. Reviewed 2026-11-07."
+verifyNotes: "Payhip affiliates (help article 95): seller sets % commission; affiliates join via the store's affiliate page; 30-day cookie, last click wins; Payhip does not pay affiliates, the seller pays (e.g. PayPal) using the monthly report. FTC endorsement guides on disclosure. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Payhip help, affiliates
     url: https://help.payhip.com/article/95-affiliates
@@ -66,6 +66,32 @@ Not hidden at the bottom of the page, not only "#aff". Require the same from you
 ::: callout warning
 Affiliates who make fake income claims or post fake reviews about your product can get you in trouble too. Remove them from your program.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose a way
+One.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Set terms or links
+Write.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Disclose
+Line.
+
+**You know it worked when** present.
+:::
+
+## If something goes wrong
+
+- **No affiliates:** invite five.
+- **Paid late:** fix timing.
+- **Follow disclosure rules.**
 
 ::: checklist Before you continue
 

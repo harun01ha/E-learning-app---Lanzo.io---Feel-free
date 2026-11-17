@@ -3,12 +3,12 @@ slug: outline-with-ai
 title: "Outline it with AI: talk it out, then structure it"
 summary: Dump everything you know about the problem into an AI chat, by voice or text, then ask it to turn your notes into a clear outline that you edit and approve.
 outcome: You have an outline of your product, built from your own knowledge, ready to build from.
-estMinutes: 40
+estMinutes: 35
 difficulty: easy
 estCostText: Free (any AI chat tool)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: '"Brain dump, then outline" method adapted from source video 3 (research only). Prompts are ours and tool-agnostic. Reviewed 2026-11-07.'
+verifyNotes: "''Brain dump, then outline' method adapted from source video 3 (research only). Prompts are ours and tool-agnostic. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -62,6 +62,32 @@ A good first product is **shorter** than the first outline. For each section ask
 ::: callout warning
 Watch for [GAP] notes and anything the AI added that you don't know to be true. Don't keep a section you can't check yourself.
 :::
+
+## Do it, step by step
+
+::: step 1. Brain dump
+15 minutes.
+
+**You know it worked when** notes.
+:::
+
+::: step 2. Ask for an outline
+AI.
+
+**You know it worked when** outline.
+:::
+
+::: step 3. Question it
+Edit.
+
+**You know it worked when** final outline.
+:::
+
+## If something goes wrong
+
+- **Generic outline:** add experience.
+- **Too long:** cut.
+- **Own the final.**
 
 ::: checklist Before you continue
 

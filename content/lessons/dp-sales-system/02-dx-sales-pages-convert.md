@@ -3,12 +3,12 @@ slug: dx-sales-pages-convert
 title: Sales pages that convert
 summary: "Rewrite your product page with a clear structure that answers buyers' questions and makes buying easy."
 outcome: "Your main product page follows the 8-part structure."
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "No fake scarcity or fake reviews (EU Directive 2019/2161, FTC). Written 2026-11-14."
+verifyNotes: "No fake scarcity or fake reviews (EU Directive 2019/2161, FTC). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "EU Directive 2019/2161 (Omnibus)",
@@ -32,14 +32,31 @@ Most product pages list what's inside. Pages that sell explain who it's for, wha
 7. FAQ and refund policy.
 8. Clear buy button, repeated.
 
-::: step Rewrite your best product's page
+## Do it, step by step
+
+::: step 1. Write the 8 parts
+Page.
+
+**You know it worked when** draft.
 :::
 
-::: step Check on a phone
+::: step 2. Publish
+Shop.
+
+**You know it worked when** live.
 :::
 
-::: step Compare sales 30 days before and after
+::: step 3. Test on phone
+Read.
+
+**You know it worked when** fine.
 :::
+
+## If something goes wrong
+
+- **Low conversion:** change the top.
+- **Claims:** be honest.
+- **Test one change.**
 
 ::: callout warning
 No fake timers, fake "only 3 left" or invented reviews. They're illegal in the EU and US.

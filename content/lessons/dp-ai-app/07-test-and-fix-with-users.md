@@ -3,12 +3,12 @@ slug: test-and-fix-with-users
 title: Test and fix with real users
 summary: Invite a small group of real users for two to four weeks, watch how they use the app, fix what breaks, and only then open it to paying customers.
 outcome: Your app has been used by at least three real people for two weeks and you've fixed the main problems.
-estMinutes: 45
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Beta method and durations are our guidelines. Reviewed 2026-11-07.
+verifyNotes: "Beta method and durations are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -51,6 +51,32 @@ A guide is tested in an hour. An app is only tested when people use it over days
 ::: callout tip
 Ask testers the "would you pay" question with a real choice: "Would you pay $7 a month, or would you prefer a $49 one-time version?" Their answers help you price it.
 :::
+
+## Do it, step by step
+
+::: step 1. Invite five testers
+Send them the link.
+
+**You know it worked when** five accepted.
+:::
+
+::: step 2. Watch and note
+Record where they get stuck.
+
+**You know it worked when** a list exists.
+:::
+
+::: step 3. Fix in order
+Most serious first.
+
+**You know it worked when** top three fixed.
+:::
+
+## If something goes wrong
+
+- **Testers silent:** ask direct questions.
+- **Too many bugs:** pause new features.
+- **Say thank you.**
 
 ::: checklist Before you continue
 

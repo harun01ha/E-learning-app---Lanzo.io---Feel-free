@@ -3,12 +3,12 @@ slug: printables-and-planners
 title: Printables and planners
 summary: Printables are quick to make and popular, which also makes them crowded. Win with a specific buyer, a useful set and good print quality.
 outcome: You can make a printable set that prints well and stands out from cheap generic ones.
-estMinutes: 30
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Print sizes (A4 for the EU, US Letter for the US) and set guidance are our guidelines. Reviewed 2026-11-07.
+verifyNotes: "Print sizes (A4 for the EU, US Letter for the US) and set guidance are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -44,6 +44,32 @@ Include a "how to print" page: paper size, "actual size" or "fit to page", doubl
 ::: callout tip
 Offer a version that works on tablets with note-taking apps (a PDF with links between pages, sometimes called a "digital planner"). Check how it looks in a free PDF annotation app first.
 :::
+
+## Do it, step by step
+
+::: step 1. Plan a set
+Several pages.
+
+**You know it worked when** list.
+:::
+
+::: step 2. Design
+Print-ready.
+
+**You know it worked when** done.
+:::
+
+::: step 3. Test printing
+Print one page.
+
+**You know it worked when** looks right.
+:::
+
+## If something goes wrong
+
+- **Margins cut off:** add margins.
+- **Colours differ:** test.
+- **Make it easy to print.**
 
 ::: checklist Before you continue
 

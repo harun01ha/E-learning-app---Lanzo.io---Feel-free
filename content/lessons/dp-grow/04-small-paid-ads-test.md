@@ -3,12 +3,12 @@ slug: small-paid-ads-test
 title: "Optional: a small paid ads test"
 summary: Only after your product sells without ads, run one small, capped ad test on one platform with stop rules decided in advance.
 outcome: You know whether you're ready for ads and, if you are, have a written test plan with a budget cap and stop rules.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Example test budget you choose and cap in advance; never money you can't afford to lose
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Meta health and wellness ad restrictions (transparency.meta.com). Test budget, duration and stop thresholds are our guidelines and examples, not platform rules. No income claims. Reviewed 2026-11-07."
+verifyNotes: "Meta health and wellness ad restrictions (transparency.meta.com). Test budget, duration and stop thresholds are our guidelines and examples, not platform rules. No income claims. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Meta advertising standards, health and wellness
     url: https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness
@@ -68,6 +68,32 @@ Compare cost per sale with your profit per sale (price minus fees). If ads cost 
 ::: callout warning
 Never put ads on a credit card you can't pay off, and never increase the budget because you "feel close". Follow your written stop rules.
 :::
+
+## Do it, step by step
+
+::: step 1. Check readiness
+Guidelines.
+
+**You know it worked when** yes or no.
+:::
+
+::: step 2. Set a cap
+Amount.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Run a small test
+One platform.
+
+**You know it worked when** ad runs.
+:::
+
+## If something goes wrong
+
+- **Spend with no sales:** stop.
+- **Rules:** follow platform policy.
+- **Only spend what you can lose.**
 
 ::: checklist Before you continue
 

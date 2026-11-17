@@ -3,12 +3,12 @@ slug: privacy-and-security-for-ai-apps
 title: "Privacy and security: keys, user data and health data"
 summary: AI-built apps have exposed users' data when database access rules were missing. Check your app's security before real people sign up, collect as little data as possible, and take extra care with health data.
 outcome: Your app has access rules on its data, no exposed secret keys, a privacy notice and only the data it needs.
-estMinutes: 40
+estMinutes: 35
 difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "CVE-2025-48757 (published 30 May 2025): insufficient row-level security in apps generated with Lovable let attackers read or write tables; Lovable disputes the description. Supabase docs: tables exposed to the browser need Row Level Security. GDPR: health data is a special category (Article 9). General information, not legal advice. Reviewed 2026-11-07."
+verifyNotes: "CVE-2025-48757 (published 30 May 2025): insufficient row-level security in apps generated with Lovable let attackers read or write tables; Lovable disputes the description. Supabase docs: tables exposed to the browser need Row Level Security. GDPR: health data is a special category (Article 9). General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "CVE-2025-48757 record (Intruder CVE monitor)"
     url: https://cvemon.intruder.io/cves/CVE-2025-48757
@@ -60,6 +60,32 @@ Before launch, publish a privacy notice that says what you collect, why, which s
 ::: callout warning
 If you find a security problem after launch, fix it straight away, check whether data was exposed, and get advice on whether you must tell users or authorities.
 :::
+
+## Do it, step by step
+
+::: step 1. Run the four checks
+Go through the list.
+
+**You know it worked when** four ticks.
+:::
+
+::: step 2. Reduce data
+Remove fields you do not need.
+
+**You know it worked when** fewer fields.
+:::
+
+::: step 3. Write a privacy notice
+Short and honest.
+
+**You know it worked when** it is on your site.
+:::
+
+## If something goes wrong
+
+- **Key in the page code:** move it to a server setting and replace the key.
+- **Health data:** get professional advice.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

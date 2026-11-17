@@ -3,12 +3,12 @@ slug: dx-collaborations-podcasts
 title: Collaborations and podcast guesting
 summary: "Reach new audiences by teaming up with creators and appearing on podcasts in your niche."
 outcome: "You've pitched 5 collaborations or podcasts."
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Disclose paid collaborations. Written 2026-11-14."
+verifyNotes: "Disclose paid collaborations. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -35,11 +35,31 @@ Growing alone is slow. Someone else's audience that already trusts them can beco
 
 Short, about them: what you'll teach their audience, why you, link to proof.
 
-::: step List 10 creators or podcasts
+## Do it, step by step
+
+::: step 1. List ten targets
+Podcasts.
+
+**You know it worked when** list.
 :::
 
-::: step Pitch 5
+::: step 2. Write the pitch
+Short.
+
+**You know it worked when** written.
 :::
+
+::: step 3. Send five
+Pitch.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **No reply:** follow up.
+- **Rejected:** fine.
+- **Be useful.**
 
 ::: checklist Collaborations
 

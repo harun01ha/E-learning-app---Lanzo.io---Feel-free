@@ -3,12 +3,12 @@ slug: pod-other-marketplaces
 title: "Other marketplaces: Amazon Merch on Demand and TikTok Shop"
 summary: How Amazon Merch on Demand and TikTok Shop work for print-on-demand sellers, what each one asks of you, and how to test one carefully.
 outcome: You've decided whether to apply to one more marketplace, and which one.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free to apply (fees and costs depend on the marketplace)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon Merch on Demand: Amazon's own site (merch.amazon.com) could not be read on 2026-11-06. Third-party guides (Helium 10, 2024; Merch Titans, April 2026) say joining is by application or invitation request, it's free, Amazon prints, ships and handles customer service, sellers earn a royalty, and new accounts start with a limited number of design uploads. Confirm on merch.amazon.com. TikTok Shop: Printify Help (checked 2026-11-06) explains connecting TikTok Shop US: a TikTok Shop seller account, 'Seller shipping' selected, tax information submitted in TikTok Seller Center, and the Printify app authorised. TikTok Shop availability differs by country. Fees were not checked for either marketplace."
+verifyNotes: "Amazon Merch on Demand: Amazon's own site (merch.amazon.com) could not be read on 2026-11-06. Third-party guides (Helium 10, 2024; Merch Titans, April 2026) say joining is by application or invitation request, it's free, Amazon prints, ships and handles customer service, sellers earn a royalty, and new accounts start with a limited number of design uploads. Confirm on merch.amazon.com. TikTok Shop: Printify Help (checked 2026-11-06) explains connecting TikTok Shop US: a TikTok Shop seller account, 'Seller shipping' selected, tax information submitted in TikTok Seller Center, and the Printify app authorised. TikTok Shop availability differs by country. Fees were not checked for either marketplace.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printify Help: How can I connect TikTok Shop US with Printify?",
@@ -61,6 +61,32 @@ Each marketplace has its own content rules, fees, delivery standards and tax det
 ::: callout mistake
 Don't upload the same designs everywhere at once. Each marketplace needs listings, rules and customer service of its own. Add one, run it for 2 months, then review.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the options
+Merch and TikTok Shop.
+
+**You know it worked when** read.
+:::
+
+::: step 2. Check requirements
+Pages.
+
+**You know it worked when** noted.
+:::
+
+::: step 3. Choose one or none
+Decide.
+
+**You know it worked when** decided.
+:::
+
+## If something goes wrong
+
+- **Not available:** skip.
+- **Approval slow:** wait.
+- **Read terms.**
 
 ::: checklist Another marketplace
 

@@ -3,12 +3,12 @@ slug: build-the-first-version
 title: Build the first version
 summary: Build your app with an AI builder step by step, test after every change, and fix problems in small requests so you don't burn credits or break what works.
 outcome: You have a working first version of your app's main task, without payments yet.
-estMinutes: 90
+estMinutes: 45
 difficulty: medium
 estCostText: Builder plan (free to start)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Build workflow is ours and tool-agnostic. Reviewed 2026-11-07.
+verifyNotes: "Build workflow is ours and tool-agnostic. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -46,6 +46,32 @@ Use made-up test accounts and data while building. Never put real customer infor
 ::: callout warning
 If your app uses AI features that call outside AI services, each use may cost credits or money. Set limits (for example, a few AI suggestions per user per day) before real users arrive.
 :::
+
+## Do it, step by step
+
+::: step 1. Paste the build prompt
+Open the builder and paste it.
+
+**You know it worked when** a first version appears.
+:::
+
+::: step 2. Test with fake data
+Click through every screen.
+
+**You know it worked when** a list of bugs exists.
+:::
+
+::: step 3. Fix one bug at a time
+Describe each bug in a short request.
+
+**You know it worked when** each bug is fixed.
+:::
+
+## If something goes wrong
+
+- **AI stuck:** simplify the request.
+- **App breaks after a change:** revert to the last version.
+- **Never use real customer data in tests.**
 
 ::: checklist Before you continue
 

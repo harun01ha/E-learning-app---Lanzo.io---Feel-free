@@ -3,12 +3,12 @@ slug: dx-own-affiliate-program
 title: Running your own affiliate program
 summary: "Let creators and customers sell your products for a commission, with clear rules and honest disclosure."
 outcome: "Your affiliate program is live with terms and 3 invited affiliates."
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Commission on sales
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Affiliates must disclose (FTC, EU). Many platforms include affiliate tools. Written 2026-11-14."
+verifyNotes: "Affiliates must disclose (FTC, EU). Many platforms include affiliate tools. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Payhip Help: Affiliates",
@@ -35,19 +35,31 @@ Affiliates bring buyers you'd never reach, and you only pay when they sell. Happ
 | Payout        | Monthly, after refund period                      |
 | Rules         | Disclose, no paid ads on your brand name, no spam |
 
-::: step Turn on affiliates in your platform
+## Do it, step by step
+
+::: step 1. Set the terms
+Percent.
+
+**You know it worked when** written.
 :::
 
-::: step Write the terms
+::: step 2. Choose a tool
+Payhip.
+
+**You know it worked when** set.
 :::
 
-::: step Invite 3 people
-Customers or creators in your niche.
+::: step 3. Invite five
+Message.
+
+**You know it worked when** sent.
 :::
 
-::: step Give them content
-Images, sample posts, key points.
-:::
+## If something goes wrong
+
+- **Fraud:** review.
+- **Payments:** on time.
+- **Disclosure.**
 
 ::: checklist Affiliates
 

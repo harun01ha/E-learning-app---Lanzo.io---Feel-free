@@ -3,12 +3,12 @@ slug: google-search-and-youtube-ads
 title: "Google: when Search and YouTube ads fit"
 summary: What text Search ads and YouTube ads (including Shorts) do, when they fit a dropshipping product, and when they don't.
 outcome: You have decided, with reasons, whether Search or YouTube ads are worth testing later for your product.
-estMinutes: 15
+estMinutes: 35
 difficulty: medium
 estCostText: Free (reading only)
 accessTier: premium
 reviewDueAt: 2027-01-26
-verifyNotes: Checked in Google Ads Help on 2026-10-26 - campaign types that support YouTube Shorts ads include Demand Gen, Video view, Video reach (efficient reach), Performance Max and app campaigns.
+verifyNotes: "Checked in Google Ads Help on 2026-10-26 - campaign types that support YouTube Shorts ads include Demand Gen, Video view, Video reach (efficient reach), Performance Max and app campaigns.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google Ads Help: Campaign types that support YouTube Shorts ads",
@@ -67,6 +67,32 @@ Don't run a Search campaign on broad keywords like "phone holder". Broad keyword
 - **Search ads look too expensive.** Common for products with many sellers. Compare the cost per click with your break-even before you decide.
 - **You have no search demand.** Then Search ads won't help. Stay with video platforms.
 - **You want to start YouTube ads right away.** Not before your first platform has finished its test and you have read its numbers.
+
+## Do it, step by step
+
+::: step 1. Decide if it fits
+Guidelines.
+
+**You know it worked when** yes or no.
+:::
+
+::: step 2. Create a small campaign
+Google Ads.
+
+**You know it worked when** created.
+:::
+
+::: step 3. Review after a week
+Numbers.
+
+**You know it worked when** noted.
+:::
+
+## If something goes wrong
+
+- **Costs high:** pause.
+- **Wrong keywords:** add negatives.
+- **Cap spend.**
 
 ::: checklist Before you finish
 

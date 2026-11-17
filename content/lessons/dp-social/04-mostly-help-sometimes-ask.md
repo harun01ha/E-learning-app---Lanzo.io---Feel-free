@@ -3,12 +3,12 @@ slug: mostly-help-sometimes-ask
 title: Mostly help, sometimes ask
 summary: If every post sells, people tune out. Give useful content most of the time and point to your free product or paid product regularly, but not constantly.
 outcome: You have a posting mix that balances helpful posts and asks, and three ways to mention your product naturally.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Two value posts per ask from source video 1 (research only); this route recommends more helpful posts per ask at the start (our guideline). Disclosure rules per the FTC endorsement guidance apply to affiliate links. Reviewed 2026-11-07."
+verifyNotes: "Two value posts per ask from source video 1 (research only); this route recommends more helpful posts per ask at the start (our guideline). Disclosure rules per the FTC endorsement guidance apply to affiliate links. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "FTC, endorsement guides: what people are asking"
     url: https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking
@@ -45,6 +45,32 @@ Source videos suggest two helpful posts per ask. Starting with more help builds 
 ## Affiliate links
 
 If you recommend tools with an affiliate link, say so clearly (for example "affiliate link: I earn a small commission"). It's required in the US and good practice everywhere. Only recommend tools you've used.
+
+## Do it, step by step
+
+::: step 1. Set the mix
+Guideline.
+
+**You know it worked when** written.
+:::
+
+::: step 2. Write natural asks
+Lines.
+
+**You know it worked when** list.
+:::
+
+::: step 3. Add disclosure
+Affiliate.
+
+**You know it worked when** added.
+:::
+
+## If something goes wrong
+
+- **Too salesy:** help more.
+- **Hurt trust:** stop.
+- **Disclose.**
 
 ::: checklist Before you continue
 

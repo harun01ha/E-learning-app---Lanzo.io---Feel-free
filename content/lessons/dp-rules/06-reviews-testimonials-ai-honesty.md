@@ -3,12 +3,12 @@ slug: reviews-testimonials-ai-honesty
 title: "Reviews, testimonials and honest AI use"
 summary: Fake and AI-written reviews are banned in the US, and the EU has strict rules too. Learn how to collect real reviews, label AI images and avatars, and avoid fake urgency.
 outcome: Your shop uses only real reviews, honest urgency and clear AI labels.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC final rule on fake reviews and testimonials (announced 14 Aug 2024) bans fake reviews including AI-generated ones, and buying reviews. EU AI Act Article 50: deepfake content must be disclosed, applying from 2 Aug 2026. Fake countdowns: this route's honest selling rule (Harun, 2026-11-07). General information, not legal advice."
+verifyNotes: "FTC final rule on fake reviews and testimonials (announced 14 Aug 2024) bans fake reviews including AI-generated ones, and buying reviews. EU AI Act Article 50: deepfake content must be disclosed, applying from 2 Aug 2026. Fake countdowns: this route's honest selling rule (Harun, 2026-11-07). General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: FTC final rule banning fake reviews and testimonials
     url: https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials
@@ -69,6 +69,32 @@ Some AI app and website builders add sample reviews automatically. Delete every 
 - [ ] A 5-star review :: Asking for a positive review isn't allowed.
 - [x] Honest feedback, and you say so if you share their words :: Right. Use their exact words, with permission.
       :::
+
+## Do it, step by step
+
+::: step 1. Read the honest rules
+List.
+
+**You know it worked when** read.
+:::
+
+::: step 2. Check your page
+Fake items.
+
+**You know it worked when** none.
+:::
+
+::: step 3. Label AI use
+Where relevant.
+
+**You know it worked when** labelled.
+:::
+
+## If something goes wrong
+
+- **Fake review found:** remove.
+- **Laws:** read.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

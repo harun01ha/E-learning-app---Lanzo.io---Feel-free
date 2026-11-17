@@ -3,12 +3,12 @@ slug: test-with-three-users
 title: Test with three real users
 summary: Before you sell, watch three people from your target group use the product. You'll find confusing steps, missing pieces and the words to use on your sales page.
 outcome: Your product has been tested by three real users and improved based on what you saw.
-estMinutes: 60
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Three-tester guideline and method are ours. Testimonial use follows the FTC fake reviews rule: testers' words may be shared only with permission and with honest context (free copy). Reviewed 2026-11-07."
+verifyNotes: "Three-tester guideline and method are ours. Testimonial use follows the FTC fake reviews rule: testers' words may be shared only with permission and with honest context (free copy). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: FTC rule questions and answers
     url: https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers
@@ -55,6 +55,32 @@ You may quote testers on your sales page only:
 - with their permission
 - with their real words (no editing the meaning)
 - with honest context, for example: "Early tester (received a free copy)"
+
+## Do it, step by step
+
+::: step 1. Find three testers
+Real.
+
+**You know it worked when** three.
+:::
+
+::: step 2. Watch them use it
+No explaining.
+
+**You know it worked when** notes.
+:::
+
+::: step 3. Fix and repeat
+Top fix.
+
+**You know it worked when** fixed.
+:::
+
+## If something goes wrong
+
+- **Testers polite only:** ask for problems.
+- **Few testers:** ask more.
+- **Thank them.**
 
 ::: checklist Before you continue
 

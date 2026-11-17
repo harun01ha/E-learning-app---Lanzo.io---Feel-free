@@ -3,12 +3,12 @@ slug: fact-check-ai-content
 title: Fact-check everything AI writes
 summary: AI states wrong facts with confidence. A simple checking routine for numbers, laws, health information, prices and tool steps keeps your product accurate and your buyers safe.
 outcome: You have a fact-checking routine and a checked list of facts for your product.
-estMinutes: 20
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Routine is ours, based on how this course checks its own lessons. Reviewed 2026-11-07.
+verifyNotes: "Routine is ours, based on how this course checks its own lessons. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -50,6 +50,32 @@ For health, money, legal or child-safety content:
 ::: callout tip
 Put "Last checked: [month, year]" on your product. It shows buyers you keep it current and reminds you to update it.
 :::
+
+## Do it, step by step
+
+::: step 1. List claims
+From the draft.
+
+**You know it worked when** list.
+:::
+
+::: step 2. Check each
+Sources.
+
+**You know it worked when** logged.
+:::
+
+::: step 3. Fix errors
+Edit.
+
+**You know it worked when** corrected.
+:::
+
+## If something goes wrong
+
+- **Cannot verify:** remove.
+- **Special topics:** take extra care.
+- **Not professional advice.**
 
 ::: checklist Before you continue
 

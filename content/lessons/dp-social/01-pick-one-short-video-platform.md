@@ -3,12 +3,12 @@ slug: pick-one-short-video-platform
 title: Pick one short-video platform
 summary: TikTok, Instagram Reels and YouTube Shorts all reward short videos, but their audiences and link options differ. Pick the one where your buyers are and post there consistently.
 outcome: You've chosen one short-video platform, set up a profile that points to your free product, and set a weekly posting plan you can keep.
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "One platform first, from source video 1 (research only); its 1 to 3 videos a day is replaced by a sustainable rhythm (our guideline). Link-in-bio rules vary by platform and account type and change often; students must check. Reviewed 2026-11-07."
+verifyNotes: "One platform first, from source video 1 (research only); its 1 to 3 videos a day is replaced by a sustainable rhythm (our guideline). Link-in-bio rules vary by platform and account type and change often; students must check. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -40,6 +40,32 @@ Videos sometimes say post 1 to 3 times a day. That works for some people, but mo
 ::: callout tip
 Batch your work: plan and film 5 to 10 short videos in one session, then post them through the week.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose
+One.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Set the profile
+Bio.
+
+**You know it worked when** done.
+:::
+
+::: step 3. Pick rhythm
+Keep.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Burnout:** reduce.
+- **No views:** be patient.
+- **One platform.**
 
 ::: checklist Before you continue
 

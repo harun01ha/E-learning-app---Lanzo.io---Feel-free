@@ -3,12 +3,12 @@ slug: pick-the-format-for-the-result
 title: Pick the format that gives the result fastest
 summary: Choose the format by asking what gets your buyer to their result with the least effort, not what looks most impressive.
 outcome: You've chosen the format for your first product and written down why.
-estMinutes: 12
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Decision questions are our guidelines. Reviewed 2026-11-07.
+verifyNotes: "Decision questions are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -40,6 +40,32 @@ A strong first product is often a **main piece plus one helper**: a guide plus a
 ::: callout tip
 Your pre-sale or waitlist conversations are your best guide. If people said "I just need someone to tell me what to buy each week", that's a template, not an 80-page book.
 :::
+
+## Do it, step by step
+
+::: step 1. Answer four questions
+Write.
+
+**You know it worked when** answers.
+:::
+
+::: step 2. Match result to format
+Choose.
+
+**You know it worked when** chosen.
+:::
+
+::: step 3. Keep it small
+One format.
+
+**You know it worked when** set.
+:::
+
+## If something goes wrong
+
+- **Cannot decide:** pick the simplest.
+- **Combos:** keep small.
+- **Test.**
 
 ::: checklist Before you continue
 

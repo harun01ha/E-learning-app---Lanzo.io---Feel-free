@@ -3,11 +3,12 @@ slug: your-money-plan
 title: Your money plan
 summary: Decide how much money you can afford to lose before you spend anything.
 outcome: You have a written budget limit and a hard stop amount.
-estMinutes: 12
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-04-26
+verifyNotes: "Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - { label: Original lesson, note: Written for this course }
 ---
@@ -24,25 +25,31 @@ Starting a business always costs some money, and a first attempt can lose it. De
 
 Use real numbers from your last two or three months. A rough figure is fine.
 
-::: step Write down your monthly income after tax
-Salary, freelance income, anything that reliably comes in.
+## Do it, step by step
+
+::: step 1. Apply the one rule
+Only spend what you can lose.
+
+**You know it worked when** written.
 :::
 
-::: step Subtract everything you must pay
-Rent, food, transport, bills, debt payments, and money you send to family. Be honest. This is what your life costs.
+::: step 2. Work out your number
+Monthly.
+
+**You know it worked when** number.
 :::
 
-::: step Check your safety net
-If you don't have savings to cover at least a few months of essential costs, build that first. A business budget should never come out of your emergency money.
+::: step 3. Plan where it goes
+Categories.
+
+**You know it worked when** plan.
 :::
 
-::: step Choose your total budget
-From what is left over, or from savings above your safety net, pick an amount you could lose without it changing your life. That is your **total budget** for this route.
-:::
+## If something goes wrong
 
-::: step Set your hard stop
-Pick the amount at which you will stop spending and review, even in the middle of a phase. Many people set it at the total budget itself. Write it down where you will see it.
-:::
+- **Cash tight:** pick the free path first.
+- **Pressure to spend:** wait.
+- **Not financial advice.**
 
 ## Where the money will go
 

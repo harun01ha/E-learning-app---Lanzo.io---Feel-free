@@ -3,12 +3,12 @@ slug: vat-and-sales-tax-on-digital-sales
 title: "VAT and sales tax on digital sales"
 summary: Selling downloads to the EU, the UK and many US states means tax on each sale. A platform that collects and pays it for you, such as Payhip, removes most of the work. Your own income tax is still yours.
 outcome: You know which taxes apply to your sales and which ones your platform handles.
-estMinutes: 18
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "EU OSS page (Your Europe): non-EU businesses selling services such as digital services to EU consumers can use the non-Union OSS scheme and must apply the customer's country VAT rate. Payhip: collects, reports and pays digital EU and UK VAT, and collects and remits US sales tax from 1 July 2026 (Payhip help). Gumroad acts as merchant of record since 1 Jan 2025 (third-party page, June 2026). General information, not tax advice. Reviewed 2026-11-07."
+verifyNotes: "EU OSS page (Your Europe): non-EU businesses selling services such as digital services to EU consumers can use the non-Union OSS scheme and must apply the customer's country VAT rate. Payhip: collects, reports and pays digital EU and UK VAT, and collects and remits US sales tax from 1 July 2026 (Payhip help). Gumroad acts as merchant of record since 1 Jan 2025 (third-party page, June 2026). General information, not tax advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Your Europe, VAT One Stop Shop
     url: https://europa.eu/youreurope/business/taxation/vat/one-stop-shop/index_en.htm
@@ -62,6 +62,32 @@ Rules change and depend on where you live and sell. If you sell through your own
 - [x] Income tax on your profit, where you live :: Right. Keep records and declare your profit.
 - [ ] EU VAT :: Payhip handles that.
       :::
+
+## Do it, step by step
+
+::: step 1. List the three taxes
+Notes.
+
+**You know it worked when** list.
+:::
+
+::: step 2. Check your platform
+Does it collect.
+
+**You know it worked when** known.
+:::
+
+::: step 3. Book an accountant
+Questions.
+
+**You know it worked when** booked.
+:::
+
+## If something goes wrong
+
+- **Unsure:** ask an accountant.
+- **Rules change:** re-check.
+- **Not tax advice.**
 
 ::: checklist Before you continue
 

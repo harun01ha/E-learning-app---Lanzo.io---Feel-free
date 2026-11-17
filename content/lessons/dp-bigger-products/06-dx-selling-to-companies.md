@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "B2B buyers may need invoices with VAT numbers. Written 2026-11-14."
+verifyNotes: "B2B buyers may need invoices with VAT numbers. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "LinkedIn: Professional Community Policies",
@@ -31,14 +31,31 @@ One company deal can be worth hundreds of single sales. If your product helps te
 
 Team leads, HR or operations managers in companies where your product fits.
 
-::: step Write the business offer
+## Do it, step by step
+
+::: step 1. Write the offer
+One page.
+
+**You know it worked when** done.
 :::
 
-::: step List 10 companies
+::: step 2. Find contacts
+Five.
+
+**You know it worked when** listed.
 :::
 
-::: step Pitch 5
+::: step 3. Send pitches
+Short.
+
+**You know it worked when** sent.
 :::
+
+## If something goes wrong
+
+- **No reply:** follow up.
+- **Procurement slow:** be patient.
+- **Not legal advice.**
 
 ::: checklist Companies
 

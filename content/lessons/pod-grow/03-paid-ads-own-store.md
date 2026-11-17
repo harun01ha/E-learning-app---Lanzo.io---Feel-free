@@ -3,12 +3,12 @@ slug: pod-paid-ads-own-store
 title: Paid ads for your own store
 summary: What's different about paid ads for print on demand, how to work out the most you can pay for a sale, and which lessons to follow for Meta, TikTok and Google ads.
 outcome: You know your break-even cost per sale for your best product and which ad platform you'd test first.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: "Your test budget (decide it with the stop rules; example figures only)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "The break-even method and the one-platform-first rule are this course's guidelines, also used in the dropshipping route's paid ads phase. Example figures are made up for illustration. Ad platform setup and policies are covered in the dropshipping route's lessons with their own checks."
+verifyNotes: "The break-even method and the one-platform-first rule are this course's guidelines, also used in the dropshipping route's paid ads phase. Example figures are made up for illustration. Ad platform setup and policies are covered in the dropshipping route's lessons with their own checks.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Printful: How to start a print-on-demand business",
@@ -59,6 +59,32 @@ Ad platforms have strict rules on claims, copyrighted material and trademarks. Y
 ::: callout mistake
 Don't start ads on several platforms at once with a small budget. You'll get too little data on each to decide anything.
 :::
+
+## Do it, step by step
+
+::: step 1. Calculate the most you can pay per sale
+Profit.
+
+**You know it worked when** number.
+:::
+
+::: step 2. Pick one platform
+One.
+
+**You know it worked when** chosen.
+:::
+
+::: step 3. Run a small test
+Cap.
+
+**You know it worked when** ran.
+:::
+
+## If something goes wrong
+
+- **No sales:** stop.
+- **Rules:** follow.
+- **Only spend what you can lose.**
 
 ::: checklist Ads plan
 

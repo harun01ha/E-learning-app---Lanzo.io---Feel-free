@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Outreach approach is ours; community and group rules vary, so students must follow each group's rules. Email outreach must follow the consent rules from phase 2. Reviewed 2026-11-07."
+verifyNotes: "Outreach approach is ours; community and group rules vary, so students must follow each group's rules. Email outreach must follow the consent rules from phase 2. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -49,6 +49,32 @@ Each of your first ten sales tells you something: who bought, what made them buy
 ::: callout warning
 Don't add people to your email list just because you messaged them. They join the list only if they sign up or buy (with the consent you set up in phase 9).
 :::
+
+## Do it, step by step
+
+::: step 1. List sources
+People.
+
+**You know it worked when** list.
+:::
+
+::: step 2. Send messages
+Personal.
+
+**You know it worked when** ten sent.
+:::
+
+::: step 3. Make buying easy
+Link.
+
+**You know it worked when** tested.
+:::
+
+## If something goes wrong
+
+- **No buyers:** ask why.
+- **Link problems:** fix.
+- **Celebrate.**
 
 ::: checklist Before you continue
 

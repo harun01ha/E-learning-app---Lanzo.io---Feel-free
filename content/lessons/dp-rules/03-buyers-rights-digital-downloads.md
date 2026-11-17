@@ -3,12 +3,12 @@ slug: buyers-rights-digital-downloads
 title: "Buyers' rights: EU 14-day withdrawal and US basics"
 summary: EU buyers can usually cancel an online purchase within 14 days. For downloads, that right ends only if the buyer agreed to get the product at once and accepted losing it. Here's how to set this up correctly.
 outcome: Your checkout and refund policy respect EU and US buyer rules.
-estMinutes: 15
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "EU Consumer Rights Directive 2011/83/EU, Article 16(m): no withdrawal right for digital content not on a tangible medium if performance began with the consumer's prior express consent and acknowledgement that they lose the right. Directive (EU) 2023/2673 adds an online withdrawal function from 19 June 2026 (per Payhip help; EUR-Lex text not loadable from our research tool). Payhip: add a required consent checkbox with custom checkout questions; Payhip suggests a form for withdrawals until it builds one in. US: no general federal refund right; state rules and platform policies apply. General information, not legal advice. Reviewed 2026-11-07."
+verifyNotes: "EU Consumer Rights Directive 2011/83/EU, Article 16(m): no withdrawal right for digital content not on a tangible medium if performance began with the consumer's prior express consent and acknowledgement that they lose the right. Directive (EU) 2023/2673 adds an online withdrawal function from 19 June 2026 (per Payhip help; EUR-Lex text not loadable from our research tool). Payhip: add a required consent checkbox with custom checkout questions; Payhip suggests a form for withdrawals until it builds one in. US: no general federal refund right; state rules and platform policies apply. General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: EU Consumer Rights Directive 2011/83/EU
     url: https://eur-lex.europa.eu/eli/dir/2011/83/oj
@@ -67,6 +67,32 @@ Many sellers offer a simple promise, such as "If the product doesn't match its d
 - [ ] Yes, buyers agreed to it :: It doesn't override the law.
 - [x] No, and it scares buyers :: Right. A clear, fair promise builds trust and avoids chargebacks.
       :::
+
+## Do it, step by step
+
+::: step 1. Read the EU and US points
+Notes.
+
+**You know it worked when** explained.
+:::
+
+::: step 2. Set up in your shop
+Checkout text.
+
+**You know it worked when** set.
+:::
+
+::: step 3. Write a fair policy
+Page.
+
+**You know it worked when** published.
+:::
+
+## If something goes wrong
+
+- **Unsure:** ask a lawyer.
+- **Platform handles some:** check.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

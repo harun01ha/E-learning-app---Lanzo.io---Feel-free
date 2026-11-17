@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "US DMCA notices go to the host's designated agent; EU platforms must act on notices under the Digital Services Act. Not legal advice. Written 2026-11-14."
+verifyNotes: "US DMCA notices go to the host's designated agent; EU platforms must act on notices under the Digital Services Act. Not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "US Copyright Office: DMCA designated agent directory",
@@ -42,14 +42,31 @@ Some people will share your files. You can't stop it completely, but you can mak
 3. Send a takedown notice to their designated contact.
 4. Track it until removed.
 
-::: step Turn on download limits and stamping
+## Do it, step by step
+
+::: step 1. Add light protection
+Watermark.
+
+**You know it worked when** added.
 :::
 
-::: step Add licence text
+::: step 2. Find leaks
+Search.
+
+**You know it worked when** checked.
 :::
 
-::: step Save a takedown template
+::: step 3. Act
+Report.
+
+**You know it worked when** done.
 :::
+
+## If something goes wrong
+
+- **Leak found:** send takedown.
+- **Do not over-protect.**
+- **Not legal advice.**
 
 ::: checklist Piracy
 

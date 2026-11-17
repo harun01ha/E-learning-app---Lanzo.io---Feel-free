@@ -3,12 +3,12 @@ slug: when-an-app-beats-a-pdf
 title: When an app beats a PDF
 summary: A small paid app makes sense when buyers need to do something again and again, with their own data, and when you're ready to run a service, not just sell a file.
 outcome: You can decide honestly whether your idea should be an app, and whether now is the right time.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Micro-niche app idea from source video 1 (research only); its income claims are not repeated. Readiness checklist is our guideline. Reviewed 2026-11-07."
+verifyNotes: "Micro-niche app idea from source video 1 (research only); its income claims are not repeated. Readiness checklist is our guideline. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -47,6 +47,32 @@ If not, finish the core route with a simpler product first. This phase will stil
 ::: callout tip
 A good path: sell a template first, learn what buyers do with it, then build the app version for those who want more. Your template buyers become your first app users.
 :::
+
+## Do it, step by step
+
+::: step 1. Answer the readiness questions
+Write yes or no for each.
+
+**You know it worked when** answers are written.
+:::
+
+::: step 2. Compare app and PDF
+Write what the buyer gets from each.
+
+**You know it worked when** a two-column note exists.
+:::
+
+::: step 3. Decide
+Choose app or PDF for now.
+
+**You know it worked when** the decision is dated.
+:::
+
+## If something goes wrong
+
+- **Unsure:** start with a PDF.
+- **Apps need support:** count your time.
+- **Do not build without buyers.**
 
 ::: checklist Before you continue
 

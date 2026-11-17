@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Your ad budget
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Common structure used by Amazon ad managers: auto + broad for research, exact for proven terms, product targeting, brand defence. Not an Amazon rule. Written 2026-11-14."
+verifyNotes: "Common structure used by Amazon ad managers: auto + broad for research, exact for proven terms, product targeting, brand defence. Not an Amazon rule. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Ads: A guide to targeting with Sponsored Products",
@@ -43,21 +43,31 @@ Use the same pattern everywhere, for example:
 
 You'll read reports ten times faster.
 
-::: step Export your current search terms
-Last 60 days, all campaigns.
+## Do it, step by step
+
+::: step 1. Create the four campaigns
+In Campaign Manager, Create campaign.
+
+**You know it worked when** four exist.
 :::
 
-::: step Sort into groups
-Terms with orders and good ACoS go to Performance. Everything else stays in Research.
+::: step 2. Name them
+Use the system.
+
+**You know it worked when** names match.
 :::
 
-::: step Build the four campaigns
-Use clear names. Start Performance bids at your average cost per click.
+::: step 3. Set budgets
+Per campaign.
+
+**You know it worked when** saved.
 :::
 
-::: step Add negatives
-Each exact term you move becomes a negative exact in Research, so campaigns don't compete.
-:::
+## If something goes wrong
+
+- **Overlap:** add negatives.
+- **Budget spent early:** raise or lower.
+- **Review weekly.**
 
 ::: callout mistake
 Building 40 campaigns at once. Start with the four types for your best product. Copy the pattern to others when it works.

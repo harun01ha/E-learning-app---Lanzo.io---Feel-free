@@ -3,12 +3,12 @@ slug: write-a-guide-with-ai
 title: Write a guide with AI, section by section
 summary: Turn your outline into a finished guide by drafting one section at a time with AI, then editing, adding your examples and checking facts before moving on.
 outcome: You have a full first draft of your guide in your own voice.
-estMinutes: 60
+estMinutes: 45
 difficulty: medium
 estCostText: Free to about $20 a month (AI chat tool, optional)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Section-by-section method adapted from source video 3 (research only). Prompts and structure are ours. Reviewed 2026-11-07."
+verifyNotes: "Section-by-section method adapted from source video 3 (research only). Prompts and structure are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -51,6 +51,32 @@ A guide doesn't need to be long to be valuable. Many strong first guides are 15 
 ::: callout tip
 Write the "quick start" page last: one page that tells the buyer what to do in their first 30 minutes. It's often the most-read page of the whole product.
 :::
+
+## Do it, step by step
+
+::: step 1. Set up a writing chat
+Paste your style page and outline.
+
+**You know it worked when** chat ready.
+:::
+
+::: step 2. Draft one section
+Ask, then edit in your voice.
+
+**You know it worked when** section written.
+:::
+
+::: step 3. Repeat for all sections
+Same shape each.
+
+**You know it worked when** full draft.
+:::
+
+## If something goes wrong
+
+- **Generic text:** add your own examples.
+- **Facts wrong:** verify.
+- **Keep it short.**
 
 ::: checklist Before you continue
 

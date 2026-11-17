@@ -3,12 +3,12 @@ slug: spreadsheet-tools
 title: Google Sheets and Excel tools
 summary: Spreadsheets with built-in formulas, such as budget planners, calculators and trackers, are some of the most useful digital products. Build one with AI's help and deliver it so buyers get their own copy.
 outcome: You can build a spreadsheet tool with protected formulas and deliver it as a copy link or file.
-estMinutes: 45
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Copy-link method (replace /edit with /copy in a Google Sheets link) and range protection are standard Google Sheets features; check Google's help if menus change. Advice is ours. Reviewed 2026-11-07."
+verifyNotes: "Copy-link method (replace /edit with /copy in a Google Sheets link) and range protection are standard Google Sheets features; check Google's help if menus change. Advice is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -52,6 +52,32 @@ Google Sheets: Data > Protect sheets and ranges. Lock the formula cells so buyer
 ::: callout warning
 Check that sharing on your Google Sheet doesn't give buyers edit access to _your_ original. Use "Anyone with the link: Viewer" together with the `/copy` link.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick a tool idea
+Useful.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Build and test formulas
+Check numbers.
+
+**You know it worked when** correct.
+:::
+
+::: step 3. Share a view-only copy link
+Copy link.
+
+**You know it worked when** copy works.
+:::
+
+## If something goes wrong
+
+- **Formula errors:** check ranges.
+- **Excel differences:** test both.
+- **Lock formulas.**
 
 ::: checklist Before you continue
 

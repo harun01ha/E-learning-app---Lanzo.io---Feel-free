@@ -3,12 +3,12 @@ slug: selling-to-the-us
 title: "Selling to the US: sales tax, delivery promises and imports"
 summary: The US rules that matter most for a small online store, explained plainly.
 outcome: You know which US rules apply to you and what to ask an accountant.
-estMinutes: 15
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-01-26
-verifyNotes: Checked 2026-10-26 on the pages linked below. Sales tax thresholds are examples from Shopify's US tax reference and change by state. US import duty rules for low-value parcels have changed often since 2025; recheck before each review.
+verifyNotes: "Checked 2026-10-26 on the pages linked below. Sales tax thresholds are examples from Shopify's US tax reference and change by state. US import duty rules for low-value parcels have changed often since 2025; recheck before each review.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Shopify Help Center: US sales tax reference",
@@ -92,6 +92,32 @@ This lesson is general information, not legal or tax advice. If you form a compa
 - [ ] Store credit :: Store credit doesn't count as a refund.
 - [x] Their money back, promptly :: Right. For most payments, within seven working days.
       :::
+
+## Do it, step by step
+
+::: step 1. Check the three areas
+Shipping, duties, sales tax.
+
+**You know it worked when** notes.
+:::
+
+::: step 2. Write your shipping promise
+Honest.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Book an accountant
+Tax.
+
+**You know it worked when** booked.
+:::
+
+## If something goes wrong
+
+- **Tax unsure:** ask.
+- **Rules change:** re-check.
+- **Not legal or tax advice.**
 
 ::: checklist US rules
 

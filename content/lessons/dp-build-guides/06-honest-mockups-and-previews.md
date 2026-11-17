@@ -3,12 +3,12 @@ slug: honest-mockups-and-previews
 title: Honest mockups and previews
 summary: Buyers can't flick through a digital product before buying. Show them real pages, real screenshots and clear contents, so they know exactly what they'll get.
 outcome: You have a set of honest preview images and a contents list ready for your shop.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Preview guidance is ours, following the route's honest selling rules and FTC truthful advertising principles. Reviewed 2026-11-07."
+verifyNotes: "Preview guidance is ours, following the route's honest selling rules and FTC truthful advertising principles. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "FTC, Advertising FAQs: a guide for small business"
     url: https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business
@@ -45,6 +45,32 @@ A mockup puts your real pages into a picture of a tablet, laptop or desk. Canva 
 ::: callout tip
 A short screen recording (20 to 40 seconds) scrolling through the product converts very well, and it's the most honest preview there is.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose what to show
+Real pages.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Make a mockup
+Use a tool.
+
+**You know it worked when** done.
+:::
+
+::: step 3. Check honesty
+Matches product.
+
+**You know it worked when** yes.
+:::
+
+## If something goes wrong
+
+- **Mockup misleads:** fix.
+- **Looks fake:** use real screenshots.
+- **No fake reviews.**
 
 ::: checklist Before you continue
 

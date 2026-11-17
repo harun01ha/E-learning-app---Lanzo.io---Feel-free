@@ -3,12 +3,12 @@ slug: google-search-and-your-blog
 title: Google search and your Payhip blog
 summary: A few helpful articles that answer your buyers' questions can bring visitors from Google for a long time. Payhip lets you add a blog to your store.
 outcome: You've planned three helpful articles and published your first one.
-estMinutes: 40
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip help (checked 2026-11-07): stores can add a blog (Store > Blog Posts) with titles, cover images, custom URLs and comment settings; the page doesn't say which plans include it. Writing guidance is ours, aligned with Google's people-first content guidance. Reviewed 2026-11-07."
+verifyNotes: "Payhip help (checked 2026-11-07): stores can add a blog (Store > Blog Posts) with titles, cover images, custom URLs and comment settings; the page doesn't say which plans include it. Writing guidance is ours, aligned with Google's people-first content guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Payhip help, blogs
     url: https://help.payhip.com/article/148-blogs
@@ -56,6 +56,32 @@ Payhip lets you add a blog to your store (Store → Blog Posts in its help page)
 ## Be patient
 
 Articles can take months to appear in Google results. Write three good ones, link them from your pins and emails, and judge results after a few months.
+
+## Do it, step by step
+
+::: step 1. Choose a topic
+Question.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Write for people
+Post.
+
+**You know it worked when** draft.
+:::
+
+::: step 3. Publish on Payhip
+Blog.
+
+**You know it worked when** live.
+:::
+
+## If something goes wrong
+
+- **No traffic:** wait.
+- **AI spam:** avoid.
+- **Be useful.**
 
 ::: checklist Before you continue
 

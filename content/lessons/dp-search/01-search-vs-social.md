@@ -3,12 +3,12 @@ slug: search-vs-social
 title: "Search vs social: which fits you"
 summary: Search channels like Pinterest, YouTube and Google bring people who are looking for answers, slowly but for a long time. Short videos bring fast attention that fades quickly. Pick one main channel that fits you.
 outcome: You've chosen your one main channel (search or short videos) and know why.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "The videos disagree: source video 1 recommends 1 to 3 short videos a day; video 3 recommends search (YouTube, Pinterest) and email; video 2 favours long-form YouTube (research only). Route decision: everyone builds email, then picks ONE main channel (Harun, 2026-11-07). Comparison is our guideline."
+verifyNotes: "The videos disagree: source video 1 recommends 1 to 3 short videos a day; video 3 recommends search (YouTube, Pinterest) and email; video 2 favours long-form YouTube (research only). Route decision: everyone builds email, then picks ONE main channel (Harun, 2026-11-07). Comparison is our guideline.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -46,6 +46,32 @@ Answer honestly:
 ::: callout tip
 Many digital product buyers search on Pinterest for templates, planners and printables. If your product is one of those, Pinterest is often the best first channel.
 :::
+
+## Do it, step by step
+
+::: step 1. Read both
+Compare.
+
+**You know it worked when** read.
+:::
+
+::: step 2. Choose
+One.
+
+**You know it worked when** chosen.
+:::
+
+::: step 3. Write the plan
+Short.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Unsure:** pick search.
+- **Time:** one only.
+- **Review.**
 
 ::: checklist Before you continue
 

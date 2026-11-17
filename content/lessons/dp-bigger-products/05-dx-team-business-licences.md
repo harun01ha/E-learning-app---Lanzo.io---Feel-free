@@ -3,12 +3,12 @@ slug: dx-team-business-licences
 title: Team and business licences
 summary: "Sell licences for teams and companies at a higher price, with clear terms on how many people can use it."
 outcome: "You have personal, team and business licence options."
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Canva: Licences, copyright and commercial use",
@@ -31,11 +31,31 @@ Businesses happily pay more when they can share a product with their team legall
 
 Write the terms in plain words on the product page and in the file.
 
-::: step Write the 3 tiers
+## Do it, step by step
+
+::: step 1. Write the licence tiers
+Single, team.
+
+**You know it worked when** tiers written.
 :::
 
-::: step Add them as product variants
+::: step 2. Price each
+Numbers.
+
+**You know it worked when** prices set.
 :::
+
+::: step 3. Add to the shop
+Product page.
+
+**You know it worked when** live.
+:::
+
+## If something goes wrong
+
+- **Confusing:** simplify.
+- **Piracy:** keep the licence clear.
+- **Not legal advice.**
 
 ::: checklist Licences
 

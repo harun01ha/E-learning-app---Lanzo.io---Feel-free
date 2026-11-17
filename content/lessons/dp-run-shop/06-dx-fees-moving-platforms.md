@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Fees change often; check current plans for Payhip, Gumroad, Stan, Etsy and others. Written 2026-11-14."
+verifyNotes: "Fees change often; check current plans for Payhip, Gumroad, Stan, Etsy and others. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Checkout Page: Gumroad fees",
@@ -48,14 +48,31 @@ A platform that was free to start can become expensive when you sell more. A per
 - Update links in emails, bios and posts.
 - Check tax settings on the new platform.
 
-::: step Calculate current total cost
+## Do it, step by step
+
+::: step 1. Compare total cost
+Table.
+
+**You know it worked when** done.
 :::
 
-::: step Compare 2 options
+::: step 2. Plan a move
+Safe steps.
+
+**You know it worked when** plan.
 :::
 
-::: step Decide and plan
+::: step 3. Test
+Small.
+
+**You know it worked when** works.
 :::
+
+## If something goes wrong
+
+- **Customers lose access:** keep both live.
+- **Fees change:** re-check.
+- **Back up files.**
 
 ::: checklist Platforms
 

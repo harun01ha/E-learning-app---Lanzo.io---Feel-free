@@ -3,12 +3,12 @@ slug: first-version-scope
 title: "Your first version: small, finished, useful"
 summary: Decide exactly what's in version 1, what waits for version 2, and the date you'll finish. A finished small product beats a perfect product that never launches.
 outcome: You have a written scope for version 1 and a finish date.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Scope rules and time guidelines are ours. Reviewed 2026-11-07.
+verifyNotes: "Scope rules and time guidelines are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -48,6 +48,32 @@ Our guideline: **2 to 3 weeks** for a guide, workbook or template at about 5 hou
 ::: callout tip
 Tell one person your finish date. It's much harder to slip when someone will ask.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the scope
+Must have.
+
+**You know it worked when** written.
+:::
+
+::: step 2. Cut extras
+Remove.
+
+**You know it worked when** removed.
+:::
+
+::: step 3. Set a date
+Finish.
+
+**You know it worked when** dated.
+:::
+
+## If something goes wrong
+
+- **Scope grows:** stop.
+- **Date slips:** shrink.
+- **Ship small.**
 
 ::: checklist Before you continue
 

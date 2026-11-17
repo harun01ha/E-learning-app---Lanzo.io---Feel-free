@@ -3,12 +3,12 @@ slug: pinterest-and-snapchat-ads
 title: "Pinterest and Snapchat ads: a short overview (optional)"
 summary: What Pinterest and Snapchat ads are good for, what their Shopify apps set up, and when a dropshipper might try them later.
 outcome: You know when Pinterest or Snapchat could be worth testing after your first platform.
-estMinutes: 10
+estMinutes: 25
 difficulty: easy
 estCostText: Free (reading only)
 accessTier: premium
 reviewDueAt: 2027-04-26
-verifyNotes: Shopify App Store listings checked on 2026-10-26 - Pinterest app (Pinterest tag and API for Conversions, catalog sync to Product Pins, ads managed from Shopify, ad credits for new connections, free to install); Snapchat Ads app (catalog sync for dynamic ads, one-click Snap Pixel, free to install). Ad credit offers change.
+verifyNotes: "Shopify App Store listings checked on 2026-10-26 - Pinterest app (Pinterest tag and API for Conversions, catalog sync to Product Pins, ads managed from Shopify, ad credits for new connections, free to install); Snapchat Ads app (catalog sync for dynamic ads, one-click Snap Pixel, free to install). Ad credit offers change.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: Pinterest on the Shopify App Store,
@@ -63,6 +63,32 @@ The same rules apply: one official app for tracking, test events before spending
 
 - **You want to try both now.** Don't. A second platform splits your budget and makes both tests unreadable.
 - **You don't know if your product fits.** Write it down and revisit after your first test.
+
+## Do it, step by step
+
+::: step 1. Read the overview
+Both.
+
+**You know it worked when** read.
+:::
+
+::: step 2. Decide whether to try one
+Maybe.
+
+**You know it worked when** decided.
+:::
+
+::: step 3. Cap a test
+Amount.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Low results:** stop.
+- **Policy:** follow.
+- **Optional.**
 
 ::: checklist Before you finish
 

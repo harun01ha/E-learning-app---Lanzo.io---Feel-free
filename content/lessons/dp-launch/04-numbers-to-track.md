@@ -3,12 +3,12 @@ slug: numbers-to-track
 title: The numbers to track
 summary: Track six simple numbers once a week, find where people drop off between seeing your product and buying it, and fix the weakest step first.
 outcome: You have a one-page tracking sheet and a weekly 20-minute review in your calendar.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip shows views, sales and conversion in its dashboard; email tools show sign-ups and open rates; platform analytics vary. All benchmarks in this lesson are labelled examples, not industry standards. Reviewed 2026-11-07."
+verifyNotes: "Payhip shows views, sales and conversion in its dashboard; email tools show sign-ups and open rates; platform analytics vary. All benchmarks in this lesson are labelled examples, not industry standards. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -66,6 +66,32 @@ One change at a time, so you know what worked.
 ::: callout mistake
 Checking sales every hour. It makes you anxious and changes nothing. Look once a week, on the same day.
 :::
+
+## Do it, step by step
+
+::: step 1. List the six numbers
+Sheet.
+
+**You know it worked when** sheet.
+:::
+
+::: step 2. Fill weekly
+20 minutes.
+
+**You know it worked when** row.
+:::
+
+::: step 3. Read the weakest step
+Pick.
+
+**You know it worked when** noted.
+:::
+
+## If something goes wrong
+
+- **Few visits:** traffic problem.
+- **Few sales:** page problem.
+- **Keep it simple.**
 
 ::: checklist Before you continue
 

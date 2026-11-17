@@ -3,12 +3,12 @@ slug: your-refund-policy
 title: Your refund policy
 summary: Write a short, fair refund policy that follows EU and US rules, explains the EU withdrawal option, and tells buyers how to reach you.
 outcome: Your refund policy is published on your shop and linked in your receipts.
-estMinutes: 15
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Built on phase 2 rules: EU 14-day withdrawal with the digital content exception (Directive 2011/83/EU Art 16(m)) and the online withdrawal option from 19 June 2026 (per Payhip help on Directive 2023/2673). Example wording is ours, not a legal template. General information, not legal advice. Reviewed 2026-11-07."
+verifyNotes: "Built on phase 2 rules: EU 14-day withdrawal with the digital content exception (Directive 2011/83/EU Art 16(m)) and the online withdrawal option from 19 June 2026 (per Payhip help on Directive 2023/2673). Example wording is ours, not a legal template. General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Payhip help, EU right of withdrawal
     url: https://help.payhip.com/article/395-eu-right-of-withdrawal
@@ -48,6 +48,32 @@ A clear policy stops arguments before they start. It also reduces chargebacks, w
 ::: callout tip
 Track the reasons for refunds. If the same reason appears twice, fix the product or the product page.
 :::
+
+## Do it, step by step
+
+::: step 1. Write the policy
+Example.
+
+**You know it worked when** written.
+:::
+
+::: step 2. Add to the shop
+Page.
+
+**You know it worked when** live.
+:::
+
+::: step 3. Plan responses
+Template.
+
+**You know it worked when** saved.
+:::
+
+## If something goes wrong
+
+- **Abuse:** limit.
+- **Rules differ:** check.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

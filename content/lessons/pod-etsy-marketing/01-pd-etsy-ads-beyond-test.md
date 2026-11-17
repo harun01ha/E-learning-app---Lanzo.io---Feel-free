@@ -3,12 +3,12 @@ slug: pd-etsy-ads-beyond-test
 title: Etsy Ads beyond the first test
 summary: Scale Etsy Ads by choosing listings with proven conversion, setting budgets from your numbers and cutting what doesn't pay.
 outcome: You run Etsy Ads only on profitable listings with a weekly review and a budget rule.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Your daily ad budget
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: Etsy Ads controls and reports per Etsy Help; options change. Budget rules are our guideline. Written 2026-11-14.
+verifyNotes: "Etsy Ads controls and reports per Etsy Help; options change. Budget rules are our guideline. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: How to set up and manage an Etsy Ads campaign",
@@ -51,14 +51,31 @@ If your gross margin is 40%, break-even ROAS is 2.5. Below that, the ad loses mo
 - Cut listings below break-even after enough clicks to judge (for example 100 clicks).
 - Review weekly, not daily.
 
-::: step Calculate your break-even ROAS
+## Do it, step by step
+
+::: step 1. Choose listings
+Best.
+
+**You know it worked when** list.
 :::
 
-::: step Review each advertised listing
+::: step 2. Track numbers
+Shop Manager, Marketing.
+
+**You know it worked when** numbers.
 :::
 
-::: step Set your budget rule
+::: step 3. Set a budget
+Rule.
+
+**You know it worked when** set.
 :::
+
+## If something goes wrong
+
+- **Spend no sales:** pause.
+- **Budget up:** careful.
+- **Review weekly.**
 
 ::: checklist Etsy Ads
 

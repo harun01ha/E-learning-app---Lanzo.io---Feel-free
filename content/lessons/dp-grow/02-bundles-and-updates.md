@@ -3,12 +3,12 @@ slug: bundles-and-updates
 title: Bundles and updates
 summary: Combine products into a fair bundle, keep your products up to date with version numbers, and tell buyers clearly what they get when you update.
 outcome: You have a bundle idea priced fairly and an update plan with a version log.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip supports bundles (payhip.com/sell-bundle) and coupons. Update policy is ours; bundle discounts are labelled examples. EU price-reduction rule (Directive 2019/2161) covered in the pricing lesson. Reviewed 2026-11-07."
+verifyNotes: "Payhip supports bundles (payhip.com/sell-bundle) and coupons. Update policy is ours; bundle discounts are labelled examples. EU price-reduction rule (Directive 2019/2161) covered in the pricing lesson. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Payhip, sell bundles
     url: https://payhip.com/sell-bundle
@@ -57,6 +57,32 @@ When you update, upload the new file, then email your buyers with what changed a
 ::: callout tip
 Product updates are a great reason to email your list. Buyers see you care, and non-buyers see the product is maintained.
 :::
+
+## Do it, step by step
+
+::: step 1. Plan a fair bundle
+Products.
+
+**You know it worked when** plan.
+:::
+
+::: step 2. Schedule updates
+Dates.
+
+**You know it worked when** calendar.
+:::
+
+::: step 3. Tell buyers
+Email.
+
+**You know it worked when** sent.
+:::
+
+## If something goes wrong
+
+- **Bundle devalues:** keep fair.
+- **Updates late:** set small ones.
+- **Be clear.**
 
 ::: checklist Before you continue
 

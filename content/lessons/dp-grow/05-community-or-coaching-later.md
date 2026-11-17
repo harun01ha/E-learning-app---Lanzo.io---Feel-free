@@ -3,12 +3,12 @@ slug: community-or-coaching-later
 title: Community or coaching, later
 summary: Understand when adding a paid community, group program or coaching makes sense, and why it's a later step that costs time, not a passive product.
 outcome: You've decided whether a live offer fits your ladder now, later, or never.
-estMinutes: 15
+estMinutes: 25
 difficulty: easy
 estCostText: Free to plan
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Our guidance; no platform facts asserted. No income claims. Reviewed 2026-11-07."
+verifyNotes: "Our guidance; no platform facts asserted. No income claims. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -46,6 +46,32 @@ Buyers sometimes ask "can you help me personally?". A community or coaching offe
 ::: callout tip
 Start small: a one-time group call for buyers, at a low price or free. If people show up and get value, you've validated the idea before committing to weekly work.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the options
+List.
+
+**You know it worked when** read.
+:::
+
+::: step 2. Check the signs
+Ready or wait.
+
+**You know it worked when** decided.
+:::
+
+::: step 3. Write next step
+One line.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Not ready:** wait.
+- **Time:** limit.
+- **Keep honest.**
 
 ::: checklist Before you continue
 

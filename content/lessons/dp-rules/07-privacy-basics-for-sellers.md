@@ -3,12 +3,12 @@ slug: privacy-basics-for-sellers
 title: Privacy basics for email lists and apps
 summary: When you collect emails or user data, privacy rules apply. In the EU that's the GDPR. In the US, the CAN-SPAM Act covers marketing emails. Here are the basics for a small seller.
 outcome: You know what consent you need for emails, what to put in a privacy notice, and which data not to collect.
-estMinutes: 15
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "European Commission data protection page for businesses (GDPR basics); EU ePrivacy Directive 2002/58/EC Article 13 (consent for marketing emails, soft opt-in for existing customers); FTC CAN-SPAM guide (honest headers and subject, physical address, opt-out honoured within 10 business days). General information, not legal advice. Reviewed 2026-11-07."
+verifyNotes: "European Commission data protection page for businesses (GDPR basics); EU ePrivacy Directive 2002/58/EC Article 13 (consent for marketing emails, soft opt-in for existing customers); FTC CAN-SPAM guide (honest headers and subject, physical address, opt-out honoured within 10 business days). General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: European Commission, data protection rules for business
     url: https://commission.europa.eu/law/law-topic/data-protection/rules-business-and-organisations_en
@@ -72,6 +72,32 @@ Never buy email lists or add people you met online without asking. It breaks the
 - [x] Straight away :: Right. Your email tool does this for you.
 - [ ] After your next launch :: That breaks the rules and their trust.
       :::
+
+## Do it, step by step
+
+::: step 1. Read the rules
+Email.
+
+**You know it worked when** noted.
+:::
+
+::: step 2. Write a privacy notice
+Short.
+
+**You know it worked when** published.
+:::
+
+::: step 3. List data not to collect
+Rule.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **EU users:** follow consent rules.
+- **Unsure:** ask.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

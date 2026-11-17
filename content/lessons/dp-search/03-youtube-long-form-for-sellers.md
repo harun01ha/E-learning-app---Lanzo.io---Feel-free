@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free (a phone and a free editor are enough)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: 'Long-form YouTube as a trust-building channel from source videos 2 and 3 (research only). YouTube recommendation basics per YouTube''s "How YouTube Works" pages. Production depth is covered in the Faceless YouTube route. Reviewed 2026-11-07.'
+verifyNotes: "'Long-form YouTube as a trust-building channel from source videos 2 and 3 (research only). YouTube recommendation basics per YouTube''s 'How YouTube Works' pages. Production depth is covered in the Faceless YouTube route. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: How YouTube Works, recommendations
     url: https://www.youtube.com/howyoutubeworks/product-features/recommendations/
@@ -53,6 +53,32 @@ A phone, natural light and clear sound are enough to start. Faceless works too: 
 ::: callout tip
 One good video every two weeks beats three rushed ones a week. Consistency over months is what counts.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick a topic
+Search.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Outline
+Structure.
+
+**You know it worked when** done.
+:::
+
+::: step 3. Publish
+Upload.
+
+**You know it worked when** live.
+:::
+
+## If something goes wrong
+
+- **No views:** improve title.
+- **Too long:** shorten.
+- **Link to your free product.**
 
 ::: checklist Before you continue
 

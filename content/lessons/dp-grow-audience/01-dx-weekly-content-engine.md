@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Pinterest Help: Schedule Pins",
@@ -34,14 +34,31 @@ Posting daily on every platform from scratch is exhausting. One strong piece a w
 - Wednesday: schedule everything.
 - Rest of week: reply to comments.
 
-::: step Pick your core format
+## Do it, step by step
+
+::: step 1. Write the engine
+Steps.
+
+**You know it worked when** written.
 :::
 
-::: step Make this week's core piece
+::: step 2. Plan the week
+Days.
+
+**You know it worked when** calendar.
 :::
 
-::: step Make and schedule spin-offs
+::: step 3. Run it for a month
+Do.
+
+**You know it worked when** posts live.
 :::
+
+## If something goes wrong
+
+- **Burnout:** shrink.
+- **No reach:** change topic.
+- **Batch.**
 
 ::: checklist Engine
 

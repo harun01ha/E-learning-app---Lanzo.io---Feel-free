@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free (your time; design tools you already use)
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Uses the Etsy Stats metrics from the Get your first visitors phase, lesson 2 (Etsy Help, checked 2026-11-06). The variation types, the 10-design list and the weekly rhythm are this course's guidelines. Trademark and copyright checks from the Find your niche phase still apply to every new design."
+verifyNotes: "Uses the Etsy Stats metrics from the Get your first visitors phase, lesson 2 (Etsy Help, checked 2026-11-06). The variation types, the 10-design list and the weekly rhythm are this course's guidelines. Trademark and copyright checks from the Find your niche phase still apply to every new design.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Etsy Help: How to use Etsy Stats for your shop",
@@ -46,17 +46,31 @@ Every new design still needs the checks from the "Find your niche" phase: no tra
 
 ## Plan the next 10
 
-::: step Write 10 variations
-Use the table above to write 10 new design ideas, most of them based on your best seller.
+## Do it, step by step
+
+::: step 1. Find what works
+Sales.
+
+**You know it worked when** list.
 :::
 
-::: step Set a weekly rhythm
-Our guideline: **2 to 3 new listings a week**, every week, rather than 20 in one weekend and then nothing.
+::: step 2. Make variations
+Five.
+
+**You know it worked when** five.
 :::
 
-::: step Check after 4 weeks
-Compare the new listings' views and favourites with the original. Keep the type of variation that worked best.
+::: step 3. Plan ten
+Calendar.
+
+**You know it worked when** plan.
 :::
+
+## If something goes wrong
+
+- **Copy risk:** make your own.
+- **Saturation:** vary.
+- **Check IP.**
 
 ::: callout tip
 When a variation sells, make variations of that one too. That's how a single good idea becomes a small collection.

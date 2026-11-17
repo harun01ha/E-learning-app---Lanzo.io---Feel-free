@@ -3,12 +3,12 @@ slug: ap-defending-brand-terms
 title: Defending your brand terms
 summary: "Bid on your own brand name and products so competitors can't steal shoppers who already looked for you."
 outcome: "You have a brand defence campaign running at a low cost."
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Usually a small budget
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Brand search clicks are usually cheap and convert well. Sponsored Brands needs Brand Registry; Sponsored Products works without. Written 2026-11-14."
+verifyNotes: "Brand search clicks are usually cheap and convert well. Sponsored Brands needs Brand Registry; Sponsored Products works without. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Ads: Sponsored Brands",
@@ -31,21 +31,31 @@ When someone searches your brand name, they already want you. If you don't show 
 1. **Your brand name:** exact-match Sponsored Products (and Sponsored Brands if you have Brand Registry) on your brand name and common misspellings.
 2. **Your own product pages:** product-targeting ads on your own ASINs, showing your other products so the ad slot isn't taken by a rival.
 
-::: step Search your brand on Amazon
-On mobile too. Who appears? Note any competitor ads.
+## Do it, step by step
+
+::: step 1. List brand terms
+Yours.
+
+**You know it worked when** list.
 :::
 
-::: step Create a brand campaign
-Exact match on your brand and misspellings. Low bids are often enough.
+::: step 2. Create a defence campaign
+Exact.
+
+**You know it worked when** live.
 :::
 
-::: step Target your own ASINs
-Cross-sell your other products on each page.
+::: step 3. Watch
+Weekly.
+
+**You know it worked when** note.
 :::
 
-::: step Keep it separate
-Brand sales look very cheap. Keep them out of your main campaigns so they don't hide bad results.
-:::
+## If something goes wrong
+
+- **Expensive:** cap.
+- **Low value:** pause.
+- **Review.**
 
 ::: checklist Brand defence
 

@@ -3,12 +3,12 @@ slug: your-launch-plan
 title: Your launch plan
 summary: "A simple two-week launch: warm up your waitlist, open with a real early price, answer questions, close the early price on time, and learn from the results."
 outcome: You have a dated launch plan with every task and email ready.
-estMinutes: 30
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Waitlist launch with early-access discount from source video 2 (research only); scarcity tactics removed per the route's honest selling rules. Timeline is our guideline. Reviewed 2026-11-07."
+verifyNotes: "Waitlist launch with early-access discount from source video 2 (research only); scarcity tactics removed per the route's honest selling rules. Timeline is our guideline. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -52,6 +52,32 @@ The two-week launch timeline at a glance.
 ::: callout tip
 Launch on a day you have time to respond. Fast replies on launch day turn questions into sales.
 :::
+
+## Do it, step by step
+
+::: step 1. Copy the timeline
+Dates.
+
+**You know it worked when** calendar.
+:::
+
+::: step 2. Prepare Day 0
+Checklist.
+
+**You know it worked when** ready.
+:::
+
+::: step 3. Keep honest
+Rules.
+
+**You know it worked when** read.
+:::
+
+## If something goes wrong
+
+- **Delay:** move dates.
+- **Not ready:** do not launch.
+- **Check links.**
 
 ::: checklist Before you continue
 

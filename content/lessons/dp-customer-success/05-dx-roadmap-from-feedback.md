@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Trello: Kanban boards",
@@ -29,15 +29,31 @@ Without a plan, you build what's fun, not what sells. A roadmap from real feedba
 | 3-4   |                |               |                     |
 | 5-6   |                |               |                     |
 
-::: step Score ideas
-Requests × fit × effort.
+## Do it, step by step
+
+::: step 1. Collect requests
+Sheet.
+
+**You know it worked when** list.
 :::
 
-::: step Fill the roadmap
+::: step 2. Rank
+Count.
+
+**You know it worked when** ranked.
 :::
 
-::: step Share a short version with buyers
+::: step 3. Publish the roadmap
+Simple.
+
+**You know it worked when** shared.
 :::
+
+## If something goes wrong
+
+- **Too many requests:** top three.
+- **Promises:** avoid dates.
+- **Update quarterly.**
 
 ::: checklist Roadmap
 

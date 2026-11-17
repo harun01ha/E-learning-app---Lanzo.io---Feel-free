@@ -3,12 +3,12 @@ slug: ai-images-for-your-product
 title: AI images for your product, and the rules
 summary: AI image tools can make covers, illustrations and backgrounds in minutes. Use them for things that help the buyer, follow each tool's terms, and avoid people, brands and styles you have no right to.
 outcome: You can create AI images for your product that are useful, allowed and honestly labelled.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free to about $20 a month
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Commercial use depends on each tool's terms; Canva's AI outputs fall under its AI product terms and give no exclusive rights (licenseorg summary, Feb 2026). Copyright position per US Copyright Office Part 2 (Jan 2025). Labelling follows the route's honest selling rules and the EU AI Act Article 50 deepfake duty (from 2 Aug 2026). Reviewed 2026-11-07."
+verifyNotes: "Commercial use depends on each tool's terms; Canva's AI outputs fall under its AI product terms and give no exclusive rights (licenseorg summary, Feb 2026). Copyright position per US Copyright Office Part 2 (Jan 2025). Labelling follows the route's honest selling rules and the EU AI Act Article 50 deepfake duty (from 2 Aug 2026). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: US Copyright Office, Part 2 report on copyrightability
     url: https://copyright.gov/newsnet/2025/1060.html
@@ -54,6 +54,32 @@ Our rule: label AI images of people, or anything a buyer could take as real. A s
 ::: callout tip
 Your own photos beat AI images for trust. A real photo of the meals you prepped, the planner on your desk, or a screenshot of the template in use shows buyers the product is real.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose a use
+Good ones.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Check the tool terms
+Commercial use.
+
+**You know it worked when** confirmed.
+:::
+
+::: step 3. Label where needed
+Honest.
+
+**You know it worked when** added.
+:::
+
+## If something goes wrong
+
+- **Terms prohibit:** use another.
+- **Faces look odd:** avoid.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

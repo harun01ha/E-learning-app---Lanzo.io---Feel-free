@@ -3,12 +3,12 @@ slug: ap-monthly-ppc-audit
 title: Monthly PPC audit
 summary: "Once a month, check your whole ad account with one checklist and decide where the money goes next month."
 outcome: "You've done your first monthly audit and written next month's ad budget."
-estMinutes: 40
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Checklist built from the lessons in this phase. Written 2026-11-14."
+verifyNotes: "Checklist built from the lessons in this phase. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Ads: A guide to targeting with Sponsored Products",
@@ -33,21 +33,31 @@ The weekly harvest keeps campaigns clean. The monthly audit asks the bigger ques
 | Brand        | Brand defence still cheap and on top?                                        |
 | Listings     | Any product with good clicks but low conversion? Fix the listing, not the ad |
 
-::: step Block 40 minutes
-First Monday of the month.
+## Do it, step by step
+
+::: step 1. Download reports
+Month.
+
+**You know it worked when** files.
 :::
 
-::: step Work through the table
-Write one finding per line.
+::: step 2. Go through the checklist
+Tick.
+
+**You know it worked when** done.
 :::
 
-::: step Decide next month's budget
-Per product. More to winners, less to losers.
+::: step 3. Write three actions
+List.
+
+**You know it worked when** written.
 :::
 
-::: step Write three actions
-Only three. Do them this week.
-:::
+## If something goes wrong
+
+- **Overwhelmed:** top three.
+- **No time:** shorten.
+- **Do monthly.**
 
 ::: callout tip
 If a product keeps losing money on ads after real fixes, the problem may be the product, the price or the listing. Ads can't save a product people don't want.

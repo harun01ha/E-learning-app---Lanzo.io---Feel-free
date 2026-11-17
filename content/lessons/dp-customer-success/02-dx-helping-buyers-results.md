@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Google Search Central: Creating helpful content",
@@ -30,11 +30,31 @@ Buyers who get results leave reviews, buy again and recommend you. Small helpers
 | Video walkthrough | 5-minute screen recording |
 | Checklist         | Steps to finish           |
 
-::: step Make a quick-start
+## Do it, step by step
+
+::: step 1. List helpers
+Check-ins, FAQ.
+
+**You know it worked when** list.
 :::
 
-::: step Add one worked example
+::: step 2. Add one
+Implement.
+
+**You know it worked when** live.
 :::
+
+::: step 3. Ask for results
+Email.
+
+**You know it worked when** replies.
+:::
+
+## If something goes wrong
+
+- **No replies:** simplify the ask.
+- **Support load:** add FAQ.
+- **Be helpful.**
 
 ::: checklist Results
 

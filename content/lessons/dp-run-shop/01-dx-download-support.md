@@ -3,12 +3,12 @@ slug: dx-download-support
 title: Support for download problems
 summary: "Fix the most common 'I can't download it' messages fast with saved replies and a help page."
 outcome: "You have a help page and saved replies for the 5 most common download problems."
-estMinutes: 20
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Most platforms let you resend the download email and reset download limits. Written 2026-11-14."
+verifyNotes: "Most platforms let you resend the download email and reset download limits. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Payhip Help: How do I get paid",
@@ -31,16 +31,31 @@ Digital buyers expect instant access. When a download fails, they're upset withi
 | Phone vs computer             | Some files work best on a computer          |
 | Wrong email at checkout       | Confirm order, send to correct email        |
 
-::: step Write a help page
-With these 5 answers.
+## Do it, step by step
+
+::: step 1. List top problems
+Five.
+
+**You know it worked when** list.
 :::
 
-::: step Save 5 replies
-In your email tool.
+::: step 2. Write answers
+Short.
+
+**You know it worked when** FAQ.
 :::
 
-::: step Add the help link to your delivery email
+::: step 3. Test a download
+As a buyer.
+
+**You know it worked when** works.
 :::
+
+## If something goes wrong
+
+- **Link expired:** resend.
+- **Wrong file:** replace.
+- **Reply fast.**
 
 ::: checklist Download support
 

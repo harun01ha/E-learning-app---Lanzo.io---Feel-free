@@ -3,12 +3,12 @@ slug: selling-to-the-eu
 title: "Selling to the EU: VAT, the right to cancel and product safety"
 summary: The EU rules every online seller must follow, including recent changes for parcels from outside the EU.
 outcome: You know which EU rules apply to you and what to ask an accountant.
-estMinutes: 18
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-01-26
-verifyNotes: Checked 2026-10-26 on the official EU pages linked below. The €3 duty runs from 1 July 2026 to 1 July 2028; a separate EU handling fee was still being decided in autumn 2026. Privacy (GDPR) section is general and not yet checked against an official page.
+verifyNotes: "Checked 2026-10-26 on the official EU pages linked below. The €3 duty runs from 1 July 2026 to 1 July 2028; a separate EU handling fee was still being decided in autumn 2026. Privacy (GDPR) section is general and not yet checked against an official page.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "European Commission: VAT One Stop Shop",
@@ -102,6 +102,32 @@ This lesson is general information, not legal or tax advice. VAT and consumer la
 - [ ] The customer's: the item worked when sent :: Goods carry a legal guarantee of at least 2 years.
 - [x] Yours, as the seller :: Right. Even in dropshipping, the legal guarantee is yours.
       :::
+
+## Do it, step by step
+
+::: step 1. Check the three areas
+Cancel, guarantee, VAT.
+
+**You know it worked when** notes.
+:::
+
+::: step 2. Write your policy
+Cancel.
+
+**You know it worked when** written.
+:::
+
+::: step 3. Book an accountant
+VAT.
+
+**You know it worked when** booked.
+:::
+
+## If something goes wrong
+
+- **VAT unsure:** ask.
+- **Rules change:** re-check.
+- **Not legal or tax advice.**
 
 ::: checklist EU rules
 

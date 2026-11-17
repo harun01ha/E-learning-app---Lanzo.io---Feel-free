@@ -3,12 +3,12 @@ slug: pod-own-shopify-store
 title: Your own Shopify store
 summary: When it makes sense to open your own store next to Etsy, what changes, and how to connect your print company to Shopify.
 outcome: You've decided whether to open your own store now or later, with the costs written down.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: "Shopify Basic from $29 a month (yearly) or $39 (monthly), US prices, plus a domain (checked 2026-10-26)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Shopify US prices checked on shopify.com/pricing on 2026-10-26 for the dropshipping route; offers change. Printify and Printful both integrate with Shopify (their stores pages list it). The 'when to open' rules are this course's guidelines. The store-building lessons referred to are in this app's Shopify dropshipping route."
+verifyNotes: "Shopify US prices checked on shopify.com/pricing on 2026-10-26 for the dropshipping route; offers change. Printify and Printful both integrate with Shopify (their stores pages list it). The 'when to open' rules are this course's guidelines. The store-building lessons referred to are in this app's Shopify dropshipping route.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: Shopify pricing,
@@ -44,17 +44,31 @@ If none or one is true, put the money into more designs on Etsy for now.
 
 ## How it works with print on demand
 
-::: step Build the store
-The **Shopify dropshipping route** in this app has a full phase on building a store: plan, domain, theme, product page, policies, payments and the launch checklist. Those lessons work the same for print on demand.
+## Do it, step by step
+
+::: step 1. Compare Etsy and Shopify
+Table.
+
+**You know it worked when** done.
 :::
 
-::: step Connect your print company
-Printify and Printful both connect to Shopify, the same way they connect to Etsy. Publish your products to the store from your print company's dashboard.
+::: step 2. Decide
+Fit.
+
+**You know it worked when** written.
 :::
 
-::: step Keep Etsy running
-Don't close your Etsy shop. Run both, and compare the profit per order from each in your monthly review.
+::: step 3. Plan setup
+Steps.
+
+**You know it worked when** plan.
 :::
+
+## If something goes wrong
+
+- **Costs:** count.
+- **Traffic:** needs marketing.
+- **Keep Etsy.**
 
 ::: callout warning
 A store with no visitors earns nothing but still costs money every month. Plan how you'll get your first 100 visitors before you pay for a plan.

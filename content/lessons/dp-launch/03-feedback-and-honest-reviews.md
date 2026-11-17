@@ -3,12 +3,12 @@ slug: feedback-and-honest-reviews
 title: Feedback and honest reviews
 summary: Ask buyers for feedback at the right moment, collect honest reviews the legal way, and use what they say to improve the product and your sales page.
 outcome: You have a feedback email set up and a simple system for collecting and using reviews.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC fake reviews rule (2024): no fake or AI reviews, no buying positive reviews, no suppressing negative ones in certain ways; incentives must not be conditioned on positive sentiment. Method is ours. Reviewed 2026-11-07."
+verifyNotes: "FTC fake reviews rule (2024): no fake or AI reviews, no buying positive reviews, no suppressing negative ones in certain ways; incentives must not be conditioned on positive sentiment. Method is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: FTC rule questions and answers
     url: https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers
@@ -49,6 +49,32 @@ Simple questions get more replies than a long survey.
 | "Section 3 was confusing" (2+ people)     | Rewrite section 3 in version 1.1      |
 | "I wish it had a vegetarian version"      | Add to version 2 list or next product |
 | "The shopping list saved me so much time" | Use these words on the product page   |
+
+## Do it, step by step
+
+::: step 1. Pick the moment
+After use.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Ask
+Template.
+
+**You know it worked when** sent.
+:::
+
+::: step 3. Use what you hear
+Notes.
+
+**You know it worked when** changed.
+:::
+
+## If something goes wrong
+
+- **No reply:** wait.
+- **Fake reviews:** never.
+- **Follow the law.**
 
 ::: checklist Before you continue
 

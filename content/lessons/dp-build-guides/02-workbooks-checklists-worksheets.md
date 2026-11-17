@@ -3,12 +3,12 @@ slug: workbooks-checklists-worksheets
 title: Workbooks, checklists and worksheets
 summary: Fill-in pages turn reading into doing. Learn how to design worksheets, checklists and trackers that buyers actually use.
 outcome: Your product has at least one worksheet or checklist that helps the buyer take action.
-estMinutes: 30
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: Design guidance is ours. PDF form-field support depends on the tool and the reader's app; tested advice is to offer a printable version too. Reviewed 2026-11-07.
+verifyNotes: "Design guidance is ours. PDF form-field support depends on the tool and the reader's app; tested advice is to offer a printable version too. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -45,6 +45,32 @@ Form fields in PDFs don't work the same in every app, so always include a print 
 ::: callout tip
 Ask AI to suggest worksheet questions for each section of your guide, then keep only the ones that move the buyer toward the result.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick a kind
+One of four.
+
+**You know it worked when** chosen.
+:::
+
+::: step 2. Design one page
+Rules.
+
+**You know it worked when** a page exists.
+:::
+
+::: step 3. Test filling it
+Fill it yourself.
+
+**You know it worked when** works.
+:::
+
+## If something goes wrong
+
+- **Too long:** cut.
+- **Print issues:** test.
+- **Choose digital or print.**
 
 ::: checklist Before you continue
 

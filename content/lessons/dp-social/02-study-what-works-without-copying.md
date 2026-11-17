@@ -3,12 +3,12 @@ slug: study-what-works-without-copying
 title: Study what works, without copying
 summary: Find 5 accounts in your topic and their 5 best recent videos, work out why they worked, then make your own versions with your own words, footage and product.
 outcome: You have a list of 25 proven video patterns and 10 ideas of your own based on them.
-estMinutes: 45
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: '"5 accounts × 5 videos" research method and the 5x views-to-followers and last-30-days filters adapted from source video 1 (research only); thresholds are guidelines. Copyright limits per this route''s rules. Reviewed 2026-11-07.'
+verifyNotes: "''5 accounts × 5 videos' research method and the 5x views-to-followers and last-30-days filters adapted from source video 1 (research only); thresholds are guidelines. Copyright limits per this route''s rules. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -51,6 +51,32 @@ Look for repeats: "list of 3 mistakes", "day in my life", "before and after of m
 ::: callout tip
 Save examples in a folder in the app and review them every two weeks. Trends move fast; your research list should too.
 :::
+
+## Do it, step by step
+
+::: step 1. Run the 5 x 5 research
+Videos.
+
+**You know it worked when** notes.
+:::
+
+::: step 2. Ask three questions
+Each.
+
+**You know it worked when** answers.
+:::
+
+::: step 3. Make your own
+Script.
+
+**You know it worked when** written.
+:::
+
+## If something goes wrong
+
+- **Copying:** avoid.
+- **No pattern:** more research.
+- **Be original.**
 
 ::: checklist Before you continue
 

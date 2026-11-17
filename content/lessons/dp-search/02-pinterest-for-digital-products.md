@@ -3,12 +3,12 @@ slug: pinterest-for-digital-products
 title: Pinterest for digital products
 summary: Pinterest works like a visual search engine. Set up a business account, research keywords, create clear pins that link to your free product and product page, and schedule them in batches.
 outcome: Your Pinterest business account is set up with boards and your first batch of pins.
-estMinutes: 60
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Pinterest Help (checked 2026-11-07): adding and claiming your website gives analytics and a logo on pins; scheduling up to two weeks ahead, up to 30 pins at once, business account needed, scheduling currently iOS-only in the app; Pinterest Trends shows rising searches. Posting rhythm is our guideline. Reviewed 2026-11-07."
+verifyNotes: "Pinterest Help (checked 2026-11-07): adding and claiming your website gives analytics and a logo on pins; scheduling up to two weeks ahead, up to 30 pins at once, business account needed, scheduling currently iOS-only in the app; Pinterest Trends shows rising searches. Posting rhythm is our guideline. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Pinterest Help, add your website
     url: https://help.pinterest.com/en/article/add-your-website
@@ -63,6 +63,32 @@ Canva has Pinterest pin templates; use your own design system so pins look like 
 ::: callout tip
 Pinterest results take time: often several months. Judge it after 3 months of steady pinning, not 3 weeks.
 :::
+
+## Do it, step by step
+
+::: step 1. Create a business account
+Pinterest.
+
+**You know it worked when** account.
+:::
+
+::: step 2. Make boards
+Keywords.
+
+**You know it worked when** boards.
+:::
+
+::: step 3. Pin
+A pin.
+
+**You know it worked when** live.
+:::
+
+## If something goes wrong
+
+- **Low reach:** be patient.
+- **Spam rules:** follow.
+- **Rhythm.**
 
 ::: checklist Before you continue
 

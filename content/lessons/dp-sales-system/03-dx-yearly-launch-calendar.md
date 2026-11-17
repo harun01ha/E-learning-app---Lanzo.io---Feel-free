@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14."
+verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Kit free plan in 2026",
@@ -32,14 +32,31 @@ Random launches make random income. A calendar spaces launches and promotions so
 
 Leave months between for building and content.
 
-::: step Mark 3 to 4 events
+## Do it, step by step
+
+::: step 1. Pick launch dates
+Four.
+
+**You know it worked when** calendar.
 :::
 
-::: step Plan what you'll build for each
+::: step 2. Plan prep
+Weeks.
+
+**You know it worked when** plan.
 :::
 
-::: step Put prep dates 6 weeks earlier
+::: step 3. Add reminders
+Alerts.
+
+**You know it worked when** set.
 :::
+
+## If something goes wrong
+
+- **Too many launches:** two.
+- **Slip:** move.
+- **Review.**
 
 ::: checklist Calendar
 

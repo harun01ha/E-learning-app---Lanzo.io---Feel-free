@@ -3,12 +3,12 @@ slug: choose-an-ai-app-builder
 title: Choose an AI app builder
 summary: Compare AI app builders such as Base44, Lovable and Bolt on ease, payments, hosting, credits and cost, then pick one to learn.
 outcome: You've chosen one app builder and know which plan you'd need to take payments.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free plans to start; about $20 to $50 a month to take payments
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Base44: Stripe integration on the Builder plan and above (Base44 docs, checked 2026-11-07); entry paid tier about $16 a month billed annually per a third-party guide (Oct 2026). Lovable: free plan 5 credits a day; Pro from $25 a month (third-party, June 2026). Prices and credits change often: students must check each site. Builder choice is tool-agnostic. Reviewed 2026-11-07."
+verifyNotes: "Base44: Stripe integration on the Builder plan and above (Base44 docs, checked 2026-11-07); entry paid tier about $16 a month billed annually per a third-party guide (Oct 2026). Lovable: free plan 5 credits a day; Pro from $25 a month (third-party, June 2026). Prices and credits change often: students must check each site. Builder choice is tool-agnostic. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Base44 docs, Stripe integration
     url: https://docs.base44.com/Integrations/Stripe-integration
@@ -55,6 +55,32 @@ Every request to change your app uses credits, **including fixes that don't work
 ::: callout warning
 Ignore "use my link for 30% off the annual plan" pressure in videos. The presenter earns a commission. An annual plan for a tool you haven't tested is a risk.
 :::
+
+## Do it, step by step
+
+::: step 1. List what to compare
+Price, credits, export and login support.
+
+**You know it worked when** a table exists.
+:::
+
+::: step 2. Open two builders
+Visit each site and read the current pricing.
+
+**You know it worked when** prices are noted.
+:::
+
+::: step 3. Pick one
+Choose and start the free plan.
+
+**You know it worked when** an account exists.
+:::
+
+## If something goes wrong
+
+- **Credits run out fast:** build smaller.
+- **Pricing changed:** use the page.
+- **Check you can export your project.**
 
 ::: checklist Before you continue
 

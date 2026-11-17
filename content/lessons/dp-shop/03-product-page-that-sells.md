@@ -3,12 +3,12 @@ slug: product-page-that-sells
 title: A product page that sells, honestly
 summary: Write a product page that tells the right buyer in seconds that it's for them, shows exactly what they get, answers their worries and makes no promises you can't keep.
 outcome: Your product page is written, with previews, contents, FAQ and honest claims.
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Page structure is ours, using the buyer's own words from research (source videos 2 and 3 stress problem-first messaging; research only). Claims follow FTC truthful advertising guidance and the route's honest selling rules. Reviewed 2026-11-07."
+verifyNotes: "Page structure is ours, using the buyer's own words from research (source videos 2 and 3 stress problem-first messaging; research only). Claims follow FTC truthful advertising guidance and the route's honest selling rules. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "FTC, Advertising FAQs: a guide for small business"
     url: https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business
@@ -50,6 +50,32 @@ Paste your structure, research phrases and product details into an AI chat and a
 > This guide is **not** for you if you need a medical diet plan, or if you have a full kitchen at work and cook every day.
 
 It feels strange, but it builds trust with the right buyers.
+
+## Do it, step by step
+
+::: step 1. Write the structure
+Parts.
+
+**You know it worked when** draft.
+:::
+
+::: step 2. Use buyer words
+Replies.
+
+**You know it worked when** used.
+:::
+
+::: step 3. Add not for you if
+Honest.
+
+**You know it worked when** added.
+:::
+
+## If something goes wrong
+
+- **Too long:** trim.
+- **Claims:** honest.
+- **Test on phone.**
 
 ::: checklist Before you continue
 

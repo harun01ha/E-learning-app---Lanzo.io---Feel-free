@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Export settings and size guidelines are ours. Accessibility points follow common practice (headings, alt text, contrast). Reviewed 2026-11-07."
+verifyNotes: "Export settings and size guidelines are ours. Accessibility points follow common practice (headings, alt text, contrast). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -53,6 +53,32 @@ Then read every page once more, slowly. Fix typos, broken links and missing page
 ::: callout warning
 If your guide links to tools or pages, open every link. Broken or wrong links are one of the most common complaints in reviews of digital products.
 :::
+
+## Do it, step by step
+
+::: step 1. Export
+Use the settings.
+
+**You know it worked when** file exists.
+:::
+
+::: step 2. Name and version
+Clear name.
+
+**You know it worked when** named.
+:::
+
+::: step 3. Test on phone
+Open and read.
+
+**You know it worked when** readable.
+:::
+
+## If something goes wrong
+
+- **File too big:** compress.
+- **Fonts missing:** embed.
+- **Check links.**
 
 ::: checklist Before you continue
 

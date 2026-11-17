@@ -3,12 +3,12 @@ slug: licences-fonts-images-plr
 title: "Licences for fonts, images, templates and resale content"
 summary: Everything inside your product, from fonts to stock photos and Canva elements, comes with a licence. Learn what you can sell, what you can't, and why we skip "resell rights" content.
 outcome: You can check that every font, image and element in your product is allowed in something you sell.
-estMinutes: 18
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Canva rules summarised from a third-party explainer (licenseorg.com, Feb 2026) because Canva's help pages could not be loaded from our research tool: students must read Canva's own licence page. Google Fonts are released under open-source licences that allow commercial use (check each font's licence file). PLR guidance is our guideline. Reviewed 2026-11-07."
+verifyNotes: "Canva rules summarised from a third-party explainer (licenseorg.com, Feb 2026) because Canva's help pages could not be loaded from our research tool: students must read Canva's own licence page. Google Fonts are released under open-source licences that allow commercial use (check each font's licence file). PLR guidance is our guideline. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: Canva licence explained (third-party summary, Feb 2026)
     url: https://licenseorg.com/blog/canva-license-explained
@@ -69,6 +69,32 @@ Use your own work instead. It's the only thing buyers can't get elsewhere.
 - [ ] Export it as a file anyone can use :: That breaks Canva's rules.
 - [x] As a Canva template link :: Right. Buyers then use it inside Canva.
       :::
+
+## Do it, step by step
+
+::: step 1. List what you use
+Fonts, images.
+
+**You know it worked when** list.
+:::
+
+::: step 2. Check each licence
+Commercial.
+
+**You know it worked when** allowed.
+:::
+
+::: step 3. Remove problems
+Replace.
+
+**You know it worked when** clean.
+:::
+
+## If something goes wrong
+
+- **Licence unclear:** replace.
+- **PLR rules:** read.
+- **Not legal advice.**
 
 ::: checklist Before you continue
 

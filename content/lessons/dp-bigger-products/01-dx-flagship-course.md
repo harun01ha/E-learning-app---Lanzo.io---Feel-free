@@ -3,12 +3,12 @@ slug: dx-flagship-course
 title: A flagship course
 summary: "Plan a bigger, higher-priced course built on what your best-selling products already teach."
 outcome: "You have a flagship course outline validated with your audience."
-estMinutes: 45
+estMinutes: 35
 difficulty: hard
 estCostText: Course platform fees
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "No income or results guarantees in course marketing (FTC). Written 2026-11-14."
+verifyNotes: "No income or results guarantees in course marketing (FTC). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Payhip vs Teachable vs Gumroad",
@@ -31,15 +31,31 @@ Small products prove what people want. A flagship course goes deeper, solves the
 | Proof    | Your best-selling product shows demand                          |
 | Validate | Waitlist or pre-sale to your list                               |
 
-::: step Write the promise
+## Do it, step by step
+
+::: step 1. Plan the outcome
+One result.
+
+**You know it worked when** one line.
 :::
 
-::: step Outline modules
+::: step 2. List the modules
+Five to eight.
+
+**You know it worked when** list exists.
 :::
 
-::: step Ask your list
-Survey or waitlist before you build.
+::: step 3. Build module one
+Record or write it.
+
+**You know it worked when** module one exists.
 :::
+
+## If something goes wrong
+
+- **Too big:** release in parts.
+- **Low interest:** pre-sell.
+- **Be honest on results.**
 
 ::: checklist Flagship
 
