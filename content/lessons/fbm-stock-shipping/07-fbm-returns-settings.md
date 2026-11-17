@@ -3,12 +3,12 @@ slug: fbm-returns-settings
 title: "Returns settings: address, prepaid labels and the December 2026 change"
 summary: Set your return address and return rules before your first order, know who pays for return shipping, and prepare for Amazon's prepaid label rule from 18 December 2026.
 outcome: Your return address and return settings are set, and you know your deadlines for return requests and refunds.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: "Free to set up; return labels are paid per return"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon's seller-fulfilled returns guidance (sell.amazon.com blog, Apr 2025): returns within 30 days of estimated delivery, US requests covered by the policy auto-authorised, others need a reply within 24 hours, US sellers auto-enrolled in prepaid returns via Buy Shipping, exemptions possible for some SKUs, returnless refund rules, restocking fees allowed for damaged, materially different or out-of-policy returns, buyer pays for change-of-mind returns and seller for defects or errors. Refund within four calendar days of receiving a return from 26 Jan 2026, or Amazon may refund automatically (Amazon Seller Forums). From 18 Dec 2026: prepaid label or full refund within seven calendar days of a US return request, through Manage seller-fulfilled returns; heavy and bulky items temporarily excluded (PPC Land, reporting Amazon's email). Checked 2026-11-06."
+verifyNotes: "Amazon's seller-fulfilled returns guidance (sell.amazon.com blog, Apr 2025): returns within 30 days of estimated delivery, US requests covered by the policy auto-authorised, others need a reply within 24 hours, US sellers auto-enrolled in prepaid returns via Buy Shipping, exemptions possible for some SKUs, returnless refund rules, restocking fees allowed for damaged, materially different or out-of-policy returns, buyer pays for change-of-mind returns and seller for defects or errors. Refund within four calendar days of receiving a return from 26 Jan 2026, or Amazon may refund automatically (Amazon Seller Forums). From 18 Dec 2026: prepaid label or full refund within seven calendar days of a US return request, through Manage seller-fulfilled returns; heavy and bulky items temporarily excluded (PPC Land, reporting Amazon's email). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: How to manage customer returns for seller-fulfilled orders",
@@ -69,6 +69,38 @@ Put "check returns" into your daily order routine. Two minutes a day keeps every
 ::: callout mistake
 Don't refund a buyer before the item comes back unless you mean to. And don't wait a week after it arrives: four calendar days includes weekends.
 :::
+
+## Do it, step by step
+
+::: step 1. Open Return settings
+In Seller Central open Settings, Returns settings.
+
+**You know it worked when** the page opens.
+:::
+
+::: step 2. Set the address
+Enter your return address.
+
+**You know it worked when** the address is saved.
+:::
+
+::: step 3. Choose prepaid labels
+Select prepaid labels if you offer free returns.
+
+**You know it worked when** your choice is saved.
+:::
+
+::: step 4. Note the date change
+Write the change from 18 December 2026 in your calendar.
+
+**You know it worked when** the date is in your calendar.
+:::
+
+## If something goes wrong
+
+- **Address wrong:** edit it.
+- **Rules change:** check the Seller Central notice.
+- **Check yearly.**
 
 ::: checklist My returns setup
 

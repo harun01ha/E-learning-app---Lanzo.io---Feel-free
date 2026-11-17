@@ -3,12 +3,12 @@ slug: fm-too-much-home-stock
 title: When home stock is too much
 summary: "Spot the signs that stock has outgrown your home, and clear slow stock before it costs you space and cash."
 outcome: "You've listed slow products and chosen what to do with each."
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Options for slow stock: bundle, discount, sell on another channel, donate, or write off. Check home insurance and lease rules for business stock at home. Written 2026-11-14."
+verifyNotes: "Options for slow stock: bundle, discount, sell on another channel, donate, or write off. Check home insurance and lease rules for business stock at home. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Kase: The 2026 guide to Amazon FBM",
@@ -39,17 +39,37 @@ Stock at home feels free, but it isn't. It takes your space, it can be damaged, 
 
 **Days of stock = units on hand ÷ daily sales**
 
-::: step Count days of stock
-For every product.
+## Do it, step by step
+
+::: step 1. Check the signs
+Walk through the signs in the lesson.
+
+**You know it worked when** you know how many apply.
 :::
 
-::: step Act on anything over 180
-Pick one action each.
+::: step 2. List slow stock
+Find units unsold for 90 days.
+
+**You know it worked when** a list exists.
 :::
 
-::: step Check your insurance
-Ask your insurer if business stock at home is covered.
+::: step 3. Clear it
+Discount, bundle or stop reordering.
+
+**You know it worked when** one action per item.
 :::
+
+::: step 4. Decide on space
+Decide whether a new space is needed.
+
+**You know it worked when** the decision is written.
+:::
+
+## If something goes wrong
+
+- **Discount loses money:** limit it.
+- **Space is the problem:** compare options.
+- **Stop ordering the slow item.**
 
 ::: checklist Home stock
 

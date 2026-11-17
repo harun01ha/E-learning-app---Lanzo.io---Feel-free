@@ -3,12 +3,12 @@ slug: fm-international-fbm-shipping
 title: International FBM shipping
 summary: "Decide if shipping your own orders abroad makes sense, and learn the duties, customs forms and delivery promises it brings."
 outcome: "You've checked one country for international FBM and decided yes or no."
-estMinutes: 30
+estMinutes: 35
 difficulty: hard
 estCostText: Higher shipping cost per order
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Cross-border parcels need customs forms; buyers may pay duties unless you ship DDP. EU imports need VAT handling (IOSS for low-value goods) and product safety rules apply. Not tax advice. Written 2026-11-14."
+verifyNotes: "Cross-border parcels need customs forms; buyers may pay duties unless you ship DDP. EU imports need VAT handling (IOSS for low-value goods) and product safety rules apply. Not tax advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "hellotax: Pan-EU VAT requirements",
@@ -40,21 +40,37 @@ Amazon lets you sell to other countries from your own stock. It can open new sal
 
 If one country sells steadily, sending stock there (FBA or a local 3PL) is usually faster and cheaper than shipping each order across borders.
 
-::: step Pick one country
-Usually a neighbour: Canada from the US, or another EU country from yours.
+## Do it, step by step
+
+::: step 1. Choose a country
+Pick one country to test.
+
+**You know it worked when** one country is written.
 :::
 
-::: step Price 3 test parcels
-With duties and tax.
+::: step 2. Answer the questions
+Write the answers to the questions in the lesson, such as duties and rates.
+
+**You know it worked when** all are answered.
 :::
 
-::: step Run your profit sheet
-With international shipping and returns.
+::: step 3. Work out the profit
+Add shipping and duty cost.
+
+**You know it worked when** profit is above zero.
 :::
 
-::: step Decide
-Turn it on for a few products, or not yet.
+::: step 4. Compare with FBA
+Check if FBA is cheaper for that country.
+
+**You know it worked when** a comparison exists.
 :::
+
+## If something goes wrong
+
+- **Duties unclear:** check the carrier page.
+- **Parcel lost:** use tracked services.
+- **Start with one country.**
 
 ::: checklist International
 

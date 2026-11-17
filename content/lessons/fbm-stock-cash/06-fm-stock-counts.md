@@ -3,12 +3,12 @@ slug: fm-stock-counts
 title: Stock counts
 summary: "Count your stock regularly so your Amazon quantities match your shelves and you never sell what you don't have."
 outcome: "You've done a full stock count and set a regular cycle count."
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Selling stock you don't have leads to cancellations, which hurt seller-fulfilled metrics. Written 2026-11-14."
+verifyNotes: "Selling stock you don't have leads to cancellations, which hurt seller-fulfilled metrics. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon Account Health Rating in 2026",
@@ -35,17 +35,37 @@ If Amazon says you have 40 units but your shelf has 32, sooner or later you'll c
 - Write the difference and the likely cause.
 - Update Amazon (and other channels) right away.
 
-::: step Do a full count
-This week.
+## Do it, step by step
+
+::: step 1. Plan the count
+Pick a quiet time and a method.
+
+**You know it worked when** a date is set.
 :::
 
-::: step Fix the differences
-Update quantities on Amazon.
+::: step 2. Count
+Count every product and write the number.
+
+**You know it worked when** a count sheet exists.
 :::
 
-::: step Set a weekly cycle count
-3 to 5 products each week.
+::: step 3. Compare
+Compare with the system numbers.
+
+**You know it worked when** differences are listed.
 :::
+
+::: step 4. Fix
+Correct the system and find causes.
+
+**You know it worked when** the numbers match.
+:::
+
+## If something goes wrong
+
+- **Big gap:** recount.
+- **Items missing:** check returns and damage.
+- **Count a small part each week.**
 
 ::: callout tip
 Label every shelf spot with the product and its SKU. Picking and counting both get faster and more accurate.

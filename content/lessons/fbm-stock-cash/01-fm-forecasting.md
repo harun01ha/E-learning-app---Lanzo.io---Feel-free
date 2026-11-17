@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Method: recent daily sales without stock-out days, adjusted for trend, season and promotions. Written 2026-11-14."
+verifyNotes: "Method: recent daily sales without stock-out days, adjusted for trend, season and promotions. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: Product Opportunity Explorer",
@@ -40,21 +40,37 @@ In FBM, every unit you over-buy takes space in your home or warehouse and ties u
 | March | 6        | 1.0    | 0     | 186      |
 | Nov   | 6        | 1.8    | 80    | 404      |
 
-::: step Export orders
-Last 60 days, by product.
+## Do it, step by step
+
+::: step 1. Pull sales
+Copy the last 3 months of units sold per product.
+
+**You know it worked when** a table exists.
 :::
 
-::: step Remove stock-out days
-They hide real demand.
+::: step 2. Find the average
+Type =AVERAGE of the monthly units.
+
+**You know it worked when** one average shows.
 :::
 
-::: step Fill the table for 6 months
-Use 1.0 when unsure about season.
+::: step 3. Adjust for season
+Add or reduce for events and trends.
+
+**You know it worked when** the forecast number is written.
 :::
 
-::: step Update monthly
-Compare forecast with reality and adjust.
+::: step 4. Save it
+Save the forecast and the date.
+
+**You know it worked when** a review date is in your calendar.
 :::
+
+## If something goes wrong
+
+- **Little history:** use a rough guess and review often.
+- **Sales spike:** do not extrapolate.
+- **Update monthly.**
 
 ::: checklist Forecast
 

@@ -3,12 +3,12 @@ slug: fbm-moving-to-3pl
 title: "Moving to a 3PL: when your home stops working"
 summary: Know the signs it's time to hand shipping to a third-party warehouse, what a 3PL charges for, and how to choose and move without missing orders.
 outcome: You know your own signs for moving to a 3PL and have a shortlist of questions and costs to compare.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: "Quotes are free; 3PLs charge per order, per item, for storage and receiving (ask each one)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "3PL charge types (receiving, storage, pick and pack, packaging, labels, account or minimum fees) are standard industry practice; example figures are made up to show the method. Peak surcharges are passed through by many 3PLs (Fulfill.com peak surcharges guide, 2026). Signs and steps are this course's guidelines. Checked 2026-11-06."
+verifyNotes: "3PL charge types (receiving, storage, pick and pack, packaging, labels, account or minimum fees) are standard industry practice; example figures are made up to show the method. Peak surcharges are passed through by many 3PLs (Fulfill.com peak surcharges guide, 2026). Signs and steps are this course's guidelines. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Fulfill.com: Peak season surcharges 2026 and what your 3PL passes through",
@@ -66,6 +66,38 @@ Put the total per order into your FBM tab. A 3PL rarely costs less than doing it
 ::: callout mistake
 Don't sign a long contract with high minimums for your first 3PL. Start month to month, even if the per-order price is a bit higher.
 :::
+
+## Do it, step by step
+
+::: step 1. Count the signs
+Write which of the signs in the lesson are true for you.
+
+**You know it worked when** you have a count.
+:::
+
+::: step 2. Get three quotes
+Ask three 3PLs for a quote using the questions in the lesson.
+
+**You know it worked when** three quotes are in your sheet.
+:::
+
+::: step 3. Compare cost per order
+Add storage, pick, pack and shipping for one typical order.
+
+**You know it worked when** you have one number per quote.
+:::
+
+::: step 4. Plan the move
+Choose a date with low sales and keep some stock home until the first orders ship.
+
+**You know it worked when** the plan has dates.
+:::
+
+## If something goes wrong
+
+- **Quote has hidden fees:** ask for the full price list.
+- **Minimum volumes too high:** try another.
+- **Do not move before peak.**
 
 ::: checklist My 3PL plan
 

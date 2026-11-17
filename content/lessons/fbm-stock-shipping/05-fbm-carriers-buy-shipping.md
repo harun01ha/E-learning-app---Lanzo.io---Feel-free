@@ -3,12 +3,12 @@ slug: fbm-carriers-buy-shipping
 title: "Carriers and Amazon Buy Shipping"
 summary: Compare the main carriers, buy labels through Amazon's Buy Shipping, and use its Claims Protection so a carrier's mistake doesn't count against you.
 outcome: You can buy a label in Buy Shipping, you know which services carry the Claims Protected badge, and you've chosen your default carrier and service.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: "Free to use; you pay per label"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Buy Shipping confirms the order and uploads tracking automatically (SalesDuo; Aura, Jul 2026). Claims Protection: covers A-to-z 'package didn't arrive' claims, which Amazon funds and doesn't count in ODR, when the service has the Claims Protected badge, the parcel ships on time by the carrier's first scan, and Amazon (not the seller) refunds the buyer; reply to delivery questions within 48 hours; 30 days to appeal (Amazon Seller Forums post on Buy Shipping Claims Protection). Carrier limits from USPS and UPS. Checked 2026-11-06."
+verifyNotes: "Buy Shipping confirms the order and uploads tracking automatically (SalesDuo; Aura, Jul 2026). Claims Protection: covers A-to-z 'package didn't arrive' claims, which Amazon funds and doesn't count in ODR, when the service has the Claims Protected badge, the parcel ships on time by the carrier's first scan, and Amazon (not the seller) refunds the buyer; reply to delivery questions within 48 hours; 30 days to appeal (Amazon Seller Forums post on Buy Shipping Claims Protection). Carrier limits from USPS and UPS. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Buy Shipping Claims Protection",
@@ -63,6 +63,38 @@ Hand parcels to the carrier on the day you buy the label. The first scan is what
 ::: callout mistake
 Don't buy cheaper labels outside Amazon and paste tracking in by hand to save a few cents at the start. You lose Claims Protection, and a typo in a tracking number hurts your valid tracking rate.
 :::
+
+## Do it, step by step
+
+::: step 1. Compare carriers
+Compare rates and delivery times for your parcel.
+
+**You know it worked when** a table exists.
+:::
+
+::: step 2. Open Buy Shipping
+In Seller Central open Orders, Manage Orders and click Buy Shipping on an order.
+
+**You know it worked when** the rates show.
+:::
+
+::: step 3. Buy and print
+Choose a service and print the label.
+
+**You know it worked when** the label prints.
+:::
+
+::: step 4. Add claims protection
+Choose Shipping Claims Protection on risky orders.
+
+**You know it worked when** the option is selected.
+:::
+
+## If something goes wrong
+
+- **Label error:** void within the time limit.
+- **Rates look high:** compare with another carrier.
+- **Weigh every parcel.**
 
 ::: checklist My carrier setup
 

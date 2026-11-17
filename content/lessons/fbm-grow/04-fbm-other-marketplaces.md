@@ -3,12 +3,12 @@ slug: fbm-other-marketplaces
 title: "Selling the same stock on other marketplaces"
 summary: Use the stock and shipping you already have to sell on Walmart Marketplace or your own Shopify store, without breaking your Amazon numbers.
 outcome: You've chosen whether to add one other sales channel and know how you'll keep stock counts in sync.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: "Walmart: no monthly fee, referral fees mostly 15%; Shopify Basic from $29 a month (yearly) or $39 (monthly), check current prices"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Walmart Marketplace: no setup or monthly fees; referral fees 6 to 15% for most categories, 15% the most common; New-Seller Savings 2026 for sellers going live after 1 Feb 2026 (Aura, Mar 2026; check Walmart's own pages). Shopify plan price as in this platform's Shopify route; confirm on shopify.com/pricing. Amazon competitive pricing affects the Featured Offer (PPC Land, Jul 2026). US and EU examples only. Checked 2026-11-06."
+verifyNotes: "Walmart Marketplace: no setup or monthly fees; referral fees 6 to 15% for most categories, 15% the most common; New-Seller Savings 2026 for sellers going live after 1 Feb 2026 (Aura, Mar 2026; check Walmart's own pages). Shopify plan price as in this platform's Shopify route; confirm on shopify.com/pricing. Amazon competitive pricing affects the Featured Offer (PPC Land, Jul 2026). US and EU examples only. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Aura: Walmart seller fees breakdown",
@@ -65,6 +65,38 @@ Add one channel at a time, and only once your Amazon routine runs smoothly. A se
 ::: callout mistake
 Don't list all your stock on two channels with no sync. One oversold order means a cancellation, and cancellations count on both.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose one channel
+Pick Walmart Marketplace or eBay, not both at first.
+
+**You know it worked when** one channel is written.
+:::
+
+::: step 2. Check the application
+Read the requirements on its seller page.
+
+**You know it worked when** you know what documents it asks.
+:::
+
+::: step 3. Sync stock
+Choose a method to keep stock in sync with Amazon.
+
+**You know it worked when** the method is written.
+:::
+
+::: step 4. List one product
+List one product with the price check in the lesson.
+
+**You know it worked when** the listing is live or in review.
+:::
+
+## If something goes wrong
+
+- **Application declined:** read the reason and reapply.
+- **Overselling:** set a safety buffer of stock.
+- **Prices differ:** check Amazon pricing rules.
 
 ::: checklist My second channel
 

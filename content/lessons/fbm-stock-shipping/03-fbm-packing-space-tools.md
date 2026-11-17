@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: "Free to $100 or so if you need shelving and a scale"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Setup advice and the 10-minute order target are this course's guidelines. Labels can be printed on a regular printer on paper or with a thermal label printer. Inventory quantity for FBM offers is set by the seller in Seller Central. Cost range is a rough guide for basic shelving and a postal scale; students check current prices. Checked 2026-11-06."
+verifyNotes: "Setup advice and the 10-minute order target are this course's guidelines. Labels can be printed on a regular printer on paper or with a thermal label printer. Inventory quantity for FBM offers is set by the seller in Seller Central. Cost range is a rough guide for basic shelving and a postal scale; students check current prices. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "LitCommerce: Amazon FBM guide",
@@ -59,6 +59,38 @@ Take a photo of the shelf every Friday. If a count is ever wrong, you can see wh
 ::: callout mistake
 Don't leave stock in the garage through a hot summer or a damp winter. Damaged stock you find only when packing an order means a cancellation or an unhappy buyer.
 :::
+
+## Do it, step by step
+
+::: step 1. Set storage
+Put shelves with labels for each product.
+
+**You know it worked when** every product has a spot.
+:::
+
+::: step 2. Build the packing table
+Place a scale, tape and printer on one table.
+
+**You know it worked when** the table is ready.
+:::
+
+::: step 3. Keep the count right
+Write the count when stock moves.
+
+**You know it worked when** the count matches the shelf.
+:::
+
+::: step 4. Test with a fake order
+Pack one test order.
+
+**You know it worked when** it takes under the time you set.
+:::
+
+## If something goes wrong
+
+- **Cramped:** clear space.
+- **Printer problems:** keep spare labels.
+- **Keep it clean.**
 
 ::: checklist My space
 

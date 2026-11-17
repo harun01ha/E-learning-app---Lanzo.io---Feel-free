@@ -3,12 +3,12 @@ slug: fm-own-shopify-store
 title: Your own Shopify store with the same stock
 summary: "Open your own online store using the stock you already ship yourself, so you keep more of each sale and own the customer."
 outcome: "You have a simple Shopify store live with your top products and shipping set up."
-estMinutes: 45
+estMinutes: 40
 difficulty: medium
 estCostText: Shopify plan from about $30 a month
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Shopify pricing and features change; check current plans. Amazon rules forbid sending Amazon buyers to your store. Written 2026-11-14."
+verifyNotes: "Shopify pricing and features change; check current plans. Amazon rules forbid sending Amazon buyers to your store. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Shopify: Pricing",
@@ -37,21 +37,37 @@ As an FBM seller you already store and ship your own stock. Adding your own stor
 | Payments | Shopify Payments or another provider                                             |
 | Traffic  | From Marketing that sells, not from Amazon                                       |
 
-::: step Create the store
-Use a clean theme. Don't spend weeks on design.
+## Do it, step by step
+
+::: step 1. Choose the plan
+Open shopify.com and compare the plans in dollars per month.
+
+**You know it worked when** you know the plan you want.
 :::
 
-::: step Add top products
-Prices can be a little lower than Amazon, since there's no referral fee, or the same.
+::: step 2. Add the product
+Create the product with the same photos and your price.
+
+**You know it worked when** the product shows in the store.
 :::
 
-::: step Connect your shipping tool
-So all orders appear in one place.
+::: step 3. Link stock
+Pick a sync method or keep one stock number by hand.
+
+**You know it worked when** the stock matches.
 :::
 
-::: step Place a test order
-Pay, ship, refund. Check every email.
+::: step 4. Check shipping
+Set up shipping rates that cover your cost.
+
+**You know it worked when** a test order shows the right cost.
 :::
+
+## If something goes wrong
+
+- **Traffic is zero:** a new store needs marketing.
+- **Stock mismatch:** fix it daily.
+- **Amazon rules:** do not include Amazon links in orders.
 
 ::: callout warning
 Don't use Amazon order data, messages or inserts to send buyers to your store. That breaks Amazon policy.

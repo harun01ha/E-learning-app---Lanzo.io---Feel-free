@@ -3,12 +3,12 @@ slug: fbm-featured-offer
 title: "Keeping the Featured Offer on your own listing"
 summary: Understand why even your own brand's listing can lose the Add to Cart button, what Amazon looks at since July 2026, and how to check and fix it.
 outcome: You check your Featured Offer share every week and know the usual causes when it drops.
-estMinutes: 20
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "From July 2026 (rollout to end of 2026) Amazon removed the separate seller eligibility step; all offers are ranked on competitive price, delivery speed and performance, including chargebacks, order defects and Voice of the Customer complaints (PPC Land; EcomCrew, Jul 2026). Offers without the Featured Offer lose some ad placements (PPC Land). Featured Offer % in Business Reports; Pricing Health shows offers flagged for uncompetitive prices (sellers' forum thread, Sellers Ask Sellers). Checked 2026-11-06."
+verifyNotes: "From July 2026 (rollout to end of 2026) Amazon removed the separate seller eligibility step; all offers are ranked on competitive price, delivery speed and performance, including chargebacks, order defects and Voice of the Customer complaints (PPC Land; EcomCrew, Jul 2026). Offers without the Featured Offer lose some ad placements (PPC Land). Featured Offer % in Business Reports; Pricing Health shows offers flagged for uncompetitive prices (sellers' forum thread, Sellers Ask Sellers). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "PPC Land: Featured Offer eligibility change from July 2026",
@@ -73,6 +73,38 @@ Check your Featured Offer percentage in the same weekly review as your ads. A dr
 ::: callout mistake
 Don't sell the same product cheaper on your own website or another marketplace than on Amazon. It's one of the most common reasons a brand owner loses the button on their own listing.
 :::
+
+## Do it, step by step
+
+::: step 1. Check your percentage
+Open Business Reports and find the Featured Offer % for your product.
+
+**You know it worked when** the percentage is written.
+:::
+
+::: step 2. Check the page
+Open your listing as a buyer and see if Add to Cart shows.
+
+**You know it worked when** you know yes or no.
+:::
+
+::: step 3. Find the cause
+Compare price, delivery date and account health.
+
+**You know it worked when** the cause is written.
+:::
+
+::: step 4. Fix it
+Adjust one thing and wait two days.
+
+**You know it worked when** the percentage is checked again.
+:::
+
+## If something goes wrong
+
+- **Still no cart button:** check Account Health for a restriction.
+- **Another seller undercuts:** do not race to zero profit.
+- **New listing:** it can take a few days.
 
 ::: checklist My Featured Offer check
 

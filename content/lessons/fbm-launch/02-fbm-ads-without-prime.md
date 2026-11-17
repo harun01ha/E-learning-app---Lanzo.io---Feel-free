@@ -3,12 +3,12 @@ slug: fbm-ads-without-prime
 title: "Sponsored Products without the Prime badge"
 summary: Learn how Amazon's main ad type works, why ads cost more for an FBM listing, your break-even point, and run a 30-day test with stop rules.
 outcome: Your first 30-day ad test is running with a budget, a break-even ACoS and written stop rules.
-estMinutes: 45
+estMinutes: 40
 difficulty: medium
 estCostText: "Your launch ad budget, for example $750 over 30 days (example)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Sponsored Products is cost per click and needs the Professional plan; new seller credits matched to spend up to $1,000 if a campaign starts within 90 days of listing (sell.amazon.com/incentives). Ads generally need the listing to have the Featured Offer, and Prime badge status affects Sponsored Products visibility and conversion (PPC Land, Jul 2026). Break-even ACoS uses the How Amazon FBM works phase FBM example ($3.39 profit + $4.50 ads = $7.89 before ads, ÷ $24.99 = about 32%). Campaign set-up and stop rules are this course's guidelines. Checked 2026-11-06."
+verifyNotes: "Sponsored Products is cost per click and needs the Professional plan; new seller credits matched to spend up to $1,000 if a campaign starts within 90 days of listing (sell.amazon.com/incentives). Ads generally need the listing to have the Featured Offer, and Prime badge status affects Sponsored Products visibility and conversion (PPC Land, Jul 2026). Break-even ACoS uses the How Amazon FBM works phase FBM example ($3.39 profit + $4.50 ads = $7.89 before ads, ÷ $24.99 = about 32%). Campaign set-up and stop rules are this course's guidelines. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -99,6 +99,38 @@ New seller credits are matched to what you spend, up to **$1,000**, if you start
 ::: callout mistake
 Don't raise bids to "beat" Prime listings. You'll pay more per click without fixing the reason people don't buy. Fix the offer first, then spend.
 :::
+
+## Do it, step by step
+
+::: step 1. Work out break-even
+Calculate break-even ACoS as profit before ads divided by price.
+
+**You know it worked when** you have a percentage.
+:::
+
+::: step 2. Create the campaign
+In Seller Central open Advertising, Campaign Manager, Create campaign, Sponsored Products.
+
+**You know it worked when** the campaign form opens.
+:::
+
+::: step 3. Set budget and keywords
+Choose automatic targeting, a daily budget you can afford and a few exact keywords.
+
+**You know it worked when** the campaign shows Enabled.
+:::
+
+::: step 4. Apply the stop rules
+After 14 days compare ACoS with break-even.
+
+**You know it worked when** you have a keep or stop decision.
+:::
+
+## If something goes wrong
+
+- **No clicks:** check your price and image.
+- **Spend but no sales:** add negative keywords.
+- **Never spend money you cannot lose.**
 
 ::: checklist My ad test
 

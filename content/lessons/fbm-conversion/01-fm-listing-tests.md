@@ -3,12 +3,12 @@ slug: fm-listing-tests
 title: Listing tests
 summary: "Test your main image, title and price one at a time to sell more from the same traffic."
 outcome: "You've run one listing test and kept the winner."
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Manage Your Experiments needs Brand Registry. Without it, use before/after tests of 2 weeks each with ads and price unchanged. Written 2026-11-14."
+verifyNotes: "Manage Your Experiments needs Brand Registry. Without it, use before/after tests of 2 weeks each with ads and price unchanged. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Central: Creating experiments",
@@ -39,21 +39,37 @@ More traffic costs money. Better conversion is free extra sales from the same vi
 2. Title (first 75 characters matter most).
 3. Price (see the price test method).
 
-::: step Choose one element
-Main image is a good start.
+## Do it, step by step
+
+::: step 1. Choose one element
+Pick one thing to test on one product: the main image, the title start or the price.
+
+**You know it worked when** one element is written in your Tests tab.
 :::
 
-::: step Write your idea
-"Showing the product in use will raise clicks."
+::: step 2. Write your idea
+Write what you will change and what you expect, for example "lifestyle photo raises conversion".
+
+**You know it worked when** the idea and the old value are saved.
 :::
 
-::: step Run the test
-Keep everything else the same.
+::: step 3. Run the test
+In Seller Central open Brands, Manage Experiments if you have Brand Registry. Otherwise change the element by hand and note the date.
+
+**You know it worked when** the test has a start date.
 :::
 
-::: step Compare
-Sessions, conversion rate, units, profit per day.
+::: step 4. Compare
+After two weeks compare conversion (units divided by sessions) before and after.
+
+**You know it worked when** you have two numbers side by side and a keep or revert decision.
 :::
+
+## If something goes wrong
+
+- **Too few visits to judge:** run it longer or pick a bigger-traffic product.
+- **No Manage Experiments:** test by hand, one change at a time.
+- **Result unclear:** keep the old version.
 
 ::: checklist Listing test
 

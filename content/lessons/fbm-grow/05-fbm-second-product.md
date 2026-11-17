@@ -3,12 +3,12 @@ slug: fbm-second-product
 title: "Your second product"
 summary: Check you're ready, choose a product for the same buyers that also suits shipping yourself, and plan the cash so the first product never runs out.
 outcome: You've checked you're ready and have a shortlist of second-product ideas that fit your buyers, your space and your cash.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free to plan (the new product needs its own start budget)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Readiness checks, product types and cash plan are this course's guidelines, matching the FBA route's second-product lesson. Variation rules (same product differing only by size, colour or count) and the ban on adding unrelated products as variations follow Amazon's variation and review policies as summarised in the FBA route. Checked 2026-11-06."
+verifyNotes: "Readiness checks, product types and cash plan are this course's guidelines, matching the FBA route's second-product lesson. Variation rules (same product differing only by size, colour or count) and the ban on adding unrelated products as variations follow Amazon's variation and review policies as summarised in the FBA route. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Product reviews policy",
@@ -69,6 +69,38 @@ A product that ships in the **same mailer size** as your first one keeps your pa
 ::: callout mistake
 Don't fund product 2 with product 1's reorder money. If product 1 runs out, you lose the sales that were paying for everything.
 :::
+
+## Do it, step by step
+
+::: step 1. Check readiness
+Answer the readiness questions in the lesson.
+
+**You know it worked when** all answers are yes or have a plan.
+:::
+
+::: step 2. Pick for the same buyers
+List 5 ideas that suit your current customers and FBM.
+
+**You know it worked when** five ideas are listed.
+:::
+
+::: step 3. Check the winner
+Run the same product checks you used the first time.
+
+**You know it worked when** one idea passes.
+:::
+
+::: step 4. Plan cash and space
+Work out cash needed and shelf space.
+
+**You know it worked when** both numbers are written.
+:::
+
+## If something goes wrong
+
+- **Cash too tight:** wait.
+- **No product passes:** keep researching.
+- **Do not launch two at once.**
 
 ::: checklist My second product
 

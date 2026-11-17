@@ -3,12 +3,12 @@ slug: fbm-performance-numbers
 title: "The numbers Amazon watches when you ship yourself"
 summary: Learn the five shipping and service numbers on your Account Health page, the target for each, and what to do when one turns orange.
 outcome: You check your Account Health page every week and know what to do if a number slips.
-estMinutes: 20
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Targets: on-time delivery 90%+, valid tracking 95%+, late shipment under 4%, pre-fulfilment cancellation under 2.5%, order defect rate under 1% (Amazon account health targets, as summarised by Webbee and GeekSeller, 2026). From 28 Feb 2026 Amazon enforces on-time delivery at listing level, deactivating the listings that pull the rate down most; accounts with consistently low rates can still lose more listings; enforcement uses the rate without promise extensions (GeekSeller; PPC Land). Checked 2026-11-06."
+verifyNotes: "Targets: on-time delivery 90%+, valid tracking 95%+, late shipment under 4%, pre-fulfilment cancellation under 2.5%, order defect rate under 1% (Amazon account health targets, as summarised by Webbee and GeekSeller, 2026). From 28 Feb 2026 Amazon enforces on-time delivery at listing level, deactivating the listings that pull the rate down most; accounts with consistently low rates can still lose more listings; enforcement uses the rate without promise extensions (GeekSeller; PPC Land). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "GeekSeller: On-time delivery enforcement from 28 Feb 2026",
@@ -74,6 +74,38 @@ Check Account Health every Monday, and turn on email alerts. Five minutes a week
 ::: callout mistake
 Don't confirm an order as shipped before the parcel really goes. Tracking that shows no movement for days counts against you and can lead to claims.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the dashboard
+In Seller Central open Performance, Account Health.
+
+**You know it worked when** you see the five numbers.
+:::
+
+::: step 2. Write the numbers
+Copy late shipment rate, cancellation rate, valid tracking rate, on-time delivery and order defect rate into your sheet.
+
+**You know it worked when** all five have a value and a date.
+:::
+
+::: step 3. Compare with the limits
+Compare each number with the limit shown on the page.
+
+**You know it worked when** each is marked green, orange or red.
+:::
+
+::: step 4. Plan a fix
+For any orange or red number write one action.
+
+**You know it worked when** each problem has an action and a date.
+:::
+
+## If something goes wrong
+
+- **Number worse than expected:** look at the last 20 orders.
+- **New seller with few orders:** one problem moves a number a lot.
+- **Check weekly.**
 
 ::: checklist My numbers
 
