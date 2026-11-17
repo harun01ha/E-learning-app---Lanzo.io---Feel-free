@@ -3,12 +3,12 @@ slug: fba-how-amazon-search-ranks
 title: "How Amazon search decides where you show up"
 summary: The broad factors that move a product up Amazon's search results, and the myths and tricks to ignore.
 outcome: You know which ranking factors you can influence and which tricks to avoid.
-estMinutes: 15
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Amazon doesn't publish its ranking formula. The factors here (relevance from listing text, sales and conversion, price, availability, delivery speed, customer satisfaction) are widely agreed and consistent with Amazon's own seller guidance on keywords and listings. Review manipulation rules from Amazon's Seller Forums product reviews policy post. Checked 2026-11-06."
+verifyNotes: "Amazon doesn't publish its ranking formula. The factors here (relevance from listing text, sales and conversion, price, availability, delivery speed, customer satisfaction) are widely agreed and consistent with Amazon's own seller guidance on keywords and listings. Review manipulation rules from Amazon's Seller Forums product reviews policy post. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Product reviews policy",
@@ -60,6 +60,38 @@ At first, nobody finds you organically because you have no sales. Ads put you in
 ::: callout mistake
 Don't change your title every few days to "test the algorithm". Every change resets what you can learn. Improve the listing once, properly, then measure.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the two groups
+Write what relevance and performance mean.
+
+**You know it worked when** two lines are written.
+:::
+
+::: step 2. Check your listing against relevance
+Check the keywords appear in title, bullets and search terms.
+
+**You know it worked when** a checklist is ticked.
+:::
+
+::: step 3. Check performance factors
+Note sales, conversion and price.
+
+**You know it worked when** your numbers are listed.
+:::
+
+::: step 4. Choose what to work on
+Pick the one thing you control most.
+
+**You know it worked when** a priority is written.
+:::
+
+## If something goes wrong
+
+- **No formula:** focus on shoppers.
+- **Rank drops:** check stock and price.
+- **Do not chase tricks.**
 
 ::: checklist I understand ranking
 

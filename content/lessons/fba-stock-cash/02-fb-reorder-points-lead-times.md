@@ -3,12 +3,12 @@ slug: fb-reorder-points-lead-times
 title: Reorder points and lead times
 summary: "Calculate the exact stock level at which you must reorder, so new stock arrives before you run out."
 outcome: "Each product has a written reorder point and a total lead time."
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Reorder point = daily sales × total lead time + safety stock. Lead time includes production, freight, customs and Amazon check-in. Written 2026-11-14."
+verifyNotes: "Reorder point = daily sales × total lead time + safety stock. Lead time includes production, freight, customs and Amazon check-in. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "AMZ Prep: FBA capacity limits in 2026",
@@ -48,19 +48,31 @@ Example: 10 units a day × 80 days + 280 units safety = **1,080 units**. When st
 
 ::: step Write your real lead times
 From your last order's dates.
+
+**You know it worked when** each step has days.
 :::
 
 ::: step Calculate the reorder point
 For each product.
+
+**You know it worked when** =daily sales x lead time days plus buffer gives a number.
 :::
 
 ::: step Add an alert
 A note in your weekly routine, or an alert in your inventory tool.
+
+**You know it worked when** a calendar or sheet alert exists.
 :::
 
 ::: callout mistake
 Counting only stock at Amazon. Include stock in transit and at your warehouse, or you'll order twice.
 :::
+
+## If something goes wrong
+
+- **Lead times change:** update.
+- **Sales spike:** raise the point.
+- **Stock-outs hurt rank.**
 
 ::: checklist Reorder points
 

@@ -3,12 +3,12 @@ slug: fba-finding-suppliers-alibaba
 title: "Finding suppliers on Alibaba: search, filter and shortlist ten"
 summary: Set up a free buyer account, search smart, use the right filters and build a shortlist of ten suppliers.
 outcome: You have a shortlist of ten suppliers for your product in a supplier sheet.
-estMinutes: 45
+estMinutes: 75
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Trade Assurance coverage of shipping dates and agreed quality, supplier coverage limits and dispute steps from Guided Imports (Feb 2026), checked 2026-11-06. Brand Builder University suggests contacting at least 10 suppliers. Filter names on Alibaba change: check the site."
+verifyNotes: "Trade Assurance coverage of shipping dates and agreed quality, supplier coverage limits and dispute steps from Guided Imports (Feb 2026), checked 2026-11-06. Brand Builder University suggests contacting at least 10 suppliers. Filter names on Alibaba change: check the site.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Guided Imports: Alibaba Trade Assurance overview",
@@ -80,6 +80,44 @@ Listed prices on Alibaba are often a starting point, not a quote. The real price
 ::: callout mistake
 Don't only pick suppliers that sell exactly what's already on Amazon. You want suppliers who can make **your improved version**. Look for ones that mention custom orders (often shown as OEM or ODM).
 :::
+
+## Do it, step by step
+
+::: step 1. Create a buyer account
+Go to alibaba.com, sign up with a business email, fill your profile and turn on two-step login.
+
+**You know it worked when** you can sign in with a code.
+:::
+
+::: step 2. Search smartly
+Search your product with simple words and try variations and the product type name.
+
+**You know it worked when** you see results for several phrases.
+:::
+
+::: step 3. Apply the filters
+Filter for verified suppliers, years in business and trade assurance as the lesson says.
+
+**You know it worked when** the result list shrinks to suppliers that qualify.
+:::
+
+::: step 4. Build the supplier sheet
+Add ten suppliers with link, MOQ, price and notes.
+
+**You know it worked when** ten rows are filled.
+:::
+
+::: step 5. Shortlist
+Mark the best five based on profile, products and reviews.
+
+**You know it worked when** five are marked.
+:::
+
+## If something goes wrong
+
+- **Too many results:** add filters.
+- **Prices look too low:** be careful about quality and scams.
+- **Few verified suppliers:** search related terms.
 
 ::: checklist My shortlist
 

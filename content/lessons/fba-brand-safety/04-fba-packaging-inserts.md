@@ -3,12 +3,12 @@ slug: fba-packaging-inserts
 title: "Packaging and inserts Amazon accepts"
 summary: Design small, strong packaging that keeps fees low and passes Amazon's checks, with an insert that helps buyers without breaking review rules.
 outcome: Your packaging spec and insert are written and sent to your supplier.
-estMinutes: 35
+estMinutes: 50
 difficulty: medium
 estCostText: "Usually included in the unit price, or a few cents more per unit (ask your supplier)"
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Poly bags at least 1.5 mil, suffocation warning on bags with an opening of 5 inches or more (Stratosphere Prep, Feb 2026, matching Amazon's long-standing rule in its 2016 prep guide). Amazon's US prep service ended 1 Jan 2026 (SP-API changelog). Country-of-origin marking is a US Customs requirement. Review-request rules: Amazon bans asking for positive reviews or offering anything for a review (Amazon customer product reviews policy, see the launch phase). Checked 2026-11-06."
+verifyNotes: "Poly bags at least 1.5 mil, suffocation warning on bags with an opening of 5 inches or more (Stratosphere Prep, Feb 2026, matching Amazon's long-standing rule in its 2016 prep guide). Amazon's US prep service ended 1 Jan 2026 (SP-API changelog). Country-of-origin marking is a US Customs requirement. Review-request rules: Amazon bans asking for positive reviews or offering anything for a review (Amazon customer product reviews policy, see the launch phase). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Stratosphere Prep: Amazon poly bag rules 2026",
@@ -83,6 +83,44 @@ Write a one-page packaging spec: box or bag size, material, print design, the wo
 ::: callout mistake
 Don't design a big, beautiful box to impress buyers. On Amazon, buyers choose from photos, not from a shelf. A small, neat box saves you money on every order.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose packaging
+Choose small and strong packaging.
+
+**You know it worked when** a spec is written.
+:::
+
+::: step 2. Check bag and box rules
+Check poly bag warnings and box strength.
+
+**You know it worked when** a checklist is ticked.
+:::
+
+::: step 3. Add required words
+Add the required wording to the package.
+
+**You know it worked when** the text is on the artwork.
+:::
+
+::: step 4. Design the insert card
+Design an insert that follows the rules.
+
+**You know it worked when** a card is made.
+:::
+
+::: step 5. Send the spec
+Send the spec to the supplier.
+
+**You know it worked when** the supplier confirms.
+:::
+
+## If something goes wrong
+
+- **Insert asks for reviews:** remove it.
+- **Box too big:** reduce size.
+- **Check the sample.**
 
 ::: checklist My packaging
 

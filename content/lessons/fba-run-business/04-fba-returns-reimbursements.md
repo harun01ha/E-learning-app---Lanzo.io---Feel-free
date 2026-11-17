@@ -3,12 +3,12 @@ slug: fba-returns-reimbursements
 title: "Returns: what they cost, why they happen, and getting reimbursed"
 summary: Understand how FBA returns work, read the return reasons to fix your listing or product, and claim reimbursements for returns that go wrong.
 outcome: You know your return rate and top return reasons, and you check return reimbursements monthly.
-estMinutes: 25
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon handles FBA returns; shoppers generally have 30 days (Teikametrics ebook, 2023, in the project sources folder). Returns processing fee applies only when a category's return-rate threshold is exceeded (Acadia, 2026). Refund administration fee keeps part of the referral fee (Amazon fee schedule; see the How Amazon FBA works phase). Customer-return reimbursement window about 60 to 120 days after refund (Sellerboard, Jul 2026). Product Opportunity Explorer shows return reasons by niche. Checked 2026-11-06."
+verifyNotes: "Amazon handles FBA returns; shoppers generally have 30 days (Teikametrics ebook, 2023, in the project sources folder). Returns processing fee applies only when a category's return-rate threshold is exceeded (Acadia, 2026). Refund administration fee keeps part of the referral fee (Amazon fee schedule; see the How Amazon FBA works phase). Customer-return reimbursement window about 60 to 120 days after refund (Sellerboard, Jul 2026). Product Opportunity Explorer shows return reasons by niche. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Acadia: Amazon US fees in 2026",
@@ -67,6 +67,44 @@ Read returned-item comments together with your 1 to 3 star reviews. If both ment
 ::: callout mistake
 Don't ignore returns because "Amazon handles them". High return rates can trigger fees, lower your ranking and lead to listing warnings.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the returns report
+Open Reports, Fulfilment, Customer concessions, Returns and download last month.
+
+**You know it worked when** a file is saved.
+:::
+
+::: step 2. Calculate your return rate
+Type =returns/units sold. For 20 returns and 400 units it shows 0.05.
+
+**You know it worked when** the example shows 5% and your own number follows.
+:::
+
+::: step 3. Read the reasons
+Count the top reasons.
+
+**You know it worked when** a ranked list exists.
+:::
+
+::: step 4. Check reimbursements
+Look for returned units that were never added back and open cases.
+
+**You know it worked when** cases are filed for each.
+:::
+
+::: step 5. Fix the top reason
+Change the listing, product or packaging.
+
+**You know it worked when** a change is dated.
+:::
+
+## If something goes wrong
+
+- **Return rate high:** check expectations and quality.
+- **No reimbursement:** add evidence.
+- **File within the limit.**
 
 ::: checklist My returns
 

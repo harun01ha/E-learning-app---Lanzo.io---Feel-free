@@ -3,12 +3,12 @@ slug: fba-price-moq-terms
 title: "Price, minimum order and terms: negotiating politely"
 summary: Agree a fair unit price, a first order size you can afford, the payment split and the production time, without damaging the relationship.
 outcome: You have agreed price, quantity, payment split and production time with your chosen supplier.
-estMinutes: 25
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "A 30% deposit and 70% before shipping is a common payment split in China sourcing, not a rule. Negotiation advice is this course's own. Checked 2026-11-06."
+verifyNotes: "A 30% deposit and 70% before shipping is a common payment split in China sourcing, not a rule. Negotiation advice is this course's own. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Guided Imports: Alibaba Trade Assurance overview",
@@ -62,6 +62,38 @@ Before agreeing to a payment, check the supplier's **Trade Assurance limit** on 
 ::: callout mistake
 Don't order a bigger quantity just to reach a cheaper price tier. Order what your start budget allows. You can always re-order.
 :::
+
+## Do it, step by step
+
+::: step 1. List what to agree
+Write the price, MOQ, lead time, payment terms, packaging and samples.
+
+**You know it worked when** a list is on one page.
+:::
+
+::: step 2. Ask for a lower MOQ
+Use a polite message and offer a longer-term plan.
+
+**You know it worked when** the message is sent.
+:::
+
+::: step 3. Ask for a better price
+Ask politely with a reason, such as bigger repeat orders.
+
+**You know it worked when** you have a written answer.
+:::
+
+::: step 4. Write it all down
+Put the agreed terms in a single document and confirm by email.
+
+**You know it worked when** the supplier confirms in writing.
+:::
+
+## If something goes wrong
+
+- **Supplier says no:** accept or find another.
+- **Terms keep changing:** stop.
+- **Never pay before you agree.**
 
 ::: checklist My terms
 

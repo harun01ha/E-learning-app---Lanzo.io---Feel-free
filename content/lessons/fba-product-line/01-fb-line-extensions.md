@@ -3,12 +3,12 @@ slug: fb-line-extensions
 title: Line extensions
 summary: "Grow from one product to a small family of products that the same buyers want, using your reviews and search data."
 outcome: "You have a shortlist of three line extensions scored on demand, fit and profit."
-estMinutes: 35
+estMinutes: 55
 difficulty: medium
 estCostText: Free to plan
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Line extensions: new sizes, colours, sets or companion products for the same buyer. Use Product Opportunity Explorer and Search Query Performance for demand. Written 2026-11-14."
+verifyNotes: "Line extensions: new sizes, colours, sets or companion products for the same buyer. Use Product Opportunity Explorer and Search Query Performance for demand. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: Product Opportunity Explorer",
@@ -43,23 +43,37 @@ A brand with one product is fragile: one new competitor or one policy problem an
 
 ::: step Read your reviews and questions
 What do buyers ask for or buy next?
+
+**You know it worked when** a list of review requests exists.
 :::
 
 ::: step Check search data
 Related searches in Product Opportunity Explorer and Brand Analytics.
+
+**You know it worked when** search data is noted.
 :::
 
 ::: step Score five ideas
 Keep the top three.
+
+**You know it worked when** five ideas have scores.
 :::
 
 ::: step Run your first-product checks
 Profit sheet, safety rules, supplier samples, before ordering.
+
+**You know it worked when** checks are done.
 :::
 
 ::: callout mistake
 Launching something only because your supplier also makes it. Start from the buyer, not the factory catalogue.
 :::
+
+## If something goes wrong
+
+- **All ideas weak:** wait.
+- **Cash tight:** start small.
+- **Stay on one buyer.**
 
 ::: checklist Line extension
 

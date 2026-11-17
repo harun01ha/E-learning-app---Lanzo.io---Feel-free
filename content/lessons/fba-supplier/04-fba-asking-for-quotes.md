@@ -3,12 +3,12 @@ slug: fba-asking-for-quotes
 title: "Asking for quotes: the message that gets clear answers"
 summary: Send one clear request to your best suppliers and get prices, minimums, lead times and sample costs you can compare.
 outcome: You have comparable quotes from at least 3 suppliers in your sheet.
-estMinutes: 30
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "ICC page checked 2026-11-06: Incoterms are 11 three-letter trade terms, 2020 edition in force. EXW, FOB and DDP meanings are the standard simplified definitions. Message structure is this course's own."
+verifyNotes: "ICC page checked 2026-11-06: Incoterms are 11 three-letter trade terms, 2020 edition in force. EXW, FOB and DDP meanings are the standard simplified definitions. Message structure is this course's own.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "ICC: Incoterms rules",
@@ -76,6 +76,44 @@ Take the price at your planned quantity and put it into the landed cost on your 
 ::: callout mistake
 Don't send your request to 50 suppliers at once. You'll drown in replies. Three to five well-checked suppliers are enough.
 :::
+
+## Do it, step by step
+
+::: step 1. Learn the shipping words
+Write what EXW, FOB and DDP mean in your own words.
+
+**You know it worked when** a short note exists.
+:::
+
+::: step 2. Write the quote request
+Include product specification, quantity options, packaging, labels, delivery term and sample price.
+
+**You know it worked when** the message is saved as a template.
+:::
+
+::: step 3. Send it to your shortlist
+Send the same message to each supplier.
+
+**You know it worked when** each shows a sent date.
+:::
+
+::: step 4. Put the answers side by side
+Create a table with price per unit, MOQ, lead time and terms.
+
+**You know it worked when** all answers are in one table.
+:::
+
+::: step 5. Update the profit sheet
+Enter the real prices and compute profit per unit.
+
+**You know it worked when** the sheet shows a new profit number.
+:::
+
+## If something goes wrong
+
+- **Replies are vague:** ask again with exact numbers.
+- **Prices differ a lot:** ask why.
+- **Hidden fees:** ask for the full list.
 
 ::: checklist My quotes
 

@@ -3,12 +3,12 @@ slug: fba-air-or-sea
 title: "Express, air or sea: choosing how your stock travels"
 summary: Compare express courier, air freight and sea freight on cost, speed and effort, and pick the right one for your first order.
 outcome: You've chosen a shipping method for your first order and know roughly how long it will take.
-estMinutes: 20
+estMinutes: 45
 difficulty: medium
 estCostText: Free (quotes come in the next lesson)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Transit times and cost ratios are typical ranges from industry experience, not quotes; they vary with season, route and fuel prices. Checked for consistency with Amazon's Partner Carrier and AGL incentives (sell.amazon.com/incentives) on 2026-11-06."
+verifyNotes: "Transit times and cost ratios are typical ranges from industry experience, not quotes; they vary with season, route and fuel prices. Checked for consistency with Amazon's Partner Carrier and AGL incentives (sell.amazon.com/incentives) on 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -51,6 +51,38 @@ Example for 400 units: 8 cartons of 50 units, each 50 × 40 × 30 cm and 12 kg. 
 ::: callout mistake
 Don't choose by the cheapest quote alone. Check what it includes (pickup, customs, delivery to Amazon) and how long it really takes. Missing stock during your launch costs more than a slightly dearer shipment.
 :::
+
+## Do it, step by step
+
+::: step 1. List the shipping options
+Write express, air and sea with typical time and cost in a table.
+
+**You know it worked when** a table exists.
+:::
+
+::: step 2. Ask your supplier
+Ask for carton size, weight and the number of cartons.
+
+**You know it worked when** those numbers are saved.
+:::
+
+::: step 3. Estimate cost per unit
+Divide the quoted freight cost by the units.
+
+**You know it worked when** a cost per unit is written for each option.
+:::
+
+::: step 4. Choose the option
+Choose by deadline and cost.
+
+**You know it worked when** a choice is written.
+:::
+
+## If something goes wrong
+
+- **Prices differ:** ask forwarders for quotes.
+- **Peak season delays:** add buffer.
+- **Cost too high:** reduce weight.
 
 ::: checklist My shipping method
 

@@ -3,12 +3,12 @@ slug: fba-coupons-deals
 title: "Coupons and deals: when a discount helps and what it costs"
 summary: Use a small coupon to lift conversion at launch, know the fees, and keep discounts honest.
 outcome: You know when to use a coupon, what it costs you per sale, and you've decided whether to run one.
-estMinutes: 20
+estMinutes: 45
 difficulty: medium
 estCostText: "Coupons: $5 per coupon plus 2.5% of coupon sales (US, since June 2025); deals cost more"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US coupon fees: $5 per coupon and 2.5% of coupon-attributed sales from 2 Jun 2025; Lightning and Best Deals: $70 a day plus 1% of deal sales, variable fee capped at $2,000 per deal, outside peak events (eStore Factory, 2026). Acadia reports a $2,000 cap on coupon variable fees for coupons created from 5 Nov 2025. $50 coupon credit for new sellers within 90 days of listing (sell.amazon.com/incentives). Confirm in Seller Central. Checked 2026-11-06."
+verifyNotes: "US coupon fees: $5 per coupon and 2.5% of coupon-attributed sales from 2 Jun 2025; Lightning and Best Deals: $70 a day plus 1% of deal sales, variable fee capped at $2,000 per deal, outside peak events (eStore Factory, 2026). Acadia reports a $2,000 cap on coupon variable fees for coupons created from 5 Nov 2025. $50 coupon credit for new sellers within 90 days of listing (sell.amazon.com/incentives). Confirm in Seller Central. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "eStore Factory: Amazon coupon fees 2026",
@@ -71,6 +71,38 @@ Deals often need a sales history and good ratings to qualify. They're usually fo
 ::: callout mistake
 Don't run a coupon all year. If buyers always see a coupon, it stops feeling like a reason to buy now, and you've permanently lowered your margin.
 :::
+
+## Do it, step by step
+
+::: step 1. Decide if a discount helps
+Calculate profit per unit at the discount.
+
+**You know it worked when** you know your profit at the discount.
+:::
+
+::: step 2. Create a coupon
+In Seller Central open Advertising, Coupons, create one and set the percent and budget.
+
+**You know it worked when** the coupon shows as scheduled.
+:::
+
+::: step 3. Check deal options
+Look at deals available to you.
+
+**You know it worked when** a note exists.
+:::
+
+::: step 4. Keep it honest
+Make sure there is no fake original price.
+
+**You know it worked when** price history is honest.
+:::
+
+## If something goes wrong
+
+- **Margin disappears:** lower the discount.
+- **Coupon not showing:** check the dates.
+- **Do not run discounts all the time.**
 
 ::: checklist My coupon decision
 

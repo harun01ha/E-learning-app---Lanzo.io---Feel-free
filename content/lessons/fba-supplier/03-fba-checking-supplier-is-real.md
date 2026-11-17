@@ -3,12 +3,12 @@ slug: fba-checking-supplier-is-real
 title: "Checking a supplier is real and reliable"
 summary: The checks and red flags that separate real, capable suppliers from scams and from companies that can't make your product.
 outcome: Your shortlist is down to suppliers who passed basic checks, with red flags written down.
-estMinutes: 30
+estMinutes: 75
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Checks are common practice and this course's guidelines. Trade Assurance only protects orders paid through Alibaba (Guided Imports, Feb 2026). Checked 2026-11-06."
+verifyNotes: "Checks are common practice and this course's guidelines. Trade Assurance only protects orders paid through Alibaba (Guided Imports, Feb 2026). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Guided Imports: Alibaba Trade Assurance overview",
@@ -53,6 +53,44 @@ Add a column "Checks passed (of 7)" to your Suppliers tab. Keep suppliers with 5
 ::: callout mistake
 Don't skip the checks because a supplier is friendly and fast. Scammers are often the friendliest and fastest of all.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the shortlist
+List the five suppliers you want to check.
+
+**You know it worked when** five names are on the sheet.
+:::
+
+::: step 2. Run the seven checks
+For each supplier check the verified badge, name match, licence copy, products, real photos, video call and US experience.
+
+**You know it worked when** each supplier has seven answers.
+:::
+
+::: step 3. Request the documents
+Message them for the licence and photos.
+
+**You know it worked when** replies are saved.
+:::
+
+::: step 4. Hold the video call
+Book 10 minutes, ask to see the product or the factory.
+
+**You know it worked when** you saw the product or the place.
+:::
+
+::: step 5. Score each supplier
+Add a score out of 7 and mark the best two or three.
+
+**You know it worked when** a score is on each row.
+:::
+
+## If something goes wrong
+
+- **They refuse a video call:** be careful.
+- **Names do not match:** drop them.
+- **Pressure to pay now:** stop.
 
 ::: checklist Supplier checks
 

@@ -3,12 +3,12 @@ slug: fba-product-liability-insurance
 title: "Product liability insurance: when Amazon requires it and why to get it"
 summary: Understand Amazon's 2026 insurance rules, what a policy must include, and how to get quotes.
 outcome: You know when your product needs insurance and have at least one quote.
-estMinutes: 20
+estMinutes: 50
 difficulty: medium
 estCostText: "Varies by product, sales and insurer; get quotes (no fixed price)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06 via PPC Land summary of Amazon's notice: coverage needed within 30 days after Amazon.com gross proceeds exceed $10,000 in a month, or when Amazon asks; at least $1,000,000 per occurrence and aggregate; deductible up to $10,000; Amazon.com Services LLC and affiliates named as additional insured; from 2 Nov 2026 sellers in enhanced safety categories (including children's, cosmetic and ingestible, lithium battery products) need cover regardless of sales. Full category list is behind Seller Central login. General information, not insurance advice."
+verifyNotes: "Checked 2026-11-06 via PPC Land summary of Amazon's notice: coverage needed within 30 days after Amazon.com gross proceeds exceed $10,000 in a month, or when Amazon asks; at least $1,000,000 per occurrence and aggregate; deductible up to $10,000; Amazon.com Services LLC and affiliates named as additional insured; from 2 Nov 2026 sellers in enhanced safety categories (including children's, cosmetic and ingestible, lithium battery products) need cover regardless of sales. Full category list is behind Seller Central login. General information, not insurance advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "PPC Land: Amazon requires $1M insurance for safety category sellers",
@@ -60,6 +60,44 @@ This is general information, not insurance advice. Read the policy's exclusions.
 ::: callout mistake
 Don't buy the cheapest policy without checking it meets Amazon's rules. If it doesn't, Amazon can block your account until you fix it.
 :::
+
+## Do it, step by step
+
+::: step 1. Check if required
+Check Amazon rules for your sales level and category.
+
+**You know it worked when** you wrote yes or no.
+:::
+
+::: step 2. Collect your documents
+Prepare product, materials, origin, expected sales and safety documents.
+
+**You know it worked when** a folder exists.
+:::
+
+::: step 3. Ask for quotes
+Contact two insurers or brokers.
+
+**You know it worked when** two quotes are saved.
+:::
+
+::: step 4. Check the requirements
+Confirm the policy meets Amazon requirements.
+
+**You know it worked when** the broker confirms.
+:::
+
+::: step 5. Buy and upload
+Buy the policy and upload the certificate in Seller Central if needed.
+
+**You know it worked when** the certificate is saved.
+:::
+
+## If something goes wrong
+
+- **Premium high:** change the limits or compare.
+- **Not covered:** check exclusions.
+- **Renew yearly.**
 
 ::: checklist My insurance
 

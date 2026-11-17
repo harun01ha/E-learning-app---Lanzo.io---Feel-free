@@ -3,12 +3,12 @@ slug: fba-first-ad-test
 title: "Your first ad test, with stop rules"
 summary: Set up two simple campaigns, review them weekly, and stop or change at clear points so the test can't eat your budget.
 outcome: Your first 30-day ad test is running with a written budget and stop rules.
-estMinutes: 40
+estMinutes: 75
 difficulty: medium
 estCostText: "Your launch ad budget, for example $600 over 30 days (example)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Campaign set-up and stop rules are this course's own guidelines, using the How Amazon FBA works phase example (break-even ACoS about 42%) and the $600 launch ad line in the How Amazon FBA works phase budget. Sponsored Products credits from sell.amazon.com/incentives, checked 2026-11-06."
+verifyNotes: "Campaign set-up and stop rules are this course's own guidelines, using the How Amazon FBA works phase example (break-even ACoS about 42%) and the $600 launch ad line in the How Amazon FBA works phase budget. Sponsored Products credits from sell.amazon.com/incentives, checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -78,6 +78,44 @@ New seller credits are matched to spend: $50 after $50, $200 after $200, $1,000 
 ::: callout mistake
 Don't raise the budget in week one because "ads aren't spending". Amazon needs time. And don't add 200 keywords at once; you won't be able to read the results.
 :::
+
+## Do it, step by step
+
+::: step 1. Open Campaign Manager
+In Seller Central open Advertising, Campaign Manager.
+
+**You know it worked when** the page opens.
+:::
+
+::: step 2. Create the automatic campaign
+Create a Sponsored Products campaign, automatic targeting, 10 a day, your product, named SP auto launch.
+
+**You know it worked when** the campaign shows as Enabled.
+:::
+
+::: step 3. Create the exact campaign
+Create a second campaign with manual targeting and exact keywords, 10 a day, named SP exact launch.
+
+**You know it worked when** the second campaign is Enabled.
+:::
+
+::: step 4. Write the start date
+Add the start date to your Launch tab.
+
+**You know it worked when** the date is written.
+:::
+
+::: step 5. Do the weekly review
+Open the search term report, add terms with 2 or more orders to the manual campaign, and pause waste.
+
+**You know it worked when** you added or paused at least one target.
+:::
+
+## If something goes wrong
+
+- **No impressions:** raise bids.
+- **Spend without orders:** apply the stop rules.
+- **Do not change daily.**
 
 ::: checklist My ad test
 

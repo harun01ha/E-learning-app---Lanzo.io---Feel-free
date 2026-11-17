@@ -3,12 +3,12 @@ slug: fba-account-health-policies
 title: "Account health and the policies that keep your account safe"
 summary: Read your Account Health page, know the targets that matter for FBA sellers, and respond correctly to warnings.
 outcome: You check Account Health weekly and know how to respond to a policy warning.
-estMinutes: 25
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Targets from SalesDuo's 2026 guide (checked Aug 2026): Order Defect Rate under 1% (negative feedback, A-to-z claims, chargebacks); cancellation under 2.5%, late shipment under 4% and valid tracking 95%+ apply to seller-fulfilled orders; Account Health Rating green 200 to 1,000, yellow 100 to 199, red 99 or lower; policy areas include IP, authenticity, product condition, restricted products, safety and listing policies. Confirm in Seller Central. Checked 2026-11-06."
+verifyNotes: "Targets from SalesDuo's 2026 guide (checked Aug 2026): Order Defect Rate under 1% (negative feedback, A-to-z claims, chargebacks); cancellation under 2.5%, late shipment under 4% and valid tracking 95%+ apply to seller-fulfilled orders; Account Health Rating green 200 to 1,000, yellow 100 to 199, red 99 or lower; policy areas include IP, authenticity, product condition, restricted products, safety and listing policies. Confirm in Seller Central. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "SalesDuo: Amazon Account Health Dashboard in 2026",
@@ -69,6 +69,44 @@ Keep your safety folder, invoices and trademark documents organised (the "Find a
 ::: callout mistake
 Don't argue with Amazon about whether a rule is fair. Explain what you changed and show evidence. Arguing slows everything down.
 :::
+
+## Do it, step by step
+
+::: step 1. Open Account Health
+In Seller Central open Performance, Account Health.
+
+**You know it worked when** the page shows your rating.
+:::
+
+::: step 2. Read every warning
+Open each warning and note the reason and deadline.
+
+**You know it worked when** each has a note.
+:::
+
+::: step 3. Fix the cause
+Edit the listing or provide the document.
+
+**You know it worked when** a fix is done and dated.
+:::
+
+::: step 4. Reply with evidence
+Reply on the Account Health page with a short factual message and attachments.
+
+**You know it worked when** the reply shows as submitted.
+:::
+
+::: step 5. Set the weekly check
+Add a weekly event.
+
+**You know it worked when** it repeats.
+:::
+
+## If something goes wrong
+
+- **No reply from Amazon:** wait, then submit once more.
+- **Serious suspension:** write a full plan of action.
+- **Keep proof.**
 
 ::: checklist My account health
 

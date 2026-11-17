@@ -3,12 +3,12 @@ slug: fba-paying-safely-contract
 title: "Paying safely and the simple order contract"
 summary: Check the proforma invoice, add a one-page purchase agreement and pay the deposit in a way that protects you.
 outcome: Your order is confirmed in writing and the deposit is paid through a protected method.
-estMinutes: 30
+estMinutes: 75
 difficulty: medium
 estCostText: "Your deposit (often 30% of the order), plus any payment fees"
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Trade Assurance covers missed shipping dates and agreed quality when the order is placed and paid through Alibaba; coverage has a per-supplier limit; supplier has 3 days to resolve a dispute before escalation; buyers should inspect within 15 days of customs clearance for post-delivery claims (Guided Imports, Feb 2026). Payment fees vary by method; check Alibaba at checkout. Contract points are this course's own and are general information, not legal advice. Checked 2026-11-06."
+verifyNotes: "Trade Assurance covers missed shipping dates and agreed quality when the order is placed and paid through Alibaba; coverage has a per-supplier limit; supplier has 3 days to resolve a dispute before escalation; buyers should inspect within 15 days of customs clearance for post-delivery claims (Guided Imports, Feb 2026). Payment fees vary by method; check Alibaba at checkout. Contract points are this course's own and are general information, not legal advice. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Guided Imports: Alibaba Trade Assurance overview",
@@ -72,6 +72,38 @@ Keep everything in Alibaba's chat: specs, photos, agreements and changes. If the
 ::: callout mistake
 Don't pay the 70% balance before the inspection passes. Once you've paid in full, you have almost no leverage to get faults fixed.
 :::
+
+## Do it, step by step
+
+::: step 1. Check the proforma invoice
+Compare the supplier name, bank account name, items, prices and terms with the quote.
+
+**You know it worked when** everything matches.
+:::
+
+::: step 2. Write the one-page agreement
+List the seven points: specification, quality, inspection, delivery date, packaging, ownership, compliance.
+
+**You know it worked when** the agreement is saved.
+:::
+
+::: step 3. Get it signed
+Send it by email and ask for a reply "Agreed" or a signature.
+
+**You know it worked when** a written yes is saved.
+:::
+
+::: step 4. Pay the deposit safely
+Pay through a protected method such as Alibaba Trade Assurance and keep the receipt.
+
+**You know it worked when** the receipt is saved.
+:::
+
+## If something goes wrong
+
+- **Account name differs:** ask why before paying.
+- **Supplier asks for full payment upfront:** negotiate.
+- **No contract:** do not order.
 
 ::: checklist My order is confirmed
 

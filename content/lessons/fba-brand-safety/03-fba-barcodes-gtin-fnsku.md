@@ -3,12 +3,12 @@ slug: fba-barcodes-gtin-fnsku
 title: "Barcodes: GTIN, FNSKU and the 2026 labelling rules"
 summary: Get a real GTIN for your product, understand Amazon's FNSKU label, and know what changed in 2026 so your stock is accepted.
 outcome: You have a GTIN and a clear decision on which barcode goes on each unit, sent to your supplier.
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: About $30 for one GS1 US GTIN (one-time)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. Amazon ended FBA commingling for stock shipped from 31 Mar 2026: resellers must put an FNSKU on every unit; brand owners with the Brand Representative role and valid GTINs don't need stickers; products without a manufacturer barcode or with a GTIN exemption need FNSKUs (PPC Land, 24 Mar 2026, quoting Amazon's forum announcement). Amazon's US prep and item labelling services ended 1 Jan 2026 (Amazon SP-API changelog). GS1 US single GTIN licence $30, no renewal (barcode.graphics, a GS1 US partner)."
+verifyNotes: "Checked 2026-11-06. Amazon ended FBA commingling for stock shipped from 31 Mar 2026: resellers must put an FNSKU on every unit; brand owners with the Brand Representative role and valid GTINs don't need stickers; products without a manufacturer barcode or with a GTIN exemption need FNSKUs (PPC Land, 24 Mar 2026, quoting Amazon's forum announcement). Amazon's US prep and item labelling services ended 1 Jan 2026 (Amazon SP-API changelog). GS1 US single GTIN licence $30, no renewal (barcode.graphics, a GS1 US partner).  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "PPC Land: Amazon ends FBA commingling on March 31",
@@ -78,6 +78,38 @@ The simplest safe choice for a first order: **print the GTIN on the box, and hav
 ::: callout mistake
 Don't cover the FNSKU with tape or put two different scannable barcodes side by side without covering one. Amazon's scanners must find exactly one barcode on the unit.
 :::
+
+## Do it, step by step
+
+::: step 1. Understand the two barcodes
+Write what GTIN and FNSKU do.
+
+**You know it worked when** a short note exists.
+:::
+
+::: step 2. Get a GTIN
+Buy from GS1 or check your category rules and note the GTIN.
+
+**You know it worked when** a GTIN is written.
+:::
+
+::: step 3. Read the 2026 changes
+Write the two changes about commingling and Amazon labelling.
+
+**You know it worked when** two lines exist.
+:::
+
+::: step 4. Plan labels
+Tell the supplier who prints which label.
+
+**You know it worked when** the order says so.
+:::
+
+## If something goes wrong
+
+- **GTIN rejected:** check the owner in GS1.
+- **Labels wrong:** reprint.
+- **FBM:** the GTIN is enough.
 
 ::: checklist My barcodes
 

@@ -3,12 +3,12 @@ slug: fba-selling-in-europe
 title: "Selling in Europe: what it takes"
 summary: "Understand the EU paperwork (VAT, EORI, product safety, packaging rules) and the three ways to use FBA in Europe, so you can decide if it's worth it now."
 outcome: You know what you'd need to sell in one EU country and have decided now, later or not at all.
-estMinutes: 35
+estMinutes: 60
 difficulty: hard
 estCostText: "Varies: VAT filing, packaging registration and an EU responsible person are paid services; get quotes"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "General information, not tax or legal advice. VAT registration is needed in each country where stock is stored; OSS covers cross-border sales to consumers but does not replace local registration; EORI needed to import; GPSR applies since 13 Dec 2024 and needs an EU responsible person and label details; packaging EPR registration (for example Germany's LUCID register, France); PPWR applies from 12 Aug 2026 (VATAi, Jun 2026). Pan-EU storage countries as listed by the same source. EFN, Pan-EU and Multi-Country Inventory are Amazon's European FBA programmes. Checked 2026-11-06."
+verifyNotes: "General information, not tax or legal advice. VAT registration is needed in each country where stock is stored; OSS covers cross-border sales to consumers but does not replace local registration; EORI needed to import; GPSR applies since 13 Dec 2024 and needs an EU responsible person and label details; packaging EPR registration (for example Germany's LUCID register, France); PPWR applies from 12 Aug 2026 (VATAi, Jun 2026). Pan-EU storage countries as listed by the same source. EFN, Pan-EU and Multi-Country Inventory are Amazon's European FBA programmes. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "VATAi: Amazon Europe compliance guide",
@@ -69,6 +69,38 @@ Start with one country, usually Germany, the largest Amazon store in the EU. Lea
 ::: callout mistake
 Don't turn on Pan-EU before you're registered for VAT in every storage country. Amazon may move your stock to countries where you aren't registered.
 :::
+
+## Do it, step by step
+
+::: step 1. List the paperwork
+List VAT, GPSR, EPR and labelling needs.
+
+**You know it worked when** a checklist exists.
+:::
+
+::: step 2. Choose a way to use FBA
+Compare the three ways.
+
+**You know it worked when** one way is chosen.
+:::
+
+::: step 3. Plan listings
+Plan translated listings.
+
+**You know it worked when** a list of languages exists.
+:::
+
+::: step 4. Decide if it is worth it
+Write go or not now.
+
+**You know it worked when** a decision is written.
+:::
+
+## If something goes wrong
+
+- **VAT confusion:** ask an accountant.
+- **Costs high:** wait.
+- **Labels:** check the language.
 
 ::: checklist My Europe check
 

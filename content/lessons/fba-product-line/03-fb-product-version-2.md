@@ -3,12 +3,12 @@ slug: fb-product-version-2
 title: Product version 2 from reviews
 summary: "Turn your reviews and returns into a better product, and launch version 2 without losing your reviews."
 outcome: "You have a version 2 brief for your supplier based on your top three complaints."
-estMinutes: 35
+estMinutes: 55
 difficulty: medium
 estCostText: New samples and possibly tooling
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Small improvements can usually stay on the same listing; a materially different product needs a new ASIN. Check Amazon's rules for product changes. Written 2026-11-14."
+verifyNotes: "Small improvements can usually stay on the same listing; a materially different product needs a new ASIN. Check Amazon's rules for product changes. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: Managing customer returns",
@@ -45,19 +45,33 @@ Your 1- to 3-star reviews and return reasons are free product research. Fixing t
 
 ::: step Group your complaints
 Top three by count.
+
+**You know it worked when** complaints are grouped.
 :::
 
 ::: step Write the brief
 For each: the problem, the fix, how you'll test it.
+
+**You know it worked when** a brief is sent.
 :::
 
 ::: step Order samples
 Test them yourself for the exact complaint.
+
+**You know it worked when** samples are ordered.
 :::
 
 ::: step Update the listing
 Photos and text must match version 2.
+
+**You know it worked when** the listing is updated.
 :::
+
+## If something goes wrong
+
+- **Supplier cannot change it:** find another.
+- **Cost increase:** adjust price.
+- **Test samples.**
 
 ::: checklist Version 2
 

@@ -3,12 +3,12 @@ slug: fba-restocking-inventory-health
 title: "Restocking and inventory health: never run out, never overstock"
 summary: Work out when to reorder, how much to send, and how Amazon's capacity limits and inventory score affect you.
 outcome: You have a reorder point and a reorder date for your product, inside your capacity limit.
-estMinutes: 35
+estMinutes: 50
 difficulty: medium
 estCostText: Free (the reorder itself is your next stock purchase)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. FBA capacity is a monthly limit in cubic feet based on IPI, sales forecasts, lead time and warehouse space; Capacity Manager lets sellers bid for more (sell.amazon.com announcement, 2023). Limits were cut sharply for many sellers in May 2025 (AMZ Prep, Sep 2026; third-party). IPI 0 to 1,000 with restrictions below about 400 (AMZ Prep; check Seller Central). Low-inventory-level fee applies below 28 days of supply, new sellers exempt for one year (sell.amazon.com/incentives and Acadia). Reorder formula is standard practice."
+verifyNotes: "Checked 2026-11-06. FBA capacity is a monthly limit in cubic feet based on IPI, sales forecasts, lead time and warehouse space; Capacity Manager lets sellers bid for more (sell.amazon.com announcement, 2023). Limits were cut sharply for many sellers in May 2025 (AMZ Prep, Sep 2026; third-party). IPI 0 to 1,000 with restrictions below about 400 (AMZ Prep; check Seller Central). Low-inventory-level fee applies below 28 days of supply, new sellers exempt for one year (sell.amazon.com/incentives and Acadia). Reorder formula is standard practice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: New FBA capacity management system",
@@ -73,6 +73,44 @@ Keep some stock in a cheaper place if you can, such as your forwarder's warehous
 ::: callout mistake
 Don't wait until you're almost out to reorder. With sea freight, by the time you notice, it's often too late to avoid a stock-out.
 :::
+
+## Do it, step by step
+
+::: step 1. Calculate your reorder point
+Type =daily sales*lead time days+buffer. For 10 a day, 45 days and a buffer of 100 it shows 550.
+
+**You know it worked when** the example gives 550 and your own number follows.
+:::
+
+::: step 2. Check capacity limits
+In Seller Central open Inventory, Capacity Monitor or the Storage limits page and note your limit.
+
+**You know it worked when** the limit is written.
+:::
+
+::: step 3. Check your IPI
+Open Inventory, Inventory Performance and note the score.
+
+**You know it worked when** the score is written.
+:::
+
+::: step 4. Check low-inventory fee
+Open the fee page for low inventory and check whether your product is affected.
+
+**You know it worked when** you know yes or no.
+:::
+
+::: step 5. Set an alert
+Add the reorder date to your calendar.
+
+**You know it worked when** an alert shows.
+:::
+
+## If something goes wrong
+
+- **Score low:** reduce slow stock and stock-outs.
+- **Limit too low:** send smaller shipments.
+- **Fees surprise:** check the fee preview.
 
 ::: checklist My stock plan
 

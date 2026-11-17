@@ -3,12 +3,12 @@ slug: fba-freight-forwarders
 title: "Freight forwarders and Amazon's own shipping options"
 summary: Get comparable quotes from freight forwarders, understand what a quote includes, and compare them with Amazon Global Logistics.
 outcome: You've booked shipping with a forwarder or Amazon Global Logistics, with a written quote that covers every step.
-estMinutes: 35
+estMinutes: 60
 difficulty: medium
 estCostText: "Depends on your shipment; compare 2 to 3 quotes"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon Global Logistics $200 fulfilment credit and Partner Carrier $100 inbound credit for new sellers sending eligible products within 90 days of listing (sell.amazon.com/incentives, checked 2026-11-06). Incoterms as in the Find a supplier phase (ICC). Forwarder questions are this course's own."
+verifyNotes: "Amazon Global Logistics $200 fulfilment credit and Partner Carrier $100 inbound credit for new sellers sending eligible products within 90 days of listing (sell.amazon.com/incentives, checked 2026-11-06). Incoterms as in the Find a supplier phase (ICC). Forwarder questions are this course's own.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -77,6 +77,38 @@ Ask your forwarder if they have experience with **Amazon FBA deliveries**. Amazo
 ::: callout mistake
 Don't let your supplier "arrange everything" without seeing the costs. Supplier-arranged freight often includes hidden markups, and you lose control of the paperwork.
 :::
+
+## Do it, step by step
+
+::: step 1. Find two or three forwarders
+Search for forwarders that handle Amazon FBA shipments.
+
+**You know it worked when** three names are saved.
+:::
+
+::: step 2. Ask for quotes
+Send the same details to each.
+
+**You know it worked when** three quotes arrive.
+:::
+
+::: step 3. Compare line by line
+Compare fees, delivery date and customs help in a table.
+
+**You know it worked when** one forwarder looks best.
+:::
+
+::: step 4. Check Amazon options
+Check Amazon partnered carrier or global logistics options.
+
+**You know it worked when** a note compares them.
+:::
+
+## If something goes wrong
+
+- **Hidden fees:** ask for the full list.
+- **No replies:** try others.
+- **Check reviews.**
 
 ::: checklist My freight booking
 

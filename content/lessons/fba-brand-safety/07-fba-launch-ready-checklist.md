@@ -3,12 +3,12 @@ slug: fba-launch-ready-checklist
 title: "Your launch-ready product checklist"
 summary: One page that confirms your product, brand, barcodes, packaging and safety are all ready before production finishes.
 outcome: Every item for a launch-ready product is ticked or has a date to finish.
-estMinutes: 15
+estMinutes: 60
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Summary of the Find a supplier and Brand, safety and packaging phases. Checked against the lessons' sources on 2026-11-06."
+verifyNotes: "Summary of the Find a supplier and Brand, safety and packaging phases. Checked against the lessons' sources on 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Brand Builder University: Amazon FBA checklist",
@@ -24,6 +24,38 @@ Production usually takes a few weeks. That's the right time to make sure nothing
 ## The checklist
 
 Go through each line. If it isn't done, write the date you'll finish it.
+
+## Do it, step by step
+
+::: step 1. Open the checklist
+Copy the checklist into a sheet.
+
+**You know it worked when** a sheet with all lines exists.
+:::
+
+::: step 2. Tick each line
+Go line by line and note proof for each.
+
+**You know it worked when** each line has proof.
+:::
+
+::: step 3. Fix gaps
+Fix any missing line.
+
+**You know it worked when** all lines are ticked.
+:::
+
+::: step 4. Take a final review
+Read your listing on a phone.
+
+**You know it worked when** nothing looks wrong.
+:::
+
+## If something goes wrong
+
+- **A gap is large:** delay launch.
+- **Time pressure:** do not skip safety.
+- **Keep the sheet.**
 
 ::: checklist Product and supplier
 

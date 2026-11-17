@@ -3,12 +3,12 @@ slug: fba-missing-stock
 title: "When stock goes missing: checking in and claiming reimbursements"
 summary: Check that Amazon received every unit, find out why units are missing, and claim reimbursements within the time limits.
 outcome: Your shipment is reconciled and any missing or damaged units have a case opened.
-estMinutes: 25
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Claim windows from Sellerboard (Jul 2026): lost or damaged in the warehouse, 60 days from when reported in the account; customer returns not returned, about 60 to 120 days after the refund; inbound discrepancy windows are short and set by Amazon after shipment close. Amazon reimburses lost or damaged inventory based on manufacturing or sourcing cost unless the seller provides cost data. Windows were shortened in late 2024. Confirm current windows in Seller Central. Checked 2026-11-06."
+verifyNotes: "Claim windows from Sellerboard (Jul 2026): lost or damaged in the warehouse, 60 days from when reported in the account; customer returns not returned, about 60 to 120 days after the refund; inbound discrepancy windows are short and set by Amazon after shipment close. Amazon reimburses lost or damaged inventory based on manufacturing or sourcing cost unless the seller provides cost data. Windows were shortened in late 2024. Confirm current windows in Seller Central. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Sellerboard: Amazon FBA reimbursements",
@@ -66,6 +66,44 @@ Only claim what's genuinely missing. False claims break Amazon's rules and can l
 ::: callout mistake
 Don't wait for Amazon to notice everything for you. Automatic reimbursements don't cover every case. A short monthly check is your job.
 :::
+
+## Do it, step by step
+
+::: step 1. Watch your shipment
+Open Shipping Queue and check the received count weekly.
+
+**You know it worked when** you know the status each week.
+:::
+
+::: step 2. Find the difference
+Compare shipped and received units.
+
+**You know it worked when** a difference is written.
+:::
+
+::: step 3. Check the four causes
+Check still receiving, your packing list, wrong listing and lost.
+
+**You know it worked when** one cause is marked.
+:::
+
+::: step 4. Know the time limits
+Write the claim deadlines.
+
+**You know it worked when** dates are in your calendar.
+:::
+
+::: step 5. File the claim
+Open a Seller Support case with documents.
+
+**You know it worked when** a case number is saved.
+:::
+
+## If something goes wrong
+
+- **No reply:** reply on the case thread.
+- **Claim rejected:** add evidence.
+- **Keep packing lists.**
 
 ::: checklist My check-in
 

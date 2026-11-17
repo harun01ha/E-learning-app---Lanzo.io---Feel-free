@@ -3,12 +3,12 @@ slug: fba-product-safety-us
 title: "Product safety and testing for the US"
 summary: Find out which US safety rules apply to your product, get the right test reports and certificate, and know the 2026 eFiling change for importers.
 outcome: You know which rules apply to your product and have the test reports and certificate you need in a folder.
-estMinutes: 40
+estMinutes: 60
 difficulty: hard
 estCostText: "Free if no rules apply; lab testing often costs a few hundred dollars per product if needed (varies by product and lab)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. CPSC: importers must issue a General Certificate of Conformity (GCC) for general-use products subject to a CPSC rule, based on testing or a reasonable testing program; children's products need a Children's Product Certificate (cpsc.gov/GCC). eFiling of certificates with CBP from 8 Jul 2026 (8 Jan 2027 for foreign trade zones), seven data elements (Akin Gump). FDA regulates substances that come into contact with food (fda.gov). Lab cost is a rough range, not a quote. General information, not legal advice."
+verifyNotes: "Checked 2026-11-06. CPSC: importers must issue a General Certificate of Conformity (GCC) for general-use products subject to a CPSC rule, based on testing or a reasonable testing program; children's products need a Children's Product Certificate (cpsc.gov/GCC). eFiling of certificates with CBP from 8 Jul 2026 (8 Jan 2027 for foreign trade zones), seven data elements (Akin Gump). FDA regulates substances that come into contact with food (fda.gov). Lab cost is a rough range, not a quote. General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "CPSC: General Certificate of Conformity",
@@ -81,6 +81,44 @@ Labs will often tell you for free which tests a product needs. Send them your pr
 ::: callout mistake
 Don't accept a test report with a different product name, a different factory or a date from years ago. Amazon and Customs check details, and a wrong report is as bad as none.
 :::
+
+## Do it, step by step
+
+::: step 1. Ask the supplier
+Ask which US standards the product meets and for test reports.
+
+**You know it worked when** a reply is saved.
+:::
+
+::: step 2. Check the reports
+Check the product, lab and date match.
+
+**You know it worked when** the checks pass.
+:::
+
+::: step 3. Contact a testing lab if needed
+Request a quote.
+
+**You know it worked when** a quote is saved.
+:::
+
+::: step 4. Issue your certificate
+If a CPSC rule applies, issue the certificate.
+
+**You know it worked when** the document is saved.
+:::
+
+::: step 5. Keep records
+Save everything in a safety folder.
+
+**You know it worked when** the folder is complete.
+:::
+
+## If something goes wrong
+
+- **No report:** do not launch.
+- **Report old:** retest.
+- **Food contact:** check FDA rules.
 
 ::: checklist My safety folder
 

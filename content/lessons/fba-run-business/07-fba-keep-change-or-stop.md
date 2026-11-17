@@ -3,12 +3,12 @@ slug: fba-keep-change-or-stop
 title: "Keep, change or stop: deciding what happens to your product"
 summary: Use your first months of real numbers to decide whether to reorder, improve, or wind down your product, without emotion.
 outcome: You've written a keep, change or stop decision with the reasons and next steps.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Decision thresholds are this course's guidelines, consistent with the How Amazon FBA works phase profit targets and stop rules. Wind-down options (price, coupon, removal, liquidation with 15% referral fee from 2026, disposal) as in lesson 2. Checked 2026-11-06."
+verifyNotes: "Decision thresholds are this course's guidelines, consistent with the How Amazon FBA works phase profit targets and stop rules. Wind-down options (price, coupon, removal, liquidation with 15% referral fee from 2026, disposal) as in lesson 2. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Acadia: Amazon US fees in 2026",
@@ -64,6 +64,38 @@ Stopping one product is not stopping your business. What you learned about suppl
 ::: callout mistake
 Don't keep throwing money at a product because of what you've already spent. That money is gone either way. Decide based on what the next dollar will do.
 :::
+
+## Do it, step by step
+
+::: step 1. Collect the numbers
+Use the last three monthly reviews.
+
+**You know it worked when** three months of data exist.
+:::
+
+::: step 2. Use the decision table
+Match your numbers to keep, change or stop.
+
+**You know it worked when** one choice is written.
+:::
+
+::: step 3. Write the plan
+If keep, set the next steps; if change, pick one big change; if stop, follow the steps.
+
+**You know it worked when** a plan with dates exists.
+:::
+
+::: step 4. Set a review date
+Add a date to your calendar.
+
+**You know it worked when** the date shows.
+:::
+
+## If something goes wrong
+
+- **Unclear:** wait one more month.
+- **Stopping:** sell through stock first.
+- **Closing:** keep records.
 
 ::: checklist My decision
 
