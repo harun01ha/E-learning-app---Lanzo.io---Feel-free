@@ -16,6 +16,12 @@ sources:
 A test only has value if it ends in a decision. Many beginners neither stop nor commit: they keep spending a little, changing a little, and learn nothing. This lesson turns your numbers into one of three clear choices, and each one has a next step.
 :::
 
+## Before you start
+
+- **Your Test tracker, Read tab and Refunds tab.**
+- **Your break-even and target.**
+- **30 quiet minutes.** Decide away from the ad tool.
+
 ## When to decide
 
 Decide when **one** of these is true:
@@ -69,6 +75,38 @@ Don't change everything at once after a bad test ("new product, new store, new p
 - I found the weakest step in my funnel
 - I wrote down my decision and the reason
   :::
+
+## Make the decision, step by step
+
+::: step 1. Check it is time to decide
+Tick whichever of the three conditions above is true. If none is, don't decide yet: keep to your stop rules.
+
+**You know it worked when** you can name the condition you met.
+:::
+
+::: step 2. Add the final numbers
+In your Read tab, update total spend, Shopify orders, revenue and real cost per purchase for the **whole test**. Add refunds and supplier costs from your Refunds tab.
+
+**You know it worked when** you can say how much you spent and how much you earned in total.
+:::
+
+::: step 3. Pick the row of the table
+Find your row in the decision table. Write **Continue**, **Change** or **Stop** at the top of your Read tab.
+
+**You know it worked when** one word is written at the top.
+:::
+
+::: step 4. Write the next step with a date
+Under your decision, write the exact next step and the date you start it. For "Change", write the one thing you will change.
+
+**You know it worked when** your next step has a date.
+:::
+
+## If something goes wrong
+
+- **You are between two rows.** Pick the more cautious one.
+- **You want to continue because you spent a lot.** Money already spent is gone. Decide on the numbers.
+- **Few sales, mixed results.** That is a "Change": fix the weakest step and run a smaller second test.
 
 ::: assignment note Your decision
 Write: test dates, total spend, Shopify orders and revenue, real cost per purchase, BE and target, your decision (stop, change or continue), the reason in two sentences, and your exact next step. This completes the milestone "Test ran, numbers tracked, decision made", and the main route. Well done.
