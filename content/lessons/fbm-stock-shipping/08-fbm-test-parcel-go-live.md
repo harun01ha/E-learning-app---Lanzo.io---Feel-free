@@ -3,12 +3,12 @@ slug: fbm-test-parcel-go-live
 title: "Ship a test parcel and switch your listing on"
 summary: Send one real parcel to a friend far away to test packing, label, carrier and delivery time, then set your stock quantity so your listing can take orders.
 outcome: A test parcel arrived undamaged and on time, and your listing shows your real stock quantity.
-estMinutes: 30
+estMinutes: 35
 difficulty: easy
 estCostText: "The cost of one label"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Test parcel and go-live checklist are this course's guidelines. Quantity for FBM offers is set by the seller in Seller Central inventory. Checked 2026-11-06."
+verifyNotes: "Test parcel and go-live checklist are this course's guidelines. Quantity for FBM offers is set by the seller in Seller Central inventory. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Aura: Amazon FBM guide (Jul 2026)",
@@ -41,6 +41,38 @@ Your listing already exists (the "Seller account and listing" phase) with a quan
 3. Check from a buyer's view, on your phone, logged out, with a far-away zip code.
 
 ## Before the first order
+
+## Do it, step by step
+
+::: step 1. Send the test parcel
+Ship a packed parcel to yourself or a friend.
+
+**You know it worked when** it arrives.
+:::
+
+::: step 2. Check condition and time
+Check damage and delivery date.
+
+**You know it worked when** both are fine.
+:::
+
+::: step 3. Switch the listing on
+In Inventory, Manage All Inventory set the quantity and save.
+
+**You know it worked when** the listing shows Active.
+:::
+
+::: step 4. Check before the first order
+Review messages, packing supplies and ship-by date.
+
+**You know it worked when** the checklist is ticked.
+:::
+
+## If something goes wrong
+
+- **Parcel damaged:** improve packaging.
+- **Listing not live:** check for errors.
+- **Start with small stock.**
 
 ::: checklist Go-live check
 

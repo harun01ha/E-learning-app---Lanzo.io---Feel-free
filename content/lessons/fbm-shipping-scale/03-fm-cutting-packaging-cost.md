@@ -3,12 +3,12 @@ slug: fm-cutting-packaging-cost
 title: Cutting packaging cost
 summary: "Lower what you spend on boxes, mailers and filler without more damage or worse unboxing."
 outcome: "You've costed your packaging per order and made one change that saves money."
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free to plan
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Poly mailers suit soft goods; right-sized boxes cut dimensional weight. EU packaging EPR registration applies when shipping packaging to buyers in some EU countries. Written 2026-11-14."
+verifyNotes: "Poly mailers suit soft goods; right-sized boxes cut dimensional weight. EU packaging EPR registration applies when shipping packaging to buyers in some EU countries. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Ship.com: New USPS dimensional weight rules (July 2026)",
@@ -39,21 +39,37 @@ Boxes, tape, filler and labels look cheap one by one. Together they can cost $0.
 - **Less filler:** a snug fit needs less.
 - **Supplier packaging:** can your product's own box ship as is?
 
-::: step Write your cost per order
-Use the table.
+## Do it, step by step
+
+::: step 1. Calculate per order
+Add box, filler, tape and label cost for one order.
+
+**You know it worked when** you have a number.
 :::
 
-::: step Measure damage rate
-Damaged orders in the last 60 days.
+::: step 2. Find the biggest cost
+Look for the largest item.
+
+**You know it worked when** one item is chosen.
 :::
 
-::: step Make one change
-Test it on 50 orders.
+::: step 3. Try a cheaper option
+Order samples of a smaller box or mailer.
+
+**You know it worked when** samples are ordered.
 :::
 
-::: step Check damage again
-Saving only counts if damage stays low.
+::: step 4. Test and switch
+Do a drop test and switch if it passes.
+
+**You know it worked when** the new cost is lower.
 :::
+
+## If something goes wrong
+
+- **Damage rises:** go back.
+- **Box too large:** pay the dimensional weight.
+- **Check the cost monthly.**
 
 ::: checklist Packaging
 

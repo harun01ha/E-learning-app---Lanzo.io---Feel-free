@@ -3,12 +3,12 @@ slug: fbm-a-to-z-claims
 title: "A-to-z claims: prevent them, answer them, appeal them"
 summary: Understand why buyers file A-to-z Guarantee claims, how Buy Shipping protects you, and how to answer a claim fast and calmly.
 outcome: You know how to prevent most A-to-z claims and have written steps for answering one.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: "Free (a granted claim is taken from your balance)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Claim types (not received; damaged, defective or materially different; return or refund problems), buyer must contact the seller first, claims count in order defect rate unless withdrawn, a refund closes the claim but still counts, 30 days to appeal with new information, granted claims debited from the seller (eComEngine, updated 12 Jan 2026). Buy Shipping Claims Protection: Claims Protected service, on-time first carrier scan, reply to delivery questions within 48 hours (see the Get your stock in and set up shipping phase Buy Shipping lesson sources). Exact reply deadlines shown on each claim. Checked 2026-11-06."
+verifyNotes: "Claim types (not received; damaged, defective or materially different; return or refund problems), buyer must contact the seller first, claims count in order defect rate unless withdrawn, a refund closes the claim but still counts, 30 days to appeal with new information, granted claims debited from the seller (eComEngine, updated 12 Jan 2026). Buy Shipping Claims Protection: Claims Protected service, on-time first carrier scan, reply to delivery questions within 48 hours (see the Get your stock in and set up shipping phase Buy Shipping lesson sources). Exact reply deadlines shown on each claim. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Central: A-to-z Guarantee claims",
@@ -78,6 +78,38 @@ With 100 orders in the period, a single claim is already 1%, the order defect li
 ::: callout mistake
 Don't ignore a claim because the buyer seems unreasonable. No answer means Amazon decides without your side.
 :::
+
+## Do it, step by step
+
+::: step 1. Prevent first
+Use tracking, clear listings and quick replies on every order.
+
+**You know it worked when** all three are in your routine.
+:::
+
+::: step 2. Buy Claims Protection
+Add Shipping Claims Protection when buying a label for risky orders.
+
+**You know it worked when** protection is on at the checkout of the label.
+:::
+
+::: step 3. Respond fast
+When a claim arrives open Orders, Manage A-to-z Claims and reply within 3 days.
+
+**You know it worked when** your reply is submitted.
+:::
+
+::: step 4. Appeal if wrong
+If Amazon grants a claim you disagree with, request a review with evidence.
+
+**You know it worked when** the appeal is sent.
+:::
+
+## If something goes wrong
+
+- **No reply in time:** Amazon may refund and charge you.
+- **Buyer never got the parcel:** show tracking.
+- **Repeated claims:** fix the cause.
 
 ::: checklist My claims plan
 

@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Table, shelves, label printer
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Thermal label printers avoid ink costs. Written 2026-11-14."
+verifyNotes: "Thermal label printers avoid ink costs. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Aura: Amazon FBM guide (Jul 2026)",
@@ -39,17 +39,37 @@ A good packing station saves seconds per order and prevents wrong items. Seconds
 5. Put in the carrier bin.
 6. Mark as shipped (if your tool doesn't do it automatically).
 
-::: step Arrange the four zones
-In a line, left to right.
+## Do it, step by step
+
+::: step 1. Set the station
+Put a table, shelf and tools in one spot.
+
+**You know it worked when** everything is within reach.
 :::
 
-::: step Write the process
-One page, with photos.
+::: step 2. Write the process
+Write the one-page process.
+
+**You know it worked when** it is on one page.
 :::
 
-::: step Time 20 orders
-Before and after.
+::: step 3. Time a shipment
+Time yourself on five orders.
+
+**You know it worked when** you know seconds per order.
 :::
+
+::: step 4. Improve
+Remove one wasted movement.
+
+**You know it worked when** the time falls.
+:::
+
+## If something goes wrong
+
+- **Cluttered:** clear it each day.
+- **New helper confused:** show a photo.
+- **Keep the process updated.**
 
 ::: checklist Station
 

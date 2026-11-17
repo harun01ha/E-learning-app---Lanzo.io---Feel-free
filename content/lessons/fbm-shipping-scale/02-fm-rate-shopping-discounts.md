@@ -3,12 +3,12 @@ slug: fm-rate-shopping-discounts
 title: Rate shopping and carrier discounts
 summary: "Pay less per parcel by comparing carriers on every order and using the discounted rates your tools give you."
 outcome: "You know your average shipping cost per order and have cut it with one change."
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Shipping tools give access to discounted USPS, UPS and FedEx rates. Dimensional weight rules (USPS changes in 2026) can make light, big boxes expensive. Written 2026-11-14."
+verifyNotes: "Shipping tools give access to discounted USPS, UPS and FedEx rates. Dimensional weight rules (USPS changes in 2026) can make light, big boxes expensive. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Ship.com: New USPS dimensional weight rules (July 2026)",
@@ -40,21 +40,37 @@ In FBM, shipping is often your biggest cost after the product. A saving of $1 pe
 
 **Average shipping cost per order = total label cost ÷ orders** (last 30 days).
 
-::: step Calculate your average
-From your shipping tool or Seller Central.
+## Do it, step by step
+
+::: step 1. Know your number
+Calculate your average shipping cost per parcel.
+
+**You know it worked when** you have a number.
 :::
 
-::: step Turn on rate shopping
-Compare at least two carriers on each label.
+::: step 2. Get quotes
+Ask two carriers or a shipping tool for rates for your parcel size.
+
+**You know it worked when** two quotes are saved.
 :::
 
-::: step Check your three most common box sizes
-Is dimensional weight costing you?
+::: step 3. Test rate shopping
+Compare the rate on the same parcel across carriers.
+
+**You know it worked when** you see a saving or none.
 :::
 
-::: step Recalculate after 30 days
-Write the saving.
+::: step 4. Choose
+Pick the cheapest that meets the delivery date.
+
+**You know it worked when** the choice is written.
 :::
+
+## If something goes wrong
+
+- **Savings small:** do not change for pennies.
+- **Delivery slower:** check the promise.
+- **Review every quarter.**
 
 ::: callout warning
 Cheapest is not always best. A carrier that's often late can hurt your on-time delivery metrics. Watch both cost and speed.

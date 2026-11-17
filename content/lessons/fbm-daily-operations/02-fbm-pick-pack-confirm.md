@@ -3,12 +3,12 @@ slug: fbm-pick-pack-confirm
 title: "Pick, pack, label and confirm without mistakes"
 summary: A simple step-by-step for every order, from packing slip to sealed parcel to confirmed shipment, with checks that catch wrong items before they leave.
 outcome: You've packed and confirmed orders using the same five steps every time.
-estMinutes: 20
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Packing slips print from Manage Orders; Buy Shipping confirms shipment and uploads tracking (SalesDuo; Aura). On-time shipping for Claims Protection is judged by the carrier's first scan (Amazon Seller Forums). Steps are this course's guidelines. Checked 2026-11-06."
+verifyNotes: "Packing slips print from Manage Orders; Buy Shipping confirms shipment and uploads tracking (SalesDuo; Aura). On-time shipping for Claims Protection is judged by the carrier's first scan (Amazon Seller Forums). Steps are this course's guidelines. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Buy Shipping Claims Protection",
@@ -46,6 +46,38 @@ Photograph each packed parcel next to its label for the first few weeks. If a bu
 ::: callout mistake
 Don't buy the label and then put the parcel aside "for tomorrow". The tracking shows a label created but no scan, and the order can count as late.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick
+Take the item from your shelf using the SKU on the packing slip.
+
+**You know it worked when** the SKU matches the slip.
+:::
+
+::: step 2. Check
+Look at the item for damage and the right colour or size.
+
+**You know it worked when** it is perfect or set aside.
+:::
+
+::: step 3. Pack and label
+Put it in the box with a slip, seal and stick the shipping label.
+
+**You know it worked when** the parcel is closed and labelled.
+:::
+
+::: step 4. Confirm
+Confirm the shipment in Seller Central with the tracking number.
+
+**You know it worked when** the order shows as Shipped.
+:::
+
+## If something goes wrong
+
+- **Wrong item sent:** contact the buyer at once and offer a replacement.
+- **Label will not print:** reprint from Manage Orders.
+- **Slip missing:** reprint.
 
 ::: checklist My packing steps
 

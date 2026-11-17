@@ -3,12 +3,12 @@ slug: fm-ebay-walmart
 title: eBay and Walmart
 summary: "Compare eBay and Walmart Marketplace for your products, and list your best sellers on the one that fits."
 outcome: "You've compared fees and rules on both and listed on one."
-estMinutes: 40
+estMinutes: 35
 difficulty: medium
 estCostText: Marketplace fees per sale
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "eBay's final value fee is about 13.6% plus a small per-order fee for most US categories in 2026; Walmart referral fees vary by category, often 8-15%. Walmart Marketplace requires an application. Check current fees. Written 2026-11-14."
+verifyNotes: "eBay's final value fee is about 13.6% plus a small per-order fee for most US categories in 2026; Walmart referral fees vary by category, often 8-15%. Walmart Marketplace requires an application. Check current fees. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Aura: Walmart seller fees breakdown",
@@ -40,21 +40,37 @@ Amazon is the biggest, but not the only place people shop. eBay and Walmart brin
 
 Run your profit sheet for each channel: price, fee, shipping, packaging, returns. A channel with lower fees but more returns may earn less.
 
-::: step Search your product on both
-Are similar products selling? At what price?
+## Do it, step by step
+
+::: step 1. Compare fees
+Open each seller fee page and note the fees.
+
+**You know it worked when** both have a fee note.
 :::
 
-::: step Calculate profit per unit
-On each.
+::: step 2. Compare rules
+Note the approval needs and shipping rules.
+
+**You know it worked when** both are written.
 :::
 
-::: step Pick one
-List your top 3 products.
+::: step 3. Work out profit
+Use your sheet to calculate profit per unit for each.
+
+**You know it worked when** two numbers exist.
 :::
 
-::: step Connect it to your stock sync
-(Next lesson.) Before you go live.
+::: step 4. Pick one
+Choose the one with better profit and fewer rules.
+
+**You know it worked when** one channel is chosen.
 :::
+
+## If something goes wrong
+
+- **Both look the same:** start with the faster approval.
+- **Fees changed:** check the page again.
+- **Do not list on every channel.**
 
 ::: checklist New channel
 

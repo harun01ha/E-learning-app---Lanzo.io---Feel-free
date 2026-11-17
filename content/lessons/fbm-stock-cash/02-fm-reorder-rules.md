@@ -3,12 +3,12 @@ slug: fm-reorder-rules
 title: Reorder rules
 summary: "Set a reorder point and order size for each product, so restocking becomes a rule, not a panic."
 outcome: "Each product has a written reorder point and order quantity."
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Reorder point = daily sales × lead time + safety stock. FBM lead time ends when stock is on your shelf, not at Amazon. Written 2026-11-14."
+verifyNotes: "Reorder point = daily sales × lead time + safety stock. FBM lead time ends when stock is on your shelf, not at Amazon. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "ICC: Incoterms rules",
@@ -33,17 +33,37 @@ Example: 6 a day × 50 days lead time + 90 safety = **reorder at 390 units**.
 | ------------ | ----------- | --------- | ------ | ------------- | --------- |
 | Bamboo board | 6           | 50        | 90     | 390           | 600       |
 
-::: step Write real lead times
-From order to on your shelf.
+## Do it, step by step
+
+::: step 1. Find lead time
+Write days from order to delivery.
+
+**You know it worked when** a number exists.
 :::
 
-::: step Fill the table
-For each product.
+::: step 2. Calculate reorder point
+Daily sales times lead time plus buffer.
+
+**You know it worked when** a number shows.
 :::
 
-::: step Add alerts
-Many shipping or inventory tools can warn you at a stock level.
+::: step 3. Calculate order quantity
+Choose units to cover the next period.
+
+**You know it worked when** a number shows.
 :::
+
+::: step 4. Add to the sheet
+Add a check that shows when stock falls below the reorder point.
+
+**You know it worked when** a flag works on a test number.
+:::
+
+## If something goes wrong
+
+- **Lead time changes:** update it.
+- **Cash short:** order less.
+- **Do not guess.**
 
 ::: callout tip
 Check space before you order. A big order is only cheaper if you have room to store it.

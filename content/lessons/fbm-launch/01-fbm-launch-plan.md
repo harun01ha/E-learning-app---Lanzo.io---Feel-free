@@ -3,12 +3,12 @@ slug: fbm-launch-plan
 title: "Your FBM launch plan: the first 30 days"
 summary: A dated plan from the week before your listing goes live to day 30, built around shipping well, honest reviews and one ad test.
 outcome: You have a dated launch plan, a Launch tab for weekly numbers and your incentive deadlines in your calendar.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free (the ad budget is set in lesson 2)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "New seller ad and coupon credits must be started within 90 days of listing; the inbound placement and partner carrier credits are for FBA shipments (sell.amazon.com/incentives, checked 2026-11-06). Plan structure, timings and the 'one change a week' rule are this course's guidelines."
+verifyNotes: "New seller ad and coupon credits must be started within 90 days of listing; the inbound placement and partner carrier credits are for FBA shipments (sell.amazon.com/incentives, checked 2026-11-06). Plan structure, timings and the 'one change a week' rule are this course's guidelines.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -60,6 +60,38 @@ Change **one thing a week**. If you change the price, the main photo and your bi
 ::: callout mistake
 Don't launch on a Friday before a holiday weekend. Your first orders deserve your full attention, and a missed handover in week one shows up in your numbers straight away.
 :::
+
+## Do it, step by step
+
+::: step 1. Copy the plan
+Copy the table into a Launch tab with real dates.
+
+**You know it worked when** each row has a date.
+:::
+
+::: step 2. Add the tracking columns
+Add sessions, units, conversion, ad spend, reviews and late shipments.
+
+**You know it worked when** the tab has the columns.
+:::
+
+::: step 3. Check incentives
+Open sell.amazon.com/incentives and note your deadlines.
+
+**You know it worked when** the dates are in your calendar.
+:::
+
+::: step 4. Do the first review
+On the first Sunday fill in the numbers.
+
+**You know it worked when** one week of data is saved.
+:::
+
+## If something goes wrong
+
+- **Forgot a deadline:** check the incentives page.
+- **Too many changes:** change one thing a week.
+- **Numbers unclear:** write them anyway.
 
 ::: checklist My launch plan
 

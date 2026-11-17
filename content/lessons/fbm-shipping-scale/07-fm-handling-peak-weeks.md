@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Extra supplies and help
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Carriers add peak surcharges from about October to January. Amazon handling-time rules got stricter in 2026; adjust handling time in shipping settings if needed. Written 2026-11-14."
+verifyNotes: "Carriers add peak surcharges from about October to January. Amazon handling-time rules got stricter in 2026; adjust handling time in shipping settings if needed. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "EasyPost: Peak season surcharges 2026",
@@ -38,21 +38,37 @@ Peak weeks can bring three to five times your normal orders. When you pack every
 | Costs          | Carrier peak surcharges added to your prices      |
 | Last ship date | Shown clearly so buyers know                      |
 
-::: step Forecast peak orders
-Last year or 3x a normal week.
+## Do it, step by step
+
+::: step 1. Forecast the peak
+Estimate daily orders.
+
+**You know it worked when** a number is written.
 :::
 
-::: step Order supplies
-By early November.
+::: step 2. Plan staff and stock
+Book help and order stock early.
+
+**You know it worked when** helpers and dates are noted.
 :::
 
-::: step Book help
-A friend or local helper (see Space and people).
+::: step 3. Prepare supplies
+Buy boxes and labels ahead.
+
+**You know it worked when** supplies are on the shelf.
 :::
 
-::: step Check prices
-Do they still cover peak shipping costs?
+::: step 4. Review after peak
+Write what worked.
+
+**You know it worked when** a short review is saved.
 :::
+
+## If something goes wrong
+
+- **Backlog grows:** pause promotions.
+- **Carrier delays:** warn buyers.
+- **Keep one rest day.**
 
 ::: callout mistake
 Running out of boxes. It sounds small, but suppliers sell out in November too.

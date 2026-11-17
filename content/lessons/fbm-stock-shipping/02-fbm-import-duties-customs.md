@@ -3,12 +3,12 @@ slug: fbm-import-duties-customs
 title: "Import duties, tariffs and US customs in 2026"
 summary: Find your product's tariff code, understand the duty layers that apply in 2026, and know the customs paperwork for stock coming to your own address.
 outcome: You know your HTS code, your estimated duty per unit, and who handles your customs paperwork.
-estMinutes: 30
+estMinutes: 40
 difficulty: hard
 estCostText: "Free to check; a customs broker charges per entry"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Same facts as the FBA route's customs lesson, checked 2026-11-06: IEEPA tariffs struck down 20 Feb 2026 (Ropes & Gray); temporary Section 122 tariff ran Mar to 24 Jul 2026; Section 301 tariffs on many Chinese goods remain (TariffTax tracker); de minimis duty-free entry suspended for all countries from 29 Aug 2025; ISF for ocean shipments (CBP); CPSC eFiling from 8 Jul 2026. Couriers usually act as customs broker for express shipments. General information, not legal advice; students must confirm with HTS and a licensed customs broker."
+verifyNotes: "Same facts as the FBA route's customs lesson, checked 2026-11-06: IEEPA tariffs struck down 20 Feb 2026 (Ropes & Gray); temporary Section 122 tariff ran Mar to 24 Jul 2026; Section 301 tariffs on many Chinese goods remain (TariffTax tracker); de minimis duty-free entry suspended for all countries from 29 Aug 2025; ISF for ocean shipments (CBP); CPSC eFiling from 8 Jul 2026. Couriers usually act as customs broker for express shipments. General information, not legal advice; students must confirm with HTS and a licensed customs broker.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "USITC: Harmonized Tariff Schedule search",
@@ -81,6 +81,38 @@ Since **29 August 2025**, even low-value parcels pay duty, so splitting stock in
 ::: callout warning
 **Never under-declare** the value of your goods, even if someone suggests it. The penalties fall on you as the importer.
 :::
+
+## Do it, step by step
+
+::: step 1. Find your HTS code
+Search your product in the US tariff schedule at hts.usitc.gov.
+
+**You know it worked when** a code is written.
+:::
+
+::: step 2. Check the duty layers
+Note the current rates for your code and origin.
+
+**You know it worked when** the rates are in your sheet.
+:::
+
+::: step 3. Update landed cost
+Add duty to your cost per unit.
+
+**You know it worked when** profit is recalculated.
+:::
+
+::: step 4. Prepare the paperwork
+Ask your broker or carrier what documents are needed.
+
+**You know it worked when** a checklist exists.
+:::
+
+## If something goes wrong
+
+- **Rates change:** check before each order.
+- **Unsure about the code:** ask a customs broker.
+- **This is not legal or tax advice.**
 
 ::: checklist My customs check
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Business Reports (Detail Page Sales and Traffic) shows sessions, units ordered, unit session percentage and Featured Offer percentage; Account Health targets as in the Run your daily operations phase lesson (GeekSeller; Webbee, 2026). Decision table and thresholds are this course's guidelines, using the How Amazon FBM works phase FBM example and stop rule. Checked 2026-11-06."
+verifyNotes: "Business Reports (Detail Page Sales and Traffic) shows sessions, units ordered, unit session percentage and Featured Offer percentage; Account Health targets as in the Run your daily operations phase lesson (GeekSeller; Webbee, 2026). Decision table and thresholds are this course's guidelines, using the How Amazon FBM works phase FBM example and stop rule. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Webbee: Amazon seller performance metrics in 2026",
@@ -68,6 +68,38 @@ Compare with your stop rule from the "How Amazon FBM works" phase before anythin
 ::: callout mistake
 Don't judge only by sales. Twenty sales a week can still lose money once real labels, ads and returns are counted.
 :::
+
+## Do it, step by step
+
+::: step 1. Collect the numbers
+Pull sessions, orders, ad spend, returns and shipping costs for 30 days.
+
+**You know it worked when** all are in your Launch tab.
+:::
+
+::: step 2. Work out real profit
+Subtract every cost from sales.
+
+**You know it worked when** profit is one number.
+:::
+
+::: step 3. Answer five questions
+Write the answers to the five questions in the lesson.
+
+**You know it worked when** all five are answered.
+:::
+
+::: step 4. Decide
+Choose keep, change or stop using the guidelines.
+
+**You know it worked when** the decision is dated.
+:::
+
+## If something goes wrong
+
+- **Numbers incomplete:** estimate and mark it.
+- **Loss:** check price, ads and shipping.
+- **Do not decide on day 10.**
 
 ::: checklist My 30-day review
 

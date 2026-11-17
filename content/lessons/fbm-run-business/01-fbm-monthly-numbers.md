@@ -3,12 +3,12 @@ slug: fbm-monthly-numbers
 title: "Your monthly numbers on one page"
 summary: Once a month, put sales, Amazon fees, labels, packaging, ads, returns and your own time on one page and see what the business really earns.
 outcome: You have a Monthly tab with your first full month filled in and one thing to change next month.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payments date range report, Business Reports and Campaign Manager are the standard Seller Central sources. Shipping label charges for Buy Shipping appear in payments. Example month uses the How Amazon FBM works phase FBM per-unit example (referral $3.75, label $6.50, packaging $0.40, problem allowance $1.00, landed $4.20, time $1.25) and is an illustration, not an expected result. Professional plan $39.99 (sell.amazon.com/pricing). Checked 2026-11-06."
+verifyNotes: "Payments date range report, Business Reports and Campaign Manager are the standard Seller Central sources. Shipping label charges for Buy Shipping appear in payments. Example month uses the How Amazon FBM works phase FBM per-unit example (referral $3.75, label $6.50, packaging $0.40, problem allowance $1.00, landed $4.20, time $1.25) and is an illustration, not an expected result. Professional plan $39.99 (sell.amazon.com/pricing). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: Selling plans and fees",
@@ -85,6 +85,38 @@ Do the review on the same day every month, for example the 5th, once the payment
 ::: callout mistake
 Don't leave out your own time because "I'd be at home anyway". If the business only works because your hours are free, it won't survive the day you need to pay someone.
 :::
+
+## Do it, step by step
+
+::: step 1. Download the reports
+In Seller Central open Reports, Payments, Date Range Reports and download the month.
+
+**You know it worked when** a file is saved.
+:::
+
+::: step 2. Fill the one-page review
+Copy sales, fees, ad spend, shipping and returns into your page.
+
+**You know it worked when** every box has a number.
+:::
+
+::: step 3. Calculate profit
+Subtract costs from sales.
+
+**You know it worked when** profit is one number.
+:::
+
+::: step 4. Answer five questions
+Write the answers to the five questions in the lesson.
+
+**You know it worked when** all five are answered.
+:::
+
+## If something goes wrong
+
+- **Report missing orders:** wait until the month is settled.
+- **Numbers do not match:** check dates.
+- **Do it by day 5 each month.**
 
 ::: checklist My monthly review
 

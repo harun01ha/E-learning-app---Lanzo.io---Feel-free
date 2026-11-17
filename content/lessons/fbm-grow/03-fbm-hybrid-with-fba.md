@@ -3,12 +3,12 @@ slug: fbm-hybrid-with-fba
 title: "Using FBA and FBM together"
 summary: Learn how to run an FBA offer and your own shipping side by side, which products suit each, and how to use FBM as a backup when FBA stock runs low.
 outcome: You've decided whether to add FBA for any product and how you'd split stock between the two.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: "FBA fees apply to stock you send to Amazon (see the FBA route)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "A seller can list the same product with both an FBA and a seller-fulfilled offer under different SKUs; FBA brings the Prime badge and Vine eligibility (SellerSprite FBA vs FBM 2026; SellerSprite Vine 2026). FBA fees, capacity limits and low-inventory fee covered in the FBA route. Split rules are this course's guidelines. Checked 2026-11-06."
+verifyNotes: "A seller can list the same product with both an FBA and a seller-fulfilled offer under different SKUs; FBA brings the Prime badge and Vine eligibility (SellerSprite FBA vs FBM 2026; SellerSprite Vine 2026). FBA fees, capacity limits and low-inventory fee covered in the FBA route. Split rules are this course's guidelines. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon FBA vs FBM in 2026",
@@ -63,6 +63,38 @@ Start small: send one or two cartons of your best seller to FBA and compare a mo
 ::: callout mistake
 Don't keep the same price on the FBA offer if your sheet says it costs more. Each offer needs its own numbers.
 :::
+
+## Do it, step by step
+
+::: step 1. List your products
+Write each product with its sales and size.
+
+**You know it worked when** the list is in your sheet.
+:::
+
+::: step 2. Pick the pattern
+Choose one of the three ways to combine FBA and FBM.
+
+**You know it worked when** the choice is written.
+:::
+
+::: step 3. Add an FBA offer
+In Seller Central open Inventory, Manage All Inventory and convert a product to FBA or add it.
+
+**You know it worked when** the product shows two fulfilment options.
+:::
+
+::: step 4. Watch the numbers
+After a month compare profit per unit for each channel.
+
+**You know it worked when** you have two figures.
+:::
+
+## If something goes wrong
+
+- **Prices clash:** keep one price.
+- **FBA fees too high:** stay with FBM for that product.
+- **Stock split mistakes:** count both places.
 
 ::: checklist My FBA and FBM mix
 

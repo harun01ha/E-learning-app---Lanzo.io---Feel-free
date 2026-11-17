@@ -3,12 +3,12 @@ slug: fbm-returns-refunds
 title: "Handling returns and refunds step by step"
 summary: Process a return from request to refund, inspect what comes back, refund within 4 calendar days, and decide what to do with the item.
 outcome: You've written your return steps and know the refund deadline and when a restocking fee is allowed.
-estMinutes: 25
+estMinutes: 35
 difficulty: medium
 estCostText: Free (returned items that can't be resold are a cost)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "From 26 Jan 2026, US seller-fulfilled returns must be refunded within 4 calendar days of the return arriving (was 2 business days), or Amazon may refund automatically, which usually can't be recovered with a SAFE-T claim; Refund at First Scan unchanged; Guided Refund Workflow for condition and restocking fees (EcomCrew; Amazon Seller Forums announcement). Restocking fees only for damaged, materially different or out-of-policy returns; prepaid label or refund within 7 days of request from 18 Dec 2026 (see the Get your stock in and set up shipping phase returns lesson sources). Checked 2026-11-06."
+verifyNotes: "From 26 Jan 2026, US seller-fulfilled returns must be refunded within 4 calendar days of the return arriving (was 2 business days), or Amazon may refund automatically, which usually can't be recovered with a SAFE-T claim; Refund at First Scan unchanged; Guided Refund Workflow for condition and restocking fees (EcomCrew; Amazon Seller Forums announcement). Restocking fees only for damaged, materially different or out-of-policy returns; prepaid label or refund within 7 days of request from 18 Dec 2026 (see the Get your stock in and set up shipping phase returns lesson sources). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "EcomCrew: FBM refund rules from 26 January 2026",
@@ -72,6 +72,38 @@ Keep a "Returns" tab: order number, reason, date arrived, date refunded, conditi
 ::: callout mistake
 Don't wait until the weekend to process returns. Four calendar days pass fast, and the clock doesn't stop on Saturday.
 :::
+
+## Do it, step by step
+
+::: step 1. Open returns
+In Seller Central open Orders, Manage Returns.
+
+**You know it worked when** you see return requests.
+:::
+
+::: step 2. Approve or reply
+Approve the return label or ask a question within the deadline.
+
+**You know it worked when** the request shows a response.
+:::
+
+::: step 3. Inspect the item
+When it arrives check the condition and write it in your returns log.
+
+**You know it worked when** a log line exists.
+:::
+
+::: step 4. Refund
+Refund in full, partly or with a fee as the rules allow.
+
+**You know it worked when** the order shows refunded.
+:::
+
+## If something goes wrong
+
+- **Item damaged by buyer:** take photos and keep for a SAFE-T claim.
+- **Refund deadline close:** refund first.
+- **Resellable items:** put them back in stock.
 
 ::: checklist My returns process
 

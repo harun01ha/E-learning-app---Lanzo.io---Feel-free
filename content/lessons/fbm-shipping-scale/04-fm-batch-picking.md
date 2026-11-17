@@ -3,12 +3,12 @@ slug: fm-batch-picking
 title: Batch picking
 summary: "Pick and pack many orders at once instead of one by one, to save hours every week and reduce mistakes."
 outcome: "You use a daily pick list and pack orders in batches."
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Most shipping tools can print a pick list summing items across orders. Written 2026-11-14."
+verifyNotes: "Most shipping tools can print a pick list summing items across orders. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Aura: Amazon FBM guide (Jul 2026)",
@@ -30,17 +30,37 @@ Walking to the shelf for every order is slow. Batch picking means you collect al
 5. **Pack in label order:** one label, one order, one parcel.
 6. **Scan or tick:** confirm each order shipped.
 
-::: step Set a cut-off time
-That fits your carrier pick-up or drop-off.
+## Do it, step by step
+
+::: step 1. Print a pick list
+Print all unshipped orders in one list.
+
+**You know it worked when** one list exists.
 :::
 
-::: step Print a pick list
-From your shipping tool.
+::: step 2. Pick in one walk
+Collect all items in one trip.
+
+**You know it worked when** all items are on the table.
 :::
 
-::: step Time yourself
-Before and after. Write the minutes saved.
+::: step 3. Pack in order
+Pack and label each order.
+
+**You know it worked when** every order has a label.
 :::
+
+::: step 4. Confirm in a batch
+Confirm all shipments at once.
+
+**You know it worked when** all show Shipped.
+:::
+
+## If something goes wrong
+
+- **Wrong item in batch:** check each against the slip.
+- **Order cancelled mid-batch:** reprint the list.
+- **Start with ten orders.**
 
 ::: callout tip
 Put your best-selling items closest to the packing table. Most picks come from a few products.

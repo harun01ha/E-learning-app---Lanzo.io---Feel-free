@@ -3,12 +3,12 @@ slug: fbm-seller-fulfilled-prime
 title: "Seller Fulfilled Prime under the 2026 rules (optional)"
 summary: Understand what it takes to show the Prime badge while shipping yourself, the stricter speed targets from July 2026, and whether it makes sense for you.
 outcome: You know the 2026 Seller Fulfilled Prime targets and have decided whether to try it, now or later.
-estMinutes: 25
+estMinutes: 30
 difficulty: hard
 estCostText: "Free to join; faster shipping services cost more per parcel"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "New SFP speed thresholds announced 25 May 2026, effective 6 Jul 2026: standard-size 1-day 40% (was 30%), 2-day 75% (was 70%), 5-day 90%; oversize 1-day 15%, 2-day 45%, 5-day 80%; extra-large 2-day 25%, 5-day 60%; measured on delivery promises shown on Prime page views; grace period with weekend orders excluded until 17 Oct 2026; on-time delivery 93.5% (SellerSprite, 2026; Cahoot, 2026; third-party summaries of Amazon's announcement). Per-ZIP promise tool rolling out late 2026. Check the programme page in Seller Central for trial and carrier rules. Checked 2026-11-06."
+verifyNotes: "New SFP speed thresholds announced 25 May 2026, effective 6 Jul 2026: standard-size 1-day 40% (was 30%), 2-day 75% (was 70%), 5-day 90%; oversize 1-day 15%, 2-day 45%, 5-day 80%; extra-large 2-day 25%, 5-day 60%; measured on delivery promises shown on Prime page views; grace period with weekend orders excluded until 17 Oct 2026; on-time delivery 93.5% (SellerSprite, 2026; Cahoot, 2026; third-party summaries of Amazon's announcement). Per-ZIP promise tool rolling out late 2026. Check the programme page in Seller Central for trial and carrier rules. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "SellerSprite: Seller Fulfilled Prime 2026 speed rules",
@@ -66,6 +66,38 @@ In Seller Central, find **Seller Fulfilled Prime** in the shipping settings or p
 ::: callout mistake
 Don't join SFP and hope to "catch up" on speed. Missing the targets removes the badge, and the sudden change can hurt your sales and ads more than never having it.
 :::
+
+## Do it, step by step
+
+::: step 1. Read the rules
+Open the Seller Fulfilled Prime page in Seller Central and read the current requirements.
+
+**You know it worked when** you have written the main requirements.
+:::
+
+::: step 2. Check your home
+Compare them with your packing speed, carriers and weekend cover.
+
+**You know it worked when** each requirement has a yes or no.
+:::
+
+::: step 3. Decide
+Decide whether to apply or wait using the questions in the lesson.
+
+**You know it worked when** the decision is written.
+:::
+
+::: step 4. Apply if yes
+Start the application or trial from the page.
+
+**You know it worked when** the application shows submitted.
+:::
+
+## If something goes wrong
+
+- **You miss a requirement:** wait until you can meet it.
+- **Rules changed:** read the page again.
+- **Keep FBM if it works.**
 
 ::: checklist My SFP decision
 

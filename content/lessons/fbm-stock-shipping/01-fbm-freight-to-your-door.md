@@ -3,12 +3,12 @@ slug: fbm-freight-to-your-door
 title: "Getting your stock from the factory to your door"
 summary: Choose express, air or sea for your first order, book door-to-door delivery to a home or small unit, and check every carton when it arrives.
 outcome: You've chosen a shipping method for your first order, have a door-to-door quote, and know how you'll receive and count the stock.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: "Free to plan; freight is quoted per order"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Transit times are typical ranges, as in the FBA route's freight lesson, not quotes. Residential delivery and liftgate service are common extra charges for pallet deliveries; forwarders quote them separately. Receiving checks are this course's guidelines. Incoterms as in the Find a supplier phase (ICC). Checked 2026-11-06."
+verifyNotes: "Transit times are typical ranges, as in the FBA route's freight lesson, not quotes. Residential delivery and liftgate service are common extra charges for pallet deliveries; forwarders quote them separately. Receiving checks are this course's guidelines. Incoterms as in the Find a supplier phase (ICC). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "ICC: Incoterms rules",
@@ -57,6 +57,38 @@ If a pallet to your home is awkward, ask about delivery to a nearby **self-stora
 ::: callout mistake
 Don't sign for a delivery as "received in good condition" without looking. Once signed, a damage claim is much harder.
 :::
+
+## Do it, step by step
+
+::: step 1. Pick the method
+Compare sea, air and express for your goods.
+
+**You know it worked when** one method is chosen.
+:::
+
+::: step 2. Ask for door-to-door
+Ask the supplier for a price to your address.
+
+**You know it worked when** a quote is saved.
+:::
+
+::: step 3. Prepare to receive
+Plan for the delivery and unloading.
+
+**You know it worked when** a plan is written.
+:::
+
+::: step 4. Check on arrival
+Count and inspect the goods.
+
+**You know it worked when** the count matches the invoice.
+:::
+
+## If something goes wrong
+
+- **Damage:** photograph before signing.
+- **Delay:** warn buyers.
+- **Hidden fees:** ask first.
 
 ::: checklist My stock delivery
 

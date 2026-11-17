@@ -3,12 +3,12 @@ slug: fbm-keep-change-or-stop
 title: "Keep, change or stop: deciding about your first product"
 summary: After three months, use your monthly numbers and your stop rule to decide whether to grow the product, fix one thing, or stop and sell through your stock.
 outcome: You've made a written keep, change or stop decision after three months, with a reason and next steps.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Decision guidelines and thresholds (20% margin, 100% ROI, three-month review) are this course's own, matching the FBA route. Clearance options for seller-fulfilled stock (price cuts, coupons, other channels, bulk sale) are general practice; FBA liquidation applies only to stock at Amazon. Checked 2026-11-06."
+verifyNotes: "Decision guidelines and thresholds (20% margin, 100% ROI, three-month review) are this course's own, matching the FBA route. Clearance options for seller-fulfilled stock (price cuts, coupons, other channels, bulk sale) are general practice; FBA liquidation applies only to stock at Amazon. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: Selling plans and fees",
@@ -64,6 +64,38 @@ Stopping one product isn't stopping the business. You now know how to source, li
 ::: callout mistake
 Don't spend past your maximum to "give it one more month". That's exactly the moment your stop rule was written for.
 :::
+
+## Do it, step by step
+
+::: step 1. Look at three months
+Put three months of profit side by side.
+
+**You know it worked when** a table of three months exists.
+:::
+
+::: step 2. Decide
+Choose keep, change or stop using the guidelines.
+
+**You know it worked when** the decision is written.
+:::
+
+::: step 3. Act on it
+Keep: set a goal. Change: pick one change. Stop: plan the sell-through.
+
+**You know it worked when** one action has a date.
+:::
+
+::: step 4. Review in 30 days
+Add a review date.
+
+**You know it worked when** it is in your calendar.
+:::
+
+## If something goes wrong
+
+- **Unsure:** run one more month.
+- **Stopping:** sell the stock before closing.
+- **Do not decide when tired.**
 
 ::: checklist My decision
 

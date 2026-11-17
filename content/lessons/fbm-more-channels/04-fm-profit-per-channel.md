@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Include all channel-specific costs: fees, ads, shipping differences, returns, apps. Written 2026-11-14."
+verifyNotes: "Include all channel-specific costs: fees, ads, shipping differences, returns, apps. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon: Selling plans and fees",
@@ -36,20 +36,37 @@ Sales numbers can fool you. A channel with fewer sales may make more profit beca
 
 Don't forget monthly costs per channel: store plan, apps, tools.
 
-::: step Export last month
-From each channel.
+## Do it, step by step
+
+::: step 1. Build the table
+Make a monthly table with one row per channel.
+
+**You know it worked when** the table exists.
 :::
 
-::: step Fill the table
+::: step 2. Fill in sales and costs
+Add sales, fees, shipping and returns per channel.
+
+**You know it worked when** every row is filled.
 :::
 
-::: step Rank channels by profit
-Not by sales.
+::: step 3. Calculate profit
+Subtract costs from sales.
+
+**You know it worked when** each row shows profit.
 :::
 
-::: step Decide
-More effort, same, or less for each.
+::: step 4. Decide
+Keep the best channels and review the worst.
+
+**You know it worked when** one decision is written.
 :::
+
+## If something goes wrong
+
+- **Missing numbers:** use estimates and mark them.
+- **Negative channel:** fix or drop.
+- **Update monthly.**
 
 ::: checklist Profit per channel
 

@@ -3,12 +3,12 @@ slug: fbm-customer-messages
 title: "Answering buyer messages the Amazon way"
 summary: Reply to every buyer within 24 hours, use ready-made answers for common questions, and stay inside Amazon's rules on what you may send.
 outcome: You have reply templates for the five most common questions and know which messages are not allowed.
-estMinutes: 20
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Reply within 24 hours including weekends and holidays; no external links, contact details, marketing or review requests in custom messages; Request a Review button available 5 to 30 days after delivery, once per order (Seller Labs knowledge base and Amazon communication guidelines page, checked 2026-11-06). Templates are this course's examples."
+verifyNotes: "Reply within 24 hours including weekends and holidays; no external links, contact details, marketing or review requests in custom messages; Request a Review button available 5 to 30 days after delivery, once per order (Seller Labs knowledge base and Amazon communication guidelines page, checked 2026-11-06). Templates are this course's examples.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Central: Communication guidelines",
@@ -65,6 +65,38 @@ The only safe way is Amazon's **Request a Review** button on the order page. It 
 ::: callout mistake
 Don't send a "thank you for your order" or "please leave us 5 stars" message. Order confirmations are already sent by Amazon, and review requests in your own words break the rules.
 :::
+
+## Do it, step by step
+
+::: step 1. Open Messages
+In Seller Central open Messages, Inbox.
+
+**You know it worked when** you see unanswered messages.
+:::
+
+::: step 2. Pick the right reply
+Choose one of the five ready-made replies and adapt it.
+
+**You know it worked when** the reply fits the question.
+:::
+
+::: step 3. Send within 24 hours
+Click Send before the 24-hour limit.
+
+**You know it worked when** the message shows as sent.
+:::
+
+::: step 4. Save the replies
+Save the five replies in a notes file.
+
+**You know it worked when** you can copy them in seconds.
+:::
+
+## If something goes wrong
+
+- **Buyer is angry:** stay polite and offer a solution.
+- **Message asks for off-Amazon contact:** do not follow it.
+- **Do not ask for good reviews.**
 
 ::: checklist My messages
 

@@ -3,12 +3,12 @@ slug: fbm-honest-reviews
 title: "Honest reviews and seller feedback when you ship yourself"
 summary: Get your first product reviews and seller feedback with Amazon's own tools, know why Vine needs FBA, and stay clear of everything Amazon bans.
 outcome: You use Request a Review on every eligible order and know which review shortcuts are banned.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free (Vine only through a small FBA batch, with fees)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Request a Review: 5 to 30 days after delivery, once per order (Seller Labs knowledge base). Vine requires the Professional plan, Brand Registry, an FBA offer and fewer than 30 reviews; fees $0 / $75 / $200 by units (SellerSprite, Aug 2026). Seller feedback counts toward order defect rate when negative (eComEngine). Banned practices from Amazon's Seller Forums product reviews policy post. Checked 2026-11-06."
+verifyNotes: "Request a Review: 5 to 30 days after delivery, once per order (Seller Labs knowledge base). Vine requires the Professional plan, Brand Registry, an FBA offer and fewer than 30 reviews; fees $0 / $75 / $200 by units (SellerSprite, Aug 2026). Seller feedback counts toward order defect rate when negative (eComEngine). Banned practices from Amazon's Seller Forums product reviews policy post. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Product reviews policy",
@@ -77,6 +77,38 @@ Read every early review and feedback. If two buyers mention the same problem, fi
 ::: callout mistake
 Don't ask a buyer to remove negative feedback in return for a refund. Solve their problem first; they may choose to update it themselves, but you can't ask in exchange for anything.
 :::
+
+## Do it, step by step
+
+::: step 1. Open delivered orders
+In Seller Central open Orders, Request a Review.
+
+**You know it worked when** you see eligible orders.
+:::
+
+::: step 2. Send the request
+Click Request a Review on each delivered order between day 5 and day 30.
+
+**You know it worked when** the button shows requested.
+:::
+
+::: step 3. Reply to feedback
+Open Feedback and reply to seller feedback politely.
+
+**You know it worked when** no feedback is unanswered.
+:::
+
+::: step 4. Check the rules
+Read what Amazon bans, such as paid reviews.
+
+**You know it worked when** you can name three banned things.
+:::
+
+## If something goes wrong
+
+- **Bad review:** respond calmly and fix the cause.
+- **Buyer asks for a bonus:** do not give one for reviews.
+- **Few reviews:** be patient.
 
 ::: checklist My reviews plan
 

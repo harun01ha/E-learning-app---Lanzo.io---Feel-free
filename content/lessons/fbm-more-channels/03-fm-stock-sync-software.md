@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to about $100 a month
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Options include multichannel tools and shipping tools with inventory features. Sync delays vary; keep a safety buffer on low-stock items. Written 2026-11-14."
+verifyNotes: "Options include multichannel tools and shipping tools with inventory features. Sync delays vary; keep a safety buffer on low-stock items. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Aura: Amazon FBM guide (Jul 2026)",
@@ -37,21 +37,37 @@ With one channel, Amazon knows your stock. With three, each one thinks it has al
 | Price                      | By orders or channels            |
 | Free trial                 | Test before paying               |
 
-::: step Choose a tool
-Try one with a free trial.
+## Do it, step by step
+
+::: step 1. List needs
+Write the channels and number of products you must sync.
+
+**You know it worked when** the need is written.
 :::
 
-::: step Set your real counts
-After a stock count.
+::: step 2. Shortlist three tools
+Search for tools that sync those channels.
+
+**You know it worked when** three tools are listed.
 :::
 
-::: step Add a buffer
-Show 2 fewer units than you have on low-stock items.
+::: step 3. Check the prices and trial
+Open each pricing page and start a free trial.
+
+**You know it worked when** one trial is running.
 :::
 
-::: step Test
-Sell one unit on each channel. Watch the others update.
+::: step 4. Test with one product
+Change stock on one channel and see if the others update.
+
+**You know it worked when** the numbers match everywhere.
 :::
+
+## If something goes wrong
+
+- **Sync is slow:** keep a stock buffer.
+- **Tool breaks listings:** disconnect and use the manual way.
+- **Check monthly.**
 
 ::: callout mistake
 Editing stock directly on a channel after you start syncing. Change it only in the sync tool, or numbers get out of step.

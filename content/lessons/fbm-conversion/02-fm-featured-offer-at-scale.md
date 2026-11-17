@@ -3,12 +3,12 @@ slug: fm-featured-offer-at-scale
 title: Featured Offer at scale
 summary: "Keep winning the Featured Offer (Buy Box) as an FBM seller across all your products, with fast shipping, fair prices and strong metrics."
 outcome: "You know your Featured Offer percentage per product and have fixed the weakest one."
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Amazon removed the old eligibility gate in July 2026; selection weighs price, delivery speed, and seller performance. Check current Featured Offer guidance. Written 2026-11-14."
+verifyNotes: "Amazon removed the old eligibility gate in July 2026; selection weighs price, delivery speed, and seller performance. Check current Featured Offer guidance. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "PPC Land: Featured Offer changes from July 2026",
@@ -39,21 +39,37 @@ Most Amazon buyers click "Add to cart" without looking at other offers. If you'r
 
 Business Reports show **Featured Offer percentage** per product. Below 90% on a product only you sell means something is wrong.
 
-::: step Open Business Reports
-Detail page sales and traffic by child item.
+## Do it, step by step
+
+::: step 1. Open Business Reports
+In Seller Central open Reports, Business Reports, Detail Page Sales and Traffic by Child Item.
+
+**You know it worked when** the report shows your products.
 :::
 
-::: step Sort by Featured Offer %
-Lowest first.
+::: step 2. Sort by Featured Offer %
+Sort the column from lowest to highest.
+
+**You know it worked when** your weakest products are on top.
 :::
 
-::: step Find the cause
-Another seller? Slow delivery? Price?
+::: step 3. Find the cause
+For each weak product check price against rivals, delivery date, stock and account health.
+
+**You know it worked when** each weak product has a written cause.
 :::
 
-::: step Fix the weakest product
-Then check again in 2 weeks.
+::: step 4. Fix the weakest product
+Change the one cause, for example the price or the handling time.
+
+**You know it worked when** the change is dated in your notes.
 :::
+
+## If something goes wrong
+
+- **Column missing:** check you are on the child item view.
+- **Percentage stays low:** compare your delivery date with the winner.
+- **Do not cut price below your break-even.**
 
 ::: callout tip
 Faster shipping templates for your best sellers can help more than a lower price.

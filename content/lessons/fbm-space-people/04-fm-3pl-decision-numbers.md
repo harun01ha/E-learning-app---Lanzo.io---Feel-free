@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to compare
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "3PL pricing usually includes receiving, storage, pick and pack per order, packaging and shipping (often discounted). Peak surcharges may apply. Written 2026-11-14."
+verifyNotes: "3PL pricing usually includes receiving, storage, pick and pack per order, packaging and shipping (often discounted). Peak surcharges may apply. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Fulfill.com: Peak season surcharges 2026 and what your 3PL passes through",
@@ -47,20 +47,37 @@ Value your own time honestly. If you could earn $25 an hour on growth work, pack
 - How fast do they ship? Do they meet Amazon's delivery promises?
 - What happens in peak weeks?
 
-::: step Get two 3PL quotes
-With your real order profile.
+## Do it, step by step
+
+::: step 1. Calculate home cost
+Add space, helper time and shipping per order.
+
+**You know it worked when** you have one number.
 :::
 
-::: step Fill the table
+::: step 2. Get 3PL quote
+Ask for a per-order price.
+
+**You know it worked when** one quote is saved.
 :::
 
-::: step Ask for references
-Other sellers of similar products.
+::: step 3. Compare
+Put both numbers side by side.
+
+**You know it worked when** the difference is clear.
 :::
 
-::: step Decide
-Stay, move some products, or move all.
+::: step 4. Decide
+Choose using the other questions in the lesson.
+
+**You know it worked when** the decision is written.
 :::
+
+## If something goes wrong
+
+- **3PL costs more:** stay home.
+- **Minimums:** negotiate.
+- **Review every six months.**
 
 ::: callout tip
 Moving only your best sellers to a 3PL, and keeping odd or bulky items yourself, is a common first step.

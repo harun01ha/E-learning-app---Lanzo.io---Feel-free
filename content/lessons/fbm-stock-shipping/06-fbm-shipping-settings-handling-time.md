@@ -3,12 +3,12 @@ slug: fbm-shipping-settings-handling-time
 title: "Shipping settings and handling time under the 2026 rules"
 summary: Set up your shipping template, regions and handling time so the delivery date buyers see is fast and one you can always keep.
 outcome: Your listing uses a shipping template with free standard shipping, a handling time you can keep, and Automated Handling Time considered.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "From 29 June 2026, a seller-fulfilled SKU that consistently ships at least one day faster than its set handling time is flagged; the seller has 30 days to correct it or Amazon manages the handling time and gives late-shipment-rate protection for 180 days; custom, handmade and heavy-bulky LTL items are exempt; Automated Handling Time in Shipping Settings (ChannelMax, Jun 2026, quoting Amazon). Over 87% of US seller-fulfilled orders ship within one day (same source). Template steps from Seller Central shipping settings; free-shipping preference and cutoff guidance are this course's guidelines. Checked 2026-11-06."
+verifyNotes: "From 29 June 2026, a seller-fulfilled SKU that consistently ships at least one day faster than its set handling time is flagged; the seller has 30 days to correct it or Amazon manages the handling time and gives late-shipment-rate protection for 180 days; custom, handmade and heavy-bulky LTL items are exempt; Automated Handling Time in Shipping Settings (ChannelMax, Jun 2026, quoting Amazon). Over 87% of US seller-fulfilled orders ship within one day (same source). Template steps from Seller Central shipping settings; free-shipping preference and cutoff guidance are this course's guidelines. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "ChannelMax: Amazon's stricter handling time rules from June 29, 2026",
@@ -67,6 +67,38 @@ Set a daily **cutoff time** for yourself, for example 2 pm. Orders before it shi
 ::: callout mistake
 Don't set a long handling time "to be safe". Buyers see a later date and pick someone else, and since June 2026, Amazon may change it for you anyway.
 :::
+
+## Do it, step by step
+
+::: step 1. Open Shipping Settings
+In Seller Central open Settings, Shipping Settings.
+
+**You know it worked when** the page opens.
+:::
+
+::: step 2. Create a template
+Create or edit a template with your regions and rates.
+
+**You know it worked when** the template shows Saved.
+:::
+
+::: step 3. Set handling time
+Choose a realistic handling time.
+
+**You know it worked when** the time is saved.
+:::
+
+::: step 4. Check a listing
+Open a listing and check the delivery date.
+
+**You know it worked when** the date matches your promise.
+:::
+
+## If something goes wrong
+
+- **Date too slow:** shorten handling if you can.
+- **Missing regions:** add them.
+- **Do not promise what you cannot do.**
 
 ::: checklist My shipping settings
 

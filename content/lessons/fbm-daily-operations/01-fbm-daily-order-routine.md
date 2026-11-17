@@ -3,12 +3,12 @@ slug: fbm-daily-order-routine
 title: "Your daily order routine"
 summary: Set one fixed time each working day to check orders, returns and messages, and know what to do on weekends, holidays and sick days.
 outcome: You have a written daily routine, a cutoff time and a plan for days you can't ship.
-estMinutes: 20
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Routine, timings and cutoff are this course's guidelines. Buyer messages within 24 hours including weekends (Aura, Jul 2026; Feedvisor, Apr 2026). Listing status can be set to inactive (vacation) in Seller Central account settings; handling time can also be raised in advance for planned breaks. Checked 2026-11-06."
+verifyNotes: "Routine, timings and cutoff are this course's guidelines. Buyer messages within 24 hours including weekends (Aura, Jul 2026; Feedvisor, Apr 2026). Listing status can be set to inactive (vacation) in Seller Central account settings; handling time can also be raised in advance for planned breaks. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Aura: Amazon FBM guide (Jul 2026)",
@@ -62,6 +62,38 @@ Write your routine on one page and stick it above the packing table. It's also y
 ::: callout mistake
 Don't "catch up tomorrow" on orders. A day late becomes a late shipment, and that's one of the numbers Amazon watches.
 :::
+
+## Do it, step by step
+
+::: step 1. Open new orders
+In Seller Central open Orders, Manage Orders and filter to Unshipped.
+
+**You know it worked when** you see the list of orders to ship.
+:::
+
+::: step 2. Print and pack
+Print the packing slips and pack each order using your station.
+
+**You know it worked when** each parcel has a label and a slip.
+:::
+
+::: step 3. Confirm shipment
+Click Confirm shipment and enter carrier and tracking, or use Buy Shipping.
+
+**You know it worked when** the order moves out of Unshipped.
+:::
+
+::: step 4. Answer messages
+Open Messages and reply to every buyer message.
+
+**You know it worked when** your inbox has nothing older than 24 hours.
+:::
+
+## If something goes wrong
+
+- **Order cannot ship today:** message the buyer and update handling time.
+- **Tracking missing:** add it before the ship-by date.
+- **Holiday:** plan the days before.
 
 ::: checklist My routine
 

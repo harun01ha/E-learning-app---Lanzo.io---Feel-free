@@ -3,12 +3,12 @@ slug: fbm-account-health
 title: "Account health for seller-fulfilled accounts"
 summary: Understand the Account Health Rating, the policies that most often catch FBM sellers, and how to answer a warning before it becomes a suspension.
 outcome: You check Account Health weekly, know the policies that matter most for FBM and have a plan for answering a warning.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Account Health Rating 0 to 1,000: 200+ healthy (new sellers start at 200), 100 to 199 at risk, below 100 can lead to deactivation; points lost for policy violations and restored when resolved (SellerSprite AHR guide 2026; Amazon AHR FAQ). Handling time accuracy from 29 Jun 2026 (ChannelMax); on-time delivery listing-level from 28 Feb 2026 (GeekSeller); prepaid return label or refund within 7 days from 18 Dec 2026 (PPC Land). Plan of action structure is common practice. General information, not legal advice. Checked 2026-11-06."
+verifyNotes: "Account Health Rating 0 to 1,000: 200+ healthy (new sellers start at 200), 100 to 199 at risk, below 100 can lead to deactivation; points lost for policy violations and restored when resolved (SellerSprite AHR guide 2026; Amazon AHR FAQ). Handling time accuracy from 29 Jun 2026 (ChannelMax); on-time delivery listing-level from 28 Feb 2026 (GeekSeller); prepaid return label or refund within 7 days from 18 Dec 2026 (PPC Land). Plan of action structure is common practice. General information, not legal advice. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon Seller Central: Account Health Rating FAQ",
@@ -82,6 +82,38 @@ Turn on Account Health email and app notifications, and check the page every Mon
 ::: callout mistake
 Don't open a second Amazon seller account if your first one has problems. Amazon generally doesn't allow it without approval, and it can get both accounts closed.
 :::
+
+## Do it, step by step
+
+::: step 1. Open Account Health
+In Seller Central open Performance, Account Health.
+
+**You know it worked when** your rating shows.
+:::
+
+::: step 2. Read each warning
+Open each warning and note the cause and deadline.
+
+**You know it worked when** each has a note.
+:::
+
+::: step 3. Fix and reply
+Fix the cause and submit a short factual reply with proof.
+
+**You know it worked when** the reply shows as submitted.
+:::
+
+::: step 4. Set a weekly check
+Add a weekly calendar event.
+
+**You know it worked when** it repeats.
+:::
+
+## If something goes wrong
+
+- **No reply from Amazon:** wait, then resubmit once.
+- **Serious suspension:** write a plan of action.
+- **Keep proof.**
 
 ::: checklist My account health routine
 
