@@ -3,12 +3,12 @@ slug: kdp-test-cover
 title: Test your cover before launch
 summary: Check your cover in a real search-result setting and with target readers, then fix the weak points before you publish.
 outcome: Your cover has been tested at thumbnail size and with real readers, and the best version is chosen.
-estMinutes: 30
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Testing methods are our guidelines. Covers can be updated after publishing via Edit content (KDP bookshelf); changes go through review again. Amazon Ads later give click data (the Amazon Ads phase). Checked 2026-11-07."
+verifyNotes: "Testing methods are our guidelines. Covers can be updated after publishing via Edit content (KDP bookshelf); changes go through review again. Amazon Ads later give click data (the Amazon Ads phase). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Update your book details and content",
@@ -56,6 +56,38 @@ You can **update a cover** after publishing if it's not working. Amazon Ads (the
 ::: callout mistake
 Asking only family and friends who say "they're both lovely". Ask people who would actually buy this kind of book, and ask which one they'd click.
 :::
+
+## Do it, step by step
+
+::: step 1. Run the search-page test
+Screenshot the search results, paste your cover at the same size and look from arm length.
+
+**You know it worked when** your cover is easy to notice.
+:::
+
+::: step 2. Test two versions
+Show two versions to five target readers and ask which they would click.
+
+**You know it worked when** you have a tally.
+:::
+
+::: step 3. Check details
+Check spelling and the title against the listing.
+
+**You know it worked when** nothing is wrong.
+:::
+
+::: step 4. Plan the after-launch check
+Write when you will check clicks and sales.
+
+**You know it worked when** a date is in your calendar.
+:::
+
+## If something goes wrong
+
+- **Readers disagree:** pick the one for your buyer.
+- **Both weak:** redesign.
+- **Typos:** fix before upload.
 
 ::: checklist Cover tested
 

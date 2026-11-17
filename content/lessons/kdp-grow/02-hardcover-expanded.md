@@ -3,12 +3,12 @@ slug: kdp-hardcover-expanded
 title: Hardcover and Expanded Distribution
 summary: Decide whether to add a hardcover edition and whether to offer your paperback to bookstores and libraries through Expanded Distribution.
 outcome: You've decided on hardcover and Expanded Distribution for your book, with the royalty worked out.
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: "Free to set up; an own ISBN for the hardcover if you don't use KDP's free one"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Hardcover (GAVW3FZZAKA2KY3B), checked 2026-11-07: 75-550 pages, five trim sizes, case laminate only (no dust jacket or cloth), marketplaces incl. Amazon.com and main EU stores, 50%/60% royalty like paperback, needs its own ISBN, not eligible for Expanded Distribution. Hardcover printing cost black ink 110+ pages $5.65 + $0.012/page (the How KDP works phase). Expanded Distribution (GQTT4W3T5AYK7L45): paperbacks only, US and UK distributors, 40% royalty minus printing, no guarantee of orders, distributors may reject journals, planners, colouring books, public domain; trim size limits. Worked example is an illustration."
+verifyNotes: "Hardcover (GAVW3FZZAKA2KY3B), checked 2026-11-07: 75-550 pages, five trim sizes, case laminate only (no dust jacket or cloth), marketplaces incl. Amazon.com and main EU stores, 50%/60% royalty like paperback, needs its own ISBN, not eligible for Expanded Distribution. Hardcover printing cost black ink 110+ pages $5.65 + $0.012/page (the How KDP works phase). Expanded Distribution (GQTT4W3T5AYK7L45): paperbacks only, US and UK distributors, 40% royalty minus printing, no guarantee of orders, distributors may reject journals, planners, colouring books, public domain; trim size limits. Worked example is an illustration.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon KDP: Hardcover"
     url: "https://kdp.amazon.com/en_US/help/topic/GAVW3FZZAKA2KY3B"
@@ -55,6 +55,38 @@ Printing ≈ $5.65 + 200 × $0.012 = **$8.05**. At $22.99 and 60%: 13.79 − 8.0
 ::: callout tip
 If your book is mainly sold on Amazon, Expanded Distribution often adds little. It makes more sense for books schools, libraries or local shops might order, such as practical guides or local-interest books.
 :::
+
+## Do it, step by step
+
+::: step 1. Decide about hardcover
+Check whether your readers buy hardcovers and the cost.
+
+**You know it worked when** you wrote yes or not yet.
+:::
+
+::: step 2. Set up the hardcover
+In KDP add a hardcover and upload a hardcover cover.
+
+**You know it worked when** the preview passes.
+:::
+
+::: step 3. Check Expanded Distribution
+In the paperback pricing section tick Expanded Distribution and check royalties.
+
+**You know it worked when** the royalty shows for expanded channels.
+:::
+
+::: step 4. Compare costs
+Write the printing costs for each format.
+
+**You know it worked when** all costs are in a table.
+:::
+
+## If something goes wrong
+
+- **Hardcover cost too high:** skip it.
+- **Expanded royalty low:** compare with the benefit.
+- **Cover mismatch:** use the template.
 
 ::: checklist Formats decided
 

@@ -3,12 +3,12 @@ slug: kx-kobo-apple-books
 title: "Kobo and Apple Books"
 summary: "Publish ebooks on Kobo and Apple Books to reach readers outside Amazon."
 outcome: "You know how Kobo and Apple Books work and their promotion tools."
-estMinutes: 25
+estMinutes: 55
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Ebooks in KDP Select can't be on other stores. Print books aren't affected by Select. Written 2026-11-14."
+verifyNotes: "Ebooks in KDP Select can't be on other stores. Print books aren't affected by Select. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: KDP Select enrollment",
@@ -42,10 +42,18 @@ Kobo is strong in Canada and parts of Europe; Apple Books reaches iPhone readers
 :::
 
 ::: step Create accounts
+
+**You know it worked when** you know the ebook is out of Select.
 :::
 
 ::: step Publish one book wide
 :::
+
+## If something goes wrong
+
+- **Select term still running:** wait.
+- **Tax forms:** complete them.
+- **Formatting issues:** check the preview.
 
 ::: checklist Wide stores
 
@@ -55,4 +63,6 @@ Kobo is strong in Canada and parts of Europe; Apple Books reaches iPhone readers
 
 ::: assignment note My wide test
 Write the book and stores.
+
+**You know it worked when** one book is live on both.
 :::

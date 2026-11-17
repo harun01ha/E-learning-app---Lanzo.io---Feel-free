@@ -3,12 +3,12 @@ slug: kdp-getting-paid
 title: When and how you get paid
 summary: Understand KDP's payment timing, how each marketplace pays, payment methods and thresholds, and currency conversion.
 outcome: You know when each month's royalties will reach your bank and have the best payment set-up for your situation.
-estMinutes: 20
+estMinutes: 35
 difficulty: easy
 estCostText: Free (wire transfers can have bank fees)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "When will I get paid (GK2MKZUL6U3SFBPZ) and KDP terms 6.3 (G202187870), checked 2026-11-07: paid monthly ~60 days after the end of the month the sale was reported; Expanded Distribution 90 days; thresholds by marketplace after withholding; wire minimum 100 USD/GBP/EUR/CAD, not available for some marketplaces; checks 100 USD/GBP/EUR in some marketplaces, not offered in the EU/UK for new accounts. Payment options (GJD7DFFX6X88AK46): direct deposit recommended, usually no minimum threshold; conversion at Amazon's exchange rate; direct deposit in the sale currency avoids conversion."
+verifyNotes: "When will I get paid (GK2MKZUL6U3SFBPZ) and KDP terms 6.3 (G202187870), checked 2026-11-07: paid monthly ~60 days after the end of the month the sale was reported; Expanded Distribution 90 days; thresholds by marketplace after withholding; wire minimum 100 USD/GBP/EUR/CAD, not available for some marketplaces; checks 100 USD/GBP/EUR in some marketplaces, not offered in the EU/UK for new accounts. Payment options (GJD7DFFX6X88AK46): direct deposit recommended, usually no minimum threshold; conversion at Amazon's exchange rate; direct deposit in the sale currency avoids conversion.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon KDP: When will I get paid?"
     url: "https://kdp.amazon.com/en_US/help/topic/GK2MKZUL6U3SFBPZ"
@@ -59,6 +59,38 @@ If you're paid in a different currency from the sale, Amazon converts it at its 
 ::: callout tip
 Check that your bank details and tax interview (the "Rules and set-up" phase) are complete before launch. Payments can be held if something is missing.
 :::
+
+## Do it, step by step
+
+::: step 1. Open Payments
+In KDP open Payments and see each marketplace.
+
+**You know it worked when** the payments page opens.
+:::
+
+::: step 2. Note the timing
+Write the payment dates and thresholds.
+
+**You know it worked when** dates are noted.
+:::
+
+::: step 3. Check payment methods
+Verify your bank account details.
+
+**You know it worked when** details are right.
+:::
+
+::: step 4. Note currency
+Write which currencies you receive.
+
+**You know it worked when** a note exists.
+:::
+
+## If something goes wrong
+
+- **Payment late:** check thresholds.
+- **Bank rejects:** correct the name.
+- **Currency fees:** compare options.
 
 ::: checklist Payments ready
 

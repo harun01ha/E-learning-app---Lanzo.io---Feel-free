@@ -3,12 +3,12 @@ slug: kdp-account-setup
 title: Create your KDP account, tax profile and bank details
 summary: Set up your KDP account correctly the first time, including the tax interview (W-9 or W-8BEN) and how you'll be paid.
 outcome: Your KDP account is ready to publish and to receive royalties.
-estMinutes: 40
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Create a KDP Account (G200620010): sign up at kdp.amazon.com with an existing or new Amazon account; Business type individual or corporation; legal name, not pen name; mailing address; identity verification may be requested; bank via Getting Paid after two-step verification; direct deposit, wire or check, no PayPal; tax profile required for all publishers. Tax withholding (G201274690): non-US persons 30% US withholding on Amazon.com eBook and certain print sales incl. KDP Select fund unless treaty rate via W-8 with TIN or home tax ID; expired W-8 reverts to 30%. Checked 2026-11-07."
+verifyNotes: "Create a KDP Account (G200620010): sign up at kdp.amazon.com with an existing or new Amazon account; Business type individual or corporation; legal name, not pen name; mailing address; identity verification may be requested; bank via Getting Paid after two-step verification; direct deposit, wire or check, no PayPal; tax profile required for all publishers. Tax withholding (G201274690): non-US persons 30% US withholding on Amazon.com eBook and certain print sales incl. KDP Select fund unless treaty rate via W-8 with TIN or home tax ID; expired W-8 reverts to 30%. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Create a KDP account",
@@ -86,6 +86,44 @@ Entering a pen name as your account name. Your bank won't recognise it, payments
 - [ ] Nothing changes :: It does for US royalties.
 - [x] 30% US tax can be withheld from your Amazon.com royalties :: Right. A tax treaty can lower that.
       :::
+
+## Do it, step by step
+
+::: step 1. Sign up
+Go to kdp.amazon.com, choose Sign up and use an Amazon account with an email you will keep.
+
+**You know it worked when** the KDP dashboard opens.
+:::
+
+::: step 2. Turn on two-step verification
+In your Amazon account settings turn on two-step verification.
+
+**You know it worked when** a code is requested at the next sign-in.
+:::
+
+::: step 3. Enter account details
+Enter business type, your legal name and your address exactly as on your ID.
+
+**You know it worked when** the details match your ID.
+:::
+
+::: step 4. Add the bank account
+Open Getting Paid and add your bank account in your own name.
+
+**You know it worked when** the account shows as saved.
+:::
+
+::: step 5. Complete the tax profile
+Open Your Account, Tax Information, Complete Tax Profile and answer the questions.
+
+**You know it worked when** tax status shows complete.
+:::
+
+## If something goes wrong
+
+- **Name mismatch with bank:** use your legal name, not the pen name.
+- **Treaty rate unclear:** ask a tax adviser.
+- **Verification requested:** have your ID ready.
 
 ::: checklist My account is ready
 

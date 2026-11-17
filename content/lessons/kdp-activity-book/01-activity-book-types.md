@@ -3,12 +3,12 @@ slug: kdp-activity-book-types
 title: "Activity, colouring, puzzle and journal books: what works now"
 summary: Compare the main kinds of activity and low-content books, what buyers expect from each, and how to make yours worth buying.
 outcome: You've chosen the type, audience and quality standard for your activity book.
-estMinutes: 25
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP low-content definition (GGE5T76TWKA85DJM): puzzle and colouring books typically aren't low-content. Buyer expectations and quality standards are our guidelines from reviews of category leaders. Checked 2026-11-07."
+verifyNotes: "KDP low-content definition (GGE5T76TWKA85DJM): puzzle and colouring books typically aren't low-content. Buyer expectations and quality standards are our guidelines from reviews of category leaders. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Low-content books",
@@ -54,6 +54,38 @@ Activity books look easy, so many sellers rush out low-quality copies. Buyers no
 ::: callout warning
 Colouring and puzzle books are **not** "low-content" in KDP's eyes, so don't tick the low-content box for them. Only truly blank or repeated-page books (notebooks, simple logbooks) are low-content.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the types
+List the main types in a table with who buys them.
+
+**You know it worked when** a table exists.
+:::
+
+::: step 2. Search the Amazon categories
+Open top books of each type and note prices, page counts and reviews.
+
+**You know it worked when** a table shows 5 books per type.
+:::
+
+::: step 3. Choose one type
+Choose the type that fits your skills and your buyers.
+
+**You know it worked when** one type is chosen.
+:::
+
+::: step 4. Write your promise
+Write who it is for and what makes yours better.
+
+**You know it worked when** one line is written.
+:::
+
+## If something goes wrong
+
+- **All types look crowded:** choose a niche reader.
+- **Reviews complain about quality:** fix those points.
+- **Unsure:** pick the simplest.
 
 ::: checklist My activity book
 

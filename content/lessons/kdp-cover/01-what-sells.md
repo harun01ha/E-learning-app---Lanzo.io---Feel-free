@@ -3,12 +3,12 @@ slug: kdp-cover-what-sells
 title: What a selling cover looks like in your category
 summary: Learn the job of a book cover, study the covers that sell in your niche, and write a clear brief for your own.
 outcome: You have a cover brief based on the bestsellers in your category.
-estMinutes: 30
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Cover principles are our guidelines from studying category leaders. KDP cover rules: no pricing or temporary promotional offers on covers, no infringement (G6GTK3T3NUHKLEFX); print cover title must match metadata (G201097560). Checked 2026-11-07."
+verifyNotes: "Cover principles are our guidelines from studying category leaders. KDP cover rules: no pricing or temporary promotional offers on covers, no infringement (G6GTK3T3NUHKLEFX); print cover title must match metadata (G201097560). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Cover image guidelines for Kindle ebooks",
@@ -70,6 +70,38 @@ Search your main phrase on Amazon and look at the top 10 covers **as thumbnails*
 ::: callout mistake
 Designing the cover you personally love instead of what buyers in the niche respond to. Your taste matters less than the category's signals.
 :::
+
+## Do it, step by step
+
+::: step 1. Study the leaders
+Open the top 10 books in your category and save their covers.
+
+**You know it worked when** ten covers are saved.
+:::
+
+::: step 2. Note what repeats
+Write colours, fonts and layouts that repeat.
+
+**You know it worked when** a list exists.
+:::
+
+::: step 3. Check the rules
+Make sure your design will have no banned content.
+
+**You know it worked when** a checklist is ticked.
+:::
+
+::: step 4. Write your brief
+Fill the cover brief with genre, title, subtitle and style.
+
+**You know it worked when** the brief fits on one page.
+:::
+
+## If something goes wrong
+
+- **Covers all look alike:** stand out with one clear element.
+- **Text is unreadable small:** enlarge it.
+- **You copy a design:** use references only.
 
 ::: checklist Cover brief
 

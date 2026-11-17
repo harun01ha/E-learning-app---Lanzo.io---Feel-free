@@ -3,12 +3,12 @@ slug: kdp-puzzle-generators
 title: Puzzle and activity generators
 summary: Use puzzle generators to create word searches, sudoku, mazes and more, check their commercial licence, and make sure every puzzle and answer is correct.
 outcome: You can generate puzzles with a tool whose licence allows selling, and you have a checking routine.
-estMinutes: 40
+estMinutes: 60
 difficulty: medium
 estCostText: "Free to about $20 a month"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Book Bolt pricing (RevenueGeeks, July 2026): Newbie $9.99/month, Pro $19.99/month; Book Bolt includes puzzle and interior tools. Many free online generators limit use to personal or classroom use: licence check is our rule. Checking routine is ours. Checked 2026-11-07."
+verifyNotes: "Book Bolt pricing (RevenueGeeks, July 2026): Newbie $9.99/month, Pro $19.99/month; Book Bolt includes puzzle and interior tools. Many free online generators limit use to personal or classroom use: licence check is our rule. Checking routine is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "RevenueGeeks: Book Bolt pricing",
@@ -64,6 +64,44 @@ Many free online puzzle makers are **for personal or classroom use only**. Selli
 ::: callout mistake
 Putting all solutions in random order or without numbers. Number each puzzle and its solution so buyers can find answers fast. Missing solutions are a frequent complaint.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose a generator
+Pick one tool that allows commercial use.
+
+**You know it worked when** a tool and its licence line are saved.
+:::
+
+::: step 2. Make the puzzles
+Generate the number of puzzles for your book and size.
+
+**You know it worked when** all puzzles are exported.
+:::
+
+::: step 3. Fit them to your buyer
+Use larger print and clear grids for seniors or simpler puzzles for kids.
+
+**You know it worked when** the style suits your buyer.
+:::
+
+::: step 4. Run the checking routine
+Solve one in ten puzzles, check answer pages and grids.
+
+**You know it worked when** the checks pass.
+:::
+
+::: step 5. Ask one user
+Ask one person from the audience to try a few pages.
+
+**You know it worked when** you got feedback.
+:::
+
+## If something goes wrong
+
+- **Answers do not match:** regenerate.
+- **Licence unclear:** do not use it.
+- **Pages look cramped:** reduce the puzzles per page.
 
 ::: checklist Puzzles ready
 

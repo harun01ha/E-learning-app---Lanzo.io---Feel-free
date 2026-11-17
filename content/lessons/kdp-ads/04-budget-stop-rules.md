@@ -3,12 +3,12 @@ slug: kdp-ads-budget-stop-rules
 title: Budget and stop rules (our guidelines)
 summary: Work out your break-even point and write simple rules that tell you when to pause a keyword, a campaign or the whole test.
 outcome: You have a written test budget, your break-even ACOS and four stop rules before money is spent.
-estMinutes: 35
+estMinutes: 50
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "ACOS definition from Amazon Ads FAQ (spend divided by sales, as a percentage), checked 2026-11-07. Break-even maths uses the Publish your book phase royalty examples. All stop rules, budgets and thresholds are our guidelines and examples, not Amazon rules; they do not predict results."
+verifyNotes: "ACOS definition from Amazon Ads FAQ (spend divided by sales, as a percentage), checked 2026-11-07. Break-even maths uses the Publish your book phase royalty examples. All stop rules, budgets and thresholds are our guidelines and examples, not Amazon rules; they do not predict results.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon Ads: FAQs"
     url: "https://advertising.amazon.com/resources/faq/"
@@ -56,6 +56,38 @@ Example: **$5 a day for 14 days = $70 maximum.** Pick a number you are fully fin
 ::: callout warning
 These are our guidelines for a small first test, not Amazon rules, and they don't guarantee any result. Many first campaigns lose money. That's acceptable only if the amount was planned.
 :::
+
+## Do it, step by step
+
+::: step 1. Calculate break-even ACOS
+In a sheet type =B1/B2*100 for royalty and price. For a royalty of 4.39 and price 12.99 it shows about 33.8.
+
+**You know it worked when** the example shows about 34 and your own number follows.
+:::
+
+::: step 2. Set the test budget
+Type daily budget times days. For 5 and 14 it shows 70.
+
+**You know it worked when** a maximum total is written.
+:::
+
+::: step 3. Write the four stop rules
+Write the keyword rule, the click cost rule, the campaign rule and the total rule with your numbers.
+
+**You know it worked when** four rules have numbers.
+:::
+
+::: step 4. Add reminders
+Create calendar events for day 7 and day 14.
+
+**You know it worked when** two events are in your calendar.
+:::
+
+## If something goes wrong
+
+- **Break-even is very low:** change price or skip ads for now.
+- **Budget feels too big:** halve it.
+- **You want to add money mid-test:** do not.
 
 ::: checklist Rules written
 

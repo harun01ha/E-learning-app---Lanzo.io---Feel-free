@@ -3,12 +3,12 @@ slug: kx-formatting-workflow
 title: "A formatting workflow"
 summary: "Set up one repeatable way to format ebooks and paperbacks, so each new book is quick to publish."
 outcome: "You have a formatting template and checklist."
-estMinutes: 30
+estMinutes: 50
 difficulty: easy
 estCostText: Software if used
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Tools include Kindle Create, Atticus, Vellum (Mac). Preview every file in Kindle Previewer. Written 2026-11-14."
+verifyNotes: "Tools include Kindle Create, Atticus, Vellum (Mac). Preview every file in Kindle Previewer. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Kindle Previewer",
@@ -37,10 +37,18 @@ Formatting from scratch for each book wastes hours and causes errors. A template
 :::
 
 ::: step Write a checklist
+
+**You know it worked when** a formatted template file exists.
 :::
 
 ::: step Preview every file
 :::
+
+## If something goes wrong
+
+- **Errors in preview:** fix the template.
+- **Fonts change:** embed fonts.
+- **Time-consuming:** hire a formatter.
 
 ::: checklist Formatting
 
@@ -50,4 +58,6 @@ Formatting from scratch for each book wastes hours and causes errors. A template
 
 ::: assignment note My workflow
 List your steps.
+
+**You know it worked when** each file is previewed before upload.
 :::

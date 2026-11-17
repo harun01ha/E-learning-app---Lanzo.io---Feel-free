@@ -3,12 +3,12 @@ slug: kdp-ads-improve-pause
 title: Improve or pause campaigns
 summary: Make a small number of clear changes to bids, targets and negatives based on your numbers, or pause what doesn't work.
 outcome: You've made your day-7 and day-14 changes and recorded each one.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Bidding strategies (dynamic down only, up and down, fixed) and negative targeting from the Amazon Ads author and targeting guides, checked 2026-11-07. Decision table and change sizes are our guidelines."
+verifyNotes: "Bidding strategies (dynamic down only, up and down, fixed) and negative targeting from the Amazon Ads author and targeting guides, checked 2026-11-07. Decision table and change sizes are our guidelines.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - label: "Amazon Ads: The author's guide to Sponsored Products"
     url: "https://advertising.amazon.com/library/guides/authors-guide-to-sponsored-products"
@@ -47,6 +47,38 @@ Keep the bidding strategy on **dynamic – down only** for your first test. Up-a
 ::: callout mistake
 Pausing a whole campaign because of one bad day, or keeping a campaign because of one good day. Look at the 7-day and 14-day totals.
 :::
+
+## Do it, step by step
+
+::: step 1. Open the decision table
+Copy the table into your sheet.
+
+**You know it worked when** the table is in your sheet.
+:::
+
+::: step 2. Match each campaign
+For each campaign mark pause, improve or keep using the table.
+
+**You know it worked when** every campaign has a decision.
+:::
+
+::: step 3. Change one thing
+Make one change per campaign, for example lower a bid or add negatives.
+
+**You know it worked when** each change is dated.
+:::
+
+::: step 4. Wait a week
+Do not change again for seven days.
+
+**You know it worked when** the next review date is in your calendar.
+:::
+
+## If something goes wrong
+
+- **You want to change many things:** change one.
+- **Pause by mistake:** you can re-enable it.
+- **No data:** wait for clicks.
 
 ::: checklist Changes made
 

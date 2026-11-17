@@ -3,12 +3,12 @@ slug: kx-quality-ai-disclosure
 title: "Quality checks and AI disclosure"
 summary: "Check every book before publishing and answer KDP's AI content questions honestly."
 outcome: "You have a pre-publish checklist including AI disclosure."
-estMinutes: 20
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "KDP asks whether content is AI-generated; AI-assisted editing differs from AI-generated content. US Copyright Office: purely AI-generated material isn't copyrightable. Written 2026-11-14."
+verifyNotes: "KDP asks whether content is AI-generated; AI-assisted editing differs from AI-generated content. US Copyright Office: purely AI-generated material isn't copyrightable. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Content guidelines",
@@ -39,7 +39,15 @@ With helpers and AI tools, more can go wrong: errors, copied text, wrong disclos
 :::
 
 ::: step Use on next book
+
+**You know it worked when** the checklist is saved with your files.
 :::
+
+## If something goes wrong
+
+- **Skipped checks:** do them before publishing.
+- **AI used but not disclosed:** correct it.
+- **Checklist too long:** keep what matters.
 
 ::: checklist Quality
 

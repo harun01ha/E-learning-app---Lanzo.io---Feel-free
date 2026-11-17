@@ -3,12 +3,12 @@ slug: kdp-print-specs
 title: "Print specs: bleed, margins, paper and ink"
 summary: Choose the right ink, paper, bleed and cover finish for your activity book and understand how each choice changes cost and quality.
 outcome: Your book's print settings are chosen and you know their cost per copy.
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Print options (G201834180): black ink on cream or white 50-61 lb (74-90 GSM); groundwood 45 lb (60 GSM), about 5% cheaper per page, paperback only; premium colour on white 60-71 lb (88-105 GSM); standard colour on white 50-61 lb, paperback only; glossy or matte cover; ink and paper locked after publishing (colour titles can't switch). Colour ink options (GX56BFPW4BKNPGFW): standard colour min 72 pages, inkjet, cheaper; premium colour min 24 pages, for image-heavy books. Printing costs (G201834340): premium colour regular trim $1.00 + $0.065/page (42-828 pages), large $1.00 + $0.08; standard colour regular $1.00 + $0.0255, large $1.00 + $0.0402; black large 24-110 pages $2.84. Worked example ours. Checked 2026-11-07."
+verifyNotes: "Print options (G201834180): black ink on cream or white 50-61 lb (74-90 GSM); groundwood 45 lb (60 GSM), about 5% cheaper per page, paperback only; premium colour on white 60-71 lb (88-105 GSM); standard colour on white 50-61 lb, paperback only; glossy or matte cover; ink and paper locked after publishing (colour titles can't switch). Colour ink options (GX56BFPW4BKNPGFW): standard colour min 72 pages, inkjet, cheaper; premium colour min 24 pages, for image-heavy books. Printing costs (G201834340): premium colour regular trim $1.00 + $0.065/page (42-828 pages), large $1.00 + $0.08; standard colour regular $1.00 + $0.0255, large $1.00 + $0.0402; black large 24-110 pages $2.84. Worked example ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "Amazon KDP: Print options",
@@ -68,6 +68,38 @@ Both cost the same. Pick what the leaders in your niche use.
 ::: callout tip
 Colouring books with markers can show through thinner paper. Use **white paper**, print single-sided designs (lesson 3), and test with a proof copy before launch.
 :::
+
+## Do it, step by step
+
+::: step 1. Choose ink and paper
+Choose black or colour ink and white or cream paper using the options.
+
+**You know it worked when** a choice is written.
+:::
+
+::: step 2. Check the cost
+Open the KDP calculator for your trim and page count and write the printing cost.
+
+**You know it worked when** a printing cost is written.
+:::
+
+::: step 3. Decide bleed
+Decide whether images go to the edge.
+
+**You know it worked when** yes or no is written.
+:::
+
+::: step 4. Choose the cover finish
+Pick matte or glossy.
+
+**You know it worked when** a finish is chosen.
+:::
+
+## If something goes wrong
+
+- **Colour is too expensive:** use black and white.
+- **Bleed confusion:** check the template.
+- **Page count changes cost:** recheck.
 
 ::: checklist Print settings
 
