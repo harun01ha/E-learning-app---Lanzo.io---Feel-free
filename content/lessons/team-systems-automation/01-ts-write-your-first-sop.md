@@ -3,12 +3,12 @@ slug: ts-write-your-first-sop
 title: Write your first step-by-step process (SOP)
 summary: Turn a task you repeat every week into a short written process that anyone, including future you, can follow.
 outcome: You have one written SOP for a weekly task, tested by following it yourself.
-estMinutes: 30
+estMinutes: 50
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Method is our own guideline. Written 2026-11-14.
+verifyNotes: "Method is our own guideline. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -35,21 +35,49 @@ Choose a task that is:
 
 Good first SOPs: answering common messages, fulfilling orders, uploading a video, posting content, sending invoices, checking ad spend.
 
-::: step Record yourself doing it
-Do the task once while recording your screen (most phones and computers have a free recorder). Talk out loud as you go.
+## Before you start
+
+- **One task** you do every week the same way.
+- **A screen recorder:** the built-in one on your phone, or on a Mac press Shift+Command+5, on Windows press Windows+G.
+- **A folder** named "SOPs" in Google Drive or Notion.
+
+## Do it, step by step
+
+::: step 1. Pick the task
+Check it is repeated weekly, mostly the same each time and low risk. Write its name in plain words, for example "Answer customer messages".
+
+**You know it worked when** you have one task name written.
 :::
 
-::: step Write the steps
-Watch the recording and write numbered steps. Keep each step to one action. Add a screenshot where a button is hard to find.
+::: step 2. Record yourself doing it
+Start the recorder, do the task once, and talk out loud as you go. Stop and save.
+
+**You know it worked when** you have a video of the whole task, from start to finish.
 :::
 
-::: step Test it
-Next time, follow only the written SOP. Fix every step where you had to think or guess.
+::: step 3. Write the steps
+Create a document named `SOP - task name`. Add the headings: When, Tools, Steps, Done means, If something goes wrong. Watch the video and write one numbered step per action. Paste a screenshot where a button is hard to find.
+
+**You know it worked when** every action in the video is a numbered step.
 :::
 
-::: step Store it in one place
-Keep all SOPs in one shared folder or a tool like Notion or Google Docs, named `SOP - task name`.
+::: step 4. Test it
+Next time, follow only the written SOP. Every time you had to think or guess, fix the step.
+
+**You know it worked when** you finish the task using only the SOP.
 :::
+
+::: step 5. Store it
+Move the document to the SOPs folder and add "Last updated" with today's date at the top.
+
+**You know it worked when** the SOP opens from the folder and shows the date.
+:::
+
+## If something goes wrong
+
+- **Steps are too vague:** split each into one click or one decision.
+- **The task changes a lot:** pick a more stable task first.
+- **You skip the test:** the SOP will fail the first time someone else uses it. Test it.
 
 ::: callout tip
 An SOP is never finished. Add a "last updated" date at the top and change it whenever the task changes.

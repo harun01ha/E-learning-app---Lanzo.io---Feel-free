@@ -3,12 +3,12 @@ slug: rb-monthly-profit-and-loss
 title: Your monthly profit and loss
 summary: Turn your bookkeeping into one short monthly report that shows if the business really makes money.
 outcome: You have a profit and loss report for last month and know your real profit margin.
-estMinutes: 25
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Guideline thresholds are ours, not industry rules. Written 2026-11-14.
+verifyNotes: "Guideline thresholds are ours, not industry rules. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -40,17 +40,49 @@ The numbers are an example only. Your route's profit sheet from Part 1 fits stra
 
 Our guideline for a small online business: if net margin is under 10% for three months in a row, something needs to change before you spend more time or money.
 
-::: step Build the report
-Make a second tab in your bookkeeping sheet, or open the P&L report in your app. Use the month's totals per category.
+## Before you start
+
+- **Your bookkeeping sheet** with last month fully recorded.
+- **Platform fee and refund totals** for last month.
+- **A new tab** named "P&L".
+
+## Do it, step by step
+
+::: step 1. Build the report lines
+In the P&L tab type the lines from the table in column A: Sales, Refunds, Net sales, Cost of goods, Gross profit, Platform fees, Marketing, Running costs, Net profit.
+
+**You know it worked when** nine labelled lines are in column A.
 :::
 
-::: step Compare with last month
-Add last month next to it. Look for the line that moved most. That is where you look first.
+::: step 2. Pull each total
+In column B use `=SUMIFS` on your bookkeeping tab. For sales: `=SUMIFS(Bookkeeping!D:D,Bookkeeping!C:C,"Sales")`. For ads: `=SUMIFS(Bookkeeping!E:E,Bookkeeping!C:C,"Ads")`. Do the same for each category. Filter by month if your sheet holds many months.
+
+**You know it worked when** each line shows a number that matches a quick manual check of one category.
 :::
 
-::: step Write one decision
-Every P&L ends with one sentence: "Next month I will ..." (cut an app, raise a price, pause an ad, fix returns).
+::: step 3. Add the calculated lines
+Net sales: `=B2-B3`. Gross profit: `=B4-B5`. Net profit: `=B6-B7-B8-B9`. With the example numbers (4000, 160, 1500, 310, 1100, 180) net profit shows 750.
+
+**You know it worked when** your sheet gives 750 for the example numbers before you type your own.
 :::
+
+::: step 4. Read the three margins
+Add: gross margin `=B6/B4`, marketing share `=B8/B4`, net margin `=B10/B4`. Format as percent. In the example net margin is about 19.5%.
+
+**You know it worked when** you can say your three percentages out loud.
+:::
+
+::: step 5. Compare and decide
+Add last month beside this month. Find the line that moved most. Write "Next month I will..." with one decision.
+
+**You know it worked when** the sentence is written under the report.
+:::
+
+## If something goes wrong
+
+- **Net profit looks too good:** you probably left out samples, test orders, refunds or software. Add them.
+- **Net margin below 10% for three months:** stop adding spend and look at price, product cost, ad cost and returns.
+- **Numbers do not match platforms:** check refunds and platform fees are recorded as costs.
 
 ::: callout mistake
 Leaving out your own product samples, test orders or free gifts. They are real costs. If you skip them, the P&L lies to you.

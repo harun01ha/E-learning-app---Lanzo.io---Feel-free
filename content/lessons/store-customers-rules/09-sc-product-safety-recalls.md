@@ -3,12 +3,12 @@ slug: sc-product-safety-recalls
 title: Product safety problems and recalls
 summary: Know what to do when a customer reports a safety problem, including EU GPSR duties and US CPSC reporting.
 outcome: You have a safety incident plan with who to tell, what to stop and how to recall.
-estMinutes: 30
+estMinutes: 50
 difficulty: medium
 estCostText: Free to plan; a recall can be costly
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "EU General Product Safety Regulation applies from 13 December 2024: an EU-based responsible person, product information on listings, and accident reporting through the Safety Business Gateway. US: companies must report certain hazards to the CPSC within 24 hours of knowing (Section 15(b)). Written 2026-11-14."
+verifyNotes: "EU General Product Safety Regulation applies from 13 December 2024: an EU-based responsible person, product information on listings, and accident reporting through the Safety Business Gateway. US: companies must report certain hazards to the CPSC within 24 hours of knowing (Section 15(b)). Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "European Commission: General Product Safety Regulation factsheet",
@@ -55,17 +55,51 @@ Most products never cause harm. But if a customer reports a burn, a cut, a rash,
 - Keep a buyer list per product, so you can contact everyone quickly.
 - Know your insurer's phone number.
 
-::: step Write your incident plan
-Copy the table into an SOP.
+## Before you start
+
+- **Your product list** with supplier contacts.
+- **Your insurer's phone number.**
+- **A shared folder** named "Safety".
+
+This is general information, not legal advice. For a serious incident call a lawyer or your insurer.
+
+## Do it, step by step
+
+::: step 1. Write the incident plan
+Paste the seven steps into an SOP named "Safety incident plan". Under each step add your own contact or tool (supplier email, ad accounts, store admin).
+
+**You know it worked when** each step has a name or a link next to it.
 :::
 
-::: step Collect safety documents
-One folder per product with certificates, test reports and supplier contact.
+::: step 2. Collect safety documents
+Create one folder per product. Ask each supplier for test reports and certificates and save them as PDFs.
+
+**You know it worked when** every product folder holds a certificate or a note "requested on [date]".
 :::
 
-::: step Find your reporting pages
-Bookmark the CPSC and EU Safety Business Gateway pages and your marketplace's safety contact.
+::: step 3. Find reporting pages
+Search "CPSC Business Guidance report a product hazard" (US) and "Safety Business Gateway" (EU) and save the links. Add your marketplace's safety contact page.
+
+**You know it worked when** you have three links in your SOP.
 :::
+
+::: step 4. Prepare a buyer list per product
+In your store export orders per product monthly into a sheet with name and email. Keep it private.
+
+**You know it worked when** you can list every buyer of one product in a minute.
+:::
+
+::: step 5. Run a practice drill
+Pretend a customer reports a burn. Go through the seven steps on paper and note what was missing.
+
+**You know it worked when** you wrote down at least one gap and fixed it.
+:::
+
+## If something goes wrong
+
+- **A real injury report:** help the customer first, pause sales and ads, and tell your supplier the same day.
+- **Supplier has no certificate:** stop selling that product until you have one.
+- **Unsure whether to report:** ask your insurer or a lawyer immediately. The reporting times are short.
 
 ::: callout warning
 Never ask a customer to keep quiet about an injury in exchange for a refund. Safety reports must stay possible, and hiding them can bring heavy penalties.

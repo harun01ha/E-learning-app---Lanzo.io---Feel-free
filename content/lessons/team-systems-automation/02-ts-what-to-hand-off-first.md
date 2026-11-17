@@ -3,12 +3,12 @@ slug: ts-what-to-hand-off-first
 title: "What to hand off first: a one-week time audit"
 summary: Track one week of your business time, then sort tasks into keep, hand off, automate or stop.
 outcome: You know exactly which tasks take your time and which one to hand off first.
-estMinutes: 25
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Method is our own guideline. Written 2026-11-14.
+verifyNotes: "Method is our own guideline. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -40,17 +40,49 @@ At the end of the week, add up the hours per task and give each one a letter:
 
 Pick the task with the **most hours** that is marked H or A, and that has the **lowest risk** if done slightly differently. That is your first SOP and your first helper task or automation.
 
-::: step Log for 7 days
-Use your phone notes or a sheet. Rough is fine.
+## Before you start
+
+- **One normal week** to track (avoid a holiday).
+- **A phone note or a sheet** for the log.
+- **Five categories:** Make, Sell, Serve, Admin, Think.
+
+## Do it, step by step
+
+::: step 1. Log for 7 days
+Create a sheet with columns Day, Start, End, Task, Category. Every time you change task, add a line.
+
+**You know it worked when** you have lines for every working hour.
 :::
 
-::: step Add up and sort
-Total hours per task, then mark K, H, A or S.
+::: step 2. Add up the hours
+Add a column Hours: `=(C2-B2)*24`. Then use a pivot or `=SUMIF(E:E,"Admin",F:F)` for each category and each task.
+
+**You know it worked when** you see hours per category and per task.
 :::
 
-::: step Stop the S tasks today
-Cancel, unsubscribe or simply stop.
+::: step 3. Mark every task K, H, A or S
+Add a letter column. K only you can do, H someone could do from an SOP, A automate, S stop.
+
+**You know it worked when** no task has a blank letter.
 :::
+
+::: step 4. Stop the S tasks
+Cancel, unsubscribe or simply stop. Write which ones you stopped.
+
+**You know it worked when** at least one S task is gone from your week.
+:::
+
+::: step 5. Choose the first hand-off
+Pick the H or A task with the most hours and the lowest risk. Write it in a note with its weekly hours.
+
+**You know it worked when** one task is named as your first SOP and helper task.
+:::
+
+## If something goes wrong
+
+- **You forget to log:** set a phone reminder each hour.
+- **Everything looks like K:** ask whether a smart helper could do it from an SOP.
+- **The audit week was abnormal:** log a second week.
 
 ::: callout mistake
 Handing off the work you dislike most, even when it is rare or high-risk. Start with the frequent, low-risk task. You get the most hours back with the least damage if something goes wrong.

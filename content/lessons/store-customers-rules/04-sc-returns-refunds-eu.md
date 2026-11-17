@@ -3,12 +3,12 @@ slug: sc-returns-refunds-eu
 title: "Returns and refunds in the EU: 14-day withdrawal and the 2-year guarantee"
 summary: Learn the EU right of withdrawal, the legal guarantee, and the exceptions for personalised goods, so your policy is legal in every EU country.
 outcome: Your policy covers the 14-day withdrawal right, the 2-year legal guarantee and the right exceptions, with a withdrawal form ready.
-estMinutes: 30
+estMinutes: 55
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Consumer Rights Directive: 14 days to withdraw from delivery; refund within 14 days of being told, can wait until goods are back or proof of sending; refund standard delivery cost too; extended to 12 months if the buyer was not informed; model withdrawal form in Annex I(B); exemption for goods made to the buyer's specification. Sale of Goods Directive 2019/771: minimum 2-year legal guarantee. Written 2026-11-14."
+verifyNotes: "Consumer Rights Directive: 14 days to withdraw from delivery; refund within 14 days of being told, can wait until goods are back or proof of sending; refund standard delivery cost too; extended to 12 months if the buyer was not informed; model withdrawal form in Annex I(B); exemption for goods made to the buyer's specification. Sale of Goods Directive 2019/771: minimum 2-year legal guarantee. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources:
   - {
       label: "EU Consumer Rights Directive 2011/83/EU",
@@ -49,17 +49,51 @@ EU buyers have strong rights that apply even if your shop is in the US. If you s
 
 State exceptions clearly on the product page before purchase.
 
-::: step Add an EU section to your policy
-14-day withdrawal, how to cancel, who pays return postage, refund timing, 2-year legal guarantee.
+## Before you start
+
+- **Your current returns policy.**
+- **A list of personalised or made-to-order products.**
+- **Your store admin** open.
+
+This is general information, not legal advice.
+
+## Do it, step by step
+
+::: step 1. Add an EU section to the policy
+Add a heading "EU customers" with five short lines: you can cancel within 14 days of receiving the goods, how to tell us (email and the form), we refund within 14 days of being told, including standard delivery, who pays return postage, and the 2-year legal guarantee.
+
+**You know it worked when** the EU section covers all five points in plain words.
 :::
 
-::: step Add the model withdrawal form
-As a page or PDF linked from your policy and order emails.
+::: step 2. Create the withdrawal form page
+Create a page named "Withdrawal form" with the EU model form text: your name and address, "I hereby give notice that I withdraw from my contract of sale of the following goods", order number, date received, name and date. Link it from the policy and order emails. The model text is in Annex I(B) of the Consumer Rights Directive.
+
+**You know it worked when** the page opens from the policy and from your order confirmation.
 :::
 
-::: step Mark personalised products
-Add a clear line: "Personalised item, not eligible for change-of-mind returns."
+::: step 3. Mark personalised products
+On each personalised product add: "Personalised item, not eligible for change-of-mind returns." Place it above the Add to cart button.
+
+**You know it worked when** the line shows before purchase on a phone.
 :::
+
+::: step 4. Remove illegal limits
+Search your policy for "store credit only" and "within 7 days". Replace with the EU rules for EU buyers.
+
+**You know it worked when** neither phrase appears for EU customers.
+:::
+
+::: step 5. Add the legal guarantee line
+Add: "Faulty goods are covered by the legal guarantee of at least 2 years from delivery."
+
+**You know it worked when** the line is in the policy and the footer.
+:::
+
+## If something goes wrong
+
+- **You forgot the withdrawal information:** the period can extend to 12 months. Add it now and ask an accountant or lawyer.
+- **A buyer returns after 14 days:** check whether it is a fault (guarantee) or a change of mind.
+- **Digital items:** state clearly that withdrawal ends when download starts, with the buyer's consent.
 
 ::: callout mistake
 Saying "store credit only" or "returns within 7 days" to EU buyers. Both break EU law. Store credit can be offered, but only as an option next to a full refund.

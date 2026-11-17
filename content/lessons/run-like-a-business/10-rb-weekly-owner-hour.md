@@ -3,12 +3,12 @@ slug: rb-weekly-owner-hour
 title: Your weekly owner hour and monthly review
 summary: Set one fixed hour a week to run the business instead of only working in it, plus a monthly review to decide what changes.
 outcome: Your weekly owner hour and monthly review are in your calendar with a fixed agenda.
-estMinutes: 20
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: Method and agenda are our own guideline. Written 2026-11-14.
+verifyNotes: "Method and agenda are our own guideline. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
 sources: []
 ---
 
@@ -38,17 +38,49 @@ Once a month, replace the owner hour with a longer review (60 to 90 minutes):
 
 A simple document with date, decision, reason and what you expect to happen. In three months, you learn faster by reading what you expected and what really happened.
 
-::: step Book the hour
-Add a repeating event to your calendar for the owner hour.
+## Before you start
+
+- **Your calendar.**
+- **Your numbers sheet** or the dashboard from the next phase.
+- **A note** named "Decision log".
+
+## Do it, step by step
+
+::: step 1. Book the weekly hour
+Create a repeating event for one hour on the same day and time every week named "Owner hour". Set the phone to Do Not Disturb during it.
+
+**You know it worked when** the next four weeks show the event.
 :::
 
-::: step Book the monthly review
-Add a repeating event on the first weekend of each month.
+::: step 2. Book the monthly review
+Create a monthly event for 90 minutes in the first weekend of each month named "Monthly review".
+
+**You know it worked when** the next three months show the event.
 :::
 
-::: step Start the decision log
-Create the document and add today's first decision.
+::: step 3. Start the decision log
+Create the document with columns: Date, Decision, Reason, What I expect. Add your first row.
+
+**You know it worked when** the log has today's first decision.
 :::
+
+::: step 4. Run the first hour
+Follow the agenda: numbers 15 minutes, problems 15, one improvement 20, plan the week 10. Write your main number, biggest problem and the one improvement.
+
+**You know it worked when** all four parts have a written line.
+:::
+
+::: step 5. Add the improvement to your To-do
+Open your To-do and add the improvement with a day to do it.
+
+**You know it worked when** the item is on the To-do with a date.
+:::
+
+## If something goes wrong
+
+- **You skip a week:** shorten the next to 20 minutes, but do it.
+- **The numbers are missing:** write what you know and fix the bookkeeping habit.
+- **Too many problems:** pick only the one that costs the most.
 
 ::: callout tip
 If the week is chaotic, shorten the owner hour to 20 minutes but never skip it. Consistency matters more than length.
