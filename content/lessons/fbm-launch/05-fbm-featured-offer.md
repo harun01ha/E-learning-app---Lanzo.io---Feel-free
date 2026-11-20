@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "From July 2026 (rollout to end of 2026) Amazon removed the separate seller eligibility step; all offers are ranked on competitive price, delivery speed and performance, including chargebacks, order defects and Voice of the Customer complaints (PPC Land; EcomCrew, Jul 2026). Offers without the Featured Offer lose some ad placements (PPC Land). Featured Offer % in Business Reports; Pricing Health shows offers flagged for uncompetitive prices (sellers' forum thread, Sellers Ask Sellers). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "From July 2026 (rollout to end of 2026) Amazon removed the separate seller eligibility step; all offers are ranked on competitive price, delivery speed and performance, including chargebacks, order defects and Voice of the Customer complaints (PPC Land; EcomCrew, Jul 2026). Offers without the Featured Offer lose some ad placements (PPC Land). Featured Offer % in Business Reports; Pricing Health shows offers flagged for uncompetitive prices (sellers' forum thread, Sellers Ask Sellers). Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "PPC Land: Featured Offer eligibility change from July 2026",
@@ -76,35 +76,44 @@ Don't sell the same product cheaper on your own website or another marketplace t
 
 ## Do it, step by step
 
-::: step 1. Check your percentage
-Open Business Reports and find the Featured Offer % for your product.
+::: step 1. Check your Featured Offer share
 
-**You know it worked when** the percentage is written.
+1. **Reports**, **Business Reports**, **Detail Page Sales and Traffic by Child Item**, column **Featured Offer (Buy Box) Percentage**.
+2. Write it every Monday.
+
+**You know it worked when** you know your share.
 :::
 
-::: step 2. Check the page
-Open your listing as a buyer and see if Add to Cart shows.
+::: step 2. List what Amazon looks at
 
-**You know it worked when** you know yes or no.
+1. Price including shipping, delivery speed, seller performance, stock.
+2. Mark the one you can improve fastest.
+
+**You know it worked when** one factor is marked.
 :::
 
-::: step 3. Find the cause
-Compare price, delivery date and account health.
+::: step 3. Fix a drop
 
-**You know it worked when** the cause is written.
+1. Lower handling time, keep stock above 0, check other sellers' prices on your listing (**See all buying options**).
+2. Write the action and date.
+
+**You know it worked when** one action is written.
 :::
 
-::: step 4. Fix it
-Adjust one thing and wait two days.
+::: step 4. Protect your own listing
 
-**You know it worked when** the percentage is checked again.
+1. With Brand Registry, report unauthorised sellers in **Brands**, **Report a violation**.
+2. Keep checking weekly.
+
+**You know it worked when** you know how to report another seller.
 :::
 
 ## If something goes wrong
 
-- **Still no cart button:** check Account Health for a restriction.
-- **Another seller undercuts:** do not race to zero profit.
-- **New listing:** it can take a few days.
+- **Share drops below 90%:** check delivery date first.
+- **Another seller on your listing:** check if they sell fakes; report.
+- **Stock-out:** reorder sooner.
+- **Price higher than others:** compare total price with shipping.
 
 ::: checklist My Featured Offer check
 

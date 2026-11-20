@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Packing slips print from Manage Orders; Buy Shipping confirms shipment and uploads tracking (SalesDuo; Aura). On-time shipping for Claims Protection is judged by the carrier's first scan (Amazon Seller Forums). Steps are this course's guidelines. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Packing slips print from Manage Orders; Buy Shipping confirms shipment and uploads tracking (SalesDuo; Aura). On-time shipping for Claims Protection is judged by the carrier's first scan (Amazon Seller Forums). Steps are this course's guidelines. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Buy Shipping Claims Protection",
@@ -49,35 +49,44 @@ Don't buy the label and then put the parcel aside "for tomorrow". The tracking s
 
 ## Do it, step by step
 
-::: step 1. Pick
-Take the item from your shelf using the SKU on the packing slip.
+::: step 1. Print packing slips
 
-**You know it worked when** the SKU matches the slip.
+1. **Orders**, **Manage Orders**, **Unshipped**, tick today's orders, click **Print packing slip**.
+2. Sort the slips by SKU so you pick each product once.
+
+**You know it worked when** today's slips are printed and sorted.
 :::
 
-::: step 2. Check
-Look at the item for damage and the right colour or size.
+::: step 2. Pick and check
 
-**You know it worked when** it is perfect or set aside.
+1. Take each item from the shelf and compare SKU, size and colour with the slip.
+2. Initial the slip when it matches. Example: 'SB-8-BLUE x2' = two 8-packs, blue.
+
+**You know it worked when** every slip is initialled.
 :::
 
-::: step 3. Pack and label
-Put it in the box with a slip, seal and stick the shipping label.
+::: step 3. Pack, weigh and label
 
-**You know it worked when** the parcel is closed and labelled.
+1. Pack with your written steps, weigh on the scale, then in the order click **Buy Shipping**, enter weight and box size, choose your default Claims Protected service.
+2. Print the 4 x 6 label, stick it flat on the top, put the slip inside.
+
+**You know it worked when** every parcel has a label and slip.
 :::
 
-::: step 4. Confirm
-Confirm the shipment in Seller Central with the tracking number.
+::: step 4. Confirm and hand over
 
-**You know it worked when** the order shows as Shipped.
+1. Check each order moved to **Shipped** with tracking (Buy Shipping confirms automatically).
+2. Scan or count the parcels at drop-off and keep the receipt or pickup scan.
+
+**You know it worked when** every order shows Shipped and you have a drop-off proof.
 :::
 
 ## If something goes wrong
 
-- **Wrong item sent:** contact the buyer at once and offer a replacement.
-- **Label will not print:** reprint from Manage Orders.
-- **Slip missing:** reprint.
+- **Wrong item sent:** message the buyer, send the right item at once and offer a return label.
+- **Label has the wrong weight:** void it in **Manage Orders**, buy a new one before drop-off.
+- **Order not confirmed:** confirm manually with carrier and tracking number.
+- **Many orders:** see the batch picking lesson.
 
 ::: checklist My packing steps
 

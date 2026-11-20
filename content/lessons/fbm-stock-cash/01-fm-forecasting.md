@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Method: recent daily sales without stock-out days, adjusted for trend, season and promotions. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Method: recent daily sales without stock-out days, adjusted for trend, season and promotions. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: Product Opportunity Explorer",
@@ -42,35 +42,44 @@ In FBM, every unit you over-buy takes space in your home or warehouse and ties u
 
 ## Do it, step by step
 
-::: step 1. Pull sales
-Copy the last 3 months of units sold per product.
+::: step 1. Export sales
 
-**You know it worked when** a table exists.
+1. **Reports**, **Business Reports**, **Detail Page Sales and Traffic by Child Item**, last 90 days, download.
+2. Average units per day on in-stock days only.
+
+**You know it worked when** your daily average is written.
 :::
 
-::: step 2. Find the average
-Type =AVERAGE of the monthly units.
+::: step 2. Fill 6 months
 
-**You know it worked when** one average shows.
+1. Daily average x days x season factor.
+2. Example: 4 a day x 30 x 1.5 (November) = 180 units.
+
+**You know it worked when** your 6-month table is filled.
 :::
 
-::: step 3. Adjust for season
-Add or reduce for events and trends.
+::: step 3. Check against space and cash
 
-**You know it worked when** the forecast number is written.
+1. Will the stock fit at home? Can you pay for it?
+2. Write any gap.
+
+**You know it worked when** space and cash are checked.
 :::
 
-::: step 4. Save it
-Save the forecast and the date.
+::: step 4. Review monthly
 
-**You know it worked when** a review date is in your calendar.
+1. Update with real sales on the 1st.
+2. Calendar reminder.
+
+**You know it worked when** the reminder is set.
 :::
 
 ## If something goes wrong
 
-- **Little history:** use a rough guess and review often.
-- **Sales spike:** do not extrapolate.
-- **Update monthly.**
+- **Too little data:** use 30 days and update monthly.
+- **Season unknown:** check Google Trends.
+- **Forecast too high:** order less, more often.
+- **Stock-out days:** remove them from the average.
 
 ::: checklist Forecast
 

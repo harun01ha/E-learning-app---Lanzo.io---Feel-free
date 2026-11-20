@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Extra supplies and help
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Carriers add peak surcharges from about October to January. Amazon handling-time rules got stricter in 2026; adjust handling time in shipping settings if needed. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Carriers add peak surcharges from about October to January. Amazon handling-time rules got stricter in 2026; adjust handling time in shipping settings if needed. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "EasyPost: Peak season surcharges 2026",
@@ -40,35 +40,44 @@ Peak weeks can bring three to five times your normal orders. When you pack every
 
 ## Do it, step by step
 
-::: step 1. Forecast the peak
-Estimate daily orders.
+::: step 1. Write your peak dates
 
-**You know it worked when** a number is written.
+1. Prime Big Deal Days, Black Friday to Cyber Monday, mid-December.
+2. Put them in your calendar with a 'prep' reminder 3 weeks before.
+
+**You know it worked when** peak dates and prep reminders are in your calendar.
 :::
 
-::: step 2. Plan staff and stock
-Book help and order stock early.
+::: step 2. Stock supplies
 
-**You know it worked when** helpers and dates are noted.
-:::
-
-::: step 3. Prepare supplies
-Buy boxes and labels ahead.
+1. Boxes, mailers, labels, tape for 2x normal volume.
+2. Order 3 weeks early.
 
 **You know it worked when** supplies are on the shelf.
 :::
 
-::: step 4. Review after peak
-Write what worked.
+::: step 3. Book help
 
-**You know it worked when** a short review is saved.
+1. A helper for peak weeks, trained with your one-page SOP a week before.
+2. Write their hours.
+
+**You know it worked when** your helper is booked and trained.
+:::
+
+::: step 4. Adjust handling time
+
+1. If you expect more orders than you can pack, raise handling time by 1 day in **Shipping Settings** for those weeks.
+2. Set a reminder to set it back.
+
+**You know it worked when** your settings plan is written.
 :::
 
 ## If something goes wrong
 
-- **Backlog grows:** pause promotions.
-- **Carrier delays:** warn buyers.
-- **Keep one rest day.**
+- **Helper cancels:** limit quantities or raise handling time.
+- **Supplies run out:** have a local store as backup.
+- **Late shipments:** raise handling time early, not after.
+- **You are exhausted:** plan rest days after peak.
 
 ::: callout mistake
 Running out of boxes. It sounds small, but suppliers sell out in November too.

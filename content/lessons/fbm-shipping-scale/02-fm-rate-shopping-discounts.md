@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Shipping tools give access to discounted USPS, UPS and FedEx rates. Dimensional weight rules (USPS changes in 2026) can make light, big boxes expensive. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Shipping tools give access to discounted USPS, UPS and FedEx rates. Dimensional weight rules (USPS changes in 2026) can make light, big boxes expensive. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Ship.com: New USPS dimensional weight rules (July 2026)",
@@ -43,34 +43,43 @@ In FBM, shipping is often your biggest cost after the product. A saving of $1 pe
 ## Do it, step by step
 
 ::: step 1. Know your number
-Calculate your average shipping cost per parcel.
 
-**You know it worked when** you have a number.
+1. Average label cost per order for the last 30 days: total label cost / orders.
+2. Example: $1,125 / 250 = $4.50.
+
+**You know it worked when** your average is written.
 :::
 
-::: step 2. Get quotes
-Ask two carriers or a shipping tool for rates for your parcel size.
+::: step 2. Compare rates for your common parcel
 
-**You know it worked when** two quotes are saved.
+1. In Buy Shipping enter your most common weight and size and compare USPS Ground Advantage, UPS Ground and FedEx.
+2. Check delivery days so you keep on-time delivery.
+
+**You know it worked when** rates are compared.
 :::
 
-::: step 3. Test rate shopping
-Compare the rate on the same parcel across carriers.
+::: step 3. Apply one change
 
-**You know it worked when** you see a saving or none.
+1. Examples: smaller box to avoid dimensional weight, cheaper service with same speed, carrier programme discounts.
+2. Write the change and date.
+
+**You know it worked when** one change is live.
 :::
 
-::: step 4. Choose
-Pick the cheapest that meets the delivery date.
+::: step 4. Measure after 30 days
 
-**You know it worked when** the choice is written.
+1. Recalculate the average.
+2. Example: $4.50 to $4.05 = $0.45 x 250 = $112 a month saved.
+
+**You know it worked when** savings are measured.
 :::
 
 ## If something goes wrong
 
-- **Savings small:** do not change for pennies.
-- **Delivery slower:** check the promise.
-- **Review every quarter.**
+- **Cheaper service arrives late:** check on-time delivery rate.
+- **Discount needs volume:** ask the carrier rep.
+- **Dimensional weight charges:** use a smaller box.
+- **Rates changed:** check every January.
 
 ::: callout warning
 Cheapest is not always best. A carrier that's often late can hurt your on-time delivery metrics. Watch both cost and speed.

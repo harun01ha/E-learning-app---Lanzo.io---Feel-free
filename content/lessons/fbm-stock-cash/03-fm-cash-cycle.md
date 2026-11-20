@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Cash cycle = days to sell stock + days until payout − supplier credit days. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Cash cycle = days to sell stock + days until payout − supplier credit days. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: Selling plans and fees",
@@ -37,35 +37,44 @@ Example: 75 days to sell + 14 days to payout − 0 days credit = **89 days**.
 
 ## Do it, step by step
 
-::: step 1. Collect the days
-Write days to pay the supplier, days in stock and days to get paid.
+::: step 1. Write your real dates
 
-**You know it worked when** three numbers exist.
+1. Pay supplier, stock arrives, sell out, Amazon pays.
+2. Example from the lesson: 75 days to sell + 14 days payout = 89 days.
+
+**You know it worked when** your dates are written.
 :::
 
-::: step 2. Apply the formula
-Add the stock and receivable days and subtract payable days.
+::: step 2. Calculate the cycle
 
-**You know it worked when** one number shows.
+1. Days from paying the supplier to getting paid.
+2. Write it in your cash sheet.
+
+**You know it worked when** your cycle is known.
 :::
 
-::: step 3. Find a lever
-Pick one way to shorten it.
+::: step 3. Pick one lever
+
+1. Smaller, more frequent orders; balance payment after delivery; daily payouts if offered.
+2. Write one lever.
 
 **You know it worked when** one lever is chosen.
 :::
 
-::: step 4. Review
-Recalculate next quarter.
+::: step 4. Measure the next order
 
-**You know it worked when** the new number is compared.
+1. Compare the next cycle with this one.
+2. Log it.
+
+**You know it worked when** the comparison is logged.
 :::
 
 ## If something goes wrong
 
-- **Number is negative:** that is good, it means suppliers fund you.
-- **Payout dates unclear:** check Seller Central payments.
-- **Update when terms change.**
+- **Cycle long:** order more often.
+- **Supplier refuses terms:** ask after 3 orders.
+- **Cash tight:** reduce order size.
+- **Payout on hold:** check Account Health.
 
 ::: checklist Cash cycle
 

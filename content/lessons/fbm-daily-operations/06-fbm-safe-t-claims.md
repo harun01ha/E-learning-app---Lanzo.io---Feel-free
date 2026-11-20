@@ -3,12 +3,12 @@ slug: fbm-safe-t-claims
 title: "SAFE-T claims: getting money back for bad returns"
 summary: Learn when you can ask Amazon to repay a refund, collect the right evidence, and file within the new 30-day window.
 outcome: You know when to file a SAFE-T claim, what evidence to keep and your deadline.
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "From 16 Feb 2026, US seller-fulfilled SAFE-T claims must be filed within 30 days (was 60), counted from the later of the return delivery scan and the refund date; lost return shipments from the last scan; claims in progress not affected; reply to Amazon's requests within 7 days; not for unrefunded items, international returns or FBA orders (My Amazon Guy news, Feb 2026; eStoreFactory). Automatic refunds after the 4-day deadline usually can't be claimed (EcomCrew). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "From 16 Feb 2026, US seller-fulfilled SAFE-T claims must be filed within 30 days (was 60), counted from the later of the return delivery scan and the refund date; lost return shipments from the last scan; claims in progress not affected; reply to Amazon's requests within 7 days; not for unrefunded items, international returns or FBA orders (My Amazon Guy news, Feb 2026; eStoreFactory). Automatic refunds after the 4-day deadline usually can't be claimed (EcomCrew). Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "My Amazon Guy: SAFE-T window shrinks to 30 days",
@@ -83,35 +83,44 @@ Don't claim for every return. Claims without real evidence get denied and waste 
 
 ## Do it, step by step
 
-::: step 1. Gather evidence
-Take photos of the item and the box and save the return details.
+::: step 1. Know when you can claim
 
-**You know it worked when** the photos are in a folder.
+1. Returned item damaged, used, missing parts, or a different item; or refunded but never returned when an Amazon label was used.
+2. Write the cases where you cannot claim (lesson list).
+
+**You know it worked when** you know when to claim.
 :::
 
-::: step 2. Check the deadline
-Count 30 days from the refund date.
+::: step 2. Keep evidence for every return
 
-**You know it worked when** the deadline is in your calendar.
+1. Before opening: photo of the parcel and label. After: photos of the item, serial or label, weight on the scale.
+2. Save in a folder named with the order ID.
+
+**You know it worked when** every return has a photo folder.
 :::
 
-::: step 3. Open the claim
-In Seller Central open Orders, Manage SAFE-T Claims and click Request SAFE-T claim.
+::: step 3. File the claim
 
-**You know it worked when** a claim form is open.
+1. **Performance**, **SAFE-T claims**, **Create claim**, enter the order ID, choose the reason, upload photos.
+2. File within 30 days of the refund (the 7-day waiting rule in the lesson may apply first).
+
+**You know it worked when** a claim shows as submitted.
 :::
 
-::: step 4. Submit
-Choose the reason, add evidence and submit.
+::: step 4. Track the result
 
-**You know it worked when** the claim shows Pending.
+1. Log claim date, amount and outcome.
+2. Review monthly; repeated issues may point to a listing problem.
+
+**You know it worked when** your log is up to date.
 :::
 
 ## If something goes wrong
 
-- **Claim denied:** read the reason and appeal once with better evidence.
-- **Deadline missed:** you cannot claim.
-- **Keep every claim record.**
+- **Deadline passed:** set a reminder on every refund date.
+- **Claim denied:** appeal once with clearer photos.
+- **No photos:** start taking them now; you cannot claim without proof.
+- **Buyer used own label:** check if you are eligible.
 
 ::: checklist My SAFE-T routine
 

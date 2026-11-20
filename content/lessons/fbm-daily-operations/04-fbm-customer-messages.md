@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Reply within 24 hours including weekends and holidays; no external links, contact details, marketing or review requests in custom messages; Request a Review button available 5 to 30 days after delivery, once per order (Seller Labs knowledge base and Amazon communication guidelines page, checked 2026-11-06). Templates are this course's examples.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Reply within 24 hours including weekends and holidays; no external links, contact details, marketing or review requests in custom messages; Request a Review button available 5 to 30 days after delivery, once per order (Seller Labs knowledge base and Amazon communication guidelines page, checked 2026-11-06). Templates are this course's examples. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Central: Communication guidelines",
@@ -68,35 +68,44 @@ Don't send a "thank you for your order" or "please leave us 5 stars" message. Or
 
 ## Do it, step by step
 
-::: step 1. Open Messages
-In Seller Central open Messages, Inbox.
+::: step 1. Turn on the 24-hour alert
 
-**You know it worked when** you see unanswered messages.
+1. In the Amazon Seller app, **Settings**, **Notifications**, turn on **Buyer messages**.
+2. Reply within 24 hours, weekends included; check **Performance**, **Customer Service Performance** for your response time.
+
+**You know it worked when** you get a push alert for each message.
 :::
 
-::: step 2. Pick the right reply
-Choose one of the five ready-made replies and adapt it.
+::: step 2. Write what you may not send
 
-**You know it worked when** the reply fits the question.
+1. No links, no logos, no marketing, no review requests in custom messages, no emails outside Amazon.
+2. Save it in your SOP.
+
+**You know it worked when** your SOP lists the rules.
 :::
 
-::: step 3. Send within 24 hours
-Click Send before the 24-hour limit.
+::: step 3. Save five replies
 
-**You know it worked when** the message shows as sent.
+1. In **Messages**, **Manage Templates**, add: where is my order, how to use, damaged item, return question, delivery problem.
+2. Example damaged: 'Sorry it arrived damaged. Please reply with a photo and I will send a replacement today or refund you, your choice.'
+
+**You know it worked when** five templates are saved.
 :::
 
-::: step 4. Save the replies
-Save the five replies in a notes file.
+::: step 4. Use only Request a Review for reviews
 
-**You know it worked when** you can copy them in seconds.
+1. In **Manage Orders**, on orders 5-30 days after delivery, click **Request a Review**.
+2. Never ask for reviews in custom messages.
+
+**You know it worked when** review requests come only from the button.
 :::
 
 ## If something goes wrong
 
-- **Buyer is angry:** stay polite and offer a solution.
-- **Message asks for off-Amazon contact:** do not follow it.
-- **Do not ask for good reviews.**
+- **Message blocked:** remove links, email addresses or images with text.
+- **Angry buyer:** solve first, explain later.
+- **Same question three times:** add the answer to your bullets.
+- **No reply needed (thank you):** mark as 'No response needed'.
 
 ::: checklist My messages
 

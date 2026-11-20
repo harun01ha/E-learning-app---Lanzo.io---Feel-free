@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Rent, insurance, utilities
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Options: self-storage unit, shared warehouse space, small industrial unit. Lease terms, insurance and access hours vary by place. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Options: self-storage unit, shared warehouse space, small industrial unit. Lease terms, insurance and access hours vary by place. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Aura: Amazon FBM guide (Jul 2026)",
@@ -37,35 +37,44 @@ Compare with: hours saved, bigger orders possible (lower unit cost), sales you c
 
 ## Do it, step by step
 
-::: step 1. List options
-Write garage, storage unit and small warehouse.
+::: step 1. List your options
 
-**You know it worked when** three options exist.
+1. Self-storage unit, small industrial unit, shared warehouse, 3PL.
+2. Get one quote for each.
+
+**You know it worked when** options have quotes.
 :::
 
-::: step 2. Get numbers
-Get monthly cost and access rules for each.
+::: step 2. Compare the numbers
 
-**You know it worked when** numbers are written.
+1. Rent, travel time, insurance, utilities vs staying home.
+2. Example: unit $250 a month + 4 hours travel a month.
+
+**You know it worked when** monthly costs are compared.
 :::
 
-::: step 3. Compare
-Add rent and travel time.
+::: step 3. Decide
 
-**You know it worked when** one total per option.
+1. Move when home space blocks growth or family life.
+2. Write decision.
+
+**You know it worked when** your decision is written.
 :::
 
-::: step 4. Check the contract
-Read the contract length and insurance terms.
+::: step 4. Plan the move
 
-**You know it worked when** you know the exit terms.
+1. Date, shelving, internet, update your return and ship-from address in **Settings**, **Shipping Settings** and **Return Settings**.
+2. Move on a quiet day.
+
+**You know it worked when** your move plan is written.
 :::
 
 ## If something goes wrong
 
-- **Long contract:** negotiate monthly.
-- **Hidden costs:** ask for the full list.
-- **Not legal advice.**
+- **Rent too high:** look for shared space.
+- **Commute long:** consider a 3PL instead.
+- **Long lease:** ask for a short contract.
+- **Forgot address updates:** update Seller Central before the move.
 
 ::: callout warning
 Avoid long leases at first. A short or flexible term costs a little more but protects you if sales drop.

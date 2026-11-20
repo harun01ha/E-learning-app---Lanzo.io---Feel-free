@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: Higher shipping cost per order
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Cross-border parcels need customs forms; buyers may pay duties unless you ship DDP. EU imports need VAT handling (IOSS for low-value goods) and product safety rules apply. Not tax advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Cross-border parcels need customs forms; buyers may pay duties unless you ship DDP. EU imports need VAT handling (IOSS for low-value goods) and product safety rules apply. Not tax advice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "hellotax: Pan-EU VAT requirements",
@@ -42,35 +42,44 @@ If one country sells steadily, sending stock there (FBA or a local 3PL) is usual
 
 ## Do it, step by step
 
-::: step 1. Choose a country
-Pick one country to test.
+::: step 1. Pick one country
 
-**You know it worked when** one country is written.
+1. Canada or the UK are common first steps for US sellers.
+2. Write why (demand, language, shipping).
+
+**You know it worked when** one country is chosen.
 :::
 
 ::: step 2. Answer the questions
-Write the answers to the questions in the lesson, such as duties and rates.
 
-**You know it worked when** all are answered.
+1. Shipping cost and days, duties and taxes (who pays: DDP or buyer), returns cost, customer service language.
+2. Example: Canada parcel $14, 6-10 days, buyer may pay duties.
+
+**You know it worked when** your answers are written.
 :::
 
-::: step 3. Work out the profit
-Add shipping and duty cost.
+::: step 3. Compare with FBA in that country
 
-**You know it worked when** profit is above zero.
+1. Use the Revenue Calculator for FBA in that marketplace.
+2. If FBM shipping is much higher or slower, FBA may be better.
+
+**You know it worked when** your comparison is written.
 :::
 
-::: step 4. Compare with FBA
-Check if FBA is cheaper for that country.
+::: step 4. Decide and set up
 
-**You know it worked when** a comparison exists.
+1. Write yes or no.
+2. If yes, add the country in your shipping template with honest transit times.
+
+**You know it worked when** your decision is written and settings updated if yes.
 :::
 
 ## If something goes wrong
 
-- **Duties unclear:** check the carrier page.
-- **Parcel lost:** use tracked services.
-- **Start with one country.**
+- **Customs problems:** use DDP services so buyers pay nothing extra.
+- **Returns too expensive:** refund without return for cheap items.
+- **Delivery too slow:** skip that country.
+- **Taxes unclear:** ask an adviser.
 
 ::: checklist International
 

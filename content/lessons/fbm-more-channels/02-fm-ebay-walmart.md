@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Marketplace fees per sale
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "eBay's final value fee is about 13.6% plus a small per-order fee for most US categories in 2026; Walmart referral fees vary by category, often 8-15%. Walmart Marketplace requires an application. Check current fees. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "eBay's final value fee is about 13.6% plus a small per-order fee for most US categories in 2026; Walmart referral fees vary by category, often 8-15%. Walmart Marketplace requires an application. Check current fees. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Aura: Walmart seller fees breakdown",
@@ -42,35 +42,44 @@ Run your profit sheet for each channel: price, fee, shipping, packaging, returns
 
 ## Do it, step by step
 
-::: step 1. Compare fees
-Open each seller fee page and note the fees.
+::: step 1. Compare fees and rules
 
-**You know it worked when** both have a fee note.
+1. eBay: final value fee for your category (often 13-15%) plus a small per-order fee. Walmart: referral fee (often 15%), approval needed.
+2. Write return rules and shipping speed rules for each.
+
+**You know it worked when** your comparison table is filled.
 :::
 
-::: step 2. Compare rules
-Note the approval needs and shipping rules.
+::: step 2. Calculate profit per channel
 
-**You know it worked when** both are written.
+1. Example: $24.99 price - $3.75 fee - $6.00 product - $4.50 label - $0.65 packaging = $10.09.
+2. Compare with your Amazon profit.
+
+**You know it worked when** profit per channel is written.
 :::
 
-::: step 3. Work out profit
-Use your sheet to calculate profit per unit for each.
+::: step 3. Choose one channel
 
-**You know it worked when** two numbers exist.
-:::
-
-::: step 4. Pick one
-Choose the one with better profit and fewer rules.
+1. Pick the higher profit with rules you can follow.
+2. Write the reason.
 
 **You know it worked when** one channel is chosen.
 :::
 
+::: step 4. List your best product
+
+1. Create the listing with the same SKU as Amazon, real photos and the same price rule.
+2. Set a low quantity (for example 5) until sync is set up.
+
+**You know it worked when** your first listing is live.
+:::
+
 ## If something goes wrong
 
-- **Both look the same:** start with the faster approval.
-- **Fees changed:** check the page again.
-- **Do not list on every channel.**
+- **Walmart application pending:** start with eBay.
+- **Fees higher than you thought:** adjust the price there.
+- **Overselling:** keep quantities low.
+- **Returns rules differ:** update your returns sheet.
 
 ::: checklist New channel
 

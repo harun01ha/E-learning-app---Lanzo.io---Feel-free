@@ -3,12 +3,12 @@ slug: fbm-freight-to-your-door
 title: "Getting your stock from the factory to your door"
 summary: Choose express, air or sea for your first order, book door-to-door delivery to a home or small unit, and check every carton when it arrives.
 outcome: You've chosen a shipping method for your first order, have a door-to-door quote, and know how you'll receive and count the stock.
-estMinutes: 35
+estMinutes: 40
 difficulty: medium
 estCostText: "Free to plan; freight is quoted per order"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Transit times are typical ranges, as in the FBA route's freight lesson, not quotes. Residential delivery and liftgate service are common extra charges for pallet deliveries; forwarders quote them separately. Receiving checks are this course's guidelines. Incoterms as in the Find a supplier phase (ICC). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Transit times are typical ranges, as in the FBA route's freight lesson, not quotes. Residential delivery and liftgate service are common extra charges for pallet deliveries; forwarders quote them separately. Receiving checks are this course's guidelines. Incoterms as in the Find a supplier phase (ICC). Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "ICC: Incoterms rules",
@@ -60,35 +60,46 @@ Don't sign for a delivery as "received in good condition" without looking. Once 
 
 ## Do it, step by step
 
-::: step 1. Pick the method
-Compare sea, air and express for your goods.
+::: step 1. Pick the shipping method
 
-**You know it worked when** one method is chosen.
+1. Get carton data from your supplier: units per carton, carton size and weight, number of cartons.
+2. Use the lesson table: express 5-10 days, air 10-20 days, sea 30-50 days. For a first FBM order of 200-400 small units, air or express is usual.
+3. Write your choice and the expected arrival date.
+
+**You know it worked when** your method and arrival estimate are written.
 :::
 
-::: step 2. Ask for door-to-door
-Ask the supplier for a price to your address.
+::: step 2. Ask for a door-to-door quote
 
-**You know it worked when** a quote is saved.
+1. Send 2 forwarders: carton data, product and HTS code, pickup address, FOB port, your home or storage address, method.
+2. Ask for freight, customs clearance, bond, duties estimate and last-mile delivery in one total.
+3. Compare in a table and book the clearest all-in quote.
+
+**You know it worked when** you have a written door-to-door quote and booking.
 :::
 
 ::: step 3. Prepare to receive
-Plan for the delivery and unloading.
 
-**You know it worked when** a plan is written.
+1. Clear space for the cartons (for example 8 cartons of 50 x 40 x 30 cm).
+2. Check whether the truck needs a lift gate or a ground-floor drop; tell the forwarder.
+
+**You know it worked when** your space and delivery details are ready.
 :::
 
-::: step 4. Check on arrival
-Count and inspect the goods.
+::: step 4. Count the stock when it arrives
 
-**You know it worked when** the count matches the invoice.
+1. Open every carton, count units and check 5 random units against your golden sample.
+2. Write the count and any damage with photos; tell the supplier within 7 days.
+
+**You know it worked when** your count is written and matches the invoice, or a damage note is sent.
 :::
 
 ## If something goes wrong
 
-- **Damage:** photograph before signing.
-- **Delay:** warn buyers.
-- **Hidden fees:** ask first.
+- **Delivery needs a lift gate:** pay the extra or meet the truck at a depot.
+- **Fewer units than invoiced:** send photos and the count to the supplier the same day.
+- **Customs hold:** answer the broker quickly with invoice and packing list.
+- **Express too expensive:** ship part by air and the rest by sea.
 
 ::: checklist My stock delivery
 

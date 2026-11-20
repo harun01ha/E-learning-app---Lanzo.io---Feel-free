@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Coupons: $5 per coupon plus 2.5% of coupon sales (US); deals cost more"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US coupon fees $5 per coupon and 2.5% of coupon sales since 2 Jun 2025 (eStore Factory, 2026). Coupons need the Professional plan and a seller rating of at least 3.5 stars; Seller Central flags ineligible products when you create one (RepricerExpress). Prime Exclusive Discounts need a nationally Prime-eligible FBA item; Prime member coupons need Prime-eligible products (eStore Factory deals guide). $50 coupon credit within 90 days of listing (sell.amazon.com/incentives). Coupon profit example uses the How Amazon FBM works phase FBM example. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "US coupon fees $5 per coupon and 2.5% of coupon sales since 2 Jun 2025 (eStore Factory, 2026). Coupons need the Professional plan and a seller rating of at least 3.5 stars; Seller Central flags ineligible products when you create one (RepricerExpress). Prime Exclusive Discounts need a nationally Prime-eligible FBA item; Prime member coupons need Prime-eligible products (eStore Factory deals guide). $50 coupon credit within 90 days of listing (sell.amazon.com/incentives). Coupon profit example uses the How Amazon FBM works phase FBM example. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "eStore Factory: Amazon coupon fees 2026",
@@ -78,35 +78,44 @@ Don't run a coupon all the time. Buyers start to wait for it, and your normal ma
 
 ## Do it, step by step
 
-::: step 1. Work out the cost
-Calculate profit per sale after a 10% coupon.
+::: step 1. Check what your FBM listing can use
 
-**You know it worked when** profit is still above zero.
+1. Coupons usually work for FBM; Prime-exclusive discounts need Prime eligibility.
+2. Open **Advertising**, **Coupons** and see if your product is eligible.
+
+**You know it worked when** you know which promotions you can use.
 :::
 
-::: step 2. Create a coupon
-In Seller Central open Advertising, Coupons, Create new coupon.
+::: step 2. Calculate the coupon cost
 
-**You know it worked when** the coupon form opens.
+1. Example from the lesson: 10% off $24.99 = $2.50 plus the coupon fee per redemption.
+2. Profit after coupon = profit before ads - discount - fee.
+
+**You know it worked when** profit with a coupon is written.
 :::
 
-::: step 3. Set it honestly
-Choose a small discount, a budget and dates.
+::: step 3. Decide on a launch coupon
 
-**You know it worked when** the coupon shows Scheduled.
+1. Run it only if profit stays above about $3 per unit.
+2. Write the decision and dates.
+
+**You know it worked when** your decision is written.
 :::
 
-::: step 4. Review
-After the coupon ends compare sales and profit.
+::: step 4. Create it
 
-**You know it worked when** you decide whether to repeat.
+1. **Advertising**, **Coupons**, **Create a new coupon**: product, discount, budget (for example $100), dates.
+2. Check the coupon badge on the live page after approval.
+
+**You know it worked when** the coupon is live or the decision to skip is written.
 :::
 
 ## If something goes wrong
 
-- **Coupon fee surprises:** check the fee on the page.
-- **Sales do not rise:** end it.
-- **Never fake a high old price.**
+- **Not eligible:** check rating and price history.
+- **Profit too low:** skip the coupon.
+- **Budget used fast:** end it early.
+- **Price raised before the coupon:** never; it breaks the rules.
 
 ::: checklist My coupon decision
 

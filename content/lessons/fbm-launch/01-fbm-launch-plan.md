@@ -3,12 +3,12 @@ slug: fbm-launch-plan
 title: "Your FBM launch plan: the first 30 days"
 summary: A dated plan from the week before your listing goes live to day 30, built around shipping well, honest reviews and one ad test.
 outcome: You have a dated launch plan, a Launch tab for weekly numbers and your incentive deadlines in your calendar.
-estMinutes: 30
+estMinutes: 40
 difficulty: easy
 estCostText: Free (the ad budget is set in lesson 2)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "New seller ad and coupon credits must be started within 90 days of listing; the inbound placement and partner carrier credits are for FBA shipments (sell.amazon.com/incentives, checked 2026-11-06). Plan structure, timings and the 'one change a week' rule are this course's guidelines.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "New seller ad and coupon credits must be started within 90 days of listing; the inbound placement and partner carrier credits are for FBA shipments (sell.amazon.com/incentives, checked 2026-11-06). Plan structure, timings and the 'one change a week' rule are this course's guidelines. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -63,35 +63,45 @@ Don't launch on a Friday before a holiday weekend. Your first orders deserve you
 
 ## Do it, step by step
 
-::: step 1. Copy the plan
-Copy the table into a Launch tab with real dates.
+::: step 1. Copy the plan with dates
 
-**You know it worked when** each row has a date.
+1. Create a tab 'Launch' with columns Date, Task, Done.
+2. Add: test parcel arrived, listing live with real quantity, ads built, Request a Review routine, weekly review days.
+3. Put a date on every row for the first 30 days.
+
+**You know it worked when** your Launch tab has every task dated.
 :::
 
-::: step 2. Add the tracking columns
-Add sessions, units, conversion, ad spend, reviews and late shipments.
+::: step 2. Set up weekly numbers
 
-**You know it worked when** the tab has the columns.
+1. Columns: week, sessions, orders, conversion (orders / sessions), ad spend, profit, Featured Offer %.
+2. Get them from **Reports**, **Business Reports** and Campaign Manager every Monday.
+
+**You know it worked when** week 1 row is ready to fill.
 :::
 
-::: step 3. Check incentives
-Open sell.amazon.com/incentives and note your deadlines.
+::: step 3. Add incentive deadlines
 
-**You know it worked when** the dates are in your calendar.
+1. Write deadlines that count from your first listing (often 90 days) from Seller Central's new seller guide.
+2. Add them to your calendar with a reminder 2 weeks before.
+
+**You know it worked when** deadlines are in your calendar.
 :::
 
-::: step 4. Do the first review
-On the first Sunday fill in the numbers.
+::: step 4. Start day 1
 
-**You know it worked when** one week of data is saved.
+1. Set real quantity in **Manage All Inventory**, start your ads, and write a day-1 note.
+2. Check the live page delivery date on your phone.
+
+**You know it worked when** launch has started and is noted.
 :::
 
 ## If something goes wrong
 
-- **Forgot a deadline:** check the incentives page.
-- **Too many changes:** change one thing a week.
-- **Numbers unclear:** write them anyway.
+- **Sales slow in week 1:** check price, main image and the delivery date shown.
+- **Too many tasks:** ads, reviews and fast shipping first.
+- **Missed a deadline:** note it and move on.
+- **Stock lower than expected:** order the next batch early.
 
 ::: checklist My launch plan
 

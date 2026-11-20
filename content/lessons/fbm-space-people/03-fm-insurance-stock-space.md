@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Yearly premium
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Home insurance often excludes business stock. Commercial property, product liability and employer's liability (where staff) are common needs. Not insurance advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Home insurance often excludes business stock. Commercial property, product liability and employer's liability (where staff) are common needs. Not insurance advice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "PPC Land: Amazon requires $1M insurance for some safety categories",
@@ -32,35 +32,44 @@ A fire, a burst pipe or a break-in can destroy months of stock in one night. If 
 
 ## Do it, step by step
 
-::: step 1. List what to cover
-Write stock value and space.
+::: step 1. Read your current policy
 
-**You know it worked when** a value exists.
+1. Find your home or contents insurance and search for 'business' or 'commercial'.
+2. Write whether stock and business equipment are covered.
+
+**You know it worked when** you know what is covered.
 :::
 
-::: step 2. Check your policy
-Ask your home or business insurer if the stock is covered.
+::: step 2. List what is missing
 
-**You know it worked when** the answer is written.
+1. Stock value (for example $6,000), theft, fire, water, product liability.
+2. Write the gaps.
+
+**You know it worked when** your gaps are listed.
 :::
 
 ::: step 3. Get a quote
-Request a quote for stock cover.
 
-**You know it worked when** a quote is saved.
+1. Ask a broker for small business contents and liability cover.
+2. Compare 2 quotes.
+
+**You know it worked when** you have at least one quote.
 :::
 
 ::: step 4. Decide
-Choose cover or accept the risk.
 
-**You know it worked when** the decision is dated.
+1. Buy the cover or accept the risk in writing.
+2. Set a yearly review.
+
+**You know it worked when** your decision is written.
 :::
 
 ## If something goes wrong
 
-- **Home policy excludes business stock:** ask for a business policy.
-- **Cost high:** compare two.
-- **This is not insurance advice.**
+- **Home policy excludes business:** buy separate cover.
+- **Stock value grows:** update the policy yearly.
+- **Quote too high:** compare brokers.
+- **Unsure:** ask a broker.
 
 ::: callout warning
 Tell your insurer the truth about business use. A claim can be refused if you didn't.

@@ -3,12 +3,12 @@ slug: fbm-moving-to-3pl
 title: "Moving to a 3PL: when your home stops working"
 summary: Know the signs it's time to hand shipping to a third-party warehouse, what a 3PL charges for, and how to choose and move without missing orders.
 outcome: You know your own signs for moving to a 3PL and have a shortlist of questions and costs to compare.
-estMinutes: 35
+estMinutes: 40
 difficulty: medium
 estCostText: "Quotes are free; 3PLs charge per order, per item, for storage and receiving (ask each one)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "3PL charge types (receiving, storage, pick and pack, packaging, labels, account or minimum fees) are standard industry practice; example figures are made up to show the method. Peak surcharges are passed through by many 3PLs (Fulfill.com peak surcharges guide, 2026). Signs and steps are this course's guidelines. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "3PL charge types (receiving, storage, pick and pack, packaging, labels, account or minimum fees) are standard industry practice; example figures are made up to show the method. Peak surcharges are passed through by many 3PLs (Fulfill.com peak surcharges guide, 2026). Signs and steps are this course's guidelines. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Fulfill.com: Peak season surcharges 2026 and what your 3PL passes through",
@@ -69,35 +69,44 @@ Don't sign a long contract with high minimums for your first 3PL. Start month to
 
 ## Do it, step by step
 
-::: step 1. Count the signs
-Write which of the signs in the lesson are true for you.
+::: step 1. Write your own signs
 
-**You know it worked when** you have a count.
+1. Examples: more than 20-30 orders a day, stock no longer fits, packing takes all your time, peak weeks feel unsafe.
+2. Tick the ones true for you; 2+ ticks = start looking.
+
+**You know it worked when** your signs are ticked.
 :::
 
-::: step 2. Get three quotes
-Ask three 3PLs for a quote using the questions in the lesson.
+::: step 2. Get costs from 2-3 3PLs
 
-**You know it worked when** three quotes are in your sheet.
+1. Ask for receiving (per carton or pallet), storage (per pallet or bin per month), pick and pack per order, packaging, shipping rates, returns handling.
+2. Ask for an example monthly invoice for your volume, for example 600 orders and 3 pallets.
+
+**You know it worked when** you have comparable monthly costs.
 :::
 
-::: step 3. Compare cost per order
-Add storage, pick, pack and shipping for one typical order.
+::: step 3. Ask the key questions
 
-**You know it worked when** you have one number per quote.
+1. Amazon integration and cutoff time, accuracy rate, minimum monthly fee, weekend shipping, how they handle Buy Shipping and tracking.
+2. Write answers in your comparison table.
+
+**You know it worked when** your table has every answer.
 :::
 
-::: step 4. Plan the move
-Choose a date with low sales and keep some stock home until the first orders ship.
+::: step 4. Move without missing orders
 
-**You know it worked when** the plan has dates.
+1. Send stock to the 3PL while you still ship from home.
+2. Switch the integration on a quiet day and check the first 50 orders yourself.
+
+**You know it worked when** your move plan has dates.
 :::
 
 ## If something goes wrong
 
-- **Quote has hidden fees:** ask for the full price list.
-- **Minimum volumes too high:** try another.
-- **Do not move before peak.**
+- **Minimum fee too high:** find a smaller 3PL.
+- **Mistakes after moving:** check the first 50 orders and give feedback.
+- **Tracking not uploading:** confirm manually while the integration is fixed.
+- **Cost higher than home:** count your own time too.
 
 ::: checklist My 3PL plan
 

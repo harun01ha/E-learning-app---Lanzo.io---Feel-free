@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free (returned items that can't be resold are a cost)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "From 26 Jan 2026, US seller-fulfilled returns must be refunded within 4 calendar days of the return arriving (was 2 business days), or Amazon may refund automatically, which usually can't be recovered with a SAFE-T claim; Refund at First Scan unchanged; Guided Refund Workflow for condition and restocking fees (EcomCrew; Amazon Seller Forums announcement). Restocking fees only for damaged, materially different or out-of-policy returns; prepaid label or refund within 7 days of request from 18 Dec 2026 (see the Get your stock in and set up shipping phase returns lesson sources). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "From 26 Jan 2026, US seller-fulfilled returns must be refunded within 4 calendar days of the return arriving (was 2 business days), or Amazon may refund automatically, which usually can't be recovered with a SAFE-T claim; Refund at First Scan unchanged; Guided Refund Workflow for condition and restocking fees (EcomCrew; Amazon Seller Forums announcement). Restocking fees only for damaged, materially different or out-of-policy returns; prepaid label or refund within 7 days of request from 18 Dec 2026 (see the Get your stock in and set up shipping phase returns lesson sources). Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "EcomCrew: FBM refund rules from 26 January 2026",
@@ -75,35 +75,44 @@ Don't wait until the weekend to process returns. Four calendar days pass fast, a
 
 ## Do it, step by step
 
-::: step 1. Open returns
-In Seller Central open Orders, Manage Returns.
+::: step 1. Write your return steps
 
-**You know it worked when** you see return requests.
+1. Request arrives in **Orders**, **Manage Returns** > authorise (or auto-authorised) > buyer ships > you receive > inspect > refund.
+2. Write who does each step and how fast.
+
+**You know it worked when** your steps are written.
 :::
 
-::: step 2. Approve or reply
-Approve the return label or ask a question within the deadline.
+::: step 2. Know which refund to give
 
-**You know it worked when** the request shows a response.
+1. Full refund: item faulty, wrong, or returned within policy. Partial: item returned used or missing parts.
+2. Restocking fee only where Amazon allows it (for example opened items returned without a fault); check the rules in the lesson.
+
+**You know it worked when** you know each refund type.
 :::
 
-::: step 3. Inspect the item
-When it arrives check the condition and write it in your returns log.
+::: step 3. Refund on time
 
-**You know it worked when** a log line exists.
+1. Refund within 2 business days after the return arrives: **Manage Returns**, **Issue refund**.
+2. Keep photos of the returned item before refunding.
+
+**You know it worked when** you know the button and the deadline.
 :::
 
-::: step 4. Refund
-Refund in full, partly or with a fee as the rules allow.
+::: step 4. Decide what happens to the item
 
-**You know it worked when** the order shows refunded.
+1. Resell if sealed and new, otherwise dispose or keep for spare parts.
+2. Log each item and decision in a 'Returns' tab.
+
+**You know it worked when** your Returns tab shows each item.
 :::
 
 ## If something goes wrong
 
-- **Item damaged by buyer:** take photos and keep for a SAFE-T claim.
-- **Refund deadline close:** refund first.
-- **Resellable items:** put them back in stock.
+- **Refund late:** check Manage Returns daily.
+- **Item came back damaged:** file a SAFE-T claim.
+- **Restocking fee disputed:** refund in full if you are unsure of the rule.
+- **Return parcel lost:** check tracking and the buyer's proof.
 
 ::: checklist My returns process
 

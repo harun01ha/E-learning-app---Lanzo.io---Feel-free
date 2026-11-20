@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Most shipping tools can print a pick list summing items across orders. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Most shipping tools can print a pick list summing items across orders. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Aura: Amazon FBM guide (Jul 2026)",
@@ -32,35 +32,44 @@ Walking to the shelf for every order is slow. Batch picking means you collect al
 
 ## Do it, step by step
 
-::: step 1. Print a pick list
-Print all unshipped orders in one list.
+::: step 1. Print one daily pick list
 
-**You know it worked when** one list exists.
+1. In Seller Central **Manage Orders**, select all unshipped orders and print packing slips, or export a pick list from your shipping tool.
+2. Group by SKU: 'SB8-BLUE x 6, SB8-GREEN x 4'.
+
+**You know it worked when** today's pick list is grouped by SKU.
 :::
 
 ::: step 2. Pick in one walk
-Collect all items in one trip.
 
-**You know it worked when** all items are on the table.
+1. Take a tray, collect all units per SKU, tick the list.
+2. Count units on the tray against the list.
+
+**You know it worked when** all units are picked.
 :::
 
-::: step 3. Pack in order
-Pack and label each order.
+::: step 3. Pack in batches
 
-**You know it worked when** every order has a label.
+1. Pack all single-SKU orders first, mixed orders last.
+2. Buy labels in bulk in your shipping tool or Buy Shipping, then match label to slip.
+
+**You know it worked when** every parcel has the right label.
 :::
 
-::: step 4. Confirm in a batch
-Confirm all shipments at once.
+::: step 4. Confirm and count
 
-**You know it worked when** all show Shipped.
+1. Check every order shows Shipped.
+2. Count parcels before drop-off.
+
+**You know it worked when** orders and parcels match.
 :::
 
 ## If something goes wrong
 
-- **Wrong item in batch:** check each against the slip.
-- **Order cancelled mid-batch:** reprint the list.
-- **Start with ten orders.**
+- **Mixed orders cause errors:** pack them one by one.
+- **Wrong label on parcel:** check slip vs label name before sealing.
+- **Bulk labels fail:** buy them one by one.
+- **Saves little time:** batch only above about 10 orders.
 
 ::: callout tip
 Put your best-selling items closest to the packing table. Most picks come from a few products.

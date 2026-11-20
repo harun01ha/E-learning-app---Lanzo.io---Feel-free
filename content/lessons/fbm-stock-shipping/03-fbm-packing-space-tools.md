@@ -3,12 +3,12 @@ slug: fbm-packing-space-tools
 title: "Your packing space, storage and tools"
 summary: Set up a corner of your home to store stock safely, pack orders quickly and keep an exact count of what you have.
 outcome: Your stock has a dry, organised place, your packing table has the tools it needs, and your stock count matches Seller Central.
-estMinutes: 30
+estMinutes: 35
 difficulty: easy
 estCostText: "Free to $100 or so if you need shelving and a scale"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Setup advice and the 10-minute order target are this course's guidelines. Labels can be printed on a regular printer on paper or with a thermal label printer. Inventory quantity for FBM offers is set by the seller in Seller Central. Cost range is a rough guide for basic shelving and a postal scale; students check current prices. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Setup advice and the 10-minute order target are this course's guidelines. Labels can be printed on a regular printer on paper or with a thermal label printer. Inventory quantity for FBM offers is set by the seller in Seller Central. Cost range is a rough guide for basic shelving and a postal scale; students check current prices. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "LitCommerce: Amazon FBM guide",
@@ -62,35 +62,44 @@ Don't leave stock in the garage through a hot summer or a damp winter. Damaged s
 
 ## Do it, step by step
 
-::: step 1. Set storage
-Put shelves with labels for each product.
+::: step 1. Set up dry storage
 
-**You know it worked when** every product has a spot.
+1. Choose a dry, clean spot off the floor: plastic shelving or pallets, away from sun and damp.
+2. Label each shelf with SKU names.
+
+**You know it worked when** every SKU has a labelled place off the floor.
 :::
 
 ::: step 2. Build the packing table
-Place a scale, tape and printer on one table.
 
-**You know it worked when** the table is ready.
+1. Tools: tape gun, scissors, scale (to 0.1 oz or 1 g), thermal label printer (4 x 6 inch), boxes or mailers, filler.
+2. Keep everything within arm's reach.
+
+**You know it worked when** you can pack an order without leaving the table.
 :::
 
-::: step 3. Keep the count right
-Write the count when stock moves.
+::: step 3. Match the count with Seller Central
 
-**You know it worked when** the count matches the shelf.
+1. Count units on the shelf and compare with **Inventory**, **Manage All Inventory**, Available.
+2. Fix the quantity in Seller Central if different.
+
+**You know it worked when** your shelf count and Seller Central match.
 :::
 
-::: step 4. Test with a fake order
-Pack one test order.
+::: step 4. Set a weekly count
 
-**You know it worked when** it takes under the time you set.
+1. Every Friday count your top 3 SKUs.
+2. Write it in a 'Counts' tab.
+
+**You know it worked when** a weekly count is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Cramped:** clear space.
-- **Printer problems:** keep spare labels.
-- **Keep it clean.**
+- **Damp space:** use plastic boxes with lids.
+- **Scale not accurate:** check with a known weight.
+- **Printer prints blank:** use thermal labels and the right driver.
+- **Counts never match:** confirm orders only when packed.
 
 ::: checklist My space
 

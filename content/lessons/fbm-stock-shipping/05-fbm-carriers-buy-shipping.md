@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Free to use; you pay per label"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Buy Shipping confirms the order and uploads tracking automatically (SalesDuo; Aura, Jul 2026). Claims Protection: covers A-to-z 'package didn't arrive' claims, which Amazon funds and doesn't count in ODR, when the service has the Claims Protected badge, the parcel ships on time by the carrier's first scan, and Amazon (not the seller) refunds the buyer; reply to delivery questions within 48 hours; 30 days to appeal (Amazon Seller Forums post on Buy Shipping Claims Protection). Carrier limits from USPS and UPS. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Buy Shipping confirms the order and uploads tracking automatically (SalesDuo; Aura, Jul 2026). Claims Protection: covers A-to-z 'package didn't arrive' claims, which Amazon funds and doesn't count in ODR, when the service has the Claims Protected badge, the parcel ships on time by the carrier's first scan, and Amazon (not the seller) refunds the buyer; reply to delivery questions within 48 hours; 30 days to appeal (Amazon Seller Forums post on Buy Shipping Claims Protection). Carrier limits from USPS and UPS. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Buy Shipping Claims Protection",
@@ -66,35 +66,44 @@ Don't buy cheaper labels outside Amazon and paste tracking in by hand to save a 
 
 ## Do it, step by step
 
-::: step 1. Compare carriers
-Compare rates and delivery times for your parcel.
+::: step 1. Open Buy Shipping
 
-**You know it worked when** a table exists.
+1. In Seller Central go to **Orders**, **Manage Orders**, open an unshipped order and click **Buy Shipping**.
+2. Enter package weight and size.
+
+**You know it worked when** you see a list of carrier services and prices.
 :::
 
-::: step 2. Open Buy Shipping
-In Seller Central open Orders, Manage Orders and click Buy Shipping on an order.
+::: step 2. Read the badges
 
-**You know it worked when** the rates show.
+1. Look for the **Claims Protected** badge and delivery date for each service.
+2. Note the price difference between USPS Ground Advantage, UPS Ground and others.
+
+**You know it worked when** you know which services are Claims Protected.
 :::
 
-::: step 3. Buy and print
-Choose a service and print the label.
+::: step 3. Choose a default service
 
-**You know it worked when** the label prints.
+1. Pick the cheapest Claims Protected service that meets your delivery promise.
+2. In **Settings**, **Shipping Settings**, **Buy Shipping preferences**, save default package and service if offered.
+
+**You know it worked when** your default is saved.
 :::
 
-::: step 4. Add claims protection
-Choose Shipping Claims Protection on risky orders.
+::: step 4. Buy one label
 
-**You know it worked when** the option is selected.
+1. Buy a label on your test order or a real order, print it on 4 x 6 thermal label.
+2. Check tracking uploaded automatically.
+
+**You know it worked when** the order shows tracking and 'Shipped'.
 :::
 
 ## If something goes wrong
 
-- **Label error:** void within the time limit.
-- **Rates look high:** compare with another carrier.
-- **Weigh every parcel.**
+- **No rates shown:** check weight and size fields.
+- **Label prints wrong size:** set printer to 4 x 6.
+- **Claims Protected missing:** choose another service.
+- **Carrier pickup missed:** drop off at a counter.
 
 ::: checklist My carrier setup
 

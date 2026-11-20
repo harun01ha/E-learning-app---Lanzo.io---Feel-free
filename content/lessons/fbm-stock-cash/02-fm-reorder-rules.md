@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Reorder point = daily sales × lead time + safety stock. FBM lead time ends when stock is on your shelf, not at Amazon. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Reorder point = daily sales × lead time + safety stock. FBM lead time ends when stock is on your shelf, not at Amazon. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "ICC: Incoterms rules",
@@ -35,35 +35,44 @@ Example: 6 a day × 50 days lead time + 90 safety = **reorder at 390 units**.
 
 ## Do it, step by step
 
-::: step 1. Find lead time
-Write days from order to delivery.
+::: step 1. Calculate the reorder point
 
-**You know it worked when** a number exists.
+1. Daily sales x lead time + safety stock.
+2. Example from the lesson: 6 a day x 50 days = 300 + 90 safety = 390 units.
+
+**You know it worked when** every product has a reorder point.
 :::
 
-::: step 2. Calculate reorder point
-Daily sales times lead time plus buffer.
+::: step 2. Set the order quantity
 
-**You know it worked when** a number shows.
+1. 60-90 days of sales, within your space and cash.
+2. Example: 6 x 75 = 450 units.
+
+**You know it worked when** every product has an order quantity.
 :::
 
-::: step 3. Calculate order quantity
-Choose units to cover the next period.
+::: step 3. Add an alert
 
-**You know it worked when** a number shows.
+1. In your stock sheet, turn the cell red when stock is below the reorder point.
+2. Or set a calendar date.
+
+**You know it worked when** your alert works.
 :::
 
-::: step 4. Add to the sheet
-Add a check that shows when stock falls below the reorder point.
+::: step 4. Review monthly
 
-**You know it worked when** a flag works on a test number.
+1. Update daily sales and lead time.
+2. Recalculate.
+
+**You know it worked when** the review is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Lead time changes:** update it.
-- **Cash short:** order less.
-- **Do not guess.**
+- **Lead time grew:** add safety stock.
+- **Space full:** order smaller amounts more often.
+- **Cash short:** split the order.
+- **Sales spiked:** recalculate now.
 
 ::: callout tip
 Check space before you order. A big order is only cheaper if you have room to store it.

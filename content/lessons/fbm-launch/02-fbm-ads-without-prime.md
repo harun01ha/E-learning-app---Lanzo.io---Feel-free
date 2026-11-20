@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Your launch ad budget, for example $750 over 30 days (example)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Sponsored Products is cost per click and needs the Professional plan; new seller credits matched to spend up to $1,000 if a campaign starts within 90 days of listing (sell.amazon.com/incentives). Ads generally need the listing to have the Featured Offer, and Prime badge status affects Sponsored Products visibility and conversion (PPC Land, Jul 2026). Break-even ACoS uses the How Amazon FBM works phase FBM example ($3.39 profit + $4.50 ads = $7.89 before ads, ÷ $24.99 = about 32%). Campaign set-up and stop rules are this course's guidelines. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Sponsored Products is cost per click and needs the Professional plan; new seller credits matched to spend up to $1,000 if a campaign starts within 90 days of listing (sell.amazon.com/incentives). Ads generally need the listing to have the Featured Offer, and Prime badge status affects Sponsored Products visibility and conversion (PPC Land, Jul 2026). Break-even ACoS uses the How Amazon FBM works phase FBM example ($3.39 profit + $4.50 ads = $7.89 before ads, ÷ $24.99 = about 32%). Campaign set-up and stop rules are this course's guidelines. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -102,35 +102,44 @@ Don't raise bids to "beat" Prime listings. You'll pay more per click without fix
 
 ## Do it, step by step
 
-::: step 1. Work out break-even
-Calculate break-even ACoS as profit before ads divided by price.
+::: step 1. Calculate your break-even ACoS
 
-**You know it worked when** you have a percentage.
+1. Profit before ads / price. Example from the lesson: $7.89 / $24.99 = 32%.
+2. Write it at the top of your PPC tab.
+
+**You know it worked when** break-even ACoS is written.
 :::
 
-::: step 2. Create the campaign
-In Seller Central open Advertising, Campaign Manager, Create campaign, Sponsored Products.
+::: step 2. Create two test campaigns
 
-**You know it worked when** the campaign form opens.
+1. **Campaign Manager**, **Create campaign**, **Sponsored Products**: one automatic, $10 a day, named 'Product | SP | AUTO | FBM'.
+2. One manual exact with 5-10 keywords, $10 a day.
+
+**You know it worked when** both campaigns show Delivering.
 :::
 
-::: step 3. Set budget and keywords
-Choose automatic targeting, a daily budget you can afford and a few exact keywords.
+::: step 3. Write stop rules
 
-**You know it worked when** the campaign shows Enabled.
+1. Pause a keyword after $10 spend and no sale. Lower bids by 20% on keywords over 32% ACoS after 7 days.
+2. Without the Prime badge, conversion is often lower, so expect higher costs.
+
+**You know it worked when** rules are written.
 :::
 
-::: step 4. Apply the stop rules
-After 14 days compare ACoS with break-even.
+::: step 4. Review weekly and decide on day 30
 
-**You know it worked when** you have a keep or stop decision.
+1. Every Monday download the search term report; add negatives, move sellers to exact.
+2. Day 30: keep, change or stop.
+
+**You know it worked when** weekly reviews are logged and a day-30 decision is written.
 :::
 
 ## If something goes wrong
 
-- **No clicks:** check your price and image.
-- **Spend but no sales:** add negative keywords.
-- **Never spend money you cannot lose.**
+- **ACoS high:** cut weak keywords, lower bids.
+- **No impressions:** raise bids 20%.
+- **Clicks but no sales:** the delivery date may be too long; shorten handling or transit time.
+- **Budget runs out early:** lower bids.
 
 ::: checklist My ad test
 

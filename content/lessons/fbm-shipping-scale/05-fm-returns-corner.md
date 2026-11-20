@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "From 18 December 2026 Amazon requires prepaid return labels on US seller-fulfilled orders. Check current return settings. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "From 18 December 2026 Amazon requires prepaid return labels on US seller-fulfilled orders. Check current return settings. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "PPC Land: Prepaid return labels from 18 December 2026",
@@ -42,35 +42,44 @@ Date, order, product, reason, condition, decision. Monthly, count reasons. The t
 
 ## Do it, step by step
 
-::: step 1. Set the corner
-Put a shelf and a box in one place for returns.
+::: step 1. Set up the returns area
 
-**You know it worked when** the corner exists.
+1. A shelf or box labelled 'Returns to check', away from sellable stock.
+2. Keep a camera (phone), scale and labels nearby.
+
+**You know it worked when** your returns area exists.
 :::
 
-::: step 2. Write the routine
-Write the steps for each returned item.
+::: step 2. Write the check routine
 
-**You know it worked when** the routine is on the wall.
+1. Twice a week: photograph parcel and item, inspect, decide: resell as new, resell as used, refurbish or dispose.
+2. Refund within the deadline.
+
+**You know it worked when** the routine is written.
 :::
 
-::: step 3. Create the log
-Make a sheet with date, order, reason and outcome.
+::: step 3. Start the returns log
+
+1. Columns: date, order ID, reason, condition, decision, refund date, SAFE-T claim.
+2. Fill it for every return.
 
 **You know it worked when** the log exists.
 :::
 
-::: step 4. Review monthly
-Look for patterns in the reasons.
+::: step 4. Claim where you can
 
-**You know it worked when** one fix is listed.
+1. File SAFE-T for damaged or wrong returns within 30 days.
+2. Log claim outcomes.
+
+**You know it worked when** claims are logged.
 :::
 
 ## If something goes wrong
 
-- **Items pile up:** process them weekly.
-- **Damaged returns:** photograph before refunding.
-- **Do not mix with new stock.**
+- **Returns pile up:** process twice a week.
+- **Resold item comes back faulty:** check more carefully.
+- **No photos:** take them before opening.
+- **Space small:** dispose of damaged items quickly.
 
 ::: callout warning
 Never resell a used or damaged item as new. It leads to complaints, A-to-z claims and account health problems.
