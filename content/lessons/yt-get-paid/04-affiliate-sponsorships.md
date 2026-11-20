@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC Endorsement Guides FAQ: disclose affiliate links in the video itself, not only the description, and near the links; 'I get commissions for purchases made through links in this post' is an example; 'affiliate link' alone not adequate; sponsorship disclosure at the beginning, repeated, both spoken and on screen. YouTube paid promotion box (154235). Amazon Associates: 3 qualifying sales within 180 days, no self-purchases, disclosure 'As an Amazon Associate I earn from qualifying purchases' (SellerSprite, May 2026). EU Influencer Legal Hub (shared creator basics). Fake sponsorship scams targeting YouTubers (Help Net Security, 8 Oct 2026). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "FTC Endorsement Guides FAQ: disclose affiliate links in the video itself, not only the description, and near the links; 'I get commissions for purchases made through links in this post' is an example; 'affiliate link' alone not adequate; sponsorship disclosure at the beginning, repeated, both spoken and on screen. YouTube paid promotion box (154235). Amazon Associates: 3 qualifying sales within 180 days, no self-purchases, disclosure 'As an Amazon Associate I earn from qualifying purchases' (SellerSprite, May 2026). EU Influencer Legal Hub (shared creator basics). Fake sponsorship scams targeting YouTubers (Help Net Security, 8 Oct 2026). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "FTC: Endorsement Guides, what people are asking",
@@ -84,35 +84,48 @@ Putting "links may be affiliate" at the very bottom of a long description and ne
 
 ## Do it, step by step
 
-::: step 1. Choose a programme
-Pick one affiliate programme that fits your viewers.
+::: step 1. Choose an affiliate programme
 
-**You know it worked when** you have an approved link.
+1. List 3 products or tools you actually use in your niche, for example a history book series or a note-taking app.
+2. Check if each has an affiliate programme: look for "affiliate" or "partners" at the bottom of their site, or join Amazon Associates for books and gear.
+3. Read the rules of the programme you choose. Amazon Associates, for example, needs 3 qualifying sales within 180 days.
+
+**You know it worked when** you are approved by one programme with a working link.
 :::
 
-::: step 2. Add the link and disclosure
-Paste the link in the description with a disclosure line above it.
+::: step 2. Add the link and written disclosure
 
-**You know it worked when** the line and link are saved.
+1. In the video description, add a line such as "Some links below are affiliate links: I earn a small commission if you buy, at no extra cost to you." before the links.
+2. Put the link next to a short reason, for example "The book I used for this video's research: [link]".
+3. In YouTube Studio, Details, tick "My video contains paid promotion" if the video includes a sponsor or paid product placement.
+
+**You know it worked when** every video with affiliate links has a disclosure line above the links.
 :::
 
-::: step 3. Disclose in the video
-Add the disclosure at the start of the video.
+::: step 3. Disclose in the video too
 
-**You know it worked when** it is in the script.
+1. Say it aloud when you mention the product, for example "This is an affiliate link, so I earn a little if you buy."
+2. For sponsors, say "This video is sponsored by [brand]" at the start of the sponsored part.
+3. In the US the FTC and in the EU consumer law require a clear disclosure; a hidden tag is not enough.
+
+**You know it worked when** your script includes the spoken disclosure line.
 :::
 
-::: step 4. Check a sponsor
-Use the checklist before you accept.
+::: step 4. Check a sponsor before saying yes
 
-**You know it worked when** you accept or decline.
+1. Search the brand name plus "reviews" and "scam", and check it has a real company address.
+2. Ask for the brief in writing: payment, dates, what you must say, and when you get paid.
+3. Never install a file or sign in on a link a sponsor sends; fake sponsor emails are a common way channels are stolen.
+
+**You know it worked when** you have a written yes or no with reasons for each sponsor offer.
 :::
 
 ## If something goes wrong
 
-- **Link broken:** test it.
-- **Unsure about rules:** read FTC guidance.
-- **Be honest.**
+- **Affiliate account closed:** you probably missed the sales target or bought through your own link. Re-apply later or use another programme.
+- **Viewers complain about too many links:** keep 1 to 3 relevant links per video.
+- **Sponsor wants you to hide that it's paid:** say no; it breaks YouTube's rules and the law.
+- **Sponsor sends a file to "review the product":** don't open it. Ask for a normal web link to the product.
 
 ::: checklist Affiliates and sponsors
 

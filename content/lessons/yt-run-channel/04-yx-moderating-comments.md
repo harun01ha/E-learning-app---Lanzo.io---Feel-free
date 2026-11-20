@@ -3,12 +3,12 @@ slug: yx-moderating-comments
 title: "Moderating comments"
 summary: "Keep comments useful and safe with filters, blocked words and a quick daily check."
 outcome: "Comment filters and blocked words are set and you check comments daily."
-estMinutes: 25
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "YouTube Studio has held-for-review, blocked words and moderators. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube Studio has held-for-review, blocked words and moderators. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Spam policy",
@@ -37,34 +37,47 @@ Comments help videos rank and build community. Spam, scams and abuse drive viewe
 ## Do it, step by step
 
 ::: step 1. Set the settings
-Open Settings, Community.
 
-**You know it worked when** the settings are saved.
+1. In YouTube Studio, Settings, Community, turn on hold potentially inappropriate comments for review.
+2. Add blocked words and hidden users.
+3. Add helpers as moderators if needed.
+
+**You know it worked when** settings are saved.
 :::
 
 ::: step 2. Check held comments
-Open Comments, Held for review.
 
-**You know it worked when** you review them.
+1. Daily, open Comments, Held for review.
+2. Approve good ones and remove spam.
+3. Add new spam words to blocked words.
+
+**You know it worked when** the held list is empty.
 :::
 
 ::: step 3. Reply
-Reply to useful comments.
 
-**You know it worked when** you answered some.
+1. Reply to questions and helpful comments.
+2. Keep replies short and friendly.
+3. Note video ideas.
+
+**You know it worked when** new comments have replies.
 :::
 
 ::: step 4. Heart good ones
-Heart helpful comments.
 
-**You know it worked when** done.
+1. Heart thoughtful comments.
+2. Pin one per video.
+3. Remove fake accounts using your name.
+
+**You know it worked when** good comments are hearted and one is pinned.
 :::
 
 ## If something goes wrong
 
-- **Spam:** add blocked words.
-- **Abuse:** hide the user.
-- **5 minutes a day.**
+- **Spam keeps coming:** add link-holding.
+- **Good comments held:** approve them daily.
+- **Impersonators:** report them and warn viewers in the description.
+- **Too many comments:** reply to the first 10.
 
 ::: checklist Comments
 

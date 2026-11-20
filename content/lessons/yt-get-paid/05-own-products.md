@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to plan
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Product ideas and demand tests are our guidance. YouTube Shopping availability is part of the first YPP level (13429240). EU consumer rules: 14-day withdrawal right for distance sales; for digital content the right can end once download starts with the buyer's express consent and acknowledgement (Consumer Rights Directive 2011/83/EU, general information). Selling digital products is covered in depth in the Digital products route. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Product ideas and demand tests are our guidance. YouTube Shopping availability is part of the first YPP level (13429240). EU consumer rules: 14-day withdrawal right for distance sales; for digital content the right can end once download starts with the buyer's express consent and acknowledgement (Consumer Rights Directive 2011/83/EU, general information). Selling digital products is covered in depth in the Digital products route. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "EUR-Lex: Consumer Rights Directive 2011/83/EU",
@@ -71,34 +71,47 @@ Spending two months building a course before you have 1,000 interested viewers. 
 ## Do it, step by step
 
 ::: step 1. List product ideas
-Write three products that fit your channel.
 
-**You know it worked when** three ideas exist.
+1. Use the table in this lesson and write 5 product ideas that fit your channel, for example a printable timeline poster for a history channel.
+2. For each, note the format (PDF, template, course), the price you imagine ($5 to $29 is common for a first digital product) and the hours to make it.
+3. Keep the 2 that are fastest to make.
+
+**You know it worked when** 2 product ideas with price and hours are written.
 :::
 
-::: step 2. Test demand
-Ask viewers in a community post or a comment.
+::: step 2. Test demand before building
 
-**You know it worked when** you have replies.
+1. Search your comments for words like "PDF", "list", "template" or "where can I get".
+2. Post a community post or poll: "Would you use a printable timeline of this series? Yes / Maybe / No".
+3. Set a target before you look, for example at least 20 Yes votes or 5 direct requests.
+
+**You know it worked when** you have numbers that pass or fail your target.
 :::
 
 ::: step 3. Pick where to sell
-Choose a platform and read its fees.
 
-**You know it worked when** one is chosen.
+1. For a first digital product, use a simple shop such as Gumroad, Payhip or Lemon Squeezy; they handle payment and delivery.
+2. Check each one's fees and whether it handles EU VAT for you.
+3. Create a free account and a draft product page, but don't publish yet.
+
+**You know it worked when** a draft product page exists on one platform.
 :::
 
 ::: step 4. Check the basic rules
-Check tax and refund rules with an accountant.
 
-**You know it worked when** you know the basics.
+1. Only sell what you made or have the rights to, and label AI-made content honestly.
+2. Write a short refund rule (for example 14 days for digital products in the EU if download hasn't started, follow the platform's rules).
+3. Add the product link to the video description with a short line, not a hard sell.
+
+**You know it worked when** your product page has a refund rule and only content you have rights to.
 :::
 
 ## If something goes wrong
 
-- **No demand:** change the idea.
-- **Too early:** wait until your audience is larger.
-- **Not legal advice.**
+- **Poll gets few votes:** your audience may be too small. Try again after 1,000 subscribers.
+- **Nobody buys after launch:** add a free sample page and mention the product in the video, not only the description.
+- **Unsure about VAT:** use a platform that acts as merchant of record, so it collects VAT for you.
+- **Product took too long:** next time limit the first version to 1 week of work.
 
 ::: checklist Own products
 

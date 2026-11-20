@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Higgsfield short film pipeline (29 Jul 2026): break script into scenes then shots (a 2-minute short runs 15 to 25 shots), map characters and locations, storyboard before generating, generate the hardest shot first, lock settings per scene, chain clips by last frame. Clip lengths in Flow (4-15 s) and Higgsfield (up to 30 s). Narration pace 140-160 words per minute (the Make your first video phase, our estimate). Shot list format is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Higgsfield short film pipeline (29 Jul 2026): break script into scenes then shots (a 2-minute short runs 15 to 25 shots), map characters and locations, storyboard before generating, generate the hardest shot first, lock settings per scene, chain clips by last frame. Clip lengths in Flow (4-15 s) and Higgsfield (up to 30 s). Narration pace 140-160 words per minute (the Make your first video phase, our estimate). Shot list format is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Higgsfield: AI short film pipeline",
@@ -67,45 +67,65 @@ Mark shots that must **flow into each other** (the same action continuing). Thos
 ## Do it, step by step
 
 ::: step 1. Time your script
-Read the script aloud with a timer and note the time per section.
 
-**You know it worked when** each section has a duration.
+1. Read the script aloud with a phone timer, or record it and check the length.
+2. Write the time of each section, for example "Hook 0:00 to 0:25".
+3. Add up the total; about 150 words make one minute.
+
+**You know it worked when** each section has a start time and duration.
 :::
 
 ::: step 2. Decide the visual per moment
-Mark each moment as stock, screen, graphic, AI image or AI clip.
 
-**You know it worked when** every moment has a type.
+1. Go through the script line by line and mark each moment: stock, screen recording, graphic, AI image or AI clip.
+2. Use AI clips only where motion adds meaning.
+3. Aim for a new visual every 5 to 8 seconds.
+
+**You know it worked when** every moment has a visual type.
 :::
 
 ::: step 3. Build the shot list
-Create a sheet with columns Shot, Script line, Type, Prompt, Seconds, Model, Status.
 
-**You know it worked when** each AI shot has a row.
+1. In Google Sheets, create columns: Shot, Script line, Type, Prompt, Seconds, Model, Status.
+2. Add a row for every AI image and AI clip.
+3. Number shots in order, for example S01, S02.
+
+**You know it worked when** each AI shot has a row with a number.
 :::
 
 ::: step 4. Group by scene
-Sort rows by scene and write the style, light and camera words once per scene.
+
+1. Sort or colour the rows by scene.
+2. Write the style, light and camera words once at the top of each scene.
+3. Copy them into every prompt in that scene.
 
 **You know it worked when** each scene has its own words.
 :::
 
 ::: step 5. Plan the chains
-Mark which clips start from the last frame of another.
 
-**You know it worked when** chains are marked.
+1. Mark which clips start from the last frame of another clip.
+2. Write "from S04 last frame" in the Prompt column.
+3. Generate chained clips in order.
+
+**You know it worked when** chains are marked in the sheet.
 :::
 
 ::: step 6. Generate in batches
-Generate one scene at a time at draft quality. Update Status.
+
+1. Generate one scene at a time at draft quality.
+2. Update the Status column: draft, approved, final.
+3. Make finals only for approved drafts.
 
 **You know it worked when** the first scene has approved clips.
 :::
 
 ## If something goes wrong
 
-- **Too many clips:** replace some with stills and slow zooms.
+- **Too many AI clips:** replace some with stills and slow zooms.
 - **Scenes look different:** reuse the same scene words.
+- **Script changed after the shot list:** update the list before generating more.
+- **Credits running out:** generate hero shots first and fill the rest with stock.
 
 ::: callout tip
 Put the shot list in a spreadsheet next to your sources log. When the video is done, you have a full record of every visual, its prompt and its licence.

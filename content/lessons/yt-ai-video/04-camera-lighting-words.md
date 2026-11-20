@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Standard film terminology. Gemini Omni prompting (Google blog 19 May 2026; AI Studio docs) recommends describing camera movement, angle and framing; Flow camera controls (pan, tilt, zoom, tracking); Higgsfield Cinema Studio offers camera bodies, lenses, aperture, 30+ movement presets (use one per shot), lighting presets and tempo (Higgsfield 4.0 guide 27 Oct 2026). Usage advice is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Standard film terminology. Gemini Omni prompting (Google blog 19 May 2026; AI Studio docs) recommends describing camera movement, angle and framing; Flow camera controls (pan, tilt, zoom, tracking); Higgsfield Cinema Studio offers camera bodies, lenses, aperture, 30+ movement presets (use one per shot), lighting presets and tempo (Higgsfield 4.0 guide 27 Oct 2026). Usage advice is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Higgsfield: Cinema Studio 4.0 complete guide",
@@ -97,33 +97,47 @@ Higgsfield's Cinema Studio and Flow's camera controls let you **choose** some of
 ## Do it, step by step
 
 ::: step 1. Copy the cheat sheet
-Copy the shot size, angle, movement, lens, lighting and style words into a note called "Camera words".
 
-**You know it worked when** the note holds the six lists.
+1. Create a note called Camera words.
+2. Copy the six lists from this lesson: shot size, angle, movement, lens, lighting and style.
+3. Add one example use next to each word, for example "push in: focus, tension".
+
+**You know it worked when** the note holds the six lists with examples.
 :::
 
 ::: step 2. Pick words for your style
-Choose two words from each list that fit your channel and write them as your default camera line.
 
-**You know it worked when** your default line is one sentence.
+1. Choose 2 words from each list that fit your channel, for example "wide shot, eye level, slow push in, 35mm lens, soft golden hour light, cinematic documentary".
+2. Write them as one default camera line.
+3. Keep only one camera movement per shot.
+
+**You know it worked when** your default camera line is one sentence.
 :::
 
-::: step 3. Test one shot with and without
-Generate the same prompt with and without the camera words at draft quality.
+::: step 3. Test one shot with and without the words
 
-**You know it worked when** you can see a clear difference.
+1. Take one prompt and generate it at draft quality without camera words.
+2. Generate it again with your default camera line added.
+3. Compare both side by side and note which looks more like your channel.
+
+**You know it worked when** you can see a clear difference between the two clips.
 :::
 
-::: step 4. Add the words to your style sheet
-Save the default line in your brand style page.
+::: step 4. Add the line to your style sheet
 
-**You know it worked when** the line is saved.
+1. Save the default camera line on your brand style page.
+2. Add 2 to 3 variations, for example one for close-ups and one for establishing shots.
+3. Paste the line into every prompt from now on.
+
+**You know it worked when** the default line and variations are saved on your style page.
 :::
 
 ## If something goes wrong
 
-- **The clip ignores the movement:** use one movement only.
-- **Look is inconsistent:** repeat the same words every time.
+- **The clip ignores the movement:** use only one movement word and put it early.
+- **Look is inconsistent across clips:** repeat exactly the same words every time.
+- **Lighting too dramatic:** swap "dramatic" for "soft natural light".
+- **Camera moves too fast:** add "slow" before the movement word.
 
 ::: callout tip
 Watch 2 minutes of a documentary in your niche with the sound off and name each shot: size, angle, movement, light. You'll build your eye fast.

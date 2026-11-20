@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube monetization policies (1311392): inauthentic content (template, mass-produced, repetitive) and reused content rules apply to the whole channel; July 2026 clarification (secondary). AI disclosure (14328491). Content ID and strikes (6013276, 2814000). Checklist is ours. The 2026 course transcript ends with the author appealing an inauthentic-content decision. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube monetization policies (1311392): inauthentic content (template, mass-produced, repetitive) and reused content rules apply to the whole channel; July 2026 clarification (secondary). AI disclosure (14328491). Content ID and strikes (6013276, 2814000). Checklist is ours. The 2026 course transcript ends with the author appealing an inauthentic-content decision. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube channel monetization policies",
@@ -68,7 +68,7 @@ When you hand over tasks, quality can slip slowly: a reused clip here, an unchec
 
 Every few weeks, watch **five of your latest videos in a row**. Ask: would a viewer feel they're all the same video with different words? If yes, change formats, structures or visuals before YouTube's reviewers notice.
 
-## If something goes wrong
+## If a published video has a problem
 
 - A **claim** or **strike** on a video someone else edited: follow the "Faceless content rules" phase, then find out which asset caused it and update the rules.
 - A **monetization review** problem: fix the pattern across the channel, not only one video.
@@ -84,34 +84,47 @@ Publishing a helper's edit without watching it in full because "they're good now
 ## Do it, step by step
 
 ::: step 1. Write the helper rules
-Put the rules in every brief.
 
-**You know it worked when** the rules are in a template.
+1. Write 10 rules every video must follow, for example "hook under 20 seconds", "all AI realistic scenes labelled", "music only from our licence list".
+2. Put them at the top of each SOP.
+3. Share them with every helper.
+
+**You know it worked when** 10 written rules are at the top of the SOPs.
 :::
 
 ::: step 2. Create the review checklist
-Write the checks for each video.
 
-**You know it worked when** the checklist exists.
+1. Make a checklist in Google Docs covering: facts checked, sound level, captions, title and thumbnail match, sources in description, AI label, copyright check.
+2. Each line is a yes or no.
+3. A video publishes only when every line is yes.
+
+**You know it worked when** the review checklist has at least 10 yes or no lines.
 :::
 
 ::: step 3. Review a video
-Use it on one video.
 
-**You know it worked when** the review is done.
+1. Watch the full video once at normal speed with headphones before publishing.
+2. Tick each line and note fixes with timestamps, for example "3:42: music too loud".
+3. Send fixes in one message, not one by one.
+
+**You know it worked when** the video passed every line or has a list of fixes sent.
 :::
 
-::: step 4. Watch template drift
-Compare the last 5 videos.
+::: step 4. Watch for template drift
 
-**You know it worked when** you note any sameness.
+1. Every few weeks, watch your 5 latest videos in a row.
+2. Ask if a viewer would feel they're the same video with different words, and check if quality slowly slipped.
+3. If yes, change formats, structures or visuals, and update the rules and examples.
+
+**You know it worked when** a repeating "watch 5 in a row" reminder is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Videos feel samey:** change the format.
-- **Helper breaks a rule:** retrain.
-- **Keep originality.**
+- **Reviews take too long:** review at 1.25x speed for later videos, full speed for new helpers.
+- **Same mistake keeps coming back:** add it to the rules with an example.
+- **Fact error after publishing:** pin a correction comment and fix it in the description.
+- **Videos all feel the same:** change formats, structures or visuals; repetitive videos can fail YouTube's monetization review.
 
 ::: checklist Quality control
 

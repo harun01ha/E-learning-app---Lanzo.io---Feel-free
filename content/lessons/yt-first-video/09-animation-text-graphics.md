@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Canva free plan includes video and presentation templates, animations and MP4 export; CapCut free includes keyframes and text animations (AllAble Oct 2026); Pro-marked items add a watermark on free CapCut. Map data: OpenStreetMap is free under ODbL with attribution. Techniques are our guidance. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Canva free plan includes video and presentation templates, animations and MP4 export; CapCut free includes keyframes and text animations (AllAble Oct 2026); Pro-marked items add a watermark on free CapCut. Map data: OpenStreetMap is free under ODbL with attribution. Techniques are our guidance. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "AllAble: CapCut pricing 2026",
@@ -68,31 +68,46 @@ Consistency is what makes viewers recognise your channel in one frame.
 ## Do it, step by step
 
 ::: step 1. Open your brand style page
-Have your colours and fonts ready.
 
-**You know it worked when** colours and fonts are written down.
+1. Open the style page you made when setting up the channel.
+2. Copy your 2 colour codes and 2 font names.
+3. Open Canva on a computer.
+
+**You know it worked when** colours and fonts are ready next to Canva.
 :::
 
 ::: step 2. Create the templates in Canva
-Create 1920 x 1080 designs for title card, number reveal, comparison, map, timeline, lower-third and illustration label. Use your brand colours and fonts.
+
+1. Create 1920 x 1080 designs for 7 templates: title card, number reveal, comparison, map, timeline, lower-third and illustration label.
+2. Use only your brand colours and fonts, and keep text large (at least 60 px for main text).
+3. Name each design clearly, for example TEMPLATE number reveal.
 
 **You know it worked when** seven templates are saved in a Canva folder.
 :::
 
 ::: step 3. Add simple animation
-Select each text, click Animate and pick one in and out style.
 
-**You know it worked when** all templates use the same style.
+1. Select each text element, click Animate and pick one style, for example Rise or Fade.
+2. Use the same animation on every template.
+3. Keep animations short (under 1 second).
+
+**You know it worked when** all templates use the same animation style.
 :::
 
 ::: step 4. Make graphics for this video
-Duplicate each template, change the words and export as MP4 or PNG.
 
-**You know it worked when** all graphics for the first video are exported.
+1. For each G line in your script, duplicate the right template and change the words.
+2. Export animated ones as MP4 and still ones as PNG.
+3. Name files by script line, for example 12-number-2000-years.mp4.
+
+**You know it worked when** all graphics for the first video are exported and named.
 :::
 
 ::: step 5. Add motion in CapCut
-On still images add a keyframe zoom over 4 to 8 seconds and check no item is marked Pro.
+
+1. In CapCut, on a still image, add a keyframe at the start and another at the end with a slightly bigger scale (for example 100% to 110%).
+2. Spread the zoom over 4 to 8 seconds.
+3. Check no item shows a Pro marker.
 
 **You know it worked when** the still image moves slowly with no Pro marker.
 :::
@@ -100,8 +115,9 @@ On still images add a keyframe zoom over 4 to 8 seconds and check no item is mar
 ## If something goes wrong
 
 - **Export is watermarked:** remove Pro items.
-- **Text too fast:** keep it on screen for at least 2 seconds.
-- **Map credit missing:** add "© OpenStreetMap contributors".
+- **Text disappears too fast:** keep it on screen for at least 2 seconds.
+- **Map credit missing:** add "© OpenStreetMap contributors" when you use their map data.
+- **Graphics look different from each other:** always start from the templates.
 
 ::: callout tip
 Keep text on screen long enough to read twice. If it's under 2 seconds, most viewers miss it.

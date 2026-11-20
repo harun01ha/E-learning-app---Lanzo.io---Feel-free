@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Ownership and backup steps are our guidelines. Partner earnings and payments per YouTube Help (72902). Ask an accountant about business setup in your country. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Ownership and backup steps are our guidelines. Partner earnings and payments per YouTube Help (72902). Ask an accountant about business setup in your country. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Partner earnings overview",
@@ -46,35 +46,48 @@ Once a year, write: profit, best and worst videos, team, risks, and one big goal
 
 ## Do it, step by step
 
-::: step 1. Create the folder
-Make a folder with records.
+::: step 1. Create the business folder
 
-**You know it worked when** the folder exists.
+1. Create a folder with: contracts, licences, tax forms, invoices, SOPs, brand files.
+2. Back it up to a second place.
+3. Name files with dates.
+
+**You know it worked when** a backed-up business folder exists.
 :::
 
-::: step 2. Separate money
-Use a separate account.
+::: step 2. Separate the money
 
-**You know it worked when** it is open.
+1. Use a separate bank account for channel income and costs.
+2. Pay tools from that account.
+3. Ask an accountant about business registration where you live.
+
+**You know it worked when** channel money is separate.
 :::
 
-::: step 3. List the assets
-Write the channel, tools and accounts.
+::: step 3. List your assets
 
-**You know it worked when** a list exists.
+1. List channels, brand names, email lists, products, templates, and footage.
+2. Note where each is stored and who has access.
+3. Write who should get access if something happens to you.
+
+**You know it worked when** an asset list exists.
 :::
 
-::: step 4. Do the yearly review
-Add a date.
+::: step 4. Do a yearly review
 
-**You know it worked when** it repeats.
+1. Every January, update the money sheet, asset list and access list.
+2. Check permissions in YouTube Studio and remove old helpers.
+3. Renew licences and contracts.
+
+**You know it worked when** a yearly review is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Records scattered:** gather them.
-- **Mixed money:** separate.
-- **Ask an accountant.**
+- **Records messy:** start this month and keep going.
+- **Ex-helper still has access:** remove them in Permissions now.
+- **No backup:** copy the folder to a drive today.
+- **Tax unclear:** ask an accountant.
 
 ::: checklist Business asset
 

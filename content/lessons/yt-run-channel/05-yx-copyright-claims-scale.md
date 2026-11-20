@@ -3,12 +3,12 @@ slug: yx-copyright-claims-scale
 title: "Copyright claims at scale"
 summary: "Avoid copyright claims with licensed assets, and handle claims and strikes correctly when they come."
 outcome: "You keep a licence log for every asset and know how to respond to claims."
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Content ID claims differ from copyright strikes; disputes must be in good faith. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Content ID claims differ from copyright strikes; disputes must be in good faith. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Learn about Content ID claims",
@@ -47,34 +47,47 @@ Faceless channels use lots of footage, music and images. One unlicensed clip can
 ## Do it, step by step
 
 ::: step 1. Know the difference
-Read claim vs strike.
 
-**You know it worked when** you can explain it.
+1. A Content ID claim lets the owner monetize or block your video; it's not a strike.
+2. A copyright strike is a legal takedown; 3 strikes can end the channel.
+3. Write both in your notes.
+
+**You know it worked when** you know claims vs strikes.
 :::
 
 ::: step 2. Check the Checks tab
-Look before publishing.
 
-**You know it worked when** no issue shows.
+1. Before publishing, wait for the copyright check in the upload flow.
+2. Fix anything found before publishing.
+3. Keep a licence log: asset, source, licence, date.
+
+**You know it worked when** each upload passed checks and assets are logged.
 :::
 
 ::: step 3. Respond to a claim
-Open Content, filter Copyright and choose an option.
 
-**You know it worked when** a response is sent.
+1. In Content, open the claim details.
+2. Options: trim the segment, replace the song, or dispute if you have a licence.
+3. Only dispute with proof.
+
+**You know it worked when** the claim is resolved.
 :::
 
 ::: step 4. Keep proof
-Save licences.
 
-**You know it worked when** a folder exists.
+1. Save licence PDFs and receipts in a folder.
+2. Link them in the log.
+3. Keep forever.
+
+**You know it worked when** proof is saved.
 :::
 
 ## If something goes wrong
 
-- **Strike:** stop and read the notice.
-- **False claim:** dispute with proof.
-- **Not legal advice.**
+- **Claim on your own music:** dispute with the licence.
+- **Strike:** take the Copyright School and don't repeat.
+- **Dispute rejected:** appeal only with proof.
+- **Many claims:** stop using that source.
 
 ::: checklist Copyright
 

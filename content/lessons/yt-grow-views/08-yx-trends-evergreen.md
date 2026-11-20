@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Mix ratio is our guideline. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Mix ratio is our guideline. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Traffic sources in YouTube Analytics",
@@ -37,34 +37,47 @@ Trend videos can spike fast and then die. Evergreen videos (answers to questions
 ## Do it, step by step
 
 ::: step 1. List your last videos
-Mark each as trend or evergreen.
 
-**You know it worked when** the list is marked.
+1. List your last 20 videos in a sheet.
+2. Mark each as trend (timely news or events) or evergreen (useful any time).
+3. Add views in the first 7 days and views in the last 90 days.
+
+**You know it worked when** 20 videos are marked trend or evergreen with views.
 :::
 
 ::: step 2. Compare results
-Compare views after 90 days.
 
-**You know it worked when** you see which wins.
+1. Compare trend videos: big start, then fade?
+2. Compare evergreen: slower start but steady views?
+3. Note which earn more watch time over 90 days.
+
+**You know it worked when** you've written one sentence comparing them.
 :::
 
 ::: step 3. Pick a mix
-Choose a simple ratio.
 
-**You know it worked when** the ratio is written.
+1. A common mix is 70 to 80% evergreen and 20 to 30% trend.
+2. Choose a mix that fits your numbers and time.
+3. Write it as videos per month, for example 3 evergreen and 1 trend.
+
+**You know it worked when** your monthly mix is written.
 :::
 
 ::: step 4. Apply it
-Plan the next ten videos.
 
-**You know it worked when** the plan exists.
+1. Plan next month's calendar with the mix.
+2. Keep 1 open slot for a trend.
+3. Review the mix every 3 months.
+
+**You know it worked when** next month's calendar follows the mix.
 :::
 
 ## If something goes wrong
 
-- **Trends fade fast:** keep them few.
-- **Evergreen slow:** be patient.
-- **Review quarterly.**
+- **Trend videos fade fast:** link them to evergreen videos with cards.
+- **Evergreen gets no early views:** give it 28 days or more; search builds slowly.
+- **Missed a trend:** skip it if more than a week late.
+- **Not sure which a video is:** ask "would someone search this in a year?".
 
 ::: checklist Content mix
 

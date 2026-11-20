@@ -3,12 +3,12 @@ slug: yt-description-chapters-tags
 title: "Description, chapters and tags"
 summary: Write a useful video description with your sources, credits and disclosures, add chapters that pass YouTube's rules, and use tags only where they help.
 outcome: Your first video has a complete description with chapters, credits, sources and disclosures.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Chapters (YouTube Help 9884579): first timestamp 00:00, at least three in ascending order, each at least 10 seconds; manual chapters override automatic ones; automatic chapters setting. Tags (146402): minimal role in discovery except common misspellings; excessive tags in descriptions break spam policy. Clickable links in descriptions need advanced features (9890437). CC BY music credits (Audio Library). Description template is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Chapters (YouTube Help 9884579): first timestamp 00:00, at least three in ascending order, each at least 10 seconds; manual chapters override automatic ones; automatic chapters setting. Tags (146402): minimal role in discovery except common misspellings; excessive tags in descriptions break spam policy. Clickable links in descriptions need advanced features (9890437). CC BY music credits (Audio Library). Description template is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Video chapters",
@@ -83,35 +83,48 @@ Leaving the description empty or writing one line. You lose search signals and t
 
 ## Do it, step by step
 
-::: step 1. Use the template
-Paste the description template.
+::: step 1. Use the description template
 
-**You know it worked when** the text is saved.
+1. Copy the template from this lesson into your upload notes.
+2. Write the first two lines with your main search words; they show before "more".
+3. Fill sources, music credits, AI use (only what's true) and any disclosure.
+
+**You know it worked when** your description has all the template parts filled.
 :::
 
 ::: step 2. Add chapters
-Add timestamps starting at 0:00.
 
-**You know it worked when** chapters show on the player.
+1. Open your script and note the start time of each section in your final edit (play the video in your editor).
+2. Write chapters with 00:00 first, at least 3, each at least 10 seconds long, with clear names.
+3. Paste them under "Chapters" in the description.
+
+**You know it worked when** after upload, the progress bar shows your chapter names.
 :::
 
-::: step 3. Add tags
-Add a few tags.
+::: step 3. Add a few tags
 
-**You know it worked when** tags are saved.
+1. In YouTube Studio, Details, Show more, find Tags.
+2. Add 3 to 5: your main topic and common misspellings, for example "roman roads, romman roads".
+3. Don't paste long tag lists into the description; YouTube treats that as spam.
+
+**You know it worked when** 3 to 5 tags are saved.
 :::
 
 ::: step 4. Add links
-Add useful links.
 
-**You know it worked when** links work.
+1. Add source links next to each source and a link to a related video or playlist.
+2. Check that links are clickable after upload (needs advanced features).
+3. Add your business email at the end.
+
+**You know it worked when** links work when clicked on the public video page.
 :::
 
 ## If something goes wrong
 
-- **Chapters missing:** need three, starting at 0:00.
-- **Tags matter little:** keep few.
-- **No clickbait.**
+- **Chapters not showing:** check the first is 00:00, there are at least 3, and each is 10 seconds or longer.
+- **Links not clickable:** you need advanced features (Settings, Channel, Feature eligibility).
+- **Forgot a music credit:** edit the description; you can change it any time.
+- **Description flagged as spam:** remove repeated keywords and tag lists.
 
 ::: checklist Description
 

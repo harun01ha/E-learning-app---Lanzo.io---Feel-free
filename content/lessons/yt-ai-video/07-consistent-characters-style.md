@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Flow Help (16353334): Ingredients for characters, objects and style; use clean references on plain backgrounds and keep the look consistent; @ to reference. Gemini Omni (Google blog, AI Studio docs): characters stay consistent across conversational edits; 'Keep everything else the same'. Higgsfield: Soul ID (20+ photos), Elements via @ in Seedance, Popcorn style-first prompts, chain last frame to next first frame, consistency degrades past about 30 s (short film pipeline 29 Jul 2026). Style sheet method is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Flow Help (16353334): Ingredients for characters, objects and style; use clean references on plain backgrounds and keep the look consistent; @ to reference. Gemini Omni (Google blog, AI Studio docs): characters stay consistent across conversational edits; 'Keep everything else the same'. Higgsfield: Soul ID (20+ photos), Elements via @ in Seedance, Popcorn style-first prompts, chain last frame to next first frame, consistency degrades past about 30 s (short film pipeline 29 Jul 2026). Style sheet method is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Google Flow Help: Create videos in Google Flow",
@@ -91,39 +91,56 @@ Add these to prompts when using references:
 ## Do it, step by step
 
 ::: step 1. Write the style sheet
-Write style, light, camera, characters, places and "never" lines. Save it.
 
-**You know it worked when** the sheet has all six parts.
+1. In a doc, write six parts: style ("cinematic documentary, muted colours"), light, camera, characters (age, clothes, hair), places, and a "never" line ("no text, no modern objects").
+2. Keep each part to one or two lines.
+3. Save it next to your shot list.
+
+**You know it worked when** the style sheet has all six parts.
 :::
 
 ::: step 2. Make reference images
-Generate one clean image per character and location on a plain background.
 
-**You know it worked when** each has a saved image.
+1. Generate one clean image per character and location, front view on a plain background, with even light.
+2. Generate a side view of main characters too.
+3. Save them with clear names, for example ref_fisherman_front.png.
+
+**You know it worked when** each character and location has a saved reference image.
 :::
 
 ::: step 3. Use the consistency tool
-In Flow use Ingredients; in Higgsfield use Elements or Soul ID for your own images. Generate a clip with each.
+
+1. In Flow, use Ingredients and @ to add the reference. In Higgsfield, use Elements, or Soul ID only for your own images.
+2. Generate two clips with the same character in different places.
+3. Compare face, clothes and colours side by side.
 
 **You know it worked when** the character looks the same in two clips.
 :::
 
 ::: step 4. Chain two clips
-Save the last frame of clip 1 and use it as the start frame of clip 2.
+
+1. Pause at the last frame of clip 1 and save it as an image (or use the tool's extend option).
+2. Use that image as the start frame of clip 2.
+3. Describe only what happens next.
 
 **You know it worked when** clip 2 starts where clip 1 ends.
 :::
 
 ::: step 5. Add keep lines
-Add "keep the same face, clothes and background" to each prompt.
 
-**You know it worked when** details stay stable.
+1. Add "keep the same face, clothes and background" to each prompt for the same scene.
+2. Paste the style sheet's style and light lines into every prompt.
+3. Check details stay stable across a scene.
+
+**You know it worked when** details stay stable across the clips of one scene.
 :::
 
 ## If something goes wrong
 
 - **The face drifts:** use shorter clips and chain frames.
-- **Style differs:** paste the style sheet into every prompt.
+- **Style differs between clips:** paste the same style sheet lines into every prompt.
+- **Clothes change colour:** describe the clothes exactly and repeat it.
+- **Real person's face appears:** don't use real people's likeness; regenerate with a fictional character.
 
 ::: callout tip
 For faceless channels, characters seen from behind, in silhouette or at a distance are much easier to keep consistent than close-up faces, and often look more cinematic.

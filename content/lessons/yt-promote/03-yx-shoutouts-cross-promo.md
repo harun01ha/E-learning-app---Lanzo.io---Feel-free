@@ -3,12 +3,12 @@ slug: yx-shoutouts-cross-promo
 title: "Shout-outs and cross-promotion"
 summary: "Swap mentions with similar channels so each of you reaches the other's viewers."
 outcome: "You have arranged at least one shout-out swap."
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Approach is ours. Paid shout-outs must be disclosed as paid promotion. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Approach is ours. Paid shout-outs must be disclosed as paid promotion. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Add paid product placements, sponsorships and endorsements",
@@ -37,34 +37,47 @@ A short mention from a trusted channel can send you hundreds of interested viewe
 ## Do it, step by step
 
 ::: step 1. Find swap partners
-List similar channels.
 
-**You know it worked when** a list exists.
+1. List 10 channels close to your niche and size.
+2. Check their audience would enjoy your videos.
+3. Find their business email.
+
+**You know it worked when** 10 partners are listed.
 :::
 
 ::: step 2. Write the offer
-Write the swap.
 
-**You know it worked when** a message is written.
+1. Offer a simple swap: each mentions the other's channel in a video or community post.
+2. Include your best video link and audience size.
+3. Keep it under 5 sentences.
+
+**You know it worked when** the offer message is ready.
 :::
 
-::: step 3. Agree
-Fix dates.
+::: step 3. Agree the details
 
-**You know it worked when** a date is agreed.
+1. Agree what each says, where, and when.
+2. Write it in an email.
+3. Make sure each shout-out is honest and fits the video.
+
+**You know it worked when** one swap is agreed in writing.
 :::
 
 ::: step 4. Check results
-See traffic in Analytics, Traffic source.
 
-**You know it worked when** a note exists.
+1. After 2 weeks, check Analytics for views from their channel (Traffic source, Channel pages or External).
+2. Note new subscribers.
+3. Thank the partner and plan another if it worked.
+
+**You know it worked when** the swap results are logged.
 :::
 
 ## If something goes wrong
 
-- **Unequal swap:** be fair.
-- **No reply:** try others.
-- **Disclose paid swaps.**
+- **No replies:** try smaller channels.
+- **Partner didn't post:** follow up once politely.
+- **Few views:** audiences may not match; pick closer niches.
+- **Paid shout-out offer:** disclose it as paid promotion.
 
 ::: checklist Shout-outs
 

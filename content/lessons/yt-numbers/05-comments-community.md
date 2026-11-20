@@ -3,12 +3,12 @@ slug: yt-comments-community
 title: Comments and community
 summary: Use comments as research and as a way to build loyal viewers, set up moderation and blocked words, handle criticism and spam, and use the Posts tab between videos.
 outcome: Your comment settings are set up, and you have a routine for replying and collecting video ideas from comments.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Comment moderation options (hold potentially inappropriate comments, blocked words, hold links) in YouTube Studio settings; Posts tab available with standard features (9890437); pinned comments need advanced features. Scam comments impersonating creators are a known pattern (YouTube Help spam policy 2801973). Reply routine is our guidance. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Comment moderation options (hold potentially inappropriate comments, blocked words, hold links) in YouTube Studio settings; Posts tab available with standard features (9890437); pinned comments need advanced features. Scam comments impersonating creators are a known pattern (YouTube Help spam policy 2801973). Reply routine is our guidance. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Access features on YouTube",
@@ -80,34 +80,47 @@ Deleting every negative comment. Honest corrections, handled well, make your cha
 ## Do it, step by step
 
 ::: step 1. Set moderation
-In Studio open Settings, Community and add blocked words.
 
-**You know it worked when** the settings are saved.
+1. In YouTube Studio, open Settings, then Community, then the Defaults tab.
+2. Choose to hold potentially inappropriate comments for review. In Blocked words, add insults and common scam words, for example "WhatsApp", "Telegram", "invest with me".
+3. Consider holding comments with links for review, then click Save.
+
+**You know it worked when** the Community settings show your blocked words and review settings saved.
 :::
 
-::: step 2. Reply routine
-Reply to comments for 10 minutes a day.
+::: step 2. Build a reply routine
 
-**You know it worked when** the routine is in your calendar.
+1. In the first 24 hours after each upload, open Comments in YouTube Studio and reply to as many comments as you can, at least the first 10.
+2. Heart good comments and pin one that adds value or asks a good question.
+3. After that, check comments every 2 to 3 days for 10 minutes.
+
+**You know it worked when** your post-upload routine includes the 24-hour reply block.
 :::
 
 ::: step 3. Use comments as research
-Copy questions into your ideas list.
 
-**You know it worked when** three ideas are saved.
+1. Create a sheet tab called Ideas from comments.
+2. Copy every question or request you see, for example "Can you do one on the Silk Road?", with the video it came from.
+3. When 3 or more people ask the same thing, add it to your video ideas list.
+
+**You know it worked when** the Ideas from comments tab has its first entries.
 :::
 
-::: step 4. Handle criticism
-Reply calmly or ignore.
+::: step 4. Handle criticism and scams
 
-**You know it worked when** you have a rule.
+1. Fair criticism: thank them and fix it (for example pin a correction).
+2. Insults or spam: remove, and hide the user from the channel if it repeats.
+3. Fake accounts copying your name: report and remove them, and tell viewers in the description you never ask them to message you on other apps.
+
+**You know it worked when** you have a written rule for criticism, insults and impersonators.
 :::
 
 ## If something goes wrong
 
-- **Spam:** hold for review.
-- **Abuse:** hide the user.
-- **Do not argue.**
+- **Good comments held for review:** check Held for review in Comments every few days and approve them.
+- **Scam replies under your comments:** add the scammer's words to Blocked words and remove the replies.
+- **Too many comments to reply to:** reply to the first 10 and heart the rest.
+- **Hurt by a mean comment:** remove it and move on; don't argue in public.
 
 ::: checklist Community
 

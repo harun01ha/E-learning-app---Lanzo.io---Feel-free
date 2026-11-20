@@ -3,12 +3,12 @@ slug: yt-long-to-shorts
 title: Turn long videos into Shorts
 summary: Cut one to three Shorts from each long video, either inside the YouTube app with "Edit into a Short" or in CapCut, reframed for vertical, with a standalone hook and a link back.
 outcome: You've published at least one Short made from your first long video.
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Shorts up to 3 minutes; YouTube app Remix > 'Edit into a Short' takes up to 60 seconds from your own long video and links back to it (1of10, 12 Oct 2026); Shorts remixing setting in Studio. Shorts of 1-3 minutes with a Content ID claim are blocked (6013276). Shorts revenue 2027 threshold (12504220). Vertical 9:16 and editing steps are our guidance. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Shorts up to 3 minutes; YouTube app Remix > 'Edit into a Short' takes up to 60 seconds from your own long video and links back to it (1of10, 12 Oct 2026); Shorts remixing setting in Studio. Shorts of 1-3 minutes with a Content ID claim are blocked (6013276). Shorts revenue 2027 threshold (12504220). Vertical 9:16 and editing steps are our guidance. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "1of10: How to make YouTube Shorts, including from a long video",
@@ -73,35 +73,48 @@ Cutting a Short that starts with "So, as I was saying...". Without context, view
 
 ## Do it, step by step
 
-::: step 1. Pick moments
-Choose strong clips.
+::: step 1. Pick the moments
 
-**You know it worked when** clips are marked.
+1. Open the retention graph of your long video and note spikes, or pick the most surprising 30 to 60 seconds.
+2. Choose 1 to 3 moments that make sense alone without the rest of the video.
+3. Write the start and end time of each.
+
+**You know it worked when** 1 to 3 moments with timestamps are written down.
 :::
 
-::: step 2. Make it
-Use Edit into a Short in Studio or edit in CapCut.
+::: step 2. Make the Short
 
-**You know it worked when** the Short is exported.
+1. In CapCut, create a new project at 9:16 (vertical) and import the long video.
+2. Cut the moment, reframe so the subject fills the vertical frame, add captions, and start with the hook in the first 1 to 2 seconds.
+3. Keep it under 60 seconds for a first Short; export at 1080 x 1920.
+
+**You know it worked when** a vertical file under 60 seconds is exported.
 :::
 
-::: step 3. Upload
-Upload with a hook title.
+::: step 3. Upload and link it
 
-**You know it worked when** it is live.
+1. Upload in YouTube Studio or the phone app. YouTube treats vertical videos up to 3 minutes as Shorts.
+2. Write a short title with the topic, and in the Short's settings link the related long video so viewers can open it.
+3. Add the AI label if the Short contains realistic AI content.
+
+**You know it worked when** the Short is live and shows a link to the long video.
 :::
 
 ::: step 4. Check the rules
-Check the Shorts length and music rules.
 
-**You know it worked when** you follow them.
+1. Don't reuse others' clips without changes; Shorts follow the same reused-content rules.
+2. Music: use YouTube's Shorts audio library or your own licensed music.
+3. After 7 days, note Shorts views and subscribers in your tracking sheet.
+
+**You know it worked when** your Short follows the rules and has its numbers in the sheet.
 :::
 
 ## If something goes wrong
 
-- **Short removed:** check copyright.
-- **Low views:** change the hook.
-- **Do not repost others.**
+- **Short shows as a normal video:** check it's vertical or square and up to 3 minutes.
+- **Subject cut off:** reframe each clip in CapCut instead of using one crop for the whole Short.
+- **Many Shorts views, no long-video views:** that's common; link the long video and make the Short end with a question the long video answers.
+- **Music muted:** the track isn't cleared for Shorts; replace it from the audio library.
 
 ::: checklist Shorts from long videos
 

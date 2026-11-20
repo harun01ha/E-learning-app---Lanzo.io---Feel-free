@@ -3,12 +3,12 @@ slug: yt-90-day-review
 title: Your 90-day review
 summary: After your first 10 videos or 90 days, review your numbers, retention lessons, workload and costs in a structured way, and decide whether to keep going, change your angle or switch niche.
 outcome: You've completed a 90-day review and written a clear decision with next steps.
-estMinutes: 35
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Review structure and decision rules are our guidelines, tied to the 10-video test (the Niche and channel idea phase lesson 7). Partner Program thresholds (72851). No income or growth benchmarks are given because public data is unreliable. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Review structure and decision rules are our guidelines, tied to the 10-video test (the Niche and channel idea phase lesson 7). Partner Program thresholds (72851). No income or growth benchmarks are given because public data is unreliable. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube Partner Program overview and eligibility",
@@ -71,35 +71,48 @@ Skipping the review and just "keeping going" on autopilot, or quitting on a bad 
 
 ## Do it, step by step
 
-::: step 1. Collect numbers
-Copy 90 days of data into a table.
+::: step 1. Collect your numbers
 
-**You know it worked when** the table is filled.
+1. In YouTube Studio Analytics, set the range to your 90 days and note total views, watch hours and subscribers.
+2. From your tracking sheet, list the best 3 and worst 3 videos by views and by average % viewed.
+3. Add hours spent per video and money spent on tools and AI credits from your money sheet.
+
+**You know it worked when** one page has all the 90-day numbers in one place.
 :::
 
 ::: step 2. Look for patterns
-Find your top 5 videos.
 
-**You know it worked when** the patterns are listed.
+1. Answer the questions in this lesson in writing: what do the best 3 share (topic, title type, length, visuals)? What do the worst 3 share?
+2. Look at traffic sources: is search, browse or suggested growing?
+3. Check your time: which step of making a video took the most hours?
+
+**You know it worked when** you've written at least 3 patterns in full sentences.
 :::
 
 ::: step 3. Decide
-Choose keep, change or stop.
 
-**You know it worked when** a decision is written.
+1. Choose one of three: keep the plan, change one thing (topic, format or length), or change the angle completely.
+2. Base it on the patterns, not on one lucky video.
+3. Write the decision and the reason in 2 sentences.
+
+**You know it worked when** one decision with a reason is written down.
 :::
 
-::: step 4. Write the next 90 days
-List goals and videos.
+::: step 4. Plan the next 90 days
 
-**You know it worked when** a plan exists.
+1. Write the number of videos (for example 12), the topics of the first 4 and the one thing you'll change.
+2. Set one goal you control (videos published) and one result goal (for example 1,000 watch hours).
+3. Put the next 90-day review date in your calendar.
+
+**You know it worked when** a 90-day plan and the next review date are written.
 :::
 
 ## If something goes wrong
 
-- **Little data:** extend to 120 days.
-- **Results poor:** change one thing.
-- **Celebrate small wins.**
+- **Numbers are tiny:** 10 videos is still early; look at which videos did relatively better, not absolute numbers.
+- **One viral video skews everything:** look at the median video, not the average.
+- **Can't decide:** change only one thing for the next 10 videos so you can see its effect.
+- **Want to quit:** finish the review first; the Keep, change or stop lesson in the Grow phase helps you decide calmly.
 
 ::: checklist 90-day review
 

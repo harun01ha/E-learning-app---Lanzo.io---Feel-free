@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help key moments for audience retention (9314415): audience retention report shows where viewers keep watching or leave; key moments include intro, top moments, spikes and dips. Interpretations and fixes are our guidance. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube Help key moments for audience retention (9314415): audience retention report shows where viewers keep watching or leave; key moments include intro, top moments, spikes and dips. Interpretations and fixes are our guidance. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Measure key moments for audience retention",
@@ -76,35 +76,48 @@ Looking only at the average view duration number. The graph shows **where** to f
 
 ## Do it, step by step
 
-::: step 1. Open the graph
-In Analytics, Engagement, choose a video.
+::: step 1. Open the retention graph
 
-**You know it worked when** the graph shows.
+1. In YouTube Studio, open Content, click the Analytics icon on your first video and open the Engagement tab.
+2. Find the audience retention graph and the key moments section (intro, top moments, dips).
+3. Open the video in a second tab so you can play the exact moments.
+
+**You know it worked when** the graph and your video are open side by side.
 :::
 
 ::: step 2. Name the shape
-Pick one of four shapes.
 
-**You know it worked when** a shape is written.
+1. Look at the first 30 seconds: what percentage is left at 0:30? For example "62% at 0:30".
+2. Find the biggest dip after the intro and any spike; hover to see the exact timestamp.
+3. Match each one to a shape in this lesson's table: intro drop, dip, spike or slow slide.
+
+**You know it worked when** you've written 3 moments with timestamps and a shape name for each.
 :::
 
-::: step 3. Compare
-Open Relative retention if available.
+::: step 3. Watch the moments
 
-**You know it worked when** you see above or below typical.
+1. Play 15 seconds before each dip and ask what changed: a slow explanation, a repeated point, a boring visual.
+2. Play the spike and note why viewers rewatched: a surprise, a clear diagram, a funny line.
+3. Compare with your average in Analytics, Content, Last 90 days, average percentage viewed.
+
+**You know it worked when** each moment has a one-line reason next to it.
 :::
 
-::: step 4. Write a rule
-Turn it into a rule.
+::: step 4. Write a rule for the next video
 
-**You know it worked when** one rule is written.
+1. Turn each reason into a rule, for example "Hook under 20 seconds, no channel intro" or "Cut any section over 90 seconds without a new visual".
+2. Add the rules to your script and editing checklist.
+3. Check the same moments on your next video to see if the rule helped.
+
+**You know it worked when** two or three new rules are in your script or editing checklist.
 :::
 
 ## If something goes wrong
 
-- **Graph flat:** the video is short.
-- **Little data:** wait.
-- **Apply rules to the next video.**
+- **Graph not showing:** the video needs enough views; wait a few days or check a video with more views.
+- **Retention above 100% at a point:** people rewatched that moment; treat it as a spike.
+- **Big drop at the very end:** normal; keep endings short and add the end screen in the last 20 seconds.
+- **Every video drops fast at the start:** cut the intro and start with the strongest promise from the title.
 
 ::: checklist Retention review
 

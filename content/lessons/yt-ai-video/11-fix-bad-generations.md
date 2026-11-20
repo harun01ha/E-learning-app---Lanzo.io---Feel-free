@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Gemini Omni docs: request 'single continuous shot' to avoid extra cuts; give exact on-screen words; keep edit prompts simple with 'Keep everything else the same'; negative statements in plain words; safety filters vary by region. Flow: edits up to 3 conversational turns; History panel. Higgsfield: Edit Video for regional changes; 'May contain protected content' block fixed by removing real faces or copyrighted IP; failed generations usually refunded; avoid conflicting settings; consistency drops past about 30 s. Troubleshooting table is ours, based on these guides. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Gemini Omni docs: request 'single continuous shot' to avoid extra cuts; give exact on-screen words; keep edit prompts simple with 'Keep everything else the same'; negative statements in plain words; safety filters vary by region. Flow: edits up to 3 conversational turns; History panel. Higgsfield: Edit Video for regional changes; 'May contain protected content' block fixed by removing real faces or copyrighted IP; failed generations usually refunded; avoid conflicting settings; consistency drops past about 30 s. Troubleshooting table is ours, based on these guides. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Google AI Studio: Generate and edit videos with Gemini Omni Flash",
@@ -68,31 +68,46 @@ When a fix works, write it in your prompt library ("Hands: always medium shot, h
 ## Do it, step by step
 
 ::: step 1. Name the problem
-Look at the bad clip and match it to a row in the troubleshooting table.
+
+1. Watch the bad clip and match it to a row in this lesson's troubleshooting table (for example warped hands, extra cuts, wrong style).
+2. Write the problem and the likely cause.
+3. Check whether the clip is otherwise good.
 
 **You know it worked when** you wrote the problem and likely cause.
 :::
 
 ::: step 2. Choose edit, regenerate or change the shot
-Use the three-step rule from the lesson.
+
+1. Small problem in a good clip: edit it.
+2. Big problem from an unclear prompt: fix one thing and regenerate at draft quality.
+3. Failed twice with good prompts: change the shot (wider, simpler, from behind, a still with motion or stock).
 
 **You know it worked when** you picked one action.
 :::
 
 ::: step 3. Make one change
-Change one thing in the prompt or use the edit tool with "Change only X. Keep everything else the same."
+
+1. Change one thing in the prompt, or use the edit tool with "Change only X. Keep everything else the same."
+2. In Flow, refine over up to 3 rounds.
+3. Generate at draft quality.
 
 **You know it worked when** a new draft clip is made.
 :::
 
 ::: step 4. Rescue in the editor
-Trim, slow, cover, crop or colour match to hide small flaws.
+
+1. Trim the bad seconds, slow the clip, crop or cover the flaw with text or a graphic.
+2. Colour match to nearby clips.
+3. Watch at full speed.
 
 **You know it worked when** the flaw is no longer visible.
 :::
 
 ::: step 5. Write a note
-Add the fix to a notes file for future prompts.
+
+1. Add the problem and fix to a notes file.
+2. Add the prompt that worked.
+3. Read the notes before your next video.
 
 **You know it worked when** the note is saved.
 :::
@@ -101,6 +116,8 @@ Add the fix to a notes file for future prompts.
 
 - **Failed twice:** change the shot.
 - **Credits drain:** stop and use stock or an image.
+- **Hands look wrong:** frame wider or from behind.
+- **Text garbled:** remove it and add text in the editor.
 
 ::: callout tip
 Look at a failed clip frame by frame before regenerating. Often only the last second is broken, and you can simply trim it.

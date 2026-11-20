@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Channel memberships eligibility and revenue share per YouTube Help (7636690). Check current eligibility thresholds. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Channel memberships eligibility and revenue share per YouTube Help (7636690). Check current eligibility thresholds. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Channel memberships",
@@ -41,34 +41,47 @@ Thank members by name (with permission) in a monthly post. Feeling seen keeps pe
 ## Do it, step by step
 
 ::: step 1. Check eligibility
-In Earn see Memberships.
 
-**You know it worked when** you know yes or no.
+1. In YouTube Studio, Earn, look for the Memberships tab.
+2. Memberships unlock at the first Partner Program level in available countries, and not for made-for-kids channels.
+3. Check your channel has regular commenters; memberships need a loyal core.
+
+**You know it worked when** you know if Memberships are available to you.
 :::
 
 ::: step 2. Write three perks
-Pick simple perks.
 
-**You know it worked when** three perks are listed.
+1. Choose 3 perks you can deliver every month without stress, for example early access, a member-only bonus video, and your research notes.
+2. Write how many hours per month each takes.
+3. Keep the total under 2 to 3 hours a month.
+
+**You know it worked when** 3 perks with hours are written.
 :::
 
 ::: step 3. Set a price
-Choose a level.
 
-**You know it worked when** the price is saved.
+1. Start with 1 level at about $2.99 to $4.99 a month.
+2. Check what similar channels charge.
+3. Add a second level only when the first has steady members.
+
+**You know it worked when** your level and price are chosen.
 :::
 
 ::: step 4. Announce
-Post in the Community tab.
 
-**You know it worked when** the post is live.
+1. In Earn, Memberships, set up the level, perks, badges and welcome message, then launch.
+2. Mention it in your next video and in a community post.
+3. Thank new members in a monthly post.
+
+**You know it worked when** the Join button appears on your channel.
 :::
 
 ## If something goes wrong
 
-- **Not eligible:** reach the threshold.
-- **Perks too heavy:** simplify.
-- **Deliver what you promise.**
+- **Tab missing:** check eligibility and your country.
+- **Few members:** that's normal; a small number of members is common.
+- **Perks too much work:** cut a perk now, before more members join.
+- **Member complaints:** reply quickly and fix what you promised.
 
 ::: checklist Memberships
 

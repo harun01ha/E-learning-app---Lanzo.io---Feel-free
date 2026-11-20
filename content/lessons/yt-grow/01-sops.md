@@ -3,12 +3,12 @@ slug: yt-sops
 title: "Your process as a checklist (SOPs)"
 summary: Turn the way you make a video into written step-by-step checklists (standard operating procedures), so you work faster, make fewer mistakes and can later hand steps to someone else.
 outcome: You have a written SOP for each stage of making a video, based on what you actually do.
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "SOP approach is common business practice and appears in the 2026 course transcript Harun supplied (team-based automation); written in our own words. Content of each SOP links to earlier phases of this route. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "SOP approach is common business practice and appears in the 2026 course transcript Harun supplied (team-based automation); written in our own words. Content of each SOP links to earlier phases of this route. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -64,34 +64,47 @@ Writing SOPs for how you **wish** you worked. Write what you actually do, then i
 ## Do it, step by step
 
 ::: step 1. List your processes
-Write each repeated task, such as script, edit and upload.
 
-**You know it worked when** a list exists.
+1. Write every stage of making one video in order: idea, research, script, voice, visuals, edit, thumbnail, upload, after-upload.
+2. Next to each, note how long it takes you now, for example "Script: 3 hours".
+3. Mark the 2 stages that take the most time; they're the first SOPs to write.
+
+**You know it worked when** a list of stages with hours per stage is written.
 :::
 
 ::: step 2. Write one SOP
-Write the steps for one task in numbers.
 
-**You know it worked when** one SOP is written.
+1. Pick the longest stage and record your screen (OBS or Loom free) while you do it for your next video.
+2. Turn the recording into numbered steps in a Google Doc: the tool, each click, the settings, and what "done" looks like, for example "Export: 1080p, MP4, 30 fps, file name date_title.mp4".
+3. Add 2 good examples (links to finished work) and a list of common mistakes.
+
+**You know it worked when** one SOP doc with numbered steps, examples and mistakes exists.
 :::
 
 ::: step 3. Test it
-Ask someone to follow it.
 
-**You know it worked when** they finish without help.
+1. Follow the SOP yourself on the next video, word by word, without your memory.
+2. Fix any step that was missing or unclear.
+3. If you can, ask a friend to follow one part and note where they got stuck.
+
+**You know it worked when** someone could follow the SOP without asking you a question.
 :::
 
 ::: step 4. Store it
-Put SOPs in one folder.
 
-**You know it worked when** the folder exists.
+1. Create a folder SOPs in your channel's Google Drive with one doc per stage.
+2. Link the screen recording at the top of each doc.
+3. Add the date and a version number, and update it whenever the process changes.
+
+**You know it worked when** the SOP folder exists with your first SOP and its video link.
 :::
 
 ## If something goes wrong
 
-- **Too long:** shorten.
-- **Steps unclear:** add screenshots.
-- **Review every quarter.**
+- **SOP too long to follow:** split it into short sections with headings and a checklist at the end.
+- **Steps change often:** record a quick new video instead of rewriting the whole doc.
+- **Don't know where to start:** start with the upload SOP; it's the easiest to write.
+- **Helper still asks questions:** add their questions and your answers to the SOP.
 
 ::: checklist SOPs
 

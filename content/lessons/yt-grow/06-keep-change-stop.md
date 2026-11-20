@@ -3,12 +3,12 @@ slug: yt-keep-change-stop
 title: Keep, change or stop
 summary: Make a clear, honest decision about your channel's future at the end of the route, using your numbers, costs, time and enjoyment, and plan the next six months whichever way you decide.
 outcome: You've decided to keep going, change direction or stop, with a written six-month plan or a clean wrap-up.
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Decision framework is ours, building on the 90-day review (the Learn from your numbers phase) and monthly money check (the Get paid phase). Skills transfer to other routes (UGC creator, freelancing, digital products) per the course catalogue. No income claims. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Decision framework is ours, building on the 90-day review (the Learn from your numbers phase) and monthly money check (the Get paid phase). Skills transfer to other routes (UGC creator, freelancing, digital products) per the course catalogue. No income claims. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -58,34 +58,47 @@ Whatever you choose, tell your viewers in a short post. Loyal viewers appreciate
 ## Do it, step by step
 
 ::: step 1. Look at four things
-Collect views, subscribers, income and energy.
 
-**You know it worked when** the four are written.
+1. Results: views, watch hours and subscribers over the last 6 months, and the trend.
+2. Money: income minus costs from your money sheet.
+3. Time and energy: hours per week and how you feel about the work, from 1 to 10.
+
+**You know it worked when** you have the four answers (results, money, time, energy) written.
 :::
 
-::: step 2. Choose
-Pick keep, change or stop.
+::: step 2. Choose keep, change or stop
 
-**You know it worked when** the choice is written.
+1. Keep: numbers are growing and you enjoy it.
+2. Change: some videos work and others don't; change the topic, format or length towards what works.
+3. Stop: after 6 months of real effort there's no growth and you don't enjoy it.
+
+**You know it worked when** one choice is written with the reason.
 :::
 
 ::: step 3. Plan six months
-Write goals and the main change.
 
-**You know it worked when** a plan exists.
+1. Write the number of videos, the main change and one goal you control.
+2. Set reviews at month 3 and month 6.
+3. List what you'll stop doing to make time.
+
+**You know it worked when** a six-month plan with two review dates exists.
 :::
 
-::: step 4. If stopping
-Wrap up cleanly with a final video or archive.
+::: step 4. If stopping, wrap up cleanly
 
-**You know it worked when** the steps are done.
+1. Leave the videos up; they can keep earning and serve as a portfolio.
+2. Cancel paid tools and download your files, scripts and analytics.
+3. Write 5 lessons learned for your next project.
+
+**You know it worked when** tools are cancelled, files saved and lessons written.
 :::
 
 ## If something goes wrong
 
-- **Burnout:** take a break.
-- **Unclear data:** wait a month.
-- **Skills carry over.**
+- **Can't decide:** choose change, and test it for 10 videos.
+- **Feel like a failure:** you learned scripting, editing and analytics; list these skills.
+- **Others say keep going:** decide on your numbers and energy, not their opinions.
+- **Want to restart in a new niche:** reuse your SOPs and tools; you'll be faster.
 
 ::: checklist Route complete
 

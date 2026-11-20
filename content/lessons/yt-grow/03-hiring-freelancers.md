@@ -3,12 +3,12 @@ slug: yt-hiring-freelancers
 title: "Hiring editors, writers and voice artists: test tasks, fair pay, contracts and access"
 summary: Find freelancers on marketplaces like Upwork or OnlineJobs.ph, write a clear job post, run a paid test task, agree fair pay and a written contract, and give channel access safely with YouTube's permission roles.
 outcome: You have a job post, a paid test task, a contract checklist and a safe access plan ready for your first hire.
-estMinutes: 40
+estMinutes: 45
 difficulty: hard
 estCostText: "Platform fees vary; OnlineJobs.ph needs a paid plan to contact workers"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "OnlineJobs.ph plans (ecommerceparadise, data from OnlineJobs.ph 16 Sep 2026): Free $0 (post jobs, view applications, cannot contact or hire), Pro $69/month, Premium $99/month. Upwork client fees (hireinsouth, 2026): marketplace fee about 3-5% plus a contract initiation fee of $0.99-$14.99; freelancer fee 0-15%. YouTube channel permissions (9481328): Owner, Manager, Editor, Editor (Limited, no revenue), Subtitle editor, Viewer, Viewer (Limited); access without sharing Google credentials; invites expire after 30 days; Brand Accounts must migrate to channel permissions first. Test task, contract and fair-pay guidance are ours; employment status rules are general information. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "OnlineJobs.ph plans (ecommerceparadise, data from OnlineJobs.ph 16 Sep 2026): Free $0 (post jobs, view applications, cannot contact or hire), Pro $69/month, Premium $99/month. Upwork client fees (hireinsouth, 2026): marketplace fee about 3-5% plus a contract initiation fee of $0.99-$14.99; freelancer fee 0-15%. YouTube channel permissions (9481328): Owner, Manager, Editor, Editor (Limited, no revenue), Subtitle editor, Viewer, Viewer (Limited); access without sharing Google credentials; invites expire after 30 days; Brand Accounts must migrate to channel permissions first. Test task, contract and fair-pay guidance are ours; employment status rules are general information. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Add or remove access to your channel",
@@ -101,34 +101,47 @@ Hiring the cheapest applicant with no test task. You'll spend more time fixing t
 ## Do it, step by step
 
 ::: step 1. Write the job post
-Write what, when and pay.
 
-**You know it worked when** the post is saved.
+1. Write: what the channel is, the task, the length per video, how many videos a month, your budget, and the tools (for example CapCut or DaVinci Resolve).
+2. Link one example video and your style guide.
+3. Ask applicants to start their message with a code word, so you can see who read the post.
+
+**You know it worked when** the job post is ready with budget, examples and a code word.
 :::
 
 ::: step 2. Post it
-Post on a freelance site.
 
-**You know it worked when** applications arrive.
+1. Post on Upwork, Fiverr (search sellers), or creator job boards and communities.
+2. Shortlist 5 applicants whose portfolios look like your style and who used the code word.
+3. Check reviews and ask each for one similar past video.
+
+**You know it worked when** 5 shortlisted applicants are in a table with links.
 :::
 
 ::: step 3. Run a paid test
-Pay for one small task.
 
-**You know it worked when** you have a sample.
+1. Send the same small paid task to 2 or 3 people, for example a 2-minute section of your video, at their normal rate.
+2. Give the same files and SOP to all.
+3. Score each result on quality, deadline and communication from 1 to 5.
+
+**You know it worked when** each test result has a score.
 :::
 
-::: step 4. Agree and give access safely
-Use a short contract and share only the access needed.
+::: step 4. Agree terms and give access safely
 
-**You know it worked when** the contract is signed.
+1. Agree in writing: price per video, deadline, number of revisions, and that you own the finished work (work for hire).
+2. Share files through a shared Google Drive folder, not your account password.
+3. If they need YouTube Studio, add them under Settings, Permissions with the lowest role that works (for example Editor (limited) or Viewer).
+
+**You know it worked when** a written agreement exists and access is given through folders or Permissions only.
 :::
 
 ## If something goes wrong
 
-- **Sample poor:** thank them and test another.
-- **Asked for your password:** never share the main account.
-- **Not legal advice.**
+- **Too many applicants:** use the code word to filter.
+- **Test result poor:** pay them, thank them and don't hire; that's what the test is for.
+- **Freelancer asks for your password:** say no; use Permissions or shared folders.
+- **Missed deadlines:** agree a buffer of 2 days before your publish date and a backup person.
 
 ::: checklist Ready to hire
 

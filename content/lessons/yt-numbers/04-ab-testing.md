@@ -3,12 +3,12 @@ slug: yt-ab-testing
 title: Test titles and thumbnails with YouTube's A/B testing
 summary: Use YouTube Studio's built-in A/B testing to compare up to three titles, thumbnails or both, understand how YouTube picks the winner by watch time, and learn from every test.
 outcome: You've run (or prepared) your first A/B test and know how to read the result.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help A/B test titles and thumbnails (16391400): desktop YouTube Studio, advanced features required; test title only, thumbnail only, or both; up to 3 options; winner by watch time share (not CTR); if no clear winner, the first option is used; should finish within two weeks; small control group excluded; changing title or thumbnail during a test stops it; not available for Shorts, scheduled lives or premieres (until converted), made-for-kids, mature-audience or private videos. Testing advice is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube Help A/B test titles and thumbnails (16391400): desktop YouTube Studio, advanced features required; test title only, thumbnail only, or both; up to 3 options; winner by watch time share (not CTR); if no clear winner, the first option is used; should finish within two weeks; small control group excluded; changing title or thumbnail during a test stops it; not available for Shorts, scheduled lives or premieres (until converted), made-for-kids, mature-audience or private videos. Testing advice is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: A/B test titles and thumbnails",
@@ -77,34 +77,47 @@ Testing three almost identical thumbnails. You'll get "no clear winner" and lear
 ## Do it, step by step
 
 ::: step 1. Choose what to test
-Pick a thumbnail or title.
 
-**You know it worked when** one element is chosen.
+1. Pick a long video (not a Short) that gets steady impressions, at least a few hundred a week.
+2. Decide one thing: thumbnail only, title only, or title and thumbnail together.
+3. Make 2 to 3 options that are really different, for example a close-up object vs a map, not two shades of the same colour.
+
+**You know it worked when** you have 2 or 3 clearly different options saved for one video.
 :::
 
-::: step 2. Start a test
-Open the video and click Test and compare.
+::: step 2. Start the test
 
-**You know it worked when** the test shows running.
+1. On a computer in YouTube Studio, open Content, click the video's title, then Test and compare (near the thumbnail or title).
+2. Upload or type your options and click Done, then Save.
+3. Check you have advanced features; tests aren't available for made-for-kids, mature-audience or private videos.
+
+**You know it worked when** the video's Details page shows the test as running.
 :::
 
-::: step 3. Wait
-Let it finish.
+::: step 3. Wait for the result
 
-**You know it worked when** a result shows.
+1. Don't change anything else on the video while the test runs; it can take days to 2 weeks.
+2. YouTube picks the winner by watch time share, not only clicks.
+3. If it says inconclusive, the options performed about the same.
+
+**You know it worked when** the test shows Winner, Preferred or Inconclusive.
 :::
 
-::: step 4. Learn
-Write the lesson in your log.
+::: step 4. Learn from it
 
-**You know it worked when** a log line exists.
+1. Write the result in your tracking sheet: which option won and by how much.
+2. Write one lesson, for example "Objects close-up beat maps" or "Question titles beat statements".
+3. Use that lesson on your next 3 thumbnails, then test again.
+
+**You know it worked when** one lesson from the test is written in your thumbnail checklist.
 :::
 
 ## If something goes wrong
 
-- **Option missing:** check eligibility.
-- **No clear winner:** keep either.
-- **One change at a time.**
+- **Test and compare button missing:** you need advanced features and a computer; it's not in the phone app.
+- **Test ended inconclusive:** make the options more different next time.
+- **Not enough impressions:** test on your best-performing video, not a new small one.
+- **Winner has fewer clicks:** that's fine; it won on watch time, which matters more.
 
 ::: checklist A/B testing
 

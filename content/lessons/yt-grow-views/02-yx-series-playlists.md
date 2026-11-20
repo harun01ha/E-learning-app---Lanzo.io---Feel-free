@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Playlist and series features per YouTube Help. Check the series playlist option still exists in Studio. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Playlist and series features per YouTube Help. Check the series playlist option still exists in Studio. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Create and manage playlists",
@@ -40,34 +40,47 @@ Check which playlists bring the most watch time in Analytics. Promote those play
 ## Do it, step by step
 
 ::: step 1. Pick a series idea
-Choose a topic that can have 5 or more episodes.
 
-**You know it worked when** the series idea is written.
+1. Look at your best 3 videos and find a theme that could have 5 or more episodes, for example "Lost cities".
+2. Check other channels' series in your niche for proof that viewers binge them.
+3. Write the series name and promise in one line.
+
+**You know it worked when** one series name and its promise are written.
 :::
 
 ::: step 2. Name the episodes
-Write the titles.
 
-**You know it worked when** five titles exist.
+1. List 5 to 8 episode titles with a clear order.
+2. Make each work alone but end with a link to the next one.
+3. Add them to your calendar.
+
+**You know it worked when** 5 to 8 episodes are listed with dates.
 :::
 
 ::: step 3. Create the playlist
-In Studio open Content, Playlists, New playlist.
 
-**You know it worked when** the playlist exists.
+1. In YouTube Studio, open Content, Playlists, and click New playlist with the series name.
+2. Write a playlist description with search words.
+3. Add it to your channel home page in Customization, Layout.
+
+**You know it worked when** the playlist is on your channel home page.
 :::
 
-::: step 4. Add a end screen link to the next one
-Add an end screen element.
+::: step 4. Link the next episode
 
-**You know it worked when** the next video is linked.
+1. In each episode's end screen, add the next episode or the playlist.
+2. Say "next episode" in the last 15 seconds.
+3. Add a card at the point where you mention the earlier episode.
+
+**You know it worked when** each episode's end screen points to the next.
 :::
 
 ## If something goes wrong
 
-- **Series loses viewers:** shorten.
-- **Order confusing:** number them.
-- **Review stats monthly.**
+- **Series episode flops:** check if it works alone; the title must not need the earlier episode.
+- **Playlist not showing:** it must be public and added in Layout.
+- **Viewers skip episodes:** that's fine; each should stand alone.
+- **Run out of episodes:** end the season and start another series.
 
 ::: checklist Series and playlists
 

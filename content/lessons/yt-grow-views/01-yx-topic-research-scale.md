@@ -3,12 +3,12 @@ slug: yx-topic-research-scale
 title: "Topic research at scale"
 summary: "Build a topic bank of 50 proven ideas so you never start a week without a plan."
 outcome: "You have a scored topic bank of at least 50 ideas."
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Research methods are ours. YouTube search autocomplete and the Research tab in Studio Analytics. Check the Research tab is still in Studio. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Research methods are ours. YouTube search autocomplete and the Research tab in Studio Analytics. Check the Research tab is still in Studio. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Traffic sources in YouTube Analytics",
@@ -50,34 +50,47 @@ Copying a successful video's title and script is not research. Take the topic an
 ## Do it, step by step
 
 ::: step 1. Find proven topics
-Search your niche on YouTube and note videos with views far above the channel average.
 
-**You know it worked when** ten topics are listed.
+1. Find 10 channels in your niche. On each, open Videos, sort by Popular, and copy the top 10 titles into a sheet.
+2. Check your own Analytics, Research tab (Inspiration) for what your viewers search.
+3. Add questions from your comments sheet. Aim for at least 50 ideas.
+
+**You know it worked when** a topic bank sheet has 50 or more ideas with a source for each.
 :::
 
 ::: step 2. Score each idea
-Score demand, competition and fit.
 
-**You know it worked when** every idea has a score.
+1. Score 1 to 5 on three things: proof (did it get views on other channels?), fit (does it match your angle?), ease (can you make it with your tools?).
+2. Add the three scores for a total out of 15.
+3. Sort by total.
+
+**You know it worked when** every idea has a score out of 15.
 :::
 
 ::: step 3. Pick the top three
-Choose the three highest.
 
-**You know it worked when** three are chosen.
+1. Pick the top 3 ideas, but skip any that copy a single video too closely.
+2. Write your own angle for each, for example "the engineering view" instead of "the history view".
+3. Draft a title for each.
+
+**You know it worked when** 3 ideas have an angle and a draft title.
 :::
 
 ::: step 4. Add them to the calendar
-Add dates.
 
-**You know it worked when** they are scheduled.
+1. Put the 3 ideas into your content calendar with dates.
+2. Refill the topic bank every month by 10 ideas.
+3. Re-score ideas older than 3 months.
+
+**You know it worked when** the calendar shows the 3 new videos and a monthly refill reminder.
 :::
 
 ## If something goes wrong
 
-- **All scores similar:** pick by interest.
-- **Too competitive:** narrow the topic.
-- **Re-score monthly.**
+- **All ideas score low:** look at adjacent niches your viewers also watch (Analytics, Audience).
+- **Topics feel copied:** change the angle, format or depth, not just the title.
+- **Too many ideas:** score only, don't plan; the top 3 are enough for now.
+- **Research tab empty:** it needs enough viewers; use your comments and competitor research.
 
 ::: checklist Topic bank
 

@@ -3,12 +3,12 @@ slug: yx-collaborations
 title: "Collaborations with other channels"
 summary: "Find channels that share your viewers and make videos together that help both sides."
 outcome: "You have a list of 10 collaboration partners and sent your first pitch."
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Collaboration approach is ours. Collab feature availability changes; check YouTube Studio. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Collaboration approach is ours. Collab feature availability changes; check YouTube Studio. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Traffic sources in YouTube Analytics",
@@ -44,34 +44,47 @@ Agree in writing who uploads what, when, and how each links to the other. Keep i
 ## Do it, step by step
 
 ::: step 1. Find partners
-List 10 channels of a similar size.
 
-**You know it worked when** a list exists.
+1. List 10 channels in your niche or a close niche, about your size (between half and twice your subscribers).
+2. Check they make similar quality and their audience would like your videos.
+3. Find their business email on their channel page.
+
+**You know it worked when** 10 partner channels with emails are listed.
 :::
 
 ::: step 2. Write a short pitch
-Write a short message with the idea.
 
-**You know it worked when** a pitch is ready.
+1. In 5 sentences: who you are, which video of theirs you liked, the collab idea, what they get, and your best video link.
+2. Ideas for faceless channels: a shared topic where each makes one half, a guest script segment, or recommending each other's videos.
+3. Keep it short and specific.
+
+**You know it worked when** a pitch template is ready.
 :::
 
 ::: step 3. Send it
-Send to three channels.
 
-**You know it worked when** three messages are sent.
+1. Send 3 to 5 personal pitches, not copy and paste.
+2. Note the date in your list.
+3. Follow up once after 7 to 10 days.
+
+**You know it worked when** pitches are sent and dated.
 :::
 
 ::: step 4. Plan the collab
-Agree on the format.
 
-**You know it worked when** the plan is written.
+1. Agree the topic, dates, who uploads what, and how each links the other.
+2. Put it in writing in an email.
+3. After publishing, compare subscribers gained from the collab video.
+
+**You know it worked when** a collab plan is agreed in writing.
 :::
 
 ## If something goes wrong
 
-- **No reply:** try others.
-- **Mismatched audiences:** drop.
-- **Be honest about size.**
+- **No replies:** try smaller channels or improve your best video link.
+- **Partner much bigger:** offer something specific they need, like research or a script.
+- **Collab brought few views:** audiences may not overlap; pick closer niches next time.
+- **Partner misses dates:** agree a deadline with a buffer.
 
 ::: checklist Collaborations
 

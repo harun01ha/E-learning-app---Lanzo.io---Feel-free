@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Google Flow (Flow Help 16526234, 7 Nov 2026): current video models Omni Flash 1.2 (360p 1 cr/s, 720p 3 cr/s, up to 10 s free / 15 s subscribers, extend subscribers only) and Veo 3.1 Lite (4/6/8 s 720p, 10 cr; 5 for Ultra); Veo 3.1 Fast, Veo 3.1 Quality and Omni Flash 1.1 retire 5 Dec 2026; Veo Extend retired 5 Nov 2026; Nano Banana Pro default image model. Higgsfield (pricing explained 24 Oct 2026; aliteq Kling vs Seedance 7 Nov 2026; Higgsfield model ranking 20 Oct 2026, vendor source): Kling 3.0 720p 1.5 cr/s sound off, 2 cr/s with sound, up to 15 s, multi-shot; Seedance 2.5 480p 3 cr/s, 720p 7 cr/s, 1080p 16 cr/s, up to 30 s, needs Plus plan; Veo 3 Fast 8 s 720p ~22 cr; WAN multi-character long takes; Grok Imagine talking stills. Sora discontinued (OpenAI). Benchmarks: Tech Insider (Oct 2026) placed Gemini Omni Flash first on the Artificial Analysis video board in late Sep 2026. Strength summaries are reported, not our tests. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Google Flow (Flow Help 16526234, 7 Nov 2026): current video models Omni Flash 1.2 (360p 1 cr/s, 720p 3 cr/s, up to 10 s free / 15 s subscribers, extend subscribers only) and Veo 3.1 Lite (4/6/8 s 720p, 10 cr; 5 for Ultra); Veo 3.1 Fast, Veo 3.1 Quality and Omni Flash 1.1 retire 5 Dec 2026; Veo Extend retired 5 Nov 2026; Nano Banana Pro default image model. Higgsfield (pricing explained 24 Oct 2026; aliteq Kling vs Seedance 7 Nov 2026; Higgsfield model ranking 20 Oct 2026, vendor source): Kling 3.0 720p 1.5 cr/s sound off, 2 cr/s with sound, up to 15 s, multi-shot; Seedance 2.5 480p 3 cr/s, 720p 7 cr/s, 1080p 16 cr/s, up to 30 s, needs Plus plan; Veo 3 Fast 8 s 720p ~22 cr; WAN multi-character long takes; Grok Imagine talking stills. Sora discontinued (OpenAI). Benchmarks: Tech Insider (Oct 2026) placed Gemini Omni Flash first on the Artificial Analysis video board in late Sep 2026. Strength summaries are reported, not our tests. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Google Flow Help: Manage your Flow credits",
@@ -92,40 +92,57 @@ Strengths above come from published tests and Higgsfield's own guides, not our o
 
 ## Do it, step by step
 
-::: step 1. Pick three shots
-From your script choose three typical shots: an atmosphere shot, an action shot and a close-up.
+::: step 1. Pick three typical shots
 
-**You know it worked when** three shots are written down.
+1. From your key moments list, pick 3 shots that show up often in your videos: one atmosphere shot, one action shot and one close-up.
+2. Write each in one sentence, for example "close-up of a bronze coin turning on a wooden table".
+3. These are your test shots for every model.
+
+**You know it worked when** three test shots are written down.
 :::
 
 ::: step 2. Write one prompt per shot
-Use the formula in the next lesson or a short version. Save the prompts in a document.
 
-**You know it worked when** three prompts are saved.
+1. Use the 9-part formula from the next lesson, or a short version: subject, action, setting, camera, lighting, style.
+2. Save the 3 prompts in a document called Model test.
+3. Use exactly the same prompt in every model so the test is fair.
+
+**You know it worked when** three prompts are saved and won't change during the test.
 :::
 
 ::: step 3. Run each in two or three models
-At draft quality (low resolution, one output) run every prompt in the models you can access.
 
-**You know it worked when** you have 6 to 9 clips named by model and shot.
+1. In the tool(s) you can access, run every prompt at draft quality: low resolution (360p or 480p), one output, short length.
+2. Note the credits each clip cost.
+3. Download and name each clip by model and shot, for example kling_closeup.mp4.
+
+**You know it worked when** you have 6 to 9 clips, each named by model and shot.
 :::
 
 ::: step 4. Score the clips
-In a table score each clip 1 to 5 on matching the prompt, looking natural, fitting your style and cost. Add the totals.
 
-**You know it worked when** one model has the highest total.
+1. Make a table with one row per clip and columns: matches the prompt, looks natural, fits your style, cost. Score each 1 to 5.
+2. Watch each clip twice, once at full size and once small on your phone.
+3. Add the totals per model.
+
+**You know it worked when** one model has the highest total score.
 :::
 
-::: step 5. Choose main and backup
-Write one main model and one backup in your brand style page.
+::: step 5. Choose a main and a backup model
 
-**You know it worked when** two models are named.
+1. Write the top model as your main model and the second as backup.
+2. Add them to your brand style page with the resolution and settings you used.
+3. Plan to re-run this test every 3 to 6 months, because models change fast.
+
+**You know it worked when** two models are named on your style page with a retest date.
 :::
 
 ## If something goes wrong
 
 - **Results look similar:** choose the cheaper model.
-- **A model is not available in your country:** check the current list in the tool.
+- **A model isn't available in your country:** check the current list in the tool and use another.
+- **One model wins only on one shot type:** use it for that shot type and the main model for the rest.
+- **Credits ran out mid-test:** finish the test the next day with free credits; don't skip shots.
 
 ::: callout tip
 Start in Google Flow with the free daily credits. Only add Higgsfield when you need something Flow can't do well for your shots.

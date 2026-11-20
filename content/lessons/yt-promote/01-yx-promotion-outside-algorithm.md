@@ -3,12 +3,12 @@ slug: yx-promotion-outside-algorithm
 title: "How channels get promoted outside the algorithm"
 summary: "Learn the ways to bring viewers to your channel besides waiting for YouTube to recommend you."
 outcome: "You have chosen two promotion channels to test for the next month."
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Promotion options overview is ours. External traffic shows in the Traffic sources report. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Promotion options overview is ours. External traffic shows in the Traffic sources report. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Traffic sources in YouTube Analytics",
@@ -42,34 +42,47 @@ Never buy views, subscribers or likes from sellers. It breaks YouTube's fake eng
 ## Do it, step by step
 
 ::: step 1. List the ways
-Write the options.
 
-**You know it worked when** a list exists.
+1. Write the options from this lesson: community posts and Shorts, sharing in online communities, shout-out swaps, a viewer newsletter, and a small Google Ads test.
+2. Next to each, write the cost (time or money) per month.
+3. Mark which ones fit your niche, for example history forums or study groups.
+
+**You know it worked when** a list of promotion ways with costs is written.
 :::
 
 ::: step 2. Pick two
-Choose two.
 
-**You know it worked when** two are chosen.
+1. Pick 2 that cost little and fit your audience.
+2. Write a simple goal for each, for example "50 views from Reddit" or "30 newsletter sign-ups".
+3. Pick one video to promote that already has good retention.
+
+**You know it worked when** 2 ways, goals and one video are chosen.
 :::
 
 ::: step 3. Run them for two weeks
-Do a small test.
 
-**You know it worked when** results are noted.
+1. Do each one at least 3 times in 2 weeks.
+2. Use links with a tag you can track, or check Analytics, Traffic source, External.
+3. Note time spent.
+
+**You know it worked when** you've done each way 3 times and logged it.
 :::
 
 ::: step 4. Keep what works
-Drop the rest.
 
-**You know it worked when** one remains.
+1. Compare views, subscribers and time for each.
+2. Keep the one with the best result per hour.
+3. Drop the other or try a new one next month.
+
+**You know it worked when** one way is kept and written into your routine.
 :::
 
 ## If something goes wrong
 
-- **No traffic:** change the place.
-- **Spammy:** stop.
-- **Follow platform rules.**
+- **No external views:** the post may not have fit the community; lead with value, not a link.
+- **Takes too long:** set a 30-minute weekly limit.
+- **Removed for self-promotion:** read the rules and follow their sharing days.
+- **Views but no subscribers:** promote your best series, not single videos.
 
 ::: checklist Promotion plan
 

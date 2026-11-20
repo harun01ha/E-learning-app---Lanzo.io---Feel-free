@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Income mix is our guideline; no earnings are promised. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Income mix is our guideline; no earnings are promised. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube channel monetization policies",
@@ -40,34 +40,47 @@ If all your money comes from YouTube ads, a policy change, a strike or a slow mo
 ## Do it, step by step
 
 ::: step 1. Make the income map
-List each source and its share.
 
-**You know it worked when** a table exists.
+1. List every income source from your money sheet for the last 6 months: ads, memberships, affiliates, sponsors, products.
+2. Write the percentage each makes of the total.
+3. Draw it as a simple pie chart in Google Sheets.
+
+**You know it worked when** an income map with percentages exists.
 :::
 
 ::: step 2. Find the risk
-Note any source above 60 percent.
 
-**You know it worked when** the risk is written.
+1. If one source is more than 70% of income, that's a risk.
+2. Note what would happen if it dropped by half.
+3. Write the main risk in one sentence.
+
+**You know it worked when** the main risk is written.
 :::
 
 ::: step 3. Pick one new source
-Choose one to add.
 
-**You know it worked when** one is chosen.
+1. Choose the next source that fits your audience, for example affiliates for a tools niche or a digital product for an education niche.
+2. Pick one, not three.
+3. Write the first small step.
+
+**You know it worked when** one new source and its first step are written.
 :::
 
 ::: step 4. Set a date
-Add a calendar date.
 
-**You know it worked when** the date is saved.
+1. Put the first step in your calendar within 30 days.
+2. Review the income map every 6 months.
+3. Goal example: no source above 60% within a year.
+
+**You know it worked when** the first step and the review date are in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Too slow:** add one source a quarter.
-- **Too thin:** focus.
-- **Review yearly.**
+- **All income from ads:** start with affiliate links on top videos; it's the fastest to add.
+- **New source earns little:** give it 3 to 6 months.
+- **Too many sources to manage:** keep 3 that work and drop the rest.
+- **Income falls overall:** focus on videos first; income follows views.
 
 ::: checklist Income
 

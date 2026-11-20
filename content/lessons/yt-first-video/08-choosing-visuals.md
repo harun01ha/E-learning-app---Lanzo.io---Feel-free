@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Decision guide is ours. AI label rules from YouTube Help 14328491; Google Flow free daily credits 50 and Omni Flash 720p costs 3 credits per second (Flow Help 16526234); visuals pacing guideline (a new visual every 3 to 8 seconds) is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Decision guide is ours. AI label rules from YouTube Help 14328491; Google Flow free daily credits 50 and Omni Flash 720p costs 3 credits per second (Flow Help 16526234); visuals pacing guideline (a new visual every 3 to 8 seconds) is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Disclosing use of altered or synthetic content",
@@ -66,40 +66,56 @@ So for most faceless videos: **many AI images with gentle motion, a few AI video
 ## Do it, step by step
 
 ::: step 1. List your script lines
-Open the two-column script and number the lines.
+
+1. Open the two-column script (words on the left, visuals on the right).
+2. Number every line, for example 1 to 85.
+3. Leave the visual column empty for now.
 
 **You know it worked when** every line has a number.
 :::
 
 ::: step 2. Choose a type for each line
-Use the decision guide: real material first, graphics for numbers and places, AI images and clips only when nothing real exists. Write the type next to each line.
 
-**You know it worked when** every line has one visual type.
+1. Use the decision guide: real material first (stock, screen recordings, public domain), graphics for numbers and places, AI images and clips only when nothing real exists.
+2. Write the type next to each line: S (stock), R (recording), G (graphic), AI-I (AI image) or AI-V (AI video).
+3. Aim for a visual change every 5 to 8 seconds.
+
+**You know it worked when** every line has a visual type.
 :::
 
 ::: step 3. Count the types
-Count lines per type in a small table.
+
+1. Make a small table with one row per type and the number of lines.
+2. Example: S 30, R 10, G 25, AI-I 15, AI-V 5.
+3. If AI-V is more than about 10% of lines, look for real or graphic options.
 
 **You know it worked when** you can see how many AI lines you need.
 :::
 
 ::: step 4. Estimate the AI budget
-Multiply AI video seconds by the credits per second shown in the tool. For example 20 seconds at 3 credits is 60 credits.
 
-**You know it worked when** you have a number of credits.
+1. Estimate seconds of AI video, for example 5 lines of 4 seconds = 20 seconds.
+2. Multiply by the credits per second shown in the tool, for example 20 seconds at 3 credits = 60 credits.
+3. Add retries (2 to 3 times while learning).
+
+**You know it worked when** you have a number of credits with retries.
 :::
 
 ::: step 5. Plan the labels
-Mark AI lines that need an on-screen illustration label or the YouTube AI label.
 
-**You know it worked when** each realistic AI line is marked.
+1. Mark AI lines that could look real to a viewer.
+2. Plan an on-screen "AI illustration" label for those, and the YouTube altered content label at upload.
+3. Note it in your AI rules check.
+
+**You know it worked when** each realistic AI line is marked for a label.
 :::
 
 ## If something goes wrong
 
 - **Too many AI clips:** replace some with graphics or stock.
-- **A visual may mislead:** add an on-screen label.
-- **Budget too high:** use AI images with a slow zoom.
+- **A visual may mislead:** add an on-screen label or choose a real source.
+- **Budget too high:** use AI images with a slow zoom instead of AI video.
+- **Can't find stock for a line:** use a simple Canva graphic with the key words.
 
 ::: callout mistake
 Making an entire video from AI clips because it looks impressive. It costs far more, takes longer, and viewers of many niches trust real footage more.

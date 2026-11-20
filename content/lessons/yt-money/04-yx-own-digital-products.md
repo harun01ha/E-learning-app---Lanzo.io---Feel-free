@@ -3,12 +3,12 @@ slug: yx-own-digital-products
 title: "Your own digital products"
 summary: "Create a simple digital product your viewers want, and sell it from your videos."
 outcome: "You have validated and outlined your first digital product."
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Free to low cost
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Product ideas and validation method are ours. Digital sales to EU buyers may need VAT handling; many platforms collect it for you. Check your selling platform. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Product ideas and validation method are ours. Digital sales to EU buyers may need VAT handling; many platforms collect it for you. Check your selling platform. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "European Commission: VAT on digital services (OSS)",
@@ -48,34 +48,47 @@ Don't build for months before asking anyone. A small, quick product that sells t
 ## Do it, step by step
 
 ::: step 1. Pick an idea
-Choose one product for your viewers.
 
-**You know it worked when** one is chosen.
+1. Look at your comments sheet for repeated requests, for example "Is there a PDF of this timeline?".
+2. List 3 product ideas that fit your best videos.
+3. Pick the one you could make in 1 to 2 weeks.
+
+**You know it worked when** one product idea is chosen.
 :::
 
-::: step 2. Validate
-Ask viewers if they would buy.
+::: step 2. Validate it
 
-**You know it worked when** you have replies.
+1. Run a community post poll or ask in a pinned comment.
+2. Set a target, for example 30 yes votes or 10 email sign-ups to a waiting list.
+3. Check similar products on Etsy or Gumroad and their prices.
+
+**You know it worked when** the idea passes your target.
 :::
 
 ::: step 3. Build a small version
-Make the first version.
 
-**You know it worked when** a file exists.
+1. Make version 1 in Canva, Google Sheets or Notion.
+2. Ask 3 viewers to try it for free and give feedback.
+3. Fix the biggest issues only.
+
+**You know it worked when** version 1 is finished and 3 people tested it.
 :::
 
 ::: step 4. Sell it
-Add a link in the description.
 
-**You know it worked when** the link works.
+1. Upload to Gumroad, Payhip or Lemon Squeezy and set a price, for example $9.
+2. Mention it in a related video and pin the link.
+3. Track sales and refunds monthly in your money sheet.
+
+**You know it worked when** the product page is live and linked.
 :::
 
 ## If something goes wrong
 
-- **No buyers:** ask why.
-- **Support questions:** write an FAQ.
-- **Check refund rules.**
+- **No sales:** mention it in the video, not only in the description, and add a preview.
+- **Refund requests:** read the reason and fix the product.
+- **VAT confusion:** use a platform that acts as merchant of record.
+- **Building takes too long:** cut it to the smallest useful version.
 
 ::: checklist Product
 

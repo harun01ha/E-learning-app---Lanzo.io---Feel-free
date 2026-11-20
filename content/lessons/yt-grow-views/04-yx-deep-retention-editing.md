@@ -3,12 +3,12 @@ slug: yx-deep-retention-editing
 title: "Deep retention editing"
 summary: "Use your retention graph to find where viewers leave, and edit future videos to keep them."
 outcome: "You have reviewed three retention graphs and written your own editing rules."
-estMinutes: 35
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Key moments for audience retention per YouTube Help (9314415). Editing rules are ours. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Key moments for audience retention per YouTube Help (9314415). Editing rules are ours. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Measure key moments for audience retention",
@@ -40,35 +40,48 @@ YouTube recommends videos that people keep watching. Small edits that stop peopl
 
 ## Do it, step by step
 
-::: step 1. Open the retention graph
-In Studio open Analytics, Content, a video, Engagement.
+::: step 1. Open the retention graphs
 
-**You know it worked when** the graph shows.
+1. Open 3 recent videos in YouTube Studio, Analytics, Engagement.
+2. Note retention at 0:30, at the middle and at the end for each.
+3. Note your channel's average % viewed for comparison.
+
+**You know it worked when** a table has retention at 0:30, middle and end for 3 videos.
 :::
 
 ::: step 2. Find the dips
-Note where viewers leave.
 
-**You know it worked when** the times are noted.
+1. Mark every dip larger than about 5% in a few seconds.
+2. Watch 15 seconds before each dip.
+3. Name the cause: slow explanation, repeated point, same shot too long, sound change.
+
+**You know it worked when** each dip has a cause written next to it.
 :::
 
 ::: step 3. Fix the pattern
-Cut slow parts or add visuals there.
 
-**You know it worked when** a changed version is made.
+1. Look for the cause that repeats in 2 or more videos.
+2. Write an editing rule, for example "new visual every 5 to 8 seconds" or "cut setup sentences".
+3. Add the rule to the editing SOP.
+
+**You know it worked when** one or two new rules are in the editing SOP.
 :::
 
 ::: step 4. Compare the next video
-Check the same point on the next upload.
 
-**You know it worked when** the dip is smaller.
+1. Apply the rules to the next video.
+2. Compare its retention at 0:30 and its average % viewed with the 3 earlier videos.
+3. Keep rules that helped and drop ones that didn't.
+
+**You know it worked when** you've compared the new video with the old ones.
 :::
 
 ## If something goes wrong
 
-- **Early drop:** improve the first 30 seconds.
-- **Small audience:** the graph is noisy.
-- **Do not clickbait.**
+- **No clear dips:** look at the slope; a steep slide means pacing is slow overall.
+- **Retention good, views low:** the problem is packaging, not editing.
+- **Editor ignores rules:** add examples with timestamps.
+- **Rules make videos feel rushed:** keep calm pacing but cut repetition.
 
 ::: checklist Retention
 

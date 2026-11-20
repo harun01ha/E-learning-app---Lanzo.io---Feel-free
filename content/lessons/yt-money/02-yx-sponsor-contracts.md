@@ -3,12 +3,12 @@ slug: yx-sponsor-contracts
 title: "Negotiating sponsor contracts"
 summary: "Agree clear terms with sponsors so you get paid on time and keep control of your video."
 outcome: "You have a sponsor checklist and a contract template you understand."
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Contract points are a practical checklist, not legal advice. For large deals, ask a lawyer. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Contract points are a practical checklist, not legal advice. For large deals, ask a lawyer. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Add paid product placements, sponsorships and endorsements",
@@ -47,34 +47,47 @@ Don't let a sponsor write your whole script. Viewers can tell, and it hurts trus
 ## Do it, step by step
 
 ::: step 1. List what to agree
-Write deliverables, dates, price, usage and cancellation.
 
-**You know it worked when** the list is written.
+1. Write the 8 points every deal needs: deliverables (length, placement), deadline, approval rounds, price, payment date, usage rights, exclusivity, and disclosure.
+2. Add what happens if the video is late or the brand cancels.
+3. Save the list as your sponsor checklist.
+
+**You know it worked when** a sponsor checklist with 8 or more points is saved.
 :::
 
 ::: step 2. Write the draft
-Put the terms in a simple document.
 
-**You know it worked when** a draft exists.
+1. Use the brand's contract if they send one, or a simple one-page agreement from your checklist.
+2. Write payment terms clearly, for example 50% before upload and 50% within 30 days of publishing.
+3. Limit usage rights, for example "brand may share the video for 6 months; no paid ads use without extra fee".
+
+**You know it worked when** a draft contract covers every checklist point.
 :::
 
 ::: step 3. Negotiate
-Use the tips in the lesson.
 
-**You know it worked when** terms are agreed.
+1. Ask for changes in one polite email, one point at a time.
+2. Common changes: shorter exclusivity (for example 30 days), fewer revision rounds (1 to 2), payment before publishing.
+3. Never agree to hide that it's paid.
+
+**You know it worked when** every checklist point is agreed in writing.
 :::
 
 ::: step 4. Sign and save
-Both parties sign and save a copy.
 
-**You know it worked when** a signed file exists.
+1. Sign with a free e-signature tool or by PDF.
+2. Save the contract, brief and invoice in a Sponsors folder.
+3. Tick Paid promotion in YouTube Studio when you upload the sponsored video.
+
+**You know it worked when** signed contract and invoice are in the Sponsors folder.
 :::
 
 ## If something goes wrong
 
-- **Sponsor refuses terms:** walk away.
-- **Late payment:** send a reminder.
-- **Not legal advice; ask a lawyer for large deals.**
+- **Brand wants to own your video:** say no; offer a time-limited licence instead.
+- **Payment late:** send a polite reminder with the invoice after the due date, then every 7 days.
+- **Script changes after recording:** agree the number of revision rounds in advance.
+- **Contract unclear:** ask a lawyer for anything large; don't sign what you don't understand.
 
 ::: checklist Contracts
 
