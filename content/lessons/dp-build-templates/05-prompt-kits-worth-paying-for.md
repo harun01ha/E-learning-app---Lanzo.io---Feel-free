@@ -3,12 +3,12 @@ slug: prompt-kits-worth-paying-for
 title: Prompt kits that are worth paying for
 summary: A list of prompts alone is rarely worth money. A tested kit for one job, with examples, a method and checks, can be.
 outcome: You can build a prompt kit that delivers a real result for one type of buyer.
-estMinutes: 35
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Structure and value rules are ours. Prompts should be written to work across common AI chat tools. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Structure and value rules are ours. Prompts should be written to work across common AI chat tools. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -49,28 +49,47 @@ Include a short note in your kit that AI output must be checked before use, espe
 ## Do it, step by step
 
 ::: step 1. Define the structure
-Sections.
 
-**You know it worked when** structure.
+1. Pick one buyer and result, for example 15 prompts for estate agents writing listings.
+2. Write the start page, method, prompts and checks.
+3. Keep it focused.
+
+**You know it worked when** the kit structure is written.
 :::
 
 ::: step 2. Write the prompts
-Tested.
 
-**You know it worked when** done.
+1. Group prompts by step.
+2. Each with: purpose, prompt, example input, example output.
+3. Use placeholders in brackets.
+
+**You know it worked when** every prompt has an example.
 :::
 
 ::: step 3. Test every prompt
-Run.
 
-**You know it worked when** all work.
+1. Run each prompt in at least 2 AI tools.
+2. Check outputs are useful.
+3. Fix weak prompts.
+
+**You know it worked when** every prompt is tested.
+:::
+
+::: step 4. Add checks
+
+1. Add what to verify before using output: facts, tone, legal points.
+2. Add the tools it works with.
+3. Export.
+
+**You know it worked when** checks are added.
 :::
 
 ## If something goes wrong
 
-- **Results vary:** add examples.
-- **Tools change:** update.
-- **Be honest.**
+- **Prompts give generic results:** add more context.
+- **Tool changed:** retest.
+- **Too many prompts:** keep the best 15.
+- **Buyer expects magic:** set honest expectations.
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: pinterest-for-digital-products
 title: Pinterest for digital products
 summary: Pinterest works like a visual search engine. Set up a business account, research keywords, create clear pins that link to your free product and product page, and schedule them in batches.
 outcome: Your Pinterest business account is set up with boards and your first batch of pins.
-estMinutes: 35
+estMinutes: 60
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Pinterest Help (checked 2026-11-07): adding and claiming your website gives analytics and a logo on pins; scheduling up to two weeks ahead, up to 30 pins at once, business account needed, scheduling currently iOS-only in the app; Pinterest Trends shows rising searches. Posting rhythm is our guideline. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Pinterest Help (checked 2026-11-07): adding and claiming your website gives analytics and a logo on pins; scheduling up to two weeks ahead, up to 30 pins at once, business account needed, scheduling currently iOS-only in the app; Pinterest Trends shows rising searches. Posting rhythm is our guideline. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Pinterest Help, add your website
     url: https://help.pinterest.com/en/article/add-your-website
@@ -67,28 +67,47 @@ Pinterest results take time: often several months. Judge it after 3 months of st
 ## Do it, step by step
 
 ::: step 1. Create a business account
-Pinterest.
 
-**You know it worked when** account.
+1. Create a free Pinterest business account or convert your personal one.
+2. Claim your website in Settings, Claimed accounts (your Payhip store or own domain).
+3. Write a profile description with your keywords.
+
+**You know it worked when** a business account with a claimed site exists.
 :::
 
 ::: step 2. Make boards
-Keywords.
 
-**You know it worked when** boards.
+1. Create 5 to 10 boards named the way people search, for example "Night shift meal prep".
+2. Add a short description to each.
+3. Order them by importance.
+
+**You know it worked when** 5 to 10 boards exist.
 :::
 
-::: step 3. Pin
-A pin.
+::: step 3. Make pins
 
-**You know it worked when** live.
+1. Make tall pins with clear text, for example "5 no-microwave meals for night shift".
+2. Link each to your free product or product page.
+3. Batch 10 to 20 every two weeks.
+
+**You know it worked when** your first batch of pins is live.
+:::
+
+::: step 4. Track
+
+1. Check Pinterest Analytics monthly.
+2. Make more of top pins.
+3. Keep pinning steadily.
+
+**You know it worked when** a monthly check is set.
 :::
 
 ## If something goes wrong
 
-- **Low reach:** be patient.
-- **Spam rules:** follow.
-- **Rhythm.**
+- **Website claim fails:** follow Pinterest's help steps.
+- **No impressions:** use search words.
+- **Clicks but no sign-ups:** improve the landing page.
+- **Too much work:** batch.
 
 ::: checklist Before you continue
 

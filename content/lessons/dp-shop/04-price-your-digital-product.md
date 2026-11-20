@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "EU price reductions must show the lowest price of the previous 30 days (Price Indication Directive Article 6a, added by Directive 2019/2161). Common price points ($9, $27, $47, $97) mentioned in source video 2 (research only). Example prices and ranges are our guidelines, not rules. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "EU price reductions must show the lowest price of the previous 30 days (Price Indication Directive Article 6a, added by Directive 2019/2161). Common price points ($9, $27, $47, $97) mentioned in source video 2 (research only). Example prices and ranges are our guidelines, not rules. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: EU Directive 2019/2161 (better enforcement and modernisation)
     url: https://eur-lex.europa.eu/eli/dir/2019/2161/oj
@@ -56,28 +56,47 @@ Endings like $27 or $29 are common, but buyers don't mind round prices. Value ma
 ## Do it, step by step
 
 ::: step 1. List inputs
-Three.
 
-**You know it worked when** listed.
+1. Competitor prices, value to the buyer, and what you keep per sale.
+2. Use the example ranges: single printable $3 to $9, template set $9 to $29.
+3. Write them.
+
+**You know it worked when** the inputs are written.
 :::
 
 ::: step 2. Choose a range
-Examples.
 
-**You know it worked when** range.
+1. Pick a range that fits your type.
+2. Check value: a tool that saves 2 hours a month is worth more.
+3. Write a regular price.
+
+**You know it worked when** a regular price is set.
 :::
 
-::: step 3. Set launch price
-Price.
+::: step 3. Set the launch price
 
-**You know it worked when** set.
+1. Set a launch price a little lower for first buyers.
+2. Set a real end date.
+3. Write the reason.
+
+**You know it worked when** a launch price with an end date is set.
+:::
+
+::: step 4. Review after 20 sales
+
+1. Check sales and feedback.
+2. Raise if it sells easily.
+3. Note it.
+
+**You know it worked when** a review point is set.
 :::
 
 ## If something goes wrong
 
-- **Too low:** raise.
-- **Too high:** test.
-- **Review.**
+- **Feels too high:** check the value.
+- **No sales at low price:** price isn't the problem; check the page.
+- **Competitors very cheap:** offer more value.
+- **Launch discount forever:** end it on time.
 
 ::: checklist Before you continue
 

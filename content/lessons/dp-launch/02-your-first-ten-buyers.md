@@ -3,12 +3,12 @@ slug: your-first-ten-buyers
 title: Your first ten buyers
 summary: Your first sales usually come from people you can reach directly, not from algorithms. Personal, honest outreach to the right people gets your first ten buyers and your first real feedback.
 outcome: You've reached out personally to at least 20 people who fit your buyer and know where your first ten buyers will come from.
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Outreach approach is ours; community and group rules vary, so students must follow each group's rules. Email outreach must follow the consent rules from phase 2. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Outreach approach is ours; community and group rules vary, so students must follow each group's rules. Email outreach must follow the consent rules from phase 2. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -53,28 +53,47 @@ Don't add people to your email list just because you messaged them. They join th
 ## Do it, step by step
 
 ::: step 1. List sources
-People.
 
-**You know it worked when** list.
+1. Waitlist and validation people, testers' friends, people you know, communities, and people who engaged with your content.
+2. List 20 names or groups.
+3. Note how to reach them.
+
+**You know it worked when** 20 sources are listed.
 :::
 
-::: step 2. Send messages
-Personal.
+::: step 2. Send personal messages
 
-**You know it worked when** ten sent.
+1. Write a short personal message for each.
+2. Explain what it is and who it's for.
+3. Don't add them to your list unless they sign up.
+
+**You know it worked when** 20 personal messages are sent.
 :::
 
 ::: step 3. Make buying easy
-Link.
 
-**You know it worked when** tested.
+1. Send the direct product link.
+2. Answer questions fast.
+3. Offer the launch price.
+
+**You know it worked when** buying is one click.
+:::
+
+::: step 4. Track
+
+1. Note who bought.
+2. Thank buyers.
+3. Ask for feedback later.
+
+**You know it worked when** buyers are tracked.
 :::
 
 ## If something goes wrong
 
-- **No buyers:** ask why.
-- **Link problems:** fix.
-- **Celebrate.**
+- **No replies:** follow up once.
+- **Friends buy out of kindness:** ask them for honest feedback.
+- **Community rules:** follow them.
+- **Fewer than 10:** that's still a start.
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: first-version-scope
 title: "Your first version: small, finished, useful"
 summary: Decide exactly what's in version 1, what waits for version 2, and the date you'll finish. A finished small product beats a perfect product that never launches.
 outcome: You have a written scope for version 1 and a finish date.
-estMinutes: 30
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Scope rules and time guidelines are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Scope rules and time guidelines are ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -51,29 +51,48 @@ Tell one person your finish date. It's much harder to slip when someone will ask
 
 ## Do it, step by step
 
-::: step 1. Write the scope
-Must have.
+::: step 1. Write the version 1 scope
 
-**You know it worked when** written.
+1. Make a table with two columns: Version 1 and Version 2 list, like the example (20-page guide now, video walkthrough later).
+2. List the main piece, topics and extras for version 1.
+3. Keep only what delivers the result.
+
+**You know it worked when** a version 1 scope table is written.
 :::
 
-::: step 2. Cut extras
-Remove.
+::: step 2. Cut extras to version 2
 
-**You know it worked when** removed.
+1. Move nice-to-haves, like bonus videos or extra variations, to the version 2 list.
+2. Keep the list so ideas aren't lost.
+3. Check version 1 still gives the result.
+
+**You know it worked when** extras are on the version 2 list.
 :::
 
-::: step 3. Set a date
-Finish.
+::: step 3. Set a finish date
 
-**You know it worked when** dated.
+1. Estimate hours for each part.
+2. Set a finish date 1 to 3 weeks away.
+3. Block work sessions in your calendar.
+
+**You know it worked when** a finish date and work sessions are in your calendar.
+:::
+
+::: step 4. Share it
+
+1. Tell one person your finish date.
+2. Check progress weekly.
+3. Adjust scope, not the date, if you fall behind.
+
+**You know it worked when** someone knows your finish date.
 :::
 
 ## If something goes wrong
 
-- **Scope grows:** stop.
-- **Date slips:** shrink.
-- **Ship small.**
+- **Scope keeps growing:** move new ideas to version 2.
+- **Behind schedule:** cut a topic.
+- **Perfectionism:** launch version 1 and improve with buyer feedback.
+- **Not sure what's essential:** ask "does the buyer need this to get the result?"
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: small-paid-ads-test
 title: "Optional: a small paid ads test"
 summary: Only after your product sells without ads, run one small, capped ad test on one platform with stop rules decided in advance.
 outcome: You know whether you're ready for ads and, if you are, have a written test plan with a budget cap and stop rules.
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Example test budget you choose and cap in advance; never money you can't afford to lose
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Meta health and wellness ad restrictions (transparency.meta.com). Test budget, duration and stop thresholds are our guidelines and examples, not platform rules. No income claims. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Meta health and wellness ad restrictions (transparency.meta.com). Test budget, duration and stop thresholds are our guidelines and examples, not platform rules. No income claims. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Meta advertising standards, health and wellness
     url: https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness
@@ -72,28 +72,47 @@ Never put ads on a credit card you can't pay off, and never increase the budget 
 ## Do it, step by step
 
 ::: step 1. Check readiness
-Guidelines.
 
-**You know it worked when** yes or no.
+1. Ready if the product sells organically and the page converts.
+2. Pick the platform that matches your channel.
+3. Check ad rules for your topic.
+
+**You know it worked when** readiness is checked.
 :::
 
 ::: step 2. Set a cap
-Amount.
 
-**You know it worked when** written.
+1. Set a total test budget, for example $50.
+2. Set a daily cap.
+3. Write stop rules.
+
+**You know it worked when** a cap and stop rules are written.
 :::
 
 ::: step 3. Run a small test
-One platform.
 
-**You know it worked when** ad runs.
+1. Run one ad for 7 days.
+2. No income claims, fake urgency or fake reviews.
+3. Label AI images.
+
+**You know it worked when** the test runs.
+:::
+
+::: step 4. Check results
+
+1. Compare cost per sale to profit per sale.
+2. Stop or continue by your rules.
+3. Note it.
+
+**You know it worked when** results are checked.
 :::
 
 ## If something goes wrong
 
-- **Spend with no sales:** stop.
-- **Rules:** follow platform policy.
-- **Only spend what you can lose.**
+- **Ad rejected:** read the policy.
+- **No sales:** check the page.
+- **Costs more than profit:** stop.
+- **Health topic limits:** check Meta rules.
 
 ::: checklist Before you continue
 

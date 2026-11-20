@@ -3,12 +3,12 @@ slug: product-page-that-sells
 title: A product page that sells, honestly
 summary: Write a product page that tells the right buyer in seconds that it's for them, shows exactly what they get, answers their worries and makes no promises you can't keep.
 outcome: Your product page is written, with previews, contents, FAQ and honest claims.
-estMinutes: 35
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Page structure is ours, using the buyer's own words from research (source videos 2 and 3 stress problem-first messaging; research only). Claims follow FTC truthful advertising guidance and the route's honest selling rules. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Page structure is ours, using the buyer's own words from research (source videos 2 and 3 stress problem-first messaging; research only). Claims follow FTC truthful advertising guidance and the route's honest selling rules. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "FTC, Advertising FAQs: a guide for small business"
     url: https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business
@@ -54,28 +54,47 @@ It feels strange, but it builds trust with the right buyers.
 ## Do it, step by step
 
 ::: step 1. Write the structure
-Parts.
 
-**You know it worked when** draft.
+1. Headline (the result for whom), one line on what it is, the problem, what's inside, previews, who it's for and not for, FAQ, price.
+2. Example headline: "Eat well on night shifts without cooking every day."
+3. Write each part.
+
+**You know it worked when** all parts are written.
 :::
 
 ::: step 2. Use buyer words
-Replies.
 
-**You know it worked when** used.
+1. Use words from your research and tester answers.
+2. Replace product-talk with result-talk.
+3. Read it aloud.
+
+**You know it worked when** the page uses buyer words.
 :::
 
-::: step 3. Add not for you if
-Honest.
+::: step 3. Add "not for you if"
 
-**You know it worked when** added.
+1. Add 2 to 3 lines on who it's not for.
+2. This builds trust and cuts refunds.
+3. Keep it honest.
+
+**You know it worked when** a not-for-you section is added.
+:::
+
+::: step 4. Add previews and FAQ
+
+1. Add your 5 images and scroll-through video.
+2. Add 4 to 6 FAQ.
+3. Check claims are honest.
+
+**You know it worked when** the page is complete.
 :::
 
 ## If something goes wrong
 
-- **Too long:** trim.
-- **Claims:** honest.
-- **Test on phone.**
+- **No sales:** check the headline and previews.
+- **Too long:** cut repeated points.
+- **Questions by email:** add to FAQ.
+- **Claims too big:** soften them.
 
 ::: checklist Before you continue
 

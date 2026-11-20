@@ -3,12 +3,12 @@ slug: mini-course-video-or-email
 title: Mini-courses by video or email
 summary: A short course of 5 to 7 lessons, by video or by email, teaches one skill step by step. Keep it short, practical and finished.
 outcome: You know how to plan, record or write and deliver a short course.
-estMinutes: 40
+estMinutes: 120
 difficulty: medium
 estCostText: Free to about $15 a month
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Course length and structure are our guidelines. Payhip offers course hosting and Kit's free plan lists one automated email sequence (third-party review 2026); check current features on each site before choosing. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Course length and structure are our guidelines. Payhip offers course hosting and Kit's free plan lists one automated email sequence (third-party review 2026); check current features on each site before choosing. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Kit free plan review (2026)
     url: https://marcandrews.com/kit-free-plan-2026-is-10000-subscribers-really-free/
@@ -55,28 +55,47 @@ Record lesson 1 first and show it to someone from your validation step before re
 ## Do it, step by step
 
 ::: step 1. Pick the format
-Video or email.
 
-**You know it worked when** chosen.
+1. Choose video for showing steps, email for short daily actions.
+2. Keep 5 to 7 lessons of 5 to 10 minutes.
+3. One action per lesson.
+
+**You know it worked when** a format is chosen.
 :::
 
-::: step 2. Outline lessons
-Short.
+::: step 2. Outline the lessons
 
-**You know it worked when** outline.
+1. Write each lesson title and its action.
+2. Order them by what the buyer does first.
+3. Add a worksheet if useful.
+
+**You know it worked when** 5 to 7 lessons are outlined.
 :::
 
 ::: step 3. Produce lesson one
-Make it.
 
-**You know it worked when** done.
+1. Record or write lesson one.
+2. Keep it short.
+3. Test it on one person.
+
+**You know it worked when** lesson one is done.
+:::
+
+::: step 4. Plan delivery
+
+1. Video: host on your shop or a course tool. Email: set an automated sequence.
+2. Test the delivery.
+3. Plan the rest.
+
+**You know it worked when** delivery is tested.
 :::
 
 ## If something goes wrong
 
-- **Too long:** keep small.
-- **Audio poor:** re-record.
-- **Deliver on a schedule.**
+- **Videos too long:** split them.
+- **Emails not arriving:** check spam.
+- **Takes too long:** start with email.
+- **Low completion:** shorten lessons.
 
 ::: checklist Before you continue
 

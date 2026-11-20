@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "EU: 14-day withdrawal right for digital content is lost only if the buyer gives express consent to immediate delivery and acknowledges losing the right (Directive 2011/83/EU art. 16(m)). US: no general federal right; your posted policy applies. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "EU: 14-day withdrawal right for digital content is lost only if the buyer gives express consent to immediate delivery and acknowledges losing the right (Directive 2011/83/EU art. 16(m)). US: no general federal right; your posted policy applies. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "EU Consumer Rights Directive 2011/83/EU",
@@ -48,29 +48,48 @@ sources:
 
 ## Do it, step by step
 
-::: step 1. Write the policy
-Fair.
+::: step 1. Write a fair policy
 
-**You know it worked when** published.
+1. Write 3 to 4 sentences: "If the product doesn't work as described, email [address] within 14 days and we'll fix it or refund you."
+2. Add how EU buyers' withdrawal right works with instant access (see the table).
+3. Publish it on your store's refund or policy page and link it from each product page.
+
+**You know it worked when** your policy is live and linked from product pages.
 :::
 
-::: step 2. Prepare evidence
-Order data.
+::: step 2. Turn on EU instant-access consent
 
-**You know it worked when** folder.
+1. Check your platform's checkout settings for an EU withdrawal or instant-access consent option (Payhip, for example, has one; search its help for "EU right of withdrawal").
+2. Turn it on so EU buyers tick a box agreeing to immediate delivery and losing the 14-day right.
+3. Do a test checkout with an EU address if possible and check the box appears.
+
+**You know it worked when** the consent checkbox shows at checkout for EU buyers.
 :::
 
-::: step 3. Respond
-Per dispute.
+::: step 3. Build the evidence checklist
 
-**You know it worked when** sent.
+1. Create a folder or note called "Chargeback evidence" with the 4 items from this lesson.
+2. Find where each item lives: order details and download log in your platform, policy screenshot, messages in your email.
+3. Take one screenshot of your checkout showing the policy and consent box, and save it.
+
+**You know it worked when** you know where all 4 evidence items are.
+:::
+
+::: step 4. Respond to a dispute
+
+1. When your payment provider tells you about a chargeback, note the deadline (often 7 to 21 days).
+2. Upload the evidence with a short, factual note: "Buyer downloaded the file on 3 March at 14:02 and agreed to instant access."
+3. If the buyer has a fair point, accept and refund instead; then fix the cause.
+
+**You know it worked when** you can respond to a dispute before the deadline with all evidence.
 :::
 
 ## If something goes wrong
 
-- **Chargeback:** reply before deadline.
-- **Pattern of refunds:** fix product.
-- **Not legal advice.**
+- **Missed the chargeback deadline:** the provider usually decides for the buyer; set a calendar reminder next time.
+- **Several refund requests for the same reason:** fix the product or the description.
+- **Buyer says they didn't buy it:** it may be fraud; refund and see the card-testing lesson.
+- **Unsure about EU rules:** check with an adviser; this is not legal advice.
 
 ::: checklist Refunds
 

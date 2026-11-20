@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free to about $20 a month
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Commercial use depends on each tool's terms; Canva's AI outputs fall under its AI product terms and give no exclusive rights (licenseorg summary, Feb 2026). Copyright position per US Copyright Office Part 2 (Jan 2025). Labelling follows the route's honest selling rules and the EU AI Act Article 50 deepfake duty (from 2 Aug 2026). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Commercial use depends on each tool's terms; Canva's AI outputs fall under its AI product terms and give no exclusive rights (licenseorg summary, Feb 2026). Copyright position per US Copyright Office Part 2 (Jan 2025). Labelling follows the route's honest selling rules and the EU AI Act Article 50 deepfake duty (from 2 Aug 2026). Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: US Copyright Office, Part 2 report on copyrightability
     url: https://copyright.gov/newsnet/2025/1060.html
@@ -58,28 +58,47 @@ Your own photos beat AI images for trust. A real photo of the meals you prepped,
 ## Do it, step by step
 
 ::: step 1. Choose a use
-Good ones.
 
-**You know it worked when** chosen.
+1. Use AI images for illustrations, backgrounds and icons.
+2. Avoid realistic people presented as real customers, brands, logos and famous characters.
+3. Write the images you need.
+
+**You know it worked when** a list of allowed image uses exists.
 :::
 
-::: step 2. Check the tool terms
-Commercial use.
+::: step 2. Check the tool's terms
 
-**You know it worked when** confirmed.
+1. Ask: can I use outputs commercially on my plan? Any limits, like no use in logos?
+2. Save a screenshot of the terms with the date.
+3. Store it in your licences folder.
+
+**You know it worked when** the tool terms are saved.
 :::
 
-::: step 3. Label where needed
-Honest.
+::: step 3. Create the images
 
-**You know it worked when** added.
+1. Use a consistent style prompt.
+2. Create a few options.
+3. Check for strange details.
+
+**You know it worked when** your images are created.
+:::
+
+::: step 4. Label where needed
+
+1. Label realistic AI images, for example "AI illustration".
+2. Never present AI people as real buyers.
+3. Note AI use on the product page.
+
+**You know it worked when** labels are added where needed.
 :::
 
 ## If something goes wrong
 
-- **Terms prohibit:** use another.
-- **Faces look odd:** avoid.
-- **Not legal advice.**
+- **Image looks odd:** regenerate or edit.
+- **Terms unclear:** don't use that tool for sold products.
+- **Logo in image:** remove it.
+- **Buyer asks if it's AI:** answer honestly.
 
 ::: checklist Before you continue
 

@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Kit free plan in 2026",
@@ -31,29 +31,48 @@ Many buyers never open what they bought. Unused products bring refunds and no re
 
 ## Do it, step by step
 
-::: step 1. Write the series
-Three emails.
+::: step 1. Write the start-here email
 
-**You know it worked when** written.
+1. Write email 1 for day 0: thank the buyer, give the download link and one "start here" task that takes 5 minutes.
+2. Example: "Open page 3 and fill in your 3 biggest monthly costs. That's it for today."
+3. Keep it under 150 words.
+
+**You know it worked when** email 1 is written.
 :::
 
-::: step 2. Set it in your tool
-Automation.
+::: step 2. Write emails 2 and 3
 
-**You know it worked when** active.
+1. Email 2 for day 3: show the most useful feature or page with a screenshot.
+2. Email 3 for day 7: ask "How's it going?" and link to your help page or a quick-start video.
+3. Add a reply line: "Just reply if you get stuck."
+
+**You know it worked when** emails 2 and 3 are written.
 :::
 
-::: step 3. Test with a new address
-Sign up.
+::: step 3. Automate them
 
-**You know it worked when** emails arrive.
+1. In your email tool, create an automation triggered by a purchase (tag or group added by your store integration).
+2. Add the 3 emails with waits of 0, 3 and 7 days.
+3. Turn it on.
+
+**You know it worked when** the onboarding automation is live.
+:::
+
+::: step 4. Test and track
+
+1. Make a test purchase or add yourself to the trigger group.
+2. Check all 3 emails arrive on the right days.
+3. After 30 days, check opens and replies and compare refund requests.
+
+**You know it worked when** your test received all 3 emails.
 :::
 
 ## If something goes wrong
 
-- **Spam folder:** check.
-- **Too many:** cut.
-- **Include unsubscribe.**
+- **Store and email tool don't connect:** use your store's built-in emails or a tool like Zapier.
+- **Low opens:** use subject lines like "Your 5-minute start".
+- **Buyers reply with problems:** add the answers to your help page.
+- **Too many emails already:** pause your welcome sequence for new buyers.
 
 ::: checklist Onboarding
 

@@ -3,12 +3,12 @@ slug: pick-one-short-video-platform
 title: Pick one short-video platform
 summary: TikTok, Instagram Reels and YouTube Shorts all reward short videos, but their audiences and link options differ. Pick the one where your buyers are and post there consistently.
 outcome: You've chosen one short-video platform, set up a profile that points to your free product, and set a weekly posting plan you can keep.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "One platform first, from source video 1 (research only); its 1 to 3 videos a day is replaced by a sustainable rhythm (our guideline). Link-in-bio rules vary by platform and account type and change often; students must check. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "One platform first, from source video 1 (research only); its 1 to 3 videos a day is replaced by a sustainable rhythm (our guideline). Link-in-bio rules vary by platform and account type and change often; students must check. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -43,29 +43,48 @@ Batch your work: plan and film 5 to 10 short videos in one session, then post th
 
 ## Do it, step by step
 
-::: step 1. Choose
-One.
+::: step 1. Choose one platform
 
-**You know it worked when** chosen.
+1. Compare TikTok, Instagram Reels and YouTube Shorts using the table.
+2. Pick the one where your buyers spend time.
+3. Write why.
+
+**You know it worked when** one platform is chosen.
 :::
 
-::: step 2. Set the profile
-Bio.
+::: step 2. Set up the profile
 
-**You know it worked when** done.
+1. Name: your name or brand plus the topic, for example "Sam | Night-shift meals".
+2. Bio: who you help and what they get, for example "No-microwave meals for nurses on nights. Free 5-meal list below."
+3. Link: your free product page (check the platform's link-in-bio rules).
+
+**You know it worked when** the profile points to your free product.
 :::
 
-::: step 3. Pick rhythm
-Keep.
+::: step 3. Pick a rhythm
 
-**You know it worked when** written.
+1. Choose a weekly posting plan you can keep for 3 months, for example 3 posts a week.
+2. Block filming time.
+3. Write it down.
+
+**You know it worked when** a weekly rhythm is in your calendar.
+:::
+
+::: step 4. Post the first video
+
+1. Post one simple video this week.
+2. Reply to comments.
+3. Note views.
+
+**You know it worked when** the first video is posted.
 :::
 
 ## If something goes wrong
 
-- **Burnout:** reduce.
-- **No views:** be patient.
-- **One platform.**
+- **Link not allowed:** check follower rules or use the platform's link feature.
+- **Too many platforms:** start with one.
+- **Can't keep the rhythm:** post less but steadily.
+- **No views:** keep going for 4 weeks.
 
 ::: checklist Before you continue
 

@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Google Search Central: Creating helpful content",
@@ -32,29 +32,48 @@ Buyers who get results leave reviews, buy again and recommend you. Small helpers
 
 ## Do it, step by step
 
-::: step 1. List helpers
-Check-ins, FAQ.
+::: step 1. Write a quick-start page
 
-**You know it worked when** list.
+1. Write one page: "Your first 15 minutes", with 3 to 5 numbered steps.
+2. Add it as the first page of your product or a separate PDF.
+3. Test it on someone new: can they start without asking you?
+
+**You know it worked when** a quick-start page is in your product.
 :::
 
-::: step 2. Add one
-Implement.
+::: step 2. Add a worked example
 
-**You know it worked when** live.
+1. Fill in one copy of your template with realistic made-up data.
+2. Mark it clearly as an example.
+3. Add notes explaining each choice.
+
+**You know it worked when** a filled-in example is included.
 :::
 
-::: step 3. Ask for results
-Email.
+::: step 3. Record a short walkthrough
 
-**You know it worked when** replies.
+1. Record a 5-minute screen video showing the first steps (Loom or your phone's screen recorder).
+2. Upload it as an unlisted video and link it on the quick-start page.
+3. Keep it simple; one take is fine.
+
+**You know it worked when** a walkthrough video is linked.
+:::
+
+::: step 4. Update the product
+
+1. Upload the new version with the helpers.
+2. Email past buyers about them.
+3. Mention them on the product page.
+
+**You know it worked when** the updated product is live.
 :::
 
 ## If something goes wrong
 
-- **No replies:** simplify the ask.
-- **Support load:** add FAQ.
-- **Be helpful.**
+- **Buyers still get stuck:** watch where they stop and add a step there.
+- **Video too long:** cut it to the first result.
+- **Example looks like real data:** label it clearly.
+- **No time for a video:** start with the quick-start and example.
 
 ::: checklist Results
 

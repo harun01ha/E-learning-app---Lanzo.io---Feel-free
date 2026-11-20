@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip affiliates (help article 95): seller sets % commission; affiliates join via the store's affiliate page; 30-day cookie, last click wins; Payhip does not pay affiliates, the seller pays (e.g. PayPal) using the monthly report. FTC endorsement guides on disclosure. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Payhip affiliates (help article 95): seller sets % commission; affiliates join via the store's affiliate page; 30-day cookie, last click wins; Payhip does not pay affiliates, the seller pays (e.g. PayPal) using the monthly report. FTC endorsement guides on disclosure. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Payhip help, affiliates
     url: https://help.payhip.com/article/95-affiliates
@@ -70,28 +70,47 @@ Affiliates who make fake income claims or post fake reviews about your product c
 ## Do it, step by step
 
 ::: step 1. Choose a way
-One.
 
-**You know it worked when** chosen.
+1. Way 1: others sell your product with Payhip affiliates.
+2. Way 2: you recommend tools you use.
+3. Pick one or both.
+
+**You know it worked when** a way is chosen.
 :::
 
 ::: step 2. Set terms or links
-Write.
 
-**You know it worked when** written.
+1. In Payhip, turn on affiliates and set the commission percentage.
+2. Payhip uses a 30-day cookie; you pay affiliates yourself monthly.
+3. Or join programmes for tools you use.
+
+**You know it worked when** terms or links are set.
 :::
 
 ::: step 3. Disclose
-Line.
 
-**You know it worked when** present.
+1. Write a disclosure line for affiliate links.
+2. Use it everywhere.
+3. Ask affiliates to disclose too.
+
+**You know it worked when** disclosure is ready.
+:::
+
+::: step 4. Pay and track
+
+1. Track sales monthly.
+2. Pay affiliates on time.
+3. Review.
+
+**You know it worked when** a monthly check is set.
 :::
 
 ## If something goes wrong
 
-- **No affiliates:** invite five.
-- **Paid late:** fix timing.
-- **Follow disclosure rules.**
+- **Affiliates make false claims:** remove them.
+- **Forgot to pay:** set a reminder.
+- **Low commission tools:** recommend only what helps.
+- **No affiliates join:** ask happy buyers.
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: your-next-90-days
 title: Your time, energy and next 90 days
 summary: Set a weekly rhythm you can keep, protect your energy, and plan your next 90 days around one goal.
 outcome: You have a weekly schedule and a 90-day plan with one main goal and three steps.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Our guidance; weekly hours are examples. No income claims. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Our guidance; weekly hours are examples. No income claims. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -60,29 +60,48 @@ Look back at your first week's tracking sheet. Seeing how far you've come is the
 
 ## Do it, step by step
 
-::: step 1. Plan the week
-Rhythm.
+::: step 1. Plan a normal week
 
-**You know it worked when** plan.
+1. Start from the example: Monday batch content (2 h), Wednesday post and reply (1 h), Friday weekly email (1 h), Sunday numbers (30 min), plus time for the next product.
+2. Change the hours to fit your real week; 5 to 8 hours is a good start alongside a job.
+3. Block each task as a repeating event in your calendar.
+
+**You know it worked when** your weekly tasks repeat in your calendar.
 :::
 
-::: step 2. Protect energy
-Rules.
+::: step 2. Protect your energy
 
-**You know it worked when** written.
+1. Keep at least one full day a week with no business work.
+2. Batch similar tasks: write all posts in one session instead of every day.
+3. Set reply times for messages, for example once a day at 6pm, and turn off other notifications.
+
+**You know it worked when** your energy rules are written.
 :::
 
-::: step 3. Write 90 days
-Goals.
+::: step 3. Write the 90-day plan
 
-**You know it worked when** plan.
+1. Write one main goal with a number, for example "20 sales of the core product" or "500 email subscribers".
+2. Write three steps that lead to it, each with a date, for example "launch bundle by 15 March".
+3. Keep it on one page and pin it where you'll see it.
+
+**You know it worked when** a one-page 90-day plan exists.
+:::
+
+::: step 4. Review every 2 weeks
+
+1. Book a 20-minute review every 2 weeks.
+2. Compare your numbers with the goal and cut tasks that aren't helping.
+3. Put the date for your next 90-day plan in the calendar.
+
+**You know it worked when** review dates are in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Too much:** cut.
-- **No progress:** review.
-- **Rest.**
+- **Plan too big:** keep one goal and three steps.
+- **Falling behind:** cut the least useful task, not your day off.
+- **Tired:** take a full day off and reduce weekly hours.
+- **Off track:** adjust the steps; don't quit the goal after 2 weeks.
 
 ::: checklist Before you continue
 

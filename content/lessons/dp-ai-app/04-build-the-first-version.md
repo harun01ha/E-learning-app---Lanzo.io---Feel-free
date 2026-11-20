@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Builder plan (free to start)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Build workflow is ours and tool-agnostic. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Build workflow is ours and tool-agnostic. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -49,29 +49,48 @@ If your app uses AI features that call outside AI services, each use may cost cr
 
 ## Do it, step by step
 
-::: step 1. Paste the build prompt
-Open the builder and paste it.
+::: step 1. Generate and review
 
-**You know it worked when** a first version appears.
+1. Paste your app plan and the build prompt into your builder and wait for the first version.
+2. Click through every screen and write a numbered list of what's wrong or missing; don't fix anything yet.
+3. Mark anything you didn't ask for, like sample reviews, fake user counts or extra pages.
+
+**You know it worked when** you have a numbered list of problems.
 :::
 
-::: step 2. Test with fake data
-Click through every screen.
+::: step 2. Remove extras, then fix one thing at a time
 
-**You know it worked when** a list of bugs exists.
+1. First request: "Remove the reviews section and the user count on the home page. Change nothing else."
+2. Then fix your list top to bottom, one problem per request, using the "good request" style from the table.
+3. After each change, test the main task again from sign-up to the end, not just the part you changed.
+
+**You know it worked when** every item on your list is fixed or moved to version 2.
 :::
 
-::: step 3. Fix one bug at a time
-Describe each bug in a short request.
+::: step 3. Save working versions
 
-**You know it worked when** each bug is fixed.
+1. Open the builder's version history (often a clock or history icon) after each fix that works.
+2. Name or note the version, for example "v0.3 main task works".
+3. If two tries don't fix a problem, restore the last working version and describe the problem differently.
+
+**You know it worked when** you have at least one saved version where the main task works.
+:::
+
+::: step 4. Test the full task with a fake user
+
+1. Create a test account with a made-up email, for example test1@yourdomain.com.
+2. Sign up, answer setup questions and complete the main task twice, then log out and back in to check data stayed.
+3. Write how many credits the build used so far and set a daily limit on any AI feature (for example 5 uses per user per day).
+
+**You know it worked when** a fake user completes the main task twice and data survives logging out.
 :::
 
 ## If something goes wrong
 
-- **AI stuck:** simplify the request.
-- **App breaks after a change:** revert to the last version.
-- **Never use real customer data in tests.**
+- **The AI keeps breaking other parts:** roll back and ask it to explain its change before trying again.
+- **Credits running low:** stop adding features; finish the main task only.
+- **A feature won't work after 2 tries:** move it to the version 2 list.
+- **Real customer data in testing:** delete it and use only made-up data.
 
 ::: checklist Before you continue
 

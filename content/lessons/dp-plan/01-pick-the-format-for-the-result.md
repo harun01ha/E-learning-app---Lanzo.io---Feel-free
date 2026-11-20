@@ -3,12 +3,12 @@ slug: pick-the-format-for-the-result
 title: Pick the format that gives the result fastest
 summary: Choose the format by asking what gets your buyer to their result with the least effort, not what looks most impressive.
 outcome: You've chosen the format for your first product and written down why.
-estMinutes: 25
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Decision questions are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Decision questions are our guidelines. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -43,29 +43,48 @@ Your pre-sale or waitlist conversations are your best guide. If people said "I j
 
 ## Do it, step by step
 
-::: step 1. Answer four questions
-Write.
+::: step 1. Answer the four questions
 
-**You know it worked when** answers.
+1. Write your buyer's result in one line, for example "night-shift nurses eat well without cooking every day".
+2. Answer the 4 questions in this lesson: what the buyer does with it, where they use it (phone, desk, fridge door), what you can make well now, and how much support you can give.
+3. Write one short answer for each.
+
+**You know it worked when** four short answers are written under your buyer's result.
 :::
 
-::: step 2. Match result to format
-Choose.
+::: step 2. Match the result to a format
 
-**You know it worked when** chosen.
+1. Use the lesson's match: read and learn means a guide, fill in and track means a template or sheet, follow along means a workbook or mini-course.
+2. Pick the format that fits where they'll use it, for example a short phone-friendly PDF for nurses on breaks.
+3. Write the format and one sentence on why.
+
+**You know it worked when** one format is chosen with a written reason.
 :::
 
 ::: step 3. Keep it small
-One format.
 
-**You know it worked when** set.
+1. Limit version 1 to something you can finish in 1 to 3 weeks, for example a 20-page guide plus one tracker.
+2. Use tools you already know (Canva, Google Docs, Sheets or Notion).
+3. Move bigger ideas, like a video course, to a later list.
+
+**You know it worked when** your first product fits in 1 to 3 weeks of work.
+:::
+
+::: step 4. Check with one buyer
+
+1. Describe the format to one person who matches your buyer.
+2. Ask: "Would this be easy to use where you'd need it?"
+3. Adjust if they hesitate.
+
+**You know it worked when** one real buyer type has said the format would work for them.
 :::
 
 ## If something goes wrong
 
-- **Cannot decide:** pick the simplest.
-- **Combos:** keep small.
-- **Test.**
+- **Can't choose between two formats:** pick the one with less support work.
+- **Format is too big:** cut it to the smallest version that still gives the result.
+- **You don't know the tool yet:** choose a format you can make with tools you know.
+- **Buyer uses it on a phone:** avoid wide spreadsheets and tiny text.
 
 ::: checklist Before you continue
 

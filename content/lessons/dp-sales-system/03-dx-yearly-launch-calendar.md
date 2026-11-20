@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Kit free plan in 2026",
@@ -34,29 +34,48 @@ Leave months between for building and content.
 
 ## Do it, step by step
 
-::: step 1. Pick launch dates
-Four.
+::: step 1. Mark 3 to 4 events
 
-**You know it worked when** calendar.
+1. Open Google Calendar or a 12-row sheet, one row per month.
+2. Mark 3 to 4 moments that matter to your buyers, for example January (new year planner), April (product update), August (back to school or work) and November (Black Friday).
+3. Leave at least 2 months between events so your list doesn't get tired of offers.
+
+**You know it worked when** 3 to 4 events are on your calendar with gaps between them.
 :::
 
-::: step 2. Plan prep
-Weeks.
+::: step 2. Match a product and offer
 
-**You know it worked when** plan.
+1. For each event, write the product or bundle it promotes, for example "January: 2027 budget planner, new".
+2. For a new product, mark a build start date 6 to 8 weeks before.
+3. For a promotion, write the offer and its real end date, for example "25% off for 5 days, ends 1 December".
+
+**You know it worked when** each event has a product, an offer and an end date.
 :::
 
-::: step 3. Add reminders
-Alerts.
+::: step 3. Add prep dates
 
-**You know it worked when** set.
+1. Add 3 dates before each event: product ready (2 weeks before), emails and posts written (1 week before) and launch day.
+2. Block 2 to 3 content sessions in the weeks before each launch.
+3. Add a review date one week after each event.
+
+**You know it worked when** every event has 3 prep dates and a review date.
+:::
+
+::: step 4. Review after each event
+
+1. After each event, write sales, emails sent, best post and what you'd change.
+2. Move or drop events that didn't fit your buyers.
+3. Update next year's calendar while it's fresh.
+
+**You know it worked when** a review note exists after your first event.
 :::
 
 ## If something goes wrong
 
-- **Too many launches:** two.
-- **Slip:** move.
-- **Review.**
+- **Too many launches:** cut to 3 a year and put more into each.
+- **Product not ready in time:** promote an existing product instead; don't rush a weak one.
+- **Audience tired of offers:** send at least 3 helpful emails between promotions.
+- **Missed a date:** move the event by a week or two; don't skip prep.
 
 ::: checklist Calendar
 

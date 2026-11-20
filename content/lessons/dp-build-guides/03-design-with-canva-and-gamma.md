@@ -3,12 +3,12 @@ slug: design-with-canva-and-gamma
 title: Design with Canva and Gamma
 summary: Lay out your guide so it's clean and easy to read, using Canva or Gamma and their AI features, without spending weeks on design.
 outcome: Your guide has a clean, consistent layout and a simple cover.
-estMinutes: 40
+estMinutes: 90
 difficulty: medium
 estCostText: "$0 (free plans) to about $15 a month"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Gamma plans per a third-party pricing page that read gamma.app on 14 Oct 2026: Free (400 credits at signup, PDF export), Plus about €8 to €10 a month, Pro about €18 to €24. Canva licence summary from the licences lesson. Prices vary by country; students must check. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Gamma plans per a third-party pricing page that read gamma.app on 14 Oct 2026: Free (400 credits at signup, PDF export), Plus about €8 to €10 a month, Pro about €18 to €24. Canva licence summary from the licences lesson. Prices vary by country; students must check. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Gamma pricing (third-party, read from gamma.app 14 Oct 2026)
     url: https://dupple.com/pricing/gamma
@@ -60,28 +60,47 @@ If you start from a Canva template, change it substantially: your text, layout a
 ## Do it, step by step
 
 ::: step 1. Pick one tool
-Canva or Gamma.
 
-**You know it worked when** chosen.
+1. Choose Canva for guides and workbooks, Gamma for fast document-style guides, or Google Docs for a simple first version.
+2. Use the free plan to start.
+3. Open a new document at A4 or US Letter.
+
+**You know it worked when** one tool and page size are chosen.
 :::
 
 ::: step 2. Set the design system
-Colours and fonts.
 
-**You know it worked when** set.
+1. Choose 2 fonts (headings and text, at least 11 to 12 pt for text).
+2. Choose 2 to 3 colours plus dark grey for text.
+3. Set margins and use the same heading styles throughout.
+
+**You know it worked when** fonts, colours and styles are set.
 :::
 
-::: step 3. Design the cover
-One cover.
+::: step 3. Lay out the guide
 
-**You know it worked when** done.
+1. Paste each section and apply the styles.
+2. Add white space, icons or simple images where they help.
+3. Keep the layout consistent.
+
+**You know it worked when** the guide has a consistent layout.
+:::
+
+::: step 4. Design the cover
+
+1. Put the result as the title and the buyer as the subtitle.
+2. Keep it readable as a small thumbnail.
+3. Check it on your phone.
+
+**You know it worked when** the cover reads clearly at thumbnail size.
 :::
 
 ## If something goes wrong
 
-- **Looks busy:** reduce.
-- **Licence limits:** read terms.
-- **Use few fonts.**
+- **Looks busy:** remove decoration.
+- **Text too small:** 11 to 12 pt minimum.
+- **Gamma changes layout:** fix sections one by one.
+- **Canva Pro elements:** swap for free ones.
 
 ::: checklist Before you continue
 

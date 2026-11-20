@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: "Builder plan with payments (about $20 to $50 a month) plus Stripe fees per payment"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Base44 Stripe docs (checked 2026-11-07): Builder plan or higher, test mode first, checkout only works in the published app, subscriptions supported, don't sell digital content inside App Store or Google Play apps (in-app purchase rules). Tax: unlike Payhip, payments through your own Stripe account leave VAT and sales tax to you; Stripe offers paid tax tools. General information, not tax advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Base44 Stripe docs (checked 2026-11-07): Builder plan or higher, test mode first, checkout only works in the published app, subscriptions supported, don't sell digital content inside App Store or Google Play apps (in-app purchase rules). Tax: unlike Payhip, payments through your own Stripe account leave VAT and sales tax to you; Stripe offers paid tax tools. General information, not tax advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Base44 docs, Stripe integration
     url: https://docs.base44.com/Integrations/Stripe-integration
@@ -56,29 +56,48 @@ Never paste secret payment keys into chat messages, public pages or the app's fr
 
 ## Do it, step by step
 
-::: step 1. Choose login and payment services
-Use trusted services.
+::: step 1. Set up Stripe and your prices
 
-**You know it worked when** both are chosen.
+1. Create a Stripe account at stripe.com in your own name or business name, and keep it in test mode (the test mode toggle is in the dashboard).
+2. In Stripe, go to Product catalogue, click Add product and create your plan, for example "Monthly, $9, recurring" and "Yearly, $79, recurring".
+3. In your builder, follow its Stripe integration steps so it connects to your account; never paste secret keys into chat.
+
+**You know it worked when** your prices show in Stripe test mode and the builder says Stripe is connected.
 :::
 
-::: step 2. Set test mode
-Switch the payment provider to test mode.
+::: step 2. Publish and test a new payment
 
-**You know it worked when** test mode shows on.
+1. Publish the app (many builders only run checkout in the published version).
+2. Sign up with a new test account and pay using Stripe's test card 4242 4242 4242 4242, any future date and any 3-digit code.
+3. Check you get access straight away and the payment shows in Stripe under Payments.
+
+**You know it worked when** the test payment shows in Stripe and the test user has access.
 :::
 
-::: step 3. Test each case
-Sign up, pay, cancel and refund with test cards.
+::: step 3. Test cancel, failed payment, refund and plan change
 
-**You know it worked when** each case works.
+1. Cancel the test subscription from the app's account page and check access lasts until the end of the period.
+2. Use Stripe's test card for a declined payment (listed in Stripe's testing docs) and check the user gets a message.
+3. Refund a test payment in Stripe and change a test user from monthly to yearly; check access and price update each time.
+
+**You know it worked when** all five cases in the table behaved correctly and are written in your test log.
+:::
+
+::: step 4. Plan tax and app store limits
+
+1. Write a note: "With my own Stripe account, I'm the seller for VAT and sales tax."
+2. Look at Stripe's tax tools or book a short call with a tax adviser before switching to live mode.
+3. Decide to launch as a web app, not in app stores, for now.
+
+**You know it worked when** you have a tax plan written before going live.
 :::
 
 ## If something goes wrong
 
-- **Payment fails:** check the keys.
-- **Tax unclear:** ask an accountant.
-- **Not tax advice.**
+- **Checkout doesn't open:** check you're testing the published app, not the preview.
+- **User paid but has no access:** ask the builder to check how it marks users as subscribed after payment, then retest.
+- **Cancelled user still has access after the period ends:** fix this before going live; it's a common bug.
+- **Unsure about tax:** don't switch to live mode until you've asked an adviser; this is not tax advice.
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: privacy-basics-for-sellers
 title: Privacy basics for email lists and apps
 summary: When you collect emails or user data, privacy rules apply. In the EU that's the GDPR. In the US, the CAN-SPAM Act covers marketing emails. Here are the basics for a small seller.
 outcome: You know what consent you need for emails, what to put in a privacy notice, and which data not to collect.
-estMinutes: 30
+estMinutes: 25
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "European Commission data protection page for businesses (GDPR basics); EU ePrivacy Directive 2002/58/EC Article 13 (consent for marketing emails, soft opt-in for existing customers); FTC CAN-SPAM guide (honest headers and subject, physical address, opt-out honoured within 10 business days). General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "European Commission data protection page for businesses (GDPR basics); EU ePrivacy Directive 2002/58/EC Article 13 (consent for marketing emails, soft opt-in for existing customers); FTC CAN-SPAM guide (honest headers and subject, physical address, opt-out honoured within 10 business days). General information, not legal advice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: European Commission, data protection rules for business
     url: https://commission.europa.eu/law/law-topic/data-protection/rules-business-and-organisations_en
@@ -75,29 +75,48 @@ Never buy email lists or add people you met online without asking. It breaks the
 
 ## Do it, step by step
 
-::: step 1. Read the rules
-Email.
+::: step 1. Read the email rules
 
-**You know it worked when** noted.
+1. Get clear consent before marketing emails, especially from EU buyers.
+2. Honour unsubscribes straight away.
+3. Note what your email tool does.
+
+**You know it worked when** you know the consent rules.
 :::
 
 ::: step 2. Write a privacy notice
-Short.
 
-**You know it worked when** published.
+1. Say what data you collect, why, where it's stored and how to delete it.
+2. Use a simple template.
+3. Link it on your shop and forms.
+
+**You know it worked when** a privacy notice is linked.
 :::
 
 ::: step 3. List data not to collect
-Rule.
 
-**You know it worked when** written.
+1. Avoid health data and anything you don't need.
+2. Remove extra form fields.
+3. Write the list.
+
+**You know it worked when** a do-not-collect list exists.
+:::
+
+::: step 4. Check your forms
+
+1. Check each form asks only what's needed.
+2. Add a consent checkbox for marketing.
+3. Test.
+
+**You know it worked when** forms ask only what's needed.
 :::
 
 ## If something goes wrong
 
-- **EU users:** follow consent rules.
-- **Unsure:** ask.
-- **Not legal advice.**
+- **Bought an email list:** don't use it.
+- **Buyer asks to delete data:** do it and confirm.
+- **Collected health data:** delete it.
+- **Unsure:** ask an adviser.
 
 ::: checklist Before you continue
 

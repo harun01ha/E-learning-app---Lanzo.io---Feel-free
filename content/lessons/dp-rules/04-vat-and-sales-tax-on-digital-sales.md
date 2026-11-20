@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "EU OSS page (Your Europe): non-EU businesses selling services such as digital services to EU consumers can use the non-Union OSS scheme and must apply the customer's country VAT rate. Payhip: collects, reports and pays digital EU and UK VAT, and collects and remits US sales tax from 1 July 2026 (Payhip help). Gumroad acts as merchant of record since 1 Jan 2025 (third-party page, June 2026). General information, not tax advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "EU OSS page (Your Europe): non-EU businesses selling services such as digital services to EU consumers can use the non-Union OSS scheme and must apply the customer's country VAT rate. Payhip: collects, reports and pays digital EU and UK VAT, and collects and remits US sales tax from 1 July 2026 (Payhip help). Gumroad acts as merchant of record since 1 Jan 2025 (third-party page, June 2026). General information, not tax advice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Your Europe, VAT One Stop Shop
     url: https://europa.eu/youreurope/business/taxation/vat/one-stop-shop/index_en.htm
@@ -65,29 +65,48 @@ Rules change and depend on where you live and sell. If you sell through your own
 
 ## Do it, step by step
 
-::: step 1. List the three taxes
-Notes.
+::: step 1. List the taxes
 
-**You know it worked when** list.
+1. EU VAT: charged at the buyer's country rate on downloads to EU consumers.
+2. UK VAT and US sales tax: some places tax digital products.
+3. Your income tax on profit where you live.
+
+**You know it worked when** you know the 4 taxes.
 :::
 
 ::: step 2. Check your platform
-Does it collect.
 
-**You know it worked when** known.
+1. Check whether your platform collects and pays EU, UK VAT and US sales tax for you (Payhip does for EU and UK VAT and some US sales tax).
+2. Read its help page.
+3. Note what you still handle.
+
+**You know it worked when** you know what your platform handles.
 :::
 
-::: step 3. Book an accountant
-Questions.
+::: step 3. Keep records
 
-**You know it worked when** booked.
+1. Download monthly sales reports.
+2. Keep them by year.
+3. Note income and fees.
+
+**You know it worked when** monthly reports are saved.
+:::
+
+::: step 4. Book an accountant
+
+1. Book a session about income tax and any VAT registration where you live.
+2. Bring your sales reports.
+3. Write their advice.
+
+**You know it worked when** an accountant session is booked.
 :::
 
 ## If something goes wrong
 
-- **Unsure:** ask an accountant.
-- **Rules change:** re-check.
-- **Not tax advice.**
+- **Platform doesn't handle VAT:** you may need to register; ask an accountant.
+- **Selling on your own site:** you handle tax yourself.
+- **Tax confusing:** use a platform that acts as merchant of record.
+- **Big sales jump:** check thresholds.
 
 ::: checklist Before you continue
 

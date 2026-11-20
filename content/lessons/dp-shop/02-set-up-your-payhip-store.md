@@ -3,12 +3,12 @@ slug: set-up-your-payhip-store
 title: Set up your Payhip store
 summary: Create your Payhip account, connect payments, set your tax options, add the EU consent checkbox and your policies, and upload your product.
 outcome: Your Payhip store is set up with payments, tax settings, consent checkbox and policies, ready for your product page.
-estMinutes: 40
+estMinutes: 45
 difficulty: easy
 estCostText: Free (Payhip free plan)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip help (checked 2026-11-07): connect a payment processor before selling (13 processors, typically PayPal plus one other); US sales tax categories under Advanced options; custom checkout questions for a required consent checkbox; online withdrawal option from 19 June 2026 (Google Form suggested until Payhip builds one). Menu names may change. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Payhip help (checked 2026-11-07): connect a payment processor before selling (13 processors, typically PayPal plus one other); US sales tax categories under Advanced options; custom checkout questions for a required consent checkbox; online withdrawal option from 19 June 2026 (Google Form suggested until Payhip builds one). Menu names may change. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Payhip help, how do I get paid
     url: https://help.payhip.com/article/173-how-do-i-get-paid
@@ -53,29 +53,48 @@ Payment providers may hold money or ask for documents, especially for new accoun
 
 ## Do it, step by step
 
-::: step 1. Create an account
-payhip.com.
+::: step 1. Create the account
 
-**You know it worked when** account.
+1. Go to payhip.com, sign up and choose a store name.
+2. Use your brand or product name.
+3. Turn on two-step login.
+
+**You know it worked when** your store exists.
 :::
 
-::: step 2. Add the store details
-Name.
+::: step 2. Add store details
 
-**You know it worked when** saved.
+1. Connect PayPal and Stripe for payments.
+2. Set tax settings so Payhip handles EU and UK VAT.
+3. Turn on the EU digital consent checkbox.
+
+**You know it worked when** payments, tax and consent are set.
 :::
 
-::: step 3. Add a product
-Upload.
+::: step 3. Add policies
 
-**You know it worked when** product.
+1. Add your refund policy and privacy notice.
+2. Add contact email.
+3. Check the footer links.
+
+**You know it worked when** policies are live.
+:::
+
+::: step 4. Test before going live
+
+1. Buy your own product with a 100% discount coupon.
+2. Check the email and download.
+3. Fix issues.
+
+**You know it worked when** a test purchase works end to end.
 :::
 
 ## If something goes wrong
 
-- **Payout setup:** follow prompts.
-- **Tax settings:** ask an accountant.
-- **Buy your own product as a test.**
+- **Payment not connected:** you can't sell yet.
+- **Test email missing:** check spam.
+- **Consent box missing:** check settings.
+- **Store name taken:** add a word.
 
 ::: checklist Before you continue
 

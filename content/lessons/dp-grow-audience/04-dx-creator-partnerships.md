@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Commission or fee
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Disclosure required (FTC, EU). Put terms in writing. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Disclosure required (FTC, EU). Put terms in writing. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "European Commission: Influencer Legal Hub",
@@ -31,29 +31,48 @@ A creator who genuinely uses your planner can sell more in one video than months
 
 ## Do it, step by step
 
-::: step 1. Choose a type
-One.
+::: step 1. Find 5 creators
 
-**You know it worked when** chosen.
+1. Find 5 creators whose audience matches your buyers, for example budgeting YouTubers for a budget planner.
+2. Check they post at least weekly and get real comments, not just views.
+3. Note their contact email or business page.
+
+**You know it worked when** 5 creators are listed with contacts.
 :::
 
-::: step 2. Pitch a creator
-Message.
+::: step 2. Choose the partnership type
 
-**You know it worked when** sent.
+1. Pick affiliate, sponsored post or co-created product from the table.
+2. Decide what you'll give, for example 40% commission or a $150 fee.
+3. Write a draft offer in 3 sentences.
+
+**You know it worked when** the type and offer are chosen.
 :::
 
-::: step 3. Agree terms
-Writing.
+::: step 3. Pitch and agree in writing
 
-**You know it worked when** agreed.
+1. Send a short pitch with a free copy of your product.
+2. Agree terms: fee or commission, deadlines, what they'll post and clear ad disclosure.
+3. Put it in an email both of you confirm.
+
+**You know it worked when** one partnership is agreed in writing.
+:::
+
+::: step 4. Track results
+
+1. Give them a unique link or discount code.
+2. Track sales from it for 30 days.
+3. Decide whether to repeat, change or stop.
+
+**You know it worked when** results are tracked for 30 days.
 :::
 
 ## If something goes wrong
 
-- **No fit:** try another.
-- **Unclear terms:** write.
-- **Disclose.**
+- **Creator doesn't disclose:** ask them to add it; it's required.
+- **No sales:** try a different creator.
+- **Fee too high:** offer commission instead.
+- **Co-created product goes wrong:** that's why terms must be written first.
 
 ::: checklist Partnerships
 

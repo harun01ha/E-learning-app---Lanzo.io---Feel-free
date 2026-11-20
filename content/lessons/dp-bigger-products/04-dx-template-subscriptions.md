@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Platform fees
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Payhip: How to sell Notion templates",
@@ -32,29 +32,48 @@ If you already make templates regularly, a library subscription turns each new t
 
 ## Do it, step by step
 
-::: step 1. Plan monthly content
-One item a month.
+::: step 1. List the library
 
-**You know it worked when** plan exists.
+1. List every template you sell now, with its price.
+2. Add up the total value, for example 12 templates worth $240.
+3. Remove any that are out of date or that you don't want to support.
+
+**You know it worked when** the library list and total value are written.
 :::
 
-::: step 2. Price it
-Number.
+::: step 2. Plan 6 months of releases
 
-**You know it worked when** written.
+1. Write 3 new template ideas per month for 6 months (18 in total).
+2. Base them on buyer requests and searches, for example "wedding budget", "meal prep list".
+3. Mark which ones you can make in under 3 hours.
+
+**You know it worked when** 18 ideas are planned across 6 months.
 :::
 
-::: step 3. Offer to buyers
-Email.
+::: step 3. Set prices
 
-**You know it worked when** sent.
+1. Set a monthly price, for example $9, and a yearly price, for example $79.
+2. Compare it with buying templates one by one to make the value clear.
+3. Decide if subscribers keep templates after cancelling and write it down.
+
+**You know it worked when** monthly and yearly prices and terms are set.
+:::
+
+::: step 4. Set it up
+
+1. Check if your platform supports subscriptions with access to a file library.
+2. Create the subscription product and add the library.
+3. Do a test purchase and check access and cancellation work.
+
+**You know it worked when** a test subscription works.
 :::
 
 ## If something goes wrong
 
-- **Hard to keep up:** reduce.
-- **Cancellations:** ask why.
-- **Be clear on terms.**
+- **Not enough new templates:** release 2 a month instead of 3, but on a set day.
+- **Subscribers cancel after downloading everything:** add regular new value and a yearly plan.
+- **Platform doesn't support it:** use a membership tool or keep one-time sales for now.
+- **Old buyers feel left out:** offer them a discount on the first year.
 
 ::: checklist Library
 

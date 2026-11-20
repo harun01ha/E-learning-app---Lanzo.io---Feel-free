@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: Accountant if needed
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Digital services to EU consumers are taxed at the buyer's country rate. Marketplaces acting as merchant of record collect it; otherwise sellers use OSS. EU sellers have a €10,000 cross-border threshold; non-EU sellers have none. Not tax advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Digital services to EU consumers are taxed at the buyer's country rate. Marketplaces acting as merchant of record collect it; otherwise sellers use OSS. EU sellers have a €10,000 cross-border threshold; non-EU sellers have none. Not tax advice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Your Europe: VAT One Stop Shop",
@@ -40,29 +40,48 @@ One registration, one quarterly return for all EU countries. EU sellers below �
 
 ## Do it, step by step
 
-::: step 1. Check who collects
-Platform.
+::: step 1. Find your platform's role
 
-**You know it worked when** known.
+1. Search your platform's help for "merchant of record" and "VAT".
+2. Write which row of the table it fits: merchant of record, your own store, or VAT tools.
+3. If it's a merchant of record, the platform collects and pays EU VAT for you.
+
+**You know it worked when** you know whether you or your platform collects VAT.
 :::
 
-::: step 2. Read OSS basics
-Short.
+::: step 2. Count your EU sales
 
-**You know it worked when** read.
+1. Download a sales report for the last 12 months from your platform.
+2. Filter by EU countries and add up the total.
+3. If you're in the EU, compare it with the €10,000 cross-border threshold; non-EU sellers have no threshold.
+
+**You know it worked when** your 12-month EU sales total is written.
 :::
 
-::: step 3. Ask an accountant
-Questions.
+::: step 3. Decide on OSS
 
-**You know it worked when** booked.
+1. If you collect VAT yourself, read about the One Stop Shop (OSS) on your tax authority's or the EU's site.
+2. Non-EU sellers usually use the non-Union OSS scheme in one EU country; EU sellers use their home country's portal.
+3. Write your decision: "Platform collects", "Register OSS" or "Ask an adviser".
+
+**You know it worked when** your OSS decision is written.
+:::
+
+::: step 4. Set up records
+
+1. Keep each sale's country, price and VAT in a monthly sheet or export.
+2. If you register for OSS, set calendar reminders for quarterly returns.
+3. Book a short talk with an accountant once EU sales grow.
+
+**You know it worked when** a monthly record routine is set.
 :::
 
 ## If something goes wrong
 
-- **Unsure:** ask.
-- **Thresholds change:** re-check.
-- **Not tax advice.**
+- **Platform says VAT is your job:** don't ignore it; consider a merchant-of-record platform or OSS.
+- **Not sure where buyers live:** check your platform's country data on orders.
+- **Behind on VAT already:** talk to an accountant before it grows.
+- **Rules seem different for you:** they depend on where you live; this is not tax advice.
 
 ::: callout warning
 This is general guidance, not tax advice. VAT rules depend on where you are and how you sell.

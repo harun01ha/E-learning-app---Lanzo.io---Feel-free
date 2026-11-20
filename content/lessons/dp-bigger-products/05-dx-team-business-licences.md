@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Canva: Licences, copyright and commercial use",
@@ -33,29 +33,48 @@ Write the terms in plain words on the product page and in the file.
 
 ## Do it, step by step
 
-::: step 1. Write the licence tiers
-Single, team.
+::: step 1. Write the tiers
 
-**You know it worked when** tiers written.
+1. Write 3 tiers: personal (1 person), team (up to 10 people) and business (whole company).
+2. Set prices, for example $29, $99 and $299.
+3. Write what each allows in plain words, for example "Team: share with up to 10 people in your company."
+
+**You know it worked when** 3 tiers with prices and terms are written.
 :::
 
-::: step 2. Price each
-Numbers.
+::: step 2. Add licence text to files
 
-**You know it worked when** prices set.
+1. Add the licence for each tier on the first page of the file.
+2. Make one file version per tier if the text differs.
+3. Name each file clearly, for example "planner-team-licence.pdf".
+
+**You know it worked when** each tier's file has its licence text.
 :::
 
-::: step 3. Add to the shop
-Product page.
+::: step 3. Set up variants
 
-**You know it worked when** live.
+1. In your store, open the product and add variants or options for each tier (most platforms have this).
+2. Attach the right file to each variant.
+3. Do a test checkout for each tier.
+
+**You know it worked when** the 3 variants are live.
+:::
+
+::: step 4. Tell business buyers
+
+1. Add a short line on the product page: "Buying for a team? Choose the team or business licence."
+2. Email past buyers with company email addresses about the new licences.
+3. Note any questions and add them to the FAQ.
+
+**You know it worked when** the product page explains the licences.
 :::
 
 ## If something goes wrong
 
-- **Confusing:** simplify.
-- **Piracy:** keep the licence clear.
-- **Not legal advice.**
+- **Unsure what's fair:** look at 3 similar sellers' licence prices.
+- **Company asks for more people:** offer a custom quote.
+- **Buyer bought personal for a team:** let them upgrade by paying the difference.
+- **Legal wording worries you:** keep it simple and get advice for big deals.
 
 ::: checklist Licences
 

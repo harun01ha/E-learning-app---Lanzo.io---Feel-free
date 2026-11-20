@@ -3,12 +3,12 @@ slug: your-launch-plan
 title: Your launch plan
 summary: "A simple two-week launch: warm up your waitlist, open with a real early price, answer questions, close the early price on time, and learn from the results."
 outcome: You have a dated launch plan with every task and email ready.
-estMinutes: 35
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Waitlist launch with early-access discount from source video 2 (research only); scarcity tactics removed per the route's honest selling rules. Timeline is our guideline. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Waitlist launch with early-access discount from source video 2 (research only); scarcity tactics removed per the route's honest selling rules. Timeline is our guideline. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -56,28 +56,47 @@ Launch on a day you have time to respond. Fast replies on launch day turn questi
 ## Do it, step by step
 
 ::: step 1. Copy the timeline
-Dates.
 
-**You know it worked when** calendar.
+1. Copy the timeline: day -7 final check and waitlist email, day -3 problem content, day -1 launch coupon with a real end date, day 0 doors open, days 1 to 2 replies and fixes.
+2. Add dates.
+3. Put it in your calendar.
+
+**You know it worked when** a dated launch plan is in your calendar.
 :::
 
-::: step 2. Prepare Day 0
-Checklist.
+::: step 2. Prepare day 0
 
-**You know it worked when** ready.
+1. Write the doors-open email and launch post.
+2. Check files, links, receipt, refund policy and consent checkbox.
+3. Do a test purchase.
+
+**You know it worked when** day 0 is ready.
 :::
 
-::: step 3. Keep honest
-Rules.
+::: step 3. Keep it honest
 
-**You know it worked when** read.
+1. Use real end dates only.
+2. No fake scarcity or reviews.
+3. Tell people if plans change.
+
+**You know it worked when** the launch follows honest rules.
+:::
+
+::: step 4. Launch
+
+1. Send and post on day 0.
+2. Reply to every question.
+3. Fix anything broken immediately.
+
+**You know it worked when** the launch is live.
 :::
 
 ## If something goes wrong
 
-- **Delay:** move dates.
-- **Not ready:** do not launch.
-- **Check links.**
+- **Something breaks on launch:** fix and tell buyers.
+- **Few sales:** normal; follow up personally.
+- **Coupon not working:** check dates.
+- **Overwhelmed:** focus on replies.
 
 ::: checklist Before you continue
 

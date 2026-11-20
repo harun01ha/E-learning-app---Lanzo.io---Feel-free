@@ -3,12 +3,12 @@ slug: mostly-help-sometimes-ask
 title: Mostly help, sometimes ask
 summary: If every post sells, people tune out. Give useful content most of the time and point to your free product or paid product regularly, but not constantly.
 outcome: You have a posting mix that balances helpful posts and asks, and three ways to mention your product naturally.
-estMinutes: 25
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Two value posts per ask from source video 1 (research only); this route recommends more helpful posts per ask at the start (our guideline). Disclosure rules per the FTC endorsement guidance apply to affiliate links. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Two value posts per ask from source video 1 (research only); this route recommends more helpful posts per ask at the start (our guideline). Disclosure rules per the FTC endorsement guidance apply to affiliate links. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "FTC, endorsement guides: what people are asking"
     url: https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking
@@ -49,28 +49,47 @@ If you recommend tools with an affiliate link, say so clearly (for example "affi
 ## Do it, step by step
 
 ::: step 1. Set the mix
-Guideline.
 
-**You know it worked when** written.
+1. For every 4 to 5 posts: 3 to 4 helpful posts and 1 ask.
+2. Write next week's plan with this mix.
+3. Mark the ask post.
+
+**You know it worked when** a weekly mix is planned.
 :::
 
 ::: step 2. Write natural asks
-Lines.
 
-**You know it worked when** list.
+1. Show the product being used, answer a question with it, or share a real buyer's result with permission.
+2. Write 3 asks.
+3. Keep them honest.
+
+**You know it worked when** 3 natural asks are written.
 :::
 
 ::: step 3. Add disclosure
-Affiliate.
 
-**You know it worked when** added.
+1. Say it's your product.
+2. Disclose affiliate links.
+3. Label AI where needed.
+
+**You know it worked when** disclosure is added.
+:::
+
+::: step 4. Review monthly
+
+1. Check which posts led to sign-ups.
+2. Adjust the mix.
+3. Note it.
+
+**You know it worked when** a monthly review is set.
 :::
 
 ## If something goes wrong
 
-- **Too salesy:** help more.
-- **Hurt trust:** stop.
-- **Disclose.**
+- **Followers drop after asks:** add more help.
+- **No sign-ups:** make asks clearer.
+- **Feels salesy:** show, don't tell.
+- **No buyer results yet:** show your own use.
 
 ::: checklist Before you continue
 

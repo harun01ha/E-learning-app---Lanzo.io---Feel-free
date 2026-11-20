@@ -3,12 +3,12 @@ slug: spreadsheet-tools
 title: Google Sheets and Excel tools
 summary: Spreadsheets with built-in formulas, such as budget planners, calculators and trackers, are some of the most useful digital products. Build one with AI's help and deliver it so buyers get their own copy.
 outcome: You can build a spreadsheet tool with protected formulas and deliver it as a copy link or file.
-estMinutes: 40
+estMinutes: 90
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Copy-link method (replace /edit with /copy in a Google Sheets link) and range protection are standard Google Sheets features; check Google's help if menus change. Advice is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Copy-link method (replace /edit with /copy in a Google Sheets link) and range protection are standard Google Sheets features; check Google's help if menus change. Advice is ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -56,28 +56,47 @@ Check that sharing on your Google Sheet doesn't give buyers edit access to _your
 ## Do it, step by step
 
 ::: step 1. Pick a tool idea
-Useful.
 
-**You know it worked when** chosen.
+1. Choose a calculator or tracker that solves one problem, for example a freelance price calculator.
+2. Define inputs, outputs and one example.
+3. Write them down.
+
+**You know it worked when** inputs, outputs and an example are written.
 :::
 
 ::: step 2. Build and test formulas
-Check numbers.
 
-**You know it worked when** correct.
+1. Ask AI for the sheet structure and formulas, one tab at a time.
+2. Test with numbers you can check by hand.
+3. Ask the AI to explain any formula you don't understand.
+
+**You know it worked when** every formula gives the right result on your test numbers.
 :::
 
-::: step 3. Share a view-only copy link
-Copy link.
+::: step 3. Make it buyer-friendly
 
-**You know it worked when** copy works.
+1. Colour input cells, protect formula cells, add an instructions tab.
+2. Add an example row.
+3. Test on a phone.
+
+**You know it worked when** inputs are clear and formulas protected.
+:::
+
+::: step 4. Share a copy link
+
+1. In Google Sheets, create a link ending in /copy so buyers get their own copy.
+2. Also export an Excel file.
+3. Put both in a delivery PDF.
+
+**You know it worked when** the copy link and Excel file work.
 :::
 
 ## If something goes wrong
 
-- **Formula errors:** check ranges.
-- **Excel differences:** test both.
-- **Lock formulas.**
+- **Formula error:** check cell references.
+- **Buyer breaks a formula:** protect ranges.
+- **Excel version differs:** test in Excel.
+- **Copy link asks for access:** set sharing to anyone with the link.
 
 ::: checklist Before you continue
 

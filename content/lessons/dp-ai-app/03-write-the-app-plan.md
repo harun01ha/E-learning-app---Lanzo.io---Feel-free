@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "'Plan template is ours. Source video 1 used a long prompt describing the app; we add data, privacy and 'not in version 1' sections. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "'Plan template is ours. Source video 1 used a long prompt describing the app; we add data, privacy and 'not in version 1' sections. Reviewed 2026-11-07.' Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -57,29 +57,48 @@ Draw the main screen on paper first. Photograph it and give it to the builder to
 
 ## Do it, step by step
 
-::: step 1. Write the one-page plan
-Who, problem, three features.
+::: step 1. Write who, why and the main task
 
-**You know it worked when** a page exists.
+1. Fill the sentence: "For [new runners over 40] who want [to train 3 times a week] without [getting injured]."
+2. Write the main task: "Every week, the user ticks the runs they did and the app shows next week's plan."
+3. Read both out loud; if you need "and" more than once, cut it to one task.
+
+**You know it worked when** sections 1 and 2 are each one sentence.
 :::
 
-::: step 2. Cut to the minimum
-Remove everything not needed in version 1.
+::: step 2. List screens and data
 
-**You know it worked when** three features remain.
+1. List at most 5 screens, starting from the template in this lesson.
+2. For each screen, list the fields it stores, for example "name, email, runs per week, run log (date, minutes)".
+3. Cross out every field the main task doesn't need, and mark any sensitive field as optional or remove it.
+
+**You know it worked when** you have up to 5 screens and a short data list.
 :::
 
-::: step 3. Turn it into a build prompt
-Paste the plan with a request to build it.
+::: step 3. Write the limits and rules
 
-**You know it worked when** the prompt is saved.
+1. Write the "Not in version 1" list: community, chat, badges, AI coach, app store version, extra plans.
+2. Copy the content rules: no sample reviews, no user counts, no medical or financial claims, placeholder text marked [EDIT].
+3. Write look and feel in one line, for example "white background, one green accent, calm friendly text".
+
+**You know it worked when** sections 5, 6 and 7 are written.
+:::
+
+::: step 4. Check it with a real user and prepare the prompt
+
+1. Send section 2 to one person from your target group and ask: "Would you do this every week?"
+2. Fix the plan based on their answer.
+3. Paste the plan into a document under the build prompt from this lesson, ready to copy into your builder.
+
+**You know it worked when** your one-page plan and build prompt are saved together.
 :::
 
 ## If something goes wrong
 
-- **Plan too big:** halve it.
-- **Prompt vague:** add examples.
-- **Keep versions.**
+- **Plan is longer than one page:** cut screens and features until it fits.
+- **Tester wouldn't use it weekly:** change the main task before building anything.
+- **You need sensitive data:** read lesson 6 first and look for a version without it.
+- **Not sure what fields you need:** draw the main screen on paper and list every box on it.
 
 ::: checklist Before you continue
 

@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Order bump, upsell and down-sell funnel from source video 2 (research only). Payhip offers cross-sells and coupons (2025 feature round-up). Honesty rules follow the route decision. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Order bump, upsell and down-sell funnel from source video 2 (research only). Payhip offers cross-sells and coupons (2025 feature round-up). Honesty rules follow the route decision. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Payhip, what's new in 2025"
     url: https://payhip.com/blog/whats-new-at-payhip-2025/
@@ -55,29 +55,48 @@ Look at your testers' questions. If several asked "is there a version for X?", t
 
 ## Do it, step by step
 
-::: step 1. Choose a type
-One.
+::: step 1. Pick one offer type
 
-**You know it worked when** chosen.
+1. Choose one: a bundle, an add-on (order bump), a cross-sell or an upgrade.
+2. Pick the one that helps the buyer most, for example a meal planner buyer adding a 4-week tracker.
+3. Write the offer in one line: "Add the 4-week meal tracker for $7."
+
+**You know it worked when** one offer is written in one line.
 :::
 
-::: step 2. Add it
-Shop.
+::: step 2. Set it up in Payhip
 
-**You know it worked when** live.
+1. In Payhip, look for the upsell or cross-sell options (check Payhip's help for where they are on your plan).
+2. Link the main product and the add-on, and set a fair price.
+3. Do a test checkout with a 100% coupon and check the offer shows.
+
+**You know it worked when** the offer appears at test checkout.
 :::
 
-::: step 3. Check honesty
-Rules.
+::: step 3. Check it's honest
 
-**You know it worked when** pass.
+1. Make sure the add-on box is not pre-ticked.
+2. Describe exactly what it is and what it costs.
+3. Only offer it if it really adds value to the main product.
+
+**You know it worked when** the offer is optional, clear and useful.
+:::
+
+::: step 4. Track results
+
+1. After 20 sales of the main product, count how many took the offer.
+2. If under 5% take it, change the offer or price.
+3. Write the result in your tracking sheet.
+
+**You know it worked when** you know the take rate after 20 sales.
 :::
 
 ## If something goes wrong
 
-- **Annoying:** remove.
-- **Unclear:** rewrite.
-- **Be fair.**
+- **No one takes it:** make it more closely related.
+- **Buyers confused:** describe it in plainer words.
+- **Refunds on the add-on:** check it's worth the price.
+- **Too many offers:** keep only one.
 
 ::: checklist Before you continue
 

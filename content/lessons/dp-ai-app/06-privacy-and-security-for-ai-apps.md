@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "CVE-2025-48757 (published 30 May 2025): insufficient row-level security in apps generated with Lovable let attackers read or write tables; Lovable disputes the description. Supabase docs: tables exposed to the browser need Row Level Security. GDPR: health data is a special category (Article 9). General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "CVE-2025-48757 (published 30 May 2025): insufficient row-level security in apps generated with Lovable let attackers read or write tables; Lovable disputes the description. Supabase docs: tables exposed to the browser need Row Level Security. GDPR: health data is a special category (Article 9). General information, not legal advice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "CVE-2025-48757 record (Intruder CVE monitor)"
     url: https://cvemon.intruder.io/cves/CVE-2025-48757
@@ -63,29 +63,48 @@ If you find a security problem after launch, fix it straight away, check whether
 
 ## Do it, step by step
 
-::: step 1. Run the four checks
-Go through the list.
+::: step 1. Test data access with two accounts
 
-**You know it worked when** four ticks.
+1. Create user A and user B with made-up emails and add a few records to each.
+2. Log in as A, open one of A's records and note the web address; change the ID in the address to one of B's.
+3. If you can see B's data, ask the builder: "Make sure every table has access rules so users can only read and change their own data." Then test again.
+
+**You know it worked when** user A can't see or change any of user B's records.
 :::
 
-::: step 2. Reduce data
-Remove fields you do not need.
+::: step 2. Check keys and the admin area
 
-**You know it worked when** fewer fields.
+1. Ask the builder: "List every API key this app uses and confirm none are visible in the browser."
+2. Open your published app logged out and try your admin page address; then try it as a normal user.
+3. Both tries should be blocked; fix and retest if not.
+
+**You know it worked when** no secret keys are visible and only you can reach admin.
 :::
 
-::: step 3. Write a privacy notice
-Short and honest.
+::: step 3. Limit AI use and collect less
 
-**You know it worked when** it is on your site.
+1. Set a limit on AI features, for example 5 suggestions per user per day.
+2. Go through your data list and remove or make optional anything the main task doesn't need.
+3. Add a "delete my account" option in account settings and test it deletes the test user's data.
+
+**You know it worked when** AI use is limited and a test account can be fully deleted.
+:::
+
+::: step 4. Publish a privacy notice
+
+1. Write what you collect, why, which services store it (builder, Stripe, AI provider) and how to delete it.
+2. Add it as a page in your app and link it from the sign-up screen and footer.
+3. If you collect any health data, get advice before launch.
+
+**You know it worked when** a privacy notice is live and linked from sign-up.
 :::
 
 ## If something goes wrong
 
-- **Key in the page code:** move it to a server setting and replace the key.
-- **Health data:** get professional advice.
-- **Not legal advice.**
+- **User A can see user B's data:** don't invite anyone until this is fixed and retested.
+- **A key shows in the browser:** remove it, create a new key in that service, and store it through the builder's secrets setting.
+- **Unsure what the builder changed:** ask it to explain the access rules in plain language.
+- **Problem found after launch:** fix it, check what was exposed and get advice on telling users; this is not legal advice.
 
 ::: checklist Before you continue
 

@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Export settings and size guidelines are ours. Accessibility points follow common practice (headings, alt text, contrast). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Export settings and size guidelines are ours. Accessibility points follow common practice (headings, alt text, contrast). Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -57,28 +57,47 @@ If your guide links to tools or pages, open every link. Broken or wrong links ar
 ## Do it, step by step
 
 ::: step 1. Export
-Use the settings.
 
-**You know it worked when** file exists.
+1. In Canva, choose Share, Download, PDF: use the Digital preset (older versions: PDF Standard) for screens.
+2. Use the Print preset if you offer a print version.
+3. Aim for under about 20 MB; compress big images.
+
+**You know it worked when** a PDF under about 20 MB is exported.
 :::
 
-::: step 2. Name and version
-Clear name.
+::: step 2. Name and version it
 
-**You know it worked when** named.
+1. Name it clearly, for example NightShift-MealPrep-Guide-v1.0.pdf.
+2. Add the version and "Last checked" date inside.
+3. Save a copy in your product folder.
+
+**You know it worked when** the file has a clear name and version.
 :::
 
-::: step 3. Test on phone
-Open and read.
+::: step 3. Test on phone and computer
 
-**You know it worked when** readable.
+1. Open it on a phone, a tablet and a computer.
+2. Check links work and text is readable.
+3. Search for a word to check text is searchable.
+
+**You know it worked when** it reads well on all devices.
+:::
+
+::: step 4. Test printing
+
+1. Print 2 pages on a home printer.
+2. Check margins and colours.
+3. Fix and re-export.
+
+**You know it worked when** printed pages look right.
 :::
 
 ## If something goes wrong
 
-- **File too big:** compress.
-- **Fonts missing:** embed.
-- **Check links.**
+- **File too big:** compress images.
+- **Links don't work:** re-add them and export again.
+- **Fonts look wrong:** embed fonts.
+- **Edges cut when printing:** increase margins.
 
 ::: checklist Before you continue
 

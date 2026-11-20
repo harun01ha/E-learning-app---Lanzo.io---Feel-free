@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip: Free $0 + 5%, Plus $29 + 2%, Pro $99 + 0%; handles EU/UK VAT and US sales tax (from 1 July 2026). Gumroad: 10% + $0.50 per direct sale plus processing, 30% on Discover, merchant of record since 1 Jan 2025 (third-party, June 2026). Stan Store: $29 or $99 a month, 0% platform fee, 14-day trial (Stan blog, July 2026). Etsy: $0.20 listing, 6.5% transaction, 3% + $0.25 processing in the US (third-party, July 2026). Route decision: Payhip to start (Harun, 2026-11-07). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Payhip: Free $0 + 5%, Plus $29 + 2%, Pro $99 + 0%; handles EU/UK VAT and US sales tax (from 1 July 2026). Gumroad: 10% + $0.50 per direct sale plus processing, 30% on Discover, merchant of record since 1 Jan 2025 (third-party, June 2026). Stan Store: $29 or $99 a month, 0% platform fee, 14-day trial (Stan blog, July 2026). Etsy: $0.20 listing, 6.5% transaction, 3% + $0.25 processing in the US (third-party, July 2026). Route decision: Payhip to start (Harun, 2026-11-07). Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Payhip plans compared
     url: https://payhip.com/teachable-vs-gumroad
@@ -63,28 +63,47 @@ Whatever platform you use, your **email list** is the part you own. Platforms ch
 ## Do it, step by step
 
 ::: step 1. Read the table
-Options.
 
-**You know it worked when** read.
+1. Read the options: Payhip (free plan plus 5% per sale), Gumroad (10% plus $0.50 per direct sale), Stan Store ($29 or $99 a month), Etsy ($0.20 listing, 6.5% transaction), or your own site.
+2. Note which handle EU VAT for you.
+3. Mark the ones that fit your product.
+
+**You know it worked when** you know the main options and fees.
 :::
 
-::: step 2. Check fees
-Pages.
+::: step 2. Check current fees
 
-**You know it worked when** noted.
+1. Open each platform's pricing page.
+2. Work out what you keep from a $15 sale on each.
+3. Write it in a table.
+
+**You know it worked when** a table shows what you keep per sale.
 :::
 
 ::: step 3. Choose
-Start Payhip.
 
-**You know it worked when** chosen.
+1. Start on Payhip as this course suggests, unless you have a reason not to.
+2. Write why.
+3. Plan a second platform later, like Etsy, for discovery.
+
+**You know it worked when** your first platform is chosen.
+:::
+
+::: step 4. Note when to add a second
+
+1. Add a second platform when the first sells steadily.
+2. Consider Etsy for search traffic.
+3. Set a review date.
+
+**You know it worked when** a review date is set.
 :::
 
 ## If something goes wrong
 
-- **Fees change:** check.
-- **Second channel later.**
-- **Keep one first.**
+- **Fees changed:** check pricing pages.
+- **Etsy rules for digital products:** read them first.
+- **Own site:** you handle tax and delivery.
+- **Too many platforms:** start with one.
 
 ::: checklist Before you continue
 

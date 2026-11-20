@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "'FTC''s updated Negative Option ('click to cancel') rule was vacated by the US Eighth Circuit on 8 July 2025, but ROSCA, the FTC Act and state auto-renewal laws still apply (Womble Bond Dickinson alert, 2025). EU: 14-day withdrawal rules apply to subscriptions too. Practices beyond the law are this route''s honest selling rules. General information, not legal advice. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "'FTC''s updated Negative Option ('click to cancel') rule was vacated by the US Eighth Circuit on 8 July 2025, but ROSCA, the FTC Act and state auto-renewal laws still apply (Womble Bond Dickinson alert, 2025). EU: 14-day withdrawal rules apply to subscriptions too. Practices beyond the law are this route''s honest selling rules. General information, not legal advice. Reviewed 2026-11-07.' Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "FTC click-to-cancel rule vacated, other laws still apply (law firm alert)"
     url: https://www.womblebonddickinson.com/us/insights/alerts/ftcs-click-cancel-rule-vacated-remember-it-was-not-alone
@@ -56,29 +56,48 @@ Offer a yearly plan with a fair discount once people like the app. It reduces ch
 
 ## Do it, step by step
 
-::: step 1. Write the rules
-Cancellation and refunds.
+::: step 1. Write clear terms at checkout
 
-**You know it worked when** a page exists.
+1. Next to the buy button, write the price and renewal: "$9 a month, renews monthly until you cancel."
+2. If you offer a trial, write when it ends and what it will cost.
+3. Write your five-sentence terms in the assignment: price, renewal, trial, how to cancel and refund promise.
+
+**You know it worked when** price and renewal are visible next to the buy button.
 :::
 
 ::: step 2. Make cancelling easy
-One clear button.
 
-**You know it worked when** a test cancel works.
+1. Add a Cancel subscription button on the account page (many builders can link to Stripe's customer portal).
+2. Test it with a test account: cancelling should take one or two clicks, with no call or email.
+3. Add one optional question after cancelling: "What was the main reason?"
+
+**You know it worked when** a test account can cancel in two clicks or fewer.
 :::
 
-::: step 3. Write the support routine
-Reply times.
+::: step 3. Set reminders and a support routine
 
-**You know it worked when** a routine is written.
+1. Turn on reminder emails before trials end and before yearly renewals (Stripe has settings for renewal emails).
+2. Set up one support email or form and promise replies within 1 to 2 working days.
+3. Write a help page with your top 10 questions.
+
+**You know it worked when** reminders are on and the help page is live.
+:::
+
+::: step 4. Track churn monthly
+
+1. On the 1st of each month, write how many subscribers you started with and how many cancelled.
+2. Work out churn: for example 4 cancelled ÷ 40 at the start = 10%.
+3. Read the cancel reasons and pick one fix for next month.
+
+**You know it worked when** your first churn number is written in a sheet.
 :::
 
 ## If something goes wrong
 
-- **Chargebacks:** respond with evidence.
-- **Many cancels:** ask why.
-- **Not legal advice.**
+- **Many forgotten-renewal refund requests:** make renewal reminders clearer and refund fairly.
+- **Churn above 10% a month:** check the cancel reasons and fix the top one first.
+- **Chargebacks:** reply with your terms and the customer's usage; make terms clearer next time.
+- **Unsure about local rules:** check US state or EU rules with an adviser; this is not legal advice.
 
 ::: checklist Before you continue
 

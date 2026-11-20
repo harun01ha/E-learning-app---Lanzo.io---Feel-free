@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Beta method and durations are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Beta method and durations are our guidelines. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -54,29 +54,48 @@ Ask testers the "would you pay" question with a real choice: "Would you pay $7 a
 
 ## Do it, step by step
 
-::: step 1. Invite five testers
-Send them the link.
+::: step 1. Invite 3 to 10 testers
 
-**You know it worked when** five accepted.
+1. Message people from your target group, for example past template buyers: "I'm testing a small app for [task]. Free for 3 weeks in return for honest feedback. Things may break."
+2. Give each tester an account or the sign-up link and a "report a problem" link or email.
+3. Write their names and start date in a simple table.
+
+**You know it worked when** at least 3 testers have signed up.
 :::
 
-::: step 2. Watch and note
-Record where they get stuck.
+::: step 2. Check in on day 3 and day 7
 
-**You know it worked when** a list exists.
+1. On day 3, message each tester: "What confused you? What broke?"
+2. On day 7, check who came back (ask, or look at last login if your builder shows it).
+3. Write every problem in one list with how many testers hit it.
+
+**You know it worked when** you have a problem list with a count for each.
 :::
 
-::: step 3. Fix in order
-Most serious first.
+::: step 3. Fix in the right order
 
-**You know it worked when** top three fixed.
+1. Fix data loss and login problems first, then anything that confused most testers.
+2. Leave small design issues until those are done.
+3. Move new feature requests to a version 2 list and tell testers you've noted them.
+
+**You know it worked when** no data-loss or login bugs have appeared for a full week.
+:::
+
+::: step 4. Ask about price and write the report
+
+1. At the end, ask: "Would you pay $7 a month, or prefer a $49 one-time version?"
+2. Go through the "Ready to sell when" list and tick what's done.
+3. Write the beta report: testers, how many returned after a week, top 3 problems and fixes, and what they'd pay.
+
+**You know it worked when** your beta report is written and the ready-to-sell list is checked.
 :::
 
 ## If something goes wrong
 
-- **Testers silent:** ask direct questions.
-- **Too many bugs:** pause new features.
-- **Say thank you.**
+- **Testers go quiet:** send one short reminder; if they still don't reply, invite someone else.
+- **Nobody comes back after a week:** the main task may not be weekly; revisit your app plan.
+- **Too many feature requests:** thank them and put them on the version 2 list.
+- **Nobody would pay:** ask what would make it worth paying for before building more.
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: fact-check-ai-content
 title: Fact-check everything AI writes
 summary: AI states wrong facts with confidence. A simple checking routine for numbers, laws, health information, prices and tool steps keeps your product accurate and your buyers safe.
 outcome: You have a fact-checking routine and a checked list of facts for your product.
-estMinutes: 35
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Routine is ours, based on how this course checks its own lessons. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Routine is ours, based on how this course checks its own lessons. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -53,29 +53,48 @@ Put "Last checked: [month, year]" on your product. It shows buyers you keep it c
 
 ## Do it, step by step
 
-::: step 1. List claims
-From the draft.
+::: step 1. List every claim
 
-**You know it worked when** list.
+1. Go through your draft and highlight every number, price, law, health or safety point, tool step and source.
+2. Copy them into a table: claim, section, source, checked.
+3. Mark the risky ones (health, money, law).
+
+**You know it worked when** a table lists every checkable claim.
 :::
 
-::: step 2. Check each
-Sources.
+::: step 2. Check each one
 
-**You know it worked when** logged.
+1. Find a reliable source for each claim: official sites, the tool's own help page, or a recognised organisation.
+2. Open each link the AI gave; delete any that don't exist.
+3. Write the source and the date checked.
+
+**You know it worked when** every claim has a real source and date.
 :::
 
-::: step 3. Fix errors
-Edit.
+::: step 3. Fix the errors
 
-**You know it worked when** corrected.
+1. Correct wrong numbers and outdated steps.
+2. Soften claims you can't confirm, or remove them.
+3. For country rules, say which country (US or EU).
+
+**You know it worked when** no unchecked claims remain.
+:::
+
+::: step 4. Add a last-checked date
+
+1. Add "Last checked: [month year]" to the product.
+2. Set a reminder to recheck in 6 months.
+3. Keep the claims table for updates.
+
+**You know it worked when** the product shows a last-checked date and a recheck reminder is set.
 :::
 
 ## If something goes wrong
 
-- **Cannot verify:** remove.
-- **Special topics:** take extra care.
-- **Not professional advice.**
+- **Can't find a source:** remove the claim.
+- **AI invented a study:** delete it and anything based on it.
+- **Rules differ by country:** name the country or link to the official page.
+- **Tool steps changed:** use the tool's current help page.
 
 ::: checklist Before you continue
 

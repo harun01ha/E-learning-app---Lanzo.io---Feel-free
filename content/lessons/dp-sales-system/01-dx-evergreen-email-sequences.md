@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to start on most email tools
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Follow CAN-SPAM (US) and consent rules (EU). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Follow CAN-SPAM (US) and consent rules (EU). Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Kit free plan in 2026",
@@ -38,29 +38,48 @@ A launch sells once. An evergreen sequence sells every day, to every new subscri
 
 ## Do it, step by step
 
-::: step 1. Write five emails
-Sequence.
+::: step 1. Plan the 5 emails
 
-**You know it worked when** written.
+1. Copy the 5-row table into a doc: day 0 welcome, day 2 story, day 4 quick win, day 6 customer story, day 8 offer.
+2. Write a subject line for each, for example "Your free planner is here" and "The 10-minute budget check I do every Sunday".
+3. Pick the one product the day 8 email will offer.
+
+**You know it worked when** you have 5 subject lines and one product.
 :::
 
-::: step 2. Set the automation
-Tool.
+::: step 2. Write the emails
 
-**You know it worked when** on.
+1. Keep each email 100 to 200 words with one link.
+2. Use a real story and a real customer quote (with permission) in emails 2 and 4.
+3. In email 5, explain the offer and only add a deadline if it's real, for example a launch discount ending Friday.
+
+**You know it worked when** all 5 emails are written.
 :::
 
-::: step 3. Test
-New address.
+::: step 3. Build the automation
 
-**You know it worked when** arrives.
+1. In your email tool (for example MailerLite or Kit), create an automation triggered when someone joins your freebie form.
+2. Add the 5 emails with waits between them: 0, 2, 4, 6 and 8 days.
+3. Turn it on.
+
+**You know it worked when** the automation is live.
+:::
+
+::: step 4. Test and track
+
+1. Sign up with a second email address of your own and check each email arrives on time.
+2. After 30 days, check opens, clicks and sales from email 5.
+3. Improve the weakest email first.
+
+**You know it worked when** your test signup got all 5 emails.
 :::
 
 ## If something goes wrong
 
-- **Low clicks:** change subject.
-- **Too salesy:** add help.
-- **Unsubscribe link.**
+- **Emails go to spam:** check your sending domain is verified in your email tool.
+- **Low opens:** test clearer subject lines.
+- **No sales:** check the offer matches the freebie topic.
+- **People unsubscribe after email 1:** make sure the freebie is delivered first and clearly.
 
 ::: checklist Sequence
 

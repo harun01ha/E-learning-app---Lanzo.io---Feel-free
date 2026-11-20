@@ -3,12 +3,12 @@ slug: outline-with-ai
 title: "Outline it with AI: talk it out, then structure it"
 summary: Dump everything you know about the problem into an AI chat, by voice or text, then ask it to turn your notes into a clear outline that you edit and approve.
 outcome: You have an outline of your product, built from your own knowledge, ready to build from.
-estMinutes: 35
+estMinutes: 40
 difficulty: easy
 estCostText: Free (any AI chat tool)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "''Brain dump, then outline' method adapted from source video 3 (research only). Prompts are ours and tool-agnostic. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "''Brain dump, then outline' method adapted from source video 3 (research only). Prompts are ours and tool-agnostic. Reviewed 2026-11-07.' Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -65,29 +65,48 @@ Watch for [GAP] notes and anything the AI added that you don't know to be true. 
 
 ## Do it, step by step
 
-::: step 1. Brain dump
-15 minutes.
+::: step 1. Brain dump for 15 minutes
 
-**You know it worked when** notes.
+1. Set a 15-minute timer and write everything you know about the result: steps, tips, mistakes, stories, examples.
+2. Don't organise yet; just write.
+3. Save it as "Brain dump" in a doc.
+
+**You know it worked when** a 15-minute brain dump is saved.
 :::
 
-::: step 2. Ask for an outline
-AI.
+::: step 2. Ask AI for an outline
 
-**You know it worked when** outline.
+1. Paste your brain dump into ChatGPT, Claude or Gemini with the prompt from this lesson: ask for an outline based only on your notes, in the order a beginner needs.
+2. Ask for 5 to 8 sections with one-line descriptions.
+3. Copy the outline into your doc.
+
+**You know it worked when** an outline built from your notes is in your doc.
 :::
 
-::: step 3. Question it
-Edit.
+::: step 3. Question the outline
 
-**You know it worked when** final outline.
+1. Ask the questions in this lesson, for example "What would my buyer need to do before section 1?"
+2. Add missing steps from your own knowledge.
+3. Remove any section the AI invented that you can't stand behind.
+
+**You know it worked when** every section is something you know and can explain.
+:::
+
+::: step 4. Cut to the essentials
+
+1. Cut anything that doesn't move the buyer to the result.
+2. Aim for 5 to 8 sections.
+3. Write one action per section.
+
+**You know it worked when** a finished outline with 5 to 8 sections and one action each exists.
 :::
 
 ## If something goes wrong
 
-- **Generic outline:** add experience.
-- **Too long:** cut.
-- **Own the final.**
+- **AI adds generic filler:** tell it to use only your notes.
+- **Outline too long:** merge sections or move extras to version 2.
+- **Brain dump feels empty:** answer 10 questions a buyer would ask you.
+- **Outline order feels wrong:** reorder by what the buyer does first.
 
 ::: checklist Before you continue
 

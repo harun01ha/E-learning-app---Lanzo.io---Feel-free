@@ -3,12 +3,12 @@ slug: search-vs-social
 title: "Search vs social: which fits you"
 summary: Search channels like Pinterest, YouTube and Google bring people who are looking for answers, slowly but for a long time. Short videos bring fast attention that fades quickly. Pick one main channel that fits you.
 outcome: You've chosen your one main channel (search or short videos) and know why.
-estMinutes: 25
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "The videos disagree: source video 1 recommends 1 to 3 short videos a day; video 3 recommends search (YouTube, Pinterest) and email; video 2 favours long-form YouTube (research only). Route decision: everyone builds email, then picks ONE main channel (Harun, 2026-11-07). Comparison is our guideline.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "The videos disagree: source video 1 recommends 1 to 3 short videos a day; video 3 recommends search (YouTube, Pinterest) and email; video 2 favours long-form YouTube (research only). Route decision: everyone builds email, then picks ONE main channel (Harun, 2026-11-07). Comparison is our guideline. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -49,29 +49,48 @@ Many digital product buyers search on Pinterest for templates, planners and prin
 
 ## Do it, step by step
 
-::: step 1. Read both
-Compare.
+::: step 1. Read both options
 
-**You know it worked when** read.
+1. Search (Pinterest, YouTube, Google): slow, often 2 to 6 months, 2 to 4 hours a week, batched.
+2. Short videos: faster but unpredictable, 3 to 7 hours a week.
+3. Write the main difference.
+
+**You know it worked when** you can explain both.
 :::
 
-::: step 2. Choose
-One.
+::: step 2. Answer the four questions
 
-**You know it worked when** chosen.
+1. Do I want to post most days or batch? Is my buyer searching? Is my product visual? Which would I still do in 6 months?
+2. Write answers.
+3. Count which wins.
+
+**You know it worked when** four answers are written.
 :::
 
-::: step 3. Write the plan
-Short.
+::: step 3. Choose
 
-**You know it worked when** written.
+1. Choose one main channel.
+2. Write why.
+3. Commit for 3 months.
+
+**You know it worked when** one main channel is chosen.
+:::
+
+::: step 4. Write the plan
+
+1. Write hours per week and what you'll make.
+2. Block it in your calendar.
+3. Review in 3 months.
+
+**You know it worked when** the plan is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Unsure:** pick search.
-- **Time:** one only.
-- **Review.**
+- **Want both:** pick one main and one light.
+- **Search too slow:** give it 3 months.
+- **Social exhausting:** switch to search.
+- **Unsure:** test each for 2 weeks.
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: comments-messages-keyword-replies
 title: "Comments, messages and keyword replies"
 summary: Comments and messages are where viewers become subscribers and buyers. Reply like a person, point people to your free product, and use automated keyword replies carefully.
 outcome: You have a daily reply routine and, if you want, one keyword reply that sends your free product.
-estMinutes: 25
+estMinutes: 15
 difficulty: easy
 estCostText: Free to about $15 a month (automation tool, optional)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Replying to comments and messages from source video 1 (research only). Keyword auto-reply tools exist for Instagram and others through platform-approved integrations; features and rules change, so students must check. Email consent rules from phase 2. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Replying to comments and messages from source video 1 (research only). Keyword auto-reply tools exist for Instagram and others through platform-approved integrations; features and rules change, so students must check. Email consent rules from phase 2. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -51,28 +51,47 @@ Never message people who didn't contact you first with a sales pitch, and never 
 ## Do it, step by step
 
 ::: step 1. Set the routine
-15 minutes.
 
-**You know it worked when** calendar.
+1. Spend 15 minutes a day replying to comments and messages.
+2. Reply to questions first.
+3. Note common questions.
+
+**You know it worked when** a daily routine is in your calendar.
 :::
 
 ::: step 2. Point to your free product
-Reply.
 
-**You know it worked when** posted.
+1. When people ask for more, point to the free product link.
+2. Keep it helpful.
+3. Don't spam links.
+
+**You know it worked when** a reply template is saved.
 :::
 
-::: step 3. Set keyword replies
-Option.
+::: step 3. Set keyword replies (optional)
 
-**You know it worked when** on.
+1. Use the platform's or a tool's keyword reply to send your free product when someone comments a word.
+2. Follow the platform's rules.
+3. Test it.
+
+**You know it worked when** a keyword reply is tested, or skipped.
+:::
+
+::: step 4. Use questions
+
+1. Turn common questions into posts.
+2. Add to FAQ.
+3. Repeat.
+
+**You know it worked when** questions are turned into content.
 :::
 
 ## If something goes wrong
 
-- **Spam:** hide.
-- **Too many replies:** batch.
-- **Follow platform rules.**
+- **Too many messages:** use saved replies.
+- **Spam comments:** hide or block.
+- **Keyword tool breaks:** reply manually.
+- **Rude comments:** don't argue.
 
 ::: checklist Before you continue
 

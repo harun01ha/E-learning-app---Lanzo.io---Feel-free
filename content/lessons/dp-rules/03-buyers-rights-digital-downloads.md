@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "EU Consumer Rights Directive 2011/83/EU, Article 16(m): no withdrawal right for digital content not on a tangible medium if performance began with the consumer's prior express consent and acknowledgement that they lose the right. Directive (EU) 2023/2673 adds an online withdrawal function from 19 June 2026 (per Payhip help; EUR-Lex text not loadable from our research tool). Payhip: add a required consent checkbox with custom checkout questions; Payhip suggests a form for withdrawals until it builds one in. US: no general federal refund right; state rules and platform policies apply. General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "EU Consumer Rights Directive 2011/83/EU, Article 16(m): no withdrawal right for digital content not on a tangible medium if performance began with the consumer's prior express consent and acknowledgement that they lose the right. Directive (EU) 2023/2673 adds an online withdrawal function from 19 June 2026 (per Payhip help; EUR-Lex text not loadable from our research tool). Payhip: add a required consent checkbox with custom checkout questions; Payhip suggests a form for withdrawals until it builds one in. US: no general federal refund right; state rules and platform policies apply. General information, not legal advice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: EU Consumer Rights Directive 2011/83/EU
     url: https://eur-lex.europa.eu/eli/dir/2011/83/oj
@@ -71,28 +71,47 @@ Many sellers offer a simple promise, such as "If the product doesn't match its d
 ## Do it, step by step
 
 ::: step 1. Read the EU and US points
-Notes.
 
-**You know it worked when** explained.
+1. EU buyers normally get 14 days to change their mind, unless they expressly agree to immediate delivery, acknowledge they lose the right, and you confirm it in writing (usually the receipt).
+2. In the US, there's no general federal cooling-off right for digital downloads, but your stated policy must be honest and followed.
+3. Write both in your own words.
+
+**You know it worked when** you can explain the EU 14-day rule and how it's waived.
 :::
 
-::: step 2. Set up in your shop
-Checkout text.
+::: step 2. Set up your shop
 
-**You know it worked when** set.
+1. In Payhip, turn on the EU digital consent checkbox at checkout (the setting that asks buyers to agree to immediate access).
+2. Check the receipt email mentions the agreement.
+3. Do a test purchase.
+
+**You know it worked when** the checkout shows the consent checkbox and the receipt confirms it.
 :::
 
 ::: step 3. Write a fair policy
-Page.
 
-**You know it worked when** published.
+1. Offer refunds if the product doesn't match the description or doesn't work.
+2. Explain the EU consent point in plain words.
+3. Publish it on your shop.
+
+**You know it worked when** a fair refund policy is published.
+:::
+
+::: step 4. Handle requests
+
+1. Reply within 2 working days.
+2. Refund when the product fails its description.
+3. Log each request.
+
+**You know it worked when** a reply template for refund requests is saved.
 :::
 
 ## If something goes wrong
 
-- **Unsure:** ask a lawyer.
-- **Platform handles some:** check.
-- **Not legal advice.**
+- **No consent checkbox:** EU buyers may still cancel within 14 days; turn it on.
+- **Buyer downloaded and wants a refund:** check your policy and the consent record.
+- **Platform has its own rules:** follow them too.
+- **Unsure:** ask a consumer law adviser.
 
 ::: checklist Before you continue
 
