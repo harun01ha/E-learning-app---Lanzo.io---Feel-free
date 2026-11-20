@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to start (many email tools have a free plan; check current prices)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy admin reply in the Etsy community announcement on privacy updates (checked 2026-11-06): shoppers must choose to receive emails from you; never copy email addresses from Etsy orders to your list; doing so is against Etsy's policies and could break the law; Etsy suggests opt-in sign-ups through a website, social media or in person, and its own tools such as targeted offers. US CAN-SPAM and EU consent rules as checked for the dropshipping route (FTC and Your Europe, 2026-10-26). General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Etsy admin reply in the Etsy community announcement on privacy updates (checked 2026-11-06): shoppers must choose to receive emails from you; never copy email addresses from Etsy orders to your list; doing so is against Etsy's policies and could break the law; Etsy suggests opt-in sign-ups through a website, social media or in person, and its own tools such as targeted offers. US CAN-SPAM and EU consent rules as checked for the dropshipping route (FTC and Your Europe, 2026-10-26). General information, not legal advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Community: Updates to protect users' privacy",
@@ -41,29 +41,44 @@ Etsy's own tools let you reach past buyers and shoppers who favourited your item
 
 ## Do it, step by step
 
-::: step 1. Read the Etsy rule
-Etsy.
+::: step 1. Choose your sign-up place
 
-**You know it worked when** noted.
+1. Your own store, social bios, or a free landing page in your email tool.
+2. Never copy Etsy order emails.
+
+**You know it worked when** you know where people will sign up.
 :::
 
-::: step 2. Set a consent form
-Tool.
+::: step 2. Create the form with consent
 
-**You know it worked when** live.
+1. Make a form with a clear promise and double opt-in.
+2. Add your postal address and an unsubscribe link in the footer.
+
+**You know it worked when** you signed up yourself and the footer is correct.
 :::
 
-::: step 3. Plan emails
-Ideas.
+::: step 3. Reach Etsy buyers the allowed way
 
-**You know it worked when** list.
+1. In **Shop Manager**, **Marketing**, **Sales and discounts**, set up offers for past buyers or favouriters.
+2. Add a 'Thank you' coupon for repeat buyers.
+
+**You know it worked when** one Etsy offer is active.
+:::
+
+::: step 4. Write your first email
+
+1. New designs, a seasonal reminder with the last order date, or a behind-the-scenes story.
+2. Plan 1-2 emails a month.
+
+**You know it worked when** your first email is written and scheduled.
 :::
 
 ## If something goes wrong
 
-- **Rule breach risk:** follow the rule.
-- **No signups:** offer value.
-- **Include unsubscribe.**
+- **Low sign-ups:** add a stronger free gift.
+- **High unsubscribes:** send less often or more useful content.
+- **Not sure about EU consent:** use double opt-in.
+- **Etsy buyer asks to join:** send the sign-up link.
 
 ## What to send
 

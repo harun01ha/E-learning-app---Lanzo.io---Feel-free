@@ -3,12 +3,12 @@ slug: pd-saved-replies-etsy
 title: Saved replies for Etsy messages
 summary: Write saved replies for the questions Etsy buyers ask most, and set up Etsy's automatic messages.
 outcome: You have eight saved replies in Etsy and your automatic messages set up.
-estMinutes: 45
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Saved replies and automatic messages are Etsy inbox features; check current options. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Saved replies and automatic messages are Etsy inbox features; check current options. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy: Seller Policy",
@@ -44,15 +44,30 @@ Most Etsy messages are the same eight questions. Saved replies let you answer in
 
 Set up Etsy's automatic messages for order confirmation and shipping, with your processing time, tracking info and how to contact you.
 
-::: step Write the eight replies
+## Do it, step by step
+
+::: step 1. Write the eight replies
+
+1. Write a reply for each of the usual eight questions, using the two examples as a model.
+2. Each: greeting with name, answer in 2-3 lines, next step, your name.
+
+**You know it worked when** eight replies are written.
 :::
 
-::: step Save them in Etsy messages
+::: step 2. Save them in Etsy messages
 
-**You know it worked when** eight replies are written in a document.
+1. Open **Messages**, start a reply, click the saved replies icon, then **Manage** and **Add**.
+2. Name them clearly: '01 Arrive by date', '02 Change personalisation'...
+
+**You know it worked when** eight saved replies show in the list.
 :::
 
-::: step Set up automatic order and shipping messages
+::: step 3. Set up automatic messages
+
+1. In **Settings**, **Info and appearance** or the order-confirmation message settings, write a short thank-you with expected dates.
+2. Add a shipping message with tracking info.
+
+**You know it worked when** a test order or preview shows your automatic messages.
 :::
 
 ## If something goes wrong
@@ -60,15 +75,4 @@ Set up Etsy's automatic messages for order confirmation and shipping, with your 
 - **Replies sound cold:** add the name of the buyer.
 - **Automatic message repeats:** check each trigger once.
 - **Menu differs:** search Saved replies in Etsy help.
-
-::: checklist Saved replies
-
-- Eight saved replies in Etsy
-- Automatic messages set
-  :::
-
-::: assignment note My saved replies
-Paste your saved reply for "Will it arrive by {date}?".
-
-**You know it worked when** order and shipping messages are active and a test order shows them.
-:::
+- **Saved reply has wrong dates:** update it each season.

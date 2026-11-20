@@ -3,12 +3,12 @@ slug: pd-weekly-routine
 title: Your daily and weekly shop routine
 summary: Run your Etsy print-on-demand shop with a short daily check and a weekly review of orders, production, messages and stats.
 outcome: You have a written daily and weekly routine for your shop.
-estMinutes: 40
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Routine is our guideline. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Routine is our guideline. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Help: How to use Etsy Stats for your shop",
@@ -39,28 +39,47 @@ Once orders come in every day, small misses add up: a personalised order sent to
 5. **Reviews:** new ones, replies needed.
 6. **Next designs:** what to make next week, based on what sells.
 
-::: step Write the daily checklist
+## Do it, step by step
+
+::: step 1. Write the daily checklist
+
+1. Copy the 'daily 20 minutes' table into a phone note called 'Shop daily'.
+2. Add the links you open each day: Etsy **Orders and shipping**, Printify **Orders**, Etsy **Messages**, your email.
+
+**You know it worked when** your phone note has 4 checks and 4 links.
 :::
 
-::: step Choose a fixed time
+::: step 2. Choose a fixed time
 
-**You know it worked when** the checklist has messages, orders, production and reviews.
+1. Pick one time when you can always do 20 minutes, for example 8:00 with coffee.
+2. Set a daily repeating reminder on your phone.
+
+**You know it worked when** the reminder fires every day at the same time.
 :::
 
-::: step Add the weekly review after your owner hour
+::: step 3. Run the checks once
+
+1. New orders: open each, check personalisation and that it reached the print company.
+2. Production: in Printify filter **In production** and look for orders older than the usual 2-5 days.
+3. Messages and alerts: answer all, note any case or review in your problem log.
+
+**You know it worked when** every item on the list is ticked today.
 :::
 
-::: callout tip
-Use the Etsy Seller app's notifications for orders and messages, but do the actual work in your fixed slot.
+::: step 4. Add the weekly review
 
-**You know it worked when** a weekly 40-minute event follows your owner hour.
+1. Book 40 minutes once a week (for example Monday 9:00) right after your owner hour.
+2. Make a sheet tab 'Weekly' with columns for the 6 review points: production days, late parcels, visits, conversion, ad spend and sales, reviews, next designs.
+
+**You know it worked when** the weekly event exists and the tab has its first row.
 :::
 
 ## If something goes wrong
 
-- **You miss days:** do the 5-minute version.
+- **You miss days:** do the 5-minute version (orders and messages only).
 - **Checklist too long:** cut it to what matters.
-- **Problems pile up:** pick one per week.
+- **Problems pile up:** pick one per week to fix for good.
+- **You forget the weekly review:** link it to a habit you already have, like Monday coffee.
 
 ::: checklist Routine
 

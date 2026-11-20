@@ -3,12 +3,12 @@ slug: pd-replying-reviews-etsy
 title: Replying to reviews on Etsy
 summary: Use Etsy's review replies and messages to calm unhappy buyers, show future buyers you care, and fix the cause.
 outcome: Every 1 to 3 star review has a calm reply, and its cause is on your fix list.
-estMinutes: 40
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Etsy review reply rules per Etsy Help. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Etsy review reply rules per Etsy Help. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Help: How the review system works for sellers",
@@ -35,15 +35,30 @@ On Etsy, reviews sit right under your listings. A short, kind reply to a bad rev
 
 If a review contains abuse, private information or is about something unrelated, report it through Etsy. Do not argue in public.
 
-::: step Reply to your open bad reviews
+## Do it, step by step
+
+::: step 1. Reply to your open bad reviews
+
+1. In **Shop Manager**, **Reviews**, filter 1-3 stars.
+2. Message the buyer privately first with a fix, then click **Reply** (respond) under the review and use the model: thank, apologise, what you did, your name.
+
+**You know it worked when** every 1-3 star review has a calm reply.
 :::
 
-::: step Add each cause to the fix list
+::: step 2. Add each cause to the fix list
 
-**You know it worked when** every open 1 to 3 star review has a calm reply.
+1. Write the cause: colour, sizing, quality, delivery.
+2. Pick one fix this week (for example add a real photo of the colour).
+
+**You know it worked when** the fix list has causes and one action.
 :::
 
-::: step Check new reviews in your daily routine
+::: step 3. Check new reviews in your daily routine
+
+1. Add 'Reviews' to your daily checklist.
+2. Report reviews that break Etsy rules instead of arguing.
+
+**You know it worked when** reviews are part of your daily check.
 :::
 
 ## If something goes wrong
@@ -51,15 +66,4 @@ If a review contains abuse, private information or is about something unrelated,
 - **You are upset:** wait an hour.
 - **Review breaks rules:** report it.
 - **Same cause again:** fix the product or the listing.
-
-::: checklist Review replies
-
-- Every bad review has a reply
-- Causes are on my fix list
-  :::
-
-::: assignment note My review replies
-Write the most common cause in your bad reviews and the fix you made.
-
-**You know it worked when** new reviews are in your daily list.
-:::
+- **Reply button missing:** Etsy allows one public response; check the review page.

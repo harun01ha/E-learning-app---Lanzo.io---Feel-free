@@ -3,12 +3,12 @@ slug: pd-production-delays-address-errors
 title: Production delays and address errors
 summary: Spot and fix delayed production and wrong addresses with Printify or Printful before they become cases and bad reviews.
 outcome: You have steps and message templates for production delays and address problems.
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Print provider support processes per Printify and Printful help pages; check current policies. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Print provider support processes per Printify and Printful help pages; check current policies. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Printify Help: How does Printify handle refunds and returns?",
@@ -45,15 +45,39 @@ In print on demand, the print company makes and ships each order. When their pro
 
 > Hi {name}, thanks for your order! I wanted to let you know our print partner needs a few more days to make your {product}. The new estimate is {date}. If that's too late for you, just reply and I'll cancel with a full refund.
 
-::: step Add a daily check for long production
+## Do it, step by step
+
+::: step 1. Add a daily check for long production
+
+1. In Printify **Orders** filter by status **In production**; in Printful **Orders** filter **In production** or **On hold**.
+2. Flag orders older than the provider's usual time + 2 days. Example: usual 3 days, flag at day 5.
+
+**You know it worked when** your daily routine includes this filter.
 :::
 
-::: step Write the delay and address templates
+::: step 2. Open a ticket and tell the buyer
 
-**You know it worked when** a daily check lists orders in production longer than usual.
+1. Open the order and click **Contact support** (Printify) or **Help**, then **Submit a request** (Printful). Ask for a new ship date.
+2. Send the buyer the delay template before they ask: honest delay, new date, option to cancel.
+
+**You know it worked when** the provider and the buyer both have a message from you.
 :::
 
-::: step Note each provider's reprint rules
+::: step 3. Write the delay and address templates
+
+1. Delay: 'Hi {name}, your order is taking a few days longer in production than planned. New ship date: {date}. If you prefer to cancel, reply and I will refund in full.'
+2. Address: 'Hi {name}, your address seems to be missing {apartment number / postcode}. Please reply with the full address so I can send it to print today.'
+3. Save both as Etsy saved replies.
+
+**You know it worked when** both templates are saved in Etsy.
+:::
+
+::: step 4. Note each provider's reprint rules
+
+1. Find each provider's rules for returned-to-sender parcels and wrong addresses and write them in your SOP.
+2. Add a line to your shop policies: buyers must check their address at checkout.
+
+**You know it worked when** your SOP has the rules and your policy has the address line.
 :::
 
 ## If something goes wrong
@@ -61,16 +85,4 @@ In print on demand, the print company makes and ships each order. When their pro
 - **Wrong address:** contact the buyer at once and the provider before shipping.
 - **Long delay:** message the buyer with a new date.
 - **Reprint refused:** check the rule and the deadline.
-
-::: checklist Delays and addresses
-
-- I check production times daily
-- Templates are saved in Etsy
-- I know each provider's reprint rules
-  :::
-
-::: assignment note My delays
-Write how many orders were delayed last month and your provider's average production time.
-
-**You know it worked when** each provider has its reprint rule written.
-:::
+- **Parcel returned to sender:** ask the buyer to confirm the address, then reorder.

@@ -3,12 +3,12 @@ slug: pd-more-reviews-allowed-way
 title: More reviews the allowed way
 summary: Get more honest Etsy reviews with great products, good timing and a friendly note, within Etsy and FTC rules.
 outcome: You use three allowed ways to get more reviews and avoid the banned ones.
-estMinutes: 40
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Etsy sends automatic review requests to buyers. Incentivised reviews are against Etsy policy and the FTC rule. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Etsy sends automatic review requests to buyers. Incentivised reviews are against Etsy policy and the FTC rule. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Help: How to leave a review on Etsy",
@@ -39,18 +39,38 @@ Etsy already asks buyers for reviews. Most never leave one unless the experience
 - Asking friends or family to buy and review
 - Asking buyers to change a review in exchange for a refund
 
-::: step Add a neutral review line to your shipping message
+## Do it, step by step
+
+::: step 1. Add a neutral review line to your shipping message
+
+1. Edit your automatic shipping message: 'If you have a moment after it arrives, your honest review helps my small shop.'
+2. Send the same to every buyer.
+
+**You know it worked when** your shipping message has the neutral line.
 :::
 
-::: step Add an insert if your provider supports it
+::: step 2. Add an insert if your provider supports it
 
-**You know it worked when** your shipping message asks for honest feedback without mentioning stars.
+1. In Printful use **Branding**, **Pack-ins**; in Printify check the provider supports inserts.
+2. Design a small thank-you card with a neutral line.
+
+**You know it worked when** the insert is set or you know it is not available.
 :::
 
-::: step Track your review rate monthly
-Reviews ÷ delivered orders.
+::: step 3. Fix problems fast
 
-**You know it worked when** a monthly line shows orders and reviews and the percentage.
+1. Offer reprints in the first reply.
+2. Track how many fixed buyers leave reviews.
+
+**You know it worked when** problems get a fix within 24 hours.
+:::
+
+::: step 4. Track your review rate monthly
+
+1. Review rate = new reviews / orders delivered. Example: 6 / 40 = 15%.
+2. Write it in your monthly review.
+
+**You know it worked when** your rate is tracked.
 :::
 
 ## If something goes wrong
@@ -58,6 +78,7 @@ Reviews ÷ delivered orders.
 - **Few reviews:** be patient and improve the product.
 - **Insert asks for 5 stars:** rewrite it.
 - **Tempted to offer a discount:** do not.
+- **Friend offers to review:** say no.
 
 ::: checklist Reviews
 

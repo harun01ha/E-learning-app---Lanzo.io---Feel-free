@@ -3,12 +3,12 @@ slug: pd-etsy-cases-refunds
 title: Refunds on Etsy and claiming from your printer
 summary: Issue full and partial refunds in Etsy the right way, and claim misprints and damage back from your print provider.
 outcome: You know how to refund in Etsy and how to claim from Printify or Printful, with time limits noted.
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Refund and claim rules per Etsy, Printify and Printful help pages; claim windows can change. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Refund and claim rules per Etsy, Printify and Printful help pages; claim windows can change. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Help: How to resolve a case from a buyer",
@@ -49,18 +49,38 @@ Every refund costs you the sale and part of the fees. When the print provider ma
 
 Write each provider's **claim time limit** in your SOP and claim weekly.
 
-::: step Ask buyers for photos in your damage reply
+## Do it, step by step
+
+::: step 1. Ask buyers for photos in your damage reply
+
+1. Add to your damage saved reply: 'Could you send one photo of the item and the label?'
+2. Save the photos in a folder per order.
+
+**You know it worked when** the damage reply asks for photos.
 :::
 
-::: step Claim from the provider within the limit
+::: step 2. Refund in Etsy
 
-**You know it worked when** your damage reply asks for photos and gives a deadline.
+1. Open **Orders and shipping**, click the order, then **Issue a refund**. Choose full or partial and a reason.
+2. Partial example: '30% back for a slightly off-centre print, or a reprint.'
+
+**You know it worked when** you know where the refund button is.
 :::
 
-::: step Track refunds and claims
-Sheet: order, problem, refund, claimed, recovered.
+::: step 3. Claim from the provider within the limit
 
-**You know it worked when** a sheet shows order, cause, cost, claim and recovered amount.
+1. Printify: open the order, **Report a problem**, attach photos. Printful: **Orders**, the order, **Report a problem**.
+2. Write each provider's claim time limit in your SOP and claim weekly.
+
+**You know it worked when** every eligible problem is claimed within the limit.
+:::
+
+::: step 4. Track refunds and claims
+
+1. Add columns to your problem log: refunded amount, claimed, provider decision, money back.
+2. Review monthly.
+
+**You know it worked when** the log tracks money out and back.
 :::
 
 ## If something goes wrong
@@ -68,6 +88,7 @@ Sheet: order, problem, refund, claimed, recovered.
 - **Provider rejects the claim:** check the photo and the deadline.
 - **Partial refund unclear:** offer a reprint.
 - **Fees not returned:** check your payment account.
+- **Buyer has no photo:** ask kindly once; decide by order value.
 
 ::: checklist Refunds and claims
 

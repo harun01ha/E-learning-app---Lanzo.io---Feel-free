@@ -3,12 +3,12 @@ slug: pd-retiring-listings
 title: Retiring listings that don't sell
 summary: Decide when to keep, refresh or deactivate listings, so your shop stays focused and renewal fees go where they pay.
 outcome: You have a rule for retiring listings and applied it to your shop.
-estMinutes: 45
+estMinutes: 30
 difficulty: easy
 estCostText: Saves listing renewal fees
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Listing fee and renewal per Etsy fees help; rule is our guideline. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Listing fee and renewal per Etsy fees help; rule is our guideline. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Help: Fees and taxes for selling on Etsy",
@@ -36,15 +36,38 @@ Every listing renews and costs a small fee. More importantly, dozens of dead lis
 - Check if it got any favourites; those people liked it, maybe a variation will sell.
 - Turn off auto-renew where it makes sense.
 
-::: step Export listing stats for 6 months
+## Do it, step by step
+
+::: step 1. Export listing stats for 6 months
+
+1. In **Stats** set a custom range of the last 6 months and note visits, orders and favourites per listing.
+2. Or download listing data from **Settings**, **Options**, **Download data**.
+
+**You know it worked when** you have 6 months of numbers per listing.
 :::
 
-::: step Apply the rule
+::: step 2. Apply the rule
 
-**You know it worked when** a six-month sheet lists every listing.
+1. Use the retire table: no sales, few visits, refreshed once = deactivate.
+2. Keep any listing with a sale in 6 months.
+
+**You know it worked when** every listing has keep, fix or deactivate.
 :::
 
-::: step Save files of retired designs
+::: step 3. Save files of retired designs
+
+1. Save the design file and listing text to an 'Archive' folder.
+2. Note favourites; consider a variation.
+
+**You know it worked when** the archive folder has every retired design.
+:::
+
+::: step 4. Deactivate and turn off renewals
+
+1. In **Listings** tick the listings, click **Deactivate**.
+2. Turn off auto-renew on listings you keep only for seasons.
+
+**You know it worked when** retired listings are inactive.
 :::
 
 ## If something goes wrong
@@ -52,16 +75,4 @@ Every listing renews and costs a small fee. More importantly, dozens of dead lis
 - **A listing has favourites:** try a variation before retiring.
 - **You are unsure:** refresh first, then decide.
 - **Auto-renew on a dead listing:** turn it off.
-
-::: checklist Retire
-
-- Retire rule written
-- Applied to the whole shop
-- Files saved
-  :::
-
-::: assignment note My clean-up
-Write how many listings you kept, refreshed and deactivated.
-
-**You know it worked when** design files and text of retired listings are saved.
-:::
+- **You need it back later:** reactivate from the Inactive tab.

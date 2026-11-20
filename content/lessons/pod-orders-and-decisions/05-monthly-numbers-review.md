@@ -3,12 +3,12 @@ slug: pod-monthly-numbers-review
 title: Your monthly numbers review
 summary: Once a month, add up what came in and what went out, from Etsy's statement and your print company's invoices, to see your real profit.
 outcome: You've done your first monthly review and know your real profit per order.
-estMinutes: 50
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Etsy shows fees, ad spend and earnings in the Payment account and monthly statements (Etsy Help on Etsy Ads, checked 2026-11-06). The review structure and example figures are this course's own; example numbers are made up for illustration and are not typical results. Example Etsy fees use the US rates from the What it costs to start lesson in the How print on demand works phase: 6.5% transaction (24.96), 3% + $0.25 processing on 12 orders (14.52), 32 listing fees at $0.20 (6.40), one Offsite Ads sale at 15% of $32 (4.80).  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Etsy shows fees, ad spend and earnings in the Payment account and monthly statements (Etsy Help on Etsy Ads, checked 2026-11-06). The review structure and example figures are this course's own; example numbers are made up for illustration and are not typical results. Example Etsy fees use the US rates from the What it costs to start lesson in the How print on demand works phase: 6.5% transaction (24.96), 3% + $0.25 processing on 12 orders (14.52), 32 listing fees at $0.20 (6.40), one Offsite Ads sale at 15% of $32 (4.80). Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Help: Fees and taxes for selling on Etsy",
@@ -53,23 +53,44 @@ Don't count sales tax or VAT that Etsy collects for you (the "Open your Etsy sho
 
 ## Compare with your price sheet
 
-::: step Profit per order
-Is your real profit per order close to what the price sheet predicted? If it's much lower, find the row that's bigger than expected.
+::: step 1. Download the numbers
 
-**You know it worked when** a sheet shows profit per order for the month.
+1. Etsy: **Finances**, **Monthly statements**, download the CSV.
+2. Printify or Printful: **Orders** or **Billing**, export the month.
+
+**You know it worked when** you have both files for the month.
 :::
 
-::: step The biggest cost
-Is it the print company, Etsy fees, ads or problems? That's where to look first.
+::: step 2. Fill the review table
 
-**You know it worked when** the largest cost is named.
+1. Add a 'Monthly review' tab with the rows from the example: orders, sales, fees, ads, print costs, refunds, tools, profit.
+2. Profit per order = profit / orders.
+
+**You know it worked when** you know this month's profit per order.
 :::
 
-::: step Best and worst listings
-From your weekly stats log, write the 3 listings that sold most and the 3 that got views but no sales.
+::: step 3. Find the biggest cost
 
-**You know it worked when** the best and worst listings are named with numbers.
+1. Mark the largest minus row. If it is print costs, check prices; if ads, check ad return.
+2. Write one action to reduce it.
+
+**You know it worked when** one action is written.
 :::
+
+::: step 4. Best and worst listings
+
+1. In **Stats** sort listings by orders and views.
+2. Write top 3 to make variations of, and bottom 3 to improve or retire.
+
+**You know it worked when** your next month's plan has 3 winners and 3 to fix.
+:::
+
+## If something goes wrong
+
+- **Numbers do not match:** use the monthly statements.
+- **Profit is negative:** list reasons and decide.
+- **Few orders:** judge over three months.
+- **Ad costs unclear:** check Etsy Ads in Marketing.
 
 ::: callout tip
 Do the review on the same day every month, for example the 5th, once Etsy's statement is ready. Save the statement and invoices in your tax folder at the same time.
@@ -78,12 +99,6 @@ Do the review on the same day every month, for example the 5th, once Etsy's stat
 ::: callout mistake
 Don't count your time as free forever. Write how many hours you worked this month. Profit divided by hours is your real hourly rate.
 :::
-
-## If something goes wrong
-
-- **Numbers do not match:** use the monthly statements.
-- **Profit is negative:** list reasons and decide.
-- **Few orders:** judge over three months.
 
 ::: checklist Monthly review
 

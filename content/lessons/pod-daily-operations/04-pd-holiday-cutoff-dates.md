@@ -3,12 +3,12 @@ slug: pd-holiday-cutoff-dates
 title: Holiday production cut-off dates
 summary: Plan for the holiday rush with your print provider's cut-off dates, longer processing times and clear buyer messages.
 outcome: Your shop shows correct holiday cut-off dates and your processing times are set for the season.
-estMinutes: 40
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Print providers publish holiday cut-off dates each year (usually in October). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Print providers publish holiday cut-off dates each year (usually in October). Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Seller Handbook: The ultimate guide to Etsy search",
@@ -38,15 +38,38 @@ For many print-on-demand shops, November and December bring a big share of yearl
 - Switch announcements to "arrives after Christmas" or offer **digital gift cards** if you sell them.
 - Answer honestly. Never promise a date the provider cannot meet.
 
-::: step Collect cut-off dates per provider and country
+## Do it, step by step
+
+::: step 1. Collect cut-off dates per provider and country
+
+1. In October, search your print company's blog or help centre for 'holiday shipping deadlines' and write each date per country and product.
+2. Example: US standard shipping, apparel: order by 10 December.
+
+**You know it worked when** your sheet has a cut-off per provider, country and product.
 :::
 
-::: step Update processing times
+::: step 2. Update processing times
 
-**You know it worked when** a table lists each provider and country with a date.
+1. In Etsy **Settings**, **Delivery settings**, **Delivery profiles**, add 1-3 days to processing time for November and December.
+2. Put a reminder in January to set them back.
+
+**You know it worked when** processing times include holiday buffer.
 :::
 
-::: step Add dates to the shop announcement and a saved reply
+::: step 3. Add dates to the announcement and a saved reply
+
+1. In **Settings**, **Info and appearance**, update the shop announcement with your order-by dates.
+2. Save a reply for 'Will it arrive in time?' with the dates.
+
+**You know it worked when** announcement and saved reply show your dates.
+:::
+
+::: step 4. Switch after the cut-off
+
+1. On the cut-off day change the announcement to 'Orders now arrive after Christmas'.
+2. Answer honestly; never promise a date the provider cannot meet.
+
+**You know it worked when** the announcement is changed on the cut-off day.
 :::
 
 ## If something goes wrong
@@ -54,16 +77,4 @@ For many print-on-demand shops, November and December bring a big share of yearl
 - **Provider dates change:** check weekly in season.
 - **Buyers order late:** answer honestly.
 - **Gift cards:** only if you sell them.
-
-::: checklist Holiday dates
-
-- Cut-off dates collected
-- Processing times updated
-- Dates visible to buyers
-  :::
-
-::: assignment note My holiday dates
-Write your cut-off dates for the US and EU and your holiday processing time.
-
-**You know it worked when** the announcement and a saved reply show the dates.
-:::
+- **EU dates are earlier:** list them separately.

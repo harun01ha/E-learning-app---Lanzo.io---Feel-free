@@ -3,12 +3,12 @@ slug: pod-what-makes-a-design-sell
 title: What makes a design sell
 summary: The five things most selling print-on-demand designs have in common, and the beginner mistakes that make good ideas fail.
 outcome: You have 20 design ideas for your niche, each written as a short brief.
-estMinutes: 50
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Method lesson; the five principles are this course's own guidance, not a platform rule. No prices or platform facts.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Method lesson; the five principles are this course's own guidance, not a platform rule. No prices or platform facts. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Printify: How to start a print-on-demand business (2026)",
@@ -20,6 +20,12 @@ sources:
 ::: why
 You don't need to be an artist. Most print-on-demand designs that sell are simple: a clever phrase, a clear layout, one idea. Buyers decide in a second, often from a small picture on their phone. This lesson shows you what wins that second.
 :::
+
+## Before you start
+
+- Your niche notes with phrases
+- Canva (free)
+- Your phone for the thumbnail test
 
 ## The five things selling designs share
 
@@ -58,41 +64,52 @@ Ideas must be your own. Never recreate another seller's design with small change
 
 ## Do it, step by step
 
-::: step 1. Open your niche notes
-Open the phrases you collected in the niche phase.
+::: step 1. Collect your best phrases
 
-**You know it worked when** you have at least 30 phrases in front of you.
+1. Open your niche notes and copy every phrase, joke or saying you found.
+2. Mark the ones that make the buyer think 'that is me' or 'that is my mum'.
+
+**You know it worked when** you have at least 25 phrases with the best ones marked.
 :::
 
 ::: step 2. Write 20 briefs
-In a sheet add columns Phrase, For, Product, Style. Fill one row per idea using the example.
 
-**You know it worked when** 20 rows are filled.
+1. For each marked phrase write four lines: Phrase, For, Product, Style.
+2. Example: Phrase 'Just one more plant' / For balcony gardeners / Product mug and tee / Style hand-drawn, green and cream.
+
+**You know it worked when** you have 20 short briefs.
 :::
 
-::: step 3. Run the one-idea test
-Read each phrase aloud. If it needs explaining, shorten it or delete the row.
+::: step 3. Check them against the five things
 
-**You know it worked when** every remaining brief is one clear idea.
+1. For each brief tick: one idea, speaks to 'me', readable from far, 2-3 colours, fits the product.
+2. Rewrite any brief that misses two ticks.
+
+**You know it worked when** every brief has at least four ticks.
 :::
 
-::: step 4. Do the phone test on sketches
-Write the phrase large on paper or in Canva and shrink it to thumbnail size.
+::: step 4. Do the phone test on 3 quick sketches
 
-**You know it worked when** you can read it in one second.
+1. Make 3 rough versions in Canva (just text, no styling) and shrink them to thumbnail size on your phone.
+2. If you cannot read it in one second, shorten the phrase.
+
+**You know it worked when** your 3 test sketches are readable as thumbnails.
 :::
 
-::: step 5. Choose your top 3
-Mark the three briefs you like most and copy them to your assignment.
+::: step 5. Pick your top 10
 
-**You know it worked when** three are marked.
+1. Star the 10 strongest briefs; keep the other 10 as backups.
+2. Add 2 variation ideas to your top 2 (for example plant > tomato plant, succulent).
+
+**You know it worked when** 10 briefs are starred and variations are noted.
 :::
 
 ## If something goes wrong
 
-- **Too many ideas look the same:** make variations of the best, not copies.
-- **Nothing feels special:** go back to the buyer and use their words.
-- **An idea copies another seller:** delete it.
+- **Ideas feel boring:** read 1-3 star reviews of competitors and Etsy search suggestions for new angles.
+- **Phrase is already used by many sellers:** add a niche twist (a specific plant, a specific job).
+- **Phrase might be someone's trademark:** check the USPTO and EUIPO search before using it.
+- **Too many words:** keep under 8 words for tees, 12 for mugs.
 
 ::: checklist My design ideas
 

@@ -3,12 +3,12 @@ slug: pd-purchase-protection-cases
 title: Etsy Purchase Protection and cases
 summary: Understand how Etsy cases work, when Etsy covers the refund, and how to keep your shop eligible.
 outcome: You know the case process, what makes you eligible for Purchase Protection, and how to respond to a case.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Eligibility and rules per Etsy Help; check current terms. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Eligibility and rules per Etsy Help; check current terms. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Help: Purchase Protection for sellers",
@@ -49,15 +49,38 @@ Etsy may cover the refund for eligible orders when, for example, a tracked item 
 - Upload photos or screenshots that help.
 - If you are wrong, refund quickly and politely.
 
-::: step Read the current Purchase Protection terms
+## Do it, step by step
+
+::: step 1. Read the current Purchase Protection terms
+
+1. Search 'Purchase Protection' in Etsy Help and read the seller conditions.
+2. Write the conditions in your SOP: ship on time, tracking, reply within 48 hours.
+
+**You know it worked when** your SOP lists the conditions.
 :::
 
-::: step Check every order has tracking
+::: step 2. Check every order has tracking
 
-**You know it worked when** you have noted the conditions and the date you read them.
+1. In **Orders and shipping** filter **Completed** for the last 30 days and look for orders without tracking.
+2. If any are missing, check the print company connection.
+
+**You know it worked when** all recent orders show tracking.
 :::
 
-::: step Add "solve before a case" to your service SOP
+::: step 3. Add 'solve before a case' to your service SOP
+
+1. Rule: reply within 24 hours with a fix in the first message (reprint or refund).
+2. Keep all communication inside Etsy messages.
+
+**You know it worked when** the rule is in your SOP.
+:::
+
+::: step 4. Know how to respond to a case
+
+1. If a case opens, go to the case page, reply the same day with tracking, dates and what you offered.
+2. Upload photos or screenshots that support the facts.
+
+**You know it worked when** you can find the case page and know what to send.
 :::
 
 ## If something goes wrong
@@ -65,16 +88,4 @@ Etsy may cover the refund for eligible orders when, for example, a tracked item 
 - **A case opens:** reply the same day with facts and an offer.
 - **You are wrong:** refund quickly.
 - **Evidence missing:** keep tracking and messages inside Etsy.
-
-::: checklist Cases
-
-- I know how cases work
-- I know the Purchase Protection conditions
-- My service SOP aims to solve problems before a case
-  :::
-
-::: assignment note My cases
-Write how many cases you had in the last 90 days and the main reason.
-
-**You know it worked when** your service SOP has the rule.
-:::
+- **Tracking stopped updating:** ask the provider to open a carrier trace.

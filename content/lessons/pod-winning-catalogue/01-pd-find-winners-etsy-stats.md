@@ -3,12 +3,12 @@ slug: pd-find-winners-etsy-stats
 title: Find your winners in Etsy stats
 summary: Use Etsy Stats to find the listings, search terms and traffic sources that make money, so you make more of what works.
 outcome: You have a winners list with your top 5 listings and top 10 search terms.
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Report names per Etsy Stats; layouts change. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Report names per Etsy Stats; layouts change. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Help: How to use Etsy Stats for your shop",
@@ -40,18 +40,31 @@ In most print-on-demand shops, a few designs bring most of the sales. Finding th
 | Low visits, high conversion  | Hidden gem           | Improve titles and tags, test ads |
 | Low visits, low conversion   | Not working          | Refresh or retire (later lesson)  |
 
-::: step Export or note 90 days of listing data
+## Do it, step by step
+
+::: step 1. Note 90 days of listing data
+
+1. In **Shop Manager** click **Stats**, set the date range to **Last 90 days** and scroll to **Listings**.
+2. Copy each listing's visits, orders and favourites into a sheet tab 'Winners'. Add a column Conversion = orders / visits.
+3. Scroll to **How shoppers found you** and copy the top 10 search terms.
+
+**You know it worked when** your sheet has every listing with visits, orders and conversion, plus 10 search terms.
 :::
 
-::: step Sort listings into the four groups
+::: step 2. Sort listings into the four groups
 
-**You know it worked when** a sheet lists each listing with visits, favourites and orders for 90 days.
+1. Find the shop average visits and conversion (use =AVERAGE()). Above both = Winner; high visits, low conversion = fix; low visits, high conversion = hidden gem; low both = not working.
+2. Example: 'Okayest cyclist' tee 420 visits, 14 orders = 3.3% = Winner.
+
+**You know it worked when** every listing has a group label.
 :::
 
-::: step Write your winners list
-Top 5 listings and top 10 search terms.
+::: step 3. Write your winners list
 
-**You know it worked when** your top 5 listings and top 10 search terms are written.
+1. Write your top 5 listings and top 10 search terms at the top of the tab.
+2. Next to each winner write the action from the table: variations, ads, new products.
+
+**You know it worked when** you have a winners list with an action for each.
 :::
 
 ## If something goes wrong
@@ -59,6 +72,7 @@ Top 5 listings and top 10 search terms.
 - **Stats are thin:** use a longer period or wait for more data.
 - **All listings look equal:** focus on search terms.
 - **Etsy menu differs:** search Shop Manager for Stats.
+- **Ads distort the numbers:** look at the traffic source and compare organic visits only.
 
 ::: checklist Winners
 

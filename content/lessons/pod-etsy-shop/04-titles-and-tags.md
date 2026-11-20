@@ -3,12 +3,12 @@ slug: pod-titles-and-tags
 title: Titles and tags that get found
 summary: Write listing titles and tags from real search phrases, so Etsy shows your designs to the right buyers.
 outcome: Each of your listings has a clear title and 13 tags based on real search phrases.
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy Help 'How to Create a Listing' (checked 2026-11-06): titles up to 140 characters, Etsy suggests fewer than 15 words; up to 13 tags; listings may take up to 48 hours to appear in search. Etsy also limits tag length (shown in the listing editor); the per-tag limit was not on the page checked. Etsy's own 'How to Use Tags' help article is listed as further reading.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Etsy Help 'How to Create a Listing' (checked 2026-11-06): titles up to 140 characters, Etsy suggests fewer than 15 words; up to 13 tags; listings may take up to 48 hours to appear in search. Etsy also limits tag length (shown in the listing editor); the per-tag limit was not on the page checked. Etsy's own 'How to Use Tags' help article is listed as further reading. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Help: How to Create a Listing",
@@ -47,29 +47,45 @@ Read your title out loud. If it sounds like a pile of keywords, cut it back. Ets
 
 ## Fill all 13 tags
 
-::: step Start with your main phrases
-Use the phrases from your the "Find your niche" phase research and keyword tool, for example "plant lover mug", "gift for gardener".
+::: step 1. Start with your main phrases
 
-**You know it worked when** the first tags are the exact phrases buyers type.
+1. Type your design's main words in Etsy search and write down the autocomplete suggestions.
+2. Pick the phrase a buyer would type first. Example: 'plant lover mug'.
+
+**You know it worked when** each listing has one main phrase.
 :::
 
-::: step Add who it's for and the occasion
-"gift for her", "birthday gift", "mothers day gift", "coworker gift".
+::: step 2. Add who it is for and the occasion
 
-**You know it worked when** tags for the recipient and the occasion are added.
+1. Add phrases like 'gift for gardener', 'birthday gift', 'Mother's Day gift'.
+2. Build the title: main phrase, design phrase, who, product. Keep it under 15 words.
+
+**You know it worked when** the title starts with the main phrase and reads naturally.
 :::
 
-::: step Add style and product words
-"funny coffee mug", "houseplant decor", "botanical gift".
+::: step 3. Add style and product words
 
-**You know it worked when** tags for style and product type are added.
+1. Add tags for style (funny, minimalist, retro) and product (coffee mug, ceramic mug, 11oz mug).
+2. Use phrases of 2-3 words, not single words.
+
+**You know it worked when** you have more than 13 candidate tags.
 :::
 
-::: step Use all 13
-Each empty tag is a missed chance to be found. Use phrases, not single words, and don't repeat the same phrase.
+::: step 4. Use all 13
 
-**You know it worked when** the listing editor shows 13 of 13 tags used.
+1. In **Shop Manager**, **Listings**, open the listing, scroll to **Tags**, and add 13 different phrases.
+2. Do not repeat the category or attributes you already set; use the space for new phrases.
+3. Save and wait 48 hours before judging.
+
+**You know it worked when** every listing has 13 unique tags.
 :::
+
+## If something goes wrong
+
+- **Tag too long:** shorten it to fit the limit shown in the editor.
+- **Title reads like a pile of keywords:** cut it back and read it aloud.
+- **No views after 48 hours:** wait, then improve the first phrase.
+- **Listings compete with each other:** give each design its own main phrase.
 
 ::: callout warning
 Never use brand names, characters or trademarked phrases in titles or tags, even "inspired by". That's a fast route to removed listings.
@@ -78,12 +94,6 @@ Never use brand names, characters or trademarked phrases in titles or tags, even
 ::: callout mistake
 Don't copy the same 13 tags onto every listing. Each design has its own best phrases. Same-everything listings compete with each other.
 :::
-
-## If something goes wrong
-
-- **Tag too long:** shorten it to fit the limit shown in the editor.
-- **Title reads like a pile of keywords:** cut it back and read it aloud.
-- **No views after 48 hours:** wait, then improve the first phrase.
 
 ::: checklist My titles and tags
 

@@ -3,12 +3,12 @@ slug: pod-print-files
 title: "Print files: size, resolution, transparent background"
 summary: What a print company needs from your file, how to check it, and how to avoid blurry or boxed prints.
 outcome: Your designs are saved as print-ready files that meet your print company's requirements.
-estMinutes: 50
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Printify and Printful help centres checked 2026-11-06: JPEG, PNG and SVG accepted; 300 DPI recommended for JPEG/PNG; 120 to 150 DPI for large products like leggings and blankets; max 100 MB (JPEG/PNG) and 20 MB (SVG). Exact print area sizes vary by product: shown in each company's design editor. The 4500 x 5400 px T-shirt size is an example, not a requirement.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Printify and Printful help centres checked 2026-11-06: JPEG, PNG and SVG accepted; 300 DPI recommended for JPEG/PNG; 120 to 150 DPI for large products like leggings and blankets; max 100 MB (JPEG/PNG) and 20 MB (SVG). Exact print area sizes vary by product: shown in each company's design editor. The 4500 x 5400 px T-shirt size is an example, not a requirement. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Printify Help: What type of print files does Printify require?",
@@ -45,29 +45,44 @@ Both say requirements vary by product. The exact print area for each product is 
 
 ## Get it right
 
-::: step Find the print area for your product
-Open your product in your print company's editor. Note the print area size in pixels, or in inches at 300 DPI.
+::: step 1. Find the print area for your product
 
-**You know it worked when** you wrote the print area in pixels for each product.
+1. Open the product in the Printify or Printful design editor. Note the print area size in pixels shown (for example 4500 x 5400 px for a tee front).
+2. Write it in your sheet next to the product.
+
+**You know it worked when** you know the exact pixel size for each product.
 :::
 
-::: step Design at that size or bigger
-Make your canvas the print area size. Designing small and stretching it later makes it blurry.
+::: step 2. Design at that size or bigger
 
-**You know it worked when** your canvas matches the print area size.
+1. In Canva click **Create a design**, **Custom size**, and enter the pixel size.
+2. Keep important text 0.5 inch from the edge.
+
+**You know it worked when** your Canva canvas matches the print area.
 :::
 
-::: step Save as PNG with a transparent background
-Use PNG for designs on fabric or anything with a coloured background. JPEG can't be transparent.
+::: step 3. Save as PNG with a transparent background
 
-**You know it worked when** the file is a PNG that shows a checkerboard or see-through background in your viewer.
+1. In Canva click **Share**, **Download**, choose **PNG**, tick **Transparent background** (needs Canva Pro) and size 1x.
+2. Name it clearly, for example plant-mug-black-v1.png.
+
+**You know it worked when** the file opens with a checkerboard background and the right size.
 :::
 
-::: step Upload and check the preview [screenshot pod-designs-05-a.png]
-Upload to the editor. If it warns about low resolution, fix the file rather than ignoring it. Check the design isn't touching the edges of the print area.
+::: step 4. Upload and check the preview
 
-**You know it worked when** the editor shows no low-resolution warning and nothing touches the edge.
+1. Upload the PNG in the editor, fit it to the print area, and look for a low-resolution warning.
+2. Zoom the preview to check edges and colours on every product colour.
+
+**You know it worked when** no warnings show and the preview looks sharp.
 :::
+
+## If something goes wrong
+
+- **Low-resolution warning:** recreate the design larger.
+- **White box on the shirt:** re-export with a transparent background.
+- **Blurry print:** never upscale a small file; rebuild it at full size.
+- **File over 100 MB:** export as PNG at the print size, not larger.
 
 ::: callout tip
 Name files clearly: `plant-mug-black-v1.png`, `plant-tee-white-v1.png`. With 10 designs in two colours, you'll thank yourself.
@@ -76,12 +91,6 @@ Name files clearly: `plant-mug-black-v1.png`, `plant-tee-white-v1.png`. With 10 
 ::: callout mistake
 Don't download a small image and "upscale" it in a basic editor. It gets bigger but not sharper. Recreate it at the right size.
 :::
-
-## If something goes wrong
-
-- **Low-resolution warning:** recreate the design larger.
-- **White box on the shirt:** re-export with a transparent background.
-- **Blurry print:** never upscale a small file.
 
 ::: checklist My print files
 

@@ -3,12 +3,12 @@ slug: pd-email-list-etsy-rules
 title: Building an email list within Etsy's rules
 summary: Grow your own email list without breaking Etsy's rules on buyer data, using your own channels and clear consent.
 outcome: You have a sign-up offer and form outside Etsy, and you know what you may and may not do with Etsy buyer data.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free email plans exist
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Etsy forbids adding buyers to marketing lists without their consent. CAN-SPAM and GDPR apply. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Etsy forbids adding buyers to marketing lists without their consent. CAN-SPAM and GDPR apply. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy: Seller Policy",
@@ -50,29 +50,52 @@ Always: clear consent, what they will receive, easy unsubscribe.
 
 ## Do it, step by step
 
-::: step 1. Read what is not allowed
-Etsy.
+::: step 1. Pick a free email tool
 
-**You know it worked when** read.
+1. Sign up for a free plan (for example MailerLite or Kit).
+2. Add your business address for the email footer.
+
+**You know it worked when** your account is ready with zero subscribers.
 :::
 
-::: step 2. List allowed ways
-Notes.
+::: step 2. Create a sign-up offer
 
-**You know it worked when** list.
+1. Choose a small gift: a free phone wallpaper, printable or early access to new designs.
+2. Write it: 'Get a free plant wallpaper and first look at new designs.'
+
+**You know it worked when** your offer is one clear sentence.
 :::
 
-::: step 3. Plan emails
-Content.
+::: step 3. Build the form
 
-**You know it worked when** plan.
+1. In the tool go to **Forms**, create a landing page, add email + first name, turn on double opt-in.
+2. Upload the free gift as an automatic welcome email.
+
+**You know it worked when** you signed up yourself and received the gift.
+:::
+
+::: step 4. Share the link where allowed
+
+1. Add the link to your Instagram, TikTok and Pinterest bios and to posts.
+2. If your print company allows inserts, add a card with a QR code to the sign-up page.
+
+**You know it worked when** the link is live in at least two places.
+:::
+
+::: step 5. Know the Etsy rules
+
+1. Never add Etsy buyers' emails to your list.
+2. For Etsy buyers use Etsy's tools: **Marketing**, **Sales and discounts** for favouriters and past buyers.
+
+**You know it worked when** your list only has people who signed up themselves.
 :::
 
 ## If something goes wrong
 
-- **Breach:** avoid.
-- **Unsure:** ask Etsy.
-- **Follow law.**
+- **Nobody signs up:** make the offer more specific to your niche.
+- **Welcome email in spam:** verify your domain in the tool.
+- **A buyer asks to join:** send them the sign-up link; do not add them yourself.
+- **Unsure about EU consent:** use double opt-in and clear text.
 
 ::: checklist Email list
 

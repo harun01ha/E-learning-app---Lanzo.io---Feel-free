@@ -3,12 +3,12 @@ slug: pod-choosing-blanks
 title: "Choosing blank products: brands, sizes, colours"
 summary: How to compare blank T-shirts, mugs and other products in a print catalogue, and choose colours and sizes that keep things simple.
 outcome: You have chosen the exact blank, colours and sizes for each product.
-estMinutes: 50
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Blank brand names are examples of brands commonly found in print-on-demand catalogues; availability and prices differ by print company and provider. The colour limit is this course's guideline.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Blank brand names are examples of brands commonly found in print-on-demand catalogues; availability and prices differ by print company and provider. The colour limit is this course's guideline. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Printify Help: Print Provider differences",
@@ -53,41 +53,44 @@ Don't pick the cheapest blank to boost profit. A $2 saving that leads to thin sh
 
 ## Do it, step by step
 
-::: step 1. Open your product in the catalogue
-In your print company catalogue open the product and view the list of blanks.
+::: step 1. Open two or three blanks for each product
 
-**You know it worked when** you see several blanks with prices.
+1. In Printify **Catalog** search 'unisex t-shirt' and open 2-3 models, for example Bella+Canvas 3001, Gildan 64000, Comfort Colors 1717.
+2. In Printful use **Product catalog** and filter the same way.
+
+**You know it worked when** you have 2-3 tabs open per product type.
 :::
 
-::: step 2. Fill the five-check table
-For each blank write fabric and weight, fit, colours, sizes and reviews or provider score.
+::: step 2. Compare on the five checks
 
-**You know it worked when** a table compares at least three blanks.
+1. Fill one row per blank: fabric and weight, fit, colours, sizes, provider score or reviews.
+2. Example: 3001 = 100% cotton 4.2 oz, retail fit, 40+ colours, XS-4XL, provider score 9.1.
+
+**You know it worked when** your sheet has one row per blank with all five checks.
 :::
 
-::: step 3. Choose one blank
-Pick the best balance of quality and cost.
+::: step 3. Choose provider and blank
 
-**You know it worked when** one blank is written.
+1. Pick the blank with the best mix of quality and price. In Printify choose a provider in your main buying country with a high score and short production time.
+2. Write the exact model name in your sheet.
+
+**You know it worked when** each product has one exact model and provider.
 :::
 
-::: step 4. Choose three to five colours
-Pick colours that suit your niche and work with your design.
+::: step 4. Pick 3-5 colours and all sizes
 
-**You know it worked when** colours are listed.
-:::
+1. Choose black, white and 1-3 colours that suit your niche. Preview your design on each colour in the editor.
+2. Turn on every normal size the blank has, and download the size chart image.
 
-::: step 5. Check your design on each colour
-Open the editor and preview the design on every colour.
-
-**You know it worked when** each colour looks good or is dropped.
+**You know it worked when** every chosen colour passes the preview and the size chart is saved.
 :::
 
 ## If something goes wrong
 
-- **Reviews mixed:** pick another blank.
-- **Colour not available:** choose a similar one.
-- **Fit complaints:** show the size chart.
+- **Design vanishes on a colour:** use your light design version or drop that colour.
+- **Cheapest blank has bad reviews:** pay $1-2 more; returns and reviews cost more.
+- **Provider out of stock in some sizes:** switch on Printify's automatic provider switch or choose another provider.
+- **Too many colours to manage:** cut to 3; add more later on winners.
 
 ::: checklist My blanks
 
