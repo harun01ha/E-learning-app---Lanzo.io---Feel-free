@@ -3,12 +3,12 @@ slug: sv-avoiding-burnout
 title: "Avoiding burnout: hours, boundaries and holidays"
 summary: "Protect your energy with set hours, clear boundaries and planned holidays, so your business lasts years, not months."
 outcome: "You've set working hours and booked your next holiday, with a plan to tell clients."
-estMinutes: 35
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "General wellbeing practice for self-employed people; not medical advice. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "General wellbeing practice for self-employed people; not medical advice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "World Health Organization: Burn-out an occupational phenomenon",
@@ -20,6 +20,11 @@ sources:
 ::: why
 When you're the business, you are its most important asset. Freelancers often work every evening and skip holidays because no one else will cover. That works for a few months. Then quality drops, mistakes grow and clients notice.
 :::
+
+## Before you start
+
+- **Your calendar.**
+- **Your work and your limits** honest in your head.
 
 ## Warning signs
 
@@ -45,48 +50,54 @@ When you're the business, you are its most important asset. Freelancers often wo
 3. Finish or pause work, set an auto-reply.
 4. Add holidays to your price: your rate must cover weeks you don't work.
 
-## Before you start
-
-- **Your calendar.**
-- **Your work and your limits** honest in your head.
-
 ## Do it, step by step
 
 ::: step 1. Write your hours
-Write your working days and hours and a hard stop. Put them in your email signature and welcome page.
 
-**You know it worked when** your hours are visible to clients.
+1. Write your start and end times for each day. Example: 9:00-17:30, Friday until 14:00.
+2. Put them in your email signature and your booking tool availability.
+
+**You know it worked when** your hours appear in your signature and calendar.
 :::
 
 ::: step 2. Set weekly boundaries
-Add one full day off and one evening off to your calendar as busy blocks.
 
-**You know it worked when** the blocks repeat weekly.
+1. Block one full day off per week in your calendar as **Busy**.
+2. Block a daily 30-minute break and one 'no meetings' morning.
+
+**You know it worked when** the blocks repeat every week in your calendar.
 :::
 
 ::: step 3. Book your next holiday
-Pick dates and block them 8 weeks ahead. Tell clients now.
 
-**You know it worked when** the dates are in your calendar and mentioned to clients.
+1. Choose dates at least 6 weeks ahead. Block them as **Out of office** in your calendar.
+2. Tell every client in your next Friday update: 'I am away 3-10 March; work will be delivered before 28 February.'
+
+**You know it worked when** holiday dates are in the calendar and clients know them.
 :::
 
 ::: step 4. Create the out-of-office template
-In Gmail open **Settings**, **See all settings**, **Out of office** and write the dates, who to contact and when you return. Save it.
 
-**You know it worked when** a test message returns your auto-reply.
+1. In Gmail open **Settings**, **See all settings**, **Vacation responder**; in Outlook **Settings**, **Automatic replies**.
+2. Text: 'I am away until 10 March and back on 11 March. For urgent issues on project X, contact ...'
+
+**You know it worked when** the auto reply is written and saved (not yet on).
 :::
 
 ::: step 5. Know the warning signs
-Write the signs from the lesson you want to watch. Check them each monthly review.
 
-**You know it worked when** the list is in your monthly review note.
+1. Copy the warning signs list into your notes.
+2. Every Friday score yourself 1-5 on energy. Two weeks under 3 means: drop one task or one client.
+
+**You know it worked when** the Friday energy check is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **You feel overwhelmed for weeks:** talk to someone you trust or a professional.
-- **Clients push back on hours:** repeat the rule kindly and offer a rush fee.
-- **You skip holidays:** book them first, work around them.
+- **Clients book over your blocks:** set your booking tool to the same hours.
+- **You cannot afford time off:** add 10% to prices and save it as holiday money.
+- **Holiday guilt:** clients plan around holidays when told early.
+- **Energy stays low after rest:** talk to a doctor; burnout is a health issue.
 
 ::: callout tip
 If you notice warning signs for weeks, talk to someone you trust or a professional. Rest is part of the job.

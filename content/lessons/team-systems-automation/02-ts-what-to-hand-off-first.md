@@ -3,18 +3,24 @@ slug: ts-what-to-hand-off-first
 title: "What to hand off first: a one-week time audit"
 summary: Track one week of your business time, then sort tasks into keep, hand off, automate or stop.
 outcome: You know exactly which tasks take your time and which one to hand off first.
-estMinutes: 45
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Method is our own guideline. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Method is our own guideline. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
 ::: why
 Most owners guess where their time goes, and guess wrong. Small tasks like messages, uploads and admin quietly eat half the week. A one-week time audit shows the truth, so your first hire or tool removes the right work.
 :::
+
+## Before you start
+
+- **One normal week** to track (avoid a holiday).
+- **A phone note or a sheet** for the log.
+- **Five categories:** Make, Sell, Serve, Admin, Think.
 
 ## Track one normal week
 
@@ -40,49 +46,42 @@ At the end of the week, add up the hours per task and give each one a letter:
 
 Pick the task with the **most hours** that is marked H or A, and that has the **lowest risk** if done slightly differently. That is your first SOP and your first helper task or automation.
 
-## Before you start
-
-- **One normal week** to track (avoid a holiday).
-- **A phone note or a sheet** for the log.
-- **Five categories:** Make, Sell, Serve, Admin, Think.
-
 ## Do it, step by step
 
-::: step 1. Log for 7 days
-Create a sheet with columns Day, Start, End, Task, Category. Every time you change task, add a line.
+::: step 1. Start the time log
 
-**You know it worked when** you have lines for every working hour.
+1. Make a sheet with columns Day, Start, End, Task, Category.
+2. Put it on your phone home screen (Sheets app: share, Add to home screen) so logging takes seconds.
+
+**You know it worked when** the log is one tap away.
 :::
 
-::: step 2. Add up the hours
-Add a column Hours: `=(C2-B2)*24`. Then use a pivot or `=SUMIF(E:E,"Admin",F:F)` for each category and each task.
+::: step 2. Log one normal week
 
-**You know it worked when** you see hours per category and per task.
+1. Every time you switch task, add a line.
+2. Use only the five categories: Make, Sell, Serve, Admin, Think.
+3. At the end of each day, fill gaps from memory.
+
+**You know it worked when** you have 5-7 days of lines with no big gaps.
 :::
 
-::: step 3. Mark every task K, H, A or S
-Add a letter column. K only you can do, H someone could do from an SOP, A automate, S stop.
+::: step 3. Add up and sort
 
-**You know it worked when** no task has a blank letter.
+1. Add a column "Hours" with `=(End-Start)*24`.
+2. Make a pivot table (Insert, Pivot table) with Task as rows and SUM of Hours.
+3. Give each task K, H, A or S.
+
+**You know it worked when** every task has hours and a letter.
 :::
 
-::: step 4. Stop the S tasks
-Cancel, unsubscribe or simply stop. Write which ones you stopped.
+::: step 4. Pick the first hand-off
 
-**You know it worked when** at least one S task is gone from your week.
+1. Sort H and A tasks by hours, highest first.
+2. Pick the top one with the lowest risk if done slightly differently.
+3. Write: "First hand-off: ___ (__ hours a week). Next: write its SOP."
+
+**You know it worked when** one task is chosen with its weekly hours.
 :::
-
-::: step 5. Choose the first hand-off
-Pick the H or A task with the most hours and the lowest risk. Write it in a note with its weekly hours.
-
-**You know it worked when** one task is named as your first SOP and helper task.
-:::
-
-## If something goes wrong
-
-- **You forget to log:** set a phone reminder each hour.
-- **Everything looks like K:** ask whether a smart helper could do it from an SOP.
-- **The audit week was abnormal:** log a second week.
 
 ::: callout mistake
 Handing off the work you dislike most, even when it is rare or high-risk. Start with the frequent, low-risk task. You get the most hours back with the least damage if something goes wrong.

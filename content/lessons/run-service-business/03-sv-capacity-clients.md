@@ -3,12 +3,12 @@ slug: sv-capacity-clients
 title: "Capacity: how many clients you can really handle"
 summary: "Work out how many clients and projects fit in your week, so you don't overbook, miss deadlines or burn out."
 outcome: "You know your real weekly capacity in billable hours and the maximum number of clients you'll take."
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Non-billable time (admin, sales, learning) commonly takes 30-50% of a freelancer's week. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Non-billable time (admin, sales, learning) commonly takes 30-50% of a freelancer's week. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Toggl: Time tracking",
@@ -20,6 +20,11 @@ sources:
 ::: why
 Saying yes to every client feels safe, until three deadlines land in the same week. Knowing your capacity lets you say "I can start on the 15th" with confidence, which clients respect more than a rushed job.
 :::
+
+## Before you start
+
+- **A timer or time-tracking app** (Toggl Track has a free plan).
+- **A list of your clients** and the hours each needs per week.
 
 ## Count your real hours
 
@@ -34,48 +39,54 @@ Saying yes to every client feels safe, until three deadlines land in the same we
 
 Then: billable hours ÷ average hours per client per week = **maximum clients**.
 
-## Before you start
-
-- **A timer or time-tracking app** (Toggl Track has a free plan).
-- **A list of your clients** and the hours each needs per week.
-
 ## Do it, step by step
 
 ::: step 1. Track one week
-Run the timer for every task, including admin, sales and learning. Be honest.
 
-**You know it worked when** you have a full week of entries by task.
+1. Use a free timer (for example Toggl Track) or a sheet. Start a timer for every task: client work, admin, sales, learning.
+2. Track 5 working days without changing how you work.
+
+**You know it worked when** you have a week of real hours by type.
 :::
 
 ::: step 2. Fill the capacity table
-Copy the table from the lesson: total work hours, minus admin, sales, learning and buffer. For 40 hours with 6, 6, 2 and 4 removed the billable hours are 22.
 
-**You know it worked when** the example gives 22 and your own table gives a number.
+1. Use the formula from the lesson: weekly hours - admin - sales - learning - buffer = billable hours.
+2. Example: 40 - 6 admin - 6 sales - 2 learning - 4 buffer = **22 billable hours**.
+
+**You know it worked when** you have your real billable hours number.
 :::
 
 ::: step 3. Divide by hours per client
-Type `=B7/B8`, where B7 is billable hours and B8 is the average hours per client per week. For 22 and 5 it gives 4.4, so 4 clients.
 
-**You know it worked when** you know your maximum number of clients at once.
+1. From the tracking, average the hours per client per week. Example: retainer client 5 h.
+2. Capacity = 22 / 5 = 4 clients (round down).
+
+**You know it worked when** you know how many clients fit at once.
 :::
 
 ::: step 4. Set new-project limits
-Write how many new projects you take per month and add it to your welcome page.
 
-**You know it worked when** both numbers are written.
+1. Write a rule: 'Maximum 4 active clients, maximum 1 new project starting per week.'
+2. Put it at the top of your client tracker.
+
+**You know it worked when** the limit is written where you see it daily.
 :::
 
 ::: step 5. Make a waitlist reply
-Write a template: "I am booked until [date]. I can start on [date], or join my waitlist." Save it.
 
-**You know it worked when** you can send it in two clicks.
+1. Save an email template: 'Thank you! I am fully booked until 15 January. I can reserve a start date now with a 20% deposit, or add you to my waitlist.'
+2. Add a 'Waitlist' column in your tracker.
+
+**You know it worked when** the template is saved and ready.
 :::
 
 ## If something goes wrong
 
-- **Always over capacity:** raise prices instead of working more hours.
-- **Estimates too low:** track a second week and add 20%.
-- **A big client eats all hours:** cap hours in the contract.
+- **You always work more hours than planned:** raise the buffer to 6 hours or reduce clients by one.
+- **Clients need more hours than sold:** your scope is too wide; review the package.
+- **Fear of saying no:** a waitlist is a yes later, and it lets you raise prices.
+- **Forgot to track:** set a phone reminder at 10:00 and 16:00 to start the timer.
 
 ::: callout tip
 When you're always full, that's the signal to raise prices, not to work more hours.

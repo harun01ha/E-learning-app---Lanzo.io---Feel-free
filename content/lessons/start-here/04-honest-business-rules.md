@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-04-26
-verifyNotes: "FTC rule details and EU price-reduction rule checked on 2026-10-26 on the official pages linked below.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "FTC rule details and EU price-reduction rule checked on 2026-10-26 on the official pages linked below. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "FTC: Consumer Reviews and Testimonials Rule, questions and answers",
@@ -25,6 +25,11 @@ sources:
 ::: why
 Many online business courses teach tricks that work for a few weeks: fake reviews, fake countdown timers, fake discounts. They get ad accounts banned, cause refunds and chargebacks, and in many countries they are against the law. We build businesses that can last.
 :::
+
+## Before you start
+
+- A notes app
+- One online shop to look at
 
 ## The rules
 
@@ -85,29 +90,36 @@ Honest selling also gets better results over time. Ad platforms reward ads peopl
 
 ## Do it, step by step
 
-::: step 1. Read the rules
-All.
+::: step 1. Read the rules and mark the hard ones
 
-**You know it worked when** read.
+1. Read all the rules once.
+2. Mark the one you would most likely be tempted to break (for example a "was" price or a countdown timer).
+
+**You know it worked when** you can name the rule that is hardest for you.
 :::
 
-::: step 2. Pick the one you will watch
-Most.
+::: step 2. Write your own one-line promise
 
-**You know it worked when** chosen.
+1. Write in your notes: "My business never uses fake reviews, fake discounts, fake urgency or claims I cannot prove."
+2. Pin the note.
+
+**You know it worked when** the promise is pinned where you see it.
 :::
 
-::: step 3. Write it
-Note.
+::: step 3. Check one competitor against the rules
 
-**You know it worked when** saved.
+1. Open an online shop in your area of interest.
+2. Look for one of the tricks: a timer that restarts, a "was" price, a medical claim.
+3. Write what you would do differently.
+
+**You know it worked when** you spotted at least one trick and wrote your honest alternative.
 :::
 
 ## If something goes wrong
 
-- **Pressure to bend rules:** do not.
-- **Unsure:** ask.
-- **Be honest.**
+- **A course or video tells you a trick "everyone uses":** check it against these rules. Banned accounts and chargebacks cost more than the trick earns.
+- **You are unsure if a claim is allowed:** remove it, or describe only what the product does.
+- **You already used a trick:** remove it today. That is enough.
 
 ::: checklist My business rules
 

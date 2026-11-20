@@ -3,12 +3,12 @@ slug: copyright-basics-us-eu
 title: "Copyright basics: fair use in the US, exceptions in the EU"
 summary: Learn the copyright basics every faceless creator needs, what fair use is (and isn't) in the US, and the main exceptions in the EU, so you stop guessing about other people's material.
 outcome: You know when you need permission to use someone else's material and why "I gave credit" doesn't make it legal.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US Copyright Office fair use index: four factors (purpose and character incl. transformative, nature of work, amount and substantiality incl. heart of the work, market effect); no fixed amount or percentage; case by case. EU: Directive 2001/29/EC Art 5(3)(d) quotation and 5(3)(k) caricature, parody or pastiche are optional national exceptions; Directive (EU) 2019/790 Art 17(7) requires member states to let users rely on quotation, criticism, review, caricature, parody and pastiche when uploading to sharing platforms. General information, not legal advice. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "US Copyright Office fair use index: four factors (purpose and character incl. transformative, nature of work, amount and substantiality incl. heart of the work, market effect); no fixed amount or percentage; case by case. EU: Directive 2001/29/EC Art 5(3)(d) quotation and 5(3)(k) caricature, parody or pastiche are optional national exceptions; Directive (EU) 2019/790 Art 17(7) requires member states to let users rely on quotation, criticism, review, caricature, parody and pastiche when uploading to sharing platforms. General information, not legal advice. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "U.S. Copyright Office: Fair use index",
@@ -25,6 +25,11 @@ sources:
 ::: why
 Faceless channels live on visuals and sound, and most of what's online belongs to someone. One wrong clip can block a video, take away its income or give your channel a strike. Knowing the basics lets you build safely from day one.
 :::
+
+## Before you start
+
+- A list of visuals and music you planned to use
+- A Google account for Sheets
 
 ## The basic rule
 
@@ -92,29 +97,45 @@ Downloading clips from films, TV or other YouTubers "because they're good B-roll
 
 ## Do it, step by step
 
-::: step 1. Read the basic rule
-Notes.
+::: step 1. Make your sources log
 
-**You know it worked when** explained.
+1. Open Google Sheets and name it "Sources log".
+2. Add columns: Video, Clip or image, Where from (URL), Licence, Date checked, Screenshot saved (yes/no).
+3. Freeze the top row (View, Freeze, 1 row).
+
+**You know it worked when** the sheet has six columns ready for your first video.
 :::
 
-::: step 2. Check the myths
-List.
+::: step 2. Test one planned clip against the rules
 
-**You know it worked when** three named.
+1. Pick one visual or song you wanted to use.
+2. Ask the three questions from "The basic rule": do I have a licence, is it public domain, or does a legal exception clearly apply?
+3. If the answer to all three is "not sure", mark it "Do not use" in the log.
+
+**You know it worked when** every planned clip has a clear "use" or "do not use".
 :::
 
-::: step 3. Write your sources rule
-Only licensed.
+::: step 3. Check yourself against the myths
 
-**You know it worked when** written.
+1. Read the five myths again.
+2. For each, write one sentence about whether you were planning to rely on it.
+
+**You know it worked when** you can say which myth you nearly believed.
+:::
+
+::: step 4. Write your channel copyright rule
+
+1. In your "Channel goals" note write: "I use only my own material, licensed stock, public domain, or YouTube Audio Library."
+2. Add: "Fair use only for short clips I comment on, never as the main content."
+
+**You know it worked when** your channel rule is written in two sentences.
 :::
 
 ## If something goes wrong
 
-- **Unsure:** do not use it.
-- **Fair use:** it is not automatic.
-- **Not legal advice.**
+- **You already uploaded a video with a clip you are unsure of:** set it to private, replace the clip, then publish again.
+- **You want to review a film or a game:** comment on short clips and keep your voice as the main content; the next lessons explain claims.
+- **This is general information, not legal advice.**
 
 ::: checklist Copyright basics
 

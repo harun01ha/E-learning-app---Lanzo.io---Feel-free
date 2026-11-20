@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help (answer 14328491): disclose realistic AI content or meaningful AI changes (examples: AI music, AI footage of a real place, realistic AI match of real players, making someone appear to give advice, realistic fake weather event in a real city); no disclosure for non-realistic content, minor edits, production help (outline, script, thumbnail, title, infographic, ideas), cloning your own voice, gameplay. Set in Studio, Attributes, 'AI use' Yes/No. Label on player for photorealistic or AI music; in expanded description for other cases. YouTube may auto-label (own GenAI tools, C2PA metadata, detection). Disclosure alone doesn't limit reach or earning; consistent non-disclosure can lead to removal or YPP suspension. EU AI Act Art 50 from 2 Aug 2026: deepfakes must be disclosed. Google Gemini Omni videos carry SynthID (Google blog 19 May 2026). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube Help (answer 14328491): disclose realistic AI content or meaningful AI changes (examples: AI music, AI footage of a real place, realistic AI match of real players, making someone appear to give advice, realistic fake weather event in a real city); no disclosure for non-realistic content, minor edits, production help (outline, script, thumbnail, title, infographic, ideas), cloning your own voice, gameplay. Set in Studio, Attributes, 'AI use' Yes/No. Label on player for photorealistic or AI music; in expanded description for other cases. YouTube may auto-label (own GenAI tools, C2PA metadata, detection). Disclosure alone doesn't limit reach or earning; consistent non-disclosure can lead to removal or YPP suspension. EU AI Act Art 50 from 2 Aug 2026: deepfakes must be disclosed. Google Gemini Omni videos carry SynthID (Google blog 19 May 2026). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Disclosing use of altered or synthetic content",
@@ -30,6 +30,11 @@ sources:
 ::: why
 AI tools will help you with almost every step of a faceless video. YouTube is fine with that. What it wants is honesty when something **looks real but isn't**. Getting the label right protects your viewers' trust and your channel.
 :::
+
+## Before you start
+
+- YouTube Studio open
+- The list of AI tools you plan to use
 
 ## The simple rule
 
@@ -104,29 +109,44 @@ Showing an AI-generated "historical photo" as if it were a real archive photo. L
 
 ## Do it, step by step
 
-::: step 1. Read the simple rule
-Notes.
+::: step 1. List where you use AI
 
-**You know it worked when** explained.
+1. Write each tool you plan to use and for what: script ideas, voice, images, video clips, music.
+2. Mark each line "label needed" or "no label" using the two lists in this lesson.
+
+**You know it worked when** every AI use has a label decision.
 :::
 
-::: step 2. List what needs disclosing
-Examples.
+::: step 2. Find the AI setting before you need it
 
-**You know it worked when** list.
+1. In YouTube Studio, click **Create**, then **Upload videos**, and pick any short test file.
+2. On the **Details** page scroll to the altered or synthetic content question (it may say **AI use**).
+3. Note where it is, then close the upload or delete the draft.
+
+**You know it worked when** you know exactly where the AI setting is on the upload page.
 :::
 
-::: step 3. Check a video
-Upload settings.
+::: step 3. Write your voice rule
 
-**You know it worked when** label set correctly.
+1. Decide: own voice, own cloned voice, or a licensed AI voice.
+2. Write the rule in "Channel goals", including "never imitate a real person's voice".
+
+**You know it worked when** your voice rule is written.
+:::
+
+::: step 4. Add a short note in descriptions
+
+1. Write a line for your description template, for example "Visuals include AI-generated images. Script and research by [channel]."
+2. Save it in your description template.
+
+**You know it worked when** your description template has an honest AI line.
 :::
 
 ## If something goes wrong
 
-- **Unsure:** disclose.
-- **Rules change:** re-check.
-- **Be honest.**
+- **Unsure if a clip needs the label:** label it. YouTube says the label alone does not hurt reach.
+- **YouTube added a label you did not:** check the file's source; some tools add C2PA metadata.
+- **You want a realistic video of a real person:** do not make it.
 
 ::: checklist My AI label check
 

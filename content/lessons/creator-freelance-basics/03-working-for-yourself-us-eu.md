@@ -3,12 +3,12 @@ slug: working-for-yourself-us-eu
 title: "Working for yourself in the US or EU (general information)"
 summary: The basic tax and registration points for self-employed service work in the US and the EU, so you know what to ask an accountant before your first paid job.
 outcome: You know the main tax rules that apply to your service income, and you have a short list of questions for a local accountant.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: "Free to read; an accountant's advice usually costs money"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US: self-employment tax 15.3% (12.4% Social Security + 2.9% Medicare) on 92.35% of net earnings, owed from $400 net earnings; half deductible; Social Security part stops at the 2026 wage base of $184,500; quarterly estimated payments if you expect to owe $1,000 or more (NerdWallet, updated 14 Oct 2026). 1099-NEC/MISC threshold $2,000 for payments made in 2026, indexed from 2027; 1099-K back to $20,000 and 200 transactions; all income taxable with or without a form (Patriot Software). EU: SME VAT scheme from 1 Jan 2025, national thresholds up to EUR 85,000, cross-border exemption needs EU turnover up to EUR 100,000 (European Commission SME VAT page). B2B services to another EU country usually reverse charge: general rule, check locally. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "US: self-employment tax 15.3% (12.4% Social Security + 2.9% Medicare) on 92.35% of net earnings, owed from $400 net earnings; half deductible; Social Security part stops at the 2026 wage base of $184,500; quarterly estimated payments if you expect to owe $1,000 or more (NerdWallet, updated 14 Oct 2026). 1099-NEC/MISC threshold $2,000 for payments made in 2026, indexed from 2027; 1099-K back to $20,000 and 200 transactions; all income taxable with or without a form (Patriot Software). EU: SME VAT scheme from 1 Jan 2025, national thresholds up to EUR 85,000, cross-border exemption needs EU turnover up to EUR 100,000 (European Commission SME VAT page). B2B services to another EU country usually reverse charge: general rule, check locally. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "NerdWallet: Self-employment tax, rates and how to calculate",
@@ -44,6 +44,12 @@ Getting paid as a freelancer means you are running a small business, even if it 
 ::: callout warning
 This lesson is **general information, not tax or legal advice**. Rules change and depend on your country, your state and your full situation. Before your first paid job, check with your tax office or a local accountant.
 :::
+
+## Before you start
+
+- Your country (and US state, if in the US)
+- About 30 minutes with internet
+- A Google account for Drive and Sheets
 
 ## In the US
 
@@ -118,29 +124,58 @@ Spending all the money from your first jobs, then finding out you owe tax on it.
 
 ## Do it, step by step
 
-::: step 1. Read your region
-Choose US or EU.
+::: step 1. Write down where you will pay tax
 
-**You know it worked when** notes exist.
+1. Open your note "My service" and add a heading "Tax".
+2. Write the country (and US state, if in the US) where you live. That is usually where you pay tax, not where clients are.
+3. Write "US" or "EU" and which section of this lesson applies to you.
+
+**You know it worked when** your note names your country and the section that applies.
 :::
 
-::: step 2. List what to register
-Check your government site.
+::: step 2. US: set up your basics
 
-**You know it worked when** a list exists.
+1. Decide to start as a **sole proprietor** (no company needed). Write that in your note.
+2. Save a blank Form W-9 from irs.gov (search "Form W-9") so you can fill it when a client asks.
+3. Add four calendar reminders for estimated tax, around mid-April, mid-June, mid-September and mid-January, titled "Check estimated tax".
+4. Open a separate savings account or pot named "Tax" and plan to move 25% of every payment into it.
+
+**You know it worked when** the W-9 is saved, four reminders exist and the Tax pot is open.
 :::
 
-::: step 3. Open a records folder
-Receipts and invoices.
+::: step 3. EU: find how to register
 
-**You know it worked when** the folder exists.
+1. Search "[your country] register as self-employed" and open your tax office website (it usually ends in .gov or your country domain).
+2. Note the name of the simple status for small freelancers, if there is one, and the turnover limit for the VAT small business exemption.
+3. Write two questions for an accountant: "Which status should I use?" and "Do I charge VAT to clients in other EU countries?"
+
+**You know it worked when** your note has your country page link, the status name and two questions.
+:::
+
+::: step 4. Start your records today
+
+1. Create a folder in Google Drive called "Business records 2026" with two sub-folders: "Income" and "Costs".
+2. Save every invoice you send in Income and every receipt in Costs, as PDF or photo.
+3. Make a sheet with columns Date, Client or shop, Amount, Currency, Income or cost.
+
+**You know it worked when** the folder and sheet exist, even if they are empty.
+:::
+
+::: step 5. Book one accountant call
+
+1. Search for "accountant for freelancers [your city]" or ask a friend who is self-employed.
+2. Ask for a short first call (many offer 15-30 minutes free) and send your questions first.
+3. After the call, update your tax set-aside in the minimum-rate sheet if they give you another percentage.
+
+**You know it worked when** you have a booked call or a written answer from an accountant.
 :::
 
 ## If something goes wrong
 
-- **Rules differ by country and state:** check the official page.
-- **Unsure:** book an accountant.
-- **Not legal or tax advice.**
+- **You live in one country and clients are in another:** you still usually register and pay where you live. Ask the accountant about VAT on cross-border services.
+- **A US client asks for a W-9 but you are not in the US:** you probably need a W-8BEN instead. Ask the client and check with your accountant.
+- **You already earned money without registering:** do not panic. Tell the accountant and register now; most countries prefer late over never.
+- **This is general information, not tax advice.** Your accountant has the final word.
 
 ::: checklist Questions for my accountant or tax office
 

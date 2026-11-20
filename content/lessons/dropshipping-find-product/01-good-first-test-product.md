@@ -3,12 +3,12 @@ slug: good-first-test-product
 title: What makes a good first test product
 summary: The eight checks a product should pass before you spend a single dollar testing it.
 outcome: You know the first-product checklist and can explain each check in your own words.
-estMinutes: 30
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-04-26
-verifyNotes: "Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - { label: Original lesson, note: Written for this course }
 ---
@@ -16,6 +16,12 @@ sources:
 ::: why
 Your first test is a learning test. You want a product that gives you clean, fast answers with a small budget, not the "perfect" product. A product that fails the checks below can lose you money even if people love it.
 :::
+
+## Before you start
+
+- Your product research sheet
+- Three product ideas you have seen
+- A calculator or the sheet
 
 ## The first-product checklist
 
@@ -67,29 +73,38 @@ You are not looking for a product that will make you rich. You are looking for a
 
 ## Do it, step by step
 
-::: step 1. Use the checklist
-Product.
+::: step 1. Copy the checklist into your sheet
 
-**You know it worked when** scored.
+1. In your product research sheet, add a tab "First test checks".
+2. Put the eight checks in column A and leave columns B to F for candidate products.
+
+**You know it worked when** the tab lists the eight checks with space for five products.
 :::
 
-::: step 2. Compare examples
-Good and bad.
+::: step 2. Score three products you already like
 
-**You know it worked when** compared.
+1. For each product, write Yes or No for each check.
+2. For check 4, calculate price ÷ (product + shipping cost). Example: $34.99 ÷ ($8 + $3.50) = **3.0** → Yes.
+3. For check 7, open the "Products to avoid" lesson if unsure.
+
+**You know it worked when** three products have a Yes or No in every row.
 :::
 
-::: step 3. Write what winning means
-Numbers.
+::: step 3. Keep only all-Yes products
 
-**You know it worked when** written.
+1. Highlight any product with one or more No in red.
+2. Write one line under each red product: which check failed.
+
+**You know it worked when** you know which products pass all eight checks, even if none do yet.
 :::
 
-## If something goes wrong
+::: step 4. Write what "winning" means for you
 
-- **All fail:** look at more.
-- **Hype:** ignore.
-- **Keep cost low.**
+1. Copy the definition from "What winning means here" and add your numbers, for example "3 sales from the test budget with profit after ads above $0".
+2. Save it at the top of the tab.
+
+**You know it worked when** your winning rule has numbers you can check after the test.
+:::
 
 ::: checklist The eight checks
 
