@@ -3,12 +3,12 @@ slug: fba-product-liability-insurance
 title: "Product liability insurance: when Amazon requires it and why to get it"
 summary: Understand Amazon's 2026 insurance rules, what a policy must include, and how to get quotes.
 outcome: You know when your product needs insurance and have at least one quote.
-estMinutes: 50
+estMinutes: 30
 difficulty: medium
 estCostText: "Varies by product, sales and insurer; get quotes (no fixed price)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06 via PPC Land summary of Amazon's notice: coverage needed within 30 days after Amazon.com gross proceeds exceed $10,000 in a month, or when Amazon asks; at least $1,000,000 per occurrence and aggregate; deductible up to $10,000; Amazon.com Services LLC and affiliates named as additional insured; from 2 Nov 2026 sellers in enhanced safety categories (including children's, cosmetic and ingestible, lithium battery products) need cover regardless of sales. Full category list is behind Seller Central login. General information, not insurance advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checked 2026-11-06 via PPC Land summary of Amazon's notice: coverage needed within 30 days after Amazon.com gross proceeds exceed $10,000 in a month, or when Amazon asks; at least $1,000,000 per occurrence and aggregate; deductible up to $10,000; Amazon.com Services LLC and affiliates named as additional insured; from 2 Nov 2026 sellers in enhanced safety categories (including children's, cosmetic and ingestible, lithium battery products) need cover regardless of sales. Full category list is behind Seller Central login. General information, not insurance advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "PPC Land: Amazon requires $1M insurance for safety category sellers",
@@ -63,41 +63,44 @@ Don't buy the cheapest policy without checking it meets Amazon's rules. If it do
 
 ## Do it, step by step
 
-::: step 1. Check if required
-Check Amazon rules for your sales level and category.
+::: step 1. Check when Amazon requires it
 
-**You know it worked when** you wrote yes or no.
+1. Read the rule above: when sales pass the threshold in a month, Amazon asks you to upload a policy within 30 days.
+2. Write the threshold and your current monthly sales.
+
+**You know it worked when** you know if you are close.
 :::
 
-::: step 2. Collect your documents
-Prepare product, materials, origin, expected sales and safety documents.
+::: step 2. Write what the policy needs
 
-**You know it worked when** a folder exists.
+1. Coverage per occurrence and total, Amazon named as additional insured, coverage area includes the US, valid dates.
+2. Turn it into a checklist.
+
+**You know it worked when** your checklist is written.
 :::
 
-::: step 3. Ask for quotes
-Contact two insurers or brokers.
+::: step 3. Get two quotes
 
-**You know it worked when** two quotes are saved.
+1. Ask 2 brokers or insurers that cover Amazon sellers.
+2. Send product, yearly sales estimate, country of manufacture; compare price and the checklist.
+
+**You know it worked when** you have at least one full quote.
 :::
 
-::: step 4. Check the requirements
-Confirm the policy meets Amazon requirements.
+::: step 4. Upload when needed
 
-**You know it worked when** the broker confirms.
-:::
+1. Upload the certificate where Amazon asks (Account Info, Insurance or the notice link).
+2. Set a renewal reminder 30 days before expiry.
 
-::: step 5. Buy and upload
-Buy the policy and upload the certificate in Seller Central if needed.
-
-**You know it worked when** the certificate is saved.
+**You know it worked when** your policy is uploaded or ready.
 :::
 
 ## If something goes wrong
 
-- **Premium high:** change the limits or compare.
-- **Not covered:** check exclusions.
-- **Renew yearly.**
+- **Quote too high:** ask another broker.
+- **Amazon not named:** ask for the additional insured endorsement.
+- **Deadline close:** buy a policy now and compare at renewal.
+- **Unsure:** ask a broker.
 
 ::: checklist My insurance
 

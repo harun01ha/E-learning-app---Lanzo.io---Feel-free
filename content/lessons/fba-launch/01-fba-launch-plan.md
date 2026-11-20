@@ -3,12 +3,12 @@ slug: fba-launch-plan
 title: "Your launch plan: the first 30 days"
 summary: A simple week-by-week plan for the weeks before and after your stock goes live, so nothing important is forgotten.
 outcome: You have a dated launch plan from three weeks before stock arrives to day 30.
-estMinutes: 60
+estMinutes: 45
 difficulty: easy
 estCostText: Free (the ad budget is set in lesson 4)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Vine: Amazon recommends enrolling with stock in the network at least three weeks before launch (SellerSprite summary of Amazon pages, Aug 2026). New seller ad and coupon credits must be started within 90 days of listing (sell.amazon.com/incentives). Plan structure is this course's own. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Vine: Amazon recommends enrolling with stock in the network at least three weeks before launch (SellerSprite summary of Amazon pages, Aug 2026). New seller ad and coupon credits must be started within 90 days of listing (sell.amazon.com/incentives). Plan structure is this course's own. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon Vine for sellers in 2026",
@@ -69,35 +69,45 @@ Don't launch with very little stock. If you run out in week two, you lose the sa
 
 ## Do it, step by step
 
-::: step 1. Create the Launch tab
-Add a tab with days 1 to 30 and columns Action, Done, Sales, Spend.
+::: step 1. Copy the plan into a sheet
 
-**You know it worked when** the tab exists.
+1. Create a tab 'Launch' with columns Date, Task, Done. Start 3 weeks before stock arrives and end at day 30.
+2. Add the tasks from 'The plan': listing final, A+ submitted, Vine ready, ads built paused, coupon set, Request a Review routine.
+3. Put a real date on every row.
+
+**You know it worked when** your Launch tab has every task with a date.
 :::
 
-::: step 2. Fill the plan
-Write the actions for the first 30 days from the lesson.
+::: step 2. Fill your launch numbers
 
-**You know it worked when** each week has actions.
+1. Write price, profit before ads, break-even ACoS (profit / price), daily ad budget, target units per day, review target.
+2. Example: $24.99, $10.58, 42%, $20 a day, 10 units a day, 15 reviews by day 30.
+
+**You know it worked when** your numbers block is filled.
 :::
 
-::: step 3. Add the numbers sheet
-Add starting stock, price, break-even and goals.
+::: step 3. Put the deadlines in your calendar
 
-**You know it worked when** the numbers are filled.
+1. New-seller incentives and Vine windows (often 90 days from first listing or Brand Registry).
+2. Stock check-in date and ad start date.
+
+**You know it worked when** your calendar shows each deadline.
 :::
 
-::: step 4. Mark the deadlines
-Add key dates to your calendar.
+::: step 4. Review every day for 30 days
 
-**You know it worked when** events show in the calendar.
+1. Each evening write sessions, units, ad spend and one note.
+2. Each Sunday compare with your target and pick one fix for next week.
+
+**You know it worked when** you have daily rows and weekly fixes.
 :::
 
 ## If something goes wrong
 
-- **Stock late:** move the dates.
-- **Plan too big:** cut tasks.
-- **Do not skip the review.**
+- **Stock arrives late:** shift every date by the delay, keep the order.
+- **Sales below target in week 2:** check price, main image and ad impressions first.
+- **Too many tasks:** ads, reviews and stock come first.
+- **Missed an incentive deadline:** note it and keep going; it is a bonus, not the plan.
 
 ::: checklist My launch plan
 

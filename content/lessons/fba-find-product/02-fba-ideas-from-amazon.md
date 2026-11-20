@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: free
 reviewDueAt: 2027-05-06
-verifyNotes: "Lists and their update timing from Amazon's Product ideas in 2026 post (5 Jan 2026), checked 2026-11-06: Best Sellers, Best Sellers Rank in Product details, Movers and Shakers (biggest rank gains in 24 hours, hourly), Hot New Releases, Most Wished For, Amazon Seller app.  Steps expanded 2026-11-17; Amazon pages and research tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Lists and their update timing from Amazon's Product ideas in 2026 post (5 Jan 2026), checked 2026-11-06: Best Sellers, Best Sellers Rank in Product details, Movers and Shakers (biggest rank gains in 24 hours, hourly), Hot New Releases, Most Wished For, Amazon Seller app.  Steps expanded 2026-11-17; Amazon pages and research tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: Product ideas in 2026",
@@ -66,41 +66,54 @@ Write the **product type**, not the brand. "Silicone food bags" is an idea. "Bra
 
 ## Do it, step by step
 
-::: step 1. Open a Best Sellers list
-Go to amazon.com, click **Best Sellers** (it is in the menu or footer), and choose a department such as Home and Kitchen.
+::: step 1. Open Best Sellers in one department
 
-**You know it worked when** you see a numbered list of products with ranks.
+1. On amazon.com click **All** (top left menu), then **Best Sellers**, or go to amazon.com/Best-Sellers.
+2. On the left choose a department that fits your rules, for example **Home and Kitchen**, then click down into a sub-category such as **Kitchen Storage and Organization**.
+3. Stay in the smallest sub-category you can; that is where small brands can rank.
+
+**You know it worked when** you see a top-100 list for one small sub-category.
 :::
 
-::: step 2. Go down two levels
-On the left side click a sub-category, and click again to go one more level down. Stop when the list shows about 20 to 100 products.
+::: step 2. Write ideas that pass your rules
 
-**You know it worked when** the page title names a narrow sub-category.
+1. For each product that fits your rules (price $20-50, small and light, not electric or fragile), click it and scroll to **Product information** for the Best Sellers Rank.
+2. Write product type, link, price, BSR and sub-category in your Ideas tab.
+3. Example: 'Silicone food storage bags, $22.99, #1,850 in Kitchen, #12 in Food Storage Bags'.
+
+**You know it worked when** your Ideas tab has at least 8 rows from Best Sellers.
 :::
 
-::: step 3. Check each product against your rules
-For each product open its page, check price, size and category against your rules, and look at Product details for the Best Sellers Rank. Write a line for each product that passes.
+::: step 3. Check Movers and Shakers and Hot New Releases
 
-**You know it worked when** your Ideas tab has at least five lines from this department.
+1. From the Best Sellers page click **Movers and Shakers**, then **Hot New Releases**, in the same department.
+2. Add products that pass your rules; mark them 'rising' or 'new' in a Notes column.
+
+**You know it worked when** your Ideas tab has at least 14 rows.
 :::
 
-::: step 4. Check Movers and Shakers and Hot New Releases
-Open each list for the same department and write any product that passes your rules.
+::: step 4. Use the search bar for more ideas
 
-**You know it worked when** you added any rising products, or noted that none passed.
+1. Type a word from your best idea, for example 'silicone', and write the autocomplete suggestions.
+2. Add the product types that pass your rules.
+
+**You know it worked when** you have at least 20 ideas.
 :::
 
-::: step 5. Repeat until you have 20
-Do the same in two more departments. Stop at 20.
+::: step 5. Remove ideas that break your rules
 
-**You know it worked when** the Ideas tab has 20 product types, not brands.
+1. Read your rules once more and delete anything branded, seasonal only, or dangerous.
+2. Star your top 5 to research in the next lesson.
+
+**You know it worked when** 20 ideas remain and 5 are starred.
 :::
 
 ## If something goes wrong
 
-- **Every product is a big brand.** Go one more level down, or pick another department.
-- **The page layout looks different.** Amazon changes its pages. Look for "Best Sellers" in the footer or search the web for it.
-- **You cannot find the BSR.** Scroll to Product details or Product information.
+- **Every idea is a big brand:** go one sub-category deeper.
+- **BSR not shown:** look under **Item details** or **Additional details** on the page.
+- **Prices vary by variation:** use the most common size or colour.
+- **You keep finding the same items:** switch department.
 
 ## Other free places to find ideas
 

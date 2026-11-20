@@ -3,12 +3,12 @@ slug: fba-send-to-amazon
 title: "Send to Amazon, step by step"
 summary: Create your first shipment in Seller Central, from choosing inventory to printing box labels and adding tracking.
 outcome: Your shipment is created in Send to Amazon, box labels are with your supplier and tracking is added.
-estMinutes: 90
+estMinutes: 45
 difficulty: medium
 estCostText: Free (inbound placement fees are covered in the next lesson)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Workflow steps from Amazon's Beginner's Guide to FBA (Singapore, Feb 2022) and FBA handbook ch. 4 (2021): choose inventory, pack, confirm shipping and placement, print labels, add tracking. Screen names change; follow Seller Central's current wording. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Workflow steps from Amazon's Beginner's Guide to FBA (Singapore, Feb 2022) and FBA handbook ch. 4 (2021): choose inventory, pack, confirm shipping and placement, print labels, add tracking. Screen names change; follow Seller Central's current wording. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: The Beginner's Guide to FBA (Singapore)",
@@ -67,47 +67,52 @@ Don't change quantities or cartons at the factory after you've created the shipm
 
 ## Do it, step by step
 
-::: step 1. Choose inventory
-In Seller Central open Send to Amazon and pick your product and quantity.
+::: step 1. Start Send to Amazon
 
-**You know it worked when** the product shows with the quantity.
+1. Seller Central **Inventory**, **FBA Inventory**, **Send to Amazon** (or **Shipping queue**, **Create new**).
+2. Choose ship-from address (your supplier or forwarder) and SKUs.
+
+**You know it worked when** the workflow opens with your SKUs.
 :::
 
-::: step 2. Confirm prep and labels
-State who preps and download unit labels.
+::: step 2. Enter packing information
 
-**You know it worked when** labels are downloaded.
+1. Choose case-packed, enter units per box, box size and weight.
+2. Select box content method.
+
+**You know it worked when** packing info is accepted.
 :::
 
-::: step 3. Pack individual units
-Enter units per carton, carton sizes and weights.
+::: step 3. Confirm placement and shipping
 
-**You know it worked when** the box details are saved.
+1. Pick placement option (next lesson) and shipping mode: small parcel (SPD) or pallets (LTL).
+2. Choose carrier: Amazon partnered carrier or 'non-partnered' (your forwarder).
+
+**You know it worked when** shipping is confirmed.
 :::
 
-::: step 4. Confirm placement and shipping
-Choose the inbound placement option and shipping method.
+::: step 4. Print labels and add tracking
 
-**You know it worked when** fees and dates show.
-:::
-
-::: step 5. Print box labels
-Download the box ID labels and send them to the supplier or forwarder.
-
-**You know it worked when** box labels are sent.
-:::
-
-::: step 6. Add tracking
-Enter tracking numbers or freight details after pick up.
+1. Download box labels and send them to your supplier or forwarder.
+2. When shipped, add tracking numbers in the shipment.
 
 **You know it worked when** tracking shows in the shipment.
 :::
 
+::: step 5. Watch until receiving
+
+1. Check status: Shipped, In transit, Delivered, Receiving, Closed.
+2. Note the dates.
+
+**You know it worked when** the shipment reaches Receiving.
+:::
+
 ## If something goes wrong
 
-- **Error messages:** read the text and fix the field.
-- **Label mismatch:** reprint.
-- **Shipment stuck:** contact Seller Support.
+- **Workflow error on dimensions:** check product size in the listing.
+- **Labels lost:** reprint from the shipment page.
+- **Tracking not added:** add it to avoid receiving delays.
+- **Split into many warehouses:** review placement.
 
 ::: checklist My first shipment
 

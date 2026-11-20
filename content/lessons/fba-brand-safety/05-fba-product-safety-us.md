@@ -3,12 +3,12 @@ slug: fba-product-safety-us
 title: "Product safety and testing for the US"
 summary: Find out which US safety rules apply to your product, get the right test reports and certificate, and know the 2026 eFiling change for importers.
 outcome: You know which rules apply to your product and have the test reports and certificate you need in a folder.
-estMinutes: 60
+estMinutes: 40
 difficulty: hard
 estCostText: "Free if no rules apply; lab testing often costs a few hundred dollars per product if needed (varies by product and lab)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. CPSC: importers must issue a General Certificate of Conformity (GCC) for general-use products subject to a CPSC rule, based on testing or a reasonable testing program; children's products need a Children's Product Certificate (cpsc.gov/GCC). eFiling of certificates with CBP from 8 Jul 2026 (8 Jan 2027 for foreign trade zones), seven data elements (Akin Gump). FDA regulates substances that come into contact with food (fda.gov). Lab cost is a rough range, not a quote. General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checked 2026-11-06. CPSC: importers must issue a General Certificate of Conformity (GCC) for general-use products subject to a CPSC rule, based on testing or a reasonable testing program; children's products need a Children's Product Certificate (cpsc.gov/GCC). eFiling of certificates with CBP from 8 Jul 2026 (8 Jan 2027 for foreign trade zones), seven data elements (Akin Gump). FDA regulates substances that come into contact with food (fda.gov). Lab cost is a rough range, not a quote. General information, not legal advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "CPSC: General Certificate of Conformity",
@@ -84,41 +84,44 @@ Don't accept a test report with a different product name, a different factory or
 
 ## Do it, step by step
 
-::: step 1. Ask the supplier
-Ask which US standards the product meets and for test reports.
+::: step 1. Find which rules apply
 
-**You know it worked when** a reply is saved.
+1. Use the table: CPSC for consumer products, FDA for food contact.
+2. Use CPSC's Regulatory Robot to list rules for your product.
+
+**You know it worked when** you have a list of rules.
 :::
 
-::: step 2. Check the reports
-Check the product, lab and date match.
+::: step 2. Get test reports
 
-**You know it worked when** the checks pass.
+1. Ask your supplier for existing reports from accredited labs.
+2. If missing, order a test (for example food contact test for silicone).
+
+**You know it worked when** you have test reports.
 :::
 
-::: step 3. Contact a testing lab if needed
-Request a quote.
+::: step 3. Write the certificate
 
-**You know it worked when** a quote is saved.
+1. Write a General Certificate of Conformity (or Children's Product Certificate) listing the rules and tests.
+2. Keep it in your safety folder.
+
+**You know it worked when** the certificate is in your folder.
 :::
 
-::: step 4. Issue your certificate
-If a CPSC rule applies, issue the certificate.
+::: step 4. Upload if asked
 
-**You know it worked when** the document is saved.
-:::
+1. In Seller Central **Manage Your Compliance**, upload the documents when asked.
+2. Keep copies for 5 years.
 
-::: step 5. Keep records
-Save everything in a safety folder.
-
-**You know it worked when** the folder is complete.
+**You know it worked when** uploads are accepted.
 :::
 
 ## If something goes wrong
 
-- **No report:** do not launch.
-- **Report old:** retest.
-- **Food contact:** check FDA rules.
+- **Supplier has no reports:** pay for tests.
+- **Amazon blocks listing:** upload the asked document.
+- **Children's product:** use a CPSC-accepted lab.
+- **Unsure:** ask a compliance consultant.
 
 ::: checklist My safety folder
 

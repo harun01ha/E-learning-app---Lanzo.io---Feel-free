@@ -3,12 +3,12 @@ slug: fb-line-extensions
 title: Line extensions
 summary: "Grow from one product to a small family of products that the same buyers want, using your reviews and search data."
 outcome: "You have a shortlist of three line extensions scored on demand, fit and profit."
-estMinutes: 55
+estMinutes: 40
 difficulty: medium
 estCostText: Free to plan
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Line extensions: new sizes, colours, sets or companion products for the same buyer. Use Product Opportunity Explorer and Search Query Performance for demand. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Line extensions: new sizes, colours, sets or companion products for the same buyer. Use Product Opportunity Explorer and Search Query Performance for demand. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: Product Opportunity Explorer",
@@ -41,39 +41,50 @@ A brand with one product is fragile: one new competitor or one policy problem an
 | --------- | ------------ | -------------------- | ------------ | ----- |
 | Board oil | 4            | 5                    | 3            | 12    |
 
-::: step Read your reviews and questions
-What do buyers ask for or buy next?
+## Do it, step by step
 
-**You know it worked when** a list of review requests exists.
+::: step 1. Read your reviews and questions
+
+1. In **Brands**, **Customer Reviews** and on your listing's Q&A, copy every 'I wish it...' or 'Do you have...' line into a sheet.
+2. Example: 'Do you have a bigger size for soups?' x 6.
+
+**You know it worked when** you have a list of buyer wishes with counts.
 :::
 
-::: step Check search data
-Related searches in Product Opportunity Explorer and Brand Analytics.
+::: step 2. Check search data
 
-**You know it worked when** search data is noted.
+1. In **Brand Analytics**, **Search Query Performance** or **Product Opportunity Explorer**, look up searches for each wish (for example 'large silicone bags').
+2. Write monthly search volume.
+
+**You know it worked when** each idea has a search number.
 :::
 
-::: step Score five ideas
-Keep the top three.
+::: step 3. Score five ideas
+
+1. Score 1-5 on demand, fit with your brand and buyers, and profit (use the profit sheet).
+2. Example: large size 5/5/4 = 14; colour pack 3/4/3 = 10.
 
 **You know it worked when** five ideas have scores.
 :::
 
-::: step Run your first-product checks
-Profit sheet, safety rules, supplier samples, before ordering.
+::: step 4. Run your first-product checks
 
-**You know it worked when** checks are done.
-:::
+1. Put the top 3 through the same checks as your first product: competition, safety rules, supplier.
+2. Write the shortlist of three.
 
-::: callout mistake
-Launching something only because your supplier also makes it. Start from the buyer, not the factory catalogue.
+**You know it worked when** your shortlist has three scored ideas.
 :::
 
 ## If something goes wrong
 
-- **All ideas weak:** wait.
-- **Cash tight:** start small.
-- **Stay on one buyer.**
+- **Few reviews to read:** use competitor reviews.
+- **Ideas need new suppliers:** check your current supplier first.
+- **Profit thin:** raise price or bundle.
+- **All ideas score low:** look at new buyers in the same category.
+
+::: callout mistake
+Launching something only because your supplier also makes it. Start from the buyer, not the factory catalogue.
+:::
 
 ::: checklist Line extension
 

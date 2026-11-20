@@ -3,12 +3,12 @@ slug: fb-brand-outside-amazon
 title: A brand outside Amazon
 summary: "Start building a brand that also lives outside Amazon, with your own website and email list, so Amazon is not your only door."
 outcome: "You have a simple brand website plan and a way to collect emails from your own channels."
-estMinutes: 75
+estMinutes: 35
 difficulty: medium
 estCostText: Website plan from about $30 a month
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Amazon messaging rules forbid moving Amazon buyers off Amazon. Build your list from your own channels (social, website), not Amazon orders. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Amazon messaging rules forbid moving Amazon buyers off Amazon. Build your list from your own channels (social, website), not Amazon orders. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Shopify: Pricing",
@@ -39,35 +39,46 @@ On Amazon, the customer belongs to Amazon. A brand with its own website, social 
 
 You may not use Amazon buyer messages or inserts to send Amazon buyers to your website. Build your list from your own channels.
 
-::: step Pick your website tool
-Shopify is common for physical products.
+## Do it, step by step
 
-**You know it worked when** a tool is chosen.
+::: step 1. Pick your website tool
+
+1. Shopify Starter or a simple site builder (Squarespace, Wix).
+2. Connect your domain.
+
+**You know it worked when** your site address works.
 :::
 
-::: step Build 4 pages
-Home, product, about, contact. Use your Amazon photos and A+ content.
+::: step 2. Build 4 pages
+
+1. Home, product, about, contact.
+2. On the product page add an 'Buy on Amazon' button with your Attribution link, or use Buy with Prime.
 
 **You know it worked when** four pages are live.
 :::
 
-::: step Add an email sign-up
-A useful reason to join: care guide, recipes, early access.
+::: step 3. Add an email sign-up
 
-**You know it worked when** a test sign-up works.
+1. Form with consent and a small gift (care guide or recipe PDF).
+2. Test it with your own email.
+
+**You know it worked when** the form works and the gift arrives.
 :::
 
-::: step Link from your social media
-Not from Amazon messages.
+::: step 4. Link from your social media
 
-**You know it worked when** bios link to the site.
+1. Add the site link to your bios.
+2. Post once a week and invite sign-ups.
+
+**You know it worked when** links are live.
 :::
 
 ## If something goes wrong
 
-- **Do not move Amazon buyers to your list:** follow Amazon rules.
-- **Slow site:** compress images.
-- **Privacy page needed.**
+- **Site gets no visits:** focus on one social channel.
+- **Amazon buyer emails:** never use them for your list.
+- **Too much work:** keep it to 4 pages.
+- **Prices differ:** keep prices aligned.
 
 ::: checklist Brand home
 

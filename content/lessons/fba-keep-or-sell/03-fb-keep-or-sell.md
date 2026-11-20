@@ -3,12 +3,12 @@ slug: fb-keep-or-sell
 title: Keep or sell
 summary: "Decide calmly whether to keep growing your Amazon brand or sell it, based on your numbers and your life goals."
 outcome: "You have a written keep-or-sell decision with the reasons and a date to review it."
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Sales usually go through brokers or marketplaces taking a commission; deals often include earn-outs and handover periods. Get legal and tax advice before selling. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Sales usually go through brokers or marketplaces taking a commission; deals often include earn-outs and handover periods. Get legal and tax advice before selling. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Flippa: Amazon FBA valuation multiples in 2026",
@@ -44,29 +44,46 @@ Rule of thumb: if 2 to 3 years of profit is about what you'd get from selling, k
 - Expect a commission, a handover period and maybe an earn-out (part paid later).
 - Get a lawyer and an accountant before signing.
 
-::: step Fill the table
-Honest numbers.
+## Do it, step by step
 
-**You know it worked when** the table is filled.
+::: step 1. Fill the table with numbers
+
+1. Profit if you keep for 3 years (realistic), value offered today after fees and tax, enjoyment yes/no, market harder yes/no, what you would do with the money and time.
+2. Example: keep = $150,000 profit; sell = $120,000 after 10% broker fee and tax.
+
+**You know it worked when** every row of the table has an answer.
 :::
 
-::: step Talk to someone you trust
-Partner, mentor or advisor.
+::: step 2. Talk to someone you trust
 
-**You know it worked when** you spoke to someone.
+1. Show the table to a partner, mentor or accountant.
+2. Write their questions and your answers.
+
+**You know it worked when** you have a written second opinion.
 :::
 
-::: step Decide and date it
-Keep, sell, or review again in 6 months.
+::: step 3. Decide and date it
 
-**You know it worked when** a decision and date are written.
+1. Write 'Keep' or 'Sell' with three reasons.
+2. Set a review date in 6 months.
+
+**You know it worked when** your decision and review date are written.
+:::
+
+::: step 4. If selling, prepare
+
+1. List 2-3 known brokers or marketplaces and ask for a free valuation.
+2. Book an accountant and a lawyer before signing; ask about earn-out terms.
+
+**You know it worked when** you have a shortlist and advisers named.
 :::
 
 ## If something goes wrong
 
-- **Unsure:** wait a month.
-- **Pressure:** do not decide in a hurry.
-- **Ask an adviser.**
+- **Unsure:** wait a month and update the numbers.
+- **Pressure from a buyer:** do not decide in a hurry.
+- **Ask an adviser** before signing anything.
+- **Offer far below range:** check other buyers.
 
 ::: checklist Decision
 

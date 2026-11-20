@@ -3,12 +3,12 @@ slug: fba-inspection-before-shipping
 title: "Quality inspection before shipping: your last chance to fix problems"
 summary: Book a pre-shipment inspection, tell the inspector exactly what to check, and decide what to do with the report.
 outcome: Your order has passed (or been fixed after) a pre-shipment inspection before you pay the balance.
-estMinutes: 60
+estMinutes: 40
 difficulty: medium
 estCostText: About $250 to $350 for a one-day inspection in China (example price)
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "V-Trust lists $268 per man-day, all-inclusive, in major Asian manufacturing areas; inspection needs production finished and at least 80% packed; book at least 3 days ahead; report within 24 hours; default AQL General Level II, major 2.5, minor 4.0 (v-trust.com, checked 2026-11-06). Other firms price differently. Named as an example, not a recommendation.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "V-Trust lists $268 per man-day, all-inclusive, in major Asian manufacturing areas; inspection needs production finished and at least 80% packed; book at least 3 days ahead; report within 24 hours; default AQL General Level II, major 2.5, minor 4.0 (v-trust.com, checked 2026-11-06). Other firms price differently. Named as an example, not a recommendation. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "V-Trust: Pre-shipment inspection service",
@@ -73,41 +73,44 @@ Don't skip inspection because "the sample was perfect". Samples are often made m
 
 ## Do it, step by step
 
-::: step 1. Choose an inspection company
-Search for an inspection service with US experience and request quotes.
+::: step 1. Book an inspection
 
-**You know it worked when** two quotes are saved.
+1. Choose an inspection company and book a pre-shipment inspection at least 3 working days ahead.
+2. Send them your spec, golden sample photos and checklist.
+
+**You know it worked when** the inspection date is booked.
 :::
 
-::: step 2. Set the AQL
-Choose the AQL level for your product from the lesson table.
+::: step 2. Set your AQL levels
 
-**You know it worked when** a level is written.
+1. Use general inspection level II with AQL, for example 0 critical, 2.5 major, 4.0 minor.
+2. Write it in the booking.
+
+**You know it worked when** your AQL levels are set.
 :::
 
-::: step 3. Write the check list
-List what the inspector must check: size, colour, function, packaging, labels, barcode.
+::: step 3. Read the report
 
-**You know it worked when** a checklist is sent.
+1. Check pass or fail, photos and defect list.
+2. Compare with your golden sample.
+
+**You know it worked when** you have read the full report.
 :::
 
-::: step 4. Book the inspection
-Book it for when about 80 to 100% is ready.
+::: step 4. Pay the balance or fix
 
-**You know it worked when** a date is booked.
-:::
+1. If passed, pay the balance through Trade Assurance.
+2. If failed, ask the supplier to rework and re-inspect before paying.
 
-::: step 5. Read the report and decide
-Compare with the AQL limits and decide ship, fix or reject.
-
-**You know it worked when** a decision is written before you pay the balance.
+**You know it worked when** the balance is paid only after a pass.
 :::
 
 ## If something goes wrong
 
-- **Inspection fails:** ask for a fix and reinspect.
-- **Supplier objects:** it is in the contract.
-- **Do not pay the balance until you decide.**
+- **Supplier refuses inspection:** do not pay the balance.
+- **Report shows many defects:** ask for rework.
+- **Inspector cannot visit:** reschedule.
+- **Minor defects only:** decide with the AQL limits.
 
 ::: checklist My inspection
 

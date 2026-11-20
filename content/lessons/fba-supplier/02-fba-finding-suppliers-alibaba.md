@@ -3,12 +3,12 @@ slug: fba-finding-suppliers-alibaba
 title: "Finding suppliers on Alibaba: search, filter and shortlist ten"
 summary: Set up a free buyer account, search smart, use the right filters and build a shortlist of ten suppliers.
 outcome: You have a shortlist of ten suppliers for your product in a supplier sheet.
-estMinutes: 75
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Trade Assurance coverage of shipping dates and agreed quality, supplier coverage limits and dispute steps from Guided Imports (Feb 2026), checked 2026-11-06. Brand Builder University suggests contacting at least 10 suppliers. Filter names on Alibaba change: check the site.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Trade Assurance coverage of shipping dates and agreed quality, supplier coverage limits and dispute steps from Guided Imports (Feb 2026), checked 2026-11-06. Brand Builder University suggests contacting at least 10 suppliers. Filter names on Alibaba change: check the site. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Guided Imports: Alibaba Trade Assurance overview",
@@ -83,41 +83,45 @@ Don't only pick suppliers that sell exactly what's already on Amazon. You want s
 
 ## Do it, step by step
 
-::: step 1. Create a buyer account
-Go to alibaba.com, sign up with a business email, fill your profile and turn on two-step login.
+::: step 1. Set up your buyer account
 
-**You know it worked when** you can sign in with a code.
+1. On alibaba.com click **Sign up**, choose buyer, fill in name, business and country.
+2. In **My Alibaba**, **Account settings**, turn on two-step verification.
+
+**You know it worked when** you can log in with two-step verification.
 :::
 
-::: step 2. Search smartly
-Search your product with simple words and try variations and the product type name.
+::: step 2. Search with filters
 
-**You know it worked when** you see results for several phrases.
+1. Search the product in simple words, then switch to **Suppliers** results.
+2. Tick **Verified supplier**, **Trade Assurance** and choose years on Alibaba 3+.
+3. Try 2-3 search variations.
+
+**You know it worked when** you see a filtered list of suppliers.
 :::
 
-::: step 3. Apply the filters
-Filter for verified suppliers, years in business and trade assurance as the lesson says.
+::: step 3. Open and judge each supplier
 
-**You know it worked when** the result list shrinks to suppliers that qualify.
+1. Open the profile: years, response rate, main products, factory size.
+2. Skip suppliers selling many unrelated items.
+
+**You know it worked when** you looked at at least 20 profiles.
 :::
 
-::: step 4. Build the supplier sheet
-Add ten suppliers with link, MOQ, price and notes.
+::: step 4. Fill your supplier sheet
 
-**You know it worked when** ten rows are filled.
-:::
+1. Columns: name, link, years, verified, response rate, main products, MOQ, price range, notes.
+2. Add the best 10.
 
-::: step 5. Shortlist
-Mark the best five based on profile, products and reviews.
-
-**You know it worked when** five are marked.
+**You know it worked when** your sheet has 10 suppliers.
 :::
 
 ## If something goes wrong
 
-- **Too many results:** add filters.
-- **Prices look too low:** be careful about quality and scams.
-- **Few verified suppliers:** search related terms.
+- **Results full of the same product photos:** many are traders; check factory details.
+- **No verified suppliers:** use broader words.
+- **Prices vary a lot:** compare later with the same quote message.
+- **Account blocked:** complete your profile and verify your email.
 
 ::: checklist My shortlist
 

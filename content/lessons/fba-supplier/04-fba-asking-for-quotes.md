@@ -3,12 +3,12 @@ slug: fba-asking-for-quotes
 title: "Asking for quotes: the message that gets clear answers"
 summary: Send one clear request to your best suppliers and get prices, minimums, lead times and sample costs you can compare.
 outcome: You have comparable quotes from at least 3 suppliers in your sheet.
-estMinutes: 60
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "ICC page checked 2026-11-06: Incoterms are 11 three-letter trade terms, 2020 edition in force. EXW, FOB and DDP meanings are the standard simplified definitions. Message structure is this course's own.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "ICC page checked 2026-11-06: Incoterms are 11 three-letter trade terms, 2020 edition in force. EXW, FOB and DDP meanings are the standard simplified definitions. Message structure is this course's own. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "ICC: Incoterms rules",
@@ -79,41 +79,44 @@ Don't send your request to 50 suppliers at once. You'll drown in replies. Three 
 
 ## Do it, step by step
 
-::: step 1. Learn the shipping words
-Write what EXW, FOB and DDP mean in your own words.
+::: step 1. Write one quote message
 
-**You know it worked when** a short note exists.
+1. Include: product spec with photo, your changes, quantity tiers (300, 500, 1,000), FOB price, sample price, production time, packaging.
+2. Ask the same questions to everyone so quotes are comparable.
+
+**You know it worked when** your message is saved as a template.
 :::
 
-::: step 2. Write the quote request
-Include product specification, quantity options, packaging, labels, delivery term and sample price.
+::: step 2. Send to your shortlist
 
-**You know it worked when** the message is saved as a template.
+1. Send through Alibaba **Contact supplier** or **Request for quotation**.
+2. Follow up after 2 working days.
+
+**You know it worked when** 4-6 suppliers have your message.
 :::
 
-::: step 3. Send it to your shortlist
-Send the same message to each supplier.
+::: step 3. Compare in the sheet
 
-**You know it worked when** each shows a sent date.
+1. Add columns: FOB price per tier, MOQ, sample cost, production days.
+2. Example: Supplier A $1.85 at 500 FOB Ningbo, 25 days; Supplier B $2.10, 20 days.
+
+**You know it worked when** you have at least 3 comparable quotes.
 :::
 
-::: step 4. Put the answers side by side
-Create a table with price per unit, MOQ, lead time and terms.
+::: step 4. Check landed cost
 
-**You know it worked when** all answers are in one table.
-:::
+1. Add estimated freight and duty per unit to each quote.
+2. Pick 2-3 suppliers for samples.
 
-::: step 5. Update the profit sheet
-Enter the real prices and compute profit per unit.
-
-**You know it worked when** the sheet shows a new profit number.
+**You know it worked when** 2-3 suppliers are chosen for samples.
 :::
 
 ## If something goes wrong
 
-- **Replies are vague:** ask again with exact numbers.
-- **Prices differ a lot:** ask why.
-- **Hidden fees:** ask for the full list.
+- **Supplier quotes EXW:** ask for FOB.
+- **No reply:** follow up once, then move on.
+- **Quote is vague:** ask for each item in writing.
+- **Price much lower than others:** check quality and spec.
 
 ::: checklist My quotes
 

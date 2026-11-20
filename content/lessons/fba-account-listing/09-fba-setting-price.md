@@ -3,12 +3,12 @@ slug: fba-setting-price
 title: "Setting your price"
 summary: Choose a launch price and a target price from your profit sheet and page one, and avoid the pricing tricks Amazon doesn't allow.
 outcome: Your listing has a launch price, and you've written your target price and lowest acceptable price.
-estMinutes: 60
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Free Automate Pricing tool named on sell.amazon.com/sell, checked 2026-11-06. Pricing method and the launch discount guideline are this course's own. The ban on fake 'was' prices follows the course's honest business rules.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Free Automate Pricing tool named on sell.amazon.com/sell, checked 2026-11-06. Pricing method and the launch discount guideline are this course's own. The ban on fake 'was' prices follows the course's honest business rules. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: How to sell on Amazon",
@@ -63,41 +63,44 @@ Don't drop to your floor price on day one to "get sales". You'll train buyers an
 
 ## Do it, step by step
 
-::: step 1. Open the profit sheet
-Open the FBA tab of your profit sheet with your real costs.
+::: step 1. Write your three prices
 
-**You know it worked when** your landed cost, fees and ad cost per unit are filled.
+1. Target price, launch price and lowest acceptable price (break-even + small margin).
+2. Example from the lesson: target $24.99, launch $21.99, floor $15.75.
+
+**You know it worked when** your three prices are written.
 :::
 
-::: step 2. Find the floor price
-Use the sheet to find the price where profit after ads is zero. For the example it is about 15.75.
+::: step 2. Check the rules
 
-**You know it worked when** the floor price is written.
+1. No price far above recent prices or the list price (it can suppress the Buy Box).
+2. Keep prices consistent with your other channels.
+
+**You know it worked when** your prices respect the rules.
 :::
 
-::: step 3. Set the target price
-Find the normal page-one range and choose a price that meets your margin target. Example 24.99.
+::: step 3. Set the launch price
 
-**You know it worked when** target is written with margin.
+1. **Inventory**, **Manage All Inventory**, edit the **Price** field, save.
+2. Check the live page after 15 minutes.
+
+**You know it worked when** the live page shows the launch price.
 :::
 
-::: step 4. Calculate the launch price
-Type =B2*0.88 for 12% under the target. For 24.99 it shows 21.99.
+::: step 4. Plan when to move to target
 
-**You know it worked when** launch is above the floor.
-:::
+1. Example: after 15 reviews or 30 days with steady sales, raise $1 per week to target.
+2. Optional: **Pricing**, **Automate Pricing** with your floor as the minimum.
 
-::: step 5. Set the price in Seller Central
-Open Manage All Inventory, edit the price to the launch price and save.
-
-**You know it worked when** the listing shows the new price.
+**You know it worked when** your price plan has dates and the floor.
 :::
 
 ## If something goes wrong
 
-- **Margin too low:** check costs before changing the price.
-- **No sales at launch price:** check images and title before cutting more.
-- **Tempted by a fake was price:** do not use one.
+- **Price warning:** check the reference price shown.
+- **Buy Box lost:** check other sellers.
+- **Price not updating:** wait 15 minutes, then refresh.
+- **Profit too low:** raise target or cut cost.
 
 ::: checklist My prices
 

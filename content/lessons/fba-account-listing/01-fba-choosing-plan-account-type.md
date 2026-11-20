@@ -3,12 +3,12 @@ slug: fba-choosing-plan-account-type
 title: "Choosing your plan and account type"
 summary: Decide between Individual and Professional, and whether to register as an individual or a business, before you start the form.
 outcome: You know which plan and account type you'll register with, and have the documents to match.
-estMinutes: 35
+estMinutes: 25
 difficulty: easy
 estCostText: "$39.99 a month for Professional"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Plans and the 'None, I am an individual' business type option from sell.amazon.com/pricing and /sell, checked 2026-11-06. New seller incentives require Professional (sell.amazon.com/incentives). Business structure points refer to the Your country and its rules phase and are general information, not legal or tax advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Plans and the 'None, I am an individual' business type option from sell.amazon.com/pricing and /sell, checked 2026-11-06. New seller incentives require Professional (sell.amazon.com/incentives). Business structure points refer to the Your country and its rules phase and are general information, not legal or tax advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: How to sell on Amazon",
@@ -71,35 +71,44 @@ Don't open a second seller account "just in case". Amazon generally allows one a
 
 ## Do it, step by step
 
-::: step 1. Choose the plan
-Write "Professional" in a note with the monthly fee shown on sell.amazon.com. Add the date you expect to start selling.
+::: step 1. Choose the Professional plan
 
-**You know it worked when** your plan and fee are written.
+1. Compare: Individual $0.99 per item sold, Professional $39.99 a month. Above 40 sales a month Professional is cheaper, and FBA brands need it for ads, Brand Registry tools and A+.
+2. Write 'Professional' in your setup notes.
+
+**You know it worked when** your notes say Professional with the reason.
 :::
 
-::: step 2. Choose the account type
-Decide individual or registered business using the table. List the documents each needs.
+::: step 2. Choose individual or business account type
 
-**You know it worked when** one type and a document list are written.
+1. If you have a registered company, register as a business with the exact legal name; if not, register as an individual (sole owner).
+2. Write the name exactly as it appears on your ID or company documents.
+
+**You know it worked when** your account type and exact legal name are written.
 :::
 
-::: step 3. Match every name and address
-Lay out your ID, proof of address, bank statement and business papers. Compare name and address letter by letter.
+::: step 3. Pick your Amazon store
 
-**You know it worked when** all documents show the same name and address.
+1. Start on amazon.com (US) unless your research said otherwise; the US account can add Canada and Mexico later.
+2. Write the store and the currency you will be paid in.
+
+**You know it worked when** one store is chosen.
 :::
 
-::: step 4. Pick the store
-Decide to register on Seller Central for the US (amazon.com).
+::: step 4. Gather matching documents
 
-**You know it worked when** the choice is written down.
+1. Passport or ID, a bank or credit card statement from the last 180 days with the same name and address, a chargeable credit card, a phone number.
+2. Scan them as clear colour PDFs.
+
+**You know it worked when** all documents are in one folder with matching names and addresses.
 :::
 
 ## If something goes wrong
 
-- **Names do not match:** fix the document (update the bank or get a new statement) before you register.
-- **Unsure about business type:** ask an accountant once.
-- **You already have an account:** do not open another.
+- **Names do not match across documents:** fix it before registering; mismatches cause most rejections.
+- **No company yet:** start as an individual; you can update later.
+- **Card is refused:** use a card with international payments turned on.
+- **Unsure about the store:** check where your research showed demand.
 
 ::: checklist My plan and type
 

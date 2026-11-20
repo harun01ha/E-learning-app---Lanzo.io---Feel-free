@@ -3,12 +3,12 @@ slug: fb-reorder-points-lead-times
 title: Reorder points and lead times
 summary: "Calculate the exact stock level at which you must reorder, so new stock arrives before you run out."
 outcome: "Each product has a written reorder point and a total lead time."
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Reorder point = daily sales × total lead time + safety stock. Lead time includes production, freight, customs and Amazon check-in. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Reorder point = daily sales × total lead time + safety stock. Lead time includes production, freight, customs and Amazon check-in. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "AMZ Prep: FBA capacity limits in 2026",
@@ -46,33 +46,50 @@ Safety stock covers delays and sales spikes. A simple start: 2 to 4 weeks of sal
 
 Example: 10 units a day × 80 days + 280 units safety = **1,080 units**. When stock (at Amazon + on the way) falls to 1,080, place the order.
 
-::: step Write your real lead times
-From your last order's dates.
+## Do it, step by step
 
-**You know it worked when** each step has days.
+::: step 1. Write your real lead times
+
+1. Production + inspection + shipping + customs + Amazon check-in, from your last order.
+2. Example from the lesson: 40 + 3 + 45 + 7 + 20 = 115 days.
+
+**You know it worked when** your total lead time is written.
 :::
 
-::: step Calculate the reorder point
-For each product.
+::: step 2. Calculate the reorder point
 
-**You know it worked when** =daily sales x lead time days plus buffer gives a number.
+1. Daily sales x lead time + safety stock (for example 4 weeks).
+2. Example: 15 a day x 115 = 1,725 + 420 = 2,145 units.
+
+**You know it worked when** each product has a reorder point.
 :::
 
-::: step Add an alert
-A note in your weekly routine, or an alert in your inventory tool.
+::: step 3. Add an alert
 
-**You know it worked when** a calendar or sheet alert exists.
+1. In your sheet add conditional formatting: stock below reorder point = red.
+2. Or a calendar reminder for the reorder date.
+
+**You know it worked when** you get an alert.
 :::
 
-::: callout mistake
-Counting only stock at Amazon. Include stock in transit and at your warehouse, or you'll order twice.
+::: step 4. Review monthly
+
+1. Update daily sales and lead time each month.
+2. Recalculate.
+
+**You know it worked when** the monthly reminder is set.
 :::
 
 ## If something goes wrong
 
-- **Lead times change:** update.
-- **Sales spike:** raise the point.
-- **Stock-outs hurt rank.**
+- **Lead time longer than planned:** add safety weeks.
+- **Stock still runs out:** raise safety stock.
+- **Too much stock:** lower safety stock.
+- **Capacity limits:** see the next lesson.
+
+::: callout mistake
+Counting only stock at Amazon. Include stock in transit and at your warehouse, or you'll order twice.
+:::
 
 ::: checklist Reorder points
 

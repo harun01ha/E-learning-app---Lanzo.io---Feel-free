@@ -3,12 +3,12 @@ slug: fba-barcodes-gtin-fnsku
 title: "Barcodes: GTIN, FNSKU and the 2026 labelling rules"
 summary: Get a real GTIN for your product, understand Amazon's FNSKU label, and know what changed in 2026 so your stock is accepted.
 outcome: You have a GTIN and a clear decision on which barcode goes on each unit, sent to your supplier.
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: About $30 for one GS1 US GTIN (one-time)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. Amazon ended FBA commingling for stock shipped from 31 Mar 2026: resellers must put an FNSKU on every unit; brand owners with the Brand Representative role and valid GTINs don't need stickers; products without a manufacturer barcode or with a GTIN exemption need FNSKUs (PPC Land, 24 Mar 2026, quoting Amazon's forum announcement). Amazon's US prep and item labelling services ended 1 Jan 2026 (Amazon SP-API changelog). GS1 US single GTIN licence $30, no renewal (barcode.graphics, a GS1 US partner).  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checked 2026-11-06. Amazon ended FBA commingling for stock shipped from 31 Mar 2026: resellers must put an FNSKU on every unit; brand owners with the Brand Representative role and valid GTINs don't need stickers; products without a manufacturer barcode or with a GTIN exemption need FNSKUs (PPC Land, 24 Mar 2026, quoting Amazon's forum announcement). Amazon's US prep and item labelling services ended 1 Jan 2026 (Amazon SP-API changelog). GS1 US single GTIN licence $30, no renewal (barcode.graphics, a GS1 US partner). Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "PPC Land: Amazon ends FBA commingling on March 31",
@@ -81,35 +81,44 @@ Don't cover the FNSKU with tape or put two different scannable barcodes side by 
 
 ## Do it, step by step
 
-::: step 1. Understand the two barcodes
-Write what GTIN and FNSKU do.
+::: step 1. Buy a GTIN from GS1
 
-**You know it worked when** a short note exists.
+1. On the GS1 US site choose a single GTIN (about $30) for one product, or a company prefix if you plan many.
+2. Enter the product description and brand in the GS1 portal and download the barcode image.
+
+**You know it worked when** you own a GTIN registered to your brand.
 :::
 
-::: step 2. Get a GTIN
-Buy from GS1 or check your category rules and note the GTIN.
+::: step 2. Decide which barcode goes on each unit
 
-**You know it worked when** a GTIN is written.
+1. Follow 'What changed in 2026' above for FBA units (Amazon barcode or manufacturer barcode).
+2. Write the decision with label size (for example 2 x 1 inch).
+
+**You know it worked when** your barcode decision is written.
 :::
 
-::: step 3. Read the 2026 changes
-Write the two changes about commingling and Amazon labelling.
+::: step 3. Send the label files to your supplier
 
-**You know it worked when** two lines exist.
+1. Send the GTIN barcode or FNSKU PDF from **Print item labels**, with size and placement on the pack.
+2. Ask for a photo of one labelled sample, and test-scan it with a phone barcode app.
+
+**You know it worked when** the supplier's photo shows the right label and it scans.
 :::
 
-::: step 4. Plan labels
-Tell the supplier who prints which label.
+::: step 4. Add the GTIN to your listing
 
-**You know it worked when** the order says so.
+1. In the listing, **Product ID** field, choose GTIN or UPC and paste the number.
+2. Save and check no error appears.
+
+**You know it worked when** the listing accepts the GTIN.
 :::
 
 ## If something goes wrong
 
-- **GTIN rejected:** check the owner in GS1.
-- **Labels wrong:** reprint.
-- **FBM:** the GTIN is enough.
+- **GTIN error:** use a GS1 number registered to your brand.
+- **Label scans badly:** print larger, on white, with clear margins.
+- **Wrong label on units:** relabel before shipping or pay Amazon's label service.
+- **Ship orders yourself (FBM):** follow the FBM section.
 
 ::: checklist My barcodes
 

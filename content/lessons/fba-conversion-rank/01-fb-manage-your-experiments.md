@@ -3,12 +3,12 @@ slug: fb-manage-your-experiments
 title: Manage Your Experiments tests
 summary: "Use Amazon's free A/B testing tool to prove which title, image or A+ content sells more, instead of guessing."
 outcome: "You've started your first A/B test on your best product."
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Free with Brand Registry
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Manage Your Experiments needs Brand Registry and enough traffic on the ASIN. Testable content includes title, main image, A+ content, bullets and description (check current list). Tests run several weeks. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Manage Your Experiments needs Brand Registry and enough traffic on the ASIN. Testable content includes title, main image, A+ content, bullets and description (check current list). Tests run several weeks. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Central: Creating experiments",
@@ -41,39 +41,50 @@ Every seller has opinions about their listing. Amazon can show half of shoppers 
 - **A clear idea.** "Showing the product in use will increase clicks."
 - **Enough time.** Let Amazon run it to the end, usually several weeks.
 
-::: step Check eligibility
-Brands, Manage Experiments. Eligible ASINs are listed.
+## Do it, step by step
 
-**You know it worked when** you know if you are eligible.
+::: step 1. Check eligibility
+
+1. In Seller Central open **Brands**, **Manage Experiments**. Your ASIN must be brand-registered and have enough recent traffic; eligible ASINs appear in the list.
+2. Pick your best-selling eligible product.
+
+**You know it worked when** your product shows as eligible for at least one test type.
 :::
 
-::: step Write your idea
-One sentence: what you change and why.
+::: step 2. Write your idea
 
-**You know it worked when** a clear idea is written.
+1. Choose one thing: main image, title, bullets, A+ or description. Start with the main image (biggest effect on clicks).
+2. Write a hypothesis: 'A main image showing all 8 bags fanned out will raise click rate because buyers see the pack size.'
+
+**You know it worked when** you have one written hypothesis.
 :::
 
-::: step Create version B
-Same quality as A. Only the one change.
+::: step 3. Create version B
 
-**You know it worked when** version B is created.
+1. Click **Create a new experiment**, choose the type, select the ASIN, name it 'MainImage-8pack-Dec'.
+2. Upload version B, keep A as your current version, choose duration 8-10 weeks or **To significance**.
+
+**You know it worked when** the experiment is submitted for approval.
 :::
 
-::: step Start and wait
-Don't change the listing while it runs.
+::: step 4. Start and wait
 
-**You know it worked when** the test runs for the planned weeks.
-:::
+1. Do not change the listing during the test.
+2. Check results every 2 weeks; at the end apply the winner (or keep A if no clear winner).
 
-::: callout tip
-Keep a test log: date, element, idea, winner, how much better. After a year, it's your best guide to what your buyers want.
+**You know it worked when** the test runs and you have a check date in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Not eligible:** do manual tests.
-- **Not enough traffic:** wait.
-- **Do not edit during the test.**
+- **Product not eligible:** it needs more traffic; test on a bigger seller or wait.
+- **Experiment rejected:** version B broke a listing rule; fix and resubmit.
+- **Result 'inconclusive':** the difference was too small; test a bolder change.
+- **You changed the price mid-test:** results are unreliable; restart.
+
+::: callout tip
+Keep a test log: date, element, idea, winner, how much better. After a year, it's your best guide to what your buyers want.
+:::
 
 ::: checklist First experiment
 

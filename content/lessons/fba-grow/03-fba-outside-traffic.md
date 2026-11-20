@@ -3,12 +3,12 @@ slug: fba-outside-traffic
 title: "Outside traffic: social media, Attribution and the Brand Referral Bonus"
 summary: Send shoppers from social media, email or Google to your Amazon listing, measure it with Amazon Attribution, and earn a bonus back on those sales.
 outcome: You have one tagged Attribution link for one outside channel and you're enrolled in the Brand Referral Bonus.
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: "Free to set up; any ads you run outside Amazon are paid separately"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Brand Referral Bonus: averages 10% of qualifying sales, rate varies by price and category, US store, Professional plan and Brand Registry, measured through Amazon Attribution, off-Amazon traffic only, paid after a waiting period of about two months (sell.amazon.com blog; Amazon Ads). This is a separate programme from the new-seller Brand Registry bonus covered in the Seller account and listing phase. Channel choice is this course's guideline. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Brand Referral Bonus: averages 10% of qualifying sales, rate varies by price and category, US store, Professional plan and Brand Registry, measured through Amazon Attribution, off-Amazon traffic only, paid after a waiting period of about two months (sell.amazon.com blog; Amazon Ads). This is a separate programme from the new-seller Brand Registry bonus covered in the Seller account and listing phase. Channel choice is this course's guideline. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: Brand Referral Bonus",
@@ -78,40 +78,43 @@ Don't share your plain product link without a tag. Those sales won't count for t
 ## Do it, step by step
 
 ::: step 1. Enrol in Brand Referral Bonus
-In Seller Central open Brand Referral Bonus and enrol your brand.
 
-**You know it worked when** your brand shows enrolled.
+1. **Brands**, **Brand Referral Bonus**, **Enroll**.
+2. Note the bonus rate (often about 10% of eligible sales).
+
+**You know it worked when** you are enrolled.
 :::
 
-::: step 2. Open Amazon Attribution
-Create a campaign for one channel.
+::: step 2. Create one Attribution link
 
-**You know it worked when** a campaign exists.
+1. **Advertising**, **Amazon Attribution**, **New order**, choose your product and channel (for example Instagram).
+2. Copy the tag link.
+
+**You know it worked when** your link is ready.
 :::
 
-::: step 3. Create a tagged link
-Create a link to your product page.
+::: step 3. Pick one channel and post
 
-**You know it worked when** the link works.
-:::
-
-::: step 4. Use it in one channel
-Use only that link in that channel.
+1. Choose where your buyers are: Instagram, TikTok, Pinterest or email.
+2. Post 3 times a week for 30 days with the link in bio or post.
 
 **You know it worked when** the link is live.
 :::
 
-::: step 5. Check the numbers
-Check the numbers after 30 days.
+::: step 4. Check numbers after 30 days
 
-**You know it worked when** results are written.
+1. Attribution: clicks, detail page views, purchases. Brand Referral Bonus report: bonus earned.
+2. Write cost per sale.
+
+**You know it worked when** you know if the channel works.
 :::
 
 ## If something goes wrong
 
-- **No clicks:** change the channel.
-- **Numbers mix:** use one link per channel.
-- **Rules:** follow the platform rules.
+- **No clicks:** improve the hook.
+- **Clicks but no sales:** check price and reviews.
+- **Bonus missing:** check the 14-day window.
+- **Link too long:** use a link-in-bio page.
 
 ::: checklist My outside traffic
 

@@ -3,12 +3,12 @@ slug: fba-launch-ready-checklist
 title: "Your launch-ready product checklist"
 summary: One page that confirms your product, brand, barcodes, packaging and safety are all ready before production finishes.
 outcome: Every item for a launch-ready product is ticked or has a date to finish.
-estMinutes: 60
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Summary of the Find a supplier and Brand, safety and packaging phases. Checked against the lessons' sources on 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Summary of the Find a supplier and Brand, safety and packaging phases. Checked against the lessons' sources on 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Brand Builder University: Amazon FBA checklist",
@@ -27,35 +27,44 @@ Go through each line. If it isn't done, write the date you'll finish it.
 
 ## Do it, step by step
 
-::: step 1. Open the checklist
-Copy the checklist into a sheet.
+::: step 1. Go through the checklist
 
-**You know it worked when** a sheet with all lines exists.
+1. Tick each item: brand, trademark filed, Brand Registry, GTIN, labels, packaging, safety documents, insurance plan, listing, images, A+.
+2. Write a date next to anything not done.
+
+**You know it worked when** every item is ticked or dated.
 :::
 
-::: step 2. Tick each line
-Go line by line and note proof for each.
+::: step 2. Fix the earliest item this week
 
-**You know it worked when** each line has proof.
+1. Pick the item with the earliest date and do it.
+2. Move it to done.
+
+**You know it worked when** one item is done.
 :::
 
-::: step 3. Fix gaps
-Fix any missing line.
+::: step 3. Share with your supplier
 
-**You know it worked when** all lines are ticked.
+1. Send the supplier parts (labels, packaging, insert) and ask for confirmation.
+2. Save their reply.
+
+**You know it worked when** your supplier confirmed their parts.
 :::
 
-::: step 4. Take a final review
-Read your listing on a phone.
+::: step 4. Set a launch date
 
-**You know it worked when** nothing looks wrong.
+1. Pick the date when all items will be done.
+2. Put it in your calendar and the launch plan.
+
+**You know it worked when** your launch date is set.
 :::
 
 ## If something goes wrong
 
-- **A gap is large:** delay launch.
-- **Time pressure:** do not skip safety.
-- **Keep the sheet.**
+- **Too many open items:** do safety and listing first.
+- **Supplier late:** ask for a new date in writing.
+- **Insurance not needed yet:** write the threshold.
+- **Launch date slips:** move it once, then hold it.
 
 ::: checklist Product and supplier
 

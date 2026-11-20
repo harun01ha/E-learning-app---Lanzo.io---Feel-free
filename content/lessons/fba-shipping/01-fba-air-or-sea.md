@@ -3,12 +3,12 @@ slug: fba-air-or-sea
 title: "Express, air or sea: choosing how your stock travels"
 summary: Compare express courier, air freight and sea freight on cost, speed and effort, and pick the right one for your first order.
 outcome: You've chosen a shipping method for your first order and know roughly how long it will take.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free (quotes come in the next lesson)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Transit times and cost ratios are typical ranges from industry experience, not quotes; they vary with season, route and fuel prices. Checked for consistency with Amazon's Partner Carrier and AGL incentives (sell.amazon.com/incentives) on 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Transit times and cost ratios are typical ranges from industry experience, not quotes; they vary with season, route and fuel prices. Checked for consistency with Amazon's Partner Carrier and AGL incentives (sell.amazon.com/incentives) on 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -54,35 +54,44 @@ Don't choose by the cheapest quote alone. Check what it includes (pickup, custom
 
 ## Do it, step by step
 
-::: step 1. List the shipping options
-Write express, air and sea with typical time and cost in a table.
+::: step 1. Get carton numbers from your supplier
 
-**You know it worked when** a table exists.
+1. Ask: units per carton, carton size, carton weight, number of cartons for your order.
+2. Example: 400 units, 50 units per carton = 8 cartons.
+
+**You know it worked when** you have carton data.
 :::
 
-::: step 2. Ask your supplier
-Ask for carton size, weight and the number of cartons.
+::: step 2. Compare options
 
-**You know it worked when** those numbers are saved.
+1. Express 5-10 days, air 10-20 days, sea 30-50 days (lesson table).
+2. Ask a forwarder for price per kg (air) and per cubic metre (sea).
+
+**You know it worked when** you have prices for at least two options.
 :::
 
-::: step 3. Estimate cost per unit
-Divide the quoted freight cost by the units.
+::: step 3. Choose by cost and timing
 
-**You know it worked when** a cost per unit is written for each option.
+1. First order: often air or express for speed; later orders sea for cost.
+2. Write your choice and arrival estimate.
+
+**You know it worked when** your method is chosen.
 :::
 
-::: step 4. Choose the option
-Choose by deadline and cost.
+::: step 4. Plan the dates
 
-**You know it worked when** a choice is written.
+1. Add production days + shipping days + Amazon check-in (1-2 weeks).
+2. Put the expected live date in your calendar.
+
+**You know it worked when** your calendar shows the expected live date.
 :::
 
 ## If something goes wrong
 
-- **Prices differ:** ask forwarders for quotes.
-- **Peak season delays:** add buffer.
-- **Cost too high:** reduce weight.
+- **Express too expensive:** split: some air, rest sea.
+- **Sea too slow:** order earlier next time.
+- **Carton data unclear:** ask the supplier again.
+- **Peak season delays:** add 2 weeks.
 
 ::: checklist My shipping method
 

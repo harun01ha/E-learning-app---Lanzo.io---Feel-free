@@ -3,12 +3,12 @@ slug: fba-photos-video
 title: "Photos and video that sell"
 summary: Meet Amazon's main image rules and plan a full set of images, from the white-background main photo to infographics and lifestyle shots.
 outcome: You have a shot list and a full image set uploaded that follows Amazon's rules.
-estMinutes: 90
+estMinutes: 45
 difficulty: medium
 estCostText: "Free if you shoot yourself; about $150 to $500 for a freelancer (example range)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Main image rules (pure white RGB 255,255,255, product about 85% of frame, no text, logos, watermarks, borders or props not included; 1,000 px longest side for zoom, 1,600 to 2,000 px recommended; JPEG preferred; sRGB) from BeBold Digital's 2026 guide (updated Aug 2026). Amazon has labelling requirements for AI-generated people in images. Freelancer price range is an example. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Main image rules (pure white RGB 255,255,255, product about 85% of frame, no text, logos, watermarks, borders or props not included; 1,000 px longest side for zoom, 1,600 to 2,000 px recommended; JPEG preferred; sRGB) from BeBold Digital's 2026 guide (updated Aug 2026). Amazon has labelling requirements for AI-generated people in images. Freelancer price range is an example. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "BeBold Digital: Amazon image requirements (2026 update)",
@@ -71,47 +71,44 @@ Don't use AI to invent features, sizes or results your product doesn't have. If 
 
 ## Do it, step by step
 
-::: step 1. Plan the seven images
-Use the table and your review research to write what each image will show.
+::: step 1. Write a shot list
 
-**You know it worked when** a list of seven images exists.
+1. Main image + 6-8 extras: in use, size, features, how it works, comparison, packaging, lifestyle.
+2. Write one sentence per image.
+
+**You know it worked when** your shot list has 7-9 images.
 :::
 
-::: step 2. Shoot the main image
-Photograph on pure white, product about 85% of the frame, no text. Remove the background with a free tool.
+::: step 2. Make the main image
 
-**You know it worked when** the image is square, at least 1,600 pixels and passes the rules.
+1. Pure white background (RGB 255,255,255), product fills about 85% of the frame, no text or logos.
+2. At least 2000 px on the longest side for zoom.
+
+**You know it worked when** the main image follows the rules.
 :::
 
 ::: step 3. Make the other images
-Shoot or design the infographics, dimensions, box contents, lifestyle, details and care images.
 
-**You know it worked when** all seven files are ready.
+1. Use infographics with large text and real photos.
+2. Check each on a phone.
+
+**You know it worked when** every image is readable on a phone.
 :::
 
-::: step 4. Upload them
-Open the listing, Images tab, and upload in order.
+::: step 4. Upload images and video
 
-**You know it worked when** each image shows in the preview.
-:::
+1. In **Manage All Inventory**, **Edit**, **Images**, upload in order.
+2. Add video through **Upload and manage videos** (Brand Registry).
 
-::: step 5. Check on a phone
-Open the live listing on your phone and read every image.
-
-**You know it worked when** text is readable and nothing is suppressed.
-:::
-
-::: step 6. Add a video if you can
-If you have Brand Registry, add a 30 to 60 second video of use.
-
-**You know it worked when** the video shows on the listing.
+**You know it worked when** the live page shows all images in order.
 :::
 
 ## If something goes wrong
 
-- **Main image suppressed:** read the message and fix the specific rule.
-- **Not enough light:** use a light box or daylight.
-- **AI images:** do not invent features and follow labelling rules.
+- **Main image rejected:** check background and props.
+- **Images blurry:** upload larger files.
+- **Video option missing:** you need Brand Registry.
+- **Photographer too expensive:** start with phone photos and a lightbox.
 
 ::: checklist My images
 

@@ -3,12 +3,12 @@ slug: fba-trademark-brand-registry
 title: "Trademark and Amazon Brand Registry"
 summary: File a US trademark for your brand name, then use the application to join Amazon Brand Registry and unlock its tools and new-brand bonuses.
 outcome: Your trademark application is filed and you know when and how to enrol in Brand Registry.
-estMinutes: 70
+estMinutes: 45
 difficulty: medium
 estCostText: "From $350 per class (USPTO base fee); more with a lawyer or custom description"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. Brand Registry is free; accepts registered or (in some cases) pending trademarks from a government office of a country with an Amazon store; word marks or design marks with letters; logo must be on product or packaging; IP Accelerator connects to vetted law firms; benefits and new-brand incentives (10% back on the first $50,000 of branded sales, then 5% up to $1,000,000 in year one; $200 Vine credit) from sell.amazon.com/brand-registry and /incentives. USPTO base application fee $350 per class from 18 Jan 2025, $100 surcharge for insufficient information, $200 per 1,000 characters for free-form descriptions (Reed Smith). General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checked 2026-11-06. Brand Registry is free; accepts registered or (in some cases) pending trademarks from a government office of a country with an Amazon store; word marks or design marks with letters; logo must be on product or packaging; IP Accelerator connects to vetted law firms; benefits and new-brand incentives (10% back on the first $50,000 of branded sales, then 5% up to $1,000,000 in year one; $200 Vine credit) from sell.amazon.com/brand-registry and /incentives. USPTO base application fee $350 per class from 18 Jan 2025, $100 surcharge for insufficient information, $200 per 1,000 characters for free-form descriptions (Reed Smith). General information, not legal advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Brand Registry",
@@ -93,41 +93,44 @@ Don't wait until your product is selling to file. The six-month window starts wh
 
 ## Do it, step by step
 
-::: step 1. Search the trademark
-Search USPTO TESS for the name and similar names.
+::: step 1. File a US trademark
 
-**You know it worked when** no conflicts show.
+1. File through USPTO Trademark Center or a trademark attorney (base filing about $350 per class).
+2. Choose the class for your product and save the serial number.
+
+**You know it worked when** you have a trademark serial number.
 :::
 
-::: step 2. File the application
-Create an account at USPTO, file a trademark application for your class and pay the fee.
+::: step 2. Enrol in Brand Registry
 
-**You know it worked when** you have a serial number.
+1. Go to brandservices.amazon.com, click **Enroll your brand**, enter the serial number.
+2. Upload product photos and confirm the verification code.
+
+**You know it worked when** Brand Registry shows approved or pending.
 :::
 
-::: step 3. Enrol in Brand Registry
-In Seller Central open Brand Registry and enter your pending or registered mark.
+::: step 3. Learn what you get
 
-**You know it worked when** the application shows submitted.
+1. Brand Registry gives A+ content, video, Brand Analytics and protection tools.
+2. Write what you will use first.
+
+**You know it worked when** your notes list three benefits you will use.
 :::
 
-::: step 4. Verify
-Complete the verification code step with the trademark contact.
+::: step 4. Check the new-brand bonus
 
-**You know it worked when** the status shows approved or pending.
-:::
+1. Read the new-seller and new-brand incentives in Seller Central.
+2. Write the dates by which you must enrol.
 
-::: step 5. Use the tools
-Open the Brand Registry tools to protect your listings.
-
-**You know it worked when** you can see them in your menu.
+**You know it worked when** the bonus dates are written.
 :::
 
 ## If something goes wrong
 
-- **Filing is wrong:** check the class.
-- **Trademark takes months:** use the pending serial number.
-- **Ask a lawyer if unsure.**
+- **Brand Registry code not received:** check the trademark contact email.
+- **Trademark refused:** reply with an attorney.
+- **Name used by others:** consider a new name.
+- **IP Accelerator:** it can speed up access; compare cost.
 
 ::: checklist My trademark
 

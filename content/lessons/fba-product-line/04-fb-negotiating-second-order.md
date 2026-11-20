@@ -3,12 +3,12 @@ slug: fb-negotiating-second-order
 title: Negotiating your second order
 summary: "Use your sales history to get better prices, payment terms and quality checks on your next order."
 outcome: "You've sent a negotiation message asking for one price, one term and one quality improvement."
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Typical asks: volume price breaks, 30/70 or better terms, inspection before shipment, packaging improvements. Be respectful; long relationships matter. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Typical asks: volume price breaks, 30/70 or better terms, inspection before shipment, packaging improvements. Be respectful; long relationships matter. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Guided Imports: Alibaba Trade Assurance overview",
@@ -43,33 +43,50 @@ Your first order was a test, so the supplier held the power. Now you have real s
 - Ask for several things; agree on some.
 - Get it in writing on the order.
 
-::: step Get 2 other quotes
-Even if you'll stay. Knowing the market price helps.
+## Do it, step by step
 
-**You know it worked when** two other quotes are saved.
+::: step 1. Get two other quotes
+
+1. Send your spec to 2 other suppliers for the same quantity and Incoterm (for example 1,000 units FOB).
+2. Write their prices in your supplier sheet.
+
+**You know it worked when** you have 2 benchmark quotes.
 :::
 
-::: step Write your message
-One price, one term, one quality ask.
+::: step 2. Write your message
 
-**You know it worked when** a message is sent.
+1. Ask for one price, one term and one quality change. Example: '$1.75 instead of $1.85 at 1,000 units; 30/70 with balance after inspection; a stronger zip.'
+2. Mention your sales growth and wish for a long partnership.
+
+**You know it worked when** your message is sent.
 :::
 
-::: step Agree in writing
-Price, terms, inspection and packaging on the order.
+::: step 3. Agree in writing
 
-**You know it worked when** terms are confirmed in writing.
+1. Ask for an updated proforma invoice with the new terms.
+2. Save it in your Suppliers folder.
+
+**You know it worked when** the PI shows the new terms.
 :::
 
-::: callout mistake
-Pushing price so hard that quality drops. A cheaper unit that brings bad reviews costs far more.
+::: step 4. Track the savings
+
+1. Savings per unit x units. Example: $0.10 x 1,000 = $100 per order.
+2. Update your profit sheet.
+
+**You know it worked when** your profit sheet shows the new cost.
 :::
 
 ## If something goes wrong
 
-- **Supplier refuses:** use another quote.
-- **Quality changes:** inspect.
-- **Never pay before agreeing.**
+- **Supplier says no to all:** accept one of three asks.
+- **Quality drops after a price cut:** inspect every order.
+- **Other quotes much lower:** sample them before switching.
+- **Talks stall:** wait a day, then ask again politely.
+
+::: callout mistake
+Pushing price so hard that quality drops. A cheaper unit that brings bad reviews costs far more.
+:::
 
 ::: checklist Negotiation
 

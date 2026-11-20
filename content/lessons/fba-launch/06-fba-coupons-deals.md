@@ -3,12 +3,12 @@ slug: fba-coupons-deals
 title: "Coupons and deals: when a discount helps and what it costs"
 summary: Use a small coupon to lift conversion at launch, know the fees, and keep discounts honest.
 outcome: You know when to use a coupon, what it costs you per sale, and you've decided whether to run one.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: "Coupons: $5 per coupon plus 2.5% of coupon sales (US, since June 2025); deals cost more"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US coupon fees: $5 per coupon and 2.5% of coupon-attributed sales from 2 Jun 2025; Lightning and Best Deals: $70 a day plus 1% of deal sales, variable fee capped at $2,000 per deal, outside peak events (eStore Factory, 2026). Acadia reports a $2,000 cap on coupon variable fees for coupons created from 5 Nov 2025. $50 coupon credit for new sellers within 90 days of listing (sell.amazon.com/incentives). Confirm in Seller Central. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "US coupon fees: $5 per coupon and 2.5% of coupon-attributed sales from 2 Jun 2025; Lightning and Best Deals: $70 a day plus 1% of deal sales, variable fee capped at $2,000 per deal, outside peak events (eStore Factory, 2026). Acadia reports a $2,000 cap on coupon variable fees for coupons created from 5 Nov 2025. $50 coupon credit for new sellers within 90 days of listing (sell.amazon.com/incentives). Confirm in Seller Central. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "eStore Factory: Amazon coupon fees 2026",
@@ -74,35 +74,44 @@ Don't run a coupon all year. If buyers always see a coupon, it stops feeling lik
 
 ## Do it, step by step
 
-::: step 1. Decide if a discount helps
-Calculate profit per unit at the discount.
+::: step 1. Calculate what a coupon costs
 
-**You know it worked when** you know your profit at the discount.
+1. Example: 10% off $24.99 = $2.50 discount + the coupon redemption fee.
+2. Profit after coupon = profit before ads - discount - fee.
+
+**You know it worked when** you know profit per sale with a coupon.
 :::
 
-::: step 2. Create a coupon
-In Seller Central open Advertising, Coupons, create one and set the percent and budget.
+::: step 2. Decide if it helps
 
-**You know it worked when** the coupon shows as scheduled.
+1. Use coupons to stand out in search at launch or against cheaper competitors.
+2. Skip if profit falls below $3 per unit.
+
+**You know it worked when** your decision is written.
 :::
 
-::: step 3. Check deal options
-Look at deals available to you.
+::: step 3. Create the coupon
 
-**You know it worked when** a note exists.
+1. **Advertising**, **Coupons**, **Create a new coupon**: product, 10% off, budget (for example $100), dates, title.
+2. Submit and check it appears on the listing after approval.
+
+**You know it worked when** the coupon badge shows on your product.
 :::
 
-::: step 4. Keep it honest
-Make sure there is no fake original price.
+::: step 4. Review after 2 weeks
 
-**You know it worked when** price history is honest.
+1. Compare units and profit per day with the 2 weeks before.
+2. Keep, change or stop.
+
+**You know it worked when** you have a decision.
 :::
 
 ## If something goes wrong
 
-- **Margin disappears:** lower the discount.
-- **Coupon not showing:** check the dates.
-- **Do not run discounts all the time.**
+- **Coupon not approved:** price history or rating rules; check the reason.
+- **Budget used too fast:** raise budget or end the coupon.
+- **Profit drops too much:** use 5% instead.
+- **Deals fee too high:** stick with coupons.
 
 ::: checklist My coupon decision
 

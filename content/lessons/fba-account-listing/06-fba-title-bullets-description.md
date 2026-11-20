@@ -3,12 +3,12 @@ slug: fba-title-bullets-description
 title: "Title, item highlights, bullets and description under the 2026 rules"
 summary: Write a 75-character title, use the new Item Highlights field, and write bullet points that answer buyers' questions.
 outcome: Your listing has a compliant title, item highlights, five bullet points and a description.
-estMinutes: 75
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. From 27 Jul 2026 non-media titles are limited to 75 characters including spaces and brand; new Item Highlights attribute adds up to 125 searchable characters, available once the title is 75 or fewer; longer titles are rewritten by Amazon's AI with 14 days for brand owners to review; no promotional phrases; banned special characters; no word more than twice (EcomCrew and My Amazon Guy summaries of Amazon's seller update). Bullet and description advice is this course's own.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checked 2026-11-06. From 27 Jul 2026 non-media titles are limited to 75 characters including spaces and brand; new Item Highlights attribute adds up to 125 searchable characters, available once the title is 75 or fewer; longer titles are rewritten by Amazon's AI with 14 days for brand owners to review; no promotional phrases; banned special characters; no word more than twice (EcomCrew and My Amazon Guy summaries of Amazon's seller update). Bullet and description advice is this course's own. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "EcomCrew: Amazon will rewrite your product titles after July 27",
@@ -77,40 +77,51 @@ Don't copy a competitor's text. Besides being unfair, it doesn't describe your i
 ## Do it, step by step
 
 ::: step 1. Write the title
-Use Brand + what it is + key feature or size, up to 75 characters. Count with a counter.
 
-**You know it worked when** the title is 75 characters or fewer with no banned words.
+1. Follow the 2026 title rules above: brand, product type, main feature, size or count.
+2. Example: 'BrandName Silicone Food Storage Bags, 8 Pack, Leakproof Reusable Bags for Sandwich and Snacks'.
+
+**You know it worked when** your title follows the rules and has your main keyword.
 :::
 
 ::: step 2. Write Item Highlights
-Add the next most important facts, up to 125 characters.
 
-**You know it worked when** the field is under the limit.
+1. Write short facts as the rules above ask (no promotions, no claims).
+2. Check them against the rules list.
+
+**You know it worked when** highlights pass the rules.
 :::
 
-::: step 3. Write five bullets
-One buyer question per bullet, starting with a short benefit. Only claims you can prove.
+::: step 3. Write five bullet points
 
-**You know it worked when** five bullets are written.
+1. Each bullet: benefit first, then the fact. Example: 'LEAKPROOF SEAL: double zip keeps soups and marinades inside.'
+2. Answer the top 5 buyer complaints from your research.
+
+**You know it worked when** five bullets answer buyer questions.
 :::
 
 ::: step 4. Write the description
-Two short paragraphs repeating the main benefits.
+
+1. Write 3 short paragraphs: who it is for, how to use, care.
+2. Keep it simple; A+ will replace it later on desktop.
 
 **You know it worked when** the description is saved.
 :::
 
-::: step 5. Enter everything in Seller Central
-Open Manage All Inventory, Edit, and paste title, highlights, bullets and description. Save.
+::: step 5. Check for banned claims
 
-**You know it worked when** the listing preview shows the new text.
+1. Remove words like 'best', 'antibacterial', 'FDA approved' unless you have proof and permission.
+2. Save and check the live page.
+
+**You know it worked when** the live page shows your copy with no warnings.
 :::
 
 ## If something goes wrong
 
-- **Title rewritten by Amazon:** shorten it to 75 characters.
-- **Claim cannot be proven:** remove it.
-- **Keyword stuffing feels unnatural:** read aloud and cut.
+- **Title suppressed:** check length and banned characters.
+- **Claims removed:** prove them or remove them.
+- **Bullets too long:** keep under 250 characters each.
+- **Changes not showing:** wait up to 24 hours.
 
 ::: checklist My listing text
 

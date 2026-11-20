@@ -3,12 +3,12 @@ slug: fb-backup-storage-awd-3pl
 title: Backup storage (AWD or a 3PL)
 summary: "Choose where to keep stock that doesn't fit at Amazon, comparing Amazon Warehousing and Distribution with an outside warehouse."
 outcome: "You've compared AWD and a 3PL for your product and chosen one."
-estMinutes: 55
+estMinutes: 35
 difficulty: medium
 estCostText: Storage and handling fees
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "AWD is Amazon's bulk storage (US) that refills FBA automatically and can serve other channels. A 3PL is an independent warehouse. Fees change; compare current rate cards. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "AWD is Amazon's bulk storage (US) that refills FBA automatically and can serve other channels. A 3PL is an independent warehouse. Fees change; compare current rate cards. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: Amazon Warehousing and Distribution",
@@ -43,33 +43,48 @@ When you order by the container, most of it can't go straight to Amazon. It need
 
 ## How to decide
 
-::: step Get two quotes
-AWD rate card from Seller Central, and one or two 3PLs near your port.
+::: step 1. Get two quotes
 
-**You know it worked when** two quotes are saved.
+1. AWD: Seller Central, **Amazon Warehousing and Distribution**, read prices for storage and transfers.
+2. 3PL: ask 1-2 for storage per pallet per month and transfer to FBA.
+
+**You know it worked when** you have two quotes.
 :::
 
-::: step Model a typical month
-Storage + handling + transport to Amazon, for your forecast volume.
+::: step 2. Model a typical month
 
-**You know it worked when** a monthly cost is calculated.
+1. Storage + handling + transfer for your volume.
+2. Example: 4 pallets x $25 + handling $40 + transfer $80 = $220.
+
+**You know it worked when** you know monthly cost of each.
 :::
 
-::: step Think one year ahead
-Planning Shopify or wholesale? A 3PL may fit better.
+::: step 3. Think one year ahead
 
-**You know it worked when** a year view exists.
+1. Will you sell on other channels? Will volume grow?
+2. Choose the more flexible option.
+
+**You know it worked when** one option is chosen.
 :::
 
-::: callout tip
-Ask any 3PL for references from other Amazon sellers, and test them with a small shipment first.
+::: step 4. Set up a test
+
+1. Create the account and send a small first batch.
+2. Test one transfer to FBA.
+
+**You know it worked when** the first transfer works.
 :::
 
 ## If something goes wrong
 
-- **Fees confusing:** ask for a list.
-- **Minimums:** check.
-- **Insurance:** ask.
+- **AWD not available for your product:** use a 3PL.
+- **3PL slow:** choose another.
+- **Fees unclear:** ask for an example invoice.
+- **Transfer delays:** plan 2 weeks earlier.
+
+::: callout tip
+Ask any 3PL for references from other Amazon sellers, and test them with a small shipment first.
+:::
 
 ::: checklist Backup storage
 

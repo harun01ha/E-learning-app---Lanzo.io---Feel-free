@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "TACoS = ad spend / total sales. Falling TACoS with steady or rising sales usually means organic ranking is growing. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "TACoS = ad spend / total sales. Falling TACoS with steady or rising sales usually means organic ranking is growing. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Ads: FAQs",
@@ -39,29 +39,44 @@ Many established products run at a TACoS around 5 to 15%. Launches can be much h
 
 ## Do it, step by step
 
-::: step 1. Find total sales
-Business Reports.
+::: step 1. Get the two numbers
 
-**You know it worked when** number.
+1. Ad spend: **Campaign Manager**, set last month, read total spend (all ad types).
+2. Total sales: **Reports**, **Business Reports**, **Sales Dashboard** or **By Date**, last month ordered product sales.
+
+**You know it worked when** you have spend and total sales for the same dates.
 :::
 
 ::: step 2. Calculate TACoS
-Ad spend divided by total sales.
 
-**You know it worked when** number.
+1. TACoS = ad spend / total sales. Example: $450 / $3,000 = 15%.
+2. Add a column per month in your PPC tab.
+
+**You know it worked when** TACoS is written for at least the last 3 months.
 :::
 
-::: step 3. Read the trend
-Month.
+::: step 3. Set your target
 
-**You know it worked when** note.
+1. Example: launch up to 20%, steady product 8-12%.
+2. Check your profit sheet: profit before ads must be higher than the TACoS.
+
+**You know it worked when** your target is written and checked against profit.
+:::
+
+::: step 4. Read the trend
+
+1. TACoS falling while sales grow = organic sales rising. TACoS rising = ads carry more of the sales.
+2. If rising 2 months in a row, harvest negatives and improve the listing.
+
+**You know it worked when** you wrote one sentence on the trend and one action.
 :::
 
 ## If something goes wrong
 
-- **Rising:** check ads.
-- **Falling:** good.
-- **Compare monthly.**
+- **Sales and ad dates differ:** use the same calendar month for both.
+- **TACoS jumps in a deal month:** compare with last year's same month.
+- **Target too strict:** a launch product needs more ads.
+- **Multiple products mixed:** calculate per ASIN.
 
 ::: checklist TACoS
 

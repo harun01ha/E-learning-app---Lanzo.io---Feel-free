@@ -3,12 +3,12 @@ slug: fba-price-moq-terms
 title: "Price, minimum order and terms: negotiating politely"
 summary: Agree a fair unit price, a first order size you can afford, the payment split and the production time, without damaging the relationship.
 outcome: You have agreed price, quantity, payment split and production time with your chosen supplier.
-estMinutes: 60
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "A 30% deposit and 70% before shipping is a common payment split in China sourcing, not a rule. Negotiation advice is this course's own. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "A 30% deposit and 70% before shipping is a common payment split in China sourcing, not a rule. Negotiation advice is this course's own. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Guided Imports: Alibaba Trade Assurance overview",
@@ -66,34 +66,43 @@ Don't order a bigger quantity just to reach a cheaper price tier. Order what you
 ## Do it, step by step
 
 ::: step 1. List what to agree
-Write the price, MOQ, lead time, payment terms, packaging and samples.
 
-**You know it worked when** a list is on one page.
+1. Use the table: quantity, unit price, payment split, production time, packaging, quality standard.
+2. Write your target for each.
+
+**You know it worked when** your targets are written.
 :::
 
-::: step 2. Ask for a lower MOQ
-Use a polite message and offer a longer-term plan.
+::: step 2. Ask for a lower minimum politely
 
-**You know it worked when** the message is sent.
+1. Example: 'We are a new brand. Could we start with 300 units at a slightly higher price, then 1,000 next order?'
+2. Offer to use a stock colour to lower setup.
+
+**You know it worked when** you sent one MOQ request.
 :::
 
-::: step 3. Ask for a better price
-Ask politely with a reason, such as bigger repeat orders.
+::: step 3. Negotiate price fairly
 
-**You know it worked when** you have a written answer.
+1. Ask for a price for a higher tier, or a small discount for faster payment.
+2. Stay polite; aim for fair, not cheapest.
+
+**You know it worked when** you have a final price in writing.
 :::
 
-::: step 4. Write it all down
-Put the agreed terms in a single document and confirm by email.
+::: step 4. Confirm all terms in writing
 
-**You know it worked when** the supplier confirms in writing.
+1. Ask the supplier to put all terms in one message or the proforma invoice.
+2. Check production time starts from the deposit.
+
+**You know it worked when** all terms are in one written message.
 :::
 
 ## If something goes wrong
 
-- **Supplier says no:** accept or find another.
-- **Terms keep changing:** stop.
-- **Never pay before you agree.**
+- **Supplier will not lower MOQ:** accept or pick the next supplier.
+- **Price changes after agreement:** ask for the written quote.
+- **Production time unclear:** ask for days in writing.
+- **You feel pushed:** take a day before agreeing.
 
 ::: checklist My terms
 

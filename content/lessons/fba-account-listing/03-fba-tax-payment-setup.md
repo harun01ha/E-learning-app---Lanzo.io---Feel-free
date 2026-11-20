@@ -3,12 +3,12 @@ slug: fba-tax-payment-setup
 title: "Tax information and getting paid"
 summary: Complete Amazon's tax interview, understand who collects US sales tax, and set up how and when you get paid.
 outcome: Your tax interview is done, your bank account is linked and you know what to keep for your accountant.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Tax interview forms (W-9 for US persons, W-8BEN or W-8BEN-E for non-US persons) are standard IRS forms; IRS pages checked 2026-11-06. Amazon collects and remits sales tax as a marketplace facilitator in US states with marketplace facilitator laws (see the Your country and its rules phase US lesson). Payout timing is Amazon's standard settlement cycle; check Seller Central. General information, not tax advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Tax interview forms (W-9 for US persons, W-8BEN or W-8BEN-E for non-US persons) are standard IRS forms; IRS pages checked 2026-11-06. Amazon collects and remits sales tax as a marketplace facilitator in US states with marketplace facilitator laws (see the Your country and its rules phase US lesson). Payout timing is Amazon's standard settlement cycle; check Seller Central. General information, not tax advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "IRS: About Form W-9",
@@ -68,41 +68,45 @@ Don't treat payouts as profit. A payout can be large in a month when you also ow
 
 ## Do it, step by step
 
-::: step 1. Open the tax interview
-In Seller Central open Settings, Account Info, Tax Information and click Start tax interview.
+::: step 1. Do the tax interview
 
-**You know it worked when** the interview starts with your legal name.
+1. In Seller Central go to **Settings**, **Account Info**, **Tax Information** and click **Update tax information**.
+2. Answer the questions; non-US persons usually end with a W-8BEN (individual) or W-8BEN-E (company); US persons a W-9.
+3. Sign electronically and save the PDF.
+
+**You know it worked when** the tax interview shows as complete.
 :::
 
-::: step 2. Pick the right form
-Answer the questions. Amazon fills in a W-9 (US), W-8BEN (non-US individual) or W-8BEN-E (non-US business).
+::: step 2. Add your bank account
 
-**You know it worked when** Tax Information shows the form status as complete.
+1. In **Settings**, **Account Info**, **Deposit Methods**, add the bank account in the name of the account holder.
+2. If your bank is outside the US, consider a payment service with a US account or Amazon's currency converter.
+
+**You know it worked when** the deposit method shows as verified.
 :::
 
-::: step 3. Check bank details
-Open Settings, Account Info, Deposit Methods and check the bank account matches your registration.
+::: step 3. Check sales tax collection
 
-**You know it worked when** the bank account shows as verified.
+1. Know that Amazon collects US sales tax in marketplace facilitator states; you do not set this up for those.
+2. Write a note to ask your accountant about your home country tax.
+
+**You know it worked when** you know who collects US sales tax.
 :::
 
-::: step 4. Download the payments report
-In Reports, Payments, download the latest report and save it in a monthly folder.
+::: step 4. Set up your record folder
 
-**You know it worked when** a PDF or CSV is saved.
-:::
+1. Create a folder for the tax form, monthly payout reports and invoices.
+2. Add a monthly reminder to download payout reports.
 
-::: step 5. Set up your records folder
-Create folders for the Amazon report, supplier invoices, freight invoices, ads and other costs.
-
-**You know it worked when** the monthly folder exists with the first file.
+**You know it worked when** the folder exists with the tax form inside.
 :::
 
 ## If something goes wrong
 
-- **Form rejected:** check name and address match.
-- **Payout is lower than expected:** a reserve may be held for new sellers.
-- **Tax unclear:** ask an accountant before your first sale.
+- **Tax interview shows an error:** check the name matches your ID.
+- **Bank account rejected:** use an account in the same name as the seller account.
+- **Unsure about your home tax:** ask an accountant.
+- **Payout on hold:** check Account Health and the payment messages.
 
 ::: checklist My tax and payments
 

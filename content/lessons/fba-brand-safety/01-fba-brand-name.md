@@ -3,12 +3,12 @@ slug: fba-brand-name
 title: "Choosing a brand name and a simple logo"
 summary: Pick a short brand name that can grow beyond one product, check it's free, and make a simple logo.
 outcome: You have a brand name that passed the availability checks and a simple logo file.
-estMinutes: 60
+estMinutes: 40
 difficulty: easy
 estCostText: Free to about $15 a year for a domain
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Brand Registry needs the brand name in a logo permanently on the product or packaging (sell.amazon.com/brand-registry, checked 2026-11-06). Naming advice is this course's own. Domain price is an example.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Brand Registry needs the brand name in a logo permanently on the product or packaging (sell.amazon.com/brand-registry, checked 2026-11-06). Naming advice is this course's own. Domain price is an example. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Brand Registry",
@@ -68,41 +68,44 @@ Don't print 400 boxes before you've filed your trademark application. If someone
 
 ## Do it, step by step
 
-::: step 1. Write ten names
-Write ten names that are short and easy to say.
+::: step 1. Write 15 name ideas
 
-**You know it worked when** ten names are listed.
+1. Short (1-2 words), easy to spell, not a product word, works in other markets.
+2. Mix invented words (for example 'Zipora') and real words used in a new way.
+
+**You know it worked when** you have 15 ideas.
 :::
 
-::: step 2. Check each name
-Search USPTO, Amazon, Google, domains and social handles.
+::: step 2. Check each name is free
 
-**You know it worked when** each name has five checks.
+1. USPTO search (tmsearch.uspto.gov) in your product class, Amazon search for the name, Google, domain, Instagram and TikTok handles.
+2. Cross out any name used in your category.
+
+**You know it worked when** 3 names pass all checks.
 :::
 
-::: step 3. Pick one
-Choose the cleanest.
+::: step 3. Choose one
 
-**You know it worked when** one name is chosen.
+1. Say the 3 to 5 friends; pick the easiest to remember and spell.
+2. Buy the .com domain and claim social handles.
+
+**You know it worked when** one name, domain and handles are yours.
 :::
 
 ::: step 4. Make a simple logo
-Make a text logo in Canva with one font and two colours.
 
-**You know it worked when** a logo file exists.
-:::
+1. In Canva create a 1000 x 1000 px wordmark: the name in one strong font, one colour.
+2. Export PNG (transparent) and SVG; make a black and a white version.
 
-::: step 5. Save the files
-Save PNG and SVG with a transparent background.
-
-**You know it worked when** files are saved.
+**You know it worked when** logo files are saved in your brand folder.
 :::
 
 ## If something goes wrong
 
-- **Name taken:** try a new one.
-- **Too similar to a brand:** drop it.
-- **Domain taken:** use another ending or a variation.
+- **Name taken in your class:** choose another.
+- **People misspell it:** pick a simpler name.
+- **Domain taken:** add a short word like 'home' or 'co'.
+- **Logo looks busy:** use only text.
 
 ::: checklist My brand name
 

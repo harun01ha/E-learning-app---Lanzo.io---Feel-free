@@ -3,12 +3,12 @@ slug: fba-reading-business-reports
 title: "Reading Business Reports: sessions, conversion and what to fix"
 summary: Find your sessions and conversion rate in Seller Central, and use them to tell whether the problem is traffic, the listing or the product.
 outcome: You track sessions, conversion and profit weekly and know which problem to fix first.
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Business Reports (Detail Page Sales and Traffic by ASIN: sessions, page views, units ordered, unit session percentage) are standard Seller Central reports. Conversion benchmarks are this course's rough guidelines, not Amazon data. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Business Reports (Detail Page Sales and Traffic by ASIN: sessions, page views, units ordered, unit session percentage) are standard Seller Central reports. Conversion benchmarks are this course's rough guidelines, not Amazon data. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: How to sell on Amazon",
@@ -71,41 +71,44 @@ Don't look at a single day. Daily numbers jump around. Weekly numbers show the r
 
 ## Do it, step by step
 
-::: step 1. Open Business Reports
-In Seller Central open Reports, Business Reports, Detail Page Sales and Traffic.
+::: step 1. Open the right report
 
-**You know it worked when** the report opens.
+1. **Reports**, **Business Reports**, **Detail Page Sales and Traffic by Child Item**.
+2. Set the last 7 days and find your ASIN.
+
+**You know it worked when** you see sessions, page views and unit session percentage.
 :::
 
-::: step 2. Record the numbers
-Copy sessions, units and conversion for the week.
+::: step 2. Diagnose the problem
 
-**You know it worked when** a row is in your sheet.
+1. Low sessions = visibility (ads, keywords). Low unit session percentage = listing (price, images, reviews).
+2. Rough guide: around 10% conversion is good for many products, under 5% needs work.
+
+**You know it worked when** you named one main problem.
 :::
 
-::: step 3. Diagnose
-Use the table to find if traffic, conversion or both are the problem.
+::: step 3. Fill your weekly row
 
-**You know it worked when** you wrote the problem.
+1. Write sessions, conversion, units, ad spend, profit.
+2. Compare with last week.
+
+**You know it worked when** your weekly row is filled.
 :::
 
-::: step 4. Run the weekly review
-Follow the five steps of the weekly 15 minutes.
+::: step 4. Fix one thing
 
-**You know it worked when** the five lines are filled.
-:::
+1. Choose one action for the main problem.
+2. Check next week whether the number moved.
 
-::: step 5. Choose one change
-Write one change or no change.
-
-**You know it worked when** a decision is written.
+**You know it worked when** one action is done and dated.
 :::
 
 ## If something goes wrong
 
-- **Numbers jumpy:** compare weeks.
-- **Few sessions:** work on traffic.
-- **Low conversion:** work on listing and price.
+- **Report empty:** check the date range and the child ASIN.
+- **Conversion low:** check price, main image and reviews.
+- **Sessions low:** check ad impressions and indexing.
+- **Numbers differ from ads console:** normal; ads count differently.
 
 ::: checklist My reports
 

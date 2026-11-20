@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Usually a small budget
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Brand search clicks are usually cheap and convert well. Sponsored Brands needs Brand Registry; Sponsored Products works without. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Brand search clicks are usually cheap and convert well. Sponsored Brands needs Brand Registry; Sponsored Products works without. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Ads: Sponsored Brands",
@@ -33,29 +33,44 @@ When someone searches your brand name, they already want you. If you don't show 
 
 ## Do it, step by step
 
-::: step 1. List brand terms
-Yours.
+::: step 1. Check who bids on your brand
 
-**You know it worked when** list.
+1. Search your brand name on Amazon and screenshot the sponsored results.
+2. Note competitors shown.
+
+**You know it worked when** you know if others bid on your brand.
 :::
 
-::: step 2. Create a defence campaign
-Exact.
+::: step 2. Create a brand campaign
 
-**You know it worked when** live.
+1. Sponsored Products, manual, exact match on your brand name and brand + product word.
+2. Low bid ($0.30-0.50), $5 a day, name 'Brand | SP | EXACT | Defense'.
+
+**You know it worked when** brand campaign is live.
 :::
 
-::: step 3. Watch
-Weekly.
+::: step 3. Target your own product pages
 
-**You know it worked when** note.
+1. Product targeting campaign with your own ASINs, so your products show on your pages.
+2. $5 a day.
+
+**You know it worked when** your products appear on your own pages.
+:::
+
+::: step 4. Check monthly
+
+1. ACoS should be low (under 10%).
+2. If competitors appear more, raise bids 10%.
+
+**You know it worked when** you review monthly.
 :::
 
 ## If something goes wrong
 
-- **Expensive:** cap.
-- **Low value:** pause.
-- **Review.**
+- **Competitors still on your page:** add Sponsored Display targeting.
+- **Brand ACoS high:** lower bids.
+- **Few brand searches:** growth comes first; keep it small.
+- **Overlap with exact:** negate brand terms elsewhere.
 
 ::: checklist Brand defence
 

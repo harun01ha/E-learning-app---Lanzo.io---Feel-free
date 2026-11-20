@@ -3,12 +3,12 @@ slug: fba-account-health-policies
 title: "Account health and the policies that keep your account safe"
 summary: Read your Account Health page, know the targets that matter for FBA sellers, and respond correctly to warnings.
 outcome: You check Account Health weekly and know how to respond to a policy warning.
-estMinutes: 50
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Targets from SalesDuo's 2026 guide (checked Aug 2026): Order Defect Rate under 1% (negative feedback, A-to-z claims, chargebacks); cancellation under 2.5%, late shipment under 4% and valid tracking 95%+ apply to seller-fulfilled orders; Account Health Rating green 200 to 1,000, yellow 100 to 199, red 99 or lower; policy areas include IP, authenticity, product condition, restricted products, safety and listing policies. Confirm in Seller Central. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Targets from SalesDuo's 2026 guide (checked Aug 2026): Order Defect Rate under 1% (negative feedback, A-to-z claims, chargebacks); cancellation under 2.5%, late shipment under 4% and valid tracking 95%+ apply to seller-fulfilled orders; Account Health Rating green 200 to 1,000, yellow 100 to 199, red 99 or lower; policy areas include IP, authenticity, product condition, restricted products, safety and listing policies. Confirm in Seller Central. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "SalesDuo: Amazon Account Health Dashboard in 2026",
@@ -72,41 +72,44 @@ Don't argue with Amazon about whether a rule is fair. Explain what you changed a
 
 ## Do it, step by step
 
-::: step 1. Open Account Health
-In Seller Central open Performance, Account Health.
+::: step 1. Open Account Health weekly
 
-**You know it worked when** the page shows your rating.
+1. Each Monday open **Performance**, **Account Health**.
+2. Write the Account Health Rating and any open items in a log.
+
+**You know it worked when** your log has this week's rating.
 :::
 
-::: step 2. Read every warning
-Open each warning and note the reason and deadline.
+::: step 2. Know your targets
 
-**You know it worked when** each has a note.
+1. Order defect rate under 1%, late shipment rate under 4% (FBM), cancellation under 2.5%, policy violations zero.
+2. Write the targets in the log.
+
+**You know it worked when** targets are in the log.
 :::
 
-::: step 3. Fix the cause
-Edit the listing or provide the document.
+::: step 3. Practise the warning response
 
-**You know it worked when** a fix is done and dated.
+1. For any warning: read, find root cause, fix, then submit a plan of action from the warning page.
+2. Keep proof in your Amazon folder.
+
+**You know it worked when** you know the four steps.
 :::
 
-::: step 4. Reply with evidence
-Reply on the Account Health page with a short factual message and attachments.
+::: step 4. Turn on notifications
 
-**You know it worked when** the reply shows as submitted.
-:::
+1. **Settings**, **Notification Preferences**, **Account Health** to your email and phone.
+2. Check the inbox daily.
 
-::: step 5. Set the weekly check
-Add a weekly event.
-
-**You know it worked when** it repeats.
+**You know it worked when** notifications are on.
 :::
 
 ## If something goes wrong
 
-- **No reply from Amazon:** wait, then submit once more.
-- **Serious suspension:** write a full plan of action.
-- **Keep proof.**
+- **Warning arrives:** follow the four steps, do not panic.
+- **Listing removed:** fix and appeal from Account Health.
+- **Rating drops:** check new items first.
+- **Unsure about a policy:** search Seller Central help.
 
 ::: checklist My account health
 
