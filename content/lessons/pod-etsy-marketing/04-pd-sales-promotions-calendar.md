@@ -3,12 +3,12 @@ slug: pd-sales-promotions-calendar
 title: Sales and promotions calendar
 summary: Plan a year of honest sales and seasonal promotions on Etsy, priced so discounts still leave profit.
 outcome: You have a 12-month promotions calendar with design deadlines and priced offers.
-estMinutes: 30
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Etsy sales and coupon tools per Shop Manager. EU price-reduction rule: the previous price shown must be the lowest in the prior 30 days. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Etsy sales and coupon tools per Shop Manager. EU price-reduction rule: the previous price shown must be the lowest in the prior 30 days. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "EU Directive 2019/2161 (better enforcement and modernisation)",
@@ -47,29 +47,44 @@ Add your niche's own days (for example nurses' week, teacher appreciation, pet d
 
 ## Do it, step by step
 
-::: step 1. Make the calendar
-Dates.
+::: step 1. Copy the calendar
 
-**You know it worked when** calendar.
+1. Create a sheet tab 'Promotions' with the months, moments and design deadlines from the table.
+2. Add 2-3 niche days (for example Teacher Appreciation Week).
+
+**You know it worked when** the tab lists at least 8 moments.
 :::
 
-::: step 2. Plan honest promos
-Rules.
+::: step 2. Price each offer
 
-**You know it worked when** list.
+1. For each moment, choose an offer (for example 15% off) and calculate profit after fees, printing and Offsite Ads.
+2. Example: $24 shirt at 15% off = $20.40; profit drops from $7.20 to $3.60. Keep only offers with profit.
+
+**You know it worked when** every offer has a profit number above zero.
 :::
 
-::: step 3. Check margins
-Profit.
+::: step 3. Create the sale in Etsy
 
-**You know it worked when** positive.
+1. Go to **Shop Manager**, **Marketing**, **Sales and discounts**, **Run a sale** (or **New special offer**).
+2. Choose percent, dates, listings, and a clear name. Do not raise prices before the sale.
+
+**You know it worked when** the sale shows as scheduled in Etsy.
+:::
+
+::: step 4. Add calendar reminders
+
+1. Add events for design deadline, sale start and sale end.
+2. Update your shop announcement on the start day.
+
+**You know it worked when** your calendar has the three events.
 :::
 
 ## If something goes wrong
 
-- **Margin negative:** skip.
-- **Fake discounts:** never.
-- **Review.**
+- **Sale gives no extra orders:** test free shipping or a bundle instead.
+- **Profit turns negative:** lower the discount or limit to high-margin listings.
+- **EU 'was' price rule:** keep prices stable 30 days before a sale.
+- **Missed a design deadline:** promote existing designs this time.
 
 ::: checklist Promotions
 

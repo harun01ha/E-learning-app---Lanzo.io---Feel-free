@@ -3,12 +3,12 @@ slug: pod-order-and-check-samples
 title: Order and check your samples
 summary: Order one sample per product from your chosen provider, and test it like a picky customer before anything goes on sale.
 outcome: You have checked a sample of each product and written your quality notes.
-estMinutes: 60
+estMinutes: 30
 difficulty: easy
 estCostText: About the base price plus shipping per sample (example $20 each)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Printful pricing page (2026-11-06): Free plan gives 20% off sample orders; Growth plan 25% off. Printify's provider Performance Score includes 'Samples and shipping'. Sample cost is an example figure. The wash test is this course's guideline.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Printful pricing page (2026-11-06): Free plan gives 20% off sample orders; Growth plan 25% off. Printify's provider Performance Score includes 'Samples and shipping'. Sample cost is an example figure. The wash test is this course's guideline. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: Printful pricing,
@@ -43,40 +43,51 @@ Order it to your own address, ideally in your main buying country, so you also e
 ## Do it, step by step
 
 ::: step 1. Choose what to order
-List one sample per product type from your chosen provider, in your best design and main colour, and one dark colour if possible.
 
-**You know it worked when** your list matches the "What to order" section.
+1. One sample per product type, from the exact provider you will use, in your strongest design and the colour you expect to sell most.
+2. If you can, add one dark colour to check your light design version.
+
+**You know it worked when** your list matches the 'What to order' section.
 :::
 
 ::: step 2. Place the order
-Open each product in the print company, choose your design, size and colour, add to cart and ship to your own address. Use any sample discount.
+
+1. Printify: open **My products**, select the product, click **Order sample** (or **Orders**, **Create order**). Printful: **Orders**, **New order**, **Sample order**.
+2. Choose design, size and colour, ship to your own address, apply any sample discount.
 
 **You know it worked when** you receive an order confirmation email.
 :::
 
 ::: step 3. Write down the dates
-Note the day you order, the day it ships and the day it arrives.
+
+1. Note the day you order, the day it ships and the day it arrives.
+2. Example: ordered 3 Nov, shipped 6 Nov, arrived 12 Nov = 9 days total. Use this for your processing time.
 
 **You know it worked when** a note shows the three dates and the number of days.
 :::
 
 ::: step 4. Run the sample check
-When it arrives go through the sample check list: print, colours, text, material, size, packaging, wash test and the gift test.
+
+1. When it arrives, go through every line of the sample check below in daylight.
+2. Wash clothing twice, inside out, and check again.
 
 **You know it worked when** every line of the checklist has a yes or a note.
 :::
 
 ::: step 5. Decide
-Write keep, change blank or change provider for each sample.
 
-**You know it worked when** every sample has a decision.
+1. Write keep, change blank or change provider for each sample.
+2. Take daylight photos of samples you keep for your listings.
+
+**You know it worked when** every sample has a decision and good samples have photos.
 :::
 
-## If something goes wrong in this step
+## If something goes wrong
 
-- **Order is late:** note it, it tells you the real delivery time.
+- **Order is late:** note it; it tells you the real delivery time.
 - **Sample fails:** fix and reorder before you list.
-- **No time for two washes:** wash once and check again later.
+- **No time for two washes:** wash once now and check again later.
+- **Sample price is high:** order only your most important product first.
 
 ## The sample check
 

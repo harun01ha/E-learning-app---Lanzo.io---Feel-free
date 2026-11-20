@@ -3,12 +3,12 @@ slug: pd-weekly-design-batch
 title: A weekly design batch
 summary: Create and list new designs in one weekly session, so your catalogue grows steadily without daily stress.
 outcome: You have a weekly design batch routine and a design backlog with at least 20 ideas.
-estMinutes: 50
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Method is our guideline. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Method is our guideline. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -37,15 +37,38 @@ Add ideas all week: from your winners, search suggestions, customer messages and
 
 Our guideline: 3 to 5 good designs a week beat 30 rushed ones. Etsy and buyers reward listings that convert.
 
-::: step Start the backlog with 20 ideas
+## Do it, step by step
+
+::: step 1. Start the backlog with 20 ideas
+
+1. Make a sheet tab 'Backlog' with columns Idea, Based on, Product types, Priority.
+2. Fill 20 ideas from winners, search suggestions, messages and seasons.
+
+**You know it worked when** the backlog has 20 rows with a priority each.
 :::
 
-::: step Book a weekly batch slot
+::: step 2. Book a weekly batch slot
 
-**You know it worked when** your backlog has 20 ideas.
+1. Put a 2-3 hour recurring event in your calendar, same day each week.
+2. Follow the 5 parts: pick, check, design, mockups, list.
+
+**You know it worked when** the slot repeats weekly.
 :::
 
-::: step Make your listing template
+::: step 3. Make your listing template
+
+1. Write a text file with your title pattern, standard description blocks and tag starter list.
+2. Save your Canva canvas sizes as templates.
+
+**You know it worked when** the template saves you typing on each listing.
+:::
+
+::: step 4. Run your first batch
+
+1. Make 3-5 designs and list them in one session.
+2. Log the date and number in your sheet.
+
+**You know it worked when** 3-5 new listings are live and logged.
 :::
 
 ## If something goes wrong
@@ -53,16 +76,4 @@ Our guideline: 3 to 5 good designs a week beat 30 rushed ones. Etsy and buyers r
 - **You skip a week:** do half a batch.
 - **Quality drops:** reduce to three designs.
 - **No ideas:** use search suggestions and messages.
-
-::: checklist Design batch
-
-- Backlog with 20 ideas
-- Weekly slot booked
-- Listing template ready
-  :::
-
-::: assignment note My first batch
-Write how many designs you made and listed in your first batch.
-
-**You know it worked when** a template with title, tags and description structure is saved.
-:::
+- **Batch takes too long:** reuse templates and mockup backgrounds.

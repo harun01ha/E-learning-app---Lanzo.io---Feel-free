@@ -3,12 +3,12 @@ slug: pod-print-methods
 title: "Print methods explained: DTG, DTF, embroidery, sublimation"
 summary: How each print method works, which fabrics and designs it suits, and what that means for your products.
 outcome: You know which print method each of your products uses and what it means for your designs.
-estMinutes: 40
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "DTG, DTF, sublimation and screen printing descriptions from Printful's 'Best printing methods for t-shirts in 2026' article (checked 2026-11-06). Embroidery description, and sublimation on coated items such as mugs, are general knowledge; Printful's embroidery guide was not read in full. The print method for each product is shown in each print company's catalogue.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "DTG, DTF, sublimation and screen printing descriptions from Printful's 'Best printing methods for t-shirts in 2026' article (checked 2026-11-06). Embroidery description, and sublimation on coated items such as mugs, are general knowledge; Printful's embroidery guide was not read in full. The print method for each product is shown in each print company's catalogue. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Printful: Best printing methods for t-shirts in 2026",
@@ -53,35 +53,45 @@ Don't put a photo-style design with fine detail on an embroidered product. Threa
 
 ## Do it, step by step
 
-::: step 1. Write the four methods
-In a note list DTG, DTF, embroidery and sublimation with one line on how each works.
+::: step 1. Find the method on each product page
 
-**You know it worked when** four short notes exist.
+1. In Printify **Catalog** open your product and read the **Print method** or provider details; in Printful the product page shows **Technique** (DTG, DTF, embroidery, sublimation).
+2. Write the method next to each product in your sheet.
+
+**You know it worked when** every product in your sheet has a print method.
 :::
 
-::: step 2. Check what your products use
-Open each product in your print company editor and find its print method.
+::: step 2. Match your design style
 
-**You know it worked when** each product has a method written.
+1. DTG or DTF: full colour is fine; keep the background transparent.
+2. Embroidery: redraw with max 4-6 colours, bold shapes, text at least about 0.25 inch (6 mm) high.
+3. Sublimation (mugs, polyester): use the full wrap area.
+
+**You know it worked when** each design has a note: 'OK as is' or 'needs simple version'.
 :::
 
-::: step 3. Check your designs against the method
-Note limits such as colours, detail and fabric types.
+::: step 3. Write the care line
 
-**You know it worked when** each design has a method that fits.
+1. Copy the care instructions from the product page (for example 'wash cold, inside out, no tumble dry').
+2. Save it for your listing description.
+
+**You know it worked when** you have one care line per product.
 :::
 
-::: step 4. Change designs that do not fit
-Simplify or choose another product.
+::: step 4. Compare two similar blanks
 
-**You know it worked when** every design has a fitting method.
+1. Pick two T-shirts with different methods or providers. Note price, method and production time.
+2. Choose the one that suits your design: detailed colourful = DTG on cotton; polyester or fleece = DTF.
+
+**You know it worked when** you chose one blank and know why.
 :::
 
 ## If something goes wrong
 
-- **Print looks dull:** check whether the method suits the fabric.
-- **Details are lost:** simplify the design.
-- **Cost rises with embroidery:** price it in.
+- **Design has thin lines and you chose embroidery:** use DTG or simplify the design.
+- **Method not shown:** ask the print company support or check the provider details tab.
+- **Polyester product with DTG:** choose DTF or sublimation instead.
+- **Print feels stiff on the sample:** that is common with DTF on large designs; reduce solid fill areas.
 
 ::: checklist Print methods
 

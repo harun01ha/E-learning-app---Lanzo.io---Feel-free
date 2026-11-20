@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free (an accountant may cost extra)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Etsy Help checked 2026-11-06. US: Etsy calculates, collects and remits sales tax on orders to buyers in 46 states plus DC and Puerto Rico (not Delaware, Montana, New Hampshire, Oregon on its list); sellers can't opt out; Shop Manager tax settings apply elsewhere. EU: Etsy charges VAT on physical orders dispatched from outside the EU to EU buyers at or under €150, and when a non-EU seller ships goods within the EU; EU sellers charge VAT themselves where obliged, with prices including VAT; €10,000 cross-border threshold and OSS. New EU charges on non-EU imports: €3 customs duty per item under €150 from 1 July 2026 and €2 handling fee per item from 1 November 2026. General information, not tax advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Etsy Help checked 2026-11-06. US: Etsy calculates, collects and remits sales tax on orders to buyers in 46 states plus DC and Puerto Rico (not Delaware, Montana, New Hampshire, Oregon on its list); sellers can't opt out; Shop Manager tax settings apply elsewhere. EU: Etsy charges VAT on physical orders dispatched from outside the EU to EU buyers at or under €150, and when a non-EU seller ships goods within the EU; EU sellers charge VAT themselves where obliged, with prices including VAT; €10,000 cross-border threshold and OSS. New EU charges on non-EU imports: €3 customs duty per item under €150 from 1 July 2026 and €2 handling fee per item from 1 November 2026. General information, not tax advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Help: How US state sales tax applies to Etsy orders",
@@ -67,41 +67,52 @@ This lesson is general information, not tax advice. Rules change and depend on y
 
 ## Do it, step by step
 
-::: step 1. Write your situation
-Write where you live, where your items ship from and whether you sell to the EU.
+::: step 1. Check your US tax settings
 
-**You know it worked when** three lines are written.
+1. In **Shop Manager**, **Settings**, **Delivery settings** or **Tax settings** (Sales tax), check that you have no extra state rates added unless you are registered.
+2. Note that Etsy collects for most states automatically.
+
+**You know it worked when** your tax settings show no rates you are not registered for.
 :::
 
-::: step 2. Find your EU row
-Match your situation to a row in the VAT table. Write which one applies to you.
+::: step 2. Find your EU situation
 
-**You know it worked when** you named one row or "no EU sales yet".
+1. Use the EU VAT table: ships from outside the EU, from inside the EU, or you are EU based.
+2. Write your row in your business notes.
+
+**You know it worked when** you know who handles VAT for your sales.
 :::
 
-::: step 3. Download the statement
-In Shop Manager open Finances, Monthly statements, and download the latest.
+::: step 3. If EU based, set VAT
 
-**You know it worked when** a PDF is saved in a folder named by month.
+1. In **Settings**, **Info and appearance** or **Legal and tax info**, add your VAT number if registered.
+2. Make sure your prices include VAT if you must charge it.
+
+**You know it worked when** your VAT setup matches your situation.
 :::
 
-::: step 4. Create a records folder
-Make a folder with subfolders: Etsy statements, print company invoices, profit sheet. Save the first files.
+::: step 4. Download statements monthly
 
-**You know it worked when** the folder has files for this month.
+1. Go to **Finances**, **Monthly statements** and download the CSV each month.
+2. Keep them in a folder for your accountant.
+
+**You know it worked when** this month's statement is saved.
 :::
 
-::: step 5. Write one accountant question
-Write one question about your situation.
+::: step 5. Ask an accountant once
 
-**You know it worked when** your question is saved for your accountant.
+1. Send your situation row and a statement to a local accountant and ask what you must report.
+2. Write the answer in your notes.
+
+**You know it worked when** you have a written answer.
 :::
 
 ## If something goes wrong
 
-- **Unsure about VAT:** ask an accountant before you register or sell more.
-- **A tax appears at checkout you did not add:** that is Etsy collecting it.
-- **Duty changes for imports:** read the current notice on Etsy.
+- **Buyer charged tax twice:** check you did not add a state rate Etsy already collects.
+- **EU buyer complains about import VAT:** check your provider ships from the EU or that Etsy charged VAT at checkout.
+- **Not sure if you must register:** ask before passing your country's threshold.
+- **Statement does not match orders:** check refunds and fees on the statement.
 
 ::: checklist My taxes
 

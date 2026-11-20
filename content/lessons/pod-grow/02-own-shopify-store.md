@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Shopify Basic from $29 a month (yearly) or $39 (monthly), US prices, plus a domain (checked 2026-10-26)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Shopify US prices checked on shopify.com/pricing on 2026-10-26 for the dropshipping route; offers change. Printify and Printful both integrate with Shopify (their stores pages list it). The 'when to open' rules are this course's guidelines. The store-building lessons referred to are in this app's Shopify dropshipping route.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Shopify US prices checked on shopify.com/pricing on 2026-10-26 for the dropshipping route; offers change. Printify and Printful both integrate with Shopify (their stores pages list it). The 'when to open' rules are this course's guidelines. The store-building lessons referred to are in this app's Shopify dropshipping route. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: Shopify pricing,
@@ -46,29 +46,44 @@ If none or one is true, put the money into more designs on Etsy for now.
 
 ## Do it, step by step
 
-::: step 1. Compare Etsy and Shopify
-Table.
+::: step 1. Check the four signs
 
-**You know it worked when** done.
+1. Tick each: 3 months steady Etsy sales, a following outside Etsy, ready to pay for ads, a brand people search.
+2. Count the ticks.
+
+**You know it worked when** you have a number from 0 to 4.
 :::
 
-::: step 2. Decide
-Fit.
+::: step 2. Write the monthly costs
 
-**You know it worked when** written.
+1. Shopify plan (from $29 a month yearly, US), domain about $15 a year, apps, ad budget.
+2. Example: $29 + $1 + $10 apps + $150 ads = $190 a month.
+
+**You know it worked when** you know your monthly cost.
 :::
 
-::: step 3. Plan setup
-Steps.
+::: step 3. Work out sales needed
 
-**You know it worked when** plan.
+1. Monthly cost / profit per order = orders needed. Example: $190 / $8 = 24 orders a month.
+2. Compare with your current Etsy orders.
+
+**You know it worked when** you know how many store orders cover costs.
+:::
+
+::: step 4. Decide now or later
+
+1. Two or more ticks and a realistic order target: start a 3-day free trial and connect Printify or Printful.
+2. Otherwise write a date to check again in 3 months.
+
+**You know it worked when** your decision and date are written.
 :::
 
 ## If something goes wrong
 
-- **Costs:** count.
-- **Traffic:** needs marketing.
-- **Keep Etsy.**
+- **Store gets no visitors:** a store needs traffic you bring; start ads or social first.
+- **Costs too high:** stay on Etsy and add designs.
+- **Products do not sync:** reconnect the print company app in Shopify.
+- **Unsure about legal pages:** use Shopify's policy templates and edit them.
 
 ::: callout warning
 A store with no visitors earns nothing but still costs money every month. Plan how you'll get your first 100 visitors before you pay for a plan.

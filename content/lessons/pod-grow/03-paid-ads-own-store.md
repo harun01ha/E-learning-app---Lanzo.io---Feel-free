@@ -3,12 +3,12 @@ slug: pod-paid-ads-own-store
 title: Paid ads for your own store
 summary: What's different about paid ads for print on demand, how to work out the most you can pay for a sale, and which lessons to follow for Meta, TikTok and Google ads.
 outcome: You know your break-even cost per sale for your best product and which ad platform you'd test first.
-estMinutes: 35
+estMinutes: 40
 difficulty: medium
 estCostText: "Your test budget (decide it with the stop rules; example figures only)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "The break-even method and the one-platform-first rule are this course's guidelines, also used in the dropshipping route's paid ads phase. Example figures are made up for illustration. Ad platform setup and policies are covered in the dropshipping route's lessons with their own checks.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "The break-even method and the one-platform-first rule are this course's guidelines, also used in the dropshipping route's paid ads phase. Example figures are made up for illustration. Ad platform setup and policies are covered in the dropshipping route's lessons with their own checks. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Printful: How to start a print-on-demand business",
@@ -62,29 +62,44 @@ Don't start ads on several platforms at once with a small budget. You'll get too
 
 ## Do it, step by step
 
-::: step 1. Calculate the most you can pay per sale
-Profit.
+::: step 1. Calculate your break-even cost per sale
 
-**You know it worked when** number.
+1. Use the example table with your own numbers: price, print cost, card fees, problem allowance.
+2. Write the result: for example $11.84.
+
+**You know it worked when** you know the most you can pay for one sale.
 :::
 
-::: step 2. Pick one platform
-One.
+::: step 2. Raise order value
 
-**You know it worked when** chosen.
+1. Add a bundle (two mugs) or free shipping over a threshold.
+2. Recalculate break-even with the higher order value.
+
+**You know it worked when** your break-even number is higher than before.
 :::
 
-::: step 3. Run a small test
-Cap.
+::: step 3. Pick one platform
 
-**You know it worked when** ran.
+1. Meta for clear groups of people, Pinterest for gifts and decor, TikTok for visual trends.
+2. Write why you chose it.
+
+**You know it worked when** one platform is chosen with a reason.
+:::
+
+::: step 4. Set a test budget
+
+1. Budget = 3 x break-even cost per sale per ad set. Example: $36 to test one product.
+2. Stop an ad set that spends this without a sale.
+
+**You know it worked when** you have a written test budget and stop rule.
 :::
 
 ## If something goes wrong
 
-- **No sales:** stop.
-- **Rules:** follow.
-- **Only spend what you can lose.**
+- **Cost per sale above break-even:** change the creative or product before spending more.
+- **Pixel not tracking:** check the Shopify sales channel connection.
+- **Clicks but no sales:** check the product page, price and shipping time.
+- **Ad rejected:** remove claims and check the platform's ad rules.
 
 ::: checklist Ads plan
 

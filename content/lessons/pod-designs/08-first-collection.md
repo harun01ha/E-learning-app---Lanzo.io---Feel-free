@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Collection size of 10 is this course's guideline. Printful's 2026 guide recommends starting with a small cohesive range.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Collection size of 10 is this course's guideline. Printful's 2026 guide recommends starting with a small cohesive range. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Printful: How to start a print-on-demand business (2026)",
@@ -20,6 +20,13 @@ sources:
 ::: why
 One design tells you almost nothing; you can't tell bad luck from a bad idea. Ten designs in one niche start to show a pattern: which phrases get views, which products get favourites. That pattern is what you'll grow from.
 :::
+
+## Before you start
+
+- Your 20 briefs
+- Canva
+- Your licence log
+- Printify or Printful with your chosen blanks
 
 ## What "a collection" means
 
@@ -39,47 +46,52 @@ Pick 10 of your 20 briefs. Mix them like this (our course guideline):
 
 ## Do it, step by step
 
-::: step 1. Pick 10 of your 20 briefs
-Choose ten for one niche with a mix of products and styles as the lesson guideline says.
+::: step 1. Pick your 10
 
-**You know it worked when** ten briefs are marked.
+1. From your 20 briefs choose 5 strongest, 3 variations of the top 2, and 2 new angles.
+2. Write them in a 'Collection 1' tab.
+
+**You know it worked when** 10 designs are listed with their type.
 :::
 
-::: step 2. Make a shared style
-Choose two fonts and a small colour palette for the whole set.
+::: step 2. Set a shared style
 
-**You know it worked when** the style is written on one page.
+1. Choose 2 fonts and 3 colours for the whole collection.
+2. In Canva save them in **Brand kit** (or note them).
+
+**You know it worked when** all designs will use the same fonts and colours.
 :::
 
-::: step 3. Design in a time box
-Make all ten in two evenings. Do not aim for perfect.
+::: step 3. Make the 10 designs
 
-**You know it worked when** ten designs are exported as PNGs.
+1. Duplicate your first design in Canva and change the text to save time.
+2. Export each at the print size as transparent PNG, light and dark version if needed.
+
+**You know it worked when** 10 (or 20 with colour versions) PNGs are in your folder.
 :::
 
-::: step 4. Run the design quality check
-For each design tick every line of the checklist.
+::: step 4. Run the final check
 
-**You know it worked when** all boxes are ticked for each.
+1. For each: phone test, licence logged, no brands, print size correct, AI line if used.
+2. Fix anything that fails.
+
+**You know it worked when** all 10 pass every check.
 :::
 
-::: step 5. Create mockups
-Make at least three honest mockups per design.
+::: step 5. Make the mockups
 
-**You know it worked when** a folder holds 30 mockups.
-:::
+1. Upload each design to your 2-3 products and make 3 mockups each.
+2. Keep them in folders per design.
 
-::: step 6. Rank your guess
-Write which design you expect to do best.
-
-**You know it worked when** your guess is saved for later comparison.
+**You know it worked when** every design has its mockups ready to list.
 :::
 
 ## If something goes wrong
 
-- **You are stuck on one design:** skip it and move on.
-- **Collection looks mixed:** align fonts and colours.
-- **Tempted to wait for 50:** start with ten.
+- **Running out of time:** do 5 now and 5 next week; 5 listed beats 10 unfinished.
+- **All designs look the same:** make the 2 'new angle' designs really different.
+- **One design fails the licence check:** replace it with a backup brief.
+- **Mockups take too long:** use one mockup template for all designs.
 
 ::: checklist Design quality check
 

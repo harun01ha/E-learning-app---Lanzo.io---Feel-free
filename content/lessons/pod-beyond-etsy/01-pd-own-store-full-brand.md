@@ -3,12 +3,12 @@ slug: pd-own-store-full-brand
 title: Your own store with a full brand
 summary: Build your own Shopify store for your print-on-demand brand, with your own customer list, branding and pricing.
 outcome: You have a plan for your own store with brand, products, connection to your print provider and a traffic source.
-estMinutes: 50
+estMinutes: 45
 difficulty: medium
 estCostText: Shopify plan plus apps [verify]
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Shopify pricing per shopify.com/pricing. Print providers connect to Shopify through apps. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Shopify pricing per shopify.com/pricing. Print providers connect to Shopify through apps. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Shopify pricing",
@@ -46,32 +46,44 @@ Etsy brings buyers but owns the relationship. Your own store lets you build a re
 
 Keep Etsy as a source of buyers. Use the store for brand fans, bundles and email. Keep prices similar, so buyers don't feel tricked.
 
-::: step Decide if you meet the "when it makes sense" signs
+## Do it, step by step
+
+::: step 1. Check the 'when it makes sense' signs
+
+1. Tick: winners with steady Etsy sales, a following or email list, the wish for a brand beyond one marketplace.
+2. Need at least 2 ticks. Write your answer at the top of a 'Own store' document.
+
+**You know it worked when** you have a yes or not-yet with reasons.
 :::
 
-::: step Write the set-up plan
+::: step 2. Write the set-up plan
 
-**You know it worked when** you wrote yes or not yet next to each sign with your numbers.
+1. Fill the set-up table with your choices: Shopify plan, free theme (for example Dawn), brand colours, your top 5-10 Etsy winners.
+2. In Shopify go to **Apps**, install the Printify or Printful app, and push your winners to the store.
+3. Add policies under **Settings**, **Policies** (refund, shipping, privacy) using the shared customer phase.
+
+**You know it worked when** the plan lists store, products, policies, email and traffic.
 :::
 
-::: step Pick your traffic source for the first 90 days
+::: step 3. Set similar prices
+
+1. Use the same price as Etsy or slightly lower (no Etsy fees), never much lower; Etsy buyers should not feel tricked.
+2. Example: Etsy $26, store $24 with free shipping over $40.
+
+**You know it worked when** your store price list is written.
+:::
+
+::: step 4. Pick your traffic source for the first 90 days
+
+1. Choose one: Pinterest, short videos, or small ads.
+2. Write a weekly target, for example 10 pins a week or 3 videos a week, and a 90-day review date.
+
+**You know it worked when** one source, a weekly target and a review date are written.
 :::
 
 ## If something goes wrong
 
 - **Not enough sales on Etsy yet:** wait.
-- **Traffic stays low:** use a single source for 90 days.
+- **Traffic stays low:** stick to a single source for 90 days.
 - **Taxes and policies unclear:** use the earlier phases.
-
-::: checklist Own store
-
-- Decision made
-- Set-up plan written
-- Traffic source chosen
-  :::
-
-::: assignment note My store plan
-Write your decision, the first products and your main traffic source.
-
-**You know it worked when** one traffic source and a 90-day goal are written.
-:::
+- **Products not syncing:** reconnect the print app in Shopify.

@@ -3,12 +3,12 @@ slug: pod-when-an-order-comes-in
 title: What happens when an order comes in
 summary: How an Etsy order travels to your print company and back, which approval setting to choose, and what to check on your first orders.
 outcome: Your order approval setting is chosen on purpose and you've checked your first order from Etsy to tracking.
-estMinutes: 45
+estMinutes: 30
 difficulty: easy
 estCostText: Free (each order is charged by your print company when it goes to production)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Printify Help and Printful Help (checked 2026-11-06): orders from integrated sales channels import automatically; order approval can be manual, automatic after 1 hour, automatic after 24 hours (the default) or at a set time each day; you're charged only when the order goes to production; tracking is sent back to the sales channel automatically when the order is ready to ship, and the customer gets a shipping email. Exact screens differ between the two companies. Choosing manual or 1-hour approval for the first orders is this course's suggestion.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Printify Help and Printful Help (checked 2026-11-06): orders from integrated sales channels import automatically; order approval can be manual, automatic after 1 hour, automatic after 24 hours (the default) or at a set time each day; you're charged only when the order goes to production; tracking is sent back to the sales channel automatically when the order is ready to ship, and the customer gets a shipping email. Exact screens differ between the two companies. Choosing manual or 1-hour approval for the first orders is this course's suggestion. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Printify Help: Store details and order approval settings",
@@ -66,23 +66,44 @@ The 24-hour default uses one day of your processing time. If your Etsy processin
 
 ## Check your first order
 
-::: step Compare the order
-In your print company's dashboard, open the order and check: right product, colour, size, design and shipping address.
+::: step 1. Choose your approval setting
 
-**You know it worked when** the Etsy order and the print company order match in design, size and address.
+1. Printify: **Settings**, **Order settings** (or **Manage stores**, your store, **Order approval**). Printful: **Settings**, **Stores**, your store, **Order import**.
+2. Choose **Manual** for your first orders, then a 1-hour delay later.
+
+**You know it worked when** your setting is saved on purpose.
 :::
 
-::: step Make sure your card works
-If payment fails, the order waits. Check that your card or balance has enough money.
+::: step 2. Make sure your card works
 
-**You know it worked when** the print company shows a working payment method.
+1. Add a card or balance under **Billing** or **Wallet**.
+2. Check that it has enough money for 5 orders.
+
+**You know it worked when** billing shows a working payment method.
 :::
 
-::: step Follow it to the end
-When it ships, open the order on Etsy and check that the tracking number is there and the order is marked as shipped.
+::: step 3. Compare the order
 
-**You know it worked when** tracking shows delivered and the buyer has the item.
+1. When an order arrives, open it in Etsy and in the print company. Check product, size, colour, address.
+2. Approve it if all match.
+
+**You know it worked when** both sides match and the order is approved.
 :::
+
+::: step 4. Follow it to the end
+
+1. Check after 2-3 days that the status changed to in production, then shipped.
+2. Check the tracking shows in Etsy.
+
+**You know it worked when** the buyer has tracking and the order is shipped.
+:::
+
+## If something goes wrong
+
+- **Order did not reach the print company:** check the shop connection.
+- **Payment fails:** update the card.
+- **Wrong address:** contact the buyer before printing.
+- **Order stuck in production:** contact support with the order number.
 
 ::: callout tip
 Send the buyer a short message when you see the order: "Thank you! Your T-shirt is being printed for you and should ship in about 3 days." It costs nothing and buyers love it.
@@ -91,12 +112,6 @@ Send the buyer a short message when you see the order: "Thank you! Your T-shirt 
 ::: callout mistake
 Don't change a product or design in your print company while orders are waiting. Check that the change doesn't affect orders already placed.
 :::
-
-## If something goes wrong
-
-- **Order did not reach the print company:** check the shop connection.
-- **Payment fails:** update the card.
-- **Wrong address:** contact the buyer before printing.
 
 ::: checklist First order
 

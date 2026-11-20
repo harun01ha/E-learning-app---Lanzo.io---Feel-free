@@ -3,12 +3,12 @@ slug: pd-bulk-orders-teams-events
 title: Bulk orders for teams and events
 summary: Sell custom bulk orders for teams, events, families and companies with clear quotes, proofs and timelines.
 outcome: You have a bulk order quote template, a proof process and a minimum order rule.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Bulk discounts and production limits per print provider; check before quoting. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Bulk discounts and production limits per print provider; check before quoting. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -42,12 +42,38 @@ One bulk order for a family reunion, a sports team or a small company can equal 
 - Different addresses for each person means many shipments; quote shipping for each.
 - Sizes are the most common mistake; ask for a size list in writing.
 
-::: step Write your quote template and minimum order
+## Do it, step by step
+
+::: step 1. Write your quote template
+
+1. Copy the quote table into a document with blanks to fill: products, design, quantity, price, proof, timeline, payment.
+2. Set your minimum order, for example 10 items.
+
+**You know it worked when** your quote template is saved.
 :::
 
-::: step Add "custom and bulk orders welcome" to your shop
+::: step 2. Price with a bulk discount
 
-**You know it worked when** a quote template and a minimum order exist.
+1. Use your profit sheet. Example: tee normally $24, bulk 10+ at $20; cost $12 = $8 profit each.
+2. Ask your print company support for bulk prices.
+
+**You know it worked when** you have a bulk price per product.
+:::
+
+::: step 3. Set the proof process
+
+1. Send a mockup and get written approval of design, sizes and spelling.
+2. Take full payment before printing using an Etsy custom order listing.
+
+**You know it worked when** your process has approval before payment and printing.
+:::
+
+::: step 4. Add 'custom and bulk orders welcome'
+
+1. Add it to your shop announcement and About section.
+2. Save a reply asking the template questions.
+
+**You know it worked when** your shop invites bulk requests.
 :::
 
 ## If something goes wrong
@@ -55,6 +81,7 @@ One bulk order for a family reunion, a sports team or a small company can equal 
 - **Print company has no bulk price:** ask support.
 - **Deadline tight:** quote extra time.
 - **Design needs approval:** send a proof first.
+- **Many addresses:** quote shipping for each.
 
 ::: checklist Bulk orders
 

@@ -3,12 +3,12 @@ slug: pd-refresh-titles-tags
 title: Refreshing titles and tags
 summary: Update titles, tags and photos of listings that get few visits, using real search terms from Etsy Stats.
 outcome: Your 10 weakest listings with potential have new titles, tags or photos, and you measure the result.
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Tag limits and title guidance per Etsy Help and Seller Handbook. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Tag limits and title guidance per Etsy Help and Seller Handbook. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Help: How to Use Tags to Get Found in Search",
@@ -43,15 +43,38 @@ Many good designs fail because buyers never see them. A listing with weak titles
 
 Change only a few listings at a time. Compare visits and orders 30 days before and after.
 
-::: step Pick 10 listings with low visits but a good design
+## Do it, step by step
+
+::: step 1. Pick 10 listings with low visits but a good design
+
+1. From your winners tab choose 10 'hidden gems' or low-visit listings you still believe in.
+2. Write their current visits and orders for the last 30 days.
+
+**You know it worked when** 10 listings have 'before' numbers.
 :::
 
-::: step Update titles, tags and first photo
+::: step 2. Find the right words
 
-**You know it worked when** ten listings are chosen with their current stats.
+1. Copy your Stats search terms, Etsy autocomplete suggestions and words from reviews.
+2. Pick one new main phrase per listing.
+
+**You know it worked when** each listing has a new main phrase.
 :::
 
-::: step Log the date and measure after 30 days
+::: step 3. Update titles, tags and first photo
+
+1. Edit the title with the main phrase first, fill all 13 tags, change the first photo if it is unclear.
+2. Set attributes: colour, occasion, recipient.
+
+**You know it worked when** all 10 listings are updated.
+:::
+
+::: step 4. Log the date and measure after 30 days
+
+1. Write the change date and set a 30-day reminder.
+2. Compare visits and orders before and after.
+
+**You know it worked when** you have before and after numbers.
 :::
 
 ## If something goes wrong
@@ -59,16 +82,4 @@ Change only a few listings at a time. Compare visits and orders 30 days before a
 - **Visits unchanged after 30 days:** try a different main phrase.
 - **Too many changes at once:** change a few at a time.
 - **Title reads stuffed:** cut it back.
-
-::: checklist Refresh
-
-- 10 listings updated
-- Changes logged
-- Results measured after 30 days
-  :::
-
-::: assignment note My refresh
-Write total visits for the 10 listings before and after.
-
-**You know it worked when** a log has the date and the visits at the time.
-:::
+- **Visits went down:** go back to the old title.

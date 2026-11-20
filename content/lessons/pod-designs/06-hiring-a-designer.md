@@ -3,12 +3,12 @@ slug: pod-hiring-a-designer
 title: Hiring a designer without trouble
 summary: When paying a designer makes sense, how to brief them, and how to make sure you get full rights and real original work.
 outcome: You can write a clear design brief and know which rights to ask for if you hire someone.
-estMinutes: 60
+estMinutes: 35
 difficulty: easy
 estCostText: Optional; you set the budget
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Printify and Printful 2026 guides name Fiverr, Upwork and Behance for finding designers. No prices given on purpose; rates vary widely. Rights advice is general information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Printify and Printful 2026 guides name Fiverr, Upwork and Behance for finding designers. No prices given on purpose; rates vary widely. Rights advice is general information, not legal advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Printify: How to start a print-on-demand business (2026)",
@@ -42,47 +42,52 @@ Marketplaces like **Fiverr** and **Upwork** and portfolio sites like **Behance**
 
 ## Do it, step by step
 
-::: step 1. Decide if it is worth it
-Check the three cases in the lesson. If unsure, do text designs yourself first.
+::: step 1. Decide if you need one
 
-**You know it worked when** you wrote yes or not yet.
+1. Hire only if the idea needs illustration, you want a few stronger designs, or you will reuse the art.
+2. Set a budget: for example $30-60 per illustration for a first test.
+
+**You know it worked when** you have a reason and a budget written.
 :::
 
-::: step 2. Write the brief
-Use the checklist: phrase, buyer, feeling, product size, colours, file type, style references.
+::: step 2. Find 3 designers
 
-**You know it worked when** the brief fits on one page.
+1. On Fiverr search 't-shirt illustration' and filter by budget and rating 4.8+. On Upwork post a small fixed-price job.
+2. Open each portfolio and pick 3 with the style you want.
+
+**You know it worked when** you have a shortlist of 3 designers.
 :::
 
-::: step 3. Find 2 or 3 designers
-On Fiverr, Upwork or Behance look at past work in your style and read reviews.
+::: step 3. Write a clear brief
 
-**You know it worked when** three names are shortlisted.
+1. Include: phrase, buyer, product, style words, colours, file specs (PNG, transparent, 4500 x 5400 px, 300 DPI), deadline, number of revisions.
+2. Add 2-3 references for style only, never another seller's design to copy.
+
+**You know it worked when** your brief fits on one page with file specs.
 :::
 
-::: step 4. Ask the three questions
-Message each: commercial rights in writing, original work with or without AI or stock, source files.
+::: step 4. Ask for the rights in writing
 
-**You know it worked when** each answer is saved.
+1. Ask: 'Do I get full commercial rights to sell this design on print-on-demand products, without limits?'
+2. On Fiverr check the gig includes **Commercial use**; on Upwork the contract terms.
+
+**You know it worked when** you have a written yes to commercial rights.
 :::
 
-::: step 5. Order a paid test
-Pay for one design from each through the platform.
+::: step 5. Check and save the delivery
 
-**You know it worked when** three test designs arrive.
-:::
+1. Check the file size, transparency and that fonts and graphics are licensed.
+2. Save the chat, invoice and rights note in your licence log.
 
-::: step 6. Check the deliveries
-Run a reverse image search with Google Lens on each file.
-
-**You know it worked when** no design is copied.
+**You know it worked when** files meet your specs and proof is saved.
 :::
 
 ## If something goes wrong
 
-- **Price too good to be true:** the work may be copied. Check it.
-- **Designer refuses rights in writing:** do not pay.
-- **Style is off:** send one round of notes.
+- **Designer delivers something that looks copied:** do not use it; ask for a new design or a refund.
+- **File is low resolution:** ask for the source file or a larger export.
+- **Rights not included:** pay the commercial use add-on or choose another designer.
+- **Endless revisions:** stick to the number in the brief.
 
 ::: checklist My brief includes
 

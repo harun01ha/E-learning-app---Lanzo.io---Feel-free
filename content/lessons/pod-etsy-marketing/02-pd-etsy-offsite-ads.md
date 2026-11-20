@@ -3,12 +3,12 @@ slug: pd-etsy-offsite-ads
 title: Etsy Offsite Ads explained
 summary: Understand how Etsy advertises your listings outside Etsy, what the fee is, and how to include it in your prices.
 outcome: Your prices cover the Offsite Ads fee, and you know whether your shop can opt out.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: A fee on sales from Offsite Ads (percentage depends on shop sales) [verify]
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Offsite Ads fee: shops above a yearly sales threshold must take part and pay a lower percentage; smaller shops can opt out. Check current percentages and thresholds in Etsy fees help. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Offsite Ads fee: shops above a yearly sales threshold must take part and pay a lower percentage; smaller shops can opt out. Check current percentages and thresholds in Etsy fees help. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy Help: Fees and taxes for selling on Etsy",
@@ -45,29 +45,44 @@ If the second is near zero, raise the price, lower costs or (if allowed) opt out
 
 ## Do it, step by step
 
-::: step 1. Read how it works
-Etsy.
+::: step 1. Find your Offsite Ads status
 
-**You know it worked when** read.
+1. In **Shop Manager** open **Marketing**, **Offsite Ads** (or **Settings**, **Offsite Ads**).
+2. Note whether you can opt out and the fee rate shown (smaller shops pay a higher rate than shops above the yearly sales threshold).
+
+**You know it worked when** you know your status and fee rate.
 :::
 
-::: step 2. Price for it
-Margin.
+::: step 2. Add the fee to your profit sheet
 
-**You know it worked when** checked.
+1. Add a line 'Offsite Ads fee' = price x fee rate. Example: $24 x 15% = $3.60.
+2. Compute profit on a normal sale and on an Offsite Ads sale.
+
+**You know it worked when** both profit numbers are in the sheet.
 :::
 
-::: step 3. Decide opt in or out
-If eligible.
+::: step 3. Decide in or out
 
-**You know it worked when** decided.
+1. If profit with the fee is near zero and you can opt out, consider opting out or raising the price.
+2. If margins are healthy, stay in for extra sales.
+
+**You know it worked when** your decision is written with the numbers.
+:::
+
+::: step 4. Change the setting if needed
+
+1. Click **Opt out** (only if allowed) or keep it on.
+2. Check monthly how many sales came from Offsite Ads in your statement.
+
+**You know it worked when** the setting matches your decision.
 :::
 
 ## If something goes wrong
 
-- **Not eligible:** skip.
-- **Fee rises:** recheck.
-- **Check current rules.**
+- **Cannot opt out:** your shop passed the yearly threshold; price with the lower fee included.
+- **Fee looks higher than expected:** the fee has a maximum per order; check your statement lines.
+- **Sales dropped after opting out:** compare 30 days before and after before changing again.
+- **Fee on a returned order:** check Etsy's refund rules on the statement.
 
 ::: checklist Offsite Ads
 

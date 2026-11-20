@@ -3,12 +3,12 @@ slug: pd-designers-at-scale
 title: Working with designers at scale
 summary: Hire freelance designers with clear briefs, fair pay and full rights, so your catalogue grows faster than your own hours.
 outcome: You have a design brief template, a rights agreement and one test design from a freelancer.
-estMinutes: 50
+estMinutes: 40
 difficulty: medium
 estCostText: Freelance design fees vary, often per design [verify]
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Etsy requires production partners and design help to be disclosed according to its creativity standards. Not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Etsy requires production partners and design help to be disclosed according to its creativity standards. Not legal advice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy: Creativity standards",
@@ -47,21 +47,38 @@ Your hours limit how many designs you make. A good freelance designer can double
 
 Pay for one test design from 2 or 3 designers. Choose by quality, speed and how well they followed the brief.
 
-::: step Write your brief template
+## Do it, step by step
+
+::: step 1. Write your brief template
+
+1. Copy the brief table into a document: concept, buyer, style references, must avoid, files, deadline and price.
+2. Add your file specs from your print company.
+
+**You know it worked when** your brief template is saved.
 :::
 
-::: step Write the rights clause
+::: step 2. Write the rights clause
 
-**You know it worked when** the brief template fits on one page.
+1. Write: 'The designer transfers all rights for commercial use on products, confirms the work is original with licensed fonts and graphics, and will not reuse it.'
+2. Ask the designer to agree in writing in the platform chat or contract.
+
+**You know it worked when** the clause is ready to paste.
 :::
 
-::: step Order paid test designs
+::: step 3. Order paid test designs
+
+1. Send the same brief to 2-3 designers on Fiverr or Upwork, with a fee of for example $25-40 each.
+2. Score each on quality, speed and following the brief.
+
+**You know it worked when** you have 2-3 test designs and scores.
 :::
 
-::: callout warning
-Check every delivered design for copied elements (reverse image search). You are responsible for what you sell.
+::: step 4. Choose and set a routine
 
-**You know it worked when** two or three test designs arrive and are compared.
+1. Pick the best designer and agree a weekly or monthly number of designs.
+2. Log every delivery and rights proof in your licence log.
+
+**You know it worked when** one designer is chosen and logged.
 :::
 
 ## If something goes wrong
@@ -69,6 +86,7 @@ Check every delivered design for copied elements (reverse image search). You are
 - **Designer copies a design:** reject and ask for a new one.
 - **Rights unclear:** do not pay.
 - **Slow turnaround:** ask for a date upfront.
+- **File specs wrong:** send the specs again and ask for a re-export.
 
 ::: checklist Designers
 

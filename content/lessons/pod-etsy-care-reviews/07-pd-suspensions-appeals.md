@@ -3,12 +3,12 @@ slug: pd-suspensions-appeals
 title: Suspensions and how to appeal
 summary: Understand why Etsy shops get suspended or have payments held, and how to respond calmly and completely.
 outcome: You know the main suspension causes, how to check your shop's risk and how to write an appeal.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Causes and processes per Etsy Seller Policy and Creativity Standards; outcomes are Etsy's decision. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Causes and processes per Etsy Seller Policy and Creativity Standards; outcomes are Etsy's decision. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Etsy: Seller Policy",
@@ -48,12 +48,38 @@ Etsy may hold part of your funds as a reserve, for example for new shops or afte
 4. Attach proof (removed listings, new processes).
 5. Be polite and short. Wait for the answer.
 
-::: step Check your production partners are listed
+## Do it, step by step
+
+::: step 1. Check your production partners are listed
+
+1. In **Settings**, **Production partners** check your print providers are listed.
+2. Check each listing has the partner selected.
+
+**You know it worked when** every listing shows a production partner.
 :::
 
-::: step Write a one-page "if suspended" plan
+::: step 2. Check your risk
 
-**You know it worked when** all partners are listed in Shop Manager.
+1. Look at IP complaints, cases, late shipping and payment account notices.
+2. Fix any cause in the table.
+
+**You know it worked when** your risk list is clear or has actions.
+:::
+
+::: step 3. Write a one-page 'if suspended' plan
+
+1. Steps: read the email, reply only through the official channel, explain what happened, why, what you changed, how you prevent it.
+2. List where your proof is stored.
+
+**You know it worked when** your plan fits on one page.
+:::
+
+::: step 4. Prepare for payment reserves
+
+1. Keep one month of costs in cash for slower payouts.
+2. Write it in your cash plan.
+
+**You know it worked when** you have a cash buffer target.
 :::
 
 ## If something goes wrong
@@ -61,6 +87,7 @@ Etsy may hold part of your funds as a reserve, for example for new shops or afte
 - **Suspended:** follow your plan and appeal once with clear evidence.
 - **Payment reserve:** read the reason and wait the stated time.
 - **Do not open a new shop:** it can make things worse.
+- **No reply from Etsy:** wait; do not send many messages.
 
 ::: checklist Suspension safety
 
