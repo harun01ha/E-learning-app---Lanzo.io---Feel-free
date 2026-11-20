@@ -3,12 +3,12 @@ slug: ugc-pitch-email
 title: Write a pitch email that gets replies
 summary: Write a short, personal pitch email that shows a brand what you'd make for them, and follow the basic email rules.
 outcome: You have a pitch email template and have sent your first ten personalised pitches.
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC CAN-SPAM guide: applies to business-to-business commercial email; accurate headers and honest subject; identify as an ad; valid postal address; clear opt-out honoured within 10 business days; penalties up to $53,088 per email. EU rules on unsolicited marketing email differ by country (general information). Example template is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "FTC CAN-SPAM guide: applies to business-to-business commercial email; accurate headers and honest subject; identify as an ad; valid postal address; clear opt-out honoured within 10 business days; penalties up to $53,088 per email. EU rules on unsolicited marketing email differ by country (general information). Example template is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "FTC: CAN-SPAM Act compliance guide for business",
@@ -74,29 +74,48 @@ Attaching large video files. Send links. Attachments can land in spam, and unkno
 
 ## Do it, step by step
 
-::: step 1. Use the template
-Copy the template.
+::: step 1. Set up the template
 
-**You know it worked when** a draft exists.
+1. Copy the example template from this lesson into a Gmail draft or a Google Doc called Pitch template.
+2. Keep it under 120 words: one line about them, one line about you, one video idea, your portfolio link and a simple question.
+3. Write a clear subject line, for example "Video idea for [product] ads".
+
+**You know it worked when** a pitch template under 120 words with a subject line is saved.
 :::
 
-::: step 2. Personalise
-Add one specific line.
+::: step 2. Personalise each pitch in 2 minutes
 
-**You know it worked when** it is personal.
+1. Open the brand's website and its latest ad or post (check the Meta Ad Library or TikTok).
+2. Write one specific line, for example "I saw your new lemon scent ad; I'd show the 10-second kitchen wipe test."
+3. Use the contact's first name and link the portfolio video closest to their product.
+
+**You know it worked when** each pitch has the contact's name, one specific line and a matching video.
 :::
 
 ::: step 3. Send ten
-Send to ten brands.
 
-**You know it worked when** ten are sent.
+1. Send 10 personalised pitches from your business email, one at a time (not BCC to many).
+2. Follow basic email rules: honest subject line, your real name, and stop if someone asks you to.
+3. Log each one in your tracker with the date.
+
+**You know it worked when** ten pitches are sent and logged with dates.
+:::
+
+::: step 4. Schedule the follow-ups
+
+1. In your tracker, add follow-up 1 for 4 to 5 working days later.
+2. Set a calendar reminder for those dates.
+3. Keep adding new brands so you send 10 to 20 new pitches each week.
+
+**You know it worked when** every pitch has a follow-up date in your tracker.
 :::
 
 ## If something goes wrong
 
-- **No replies:** shorten.
-- **Bounce:** check the address.
-- **Follow email rules.**
+- **No replies after 20 pitches:** improve the subject line, shorten the email and put your best video first.
+- **Emails bounce:** check the address on the brand's website or LinkedIn and try the contact form.
+- **Personalising takes too long:** set a 2-minute timer per brand; one specific line is enough.
+- **Landing in spam:** use one link only and send from a real business email address.
 
 ::: checklist My pitch email
 

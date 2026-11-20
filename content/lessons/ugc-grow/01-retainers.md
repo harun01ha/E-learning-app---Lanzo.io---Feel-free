@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Retainer structure and example prices are ours, labelled as examples. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Retainer structure and example prices are ours, labelled as examples. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -59,28 +59,47 @@ Pricing a retainer so low that it fills your month but pays less than your minim
 ## Do it, step by step
 
 ::: step 1. Pick a client
-Choose one with repeat work.
 
-**You know it worked when** chosen.
+1. Choose a client who has ordered at least twice and paid on time.
+2. Check they run ads regularly.
+3. Note how many videos they ordered.
+
+**You know it worked when** one retainer candidate is chosen.
 :::
 
 ::: step 2. Write the offer
-Use the example.
 
-**You know it worked when** written.
+1. Use the example: a set number of videos a month, hooks, delivery dates, price and 30 days' written notice to end.
+2. Price slightly under single orders.
+3. Write it as one page.
+
+**You know it worked when** a retainer offer is written.
 :::
 
-::: step 3. Pitch
-Send.
+::: step 3. Pitch it
 
-**You know it worked when** sent.
+1. Send the example pitch message.
+2. Mention their past results.
+3. Offer a start date.
+
+**You know it worked when** the offer is sent.
+:::
+
+::: step 4. Run it well
+
+1. Deliver on the same dates each month.
+2. Send a short monthly summary.
+3. Review after 3 months.
+
+**You know it worked when** a delivery calendar is set.
 :::
 
 ## If something goes wrong
 
-- **Declined:** offer smaller.
-- **Unclear scope:** write numbers.
-- **Not legal advice.**
+- **Client says no:** keep doing single jobs.
+- **Too much work:** set a monthly cap.
+- **Late payments:** pause until paid.
+- **Client wants to end:** respect the 30 days' notice.
 
 ::: checklist My retainer offer
 

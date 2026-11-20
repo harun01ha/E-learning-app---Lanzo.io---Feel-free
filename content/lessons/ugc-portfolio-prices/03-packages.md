@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Package examples and prices are our examples, checked against the student's minimum-rate method and the reported beginner range of about $150-$400 per video (JoinBrands, Aug 2026). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Package examples and prices are our examples, checked against the student's minimum-rate method and the reported beginner range of about $150-$400 per video (JoinBrands, Aug 2026). Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "JoinBrands: UGC creator rates (August 2026)",
@@ -68,29 +68,48 @@ Offering "unlimited revisions" to seem friendly. It's the fastest way to lose mo
 
 ## Do it, step by step
 
-::: step 1. List includes
-Videos, hooks and revisions.
+::: step 1. List what a package includes
 
-**You know it worked when** list exists.
+1. Write the 7 parts: number of videos and length, hooks per video, format, revisions, delivery time, usage rights, price.
+2. Check your minimum price per video from the basics phase (example: about $170).
+3. Use your own minimum.
+
+**You know it worked when** the 7 parts and your minimum are written.
 :::
 
 ::: step 2. Make three packages
-Name and price.
 
-**You know it worked when** three exist.
+1. Use the examples: Starter (1 video, 1 hook) $175, Test pack (3 videos, 3 hooks each) $495, B-roll pack (15 clips) $150.
+2. Adjust to your minimum.
+3. Make the middle package the obvious choice.
+
+**You know it worked when** three packages are written with prices.
 :::
 
-::: step 3. Check rules
-Follow the rules.
+::: step 3. Check the rules
 
-**You know it worked when** checked.
+1. Every package price stays above your minimum.
+2. Delivery time is realistic, for example 7 days after the product arrives.
+3. Usage is organic only; paid use is an add-on.
+
+**You know it worked when** each package passes the rules.
+:::
+
+::: step 4. Save them
+
+1. Save the packages in a doc.
+2. Add them to your rate card next.
+3. Review prices after 5 paid jobs.
+
+**You know it worked when** the packages doc is saved.
 :::
 
 ## If something goes wrong
 
-- **Prices too low:** raise.
-- **Too many options:** keep three.
-- **Check your costs.**
+- **Brand wants less:** offer the Starter.
+- **Price feels too high:** check your minimum; don't go below it.
+- **Delivery too tight:** add 2 days.
+- **Too many packages:** keep 3.
 
 ::: checklist My packages
 

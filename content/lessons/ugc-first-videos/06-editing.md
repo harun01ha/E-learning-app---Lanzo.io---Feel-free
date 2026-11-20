@@ -3,12 +3,12 @@ slug: ugc-editing-basics
 title: Editing a UGC video step by step
 summary: Turn your raw takes and B-roll into a tight 30-second video with a free editor, using a simple order you can repeat for every job.
 outcome: You have edited your first complete practice video, including three hook versions.
-estMinutes: 35
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Steps written for any free editor; menu names in CapCut and other apps change often, so we describe actions rather than exact buttons. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Steps written for any free editor; menu names in CapCut and other apps change often, so we describe actions rather than exact buttons. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "CapCut",
@@ -80,28 +80,47 @@ Changing the product's colour with a filter so it "looks nicer". The buyer recei
 ## Do it, step by step
 
 ::: step 1. Import clips
-Open CapCut and import.
 
-**You know it worked when** clips are in.
+1. Open CapCut, create a new project at 9:16 (1080 x 1920).
+2. Import your talking takes, B-roll and hook clips.
+3. Put talking takes on the main track in script order.
+
+**You know it worked when** the timeline holds all your clips in order.
 :::
 
-::: step 2. Follow the seven steps
-Cut, order, trim.
+::: step 2. Cut tight and cover with B-roll
 
-**You know it worked when** the video flows.
+1. Pick the best takes and remove pauses, breaths and repeated lines.
+2. Aim for the target length, often 15, 30 or 60 seconds.
+3. Put B-roll on the layer above, changing the picture every 2 to 4 seconds.
+
+**You know it worked when** the video hits its target length with B-roll covering the cuts.
 :::
 
-::: step 3. Export
-Export 1080p.
+::: step 3. Add text, captions and sound
 
-**You know it worked when** a file exists.
+1. Add on-screen text for the hook in the first 2 seconds.
+2. Add captions (next lesson) and check the sound levels.
+3. Skip effects that don't help, like heavy transitions.
+
+**You know it worked when** the hook text shows and the sound is clear.
+:::
+
+::: step 4. Make the hook versions
+
+1. Duplicate the finished project.
+2. In each copy, replace only the first 2 to 3 seconds with a different hook clip.
+3. Name them Hook1, Hook2, Hook3.
+
+**You know it worked when** three versions differ only in the first seconds.
 :::
 
 ## If something goes wrong
 
-- **Export fails:** restart.
-- **Too long:** cut.
-- **Save a project copy.**
+- **Video too long:** cut the second example or a repeated point.
+- **Jump cuts look odd:** cover them with B-roll.
+- **Pro items in CapCut:** remove them to avoid a watermark.
+- **Hook versions have different lengths:** trim so each is about the same.
 
 ::: checklist My edit
 

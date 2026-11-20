@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Builds on Retainers in Grow. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Builds on Retainers in Grow. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "JoinBrands: UGC creator rates",
@@ -38,28 +38,47 @@ Right after a brand says a video performed well, or orders a second time.
 ## Do it, step by step
 
 ::: step 1. Write the proposal
-Add videos per month, price and term.
 
-**You know it worked when** a proposal exists.
+1. Use the parts in this lesson: results so far, monthly plan (for example 6 videos, 3 hooks each, 1 iteration of a winner), usage, price, term.
+2. Price it a little under the one-off price.
+3. Keep it to one page.
+
+**You know it worked when** a one-page retainer proposal is written.
 :::
 
-::: step 2. Choose a client
-Pick one who liked your work.
+::: step 2. Choose the client
 
-**You know it worked when** one is chosen.
+1. Pick a brand that said a video performed well, or ordered a second time.
+2. Check they paid on time.
+3. Note their best video.
+
+**You know it worked when** one client is chosen.
 :::
 
 ::: step 3. Send it
-Send after a good delivery.
 
-**You know it worked when** the message is sent.
+1. Send the proposal right after good news, for example "Video 2 became your best ad".
+2. Offer a start date and a 3-month term, then monthly.
+3. Ask for a quick call.
+
+**You know it worked when** the proposal is sent.
+:::
+
+::: step 4. Follow up
+
+1. Follow up after 5 working days.
+2. Answer questions quickly.
+3. If no, keep doing single orders.
+
+**You know it worked when** a follow-up is scheduled.
 :::
 
 ## If something goes wrong
 
-- **Client declines:** offer a smaller package.
-- **Unclear scope:** write numbers.
-- **Not legal advice.**
+- **Brand wants a lower price:** reduce videos, not price per video.
+- **Brand wants no term:** offer monthly with 30 days' notice.
+- **Brand says not now:** check in after their next campaign.
+- **Too much work:** limit retainers to what you can deliver.
 
 ::: checklist Retainer
 

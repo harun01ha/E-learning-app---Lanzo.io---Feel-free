@@ -3,12 +3,12 @@ slug: build-brand-list
 title: Build a list of 50 brands
 summary: Find 50 brands in your niche that use creator videos, check they're a good fit, and find the right person to contact.
 outcome: You have a spreadsheet of 50 brands with a contact route for each.
-estMinutes: 35
+estMinutes: 60
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Research methods are general. Meta Ad Library is a free public tool. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Research methods are general. Meta Ad Library is a free public tool. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Meta Ad Library",
@@ -71,28 +71,47 @@ Listing 50 famous brands. Large brands mostly hire through agencies and big plat
 ## Do it, step by step
 
 ::: step 1. Create the sheet
-Add columns for brand, contact and status.
 
-**You know it worked when** a sheet exists.
+1. Create columns: brand, website, product, niche, social, contact name, email, notes.
+2. Add a column for status.
+3. Save it as Brand list.
+
+**You know it worked when** the sheet is ready.
 :::
 
 ::: step 2. Fill 50 brands
-Search and add.
 
-**You know it worked when** fifty rows exist.
+1. Find brands in your niche on TikTok, Instagram, Amazon and Shopify stores that already run ads.
+2. Use the Meta Ad Library to see which brands run video ads.
+3. Add 50 rows.
+
+**You know it worked when** 50 brands are listed.
 :::
 
 ::: step 3. Find contacts
-Add an email or page for each.
 
-**You know it worked when** most have contacts.
+1. Look for a marketing or partnerships email on the website, About or Contact page.
+2. Check LinkedIn for a marketing manager.
+3. Add the contact route for each brand.
+
+**You know it worked when** every brand has a contact route.
+:::
+
+::: step 4. Prioritise
+
+1. Mark the top 10 that fit best.
+2. Start pitching them first.
+3. Add 10 new brands each week.
+
+**You know it worked when** the top 10 are marked.
 :::
 
 ## If something goes wrong
 
-- **No contact found:** use DMs.
-- **Brands too big:** pick smaller ones.
-- **Use public emails only.**
+- **Can't find emails:** use the contact form or DM.
+- **Brand too big:** start with smaller brands.
+- **List runs out:** add brands from similar niches.
+- **Brand doesn't run ads:** lower priority.
 
 ::: checklist My brand list
 

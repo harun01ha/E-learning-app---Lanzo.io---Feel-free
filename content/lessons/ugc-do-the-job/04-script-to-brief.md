@@ -3,12 +3,12 @@ slug: ugc-script-to-brief
 title: Write a script to a brief and get it approved
 summary: Turn a brand's brief into scripts and hooks that hit every must-say, avoid every must-not-say, and get approved the first time.
 outcome: You can write a brief-matched script with hooks and send it for approval in a clear format.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Script format is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Script format is ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -56,29 +56,48 @@ Skipping script approval to save time, then reshooting because the brand wanted 
 
 ## Do it, step by step
 
-::: step 1. Write the script
-Follow the four parts.
+::: step 1. Write the script from the brief
 
-**You know it worked when** the script exists.
+1. Take the brief's key messages and audience and fit them into the 4 parts: hook, problem, solution, call to action.
+2. Write the required number of hooks, often 3.
+3. Keep to the length, for example 60 to 75 words for 30 seconds.
+
+**You know it worked when** a script with the right number of hooks fits the length.
 :::
 
 ::: step 2. Use the approval format
-Add hook, lines and shots.
 
-**You know it worked when** one document exists.
+1. Put the script in a simple table: time, words, what's on screen.
+2. List the hooks separately as Hook 1, 2, 3.
+3. Add a line: "Please approve or comment by [date]."
+
+**You know it worked when** the script is in a clear table with an approval date.
 :::
 
-::: step 3. Send
-Send for approval.
+::: step 3. Send for approval
 
-**You know it worked when** approved or noted.
+1. Send it as a Google Doc with comment access.
+2. Mention the approval deadline from your terms (for example 2 working days).
+3. Log the date sent.
+
+**You know it worked when** the brand has the script and the deadline.
+:::
+
+::: step 4. Handle a brand-written script
+
+1. If the brand sends its own script, read it aloud and time it.
+2. Suggest small changes so it sounds natural.
+3. Never add claims the brand hasn't approved.
+
+**You know it worked when** you know how to adapt a brand script.
 :::
 
 ## If something goes wrong
 
-- **Brand wants its own script:** follow it.
-- **Delays:** set a deadline.
-- **Do not film before approval.**
+- **Brand doesn't reply:** remind them after the deadline and note the delay moves delivery.
+- **Too many messages in the brief:** pick the main one and ask which matters most.
+- **Script too long:** cut to one problem and one proof.
+- **Claims you can't show:** ask the brand to confirm or remove them.
 
 ::: checklist My script is ready to send
 

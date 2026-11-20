@@ -3,12 +3,12 @@ slug: ur-amazon-influencer-program
 title: Amazon Influencer program
 summary: "Use your UGC skills to make shoppable videos for Amazon product pages and earn commission."
 outcome: "You know the application steps and have planned your first 3 review videos."
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Approval reviews your social account; after approval, creators submit test videos before earning on-site commissions (per third-party guides). Check Amazon's current rules. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Approval reviews your social account; after approval, creators submit test videos before earning on-site commissions (per third-party guides). Check Amazon's current rules. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon influencer requirements",
@@ -42,29 +42,48 @@ Amazon shoppers watch videos on product pages before buying. Approved influencer
 
 ## Do it, step by step
 
-::: step 1. Check requirements
-Open the Amazon Influencer Program page.
+::: step 1. Check the requirements
 
-**You know it worked when** you know what accounts it needs.
+1. Read the Amazon Influencer Program page for your country (US or an EU store).
+2. You apply with a social account that shows real engagement.
+3. Note that approval and rules can change.
+
+**You know it worked when** you know what's needed to apply.
 :::
 
 ::: step 2. Apply
-Submit the application with your account.
 
-**You know it worked when** it shows submitted.
+1. Apply with your best social account.
+2. After approval, submit the test videos Amazon asks for.
+3. Wait for on-site video approval.
+
+**You know it worked when** you've applied, or know when you'll be ready.
 :::
 
-::: step 3. Make a review video
-Film one honest review of a product you have.
+::: step 3. Plan three review videos
 
-**You know it worked when** the video is ready.
+1. Pick 3 products you own that people search for.
+2. Plan real use, honest pros and cons, 1 to 3 minutes each.
+3. Use clear sound and good light; no music needed.
+
+**You know it worked when** three review videos are planned.
+:::
+
+::: step 4. Upload and track
+
+1. Once approved, upload reviews on the product pages.
+2. Check commission in your dashboard monthly.
+3. Make more reviews in categories that earn.
+
+**You know it worked when** your first review is uploaded or scheduled.
 :::
 
 ## If something goes wrong
 
-- **Rejected:** grow your account and try later.
-- **Rules change:** re-read the page.
-- **Be honest, no fake reviews.**
+- **Application refused:** grow engagement and apply again later.
+- **Test videos rejected:** check sound, light and that you show real use.
+- **Low earnings:** review products with more searches.
+- **Unsure about rules:** read Amazon's program policies.
 
 ::: checklist Amazon Influencer
 

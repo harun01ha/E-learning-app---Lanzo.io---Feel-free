@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Spark Ads: creator turns on Ad authorization (Settings > Creator tools > Ad settings), authorises a video, chooses a duration (7, 30, 60 or 365 days per MakeInfluence; Billo uses 30), generates a code; video must stay public while the ad runs. Meta partnership ads (formerly branded content ads): creator approves each post; permission can be withdrawn. Sources: Billo help centre; MakeInfluence (undated). Pricing is our guideline. Menu names change: check current TikTok and Meta help pages. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Spark Ads: creator turns on Ad authorization (Settings > Creator tools > Ad settings), authorises a video, chooses a duration (7, 30, 60 or 365 days per MakeInfluence; Billo uses 30), generates a code; video must stay public while the ad runs. Meta partnership ads (formerly branded content ads): creator approves each post; permission can be withdrawn. Sources: Billo help centre; MakeInfluence (undated). Pricing is our guideline. Menu names change: check current TikTok and Meta help pages. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Billo: For creators, how to create and share a TikTok Spark Ad code",
@@ -76,29 +76,49 @@ Saying yes to "can we just boost your post?" with no end date and no fee. That's
 
 ## Do it, step by step
 
-::: step 1. Read the terms
-Learn the words.
+::: step 1. Read how each platform works
 
-**You know it worked when** you can explain them.
+1. Read the words in this lesson: whitelisting (a brand runs ads through your account), Spark Ads (TikTok) and partnership ads (Meta).
+2. On TikTok: in settings under creator tools, turn on Ad authorization, open the video's Ad settings, authorise it, choose the duration (reported options include 7, 30, 60 or 365 days) and generate the code.
+3. On Meta: the brand requests partnership ad permission and you approve each post in your Instagram settings; you can remove it later.
+
+**You know it worked when** you can explain in two sentences how Spark Ads and partnership ads work.
 :::
 
-::: step 2. Set limits
-Add duration and price.
+::: step 2. Set your limits
 
-**You know it worked when** terms written.
+1. Write your rules: a set duration and end date, the named posts covered, and that the brand uses the platform's paid partnership disclosure.
+2. Add that you keep the right to end access if the ads make claims you didn't agree to.
+3. Never share your password or log-in codes; a Spark Ads code covers only one video.
+
+**You know it worked when** your limits are written as 3 to 4 lines you can paste into a contract.
 :::
 
-::: step 3. Add to your rate card
-Update it.
+::: step 3. Price it as an add-on
 
-**You know it worked when** updated.
+1. Add whitelisting to your rate card as a separate add-on, charged per period of access, for example per 30 days, on top of paid usage.
+2. Set the price before the post performs well; it's harder to negotiate afterwards.
+3. Write an example, for example "Spark Ads access, 30 days: +$100 per video" (example only; set your own).
+
+**You know it worked when** a whitelisting add-on line is on your rate card.
+:::
+
+::: step 4. Check the risks before saying yes
+
+1. Remember your name and face appear in ads to strangers, sometimes for months, and comments land on your account.
+2. You can't change or hide the post while it runs, so only agree to brands whose claims you trust.
+3. Put the end date in your calendar and check the ad stops.
+
+**You know it worked when** you have a yes or no rule and a calendar reminder for each active authorisation.
 :::
 
 ## If something goes wrong
 
-- **Brand wants forever:** say no.
-- **Account risk:** limit access.
-- **Not legal advice.**
+- **Brand asks for access with no end date:** offer 30 days and renew if they want more.
+- **Rude comments on the ad:** ask the brand to moderate, and hide comments you can.
+- **Code expired too early:** generate a new code with the agreed duration.
+- **Brand asks for your log-in:** refuse; it's a red flag and often a scam.
+- **Unsure about a brand's claims:** decline; your account is linked to what the ad says.
 
 ::: checklist Before I give ad access
 

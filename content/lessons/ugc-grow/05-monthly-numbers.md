@@ -3,12 +3,12 @@ slug: ugc-monthly-numbers
 title: Your monthly numbers
 summary: A simple monthly review of income, costs, hours and outreach that shows what you really earn per hour and where to improve.
 outcome: You have a monthly numbers sheet and have filled it in for your latest month.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Example figures are ours. Maths checked 2026-11-07: income $1,140; fees $57 + costs $45 = $102; profit before tax $1,038; set-aside 25% = $259.50; after set-aside $778.50; 34 hours → $30.53 before tax, $22.90 after set-aside.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Example figures are ours. Maths checked 2026-11-07: income $1,140; fees $57 + costs $45 = $102; profit before tax $1,038; set-aside 25% = $259.50; after set-aside $778.50; 34 hours → $30.53 before tax, $22.90 after set-aside. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -62,29 +62,48 @@ Only counting money in. Without hours and costs you don't know if you're earning
 
 ## Do it, step by step
 
-::: step 1. Open the sheet
-Add this month.
+::: step 1. Open the monthly sheet
 
-**You know it worked when** row exists.
+1. Create a Google Sheet with the lines from this lesson: income received, platform and payment fees, business costs, profit before tax, tax set-aside (25% as our guideline), after set-aside, total hours, per hour before tax and after set-aside.
+2. Add a second table for outreach: pitches, replies, rate requests, jobs won, repeat clients, videos delivered, hours per video.
+3. Use one column per month.
+
+**You know it worked when** the sheet has both tables and a column for last month.
 :::
 
-::: step 2. Fill numbers
-Income, jobs and outreach.
+::: step 2. Fill last month's numbers
 
-**You know it worked when** filled.
+1. Add income from your bank and invoices, and fees from each platform.
+2. Add business costs and all hours, including pitching and admin.
+3. Add outreach numbers from your tracker.
+
+**You know it worked when** last month's column is filled.
 :::
 
-::: step 3. Answer the questions
-Write answers.
+::: step 3. Calculate per hour
 
-**You know it worked when** answers exist.
+1. Follow the example: $1,140 income minus $57 fees minus $45 costs = $1,038 profit; minus 25% set-aside = $778.50.
+2. Divide by hours: $778.50 / 34 hours = about $22.90 an hour after set-aside.
+3. Compare it with the hourly rate you wanted in the basics phase.
+
+**You know it worked when** your per-hour after set-aside is calculated and compared.
+:::
+
+::: step 4. Answer the five questions
+
+1. Answer the 5 questions in this lesson in writing, for example "Which channel brought paid work?"
+2. Write one change for next month.
+3. Look at the last 3 months together to see the trend.
+
+**You know it worked when** five answers and one change are written.
 :::
 
 ## If something goes wrong
 
-- **Missing data:** estimate.
-- **Mixed months:** compare quarterly.
-- **Do it monthly.**
+- **No income yet:** still fill outreach numbers and hours; they show what to fix.
+- **Forgot to track hours:** estimate this month and use a timer from now on.
+- **Per hour is very low:** check where the hours go, often edits or unpaid admin.
+- **Not sure about tax:** the 25% set-aside is a guideline; ask an accountant for your country.
 
 ::: checklist My monthly review
 

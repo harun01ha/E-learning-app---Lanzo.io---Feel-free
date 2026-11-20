@@ -3,12 +3,12 @@ slug: ur-ad-formats-brands-buy
 title: Ad formats brands buy
 summary: "Learn the video formats brands pay for most, so you can offer them and fill your portfolio."
 outcome: "Your portfolio has at least 4 different ad formats."
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "TikTok: About Creative Center",
@@ -36,28 +36,47 @@ Brands don't just want "a UGC video". They want specific formats that work in ad
 ## Do it, step by step
 
 ::: step 1. List the formats
-Write the formats in the lesson.
 
-**You know it worked when** a list exists.
+1. Copy the format table from this lesson: testimonial, unboxing, problem-solution, how-to or demo, comparison, green screen, street-style or POV.
+2. Mark which ones are already in your portfolio.
+3. Write which formats your niche uses most.
+
+**You know it worked when** you know which formats you have and which you're missing.
 :::
 
 ::: step 2. Study three real ads
-Watch three ads in the TikTok or Meta ad library for a brand.
 
-**You know it worked when** you noted the format of each.
+1. Open the Meta Ad Library and TikTok's Top Ads (Creative Center) and search your niche.
+2. Pick 3 ads that have run for a long time (often a sign they work).
+3. Write each one's format, hook and length.
+
+**You know it worked when** three real ads are noted with format, hook and length.
 :::
 
-::: step 3. Choose two to offer
-Pick two formats you can make.
+::: step 3. Choose two new formats
 
-**You know it worked when** two are written on your offer.
+1. Choose 2 formats you don't have yet.
+2. Plan one practice video for each with a product you own.
+3. Keep comparisons fair: no false claims about other brands.
+
+**You know it worked when** two new formats are planned.
+:::
+
+::: step 4. Add them to your portfolio
+
+1. Film and edit the 2 practice videos.
+2. Label them as practice.
+3. Group your portfolio by format so brands find what they need.
+
+**You know it worked when** your portfolio shows at least 4 formats.
 :::
 
 ## If something goes wrong
 
-- **Library blocked:** search brand pages.
-- **Too many formats:** start with two.
-- **Do not copy ads.**
+- **Green screen looks fake:** use CapCut's background tools in good light, or film in front of a plain wall.
+- **Comparison could look unfair:** compare only with what you used before, without naming and criticising other brands.
+- **Ad Library shows no results:** search by product type, not brand name.
+- **Don't enjoy a format:** offer the ones you do best.
 
 ::: checklist Formats
 

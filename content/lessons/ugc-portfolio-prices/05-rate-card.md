@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Reported add-on ranges (JoinBrands, 15 Aug 2026): rush +25-50%, extra revisions $50-$200, paid use, perpetual and exclusivity as in the usage rights lesson. Our example amounts for extra hooks and raw footage are examples, not market data. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Reported add-on ranges (JoinBrands, 15 Aug 2026): rush +25-50%, extra revisions $50-$200, paid use, perpetual and exclusivity as in the usage rights lesson. Our example amounts for extra hooks and raw footage are examples, not market data. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "JoinBrands: UGC creator rates (August 2026)",
@@ -79,28 +79,47 @@ Giving a different price to every brand without a system. You forget what you qu
 ## Do it, step by step
 
 ::: step 1. Set base prices
-Add per video.
 
-**You know it worked when** listed.
+1. Copy your 3 packages.
+2. Check each is above your minimum.
+3. Add delivery time and revisions.
+
+**You know it worked when** base prices are on the card.
 :::
 
 ::: step 2. Add add-ons
-Raw footage, hooks.
 
-**You know it worked when** listed.
+1. Add: extra hook $30, raw footage $50, extra length +$50, paid use +25% to +40%, rush +25% to +50%, extra revision $50.
+2. Adjust to your market.
+3. Keep it to one list.
+
+**You know it worked when** add-ons are on the card.
 :::
 
-::: step 3. Decide public or private
-Choose.
+::: step 3. Add key terms and design
 
-**You know it worked when** chosen.
+1. Add delivery, revisions, payment (50% deposit for new clients) and usage.
+2. Design it in Canva on one page.
+3. Export as PDF or image.
+
+**You know it worked when** a one-page rate card is exported.
+:::
+
+::: step 4. Decide public or private
+
+1. Decide whether to show prices on your portfolio or send on request.
+2. Many beginners send it on request.
+3. Save the card ready to attach.
+
+**You know it worked when** the decision is made and the card saved.
 :::
 
 ## If something goes wrong
 
-- **Too low:** raise.
-- **Pushback:** trade scope.
-- **Review quarterly.**
+- **Brand says too expensive:** offer a smaller package, not a lower price.
+- **Card too busy:** cut add-ons.
+- **Prices outdated:** review every 3 months.
+- **Unsure about rates:** start at your minimum and raise after reviews.
 
 ::: checklist My rate card
 

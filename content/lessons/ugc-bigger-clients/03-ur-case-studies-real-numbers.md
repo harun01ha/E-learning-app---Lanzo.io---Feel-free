@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Only publish numbers with brand permission; don't present your best result as typical (FTC). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Only publish numbers with brand permission; don't present your best result as typical (FTC). Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "FTC endorsement guides: what people are asking",
@@ -32,28 +32,47 @@ sources:
 ## Do it, step by step
 
 ::: step 1. Ask for permission
-Ask the brand if you can share results.
 
-**You know it worked when** you have a yes.
+1. Ask the brand if you may share results and their name, or just "a skincare brand".
+2. Ask for the real number, for example cost per purchase or click-through rate.
+3. Get the yes in writing.
+
+**You know it worked when** you have written permission and a number.
 :::
 
 ::: step 2. Write 150 words
-Add the goal, what you did and the numbers.
 
-**You know it worked when** the text is written.
+1. Follow the 5 parts: brand and product, goal, what you made, result, video.
+2. Use only the numbers the brand shared.
+3. Keep it to about 150 words.
+
+**You know it worked when** a 150-word case study is written.
 :::
 
 ::: step 3. Add it to your page
-Publish it.
 
-**You know it worked when** it shows.
+1. Add the case study to your portfolio under a Results heading.
+2. Embed the video if allowed.
+3. Add it to your pitch emails.
+
+**You know it worked when** the case study is live on your portfolio.
+:::
+
+::: step 4. Repeat
+
+1. Ask for results after each job.
+2. Aim for 2 case studies.
+3. Update them yearly.
+
+**You know it worked when** you have a reminder to ask for results.
 :::
 
 ## If something goes wrong
 
-- **No numbers:** use what you can share.
-- **Brand says no:** do not publish.
-- **Never invent numbers.**
+- **Brand won't share numbers:** use a testimonial instead.
+- **Results were average:** share what you learned, not a number.
+- **Can't name the brand:** describe the category.
+- **Number looks too good:** check it with the brand before posting.
 
 ::: callout warning
 Use only real numbers with permission. Say "for this brand", not "my videos always do this".

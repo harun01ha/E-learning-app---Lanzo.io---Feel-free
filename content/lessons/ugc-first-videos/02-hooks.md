@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Hook patterns are general copywriting patterns written in our own words. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Hook patterns are general copywriting patterns written in our own words. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -84,28 +84,47 @@ Writing three hooks that say the same thing in slightly different words. Brands 
 ## Do it, step by step
 
 ::: step 1. Pick five patterns
-Choose from the list.
 
-**You know it worked when** five are chosen.
+1. Read the 20 hook patterns in this lesson.
+2. Pick 5 that fit your product, for example a problem question, a surprising result, a "stop doing this", a before and after, and a reaction.
+3. Write the pattern names in a list.
+
+**You know it worked when** five pattern names are written.
 :::
 
 ::: step 2. Write a hook for each
-Use one product.
 
-**You know it worked when** five hooks exist.
+1. Write one hook per pattern for your script, under 3 seconds when spoken (about 6 to 8 words).
+2. Plan the picture for each one too: what's on screen in the first second.
+3. Avoid the hooks in the "Hooks to avoid" list, such as fake shock or clickbait.
+
+**You know it worked when** five hooks each have words and a picture planned.
 :::
 
-::: step 3. Film the best two
-Film.
+::: step 3. Pick the three strongest
 
-**You know it worked when** two clips exist.
+1. Read each hook aloud and imagine scrolling past it on your phone.
+2. Score each 1 to 5 on "would the right person stop?".
+3. Keep the top 3, and make sure they use different patterns.
+
+**You know it worked when** three hooks with different patterns are chosen.
+:::
+
+::: step 4. Film the top hooks
+
+1. Film each of the 3 hooks as its own short clip, 2 to 3 takes each.
+2. Start talking right away; no "hi guys".
+3. Name the clips Hook1, Hook2, Hook3.
+
+**You know it worked when** three hook clips are saved with clear names.
 :::
 
 ## If something goes wrong
 
-- **Hooks clickbait:** avoid false promises.
-- **Flat:** add a picture.
-- **Test.**
+- **All hooks sound the same:** use different patterns, not different words for one pattern.
+- **Hook is too long:** cut it to 6 to 8 words and let the picture do the rest.
+- **Hook promises more than the product does:** tone it down; brands and platforms reject misleading ads.
+- **Can't think of a picture:** start with the product in your hand or the problem happening.
 
 ::: checklist My hooks
 

@@ -3,12 +3,12 @@ slug: ugc-working-terms
 title: Your working terms
 summary: Decide your standard rules for products, delivery, revisions, approvals and communication, so every job starts with clear expectations.
 outcome: You have a one-page list of working terms that you'll attach to every quote and contract.
-estMinutes: 30
+estMinutes: 20
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Terms are our recommended defaults, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Terms are our recommended defaults, not legal advice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -74,28 +74,47 @@ Starting work on a WhatsApp voice message like "just make something nice". Ask f
 ## Do it, step by step
 
 ::: step 1. Copy the defaults
-Paste.
 
-**You know it worked when** document exists.
+1. Copy the suggested terms from this lesson into a doc.
+2. Include delivery, revisions, payment, usage, approval times and reply times.
+3. Keep it to one page.
+
+**You know it worked when** the defaults are copied.
 :::
 
-::: step 2. Adapt
-Edit to fit.
+::: step 2. Adapt them
 
-**You know it worked when** edited.
+1. Change numbers to fit you, for example reply within 1 working day, script approval within 2 working days.
+2. Add your deposit rule.
+3. Read it as a brand would.
+
+**You know it worked when** the terms fit your work.
 :::
 
 ::: step 3. Attach to quotes
-Add to template.
 
-**You know it worked when** attached.
+1. Attach the terms to every quote.
+2. Add a line: "By confirming, you agree to these terms."
+3. Save a PDF copy.
+
+**You know it worked when** the terms are attached to your quote template.
+:::
+
+::: step 4. Update them
+
+1. After each job, note what went wrong.
+2. Add a term to prevent it.
+3. Review quarterly.
+
+**You know it worked when** an update note exists.
 :::
 
 ## If something goes wrong
 
-- **Client ignores:** point to the line.
-- **Unsure:** ask a lawyer.
-- **Not legal advice.**
+- **Brand ignores terms:** point to the line politely.
+- **Terms too long:** keep one page.
+- **Brand has its own contract:** compare with your terms.
+- **Late payment:** add a due date.
 
 ::: checklist My working terms cover
 

@@ -3,12 +3,12 @@ slug: ugc-keep-change-or-stop
 title: Keep going, change or stop
 summary: Use your numbers after about three months to make a clear decision about your UGC work, without guilt either way.
 outcome: You have made a written decision to keep going, change one thing or stop, based on your own numbers.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Decision rules are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Decision rules are our guidelines. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -40,8 +40,8 @@ After about **three months** of steady work (our guideline): portfolio built, ou
 
 If you stop, you haven't failed. You've learned to script, film, edit, pitch, price and run client work. Those skills carry over directly to other routes in this course:
 
-- **Freelancing** and **social media management** share the same creator and freelance basics you completed at the start.
-- **Faceless YouTube** and **short-form theme pages** use your scripting, hook and editing skills.
+- **Freelancing** shares the same creator and freelance basics you completed at the start.
+- **Faceless YouTube** uses your scripting, hook and editing skills.
 
 ## If you keep going
 
@@ -55,29 +55,48 @@ No route in this course promises income. The decision is yours, and it should be
 
 ## Do it, step by step
 
-::: step 1. Look at three things
-Income, joy and time.
+::: step 1. Check it's time to decide
 
-**You know it worked when** three written.
+1. Decide after about 3 months of steady work: portfolio built, outreach every week, monthly numbers recorded.
+2. If it's been less, set the decision date in your calendar and keep going.
+3. Open your monthly numbers sheet.
+
+**You know it worked when** you have at least 3 months of numbers, or a decision date set.
 :::
 
-::: step 2. Decide
-Choose.
+::: step 2. Look at three things
 
-**You know it worked when** written.
+1. Trend: are replies, jobs and hourly rate going up month by month?
+2. Rate: how does your hourly rate after set-aside compare with your target?
+3. Fit: do you like the work enough to do it every week?
+
+**You know it worked when** three short answers are written.
 :::
 
-::: step 3. Plan next
-Add steps.
+::: step 3. Decide with the table
 
-**You know it worked when** steps exist.
+1. Find your row in this lesson's decision table, for example "Replies but few jobs: change one thing (niche, offer, prices or channel)".
+2. Write the decision: keep going, change one thing, change something big, or stop.
+3. Write the reason in one sentence based on your numbers.
+
+**You know it worked when** a written decision with a reason exists.
+:::
+
+::: step 4. Plan the next step
+
+1. If keeping going: set a review date in 3 months and one growth goal (first retainer, rate rise or second niche).
+2. If changing: write the one change and review in 2 months.
+3. If stopping: finish open jobs, keep your portfolio online, and pick another route in this course.
+
+**You know it worked when** your next step and its date are written.
 :::
 
 ## If something goes wrong
 
-- **Unsure:** run one more month.
-- **Stopping:** finish jobs.
-- **Skills carry over.**
+- **Can't decide:** change one thing and review in 2 months.
+- **Feel like a failure:** list the skills you've built: scripting, filming, editing, pitching and pricing.
+- **Others' screenshots make you doubt:** decide on your own numbers and life.
+- **Want to come back later:** keep your portfolio and rate card saved.
 
 ::: checklist My decision
 

@@ -3,12 +3,12 @@ slug: plan-practice-videos
 title: Plan four to six practice videos
 summary: Plan a small set of practice videos with products you own, mixing formats so brands see your range, and label them honestly.
 outcome: You have a plan for four to six practice videos, each with a product, a format and a hook idea, and you know how to label them.
-estMinutes: 25
+estMinutes: 30
 difficulty: medium
 estCostText: "Free with products you own"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Route rule (Harun, 2026-11-07): practice videos only with products the student owns, clearly labelled as practice and not paid by the brand. Portfolio size is our guideline. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Route rule (Harun, 2026-11-07): practice videos only with products the student owns, clearly labelled as practice and not paid by the brand. Portfolio size is our guideline. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -62,28 +62,47 @@ Using famous brands only (big global names). They rarely hire beginner creators 
 ## Do it, step by step
 
 ::: step 1. Read the rules
-Label practice clearly.
 
-**You know it worked when** you know them.
+1. Use products you bought or own; don't claim a brand hired you.
+2. Label practice videos as "spec" or "practice" on your portfolio.
+3. Don't use brand logos in a way that suggests a partnership.
+
+**You know it worked when** you know how to label practice videos.
 :::
 
-::: step 2. Choose 4 to 6
-Pick products.
+::: step 2. Choose 4 to 6 videos
 
-**You know it worked when** list exists.
+1. Pick products in the niche you want to work in, for example skincare or kitchen.
+2. Mix formats: talking head, demo, voiceover, unboxing.
+3. Use products you already own to keep costs at zero.
+
+**You know it worked when** 4 to 6 products and formats are chosen.
 :::
 
-::: step 3. Fill the sheet
-Plan each.
+::: step 3. Fill the planning sheet
 
-**You know it worked when** rows filled.
+1. In a sheet, add columns: product, format, hook idea, filming date, status.
+2. Fill one row per video.
+3. Plan one video a week.
+
+**You know it worked when** the sheet has 4 to 6 rows with dates.
+:::
+
+::: step 4. Film the first one
+
+1. Film and edit the first practice video this week.
+2. Run the self-check.
+3. Mark it done in the sheet.
+
+**You know it worked when** the first practice video is done.
 :::
 
 ## If something goes wrong
 
-- **No product:** use items you own.
-- **Too ambitious:** start small.
-- **Label as practice.**
+- **No products in your niche:** use cheap everyday items.
+- **Worried about brand rules:** label it practice and don't tag the brand as a client.
+- **All videos look the same:** change format and hook pattern.
+- **Behind schedule:** one video every 2 weeks is fine.
 
 ::: checklist My practice plan
 

@@ -3,12 +3,12 @@ slug: ugc-handling-revisions
 title: Handling revisions calmly
 summary: Tell revisions from new requests, respond professionally, and keep your time protected without upsetting the client.
 outcome: You have message templates for accepting a revision, clarifying vague feedback and quoting for a new request.
-estMinutes: 30
+estMinutes: 20
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Templates are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Templates are ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -60,28 +60,47 @@ Doing every new request for free to keep the client happy. It teaches the client
 ## Do it, step by step
 
 ::: step 1. Sort the request
-Decide revision or new request.
 
-**You know it worked when** it is labelled.
+1. Check if the feedback is a revision (fix within the agreed script) or a new request (new script, new scenes).
+2. Count the revision rounds used.
+3. Note what exactly they want.
+
+**You know it worked when** you know if it's a revision or a new request.
 :::
 
 ::: step 2. Reply calmly
-Use the example text.
 
-**You know it worked when** the reply is sent.
+1. Use the example replies: accept a revision with a date, ask questions for vague feedback, or quote for a new request.
+2. Keep it friendly.
+3. Confirm in writing.
+
+**You know it worked when** the brand has a clear reply.
 :::
 
 ::: step 3. Deliver the change
-Send the new file.
 
-**You know it worked when** the brand confirms.
+1. Make the change and export.
+2. Send it with a short note of what changed.
+3. Log the round.
+
+**You know it worked when** the revised version is sent.
+:::
+
+::: step 4. Prevent the next one
+
+1. Note why the revision happened.
+2. Add a question to your kickoff list.
+3. Update your terms if needed.
+
+**You know it worked when** a prevention note is written.
 :::
 
 ## If something goes wrong
 
-- **Endless revisions:** limit rounds.
-- **Unclear feedback:** ask for examples.
-- **Stay polite.**
+- **Feedback is vague:** ask for timestamps.
+- **Too many rounds:** quote extra rounds ($50 or more).
+- **Brand changes the brief:** quote it as new work.
+- **Feeling upset:** wait an hour before replying.
 
 ::: checklist I can
 
