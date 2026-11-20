@@ -3,12 +3,12 @@ slug: kx-royalties-every-month
 title: Royalties per book, every month
 summary: "Track what each book really earns each month after ad costs, so you know which books to push and which to fix."
 outcome: "You have a monthly sheet with royalties, ad spend and profit per book."
-estMinutes: 45
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "KDP Reports show royalties and KENP pages read. Royalties are paid about 60 days after month end. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP Reports show royalties and KENP pages read. Royalties are paid about 60 days after month end. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: KDP Reports",
@@ -32,32 +32,43 @@ With several books, total royalties hide the truth. One book may carry the catal
 2. Add ad spend per book.
 3. Mark each book: push, fix, or leave.
 
-::: step Build the sheet
+## Do it, step by step
+
+::: step 1. Build the sheet
+
+1. Columns: month, book, ebook royalties, paperback royalties, KENP income, ad spend, other costs, profit.
+2. One row per book per month.
+
+**You know it worked when** your sheet exists.
 :::
 
-::: step Fill last month
+::: step 2. Fill last month
 
-**You know it worked when** a sheet has columns for month, book, format, royalties and costs.
+1. KDP **Reports**, **Royalties**, download last month; Amazon Ads billing for spend.
+2. Paste numbers per book.
+
+**You know it worked when** last month is filled.
 :::
 
-::: step Mark each book
+::: step 3. Mark each book
+
+1. Green: profitable. Yellow: near break-even. Red: losing money.
+2. Write one action for each red book.
+
+**You know it worked when** every book is marked.
+:::
+
+::: step 4. Set the monthly routine
+
+1. On the 5th of each month: download, fill, mark.
+2. Calendar reminder.
+
+**You know it worked when** your routine is in the calendar.
 :::
 
 ## If something goes wrong
 
-- **Numbers do not match:** check dates.
-- **Many books:** use a pivot.
-- **Late data:** update next day.
-
-::: checklist Royalties
-
-- Sheet built
-- Last month filled
-- Each book marked
-  :::
-
-::: assignment note My books
-Write profit per book last month.
-
-**You know it worked when** each book is marked keep, fix or retire.
-:::
+- **KENP rate unknown yet:** use last month's rate and update.
+- **Ad spend per book unclear:** name campaigns by book.
+- **Many books:** sort by profit.
+- **Currency mix:** convert to one currency.

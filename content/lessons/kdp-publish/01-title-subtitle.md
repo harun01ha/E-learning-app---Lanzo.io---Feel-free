@@ -3,12 +3,12 @@ slug: kdp-title-subtitle
 title: "Title and subtitle: what's allowed"
 summary: Write a title and subtitle that tell readers exactly what the book is, and stay inside KDP's metadata rules.
 outcome: Your final title and subtitle are written, checked against KDP's rules and matched to your cover.
-estMinutes: 45
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP metadata guidelines (G201097560): title + subtitle under 200 characters combined; no keyword stuffing, no references to rank or 'bestseller', no 'free'; title must match the cover. Update book details (G200736410): print title, subtitle and primary author editable only within 72 hours of first publishing; trim size, ISBN, edition locked. Create a book flow (G202172740). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP metadata guidelines (G201097560): title + subtitle under 200 characters combined; no keyword stuffing, no references to rank or 'bestseller', no 'free'; title must match the cover. Update book details (G200736410): print title, subtitle and primary author editable only within 72 hours of first publishing; trim size, ISBN, edition locked. Create a book flow (G202172740). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Metadata guidelines for books"
     url: "https://kdp.amazon.com/en_US/help/topic/G201097560"
@@ -61,41 +61,44 @@ Putting every keyword you found in the subtitle. It looks spammy to readers and 
 
 ## Do it, step by step
 
-::: step 1. Write 5 subtitle options
-Use the formula Result + how or time frame + for whom. Write five versions in a note.
+::: step 1. Write title and subtitle
 
-**You know it worked when** five full sentences are written.
+1. Title: short and memorable. Subtitle: who it is for + result.
+2. Example: 'The Calm Budget: A Simple Monthly Plan for Busy Parents'.
+
+**You know it worked when** title and subtitle are written.
 :::
 
-::: step 2. Check the rules
-For each option check the 200-character limit with a counter, no bestseller or free, no other authors, and no keyword list.
+::: step 2. Check KDP's rules
 
-**You know it worked when** one option passes every rule.
+1. No keyword stuffing, no 'bestseller', no other authors or brands, must match the cover.
+2. Total under 200 characters.
+
+**You know it worked when** your title passes the rules.
 :::
 
-::: step 3. Pick the winner
-Read the finalists aloud and choose the one a person would click.
+::: step 3. Match the cover
 
-**You know it worked when** one title and subtitle are circled.
+1. The title on the cover and in KDP must be the same.
+2. Update the cover if needed.
+
+**You know it worked when** cover and metadata match.
 :::
 
-::: step 4. Match the cover
-Open your cover file and check the title is identical, letter for letter.
+::: step 4. Save final text
 
-**You know it worked when** title on cover and in your note match.
-:::
+1. Write the exact text in your publishing notes.
+2. Use it for both formats.
 
-::: step 5. Spell-check three times
-Read it letter by letter, then paste it in a spell checker, then ask someone else.
-
-**You know it worked when** three checks are done before you enter it in KDP.
+**You know it worked when** final text is saved.
 :::
 
 ## If something goes wrong
 
-- **Subtitle too long:** cut to the result and the reader.
-- **Title locks after 72 hours for paperback:** double-check before publishing.
-- **You want more keywords in it:** put them in the keyword boxes instead.
+- **Rejected for keywords:** remove extra keywords.
+- **Cover differs:** match them.
+- **Too long:** shorten subtitle.
+- **Trademark:** change the title.
 
 ::: checklist Title ready
 

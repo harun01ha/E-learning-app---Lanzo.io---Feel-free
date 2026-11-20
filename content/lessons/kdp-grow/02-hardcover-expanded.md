@@ -3,12 +3,12 @@ slug: kdp-hardcover-expanded
 title: Hardcover and Expanded Distribution
 summary: Decide whether to add a hardcover edition and whether to offer your paperback to bookstores and libraries through Expanded Distribution.
 outcome: You've decided on hardcover and Expanded Distribution for your book, with the royalty worked out.
-estMinutes: 50
+estMinutes: 30
 difficulty: medium
 estCostText: "Free to set up; an own ISBN for the hardcover if you don't use KDP's free one"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Hardcover (GAVW3FZZAKA2KY3B), checked 2026-11-07: 75-550 pages, five trim sizes, case laminate only (no dust jacket or cloth), marketplaces incl. Amazon.com and main EU stores, 50%/60% royalty like paperback, needs its own ISBN, not eligible for Expanded Distribution. Hardcover printing cost black ink 110+ pages $5.65 + $0.012/page (the How KDP works phase). Expanded Distribution (GQTT4W3T5AYK7L45): paperbacks only, US and UK distributors, 40% royalty minus printing, no guarantee of orders, distributors may reject journals, planners, colouring books, public domain; trim size limits. Worked example is an illustration.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Hardcover (GAVW3FZZAKA2KY3B), checked 2026-11-07: 75-550 pages, five trim sizes, case laminate only (no dust jacket or cloth), marketplaces incl. Amazon.com and main EU stores, 50%/60% royalty like paperback, needs its own ISBN, not eligible for Expanded Distribution. Hardcover printing cost black ink 110+ pages $5.65 + $0.012/page (the How KDP works phase). Expanded Distribution (GQTT4W3T5AYK7L45): paperbacks only, US and UK distributors, 40% royalty minus printing, no guarantee of orders, distributors may reject journals, planners, colouring books, public domain; trim size limits. Worked example is an illustration. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Hardcover"
     url: "https://kdp.amazon.com/en_US/help/topic/GAVW3FZZAKA2KY3B"
@@ -58,35 +58,44 @@ If your book is mainly sold on Amazon, Expanded Distribution often adds little. 
 
 ## Do it, step by step
 
-::: step 1. Decide about hardcover
-Check whether your readers buy hardcovers and the cost.
+::: step 1. Work out hardcover royalty
 
-**You know it worked when** you wrote yes or not yet.
+1. Hardcover royalty = 60% x price - print cost. Example from the lesson: $22.99 x 60% - $8.05 = $5.74.
+2. Write it.
+
+**You know it worked when** hardcover royalty is known.
 :::
 
-::: step 2. Set up the hardcover
-In KDP add a hardcover and upload a hardcover cover.
+::: step 2. Decide on hardcover
 
-**You know it worked when** the preview passes.
+1. Good for gifts, journals and non-fiction.
+2. Write yes or no.
+
+**You know it worked when** decision is written.
 :::
 
-::: step 3. Check Expanded Distribution
-In the paperback pricing section tick Expanded Distribution and check royalties.
+::: step 3. Understand Expanded Distribution
 
-**You know it worked when** the royalty shows for expanded channels.
+1. Paperbacks only: lists your book for bookshops and libraries; lower royalty (40% x price - print cost).
+2. Write the royalty.
+
+**You know it worked when** you know the cost.
 :::
 
-::: step 4. Compare costs
-Write the printing costs for each format.
+::: step 4. Turn it on if useful
 
-**You know it worked when** all costs are in a table.
+1. Paperback **Rights and Pricing**, tick **Expanded Distribution**.
+2. Check price meets the minimum.
+
+**You know it worked when** setting matches your decision.
 :::
 
 ## If something goes wrong
 
-- **Hardcover cost too high:** skip it.
-- **Expanded royalty low:** compare with the benefit.
-- **Cover mismatch:** use the template.
+- **Royalty negative:** raise price.
+- **Hardcover file rejected:** use the hardcover cover template.
+- **Price too high for bookshops:** skip Expanded Distribution.
+- **Own ISBN conflicts:** check imprint.
 
 ::: checklist Formats decided
 

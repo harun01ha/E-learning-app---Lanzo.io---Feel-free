@@ -3,12 +3,12 @@ slug: kdp-audiobooks
 title: "Audiobooks: virtual voice and narrated"
 summary: Compare Amazon's AI virtual voice audiobooks with human-narrated audiobooks through ACX, including costs, royalties and limits.
 outcome: You know whether an audiobook fits your book and which route you'd use.
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: "Virtual voice: free (beta). Narrated: royalty share or a per-finished-hour fee to a producer"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Virtual voice (GHJW2N8GLTQLK9TY, the How KDP works phase check 2026-11-07): invite-only beta, US only, $3.99-$14.99, 40% royalty. ACX (help.acx.com, checked 2026-11-07): new royalty model from 26 May 2026: exclusive 50%, non-exclusive 30%, Royalty Share 25% to rights holder + 25% to producer (exclusive only); legacy model (40%/25%) ends at year-end 2026; distribution term seven years; exclusive means Audible/Amazon/Apple Books only; ACX doesn't distribute to libraries. Fit guidance is our guideline.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Virtual voice (GHJW2N8GLTQLK9TY, the How KDP works phase check 2026-11-07): invite-only beta, US only, $3.99-$14.99, 40% royalty. ACX (help.acx.com, checked 2026-11-07): new royalty model from 26 May 2026: exclusive 50%, non-exclusive 30%, Royalty Share 25% to rights holder + 25% to producer (exclusive only); legacy model (40%/25%) ends at year-end 2026; distribution term seven years; exclusive means Audible/Amazon/Apple Books only; ACX doesn't distribute to libraries. Fit guidance is our guideline. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Pricing, royalties and reports for audiobooks"
     url: "https://kdp.amazon.com/en_US/help/topic/GHJW2N8GLTQLK9TY"
@@ -62,35 +62,44 @@ If you use an AI voice outside KDP's virtual voice, check the store's current ru
 
 ## Do it, step by step
 
-::: step 1. Check fit
-Decide if your book fits audio using the questions in the lesson.
+::: step 1. Check if your book fits audio
 
-**You know it worked when** you wrote yes or no.
+1. Narrative non-fiction and fiction work; workbooks and puzzles do not.
+2. Write yes or no.
+
+**You know it worked when** fit is decided.
 :::
 
-::: step 2. Compare the two routes
-Write cost, control and quality for virtual voice and for human narration.
+::: step 2. Route 1: virtual voice
 
-**You know it worked when** a table compares both.
+1. In KDP, eligible ebooks may show **Create audiobook with virtual voice**; choose a voice and preview.
+2. Disclose AI narration; check royalty terms.
+
+**You know it worked when** you know how virtual voice works.
 :::
 
-::: step 3. Try a sample
-For virtual voice generate a short sample in KDP. For ACX list narrator options.
+::: step 3. Route 2: human narration on ACX
 
-**You know it worked when** you have a sample or a shortlist.
+1. Create a title on ACX, post an audition, choose royalty share or pay per finished hour.
+2. Compare costs.
+
+**You know it worked when** you know how ACX works.
 :::
 
-::: step 4. Decide and publish
-Choose a route and start the process.
+::: step 4. Decide your route
 
-**You know it worked when** the audiobook is in review or a plan is dated.
+1. Write your choice and budget.
+2. Plan a date.
+
+**You know it worked when** route is chosen.
 :::
 
 ## If something goes wrong
 
-- **Voice sounds robotic:** try another voice.
-- **Narrator cost high:** consider revenue share if allowed.
-- **Rights confusion:** check your contract.
+- **Virtual voice not offered:** use ACX.
+- **Narrator too expensive:** royalty share.
+- **Pronunciation errors:** fix in preview.
+- **Book has many images:** not a fit.
 
 ::: checklist Audio decision
 

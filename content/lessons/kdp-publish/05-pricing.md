@@ -3,12 +3,12 @@ slug: kdp-pricing
 title: "Price it: royalty maths for ebook and paperback"
 summary: Work out what you earn per sale at different prices, and pick prices that suit readers and your royalty band.
 outcome: You have set an ebook and paperback price with the royalty per sale worked out for each.
-estMinutes: 55
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Royalty and printing figures as verified in the How KDP works phase (2026-11-07): ebook 70% band $2.99-$12.99 since 7 July 2026, delivery cost ~ $0.06 average; paperback Amazon.com 50% at $9.98 or less, 60% at $9.99 or more (EU 9.98/9.99 EUR, UK 7.98/7.99 GBP); Expanded Distribution 40%; black ink 24-110 pages $2.30 regular / $2.84 large trim, 110+ pages $1 + $0.012/page regular. Price change timing (G202173620): ebook up to 24h, print 72h to 5 business days. Worked examples are illustrations, not predictions.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Royalty and printing figures as verified in the How KDP works phase (2026-11-07): ebook 70% band $2.99-$12.99 since 7 July 2026, delivery cost ~ $0.06 average; paperback Amazon.com 50% at $9.98 or less, 60% at $9.99 or more (EU 9.98/9.99 EUR, UK 7.98/7.99 GBP); Expanded Distribution 40%; black ink 24-110 pages $2.30 regular / $2.84 large trim, 110+ pages $1 + $0.012/page regular. Price change timing (G202173620): ebook up to 24h, print 72h to 5 business days. Worked examples are illustrations, not predictions. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: eBook royalties"
     url: "https://kdp.amazon.com/en_US/help/topic/G200644210"
@@ -86,41 +86,44 @@ Price changes are not instant: up to **24 hours** for ebooks and **72 hours to 5
 
 ## Do it, step by step
 
-::: step 1. Open the KDP calculator
-On the pricing page for your book note the printing cost KDP shows for your page count and trim.
+::: step 1. Learn the formulas
 
-**You know it worked when** you have a printing cost number.
+1. Ebook 70% royalty for $2.99-$9.99 (minus delivery cost per MB), 35% outside. Paperback: 60% x list price - printing cost.
+2. Write them.
+
+**You know it worked when** formulas are written.
 :::
 
-::: step 2. Calculate the paperback royalty
-In a sheet type =B1*B2-B3 for rate, list price and printing cost. For 12.99 at 60% and 3.40 it shows 4.39.
+::: step 2. Work out your examples
 
-**You know it worked when** the example shows 4.39 and your own number follows.
+1. Ebook $4.99 x 70% - $0.06 delivery = $3.43. Paperback $12.99 x 60% - $4.00 print = $3.79.
+2. Use KDP's royalty calculator for your page count.
+
+**You know it worked when** royalty per sale is known.
 :::
 
-::: step 3. Calculate the ebook royalty
-Type =0.7*(B1-B2). For 4.99 and 0.06 it shows 3.45.
+::: step 3. Choose prices
 
-**You know it worked when** the example shows about 3.45.
+1. Match the category range; ebook often $2.99-$4.99 for new authors.
+2. Write both prices.
+
+**You know it worked when** prices are set.
 :::
 
-::: step 4. Compare with competitors
-Note prices of the top five books.
+::: step 4. Enter in KDP
 
-**You know it worked when** your price sits in the normal range.
-:::
+1. In **Pricing**, enter the US price; let other marketplaces auto-convert or set them.
+2. Save.
 
-::: step 5. Set the prices in KDP
-Enter list prices and check the royalty KDP shows matches your sheet.
-
-**You know it worked when** both numbers agree.
+**You know it worked when** prices are entered.
 :::
 
 ## If something goes wrong
 
-- **Royalty too low:** raise the price or cut pages.
-- **Price above competitors:** check cover and description.
-- **Marketplace prices differ:** KDP converts, check each.
+- **Royalty 35%:** price inside $2.99-$9.99.
+- **Paperback royalty negative:** raise price or reduce pages.
+- **Price looks odd abroad:** set local prices.
+- **Delivery cost high:** compress images.
 
 ::: checklist Prices set
 

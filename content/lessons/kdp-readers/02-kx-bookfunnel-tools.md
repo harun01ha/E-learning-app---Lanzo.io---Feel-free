@@ -3,12 +3,12 @@ slug: kx-bookfunnel-tools
 title: "BookFunnel and similar tools"
 summary: "Deliver ebooks to readers' devices and join group promotions with a book delivery tool."
 outcome: "You've set up book delivery for your reader magnet."
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Yearly subscription
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "BookFunnel and similar services deliver files to Kindle and other apps and run group promos. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "BookFunnel and similar services deliver files to Kindle and other apps and run group promos. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "BookFunnel",
@@ -27,32 +27,43 @@ Sending ebook files by email confuses many readers. Delivery tools get the book 
 - Help readers load the file on any device.
 - Group promotions: many authors share one landing page.
 
-::: step Choose a plan
+## Do it, step by step
+
+::: step 1. Choose a plan
+
+1. BookFunnel (paid plans) or StoryOrigin (free and paid). Start with the smallest plan that connects to your email tool.
+2. Write the yearly cost in your profit sheet.
+
+**You know it worked when** your plan is chosen.
 :::
 
-::: step Upload your magnet
+::: step 2. Upload your magnet
 
-**You know it worked when** one plan is chosen with its price noted.
+1. Create a book, upload EPUB and PDF, add the cover.
+2. Create a **Certified Mail Landing Page** (BookFunnel) or reader magnet page, connected to your email tool.
+
+**You know it worked when** you downloaded the magnet through the page.
 :::
 
-::: step Join one group promo in your genre
+::: step 3. Join one group promo
+
+1. Browse group promotions for your genre and join one that fits.
+2. Share the promo link with your list on the start date.
+
+**You know it worked when** you joined a promo.
+:::
+
+::: step 4. Track sign-ups
+
+1. Note sign-ups per promo in your sheet.
+2. Keep promos that bring readers who open your emails.
+
+**You know it worked when** your promo results are logged.
 :::
 
 ## If something goes wrong
 
-- **Cost too high:** start with the smallest plan.
-- **Promo readers do not open emails:** check the magnet and first email.
-- **Download link fails:** retest on another device.
-
-::: checklist Delivery
-
-- Magnet uploaded
-- Link in welcome email
-- One group promo joined
-  :::
-
-::: assignment note My delivery
-Write sign-ups from the promo.
-
-**You know it worked when** you joined a promo in your genre.
-:::
+- **Email integration fails:** reconnect the API key.
+- **Few downloads:** join promos that match your genre exactly.
+- **Readers cannot open the file:** point them to the help page.
+- **Cost too high:** stay on the basic plan.

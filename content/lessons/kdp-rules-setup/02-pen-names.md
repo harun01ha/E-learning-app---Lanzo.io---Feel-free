@@ -3,12 +3,12 @@ slug: kdp-pen-names
 title: Pen names and your author identity
 summary: Decide whether to publish under your own name or a pen name, how to set it up, and how to keep it honest.
 outcome: You've chosen the author name for your first book and know where it goes.
-estMinutes: 35
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP metadata guidelines (G201097560): pen names allowed as long as they don't impair customers' ability to make good buying decisions; if similar to popular author consider pen name, middle name or initial; contributors must have worked on the book; no keywords or HTML in author fields. Account must use legal name (G200620010). Strategy advice is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP metadata guidelines (G201097560): pen names allowed as long as they don't impair customers' ability to make good buying decisions; if similar to popular author consider pen name, middle name or initial; contributors must have worked on the book; no keywords or HTML in author fields. Account must use legal name (G200620010). Strategy advice is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Metadata guidelines for books",
@@ -72,35 +72,44 @@ Before you choose, search the name on Amazon and Google. Pick one that's easy to
 
 ## Do it, step by step
 
-::: step 1. Decide whether to use a pen name
-Read the options and write your choice.
+::: step 1. Decide your author name
 
-**You know it worked when** your choice is written.
+1. Your real name, a pen name for one genre, or a pen name per genre (for example cosy mysteries vs budgeting books).
+2. Check the name on Amazon: it must not belong to a known author or copy a famous one.
+
+**You know it worked when** your author name is chosen and searched.
 :::
 
-::: step 2. Check availability
-Search the name on Amazon and in Google.
+::: step 2. Write where it goes
 
-**You know it worked when** no author with the same name sells similar books.
+1. KDP **Kindle eBook Details**, **Author** field (primary author), and the same name on the cover.
+2. Your payments and taxes stay in your legal name; readers only see the pen name.
+
+**You know it worked when** you know every place the name appears.
 :::
 
-::: step 3. Write it in the right place
-Enter the pen name as the author on each book, not as the account name.
+::: step 3. Keep it consistent
 
-**You know it worked when** the book page shows the pen name.
+1. Use the exact same spelling on every book, cover and Author Central page.
+2. Write it in your brand notes.
+
+**You know it worked when** your brand notes show the exact spelling.
 :::
 
-::: step 4. Keep your records honest
-Write down your legal name and pen name in your records.
+::: step 4. Stay honest
 
-**You know it worked when** a private note links both.
+1. Never pretend to be a doctor, expert or another author; never add fake 'co-authors'.
+2. Keep a short true bio.
+
+**You know it worked when** your bio is true and short.
 :::
 
 ## If something goes wrong
 
-- **Pen name already used:** change it.
-- **Confusion with your account name:** the account uses your legal name.
-- **Real-person names:** do not imitate others.
+- **Name already used by a known author:** pick another.
+- **Cover and Author field differ:** KDP may reject; match them.
+- **Want to separate genres later:** start a second pen name for the new genre.
+- **Worried about privacy:** a pen name hides your name from readers, not from KDP.
 
 ::: checklist Author name
 

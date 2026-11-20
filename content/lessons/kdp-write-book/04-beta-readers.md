@@ -3,12 +3,12 @@ slug: kdp-beta-readers
 title: Beta readers
 summary: Get honest feedback from a few real readers before you publish, and handle it without losing your direction.
 outcome: At least three target readers have read your book and you've fixed the issues they found.
-estMinutes: 60
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Beta reader process is our guideline. Beta readers are separate from review copies: Amazon review rules (G202101910) allow free copies only if no review is required; we keep beta reading separate from asking for reviews. Close friends/family reviews can be removed by Amazon (general community guidelines). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Beta reader process is our guideline. Beta readers are separate from review copies: Amazon review rules (G202101910) allow free copies only if no review is required; we keep beta reading separate from asking for reviews. Close friends/family reviews can be removed by Amazon (general community guidelines). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Customer reviews",
@@ -55,41 +55,44 @@ Ask readers to mark the exact line where they lost interest. That spot is where 
 
 ## Do it, step by step
 
-::: step 1. Choose 5 to 10 readers
-Pick people who fit your target reader, not only friends.
+::: step 1. Find 3-5 target readers
 
-**You know it worked when** a list with contact details exists.
+1. People who match your reader, not only friends. Ask in communities where your readers spend time.
+2. Write names and contact.
+
+**You know it worked when** 3-5 readers agreed.
 :::
 
-::: step 2. Send the file and questions
-Send an ebook or PDF and a short list of questions: what was clear, what was boring, what is missing.
+::: step 2. Send the book with questions
 
-**You know it worked when** each reader has the file and questions.
+1. Send a PDF or Google Doc with 5 questions: Where did you get bored? What was unclear? What would you remove? What helped most? Would you recommend it?
+2. Give a deadline (for example 3 weeks).
+
+**You know it worked when** readers have the book and questions.
 :::
 
-::: step 3. Set a deadline
-Give 2 to 3 weeks.
+::: step 3. Use the feedback
 
-**You know it worked when** the date is in each message.
+1. List every comment and count repeats.
+2. Fix anything mentioned by 2+ readers.
+
+**You know it worked when** common issues are fixed.
 :::
 
-::: step 4. Collect the feedback
-Put each answer in a table.
+::: step 4. Keep it separate from reviews
 
-**You know it worked when** a table shows the answers side by side.
-:::
+1. Beta readers are not review swaps; do not ask for a review in return.
+2. Thank them in the acknowledgments if they agree.
 
-::: step 5. Choose what to change
-Fix problems that more than one reader mentions.
-
-**You know it worked when** a list of changes is done.
+**You know it worked when** you have thanked them.
 :::
 
 ## If something goes wrong
 
-- **Readers do not reply:** send one reminder.
-- **Feedback conflicts:** follow your reader promise.
-- **Do not ask for reviews here:** keep beta reading separate.
+- **Readers do not reply:** send a short reminder once.
+- **Feedback conflicts:** follow what matches your promise.
+- **Only praise:** ask what they would cut.
+- **Too few readers:** use one more community.
 
 ::: checklist Beta reading
 

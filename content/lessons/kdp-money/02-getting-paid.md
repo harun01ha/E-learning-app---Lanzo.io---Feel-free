@@ -3,12 +3,12 @@ slug: kdp-getting-paid
 title: When and how you get paid
 summary: Understand KDP's payment timing, how each marketplace pays, payment methods and thresholds, and currency conversion.
 outcome: You know when each month's royalties will reach your bank and have the best payment set-up for your situation.
-estMinutes: 35
+estMinutes: 25
 difficulty: easy
 estCostText: Free (wire transfers can have bank fees)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "When will I get paid (GK2MKZUL6U3SFBPZ) and KDP terms 6.3 (G202187870), checked 2026-11-07: paid monthly ~60 days after the end of the month the sale was reported; Expanded Distribution 90 days; thresholds by marketplace after withholding; wire minimum 100 USD/GBP/EUR/CAD, not available for some marketplaces; checks 100 USD/GBP/EUR in some marketplaces, not offered in the EU/UK for new accounts. Payment options (GJD7DFFX6X88AK46): direct deposit recommended, usually no minimum threshold; conversion at Amazon's exchange rate; direct deposit in the sale currency avoids conversion.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "When will I get paid (GK2MKZUL6U3SFBPZ) and KDP terms 6.3 (G202187870), checked 2026-11-07: paid monthly ~60 days after the end of the month the sale was reported; Expanded Distribution 90 days; thresholds by marketplace after withholding; wire minimum 100 USD/GBP/EUR/CAD, not available for some marketplaces; checks 100 USD/GBP/EUR in some marketplaces, not offered in the EU/UK for new accounts. Payment options (GJD7DFFX6X88AK46): direct deposit recommended, usually no minimum threshold; conversion at Amazon's exchange rate; direct deposit in the sale currency avoids conversion. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: When will I get paid?"
     url: "https://kdp.amazon.com/en_US/help/topic/GK2MKZUL6U3SFBPZ"
@@ -62,35 +62,44 @@ Check that your bank details and tax interview (the "Rules and set-up" phase) ar
 
 ## Do it, step by step
 
-::: step 1. Open Payments
-In KDP open Payments and see each marketplace.
+::: step 1. Learn the timing
 
-**You know it worked when** the payments page opens.
+1. KDP pays about 60 days after the end of the month of sale.
+2. Example: November sales are paid at the end of January.
+
+**You know it worked when** you know when each month is paid.
 :::
 
-::: step 2. Note the timing
-Write the payment dates and thresholds.
+::: step 2. Know each marketplace pays separately
 
-**You know it worked when** dates are noted.
+1. amazon.com pays in USD, amazon.de in EUR, and so on.
+2. Some methods have minimum amounts before payment.
+
+**You know it worked when** you understand separate payments.
 :::
 
-::: step 3. Check payment methods
-Verify your bank account details.
+::: step 3. Choose the best payment set-up
 
-**You know it worked when** details are right.
+1. **Your Account**, **Getting Paid**: add a bank account for each currency if your bank allows.
+2. A multi-currency account can avoid conversion fees.
+
+**You know it worked when** your payment set-up is saved.
 :::
 
-::: step 4. Note currency
-Write which currencies you receive.
+::: step 4. Track every payment
 
-**You know it worked when** a note exists.
+1. Log date, marketplace, amount, currency in your profit sheet.
+2. Compare with the Payments report.
+
+**You know it worked when** your log matches KDP.
 :::
 
 ## If something goes wrong
 
-- **Payment late:** check thresholds.
-- **Bank rejects:** correct the name.
-- **Currency fees:** compare options.
+- **Payment missing:** check minimums and bank details.
+- **Conversion fees high:** use a multi-currency account.
+- **Bank rejected payment:** update details quickly.
+- **Tax withheld:** check your tax interview.
 
 ::: checklist Payments ready
 

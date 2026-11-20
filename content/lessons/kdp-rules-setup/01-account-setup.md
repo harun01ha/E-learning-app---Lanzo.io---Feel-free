@@ -3,12 +3,12 @@ slug: kdp-account-setup
 title: Create your KDP account, tax profile and bank details
 summary: Set up your KDP account correctly the first time, including the tax interview (W-9 or W-8BEN) and how you'll be paid.
 outcome: Your KDP account is ready to publish and to receive royalties.
-estMinutes: 60
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Create a KDP Account (G200620010): sign up at kdp.amazon.com with an existing or new Amazon account; Business type individual or corporation; legal name, not pen name; mailing address; identity verification may be requested; bank via Getting Paid after two-step verification; direct deposit, wire or check, no PayPal; tax profile required for all publishers. Tax withholding (G201274690): non-US persons 30% US withholding on Amazon.com eBook and certain print sales incl. KDP Select fund unless treaty rate via W-8 with TIN or home tax ID; expired W-8 reverts to 30%. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Create a KDP Account (G200620010): sign up at kdp.amazon.com with an existing or new Amazon account; Business type individual or corporation; legal name, not pen name; mailing address; identity verification may be requested; bank via Getting Paid after two-step verification; direct deposit, wire or check, no PayPal; tax profile required for all publishers. Tax withholding (G201274690): non-US persons 30% US withholding on Amazon.com eBook and certain print sales incl. KDP Select fund unless treaty rate via W-8 with TIN or home tax ID; expired W-8 reverts to 30%. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Create a KDP account",
@@ -90,40 +90,44 @@ Entering a pen name as your account name. Your bank won't recognise it, payments
 ## Do it, step by step
 
 ::: step 1. Sign up
-Go to kdp.amazon.com, choose Sign up and use an Amazon account with an email you will keep.
 
-**You know it worked when** the KDP dashboard opens.
+1. Go to kdp.amazon.com and click **Sign up**. Use a separate email only for publishing, or your existing Amazon login.
+2. Accept the terms after reading the content and royalty sections.
+
+**You know it worked when** you see the KDP **Bookshelf** with a yellow banner asking for account details.
 :::
 
-::: step 2. Turn on two-step verification
-In your Amazon account settings turn on two-step verification.
+::: step 2. Fill in account details
 
-**You know it worked when** a code is requested at the next sign-in.
+1. Click **Your Account** (top right), then **Author/Publisher Information**: legal name exactly as on your ID or company papers, address, phone.
+2. Choose individual or business type.
+
+**You know it worked when** the Author/Publisher section shows as complete.
 :::
 
-::: step 3. Enter account details
-Enter business type, your legal name and your address exactly as on your ID.
+::: step 3. Add your bank account
 
-**You know it worked when** the details match your ID.
+1. Under **Getting Paid**, click **Add a bank account**, choose your bank's country and enter IBAN or account details in the name you used above.
+2. Add an account for each currency if your bank allows; otherwise KDP may pay by cheque or wire in some countries.
+
+**You know it worked when** Getting Paid shows a bank account.
 :::
 
-::: step 4. Add the bank account
-Open Getting Paid and add your bank account in your own name.
+::: step 4. Complete the tax interview
 
-**You know it worked when** the account shows as saved.
-:::
+1. Under **Tax Information**, click **Complete tax information**. US persons get a W-9; non-US individuals usually a W-8BEN.
+2. If your country has a tax treaty with the US, enter your foreign tax ID to claim the lower withholding rate (instead of 30%).
+3. Sign electronically and download the PDF for your records.
 
-::: step 5. Complete the tax profile
-Open Your Account, Tax Information, Complete Tax Profile and answer the questions.
-
-**You know it worked when** tax status shows complete.
+**You know it worked when** Tax Information shows 'Complete' with your withholding rate.
 :::
 
 ## If something goes wrong
 
-- **Name mismatch with bank:** use your legal name, not the pen name.
-- **Treaty rate unclear:** ask a tax adviser.
-- **Verification requested:** have your ID ready.
+- **Tax interview says 30% withholding:** check you claimed treaty benefits and entered your tax ID.
+- **Bank country not listed:** choose the payment option KDP offers for your country.
+- **Name mismatch warnings:** use the same legal name everywhere.
+- **Account under review:** wait and reply only through KDP support.
 
 ::: checklist My account is ready
 

@@ -3,12 +3,12 @@ slug: kx-catalogue-thinking
 title: "Think in a catalogue, not one book"
 summary: "Plan your books as a catalogue where each new book helps sell the others."
 outcome: "You have a catalogue map with your next 6 books."
-estMinutes: 45
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "General practice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "General practice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Book trends data",
@@ -30,19 +30,46 @@ Most authors earn from many books, not one hit. Each new book in the same genre 
 
 Stay in one genre or topic long enough to build readers.
 
-::: step Map current books
+## Do it, step by step
+
+::: step 1. Map your current books
+
+1. Sheet: title, genre or niche, format, price, monthly income, series or standalone.
+2. Mark which books link to each other.
+
+**You know it worked when** your catalogue map exists.
 :::
 
-::: step Plan the next 6
+::: step 2. Spot gaps
 
-**You know it worked when** a table lists each book with sales, pages and series.
+1. Missing formats (paperback, large print), missing series books, missing companion journals.
+2. Write the gaps.
+
+**You know it worked when** gaps are written.
+:::
+
+::: step 3. Plan the next 6 books
+
+1. Mostly books that serve the same readers (series, companions, related topics).
+2. Add dates.
+
+**You know it worked when** 6 books are planned with dates.
+:::
+
+::: step 4. Review quarterly
+
+1. Update income and plans.
+2. Calendar reminder.
+
+**You know it worked when** the review is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **No sales data:** wait.
-- **Too many ideas:** pick the best.
-- **Plan too big:** drop to three.
+- **Plans too ambitious:** cut to 3.
+- **Books in many niches:** focus on one.
+- **Income from one book only:** add its series.
+- **Unsure what to write:** ask readers.
 
 ::: checklist Catalogue
 

@@ -3,12 +3,12 @@ slug: kdp-outsource-keep-stop
 title: Outsourcing and keep, change or stop
 summary: Decide which tasks to hand to freelancers safely, and make a clear decision on whether to keep growing your KDP business, change direction or stop.
 outcome: "You have a written plan for the next 6 months: what you'll do yourself, what you'll outsource, and whether you keep, change or stop."
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: "Free to plan; freelancers charge per task (get quotes)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Rights and AI disclosure rules from the Rules and set-up phase (G200672390, copyright lesson); you remain responsible for content you publish. Freelance platforms named as examples, no prices quoted. Keep/change/stop framework is our guideline; no income claims.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Rights and AI disclosure rules from the Rules and set-up phase (G200672390, copyright lesson); you remain responsible for content you publish. Freelance platforms named as examples, no prices quoted. Keep/change/stop framework is our guideline; no income claims. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Content guidelines"
     url: "https://kdp.amazon.com/en_US/help/topic/G200672390"
@@ -53,35 +53,44 @@ Look at your profit sheet across all books and your time log:
 
 ## Do it, step by step
 
-::: step 1. List your tasks
-Write every task you do for a book and the hours.
+::: step 1. Choose what to outsource first
 
-**You know it worked when** a task list exists.
+1. Usually covers and editing first (they move sales most), then formatting.
+2. Write a budget per book, for example cover $100-200, proofread $150.
+
+**You know it worked when** the first task and budget are written.
 :::
 
-::: step 2. Choose what to outsource first
-Pick covers or editing by cost and value.
+::: step 2. Protect yourself
 
-**You know it worked when** one task is chosen.
+1. Written agreement: work, deadline, price, revisions, full rights to you, original work only.
+2. Pay through a platform with protection and save the contract.
+
+**You know it worked when** your agreement template is saved.
 :::
 
-::: step 3. Protect yourself
-Write a contract with rights and deadlines.
+::: step 3. Decide keep, change or stop
 
-**You know it worked when** a contract is saved.
+1. Use your 6-month numbers: profit per book, hours spent, enjoyment.
+2. Keep: more of the same. Change: new niche or better covers. Stop: when losing money with no fix.
+
+**You know it worked when** your decision is written.
 :::
 
-::: step 4. Decide keep, change or stop
-Use the guideline for each book and write the decision.
+::: step 4. Write a 6-month plan
 
-**You know it worked when** every book has a decision.
+1. Three columns: I do, I outsource, I stop.
+2. Put dates on the next 3 actions.
+
+**You know it worked when** your 6-month plan is written.
 :::
 
 ## If something goes wrong
 
-- **Quality drops:** use paid tests.
-- **Rights unclear:** do not pay in full.
-- **Costs too high:** do less.
+- **Freelancer late:** agree dates and a penalty or exit.
+- **Budget tight:** outsource only the cover.
+- **Rights unclear:** do not pay until written.
+- **Unsure:** review again in 3 months.
 
 ::: checklist 6-month plan
 

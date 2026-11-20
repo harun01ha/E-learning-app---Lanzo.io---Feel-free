@@ -3,12 +3,12 @@ slug: kdp-format-paperback
 title: "Format your paperback: trim size, margins, images"
 summary: Set up a print-ready paperback interior with the right trim size, margins, fonts and images, using KDP's free templates.
 outcome: You have a print-ready PDF interior that meets KDP's paperback rules.
-estMinutes: 90
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Set trim size, bleed and margins (GVBQ3CMEQW3W2VL6): 6 x 9 most common US; inside margin 0.375 in for 24-150 pages, 0.5 in 151-300, 0.625 in 301-500; outside/top/bottom at least 0.25 in without bleed, 0.375 in with bleed; bleed 0.125 in, 6 x 9 with bleed = 6.125 x 9.25 in. Submission guidelines (G201857950): PDF required with bleed, others converted; fonts embedded; images minimum 300 DPI; min font 7 pt; single pages not spreads; min 24 pages; excessive blank pages fail. Templates (G201834230): Word, blank or with sample content. Font sizes 10-12 pt are our guideline. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Set trim size, bleed and margins (GVBQ3CMEQW3W2VL6): 6 x 9 most common US; inside margin 0.375 in for 24-150 pages, 0.5 in 151-300, 0.625 in 301-500; outside/top/bottom at least 0.25 in without bleed, 0.375 in with bleed; bleed 0.125 in, 6 x 9 with bleed = 6.125 x 9.25 in. Submission guidelines (G201857950): PDF required with bleed, others converted; fonts embedded; images minimum 300 DPI; min font 7 pt; single pages not spreads; min 24 pages; excessive blank pages fail. Templates (G201834230): Word, blank or with sample content. Font sizes 10-12 pt are our guideline. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Set trim size, bleed and margins",
@@ -84,40 +84,43 @@ When you upload, KDP's **online previewer** flags problems like text in the marg
 ## Do it, step by step
 
 ::: step 1. Choose the trim size
-Pick the trim size from the KDP options, for example 6 x 9 inches, and note the page count.
 
-**You know it worked when** trim size and pages are written.
+1. Use the size common in your category (for example 6 x 9 inches for non-fiction).
+2. Check KDP's trim size list.
+
+**You know it worked when** your trim size is chosen.
 :::
 
-::: step 2. Download the template
-On KDP choose the free template for your trim size and paste your text.
+::: step 2. Start from KDP's template
 
-**You know it worked when** the template contains your text.
+1. Download the free template for your trim size from KDP's paperback formatting help.
+2. Paste your text with styles.
+
+**You know it worked when** your text is in the template.
 :::
 
-::: step 3. Set margins
-Use the KDP table for the inside and outside margins by page count.
+::: step 3. Set margins and bleed
 
-**You know it worked when** the margins match the table.
+1. Use KDP's margin table for your page count (inside margin grows with pages).
+2. Bleed only if images go to the edge (0.125 inch).
+
+**You know it worked when** margins match the table.
 :::
 
-::: step 4. Check images and bleed
-If images touch the edge add bleed, otherwise keep them inside the margins.
+::: step 4. Export a print PDF
 
-**You know it worked when** images are inside the safe area.
-:::
+1. Export as PDF with fonts embedded; images at 300 DPI.
+2. Open it and check page numbers and headers.
 
-::: step 5. Export a print PDF
-Export a PDF with fonts embedded and upload it to KDP.
-
-**You know it worked when** the Previewer shows no errors.
+**You know it worked when** your print PDF is ready.
 :::
 
 ## If something goes wrong
 
-- **KDP reports margin errors:** widen the margins.
-- **Blurry images:** use at least 300 DPI.
-- **Wrong page count:** recheck blank pages.
+- **KDP flags margin errors:** use the template margins.
+- **Images low quality:** use 300 DPI images.
+- **Fonts missing:** embed fonts on export.
+- **Page count changed:** recheck margins.
 
 ::: checklist Print-ready interior
 

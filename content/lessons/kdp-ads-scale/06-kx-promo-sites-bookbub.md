@@ -3,12 +3,12 @@ slug: kx-promo-sites-bookbub
 title: "Promo sites and BookBub Featured Deals"
 summary: "Use book promotion newsletters to boost a discounted or free book, and stack them for bigger launches."
 outcome: "You've planned one promotion with 2 to 3 promo sites."
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Promo site fees
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "BookBub Featured Deals are selective and paid; many smaller promo sites exist. Use with Kindle Countdown or free days. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "BookBub Featured Deals are selective and paid; many smaller promo sites exist. Use with Kindle Countdown or free days. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Kindle Countdown Deals",
@@ -42,32 +42,43 @@ Promo sites email thousands of readers about discounted books. A good one can pu
 
 Apply to BookBub Featured Deals for bigger reach; it's selective.
 
-::: step Choose a book and dates
+## Do it, step by step
+
+::: step 1. Choose a book and dates
+
+1. Pick a book with good reviews (ideally 20+) and set a discount (Countdown Deal or $0.99).
+2. Choose a 3-5 day window.
+
+**You know it worked when** book and dates are chosen.
 :::
 
-::: step Book 2 to 3 promo sites
+::: step 2. Book 2-3 promo sites
 
-**You know it worked when** one book and the dates are chosen.
+1. Apply to BookBub Featured Deals (selective) and book 2-3 smaller promo sites for your genre.
+2. Write each site's date and cost.
+
+**You know it worked when** promo sites are booked.
 :::
 
-::: step Track sales and rank
+::: step 3. Prepare
+
+1. Schedule the discount in KDP, update ads, tell your newsletter.
+2. Stack sites on consecutive days.
+
+**You know it worked when** everything is scheduled.
+:::
+
+::: step 4. Track sales and rank
+
+1. Each day write sales, page reads and rank.
+2. Compare cost with income including read-through.
+
+**You know it worked when** your promo results are logged.
 :::
 
 ## If something goes wrong
 
-- **Site rejects the book:** check its rules.
-- **Rank spikes briefly:** that is normal.
-- **Cost too high:** compare with extra royalties.
-
-::: checklist Promotion
-
-- Dates set
-- Sites booked
-- Results tracked
-  :::
-
-::: assignment note My promotion
-Write sites, cost and extra sales.
-
-**You know it worked when** sales and rank are logged each day.
-:::
+- **BookBub rejected:** apply again with another book or date.
+- **Sites cost more than they earn:** keep only the best ones.
+- **Discount not live:** check KDP schedule.
+- **Rank drops after promo:** normal; series sales may follow.

@@ -3,12 +3,12 @@ slug: kx-ingramspark
 title: "IngramSpark for bookshops and libraries"
 summary: "Use IngramSpark to make your print books available to bookshops and libraries."
 outcome: "You know when IngramSpark makes sense and how it fits with KDP print."
-estMinutes: 40
+estMinutes: 30
 difficulty: medium
 estCostText: Setup and print costs; own ISBN needed
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Using KDP Expanded Distribution and IngramSpark for the same ISBN can conflict; check current rules. Bookshops expect returnability and wholesale discounts. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Using KDP Expanded Distribution and IngramSpark for the same ISBN can conflict; check current rules. Bookshops expect returnability and wholesale discounts. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "IngramSpark",
@@ -35,19 +35,46 @@ Bookshops and libraries order through distributors, not Amazon. IngramSpark puts
 | Returns                   | Shops want returnable books (costly)  |
 | KDP Expanded Distribution | Simpler, less control                 |
 
-::: step Decide if shops and libraries matter for your book
+## Do it, step by step
+
+::: step 1. Decide if shops and libraries matter
+
+1. Useful for local bookshops, events and libraries; less for most online-only sellers.
+2. Write yes or no.
+
+**You know it worked when** decision is written.
 :::
 
-::: step Compare with Expanded Distribution
+::: step 2. Compare with Expanded Distribution
 
-**You know it worked when** you wrote yes or no.
+1. Expanded Distribution is simple but bookshops rarely order it; IngramSpark offers returns and discounts shops expect.
+2. Write pros and cons.
+
+**You know it worked when** comparison is written.
+:::
+
+::: step 3. Use your own ISBN
+
+1. IngramSpark needs your own ISBN (not KDP's free one).
+2. Plan which edition goes where.
+
+**You know it worked when** ISBN plan is written.
+:::
+
+::: step 4. Set up if yes
+
+1. Create an account, upload print files, set wholesale discount and returns.
+2. Order a proof.
+
+**You know it worked when** your IngramSpark setup is done or skipped.
 :::
 
 ## If something goes wrong
 
+- **ISBN conflict:** do not use the KDP ISBN.
+- **Returns cost money:** start with no returns.
 - **Setup fees:** check current fees.
-- **Returns:** read the policy.
-- **ISBN:** use your own.
+- **Shops still do not order:** visit them.
 
 ::: checklist IngramSpark
 

@@ -3,12 +3,12 @@ slug: kdp-reports
 title: KDP reports explained
 summary: Learn which KDP report answers which question, which numbers are estimates, and when the final figures arrive.
 outcome: You can find your sales, page reads and royalties in KDP and know which numbers are final.
-estMinutes: 40
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP Reports help (GVTTXHKHVPAPBEDQ), checked 2026-11-07: Dashboard updates every 15 minutes, estimates; ebook orders within 24h, print within 24h of shipping; KENP 24-48h; monthly KENP final near the 15th of the next month; Prior Months' Royalties final near the 15th using last-day-of-month exchange rate; Royalties Estimator is an estimate; Payments report final; Promotions report shows Countdown Deals; time zone notes.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP Reports help (GVTTXHKHVPAPBEDQ), checked 2026-11-07: Dashboard updates every 15 minutes, estimates; ebook orders within 24h, print within 24h of shipping; KENP 24-48h; monthly KENP final near the 15th of the next month; Prior Months' Royalties final near the 15th using last-day-of-month exchange rate; Royalties Estimator is an estimate; Payments report final; Promotions report shows Countdown Deals; time zone notes. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: KDP Reports"
     url: "https://kdp.amazon.com/en_US/help/topic/GVTTXHKHVPAPBEDQ"
@@ -48,35 +48,44 @@ Counting an ordered paperback as a sale before it ships, or treating the Royalti
 
 ## Do it, step by step
 
-::: step 1. Open Reports
-In KDP open Reports and see Dashboard, Royalties and Orders.
+::: step 1. Open each report once
 
-**You know it worked when** the reports page opens.
+1. KDP **Reports**: **Dashboard** (today and recent), **Orders**, **KENP Read**, **Royalties Estimator**, **Payments**, **Promotions**.
+2. Set the marketplace to All.
+
+**You know it worked when** you found every report.
 :::
 
-::: step 2. Match report to question
-Write which report answers which question.
+::: step 2. Map questions to reports
 
-**You know it worked when** a table exists.
+1. How many sold today? Dashboard. What do I earn this month? Royalties Estimator. What was paid? Payments.
+2. Write this map in your notes.
+
+**You know it worked when** your notes map questions to reports.
 :::
 
-::: step 3. Download last month
-Download the Royalties report for last month.
+::: step 3. Know which numbers are final
 
-**You know it worked when** a file is saved.
+1. Estimates can change; the Payments report is final once the month is paid.
+2. KENP rate per page is announced mid next month.
+
+**You know it worked when** you know when numbers are final.
 :::
 
-::: step 4. Learn the timing
-Note when numbers appear and when they are final.
+::: step 4. Download monthly
 
-**You know it worked when** dates are written.
+1. On the 1st, download last month's **Royalties** report (Excel) and save it as 'KDP-2026-11.xlsx'.
+2. Keep a folder per year.
+
+**You know it worked when** last month's file is saved.
 :::
 
 ## If something goes wrong
 
-- **Numbers differ between reports:** check timing.
-- **Marketplace missing:** switch the marketplace selector.
-- **Delays:** wait a day.
+- **Numbers changed:** estimates update; use Payments for final.
+- **Page reads look low:** check the KENP rate.
+- **Paperback missing:** check Orders with format filter.
+- **Report blank:** check the marketplace and date filter.
 
 ::: checklist Reports understood
 

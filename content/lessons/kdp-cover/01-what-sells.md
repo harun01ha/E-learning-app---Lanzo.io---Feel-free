@@ -3,12 +3,12 @@ slug: kdp-cover-what-sells
 title: What a selling cover looks like in your category
 summary: Learn the job of a book cover, study the covers that sell in your niche, and write a clear brief for your own.
 outcome: You have a cover brief based on the bestsellers in your category.
-estMinutes: 45
+estMinutes: 35
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Cover principles are our guidelines from studying category leaders. KDP cover rules: no pricing or temporary promotional offers on covers, no infringement (G6GTK3T3NUHKLEFX); print cover title must match metadata (G201097560). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Cover principles are our guidelines from studying category leaders. KDP cover rules: no pricing or temporary promotional offers on covers, no infringement (G6GTK3T3NUHKLEFX); print cover title must match metadata (G201097560). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Cover image guidelines for Kindle ebooks",
@@ -74,34 +74,43 @@ Designing the cover you personally love instead of what buyers in the niche resp
 ## Do it, step by step
 
 ::: step 1. Study the leaders
-Open the top 10 books in your category and save their covers.
 
-**You know it worked when** ten covers are saved.
+1. Open your category's top 20 on Amazon and screenshot the covers at search-page size.
+2. Write what they share: colours, font style, image type, title size.
+
+**You know it worked when** you have notes on the category look.
 :::
 
-::: step 2. Note what repeats
-Write colours, fonts and layouts that repeat.
+::: step 2. Check small-size rules
 
-**You know it worked when** a list exists.
+1. Title readable at thumbnail size, one clear image, high contrast.
+2. Test on your phone.
+
+**You know it worked when** you know the small-size rules.
 :::
 
-::: step 3. Check the rules
-Make sure your design will have no banned content.
+::: step 3. Know what you may not show
 
-**You know it worked when** a checklist is ticked.
+1. No 'bestseller' claims, prices, fake awards, other brands or misleading images.
+2. Write it in your brief.
+
+**You know it worked when** your brief has a 'do not show' list.
 :::
 
-::: step 4. Write your brief
-Fill the cover brief with genre, title, subtitle and style.
+::: step 4. Write your cover brief
 
-**You know it worked when** the brief fits on one page.
+1. Title, subtitle, author name, colours, image idea, mood, 3 example covers (for style only).
+2. Keep it to one page.
+
+**You know it worked when** your cover brief is ready.
 :::
 
 ## If something goes wrong
 
-- **Covers all look alike:** stand out with one clear element.
-- **Text is unreadable small:** enlarge it.
-- **You copy a design:** use references only.
+- **All covers look the same:** follow the genre look with one twist.
+- **Title unreadable small:** bigger and bolder.
+- **Brief too vague:** add example covers.
+- **Image copyrighted:** use licensed or your own images.
 
 ::: checklist Cover brief
 

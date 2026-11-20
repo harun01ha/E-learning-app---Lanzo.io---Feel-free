@@ -3,12 +3,12 @@ slug: kdp-reader-list
 title: A reader list from the back of your book
 summary: Invite readers to follow you or join your email list in a way that fits KDP's link rules and email laws.
 outcome: Your book's last page invites readers to your next step, and you have a simple, legal email setup.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: "Free to start (many email tools have free starter plans; check current limits)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP Hyperlink Guidelines (GQ6JQ7FM6C72HE4X), checked 2026-11-07: ebook links allowed if they enhance the reader experience (other books in the series, related multimedia, printable checklists, topical sites, social media tied to the book or author); not allowed: links to other commercial ebook stores, links to web forms that request customer information such as email or address. The guidelines don't mention author websites or newsletters, so we advise the cautious approach below. CAN-SPAM (FTC guide): physical postal address, clear opt-out, honour opt-outs within 10 business days. EU: consent needed under GDPR (general information, not legal advice).  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP Hyperlink Guidelines (GQ6JQ7FM6C72HE4X), checked 2026-11-07: ebook links allowed if they enhance the reader experience (other books in the series, related multimedia, printable checklists, topical sites, social media tied to the book or author); not allowed: links to other commercial ebook stores, links to web forms that request customer information such as email or address. The guidelines don't mention author websites or newsletters, so we advise the cautious approach below. CAN-SPAM (FTC guide): physical postal address, clear opt-out, honour opt-outs within 10 business days. EU: consent needed under GDPR (general information, not legal advice). Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Hyperlink guidelines"
     url: "https://kdp.amazon.com/en_US/help/topic/GQ6JQ7FM6C72HE4X"
@@ -67,40 +67,43 @@ Putting "Sign up here to get 3 free bonus puzzles" with a link to a sign-up form
 ## Do it, step by step
 
 ::: step 1. Write the back page
-Write the thank you, the honest review line and the next step that fits the rules.
 
-**You know it worked when** the page is written.
+1. Thank you line, a free next step (bonus chapter, checklist) and the sign-up link.
+2. Follow KDP's rules: link only to your own site or newsletter page.
+
+**You know it worked when** the back page is written.
 :::
 
-::: step 2. Check the rules
-Make sure the ebook does not push people to another store and does not ask for personal data in a forbidden way.
+::: step 2. Set up your email tool
 
-**You know it worked when** nothing breaks the rules.
+1. Free plan (MailerLite or Kit): landing page with headline, email field, consent box.
+2. Automatic welcome email that delivers the bonus; your postal address in the footer.
+
+**You know it worked when** you signed up and received the bonus.
 :::
 
-::: step 3. Create a printable page
-Make a page with worksheets that readers can download without email.
+::: step 3. Add the link to both formats
 
-**You know it worked when** a download link works.
+1. Ebook: clickable link. Paperback: short URL (for example yoursite.com/bonus) or QR code.
+2. Re-upload both manuscripts in **Bookshelf**.
+
+**You know it worked when** both formats have the link.
 :::
 
-::: step 4. Set up the email basics
-Use an email tool with a double opt-in sign-up where you want it.
+::: step 4. Note the email rules
 
-**You know it worked when** a test sign-up works.
-:::
+1. Consent, working unsubscribe link, never buy lists or add Amazon buyer emails.
+2. Use double opt-in for EU readers.
 
-::: step 5. Update the book files
-Add the page to ebook and paperback and re-upload.
-
-**You know it worked when** the live preview shows it.
+**You know it worked when** the rules are in your notes.
 :::
 
 ## If something goes wrong
 
-- **KDP rejects a link:** use an allowed page.
-- **Sign-ups are low:** offer a clearer bonus.
-- **Privacy:** include your policy link.
+- **Link broken:** fix and re-upload.
+- **No sign-ups:** make the bonus more useful.
+- **Emails in spam:** verify your sending domain.
+- **Paperback link too long:** use a short URL.
 
 ::: checklist Back page ready
 

@@ -3,12 +3,12 @@ slug: kdp-cover-make-or-hire
 title: Make it yourself or hire a designer
 summary: Compare making your cover in Canva or KDP Cover Creator with hiring a designer, including AI artwork rules and how to brief and pay a designer safely.
 outcome: You've chosen how your cover will be made and, if hiring, have a brief and a safe agreement.
-estMinutes: 50
+estMinutes: 35
 difficulty: easy
 estCostText: "Free to a few hundred dollars"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP Cover Creator: free tool for simple designs that meet specs (G201953020); spine text from 80 pages in Cover Creator. AI-generated cover images must be disclosed (G200672390). Canva licensing (checked 2026-11-06): own designs, no unaltered stock resale. Designer price ranges are rough examples, not quotes; marketplaces named (Fiverr, Upwork, Reedsy) as places to look, not endorsements. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP Cover Creator: free tool for simple designs that meet specs (G201953020); spine text from 80 pages in Cover Creator. AI-generated cover images must be disclosed (G200672390). Canva licensing (checked 2026-11-06): own designs, no unaltered stock resale. Designer price ranges are rough examples, not quotes; marketplaces named (Fiverr, Upwork, Reedsy) as places to look, not endorsements. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Create a paperback cover (Cover Creator)",
@@ -70,34 +70,43 @@ Accepting a cover without asking where the images came from. If the designer use
 ## Do it, step by step
 
 ::: step 1. Choose your option
-Pick DIY, a premade cover or a designer.
 
-**You know it worked when** your choice is written.
+1. DIY in Canva, hire a designer (often $50+), or a premade cover.
+2. Write your choice and budget.
+
+**You know it worked when** your option is chosen.
 :::
 
-::: step 2. DIY in Canva
-Create the ebook front at 1,600 x 2,560 px and design with your elements.
+::: step 2. If DIY: use Canva
 
-**You know it worked when** the file is exported.
+1. Create a custom size (for example 1600 x 2560 px), follow your brief, use licensed fonts and images.
+2. Export PNG or JPG.
+
+**You know it worked when** a first cover draft exists.
 :::
 
-::: step 3. Check at thumbnail size
-Shrink to about 100 px wide.
+::: step 3. If AI art: disclose
 
-**You know it worked when** the title is readable.
+1. AI images count as AI-generated content; disclose at publishing.
+2. Check the tool allows commercial use.
+
+**You know it worked when** AI use is noted.
 :::
 
-::: step 4. Or hire safely
-Brief a designer, ask for rights in writing and an original file.
+::: step 4. If hiring: protect yourself
 
-**You know it worked when** a contract is saved.
+1. Send the brief, agree price, revisions, files (ebook and full wrap), and full commercial rights in writing.
+2. Pay through the platform.
+
+**You know it worked when** you have a written agreement.
 :::
 
 ## If something goes wrong
 
-- **AI art unclear:** check the tool terms and disclose.
-- **Designer slow:** agree a date.
-- **Cover too busy:** simplify.
+- **Designer late:** agree a deadline in writing.
+- **Rights unclear:** ask before paying.
+- **Canva element licence:** check Canva's rules for book covers.
+- **Cover looks amateur:** compare side by side with top covers.
 
 ::: checklist Cover plan
 

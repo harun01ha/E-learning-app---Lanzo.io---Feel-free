@@ -3,12 +3,12 @@ slug: kx-price-tests
 title: Price tests
 summary: "Test ebook and paperback prices carefully to find the price that earns most, inside KDP's royalty rules."
 outcome: "You've tested one book's price and chosen the better one."
-estMinutes: 40
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "70% ebook royalty applies within the eligible price band (US $2.99-$9.99) and territories; otherwise 35%. Check current rules. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "70% ebook royalty applies within the eligible price band (US $2.99-$9.99) and territories; otherwise 35%. Check current rules. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Royalty calculator",
@@ -28,32 +28,43 @@ A dollar more or less can change sales a lot, and the royalty rate changes at so
 3. Run 2 weeks; compare royalties per day, including KU pages.
 4. Keep the better price.
 
-::: step Pick a book
+## Do it, step by step
+
+::: step 1. Pick a book
+
+1. A book with steady daily sales (at least a few a week).
+2. Write current price and 2 weeks of sales.
+
+**You know it worked when** baseline is written.
 :::
 
-::: step Change price and note date
+::: step 2. Change the price and note the date
 
-**You know it worked when** one book is chosen.
+1. Stay in the $2.99-$9.99 range to keep 70% royalty.
+2. Example: $3.99 to $4.99.
+
+**You know it worked when** new price is live and dated.
 :::
 
-::: step Compare after 2 weeks
+::: step 3. Compare after 2 weeks
+
+1. Royalty x units for each 2-week period.
+2. Keep the price with more total royalty (count KENP too).
+
+**You know it worked when** the better price is chosen.
+:::
+
+::: step 4. Log the result
+
+1. Write the test in a 'Price tests' tab.
+2. Test another book next month.
+
+**You know it worked when** the test is logged.
 :::
 
 ## If something goes wrong
 
-- **Too short:** wait two weeks.
-- **Rank effects:** not only price.
-- **Royalty band changes:** check.
-
-::: checklist Price test
-
-- Book chosen
-- Test run
-- Price kept
-  :::
-
-::: assignment note My test
-Write both prices and royalties per day.
-
-**You know it worked when** sales and royalties before and after are compared.
-:::
+- **Sales too few to judge:** run 4 weeks.
+- **Promotion overlapped:** repeat the test.
+- **Price change slow to show:** wait 72 hours.
+- **Countdown rule:** price changes block Countdown for 30 days.

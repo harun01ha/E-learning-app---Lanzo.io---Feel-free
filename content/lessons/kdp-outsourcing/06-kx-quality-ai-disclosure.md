@@ -3,12 +3,12 @@ slug: kx-quality-ai-disclosure
 title: "Quality checks and AI disclosure"
 summary: "Check every book before publishing and answer KDP's AI content questions honestly."
 outcome: "You have a pre-publish checklist including AI disclosure."
-estMinutes: 40
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "KDP asks whether content is AI-generated; AI-assisted editing differs from AI-generated content. US Copyright Office: purely AI-generated material isn't copyrightable. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP asks whether content is AI-generated; AI-assisted editing differs from AI-generated content. US Copyright Office: purely AI-generated material isn't copyrightable. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Content guidelines",
@@ -35,19 +35,46 @@ With helpers and AI tools, more can go wrong: errors, copied text, wrong disclos
 - AI content disclosed as KDP asks
 - Previewed on phone and Kindle
 
-::: step Save the checklist
+## Do it, step by step
+
+::: step 1. Save the pre-publish checklist
+
+1. Content checked by a human, facts sourced, rights for every image and font, AI disclosure decided, metadata matches cover, previews clean.
+2. Save it as a document.
+
+**You know it worked when** your checklist is saved.
 :::
 
-::: step Use on next book
+::: step 2. Decide AI disclosure
 
-**You know it worked when** the checklist is saved with your files.
+1. AI-generated text, images or translation must be disclosed in KDP's content step; AI-assisted editing does not.
+2. Write the answer for this book.
+
+**You know it worked when** your disclosure answer is written.
+:::
+
+::: step 3. Use it on the next book
+
+1. Tick every item before pressing **Publish**.
+2. Save the ticked list with the book files.
+
+**You know it worked when** the next book has a ticked checklist.
+:::
+
+::: step 4. Review the checklist yearly
+
+1. Update for KDP rule changes.
+2. Calendar reminder.
+
+**You know it worked when** a yearly review is set.
 :::
 
 ## If something goes wrong
 
-- **Skipped checks:** do them before publishing.
-- **AI used but not disclosed:** correct it.
-- **Checklist too long:** keep what matters.
+- **Not sure about AI:** disclose.
+- **Rights missing:** replace the asset.
+- **Metadata mismatch:** match cover and title.
+- **Rushed launch:** never skip the checklist.
 
 ::: checklist Quality
 

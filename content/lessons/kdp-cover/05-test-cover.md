@@ -3,12 +3,12 @@ slug: kdp-test-cover
 title: Test your cover before launch
 summary: Check your cover in a real search-result setting and with target readers, then fix the weak points before you publish.
 outcome: Your cover has been tested at thumbnail size and with real readers, and the best version is chosen.
-estMinutes: 45
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Testing methods are our guidelines. Covers can be updated after publishing via Edit content (KDP bookshelf); changes go through review again. Amazon Ads later give click data (the Amazon Ads phase). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Testing methods are our guidelines. Covers can be updated after publishing via Edit content (KDP bookshelf); changes go through review again. Amazon Ads later give click data (the Amazon Ads phase). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Update your book details and content",
@@ -60,34 +60,43 @@ Asking only family and friends who say "they're both lovely". Ask people who wou
 ## Do it, step by step
 
 ::: step 1. Run the search-page test
-Screenshot the search results, paste your cover at the same size and look from arm length.
 
-**You know it worked when** your cover is easy to notice.
+1. Paste your cover into a screenshot of the category's search page.
+2. Does it stand out and read clearly?
+
+**You know it worked when** your cover passes the test.
 :::
 
-::: step 2. Test two versions
-Show two versions to five target readers and ask which they would click.
+::: step 2. Test two versions with readers
 
-**You know it worked when** you have a tally.
+1. Ask 10-20 target readers to choose between A and B (poll in a community or a free poll tool).
+2. Write the votes.
+
+**You know it worked when** you have votes for both.
 :::
 
-::: step 3. Check details
-Check spelling and the title against the listing.
+::: step 3. Check the details
 
-**You know it worked when** nothing is wrong.
+1. Spelling, author name, subtitle, spine.
+2. Ask one person to proofread.
+
+**You know it worked when** details are checked.
 :::
 
-::: step 4. Plan the after-launch check
-Write when you will check clicks and sales.
+::: step 4. Choose and save
 
-**You know it worked when** a date is in your calendar.
+1. Pick the winner.
+2. After launch, review clicks with ads data.
+
+**You know it worked when** the final cover is chosen.
 :::
 
 ## If something goes wrong
 
-- **Readers disagree:** pick the one for your buyer.
-- **Both weak:** redesign.
-- **Typos:** fix before upload.
+- **Votes split:** choose the one readable at thumbnail size.
+- **No readers to ask:** use a genre community.
+- **Spelling error found late:** fix and re-upload.
+- **Ads show low clicks:** test a new cover.
 
 ::: checklist Cover tested
 

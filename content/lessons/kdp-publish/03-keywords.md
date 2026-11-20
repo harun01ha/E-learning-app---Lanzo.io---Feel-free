@@ -3,12 +3,12 @@ slug: kdp-keywords
 title: The 7 keyword boxes
 summary: Fill KDP's seven keyword boxes with the phrases real readers type, without wasting space or breaking the rules.
 outcome: Your seven keyword phrases are chosen from your research and ready to paste into KDP.
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free (paid research tools optional)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP keywords help (G201298500): up to 7 keywords or short phrases; avoid words already in title or categories, quality claims, time-sensitive words, 'book', other authors' names, brands you don't own, quotes, programme names like Kindle+, HTML; can be changed any time. Strategy tips are our guidelines. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP keywords help (G201298500): up to 7 keywords or short phrases; avoid words already in title or categories, quality claims, time-sensitive words, 'book', other authors' names, brands you don't own, quotes, programme names like Kindle+, HTML; can be changed any time. Strategy tips are our guidelines. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Make your book more discoverable with keywords"
     url: "https://kdp.amazon.com/en_US/help/topic/G201298500"
@@ -68,41 +68,44 @@ Repeating the same word across boxes ("budget planner", "budget book", "budget j
 
 ## Do it, step by step
 
-::: step 1. Open your demand list
-Open the phrases from the find-your-idea phase.
+::: step 1. Collect phrases
 
-**You know it worked when** you have at least 20 phrases.
+1. Use Amazon search autocomplete in the Kindle Store for your topic.
+2. Write 20-30 phrases.
+
+**You know it worked when** you have 20-30 phrases.
 :::
 
-::: step 2. Check autocomplete
-Type each phrase in the Amazon Books search bar and note the suggestions.
+::: step 2. Choose seven
 
-**You know it worked when** each phrase has real suggestions.
+1. Pick phrases buyers type, not already in your title, up to 50 characters each.
+2. Example: 'budget planner for families', 'money saving for beginners'.
+
+**You know it worked when** seven phrases are chosen.
 :::
 
-::: step 3. Remove banned words
-Delete words already in the title, subtitle or categories, claims, the word book and brands.
+::: step 3. Avoid banned keywords
 
-**You know it worked when** no banned words remain.
+1. No author names, brands, 'free', 'bestseller', or unrelated words.
+2. Check each.
+
+**You know it worked when** all seven pass.
 :::
 
-::: step 4. Choose seven phrases
-Cover different angles: reader, problem, use. Write each in the order a person types.
+::: step 4. Paste into KDP
 
-**You know it worked when** seven phrases are in a table.
-:::
+1. In **Kindle eBook Details**, **Keywords**, fill the 7 boxes.
+2. Review after 30 days of sales.
 
-::: step 5. Enter them in KDP
-On the details page open Keywords and type one phrase per box. Save.
-
-**You know it worked when** KDP accepts all seven without warning.
+**You know it worked when** keywords are entered.
 :::
 
 ## If something goes wrong
 
-- **A box shows an error:** shorten the phrase.
-- **You repeat words:** change the angle.
-- **You can change them later:** revisit after 30 days.
+- **Keywords rejected:** remove banned words.
+- **No impressions:** try more specific phrases.
+- **Repeat words:** use different phrases.
+- **Unsure:** use autocomplete suggestions.
 
 ::: checklist Keywords ready
 

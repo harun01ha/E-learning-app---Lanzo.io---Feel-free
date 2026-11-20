@@ -3,12 +3,12 @@ slug: kdp-90-day-review
 title: Your 90-day review
 summary: Ninety days after launch, review your book's numbers and reader feedback and decide what to improve, keep or change.
 outcome: You have a written 90-day review with one decision for your book and one for your next book.
-estMinutes: 50
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "90 days matches the KDP Select term (GD9PMU58BV24QFZ7, renews automatically). Changeable after publishing: keywords any time (G201298500), categories (G200652170), price, description, cover and interior files (re-review applies). Print title/subtitle locked after 72 hours (G200736410). Review framework is our guideline.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "90 days matches the KDP Select term (GD9PMU58BV24QFZ7, renews automatically). Changeable after publishing: keywords any time (G201298500), categories (G200652170), price, description, cover and interior files (re-review applies). Print title/subtitle locked after 72 hours (G200736410). Review framework is our guideline. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Update your book details"
     url: "https://kdp.amazon.com/en_US/help/topic/G200736410"
@@ -63,34 +63,43 @@ Set the KDP Select renewal decision for this same day. Since it renews automatic
 ## Do it, step by step
 
 ::: step 1. Gather the facts
-Collect views, sales, reviews, rank and ad spend for 90 days.
 
-**You know it worked when** a one-page summary exists.
+1. 90 days of sales, page reads, ads spend, reviews and rank from KDP **Reports** and your logs.
+2. Put them in one review tab.
+
+**You know it worked when** your facts are in one place.
 :::
 
-::: step 2. Run the four questions
-Answer the four diagnosis questions in writing.
+::: step 2. Diagnose with four questions
 
-**You know it worked when** each question has an answer.
+1. Are people finding it (ad impressions, rank)? Clicking (CTR)? Buying (conversion)? Liking it (reviews)?
+2. Write the answer and the weakest link.
+
+**You know it worked when** the weakest link is named.
 :::
 
-::: step 3. Pick what to change
-List what you can still change, such as cover, description and price.
+::: step 3. Choose what to change
+
+1. Finding: keywords and ads. Clicking: cover. Buying: description, price, Look inside. Liking: content.
+2. Pick one change and a date.
 
 **You know it worked when** one change is chosen.
 :::
 
-::: step 4. Decide
-Choose improve, keep or retire and set a date.
+::: step 4. Decide on the next book
 
-**You know it worked when** a decision and date exist.
+1. Same topic, series book or new niche.
+2. Write the decision and why.
+
+**You know it worked when** your next-book decision is written.
 :::
 
 ## If something goes wrong
 
-- **Not enough data:** extend by 30 days.
-- **Everything weak:** start with the cover.
-- **Feeling bad:** focus on one change.
+- **No sales at all:** fix visibility first.
+- **Bad reviews:** fix the content.
+- **Too many changes:** one at a time.
+- **Unsure:** follow the guidelines in the lesson.
 
 ::: checklist 90-day review done
 

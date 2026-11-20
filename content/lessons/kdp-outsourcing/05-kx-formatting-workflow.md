@@ -3,12 +3,12 @@ slug: kx-formatting-workflow
 title: "A formatting workflow"
 summary: "Set up one repeatable way to format ebooks and paperbacks, so each new book is quick to publish."
 outcome: "You have a formatting template and checklist."
-estMinutes: 50
+estMinutes: 30
 difficulty: easy
 estCostText: Software if used
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Tools include Kindle Create, Atticus, Vellum (Mac). Preview every file in Kindle Previewer. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Tools include Kindle Create, Atticus, Vellum (Mac). Preview every file in Kindle Previewer. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Kindle Previewer",
@@ -33,31 +33,43 @@ Formatting from scratch for each book wastes hours and causes errors. A template
 - Back-matter template (next book, newsletter).
 - Paperback trim size and margins.
 
-::: step Build the template
+## Do it, step by step
+
+::: step 1. Build the template
+
+1. Word or Vellum or Atticus template with styles for headings, body, quotes, front and back matter.
+2. Save one for ebook and one for paperback (trim size).
+
+**You know it worked when** your templates are saved.
 :::
 
-::: step Write a checklist
+::: step 2. Write a checklist
 
-**You know it worked when** a formatted template file exists.
+1. TOC works, chapters start on new pages, images sharp, links work, page numbers, headers, copyright page.
+2. Save it.
+
+**You know it worked when** your checklist is saved.
 :::
 
-::: step Preview every file
+::: step 3. Preview every file
+
+1. Kindle Previewer for ebooks, KDP Launch Previewer for paperbacks.
+2. Fix and re-export.
+
+**You know it worked when** every file passes the previewers.
+:::
+
+::: step 4. Name files clearly
+
+1. Title-format-version (for example 'CalmBudget-pb-v3.pdf').
+2. Keep old versions.
+
+**You know it worked when** files are named and saved.
 :::
 
 ## If something goes wrong
 
-- **Errors in preview:** fix the template.
-- **Fonts change:** embed fonts.
-- **Time-consuming:** hire a formatter.
-
-::: checklist Formatting
-
-- Template built
-- Checklist written
-  :::
-
-::: assignment note My workflow
-List your steps.
-
-**You know it worked when** each file is previewed before upload.
-:::
+- **Styles break on paste:** paste as plain text.
+- **Paperback margins flagged:** use KDP's margin table.
+- **Links dead:** test in Previewer.
+- **Wrong version uploaded:** check the file name.

@@ -3,12 +3,12 @@ slug: kdp-isbn
 title: "ISBNs: free KDP ISBN or your own (US and EU)"
 summary: Understand what an ISBN is, when you need one, and whether to use KDP's free ISBN or buy your own.
 outcome: You've decided which ISBN option to use for your first book.
-estMinutes: 40
+estMinutes: 25
 difficulty: easy
 estCostText: "Free (own ISBNs from $125 in the US)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP ISBN pages (G7DMSKCM9DVS65TC, GTJ8LBXL6Z4WV5QX): eBooks don't need an ISBN (ASIN assigned); paperback and hardcover need one; free KDP ISBN imprint 'Independently published', usable only with KDP; own ISBN usable elsewhere, publisher/imprint must match registration; Bowker is the US agency (KDP mentions discounted rates for KDP authors). Low-content books: no free ISBN, optional own ISBN. Bowker myidentifiers prices 2026-11-07: 1 ISBN $125, 10 for $295, 100 for $575. EU: national agencies, prices vary (some free); find via International ISBN Agency. One ISBN per format is standard ISBN practice. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP ISBN pages (G7DMSKCM9DVS65TC, GTJ8LBXL6Z4WV5QX): eBooks don't need an ISBN (ASIN assigned); paperback and hardcover need one; free KDP ISBN imprint 'Independently published', usable only with KDP; own ISBN usable elsewhere, publisher/imprint must match registration; Bowker is the US agency (KDP mentions discounted rates for KDP authors). Low-content books: no free ISBN, optional own ISBN. Bowker myidentifiers prices 2026-11-07: 1 ISBN $125, 10 for $295, 100 for $575. EU: national agencies, prices vary (some free); find via International ISBN Agency. One ISBN per format is standard ISBN practice. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: What is an ISBN and imprint name?",
@@ -85,35 +85,44 @@ Only buy ISBNs from your **official national agency** (or a reseller it authoris
 
 ## Do it, step by step
 
-::: step 1. Decide whether you need one
-Use the table: ebooks do not need an ISBN, print books do.
+::: step 1. Know when you need one
 
-**You know it worked when** you know which formats need one.
+1. Ebooks: no ISBN needed on KDP (Amazon gives an ASIN). Paperbacks and hardcovers: an ISBN is required.
+2. Each format needs its own ISBN.
+
+**You know it worked when** you know which formats need an ISBN.
 :::
 
-::: step 2. Choose the free or own ISBN
-For a first book on KDP only choose the free ISBN. For other printers buy your own.
+::: step 2. Option 1: free KDP ISBN
 
-**You know it worked when** a choice is written.
+1. In **Paperback Content**, **Print ISBN**, choose **Get a free KDP ISBN**.
+2. The imprint shows as 'Independently published'; you cannot use it with other printers.
+
+**You know it worked when** you know what the free ISBN means.
 :::
 
-::: step 3. Get the free ISBN
-When you set up the paperback click Get a free KDP ISBN.
+::: step 3. Option 2: your own ISBN
 
-**You know it worked when** the ISBN shows on the page.
+1. US: buy from Bowker (myidentifiers.com) at the prices in the lesson (single, 10-pack or 100-pack). EU: your national ISBN agency (some are free or low cost).
+2. Enter it in KDP with your imprint name exactly as registered.
+
+**You know it worked when** you know where to buy and how to enter it.
 :::
 
-::: step 4. Buy your own if needed
-Buy only from your official national agency and note the imprint name.
+::: step 4. Decide for book one
 
-**You know it worked when** a receipt is saved.
+1. Our recommendation: free KDP ISBN for a first test book; own ISBN if you plan to sell wide in bookshops.
+2. Write your choice.
+
+**You know it worked when** your ISBN choice is written.
 :::
 
 ## If something goes wrong
 
-- **Cheap ISBN reseller:** avoid it.
-- **Imprint mismatch:** enter it exactly as registered.
-- **Changing ISBN later:** it means a new edition.
+- **ISBN already used:** each ISBN works for one format and edition only.
+- **Imprint name mismatch:** use the exact name from your ISBN record.
+- **Changed your mind after publishing:** you need a new edition; ISBNs cannot be changed after publishing.
+- **Bought a 'cheap ISBN' from a reseller:** check it is registered to you.
 
 ::: checklist ISBN decision
 

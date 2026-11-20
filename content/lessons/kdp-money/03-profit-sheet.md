@@ -3,12 +3,12 @@ slug: kdp-profit-sheet
 title: Profit sheet per book
 summary: Build a simple sheet that shows, for each book, what it cost, what it earned and whether it has paid for itself.
 outcome: You have a profit sheet with real numbers for your first book.
-estMinutes: 50
+estMinutes: 30
 difficulty: medium
 estCostText: Free (Google Sheets or Excel)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Uses royalty figures from Prior Months' Royalties (final) per KDP Reports help (GVTTXHKHVPAPBEDQ). Sheet layout and the example numbers are illustrations, not typical results.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Uses royalty figures from Prior Months' Royalties (final) per KDP Reports help (GVTTXHKHVPAPBEDQ). Sheet layout and the example numbers are illustrations, not typical results. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: KDP Reports"
     url: "https://kdp.amazon.com/en_US/help/topic/GVTTXHKHVPAPBEDQ"
@@ -56,34 +56,43 @@ Mixing personal and book money. Use a separate bank account or at least a separa
 ## Do it, step by step
 
 ::: step 1. Make two tabs
-Create a Royalties tab and a Costs tab.
+
+1. Tab 1 'Costs': date, book, item (cover, editing, ads, tools), amount.
+2. Tab 2 'Royalties': month, book, ebook, paperback, KENP, total.
 
 **You know it worked when** both tabs exist.
 :::
 
-::: step 2. Fill royalties
-Paste royalties per book per month.
+::: step 2. Add a running total
 
-**You know it worked when** a month is filled.
+1. Profit to date = total royalties - total costs, per book.
+2. Example from the lesson: costs $300, then royalties of $70-89 a month = break even around month 4.
+
+**You know it worked when** the running total updates.
 :::
 
-::: step 3. Fill costs
-Add covers, editing, ads and tools per book.
+::: step 3. Fill real numbers
 
-**You know it worked when** costs are listed.
+1. Enter every cost from receipts and each month's royalties from the Payments report.
+2. Check the total against your bank.
+
+**You know it worked when** real numbers are in.
 :::
 
-::: step 4. Add the running total
-Type =SUM(B2:B13)-SUM(C2:C13) for profit per book.
+::: step 4. Review monthly
 
-**You know it worked when** the sheet shows profit per book.
+1. Update on the 1st with the Royalties download.
+2. Write one sentence about each book.
+
+**You know it worked when** your monthly review is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Costs forgotten:** add them.
-- **Numbers do not match KDP:** check the dates.
-- **A book is below zero:** decide using the review.
+- **Costs forgotten:** search your bank for book tools.
+- **Estimates vs final:** update when paid.
+- **Ad costs:** download from Amazon Ads billing.
+- **Many books:** one row per book per month.
 
 ::: checklist Profit sheet working
 
