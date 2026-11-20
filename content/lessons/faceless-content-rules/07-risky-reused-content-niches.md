@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Based on YouTube reused and inauthentic content rules (answer 1311392: clips with little narrative, compilations from social media, readings of others' text, slideshows, templated AI not allowed; commentary, critical review, new storyline with commentary allowed), Content ID and copyright strike pages (6013276, 2814000). The course transcript Harun supplied ends with its author appealing an inauthentic-content decision. Risk ratings are our guideline. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Based on YouTube reused and inauthentic content rules (answer 1311392: clips with little narrative, compilations from social media, readings of others' text, slideshows, templated AI not allowed; commentary, critical review, new storyline with commentary allowed), Content ID and copyright strike pages (6013276, 2814000). The course transcript Harun supplied ends with its author appealing an inauthentic-content decision. Risk ratings are our guideline. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube channel monetization policies",
@@ -25,6 +25,11 @@ sources:
 ::: why
 Many "faceless YouTube" courses push niches that are fast to make because they use someone else's work. They can grow quickly, and then lose monetization or the whole channel overnight. This lesson shows you the risk so you can choose something that lasts.
 :::
+
+## Before you start
+
+- Your niche idea
+- The "Channel goals" note
 
 ## The high-risk formats
 
@@ -73,29 +78,35 @@ Picking a niche because a channel in it "made $10,000 last month". You can't ver
 
 ## Do it, step by step
 
-::: step 1. Read the risky formats
-List.
+::: step 1. Score your niche idea
 
-**You know it worked when** named.
+1. Write your niche in one line.
+2. Check it against the high-risk table. If it matches a format, mark it "high risk".
+
+**You know it worked when** your idea is marked safe or high risk.
 :::
 
-::: step 2. Pick one idea
-Yours.
+::: step 2. Rewrite one risky idea
 
-**You know it worked when** written.
+1. Use the "Turn a risky idea into an original one" table.
+2. Write the original version of your idea, for example a film recap turned into "how the real event happened" with your own research and maps.
+
+**You know it worked when** you have an original version of the idea.
 :::
 
-::: step 3. Make it original
-Add your work.
+::: step 3. Check the source of every visual
 
-**You know it worked when** changed.
+1. For your rewritten idea, list where the visuals will come from.
+2. If more than half come from other people's videos, change the idea again.
+
+**You know it worked when** most visuals in your plan are yours, licensed or public domain.
 :::
 
 ## If something goes wrong
 
-- **Still reused:** change more.
-- **Tempting shortcut:** skip.
-- **Be original.**
+- **A risky channel you know earns a lot:** you cannot see its licences or its failed copies. Do not copy the format.
+- **Your favourite topic only works with film clips:** talk about the topic, not the clips: history, science, behind the scenes.
+- **Unsure:** pick the safer version.
 
 ::: checklist Quick niche risk check
 

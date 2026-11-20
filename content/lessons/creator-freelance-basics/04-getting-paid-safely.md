@@ -3,12 +3,12 @@ slug: getting-paid-safely
 title: Getting paid safely
 summary: Compare the common ways clients pay freelancers, what each one costs you, and the simple rules that stop you working for free.
 outcome: You have chosen your main payment method, know its fees, and have written your deposit and payment-term rules.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: "Free to set up; each payment method takes a fee or a currency spread"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "PayPal US merchant fees page dated 1 Sep 2026: invoicing paid from PayPal balance 3.49% + $0.49, cards via invoice 2.99% + $0.49, international +1.50%, currency conversion 4.00% (3.00% for some). Stripe US: cards 2.9% + 30c, international cards +1.5%, conversion +1%, Invoicing Starter 0.4% per paid invoice, ACH 0.8% capped at $5. Fees change often and differ by country: re-check before each review. Deposit and payment-term amounts are our guidelines. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "PayPal US merchant fees page dated 1 Sep 2026: invoicing paid from PayPal balance 3.49% + $0.49, cards via invoice 2.99% + $0.49, international +1.50%, currency conversion 4.00% (3.00% for some). Stripe US: cards 2.9% + 30c, international cards +1.5%, conversion +1%, Invoicing Starter 0.4% per paid invoice, ACH 0.8% capped at $5. Fees change often and differ by country: re-check before each review. Deposit and payment-term amounts are our guidelines. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "PayPal: US merchant fees (1 September 2026)",
@@ -25,6 +25,12 @@ sources:
 ::: why
 The worst outcome in freelancing is not a low price. It is doing the work and never being paid. A few simple rules, set before your first job, protect you from most of that.
 :::
+
+## Before you start
+
+- Your bank details
+- A photo ID for account verification
+- Your minimum price per piece from the last lesson
 
 ## The main ways clients pay
 
@@ -83,29 +89,48 @@ Starting work on a "we'll pay you after we see it" promise from a brand you have
 
 ## Do it, step by step
 
-::: step 1. Compare payment methods
-List fees.
+::: step 1. Choose your two payment methods
 
-**You know it worked when** a table exists.
+1. Write in your note where your clients will likely be (same country, other countries, marketplace).
+2. Pick one method for marketplace clients (the platform itself) and one for direct clients, using the table. Example: "Direct: Stripe invoice. Abroad: Wise."
+3. Open the fees page of each method for your country and copy the fee for one $300 invoice into your note.
+
+**You know it worked when** you have two methods and the fee each takes on a $300 invoice.
 :::
 
-::: step 2. Write your five rules
-Deposit first.
+::: step 2. Set up the direct method
 
-**You know it worked when** a page exists.
+1. Create the account (PayPal Business, Stripe or Wise) with your legal name and bank details.
+2. Finish identity checks now, not on the day a client wants to pay.
+3. Send a test invoice of $1 to a friend or to yourself and cancel or refund it.
+
+**You know it worked when** a test invoice reached someone and the account shows as verified.
 :::
 
-::: step 3. Plan for late payment
-Template.
+::: step 3. Write your five payment rules
 
-**You know it worked when** saved.
+1. Copy the five rules from this lesson into a document called "My terms".
+2. Fill the gaps with your numbers: deposit % (for example 50%), days to pay (for example 7), and "final files after payment".
+3. Save it; you will paste it into every quote and contract.
+
+**You know it worked when** "My terms" has the five rules with your numbers.
+:::
+
+::: step 4. Prepare the late-payment messages
+
+1. Write three short messages: a friendly reminder (day 1 late), a firm one (day 7), and a final notice (day 14) as described in this lesson.
+2. Save them as templates in your email (Gmail: Settings, See all settings, Advanced, Templates on; then in a draft, three dots, Templates, Save draft as template).
+3. Add the day numbers to your invoice tracker as columns.
+
+**You know it worked when** three templates are saved and ready to send in two clicks.
 :::
 
 ## If something goes wrong
 
-- **Client wants to pay outside the platform:** decline.
-- **Overpayment scam:** refuse.
-- **Not legal advice.**
+- **Client wants to pay outside the marketplace:** say no politely. You lose the platform's protection and can be banned.
+- **A stranger "overpays" and asks for a refund of the difference:** stop. It is a scam; do not send any money.
+- **Fees eat your margin:** add them to your price, or write "client pays transfer fees" in your terms.
+- **Account on hold for verification:** upload the requested ID right away; holds usually lift in a few days.
 
 ::: checklist My payment rules
 

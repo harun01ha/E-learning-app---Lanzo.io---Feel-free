@@ -3,18 +3,24 @@ slug: rb-weekly-owner-hour
 title: Your weekly owner hour and monthly review
 summary: Set one fixed hour a week to run the business instead of only working in it, plus a monthly review to decide what changes.
 outcome: Your weekly owner hour and monthly review are in your calendar with a fixed agenda.
-estMinutes: 35
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Method and agenda are our own guideline. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Method and agenda are our own guideline. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
 ::: why
 Most small businesses do not fail from one bad decision. They drift: nobody looks at the numbers, small problems grow, and good ideas never get tested. One protected hour a week is where you steer. It is the habit that separates a side project from a business.
 :::
+
+## Before you start
+
+- **Your calendar.**
+- **Your numbers sheet** or the dashboard from the next phase.
+- **A note** named "Decision log".
 
 ## The weekly owner hour
 
@@ -38,49 +44,46 @@ Once a month, replace the owner hour with a longer review (60 to 90 minutes):
 
 A simple document with date, decision, reason and what you expect to happen. In three months, you learn faster by reading what you expected and what really happened.
 
-## Before you start
-
-- **Your calendar.**
-- **Your numbers sheet** or the dashboard from the next phase.
-- **A note** named "Decision log".
-
 ## Do it, step by step
 
-::: step 1. Book the weekly hour
-Create a repeating event for one hour on the same day and time every week named "Owner hour". Set the phone to Do Not Disturb during it.
+::: step 1. Book the owner hour
 
-**You know it worked when** the next four weeks show the event.
+1. Choose the same day and time every week, for example Monday 08:00.
+2. Create a repeating 60-minute calendar event titled "Owner hour".
+3. Paste the four-part agenda into the event description.
+
+**You know it worked when** the event repeats weekly with the agenda inside.
 :::
 
-::: step 2. Book the monthly review
-Create a monthly event for 90 minutes in the first weekend of each month named "Monthly review".
+::: step 2. Create the decision log
 
-**You know it worked when** the next three months show the event.
+1. Make a document called "Decision log" with columns Date, Decision, Reason, Expected result, What happened.
+2. Write one decision you made this week as the first line.
+
+**You know it worked when** the log has its first entry.
 :::
 
-::: step 3. Start the decision log
-Create the document with columns: Date, Decision, Reason, What I expect. Add your first row.
+::: step 3. Run your first owner hour
 
-**You know it worked when** the log has today's first decision.
+1. Follow the agenda with a timer: 15 numbers, 15 problems, 20 one improvement, 10 plan.
+2. Put the improvement in your To-do with a time block.
+
+**You know it worked when** one improvement is in your To-do for next week.
 :::
 
-::: step 4. Run the first hour
-Follow the agenda: numbers 15 minutes, problems 15, one improvement 20, plan the week 10. Write your main number, biggest problem and the one improvement.
+::: step 4. Book the monthly review
 
-**You know it worked when** all four parts have a written line.
-:::
+1. Create a repeating monthly event (90 minutes) on the first Monday.
+2. Add the monthly checklist from this lesson to the description.
 
-::: step 5. Add the improvement to your To-do
-Open your To-do and add the improvement with a day to do it.
-
-**You know it worked when** the item is on the To-do with a date.
+**You know it worked when** the monthly review is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **You skip a week:** shorten the next to 20 minutes, but do it.
-- **The numbers are missing:** write what you know and fix the bookkeeping habit.
-- **Too many problems:** pick only the one that costs the most.
+- **Chaotic week:** do a 20-minute version. Never skip.
+- **You do not know your numbers:** build the one-page dashboard in the next phase, then come back.
+- **The hour turns into doing work:** stop. The hour is for deciding, not for doing.
 
 ::: callout tip
 If the week is chaotic, shorten the owner hour to 20 minutes but never skip it. Consistency matters more than length.

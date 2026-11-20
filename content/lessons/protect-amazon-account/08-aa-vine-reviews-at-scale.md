@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Vine enrolment fee per parent ASIN, plus free units
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Vine needs Brand Registry; fees and unit limits change, check Seller Central. Paying for, filtering or asking for positive reviews is banned on Amazon and illegal under the FTC rule on fake reviews (2024) and EU unfair practices rules. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Vine needs Brand Registry; fees and unit limits change, check Seller Central. Paying for, filtering or asking for positive reviews is banned on Amazon and illegal under the FTC rule on fake reviews (2024) and EU unfair practices rules. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon Vine for sellers in 2026",
@@ -31,6 +31,12 @@ sources:
 When you launch your fifth product, you'll be tempted to "speed up" reviews. Fake or paid reviews can get your whole account closed, and in the US and EU they are also against the law. The good news: the allowed methods work well when repeated on every launch.
 :::
 
+## Before you start
+
+- **A final listing** with good images, bullets and A+ content.
+- **Brand Registry** access.
+- **A budget** for the Vine fee and free units.
+
 ## The allowed toolkit
 
 | Method                  | When                          | Note                                                                   |
@@ -47,49 +53,56 @@ When you launch your fifth product, you'll be tempted to "speed up" reviews. Fak
 - Use review groups, friends and family, or "review swap" services.
 - Ask buyers to change or remove a review.
 
-## Before you start
-
-- **A final listing** with good images, bullets and A+ content.
-- **Brand Registry** access.
-- **A budget** for the Vine fee and free units.
-
 ## Do it, step by step
 
 ::: step 1. Check the product is ready
-Order your own unit, test it and read the listing as a buyer. Fix any flaw first.
 
-**You know it worked when** you have used the product and found no known fault.
+1. Read your listing and your last ten reviews. Fix any known problem before inviting reviewers.
+2. Check eligibility: Brand Registry, FBA stock available, fewer than 30 reviews on the listing, new condition.
+3. Make sure you can afford to give the units away: example 10 units x $6 landed cost = $60 plus the Vine fee.
+
+**You know it worked when** the product has no open quality problem and you know the total cost.
 :::
 
 ::: step 2. Enrol in Vine
-In Seller Central open **Advertising**, then **Vine** (menu path may change). Pick the ASIN, choose the number of units and read the fee shown.
 
-**You know it worked when** the enrolment page shows the units and fee for your product.
+1. In Seller Central go to **Advertising**, **Vine**, then **Enroll** or **Add new enrollment**.
+2. Search your parent ASIN, choose the number of units (up to 30), and confirm the fee shown on screen.
+
+**You know it worked when** the enrolment shows as active or pending in the Vine dashboard.
 :::
 
 ::: step 3. Send the units
-Follow the instructions. Units are sent to Amazon fulfilment centres. Check the shipment shows as received.
 
-**You know it worked when** the stock appears as Vine units in your inventory.
+1. Make sure the chosen number of units is already in FBA stock; Vine units come from your FBA inventory.
+2. Do not change price or listing heavily during the Vine period so reviews match what buyers see.
+
+**You know it worked when** your FBA inventory covers the enrolled units.
 :::
 
 ::: step 4. Set up review requests
-In Seller Central use **Request a Review** on each order or turn on the automatic request option where Amazon offers it. Keep it to one request per order.
 
-**You know it worked when** each shipped order gets one request.
+1. From now on, use **Request a Review** on each order 5-30 days after delivery (see the messaging lesson).
+2. Or set a reputable tool that only presses the official button, never one that sends custom review messages.
+
+**You know it worked when** Request a Review is part of your daily routine.
 :::
 
 ::: step 5. Read every 1 to 3 star review
-Every month list low reviews by cause: product, instructions, shipping, expectations. Fix the top cause.
 
-**You know it worked when** one fix is on your To-do for next production.
+1. Each week open **Brands**, **Customer Reviews** and filter 1-3 stars.
+2. Write each complaint in a sheet column 'Problem'. If the same problem appears 3 times, fix the product or listing.
+3. Where available, use **Contact buyer** from the review page only to offer help, never to ask for a change.
+
+**You know it worked when** you have a list of complaints and one planned fix.
 :::
 
 ## If something goes wrong
 
-- **Vine gives a negative review:** read it, thank, fix the product. Do not ask them to change it.
-- **Few reviews after days:** be patient. Do not use review swap services.
-- **Insert says 5 stars:** remove it.
+- **Vine not available:** the product has too many reviews or you are not brand owner. Use Request a Review only.
+- **Vine reviews are negative:** they are honest feedback. Fix the product before spending on ads.
+- **Someone offers 'review services':** never use them; they can close your account.
+- **Few reviews come in:** Vine reviewers have time; wait 4-6 weeks before judging.
 
 ::: callout mistake
 Joining Vine with an unfinished product. Vine reviewers are honest and detailed. If the product has a flaw, you'll get it in writing on your listing for good.

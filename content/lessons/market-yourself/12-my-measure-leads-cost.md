@@ -3,12 +3,12 @@ slug: my-measure-leads-cost
 title: Measure leads and cost per client
 summary: "Track where every lead comes from and what each client costs to win, so you invest in the channels that work."
 outcome: "You have a lead tracker with source, cost and outcome, and know your cost per client per channel."
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Simple attribution: ask 'How did you hear about me?' on every booking form, plus UTM links. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Simple attribution: ask 'How did you hear about me?' on every booking form, plus UTM links. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Google Analytics Help: Collect campaign data with custom URLs",
@@ -20,6 +20,12 @@ sources:
 ::: why
 Without tracking, you'll keep doing what feels busy, not what brings clients. A simple tracker shows that, for example, LinkedIn brings half your clients for free while ads bring a few at a high cost.
 :::
+
+## Before you start
+
+- **Your booking form and links.**
+- **A sheet** named "Lead tracker".
+- **Last month's leads, if any.**
 
 ## The tracker
 
@@ -37,49 +43,55 @@ Without tracking, you'll keep doing what feels busy, not what brings clients. A 
 
 Organic channels cost time, not money. Note the hours too.
 
-## Before you start
-
-- **Your booking form and links.**
-- **A sheet** named "Lead tracker".
-- **Last month's leads, if any.**
-
 ## Do it, step by step
 
 ::: step 1. Add the source question
-On your booking form add "How did you hear about me?" with options LinkedIn, TikTok, YouTube, Google, Referral, Newsletter, Other.
 
-**You know it worked when** a test booking shows the answer.
+1. In your booking form or contact form add a required question: 'How did you find me?' with choices: TikTok, Instagram, LinkedIn, Google, Newsletter, Referral, Ads, Other.
+2. Ask the same question at the start of every call if the form missed it.
+
+**You know it worked when** every new lead has a source.
 :::
 
 ::: step 2. Use tagged links
-Add `?utm_source=linkedin` or the platform name to links you place on each channel (a free URL builder does it).
 
-**You know it worked when** a test click shows the source in your analytics or booking tool.
+1. Make a different link per channel, for example yoursite.com/book?utm_source=tiktok.
+2. Put each tagged link only in its channel's bio or post.
+
+**You know it worked when** each channel uses its own link.
 :::
 
 ::: step 3. Build the tracker
-Create columns Date, Lead, Source, Cost, Call, Won, Value. Add a row for every lead.
 
-**You know it worked when** last month's leads are in the sheet.
+1. In Google Sheets create columns: Date, Name, Source, Status (lead, call, client, lost), Value, Hours spent on marketing, Money spent.
+2. Add the past 30 days of leads from your inbox.
+
+**You know it worked when** the sheet has at least the last month of leads.
 :::
 
 ::: step 4. Calculate the numbers
-In a summary tab: cost per lead `=SUMIF(C:C,"Google ads",D:D)/COUNTIF(C:C,"Google ads")`, and cost per client with COUNTIFS on Won. With 300 spend and 3 clients it shows 100.
 
-**You know it worked when** the example gives 100 and your channels each show a number.
+1. Cost per lead = money spent on a channel / leads from that channel. Example: $90 ads / 6 leads = $15.
+2. Cost per client = money spent / clients won. Example: $90 / 1 client = $90; that client paid $600.
+3. Use =SUMIF(C:C,"TikTok",G:G)/COUNTIF(C:C,"TikTok") for cost per lead per channel.
+
+**You know it worked when** you know cost per lead and per client for each channel.
 :::
 
 ::: step 5. Review monthly
-Put a monthly event in your calendar. Do more of the cheapest source per client and drop the worst.
 
-**You know it worked when** you wrote one decision after the review.
+1. On the 1st of each month, sort by cost per client. Spend more time on the cheapest channel and stop the worst one.
+2. Write one sentence of decision at the top of the sheet.
+
+**You know it worked when** a monthly decision line exists in the sheet.
 :::
 
 ## If something goes wrong
 
-- **People answer "Other":** add the common answers.
-- **Organic seems free:** add hours and an hourly value.
-- **Too few leads:** judge over 3 months.
+- **Most leads say 'Other':** add the channels people actually name to the list.
+- **Organic channels look free:** add your time at your hourly rate as cost.
+- **One big client skews everything:** look at three months, not one.
+- **Formula shows #DIV/0!:** that channel had zero leads; wrap it in IFERROR.
 
 ::: checklist Tracking
 

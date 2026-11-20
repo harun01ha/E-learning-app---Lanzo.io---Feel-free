@@ -3,12 +3,12 @@ slug: rb-insurance-and-protection
 title: Insurance and protecting your personal money
 summary: Learn which business insurance types matter for online sellers and creators, and when each one is worth paying for.
 outcome: You know which insurance your business needs and have one quote or a written reason to wait.
-estMinutes: 35
+estMinutes: 40
 difficulty: easy
 estCostText: Varies by country and product; often from about $20 to $60 a month for small businesses [verify]
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Prices and requirements vary; Amazon requires product liability insurance above certain sales levels and for some categories (see the FBA and FBM lessons). Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Prices and requirements vary; Amazon requires product liability insurance above certain sales levels and for some categories (see the FBA and FBM lessons). Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "CPSC: Online Sellers Safety Guide FAQs",
@@ -20,6 +20,11 @@ sources:
 ::: why
 One bad event can cost more than a year of profit: a product that injures someone, a client who says your work cost them money, or stock lost in a flood. Insurance turns that risk into a small monthly cost. Not every business needs every policy, so this lesson helps you pick.
 :::
+
+## Before you start
+
+- **Your sales channel, countries and yearly sales** written down.
+- **Your home insurance policy** (if you keep stock or kit at home).
 
 ## The main types
 
@@ -38,48 +43,47 @@ One bad event can cost more than a year of profit: a product that injures someon
 - You store stock or expensive equipment at home (home insurance often excludes business use).
 - You give advice or deliver work a client relies on for money.
 
-## Before you start
-
-- **Your sales channel, countries and yearly sales** written down.
-- **Your home insurance policy** (if you keep stock or kit at home).
-
 ## Do it, step by step
 
-::: step 1. Mark your risks
-Open the table. Tick each insurance type that fits your route.
+::: step 1. Mark the policies you need
 
-**You know it worked when** your note lists the types you need.
+1. Copy the types table into a note.
+2. Tick the rows that match your route and situation, using "When it becomes important".
+3. Example: POD seller selling baby clothes in the US → Product liability; stock at home → none needed (POD holds no stock).
+
+**You know it worked when** you have a short list of one to three policy types.
 :::
 
-::: step 2. Check your home policy
-Read the policy or call the insurer: "Do you cover business equipment and stock kept at home?" Write the answer.
+::: step 2. Check your home insurance
 
-**You know it worked when** you know whether home cover stops at business use.
+1. Open your home insurance documents and search for "business", "commercial use" or "stock".
+2. If business use is excluded, write it down.
+
+**You know it worked when** you know whether your home policy covers business equipment or stock.
 :::
 
-::: step 3. Ask for two quotes
-Contact a broker and one online insurer. Give channel, countries and yearly sales. Ask about product liability, professional liability or cyber, as relevant.
+::: step 3. Get two quotes
 
-**You know it worked when** two quotes or "not offered" replies are saved.
+1. Search "small business insurance [your country] [policy type]" or ask a broker.
+2. Ask for quotes with the same coverage amount, for example $1,000,000 product liability.
+3. Write the yearly price, the excess (deductible) and what is excluded.
+
+**You know it worked when** two quotes are side by side with price, excess and exclusions.
 :::
 
-::: step 4. Read the exclusions
-Open each policy and check the countries covered (US, EU), the product category, and the limit per claim.
+::: step 4. Decide and file
 
-**You know it worked when** you know what is not covered.
-:::
+1. Pick one, or write why you wait (for example "no sales yet, buy when the marketplace asks").
+2. Save the policy PDF in your records folder and set a renewal reminder.
 
-::: step 5. Decide
-Write what you will buy now, what you will buy at a sales level, and a review date.
-
-**You know it worked when** the decision and review date are in your note.
+**You know it worked when** the decision is written and the reminder exists.
 :::
 
 ## If something goes wrong
 
-- **Insurer will not cover your product:** check the category or ask a specialist broker.
-- **A platform asks for a certificate:** download it from your insurer's account page.
-- **Premium too high:** raise the excess or lower the limit, but only after reading the exclusions.
+- **A marketplace demands insurance with a deadline:** ask the broker for a fast quote and send the certificate.
+- **Quotes are expensive:** check if a trade association or platform partner offers a group policy.
+- **This is general information, not insurance advice.**
 
 ::: callout warning
 Insurance does not replace doing things right. Product safety documents, honest listings and clear contracts lower both the risk and the price of the policy.

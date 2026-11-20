@@ -3,12 +3,12 @@ slug: pinterest-and-snapchat-ads
 title: "Pinterest and Snapchat ads: a short overview (optional)"
 summary: What Pinterest and Snapchat ads are good for, what their Shopify apps set up, and when a dropshipper might try them later.
 outcome: You know when Pinterest or Snapchat could be worth testing after your first platform.
-estMinutes: 25
+estMinutes: 20
 difficulty: easy
 estCostText: Free (reading only)
 accessTier: premium
 reviewDueAt: 2027-04-26
-verifyNotes: "Shopify App Store listings checked on 2026-10-26 - Pinterest app (Pinterest tag and API for Conversions, catalog sync to Product Pins, ads managed from Shopify, ad credits for new connections, free to install); Snapchat Ads app (catalog sync for dynamic ads, one-click Snap Pixel, free to install). Ad credit offers change.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Shopify App Store listings checked on 2026-10-26 - Pinterest app (Pinterest tag and API for Conversions, catalog sync to Product Pins, ads managed from Shopify, ad credits for new connections, free to install); Snapchat Ads app (catalog sync for dynamic ads, one-click Snap Pixel, free to install). Ad credit offers change. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: Pinterest on the Shopify App Store,
@@ -66,29 +66,22 @@ The same rules apply: one official app for tracking, test events before spending
 
 ## Do it, step by step
 
-::: step 1. Read the overview
-Both.
+::: step 1. Match your product to a platform
 
-**You know it worked when** read.
+1. Write who buys your product (age, interests).
+2. Compare with the "Good for" lists for Pinterest and Snapchat.
+3. Write "maybe later" or "not for this product" for each.
+
+**You know it worked when** each platform has a short written verdict.
 :::
 
-::: step 2. Decide whether to try one
-Maybe.
+::: step 2. Note the conditions to try one later
 
-**You know it worked when** decided.
+1. Copy the three conditions from "When to try them" into your Test plan as a checklist.
+2. Leave it unticked for now.
+
+**You know it worked when** the checklist is in your Test plan, unticked.
 :::
-
-::: step 3. Cap a test
-Amount.
-
-**You know it worked when** written.
-:::
-
-## If something goes wrong
-
-- **Low results:** stop.
-- **Policy:** follow.
-- **Optional.**
 
 ::: checklist Before you finish
 

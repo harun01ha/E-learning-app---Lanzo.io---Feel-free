@@ -3,12 +3,12 @@ slug: aa-transparency-counterfeits
 title: Transparency and counterfeit protection
 summary: "Learn how Amazon's Transparency codes stop fakes from being sold as your product, and decide if your brand needs them yet."
 outcome: "You know what Transparency costs and does, and you've decided if and when to join."
-estMinutes: 40
+estMinutes: 35
 difficulty: medium
 estCostText: Pay per code, no subscription
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Transparency needs Brand Registry and a GTIN per product. No enrolment fee or minimum; you pay per code. Every unit must carry a code once enrolled. Written 2026-11-14.  Steps reworked 2026-11-17; ad platform, social app and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Transparency needs Brand Registry and a GTIN per product. No enrolment fee or minimum; you pay per code. Every unit must carry a code once enrolled. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: Transparency",
@@ -25,6 +25,12 @@ sources:
 ::: why
 If counterfeits of your product appear, every fake sold is a lost sale and often a bad review. Transparency puts a unique code on every unit. Amazon scans it before shipping, so units without a valid code cannot be sold as yours.
 :::
+
+## Before you start
+
+- **Brand Registry access** and your GTINs.
+- **A supplier contact** who prints packaging.
+- **Your cost per unit.**
 
 ## How it works
 
@@ -47,49 +53,57 @@ Buyers can also scan the code with the Amazon app to check it is genuine.
 Once a product is enrolled, every unit you send to Amazon must have a code, including returns and stock already on its way. Plan the switch with your supplier.
 :::
 
-## Before you start
-
-- **Brand Registry access** and your GTINs.
-- **A supplier contact** who prints packaging.
-- **Your cost per unit.**
-
 ## Do it, step by step
 
 ::: step 1. Check your fake risk
-Search your product name and brand on Amazon. Note any lookalikes using your name, photos or packaging. Check the hijacker log from the last lesson.
 
-**You know it worked when** your note lists lookalikes or states "none found" with the date.
+1. Search your main keyword on Amazon and open your listing. Click **Other sellers** or the 'New (2) from' link.
+2. Check for sellers you did not authorise, and read your 1-3 star reviews for 'fake', 'different', 'not original'.
+3. Score risk: 0 other sellers and no 'fake' reviews = low; 1+ unknown seller or 2+ 'fake' reviews = high.
+
+**You know it worked when** you wrote down your risk level with the evidence.
 :::
 
 ::: step 2. Read how the program works
-In Seller Central search **Transparency** in the help or open **Brands**, **Transparency**. Read the code price, the steps and who prints the codes.
 
-**You know it worked when** you wrote the cost per code and the steps.
+1. In Seller Central go to **Brands**, then look for **Transparency** (Brand Registry is required).
+2. Note the rule: every unit carries a unique code label, Amazon scans it before shipping, and units without valid codes are blocked.
+3. Write the cost per code from the enrolment page in your sheet (it is a small fee per code, depending on volume).
+
+**You know it worked when** you know the per-unit cost and that every unit must be labelled.
 :::
 
 ::: step 3. Ask your supplier
-Message: "Can you apply unique QR-style codes to each unit's packaging? What is the extra cost per unit and the minimum order?" Save the answer.
 
-**You know it worked when** you have a written answer with a cost.
+1. Send the supplier: 'Can you apply a unique Transparency label to each unit before packing? What is the extra cost per unit and per order?'
+2. Ask for a sample photo of a labelled unit before the first labelled order.
+
+**You know it worked when** you have a written price and yes or no from the supplier.
 :::
 
 ::: step 4. Work out the effect on profit
-In your profit sheet add the cost per code. With 0.05 per unit and 5,000 units you pay 250.
 
-**You know it worked when** the profit sheet shows the new cost.
+1. In your profit sheet add a row **Transparency** = code cost + supplier labelling cost per unit.
+2. Example: code $0.05 + labelling $0.03 = $0.08 per unit; on a $9.00 profit this costs under 1%.
+3. Compare with the loss from one hijacker taking the Buy Box for a month.
+
+**You know it worked when** you see the new profit per unit with Transparency included.
 :::
 
 ::: step 5. Decide and write the date
-Use the table. Write "Join now" or "Review on [date in 3 months]".
 
-**You know it worked when** a decision and date are in your calendar.
+1. If risk is high: enrol now and label the next order. If low: write a review date in 3 months.
+2. Report any current counterfeit seller in **Brands**, **Report a violation** with test-buy proof.
+
+**You know it worked when** you have a decision and a date in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Supplier cannot print codes:** ask about stickers or a packing partner.
-- **Codes missing on units in transit:** plan the switch carefully with Amazon.
-- **Margins too thin:** wait and use other protections.
+- **Transparency option not visible:** your brand is not in Brand Registry yet, or the account is not the brand owner. Finish Brand Registry first.
+- **Labelled stock is blocked at the warehouse:** some units have missing or duplicate codes. Ask the supplier to re-label and check with a scan before shipping.
+- **A seller still lists your product:** buy one unit (test buy), photograph the difference, and report it with the order number.
+- **Supplier refuses labelling:** use a prep centre to apply labels, and add that cost to the sheet.
 
 ::: checklist Counterfeit plan
 

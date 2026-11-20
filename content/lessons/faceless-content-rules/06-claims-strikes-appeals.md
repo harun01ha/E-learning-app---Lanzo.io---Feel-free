@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help: Content ID claims (6013276): block/monetize/track, not a strike, options: leave, remove segment (trim, mute, replace song with Audio Library), dispute; Shorts 1-3 min with active claim blocked; disputes without valid reason can lead to takedown and strike. Copyright strikes (2814000): Copyright School clears so strike expires after 90 days; 3 active strikes = termination; resolve by waiting, retraction or counter notification; scheduled removal gives 7 days to delete; deleting otherwise doesn't remove strike. Community Guidelines strikes (2802032): first violation usually a warning, policy training makes it expire after 90 days; strike 1 = 1 week no uploads, strike 2 within 90 days = 2 weeks, 3 in 90 days = removal; appeals possible; making another channel to get around it can terminate all. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube Help: Content ID claims (6013276): block/monetize/track, not a strike, options: leave, remove segment (trim, mute, replace song with Audio Library), dispute; Shorts 1-3 min with active claim blocked; disputes without valid reason can lead to takedown and strike. Copyright strikes (2814000): Copyright School clears so strike expires after 90 days; 3 active strikes = termination; resolve by waiting, retraction or counter notification; scheduled removal gives 7 days to delete; deleting otherwise doesn't remove strike. Community Guidelines strikes (2802032): first violation usually a warning, policy training makes it expire after 90 days; strike 1 = 1 week no uploads, strike 2 within 90 days = 2 weeks, 3 in 90 days = removal; appeals possible; making another channel to get around it can terminate all. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Learn about Content ID claims",
@@ -30,6 +30,11 @@ sources:
 ::: why
 Sooner or later most channels see a claim or a warning. Panicking makes it worse: a bad dispute can turn a harmless claim into a strike. Knowing the three types lets you respond calmly and correctly.
 :::
+
+## Before you start
+
+- YouTube Studio open
+- A private test video (any short clip)
 
 ## The three things that can happen
 
@@ -91,29 +96,45 @@ Deleting a video the moment a claim appears. Read what the claim actually does f
 
 ## Do it, step by step
 
-::: step 1. Learn the three outcomes
-Claim, strike, takedown.
+::: step 1. Find the copyright filter in Studio
 
-**You know it worked when** named.
+1. Open YouTube Studio, click **Content**.
+2. Click the filter bar and choose **Copyright claims** (or check the **Restrictions** column).
+3. Note where a claim would show for a video.
+
+**You know it worked when** you know where claims appear on your channel.
 :::
 
-::: step 2. Learn your options
-For a claim.
+::: step 2. Practice the decision
 
-**You know it worked when** written.
+1. For an imaginary claim on a music track, write what you would do: leave it, swap the song (Editor, Audio), or dispute.
+2. Write the rule: "I dispute only with a licence I can show."
+
+**You know it worked when** your decision rule is written.
 :::
 
-::: step 3. Write a plan
-If it happens.
+::: step 3. Swap a track (practice on a test video)
 
-**You know it worked when** plan exists.
+1. Open a private test video, click **Editor** in the left menu.
+2. Open the **Audio** row, remove the track and add one from the Audio Library.
+3. Click **Save**. Processing can take a while.
+
+**You know it worked when** the test video plays with the new track.
+:::
+
+::: step 4. Write your strike plan
+
+1. In "Channel goals", list: stop uploading similar content, read the notice, complete Copyright School if asked, appeal only with proof.
+2. Add where you keep your licence screenshots.
+
+**You know it worked when** you have a four-line plan you can follow calmly.
 :::
 
 ## If something goes wrong
 
-- **Strike:** read the notice carefully.
-- **Wrong claim:** dispute with proof.
-- **Not legal advice.**
+- **You got a strike:** stop and read the notice in Studio first; do not upload until you understand it.
+- **A claim looks wrong and you have a licence:** dispute with the licence screenshot attached.
+- **This is general information, not legal advice.**
 
 ::: checklist If something happens
 

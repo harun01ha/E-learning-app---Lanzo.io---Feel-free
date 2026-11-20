@@ -3,12 +3,12 @@ slug: disclosure-rules-and-scams
 title: Disclosure rules and spotting scams
 summary: When paid content has to be labelled in the US and EU, what the new EU AI labelling rule means, and how to spot the fake brand deals and payment scams that target creators and freelancers.
 outcome: You know when and how to disclose paid work, and you have a scam check you run on every new client.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC Disclosures 101: disclose any financial, employment, personal or family tie; free products count; in video say and show it; don't rely on platform tools alone; don't talk about products you haven't tried. EU Influencer Legal Hub launched 16 Oct 2023. EU AI Act Article 50 applies from 2 Aug 2026; deepfakes must be disclosed clearly; Commission guidelines 20 Jul 2026 (non-binding), voluntary code of practice. Scam patterns: ESET/Help Net Security 8 Oct 2026 (fake brand deals, fake collaboration platforms, 'Sign in with Google'); FTC fake check scams. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "FTC Disclosures 101: disclose any financial, employment, personal or family tie; free products count; in video say and show it; don't rely on platform tools alone; don't talk about products you haven't tried. EU Influencer Legal Hub launched 16 Oct 2023. EU AI Act Article 50 applies from 2 Aug 2026; deepfakes must be disclosed clearly; Commission guidelines 20 Jul 2026 (non-binding), voluntary code of practice. Scam patterns: ESET/Help Net Security 8 Oct 2026 (fake brand deals, fake collaboration platforms, 'Sign in with Google'); FTC fake check scams. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -44,6 +44,11 @@ Paid content that hides it is paid can get you, your client and the platform in 
 ::: callout warning
 This lesson is **general information, not legal advice**. Rules differ by country and change. Platforms also have their own branded-content rules that you must follow.
 :::
+
+## Before you start
+
+- The platform you post on (TikTok, Instagram or YouTube) open on your phone
+- Your email inbox
 
 ## Part 1: telling people it's paid
 
@@ -137,29 +142,46 @@ Trusting an offer because it uses the brand's real logo and mentions your videos
 
 ## Do it, step by step
 
-::: step 1. Learn the disclosure rule
-Say when it is paid.
+::: step 1. Save your disclosure lines
 
-**You know it worked when** you can explain it.
+1. In your notes, write the words you will use: spoken ("This video is sponsored by [brand]"), on screen ("Ad" or "Paid partnership with [brand]") and in the caption ("#ad").
+2. Add a line for free products: "Thanks to [brand] for the free product."
+
+**You know it worked when** three ready-to-use disclosure lines are saved.
 :::
 
-::: step 2. Learn the scam signs
-List.
+::: step 2. Turn on the platform labels
 
-**You know it worked when** three are named.
+1. TikTok: before posting, open More options and turn on **Content disclosure**, then Branded content.
+2. Instagram: in the post settings tap **Add paid partnership label**.
+3. YouTube: in the upload details open **Show more** and tick **Paid promotion**.
+
+**You know it worked when** you can find the label switch on the platform you use.
 :::
 
-::: step 3. Write your check
-Per client.
+::: step 3. Write your scam checklist
 
-**You know it worked when** a list exists.
+1. Copy the warning signs from Part 2 into your notes: requests to download files or "platforms", paying you to pay someone else, overpayment, pressure to move fast, fake brand domains.
+2. Add the rule: "I check the sender domain against the brand's real website before replying."
+
+**You know it worked when** your scam checklist has at least five signs and your checking rule.
+:::
+
+::: step 4. Check one real brand email
+
+1. Take any brand email you received (or a newsletter as practice).
+2. Tap the sender name to show the full address and compare its domain with the brand's real website.
+3. Hover over (or long-press) one link without opening it and read where it goes.
+
+**You know it worked when** you can say whether the email really came from the brand's domain.
 :::
 
 ## If something goes wrong
 
-- **Too good to be true:** it is.
-- **Asked to pay first:** decline.
-- **Report scams.**
+- **A brand asks you to hide that it paid:** decline. The disclosure rules apply to you too.
+- **You already clicked a suspicious link:** change your passwords, turn on 2-step verification and run a security check on the device.
+- **You used AI to create a realistic person or voice:** label it clearly, or do not publish.
+- **This is general information, not legal advice.**
 
 ::: checklist Before I accept paid work
 

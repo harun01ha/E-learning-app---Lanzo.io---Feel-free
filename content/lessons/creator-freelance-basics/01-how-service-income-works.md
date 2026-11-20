@@ -3,18 +3,24 @@ slug: how-service-income-works
 title: How service income works
 summary: See how earning from a service (videos, writing, design, social media) differs from selling products, and what that means for your first months.
 outcome: You can explain how a service business earns money, what it costs to start, and the main risks you will manage.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "No platform facts or prices in this lesson. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "No platform facts or prices in this lesson. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
 ::: why
 A product business risks money on stock and ads. A service business mostly risks your time. That changes how you start, what can go wrong, and how you know if it is working. Knowing this now stops you from copying advice that was made for shops.
 :::
+
+## Before you start
+
+- Your phone notes app or a notebook
+- Your calendar for next week
+- 15 quiet minutes
 
 ## Selling time and skill, not stock
 
@@ -81,29 +87,47 @@ Spending weeks on logos, websites and paid courses before contacting a single cl
 
 ## Do it, step by step
 
-::: step 1. Write what you sell
-One skill and one result.
+::: step 1. Write your offer in one sentence
 
-**You know it worked when** one sentence exists.
+1. Open a note on your phone called "My service".
+2. Finish this sentence: "I make ___ for ___ so they can ___." Example: "I make 30-second product videos for small skincare brands so they have ads that look real."
+3. Read it out loud. If a friend would ask "what does that mean?", make it simpler.
+
+**You know it worked when** one plain sentence says what you make, for whom, and why it helps them.
 :::
 
-::: step 2. List where money comes from
-Clients, platforms, retainers.
+::: step 2. Pick your starting price shape
 
-**You know it worked when** three sources are listed.
+1. Look at the "Where the money comes from" table.
+2. Choose **per piece** or a **small package** to start. Write it under your sentence, for example "Package: 3 videos, 2 hooks each".
+3. Write which shape you want to move good clients to later (usually a **retainer**).
+
+**You know it worked when** your note shows a starting shape and a later shape.
 :::
 
-::: step 3. Set a first-months goal
-A small number of clients.
+::: step 3. Count your weekly hours honestly
 
-**You know it worked when** the goal is written.
+1. Open your calendar for next week.
+2. Block the exact hours you will work on this, for example Tue 19:00-21:00, Thu 19:00-21:00, Sat 09:00-13:00.
+3. Add the total at the top of your note, for example "8 hours a week".
+
+**You know it worked when** the hours are in your calendar as repeating events, not only in your head.
+:::
+
+::: step 4. Set your first-months expectations
+
+1. Copy the five-step pattern from "What your first months look like" into your note.
+2. Next to "Reach out a lot" write a weekly number, for example "20 pitches a week".
+3. Next to "Check your numbers" set a monthly calendar reminder on the 1st: "Hours, money in, money per hour".
+
+**You know it worked when** your note has the five steps with your own numbers, and the monthly reminder exists.
 :::
 
 ## If something goes wrong
 
-- **Income slow at first:** this is normal.
-- **Unsure what to sell:** pick the skill you use most.
-- **Not financial advice.**
+- **You feel you have no skill to sell:** pick the one thing people already ask you to help with (editing, writing, design). Your route turns it into a service.
+- **Your hours are very few (under 5 a week):** keep going, but choose per-piece work with short deliveries so one job fits in a week.
+- **Most pitches get no answer:** this is normal. Judge your pitches after 50 sent, not after 5.
 
 ::: checklist Before you move on
 

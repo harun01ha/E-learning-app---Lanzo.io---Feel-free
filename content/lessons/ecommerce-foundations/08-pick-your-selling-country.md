@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-04-26
-verifyNotes: "Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - { label: Original lesson, note: Written for this course }
 ---
@@ -16,6 +16,12 @@ sources:
 ::: why
 Selling to several countries at once multiplies the rules, delivery times, languages and ad settings you have to manage. With a small budget, it also splits your data so you can't tell what works. One country keeps your first test clean.
 :::
+
+## Before you start
+
+- Notes from the US and EU lessons
+- Your supplier's delivery times
+- Your Shopify admin
 
 ## Score your options
 
@@ -59,29 +65,45 @@ Don't pick a country only because a course or video said it has "the most buyers
 
 ## Do it, step by step
 
-::: step 1. Score your options
-Table.
+::: step 1. Pick two or three candidates
 
-**You know it worked when** scored.
+1. Write your own country, the US and one EU country you can deliver to.
+2. Copy the scoring table into a sheet with one column per country.
+
+**You know it worked when** the table has two or three country columns.
 :::
 
-::: step 2. Decide
-Choose.
+::: step 2. Score each question 1 to 3
 
-**You know it worked when** chosen.
+1. Use the "Selling to the US" and "Selling to the EU" lessons for the rules questions.
+2. Check payments: open your payment provider and confirm it supports that country.
+3. Ask your supplier for real delivery times to each country.
+
+**You know it worked when** every cell has a 1, 2 or 3 based on something you checked.
 :::
 
-::: step 3. Write why
-Reason.
+::: step 3. Add the totals and decide
 
-**You know it worked when** written.
+1. Add a total row with `=SUM()` for each column.
+2. If two are close, choose the one with the easier delivery times and payments.
+3. Write your choice and the reason at the top: "I sell to ___ because ___."
+
+**You know it worked when** one country is chosen with a written reason.
+:::
+
+::: step 4. Set it in Shopify
+
+1. In Shopify open **Settings**, **Markets** and make sure only your chosen country is active for now.
+2. In **Settings**, **Shipping and delivery**, keep a shipping rate only for that country.
+
+**You know it worked when** your store sells and ships only to the country you chose.
 :::
 
 ## If something goes wrong
 
-- **Tie:** pick the easier.
-- **Change later:** fine.
-- **One country first.**
+- **All scores are low:** start with your own country; you know its rules, language and customers.
+- **You want to sell everywhere:** split later. One country keeps your first test data clean.
+- **Supplier cannot give delivery times:** score that country 1.
 
 ::: checklist My country
 

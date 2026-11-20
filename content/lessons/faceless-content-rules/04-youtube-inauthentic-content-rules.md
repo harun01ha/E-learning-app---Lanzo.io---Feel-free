@@ -3,12 +3,12 @@ slug: youtube-inauthentic-content-rules
 title: YouTube's inauthentic and reused content rules
 summary: Learn the two YouTube monetization rules that hit faceless channels most, inauthentic content and reused content, what the July 2026 clarification added, and how to stay on the right side of them.
 outcome: You can check any video idea against YouTube's inauthentic and reused content rules before you make it.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help monetization policies (answer 1311392): 'repetitious content' renamed 'inauthentic content' on 15 Jul 2025; definitions and allowed/not-allowed examples as summarised; applies to the whole channel; reused content rule applies even with the owner's permission. July 2026 guidance (16 Jul 2026, reported by Logie 30 Jul 2026, secondary source): generic or template content, unsatisfying content and AI personas giving health, money or legal advice not monetizable; AI-assisted original work stays eligible. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube Help monetization policies (answer 1311392): 'repetitious content' renamed 'inauthentic content' on 15 Jul 2025; definitions and allowed/not-allowed examples as summarised; applies to the whole channel; reused content rule applies even with the owner's permission. July 2026 guidance (16 Jul 2026, reported by Logie 30 Jul 2026, secondary source): generic or template content, unsatisfying content and AI personas giving health, money or legal advice not monetizable; AI-assisted original work stays eligible. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: YouTube channel monetization policies",
@@ -20,6 +20,11 @@ sources:
 ::: why
 These rules decide whether a channel can earn money at all. They are checked when you apply for the Partner Program and afterwards, and they apply to **your whole channel**, not just one video. Many faceless channels are refused because of them.
 :::
+
+## Before you start
+
+- Your list of first video ideas
+- About 30 minutes
 
 ## Rule 1: inauthentic content
 
@@ -100,29 +105,45 @@ Making 30 videos from the same AI prompt with only the topic word changed. That'
 
 ## Do it, step by step
 
-::: step 1. Read the two rules
-Notes.
+::: step 1. Read the official policy
 
-**You know it worked when** explained.
+1. Search "YouTube channel monetization policies" and open the page on support.google.com.
+2. Find the sections on inauthentic and reused content and compare them with this lesson.
+3. Note anything that changed in your "Channel goals" note with today's date.
+
+**You know it worked when** you have read YouTube's own wording and noted any change.
 :::
 
-::: step 2. Read the July 2026 clarification
-Notes.
+::: step 2. Run the series test on your plan
 
-**You know it worked when** noted.
+1. List your first five video ideas.
+2. For each, write what is different: the story, the angle, the research.
+3. If two ideas only differ by one word ("10 facts about X" / "10 facts about Y"), rewrite one with a new angle.
+
+**You know it worked when** each of your five ideas has its own story or angle.
 :::
 
-::: step 3. Run the test on an idea
-Your idea.
+::: step 3. Write your "my own value" line
 
-**You know it worked when** pass or fail.
+1. For your channel, finish: "Viewers get something from me they cannot get from the source, because ___."
+2. Examples: original research, your explanation, your maps and diagrams, your comparison.
+
+**You know it worked when** one sentence says what you add.
+:::
+
+::: step 4. Check a channel you admire
+
+1. Open a faceless channel in your niche and watch three videos in a row.
+2. Ask: do they feel templated? What makes each different?
+
+**You know it worked when** you can name one thing that keeps that channel from looking templated.
 :::
 
 ## If something goes wrong
 
-- **Fails the test:** add your own work.
-- **Rules change:** re-read the policy page.
-- **Be original.**
+- **Your ideas feel templated:** change the format of every third video (story, comparison, Q&A).
+- **You were refused for reused content:** follow the "Claims, strikes and appeals" lesson and the "Get paid" phase; fix the pattern before re-applying.
+- **Permission from the original creator does not fix reused content.** Add your own value.
 
 ::: checklist Rules check for every video idea
 

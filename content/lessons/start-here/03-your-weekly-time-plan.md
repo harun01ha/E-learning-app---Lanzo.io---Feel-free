@@ -3,12 +3,12 @@ slug: your-weekly-time-plan
 title: Your weekly time plan
 summary: Block regular time in your week so the work actually happens.
 outcome: Your working sessions are in your calendar for the next four weeks.
-estMinutes: 25
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-04-26
-verifyNotes: "Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - { label: Original lesson, note: Written for this course }
 ---
@@ -16,6 +16,11 @@ sources:
 ::: why
 People rarely fail because the work is too hard. They fail because the work never gets a slot in their week. A fixed plan beats motivation.
 :::
+
+## Before you start
+
+- Your calendar app
+- The app open on the next lesson
 
 ## How much time you need
 
@@ -27,29 +32,42 @@ Two or three sessions of 1.5 to 2.5 hours work better than one long day. Each se
 
 ## Do it, step by step
 
-::: step 1. Count hours
-Free time.
+::: step 1. Find your sessions
 
-**You know it worked when** number.
+1. Open your calendar for next week.
+2. Find two or three slots of 1.5 to 2.5 hours that you could repeat every week.
+3. Prefer times when you are fresh, for example before work or Saturday morning.
+
+**You know it worked when** you have two or three slots that add up to about 5 hours.
 :::
 
-::: step 2. Block sessions
-Short.
+::: step 2. Make them repeating events
 
-**You know it worked when** calendar.
+1. Create an event for each slot titled "Lanzo: next lesson".
+2. Set it to repeat weekly with a 10-minute reminder.
+
+**You know it worked when** the events show every week for the next month.
 :::
 
-::: step 3. Plan for missed weeks
-Rule.
+::: step 3. Set your missed-week rule
 
-**You know it worked when** written.
+1. Write in your notes: "If I miss a week, I do the next lesson in my next normal session. No catch-up marathons."
+
+**You know it worked when** your rule is written.
+:::
+
+::: step 4. Finish each session with the next title
+
+1. At the end of today's session, open the app and read the next lesson's title.
+
+**You know it worked when** you know what you will do in your next session.
 :::
 
 ## If something goes wrong
 
-- **Missed week:** restart small.
-- **Too many hours:** reduce.
-- **Be kind to yourself.**
+- **Your week is unpredictable (shift work):** plan sessions week by week every Sunday instead of repeating.
+- **You only have 2 hours a week:** that works too. Routes just take longer.
+- **You keep skipping a slot:** move it to another time rather than deleting it.
 
 ## When you miss a week
 

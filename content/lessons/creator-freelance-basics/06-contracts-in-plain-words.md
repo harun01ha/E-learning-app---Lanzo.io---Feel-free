@@ -3,12 +3,12 @@ slug: contracts-in-plain-words
 title: Contracts in plain words
 summary: The parts every simple freelance agreement needs (scope, deadlines, revisions, payment, usage rights and cancellation) explained without legal jargon.
 outcome: You have a one-page agreement template with the key terms filled in for a typical job.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: "Free template; a lawyer's review is optional and paid"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "General explanation of common freelance terms, not legal advice. Kill fee and revision numbers are our guidelines. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "General explanation of common freelance terms, not legal advice. Kill fee and revision numbers are our guidelines. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -19,6 +19,12 @@ Most client problems are not about bad people. They come from two people remembe
 ::: callout warning
 This lesson is **general information, not legal advice**. Contract law differs by country. For large or long jobs, or if a client sends you a long contract you don't understand, ask a lawyer.
 :::
+
+## Before you start
+
+- Your terms document from lesson 4
+- Your minimum price per piece
+- 30 minutes and a Google account
 
 ## When you need one
 
@@ -99,29 +105,56 @@ Agreeing to everything on a call and writing nothing down. After the call, send 
 
 ## Do it, step by step
 
-::: step 1. Check if you need one
-Rules in the lesson.
+::: step 1. Start a one-page template
 
-**You know it worked when** yes or no.
+1. Open Google Docs and title it "Agreement TEMPLATE".
+2. Add the nine headings from this lesson: Who and what, Deadlines, Revisions, Price and payment, Usage rights, Exclusivity, Cancellation, Portfolio, AI tools and honesty.
+
+**You know it worked when** the document has nine headings in order.
 :::
 
-::: step 2. Write the parts
-Scope, price, dates.
+::: step 2. Write each part in your words
 
-**You know it worked when** a draft exists.
+1. Under each heading write one or two plain sentences, using the examples in the lesson.
+2. Use your numbers: deposit 50%, 2 revision rounds, balance due in 7 days, usage 12 months organic only.
+3. Add "Paid ads need a separate licence" under Usage rights.
+
+**You know it worked when** every heading has a short, filled-in sentence with your numbers.
 :::
 
-::: step 3. Review the client contract
-Highlight unclear parts.
+::: step 3. Read it out loud
 
-**You know it worked when** questions are written.
+1. Read the whole page out loud once.
+2. Rewrite any sentence a friend would not understand.
+3. Keep it to one or two pages.
+
+**You know it worked when** you can read the whole agreement in under three minutes without tripping.
+:::
+
+::: step 4. Set up signing
+
+1. Decide how clients sign: a free e-signature tool, or reply "Agreed" by email with the PDF attached.
+2. Save the email text: "Here is our agreement for [project]. Please reply 'Agreed' or sign, and I will send the deposit invoice."
+3. Store signed copies in your records folder under "Contracts".
+
+**You know it worked when** the email text is saved and a Contracts folder exists.
+:::
+
+::: step 5. Check a client contract
+
+1. If a client sends their own contract, read it all and highlight the red flags listed in this lesson (rights forever, unlimited revisions, payment over 30 days).
+2. Reply with your suggested changes in a numbered list.
+3. For long or high-value contracts, ask a lawyer before signing.
+
+**You know it worked when** you have a list of highlighted points and a reply ready before signing.
 :::
 
 ## If something goes wrong
 
-- **Client refuses a contract:** do smaller work.
-- **Heavy terms:** ask a lawyer.
-- **Not legal advice.**
+- **Client refuses any written agreement:** take only a small job with full payment up front, or walk away.
+- **Client asks for rights "in perpetuity" for a low price:** offer a time-limited licence or quote the higher price.
+- **You signed something you regret:** talk to the client first; most changes can be agreed for the next job.
+- **This is general information, not legal advice.**
 
 ::: checklist My agreement template covers
 

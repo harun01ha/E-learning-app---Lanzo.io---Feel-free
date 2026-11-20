@@ -3,18 +3,24 @@ slug: your-minimum-rate
 title: Your minimum rate and working hours
 summary: Work out the lowest price you can accept per hour and per piece, based on the money you need, your costs, tax and the hours you can really bill.
 outcome: You have your own minimum hourly rate and minimum price per piece written down, and you know how many billable hours you have each week.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Worked example only, all figures labelled as examples. The 25% tax set-aside is our guideline, not a tax rate. Maths checked 2026-11-07: $1,100 / 0.75 = $1,466.67; 6 h x 4.33 weeks = 25.98 h; $1,466.67 / 25.98 = $56.45 an hour; 3 h x $56.45 = $169.35.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Worked example only, all figures labelled as examples. The 25% tax set-aside is our guideline, not a tax rate. Maths checked 2026-11-07: $1,100 / 0.75 = $1,466.67; 6 h x 4.33 weeks = 25.98 h; $1,466.67 / 25.98 = $56.45 an hour; 3 h x $56.45 = $169.35. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
 ::: why
 Most beginners copy a price from someone else or guess. Then they find out after a month of work that they earned less than they spent. Your minimum rate is the floor you never go below without a clear reason. It turns "is this job worth it?" into a quick sum.
 :::
+
+## Before you start
+
+- A laptop or phone with Google Sheets (free with a Google account)
+- Your weekly time plan from the start phase
+- A list of what you pay for each month (apps, phone, internet)
 
 ## Step 1: count your real hours
 
@@ -98,29 +104,58 @@ Forgetting unpaid hours. If you price as if every hour is billable, your real ho
 
 ## Do it, step by step
 
-::: step 1. Count your real hours
-Open a calendar and count the hours you can work each week.
+::: step 1. Make the rate sheet
 
-**You know it worked when** a number is written.
+1. Open Google Sheets (sheets.new in your browser) and name it "My minimum rate".
+2. In column A type these labels in rows 1 to 8: Hours a week, Billable share, Billable hours a month, Money I want, Business costs, Tax set-aside, Minimum monthly income, Minimum hourly rate.
+3. In B1 type your weekly hours (for example 10). In B2 type 0.6.
+
+**You know it worked when** the sheet has eight labelled rows and your hours in B1.
 :::
 
-::: step 2. Add the money you need
-Write monthly needs.
+::: step 2. Enter your money and costs
 
-**You know it worked when** a number is written.
+1. In B4 type the monthly amount you want from this work after costs and tax (for example 1000).
+2. In B5 add up your monthly costs: apps, phone share, domain, fees (for example 100).
+3. In B6 type 0.25 for the tax set-aside, unless your accountant gave you another number.
+
+**You know it worked when** B4, B5 and B6 hold your own numbers, not the example ones.
 :::
 
-::: step 3. Put tax aside
-Add a percentage for tax and ask an accountant what applies.
+::: step 3. Let the sheet do the sum
 
-**You know it worked when** your minimum hourly rate shows.
+1. In B3 type `=B1*B2*4.33` (billable hours a month).
+2. In B7 type `=(B4+B5)/(1-B6)` (income you need before tax).
+3. In B8 type `=B7/B3` (minimum hourly rate). Format B8 as currency.
+4. Check with the example: 10 hours, 0.6, $1,000, $100, 0.25 gives about **$56** an hour.
+
+**You know it worked when** B8 shows a rate, and the example numbers give about $56.
+:::
+
+::: step 4. Turn it into a price per piece
+
+1. Time one practice piece from brief to delivery with your phone stopwatch, including messages and revisions.
+2. In row 10 type "Hours per piece" and the time (for example 3). In row 11 type "Minimum price per piece" and `=B8*B10`.
+3. Round up to a clean number, for example $170.
+
+**You know it worked when** you have a minimum price per piece written in the sheet.
+:::
+
+::: step 5. Decide what you do if the market pays less
+
+1. Search your marketplace or a few creator rate posts for what beginners charge for your service.
+2. If it is below your minimum, pick one of the four options in "What if the market pays less?" and write it in row 13 with a limit, for example "Below minimum: first 3 jobs only, for portfolio".
+3. Set a monthly reminder to update the sheet with your real hours.
+
+**You know it worked when** row 13 holds your rule with a limit, and the monthly reminder is set.
 :::
 
 ## If something goes wrong
 
-- **Rate looks too high:** raise skills or hours.
-- **Tax unclear:** ask an accountant.
-- **Not tax advice.**
+- **The rate looks impossible:** check B2. If your billable share is too low, you are spending too much time on admin; templates fix that.
+- **You have no idea how long a piece takes:** make one practice piece this week and time it. Guesses are usually half the real time.
+- **Your tax rate is unknown:** keep 0.25 until you talk to an accountant (next lesson), then update B6.
+- **#DIV/0! in B8:** B1 or B2 is empty. Fill both.
 
 ::: checklist My numbers
 

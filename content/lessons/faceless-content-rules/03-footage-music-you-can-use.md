@@ -3,12 +3,12 @@ slug: footage-music-you-can-use
 title: Footage, music and images you're allowed to use
 summary: Find visuals and sound you can legally use on a monetized channel, from free stock sites and YouTube's Audio Library to public domain archives, and keep a simple record of where everything came from.
 outcome: You have a list of safe sources for footage, images and music, and a "sources log" for every video.
-estMinutes: 35
+estMinutes: 40
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Pexels licence: free, attribution not required, modification allowed; not allowed: identifiable people in a bad light, selling unaltered copies, implying endorsement, redistributing on stock sites, trademark use. Pixabay Content License summary: free, no attribution, modify allowed; not allowed: standalone resale, commercial use of content with recognisable brands, misleading use; third-party rights may apply. YouTube Audio Library: in Studio, Audio Library tab; YouTube Audio Library License tracks need no attribution, CC BY tracks need credit text in description (vidIQ, updated 16 Feb 2026). Content ID: replacing a song with an Audio Library track clears a claim (YouTube Help 6013276). US public domain: works published in 1930 entered on 1 Jan 2026 (Duke Center for the Study of the Public Domain), sound recordings from 1925. NASA media guidelines: generally not copyrighted, no endorsement, logos protected, third-party items marked. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Pexels licence: free, attribution not required, modification allowed; not allowed: identifiable people in a bad light, selling unaltered copies, implying endorsement, redistributing on stock sites, trademark use. Pixabay Content License summary: free, no attribution, modify allowed; not allowed: standalone resale, commercial use of content with recognisable brands, misleading use; third-party rights may apply. YouTube Audio Library: in Studio, Audio Library tab; YouTube Audio Library License tracks need no attribution, CC BY tracks need credit text in description (vidIQ, updated 16 Feb 2026). Content ID: replacing a song with an Audio Library track clears a claim (YouTube Help 6013276). US public domain: works published in 1930 entered on 1 Jan 2026 (Duke Center for the Study of the Public Domain), sound recordings from 1925. NASA media guidelines: generally not copyrighted, no endorsement, logos protected, third-party items marked. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Pexels: License",
@@ -40,6 +40,12 @@ sources:
 ::: why
 A faceless video can need 50 to 150 visuals and several pieces of music. If you know where to get them safely, you'll work faster and you won't lose a video's income to a claim.
 :::
+
+## Before you start
+
+- YouTube Studio open (studio.youtube.com)
+- Your Sources log from the last lesson
+- The topic of your first video
 
 ## Free stock footage and photos
 
@@ -104,29 +110,46 @@ Searching Google Images and using what you find. Most of those images are protec
 
 ## Do it, step by step
 
-::: step 1. Find free stock sites
-Check the licence page.
+::: step 1. Save the licence pages
 
-**You know it worked when** three sites listed.
+1. Open pexels.com/license, pixabay.com/service/license-summary and the NASA images guidelines page.
+2. Take a screenshot of each (or File, Print, Save as PDF) and save them in a folder "Licences" with today's date.
+
+**You know it worked when** three licence copies are saved with a date.
 :::
 
-::: step 2. Find safe music
-Use YouTube Audio Library or licensed sources.
+::: step 2. Download your first five clips
 
-**You know it worked when** a track is saved.
+1. Search Pexels for a topic of your first video, for example "ocean waves".
+2. Open a clip, click **Free download**, choose the 1920x1080 (HD) size.
+3. Add each clip to the Sources log with its URL and "Pexels licence".
+
+**You know it worked when** five clips are on your computer and five rows are in the log.
 :::
 
-::: step 3. Start a sources log
-Sheet.
+::: step 3. Pick music in the YouTube Audio Library
 
-**You know it worked when** the log has one row.
+1. Open YouTube Studio, click **Audio Library** in the left menu.
+2. Filter by **Attribution not required** and pick one calm track for your voiceover.
+3. Click **Download**. Add the track name and licence to the log.
+4. If you pick a Creative Commons track, copy the credit text into a note for the video description.
+
+**You know it worked when** one music file is downloaded and logged with its licence.
+:::
+
+::: step 4. Add one original visual
+
+1. Make one visual that is yours: a screen recording, a simple map or diagram in Canva, or an AI image.
+2. Log it as "Own work".
+
+**You know it worked when** your first video plan includes at least one visual nobody else has.
 :::
 
 ## If something goes wrong
 
-- **Licence unclear:** do not use it.
-- **Credit needed:** add it.
-- **Save proof.**
+- **A stock clip gets a Content ID claim:** dispute it and attach the licence screenshot; it is usually released.
+- **A clip shows a brand logo or a recognisable person:** pick another clip if your video is commercial or could look like an endorsement.
+- **You cannot find the licence page:** do not use the clip.
 
 ::: checklist My safe sources
 

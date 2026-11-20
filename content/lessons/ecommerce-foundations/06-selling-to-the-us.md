@@ -3,12 +3,12 @@ slug: selling-to-the-us
 title: "Selling to the US: sales tax, delivery promises and imports"
 summary: The US rules that matter most for a small online store, explained plainly.
 outcome: You know which US rules apply to you and what to ask an accountant.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-01-26
-verifyNotes: "Checked 2026-10-26 on the pages linked below. Sales tax thresholds are examples from Shopify's US tax reference and change by state. US import duty rules for low-value parcels have changed often since 2025; recheck before each review.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checked 2026-10-26 on the pages linked below. Sales tax thresholds are examples from Shopify's US tax reference and change by state. US import duty rules for low-value parcels have changed often since 2025; recheck before each review. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Shopify Help Center: US sales tax reference",
@@ -30,6 +30,12 @@ sources:
 ::: why
 The US is the largest market most courses teach, and its rules are different from Europe's. Three of them affect a new dropshipper from the first order: shipping promises, import duties and sales tax.
 :::
+
+## Before you start
+
+- Your supplier's contact (chat or email)
+- Your Shopify admin
+- 15 minutes for notes
 
 ## 1. Shipping promises (the FTC "30-day rule")
 
@@ -95,29 +101,39 @@ This lesson is general information, not legal or tax advice. If you form a compa
 
 ## Do it, step by step
 
-::: step 1. Check the three areas
-Shipping, duties, sales tax.
+::: step 1. Write an honest delivery promise
 
-**You know it worked when** notes.
+1. Ask your supplier for their real processing time and shipping time to the US, in working days.
+2. Add 2 days of safety margin. Example: 2 days processing + 6-9 days shipping + 2 = **"Delivered in 10-13 working days"**.
+3. Write this exact sentence in your notes; you will paste it on your product page and shipping policy.
+
+**You know it worked when** you have one delivery sentence based on numbers your supplier gave you.
 :::
 
-::: step 2. Write your shipping promise
-Honest.
+::: step 2. Write your late-order message
 
-**You know it worked when** written.
+1. Draft the email you send if an order will be late: new date, apology, and "If you prefer, reply CANCEL for a full refund within 7 working days."
+2. Save it as an email template.
+
+**You know it worked when** a late-order template exists with a new date and a cancel option.
 :::
 
-::: step 3. Book an accountant
-Tax.
+::: step 3. Ask your supplier about duties
 
-**You know it worked when** booked.
+1. Send the supplier this question: "For US orders, is duty paid before delivery (DDP), and could my customer receive a bill?"
+2. Write their answer in your product notes. If the customer could get a bill, look for a US warehouse option or another supplier.
+
+**You know it worked when** you know in writing who pays US import duties.
 :::
 
-## If something goes wrong
+::: step 4. Set up sales tax in Shopify
 
-- **Tax unsure:** ask.
-- **Rules change:** re-check.
-- **Not legal or tax advice.**
+1. In Shopify admin open **Settings**, **Taxes and duties**, **United States**.
+2. Read which states Shopify shows you may need to collect in, and leave collection off where you have no registration.
+3. Add a calendar reminder every quarter: "Check US sales tax thresholds (Shopify Tax insights)."
+
+**You know it worked when** you have opened the US tax settings and set a quarterly reminder.
+:::
 
 ::: checklist US rules
 

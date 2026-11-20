@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: You set the budget
 accessTier: premium
 reviewDueAt: 2027-01-26
-verifyNotes: "Checked on TikTok's help pages on 2026-10-26 - Promote (in-app, 18+, goals include website visits and purchases; LIVE promotion needs 1,000 followers); Spark Ads use organic posts as ads, captions can't be edited after authorising, a private video becomes public when used.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checked on TikTok's help pages on 2026-10-26 - Promote (in-app, 18+, goals include website visits and purchases; LIVE promotion needs 1,000 followers); Spark Ads use organic posts as ads, captions can't be edited after authorising, a private video becomes public when used. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "TikTok: About Promote on TikTok",
@@ -74,29 +74,39 @@ Spark Ads keep the likes, comments and follows on your own post and account, so 
 
 ## Do it, step by step
 
-::: step 1. Pick your best video
-Organic.
+::: step 1. Pick the video to boost
 
-**You know it worked when** chosen.
+1. Open your Organic tab and sort by average watch time or shares.
+2. Pick a video that beat your average and has buying signals (comments asking where to buy, or store clicks).
+3. Fix the caption now. You cannot edit it once you authorise it for Spark Ads.
+
+**You know it worked when** one video is chosen and its caption is final.
 :::
 
-::: step 2. Choose the boost goal
-Right goal.
+::: step 2. Get the Spark Ads code
 
-**You know it worked when** set.
+1. In TikTok, open the video, tap the three dots (or **...**), then **Ad settings**.
+2. Turn on **Ad authorization**, choose a period (for example 30 days) and copy the **video code**.
+
+**You know it worked when** you have the code copied.
 :::
 
-::: step 3. Set a small budget
-Cap.
+::: step 3. Add it to your Sales campaign
 
-**You know it worked when** saved.
+1. In TikTok Ads Manager open your Sales campaign, create an ad group from "TikTok: build a test campaign".
+2. At ad level choose **Spark Ads post**, then **+ Add** with the video code.
+3. Check the destination URL and the pixel event (Complete payment). Submit.
+
+**You know it worked when** the ad shows "In review" or "Active" and uses your organic post.
 :::
 
-## If something goes wrong
+::: step 4. Apply your stop rules
 
-- **No results:** stop.
-- **Policy:** follow.
-- **Only spend what you can lose.**
+1. Write the date and budget in your Test plan tab.
+2. Check spend and purchases daily; stop at the same stop rules as your other test ads.
+
+**You know it worked when** the boost is in your test plan with its stop rule.
+:::
 
 ::: checklist Before you finish
 

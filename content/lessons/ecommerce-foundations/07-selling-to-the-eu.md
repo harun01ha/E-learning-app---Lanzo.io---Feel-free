@@ -3,12 +3,12 @@ slug: selling-to-the-eu
 title: "Selling to the EU: VAT, the right to cancel and product safety"
 summary: The EU rules every online seller must follow, including recent changes for parcels from outside the EU.
 outcome: You know which EU rules apply to you and what to ask an accountant.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-01-26
-verifyNotes: "Checked 2026-10-26 on the official EU pages linked below. The €3 duty runs from 1 July 2026 to 1 July 2028; a separate EU handling fee was still being decided in autumn 2026. Privacy (GDPR) section is general and not yet checked against an official page.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checked 2026-10-26 on the official EU pages linked below. The €3 duty runs from 1 July 2026 to 1 July 2028; a separate EU handling fee was still being decided in autumn 2026. Privacy (GDPR) section is general and not yet checked against an official page. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "European Commission: VAT One Stop Shop",
@@ -45,6 +45,12 @@ sources:
 ::: why
 The EU gives consumers strong rights, and it has tightened the rules for cheap parcels from outside Europe. Sellers who ignore them face returns they can't refuse, blocked parcels and fines. Sellers who follow them earn customers' trust.
 :::
+
+## Before you start
+
+- Your supplier's contact
+- Your Shopify admin
+- The EU country you plan to sell to
 
 ## 1. Customers can cancel within 14 days
 
@@ -105,29 +111,45 @@ This lesson is general information, not legal or tax advice. VAT and consumer la
 
 ## Do it, step by step
 
-::: step 1. Check the three areas
-Cancel, guarantee, VAT.
+::: step 1. Write your 14-day return line
 
-**You know it worked when** notes.
+1. Write: "You can cancel and return your order within 14 days of delivery, without giving a reason."
+2. Add who pays return postage (usually the customer, if you say so before purchase).
+3. Save it for your refund policy page.
+
+**You know it worked when** your refund text includes the 14-day right in plain words.
 :::
 
-::: step 2. Write your policy
-Cancel.
+::: step 2. Note the 2-year guarantee
 
-**You know it worked when** written.
+1. Add a line to your policy notes: "Products are covered by the 2-year legal guarantee."
+2. Ask your supplier what happens if a product breaks in month 6: replacement, refund, or nothing. Write the answer.
+
+**You know it worked when** you know what you will do if a product fails within 2 years.
 :::
 
-::: step 3. Book an accountant
-VAT.
+::: step 3. Check VAT and IOSS with your supplier or app
 
-**You know it worked when** booked.
+1. Ask the supplier: "Do you ship EU orders with IOSS so customers do not pay VAT at delivery?"
+2. In Shopify open **Settings**, **Taxes and duties**, **European Union** and read the options shown.
+3. Write two questions for an accountant: "Do I need IOSS or OSS?" and "Which VAT rate goes in my prices?"
+
+**You know it worked when** you know whether your parcels go with IOSS and have two questions ready.
+:::
+
+::: step 4. Show prices with tax included
+
+1. In Shopify **Settings**, **Taxes and duties**, turn on **Include sales tax in product price and shipping rate** (wording may vary).
+2. Open your store on your phone and check that the product price is the final price an EU buyer pays.
+
+**You know it worked when** the product page price already includes VAT.
 :::
 
 ## If something goes wrong
 
-- **VAT unsure:** ask.
-- **Rules change:** re-check.
-- **Not legal or tax advice.**
+- **A supplier cannot use IOSS:** customers may pay VAT and fees at delivery. Choose another supplier for EU orders, or do not sell to the EU yet.
+- **A customer asks to return a used item:** they may return it within 14 days; you can reduce the refund if they used it more than needed to check it.
+- **This is general information, not tax or legal advice.**
 
 ::: checklist EU rules
 

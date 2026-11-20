@@ -3,12 +3,12 @@ slug: google-search-and-youtube-ads
 title: "Google: when Search and YouTube ads fit"
 summary: What text Search ads and YouTube ads (including Shorts) do, when they fit a dropshipping product, and when they don't.
 outcome: You have decided, with reasons, whether Search or YouTube ads are worth testing later for your product.
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free (reading only)
 accessTier: premium
 reviewDueAt: 2027-01-26
-verifyNotes: "Checked in Google Ads Help on 2026-10-26 - campaign types that support YouTube Shorts ads include Demand Gen, Video view, Video reach (efficient reach), Performance Max and app campaigns.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checked in Google Ads Help on 2026-10-26 - campaign types that support YouTube Shorts ads include Demand Gen, Video view, Video reach (efficient reach), Performance Max and app campaigns. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Google Ads Help: Campaign types that support YouTube Shorts ads",
@@ -70,29 +70,30 @@ Don't run a Search campaign on broad keywords like "phone holder". Broad keyword
 
 ## Do it, step by step
 
-::: step 1. Decide if it fits
-Guidelines.
+::: step 1. Check whether people search the problem
 
-**You know it worked when** yes or no.
+1. Open Google Trends and Google search. Type the problem your product solves, for example "phone falls off car vent".
+2. Note the related searches at the bottom of the results page.
+3. If you find few searches, mark Search ads "not for now".
+
+**You know it worked when** you have a written yes or no for Search ads.
 :::
 
-::: step 2. Create a small campaign
-Google Ads.
+::: step 2. Check whether you have a Shorts-ready video
 
-**You know it worked when** created.
+1. Open your Organic tab and find a vertical video under 60 seconds that already did well.
+2. Write it down as your YouTube candidate.
+
+**You know it worked when** you have one candidate video, or a note that you do not have one yet.
 :::
 
-::: step 3. Review after a week
-Numbers.
+::: step 3. Write the decision in your Test plan
 
-**You know it worked when** noted.
+1. Add a line: "Google Search: yes/no, YouTube Demand Gen: later after a winning video."
+2. If both are "not now", stay with Shopping and your main platform.
+
+**You know it worked when** your Test plan says what you do with Google and why.
 :::
-
-## If something goes wrong
-
-- **Costs high:** pause.
-- **Wrong keywords:** add negatives.
-- **Cap spend.**
 
 ::: checklist Before you finish
 
