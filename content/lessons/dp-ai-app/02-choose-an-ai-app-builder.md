@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free plans to start; about $20 to $50 a month to take payments
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Base44: Stripe integration on the Builder plan and above (Base44 docs, checked 2026-11-07); entry paid tier about $16 a month billed annually per a third-party guide (Oct 2026). Lovable: free plan 5 credits a day; Pro from $25 a month (third-party, June 2026). Prices and credits change often: students must check each site. Builder choice is tool-agnostic. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Base44: Stripe integration on the Builder plan and above (Base44 docs, checked 2026-11-07); entry paid tier about $16 a month billed annually per a third-party guide (Oct 2026). Lovable: free plan 5 credits a day; Pro from $25 a month (third-party, June 2026). Prices and credits change often: students must check each site. Builder choice is tool-agnostic. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Base44 docs, Stripe integration
     url: https://docs.base44.com/Integrations/Stripe-integration
@@ -58,29 +58,48 @@ Ignore "use my link for 30% off the annual plan" pressure in videos. The present
 
 ## Do it, step by step
 
-::: step 1. List what to compare
-Price, credits, export and login support.
+::: step 1. Shortlist two builders
 
-**You know it worked when** a table exists.
+1. Pick two builders to compare, for example Base44 and Lovable.
+2. Open each one's pricing page in your browser (search "Base44 pricing" and "Lovable pricing").
+3. Copy each plan's name, monthly price and credits into a two-column table.
+
+**You know it worked when** you have a table with two builders and their current plans.
 :::
 
-::: step 2. Open two builders
-Visit each site and read the current pricing.
+::: step 2. Score them on the six points
 
-**You know it worked when** prices are noted.
+1. Add six rows to your table: ease, logins and database, payments, custom domain, credits, export.
+2. Fill each cell from the pricing page and help pages, for example "Payments: Builder plan or higher".
+3. Mark any cell you couldn't confirm with a question mark and check it in the builder's help or chat.
+
+**You know it worked when** all 12 cells are filled or marked with a question mark.
 :::
 
-::: step 3. Pick one
-Choose and start the free plan.
+::: step 3. Run a one-hour free test
 
-**You know it worked when** an account exists.
+1. Sign up for the free plan of your top choice and ask it for a tiny test app: "A one-screen app where I can add and tick a to-do item."
+2. Make 3 small changes and write how many credits each used, including any change that didn't work.
+3. Do the same test in the second builder if you still can't decide.
+
+**You know it worked when** you know roughly how many credits one change costs.
+:::
+
+::: step 4. Choose the plan you'd go live on
+
+1. Find the cheapest plan that includes payments and a custom domain.
+2. Estimate a normal month: for example 40 changes plus 20 fixes, and check it fits that plan's credits.
+3. Write the builder, plan and monthly price in the assignment, and plan to pay monthly at first.
+
+**You know it worked when** you have one builder and plan chosen with today's price.
 :::
 
 ## If something goes wrong
 
-- **Credits run out fast:** build smaller.
-- **Pricing changed:** use the page.
-- **Check you can export your project.**
+- **Credits ran out in the test:** that's useful data; pick a plan with about 50% more credits than your test suggested.
+- **Payments only on a high plan:** compare with a builder that connects to Stripe on a cheaper plan.
+- **Pricing page is unclear:** ask the builder's support chat and save their answer.
+- **Tempted by an annual discount link:** wait until you've used the tool for a full month.
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: your-voice-ai-drafts
 title: "Your experience, AI's drafts: keep your own voice"
 summary: How to give AI enough of your style and stories that its drafts sound like you, and how to edit what it writes so the product feels personal.
 outcome: You have a short style guide and a method for turning AI drafts into your own words.
-estMinutes: 35
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Method and prompts are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Method and prompts are ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -49,29 +49,48 @@ A good mix to aim for: your structure, your examples and your final words; AI's 
 
 ## Do it, step by step
 
-::: step 1. Write a style guide
-One page.
+::: step 1. Write a one-page style guide
 
-**You know it worked when** guide.
+1. Fill the parts from this lesson: who you're talking to, tone, words you use, words to avoid ("unlock", "elevate", "game-changer"), sentence length.
+2. Paste 2 short examples of your own writing, like a message or post.
+3. Save it as "Style guide".
+
+**You know it worked when** a one-page style guide with 2 writing samples exists.
 :::
 
-::: step 2. Draft a section
-AI.
+::: step 2. Draft one section with AI
 
-**You know it worked when** draft.
+1. Start a chat, paste the style guide and your notes for one section.
+2. Ask for a short draft in that style.
+3. Copy the draft into your doc.
+
+**You know it worked when** one section has an AI draft based on your notes.
 :::
 
-::: step 3. Edit in your voice
-Yes.
+::: step 3. Edit it in your voice
 
-**You know it worked when** edited.
+1. Read it aloud and rewrite any sentence you wouldn't say.
+2. Add your own story or example.
+3. Delete filler words and phrases from the avoid list.
+
+**You know it worked when** the section sounds like you when read aloud.
+:::
+
+::: step 4. Keep the method
+
+1. Write your 3-step method: notes, AI draft, your edit.
+2. Use it for every section.
+3. Update the style guide when you notice new habits.
+
+**You know it worked when** your method and style guide are saved for the rest of the product.
 :::
 
 ## If something goes wrong
 
-- **Robotic:** rewrite.
-- **Claims:** check.
-- **Keep stories.**
+- **Draft sounds robotic:** shorten sentences and add a real example.
+- **AI ignores the style guide:** paste it again at the start of each section.
+- **You keep rewriting everything:** give the AI more of your own notes.
+- **Not sure how you sound:** read your old messages aloud.
 
 ::: checklist Before you continue
 

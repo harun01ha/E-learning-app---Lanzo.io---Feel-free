@@ -3,12 +3,12 @@ slug: your-product-ladder
 title: Your product ladder
 summary: Plan a small set of products that help the same person step by step, from a free starter to a bigger paid product, instead of starting from zero each time.
 outcome: You have a written product ladder with your next product chosen from real buyer feedback.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Product ladder concept from source videos (research only), rewritten. Prices are labelled examples. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Product ladder concept from source videos (research only), rewritten. Prices are labelled examples. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -55,29 +55,48 @@ Making a completely different product for a completely different audience. Your 
 
 ## Do it, step by step
 
-::: step 1. Draw the ladder
-Levels.
+::: step 1. Draw your ladder
 
-**You know it worked when** drawn.
+1. Write 4 steps on paper or in a note: free, starter, core and bigger, using the example as a guide: a free 1-week plan, a $15 starter, a $39 core product and a $79 bigger product.
+2. Put each product you already sell on one step, and write "empty" where you have nothing yet.
+3. Check each step is useful on its own: someone who only buys the $15 starter should still get a real result.
+
+**You know it worked when** your ladder shows every product you sell and which steps are empty.
 :::
 
-::: step 2. Choose the next step
-From feedback.
+::: step 2. Choose the next product from feedback
 
-**You know it worked when** chosen.
+1. Open your buyer emails, reviews and survey answers and copy every request into one list.
+2. Count how often each request appears, for example "weekly shopping list" asked 6 times, "vegetarian version" asked 3 times.
+3. Pick the most requested idea that fills an empty step and write it in one sentence.
+
+**You know it worked when** your next product is chosen with the number of buyers who asked for it.
 :::
 
-::: step 3. Check the rules
-Healthy ladder.
+::: step 3. Check the ladder is fair
 
-**You know it worked when** checked.
+1. Read every step and make sure you're not hiding basics to force upgrades, for example selling a planner with the instructions removed.
+2. Check prices rise in sensible jumps: about 2 to 3 times per step works for many sellers.
+3. If one jump is too big, for example $15 to $199, add a middle product idea.
+
+**You know it worked when** every step passes the fairness check.
+:::
+
+::: step 4. Plan the next product
+
+1. Write a small scope: what's in, what's not, and how many pages, templates or lessons.
+2. Pick a release date 4 to 8 weeks away and block building time in your calendar.
+3. Tell your email list it's coming and invite them to reply with what they'd like in it.
+
+**You know it worked when** the next product has a scope, a date and an email sent.
 :::
 
 ## If something goes wrong
 
-- **Too many products:** cut.
-- **Unclear:** ask buyers.
-- **Review.**
+- **No feedback yet:** email 10 buyers and ask "What would help you most next?"
+- **Too many ideas:** pick the one asked for most and park the rest in a list.
+- **Ladder too steep:** add a middle product between the two prices.
+- **Two products overlap:** combine them into one stronger product or a bundle.
 
 ::: checklist Before you continue
 

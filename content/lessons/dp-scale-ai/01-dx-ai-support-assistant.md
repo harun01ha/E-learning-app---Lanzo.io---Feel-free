@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Tool subscription
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "EU AI Act Art. 50: people must be told they're interacting with an AI system unless obvious. Don't let AI promise refunds or legal things. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "EU AI Act Art. 50: people must be told they're interacting with an AI system unless obvious. Don't let AI promise refunds or legal things. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "EU AI Act Article 50 (transparency duties)",
@@ -32,29 +32,48 @@ Most support questions repeat. An AI assistant trained on your help page can ans
 
 ## Do it, step by step
 
-::: step 1. Collect answers
-Doc.
+::: step 1. Collect your help content
 
-**You know it worked when** ready.
+1. Put your help page, FAQs and saved replies into one document.
+2. Remove anything out of date.
+3. Make sure it answers your 20 most common questions.
+
+**You know it worked when** one help document has 20 answers.
 :::
 
 ::: step 2. Set up the assistant
-Tool.
 
-**You know it worked when** answers.
+1. Pick a tool with an AI chat or help feature (some email and help-desk tools include one).
+2. Give it only your help document as its source.
+3. Label it clearly: "AI assistant – a human can help if needed."
+
+**You know it worked when** the assistant is set up and labelled as AI.
 :::
 
-::: step 3. Label it
-Honest.
+::: step 3. Add the human hand-off
 
-**You know it worked when** visible.
+1. Set it to pass refunds, complaints and anything unclear to you.
+2. Add a "talk to a human" button or email.
+3. Test the hand-off with a fake refund request.
+
+**You know it worked when** a test hand-off reaches your inbox.
+:::
+
+::: step 4. Test and review weekly
+
+1. Ask it your 20 common questions and check every answer.
+2. Fix the help document where answers were wrong.
+3. Review a sample of real chats every week.
+
+**You know it worked when** 20 test questions are answered correctly.
 :::
 
 ## If something goes wrong
 
-- **Wrong answers:** limit to docs.
-- **Escalation:** add contact.
-- **Test 20 questions.**
+- **Wrong answers:** improve the help document, not just the settings.
+- **Buyers annoyed:** make the human option easy to find.
+- **Tool costs too much:** use saved replies instead.
+- **Not labelled as AI:** label it straight away.
 
 ::: checklist AI support
 

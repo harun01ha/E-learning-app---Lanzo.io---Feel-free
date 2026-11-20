@@ -3,12 +3,12 @@ slug: sign-up-forms-and-consent
 title: Sign-up forms and consent, done right
 summary: Set up sign-up forms that say clearly what people get, collect proper consent for EU subscribers, and include everything US email rules require.
 outcome: Your sign-up form, confirmation email and email footer meet EU and US rules.
-estMinutes: 35
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Applies phase 2 privacy rules: EU ePrivacy Directive Article 13 (consent; soft opt-in for existing customers with similar products), GDPR transparency; FTC CAN-SPAM guide (no deceptive headers or subject lines, physical postal address, opt-out honoured within 10 business days). Double opt-in is good practice, not always required. General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Applies phase 2 privacy rules: EU ePrivacy Directive Article 13 (consent; soft opt-in for existing customers with similar products), GDPR transparency; FTC CAN-SPAM guide (no deceptive headers or subject lines, physical postal address, opt-out honoured within 10 business days). Double opt-in is good practice, not always required. General information, not legal advice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: EU ePrivacy Directive 2002/58/EC
     url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32002L0058
@@ -61,28 +61,47 @@ Don't add people from your phone contacts, LinkedIn or a group just because you 
 ## Do it, step by step
 
 ::: step 1. Write the form text
-Clear.
 
-**You know it worked when** done.
+1. Say clearly what they get and what emails follow, for example "Get the 5-meal list, plus a weekly tip. Unsubscribe any time."
+2. Ask only for email and first name.
+3. Link your privacy notice.
+
+**You know it worked when** the form text says what they get and what follows.
 :::
 
 ::: step 2. Add consent
-Checkbox if needed.
 
-**You know it worked when** present.
+1. Add an unticked consent checkbox for marketing emails where needed (EU).
+2. Note: buyers can get emails about similar products if told at purchase and able to opt out.
+3. Add your business address and a working unsubscribe link in the email footer.
+
+**You know it worked when** the form and footer meet the rules.
 :::
 
 ::: step 3. Test double opt-in
-Sign up.
 
-**You know it worked when** confirmation arrives.
+1. Turn on double opt-in.
+2. Sign up with your own email and click the confirm link.
+3. Check you're added only after confirming.
+
+**You know it worked when** double opt-in works.
+:::
+
+::: step 4. Check unsubscribe
+
+1. Click unsubscribe in a test email.
+2. Check you're removed straight away (the US limit is 10 business days).
+3. Done.
+
+**You know it worked when** unsubscribe removes you straight away.
 :::
 
 ## If something goes wrong
 
-- **No confirmation email:** check spam.
-- **EU rules:** consent needed.
-- **Not legal advice.**
+- **Confirm email not arriving:** check spam and sender settings.
+- **Pre-ticked consent box:** untick it.
+- **Missing address in footer:** add it.
+- **People complain about emails:** check what you promised on the form.
 
 ::: checklist Before you continue
 

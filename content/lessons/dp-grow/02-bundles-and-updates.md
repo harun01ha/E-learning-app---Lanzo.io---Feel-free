@@ -3,12 +3,12 @@ slug: bundles-and-updates
 title: Bundles and updates
 summary: Combine products into a fair bundle, keep your products up to date with version numbers, and tell buyers clearly what they get when you update.
 outcome: You have a bundle idea priced fairly and an update plan with a version log.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip supports bundles (payhip.com/sell-bundle) and coupons. Update policy is ours; bundle discounts are labelled examples. EU price-reduction rule (Directive 2019/2161) covered in the pricing lesson. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Payhip supports bundles (payhip.com/sell-bundle) and coupons. Update policy is ours; bundle discounts are labelled examples. EU price-reduction rule (Directive 2019/2161) covered in the pricing lesson. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Payhip, sell bundles
     url: https://payhip.com/sell-bundle
@@ -61,28 +61,47 @@ Product updates are a great reason to email your list. Buyers see you care, and 
 ## Do it, step by step
 
 ::: step 1. Plan a fair bundle
-Products.
 
-**You know it worked when** plan.
+1. Pick 2 to 4 products that solve one bigger problem together, for example a meal planner, a shopping list and a recipe pack.
+2. Add up their real prices, for example $15 + $19 + $9 = $43, and set a bundle price about 20 to 30% lower, for example $33.
+3. Only show an "instead of" price that buyers really pay today, and don't pad the bundle with weak extras.
+
+**You know it worked when** you have a bundle with real prices and a fair discount.
 :::
 
-::: step 2. Schedule updates
-Dates.
+::: step 2. Set an update schedule
 
-**You know it worked when** calendar.
+1. Write when each product gets reviewed: every 6 to 12 months, or sooner if tools or prices in it change.
+2. Start a version log at the end of each file, for example "v1.1 (May 2027): fixed 3 typos, added 2 pages."
+3. Add the review dates to your calendar.
+
+**You know it worked when** every product has a next review date.
 :::
 
-::: step 3. Tell buyers
-Email.
+::: step 3. Update files and tell buyers
 
-**You know it worked when** sent.
+1. When you update, upload the new file in Payhip: open the product, replace the file, and save.
+2. Email past buyers with 3 bullets of what changed and how to download the new version.
+3. Update the product page if anything new was added.
+
+**You know it worked when** past buyers have been told about the latest update.
+:::
+
+::: step 4. Add the bundle to your shop
+
+1. In Payhip, create the bundle as a new product (or use its bundle option if your plan has it) with all files attached.
+2. Do a test checkout with a 100% coupon to check every file arrives.
+3. Promote it once in your email and on your main channel.
+
+**You know it worked when** the bundle is live and a test checkout delivered every file.
 :::
 
 ## If something goes wrong
 
-- **Bundle devalues:** keep fair.
-- **Updates late:** set small ones.
-- **Be clear.**
+- **Bundle doesn't sell:** check it solves one bigger problem, not just "lots of stuff".
+- **Update breaks something:** test the new file on phone and computer before replacing the old one.
+- **Tempted by a fake original price:** never; only show prices buyers really pay.
+- **Buyers miss updates:** email them; don't rely on them checking their library.
 
 ::: checklist Before you continue
 

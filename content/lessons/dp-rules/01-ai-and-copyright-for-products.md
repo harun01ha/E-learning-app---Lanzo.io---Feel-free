@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US Copyright Office, Copyright and AI Part 2 (released 29 Jan 2025): prompts alone don't make you the author; human-authored parts, and creative selection, arrangement or modification, can be protected. EU rules are similar in spirit (originality needs a human's own intellectual creation). General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "US Copyright Office, Copyright and AI Part 2 (released 29 Jan 2025): prompts alone don't make you the author; human-authored parts, and creative selection, arrangement or modification, can be protected. EU rules are similar in spirit (originality needs a human's own intellectual creation). General information, not legal advice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: US Copyright Office, Part 2 report on copyrightability
     url: https://copyright.gov/newsnet/2025/1060.html
@@ -69,28 +69,47 @@ AI can reproduce parts of existing books, songs, logos or characters. Never ask 
 ## Do it, step by step
 
 ::: step 1. Read the summary
-Copyright Office.
 
-**You know it worked when** you can explain it.
+1. Read this lesson's summary of the US Copyright Office's January 2025 report.
+2. Note the 3 main points: a prompt alone doesn't make you the author; your own human work can be protected; using AI as a helper doesn't remove protection from your human parts.
+3. Write them in your own words.
+
+**You know it worked when** you can explain the 3 points in your own words.
 :::
 
-::: step 2. Apply to your product
-Notes.
+::: step 2. Map your product
 
-**You know it worked when** written.
+1. List the parts of your product: text, images, layout, worksheets, examples.
+2. Mark each as mostly yours, AI-assisted with your edits, or mostly AI.
+3. Note which parts buyers value most.
+
+**You know it worked when** each part of your product is marked.
 :::
 
 ::: step 3. Make it yours
-Add your own work.
 
-**You know it worked when** done.
+1. Rewrite AI drafts in your voice and add your own stories, examples and worksheets.
+2. Select, arrange and change AI images so the final design is your choice.
+3. Keep notes of what you wrote and changed.
+
+**You know it worked when** the most valuable parts are mostly your own work.
+:::
+
+::: step 4. Keep a record
+
+1. Save your notes, drafts and edits in the product folder.
+2. Add the dates.
+3. Keep them in case someone copies your product.
+
+**You know it worked when** a record of your human work is saved.
 :::
 
 ## If something goes wrong
 
-- **Unsure:** ask a lawyer.
-- **Laws change:** re-check.
-- **Not legal advice.**
+- **Product is almost all AI:** add your own examples, worksheets and edits before selling.
+- **Someone copies your product:** your record of human work helps with takedown requests.
+- **EU rules:** copyright rules differ by country; ask an adviser for big products.
+- **Unsure what counts:** focus on adding real expertise; that's also what buyers pay for.
 
 ::: checklist Before you continue
 

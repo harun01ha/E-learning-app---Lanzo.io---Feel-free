@@ -3,12 +3,12 @@ slug: claims-and-disclaimers
 title: "Claims and disclaimers for health, money and results"
 summary: What you say about results must be true and backed up. Health, weight loss and money products carry the most risk. A disclaimer helps, but it never fixes a false promise.
 outcome: Your product page and posts make only claims you can support.
-estMinutes: 30
+estMinutes: 25
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC: ads must be truthful and not misleading, and claims need evidence; health claims need competent and reliable scientific evidence (FTC Advertising FAQs; Health Products Compliance Guidance, Dec 2022). EU: Unfair Commercial Practices rules have the same spirit. Examples are ours. General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "FTC: ads must be truthful and not misleading, and claims need evidence; health claims need competent and reliable scientific evidence (FTC Advertising FAQs; Health Products Compliance Guidance, Dec 2022). EU: Unfair Commercial Practices rules have the same spirit. Examples are ours. General information, not legal advice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "FTC, Advertising FAQs: a guide for small business"
     url: https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business
@@ -63,28 +63,47 @@ Promise what the product **is** and **does**, not what the buyer's life will bec
 ## Do it, step by step
 
 ::: step 1. List your claims
-Page.
 
-**You know it worked when** list.
+1. Copy every claim from your product page and posts.
+2. Mark risky topics: weight loss, health, money.
+3. Note what you can prove.
+
+**You know it worked when** every claim is listed.
 :::
 
 ::: step 2. Soften risky ones
-Edit.
 
-**You know it worked when** edited.
+1. Use the examples: "Lose 10 kg in 30 days" becomes "A 30-day plan for short home workouts. Results vary."
+2. "Make $1,000 your first month" becomes "A step-by-step plan to set up and test a first offer."
+3. Rewrite each risky claim.
+
+**You know it worked when** no claim promises results you can't prove.
 :::
 
 ::: step 3. Add disclaimers
-Where needed.
 
-**You know it worked when** added.
+1. Add a short disclaimer for health or money topics.
+2. Disclaimers don't fix false claims; fix the claim first.
+3. Put it on the page and in the product.
+
+**You know it worked when** disclaimers are added.
+:::
+
+::: step 4. Check testimonials
+
+1. Testimonials count as claims.
+2. Use only real, typical results.
+3. Remove misleading ones.
+
+**You know it worked when** testimonials are honest.
 :::
 
 ## If something goes wrong
 
-- **Health or money topics:** get advice.
-- **Testimonials count as claims.**
-- **Not legal advice.**
+- **Competitor makes big claims:** don't copy them.
+- **Buyer complains results didn't happen:** check your claim and refund if misleading.
+- **Unsure if a claim is OK:** remove it.
+- **Health topic:** suggest seeing a professional.
 
 ::: checklist Before you continue
 

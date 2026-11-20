@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Pre-checked add-ons are not allowed in the EU (Consumer Rights Directive). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Pre-checked add-ons are not allowed in the EU (Consumer Rights Directive). Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "EU Consumer Rights Directive 2011/83/EU",
@@ -38,29 +38,48 @@ Keep upsells related and optional. Never pre-tick boxes.
 
 ## Do it, step by step
 
-::: step 1. List ideas
-Examples.
+::: step 1. Pick the upsell
 
-**You know it worked when** list.
+1. Read emails and reviews from buyers of your best seller and note what they ask for next.
+2. Pick one closely related product, for example budget template → tax planner.
+3. Set an upsell price, for example 30% off on the thank-you page only.
+
+**You know it worked when** one upsell is chosen with a price.
 :::
 
-::: step 2. Add one
-Checkout.
+::: step 2. Set up the upsell
 
-**You know it worked when** live.
+1. In your store, look for upsell or cross-sell settings on the product (Payhip and other platforms have them).
+2. If your plan doesn't have one, add the offer to the thank-you page or delivery email instead.
+3. Do a test purchase and check the box is not pre-ticked.
+
+**You know it worked when** the upsell shows in a test purchase.
 :::
 
-::: step 3. Check honesty
-Rules.
+::: step 3. Set up a downsell
 
-**You know it worked when** pass.
+1. Pick a smaller, cheaper product for people who didn't buy, for example a $9 mini-guide.
+2. Offer it in an email 2 days after someone clicks the sales page but doesn't buy, or at the end of your welcome sequence.
+3. Keep the message friendly and optional.
+
+**You know it worked when** the downsell email is live.
+:::
+
+::: step 4. Measure after 30 days
+
+1. Count how many buyers took the upsell; 10 to 20% is a good result.
+2. Count downsell sales.
+3. If fewer than 5% take an offer, change the product or price.
+
+**You know it worked when** you have the take rate for both offers.
 :::
 
 ## If something goes wrong
 
-- **Annoying:** simplify.
-- **Refunds up:** remove.
-- **Be fair.**
+- **Nobody takes the upsell:** make it more closely related to the main product.
+- **Buyers feel pushed:** show the offer once and keep it clearly optional.
+- **Platform has no upsell feature:** use the thank-you page or email.
+- **Downsell steals main sales:** only show it to people who didn't buy.
 
 ::: checklist Upsells
 

@@ -3,12 +3,12 @@ slug: study-what-works-without-copying
 title: Study what works, without copying
 summary: Find 5 accounts in your topic and their 5 best recent videos, work out why they worked, then make your own versions with your own words, footage and product.
 outcome: You have a list of 25 proven video patterns and 10 ideas of your own based on them.
-estMinutes: 30
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "''5 accounts × 5 videos' research method and the 5x views-to-followers and last-30-days filters adapted from source video 1 (research only); thresholds are guidelines. Copyright limits per this route''s rules. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "''5 accounts × 5 videos' research method and the 5x views-to-followers and last-30-days filters adapted from source video 1 (research only); thresholds are guidelines. Copyright limits per this route''s rules. Reviewed 2026-11-07.' Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -55,28 +55,47 @@ Save examples in a folder in the app and review them every two weeks. Trends mov
 ## Do it, step by step
 
 ::: step 1. Run the 5 x 5 research
-Videos.
 
-**You know it worked when** notes.
+1. Find 5 accounts in your topic that post regularly and get good views.
+2. For each, find their 5 best videos from the last 30 days, preferring ones with many more views than followers.
+3. List the 25 in a sheet.
+
+**You know it worked when** 25 videos are in your sheet.
 :::
 
 ::: step 2. Ask three questions
-Each.
 
-**You know it worked when** answers.
+1. For each, note the hook, the format and why it worked.
+2. Look for patterns.
+3. Write 5 patterns.
+
+**You know it worked when** patterns are written.
 :::
 
-::: step 3. Make your own
-Script.
+::: step 3. Make your own ideas
 
-**You know it worked when** written.
+1. Write 10 ideas using the patterns with your own content.
+2. Never copy scripts or videos.
+3. Add your angle.
+
+**You know it worked when** 10 original ideas exist.
+:::
+
+::: step 4. Plan filming
+
+1. Pick 3 to film first.
+2. Schedule them.
+3. Save the research.
+
+**You know it worked when** 3 ideas are scheduled.
 :::
 
 ## If something goes wrong
 
-- **Copying:** avoid.
-- **No pattern:** more research.
-- **Be original.**
+- **Feels like copying:** change the content, keep only the pattern.
+- **Can't find accounts:** search hashtags.
+- **Patterns unclear:** watch the first 2 seconds again.
+- **Ideas run out:** repeat research monthly.
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: printables-and-planners
 title: Printables and planners
 summary: Printables are quick to make and popular, which also makes them crowded. Win with a specific buyer, a useful set and good print quality.
 outcome: You can make a printable set that prints well and stands out from cheap generic ones.
-estMinutes: 35
+estMinutes: 90
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Print sizes (A4 for the EU, US Letter for the US) and set guidance are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Print sizes (A4 for the EU, US Letter for the US) and set guidance are our guidelines. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -48,28 +48,47 @@ Offer a version that works on tablets with note-taking apps (a PDF with links be
 ## Do it, step by step
 
 ::: step 1. Plan a set
-Several pages.
 
-**You know it worked when** list.
+1. Plan 5 to 15 pages that work together, for example cover, monthly view, weekly view, checklist, notes.
+2. Pick an idea that stands out, like a picture chore chart for kids aged 3 to 6.
+3. List the pages.
+
+**You know it worked when** a page list for the set exists.
 :::
 
 ::: step 2. Design
-Print-ready.
 
-**You know it worked when** done.
+1. Use your design system.
+2. Make A4 (EU) and US Letter (US) versions.
+3. Keep margins at least about 1 cm.
+
+**You know it worked when** both sizes are designed.
 :::
 
 ::: step 3. Test printing
-Print one page.
 
-**You know it worked when** looks right.
+1. Print on a home printer.
+2. Check edges, colours and ink use.
+3. Fix and export.
+
+**You know it worked when** the set prints well.
+:::
+
+::: step 4. Package
+
+1. Name files clearly.
+2. Zip them or combine into one PDF.
+3. Add a how-to-print page.
+
+**You know it worked when** the set is packaged.
 :::
 
 ## If something goes wrong
 
-- **Margins cut off:** add margins.
-- **Colours differ:** test.
-- **Make it easy to print.**
+- **Edges cut:** increase margins.
+- **Too much ink:** lighten backgrounds.
+- **Wrong size:** add both A4 and Letter.
+- **Looks generic:** narrow the buyer.
 
 ::: checklist Before you continue
 

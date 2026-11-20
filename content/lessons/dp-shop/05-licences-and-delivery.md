@@ -3,12 +3,12 @@ slug: licences-and-delivery
 title: "Licences and delivery: personal vs commercial use"
 summary: Tell buyers clearly what they may and may not do with your product, deliver it smoothly, and decide whether to offer a commercial licence at a higher price.
 outcome: Your product has a clear licence, a delivery file and a plan for lost-link emails.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Licence wording is ours; not a legal template. Payhip supports product variants and license keys (Payhip 2025 feature round-up); check current features. General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Licence wording is ours; not a legal template. Payhip supports product variants and license keys (Payhip 2025 feature round-up); check current features. General information, not legal advice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Payhip, what's new in 2025"
     url: https://payhip.com/blog/whats-new-at-payhip-2025/
@@ -63,28 +63,47 @@ If your template links leak online, create new copies with new links for future 
 ## Do it, step by step
 
 ::: step 1. Write the licence
-Personal.
 
-**You know it worked when** written.
+1. Personal-use by default: one person, no sharing or reselling.
+2. Optional team or commercial licences at 2x to 5x.
+3. Write it in plain words.
+
+**You know it worked when** a licence is written.
 :::
 
 ::: step 2. Set delivery
-Shop.
 
-**You know it worked when** set.
+1. Upload files to Payhip; buyers get a link by email and on screen.
+2. For templates, deliver a PDF with links.
+3. Test the download.
+
+**You know it worked when** delivery is tested.
 :::
 
 ::: step 3. Plan lost links
-Reply.
 
-**You know it worked when** written.
+1. Write a reply for "I lost my link".
+2. Check the order in Payhip and resend.
+3. Save the template.
+
+**You know it worked when** a lost-link reply is saved.
+:::
+
+::: step 4. Add the licence to the product
+
+1. Add the licence page inside the product.
+2. Link it on the product page.
+3. Done.
+
+**You know it worked when** the licence is in the product.
 :::
 
 ## If something goes wrong
 
-- **Lost links:** resend.
-- **Sharing:** state the licence.
-- **Not legal advice.**
+- **Buyer shares the file:** remind them of the licence.
+- **Link expired:** resend from the order.
+- **Team wants to use it:** offer a team licence.
+- **Unclear terms:** simplify.
 
 ::: checklist Before you continue
 

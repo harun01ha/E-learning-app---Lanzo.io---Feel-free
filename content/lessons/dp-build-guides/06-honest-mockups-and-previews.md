@@ -3,12 +3,12 @@ slug: honest-mockups-and-previews
 title: Honest mockups and previews
 summary: Buyers can't flick through a digital product before buying. Show them real pages, real screenshots and clear contents, so they know exactly what they'll get.
 outcome: You have a set of honest preview images and a contents list ready for your shop.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Preview guidance is ours, following the route's honest selling rules and FTC truthful advertising principles. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Preview guidance is ours, following the route's honest selling rules and FTC truthful advertising principles. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "FTC, Advertising FAQs: a guide for small business"
     url: https://www.ftc.gov/business-guidance/resources/advertising-faqs-guide-small-business
@@ -49,28 +49,47 @@ A short screen recording (20 to 40 seconds) scrolling through the product conver
 ## Do it, step by step
 
 ::: step 1. Choose what to show
-Real pages.
 
-**You know it worked when** chosen.
+1. Show the cover, 3 to 5 real inside pages, a contents list, the product in use, and size facts.
+2. Include a worksheet and an example.
+3. List them.
+
+**You know it worked when** a list of 5 preview images exists.
 :::
 
 ::: step 2. Make a mockup
-Use a tool.
 
-**You know it worked when** done.
+1. Use Canva mockups to show the PDF on a phone or laptop.
+2. Use the real pages.
+3. Keep it simple.
+
+**You know it worked when** a mockup is made.
 :::
 
-::: step 3. Check honesty
-Matches product.
+::: step 3. Record a scroll-through
 
-**You know it worked when** yes.
+1. Record a 20 to 30 second screen video scrolling through the product.
+2. Show real pages.
+3. Save it.
+
+**You know it worked when** a scroll-through video exists.
+:::
+
+::: step 4. Check honesty
+
+1. Make sure every image shows what the buyer really gets.
+2. Don't show physical products for a digital download without saying so.
+3. Add size facts.
+
+**You know it worked when** every preview is honest.
 :::
 
 ## If something goes wrong
 
-- **Mockup misleads:** fix.
-- **Looks fake:** use real screenshots.
-- **No fake reviews.**
+- **Mockup looks better than the product:** use real pages.
+- **Buyer thinks it's printed:** say "digital download".
+- **Preview too blurry:** export at higher quality.
+- **Too many images:** keep the best 5.
 
 ::: checklist Before you continue
 

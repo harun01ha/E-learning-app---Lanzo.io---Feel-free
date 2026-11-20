@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free to start
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Kit free plan: up to 10,000 subscribers, one sequence and one automation listed (third-party review, 2026; the reviewer found conflicting in-app labels). MailerLite free plan: 250 subscribers and 2,500 emails a month in 2026, down from 500 and 12,000 in 2025 (third-party, Sept 2026). Free plans change often: students must check. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Kit free plan: up to 10,000 subscribers, one sequence and one automation listed (third-party review, 2026; the reviewer found conflicting in-app labels). MailerLite free plan: 250 subscribers and 2,500 emails a month in 2026, down from 500 and 12,000 in 2025 (third-party, Sept 2026). Free plans change often: students must check. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Kit free plan review (2026)
     url: https://marcandrews.com/kit-free-plan-2026-is-10000-subscribers-really-free/
@@ -56,29 +56,48 @@ Tag subscribers by how they joined (free product, buyer, waitlist). Later you ca
 
 ## Do it, step by step
 
-::: step 1. Compare
-Table.
+::: step 1. Compare tools
 
-**You know it worked when** done.
+1. Use the 5 questions: free plan limit, automation on the free plan, connects to Payhip, sign-up forms and landing pages, ease.
+2. Compare 2 to 3 tools from this lesson's examples (for example MailerLite or Kit).
+3. Check each pricing page today.
+
+**You know it worked when** a short comparison table exists.
 :::
 
 ::: step 2. Pick one
-Start free.
 
-**You know it worked when** account.
+1. Pick the tool that has automation on the free plan and connects to Payhip.
+2. Write why.
+3. Create an account with your business email.
+
+**You know it worked when** an email tool account exists.
 :::
 
-::: step 3. Connect
-Shop link.
+::: step 3. Set up the basics
 
-**You know it worked when** connected.
+1. Add your sender name and a business address (needed for the email footer).
+2. Verify your sending domain if the tool asks.
+3. Create a group or tag for free product subscribers.
+
+**You know it worked when** sender details and a subscriber group are set.
+:::
+
+::: step 4. Connect to Payhip
+
+1. Follow the tool's Payhip connection steps, or use Zapier.
+2. Test with your own email.
+3. Check the tag is added.
+
+**You know it worked when** a test subscriber arrives with the right tag.
 :::
 
 ## If something goes wrong
 
-- **Plan limits:** check.
-- **Prices change:** page.
-- **Check data location.**
+- **Free plan too small:** start free and upgrade when the list grows.
+- **No direct Payhip connection:** use Zapier.
+- **Emails go to spam:** verify your domain.
+- **Tool too complex:** pick a simpler one.
 
 ::: checklist Before you continue
 

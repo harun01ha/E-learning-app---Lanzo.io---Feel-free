@@ -3,12 +3,12 @@ slug: stop-or-change-rules
 title: When to change, and when to stop
 summary: Use simple, pre-decided rules to know whether to fix the page, the product, the channel or the idea, so you don't quit too early or keep going forever.
 outcome: You have written your own change-or-stop rules and a date for your 90-day decision.
-estMinutes: 25
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "All thresholds are our guidelines for beginners, not industry rules. No income claims. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "All thresholds are our guidelines for beginners, not industry rules. No income claims. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -63,29 +63,48 @@ Don't spend money to fix a problem you haven't found yet. Paid ads won't save a 
 
 ## Do it, step by step
 
-::: step 1. Change one thing
-First.
+::: step 1. Change one thing first
 
-**You know it worked when** chosen.
+1. Use the table: fix the weakest step for at least 4 weeks.
+2. Change one thing at a time.
+3. Write it.
+
+**You know it worked when** one change is written.
 :::
 
 ::: step 2. Check the guidelines
-Bigger changes.
 
-**You know it worked when** read.
+1. Change channel after 8 to 12 weeks of steady posting with no growth.
+2. Change product if people sign up but almost nobody buys after two rounds of changes.
+3. Change the idea if nobody signs up.
+
+**You know it worked when** you know when to change what.
 :::
 
-::: step 3. Decide dates
-Review.
+::: step 3. Set the 90-day decision
 
-**You know it worked when** dated.
+1. Put a date 90 days after launch.
+2. Write the questions to answer.
+3. Decide then, not before.
+
+**You know it worked when** the 90-day date is set.
+:::
+
+::: step 4. Write your rules
+
+1. Write your own change-or-stop rules.
+2. Keep them visible.
+3. Follow them.
+
+**You know it worked when** your rules are written.
 :::
 
 ## If something goes wrong
 
-- **Unsure:** wait a month.
-- **Stopping:** finish well.
-- **Learn.**
+- **Want to quit early:** wait for the 90-day date.
+- **Changing everything:** change one thing.
+- **Unsure:** look at the numbers.
+- **Stopping:** keep the skills and list.
 
 ::: checklist Before you continue
 

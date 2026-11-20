@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Google rewards helpful, people-first content; mass AI content without value is risky. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Google rewards helpful, people-first content; mass AI content without value is risky. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Google Search Central: Creating helpful content",
@@ -42,29 +42,48 @@ Search traffic keeps coming for years. A plan of helpful articles, each answerin
 
 ## Do it, step by step
 
-::: step 1. Write the plan
-Topics.
+::: step 1. Find 12 questions
 
-**You know it worked when** plan.
+1. Type your topic into Google and note autocomplete suggestions and "People also ask" questions.
+2. Pick 12 your buyers would really search, for example "monthly budget template".
+3. Write them in a table with three columns: article, search question, product linked.
+
+**You know it worked when** 12 questions are in your table.
 :::
 
-::: step 2. Publish one post
-Payhip blog.
+::: step 2. Match each to a product
 
-**You know it worked when** live.
+1. Write the product each article will link to.
+2. Drop questions with no matching product and replace them.
+3. Check you have 12 rows.
+
+**You know it worked when** each topic has a product.
 :::
 
-::: step 3. Check rules
-Quality.
+::: step 3. Write and publish 2
 
-**You know it worked when** checked.
+1. Write the first 2 articles from your own experience; use AI only to help outline or edit.
+2. Answer the question in the first lines and add one natural product link.
+3. Publish them on your blog.
+
+**You know it worked when** 2 articles are published.
+:::
+
+::: step 4. Schedule the rest
+
+1. Plan one article a week or two a month.
+2. Put each date in your calendar.
+3. Check traffic after 3 months and update the best ones.
+
+**You know it worked when** all 12 dates are in your calendar.
 :::
 
 ## If something goes wrong
 
-- **No traffic:** be patient.
-- **AI spam:** avoid.
-- **Update posts.**
+- **No traffic after 3 months:** search is slow; keep going for 6 months.
+- **Too hard to rank:** pick more specific questions.
+- **AI writing sounds generic:** add your own examples and numbers.
+- **No product fits a topic:** add the idea to your roadmap.
 
 ::: checklist SEO
 

@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free to plan
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Our guidance; no platform facts asserted. No income claims. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Our guidance; no platform facts asserted. No income claims. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -49,29 +49,48 @@ Start small: a one-time group call for buyers, at a low price or free. If people
 
 ## Do it, step by step
 
-::: step 1. Read the options
-List.
+::: step 1. List the live options
 
-**You know it worked when** read.
+1. Write 3 options: a community, a group program (for example 4 weeks), and 1-to-1 coaching or reviews.
+2. Next to each, write the time it needs, for example "group program: 4 calls of 60 minutes plus 2 hours a week of replies".
+3. Write a realistic income for each, for example "8 people × $99 = $792".
+
+**You know it worked when** you have 3 options with time and income written.
 :::
 
 ::: step 2. Check the signs
-Ready or wait.
 
-**You know it worked when** decided.
+1. Tick each sign that's true: buyers ask for personal help, you enjoy live work, and you have at least 3 spare hours a week.
+2. If all 3 are ticked, a small pilot may fit now; if 1 or 2, choose later; if none, choose never.
+3. Write your choice and the main reason.
+
+**You know it worked when** you've written now, later or never with a reason.
 :::
 
-::: step 3. Write next step
-One line.
+::: step 3. Write the next step
 
-**You know it worked when** written.
+1. If now, write a pilot: for example "4-week group, 6 people, $79, starts 1 March."
+2. If later, put a date 3 to 6 months away in your calendar to check again.
+3. If never, write why so you don't keep reopening the question.
+
+**You know it worked when** the next step is written.
+:::
+
+::: step 4. Protect your time
+
+1. Set limits: a maximum number of seats, set reply times (for example weekdays 9 to 10am) and a fixed end date.
+2. Price for your time: if a 1-to-1 review takes 1 hour, charge at least what an hour of your time is worth to you.
+3. Plan a review after the pilot: was it worth the time?
+
+**You know it worked when** your limits and price are written.
 :::
 
 ## If something goes wrong
 
-- **Not ready:** wait.
-- **Time:** limit.
-- **Keep honest.**
+- **It takes too much time:** cap seats and reply times.
+- **Low interest:** wait until more buyers ask for help.
+- **You feel burned out:** stop live work and go back to products.
+- **Unsure:** run one small pilot before deciding.
 
 ::: checklist Before you continue
 

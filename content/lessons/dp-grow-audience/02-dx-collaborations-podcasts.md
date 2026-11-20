@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Disclose paid collaborations. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Disclose paid collaborations. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -37,29 +37,48 @@ Short, about them: what you'll teach their audience, why you, link to proof.
 
 ## Do it, step by step
 
-::: step 1. List ten targets
-Podcasts.
+::: step 1. List 10 partners
 
-**You know it worked when** list.
+1. List 10 creators, podcasts or newsletters your buyers already follow.
+2. Prefer audiences similar to yours or up to 5 times bigger; very big ones rarely reply.
+3. Note their topic, audience size and contact in a sheet.
+
+**You know it worked when** 10 partners are listed.
 :::
 
-::: step 2. Write the pitch
-Short.
+::: step 2. Pick the collaboration type
 
-**You know it worked when** written.
+1. For each partner, pick one type from the table, for example podcast guest or newsletter swap.
+2. Write one specific thing you'd teach or offer their audience.
+3. Choose your proof: your best post, video or product.
+
+**You know it worked when** each partner has a type and idea.
 :::
 
-::: step 3. Send five
-Pitch.
+::: step 3. Pitch 5
 
-**You know it worked when** sent.
+1. Send a short message about them: "I loved your episode on X. I could teach your listeners Y in 20 minutes."
+2. Add a link to your proof and keep it under 100 words.
+3. Follow up once after a week.
+
+**You know it worked when** 5 pitches are sent.
+:::
+
+::: step 4. Deliver and follow up
+
+1. Prepare 3 main points and a free resource for their audience.
+2. Show up on time or deliver early.
+3. Thank them, share the result and track sign-ups from it.
+
+**You know it worked when** replies and results are tracked.
 :::
 
 ## If something goes wrong
 
-- **No reply:** follow up.
-- **Rejected:** fine.
-- **Be useful.**
+- **No replies:** make pitches shorter and more specific.
+- **Rejected:** try partners with smaller audiences.
+- **Guest spot brought no sign-ups:** offer a clearer free resource next time.
+- **Partner asks for payment:** decide if their audience is worth it.
 
 ::: checklist Collaborations
 

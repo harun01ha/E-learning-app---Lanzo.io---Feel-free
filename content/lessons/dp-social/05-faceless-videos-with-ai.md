@@ -3,12 +3,12 @@ slug: faceless-videos-with-ai
 title: "Faceless videos with AI, labelled"
 summary: "You can sell without showing your face: hands-only filming, screen recordings, voice-overs and, if you choose, an AI avatar of yourself. Label realistic AI content and never clone anyone else."
 outcome: You can make faceless videos within platform AI rules and this route's honesty rules.
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Free to about $30 a month (AI voice or avatar tools, optional)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "'Faceless formats and AI avatar and voice tools (HeyGen, ElevenLabs, CapCut) appear in source video 1 (research only); its income claims are not repeated. Platform rules: YouTube requires disclosure of realistic altered or synthetic content; Meta uses an 'AI info' label and self-disclosure; TikTok requires labelling realistic AI content (third-party summary, Jul 2026; TikTok''s own pages couldn''t be loaded). EU AI Act Article 50 deepfake disclosure from 2 Aug 2026. Route rule: label AI avatars, no AI clones of other people. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "'Faceless formats and AI avatar and voice tools (HeyGen, ElevenLabs, CapCut) appear in source video 1 (research only); its income claims are not repeated. Platform rules: YouTube requires disclosure of realistic altered or synthetic content; Meta uses an 'AI info' label and self-disclosure; TikTok requires labelling realistic AI content (third-party summary, Jul 2026; TikTok''s own pages couldn''t be loaded). EU AI Act Article 50 deepfake disclosure from 2 Aug 2026. Route rule: label AI avatars, no AI clones of other people. Reviewed 2026-11-07.' Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "YouTube Help: Disclosing use of altered or synthetic content"
     url: https://support.google.com/youtube/answer/14328491
@@ -71,28 +71,47 @@ Unlabelled realistic AI content can be removed, limited or get your account pena
 ## Do it, step by step
 
 ::: step 1. Pick a format
-Faceless.
 
-**You know it worked when** chosen.
+1. Hands only, screen recordings, voice-over with your own b-roll, text-on-screen, or partly shown face.
+2. Pick one.
+3. Plan a video.
+
+**You know it worked when** a format is chosen.
 :::
 
 ::: step 2. Make one
-Tool.
 
-**You know it worked when** video.
+1. Film or record it.
+2. Add captions.
+3. Keep it under 45 seconds.
+
+**You know it worked when** one faceless video is made.
 :::
 
-::: step 3. Label
-Platform labels.
+::: step 3. Label AI
 
-**You know it worked when** set.
+1. Disclose realistic AI content (YouTube asks at upload; TikTok and Instagram have AI labels).
+2. Never use AI people as fake customers.
+3. Add a label.
+
+**You know it worked when** AI content is labelled.
+:::
+
+::: step 4. Post and check
+
+1. Post it.
+2. Check results.
+3. Repeat the best format.
+
+**You know it worked when** the video is posted.
 :::
 
 ## If something goes wrong
 
-- **Quality poor:** simplify.
-- **Rules:** follow.
-- **Be honest.**
+- **AI voice sounds fake:** use your own voice.
+- **Video flagged:** check labels.
+- **No b-roll:** film your desk or kitchen.
+- **Low views:** improve the hook.
 
 ::: checklist Before you continue
 

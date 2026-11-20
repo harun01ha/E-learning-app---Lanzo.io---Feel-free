@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Fees change often; check current plans for Payhip, Gumroad, Stan, Etsy and others. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Fees change often; check current plans for Payhip, Gumroad, Stan, Etsy and others. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Checkout Page: Gumroad fees",
@@ -50,29 +50,48 @@ A platform that was free to start can become expensive when you sell more. A per
 
 ## Do it, step by step
 
-::: step 1. Compare total cost
-Table.
+::: step 1. Work out your current cost
 
-**You know it worked when** done.
+1. Open your platform's billing page and write the monthly plan price.
+2. Find the transaction fee and payment processing fees (often 2.9% + 30¢ or similar), and any app costs.
+3. Calculate the total at $3,000 a month in sales, for example $29 plan + 5% fee ($150) + 3% processing ($90) = $269.
+
+**You know it worked when** your current cost at $3,000 a month is in the table.
 :::
 
-::: step 2. Plan a move
-Safe steps.
+::: step 2. Compare 2 alternatives
 
-**You know it worked when** plan.
+1. Pick 2 other platforms and open their pricing pages.
+2. Fill the same row for each at $3,000 a month.
+3. Note what they handle for you, like EU VAT, email or affiliate tools.
+
+**You know it worked when** the table has 3 rows filled.
 :::
 
-::: step 3. Test
-Small.
+::: step 3. Decide
 
-**You know it worked when** works.
+1. If another platform saves less than about $50 a month, staying is usually simpler.
+2. If it saves more, list what moving would take: files, buyer access, links, tax settings.
+3. Write your decision and the date to compare again next year.
+
+**You know it worked when** your decision is written with a reason.
+:::
+
+::: step 4. Move safely (if moving)
+
+1. Set up the new store, upload products and check tax settings.
+2. Email past buyers their new access, then update links in emails, bios and posts.
+3. Keep the old store open for at least 30 days, then close it.
+
+**You know it worked when** all links point to the new store and buyers have access.
 :::
 
 ## If something goes wrong
 
-- **Customers lose access:** keep both live.
-- **Fees change:** re-check.
-- **Back up files.**
+- **Fees are hidden:** search the platform's help for "fees" and "transaction fee".
+- **Can't export buyers:** download your sales or customer list as a CSV before moving.
+- **VAT handling changes:** read the next lesson before moving.
+- **Old links still used:** add a note on the old store pointing to the new one.
 
 ::: checklist Platforms
 

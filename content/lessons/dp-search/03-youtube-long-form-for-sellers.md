@@ -3,12 +3,12 @@ slug: youtube-long-form-for-sellers
 title: Long YouTube videos for sellers
 summary: Long videos that answer the exact questions your buyers search build trust like nothing else. Plan videos around searches, teach for real, and point viewers to your free product.
 outcome: You have a list of 10 video ideas based on real searches and a plan for your first video.
-estMinutes: 40
+estMinutes: 90
 difficulty: medium
 estCostText: Free (a phone and a free editor are enough)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "'Long-form YouTube as a trust-building channel from source videos 2 and 3 (research only). YouTube recommendation basics per YouTube''s 'How YouTube Works' pages. Production depth is covered in the Faceless YouTube route. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "'Long-form YouTube as a trust-building channel from source videos 2 and 3 (research only). YouTube recommendation basics per YouTube''s 'How YouTube Works' pages. Production depth is covered in the Faceless YouTube route. Reviewed 2026-11-07.' Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: How YouTube Works, recommendations
     url: https://www.youtube.com/howyoutubeworks/product-features/recommendations/
@@ -57,28 +57,47 @@ One good video every two weeks beats three rushed ones a week. Consistency over 
 ## Do it, step by step
 
 ::: step 1. Pick a topic
-Search.
 
-**You know it worked when** chosen.
+1. Use YouTube search suggestions for your topic.
+2. List 10 ideas, for example "What to eat on a 12-hour night shift (no microwave)".
+3. Pick the first one.
+
+**You know it worked when** 10 ideas and a first topic exist.
 :::
 
 ::: step 2. Outline
-Structure.
 
-**You know it worked when** done.
+1. Write hook, 3 to 5 points and a call to action to your free product.
+2. Keep it 6 to 12 minutes.
+3. Plan visuals.
+
+**You know it worked when** an outline exists.
 :::
 
-::: step 3. Publish
-Upload.
+::: step 3. Record and edit
 
-**You know it worked when** live.
+1. Record voice or talking, add b-roll.
+2. Edit simply.
+3. Make a thumbnail.
+
+**You know it worked when** the video is ready.
+:::
+
+::: step 4. Publish
+
+1. Upload with a search-friendly title and description with your free product link.
+2. Add chapters.
+3. Label realistic AI if used.
+
+**You know it worked when** the video is live.
 :::
 
 ## If something goes wrong
 
-- **No views:** improve title.
-- **Too long:** shorten.
-- **Link to your free product.**
+- **Low views:** search videos grow slowly.
+- **Editing takes too long:** keep it simple.
+- **No clicks to product:** mention the free product in the video.
+- **Nervous on camera:** use voice-over.
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: numbers-to-track
 title: The numbers to track
 summary: Track six simple numbers once a week, find where people drop off between seeing your product and buying it, and fix the weakest step first.
 outcome: You have a one-page tracking sheet and a weekly 20-minute review in your calendar.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip shows views, sales and conversion in its dashboard; email tools show sign-ups and open rates; platform analytics vary. All benchmarks in this lesson are labelled examples, not industry standards. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Payhip shows views, sales and conversion in its dashboard; email tools show sign-ups and open rates; platform analytics vary. All benchmarks in this lesson are labelled examples, not industry standards. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -69,29 +69,48 @@ Checking sales every hour. It makes you anxious and changes nothing. Look once a
 
 ## Do it, step by step
 
-::: step 1. List the six numbers
-Sheet.
+::: step 1. Build the sheet
 
-**You know it worked when** sheet.
+1. Make a Google Sheet with one row per week and six columns: views, visits, sign-ups, sales, refunds, reviews.
+2. Add two rate columns: sign-up rate (sign-ups ÷ visits) and sales rate (sales ÷ visits).
+3. Write where each number comes from, for example "visits and sales: Payhip dashboard".
+
+**You know it worked when** the sheet has 6 numbers, 2 rates and a source for each.
 :::
 
-::: step 2. Fill weekly
-20 minutes.
+::: step 2. Fill it weekly
 
-**You know it worked when** row.
+1. Book a 20-minute review every week, for example Sunday at 6pm.
+2. Copy the numbers in from each platform.
+3. Write one sentence about the week, for example "Pin went viral Tuesday."
+
+**You know it worked when** this week's row is filled.
 :::
 
-::: step 3. Read the weakest step
-Pick.
+::: step 3. Find the weakest step
 
-**You know it worked when** noted.
+1. Compare the rates with the week before and the 4-week average.
+2. Find where most people drop, for example 1,000 views but 10 visits, or 200 visits but 0 sales.
+3. Write the weakest step in one line.
+
+**You know it worked when** your weakest step is written.
+:::
+
+::: step 4. Test one change
+
+1. Pick one change for the weakest step, for example a new headline or a clearer link in your bio.
+2. Run it for 2 weeks without changing anything else.
+3. Compare the rate before and after.
+
+**You know it worked when** one change is being tested.
 :::
 
 ## If something goes wrong
 
-- **Few visits:** traffic problem.
-- **Few sales:** page problem.
-- **Keep it simple.**
+- **Numbers are tiny:** look at 4-week trends, not single weeks.
+- **Can't find a number:** check the platform's analytics or stats page.
+- **Too many numbers:** keep only these six.
+- **Review skipped:** set a repeating reminder.
 
 ::: checklist Before you continue
 

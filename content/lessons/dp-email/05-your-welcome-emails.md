@@ -3,12 +3,12 @@ slug: your-welcome-emails
 title: Your welcome emails
 summary: Write a short automated series of five or six emails that welcomes new subscribers, delivers value, tells your story and introduces your paid product, without pressure tactics.
 outcome: Your welcome sequence is written and switched on in your email tool.
-estMinutes: 45
+estMinutes: 90
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "'Six-email structure adapted from source video 3 (research only). We replaced its 'create urgency' step with a real, time-limited welcome discount only if true, per the route''s honest selling rules. Reviewed 2026-11-07.'  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "'Six-email structure adapted from source video 3 (research only). We replaced its 'create urgency' step with a real, time-limited welcome discount only if true, per the route''s honest selling rules. Reviewed 2026-11-07.' Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -48,28 +48,47 @@ Send a regular email (weekly or every two weeks) with one helpful idea and, some
 ## Do it, step by step
 
 ::: step 1. Plan the six emails
-Outline.
 
-**You know it worked when** six titles.
+1. Use the plan: email 1 straight away (welcome and deliver), 2 on day 2 (your story), 3 on day 4 (name the problem), 4 on day 5 (pure value, paid product in a P.S.), 5 on day 7 (what's possible), 6 (the invitation).
+2. Write one line per email.
+3. Keep each short.
+
+**You know it worked when** a six-email plan is written.
 :::
 
 ::: step 2. Write them
-Draft.
 
-**You know it worked when** six drafts.
+1. Write each email in your style, 150 to 300 words.
+2. Use real stories, no invented results.
+3. Add one clear link per email.
+
+**You know it worked when** all six emails are written.
 :::
 
-::: step 3. Schedule
-In your tool.
+::: step 3. Schedule them
 
-**You know it worked when** automation on.
+1. In your email tool, create an automation triggered when someone joins the free product group.
+2. Add the emails with delays.
+3. Turn it on.
+
+**You know it worked when** the automation is on.
+:::
+
+::: step 4. Test
+
+1. Sign up with a test email.
+2. Check emails arrive on schedule.
+3. Fix links.
+
+**You know it worked when** a test sign-up receives the sequence.
 :::
 
 ## If something goes wrong
 
-- **Sounds robotic:** edit.
-- **Too salesy:** help first.
-- **Include unsubscribe.**
+- **Emails go to spam:** avoid many links and big images.
+- **Low opens:** improve subject lines.
+- **Unsubscribes after the pitch:** normal; keep value high.
+- **Automation not starting:** check the trigger.
 
 ::: checklist Before you continue
 

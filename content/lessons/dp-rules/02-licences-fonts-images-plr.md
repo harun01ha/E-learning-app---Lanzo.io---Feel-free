@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Canva rules summarised from a third-party explainer (licenseorg.com, Feb 2026) because Canva's help pages could not be loaded from our research tool: students must read Canva's own licence page. Google Fonts are released under open-source licences that allow commercial use (check each font's licence file). PLR guidance is our guideline. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Canva rules summarised from a third-party explainer (licenseorg.com, Feb 2026) because Canva's help pages could not be loaded from our research tool: students must read Canva's own licence page. Google Fonts are released under open-source licences that allow commercial use (check each font's licence file). PLR guidance is our guideline. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Canva licence explained (third-party summary, Feb 2026)
     url: https://licenseorg.com/blog/canva-license-explained
@@ -72,29 +72,48 @@ Use your own work instead. It's the only thing buyers can't get elsewhere.
 
 ## Do it, step by step
 
-::: step 1. List what you use
-Fonts, images.
+::: step 1. List everything you use
 
-**You know it worked when** list.
+1. List every font, image, icon, graphic and template element in your product.
+2. Note where each came from (Google Fonts, Canva, Pexels, AI tool, your own).
+3. Add a licence column.
+
+**You know it worked when** a list of every element with its source exists.
 :::
 
 ::: step 2. Check each licence
-Commercial.
 
-**You know it worked when** allowed.
+1. Fonts: check the licence allows commercial use in sold products (Google Fonts' open licences usually do).
+2. Images: check commercial use and any rules against reselling them as-is.
+3. Canva: read Canva's own licence page before selling, especially rules about templates and standalone elements.
+
+**You know it worked when** each element has a licence noted.
 :::
 
 ::: step 3. Remove problems
-Replace.
 
-**You know it worked when** clean.
+1. Replace anything you can't confirm.
+2. Avoid PLR or resell-rights content unless you rewrite it heavily and its licence allows it.
+3. Save licence screenshots with dates.
+
+**You know it worked when** every element is allowed in a sold product.
+:::
+
+::: step 4. Keep the log
+
+1. Save the list as a licence log in the product folder.
+2. Update it when you add elements.
+3. Check it before each new version.
+
+**You know it worked when** the licence log is saved.
 :::
 
 ## If something goes wrong
 
-- **Licence unclear:** replace.
-- **PLR rules:** read.
-- **Not legal advice.**
+- **Font licence unclear:** switch to a Google Font.
+- **Image from a search engine:** remove it; you don't have a licence.
+- **PLR product feels like an easy win:** buyers and platforms often see it as low quality; build your own.
+- **Canva rule unclear:** design the key elements yourself.
 
 ::: checklist Before you continue
 

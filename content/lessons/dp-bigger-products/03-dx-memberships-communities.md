@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Platform fees
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Subscription cancellations must be easy (FTC rules, EU consumer law). Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Subscription cancellations must be easy (FTC rules, EU consumer law). Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Stripe: Billing for subscriptions",
@@ -36,29 +36,48 @@ Yes if you enjoy creating regularly and your topic changes or needs ongoing help
 
 ## Do it, step by step
 
-::: step 1. Answer if it fits
-Time and energy.
+::: step 1. Decide if it fits
 
-**You know it worked when** yes or no.
+1. Write how often your buyers need new help: if it's every month, a membership may fit.
+2. Write whether you'll enjoy creating new resources every month for at least 12 months.
+3. If either answer is no, choose "No membership for now" and move on.
+
+**You know it worked when** you've written yes or no with a reason.
 :::
 
-::: step 2. Write the member perks
-Simple.
+::: step 2. Draft what members get
 
-**You know it worked when** list exists.
+1. Fill the table with your own ideas, for example 2 new templates, 1 live Q&A, a community and the archive.
+2. Choose a fixed release day, for example the 1st of every month.
+3. Write the first 3 months of releases so you know you won't run out.
+
+**You know it worked when** you have a monthly value list and 3 months planned.
 :::
 
-::: step 3. Test with ten people
-Small beta.
+::: step 3. Set the price and platform
 
-**You know it worked when** feedback saved.
+1. Pick a monthly price, for example $12, and a yearly price with about 2 months free, for example $120.
+2. Check if your store supports memberships or subscriptions, or use a membership tool.
+3. Write clear cancellation terms: one-click cancel, access until the period ends.
+
+**You know it worked when** price, platform and cancellation terms are written.
+:::
+
+::: step 4. Test with founding members
+
+1. Invite 10 to 20 past buyers as founding members at a lower price.
+2. Ask them after month 1: "What was most useful? What's missing?"
+3. Track cancellations from the start (see the keeping subscribers lesson).
+
+**You know it worked when** your founding member invite is ready.
 :::
 
 ## If something goes wrong
 
-- **Churn:** add value.
-- **Time sink:** limit.
-- **Keep it honest.**
+- **Running out of ideas:** ask members what they need next; keep a list of 6 months ahead.
+- **Community is quiet:** post one question each week and answer every reply.
+- **Many cancel after month 1:** check new members get a clear start and value on day 1.
+- **Too much work:** reduce to 1 template and 1 call a month.
 
 ::: checklist Membership
 

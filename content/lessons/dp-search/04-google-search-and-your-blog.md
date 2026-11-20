@@ -3,12 +3,12 @@ slug: google-search-and-your-blog
 title: Google search and your Payhip blog
 summary: A few helpful articles that answer your buyers' questions can bring visitors from Google for a long time. Payhip lets you add a blog to your store.
 outcome: You've planned three helpful articles and published your first one.
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payhip help (checked 2026-11-07): stores can add a blog (Store > Blog Posts) with titles, cover images, custom URLs and comment settings; the page doesn't say which plans include it. Writing guidance is ours, aligned with Google's people-first content guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Payhip help (checked 2026-11-07): stores can add a blog (Store > Blog Posts) with titles, cover images, custom URLs and comment settings; the page doesn't say which plans include it. Writing guidance is ours, aligned with Google's people-first content guidance. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Payhip help, blogs
     url: https://help.payhip.com/article/148-blogs
@@ -59,29 +59,48 @@ Articles can take months to appear in Google results. Write three good ones, lin
 
 ## Do it, step by step
 
-::: step 1. Choose a topic
-Question.
+::: step 1. Choose 3 topics
 
-**You know it worked when** chosen.
+1. Type your topic into Google and note autocomplete and "People also ask" questions, for example "how to meal plan on a budget".
+2. Pick 3 questions your buyers would search that link to your free or paid product.
+3. Choose the easiest one to write first.
+
+**You know it worked when** 3 topics are planned.
 :::
 
 ::: step 2. Write for people
-Post.
 
-**You know it worked when** draft.
+1. Answer the question clearly in the first 2 to 3 sentences.
+2. Add your own steps, numbers and examples, for example "My family of 4 spends $120 a week using this plan."
+3. Link to your free product once in the middle and once at the end.
+
+**You know it worked when** the first article is written.
 :::
 
-::: step 3. Publish on Payhip
-Blog.
+::: step 3. Publish it
 
-**You know it worked when** live.
+1. Publish on Payhip's blog feature or your own site.
+2. Add a clear title with the question, headings for each step and 1 to 3 images.
+3. Check it reads well on your phone.
+
+**You know it worked when** the article is live.
+:::
+
+::: step 4. Share and track
+
+1. Share it once on your main channel.
+2. Check visits once a month in your site's stats.
+3. Update it once a year with new details.
+
+**You know it worked when** monthly tracking is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **No traffic:** wait.
-- **AI spam:** avoid.
-- **Be useful.**
+- **No visits after a month:** search traffic takes months; keep publishing.
+- **Article sounds AI-written:** add your own experience and examples.
+- **Too long:** answer first, then add details.
+- **No sign-ups:** make the free product link clearer.
 
 ::: checklist Before you continue
 

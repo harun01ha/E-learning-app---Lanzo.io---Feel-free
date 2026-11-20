@@ -3,12 +3,12 @@ slug: canva-templates-for-sale
 title: Canva templates for sale, and Canva's licence rules
 summary: Canva templates for social posts, presentations or planners sell well to small businesses and creators. Design them from scratch, deliver them as template links, and follow Canva's licence.
 outcome: You can create and deliver a Canva template product within Canva's rules.
-estMinutes: 40
+estMinutes: 90
 difficulty: medium
 estCostText: Free to about $15 a month (Canva)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Licence points from a third-party summary (licenseorg.com, Feb 2026) because Canva's help pages couldn't be loaded from our research tool: designs must be original compositions, existing Canva templates can't be resold as-is, Pro content is shared via template links. Students must read Canva's own licence before selling. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Licence points from a third-party summary (licenseorg.com, Feb 2026) because Canva's help pages couldn't be loaded from our research tool: designs must be original compositions, existing Canva templates can't be resold as-is, Pro content is shared via template links. Students must read Canva's own licence before selling. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Canva licence explained (third-party summary, Feb 2026)
     url: https://licenseorg.com/blog/canva-license-explained
@@ -60,29 +60,48 @@ Make a short video (or a few screenshots) showing how to change the brand colour
 
 ## Do it, step by step
 
-::: step 1. Design the template
-From scratch.
+::: step 1. Design the templates
 
-**You know it worked when** done.
+1. Pick a specific buyer, for example "30 Instagram templates for independent bakeries".
+2. Design from scratch with your own layouts.
+3. Use placeholder text that explains itself.
+
+**You know it worked when** a set of templates for one buyer is designed.
 :::
 
 ::: step 2. Check licence rules
-Read.
 
-**You know it worked when** allowed.
+1. Read Canva's licence page before selling.
+2. Avoid using Canva elements in ways the licence forbids.
+3. Prefer your own elements and free-to-use fonts.
+
+**You know it worked when** the templates follow Canva's rules.
 :::
 
 ::: step 3. Make the template link
-Share.
 
-**You know it worked when** link works.
+1. In Canva, click Share, then Template link.
+2. Copy the link.
+3. Test it from another account.
+
+**You know it worked when** the template link works.
+:::
+
+::: step 4. Deliver it
+
+1. Put the link in a PDF with instructions.
+2. Upload to your shop.
+3. Show previews.
+
+**You know it worked when** the delivery PDF is ready.
 :::
 
 ## If something goes wrong
 
-- **Licence not allowed:** change elements.
-- **Fonts:** use Canva fonts.
-- **Test the link.**
+- **Template link missing:** check your plan's share options.
+- **Pro elements:** buyers on free plans may see watermarks; use free elements.
+- **Too generic:** narrow the buyer.
+- **Buyer can't edit:** check the link type.
 
 ::: checklist Before you continue
 
