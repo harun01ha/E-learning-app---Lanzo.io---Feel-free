@@ -3,12 +3,12 @@ slug: kdp-content-rules-ai
 title: KDP content rules and the AI disclosure
 summary: Learn what KDP won't accept, what counts as AI-generated versus AI-assisted, and how to answer the AI question when you publish.
 outcome: You know the rules that protect your account, and you'll disclose AI content correctly.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Content guidelines (G200672390): must inform KDP of AI-generated content (text, images, translations) when publishing; AI-assisted not required; AI-generated even if substantially edited; author responsible for all content following guidelines; KDP doesn't allow content typically disappointing to customers, may remove; public domain allowed only if differentiated. Prohibited categories (illegal, infringing, offensive, poor experience) from same page. We recommend disclosing when unsure (our guideline). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Content guidelines (G200672390): must inform KDP of AI-generated content (text, images, translations) when publishing; AI-assisted not required; AI-generated even if substantially edited; author responsible for all content following guidelines; KDP doesn't allow content typically disappointing to customers, may remove; public domain allowed only if differentiated. Prohibited categories (illegal, infringing, offensive, poor experience) from same page. We recommend disclosing when unsure (our guideline). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Content guidelines",
@@ -80,35 +80,44 @@ Publishing an AI-written book with "No" in the AI question because you "rewrote 
 
 ## Do it, step by step
 
-::: step 1. Read the content guidelines
-Open the KDP content guidelines and note what is not accepted.
+::: step 1. Read what KDP does not accept
 
-**You know it worked when** a short list is saved.
+1. Misleading titles or covers, copied or public domain text without real changes, low-quality or duplicate books, content that breaks laws.
+2. Write the list in your book checklist.
+
+**You know it worked when** your checklist has the banned list.
 :::
 
-::: step 2. Check your idea
-Compare your book to the list.
+::: step 2. Decide AI-generated or AI-assisted
 
-**You know it worked when** your book passes.
+1. AI-generated: AI created the text, images or translation (even if you edited it). AI-assisted: you wrote it and used AI to brainstorm, edit or fix.
+2. Write which parts of your book are which.
+
+**You know it worked when** you know your book's AI status.
 :::
 
-::: step 3. Decide what is AI-generated and AI-assisted
-Write which parts, if any, used AI and how.
+::: step 3. Disclose correctly
 
-**You know it worked when** a note is written.
+1. When publishing, KDP asks about AI content in **Content**: answer Yes for AI-generated text, images or translation and select which.
+2. Keep notes of your process in case KDP asks.
+
+**You know it worked when** you know where and how to disclose.
 :::
 
-::: step 4. Disclose it in KDP
-During publishing answer the AI content question honestly.
+::: step 4. Apply our course rules
 
-**You know it worked when** the answer matches your note.
+1. Human review of every page, facts checked, no fake reviews or fake authors.
+2. Sign your checklist before publishing.
+
+**You know it worked when** your checklist includes our rules.
 :::
 
 ## If something goes wrong
 
-- **Unsure:** disclose.
-- **Content flagged:** read the message and fix it.
-- **Rules change:** re-check before each book.
+- **Not sure if it is AI-generated:** disclose; it does not hurt ranking.
+- **Book blocked for content:** read the email and fix the exact issue.
+- **Similar to another book:** rewrite in your own words.
+- **AI cover art:** disclose it as AI-generated images.
 
 ::: checklist Content rules
 

@@ -3,12 +3,12 @@ slug: kdp-ai-illustrations
 title: AI illustrations for colouring books, with the disclosure
 summary: "Use AI image tools to create colouring page artwork safely: commercial terms, clean line art, human editing, copyright limits and the KDP disclosure."
 outcome: You have a safe workflow for AI-assisted artwork and know how to disclose it.
-estMinutes: 75
+estMinutes: 40
 difficulty: medium
 estCostText: "Free to about $10 to $30 a month"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP content guidelines (G200672390): AI-generated images must be disclosed when publishing, even if edited. US Copyright Office Part 2 report (2025, summarised by Authors Alliance 2025-02-20): prompt-only images not protected; human edits/selection can be. Each AI tool sets its own commercial-use terms; check the plan. Prompts and line-art workflow are ours. Prices are rough ranges, not quotes. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP content guidelines (G200672390): AI-generated images must be disclosed when publishing, even if edited. US Copyright Office Part 2 report (2025, summarised by Authors Alliance 2025-02-20): prompt-only images not protected; human edits/selection can be. Each AI tool sets its own commercial-use terms; check the plan. Prompts and line-art workflow are ours. Prices are rough ranges, not quotes. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Content guidelines (AI section)",
@@ -69,47 +69,44 @@ Print 3 pages on your home printer and colour them yourself with markers and pen
 
 ## Do it, step by step
 
-::: step 1. Check the tool terms
-Read the commercial use terms of your AI tool and save a screenshot.
+::: step 1. Check the tool's terms
 
-**You know it worked when** the terms allow selling.
+1. Read the AI tool's terms for commercial use and book publishing.
+2. Use a paid plan if the free plan does not allow it.
+
+**You know it worked when** the tool allows commercial use in writing.
 :::
 
-::: step 2. Prompt for line art
-Write a prompt with simple lines and generate several images.
+::: step 2. Use a clean line-art workflow
 
-**You know it worked when** you have several candidates.
+1. Prompt for simple black line art on white, no shading. Then clean it in a vector tool or Canva: thicken lines, remove noise.
+2. Add your own edits so each page is yours.
+
+**You know it worked when** every page is clean line art with your edits.
 :::
 
-::: step 3. Pick the cleanest
-Select the best images with closed shapes.
+::: step 3. Avoid risky content
 
-**You know it worked when** a set is chosen.
+1. No characters, brands, artists' styles by name or real people.
+2. Check hands, faces and text.
+
+**You know it worked when** no page shows risky content.
 :::
 
-::: step 4. Clean up
-Remove stray marks, close gaps and thicken thin lines in an editor.
+::: step 4. Disclose at publishing
 
-**You know it worked when** lines are closed and clean.
-:::
+1. In KDP's content step answer **Yes** to AI-generated images and describe them.
+2. Keep a log of prompts and edits.
 
-::: step 5. Convert and check
-Convert to pure black and white and check at 100% zoom, then prepare 300 DPI.
-
-**You know it worked when** images are sharp.
-:::
-
-::: step 6. Disclose in KDP
-Answer the AI content question honestly.
-
-**You know it worked when** the answer matches your use.
+**You know it worked when** your disclosure answer is ready.
 :::
 
 ## If something goes wrong
 
-- **Lines have gaps:** close them manually.
-- **Strange details:** regenerate.
-- **No ownership:** add your own layout.
+- **Lines too thin to colour:** thicken them.
+- **Repeated images:** KDP may treat the book as low quality; make each page unique.
+- **Copyright worry:** pure AI images may not be protected; your edits help.
+- **Tool terms changed:** re-check before each book.
 
 ::: checklist AI artwork
 

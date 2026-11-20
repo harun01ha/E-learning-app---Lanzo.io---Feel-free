@@ -3,12 +3,12 @@ slug: kdp-copyright-trademarks
 title: Copyright, trademarks and public domain
 summary: Learn what you can and can't put in a book, how your own copyright works in the US and EU, and the strict rules for public domain books.
 outcome: You know how to keep your book free of rights problems and protect your own work.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP IP FAQ (G200672400): must hold publishing rights; uploading content without rights can lead to rejection/removal, account impact, loss of royalties; author of original work typically owns copyright; Amazon doesn't require a copyright page. Public domain (G200743940): must be translated (original translation), annotated (original annotations) or illustrated (10+ original illustrations); title must include (Translated), (Annotated) or (Illustrated); description starts with bulleted summary of originality; not eligible for all royalty options or KDP Select. Metadata guidelines: no unauthorized references to other titles/authors. US copyright registration optional via copyright.gov; EU has no registration system (Berne, automatic). General information. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP IP FAQ (G200672400): must hold publishing rights; uploading content without rights can lead to rejection/removal, account impact, loss of royalties; author of original work typically owns copyright; Amazon doesn't require a copyright page. Public domain (G200743940): must be translated (original translation), annotated (original annotations) or illustrated (10+ original illustrations); title must include (Translated), (Annotated) or (Illustrated); description starts with bulleted summary of originality; not eligible for all royalty options or KDP Select. Metadata guidelines: no unauthorized references to other titles/authors. US copyright registration optional via copyright.gov; EU has no registration system (Berne, automatic). General information. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Intellectual property rights FAQ",
@@ -90,35 +90,44 @@ Copyright terms differ between countries. A work can be public domain in the US 
 
 ## Do it, step by step
 
-::: step 1. List your sources
-List every text, image and font in your book and where it came from.
+::: step 1. Check every source
 
-**You know it worked when** each item has a source.
+1. List every quote, image, font and chart you used, with source and licence.
+2. Remove anything without permission or a clear licence.
+
+**You know it worked when** your source list has a licence for every item.
 :::
 
-::: step 2. Check each licence
-Open the licence for each and confirm commercial use.
+::: step 2. Avoid trademarks
 
-**You know it worked when** every item is allowed.
+1. No brand names, characters or series names in titles, subtitles or keywords (for example 'Disney', 'Harry Potter').
+2. Search the USPTO and EUIPO databases for any catchy title phrase.
+
+**You know it worked when** your metadata has no trademarks.
 :::
 
-::: step 3. Check trademarks
-Search brand names and titles in the trademark databases.
+::: step 3. Protect your own work
 
-**You know it worked when** no conflict is found.
+1. Add a copyright page: '© 2026 Your Name. All rights reserved.'
+2. Keep dated drafts as proof; US authors can register at copyright.gov.
+
+**You know it worked when** your copyright page is in the book.
 :::
 
-::: step 4. Check public domain claims
-For public domain material confirm the status in your country.
+::: step 4. Handle public domain carefully
 
-**You know it worked when** each claim has evidence.
+1. Only use public domain texts with real added value (notes, translation, illustrations) and say so in the title.
+2. Check the work is public domain in every country you sell.
+
+**You know it worked when** any public domain use is clearly different.
 :::
 
 ## If something goes wrong
 
-- **Unclear source:** remove it.
-- **Brand name in the title:** change it.
-- **Unsure:** ask a lawyer. This is not legal advice.
+- **KDP asks you to prove rights:** send licences or your drafts.
+- **Trademark complaint:** change the title or remove the book.
+- **Image licence unclear:** replace the image.
+- **Someone copies your book:** report it through KDP's copyright form.
 
 ::: checklist Rights check
 

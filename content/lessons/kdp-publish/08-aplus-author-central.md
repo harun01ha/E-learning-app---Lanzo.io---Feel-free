@@ -3,12 +3,12 @@ slug: kdp-aplus-author-central
 title: A+ Content and your Author Central page
 summary: Add images and comparison modules to your product page with A+ Content, and set up a free author page.
 outcome: Your book has A+ Content submitted and your Author Central page shows your bio and books.
-estMinutes: 60
+estMinutes: 35
 difficulty: medium
 estCostText: Free (design time in Canva or similar)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "A+ Content (G8EP5W6H9CY7T8GS) and guidelines (G4WB7VPPEAREHAAD): free; reviewed, usually live within 8 business days; created per marketplace; not allowed: customer reviews or quotes from them, prices, promotions, links, contact details, time-sensitive words, claims like '#1' or 'bestseller'. Author Central (G200644310): free; author page with bio, photo, books, follow button; editorial reviews section on Amazon.com. Design ideas are our guidelines. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "A+ Content (G8EP5W6H9CY7T8GS) and guidelines (G4WB7VPPEAREHAAD): free; reviewed, usually live within 8 business days; created per marketplace; not allowed: customer reviews or quotes from them, prices, promotions, links, contact details, time-sensitive words, claims like '#1' or 'bestseller'. Author Central (G200644310): free; author page with bio, photo, books, follow button; editorial reviews section on Amazon.com. Design ideas are our guidelines. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: A+ Content"
     url: "https://kdp.amazon.com/en_US/help/topic/G8EP5W6H9CY7T8GS"
@@ -67,41 +67,44 @@ Write the bio about the reader, not just yourself: "I write simple puzzle books 
 
 ## Do it, step by step
 
-::: step 1. Open Author Central
-Sign in at the Amazon Author Central site with the account used for KDP and claim your books.
+::: step 1. Create A+ Content
 
-**You know it worked when** your books appear in your account.
+1. In KDP open **Marketing**, **A+ Content**, choose the marketplace and **Start creating A+ content**.
+2. Add 3-5 modules: large image with headline, inside-page images, benefit text, author note, comparison of your books.
+
+**You know it worked when** your A+ draft is ready.
 :::
 
-::: step 2. Fill the author page
-Add a short bio, a photo and links to your books.
+::: step 2. Submit it
 
-**You know it worked when** the page preview looks complete.
+1. Click **Next: Apply ASINs**, add your ebook and paperback ASINs, then **Submit for approval**.
+2. Check status in the A+ manager after a few days.
+
+**You know it worked when** status shows Submitted or Approved.
 :::
 
-::: step 3. Plan the A+ modules
-Write the modules for the book page: banner, benefits, inside the book, about the author.
+::: step 3. Claim your Author Central page
 
-**You know it worked when** each module has a heading.
+1. Go to author.amazon.com, sign in with your KDP login, search and claim your books.
+2. Add a photo, a short bio (who you are, why you write this) and your website.
+
+**You know it worked when** your author page shows your books and bio.
 :::
 
-::: step 4. Create the A+ content
-In KDP open your book, A+ Content, and add modules and images.
+::: step 4. Check the live pages
 
-**You know it worked when** the preview shows all modules.
-:::
+1. Open your book page on a phone: A+ shows under 'From the Publisher'.
+2. Click your author name: the author page opens.
 
-::: step 5. Check the rules and submit
-Remove prices, claims you cannot prove and external links, then submit.
-
-**You know it worked when** the status shows Submitted.
+**You know it worked when** both show on the live page.
 :::
 
 ## If something goes wrong
 
-- **A+ rejected:** read the reason and edit.
-- **Bio too long:** shorten to a few lines.
-- **Photo rejected:** use a clear headshot.
+- **A+ rejected:** remove review quotes, prices or claims.
+- **Book not found in Author Central:** wait 72 hours after publishing.
+- **Pen name:** claim it under the same account.
+- **Bio too long:** keep it to 4-5 lines.
 
 ::: checklist Page finished
 

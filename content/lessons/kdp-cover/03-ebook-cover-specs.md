@@ -3,12 +3,12 @@ slug: kdp-ebook-cover-specs
 title: Ebook cover specs
 summary: Learn the exact size, format and rules for a Kindle ebook cover so it looks sharp on every device.
 outcome: You know the specs your ebook cover file must meet.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Cover image guidelines (G6GTK3T3NUHKLEFX): ideal 2,560 px high x 1,600 px wide (1.6:1); 2,500 px height for HD; minimum 500 px longest side; max 10,000 px per side; JPEG preferred, also PNG, GIF (non-animated), TIFF, no SVG; 300 DPI minimum; max 50 MB; RGB recommended; 3-4 px medium grey border for white/light covers; don't stretch small images; no pricing or promotional offers. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Cover image guidelines (G6GTK3T3NUHKLEFX): ideal 2,560 px high x 1,600 px wide (1.6:1); 2,500 px height for HD; minimum 500 px longest side; max 10,000 px per side; JPEG preferred, also PNG, GIF (non-animated), TIFF, no SVG; 300 DPI minimum; max 50 MB; RGB recommended; 3-4 px medium grey border for white/light covers; don't stretch small images; no pricing or promotional offers. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Cover image guidelines for Kindle ebooks",
@@ -49,35 +49,44 @@ Exporting the paperback's full wrap (back, spine, front) as the ebook cover. The
 
 ## Do it, step by step
 
-::: step 1. Open the specs
-Write the KDP ebook cover specs from the help page.
+::: step 1. Write the specs
 
-**You know it worked when** the specs are in a note.
+1. Ideal size 2560 x 1600 px (height x width), ratio 1.6:1, JPEG or TIFF, RGB, under 50 MB.
+2. Save them in your cover brief.
+
+**You know it worked when** specs are written.
 :::
 
-::: step 2. Create the file
-Make a file with the right pixel size and JPEG or TIFF format.
+::: step 2. Export correctly
 
-**You know it worked when** a file is created.
+1. From Canva or your designer, export at 2560 x 1600 px JPEG.
+2. Check file size.
+
+**You know it worked when** your file meets the specs.
 :::
 
-::: step 3. Check the size
-Check file size and the dimensions.
+::: step 3. Check at thumbnail size
 
-**You know it worked when** the numbers match.
+1. View it at 100 px wide on your phone.
+2. Fix if unreadable.
+
+**You know it worked when** title is readable small.
 :::
 
-::: step 4. Upload and preview
-Upload to KDP and check the preview.
+::: step 4. Add it inside the ebook if wanted
 
-**You know it worked when** no errors show.
+1. Kindle adds the cover automatically; do not add a second one at the start.
+2. Check in Previewer.
+
+**You know it worked when** no duplicate cover inside.
 :::
 
 ## If something goes wrong
 
-- **File too big:** compress.
-- **Colours dull:** use RGB.
-- **Wrong ratio:** resize.
+- **Upload rejected:** check size and format.
+- **Colours look different:** use RGB, not CMYK.
+- **Blurry:** export larger.
+- **Border invisible on white:** add a thin grey border.
 
 ::: checklist Ebook cover file
 

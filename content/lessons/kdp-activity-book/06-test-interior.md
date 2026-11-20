@@ -3,12 +3,12 @@ slug: kdp-test-interior
 title: Test your interior before you publish
 summary: Check your activity book interior on screen, on paper and with a real user before upload, so the proof copy holds no surprises.
 outcome: Your interior has passed a full check and is ready to upload.
-estMinutes: 60
+estMinutes: 30
 difficulty: easy
 estCostText: "Free (home printing optional)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP online previewer flags issues after upload; proof copies ordered in the Publish your book phase (KDP proof copies help). Checklist is ours. Paperback submission guidelines (G201857950) cover page size, fonts, 300 DPI, blank pages. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP online previewer flags issues after upload; proof copies ordered in the Publish your book phase (KDP proof copies help). Checklist is ours. Paperback submission guidelines (G201857950) cover page size, fonts, 300 DPI, blank pages. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Paperback submission guidelines",
@@ -64,40 +64,43 @@ Skipping the user test because "it looks good to me". You know where everything 
 ## Do it, step by step
 
 ::: step 1. Check the PDF
-Open the PDF and check size, margins, page numbers and fonts.
 
-**You know it worked when** all items pass.
+1. Page size, page count, margins, bleed, fonts embedded, no blank pages in the middle.
+2. Zoom to 100% on 5 random pages.
+
+**You know it worked when** the PDF passes every check.
 :::
 
-::: step 2. Print at home
-Print a few pages and check legibility.
+::: step 2. Print 5 pages at home
+
+1. Print at 100% scale and test with the pens or pencils your buyer uses.
+2. Check readability and line weight.
 
 **You know it worked when** printed pages look right.
 :::
 
 ::: step 3. Test with a real user
-Give pages to one target reader.
 
-**You know it worked when** you have feedback.
+1. Ask one target buyer to use 3 pages and tell you what is hard or boring.
+2. Fix the top issue.
+
+**You know it worked when** a real user tested it and you fixed the issue.
 :::
 
-::: step 4. Check the content
-Verify puzzles, answers and licences.
+::: step 4. Upload and preview
 
-**You know it worked when** nothing is wrong.
-:::
+1. Upload in KDP and open the **Launch Previewer**.
+2. Fix any flagged issues before ordering a proof.
 
-::: step 5. Upload and preview
-Upload to KDP and use the Previewer.
-
-**You know it worked when** the Previewer shows no errors.
+**You know it worked when** the previewer shows no errors.
 :::
 
 ## If something goes wrong
 
-- **Margins fail:** widen them.
-- **Text too small:** enlarge it.
-- **Puzzle wrong:** regenerate.
+- **Previewer shows text in margins:** move it inside.
+- **User finds it too hard:** simplify.
+- **Print looks grey:** use pure black (#000000).
+- **Page count odd:** KDP adds a blank page; that is fine.
 
 ::: checklist Interior tested
 

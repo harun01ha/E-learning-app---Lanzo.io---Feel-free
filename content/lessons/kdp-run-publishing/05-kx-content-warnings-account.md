@@ -3,12 +3,12 @@ slug: kx-content-warnings-account
 title: Content warnings and account problems
 summary: "Respond calmly to KDP content quality notices and account warnings, and avoid the common causes."
 outcome: "You know the common causes of KDP notices and how to answer one."
-estMinutes: 40
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Common issues: low-content or duplicate books, misleading metadata, public domain without added value, undisclosed AI content where required. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Common issues: low-content or duplicate books, misleading metadata, public domain without added value, undisclosed AI content where required. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Content guidelines",
@@ -41,19 +41,46 @@ KDP can block a book or close an account. Most problems come from a few mistakes
 2. Fix the problem.
 3. Reply short and factual: what was wrong, what you changed.
 
-::: step Check your books against the list
+## Do it, step by step
+
+::: step 1. Check your books against the list
+
+1. Common causes: misleading metadata, rights problems, low-content duplicates, AI not disclosed, keyword stuffing.
+2. Go through each book.
+
+**You know it worked when** every book is checked.
 :::
 
-::: step Fix any risks now
+::: step 2. Fix risks now
 
-**You know it worked when** each book is checked against the content list.
+1. Edit metadata, add AI disclosure, remove risky images.
+2. Save the date of each fix.
+
+**You know it worked when** risks are fixed and dated.
+:::
+
+::: step 3. Know how to answer a notice
+
+1. Read it, fix the exact issue, reply through the link in the email, polite and short.
+2. Keep proof (licences, drafts).
+
+**You know it worked when** you know the steps.
+:::
+
+::: step 4. Keep records
+
+1. Folder per book with rights and drafts.
+2. Update with each book.
+
+**You know it worked when** records folder exists.
 :::
 
 ## If something goes wrong
 
-- **Warning arrives:** read it and answer once.
-- **Unsure:** unpublish until fixed.
-- **Do not open a second account.**
+- **Book blocked:** fix and resubmit.
+- **Account notice:** answer once, carefully.
+- **Unsure about rights:** remove the asset.
+- **No reply from KDP:** wait, then contact support.
 
 ::: checklist Account safety
 

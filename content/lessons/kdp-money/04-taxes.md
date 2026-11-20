@@ -3,12 +3,12 @@ slug: kdp-taxes-royalties
 title: Taxes on royalties (general information)
 summary: Once money comes in, learn how to read Amazon's tax forms, check US withholding, set money aside and track deductible costs.
 outcome: You have a tax set-aside habit, a cost list and you know which form to expect and what to check on it.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free (an adviser costs extra if you need one)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "As verified in the Rules and set-up phase (2026-11-07): Form 1099-MISC to US publishers over $10, by 31 January; Form 1042-S to non-US publishers with US-sourced income, by 15 March; non-US default 30% withholding on US royalties unless a treaty rate is claimed via W-8; expired W-8 reverts to 30%. Payment thresholds apply after withholding (GK2MKZUL6U3SFBPZ). IRS estimated taxes page: generally required if you expect to owe $1,000 or more; four payment periods a year. Set-aside percentage is our example. General information only, not tax advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "As verified in the Rules and set-up phase (2026-11-07): Form 1099-MISC to US publishers over $10, by 31 January; Form 1042-S to non-US publishers with US-sourced income, by 15 March; non-US default 30% withholding on US royalties unless a treaty rate is claimed via W-8; expired W-8 reverts to 30%. Payment thresholds apply after withholding (GK2MKZUL6U3SFBPZ). IRS estimated taxes page: generally required if you expect to owe $1,000 or more; four payment periods a year. Set-aside percentage is our example. General information only, not tax advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Year-end tax forms"
     url: "https://kdp.amazon.com/help?topicId=G201990460"
@@ -69,35 +69,44 @@ General information only, not tax or legal advice. Tax rules depend on where you
 
 ## Do it, step by step
 
-::: step 1. Check withholding
-Open the tax profile and check your treaty rate if non-US.
+::: step 1. Check your withholding
 
-**You know it worked when** the status is written.
+1. KDP **Your Account**, **Tax Information**: read your US withholding rate.
+2. Non-US authors: if it shows 30%, redo the interview and claim your treaty rate if your country has one.
+
+**You know it worked when** your withholding rate is known.
 :::
 
-::: step 2. Collect forms
-Download tax forms and statements Amazon sends.
+::: step 2. Know the forms
 
-**You know it worked when** forms are saved.
+1. US persons get a 1099-MISC; non-US persons a 1042-S, in early spring.
+2. Download them from KDP Tax Information.
+
+**You know it worked when** you know where your form will be.
 :::
 
 ::: step 3. Set money aside
-Move your chosen percentage of each payment into a pot.
 
-**You know it worked when** a pot exists.
+1. Move a share of each payment to a tax savings account (for example 30%, check with an adviser).
+2. Write the rule in your profit sheet.
+
+**You know it worked when** your set-aside rule is written.
 :::
 
-::: step 4. List deductible costs
-List costs you may deduct and ask an adviser which count.
+::: step 4. List your deductible costs
 
-**You know it worked when** a list is saved.
+1. Covers, editing, ads, software, ISBNs, proof copies.
+2. Check your country's rules with an accountant.
+
+**You know it worked when** your cost list is ready.
 :::
 
 ## If something goes wrong
 
-- **Withholding too high:** check your form and the treaty.
-- **Records missing:** rebuild from reports.
-- **Unsure:** ask an adviser.
+- **Withholding 30%:** redo the tax interview with treaty details.
+- **Form missing:** check after March.
+- **Unsure what to declare:** ask an accountant.
+- **Receipts lost:** download invoices from each tool.
 
 ::: checklist Tax habits
 

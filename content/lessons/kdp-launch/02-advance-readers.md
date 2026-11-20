@@ -3,12 +3,12 @@ slug: kdp-advance-readers
 title: Build an advance reader team the allowed way
 summary: Find 10 to 30 real readers who get your book early for free, with no review required, so honest reviews can arrive in launch week.
 outcome: You have a list of advance readers, a sign-up message and a delivery plan for their free copies.
-estMinutes: 50
+estMinutes: 40
 difficulty: medium
 estCostText: "Free to low (optional advance-reader platforms charge a fee; check current prices)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Rules from KDP Customer Reviews (G202101910): free or discounted copies allowed if no review required and no attempt to influence; nothing else may be offered. Gifting ebooks is a KDP-listed promotion option (G201723090). Team size and timings are our guidelines. No platform prices quoted because they change; students must check them.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Rules from KDP Customer Reviews (G202101910): free or discounted copies allowed if no review required and no attempt to influence; nothing else may be offered. Gifting ebooks is a KDP-listed promotion option (G201723090). Team size and timings are our guidelines. No platform prices quoted because they change; students must check them. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Customer reviews"
     url: "https://kdp.amazon.com/en_US/help/topic/G202101910"
@@ -55,35 +55,44 @@ Don't promise extras for reviewing (a bonus book, a prize draw, a shout-out). Th
 
 ## Do it, step by step
 
-::: step 1. List who to invite
-Write 20 people who are real readers of your genre.
+::: step 1. Make your invite list
 
-**You know it worked when** twenty names with contacts are on a list.
+1. Readers of your genre from your newsletter, genre communities and social followers; not family or close friends (Amazon may remove their reviews).
+2. Aim for 20-30 people.
+
+**You know it worked when** your invite list has 20-30 names or places to post.
 :::
 
-::: step 2. Write the invitation
-Use the example and mention that you ask for an honest review only if they like it.
+::: step 2. Send the invitation
 
-**You know it worked when** the invitation is saved.
+1. Use the example message: free advance copy, no obligation, an honest review is welcome if they want to leave one.
+2. Make a Google Form: name, email, preferred format (Kindle, EPUB, PDF).
+
+**You know it worked when** sign-ups arrive in your form.
 :::
 
-::: step 3. Send the copies
-Send the file by email or a link and set a reading deadline.
+::: step 3. Deliver the copies
 
-**You know it worked when** each reader has the file and a date.
+1. Upload the ARC to BookFunnel (or StoryOrigin) and send the private download link, 3-4 weeks before launch.
+2. Or email a PDF or EPUB if you have only a few readers.
+
+**You know it worked when** every reader has received a copy.
 :::
 
-::: step 4. Time the reviews
-Plan for reviews to be posted after launch day, following Amazon rules.
+::: step 4. Remind on launch day
 
-**You know it worked when** dates are in your calendar.
+1. Email the live Amazon link on launch day, with a thank you.
+2. Do not ask for 5 stars; ask for honest thoughts.
+
+**You know it worked when** the launch email is sent.
 :::
 
 ## If something goes wrong
 
-- **Few readers reply:** invite more.
-- **A reader posts early:** that is fine if honest.
-- **Never pay or reward reviews.**
+- **Few sign-ups:** post in one more genre community.
+- **Readers cannot open the file:** use BookFunnel's help page.
+- **Reviews missing 'Verified purchase':** that is allowed for free copies.
+- **A reader asks for payment:** decline politely.
 
 ::: checklist Team ready
 

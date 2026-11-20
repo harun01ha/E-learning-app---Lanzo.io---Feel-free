@@ -3,12 +3,12 @@ slug: kdp-reviews-rules
 title: Why reviews matter and the rules
 summary: Understand why early reviews matter so much for a new book, and exactly what Amazon allows authors to do to get them.
 outcome: You know the review rules well enough to judge any review idea or service in one minute.
-estMinutes: 35
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP Customer Reviews page (G202101910), checked 2026-11-07: authors may give free or discounted copies if they don't require a review or try to influence it; offering anything other than a free or discounted copy (e.g. gift cards) invalidates a review; reviews in exchange for compensation are against the rules and removed. Promote Your Book (G201723090): authors are responsible for promotion tactics not manipulating Kindle programs; manipulation can lead to account termination and loss of royalties. Review-swap and points-site guidance is our cautious reading of these rules, not an Amazon statement about any named service.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP Customer Reviews page (G202101910), checked 2026-11-07: authors may give free or discounted copies if they don't require a review or try to influence it; offering anything other than a free or discounted copy (e.g. gift cards) invalidates a review; reviews in exchange for compensation are against the rules and removed. Promote Your Book (G201723090): authors are responsible for promotion tactics not manipulating Kindle programs; manipulation can lead to account termination and loss of royalties. Review-swap and points-site guidance is our cautious reading of these rules, not an Amazon statement about any named service. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Customer reviews"
     url: "https://kdp.amazon.com/en_US/help/topic/G202101910"
@@ -57,35 +57,44 @@ Asking close family and friends to review. Amazon may remove reviews it sees as 
 
 ## Do it, step by step
 
-::: step 1. Run the one-minute test
-Write each review idea you have and ask the three questions: anything besides the book, a required star rating, a stake in your sales.
+::: step 1. Read what Amazon allows
 
-**You know it worked when** every idea has a pass or a fail.
+1. Free advance copies to readers with no condition to review positively; honest review requests.
+2. Write the allowed list.
+
+**You know it worked when** your allowed list is written.
 :::
 
-::: step 2. Drop the failing ideas
-Delete any idea that fails.
+::: step 2. Learn the one-minute test
 
-**You know it worked when** only honest ideas remain.
+1. Does it pay, reward or pressure? Is it family or close friends? Does it ask only for positive reviews? If any yes, do not do it.
+2. Save the test in your notes.
+
+**You know it worked when** you can test any idea in a minute.
 :::
 
-::: step 3. Write your honest plan
-List the honest ways you will use: advance readers, a review line in the book, your newsletter.
+::: step 3. Use honest ways
 
-**You know it worked when** three methods are written.
+1. Advance reader team, back-matter review request, newsletter.
+2. Write which you will use.
+
+**You know it worked when** your honest methods are chosen.
 :::
 
-::: step 4. Add the review line to your book
-Add the one honest line to the back of your file.
+::: step 4. Avoid services
 
-**You know it worked when** the line shows in the preview.
+1. No paid review services, review swaps or Facebook review groups.
+2. Write it in your rules.
+
+**You know it worked when** your rules ban them.
 :::
 
 ## If something goes wrong
 
-- **A friend wants to swap reviews:** say no.
-- **You are tempted to pay:** do not.
-- **Few reviews:** be patient and improve the book.
+- **Review removed:** Amazon found a link; do not ask friends.
+- **Someone offers reviews for money:** refuse.
+- **Few reviews:** be patient; build a reader list.
+- **Family wants to review:** Amazon may remove it.
 
 ::: checklist Rules clear
 

@@ -3,12 +3,12 @@ slug: kdp-categories
 title: Choose your categories
 summary: Pick the three Amazon categories where your book fits best and where readers browse for books like it.
 outcome: You have chosen three accurate categories for each format and know how to change them later.
-estMinutes: 50
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP categories help (G200652170): choose up to 3 categories per book; can be changed; changes can take up to 72 hours to show. BSR note from the Find your book idea phase: each format has its own rank. Strategy is our guideline. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP categories help (G200652170): choose up to 3 categories per book; can be changed; changes can take up to 72 hours to show. BSR note from the Find your book idea phase: each format has its own rank. Strategy is our guideline. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Choosing categories"
     url: "https://kdp.amazon.com/en_US/help/topic/G200652170"
@@ -53,41 +53,44 @@ Choosing an unrelated category just because it is easy to rank in. Amazon can mo
 
 ## Do it, step by step
 
-::: step 1. Collect competitor categories
-Open the top five competitors, scroll to Product details and write the categories under Best Sellers Rank.
+::: step 1. Find the right categories
 
-**You know it worked when** a list of categories exists.
+1. Look at the 'Best Sellers Rank' categories of top competitor books.
+2. Write 5-6 options.
+
+**You know it worked when** you have options.
 :::
 
-::: step 2. Count repeats
-Mark each category that appears more than once.
+::: step 2. Choose three per format
 
-**You know it worked when** repeat categories are marked.
+1. In KDP details, **Categories**, **Choose categories**, pick three accurate ones.
+2. Ebook and paperback may differ.
+
+**You know it worked when** three categories per format are chosen.
 :::
 
-::: step 3. Check each shelf
-Open each category bestseller list and note the rank of #1 and #20.
+::: step 3. Check accuracy
 
-**You know it worked when** each shelf is marked crowded or quiet.
+1. Each category must fit the book.
+2. Remove any that would mislead readers.
+
+**You know it worked when** all categories are accurate.
 :::
 
-::: step 4. Choose three accurate categories
-Pick one that fits perfectly and two narrower ones, per format.
+::: step 4. Know how to change later
 
-**You know it worked when** three categories per format are written.
-:::
+1. Edit categories from Bookshelf, **Edit eBook details**.
+2. Note a review date.
 
-::: step 5. Enter them in KDP
-On the details page choose Categories and tick yours for ebook and for paperback.
-
-**You know it worked when** KDP shows your categories on the review page.
+**You know it worked when** you know how to change them.
 :::
 
 ## If something goes wrong
 
-- **Category missing from the list:** pick the closest accurate one.
-- **Changes take up to 72 hours:** wait before judging.
-- **You are tempted to pick an unrelated shelf:** do not.
+- **Category not available:** pick the closest.
+- **Too competitive:** choose a smaller sub-category.
+- **Wrong category on live page:** contact KDP support.
+- **Paperback categories differ:** that is normal.
 
 ::: checklist Categories ready
 

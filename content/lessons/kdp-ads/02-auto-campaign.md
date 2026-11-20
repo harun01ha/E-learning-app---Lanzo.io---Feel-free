@@ -3,12 +3,12 @@ slug: kdp-ads-auto-campaign
 title: Your first automatic campaign
 summary: Set up a small automatic Sponsored Products campaign that lets Amazon find searches and books where your ad works.
 outcome: Your first automatic campaign is running with a fixed daily budget and a planned end date.
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: "Your test budget (example only: $5 a day for 14 days = up to $70)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon Ads author guide and targeting guide, checked 2026-11-07: automatic targeting recommended for beginners; four automatic match groups (close match, loose match, substitutes, complements); bidding strategies: dynamic down only, dynamic up and down (up to 100% top of search, up to 50% other placements), fixed; include all formats. Budget, bid and length figures are labelled examples, not Amazon recommendations.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Amazon Ads author guide and targeting guide, checked 2026-11-07: automatic targeting recommended for beginners; four automatic match groups (close match, loose match, substitutes, complements); bidding strategies: dynamic down only, dynamic up and down (up to 100% top of search, up to 50% other placements), fixed; include all formats. Budget, bid and length figures are labelled examples, not Amazon recommendations. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon Ads: The author's guide to Sponsored Products"
     url: "https://advertising.amazon.com/library/guides/authors-guide-to-sponsored-products"
@@ -65,41 +65,44 @@ Changing bids every day in the first week. Ads need time to collect clicks. Make
 
 ## Do it, step by step
 
-::: step 1. Start a campaign
-From the KDP Bookshelf choose Promote and advertise, then run an ad campaign, and pick the marketplace.
+::: step 1. Create the campaign
 
-**You know it worked when** the campaign wizard opens.
+1. **Create campaign**, **Sponsored Products**, choose your book (ebook and paperback can be in one ad group).
+2. Name it 'Book1 | SP | AUTO | Test', set daily budget $5, start today, end date in 14 days.
+
+**You know it worked when** the campaign form is filled.
 :::
 
-::: step 2. Choose Sponsored Products and add formats
-Choose Sponsored Products and add the ebook and the paperback.
+::: step 2. Set automatic targeting
 
-**You know it worked when** both formats are listed.
+1. Choose **Automatic targeting** and **Set bids by targeting group**: close match, loose match, substitutes, complements.
+2. Start with a low bid (for example $0.35) on each group.
+
+**You know it worked when** four targeting groups have bids.
 :::
 
-::: step 3. Set targeting and bidding
-Choose Automatic targeting and Dynamic bids down only. Set a bid near the low end of the suggested range.
+::: step 3. Launch and check
 
-**You know it worked when** settings show Automatic and down only.
+1. Click **Launch campaign**. After 24 hours check impressions.
+2. Example test from the lesson: $5 a day for 14 days = $70 maximum.
+
+**You know it worked when** the campaign shows impressions.
 :::
 
-::: step 4. Set budget and end date
-Enter a daily budget such as 5 and an end date 14 days away.
+::: step 4. Note your day-7 check
 
-**You know it worked when** the total test budget is written.
-:::
+1. Put a calendar reminder for day 7 and day 14.
+2. Do not change anything before day 7.
 
-::: step 5. Name and launch
-Name it like Calm Budget AUTO US Nov 2026 and click Launch.
-
-**You know it worked when** the campaign shows as In review or Delivering.
+**You know it worked when** reminders are set.
 :::
 
 ## If something goes wrong
 
-- **No impressions:** raise the bid a little or wait a day.
-- **Spend with no clicks:** check the cover and price.
-- **Do not change bids daily in the first week.**
+- **No impressions after 2 days:** raise bids by $0.05-0.10.
+- **Spending too fast:** lower bids.
+- **Wrong book shown:** check the ad group.
+- **Campaign rejected:** read the reason (often cover or title).
 
 ::: checklist Campaign live
 

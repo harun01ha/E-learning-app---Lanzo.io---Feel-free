@@ -3,12 +3,12 @@ slug: kdp-puzzle-generators
 title: Puzzle and activity generators
 summary: Use puzzle generators to create word searches, sudoku, mazes and more, check their commercial licence, and make sure every puzzle and answer is correct.
 outcome: You can generate puzzles with a tool whose licence allows selling, and you have a checking routine.
-estMinutes: 60
+estMinutes: 35
 difficulty: medium
 estCostText: "Free to about $20 a month"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Book Bolt pricing (RevenueGeeks, July 2026): Newbie $9.99/month, Pro $19.99/month; Book Bolt includes puzzle and interior tools. Many free online generators limit use to personal or classroom use: licence check is our rule. Checking routine is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Book Bolt pricing (RevenueGeeks, July 2026): Newbie $9.99/month, Pro $19.99/month; Book Bolt includes puzzle and interior tools. Many free online generators limit use to personal or classroom use: licence check is our rule. Checking routine is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "RevenueGeeks: Book Bolt pricing",
@@ -67,41 +67,44 @@ Putting all solutions in random order or without numbers. Number each puzzle and
 
 ## Do it, step by step
 
-::: step 1. Choose a generator
-Pick one tool that allows commercial use.
+::: step 1. Check the licence first
 
-**You know it worked when** a tool and its licence line are saved.
+1. Read the generator's terms for 'commercial use' and 'KDP' or 'publishing'.
+2. Screenshot the licence and save it with the date.
+
+**You know it worked when** you have a saved licence that allows selling.
 :::
 
-::: step 2. Make the puzzles
-Generate the number of puzzles for your book and size.
+::: step 2. Generate puzzles that fit your buyer
 
-**You know it worked when** all puzzles are exported.
+1. Set size and difficulty for your audience (for example 15 x 15 grid, 20 words, large font for seniors).
+2. Use your own word lists on themes your buyers love.
+
+**You know it worked when** a first batch of puzzles is generated.
 :::
 
-::: step 3. Fit them to your buyer
-Use larger print and clear grids for seniors or simpler puzzles for kids.
+::: step 3. Check every puzzle
 
-**You know it worked when** the style suits your buyer.
+1. Solve 1 in 10 yourself and check the answer key matches.
+2. Check no offensive or misspelled words.
+
+**You know it worked when** your sample puzzles are solved and correct.
 :::
 
-::: step 4. Run the checking routine
-Solve one in ten puzzles, check answer pages and grids.
+::: step 4. Place them in your template
 
-**You know it worked when** the checks pass.
-:::
+1. Add puzzles and answer pages into your master template.
+2. Add a page number to each puzzle and its answer.
 
-::: step 5. Ask one user
-Ask one person from the audience to try a few pages.
-
-**You know it worked when** you got feedback.
+**You know it worked when** puzzles and answers are in the book file.
 :::
 
 ## If something goes wrong
 
-- **Answers do not match:** regenerate.
-- **Licence unclear:** do not use it.
-- **Pages look cramped:** reduce the puzzles per page.
+- **Licence unclear:** email the tool maker and save the reply.
+- **Answer key wrong:** regenerate that puzzle.
+- **Puzzles too easy or hard:** test with one real user.
+- **Generator watermarks:** use the paid plan.
 
 ::: checklist Puzzles ready
 

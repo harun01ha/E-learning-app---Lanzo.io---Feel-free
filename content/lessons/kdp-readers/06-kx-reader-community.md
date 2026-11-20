@@ -3,12 +3,12 @@ slug: kx-reader-community
 title: "A reader community"
 summary: "Create a small space where readers talk with you and each other, to build loyal fans."
 outcome: "You've chosen a community format and posted the first prompt."
-estMinutes: 40
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "General practice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "General practice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "European Commission: Data protection rules for business",
@@ -36,19 +36,46 @@ Fans who feel part of something buy every book, tell friends and join advance te
 - Reply to members.
 - Clear rules: kind, no spoilers without warning.
 
-::: step Pick a format
+## Do it, step by step
+
+::: step 1. Pick a format
+
+1. Facebook group (easy for older readers), Discord (younger readers), or newsletter replies (simplest).
+2. Choose one.
+
+**You know it worked when** your format is chosen.
 :::
 
-::: step Post the first prompt
+::: step 2. Set it up
 
-**You know it worked when** one format is chosen with a reason.
+1. Name, 3 simple rules, a welcome post with a question.
+2. Invite your newsletter readers with a link.
+
+**You know it worked when** the community is open.
+:::
+
+::: step 3. Post the first prompt
+
+1. Ask something easy: 'Which character would you have coffee with?'
+2. Reply to every answer in the first week.
+
+**You know it worked when** your first prompt has replies.
+:::
+
+::: step 4. Keep it alive
+
+1. One prompt a week and early news of books.
+2. Calendar reminder.
+
+**You know it worked when** the weekly reminder is set.
 :::
 
 ## If something goes wrong
 
-- **Nobody replies:** ask a simple question.
-- **Time sink:** limit to 15 minutes a day.
-- **Rules:** write clear community rules.
+- **Quiet community:** ask easier questions.
+- **Spam posts:** turn on post approval.
+- **Too much time:** one post a week.
+- **Negative members:** moderate kindly and follow the rules.
 
 ::: checklist Community
 

@@ -3,12 +3,12 @@ slug: kdp-ads-improve-pause
 title: Improve or pause campaigns
 summary: Make a small number of clear changes to bids, targets and negatives based on your numbers, or pause what doesn't work.
 outcome: You've made your day-7 and day-14 changes and recorded each one.
-estMinutes: 40
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Bidding strategies (dynamic down only, up and down, fixed) and negative targeting from the Amazon Ads author and targeting guides, checked 2026-11-07. Decision table and change sizes are our guidelines.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Bidding strategies (dynamic down only, up and down, fixed) and negative targeting from the Amazon Ads author and targeting guides, checked 2026-11-07. Decision table and change sizes are our guidelines. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon Ads: The author's guide to Sponsored Products"
     url: "https://advertising.amazon.com/library/guides/authors-guide-to-sponsored-products"
@@ -50,35 +50,45 @@ Pausing a whole campaign because of one bad day, or keeping a campaign because o
 
 ## Do it, step by step
 
-::: step 1. Open the decision table
-Copy the table into your sheet.
+::: step 1. Make your day-7 changes
 
-**You know it worked when** the table is in your sheet.
+1. Open the campaign, **Targeting** tab, set the date range to the last 7 days and sort by spend.
+2. Targets with $5+ spend and no sale: click the toggle to **Paused**. Targets above break-even ACOS: lower the bid by 10-20% (for example $0.40 to $0.34).
+3. Write each change in your Ads log with date, target, old bid, new bid.
+
+**You know it worked when** every change is in the log with a reason.
 :::
 
-::: step 2. Match each campaign
-For each campaign mark pause, improve or keep using the table.
+::: step 2. Harvest winning search terms
 
-**You know it worked when** every campaign has a decision.
+1. Download the **Search term** report for the auto campaign and filter for orders of 1 or more.
+2. Add each winning term to your manual campaign as **Exact** at the average CPC, then add it to the auto campaign as **Negative exact**.
+
+**You know it worked when** winning terms live in the manual campaign only.
 :::
 
-::: step 3. Change one thing
-Make one change per campaign, for example lower a bid or add negatives.
+::: step 3. Repeat on day 14
 
-**You know it worked when** each change is dated.
+1. Same review with 14 days of data.
+2. Raise bids by 10% on targets with ACOS well under break-even (for example 35% when break-even is 69%).
+
+**You know it worked when** your day-14 changes are logged.
 :::
 
-::: step 4. Wait a week
-Do not change again for seven days.
+::: step 4. Follow the change rules
 
-**You know it worked when** the next review date is in your calendar.
+1. One change per target per week, never more than 20% at once.
+2. Wait 3 days for late sales before judging a change.
+
+**You know it worked when** your log shows small, spaced changes.
 :::
 
 ## If something goes wrong
 
-- **You want to change many things:** change one.
-- **Pause by mistake:** you can re-enable it.
-- **No data:** wait for clicks.
+- **Everything looks bad:** pause and improve the cover, price or description first.
+- **Too many changes at once:** you cannot tell what worked; slow down.
+- **A winner stopped selling:** check if its bid became too low.
+- **Spend dropped to zero:** bids are too low; raise by $0.05.
 
 ::: checklist Changes made
 

@@ -3,12 +3,12 @@ slug: kdp-business-tax-basics
 title: "Business and tax basics, US and EU (general information)"
 summary: Learn how book royalties are usually taxed, which forms Amazon sends, what records to keep, and when to get professional advice.
 outcome: You know your tax and record-keeping duties and have a simple system for them.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP year-end tax forms (G201990460): Form 1099-MISC to US publishers above $10 global royalty threshold, by 31 January; Form 1042-S to non-US publishers with US-sourced income, threshold $0.49, by 15 March; report payments made Jan-Dec. EU VAT on ebooks: Amazon is the seller to customers and handles VAT on sales (KDP EU VAT invoices page GZU8XMCDUGR6PM7F exists). US: royalties usually self-employment income on Schedule C (IRS general). EU: register self-employment per country. All general information, not tax advice. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP year-end tax forms (G201990460): Form 1099-MISC to US publishers above $10 global royalty threshold, by 31 January; Form 1042-S to non-US publishers with US-sourced income, threshold $0.49, by 15 March; report payments made Jan-Dec. EU VAT on ebooks: Amazon is the seller to customers and handles VAT on sales (KDP EU VAT invoices page GZU8XMCDUGR6PM7F exists). US: royalties usually self-employment income on Schedule C (IRS general). EU: register self-employment per country. All general information, not tax advice. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Year-end tax forms",
@@ -88,41 +88,44 @@ This lesson is general information, not tax or legal advice. Rules differ by cou
 
 ## Do it, step by step
 
-::: step 1. Write your situation
-Write where you live and whether you are a US or non-US person.
+::: step 1. Learn how it usually works
 
-**You know it worked when** two lines are written.
+1. Royalties are income; you report them in your home country. Non-US authors may have US tax withheld (treaty can lower it).
+2. Write your country's basic rule.
+
+**You know it worked when** you know where you pay tax.
 :::
 
-::: step 2. Open a records folder
-Create folders for royalties, receipts and invoices.
+::: step 2. Set up records from day one
 
-**You know it worked when** the folder has this month files.
+1. A folder per year with: KDP payment reports, bank statements, receipts for covers, editing, ads, software.
+2. A simple sheet: date, item, amount, category.
+
+**You know it worked when** your folder and sheet exist.
 :::
 
-::: step 3. Download your royalty report
-In KDP open Reports, Royalties and download the latest report.
+::: step 3. Set money aside
 
-**You know it worked when** a report is saved.
+1. Move a share of each royalty payment to a tax savings account (for example 25-30%, check with an adviser).
+2. Write the rule.
+
+**You know it worked when** your set-aside rule is written.
 :::
 
-::: step 4. Set aside tax
-Move a percentage of each payment into a separate pot.
+::: step 4. Know when to get advice
 
-**You know it worked when** a pot exists with the first transfer.
-:::
+1. Before your first tax return with royalties, or when royalties pass a threshold in your country.
+2. Book an accountant once.
 
-::: step 5. Book advice
-Book a first call with a tax adviser.
-
-**You know it worked when** a date is in your calendar.
+**You know it worked when** you know when you will ask an adviser.
 :::
 
 ## If something goes wrong
 
-- **Taxes unclear:** ask an adviser.
-- **Withholding too high:** check treaty options.
-- **Records missing:** rebuild from reports.
+- **Unsure about your country:** ask a local accountant.
+- **Withholding too high:** check the tax interview.
+- **Receipts missing:** download invoices from each tool.
+- **Mixed personal and business:** use a separate account.
 
 ::: checklist Tax basics
 

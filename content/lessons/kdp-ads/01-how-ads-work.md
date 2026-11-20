@@ -3,12 +3,12 @@ slug: kdp-ads-how-they-work
 title: How Amazon Ads work for books
 summary: Understand Sponsored Products for books, how the click auction works and what you pay, before you spend a cent.
 outcome: You can explain how a book ad is shown, what you pay for, and what you need in place before advertising.
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free to learn
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon Ads author guide and FAQ, checked 2026-11-07: Sponsored Products available to KDP authors from the KDP dashboard; ads appear in shopping results and on book detail pages (Amazon, Kindle, Goodreads); cost per click; bid = maximum per click; daily budget averages over the month; minimum daily budget $1.00; billing after first $1 of clicks, then at a credit limit starting at $50, plus monthly charge on day 3; books must be available in the marketplace and meet the book ad policy. Readiness checklist is our guideline.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Amazon Ads author guide and FAQ, checked 2026-11-07: Sponsored Products available to KDP authors from the KDP dashboard; ads appear in shopping results and on book detail pages (Amazon, Kindle, Goodreads); cost per click; bid = maximum per click; daily budget averages over the month; minimum daily budget $1.00; billing after first $1 of clicks, then at a credit limit starting at $50, plus monthly charge on day 3; books must be available in the marketplace and meet the book ad policy. Readiness checklist is our guideline. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon Ads: The author's guide to Sponsored Products"
     url: "https://advertising.amazon.com/library/guides/authors-guide-to-sponsored-products"
@@ -54,35 +54,44 @@ Amazon reviews book ads (cover, title and text). Covers with poor images, typos 
 
 ## Do it, step by step
 
-::: step 1. Find the ads area
-On your KDP Bookshelf click Promote and advertise next to a book.
+::: step 1. Find the ads console
 
-**You know it worked when** you see the option to run an ad campaign.
+1. In KDP open **Marketing**, scroll to **Amazon Ads**, choose your marketplace (for example amazon.com) and click **Create an ad campaign**.
+2. Accept the advertising terms and add a billing card under **Billing and payments**.
+
+**You know it worked when** you can see the Amazon Ads campaign manager for books.
 :::
 
-::: step 2. Read how billing works
-Open the Amazon Ads billing page and note the payment method and how clicks are charged.
+::: step 2. Learn how you are billed
 
-**You know it worked when** you can say you pay per click.
+1. You pay per click (CPC), only when someone clicks. Example: 50 clicks at $0.40 = $20.
+2. Write your daily budget limit (for example $5) so you never spend more than you planned.
+
+**You know it worked when** you can explain what a click costs.
 :::
 
 ::: step 3. Check your book is ready
-Check the ready list: cover, description, reviews or sample, price and categories.
 
-**You know it worked when** every line has a yes or a fix.
+1. Cover readable at thumbnail size, 'Look inside' strong, description formatted, a few honest reviews if possible, price in range.
+2. Fix the weakest before spending.
+
+**You know it worked when** your readiness checklist is ticked.
 :::
 
-::: step 4. Write your ads goal
-Write one line: data first, not profit.
+::: step 4. Write your break-even point
 
-**You know it worked when** the goal is written.
+1. Royalty per sale / price = break-even ACOS. Example: $3.45 / $4.99 = 69%.
+2. Write it at the top of an 'Ads' sheet.
+
+**You know it worked when** your break-even ACOS is written.
 :::
 
 ## If something goes wrong
 
-- **Book not ready:** fix cover and description before you spend.
-- **Billing confusing:** check the Ads billing page.
-- **No payment method:** add one in the ads account.
+- **Ads console asks for a card:** add it in Billing.
+- **No marketplace option:** choose amazon.com first.
+- **Book not eligible:** it must be live and in stock.
+- **Unsure if ready:** fix cover and description first.
 
 ::: checklist Ready for ads
 

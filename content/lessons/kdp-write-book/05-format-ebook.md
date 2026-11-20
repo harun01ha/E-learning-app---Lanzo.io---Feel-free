@@ -3,12 +3,12 @@ slug: kdp-format-ebook
 title: "Format your ebook: Kindle Create and other tools"
 summary: Turn your manuscript into a clean Kindle ebook with Word or Kindle Create, check it in Kindle Previewer, and compare paid formatting tools.
 outcome: You have an ebook file that looks right on phone, tablet and Kindle in Kindle Previewer.
-estMinutes: 75
+estMinutes: 45
 difficulty: medium
 estCostText: "Free (paid tools optional)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Ebook formats (G200634390): DOC/DOCX, KPF (Kindle Create), EPUB recommended; HTML, RTF, TXT accepted; PDF only in some languages; MOBI no longer accepted for fixed-layout (March 2025). Kindle Create (G7R2L7V5X6SJH948, GUGQ4WDZ92F733GC): Windows and Mac, imports DOC/DOCX, images JPG/PNG, produces KPF; reflowable, print replica and comics; tables/lists/footnotes edited in source. Kindle Previewer: free (G202131170). Atticus $147 one-time (Windows/Mac/web); Vellum Mac only, Ebooks $199.99, Press $249.99 (inkfluenceai comparison 2026, verify on vendor sites). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Ebook formats (G200634390): DOC/DOCX, KPF (Kindle Create), EPUB recommended; HTML, RTF, TXT accepted; PDF only in some languages; MOBI no longer accepted for fixed-layout (March 2025). Kindle Create (G7R2L7V5X6SJH948, GUGQ4WDZ92F733GC): Windows and Mac, imports DOC/DOCX, images JPG/PNG, produces KPF; reflowable, print replica and comics; tables/lists/footnotes edited in source. Kindle Previewer: free (G202131170). Atticus $147 one-time (Windows/Mac/web); Vellum Mac only, Ebooks $199.99, Press $249.99 (inkfluenceai comparison 2026, verify on vendor sites). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Supported ebook manuscript formats",
@@ -84,41 +84,44 @@ Uploading a PDF as your ebook. PDFs don't reflow and are only accepted in some l
 
 ## Do it, step by step
 
-::: step 1. Prepare the Word file
-Use heading styles for chapters, one font, no manual page breaks except between chapters.
+::: step 1. Prepare your Word file
 
-**You know it worked when** the navigation pane shows chapter headings.
+1. Use **Heading 1** for chapter titles, normal style for body text, no manual spaces or tabs.
+2. Insert page breaks before each chapter.
+
+**You know it worked when** your Word file uses styles.
 :::
 
-::: step 2. Install Kindle Create
-Download Kindle Create from Amazon and open your file.
+::: step 2. Use Kindle Create
 
-**You know it worked when** the file opens with chapters detected.
+1. Download Kindle Create, choose **New Project from File**, select your .docx.
+2. Accept suggested chapter titles, add a table of contents, choose a theme.
+
+**You know it worked when** Kindle Create shows your chapters.
 :::
 
-::: step 3. Format the book
-Follow the six steps in the lesson to set the title page, chapters, images and table of contents.
+::: step 3. Check in Kindle Previewer
 
-**You know it worked when** the preview shows a clean book.
+1. Export the .kpf and open it in Kindle Previewer.
+2. Check phone, tablet and Kindle views: headings, images, links.
+
+**You know it worked when** the book looks right on all three.
 :::
 
-::: step 4. Export the file
-Use the export option to save a KPF or EPUB file.
+::: step 4. Save the final file
 
-**You know it worked when** a file is saved.
-:::
+1. Name it 'Title-ebook-v1.kpf'.
+2. Keep the .docx source.
 
-::: step 5. Check in Kindle Previewer
-Open it in Kindle Previewer and view it as phone and tablet.
-
-**You know it worked when** no layout errors show.
+**You know it worked when** final files are saved.
 :::
 
 ## If something goes wrong
 
-- **Chapters not detected:** apply heading styles.
-- **Images too big:** resize them.
-- **Fonts odd:** use the default font.
+- **Chapters missing in TOC:** apply Heading 1 to each chapter title.
+- **Images blurry:** use higher resolution images.
+- **Weird spacing:** remove empty lines and use styles.
+- **Kindle Create crashes:** update it or use Atticus or Vellum.
 
 ::: checklist Ebook formatted
 

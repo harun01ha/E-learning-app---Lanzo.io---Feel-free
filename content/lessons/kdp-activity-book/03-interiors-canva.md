@@ -3,12 +3,12 @@ slug: kdp-interiors-canva
 title: Build interiors in Canva and other tools
 summary: Design consistent, print-ready interior pages in Canva or a KDP interior tool, export them as one PDF, and stay inside the licence rules.
 outcome: You can build your interior pages from a master template and export a print-ready PDF.
-estMinutes: 75
+estMinutes: 45
 difficulty: medium
 estCostText: "Free (Canva Pro or Book Bolt optional)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Canva licensing article (checked 2026-11-06 for POD route): designs must be your own work, stock content can't be sold unaltered; Canva help pages couldn't be loaded from sandbox (2026-11-07). KDP specs (GVBQ3CMEQW3W2VL6, G201857950): 8.5 x 11 in common; with bleed page 8.625 x 11.25 in; images 300 DPI; fonts embedded; PDF required for bleed. Book Bolt includes an interior designer (RevenueGeeks pricing page, July 2026). Steps are ours; Canva menus change. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Canva licensing article (checked 2026-11-06 for POD route): designs must be your own work, stock content can't be sold unaltered; Canva help pages couldn't be loaded from sandbox (2026-11-07). KDP specs (GVBQ3CMEQW3W2VL6, G201857950): 8.5 x 11 in common; with bleed page 8.625 x 11.25 in; images 300 DPI; fonts embedded; PDF required for bleed. Book Bolt includes an interior designer (RevenueGeeks pricing page, July 2026). Steps are ours; Canva menus change. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Canva: Content licensing explained",
@@ -76,41 +76,44 @@ Designing at the wrong size and "fitting to page" at export. Lines shift, margin
 
 ## Do it, step by step
 
-::: step 1. Pick your tool
-Choose Canva or another tool you know.
+::: step 1. Set up the page size
 
-**You know it worked when** one tool is chosen.
+1. In Canva **Create a design**, **Custom size**: trim size in inches (for example 8.5 x 11), or 8.625 x 11.25 with bleed.
+2. Add guides for margins (at least 0.375-0.5 inch, more on the inside for thick books).
+
+**You know it worked when** your page has the right size and margin guides.
 :::
 
-::: step 2. Set up the page
-Create a custom page for your trim, with margins and bleed guides.
+::: step 2. Build a master template
 
-**You know it worked when** the page shows guides.
+1. Create one page with title area, puzzle or picture area, page number spot and fonts.
+2. Duplicate it for every page so layout stays the same.
+
+**You know it worked when** your master template is saved.
 :::
 
-::: step 3. Build a master template
-Make one page layout with fixed positions and fonts.
+::: step 3. Lay out colouring pages
 
-**You know it worked when** the template is saved.
+1. Picture on the right-hand page, blank or a quote on the back, so markers do not ruin the next picture.
+2. Keep lines thick enough to colour (about 1-2 pt).
+
+**You know it worked when** colouring pages are single-sided.
 :::
 
-::: step 4. Make the pages
-Duplicate the template for each page and add content.
+::: step 4. Export a print PDF
 
-**You know it worked when** all pages are made.
-:::
+1. **Share**, **Download**, **PDF Print**, tick **Flatten PDF**; check page count and size.
+2. Open it to check every page.
 
-::: step 5. Export
-Export as PDF Print with the correct size and check the file.
-
-**You know it worked when** the PDF opens at the exact size.
+**You know it worked when** your PDF has the right page count and size.
 :::
 
 ## If something goes wrong
 
-- **Margins cut content:** shift it inward.
-- **File too large:** compress images.
-- **Licence of elements unclear:** use your own elements.
+- **KDP flags margins:** move content inside the safe area.
+- **Fonts not licensed for print:** use Canva's or Google fonts.
+- **PDF too large:** compress images, keep 300 DPI.
+- **Blank pages at the end:** KDP may add them; that is fine up to its limit.
 
 ::: checklist Interior build
 

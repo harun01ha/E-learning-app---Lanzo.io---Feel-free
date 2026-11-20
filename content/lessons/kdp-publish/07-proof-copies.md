@@ -3,12 +3,12 @@ slug: kdp-proof-copies
 title: Proof copies, author copies and the final check
 summary: Order a printed proof, check it page by page, then press publish and know what happens in the days after.
 outcome: You have checked a printed proof, published both formats and know the timelines for going live.
-estMinutes: 60
+estMinutes: 30
 difficulty: medium
 estCostText: "Printing cost + shipping + any taxes per proof (example: about $3–$6 plus shipping for a 100–200 page black-ink book)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Proof and author copies (G7BBN68RYX5UMDZF): proofs carry a 'Not for Resale' mark and can't be resold; author copies have no mark, can be resold; you pay printing cost + shipping + taxes; neither earns royalties. Cost page G2MYNEKHT443C2H2. Timelines (G202173620): live in up to 72 hours; ebook Look Inside 7-8 business days, print 9-10 business days; formats link 48 hours to 1 week after both are live. Create a book (G202172740): 2 new titles per format per week limit; pre-order for ebooks only. Example cost range derived from the How KDP works phase printing-cost figures. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Proof and author copies (G7BBN68RYX5UMDZF): proofs carry a 'Not for Resale' mark and can't be resold; author copies have no mark, can be resold; you pay printing cost + shipping + taxes; neither earns royalties. Cost page G2MYNEKHT443C2H2. Timelines (G202173620): live in up to 72 hours; ebook Look Inside 7-8 business days, print 9-10 business days; formats link 48 hours to 1 week after both are live. Create a book (G202172740): 2 new titles per format per week limit; pre-order for ebooks only. Example cost range derived from the How KDP works phase printing-cost figures. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Proof and author copies"
     url: "https://kdp.amazon.com/en_US/help/topic/G7BBN68RYX5UMDZF"
@@ -47,40 +47,43 @@ In the paperback set-up, after uploading your interior and cover and running the
 ## Do it, step by step
 
 ::: step 1. Order the proof
-In KDP open your paperback, choose Order proof copy, pick your marketplace and pay printing and shipping.
 
-**You know it worked when** you have an order confirmation.
+1. In **Bookshelf**, paperback **...**, **Request proof copies**.
+2. Pay printing and shipping.
+
+**You know it worked when** proof is ordered.
 :::
 
-::: step 2. Check it with the list
-When it arrives go through the checklist: cover, margins, page numbers, images, front and back matter and print quality.
+::: step 2. Check with the list
 
-**You know it worked when** every line has a tick or a fix.
+1. Cover colours, spine, margins, fonts, images, page numbers.
+2. Mark every issue.
+
+**You know it worked when** the checklist is done.
 :::
 
-::: step 3. Fix problems
-Edit the file, upload again and reorder a proof if the change is large.
+::: step 3. Publish
 
-**You know it worked when** the checklist passes.
+1. Fix issues, re-upload, click **Publish your paperback book**.
+2. Publish the ebook too.
+
+**You know it worked when** both formats are submitted.
 :::
 
-::: step 4. Publish
-In KDP click Publish your paperback after checking the preview and royalties.
+::: step 4. After publishing
 
-**You know it worked when** the book shows In review.
-:::
+1. Live within about 72 hours; check both pages.
+2. Link formats if not linked automatically.
 
-::: step 5. After publishing
-Check the live page for title, cover, description and look inside, and order an author copy if you want stock.
-
-**You know it worked when** the live page shows everything right.
+**You know it worked when** both pages are live.
 :::
 
 ## If something goes wrong
 
-- **Print looks dark:** check the image resolution.
-- **Text too close to the edge:** widen margins.
-- **Cover mismatch:** re-export to the exact template size.
+- **Proof slow:** order early.
+- **Colours darker:** brighten cover.
+- **Formats not linked:** contact KDP.
+- **Review taking longer:** wait 72 hours.
 
 ::: checklist Printed proof check
 

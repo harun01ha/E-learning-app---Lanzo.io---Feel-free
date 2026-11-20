@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Outline method, word counts and words-per-page estimates are our guidelines (6 x 9 in with standard formatting is roughly 250-300 words per page). Using competitors' tables of contents and reviews for gaps uses Amazon's Look Inside feature. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Outline method, word counts and words-per-page estimates are our guidelines (6 x 9 in with standard formatting is roughly 250-300 words per page). Using competitors' tables of contents and reviews for gaps uses Amazon's Look Inside feature. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Content guidelines",
@@ -66,40 +66,43 @@ Put your outline in the same document you'll write in, with each chapter as a he
 ## Do it, step by step
 
 ::: step 1. Write the promise
-Finish: After reading this book the reader will be able to... in one sentence.
 
-**You know it worked when** the promise is one sentence.
+1. One sentence: who it is for + result. Example: 'Busy parents will build a calm monthly budget in one weekend.'
+2. Put it at the top of your outline document.
+
+**You know it worked when** your promise is one clear sentence.
 :::
 
 ::: step 2. Mine the competition
-Open five top competitors, read the table of contents and the three-star reviews and list what is missing.
 
-**You know it worked when** a list of gaps exists.
+1. Open the top 5 books in your category and use **Look inside** to read their tables of contents.
+2. Read 1-3 star reviews and write what readers missed (for example 'too much theory, no templates').
+
+**You know it worked when** you have a list of topics and gaps.
 :::
 
 ::: step 3. Build the chapters
-Write the chapter titles in order of the reader journey, with one line each.
 
-**You know it worked when** you have a full chapter list.
+1. Write 8-15 chapters. Under each: the question it answers and what the reader can do after it.
+2. Order them as a path from problem to result.
+
+**You know it worked when** every chapter has a question and a result.
 :::
 
 ::: step 4. Check the length
-Estimate pages per chapter and compare with the length guideline for your type of book.
 
-**You know it worked when** your plan fits the guideline.
-:::
+1. Estimate words per chapter (for example 2,000-3,000 for non-fiction).
+2. Total should match the guideline for your category.
 
-::: step 5. Review the outline
-Read it as a reader. Cut chapters that do not serve the promise.
-
-**You know it worked when** every chapter serves the promise.
+**You know it worked when** your outline has a word target per chapter.
 :::
 
 ## If something goes wrong
 
-- **Outline feels thin:** add examples and exercises.
-- **Too long:** split into two books.
-- **Too similar to a competitor:** change the angle.
+- **Outline too broad:** cut chapters that do not serve the promise.
+- **Too short:** add examples, worksheets and case studies.
+- **Copies competitors:** use your own order and examples.
+- **Stuck:** write the reader's questions first.
 
 ::: checklist My outline
 

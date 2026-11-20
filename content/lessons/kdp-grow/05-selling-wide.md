@@ -3,12 +3,12 @@ slug: kdp-selling-wide
 title: "Selling wide: other stores (when it makes sense)"
 summary: Learn when to sell your ebook in other stores like Apple Books, Kobo and Google Play, and how to do it without breaking KDP Select rules.
 outcome: You've decided whether to stay exclusive or go wide for each ebook, and know the steps to switch safely.
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: "Free to list directly; aggregators take a share of each sale (check current rates)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP Select (GD9PMU58BV24QFZ7): 90-day term renews automatically; ebook exclusive to KDP while enrolled. Hyperlink rule (GQ6JQ7FM6C72HE4X): no links to other commercial ebook stores in Kindle ebooks. Store list and decision guidance are our guidelines; we quote no aggregator rates because they change.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP Select (GD9PMU58BV24QFZ7): 90-day term renews automatically; ebook exclusive to KDP while enrolled. Hyperlink rule (GQ6JQ7FM6C72HE4X): no links to other commercial ebook stores in Kindle ebooks. Store list and decision guidance are our guidelines; we quote no aggregator rates because they change. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: KDP Select enrollment"
     url: "https://kdp.amazon.com/en_US/help/topic/GD9PMU58BV24QFZ7"
@@ -59,35 +59,44 @@ Publishing the ebook in another store while it's still enrolled in KDP Select br
 
 ## Do it, step by step
 
-::: step 1. List the stores
-Write the other ebook stores and their fees.
+::: step 1. Know the other stores
 
-**You know it worked when** a table lists them.
+1. Apple Books, Kobo (with Kobo Plus), Google Play Books, Barnes & Noble Press, plus libraries.
+2. Write which ones your readers mention.
+
+**You know it worked when** your store list is written.
 :::
 
-::: step 2. Choose how to get there
-Decide direct accounts or a distributor.
+::: step 2. Choose direct or aggregator
 
-**You know it worked when** one way is chosen.
+1. Direct accounts give more control and promotions; Draft2Digital reaches many stores from one upload for a small share.
+2. Write your choice.
+
+**You know it worked when** your route is chosen.
 :::
 
-::: step 3. Switch safely from Select
-Untick automatic renewal in KDP, wait for the term to end, then publish elsewhere.
+::: step 3. Decide per ebook
 
-**You know it worked when** the term end date is written.
+1. Compare last 90 days: Kindle Unlimited page read income vs sales. If KU is over half your income, stay in Select.
+2. Write stay or go wide for each ebook.
+
+**You know it worked when** each ebook has a decision.
 :::
 
-::: step 4. Update your marketing
-Remove any read free on Kindle+ wording.
+::: step 4. Switch safely
 
-**You know it worked when** no old wording remains.
+1. In **Bookshelf**, **KDP Select Info**, untick **Automatically renew**; note the end date.
+2. Publish on other stores only after that date.
+
+**You know it worked when** your switch date is in the calendar.
 :::
 
 ## If something goes wrong
 
-- **You publish before the term ends:** you may break Select rules.
-- **Few sales outside Amazon:** judge after three months.
-- **Extra work:** start with one store.
+- **Published wide before Select ended:** remove it quickly or KDP may act.
+- **Wide sales slow:** they grow over months; use store promotions.
+- **Prices differ by store:** keep them aligned.
+- **Aggregator fees:** compare with direct.
 
 ::: checklist Wide decision
 

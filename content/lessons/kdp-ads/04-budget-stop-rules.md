@@ -3,12 +3,12 @@ slug: kdp-ads-budget-stop-rules
 title: Budget and stop rules (our guidelines)
 summary: Work out your break-even point and write simple rules that tell you when to pause a keyword, a campaign or the whole test.
 outcome: You have a written test budget, your break-even ACOS and four stop rules before money is spent.
-estMinutes: 50
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "ACOS definition from Amazon Ads FAQ (spend divided by sales, as a percentage), checked 2026-11-07. Break-even maths uses the Publish your book phase royalty examples. All stop rules, budgets and thresholds are our guidelines and examples, not Amazon rules; they do not predict results.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "ACOS definition from Amazon Ads FAQ (spend divided by sales, as a percentage), checked 2026-11-07. Break-even maths uses the Publish your book phase royalty examples. All stop rules, budgets and thresholds are our guidelines and examples, not Amazon rules; they do not predict results. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon Ads: FAQs"
     url: "https://advertising.amazon.com/resources/faq/"
@@ -60,34 +60,43 @@ These are our guidelines for a small first test, not Amazon rules, and they don'
 ## Do it, step by step
 
 ::: step 1. Calculate break-even ACOS
-In a sheet type =B1/B2*100 for royalty and price. For a royalty of 4.39 and price 12.99 it shows about 33.8.
 
-**You know it worked when** the example shows about 34 and your own number follows.
+1. Royalty / price. Examples from the lesson: ebook $3.45 / $4.99 = 69%; paperback $4.39 / $12.99 = 34%.
+2. Write it for each format.
+
+**You know it worked when** break-even ACOS per format is written.
 :::
 
-::: step 2. Set the test budget
-Type daily budget times days. For 5 and 14 it shows 70.
+::: step 2. Set your test budget
 
-**You know it worked when** a maximum total is written.
+1. A fixed amount you can lose without stress, for example $70 over 14 days.
+2. Write it.
+
+**You know it worked when** your test budget is written.
 :::
 
-::: step 3. Write the four stop rules
-Write the keyword rule, the click cost rule, the campaign rule and the total rule with your numbers.
+::: step 3. Write four stop rules
 
-**You know it worked when** four rules have numbers.
+1. Pause a keyword after $5 spend with no sale. Lower bids by 20% if ACOS is above break-even after 7 days. Stop the campaign if no sale after the full test budget. Never raise bids more than 20% at once.
+2. Adjust the numbers to your book.
+
+**You know it worked when** four stop rules are written.
 :::
 
-::: step 4. Add reminders
-Create calendar events for day 7 and day 14.
+::: step 4. Share the rules with yourself
 
-**You know it worked when** two events are in your calendar.
+1. Pin them at the top of your Ads sheet.
+2. Read them before every change.
+
+**You know it worked when** rules are pinned.
 :::
 
 ## If something goes wrong
 
-- **Break-even is very low:** change price or skip ads for now.
-- **Budget feels too big:** halve it.
-- **You want to add money mid-test:** do not.
+- **Break-even very low:** paperback ads are hard; focus on ebook.
+- **Budget feels too small:** start small; scale only winners.
+- **Breaking your own rules:** write changes in a log first.
+- **KU page reads not counted:** add estimated KENP royalties.
 
 ::: checklist Rules written
 

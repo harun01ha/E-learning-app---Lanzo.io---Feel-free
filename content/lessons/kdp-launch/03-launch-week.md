@@ -3,12 +3,12 @@ slug: kdp-launch-week
 title: Your launch week plan
 summary: Plan the first two weeks after your book goes live, day by day, so early readers, reviews and promotions come together.
 outcome: You have a dated launch plan for your first 14 days.
-estMinutes: 60
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Timelines from KDP (G202173620): live in up to 72 hours, formats link 48 hours to 1 week after both are live, Look Inside 7-10 business days. Pre-order for ebooks only (G202172740), up to a year ahead (G201723090). The day-by-day plan is our guideline, not an Amazon recommendation.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Timelines from KDP (G202173620): live in up to 72 hours, formats link 48 hours to 1 week after both are live, Look Inside 7-10 business days. Pre-order for ebooks only (G202172740), up to a year ahead (G201723090). The day-by-day plan is our guideline, not an Amazon recommendation. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Publishing timelines"
     url: "https://kdp.amazon.com/en_US/help/topic/G202173620"
@@ -53,41 +53,44 @@ Starting ads on day 1 with zero reviews. Many shoppers skip a book with no revie
 
 ## Do it, step by step
 
-::: step 1. Plan a soft launch
-Publish the book a few days before telling anyone so you can check the page.
+::: step 1. Soft launch first
 
-**You know it worked when** the live page is checked.
+1. Publish a few days before your announced launch day so the book page, Look inside and linked formats can settle.
+2. Check both pages on your phone and fix any error.
+
+**You know it worked when** both pages look right.
 :::
 
 ::: step 2. Write the 14-day plan
-Copy the plan from the lesson into a calendar with one action per day.
 
-**You know it worked when** fourteen days have an action.
+1. Day 1: email newsletter and advance readers. Days 1-14: ads at $5 a day. Day 3 and day 7: social posts. Day 7: first review of numbers.
+2. Put each item in your Launch tab with a date.
+
+**You know it worked when** your 14-day plan has dates.
 :::
 
-::: step 3. Start the launch log
-Create a sheet with date, action, sales and rank.
+::: step 3. Keep a launch log
 
-**You know it worked when** the sheet is ready.
+1. Each evening write: sales (KDP **Reports**, **Dashboard**), page reads, best seller rank, reviews, what you did that day.
+2. One row per day.
+
+**You know it worked when** your log has a row for each day.
 :::
 
-::: step 4. Run day one
-Announce to your list and communities and record the numbers.
+::: step 4. Review on day 14
 
-**You know it worked when** day one has a log entry.
-:::
+1. Which action brought the biggest jump in sales or rank?
+2. Write what you will repeat and what you will drop for the next book.
 
-::: step 5. Review after 14 days
-Compare results with the plan and write what worked.
-
-**You know it worked when** a short review exists.
+**You know it worked when** your launch review is written.
 :::
 
 ## If something goes wrong
 
-- **No sales on day one:** check the live page for errors.
-- **You run out of ideas:** repeat what worked.
-- **Do not spam groups.**
+- **Page not live on launch day:** wait up to 72 hours; announce when live.
+- **Few sales:** check cover and price at search size.
+- **Reviews slow:** normal; advance readers take time.
+- **Ads not spending:** raise bids by $0.05-0.10.
 
 ::: checklist Launch plan ready
 

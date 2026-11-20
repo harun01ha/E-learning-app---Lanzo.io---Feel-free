@@ -3,12 +3,12 @@ slug: kdp-select-or-wide
 title: "KDP Select or wide: decide for this book"
 summary: Decide whether this ebook goes exclusive with KDP Select and Kindle+, or is sold wide in other stores too.
 outcome: You have chosen KDP Select or wide for this ebook, with a date to review the choice.
-estMinutes: 40
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "As verified in the How KDP works phase (2026-11-07): KDP Select lasts 90 days and renews automatically unless turned off; exclusivity applies to the ebook only (KDP plus public libraries allowed); paperbacks can be sold anywhere; Kindle Unlimited renamed Kindle+ in October 2026; enrolled books can use Kindle Countdown Deals (Amazon.com and .co.uk) and Free Book Promotion (max 5 free days per 90-day period). Decision table is our guideline.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "As verified in the How KDP works phase (2026-11-07): KDP Select lasts 90 days and renews automatically unless turned off; exclusivity applies to the ebook only (KDP plus public libraries allowed); paperbacks can be sold anywhere; Kindle Unlimited renamed Kindle+ in October 2026; enrolled books can use Kindle Countdown Deals (Amazon.com and .co.uk) and Free Book Promotion (max 5 free days per 90-day period). Decision table is our guideline. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: KDP Select enrollment"
     url: "https://kdp.amazon.com/en_US/help/topic/GD9PMU58BV24QFZ7"
@@ -56,41 +56,44 @@ Put a reminder in your calendar 10 days before the 90-day term ends, so you choo
 
 ## Do it, step by step
 
-::: step 1. Check Kindle+ in your category
-Open the top ten books and note how many show Read for free.
+::: step 1. Understand KDP Select
 
-**You know it worked when** you counted how many are in Kindle+.
+1. Your ebook is exclusive to Amazon for 90 days; it joins Kindle Unlimited (paid per page read) and can use free days or Countdown Deals.
+2. It renews automatically unless you untick it.
+
+**You know it worked when** you can explain Select.
 :::
 
-::: step 2. Check your outside audience
-Write whether you have an audience outside Amazon.
+::: step 2. Understand going wide
 
-**You know it worked when** one line is written.
+1. You can sell the ebook on Apple, Kobo, Google Play and others; no KU page reads.
+2. Paperbacks are never affected.
+
+**You know it worked when** you can explain wide.
 :::
 
-::: step 3. Decide
-Use the table. For most first books choose Select for 90 days. Write the choice and two reasons.
+::: step 3. Decide for this book
 
-**You know it worked when** a decision is written.
+1. First book, genre where KU is big (romance, thrillers, fantasy): Select. Non-fiction with readers on other stores: wide may fit.
+2. Write the decision and reason.
+
+**You know it worked when** your decision is written.
 :::
 
-::: step 4. Make sure no copy is elsewhere
-If you chose Select check that no other store sells the ebook.
+::: step 4. Enrol or not
 
-**You know it worked when** no other store lists it.
-:::
+1. In the ebook's **Pricing** tab, tick **Enroll my book in KDP Select** (or not).
+2. Set a calendar review 10 days before the 90 days end.
 
-::: step 5. Set a reminder
-Create a calendar event 10 days before the 90-day term ends.
-
-**You know it worked when** the reminder shows in your calendar.
+**You know it worked when** the setting matches and the review is in the calendar.
 :::
 
 ## If something goes wrong
 
-- **Auto-renewed by mistake:** untick before the next term.
-- **Ebook is on your own website:** remove it first.
-- **Unsure:** start with Select and review after 90 days.
+- **Ebook found on another store while in Select:** remove it there quickly.
+- **Want to leave Select:** untick auto-renew and wait for the end date.
+- **Page reads low:** check price and ads.
+- **Unsure:** start with Select for 90 days.
 
 ::: checklist Decision made
 

@@ -3,12 +3,12 @@ slug: kdp-ads-read-numbers
 title: "Read the numbers: ACOS, clicks, pages read"
 summary: Learn what each ad metric means, which ones matter for a small book budget, and how to read the search term report.
 outcome: You can read your campaign dashboard and search term report and say what is working.
-estMinutes: 50
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "ACOS and bid definitions from Amazon Ads FAQ; reporting location ('measurement and reporting', create a report) and two-week review rhythm from the Amazon Ads author guide, checked 2026-11-07. KENP read / estimated KENP royalties ad metrics described by Written Word Media; Amazon labels them estimates. Benchmarks are our guidelines.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "ACOS and bid definitions from Amazon Ads FAQ; reporting location ('measurement and reporting', create a report) and two-week review rhythm from the Amazon Ads author guide, checked 2026-11-07. KENP read / estimated KENP royalties ad metrics described by Written Word Media; Amazon labels them estimates. Benchmarks are our guidelines. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon Ads: FAQs"
     url: "https://advertising.amazon.com/resources/faq/"
@@ -68,41 +68,44 @@ Judging a campaign on 5 clicks. With so little data, one sale changes everything
 
 ## Do it, step by step
 
-::: step 1. Open the campaign report
-In the ads console open Campaign manager and set the date range to the test period.
+::: step 1. Open the dashboard
 
-**You know it worked when** the report shows impressions, clicks, spend, sales and ACOS.
+1. In the ads console look at impressions, clicks, CTR, spend, sales, ACOS for the last 7 days.
+2. Note them in your Ads sheet.
+
+**You know it worked when** you have the numbers.
 :::
 
-::: step 2. Record the numbers
-Copy the numbers into a sheet.
+::: step 2. Read the story
 
-**You know it worked when** all metrics are in the sheet.
+1. Low impressions = bids or targets. Low CTR (under 0.3%) = cover or title. Clicks but no sales = description, price, Look inside.
+2. Write the main problem.
+
+**You know it worked when** your main problem is named.
 :::
 
-::: step 3. Read the story
-Compare impressions, clicks and orders to see where readers drop.
+::: step 3. Download the search term report
 
-**You know it worked when** you wrote one sentence about the story.
+1. **Reports**, **Create report**, **Search term**, last 7 or 14 days.
+2. Find terms with sales and terms with many clicks and no sales.
+
+**You know it worked when** you have winners and wasters.
 :::
 
-::: step 4. Open the search term report
-In the report choose Search terms and note terms that sold and terms that wasted spend.
+::: step 4. Count page reads
 
-**You know it worked when** two short lists exist.
-:::
+1. Kindle Unlimited page reads appear in KDP **Reports**, not in ads ACOS.
+2. Add estimated KENP income to judge real profit.
 
-::: step 5. Check pages read
-Open KDP Reports and look at estimated pages read.
-
-**You know it worked when** you noted the estimate.
+**You know it worked when** your profit includes page reads.
 :::
 
 ## If something goes wrong
 
-- **Numbers are too small:** wait longer.
-- **ACOS looks bad:** check pages read.
-- **Search terms are odd:** add negatives.
+- **Sales show 3 days late:** wait before judging.
+- **ACOS looks bad but page reads up:** include KENP.
+- **CTR very low:** test a new cover.
+- **Report empty:** use a longer period.
 
 ::: checklist Numbers read
 

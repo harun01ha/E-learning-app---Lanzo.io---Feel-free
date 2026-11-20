@@ -3,12 +3,12 @@ slug: kdp-ads-manual-targeting
 title: Manual keyword and book targeting
 summary: Build a manual campaign that targets the exact searches and competitor books you choose, using match types and negatives.
 outcome: You have a manual campaign with 20 to 50 chosen keywords or books and a list of negative keywords.
-estMinutes: 60
+estMinutes: 40
 difficulty: hard
 estCostText: "Part of your test budget"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon Ads targeting guide, checked 2026-11-07: keyword match types broad, phrase (all words in same order), exact (word for word); product targeting by ASIN or category; negative phrase and negative exact. Target counts and timing are our guidelines.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Amazon Ads targeting guide, checked 2026-11-07: keyword match types broad, phrase (all words in same order), exact (word for word); product targeting by ASIN or category; negative phrase and negative exact. Target counts and timing are our guidelines. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon Ads: A guide to targeting with Sponsored Products"
     url: "https://advertising.amazon.com/en-us/library/guides/targeting-with-sponsored-products/"
@@ -65,41 +65,44 @@ Targeting huge bestsellers or famous authors' names as keywords. Clicks there ar
 
 ## Do it, step by step
 
-::: step 1. Collect keyword targets
-Use your keyword boxes and Amazon search suggestions and add 20 phrases.
+::: step 1. Collect targets
 
-**You know it worked when** a list of 20 phrases exists.
+1. Keywords: Amazon autocomplete, your 7 KDP keywords, search terms from your auto campaign.
+2. Books: 'Customers also bought' under top books in your category; copy their ASINs.
+
+**You know it worked when** you have 20-50 targets.
 :::
 
-::: step 2. Collect book targets
-List 20 competitor books or ASINs with similar readers.
+::: step 2. Create the manual campaign
 
-**You know it worked when** twenty ASINs are listed.
+1. **Create campaign**, **Manual targeting**, choose **Keyword targeting** (or **Product targeting** for books).
+2. Paste keywords in exact and phrase match, bid $0.30-0.45, budget $5 a day.
+
+**You know it worked when** the manual campaign is live.
 :::
 
-::: step 3. Create the manual campaign
-In the ads console choose Create campaign, Sponsored Products, Manual and add the targets with match types.
+::: step 3. Add negative targets
 
-**You know it worked when** targets show in the campaign.
+1. In **Negative keyword targeting**, add words that do not fit (for example 'free', 'kids' for an adult book).
+2. Add your own book's ASIN as a negative product if needed.
+
+**You know it worked when** negatives are added.
 :::
 
-::: step 4. Add negative targets
-Add words and ASINs that are wrong for your book.
+::: step 4. Save your target list
 
-**You know it worked when** negatives are listed.
-:::
+1. Keep a sheet with each target, match type, bid and date.
+2. Review weekly.
 
-::: step 5. Set budget, end date and name
-Use your budget plan and name the campaign.
-
-**You know it worked when** the campaign is live.
+**You know it worked when** your target sheet exists.
 :::
 
 ## If something goes wrong
 
-- **Targets get no impressions:** raise bids.
-- **Wrong books show:** add negatives.
-- **Costs too high:** apply the stop rules.
+- **Targets get no impressions:** raise bids or pick broader words.
+- **Clicks but no sales:** check the cover and price.
+- **Too many targets:** start with 20 best.
+- **Negative blocks good traffic:** remove it.
 
 ::: checklist Manual campaign ready
 

@@ -3,12 +3,12 @@ slug: kdp-book-two-series
 title: Book two and series
 summary: Use what your first book taught you to choose book two, and link related books into a series so readers find the next one.
 outcome: You have chosen your second book and, if it fits, set up a series.
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP series pages (GMFKBUS43QQ5AJ5A): books can be grouped into a series with a series page; low-content books without an ISBN can't be in a series (GGE5T76TWKA85DJM). Author follow (Author Central) from the Publish your book phase. Choice framework is our guideline; no sales predictions.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP series pages (GMFKBUS43QQ5AJ5A): books can be grouped into a series with a series page; low-content books without an ISBN can't be in a series (GGE5T76TWKA85DJM). Author follow (Author Central) from the Publish your book phase. Choice framework is our guideline; no sales predictions. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Amazon KDP: Start a book series"
     url: "https://kdp.amazon.com/en_US/help/topic/GMFKBUS43QQ5AJ5A"
@@ -58,34 +58,43 @@ Low-content books (journals, planners) without an ISBN **can't** be added to a s
 ## Do it, step by step
 
 ::: step 1. Choose book two
-Use the guideline to pick a book that serves the same reader.
 
-**You know it worked when** book two is written with a reason.
+1. Same readers: a sequel, a related topic, or a workbook.
+2. Check demand like book one.
+
+**You know it worked when** book two is chosen.
 :::
 
-::: step 2. Set up the series
-In KDP open Series, create or add a series and give each book its number.
+::: step 2. Set up a series if it fits
 
-**You know it worked when** the series shows on the bookshelf.
+1. **Bookshelf**, **Series**, create the series and add book one.
+2. Use the same series name on both covers.
+
+**You know it worked when** the series exists.
 :::
 
-::: step 3. Connect the books
-Add the link to book two in the back matter of book one and update files.
+::: step 3. Connect your books
 
-**You know it worked when** new files are uploaded.
+1. Back matter of book one links to book two; book two's description mentions book one.
+2. Use the same author name.
+
+**You know it worked when** the books link to each other.
 :::
 
-::: step 4. Plan the release date
-Set a date for book two.
+::: step 4. Plan the release
 
-**You know it worked when** the date is in your calendar.
+1. Set a date and a pre-order if possible.
+2. Tell your newsletter.
+
+**You know it worked when** the release is planned.
 :::
 
 ## If something goes wrong
 
-- **Series page missing:** wait a day after linking.
-- **Book two weak:** make it better before launch.
-- **Wrong numbering:** edit the series.
+- **Series page missing:** check series name.
+- **Readers confused:** add 'Book 2' in the title.
+- **Different readers:** start a new series.
+- **Pre-order missed deadline:** KDP may block pre-orders for a year.
 
 ::: checklist Book two chosen
 

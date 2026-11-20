@@ -3,12 +3,12 @@ slug: kx-series-at-scale
 title: "Planning series at scale"
 summary: "Plan series with a clear promise, consistent covers and a release rhythm readers can count on."
 outcome: "You have a series plan with promise, books and release dates."
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Rapid release (books a few weeks apart) can help ranking but needs books written ahead. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Rapid release (books a few weeks apart) can help ranking but needs books written ahead. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Book trends data",
@@ -30,19 +30,46 @@ Series readers buy the next book without thinking. A clear promise, matching cov
 | Covers         | Same style, colour changes per book       |
 | Release rhythm | Every 3 months, or 3 books close together |
 
-::: step Write the promise
+## Do it, step by step
+
+::: step 1. Write the series promise
+
+1. One sentence: what every book delivers. Example: 'Cosy village mysteries solved by a retired baker.'
+2. Put it in your series bible.
+
+**You know it worked when** your promise is written.
 :::
 
-::: step Plan books and dates
+::: step 2. Plan books and dates
 
-**You know it worked when** a one-line series promise exists.
+1. List 4-6 books with titles and release dates (for example every 3 months).
+2. Pre-orders for the next book when possible.
+
+**You know it worked when** books and dates are planned.
+:::
+
+::: step 3. Set up the series in KDP
+
+1. **Bookshelf**, **Series**, **Create series**, add books in order.
+2. Use the same series name on covers.
+
+**You know it worked when** the series page shows on Amazon.
+:::
+
+::: step 4. Keep a series bible
+
+1. Characters, places, rules, timeline.
+2. Update after each book.
+
+**You know it worked when** your series bible exists.
 :::
 
 ## If something goes wrong
 
-- **Series loses focus:** return to the promise.
-- **Dates slip:** move the dates, not the quality.
-- **Only one book works:** adjust.
+- **Dates slip:** release every 4 months instead.
+- **Series page missing:** check series name matches.
+- **Readers stop at book 2:** fix book 1 ending.
+- **Covers do not match:** redo for a set look.
 
 ::: checklist Series
 

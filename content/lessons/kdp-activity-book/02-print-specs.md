@@ -3,12 +3,12 @@ slug: kdp-print-specs
 title: "Print specs: bleed, margins, paper and ink"
 summary: Choose the right ink, paper, bleed and cover finish for your activity book and understand how each choice changes cost and quality.
 outcome: Your book's print settings are chosen and you know their cost per copy.
-estMinutes: 45
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Print options (G201834180): black ink on cream or white 50-61 lb (74-90 GSM); groundwood 45 lb (60 GSM), about 5% cheaper per page, paperback only; premium colour on white 60-71 lb (88-105 GSM); standard colour on white 50-61 lb, paperback only; glossy or matte cover; ink and paper locked after publishing (colour titles can't switch). Colour ink options (GX56BFPW4BKNPGFW): standard colour min 72 pages, inkjet, cheaper; premium colour min 24 pages, for image-heavy books. Printing costs (G201834340): premium colour regular trim $1.00 + $0.065/page (42-828 pages), large $1.00 + $0.08; standard colour regular $1.00 + $0.0255, large $1.00 + $0.0402; black large 24-110 pages $2.84. Worked example ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Print options (G201834180): black ink on cream or white 50-61 lb (74-90 GSM); groundwood 45 lb (60 GSM), about 5% cheaper per page, paperback only; premium colour on white 60-71 lb (88-105 GSM); standard colour on white 50-61 lb, paperback only; glossy or matte cover; ink and paper locked after publishing (colour titles can't switch). Colour ink options (GX56BFPW4BKNPGFW): standard colour min 72 pages, inkjet, cheaper; premium colour min 24 pages, for image-heavy books. Printing costs (G201834340): premium colour regular trim $1.00 + $0.065/page (42-828 pages), large $1.00 + $0.08; standard colour regular $1.00 + $0.0255, large $1.00 + $0.0402; black large 24-110 pages $2.84. Worked example ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Print options",
@@ -72,34 +72,43 @@ Colouring books with markers can show through thinner paper. Use **white paper**
 ## Do it, step by step
 
 ::: step 1. Choose ink and paper
-Choose black or colour ink and white or cream paper using the options.
 
-**You know it worked when** a choice is written.
+1. Black and white on white paper for puzzles and journals; premium colour only if colour is the point.
+2. Write your choice in your plan.
+
+**You know it worked when** ink and paper are chosen.
 :::
 
-::: step 2. Check the cost
-Open the KDP calculator for your trim and page count and write the printing cost.
+::: step 2. Work out the print cost
 
-**You know it worked when** a printing cost is written.
+1. Use KDP's printing cost calculator: for example 8.5 x 11, 120 pages black ink = about $2.84 (lesson example); colour costs far more.
+2. Royalty = 60% x price - print cost. Example: $9.00 x 60% = $5.40 - $2.84 = $2.56.
+
+**You know it worked when** your cost and royalty per copy are written.
 :::
 
 ::: step 3. Decide bleed
-Decide whether images go to the edge.
 
-**You know it worked when** yes or no is written.
+1. Bleed only if art goes to the edge (add 0.125 inch on the outer edges, 0.25 inch to page height).
+2. Set it in KDP's paperback content step to match your file.
+
+**You know it worked when** your bleed choice matches your file.
 :::
 
 ::: step 4. Choose the cover finish
-Pick matte or glossy.
 
-**You know it worked when** a finish is chosen.
+1. Matte for colouring and journals, glossy for bright kids' books.
+2. Write the choice.
+
+**You know it worked when** cover finish is chosen.
 :::
 
 ## If something goes wrong
 
-- **Colour is too expensive:** use black and white.
-- **Bleed confusion:** check the template.
-- **Page count changes cost:** recheck.
+- **Royalty too low:** fewer pages or a higher price.
+- **Bleed error on upload:** match the file size to the bleed setting.
+- **Colour cost too high:** use black ink with a colour cover.
+- **Paper bleed complaints:** single-sided colouring pages.
 
 ::: checklist Print settings
 

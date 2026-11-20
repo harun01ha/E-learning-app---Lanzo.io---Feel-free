@@ -3,12 +3,12 @@ slug: kdp-edit-proofread
 title: Self-edit, proofread and fact-check
 summary: Turn your draft into a clean, accurate book with a simple three-pass edit, free tools, a fact-check log and an honest look at when to hire help.
 outcome: Your manuscript has been edited, proofread and fact-checked, with a log of your sources.
-estMinutes: 90
+estMinutes: 45
 difficulty: medium
 estCostText: "Free (editor or proofreader optional)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Three-pass method, tools and costs are our guidelines; LanguageTool and Grammarly have free plans (check current plans). KDP Guide to Kindle content quality (G200952510) lists quality issues like typos and formatting that can trigger notices. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Three-pass method, tools and costs are our guidelines; LanguageTool and Grammarly have free plans (check current plans). KDP Guide to Kindle content quality (G200952510) lists quality issues like typos and formatting that can trigger notices. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Guide to Kindle content quality",
@@ -65,41 +65,44 @@ Proofreading on the screen where you wrote it. Change the font, print it, or lis
 
 ## Do it, step by step
 
-::: step 1. Wait
-Leave the draft for two days.
+::: step 1. Wait, then edit in three passes
 
-**You know it worked when** you did not open it for two days.
+1. Wait at least 3 days. Pass 1: structure (does each chapter deliver?). Pass 2: clarity (shorter sentences). Pass 3: proofread.
+2. Use the free tools in the lesson (for example a grammar checker, read-aloud).
+
+**You know it worked when** three passes are done.
 :::
 
-::: step 2. Do pass one: structure
-Check the order, cut repeated chapters and add missing steps.
+::: step 2. Fact-check
 
-**You know it worked when** the table of contents makes sense.
+1. Make a log: claim, source link, date checked.
+2. Remove any claim you cannot source.
+
+**You know it worked when** every fact has a source in the log.
 :::
 
-::: step 3. Do pass two: sentences
-Read aloud, shorten long sentences and delete filler.
+::: step 3. Read aloud
 
-**You know it worked when** the text reads smoothly.
+1. Use Word's **Read Aloud** or Google Docs text-to-speech for the final pass.
+2. Fix anything that sounds wrong.
+
+**You know it worked when** the whole book has been read aloud.
 :::
 
-::: step 4. Do pass three: typos
-Use a free tool such as LanguageTool or Grammarly and then read backwards.
+::: step 4. Decide on paid help
 
-**You know it worked when** no tool warnings remain.
-:::
+1. Pay a proofreader (often around $100+ for short books) if you see many errors.
+2. Write your decision.
 
-::: step 5. Fact-check
-For every claim add the source in a fact-check log.
-
-**You know it worked when** every claim has a source.
+**You know it worked when** your decision is written.
 :::
 
 ## If something goes wrong
 
-- **You are tired of it:** take another break.
-- **Tools disagree:** trust your ear and a human reader.
-- **Big mistakes remain:** consider a paid editor.
+- **Too many errors:** hire a proofreader.
+- **Can't see your own mistakes:** change font and size to read fresh.
+- **Facts unclear:** remove them.
+- **Endless editing:** stop after three passes.
 
 ::: checklist Edit done
 

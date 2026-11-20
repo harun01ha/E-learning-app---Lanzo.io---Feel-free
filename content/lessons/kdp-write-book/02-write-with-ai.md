@@ -3,12 +3,12 @@ slug: kdp-write-with-ai
 title: Write with AI as a helper
 summary: Use AI tools to brainstorm, plan and improve your writing while you stay the author, with copy-ready prompts and the disclosure rules.
 outcome: You have a writing routine and prompts that use AI safely, and you know when your book needs the AI disclosure.
-estMinutes: 90
+estMinutes: 40
 difficulty: medium
 estCostText: "Free (paid AI plans optional)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "KDP content guidelines (G200672390): disclose AI-generated text, images, translations even if substantially edited; AI-assisted (brainstorm, edit, improve own content) needn't be disclosed; author responsible for accuracy and rules. Prompts are ours. Our rule: facts checked by the author. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "KDP content guidelines (G200672390): disclose AI-generated text, images, translations even if substantially edited; AI-assisted (brainstorm, edit, improve own content) needn't be disclosed; author responsible for accuracy and rules. Prompts are ours. Our rule: facts checked by the author. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon KDP: Content guidelines (AI section)",
@@ -76,41 +76,44 @@ Publishing AI text without checking it. Invented facts in a how-to book cause on
 
 ## Do it, step by step
 
-::: step 1. Set the line
-Write the rules for AI use: outline and ideas allowed, final voice and facts your own, and disclosure where KDP asks.
+::: step 1. Set a writing routine
 
-**You know it worked when** the rules are on one page.
+1. Block 45-60 minutes a day, same time. Target words per session (for example 800).
+2. Track words in a sheet; at 800 a day a 40,000-word book takes about 10 weeks.
+
+**You know it worked when** your routine and tracker exist.
 :::
 
-::: step 2. Write in short sessions
-Block 90 minutes a day. Write a section yourself first.
+::: step 2. Use AI as a helper
 
-**You know it worked when** a section draft exists.
+1. Use the copy-ready prompts in the lesson for outlines, examples and editing.
+2. Always write or rewrite the final text in your own voice.
+
+**You know it worked when** your prompts are saved.
 :::
 
-::: step 3. Use the prompts
-Paste a prompt from the lesson to improve structure, not to write whole chapters.
+::: step 3. Check what AI must never do
 
-**You know it worked when** you have suggestions to review.
+1. No facts, statistics, quotes or medical or financial claims without checking a real source.
+2. Mark any AI text in your draft until checked.
+
+**You know it worked when** unchecked text is marked.
 :::
 
-::: step 4. Rewrite in your voice
-Read aloud and change at least a third of the words.
+::: step 4. Decide the disclosure
 
-**You know it worked when** it sounds like you.
-:::
+1. If AI wrote text that remains in the book, you must disclose AI-generated text at publishing.
+2. Write your status.
 
-::: step 5. Mark facts to check
-Highlight every number and claim.
-
-**You know it worked when** the fact-check list is started.
+**You know it worked when** your disclosure status is written.
 :::
 
 ## If something goes wrong
 
-- **Text sounds generic:** add your stories and examples.
-- **AI invents facts:** delete or verify them.
-- **KDP AI disclosure:** answer honestly in the KDP form.
+- **AI text sounds generic:** add your stories and examples.
+- **Facts wrong:** check every number.
+- **Behind schedule:** shorten sessions but keep them daily.
+- **Unsure about disclosure:** disclose.
 
 ::: checklist AI helper
 

@@ -3,12 +3,12 @@ slug: kdp-translations
 title: Translations
 summary: Decide whether a translated edition makes sense, and compare Amazon's Kindle Translate beta, AI tools and human translators.
 outcome: You know whether to translate your book, into which language, and how you'd check quality.
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: "Kindle Translate: free (beta). Human translators: paid per word; get quotes"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Kindle Translate (About Amazon, first published 6 Nov 2025, updated 30 June 2026, checked 2026-11-07): beta for KDP authors, free, English <-> Spanish, German, French, Italian, Portuguese; translated titles clearly labelled in the store; eligible for KDP Select; preview or auto-publish. AI disclosure: KDP requires disclosure for AI-generated translations (the Rules and set-up phase, G200672390). Market-choice guidance is our guideline; we quote no translator prices.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Kindle Translate (About Amazon, first published 6 Nov 2025, updated 30 June 2026, checked 2026-11-07): beta for KDP authors, free, English <-> Spanish, German, French, Italian, Portuguese; translated titles clearly labelled in the store; eligible for KDP Select; preview or auto-publish. AI disclosure: KDP requires disclosure for AI-generated translations (the Rules and set-up phase, G200672390). Market-choice guidance is our guideline; we quote no translator prices. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "About Amazon: Kindle Translate"
     url: "https://www.aboutamazon.com/md/news/books-and-authors/amazon-kindle-translate-books-authors"
@@ -58,35 +58,44 @@ Publishing a machine translation nobody has read. One review saying "bad transla
 
 ## Do it, step by step
 
-::: step 1. Check if it makes sense
-Use the guideline and the sales of similar books in the other language.
+::: step 1. Check when it makes sense
 
-**You know it worked when** you wrote yes or not yet.
+1. Your English edition sells steadily for 3+ months, and the genre sells well in the target language (for example romance and thrillers in German).
+2. Search the genre on amazon.de or amazon.fr and note the top 10 review counts and prices.
+
+**You know it worked when** you wrote yes or not yet with the market numbers.
 :::
 
-::: step 2. Choose a way
-Compare the three ways in a table.
+::: step 2. Choose a way to translate
 
-**You know it worked when** one way is chosen.
+1. Professional translator (most cost, best quality), AI translation plus a native editor (lower cost; must disclose AI translation), or licensing to a foreign publisher.
+2. Get two quotes per word or per book.
+
+**You know it worked when** your way and budget are chosen.
 :::
 
-::: step 3. Check quality
-Ask a native reader to review a sample.
+::: step 3. Check quality before publishing
 
-**You know it worked when** the sample is approved.
+1. A native reader of the genre reads the first 3 chapters and marks anything unnatural.
+2. Fix all marked issues; if many, change translator.
+
+**You know it worked when** a native reader approved the sample.
 :::
 
-::: step 4. Translate the listing
-Translate title, description and keywords too.
+::: step 4. Translate the listing too
 
-**You know it worked when** the listing text is ready.
+1. Title, subtitle, description, 7 keywords researched in that language's Amazon search, cover text.
+2. Publish in KDP with the right language setting.
+
+**You know it worked when** the translated listing is live.
 :::
 
 ## If something goes wrong
 
-- **Bad translation:** pay a human editor.
-- **Price too high:** start with one chapter sample.
-- **Disclose AI help where KDP asks.**
+- **AI translation:** disclose it in KDP and get a native edit.
+- **Low sales:** promote to local readers (local communities, ads in that store).
+- **Keywords left in English:** research local search words.
+- **Cover text in English:** redo the cover text.
 
 ::: checklist Translation decision
 
