@@ -3,12 +3,12 @@ slug: fbm-seller-fulfilled-prime
 title: "Seller Fulfilled Prime under the 2026 rules (optional)"
 summary: Understand what it takes to show the Prime badge while shipping yourself, the stricter speed targets from July 2026, and whether it makes sense for you.
 outcome: You know the 2026 Seller Fulfilled Prime targets and have decided whether to try it, now or later.
-estMinutes: 30
+estMinutes: 35
 difficulty: hard
 estCostText: "Free to join; faster shipping services cost more per parcel"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "New SFP speed thresholds announced 25 May 2026, effective 6 Jul 2026: standard-size 1-day 40% (was 30%), 2-day 75% (was 70%), 5-day 90%; oversize 1-day 15%, 2-day 45%, 5-day 80%; extra-large 2-day 25%, 5-day 60%; measured on delivery promises shown on Prime page views; grace period with weekend orders excluded until 17 Oct 2026; on-time delivery 93.5% (SellerSprite, 2026; Cahoot, 2026; third-party summaries of Amazon's announcement). Per-ZIP promise tool rolling out late 2026. Check the programme page in Seller Central for trial and carrier rules. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "New SFP speed thresholds announced 25 May 2026, effective 6 Jul 2026: standard-size 1-day 40% (was 30%), 2-day 75% (was 70%), 5-day 90%; oversize 1-day 15%, 2-day 45%, 5-day 80%; extra-large 2-day 25%, 5-day 60%; measured on delivery promises shown on Prime page views; grace period with weekend orders excluded until 17 Oct 2026; on-time delivery 93.5% (SellerSprite, 2026; Cahoot, 2026; third-party summaries of Amazon's announcement). Per-ZIP promise tool rolling out late 2026. Check the programme page in Seller Central for trial and carrier rules. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "SellerSprite: Seller Fulfilled Prime 2026 speed rules",
@@ -69,35 +69,44 @@ Don't join SFP and hope to "catch up" on speed. Missing the targets removes the 
 
 ## Do it, step by step
 
-::: step 1. Read the rules
-Open the Seller Fulfilled Prime page in Seller Central and read the current requirements.
+::: step 1. Compare your numbers with the 2026 targets
 
-**You know it worked when** you have written the main requirements.
+1. Write the SFP targets from the lesson (on-time delivery, share of 1-2 day deliveries, cancellation).
+2. Next to them write your last 30 days from **Account Health** and your carrier data.
+
+**You know it worked when** you see the gap for each target.
 :::
 
-::: step 2. Check your home
-Compare them with your packing speed, carriers and weekend cover.
+::: step 2. Check how far you can deliver fast
 
-**You know it worked when** each requirement has a yes or no.
+1. Use UPS or USPS delivery maps from your ZIP code: which states get 1-2 day ground delivery?
+2. One home location usually covers only part of the US in 2 days; write the share.
+
+**You know it worked when** you know your 2-day reach.
 :::
 
-::: step 3. Decide
-Decide whether to apply or wait using the questions in the lesson.
+::: step 3. Decide now, later or never
 
-**You know it worked when** the decision is written.
+1. Benefits: Prime badge, more conversion. Costs: faster shipping (higher label cost), weekend shipping, risk to metrics.
+2. Example: label cost rises from $4.50 to $7.00 per order; is the extra conversion worth it?
+
+**You know it worked when** your decision is written with numbers.
 :::
 
-::: step 4. Apply if yes
-Start the application or trial from the page.
+::: step 4. Try it if yes
 
-**You know it worked when** the application shows submitted.
+1. In Seller Central go to **Settings**, **Seller Fulfilled Prime** and start the trial.
+2. Track the targets daily during the trial and stop if they drop.
+
+**You know it worked when** the trial is started or the reason to wait is written.
 :::
 
 ## If something goes wrong
 
-- **You miss a requirement:** wait until you can meet it.
-- **Rules changed:** read the page again.
-- **Keep FBM if it works.**
+- **Trial failed:** you can apply again later.
+- **Labels too expensive:** use FBA for Prime instead.
+- **Weekend orders:** you need weekend shipping for SFP.
+- **Metrics drop:** stop before Account Health suffers.
 
 ::: checklist My SFP decision
 

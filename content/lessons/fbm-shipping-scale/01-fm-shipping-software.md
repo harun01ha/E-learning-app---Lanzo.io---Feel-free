@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to about $50 a month at small volume
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Options include Amazon Buy Shipping in Seller Central, Veeqo (owned by Amazon, free), ShipStation and others. Buy Shipping labels give claims protection on late deliveries. Check current plans. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Options include Amazon Buy Shipping in Seller Central, Veeqo (owned by Amazon, free), ShipStation and others. Buy Shipping labels give claims protection on late deliveries. Check current plans. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Buy Shipping Claims Protection",
@@ -39,35 +39,44 @@ At 5 orders a day, buying labels one by one is fine. At 30, it eats your morning
 
 ## Do it, step by step
 
-::: step 1. List needs
-Write orders per day and channels.
+::: step 1. Write what you need
 
-**You know it worked when** the needs are written.
+1. Channels to connect, labels per day, carriers, rate shopping, batch label printing, packing slips.
+2. Example: Amazon + Shopify, 25 labels a day, USPS and UPS.
+
+**You know it worked when** your needs are written.
 :::
 
-::: step 2. Shortlist
-Find three tools that print labels from your channels.
+::: step 2. Compare two tools
 
-**You know it worked when** three are listed.
+1. For example Veeqo (free, Amazon-owned, supports Buy Shipping protection) and ShipStation (monthly plans).
+2. Check monthly price, carriers, and whether Amazon orders keep Claims Protection.
+
+**You know it worked when** your comparison is filled.
 :::
 
-::: step 3. Start a trial
-Connect your store and print one label.
+::: step 3. Try one for a week
 
-**You know it worked when** a test label prints.
+1. Connect Amazon and ship 10-20 orders through it.
+2. Time each order from print to label.
+
+**You know it worked when** you have time per order.
 :::
 
-::: step 4. Compare cost
-Compare the monthly fee with the time saved.
+::: step 4. Choose and set defaults
 
-**You know it worked when** you pick one.
+1. Pick the faster, cheaper tool.
+2. Set default package sizes and services for your top SKUs.
+
+**You know it worked when** your tool and defaults are set.
 :::
 
 ## If something goes wrong
 
-- **Label wrong:** void it and reprint.
-- **Tool cannot connect:** try the next.
-- **Check carrier rates.**
+- **Claims Protection missing:** use a tool that buys through Amazon Buy Shipping.
+- **Orders not importing:** reconnect the store.
+- **Labels print wrong size:** set 4 x 6 in printer settings.
+- **Too expensive:** stay in Seller Central.
 
 ::: callout tip
 Using labels bought through Amazon's Buy Shipping (directly or through a connected tool) protects your late-delivery metrics when the carrier is late. Check that your tool supports it.

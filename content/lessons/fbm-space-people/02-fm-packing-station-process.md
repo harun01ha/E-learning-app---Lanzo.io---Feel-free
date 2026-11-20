@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Table, shelves, label printer
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Thermal label printers avoid ink costs. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Thermal label printers avoid ink costs. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Aura: Amazon FBM guide (Jul 2026)",
@@ -41,35 +41,44 @@ A good packing station saves seconds per order and prevents wrong items. Seconds
 
 ## Do it, step by step
 
-::: step 1. Set the station
-Put a table, shelf and tools in one spot.
+::: step 1. Set up the station
 
-**You know it worked when** everything is within reach.
+1. Table, scale, label printer, supplies, labelled shelves.
+2. Lay it out in a line: pick > pack > label > out.
+
+**You know it worked when** the station is set up in a line.
 :::
 
-::: step 2. Write the process
-Write the one-page process.
+::: step 2. Write the one-page process
 
-**You know it worked when** it is on one page.
+1. Steps from slip to drop-off, with photos of a correct parcel.
+2. Pin it above the table.
+
+**You know it worked when** the process is pinned.
 :::
 
-::: step 3. Time a shipment
-Time yourself on five orders.
+::: step 3. Time it
 
-**You know it worked when** you know seconds per order.
+1. Pack 10 orders and time each.
+2. Example: 3 minutes per order = 20 orders an hour.
+
+**You know it worked when** your time per order is written.
 :::
 
-::: step 4. Improve
-Remove one wasted movement.
+::: step 4. Improve the slowest step
 
-**You know it worked when** the time falls.
+1. Find the slowest step and fix it (pre-folded boxes, tape gun, pre-cut filler).
+2. Time again.
+
+**You know it worked when** one step is faster.
 :::
 
 ## If something goes wrong
 
-- **Cluttered:** clear it each day.
-- **New helper confused:** show a photo.
-- **Keep the process updated.**
+- **Cluttered table:** keep only today's supplies.
+- **Printer jams:** keep spare labels and clean the head.
+- **Wrong items:** add a check step.
+- **Back pain:** raise the table to waist height.
 
 ::: checklist Station
 

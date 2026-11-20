@@ -3,12 +3,12 @@ slug: fm-own-shopify-store
 title: Your own Shopify store with the same stock
 summary: "Open your own online store using the stock you already ship yourself, so you keep more of each sale and own the customer."
 outcome: "You have a simple Shopify store live with your top products and shipping set up."
-estMinutes: 40
+estMinutes: 45
 difficulty: medium
 estCostText: Shopify plan from about $30 a month
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Shopify pricing and features change; check current plans. Amazon rules forbid sending Amazon buyers to your store. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Shopify pricing and features change; check current plans. Amazon rules forbid sending Amazon buyers to your store. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Shopify: Pricing",
@@ -39,35 +39,44 @@ As an FBM seller you already store and ship your own stock. Adding your own stor
 
 ## Do it, step by step
 
-::: step 1. Choose the plan
-Open shopify.com and compare the plans in dollars per month.
+::: step 1. Set up the store
 
-**You know it worked when** you know the plan you want.
+1. Start a Shopify trial, choose a free theme (for example Dawn), add logo and colours.
+2. Connect your domain in **Settings**, **Domains**.
+
+**You know it worked when** your store opens on your domain.
 :::
 
-::: step 2. Add the product
-Create the product with the same photos and your price.
+::: step 2. Add your top products
 
-**You know it worked when** the product shows in the store.
+1. **Products**, **Add product**: title, description, images, price, SKU same as Amazon.
+2. Set inventory to the same shelf count.
+
+**You know it worked when** top products are listed.
 :::
 
-::: step 3. Link stock
-Pick a sync method or keep one stock number by hand.
+::: step 3. Set up shipping and payments
 
-**You know it worked when** the stock matches.
+1. **Settings**, **Shipping and delivery**: free shipping over a threshold, rates by weight.
+2. **Settings**, **Payments**: Shopify Payments or PayPal.
+
+**You know it worked when** a test checkout works.
 :::
 
-::: step 4. Check shipping
-Set up shipping rates that cover your cost.
+::: step 4. Add policies
 
-**You know it worked when** a test order shows the right cost.
+1. **Settings**, **Policies**: refund, privacy, shipping.
+2. Place a test order and refund it.
+
+**You know it worked when** policies are live and a test order worked.
 :::
 
 ## If something goes wrong
 
-- **Traffic is zero:** a new store needs marketing.
-- **Stock mismatch:** fix it daily.
-- **Amazon rules:** do not include Amazon links in orders.
+- **No visitors:** the store needs your own traffic.
+- **Stock differs from Amazon:** add a sync tool.
+- **Shipping rates wrong:** check weights.
+- **Payments blocked:** complete verification.
 
 ::: callout warning
 Don't use Amazon order data, messages or inserts to send buyers to your store. That breaks Amazon policy.

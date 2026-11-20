@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Targets: on-time delivery 90%+, valid tracking 95%+, late shipment under 4%, pre-fulfilment cancellation under 2.5%, order defect rate under 1% (Amazon account health targets, as summarised by Webbee and GeekSeller, 2026). From 28 Feb 2026 Amazon enforces on-time delivery at listing level, deactivating the listings that pull the rate down most; accounts with consistently low rates can still lose more listings; enforcement uses the rate without promise extensions (GeekSeller; PPC Land). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Targets: on-time delivery 90%+, valid tracking 95%+, late shipment under 4%, pre-fulfilment cancellation under 2.5%, order defect rate under 1% (Amazon account health targets, as summarised by Webbee and GeekSeller, 2026). From 28 Feb 2026 Amazon enforces on-time delivery at listing level, deactivating the listings that pull the rate down most; accounts with consistently low rates can still lose more listings; enforcement uses the rate without promise extensions (GeekSeller; PPC Land). Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "GeekSeller: On-time delivery enforcement from 28 Feb 2026",
@@ -77,35 +77,44 @@ Don't confirm an order as shipped before the parcel really goes. Tracking that s
 
 ## Do it, step by step
 
-::: step 1. Open the dashboard
-In Seller Central open Performance, Account Health.
+::: step 1. Open Account Health
 
-**You know it worked when** you see the five numbers.
+1. **Performance**, **Account Health**, section **Shipping performance**.
+2. Write: late shipment rate, valid tracking rate, pre-fulfilment cancel rate, on-time delivery rate, order defect rate.
+
+**You know it worked when** you have the five numbers in a weekly log.
 :::
 
-::: step 2. Write the numbers
-Copy late shipment rate, cancellation rate, valid tracking rate, on-time delivery and order defect rate into your sheet.
+::: step 2. Compare with the targets
 
-**You know it worked when** all five have a value and a date.
+1. Late shipment under 4%, valid tracking over 95%, cancellations under 2.5%, on-time delivery over 90%, ODR under 1%.
+2. Small sellers: with 40 orders, 2 late = 5%. Mark any number close to the limit.
+
+**You know it worked when** your weakest number is marked.
 :::
 
-::: step 3. Compare with the limits
-Compare each number with the limit shown on the page.
+::: step 3. Fix the weak number
 
-**You know it worked when** each is marked green, orange or red.
+1. Late shipment: ship by cutoff or raise handling time. Tracking: buy every label in Buy Shipping. On-time delivery: choose faster services or longer transit time in the template.
+2. Write one action with a date.
+
+**You know it worked when** one dated action is written.
 :::
 
-::: step 4. Plan a fix
-For any orange or red number write one action.
+::: step 4. Check every Monday
 
-**You know it worked when** each problem has an action and a date.
+1. Add a 5-minute weekly reminder.
+2. Turn on Account Health emails in **Settings**, **Notification Preferences**.
+
+**You know it worked when** the weekly check and notifications are on.
 :::
 
 ## If something goes wrong
 
-- **Number worse than expected:** look at the last 20 orders.
-- **New seller with few orders:** one problem moves a number a lot.
-- **Check weekly.**
+- **A number turns red:** act today and write a short plan; Amazon may ask for one.
+- **On-time delivery low:** your transit time promise is too short.
+- **Tracking invalid:** upload tracking for every order, use Buy Shipping.
+- **Cancellations:** keep stock counts exact so you never sell what you do not have.
 
 ::: checklist My numbers
 

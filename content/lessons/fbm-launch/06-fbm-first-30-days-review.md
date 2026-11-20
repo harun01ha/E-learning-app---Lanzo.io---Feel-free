@@ -3,12 +3,12 @@ slug: fbm-first-30-days-review
 title: "Your first 30 days: review and decide"
 summary: Use your Launch tab, Business Reports and Account Health to review the first month honestly and decide to keep, change or stop.
 outcome: You've reviewed your first 30 days and written a keep, change or stop decision with a reason.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Business Reports (Detail Page Sales and Traffic) shows sessions, units ordered, unit session percentage and Featured Offer percentage; Account Health targets as in the Run your daily operations phase lesson (GeekSeller; Webbee, 2026). Decision table and thresholds are this course's guidelines, using the How Amazon FBM works phase FBM example and stop rule. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Business Reports (Detail Page Sales and Traffic) shows sessions, units ordered, unit session percentage and Featured Offer percentage; Account Health targets as in the Run your daily operations phase lesson (GeekSeller; Webbee, 2026). Decision table and thresholds are this course's guidelines, using the How Amazon FBM works phase FBM example and stop rule. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Webbee: Amazon seller performance metrics in 2026",
@@ -72,34 +72,43 @@ Don't judge only by sales. Twenty sales a week can still lose money once real la
 ## Do it, step by step
 
 ::: step 1. Collect the numbers
-Pull sessions, orders, ad spend, returns and shipping costs for 30 days.
 
-**You know it worked when** all are in your Launch tab.
+1. From your Launch tab and **Reports**: sessions, orders, conversion, ad spend, returns, Featured Offer % for 30 days.
+2. Add total fees from the payments report.
+
+**You know it worked when** all numbers are in one place.
 :::
 
 ::: step 2. Work out real profit
-Subtract every cost from sales.
 
-**You know it worked when** profit is one number.
+1. Sales - Amazon fees - product - shipping labels - packaging - ads - refunds.
+2. Profit per unit = profit / units.
+
+**You know it worked when** real profit per unit is written.
 :::
 
-::: step 3. Answer five questions
-Write the answers to the five questions in the lesson.
+::: step 3. Ask the five questions
 
-**You know it worked when** all five are answered.
+1. Conversion over 5%? ACoS under break-even (32% in the example)? Returns under 5%? Account Health green? Is it worth your time?
+2. Write yes or no for each.
+
+**You know it worked when** five answers are written.
 :::
 
 ::: step 4. Decide
-Choose keep, change or stop using the guidelines.
 
-**You know it worked when** the decision is dated.
+1. Use the guidelines: keep, change (one fix for 2 weeks) or stop.
+2. Write the reason and next steps with dates.
+
+**You know it worked when** your decision is written.
 :::
 
 ## If something goes wrong
 
-- **Numbers incomplete:** estimate and mark it.
-- **Loss:** check price, ads and shipping.
-- **Do not decide on day 10.**
+- **Too little data:** wait 2 more weeks.
+- **Profit negative:** fix ads or price first.
+- **Returns high:** check listing accuracy.
+- **Unsure:** use the guidelines in the lesson.
 
 ::: checklist My 30-day review
 

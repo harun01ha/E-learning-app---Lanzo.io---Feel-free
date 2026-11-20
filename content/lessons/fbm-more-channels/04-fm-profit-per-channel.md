@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Include all channel-specific costs: fees, ads, shipping differences, returns, apps. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Include all channel-specific costs: fees, ads, shipping differences, returns, apps. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: Selling plans and fees",
@@ -38,35 +38,44 @@ Don't forget monthly costs per channel: store plan, apps, tools.
 
 ## Do it, step by step
 
-::: step 1. Build the table
-Make a monthly table with one row per channel.
+::: step 1. Build the monthly table
 
-**You know it worked when** the table exists.
+1. Columns per channel: orders, sales, fees, product cost, shipping, packaging, ads, profit.
+2. Fill last month from each channel's payout report.
+
+**You know it worked when** your table has last month's numbers.
 :::
 
-::: step 2. Fill in sales and costs
-Add sales, fees, shipping and returns per channel.
+::: step 2. Compare profit per order
 
-**You know it worked when** every row is filled.
+1. Profit / orders per channel. Example: Amazon $8.90, Shopify $11.20, eBay $9.40.
+2. Add your time per channel.
+
+**You know it worked when** you know the best channel per order and per hour.
 :::
 
-::: step 3. Calculate profit
-Subtract costs from sales.
+::: step 3. Decide where to focus
 
-**You know it worked when** each row shows profit.
+1. Put more time into the best channel; fix or drop the worst after 3 months.
+2. Write one action.
+
+**You know it worked when** one action is written.
 :::
 
-::: step 4. Decide
-Keep the best channels and review the worst.
+::: step 4. Repeat every month
 
-**You know it worked when** one decision is written.
+1. Add a monthly reminder.
+2. Keep 6 months to see trends.
+
+**You know it worked when** the reminder is set.
 :::
 
 ## If something goes wrong
 
-- **Missing numbers:** use estimates and mark them.
-- **Negative channel:** fix or drop.
-- **Update monthly.**
+- **Costs mixed between channels:** tag labels and ads by channel.
+- **New channel looks bad:** give it 3 months.
+- **Time not counted:** add hours x your hourly value.
+- **Ad costs unclear:** use each channel's ad report.
 
 ::: checklist Profit per channel
 

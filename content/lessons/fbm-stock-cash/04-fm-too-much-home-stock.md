@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Options for slow stock: bundle, discount, sell on another channel, donate, or write off. Check home insurance and lease rules for business stock at home. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Options for slow stock: bundle, discount, sell on another channel, donate, or write off. Check home insurance and lease rules for business stock at home. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Kase: The 2026 guide to Amazon FBM",
@@ -42,34 +42,43 @@ Stock at home feels free, but it isn't. It takes your space, it can be damaged, 
 ## Do it, step by step
 
 ::: step 1. Check the signs
-Walk through the signs in the lesson.
 
-**You know it worked when** you know how many apply.
+1. Stock older than 90-180 days, boxes in the hallway, slow sellers blocking space.
+2. List every product with units and age.
+
+**You know it worked when** your list exists.
 :::
 
-::: step 2. List slow stock
-Find units unsold for 90 days.
+::: step 2. Mark the slow products
 
-**You know it worked when** a list exists.
+1. Sort by age and by days of supply.
+2. Mark the slowest three.
+
+**You know it worked when** the slowest three are marked.
 :::
 
-::: step 3. Clear it
-Discount, bundle or stop reordering.
+::: step 3. Choose an action for each
 
-**You know it worked when** one action per item.
+1. Discount or coupon, bundle with a best seller, sell on another channel, donate.
+2. Write one action per product.
+
+**You know it worked when** actions are written.
 :::
 
-::: step 4. Decide on space
-Decide whether a new space is needed.
+::: step 4. Act this month
 
-**You know it worked when** the decision is written.
+1. Start the first action today.
+2. Track units sold each week.
+
+**You know it worked when** the first action is live.
 :::
 
 ## If something goes wrong
 
-- **Discount loses money:** limit it.
-- **Space is the problem:** compare options.
-- **Stop ordering the slow item.**
+- **Discount does not move it:** bundle it.
+- **Space still full:** rent short-term storage.
+- **Selling at a loss:** often better than holding forever.
+- **Unsure what to clear:** oldest first.
 
 ::: checklist Home stock
 

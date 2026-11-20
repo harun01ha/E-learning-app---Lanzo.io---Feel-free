@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to compare
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "3PL pricing usually includes receiving, storage, pick and pack per order, packaging and shipping (often discounted). Peak surcharges may apply. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "3PL pricing usually includes receiving, storage, pick and pack per order, packaging and shipping (often discounted). Peak surcharges may apply. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Fulfill.com: Peak season surcharges 2026 and what your 3PL passes through",
@@ -49,35 +49,44 @@ Value your own time honestly. If you could earn $25 an hour on growth work, pack
 
 ## Do it, step by step
 
-::: step 1. Calculate home cost
-Add space, helper time and shipping per order.
+::: step 1. Calculate your own cost per order
 
-**You know it worked when** you have one number.
+1. Your time x hourly value + packaging + space.
+2. Example: 5 min at $25 an hour = $2.08 + $0.65 + $0.50 = $3.23.
+
+**You know it worked when** your cost per order is written.
 :::
 
-::: step 2. Get 3PL quote
-Ask for a per-order price.
+::: step 2. Get a 3PL cost per order
 
-**You know it worked when** one quote is saved.
+1. Pick and pack + packaging + storage per order + receiving.
+2. Example: $3.50 per order.
+
+**You know it worked when** 3PL cost per order is written.
 :::
 
-::: step 3. Compare
-Put both numbers side by side.
+::: step 3. Answer the other questions
 
-**You know it worked when** the difference is clear.
+1. Accuracy, speed, growth plans, what you would do with the free time.
+2. Write answers.
+
+**You know it worked when** your answers are written.
 :::
 
 ::: step 4. Decide
-Choose using the other questions in the lesson.
 
-**You know it worked when** the decision is written.
+1. Move when 3PL cost is close to yours and your time is worth more elsewhere.
+2. Write decision and date.
+
+**You know it worked when** your decision is written.
 :::
 
 ## If something goes wrong
 
-- **3PL costs more:** stay home.
-- **Minimums:** negotiate.
-- **Review every six months.**
+- **3PL much more expensive:** stay home for now.
+- **You have no time left:** move anyway.
+- **Minimums too high:** find a smaller 3PL.
+- **Hidden fees:** ask for the full price list.
 
 ::: callout tip
 Moving only your best sellers to a 3PL, and keeping odd or bulky items yourself, is a common first step.

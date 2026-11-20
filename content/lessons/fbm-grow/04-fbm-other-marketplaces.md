@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Walmart: no monthly fee, referral fees mostly 15%; Shopify Basic from $29 a month (yearly) or $39 (monthly), check current prices"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Walmart Marketplace: no setup or monthly fees; referral fees 6 to 15% for most categories, 15% the most common; New-Seller Savings 2026 for sellers going live after 1 Feb 2026 (Aura, Mar 2026; check Walmart's own pages). Shopify plan price as in this platform's Shopify route; confirm on shopify.com/pricing. Amazon competitive pricing affects the Featured Offer (PPC Land, Jul 2026). US and EU examples only. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Walmart Marketplace: no setup or monthly fees; referral fees 6 to 15% for most categories, 15% the most common; New-Seller Savings 2026 for sellers going live after 1 Feb 2026 (Aura, Mar 2026; check Walmart's own pages). Shopify plan price as in this platform's Shopify route; confirm on shopify.com/pricing. Amazon competitive pricing affects the Featured Offer (PPC Land, Jul 2026). US and EU examples only. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Aura: Walmart seller fees breakdown",
@@ -68,35 +68,44 @@ Don't list all your stock on two channels with no sync. One oversold order means
 
 ## Do it, step by step
 
-::: step 1. Choose one channel
-Pick Walmart Marketplace or eBay, not both at first.
+::: step 1. Compare Walmart and eBay
 
-**You know it worked when** one channel is written.
+1. Walmart Marketplace: apply in Walmart Seller Center; referral fees often about 15%. eBay: open selling, final value fee for most categories around 13-15%.
+2. Write fees for your category and the shipping and return rules.
+
+**You know it worked when** your comparison is written.
 :::
 
-::: step 2. Check the application
-Read the requirements on its seller page.
+::: step 2. Calculate profit on each
 
-**You know it worked when** you know what documents it asks.
+1. Price - fee - product - shipping - packaging.
+2. Example: $24.99 - $3.75 - $6.00 - $4.50 - $0.65 = $10.09.
+
+**You know it worked when** profit per order on each channel is written.
 :::
 
-::: step 3. Sync stock
-Choose a method to keep stock in sync with Amazon.
+::: step 3. Plan stock sync before listing
 
-**You know it worked when** the method is written.
+1. Choose a sync tool (next lesson) so a sale on one channel updates the others.
+2. Keep a buffer of 2-3 units.
+
+**You know it worked when** your sync plan is written.
 :::
 
-::: step 4. List one product
-List one product with the price check in the lesson.
+::: step 4. Protect your Amazon price
 
-**You know it worked when** the listing is live or in review.
+1. Keep prices similar on every channel; a much lower price elsewhere can make Amazon hide your Featured Offer.
+2. Write your price rule, for example 'never more than 5% below Amazon'.
+
+**You know it worked when** your price rule is written.
 :::
 
 ## If something goes wrong
 
-- **Application declined:** read the reason and reapply.
-- **Overselling:** set a safety buffer of stock.
-- **Prices differ:** check Amazon pricing rules.
+- **Walmart application refused:** build more sales history and apply again.
+- **Overselling:** turn on sync before listing.
+- **Fees eat profit:** price slightly higher on that channel.
+- **Too much work:** start with one extra channel.
 
 ::: checklist My second channel
 

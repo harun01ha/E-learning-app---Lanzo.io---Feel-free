@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "FBA fees apply to stock you send to Amazon (see the FBA route)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "A seller can list the same product with both an FBA and a seller-fulfilled offer under different SKUs; FBA brings the Prime badge and Vine eligibility (SellerSprite FBA vs FBM 2026; SellerSprite Vine 2026). FBA fees, capacity limits and low-inventory fee covered in the FBA route. Split rules are this course's guidelines. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "A seller can list the same product with both an FBA and a seller-fulfilled offer under different SKUs; FBA brings the Prime badge and Vine eligibility (SellerSprite FBA vs FBM 2026; SellerSprite Vine 2026). FBA fees, capacity limits and low-inventory fee covered in the FBA route. Split rules are this course's guidelines. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon FBA vs FBM in 2026",
@@ -66,35 +66,44 @@ Don't keep the same price on the FBA offer if your sheet says it costs more. Eac
 
 ## Do it, step by step
 
-::: step 1. List your products
-Write each product with its sales and size.
+::: step 1. Understand two offers on one listing
 
-**You know it worked when** the list is in your sheet.
+1. One ASIN can have an FBM offer and an FBA offer with different SKUs (for example SB8-FBM and SB8-FBA).
+2. Usually the FBA offer wins the Featured Offer because of Prime.
+
+**You know it worked when** you can explain how both offers show.
 :::
 
-::: step 2. Pick the pattern
-Choose one of the three ways to combine FBA and FBM.
+::: step 2. Mark which products suit which
 
-**You know it worked when** the choice is written.
+1. FBA: small, light, fast sellers. FBM: bulky, slow, fragile or personalised items.
+2. Mark each product F (FBA), M (FBM) or both.
+
+**You know it worked when** every product is marked.
 :::
 
-::: step 3. Add an FBA offer
-In Seller Central open Inventory, Manage All Inventory and convert a product to FBA or add it.
+::: step 3. Choose your combination
 
-**You know it worked when** the product shows two fulfilment options.
+1. Common ways: FBA main with FBM backup for stock-outs; FBM main with FBA for Prime on best sellers; FBA for peak only.
+2. Write your choice and why.
+
+**You know it worked when** your choice is written.
 :::
 
-::: step 4. Watch the numbers
-After a month compare profit per unit for each channel.
+::: step 4. Plan the stock split and create the SKU
 
-**You know it worked when** you have two figures.
+1. Example: 70% to FBA, 30% at home as backup.
+2. In **Manage All Inventory**, on the listing, **Add another offer** (or **Add a product** with the same ASIN) and choose FBA.
+
+**You know it worked when** the FBA SKU exists and the split is planned.
 :::
 
 ## If something goes wrong
 
-- **Prices clash:** keep one price.
-- **FBA fees too high:** stay with FBM for that product.
-- **Stock split mistakes:** count both places.
+- **FBA stock runs out:** the FBM offer keeps selling.
+- **SKUs confused:** use clear suffixes.
+- **Fees unclear:** use the Revenue Calculator.
+- **FBM offer never sells:** that is normal; it is your backup.
 
 ::: checklist My FBA and FBM mix
 

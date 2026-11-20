@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to plan (the new product needs its own start budget)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Readiness checks, product types and cash plan are this course's guidelines, matching the FBA route's second-product lesson. Variation rules (same product differing only by size, colour or count) and the ban on adding unrelated products as variations follow Amazon's variation and review policies as summarised in the FBA route. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Readiness checks, product types and cash plan are this course's guidelines, matching the FBA route's second-product lesson. Variation rules (same product differing only by size, colour or count) and the ban on adding unrelated products as variations follow Amazon's variation and review policies as summarised in the FBA route. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Product reviews policy",
@@ -72,35 +72,44 @@ Don't fund product 2 with product 1's reorder money. If product 1 runs out, you 
 
 ## Do it, step by step
 
-::: step 1. Check readiness
-Answer the readiness questions in the lesson.
+::: step 1. Check if you are ready
 
-**You know it worked when** all answers are yes or have a plan.
+1. Product 1 profitable 3 months, daily routine smooth, Account Health green, cash and shelf space for a second product.
+2. Write yes or not yet.
+
+**You know it worked when** your readiness is written.
 :::
 
-::: step 2. Pick for the same buyers
-List 5 ideas that suit your current customers and FBM.
+::: step 2. Pick ideas for the same buyers
 
-**You know it worked when** five ideas are listed.
+1. Use your reviews and **Frequently bought together** on your listing.
+2. For FBM, prefer small, light, non-fragile items that ship in your current mailers.
+
+**You know it worked when** three ideas are listed.
 :::
 
-::: step 3. Check the winner
-Run the same product checks you used the first time.
+::: step 3. Check them like the first product
 
-**You know it worked when** one idea passes.
+1. Competition, supplier, safety rules, profit with your real label and packaging costs.
+2. Choose the best one.
+
+**You know it worked when** one idea passes all checks.
 :::
 
 ::: step 4. Plan cash and space
-Work out cash needed and shelf space.
 
-**You know it worked when** both numbers are written.
+1. Cash: product 1 reorder + product 2 first order + launch ads.
+2. Space: measure shelf room for both. Example: 320 + 300 units = 2 shelves.
+
+**You know it worked when** your cash and space plan is written.
 :::
 
 ## If something goes wrong
 
-- **Cash too tight:** wait.
-- **No product passes:** keep researching.
-- **Do not launch two at once.**
+- **No space:** consider a 3PL first.
+- **Cash short:** order a smaller first batch.
+- **Heavy product:** check label cost before ordering.
+- **Ideas weak:** read competitor 3-star reviews.
 
 ::: checklist My second product
 

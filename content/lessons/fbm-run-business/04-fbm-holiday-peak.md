@@ -3,12 +3,12 @@ slug: fbm-holiday-peak
 title: "Getting through the holiday peak"
 summary: Plan stock, shipping costs, cutoffs and returns for October to January, when orders, carrier surcharges and delivery delays all rise.
 outcome: You have a peak plan with stock, label budget, last shipping dates and a returns plan for January.
-estMinutes: 35
+estMinutes: 40
 difficulty: medium
 estCostText: "Free (labels cost more in peak season)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "2026 peak surcharges: USPS Ground Advantage commercial increases built into rates from 4 Oct 2026 to 17 Jan 2027 (for example +$0.40 to +$0.55 for 0 to 3 lb); UPS residential demand charge $0.50 to $0.75 from 25 Oct; FedEx $0.50 to $0.80 from 26 Oct (EasyPost, 2026). Amazon holiday returns: items bought 1 Nov to 31 Dec returnable until 31 Jan, applies to seller-fulfilled orders, now every year (Value Added Resource, 2026). Planning steps and timings are this course's guidelines. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "2026 peak surcharges: USPS Ground Advantage commercial increases built into rates from 4 Oct 2026 to 17 Jan 2027 (for example +$0.40 to +$0.55 for 0 to 3 lb); UPS residential demand charge $0.50 to $0.75 from 25 Oct; FedEx $0.50 to $0.80 from 26 Oct (EasyPost, 2026). Amazon holiday returns: items bought 1 Nov to 31 Dec returnable until 31 Jan, applies to seller-fulfilled orders, now every year (Value Added Resource, 2026). Planning steps and timings are this course's guidelines. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "EasyPost: Peak season surcharges 2026",
@@ -71,35 +71,44 @@ Don't run out of stock on 10 December. Restocking in time for Christmas is almos
 
 ## Do it, step by step
 
-::: step 1. Forecast peak
-Estimate peak orders from last year or your growth.
+::: step 1. Plan peak stock
 
-**You know it worked when** a number is written.
+1. Forecast November-December at 1.5-2x normal sales from last year or your trend.
+2. Order so stock is home by mid-October.
+
+**You know it worked when** your peak stock order is placed.
 :::
 
-::: step 2. Stock up
-Order stock early enough to arrive before the peak.
+::: step 2. Budget labels and supplies
 
-**You know it worked when** a purchase date is in your calendar.
+1. Add carrier peak surcharges (the lesson shows about $0.40-0.80 per parcel) to your profit sheet.
+2. Buy boxes, mailers, tape and labels for 2 months.
+
+**You know it worked when** budget and supplies are ready.
 :::
 
-::: step 3. Plan helpers and carrier cut-offs
-Write who helps and the carrier last-ship dates.
+::: step 3. Write last shipping dates
 
-**You know it worked when** dates are written.
+1. Check USPS, UPS and FedEx holiday dates; set handling time and a 'last order date' in your calendar.
+2. Plan December weekends.
+
+**You know it worked when** dates are in your calendar.
 :::
 
-::: step 4. Update handling times
-Set realistic handling times before peak.
+::: step 4. Plan January returns
 
-**You know it worked when** the setting is saved.
+1. Holiday returns run into January.
+2. Book time and space for returns in January.
+
+**You know it worked when** your returns plan is written.
 :::
 
 ## If something goes wrong
 
-- **Stock arrives late:** reduce promotions.
-- **Orders overwhelm you:** pause listings to protect metrics.
-- **Rest after peak.**
+- **Stock runs out in December:** raise price slightly to slow sales.
+- **Too many orders:** get a helper for 2 weeks.
+- **Carrier delays:** add 1-2 transit days.
+- **Returns pile up:** process twice a week.
 
 ::: checklist My peak plan
 

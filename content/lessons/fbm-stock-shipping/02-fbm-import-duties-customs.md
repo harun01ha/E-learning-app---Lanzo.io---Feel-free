@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: "Free to check; a customs broker charges per entry"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Same facts as the FBA route's customs lesson, checked 2026-11-06: IEEPA tariffs struck down 20 Feb 2026 (Ropes & Gray); temporary Section 122 tariff ran Mar to 24 Jul 2026; Section 301 tariffs on many Chinese goods remain (TariffTax tracker); de minimis duty-free entry suspended for all countries from 29 Aug 2025; ISF for ocean shipments (CBP); CPSC eFiling from 8 Jul 2026. Couriers usually act as customs broker for express shipments. General information, not legal advice; students must confirm with HTS and a licensed customs broker.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Same facts as the FBA route's customs lesson, checked 2026-11-06: IEEPA tariffs struck down 20 Feb 2026 (Ropes & Gray); temporary Section 122 tariff ran Mar to 24 Jul 2026; Section 301 tariffs on many Chinese goods remain (TariffTax tracker); de minimis duty-free entry suspended for all countries from 29 Aug 2025; ISF for ocean shipments (CBP); CPSC eFiling from 8 Jul 2026. Couriers usually act as customs broker for express shipments. General information, not legal advice; students must confirm with HTS and a licensed customs broker. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "USITC: Harmonized Tariff Schedule search",
@@ -85,34 +85,43 @@ Since **29 August 2025**, even low-value parcels pay duty, so splitting stock in
 ## Do it, step by step
 
 ::: step 1. Find your HTS code
-Search your product in the US tariff schedule at hts.usitc.gov.
 
-**You know it worked when** a code is written.
+1. Search hts.usitc.gov with plain words and write the 10-digit code and general duty rate.
+2. Example: silicone kitchen articles.
+
+**You know it worked when** you have a likely HTS code.
 :::
 
-::: step 2. Check the duty layers
-Note the current rates for your code and origin.
+::: step 2. Add the duty layers
 
-**You know it worked when** the rates are in your sheet.
+1. Base duty + the extra layers in the lesson table for late 2026.
+2. Example: unit value $2.80 x 400 = $1,120; at 25% + 5% + 10% layers = $448 total, $1.12 per unit.
+
+**You know it worked when** you have duty per unit.
 :::
 
-::: step 3. Update landed cost
-Add duty to your cost per unit.
+::: step 3. Update your landed cost
 
-**You know it worked when** profit is recalculated.
+1. Add duty per unit to the profit sheet next to product, freight and fees.
+2. Recheck profit per unit.
+
+**You know it worked when** your profit sheet includes duties.
 :::
 
-::: step 4. Prepare the paperwork
-Ask your broker or carrier what documents are needed.
+::: step 4. Settle who does the paperwork
 
-**You know it worked when** a checklist exists.
+1. Ask the forwarder's customs broker to file the entry, provide a bond (single-entry or yearly) and, for sea, file the ISF.
+2. Get the confirmation in writing.
+
+**You know it worked when** you know who files each document.
 :::
 
 ## If something goes wrong
 
-- **Rates change:** check before each order.
-- **Unsure about the code:** ask a customs broker.
-- **This is not legal or tax advice.**
+- **Rate higher than expected:** check profit before ordering.
+- **HTS unclear:** ask the broker to confirm.
+- **No bond:** goods cannot clear; buy one through the broker.
+- **Rates change:** check before every order.
 
 ::: checklist My customs check
 

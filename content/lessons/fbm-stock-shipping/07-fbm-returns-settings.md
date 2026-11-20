@@ -3,12 +3,12 @@ slug: fbm-returns-settings
 title: "Returns settings: address, prepaid labels and the December 2026 change"
 summary: Set your return address and return rules before your first order, know who pays for return shipping, and prepare for Amazon's prepaid label rule from 18 December 2026.
 outcome: Your return address and return settings are set, and you know your deadlines for return requests and refunds.
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: "Free to set up; return labels are paid per return"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon's seller-fulfilled returns guidance (sell.amazon.com blog, Apr 2025): returns within 30 days of estimated delivery, US requests covered by the policy auto-authorised, others need a reply within 24 hours, US sellers auto-enrolled in prepaid returns via Buy Shipping, exemptions possible for some SKUs, returnless refund rules, restocking fees allowed for damaged, materially different or out-of-policy returns, buyer pays for change-of-mind returns and seller for defects or errors. Refund within four calendar days of receiving a return from 26 Jan 2026, or Amazon may refund automatically (Amazon Seller Forums). From 18 Dec 2026: prepaid label or full refund within seven calendar days of a US return request, through Manage seller-fulfilled returns; heavy and bulky items temporarily excluded (PPC Land, reporting Amazon's email). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Amazon's seller-fulfilled returns guidance (sell.amazon.com blog, Apr 2025): returns within 30 days of estimated delivery, US requests covered by the policy auto-authorised, others need a reply within 24 hours, US sellers auto-enrolled in prepaid returns via Buy Shipping, exemptions possible for some SKUs, returnless refund rules, restocking fees allowed for damaged, materially different or out-of-policy returns, buyer pays for change-of-mind returns and seller for defects or errors. Refund within four calendar days of receiving a return from 26 Jan 2026, or Amazon may refund automatically (Amazon Seller Forums). From 18 Dec 2026: prepaid label or full refund within seven calendar days of a US return request, through Manage seller-fulfilled returns; heavy and bulky items temporarily excluded (PPC Land, reporting Amazon's email). Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: How to manage customer returns for seller-fulfilled orders",
@@ -72,35 +72,44 @@ Don't refund a buyer before the item comes back unless you mean to. And don't wa
 
 ## Do it, step by step
 
-::: step 1. Open Return settings
-In Seller Central open Settings, Returns settings.
+::: step 1. Set your return address
 
-**You know it worked when** the page opens.
+1. Go to **Settings**, **Return Settings**, **Return address** and add your address.
+2. Check it is complete.
+
+**You know it worked when** your return address is saved.
 :::
 
-::: step 2. Set the address
-Enter your return address.
+::: step 2. Choose return settings
 
-**You know it worked when** the address is saved.
+1. Turn on prepaid return labels where required, and set auto-authorisation for returns within policy.
+2. Read the December 2026 change in the lesson.
+
+**You know it worked when** settings are saved.
 :::
 
-::: step 3. Choose prepaid labels
-Select prepaid labels if you offer free returns.
+::: step 3. Write your deadlines
 
-**You know it worked when** your choice is saved.
+1. Refund within 2 business days after the return arrives (or as Amazon requires).
+2. Write them on your returns sheet.
+
+**You know it worked when** deadlines are written.
 :::
 
-::: step 4. Note the date change
-Write the change from 18 December 2026 in your calendar.
+::: step 4. Test the flow
 
-**You know it worked when** the date is in your calendar.
+1. Read a sample return request in **Orders**, **Manage Returns**.
+2. Know where to authorise and refund.
+
+**You know it worked when** you know the return screens.
 :::
 
 ## If something goes wrong
 
-- **Address wrong:** edit it.
-- **Rules change:** check the Seller Central notice.
-- **Check yearly.**
+- **Return address wrong:** update it now.
+- **Refund late:** check returns daily.
+- **Buyer sends wrong item:** file SAFE-T.
+- **Label costs high:** check the return reason rules.
 
 ::: checklist My returns setup
 

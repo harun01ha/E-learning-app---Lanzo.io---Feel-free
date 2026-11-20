@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: "The cost of one label"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Test parcel and go-live checklist are this course's guidelines. Quantity for FBM offers is set by the seller in Seller Central inventory. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Test parcel and go-live checklist are this course's guidelines. Quantity for FBM offers is set by the seller in Seller Central inventory. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Aura: Amazon FBM guide (Jul 2026)",
@@ -44,35 +44,44 @@ Your listing already exists (the "Seller account and listing" phase) with a quan
 
 ## Do it, step by step
 
-::: step 1. Send the test parcel
-Ship a packed parcel to yourself or a friend.
+::: step 1. Send a test parcel
 
-**You know it worked when** it arrives.
+1. Pack one unit with your written steps and buy a label to a friend's address with your default service.
+2. Write the ship date, delivery date and the condition when it arrives (ask for a photo).
+
+**You know it worked when** the parcel arrived undamaged within the promised time.
 :::
 
-::: step 2. Check condition and time
-Check damage and delivery date.
+::: step 2. Switch the listing on
 
-**You know it worked when** both are fine.
+1. **Inventory**, **Manage All Inventory**, set quantity to your real counted stock and save.
+2. Check the live page shows 'In stock' and the expected delivery date.
+
+**You know it worked when** the listing is live with the right quantity.
 :::
 
-::: step 3. Switch the listing on
-In Inventory, Manage All Inventory set the quantity and save.
+::: step 3. Get ready for the first order
 
-**You know it worked when** the listing shows Active.
+1. Packing table stocked, label printer loaded, cutoff time set.
+2. In the Amazon Seller app turn on order notifications.
+
+**You know it worked when** you get a notification test or see the setting on.
 :::
 
-::: step 4. Check before the first order
-Review messages, packing supplies and ship-by date.
+::: step 4. Write your go-live note
 
-**You know it worked when** the checklist is ticked.
+1. Date live, quantity, handling time, default carrier.
+2. Save it in your Launch tab.
+
+**You know it worked when** your note is saved.
 :::
 
 ## If something goes wrong
 
-- **Parcel damaged:** improve packaging.
-- **Listing not live:** check for errors.
-- **Start with small stock.**
+- **Parcel damaged:** improve packing and test again.
+- **Parcel late:** add a day to transit time in your template.
+- **Listing inactive:** check the alert on the listing.
+- **Quantity wrong:** fix it now to avoid cancellations.
 
 ::: checklist Go-live check
 

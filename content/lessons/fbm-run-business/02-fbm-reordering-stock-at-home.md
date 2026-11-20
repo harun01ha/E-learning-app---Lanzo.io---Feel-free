@@ -3,12 +3,12 @@ slug: fbm-reordering-stock-at-home
 title: "Reordering when the stock is in your home"
 summary: Count your stock, work out your reorder point and quantity, and fit the next order into your space and your cash.
 outcome: You have a reorder point, a reorder quantity that fits your space and cash, and a date in your calendar.
-estMinutes: 35
+estMinutes: 40
 difficulty: medium
 estCostText: Free (the reorder itself is your next stock purchase)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Reorder point formula is standard stock-control practice; lead times and safety stock are this course's example figures and guidelines. Amazon quantity is set by the seller for seller-fulfilled offers (Inventory > Manage All Inventory). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Reorder point formula is standard stock-control practice; lead times and safety stock are this course's example figures and guidelines. Amazon quantity is set by the seller for seller-fulfilled offers (Inventory > Manage All Inventory). Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Kase: Guide to Amazon FBM",
@@ -71,35 +71,44 @@ Don't reorder the same quantity "because it worked last time". Use your real dai
 
 ## Do it, step by step
 
-::: step 1. Count stock
-Count the units on your shelf and enter the number.
+::: step 1. Keep the count right
 
-**You know it worked when** the sheet matches the shelf.
+1. Every Friday count your top SKUs and compare with **Manage All Inventory**.
+2. Fix any difference in Seller Central the same day.
+
+**You know it worked when** shelf count and Seller Central match.
 :::
 
-::: step 2. Find your reorder point
-Calculate daily sales times lead time plus a buffer.
+::: step 2. Calculate your reorder point
 
-**You know it worked when** you have a number.
+1. Daily sales x lead time + safety stock.
+2. Example from the lesson: 4 a day x 65 days = 260 + 3 weeks safety (84) = 344 units.
+
+**You know it worked when** your reorder point is written.
 :::
 
-::: step 3. Decide how much
-Calculate the order size from the reorder quantity and cash.
+::: step 3. Choose how much to order
 
-**You know it worked when** a quantity is written.
+1. Enough for 60-90 days, limited by your space and cash.
+2. Example: 4 a day x 80 days = 320 units; check you have shelf room for 320 and cash for the deposit.
+
+**You know it worked when** your order quantity fits space and cash.
 :::
 
-::: step 4. Plan for a stock-out
-If you will run out, set a longer handling time or pause.
+::: step 4. Plan if you will run out anyway
 
-**You know it worked when** the plan is written.
+1. Raise price slightly or pause ads to slow sales; ship part of the order by air.
+2. Put the reorder date in your calendar.
+
+**You know it worked when** your reorder date and backup plan are written.
 :::
 
 ## If something goes wrong
 
-- **Supplier is late:** warn buyers with a longer handling time.
-- **Cash short:** order less.
-- **Count weekly.**
+- **Sold out early:** add a week of safety stock.
+- **No room for the order:** split into two shipments.
+- **Cash short:** order less, more often.
+- **Count drifts:** confirm orders only after packing.
 
 ::: checklist My reorder plan
 

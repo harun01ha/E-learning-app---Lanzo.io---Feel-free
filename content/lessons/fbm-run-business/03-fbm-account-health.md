@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Account Health Rating 0 to 1,000: 200+ healthy (new sellers start at 200), 100 to 199 at risk, below 100 can lead to deactivation; points lost for policy violations and restored when resolved (SellerSprite AHR guide 2026; Amazon AHR FAQ). Handling time accuracy from 29 Jun 2026 (ChannelMax); on-time delivery listing-level from 28 Feb 2026 (GeekSeller); prepaid return label or refund within 7 days from 18 Dec 2026 (PPC Land). Plan of action structure is common practice. General information, not legal advice. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Account Health Rating 0 to 1,000: 200+ healthy (new sellers start at 200), 100 to 199 at risk, below 100 can lead to deactivation; points lost for policy violations and restored when resolved (SellerSprite AHR guide 2026; Amazon AHR FAQ). Handling time accuracy from 29 Jun 2026 (ChannelMax); on-time delivery listing-level from 28 Feb 2026 (GeekSeller); prepaid return label or refund within 7 days from 18 Dec 2026 (PPC Land). Plan of action structure is common practice. General information, not legal advice. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Central: Account Health Rating FAQ",
@@ -85,35 +85,44 @@ Don't open a second Amazon seller account if your first one has problems. Amazon
 
 ## Do it, step by step
 
-::: step 1. Open Account Health
-In Seller Central open Performance, Account Health.
+::: step 1. Read your Account Health Rating weekly
 
-**You know it worked when** your rating shows.
+1. **Performance**, **Account Health**: write the rating (aim 'Healthy') and any open item.
+2. Do it every Monday.
+
+**You know it worked when** your rating is logged weekly.
 :::
 
-::: step 2. Read each warning
-Open each warning and note the cause and deadline.
+::: step 2. Know the rules that catch FBM sellers
 
-**You know it worked when** each has a note.
+1. Late shipment rate, valid tracking rate, cancellations, on-time delivery, A-to-z claims, listing policy issues.
+2. Write your target next to each (for example late shipment under 4%).
+
+**You know it worked when** targets are written.
 :::
 
-::: step 3. Fix and reply
-Fix the cause and submit a short factual reply with proof.
+::: step 3. Prepare your warning response
 
-**You know it worked when** the reply shows as submitted.
+1. Template: root cause, actions already taken, steps to prevent again, with dates.
+2. Keep proof (tracking, invoices, photos) in a folder.
+
+**You know it worked when** your template is saved.
 :::
 
-::: step 4. Set a weekly check
-Add a weekly calendar event.
+::: step 4. Turn on alerts
 
-**You know it worked when** it repeats.
+1. **Settings**, **Notification Preferences**, Account Health to email and phone.
+2. Check daily.
+
+**You know it worked when** alerts are on.
 :::
 
 ## If something goes wrong
 
-- **No reply from Amazon:** wait, then resubmit once.
-- **Serious suspension:** write a plan of action.
-- **Keep proof.**
+- **Warning arrives:** answer calmly before the deadline.
+- **Rating drops:** fix the newest item first.
+- **Listing removed:** fix and appeal from Account Health.
+- **Unsure about a policy:** search Seller Central help.
 
 ::: checklist My account health routine
 

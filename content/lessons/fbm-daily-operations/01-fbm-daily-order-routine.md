@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Routine, timings and cutoff are this course's guidelines. Buyer messages within 24 hours including weekends (Aura, Jul 2026; Feedvisor, Apr 2026). Listing status can be set to inactive (vacation) in Seller Central account settings; handling time can also be raised in advance for planned breaks. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Routine, timings and cutoff are this course's guidelines. Buyer messages within 24 hours including weekends (Aura, Jul 2026; Feedvisor, Apr 2026). Listing status can be set to inactive (vacation) in Seller Central account settings; handling time can also be raised in advance for planned breaks. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Aura: Amazon FBM guide (Jul 2026)",
@@ -65,35 +65,46 @@ Don't "catch up tomorrow" on orders. A day late becomes a late shipment, and tha
 
 ## Do it, step by step
 
-::: step 1. Open new orders
-In Seller Central open Orders, Manage Orders and filter to Unshipped.
+::: step 1. Write the daily routine
 
-**You know it worked when** you see the list of orders to ship.
+1. Morning (10 min): open the Amazon Seller app or **Orders**, **Manage Orders**, tab **Unshipped**, and note the orders and their **Ship by** dates.
+2. Afternoon (30-60 min): pick, pack, buy labels in Buy Shipping, confirm. Evening (10 min): answer **Messages**.
+3. Print it on one page and stick it above your packing table.
+
+**You know it worked when** the routine is on the wall with times.
 :::
 
-::: step 2. Print and pack
-Print the packing slips and pack each order using your station.
+::: step 2. Set your cutoff time
 
-**You know it worked when** each parcel has a label and a slip.
+1. Pick a time that leaves you enough time to pack and drop off: for example orders before 14:00 ship today.
+2. Match it with your handling time in **Settings**, **Shipping Settings** (1 day if you ship every weekday).
+
+**You know it worked when** your cutoff and handling time agree.
 :::
 
-::: step 3. Confirm shipment
-Click Confirm shipment and enter carrier and tracking, or use Buy Shipping.
+::: step 3. Plan weekends and holidays
 
-**You know it worked when** the order moves out of Unshipped.
+1. In **Settings**, **Shipping Settings**, **General shipping settings**, set your operating days (for example Monday-Friday).
+2. Before a public holiday, check the carrier's pickup days and add a day of handling if needed.
+
+**You know it worked when** your operating days are saved.
 :::
 
-::: step 4. Answer messages
-Open Messages and reply to every buyer message.
+::: step 4. Plan for days you cannot ship
 
-**You know it worked when** your inbox has nothing older than 24 hours.
+1. Short break (1-2 days): raise handling time to 3 days one day before.
+2. Longer: **Settings**, **Account Info**, **Going on a vacation?**, set listings to Inactive. Turn them back on when you return.
+3. Name a helper who can pack if you are ill.
+
+**You know it worked when** your backup plan is written with a named helper.
 :::
 
 ## If something goes wrong
 
-- **Order cannot ship today:** message the buyer and update handling time.
-- **Tracking missing:** add it before the ship-by date.
-- **Holiday:** plan the days before.
+- **Missed a cutoff:** ship first thing next morning and confirm with tracking before the Ship by date.
+- **Away suddenly:** set listings to Inactive in Vacation settings.
+- **Too many orders for one afternoon:** batch pack by SKU.
+- **Messages answered late:** turn on push notifications in the Seller app.
 
 ::: checklist My routine
 

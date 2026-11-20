@@ -3,12 +3,12 @@ slug: fm-featured-offer-at-scale
 title: Featured Offer at scale
 summary: "Keep winning the Featured Offer (Buy Box) as an FBM seller across all your products, with fast shipping, fair prices and strong metrics."
 outcome: "You know your Featured Offer percentage per product and have fixed the weakest one."
-estMinutes: 40
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Amazon removed the old eligibility gate in July 2026; selection weighs price, delivery speed, and seller performance. Check current Featured Offer guidance. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Amazon removed the old eligibility gate in July 2026; selection weighs price, delivery speed, and seller performance. Check current Featured Offer guidance. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "PPC Land: Featured Offer changes from July 2026",
@@ -41,35 +41,44 @@ Business Reports show **Featured Offer percentage** per product. Below 90% on a 
 
 ## Do it, step by step
 
-::: step 1. Open Business Reports
-In Seller Central open Reports, Business Reports, Detail Page Sales and Traffic by Child Item.
+::: step 1. List Featured Offer % per product
 
-**You know it worked when** the report shows your products.
+1. **Reports**, **Business Reports**, **Detail Page Sales and Traffic by Child Item**, last 30 days.
+2. Copy the **Featured Offer (Buy Box) Percentage** for every SKU into a sheet and sort low to high.
+
+**You know it worked when** every product has a % in your sheet.
 :::
 
-::: step 2. Sort by Featured Offer %
-Sort the column from lowest to highest.
+::: step 2. Find why the weakest loses
 
-**You know it worked when** your weakest products are on top.
+1. Open the listing, click **See all buying options**: compare price plus shipping and delivery date with other offers.
+2. Check your own numbers: handling time, stock level, late shipment rate in Account Health.
+
+**You know it worked when** you wrote one likely cause for the weakest product.
 :::
 
-::: step 3. Find the cause
-For each weak product check price against rivals, delivery date, stock and account health.
+::: step 3. Fix one thing
 
-**You know it worked when** each weak product has a written cause.
+1. Example fixes: cut handling time from 2 to 1 day, match a lower total price if profit allows, restock before 0.
+2. Change only one thing and write the date.
+
+**You know it worked when** one fix is live and dated.
 :::
 
-::: step 4. Fix the weakest product
-Change the one cause, for example the price or the handling time.
+::: step 4. Check again in a week
 
-**You know it worked when** the change is dated in your notes.
+1. Every Monday update the % for all products.
+2. Aim for 90%+ on your own brand listings.
+
+**You know it worked when** your weekly check is in the calendar.
 :::
 
 ## If something goes wrong
 
-- **Column missing:** check you are on the child item view.
-- **Percentage stays low:** compare your delivery date with the winner.
-- **Do not cut price below your break-even.**
+- **Another seller always wins:** check if they are authorised; report counterfeits with Brand Registry.
+- **Delivery date too long:** shorten handling or transit time.
+- **You lost it after a stock-out:** it returns once you are back in stock with good metrics.
+- **Account Health issue:** fix that first.
 
 ::: callout tip
 Faster shipping templates for your best sellers can help more than a lower price.

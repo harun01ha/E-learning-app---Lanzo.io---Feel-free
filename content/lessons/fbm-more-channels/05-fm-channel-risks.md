@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Marketplaces can suspend accounts or hold funds. Some marketplaces review sellers' other channels for pricing. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Marketplaces can suspend accounts or hold funds. Some marketplaces review sellers' other channels for pricing. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Central: Account Health Rating FAQ",
@@ -40,34 +40,43 @@ Selling on several channels is safer than one, but each channel brings its own r
 ## Do it, step by step
 
 ::: step 1. List the risks
-Write the common risks, such as overselling and account problems.
 
-**You know it worked when** a list exists.
+1. Account suspension, fee increase, policy change, listing removal, payout hold.
+2. Mark the one that would hurt most for your biggest channel.
+
+**You know it worked when** your risk list is marked.
 :::
 
-::: step 2. Rate each
-Give each a likelihood and a cost.
+::: step 2. Write your 'what if' plan
 
-**You know it worked when** each has a rating.
+1. If your biggest channel stopped tomorrow: which channel takes over, how much stock to move, how to tell customers (email list, social).
+2. Write steps for week 1.
+
+**You know it worked when** your week-1 plan is written.
 :::
 
-::: step 3. Write what if plans
-For each top risk write what you will do.
+::: step 3. Reduce dependency
 
-**You know it worked when** a plan exists for each.
+1. Goal: no channel above 90% of sales this year, then 70%.
+2. Write one action, for example 'grow email list to 300 by June'.
+
+**You know it worked when** your target and action are written.
 :::
 
-::: step 4. Save and review
-Save in your notes and review every quarter.
+::: step 4. Review yearly
 
-**You know it worked when** a review date is in your calendar.
+1. Update the plan every January.
+2. Calendar reminder.
+
+**You know it worked when** the reminder is set.
 :::
 
 ## If something goes wrong
 
-- **Too many risks:** focus on the top three.
-- **Problem happens:** follow the plan.
-- **Keep the plan short.**
+- **All sales from one channel:** grow a second slowly.
+- **No customer contacts:** start an email list on your own store.
+- **Plan feels vague:** write what you would do on day 1.
+- **Account Health weak:** fix it first.
 
 ::: checklist Channel risk
 

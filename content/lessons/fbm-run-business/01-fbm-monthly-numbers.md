@@ -3,12 +3,12 @@ slug: fbm-monthly-numbers
 title: "Your monthly numbers on one page"
 summary: Once a month, put sales, Amazon fees, labels, packaging, ads, returns and your own time on one page and see what the business really earns.
 outcome: You have a Monthly tab with your first full month filled in and one thing to change next month.
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Payments date range report, Business Reports and Campaign Manager are the standard Seller Central sources. Shipping label charges for Buy Shipping appear in payments. Example month uses the How Amazon FBM works phase FBM per-unit example (referral $3.75, label $6.50, packaging $0.40, problem allowance $1.00, landed $4.20, time $1.25) and is an illustration, not an expected result. Professional plan $39.99 (sell.amazon.com/pricing). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Payments date range report, Business Reports and Campaign Manager are the standard Seller Central sources. Shipping label charges for Buy Shipping appear in payments. Example month uses the How Amazon FBM works phase FBM per-unit example (referral $3.75, label $6.50, packaging $0.40, problem allowance $1.00, landed $4.20, time $1.25) and is an illustration, not an expected result. Professional plan $39.99 (sell.amazon.com/pricing). Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: Selling plans and fees",
@@ -88,35 +88,45 @@ Don't leave out your own time because "I'd be at home anyway". If the business o
 
 ## Do it, step by step
 
-::: step 1. Download the reports
-In Seller Central open Reports, Payments, Date Range Reports and download the month.
+::: step 1. Collect the numbers
 
-**You know it worked when** a file is saved.
+1. Sales and Amazon fees: **Reports**, **Payments**, **Date Range Reports**, **Generate report**, Summary, last month.
+2. Shipping labels: **Reports**, **Shipping** or your Buy Shipping charges in the payments report. Ads: Campaign Manager, last month spend.
+3. Product cost: units sold x landed cost from your profit sheet.
+
+**You know it worked when** all numbers for last month are in a 'Monthly' tab.
 :::
 
 ::: step 2. Fill the one-page review
-Copy sales, fees, ad spend, shipping and returns into your page.
 
-**You know it worked when** every box has a number.
+1. Rows: sales, Amazon fees, product cost, shipping labels, packaging, ads, subscription ($39.99), refunds, profit.
+2. Use the example month as a model: sales $2,998.80, product $504.00, ads $450.00.
+
+**You know it worked when** profit for the month is calculated.
 :::
 
-::: step 3. Calculate profit
-Subtract costs from sales.
+::: step 3. Answer the five questions
 
-**You know it worked when** profit is one number.
+1. Profit per unit up or down? Ads as % of sales? Shipping per order? Returns? Stock weeks left?
+2. Write one line each.
+
+**You know it worked when** five answers are written.
 :::
 
-::: step 4. Answer five questions
-Write the answers to the five questions in the lesson.
+::: step 4. Pick one change
 
-**You know it worked when** all five are answered.
+1. Choose the biggest leak (for example shipping $4.20 per order: try a smaller mailer).
+2. Write it at the top of next month's row.
+
+**You know it worked when** one change is written for next month.
 :::
 
 ## If something goes wrong
 
-- **Report missing orders:** wait until the month is settled.
-- **Numbers do not match:** check dates.
-- **Do it by day 5 each month.**
+- **Numbers do not match your bank:** payout dates differ from order dates; use the summary report.
+- **Profit negative:** look at the biggest cost first.
+- **Takes too long:** copy last month's tab as a template.
+- **Missing label costs:** download the shipping charges report.
 
 ::: checklist My monthly review
 

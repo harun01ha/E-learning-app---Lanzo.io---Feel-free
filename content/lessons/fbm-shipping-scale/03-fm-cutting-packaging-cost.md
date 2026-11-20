@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free to plan
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Poly mailers suit soft goods; right-sized boxes cut dimensional weight. EU packaging EPR registration applies when shipping packaging to buyers in some EU countries. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Poly mailers suit soft goods; right-sized boxes cut dimensional weight. EU packaging EPR registration applies when shipping packaging to buyers in some EU countries. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Ship.com: New USPS dimensional weight rules (July 2026)",
@@ -41,35 +41,44 @@ Boxes, tape, filler and labels look cheap one by one. Together they can cost $0.
 
 ## Do it, step by step
 
-::: step 1. Calculate per order
-Add box, filler, tape and label cost for one order.
+::: step 1. Cost your packaging per order
 
-**You know it worked when** you have a number.
+1. Box or mailer + filler + tape + label + insert.
+2. Example from the lesson: $0.45 + $0.10 + $0.03 + $0.02 + $0.05 = $0.65.
+
+**You know it worked when** your cost per order is written.
 :::
 
-::: step 2. Find the biggest cost
-Look for the largest item.
+::: step 2. Find savings
 
-**You know it worked when** one item is chosen.
+1. Buy in bulk (500+), switch to a smaller mailer, drop inserts that do not help, use paper filler from your own deliveries.
+2. Write the saving per order for each idea.
+
+**You know it worked when** ideas have savings.
 :::
 
-::: step 3. Try a cheaper option
-Order samples of a smaller box or mailer.
+::: step 3. Make one change and test it
 
-**You know it worked when** samples are ordered.
+1. Apply the biggest saving on the next 20 orders.
+2. Do a drop test before switching fully.
+
+**You know it worked when** the change is tested.
 :::
 
-::: step 4. Test and switch
-Do a drop test and switch if it passes.
+::: step 4. Watch damage
 
-**You know it worked when** the new cost is lower.
+1. Watch returns and messages for damage for 30 days.
+2. Keep the change only if damage does not rise.
+
+**You know it worked when** your decision is written.
 :::
 
 ## If something goes wrong
 
-- **Damage rises:** go back.
-- **Box too large:** pay the dimensional weight.
-- **Check the cost monthly.**
+- **Damage rises:** go back to the old packaging.
+- **Bulk stock too big:** buy half the quantity.
+- **Supplier late:** keep two weeks of supplies.
+- **Saving very small:** focus on label costs instead.
 
 ::: checklist Packaging
 

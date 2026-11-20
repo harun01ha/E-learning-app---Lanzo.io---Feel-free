@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Selling stock you don't have leads to cancellations, which hurt seller-fulfilled metrics. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Selling stock you don't have leads to cancellations, which hurt seller-fulfilled metrics. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon Account Health Rating in 2026",
@@ -37,35 +37,44 @@ If Amazon says you have 40 units but your shelf has 32, sooner or later you'll c
 
 ## Do it, step by step
 
-::: step 1. Plan the count
-Pick a quiet time and a method.
+::: step 1. Do a full count
 
-**You know it worked when** a date is set.
+1. On a quiet day count every SKU and write it down.
+2. Compare with **Manage All Inventory**.
+
+**You know it worked when** your full count is done.
 :::
 
-::: step 2. Count
-Count every product and write the number.
+::: step 2. Fix differences
 
-**You know it worked when** a count sheet exists.
+1. Update Seller Central and other channels.
+2. Write the likely reason (packing error, return not added).
+
+**You know it worked when** differences are fixed with reasons.
 :::
 
-::: step 3. Compare
-Compare with the system numbers.
+::: step 3. Set a cycle count
 
-**You know it worked when** differences are listed.
+1. Top 3 SKUs every week, others monthly.
+2. Calendar reminders.
+
+**You know it worked when** cycle counts are scheduled.
 :::
 
-::: step 4. Fix
-Correct the system and find causes.
+::: step 4. Track accuracy
 
-**You know it worked when** the numbers match.
+1. Write the difference per count.
+2. Aim for zero; example: 40 units off last month, 3 this month.
+
+**You know it worked when** accuracy is tracked.
 :::
 
 ## If something goes wrong
 
-- **Big gap:** recount.
-- **Items missing:** check returns and damage.
-- **Count a small part each week.**
+- **Big differences:** check packing and returns steps.
+- **No time:** count only the top 3.
+- **Returns not counted:** add them to the returns routine.
+- **Overselling:** fix counts first.
 
 ::: callout tip
 Label every shelf spot with the product and its SKU. Picking and counting both get faster and more accurate.

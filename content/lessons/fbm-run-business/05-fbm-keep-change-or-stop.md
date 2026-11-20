@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Decision guidelines and thresholds (20% margin, 100% ROI, three-month review) are this course's own, matching the FBA route. Clearance options for seller-fulfilled stock (price cuts, coupons, other channels, bulk sale) are general practice; FBA liquidation applies only to stock at Amazon. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Decision guidelines and thresholds (20% margin, 100% ROI, three-month review) are this course's own, matching the FBA route. Clearance options for seller-fulfilled stock (price cuts, coupons, other channels, bulk sale) are general practice; FBA liquidation applies only to stock at Amazon. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: Selling plans and fees",
@@ -67,35 +67,44 @@ Don't spend past your maximum to "give it one more month". That's exactly the mo
 
 ## Do it, step by step
 
-::: step 1. Look at three months
-Put three months of profit side by side.
+::: step 1. Look at three months together
 
-**You know it worked when** a table of three months exists.
+1. One table with 3 months of profit, units, returns, Featured Offer % and hours.
+2. Example: profit $380, $420, $310.
+
+**You know it worked when** your 3-month table is filled.
 :::
 
-::: step 2. Decide
-Choose keep, change or stop using the guidelines.
+::: step 2. Decide with the guidelines
 
-**You know it worked when** the decision is written.
+1. Keep: profit steady or growing. Change: profit down 20%+ with a clear fix. Stop: losing money with no fix.
+2. Write your decision with one reason.
+
+**You know it worked when** your decision is written.
 :::
 
-::: step 3. Act on it
-Keep: set a goal. Change: pick one change. Stop: plan the sell-through.
+::: step 3. Write next steps
 
-**You know it worked when** one action has a date.
+1. Keep: reorder, test a new image. Change: one fix for 6 weeks. Stop: lower price, pause ads.
+2. Add dates.
+
+**You know it worked when** next steps have dates.
 :::
 
-::: step 4. Review in 30 days
-Add a review date.
+::: step 4. If you stop, sell through
 
-**You know it worked when** it is in your calendar.
+1. Sell remaining stock, then downgrade to the Individual plan ($0.99 per item instead of $39.99 a month) or close.
+2. Handle returns for 30 days after the last order.
+
+**You know it worked when** your stop plan is written.
 :::
 
 ## If something goes wrong
 
 - **Unsure:** run one more month.
-- **Stopping:** sell the stock before closing.
-- **Do not decide when tired.**
+- **Attached emotionally:** follow the numbers.
+- **Stock left:** sell on another channel.
+- **Subscription still running:** downgrade.
 
 ::: checklist My decision
 

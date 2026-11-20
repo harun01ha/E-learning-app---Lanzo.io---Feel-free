@@ -3,12 +3,12 @@ slug: fm-listing-tests
 title: Listing tests
 summary: "Test your main image, title and price one at a time to sell more from the same traffic."
 outcome: "You've run one listing test and kept the winner."
-estMinutes: 40
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Manage Your Experiments needs Brand Registry. Without it, use before/after tests of 2 weeks each with ads and price unchanged. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Manage Your Experiments needs Brand Registry. Without it, use before/after tests of 2 weeks each with ads and price unchanged. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Central: Creating experiments",
@@ -41,35 +41,45 @@ More traffic costs money. Better conversion is free extra sales from the same vi
 
 ## Do it, step by step
 
-::: step 1. Choose one element
-Pick one thing to test on one product: the main image, the title start or the price.
+::: step 1. Choose how you will test
 
-**You know it worked when** one element is written in your Tests tab.
+1. If your brand is registered and the ASIN has enough traffic, use **Brands**, **Manage Experiments** (Amazon splits shoppers between A and B).
+2. If not, run a manual test: 2 weeks with version A, then 2 weeks with version B, nothing else changed.
+3. Write the method and the baseline: sessions and conversion (unit session %) from **Business Reports** for the last 2 weeks.
+
+**You know it worked when** your method and baseline numbers are written.
 :::
 
-::: step 2. Write your idea
-Write what you will change and what you expect, for example "lifestyle photo raises conversion".
+::: step 2. Write one hypothesis
 
-**You know it worked when** the idea and the old value are saved.
+1. Start with the main image, then title, then price. Example: 'Showing the parcel size next to a hand will raise conversion from 6% to 7%.'
+2. Prepare version B and check it follows the listing rules.
+
+**You know it worked when** your hypothesis and version B are ready.
 :::
 
 ::: step 3. Run the test
-In Seller Central open Brands, Manage Experiments if you have Brand Registry. Otherwise change the element by hand and note the date.
 
-**You know it worked when** the test has a start date.
+1. Experiments: **Create a new experiment**, choose type, ASIN, upload B, duration 8-10 weeks or to significance.
+2. Manual: change only the one thing, write the date, and do not change price, ads or coupons for 2 weeks.
+
+**You know it worked when** the test is running with a start date.
 :::
 
-::: step 4. Compare
-After two weeks compare conversion (units divided by sessions) before and after.
+::: step 4. Keep the winner
 
-**You know it worked when** you have two numbers side by side and a keep or revert decision.
+1. Compare conversion and units per day for A and B.
+2. Keep the better version, write the result in a 'Tests' log, and plan the next test.
+
+**You know it worked when** the winner is live and logged.
 :::
 
 ## If something goes wrong
 
-- **Too few visits to judge:** run it longer or pick a bigger-traffic product.
-- **No Manage Experiments:** test by hand, one change at a time.
-- **Result unclear:** keep the old version.
+- **Not eligible for experiments:** use the manual method.
+- **A holiday or deal fell in the test:** repeat at a normal time.
+- **No difference:** test a bolder change.
+- **You changed two things:** restart with one.
 
 ::: checklist Listing test
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Free (a granted claim is taken from your balance)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Claim types (not received; damaged, defective or materially different; return or refund problems), buyer must contact the seller first, claims count in order defect rate unless withdrawn, a refund closes the claim but still counts, 30 days to appeal with new information, granted claims debited from the seller (eComEngine, updated 12 Jan 2026). Buy Shipping Claims Protection: Claims Protected service, on-time first carrier scan, reply to delivery questions within 48 hours (see the Get your stock in and set up shipping phase Buy Shipping lesson sources). Exact reply deadlines shown on each claim. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Claim types (not received; damaged, defective or materially different; return or refund problems), buyer must contact the seller first, claims count in order defect rate unless withdrawn, a refund closes the claim but still counts, 30 days to appeal with new information, granted claims debited from the seller (eComEngine, updated 12 Jan 2026). Buy Shipping Claims Protection: Claims Protected service, on-time first carrier scan, reply to delivery questions within 48 hours (see the Get your stock in and set up shipping phase Buy Shipping lesson sources). Exact reply deadlines shown on each claim. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Central: A-to-z Guarantee claims",
@@ -81,35 +81,44 @@ Don't ignore a claim because the buyer seems unreasonable. No answer means Amazo
 
 ## Do it, step by step
 
-::: step 1. Prevent first
-Use tracking, clear listings and quick replies on every order.
+::: step 1. Prevent most claims
 
-**You know it worked when** all three are in your routine.
+1. Ship before the Ship by date, buy labels in Buy Shipping with Claims Protection, reply within 24 hours, refund quickly.
+2. Write these four in your SOP.
+
+**You know it worked when** your prevention steps are written.
 :::
 
-::: step 2. Buy Claims Protection
-Add Shipping Claims Protection when buying a label for risky orders.
+::: step 2. Answer a claim within 3 days
 
-**You know it worked when** protection is on at the checkout of the label.
+1. **Performance**, **A-to-z Guarantee Claims**, open the claim, read the buyer's reason.
+2. Reply with tracking, delivery scan and your messages; offer a refund if fair.
+
+**You know it worked when** you know where and how to reply.
 :::
 
-::: step 3. Respond fast
-When a claim arrives open Orders, Manage A-to-z Claims and reply within 3 days.
+::: step 3. Use Claims Protection
 
-**You know it worked when** your reply is submitted.
+1. If the label was Claims Protected and the claim is about delivery, Amazon may cover it; check the claim page.
+2. Keep using Claims Protected services.
+
+**You know it worked when** you know when you are protected.
 :::
 
 ::: step 4. Appeal if wrong
-If Amazon grants a claim you disagree with, request a review with evidence.
 
-**You know it worked when** the appeal is sent.
+1. Use **Appeal** on the claim with facts and proof, once, calmly.
+2. Log the cause and result.
+
+**You know it worked when** every claim is logged with cause.
 :::
 
 ## If something goes wrong
 
-- **No reply in time:** Amazon may refund and charge you.
-- **Buyer never got the parcel:** show tracking.
-- **Repeated claims:** fix the cause.
+- **Claim granted against you:** appeal with tracking proof.
+- **Many claims:** check delivery promises and packing.
+- **Parcel lost:** open a carrier claim too.
+- **Late reply:** turn on Account Health alerts.
 
 ::: checklist My claims plan
 

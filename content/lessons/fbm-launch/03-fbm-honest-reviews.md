@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free (Vine only through a small FBA batch, with fees)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Request a Review: 5 to 30 days after delivery, once per order (Seller Labs knowledge base). Vine requires the Professional plan, Brand Registry, an FBA offer and fewer than 30 reviews; fees $0 / $75 / $200 by units (SellerSprite, Aug 2026). Seller feedback counts toward order defect rate when negative (eComEngine). Banned practices from Amazon's Seller Forums product reviews policy post. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Request a Review: 5 to 30 days after delivery, once per order (Seller Labs knowledge base). Vine requires the Professional plan, Brand Registry, an FBA offer and fewer than 30 reviews; fees $0 / $75 / $200 by units (SellerSprite, Aug 2026). Seller feedback counts toward order defect rate when negative (eComEngine). Banned practices from Amazon's Seller Forums product reviews policy post. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Product reviews policy",
@@ -80,35 +80,44 @@ Don't ask a buyer to remove negative feedback in return for a refund. Solve thei
 
 ## Do it, step by step
 
-::: step 1. Open delivered orders
-In Seller Central open Orders, Request a Review.
+::: step 1. Know the two ratings
 
-**You know it worked when** you see eligible orders.
+1. Product reviews (stars on the listing) and seller feedback (your service).
+2. Write which one each customer complaint affects.
+
+**You know it worked when** you can explain both.
 :::
 
-::: step 2. Send the request
-Click Request a Review on each delivered order between day 5 and day 30.
+::: step 2. Write the bans
 
-**You know it worked when** the button shows requested.
+1. No paid reviews, no free products for reviews, no asking only happy buyers, no review swaps.
+2. Save them in your SOP.
+
+**You know it worked when** your SOP lists the bans.
 :::
 
-::: step 3. Reply to feedback
-Open Feedback and reply to seller feedback politely.
+::: step 3. Use Request a Review daily
 
-**You know it worked when** no feedback is unanswered.
+1. **Orders**, **Manage Orders**, filter orders delivered 5-30 days ago, open each, click **Request a Review**, **Yes**.
+2. Vine needs FBA stock, so it is not available for pure FBM.
+
+**You know it worked when** requests are sent daily.
 :::
 
-::: step 4. Check the rules
-Read what Amazon bans, such as paid reviews.
+::: step 4. Earn good seller feedback
 
-**You know it worked when** you can name three banned things.
+1. Ship fast, pack well, reply within 24 hours.
+2. Check **Performance**, **Feedback** weekly; request removal for product reviews posted as feedback.
+
+**You know it worked when** feedback is checked weekly.
 :::
 
 ## If something goes wrong
 
-- **Bad review:** respond calmly and fix the cause.
-- **Buyer asks for a bonus:** do not give one for reviews.
-- **Few reviews:** be patient.
+- **Product review posted as feedback:** use **Request removal**.
+- **Few reviews:** be patient; keep using the button.
+- **Buyer asks for a gift for a review:** refuse.
+- **Bad review:** fix the cause and update the listing.
 
 ::: checklist My reviews plan
 
