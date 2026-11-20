@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free, lawyer for big deals
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Not legal advice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -40,28 +40,47 @@ Bigger brands send their own contracts. Some clauses quietly give them your face
 ## Do it, step by step
 
 ::: step 1. Read the contract
-Highlight rights, pay and exclusivity.
 
-**You know it worked when** items are marked.
+1. Read the whole contract with the checklist from this lesson.
+2. Check usage, exclusivity, payment, revisions, likeness and AI, and claims.
+3. Mark each problem clause.
+
+**You know it worked when** problem clauses are marked.
 :::
 
-::: step 2. List changes
-Write what you want changed.
+::: step 2. List the changes
 
-**You know it worked when** a list exists.
+1. For each, write what to ask for, for example "time limit and channels" for perpetual usage.
+2. Say no to AI use of your face or voice without consent and pay.
+3. Prioritise payment and usage.
+
+**You know it worked when** a list of changes exists.
 :::
 
 ::: step 3. Reply
-Send the changes politely.
+
+1. Send one polite email with all changes.
+2. Explain briefly why.
+3. Offer alternatives.
 
 **You know it worked when** the reply is sent.
 :::
 
+::: step 4. Decide
+
+1. Sign when the terms are fair.
+2. Walk away if they won't fix payment or AI likeness.
+3. Save the final contract.
+
+**You know it worked when** the contract is signed or declined.
+:::
+
 ## If something goes wrong
 
-- **Brand refuses everything:** decide if the job is worth it.
-- **Unclear clause:** ask a lawyer.
-- **Not legal advice.**
+- **Brand refuses all changes:** decide if it's worth it.
+- **Legal language unclear:** ask them to explain.
+- **Big contract:** ask a lawyer.
+- **Pressure to sign today:** take a day.
 
 ::: callout warning
 Never allow a brand to make AI versions of your face or voice without clear limits and payment.

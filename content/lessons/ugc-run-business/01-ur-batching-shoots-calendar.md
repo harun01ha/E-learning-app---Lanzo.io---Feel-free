@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "General workflow practice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "General workflow practice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - { label: "CapCut", url: "https://www.capcut.com/", note: Editing }
 ---
@@ -37,28 +37,47 @@ Setting up lights, cleaning the space and getting camera-ready takes time. Doing
 ## Do it, step by step
 
 ::: step 1. Plan the month
-Add shoot days.
 
-**You know it worked when** dates are set.
+1. Open Google Calendar (or a paper planner) and block the weekly rhythm from this lesson: Monday scripts and shot lists, Tuesday shoot day, Wednesday and Thursday edit and revisions, Friday deliver, invoice and pitch.
+2. Add every brand's delivery date from your contracts, working back from it: shoot at least 3 days before delivery.
+3. Leave one free afternoon a week as a buffer for late products or extra revisions.
+
+**You know it worked when** your calendar shows shoot, edit and delivery days for every active job this month.
 :::
 
-::: step 2. Use the checklist
-On shoot day.
+::: step 2. Prepare with the shoot-day checklist
 
-**You know it worked when** checked.
+1. The day before a shoot, run the checklist: products charged, clean and labelled by brand; shot list per brand in order; outfits and backgrounds planned; batteries, storage and light checked.
+2. Clear at least 20 GB of space on your phone or bring an external drive.
+3. Lay out each brand's products in the order you'll film them.
+
+**You know it worked when** every item on the checklist is ticked the evening before.
 :::
 
-::: step 3. Review
-End of month.
+::: step 3. Shoot in batches
 
-**You know it worked when** note written.
+1. Film all brands on the same day, one brand at a time, following each shot list.
+2. Film all talking takes for one outfit and background first, then all B-roll, to avoid resetting.
+3. Back up the clips into each brand's Raw folder before you sleep.
+
+**You know it worked when** all the week's footage is filmed and backed up on one day.
+:::
+
+::: step 4. Review each Friday
+
+1. On Friday, check: were all deliveries on time? Which job took longer than planned?
+2. Move next week's tasks if needed.
+3. Note one change for next week, for example "shoot hair products first while the light is best".
+
+**You know it worked when** a Friday review note with one change is written.
 :::
 
 ## If something goes wrong
 
-- **Shoot delayed:** move.
-- **Too many:** reduce.
-- **Rest.**
+- **A product arrives late:** move that brand to next week's shoot day and tell them the new delivery date the same day.
+- **Shoot day runs over:** film fewer brands per day or split talking takes and B-roll into two days.
+- **Light changes during the day:** shoot near the window in the morning or use a soft key light.
+- **Calendar too packed:** limit to the number of jobs you can deliver in a week with one buffer afternoon.
 
 ::: checklist Batching
 

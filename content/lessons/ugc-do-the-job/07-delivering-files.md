@@ -3,12 +3,12 @@ slug: ugc-delivering-files
 title: Delivering files like a pro
 summary: Package and send final videos so the brand can find, preview and use them in seconds, and protect yourself until payment.
 outcome: You have a delivery folder structure and a delivery message template.
-estMinutes: 30
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Delivery approach is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Delivery approach is ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -59,28 +59,47 @@ Sending a single link with thirty files called "IMG_4532.mov". The brand can't t
 ## Do it, step by step
 
 ::: step 1. Make the folder
-Use the folder structure.
 
-**You know it worked when** a folder exists.
+1. Use the folder structure from this lesson: Brand_Product_Date with Final, Hooks, Raw (if sold).
+2. Name files clearly.
+3. Upload to Google Drive or Dropbox.
+
+**You know it worked when** the delivery folder is ready.
 :::
 
 ::: step 2. Send a preview
-Send a watermarked preview if unpaid.
 
-**You know it worked when** a preview is sent.
+1. If the balance isn't paid, send a watermarked or low-resolution preview.
+2. Ask for approval.
+3. Send the final invoice.
+
+**You know it worked when** the preview and invoice are sent.
 :::
 
 ::: step 3. Send the final
-Send after payment.
 
-**You know it worked when** the message is sent.
+1. After payment, share the full-quality folder.
+2. Use the delivery message template.
+3. Set the link to view or download only.
+
+**You know it worked when** the brand has the final files.
+:::
+
+::: step 4. After delivery
+
+1. Ask the brand to confirm the files work.
+2. Note the usage end date.
+3. Back up the files.
+
+**You know it worked when** delivery is confirmed and logged.
 :::
 
 ## If something goes wrong
 
-- **File too big:** use a share link.
-- **Wrong format:** re-export.
-- **Keep a copy.**
+- **Link doesn't work:** check sharing settings.
+- **Brand wants files before paying:** send the preview only.
+- **Files too large:** use Google Drive or WeTransfer.
+- **Lost files:** keep a backup.
 
 ::: checklist Delivery
 

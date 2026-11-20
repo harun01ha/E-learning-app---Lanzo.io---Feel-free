@@ -3,12 +3,12 @@ slug: free-portfolio-page
 title: Build a free portfolio page
 summary: Put your best videos, your niche and your contact details on one simple page a brand can understand in 30 seconds.
 outcome: You have a live portfolio page with your practice videos, a short intro and a clear way to contact you.
-estMinutes: 35
+estMinutes: 40
 difficulty: medium
 estCostText: "Free; a custom domain is optional and paid"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Canva lets you publish a one-page website on a free my.canva.site address (Zapier guide, Jan 2025; check Canva's current plan limits). Other free options named generally. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Canva lets you publish a one-page website on a free my.canva.site address (Zapier guide, Jan 2025; check Canva's current plan limits). Other free options named generally. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Zapier: How to make a website with Canva",
@@ -64,28 +64,47 @@ Uploading every video you've ever made. One weak video makes a brand doubt the s
 ## Do it, step by step
 
 ::: step 1. Pick a tool
-Choose a free page tool.
 
-**You know it worked when** one chosen.
+1. Choose a free option such as Canva Websites, Notion, Carrd or Google Sites.
+2. Pick one you can update from your phone.
+3. Choose a simple address with your name.
+
+**You know it worked when** your portfolio page exists with an address.
 :::
 
 ::: step 2. Add the sections
-Top to bottom.
 
-**You know it worked when** page built.
+1. Top: your name, niche and one line, for example "UGC creator for kitchen and home brands".
+2. Middle: your 4 to 6 practice videos, labelled as practice.
+3. Bottom: packages or "rates on request" and your business email.
+
+**You know it worked when** the page has intro, videos and contact.
 :::
 
-::: step 3. Test on phone
-Open on phone.
+::: step 3. Make it easy
 
-**You know it worked when** looks fine.
+1. Keep the videos playable right on the page.
+2. Use one clear contact button.
+3. Keep it to one page.
+
+**You know it worked when** a brand can play a video and contact you in under 30 seconds.
+:::
+
+::: step 4. Test on phone
+
+1. Open the page on your phone.
+2. Play every video.
+3. Send the link to a friend to test.
+
+**You know it worked when** everything works on a phone.
 :::
 
 ## If something goes wrong
 
-- **Videos slow:** compress.
-- **Missing contact:** add it.
-- **Use only your work.**
+- **Videos won't play:** host them on Google Drive or YouTube unlisted and embed.
+- **Page loads slowly:** use fewer, smaller videos.
+- **Not sure what to write:** use the one-line intro template.
+- **Link too long:** use a custom short name.
 
 ::: checklist My portfolio page
 

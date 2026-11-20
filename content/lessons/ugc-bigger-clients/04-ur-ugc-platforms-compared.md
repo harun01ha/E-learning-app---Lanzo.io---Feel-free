@@ -3,12 +3,12 @@ slug: ur-ugc-platforms-compared
 title: UGC platforms compared
 summary: "Compare UGC marketplaces and creator platforms, and decide how much of your work should come from them."
 outcome: "You've compared 3 platforms and set a target share of platform work."
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free to join most
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Platforms change fees and rules often; check current terms. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Platforms change fees and rules often; check current terms. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Sideshift: UGC creator platforms",
@@ -39,28 +39,47 @@ Platforms bring jobs without pitching, but often pay less and take a cut. Direct
 ## Do it, step by step
 
 ::: step 1. List three platforms
-Write the platforms in the lesson.
 
-**You know it worked when** three are listed.
+1. Pick 3 UGC platforms with jobs in your niche and country.
+2. Note each one's sign-up rules.
+3. Read their creator terms.
+
+**You know it worked when** three platforms are listed.
 :::
 
 ::: step 2. Compare fees and pay
-Open each page.
 
-**You know it worked when** a table exists.
+1. Use the table: finding work, price, payment, relationship, usage rights.
+2. Note the platform fee and payout time for each.
+3. Compare with direct brands.
+
+**You know it worked when** a comparison table exists.
 :::
 
 ::: step 3. Choose one
-Pick the best fit.
 
-**You know it worked when** one is chosen.
+1. Choose the platform with the best jobs for you.
+2. Set a target share, for example 30% platform work, 70% direct.
+3. Write it down.
+
+**You know it worked when** one platform and a target share are chosen.
+:::
+
+::: step 4. Review quarterly
+
+1. Check how much income came from each.
+2. Move effort to what pays best per hour.
+3. Update the target.
+
+**You know it worked when** a quarterly review is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Fees change:** re-check.
-- **Low pay:** use it only for practice.
-- **Read the terms.**
+- **Platform fees too high:** move repeat clients to direct work if the platform rules allow it.
+- **Few jobs:** add another platform.
+- **Usage rights unclear:** read the platform terms.
+- **Payment slow:** check payout settings.
 
 ::: checklist Platforms
 

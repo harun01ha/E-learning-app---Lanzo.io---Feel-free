@@ -3,12 +3,12 @@ slug: ugc-video-self-check
 title: Check your video like a brand would
 summary: Use a 15-point checklist to judge your own videos before anyone else sees them, and plan what to improve next.
 outcome: You have scored your first practice video, fixed the biggest issues and written your top improvement for the next one.
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "The checklist is our own. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "The checklist is our own. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -77,28 +77,47 @@ Only watching your video on a computer. Most viewers will see it on a phone, whe
 ## Do it, step by step
 
 ::: step 1. Run the 15 points
-Go through each.
 
-**You know it worked when** checks done.
+1. Watch your video with the 15-point check from this lesson.
+2. Mark each point yes or no.
+3. Count your score out of 15.
+
+**You know it worked when** your video has a score out of 15.
 :::
 
-::: step 2. Ask one person
-Get an opinion.
+::: step 2. Fix the biggest issues
 
-**You know it worked when** you have feedback.
+1. Pick the 2 or 3 no's that matter most, usually hook, sound or pace.
+2. Fix them in the edit.
+3. Export again.
+
+**You know it worked when** the biggest issues are fixed.
 :::
 
-::: step 3. Plan the next
-Write the next idea.
+::: step 3. Ask one person
 
-**You know it worked when** written.
+1. Send the video to one honest friend who matches the viewer.
+2. Ask: "When did you get bored?" and "Would you buy?"
+3. Write their answers.
+
+**You know it worked when** you have one outside opinion written.
+:::
+
+::: step 4. Plan the next video
+
+1. Write your top improvement for the next video.
+2. Choose the next product and format.
+3. Add it to your practice plan.
+
+**You know it worked when** the next video and one improvement are planned.
 :::
 
 ## If something goes wrong
 
-- **Many fails:** fix before sending.
-- **No feedback:** wait.
-- **Be honest.**
+- **Score low:** that's normal at first; fix 2 things per video.
+- **Friend too polite:** ask "what's one thing to change?"
+- **Not sure what's wrong:** compare with a top ad in the same product type.
+- **Too many fixes:** fix only the top 3.
 
 ::: checklist Before a video goes in my portfolio
 

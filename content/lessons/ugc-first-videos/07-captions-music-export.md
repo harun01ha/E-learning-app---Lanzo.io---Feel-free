@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "TikTok Commercial Music Library: free for TikTok Business Accounts, over 1 million tracks; licence covers TikTok posts and ads only; General Sound Library is for personal, non-commercial use (Soundstripe, updated 16 Sep 2026). Export settings and caption safe area are our guidelines. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "TikTok Commercial Music Library: free for TikTok Business Accounts, over 1 million tracks; licence covers TikTok posts and ads only; General Sound Library is for personal, non-commercial use (Soundstripe, updated 16 Sep 2026). Export settings and caption safe area are our guidelines. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Soundstripe: TikTok music library for creators and brands (2026)",
@@ -77,28 +77,47 @@ Adding a trending song because it makes the video feel alive. The brand can't ru
 ## Do it, step by step
 
 ::: step 1. Add captions
-Use auto captions and fix errors.
 
-**You know it worked when** captions are correct.
+1. In CapCut, use Auto captions to create subtitles.
+2. Fix spelling, especially brand and product names.
+3. Place captions in the middle of the screen, away from the bottom fifth and the right edge where app buttons sit.
+
+**You know it worked when** captions are correct and away from app buttons.
 :::
 
-::: step 2. Pick safe music
-Use licensed music only.
+::: step 2. Style the captions
 
-**You know it worked when** track is licensed.
+1. Use a simple bold font, white with a dark outline or shadow.
+2. Show a few words at a time.
+3. Check at arm's length on your phone.
+
+**You know it worked when** captions are easy to read on a phone.
 :::
 
-::: step 3. Export
-Use the settings.
+::: step 3. Pick safe music
 
-**You know it worked when** file ready.
+1. Deliver a version with no music by default; brands usually add music in their ad tools.
+2. If the brief asks for music, use a track the brand provides or approves.
+3. Never use a trending song from the app library in a brand ad.
+
+**You know it worked when** you have a no-music version and, if needed, an approved-music version.
+:::
+
+::: step 4. Export
+
+1. Export 1080 x 1920, 30 fps, MP4 (H.264).
+2. Name files clearly, for example Brand_Product_Hook1_NoMusic.mp4.
+3. Watch each export once.
+
+**You know it worked when** each export plays correctly with clear names.
 :::
 
 ## If something goes wrong
 
-- **Music muted:** swap it.
-- **Caption errors:** fix.
-- **Check licence.**
+- **Captions wrong:** fix them by hand.
+- **Captions covered by buttons:** move them up.
+- **Music flagged:** remove it and use the no-music version.
+- **File too big:** export at 1080p, not 4K.
 
 ::: checklist Before export
 

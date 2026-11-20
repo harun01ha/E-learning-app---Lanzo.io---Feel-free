@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Brief contents and questions are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Brief contents and questions are our guidelines. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -62,29 +62,48 @@ Starting to film as soon as the product arrives, without confirming the brief. I
 
 ## Do it, step by step
 
-::: step 1. Read the brief
-Highlight goals and must-haves.
+::: step 1. Read the brief with the checklist
 
-**You know it worked when** the highlights exist.
+1. Open the brief and check it against the table in this lesson: product, audience, goal, key messages, format, length, hooks, deliverables, deadline and approvals, usage.
+2. Highlight each item the brief covers.
+3. List anything missing, for example "no usage period stated".
+
+**You know it worked when** you have a list of what the brief covers and what's missing.
 :::
 
-::: step 2. List missing questions
-Write what is unclear.
+::: step 2. List your questions
 
-**You know it worked when** a list exists.
+1. Turn each missing item into a short question, for example "Is this for organic posts or paid ads, and for how long?"
+2. Add questions about must-say claims and things you must not say.
+3. Keep to 5 to 8 questions.
+
+**You know it worked when** 5 to 8 questions are written.
 :::
 
-::: step 3. Run the call
-Ask the questions in 15 minutes.
+::: step 3. Run the kickoff call
 
-**You know it worked when** you have notes.
+1. Book a 10 to 15 minute video call or send the questions by email.
+2. Ask your questions and confirm deadlines: for example script approval within 2 days and delivery 7 days after the product arrives.
+3. Take notes during the call.
+
+**You know it worked when** every question has an answer in your notes.
+:::
+
+::: step 4. Confirm in writing
+
+1. Send a short email after the call summarising the answers.
+2. Ask the brand to reply "confirmed".
+3. Save it in the job's folder.
+
+**You know it worked when** the brand confirmed the summary in writing.
 :::
 
 ## If something goes wrong
 
-- **No call possible:** send questions by email.
-- **Brief changes:** confirm in writing.
-- **Keep a record.**
+- **Brand has no brief:** send your own one-page brief template for them to fill.
+- **Answers are vague:** suggest a default, for example "I'll assume organic use for 12 months unless you say otherwise."
+- **No time for a call:** send the questions by email.
+- **Brief changes later:** treat big changes as a new request.
 
 ::: checklist Before I start
 

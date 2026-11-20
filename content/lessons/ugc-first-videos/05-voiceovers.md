@@ -3,12 +3,12 @@ slug: ugc-voiceovers
 title: Voiceover videos
 summary: Make UGC without showing your face by recording a clear voiceover over B-roll, a service many brands buy.
 outcome: You have recorded a clean voiceover of your script and laid it over your B-roll.
-estMinutes: 30
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Practical recording guidance. Our AI rule follows the route decision of 2026-11-07. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Practical recording guidance. Our AI rule follows the route decision of 2026-11-07. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -56,28 +56,47 @@ Describing the product in the voiceover while the picture shows something else. 
 ## Do it, step by step
 
 ::: step 1. Write the voice script
-Write lines to match pictures.
 
-**You know it worked when** script exists.
+1. Start from your 30-second script and mark which line goes with which B-roll clip.
+2. Keep lines short, for example "Open it. Fill to here. Done."
+3. Read it aloud and time it.
+
+**You know it worked when** each line is matched to a B-roll clip.
 :::
 
 ::: step 2. Record
-Record in a quiet room.
 
-**You know it worked when** file is clean.
+1. Record in a small soft room, phone 15 to 20 cm from your mouth, in the voice memo app or CapCut's voiceover tool.
+2. Record each line 2 to 3 times with a pause between.
+3. Listen with headphones and keep the best take of each line.
+
+**You know it worked when** a clean voice take exists for every line.
 :::
 
 ::: step 3. Match words to pictures
-Place clips.
 
-**You know it worked when** video lines up.
+1. In CapCut, put the voiceover on the audio track and B-roll above.
+2. Change the picture on the exact word that describes it.
+3. Trim clips so each one matches its line.
+
+**You know it worked when** the picture changes with the words.
+:::
+
+::: step 4. Decide about AI voices
+
+1. Use your real voice for brand work unless the brand asks for an AI voice.
+2. If a brand wants AI, use a voice tool with a commercial licence and tell the brand.
+3. Never use an AI voice that copies a real person.
+
+**You know it worked when** you know when you'd use an AI voice and when not.
 :::
 
 ## If something goes wrong
 
-- **Noise:** record under a blanket.
-- **AI voice:** follow the rules and disclose where needed.
-- **Re-record.**
+- **Voice sounds flat:** smile while reading and stress the key word.
+- **Background noise:** record again in a quieter room.
+- **Words and pictures don't match:** cut on the word, not between sentences.
+- **Voice too quiet:** raise it and lower other sounds.
 
 ::: checklist My voiceover
 

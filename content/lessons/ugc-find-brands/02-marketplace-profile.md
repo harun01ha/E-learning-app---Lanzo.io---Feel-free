@@ -3,12 +3,12 @@ slug: ugc-marketplace-profile
 title: Set up one marketplace profile
 summary: Choose one UGC marketplace that works in your country, understand its fees, and build a profile that gets invitations.
 outcome: You have a complete profile on one marketplace and have applied to your first jobs.
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: "Free to join on most; platforms take a fee from jobs"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Marketplace facts from SideShift (15 Oct 2025): Trend vets creators and handles payment, brand pays about $69-$91 a video; Billo from $99 a video brand-side; Twirl from $325; Collabstr free marketplace with a 10% transaction fee, creator offers often under $100; Insense marketplace fee 7-20% by plan. Who pays each fee, and country availability, must be checked on each platform's own terms. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Marketplace facts from SideShift (15 Oct 2025): Trend vets creators and handles payment, brand pays about $69-$91 a video; Billo from $99 a video brand-side; Twirl from $325; Collabstr free marketplace with a 10% transaction fee, creator offers often under $100; Insense marketplace fee 7-20% by plan. Who pays each fee, and country availability, must be checked on each platform's own terms. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "SideShift: UGC creator platforms",
@@ -74,28 +74,47 @@ Accepting a job far below your minimum "for the review" again and again. One or 
 ## Do it, step by step
 
 ::: step 1. Choose one marketplace
-Open it and read the terms.
 
-**You know it worked when** one is chosen.
+1. Look at the examples in this lesson and check which has jobs in your niche and country.
+2. Read its fees and payment protection.
+3. Create an account.
+
+**You know it worked when** you have an account on one marketplace.
 :::
 
 ::: step 2. Build the profile
-Add photo, bio and videos.
 
-**You know it worked when** the profile is live.
+1. Add a clear photo, your niche, a short bio and your best 3 to 6 videos.
+2. Add your languages and country.
+3. Fill every field.
+
+**You know it worked when** the profile shows 100% complete.
 :::
 
 ::: step 3. Apply to three jobs
-Send applications.
 
-**You know it worked when** three show sent.
+1. Pick 3 jobs that fit your niche.
+2. Write a short personal message for each, mentioning the product.
+3. Attach your best matching video.
+
+**You know it worked when** three applications are sent.
+:::
+
+::: step 4. Track the results
+
+1. Log each application in your tracker.
+2. Check replies daily.
+3. Improve your profile if you get no invites in 2 weeks.
+
+**You know it worked when** applications are logged.
 :::
 
 ## If something goes wrong
 
-- **Not approved:** improve the profile.
-- **Low pay:** do not accept below your minimum.
-- **Read fees.**
+- **Profile rejected:** check the marketplace rules and add better videos.
+- **No invites:** add more niche videos.
+- **Low pay jobs:** skip those under your minimum.
+- **Fees unclear:** read the help page.
 
 ::: checklist My marketplace
 

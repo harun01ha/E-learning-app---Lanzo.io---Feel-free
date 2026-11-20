@@ -3,12 +3,12 @@ slug: ugc-production-day
 title: Filming and editing a paid job
 summary: A repeatable workflow for a paid job, from shot list to finished edits, so nothing in the brief gets missed.
 outcome: You have a production checklist you can follow from shot list to export on any job.
-estMinutes: 35
+estMinutes: 120
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Workflow is ours, building on the Make your first videos phase. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Workflow is ours, building on the Make your first videos phase. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -62,28 +62,47 @@ Filming only the exact script and nothing more. Extra B-roll and hook takes cost
 ## Do it, step by step
 
 ::: step 1. Prepare
-Check light, sound and props.
 
-**You know it worked when** the checks are done.
+1. Make a shot list from the approved script: talking takes, B-roll and hooks.
+2. Charge your phone, clean the lens, clear your space.
+3. Check the product arrived undamaged.
+
+**You know it worked when** a shot list and a ready space exist.
 :::
 
 ::: step 2. Film
-Film each part in short takes.
 
-**You know it worked when** all takes exist.
+1. Film talking takes in short parts with 2 to 3 takes each.
+2. Film all B-roll on the list.
+3. Film each hook separately.
+
+**You know it worked when** every shot on the list is filmed.
 :::
 
-::: step 3. Edit and self-check
-Edit and run the checklist.
+::: step 3. Edit
 
-**You know it worked when** the file passes.
+1. Edit in CapCut at 9:16 following the 7 editing steps.
+2. Make hook versions.
+3. Add captions and export a no-music version.
+
+**You know it worked when** all versions are exported.
+:::
+
+::: step 4. Self-check before sending
+
+1. Run the 15-point check from the first videos phase.
+2. Check brand name spelling and claims.
+3. Watch each version once on your phone.
+
+**You know it worked when** every version passes the check.
 :::
 
 ## If something goes wrong
 
-- **Sound bad:** refilm.
-- **Product missing:** ask the brand.
-- **Keep raw files safe.**
+- **Product looks bad on camera:** move to better light and clean it.
+- **Takes don't match the script:** re-film the missing line.
+- **Running late:** tell the brand early with a new date.
+- **Version mix-up:** name files clearly.
 
 ::: checklist Production done
 

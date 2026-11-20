@@ -3,12 +3,12 @@ slug: where-brands-find-creators
 title: Where brands find UGC creators
 summary: The main ways brands hire creators, from marketplaces to direct pitches, and how you'll use two of them together.
 outcome: "You know the main channels brands use to hire creators and have chosen your two: one marketplace plus direct pitching."
-estMinutes: 25
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Route decision (Harun, 2026-11-07): first jobs from one marketplace plus direct pitching. Channel descriptions are general. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Route decision (Harun, 2026-11-07): first jobs from one marketplace plus direct pitching. Channel descriptions are general. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -52,28 +52,47 @@ Only using a marketplace and waiting. Marketplaces are busy, and a creator with 
 ## Do it, step by step
 
 ::: step 1. List the channels
-Write the main channels.
 
-**You know it worked when** a list exists.
+1. Write the main channels brands use: UGC marketplaces, agencies, direct pitching, social media, and creator networks.
+2. Note pros and cons of each.
+3. Mark which fit beginners.
+
+**You know it worked when** a list of channels with pros and cons is written.
 :::
 
 ::: step 2. Pick two
-Choose two.
 
-**You know it worked when** two are chosen.
+1. Pick one marketplace for first jobs and reviews with payment protection.
+2. Pick direct pitching to brands you choose.
+3. Write both.
+
+**You know it worked when** your two channels are chosen.
 :::
 
 ::: step 3. Set a weekly rhythm
-Add the time slots.
 
-**You know it worked when** they are in your calendar.
+1. Plan 5 to 10 marketplace applications and 10 to 20 direct pitches a week.
+2. Block time in your calendar.
+3. Keep it the same each week.
+
+**You know it worked when** weekly outreach time is in your calendar.
+:::
+
+::: step 4. Start the first week
+
+1. Do the first week's applications and pitches.
+2. Log them in your tracker.
+3. Review at the end of the week.
+
+**You know it worked when** the first week is logged.
 :::
 
 ## If something goes wrong
 
-- **Too many channels:** focus.
-- **No time:** shorten.
-- **Review monthly.**
+- **No replies:** improve your portfolio first.
+- **Too much time:** use templates.
+- **Marketplace too crowded:** apply early to new jobs.
+- **Unsure which marketplace:** pick one with jobs in your niche.
 
 ::: checklist I know
 

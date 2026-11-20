@@ -3,12 +3,12 @@ slug: ugc-invoice-and-wrap-up
 title: Invoice, wrap up and ask for more
 summary: Close each job properly with an invoice, a short thank-you, a request for a testimonial and an offer for the next round.
 outcome: You have a wrap-up routine that turns finished jobs into testimonials and repeat work.
-estMinutes: 25
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Testimonial guidance follows the FTC rule on reviews and testimonials (in force 21 Oct 2024): real, unedited in meaning, not bought. Templates are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Testimonial guidance follows the FTC rule on reviews and testimonials (in force 21 Oct 2024): real, unedited in meaning, not bought. Templates are ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "FTC: Consumer Reviews and Testimonials Rule, questions and answers",
@@ -62,28 +62,47 @@ Disappearing after delivery. Brands work with many creators; the one who checks 
 ## Do it, step by step
 
 ::: step 1. Send the invoice
-Send with the due date.
 
-**You know it worked when** it is sent.
+1. Send the final invoice with a due date (for example within 7 days).
+2. Include the job, amount and payment details.
+3. Log it.
+
+**You know it worked when** the invoice is sent.
 :::
 
 ::: step 2. Record the job
-Add it to your tracker.
 
-**You know it worked when** a row exists.
+1. Add the job to your money sheet and tracker.
+2. Save files and contract.
+3. Note what went well.
+
+**You know it worked when** the job is recorded.
 :::
 
-::: step 3. Ask for more
-Send the follow-up message.
+::: step 3. Ask for a testimonial
 
-**You know it worked when** the message is sent.
+1. Ask for a short testimonial after delivery.
+2. Add it to your portfolio with permission.
+3. Ask if you can show the video.
+
+**You know it worked when** a testimonial request is sent.
+:::
+
+::: step 4. Ask for more work
+
+1. Suggest a next package, for example a new hook set.
+2. Set a reminder to check in after 30 days.
+3. Offer a retainer to happy clients.
+
+**You know it worked when** a next offer is sent.
 :::
 
 ## If something goes wrong
 
-- **Late payment:** send reminders.
-- **No reply:** wait a week.
-- **Keep invoices.**
+- **Invoice late:** remind politely after the due date.
+- **No testimonial:** ask with a simple question.
+- **Client goes quiet:** check in after 30 days.
+- **Payment disputed:** refer to the agreement.
 
 ::: checklist Job closed
 

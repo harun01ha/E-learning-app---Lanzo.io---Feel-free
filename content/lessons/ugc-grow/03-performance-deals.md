@@ -3,12 +3,12 @@ slug: ugc-performance-deals
 title: "Performance deals: pay per view and affiliate commission"
 summary: How deals that pay per thousand views or per sale work, when they can make sense, and why a base fee should come first.
 outcome: You can judge a performance-based offer and propose a fair mix of base fee and bonus.
-estMinutes: 30
+estMinutes: 25
 difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "General description of CPM and affiliate structures. Platform affiliate programmes (for example TikTok Shop) set their own entry rules and commissions; we don't quote them because they change often. Disclosure follows FTC Disclosures 101. Example figures are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "General description of CPM and affiliate structures. Platform affiliate programmes (for example TikTok Shop) set their own entry rules and commissions; we don't quote them because they change often. Disclosure follows FTC Disclosures 101. Example figures are ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -63,29 +63,48 @@ Accepting "commission only" from a brand you've never worked with. If nothing se
 
 ## Do it, step by step
 
-::: step 1. List the types
-Pay per view, commission.
+::: step 1. List the deal types
 
-**You know it worked when** list exists.
+1. Copy the table from this lesson: fixed fee, pay per view (CPM), affiliate commission, and base fee plus bonus.
+2. Next to each, write who carries the risk: the brand, you, or shared.
+3. Work the lesson's example: $5 per 1,000 views pays $20 at 4,000 views and $200 at 40,000, for the same work.
+
+**You know it worked when** you can explain each type and its risk.
 :::
 
 ::: step 2. Decide fixed first
-Ask for a fixed fee.
 
-**You know it worked when** you have a rule.
+1. Write your rule: always a fixed base fee first; performance pay only on top.
+2. Never accept commission only from a brand you've never worked with.
+3. Check your minimum price from the basics phase; the base fee should be close to it.
+
+**You know it worked when** your fixed-first rule is written.
 :::
 
-::: step 3. Write a counter
-Use the example.
+::: step 3. Write a counter-offer
 
-**You know it worked when** counter written.
+1. Use the example: "$150 per video plus $3 per 1,000 views above 10,000."
+2. Ask how results are measured and that the brand shares the real data (views, sales).
+3. Put the bonus target and payment date in writing.
+
+**You know it worked when** a counter-offer template with a measurement line is saved.
+:::
+
+::: step 4. Use affiliate programmes carefully
+
+1. Join only programmes for products you've used and would recommend.
+2. Check each programme's entry rules and commission rate.
+3. Disclose links in the video and caption, and track earnings per hour.
+
+**You know it worked when** any affiliate links you use are disclosed and tracked.
 :::
 
 ## If something goes wrong
 
-- **Brand only offers commission:** consider small tests.
-- **No tracking:** do not accept.
-- **Know the risk.**
+- **Brand won't pay any base fee:** decline politely; it's a free ad for them if nothing sells.
+- **Brand won't share data:** don't accept a performance bonus you can't check.
+- **Bonus never paid:** point to the written target and date in the agreement.
+- **Commission is tiny:** focus your time on paid fixed-fee work.
 
 ::: checklist Before a performance deal
 

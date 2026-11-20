@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Hook rate ≈ 3-second views ÷ impressions; hold rate ≈ views to 15s or ThruPlays ÷ impressions. Definitions vary by brand. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Hook rate ≈ 3-second views ÷ impressions; hold rate ≈ views to 15s or ThruPlays ÷ impressions. Definitions vary by brand. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "TikTok: About Creative Center",
@@ -42,29 +42,48 @@ Brands judge your videos by numbers. Creators who understand them and ask for th
 
 ## Do it, step by step
 
-::: step 1. Ask the brand for numbers
-Message the brand and ask for views, click-through rate and cost per sale of your video.
+::: step 1. Learn the five numbers
 
-**You know it worked when** you have at least two numbers.
+1. Copy the table from this lesson into your notes: hook rate (% who watched the first 3 seconds), hold rate (% who kept watching), CTR (% who clicked), CPA (cost per purchase) and ROAS (sales divided by ad spend).
+2. Next to each, write which part of your video affects it: hook rate depends on the first line and image, CTR on a clear offer and call to action.
+3. Read one example aloud: "Hook rate 35% means 35 of every 100 people watched past 3 seconds."
+
+**You know it worked when** you can explain each number in one sentence.
 :::
 
-::: step 2. Compare with the brand average
-Ask what the usual numbers are for their ads.
+::: step 2. Ask the brand for numbers
 
-**You know it worked when** you can say better, same or worse.
+1. About 2 weeks after delivery, send the example message: "If you can share how the videos performed (hook rate, CTR or CPA), I'll use it to make the next batch even stronger."
+2. Ask for the numbers per hook version if they tested several.
+3. Save what they send in the job folder.
+
+**You know it worked when** one brand has been asked, and any numbers they shared are saved.
 :::
 
-::: step 3. Write one lesson
-Note what the numbers say about your hook or script.
+::: step 3. Compare with the brand's average
 
-**You know it worked when** one lesson is saved.
+1. Ask what their usual numbers are, or compare your hook versions with each other.
+2. Mark which version had the highest hook rate and which had the best CPA.
+3. Note that CPA and ROAS depend on the product, price and website too, not just your video.
+
+**You know it worked when** you know which of your versions did best and why it's only part of the story.
+:::
+
+::: step 4. Write one lesson
+
+1. Write one lesson from the results, for example "Problem hooks beat question hooks for this skincare brand."
+2. Add it to a Results notes file you read before each new script.
+3. Use it in your next pitch to this brand.
+
+**You know it worked when** a lesson from real numbers is written in your Results notes.
 :::
 
 ## If something goes wrong
 
-- **Brand will not share:** ask for a screenshot of the top line only.
-- **Little data:** wait a week.
-- **Never claim results you were not given.**
+- **Brand won't share numbers:** ask a simpler question: "Which hook did you run most?"
+- **Numbers look bad:** check hook rate first; if people watched but didn't buy, the offer or page may be the issue.
+- **Too many numbers to read:** focus on hook rate and CPA.
+- **Brand shares a screenshot with private data:** keep it private and don't post it.
 
 ::: checklist Ad results
 

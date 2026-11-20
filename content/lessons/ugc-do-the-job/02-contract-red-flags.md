@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: "Free; a lawyer's review is optional and paid"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "General information about common contract terms, not legal advice. Red-flag list and wording are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "General information about common contract terms, not legal advice. Red-flag list and wording are ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -71,29 +71,48 @@ Signing because "everyone signs this". The creator is the one whose face is in t
 
 ## Do it, step by step
 
-::: step 1. Read the eight red flags
-List them.
+::: step 1. Learn the eight red flags
 
-**You know it worked when** you can name them.
+1. Read the 8 red flags in this lesson, such as payment 60 to 90 days after the campaign, perpetual paid use for no extra fee, unlimited revisions and wide exclusivity.
+2. Write each one in a short checklist.
+3. Keep it next to every contract you read.
+
+**You know it worked when** an 8-point red-flag checklist is saved.
 :::
 
 ::: step 2. Check a contract
-Mark any in a real or sample contract.
 
-**You know it worked when** flags are marked.
+1. Read the whole contract once slowly.
+2. Mark each clause that matches a red flag.
+3. Note the clause number.
+
+**You know it worked when** red flags are marked with clause numbers.
 :::
 
-::: step 3. Ask for changes
-Use the example wording.
+::: step 3. Ask for changes politely
 
-**You know it worked when** a reply is drafted.
+1. Use the example wording from this lesson, for example "Could we change payment to 50% upfront and 50% on delivery?"
+2. Ask for all changes in one email.
+3. Offer a fair alternative for each.
+
+**You know it worked when** one email asks for each change with an alternative.
+:::
+
+::: step 4. Decide and save
+
+1. Sign only when the terms are fair.
+2. Walk away if payment terms stay unsafe.
+3. Save the signed contract in the job folder.
+
+**You know it worked when** the contract is signed or declined, and saved.
 :::
 
 ## If something goes wrong
 
-- **Brand refuses:** walk away.
-- **Unclear:** ask a lawyer.
-- **Not legal advice.**
+- **Brand won't change payment terms:** ask for a deposit at least, or decline.
+- **Contract is long and unclear:** ask the brand to explain the clause in plain words.
+- **Big contract:** ask a lawyer before signing.
+- **Pressure to sign today:** take a day; real clients wait.
 
 ::: checklist Before I sign
 

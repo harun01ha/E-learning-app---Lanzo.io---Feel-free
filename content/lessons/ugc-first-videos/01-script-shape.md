@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Script structure is a common copywriting pattern; timings are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Script structure is a common copywriting pattern; timings are our guidelines. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -72,29 +72,48 @@ Spending the first five seconds on "Hi guys, so today I want to tell you about..
 
 ## Do it, step by step
 
-::: step 1. Write the hook
-One sentence.
+::: step 1. Pick the product and the viewer
 
-**You know it worked when** written.
+1. Choose one product you own and use, for example a reusable water bottle or a budgeting app.
+2. Write who the video is for in one line, for example "busy parents who forget to drink water".
+3. Write the one problem the product solves for that person.
+
+**You know it worked when** you have one product, one viewer and one problem written down.
 :::
 
-::: step 2. Write problem and solution
-Two short parts.
+::: step 2. Write the hook and the problem
 
-**You know it worked when** written.
+1. Write a hook for the first 0 to 3 seconds that makes that viewer stop, for example "I used to drink one glass of water a day. Here's what changed."
+2. Write the problem for seconds 3 to 8 in the viewer's own words: what annoys them, in one or two short sentences.
+3. Read both aloud; they should sound like you talking to a friend.
+
+**You know it worked when** the hook and problem are written and sound natural aloud.
 :::
 
-::: step 3. Add the call to action
-One line.
+::: step 3. Write the solution with proof
 
-**You know it worked when** written and read aloud in 30 seconds.
+1. For seconds 8 to 25, show the product solving the problem: what you do with it and what you see happen.
+2. Add one piece of proof the camera can show, for example "the time markers on the side; I'm at the 2 pm line already".
+3. Avoid claims you can't show or that the brand can't prove (no "cures" or "guaranteed").
+
+**You know it worked when** the solution part has at least one thing the camera can show.
+:::
+
+::: step 4. Add the call to action and check the length
+
+1. Write one call to action for the last 3 to 5 seconds, for example "Tap the link to get yours in three colours."
+2. Count the words: about 2 to 2.5 words per second, so 60 to 75 words for 30 seconds.
+3. Time yourself reading it aloud and cut words until it fits.
+
+**You know it worked when** the script is 60 to 75 words and reads in about 30 seconds.
 :::
 
 ## If something goes wrong
 
-- **Sounds stiff:** speak it.
-- **Too long:** cut.
-- **No false claims.**
+- **Script is too long:** cut adjectives and the second example; keep one problem and one proof.
+- **Sounds like an advert:** rewrite it as you'd say it to a friend, with "I" and "you".
+- **No real proof to show:** pick another product feature the camera can film.
+- **Hook and product don't connect:** make the hook about the viewer's problem, not a random fact.
 
 ::: checklist My script has
 

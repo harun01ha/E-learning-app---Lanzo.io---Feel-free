@@ -3,12 +3,12 @@ slug: ur-mixing-income-sources
 title: Mixing income sources
 summary: "Balance paid UGC, retainers, usage fees, affiliates and editing so one slow month doesn't hurt."
 outcome: "You've mapped your income by source and set a target mix."
-estMinutes: 25
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "JoinBrands: UGC creator rates",
@@ -36,28 +36,47 @@ Rule of thumb: no single brand above 30% of income.
 ## Do it, step by step
 
 ::: step 1. Make the income map
-List each income source and amount.
 
-**You know it worked when** a table exists.
+1. Fill the table from this lesson with the last 3 months: one-off videos, retainers, usage renewals, affiliate, editing or strategy.
+2. Work out each source's share of total income.
+3. Note your biggest client's share too.
+
+**You know it worked when** the income map shows shares by source and by top client.
 :::
 
-::: step 2. Find the biggest share
-Mark any above 60 percent.
+::: step 2. Find the biggest risk
 
-**You know it worked when** the risk is noted.
+1. Use the rule of thumb: no single brand above 30% of income.
+2. Note what happens if your biggest source stops next month.
+3. Write the risk in one sentence.
+
+**You know it worked when** the main risk is written.
 :::
 
-::: step 3. Pick one to add
-Choose one source.
+::: step 3. Pick one source to add
 
-**You know it worked when** it is written.
+1. Choose one new source that fits your skills, for example usage renewals or editing for other creators.
+2. Write the first step and a date within 30 days.
+3. Add a target share for 6 months from now.
+
+**You know it worked when** one new source with a first step and target share is written.
+:::
+
+::: step 4. Review every 3 months
+
+1. Put a quarterly reminder to update the map.
+2. Compare actual shares with your targets.
+3. Adjust where you spend your time.
+
+**You know it worked when** a quarterly review is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Too thin:** focus.
-- **Unstable income:** keep savings.
-- **Review monthly.**
+- **One brand is over 30%:** pitch 20 new brands this month.
+- **New source earns little:** give it 3 months before judging.
+- **Too many sources to manage:** keep the 3 that pay best per hour.
+- **Income dips:** increase weekly pitches first.
 
 ::: checklist Income mix
 

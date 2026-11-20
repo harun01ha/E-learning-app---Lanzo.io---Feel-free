@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Reported usage add-ons (JoinBrands, 15 Aug 2026): limited use is the base rate; 6-12 months on all paid channels +25-40%; perpetual +50-100%; paid ads/commercial use +20-50%; exclusivity +30-50%. These are reported market ranges, not rules. General information, not legal advice. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Reported usage add-ons (JoinBrands, 15 Aug 2026): limited use is the base rate; 6-12 months on all paid channels +25-40%; perpetual +50-100%; paid ads/commercial use +20-50%; exclusivity +30-50%. These are reported market ranges, not rules. General information, not legal advice. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "JoinBrands: UGC creator rates (August 2026)",
@@ -77,28 +77,47 @@ Agreeing to "perpetual, all media, worldwide" at a starter price because it soun
 ## Do it, step by step
 
 ::: step 1. Learn the words
-Write them.
 
-**You know it worked when** list exists.
+1. Organic use: the brand posts it on its own channels.
+2. Paid use: the brand runs it as an ad. Duration: how long (3, 6 or 12 months). Perpetual: forever. Exclusivity: you can't work with competitors for a time.
+3. Write each in your own words.
+
+**You know it worked when** you can explain each term in one line.
 :::
 
-::: step 2. Write your terms
-Add duration and platform.
+::: step 2. Write your usage terms
 
-**You know it worked when** written.
+1. Use the example: "Includes organic use on the brand's own channels for 12 months. Paid ad use, raw footage and exclusivity are available as add-ons."
+2. Adapt it to your packages.
+3. Add it to your working terms.
+
+**You know it worked when** your usage line is written.
 :::
 
 ::: step 3. Add pricing
-Add to the grid.
 
-**You know it worked when** updated.
+1. Add the example add-ons: paid use 12 months +25% to +40%, perpetual +50% to +100%, exclusivity +30% to +50%.
+2. Practise: $175 + 35% paid use = about $235.
+3. Write your own add-on percentages.
+
+**You know it worked when** your usage add-ons are written.
+:::
+
+::: step 4. Protect your own rights
+
+1. Say you can show the video in your portfolio unless the brand asks otherwise.
+2. Keep your raw footage unless sold.
+3. Note renewal dates.
+
+**You know it worked when** your own rights line is written.
 :::
 
 ## If something goes wrong
 
-- **Brand wants more:** charge more.
-- **Unclear:** ask.
-- **Not legal advice.**
+- **Brand asks for perpetual for free:** offer a time limit or charge the add-on.
+- **Not sure what they mean:** ask for organic or paid, how long and where.
+- **Exclusivity too broad:** limit it to one category and a set number of months.
+- **Video used after expiry:** remind them politely and offer a renewal.
 
 ::: checklist I can explain
 

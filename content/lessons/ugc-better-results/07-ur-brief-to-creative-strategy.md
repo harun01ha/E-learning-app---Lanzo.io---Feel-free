@@ -3,12 +3,12 @@ slug: ur-brief-to-creative-strategy
 title: From brief to creative strategy
 summary: "Go beyond following briefs: suggest angles, hooks and tests based on the brand's audience and results."
 outcome: "You've written a one-page creative strategy for one brand."
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Meta Ad Library",
@@ -41,28 +41,47 @@ Most creators wait for a brief. A few suggest what the brand should test next. T
 ## Do it, step by step
 
 ::: step 1. Read the brief
-Highlight the goal, audience and must-haves.
 
-**You know it worked when** three points are written.
+1. Read the brand's brief and their product reviews.
+2. Note the audience and pain points in their words.
+3. Check their current ads in the ad libraries.
+
+**You know it worked when** audience and pain points are written.
 :::
 
 ::: step 2. Write the one page
-Add the angle, hooks and formats.
 
-**You know it worked when** a one-page plan exists.
+1. Fill the parts from this lesson: audience, pain points, angles to test, hooks (5 per angle), formats, what competitors run, next test.
+2. Example next test: 3 angles x 2 hooks.
+3. Keep it to one page.
+
+**You know it worked when** a one-page creative strategy is written.
 :::
 
 ::: step 3. Send for approval
-Send it to the brand before filming.
 
-**You know it worked when** they reply.
+1. Send it with your quote.
+2. Ask which angle they want first.
+3. Offer it as an add-on to retainers.
+
+**You know it worked when** the strategy is sent.
+:::
+
+::: step 4. Use results
+
+1. After the test, update the page with results.
+2. Plan the next test.
+3. Save it as a template.
+
+**You know it worked when** the strategy is updated with results.
 :::
 
 ## If something goes wrong
 
-- **No reply:** film the safest option.
-- **Brief unclear:** ask questions.
-- **Keep it one page.**
+- **Brand doesn't want strategy:** offer it as a free short note with a retainer.
+- **Not sure about angles:** use review words.
+- **Too many angles:** test 3.
+- **No results shared:** ask again.
 
 ::: checklist Strategy
 
