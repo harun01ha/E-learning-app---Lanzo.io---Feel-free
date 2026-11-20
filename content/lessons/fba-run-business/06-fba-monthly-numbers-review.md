@@ -3,12 +3,12 @@ slug: fba-monthly-numbers-review
 title: "Your monthly numbers review"
 summary: Turn Amazon's payments report into a one-page monthly profit check, so you know what you really earned.
 outcome: You've completed a monthly review of sales, costs, profit, ad share and stock.
-estMinutes: 55
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Example month is an illustration using the How Amazon FBA works phase per-unit costs, not a typical or expected result. Payments report and Business Reports are standard Seller Central reports. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Example month is an illustration using the How Amazon FBA works phase per-unit costs, not a typical or expected result. Payments report and Business Reports are standard Seller Central reports. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: How to sell on Amazon",
@@ -83,40 +83,43 @@ Don't count stock you've bought as a cost of this month. Only the units you **so
 ## Do it, step by step
 
 ::: step 1. Gather the numbers
-Download the payments report, ad report and inventory report.
 
-**You know it worked when** three files are saved.
+1. Payments: **Reports**, **Payments**, **Date Range Reports**, summary for the month.
+2. Ads: **Campaign Manager**, last month spend. Product cost: supplier invoices.
+
+**You know it worked when** all numbers are in one sheet.
 :::
 
 ::: step 2. Fill the one-page review
-Fill revenue, fees, ads, cost of goods, returns and profit.
 
-**You know it worked when** the page is complete.
+1. Sales, Amazon fees, product and shipping cost, ads, subscriptions, profit.
+2. Use the example month: sales $2,998.80, fees, cost, ads $450 = profit.
+
+**You know it worked when** your review shows profit.
 :::
 
-::: step 3. Compare with the sheet
-Check profit per unit against your profit sheet.
+::: step 3. Answer the monthly questions
 
-**You know it worked when** differences are explained.
+1. Profit per unit up or down? Ads share of sales? Stock weeks left?
+2. Write the answers in 3 lines.
+
+**You know it worked when** answers are written.
 :::
 
-::: step 4. Answer the four questions
-Write the answers.
+::: step 4. Set next month's targets
 
-**You know it worked when** four answers are written.
-:::
+1. Profit, ad budget, reorder date.
+2. Write them at the top.
 
-::: step 5. Choose one change
-Write the single change for next month.
-
-**You know it worked when** a decision is written.
+**You know it worked when** targets are written.
 :::
 
 ## If something goes wrong
 
-- **Numbers do not match:** check dates.
-- **Fees unexpected:** read the fee report.
-- **Keep a record.**
+- **Numbers do not match:** use the payments summary.
+- **Profit negative:** find the biggest cost.
+- **Too much time:** reuse a template.
+- **Missing invoices:** ask supplier.
 
 ::: checklist My monthly review
 

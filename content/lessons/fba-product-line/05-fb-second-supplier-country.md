@@ -3,12 +3,12 @@ slug: fb-second-supplier-country
 title: A second supplier or country
 summary: "Reduce risk by finding a backup supplier, maybe in another country, before you need one."
 outcome: "You have a backup supplier with an approved sample and landed costs compared."
-estMinutes: 70
+estMinutes: 45
 difficulty: hard
 estCostText: Samples and possibly tooling
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Tariffs and duty rates change often and differ by origin country; check the HTS for the US and TARIC for the EU. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Tariffs and duty rates change often and differ by origin country; check the HTS for the US and TARIC for the EU. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "USITC: Harmonized Tariff Schedule search",
@@ -37,45 +37,58 @@ If your only factory closes, raises prices or gets hit by new tariffs, your sale
 
 Numbers are an example only. Check the real duty for your product code and origin.
 
-::: step Write your product specification
-Materials, sizes, packaging, tests. The same one goes to both suppliers.
+## Do it, step by step
 
-**You know it worked when** a spec exists.
+::: step 1. Write your product specification
+
+1. Materials, sizes, colours, packaging, labels, required tests, with golden sample photos.
+2. Save it as a PDF.
+
+**You know it worked when** your spec PDF is complete.
 :::
 
-::: step Find 3 candidates
-Same or different country.
+::: step 2. Find 3 candidates
 
-**You know it worked when** three candidates are on a sheet.
+1. Search Alibaba with the country filter (for example Vietnam or India) or trade fairs.
+2. Run the 7 supplier checks.
+
+**You know it worked when** three candidates pass the checks.
 :::
 
-::: step Order samples
-Compare with your golden sample.
+::: step 3. Order samples
 
-**You know it worked when** samples are ordered.
+1. Order samples from all three and test them against your golden sample.
+2. Score them on the same scorecard.
+
+**You know it worked when** one sample is approved.
 :::
 
-::: step Calculate landed cost
-Product, freight, duty, inspection.
+::: step 4. Calculate landed cost
 
-**You know it worked when** landed cost is calculated.
+1. Unit + freight + duty + fees per unit.
+2. Example from the lesson: $4.00 + $0.70 + $1.00 = $5.70 vs $4.60 + $0.80 + $0.20 = $5.60.
+
+**You know it worked when** you know landed cost for both suppliers.
 :::
 
-::: step Place a small order
-Split your next order, for example 80/20, to test them.
+::: step 5. Place a small order
 
-**You know it worked when** a small order is placed.
-:::
+1. Order a small batch with inspection.
+2. Keep this supplier as your backup.
 
-::: callout warning
-Your product safety documents (test reports, certificates) are per factory. A new supplier usually needs new tests.
+**You know it worked when** your backup supplier is tested.
 :::
 
 ## If something goes wrong
 
-- **Quality differs:** keep the first supplier.
-- **Duties:** check them.
-- **Lead time longer:** adjust reorder.
+- **Quality differs:** stay with your current supplier and keep looking.
+- **Duty higher:** check the HTS rate for that country.
+- **Shipping longer:** add safety stock.
+- **MOQ too large:** ask for a trial order.
+
+::: callout warning
+Your product safety documents (test reports, certificates) are per factory. A new supplier usually needs new tests.
+:::
 
 ::: checklist Backup supplier
 

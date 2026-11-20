@@ -3,12 +3,12 @@ slug: fba-customer-messages
 title: "Answering customer messages the Amazon way"
 summary: Reply to buyer messages quickly and helpfully, within Amazon's messaging rules, using simple templates.
 outcome: You have templates for the common questions and answer messages within 24 hours.
-estMinutes: 40
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Amazon expects sellers to answer buyer messages within 24 hours, including weekends, and tracks response time in Account Health; messaging must be about the order and may not include marketing or review incentives (Amazon communication policies as described in Seller Forums posts, checked 2026-11-06). Templates are this course's own.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Amazon expects sellers to answer buyer messages within 24 hours, including weekends, and tracks response time in Account Health; messaging must be about the order and may not include marketing or review incentives (Amazon communication policies as described in Seller Forums posts, checked 2026-11-06). Templates are this course's own. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Communication and review policies",
@@ -61,35 +61,44 @@ Don't offer a refund in exchange for removing a bad review. It's against Amazon'
 
 ## Do it, step by step
 
-::: step 1. Read the rules
-Write the rules for buyer-seller messages.
+::: step 1. Know the rules
 
-**You know it worked when** a short list exists.
+1. Reply within 24 hours; no marketing, no links, no review requests in custom messages.
+2. Write them in your SOP.
+
+**You know it worked when** your SOP lists the rules.
 :::
 
-::: step 2. Write the templates
-Write templates for common messages.
+::: step 2. Write templates
+
+1. Where is my order, how to use, damaged item, return question.
+2. Save in **Messages**, **Manage Templates** (or Buyer-Seller Messages templates).
 
 **You know it worked when** templates are saved.
 :::
 
-::: step 3. Answer within 24 hours
-Add a daily check for Buyer-Seller Messaging in Seller Central.
+::: step 3. Answer daily
 
-**You know it worked when** a daily event exists.
+1. Check messages each morning; use templates and add the buyer's name.
+2. Check **Performance**, **Customer Service Performance**, response time over 90% under 24 hours.
+
+**You know it worked when** your response rate stays above 90%.
 :::
 
-::: step 4. Separate feedback from reviews
-Write the difference between seller feedback and product reviews.
+::: step 4. Handle feedback vs reviews
 
-**You know it worked when** a note exists.
+1. Seller feedback is about service; product comments in feedback can be removed.
+2. In **Performance**, **Feedback**, use **Request removal** for product reviews posted as feedback.
+
+**You know it worked when** you know how to request removal.
 :::
 
 ## If something goes wrong
 
-- **Message blocked:** remove links.
-- **Angry buyer:** apologise and fix.
-- **Do not ask for reviews in messages.**
+- **Message blocked:** remove links and emails.
+- **Buyer angry:** solve the problem first.
+- **Feedback about product:** request removal.
+- **Too many questions:** improve the listing.
 
 ::: checklist My messages
 

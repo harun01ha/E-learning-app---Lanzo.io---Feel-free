@@ -3,12 +3,12 @@ slug: fba-samples
 title: "Samples: order, test and compare them fairly"
 summary: Order samples from your best 2 or 3 suppliers and test them with one scorecard, like a picky customer would.
 outcome: You've tested samples side by side and chosen your supplier.
-estMinutes: 75
+estMinutes: 45
 difficulty: medium
 estCostText: About $100 to $200 for 2 to 3 samples with express shipping (example)
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Sample cost of about $50 each with shipping from China is Brand Builder University's estimate (checklist updated Jul 2024); prices vary. Scorecard is this course's own. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Sample cost of about $50 each with shipping from China is Brand Builder University's estimate (checklist updated Jul 2024); prices vary. Scorecard is this course's own. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Brand Builder University: Amazon FBA checklist",
@@ -70,41 +70,44 @@ Don't approve a sample that's "nearly right" to save time. Small faults in one s
 
 ## Do it, step by step
 
-::: step 1. Order from two or three suppliers
-Ask for samples close to your version and pay through Alibaba.
+::: step 1. Order samples
 
-**You know it worked when** two or three payments show in your account.
+1. Order from your best 2-3 suppliers through Alibaba so payment is recorded.
+2. Order the best-selling competitor product on Amazon too.
+
+**You know it worked when** all samples are ordered with tracking.
 :::
 
-::: step 2. Get tracking numbers
-Ask each supplier for the tracking number.
+::: step 2. Make a scorecard
 
-**You know it worked when** each sample has a number in your sheet.
+1. Columns: each supplier and the competitor. Rows: the complaints from your research, finish, smell, packaging, size.
+2. Score 1-5.
+
+**You know it worked when** your scorecard is ready.
 :::
 
 ::: step 3. Test like a picky customer
-Check materials, finish, size, smell, strength and packaging.
 
-**You know it worked when** a checklist is filled per sample.
+1. Test each complaint. Example: lid does not seal = fill with water and shake.
+2. Take photos of each test.
+
+**You know it worked when** every sample has scores and photos.
 :::
 
-::: step 4. Use it for a week
-Use the product daily and note problems.
+::: step 4. Choose your supplier
 
-**You know it worked when** a week of notes exists.
-:::
+1. Pick the best score with acceptable price.
+2. Keep the winning sample as your golden sample, signed and dated.
 
-::: step 5. Choose and list changes
-Pick one supplier and write what to change.
-
-**You know it worked when** a list of changes is sent.
+**You know it worked when** one supplier is chosen and the golden sample is stored.
 :::
 
 ## If something goes wrong
 
-- **Sample differs from photos:** reject the supplier.
-- **Sample late:** note it as a warning.
-- **Take photos of defects.**
+- **All samples are worse than the competitor:** ask for changes or try other suppliers.
+- **Sample delayed:** ask for tracking.
+- **Sample cost high:** ask for the cost back on the first order.
+- **Sample differs from photos:** ask why before ordering.
 
 ::: checklist My samples
 

@@ -3,12 +3,12 @@ slug: fba-registering-identity
 title: "Registering and passing identity verification"
 summary: Gather the right documents, fill in Seller Central registration carefully and get through identity verification the first time.
 outcome: Your seller account is registered and verified.
-estMinutes: 60
+estMinutes: 45
 difficulty: medium
 estCostText: "$39.99 first month (Professional)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Documents and timing from sell.amazon.com/sell, checked 2026-11-06: government ID, email, internationally chargeable credit card, bank account and routing number, business licence or registration (if a business), proof of residential address from the last 180 days, tax information, phone number; verification usually takes three business days or less. Amazon may also ask for a video call; tips are this course's own.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Documents and timing from sell.amazon.com/sell, checked 2026-11-06: government ID, email, internationally chargeable credit card, bank account and routing number, business licence or registration (if a business), proof of residential address from the last 180 days, tax information, phone number; verification usually takes three business days or less. Amazon may also ask for a video call; tips are this course's own. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: How to sell on Amazon",
@@ -67,47 +67,52 @@ Don't use a PO box or a virtual office address unless Amazon accepts it for your
 
 ## Do it, step by step
 
-::: step 1. Gather documents
-Put ID, proof of address (last 180 days), bank details, card and phone in one folder as colour scans.
+::: step 1. Start registration
 
-**You know it worked when** every file is a clear colour scan with four corners visible.
+1. Go to sellercentral.amazon.com and click **Sign up**. Use a new email only for the business.
+2. Choose business location, type and the exact legal name.
+
+**You know it worked when** you reach the identity information page.
 :::
 
-::: step 2. Start sign-up
-Go to sell.amazon.com, choose Sign up and create the account with the email you will keep.
+::: step 2. Enter identity and address
 
-**You know it worked when** you see the registration form after confirming your email.
+1. Enter your ID details exactly as on the document, then your address exactly as on the statement.
+2. Upload the ID and the statement (last 180 days).
+
+**You know it worked when** the documents upload without errors.
 :::
 
-::: step 3. Enter business details
-Enter business type, legal name and address exactly as on documents.
+::: step 3. Add card and phone
 
-**You know it worked when** the preview matches your documents.
+1. Add the chargeable credit card and verify the phone with the code.
+2. Enter your store name (it can be your brand name).
+
+**You know it worked when** card and phone are accepted.
 :::
 
-::: step 4. Add ID, card and bank
-Follow the prompts to upload your ID and add your credit card and bank account.
+::: step 4. Book and pass the video call
 
-**You know it worked when** each item shows as added.
+1. Choose a time for the video verification call. Have the original ID and documents in your hand.
+2. Join from a quiet place with good light and stable internet.
+
+**You know it worked when** Amazon confirms identity verification.
 :::
 
-::: step 5. Upload proof of address
-Upload your proof-of-address statement.
+::: step 5. Check the account status
 
-**You know it worked when** Amazon accepts the upload.
-:::
+1. After approval, open **Settings**, **Account Info** and check every section is green.
+2. Write the date approved.
 
-::: step 6. Complete verification
-Finish the checks. If Amazon asks for a video call, keep the original ID ready.
-
-**You know it worked when** Seller Central shows the account as verified or under review.
+**You know it worked when** your account shows no missing information.
 :::
 
 ## If something goes wrong
 
-- **Photo rejected:** retake it flat in daylight.
-- **Name mismatch:** fix the source document and resubmit.
-- **Delayed:** wait three business days, then read the message and fix only what it asks.
+- **Verification delayed:** wait 3 business days, then check messages in the case log.
+- **Refused:** read the reason, fix the mismatch and appeal once with clear documents.
+- **Asked for more documents:** send exactly what is asked.
+- **Never open a second account:** it can get both suspended.
 
 ::: checklist My registration
 

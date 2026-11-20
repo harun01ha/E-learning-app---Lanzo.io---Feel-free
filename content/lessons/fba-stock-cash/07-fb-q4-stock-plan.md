@@ -3,12 +3,12 @@ slug: fb-q4-stock-plan
 title: Your Q4 stock plan
 summary: "Plan stock for October to December, when sales peak and Amazon's deadlines, limits and fees are strictest."
 outcome: "You have a dated Q4 plan with order, ship and arrival dates."
-estMinutes: 60
+estMinutes: 40
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Amazon publishes holiday inbound deadlines and peak storage fees each year; check Seller Central news. Chinese factories slow down around Lunar New Year (Jan/Feb), which affects Q1 stock. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Amazon publishes holiday inbound deadlines and peak storage fees each year; check Seller Central news. Chinese factories slow down around Lunar New Year (Jan/Feb), which affects Q1 stock. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: New FBA capacity management system",
@@ -39,39 +39,50 @@ For many products, Q4 brings 30% or more of the year's sales. But freight is slo
 
 Then remember Lunar New Year: factories close in January or February, so order Q1 stock before December.
 
-::: step Forecast Q4 units
-Use last year or a season factor of 1.5 to 2 for gift products.
+## Do it, step by step
 
-**You know it worked when** units are forecast.
+::: step 1. Forecast Q4 units
+
+1. Use last year's Q4 or your base daily sales x season factors.
+2. Example: 15 a day x 1.3 in October, 1.8 in November, 1.6 in December.
+
+**You know it worked when** you have Q4 units per month.
 :::
 
-::: step Fill the backwards calendar
-With your real lead times.
+::: step 2. Fill the backwards calendar
 
-**You know it worked when** dates are filled backwards from peak.
+1. Amazon Q4 inbound cut-off, ship date, production end, deposit date.
+2. Write each date in your calendar.
+
+**You know it worked when** dates are in your calendar.
 :::
 
-::: step Check capacity and cash
-Will it fit, and can you pay for it?
+::: step 3. Check capacity and cash
+
+1. Fits your capacity limit? Cash ready for deposit and balance?
+2. Plan AWD for overflow.
 
 **You know it worked when** capacity and cash are checked.
 :::
 
-::: step Plan the exit
-What happens to leftovers in January? Fewer units is often safer than too many.
+::: step 4. Plan the exit
 
-**You know it worked when** an exit plan exists.
-:::
+1. If stock is left in January: promotions, removal or storage.
+2. Write the plan.
 
-::: callout mistake
-Sending Q4 stock too early. Peak storage fees in October to December are higher. Arrive in time, not months before.
+**You know it worked when** your exit plan is written.
 :::
 
 ## If something goes wrong
 
-- **Late stock:** air ship a part.
-- **Overstock:** plan discounts.
-- **Capacity limits:** use backup.
+- **Too late for sea:** send part by air.
+- **Capacity too low:** use AWD.
+- **Cash short:** order less.
+- **Overstock:** January promotions.
+
+::: callout mistake
+Sending Q4 stock too early. Peak storage fees in October to December are higher. Arrive in time, not months before.
+:::
 
 ::: checklist Q4 plan
 

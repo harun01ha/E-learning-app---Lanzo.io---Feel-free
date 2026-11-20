@@ -3,12 +3,12 @@ slug: fba-sponsored-products-basics
 title: "Sponsored Products basics: the words and how it works"
 summary: Learn how Amazon's main ad type works, the numbers you'll watch, and your own break-even point.
 outcome: You know the key ad terms and your product's break-even ACoS.
-estMinutes: 50
+estMinutes: 30
 difficulty: medium
 estCostText: Free to learn (ads cost money in the next lesson)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Sponsored Products is cost per click and needs the Professional plan; new sellers can get up to $1,000 in credits matched to spend if a campaign starts within 90 days of listing (sell.amazon.com/incentives, checked 2026-11-06). Break-even ACoS uses the How Amazon FBA works phase example figures. Match types and campaign types are standard Amazon Ads features.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Sponsored Products is cost per click and needs the Professional plan; new sellers can get up to $1,000 in credits matched to spend if a campaign starts within 90 days of listing (sell.amazon.com/incentives, checked 2026-11-06). Break-even ACoS uses the How Amazon FBA works phase example figures. Match types and campaign types are standard Amazon Ads features. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -82,35 +82,44 @@ Don't judge ads only by ACoS. A campaign at 50% ACoS that brings sales and revie
 
 ## Do it, step by step
 
-::: step 1. Learn the words
-Write impressions, clicks, CTR, CPC, ACoS in your own words.
+::: step 1. Learn the terms with your own numbers
 
-**You know it worked when** a glossary exists.
+1. Impressions, clicks, CTR (clicks / impressions), CPC, spend, sales, ACoS (spend / sales).
+2. Example: $50 spend, $120 sales = ACoS 42%.
+
+**You know it worked when** you can explain each term with an example.
 :::
 
-::: step 2. Calculate break-even ACoS
-Type =B1/B2*100 for profit before ads and price.
+::: step 2. Calculate your break-even ACoS
 
-**You know it worked when** you have a break-even number.
+1. Break-even ACoS = profit before ads / price. Example: $10.58 / $24.99 = 42%.
+2. Write it at the top of your PPC sheet.
+
+**You know it worked when** your break-even ACoS is written.
 :::
 
-::: step 3. Choose the campaign types
-Write which you will use first: automatic and manual.
+::: step 3. Learn campaign and match types
 
-**You know it worked when** two types are written.
+1. Automatic finds searches for you; manual lets you choose. Broad, phrase, exact go from wide to narrow.
+2. Write when you would use each.
+
+**You know it worked when** your notes explain each type.
 :::
 
-::: step 4. Learn match types
-Write broad, phrase and exact with an example.
+::: step 4. Find the console
 
-**You know it worked when** three lines exist.
+1. Open **Advertising**, **Campaign Manager**, and click **Create campaign** to see the options. Do not launch yet.
+2. Set your billing method under **Settings**, **Billing and payments** if asked.
+
+**You know it worked when** you reached the campaign creation screen.
 :::
 
 ## If something goes wrong
 
-- **ACoS too high:** raise price or lower cost.
-- **Terms confuse you:** write examples.
-- **Check Amazon Ads help.**
+- **Break-even very low:** your profit is thin; fix price or cost before ads.
+- **Billing missing:** add a card in advertising billing.
+- **Console looks different:** Amazon updates it; look for the same names.
+- **No access:** you need the Professional plan.
 
 ::: checklist Ad basics
 

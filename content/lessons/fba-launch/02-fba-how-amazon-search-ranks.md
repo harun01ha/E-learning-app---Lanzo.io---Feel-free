@@ -3,12 +3,12 @@ slug: fba-how-amazon-search-ranks
 title: "How Amazon search decides where you show up"
 summary: The broad factors that move a product up Amazon's search results, and the myths and tricks to ignore.
 outcome: You know which ranking factors you can influence and which tricks to avoid.
-estMinutes: 35
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Amazon doesn't publish its ranking formula. The factors here (relevance from listing text, sales and conversion, price, availability, delivery speed, customer satisfaction) are widely agreed and consistent with Amazon's own seller guidance on keywords and listings. Review manipulation rules from Amazon's Seller Forums product reviews policy post. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Amazon doesn't publish its ranking formula. The factors here (relevance from listing text, sales and conversion, price, availability, delivery speed, customer satisfaction) are widely agreed and consistent with Amazon's own seller guidance on keywords and listings. Review manipulation rules from Amazon's Seller Forums product reviews policy post. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Seller Forums: Product reviews policy",
@@ -63,35 +63,44 @@ Don't change your title every few days to "test the algorithm". Every change res
 
 ## Do it, step by step
 
-::: step 1. Read the two groups
-Write what relevance and performance mean.
+::: step 1. Write the factors you control
 
-**You know it worked when** two lines are written.
+1. Relevance: keywords in title, bullets, back-end. Performance: sales, conversion, price, stock, reviews.
+2. Next to each, write one action. Example: 'Conversion: test main image in Manage Experiments.'
+
+**You know it worked when** you have one action per factor.
 :::
 
-::: step 2. Check your listing against relevance
-Check the keywords appear in title, bullets and search terms.
+::: step 2. Check indexing for your top keywords
 
-**You know it worked when** a checklist is ticked.
+1. On amazon.com search: your ASIN plus the keyword, for example 'B0XXXXXXX silicone sandwich bags'.
+2. If your product shows, it is indexed; if not, add the keyword to the title or back-end.
+
+**You know it worked when** your top 5 keywords are indexed.
 :::
 
-::: step 3. Check performance factors
-Note sales, conversion and price.
+::: step 3. Write your 'never do' list
 
-**You know it worked when** your numbers are listed.
+1. No paid or swapped reviews, no keyword stuffing, no rank services, no fake external sales.
+2. Keep it in your SOP.
+
+**You know it worked when** your 'never do' list is saved.
 :::
 
-::: step 4. Choose what to work on
-Pick the one thing you control most.
+::: step 4. Link ads to rank
 
-**You know it worked when** a priority is written.
+1. Choose 3 main keywords to support with exact ads for 30 days.
+2. Track their organic rank weekly.
+
+**You know it worked when** 3 keywords have ads and a rank tracker.
 :::
 
 ## If something goes wrong
 
-- **No formula:** focus on shoppers.
-- **Rank drops:** check stock and price.
-- **Do not chase tricks.**
+- **Not indexed:** add the word to the title or back-end and check again after 48 hours.
+- **Rank falls suddenly:** check stock, price change and Buy Box.
+- **Offers to boost rank:** refuse; it risks your account.
+- **Reviews low:** use Request a Review and Vine.
 
 ::: checklist I understand ranking
 

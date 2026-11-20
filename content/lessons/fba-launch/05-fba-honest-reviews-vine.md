@@ -3,12 +3,12 @@ slug: fba-honest-reviews-vine
 title: "Honest reviews: Request a Review and Amazon Vine"
 summary: Get your first reviews the honest way, with Amazon's own tools, and stay well clear of everything Amazon bans.
 outcome: You use Request a Review on every eligible order and have enrolled in Vine if eligible.
-estMinutes: 50
+estMinutes: 35
 difficulty: easy
 estCostText: "Vine: $0 for up to 2 units, $75 for 3 to 10, $200 for 11 to 30 (per parent product, US), plus the units themselves"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. Vine: Professional plan, Brand Registry, FBA, fewer than 30 reviews; fees $0 / $75 / $200 by units; up to 30 units; billed only after the first Vine review and 30 days after enrolment, not billed if no review within 90 days; reviews can be negative (SellerSprite, Aug 2026). $200 Vine credit for new brands (sell.amazon.com/incentives). Banned practices from Amazon's Seller Forums product reviews policy post. FTC rule on fake reviews as in the POD route.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checked 2026-11-06. Vine: Professional plan, Brand Registry, FBA, fewer than 30 reviews; fees $0 / $75 / $200 by units; up to 30 units; billed only after the first Vine review and 30 days after enrolment, not billed if no review within 90 days; reviews can be negative (SellerSprite, Aug 2026). $200 Vine credit for new brands (sell.amazon.com/incentives). Banned practices from Amazon's Seller Forums product reviews policy post. FTC rule on fake reviews as in the POD route. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon Vine for sellers in 2026",
@@ -82,41 +82,44 @@ Don't put a card in the box offering a gift "for your honest review". Even "hone
 
 ## Do it, step by step
 
-::: step 1. Know what is banned
-Write the banned practices.
+::: step 1. Write what Amazon bans
 
-**You know it worked when** a list exists.
+1. No paid reviews, no free products for reviews outside Vine, no asking only happy buyers, no review swaps.
+2. Save it in your SOP.
+
+**You know it worked when** your SOP lists the bans.
 :::
 
-::: step 2. Use Request a Review
-Open Orders, an order and click Request a Review.
+::: step 2. Use Request a Review daily
 
-**You know it worked when** the request shows as sent.
+1. **Orders**, **Manage Orders**, filter delivered 5-30 days ago, open each order and click **Request a Review**, then **Yes**.
+2. Or use an approved tool that only presses this button.
+
+**You know it worked when** every eligible order gets a request.
 :::
 
-::: step 3. Check Vine eligibility
-In Seller Central open Advertising, Vine and check if you qualify.
+::: step 3. Enrol in Vine
 
-**You know it worked when** you know yes or no.
+1. **Advertising**, **Vine**, **Enroll new ASIN**, choose up to 30 units.
+2. Check the fee shown (it can be $0 for small enrolments in some periods) and that stock is in FBA.
+
+**You know it worked when** Vine shows your ASIN as enrolled.
 :::
 
-::: step 4. Enrol in Vine if eligible
-Choose units and confirm the fee.
+::: step 4. Answer problems quickly
 
-**You know it worked when** enrolment shows pending or active.
-:::
+1. Each week read 1-3 star reviews in **Brands**, **Customer Reviews**.
+2. Fix the cause and contact the buyer only to help.
 
-::: step 5. Answer problems quickly
-Check messages daily and fix problems.
-
-**You know it worked when** messages are answered within 24 hours.
+**You know it worked when** every bad review has a fix noted.
 :::
 
 ## If something goes wrong
 
-- **No reviews yet:** be patient.
-- **Negative review:** fix the cause.
-- **Never pay for reviews.**
+- **Vine not available:** use Request a Review only.
+- **Review removed:** Amazon found a rule issue; do not ask friends.
+- **Vine reviews negative:** fix the product first.
+- **Buyer asks for a gift for a review:** refuse.
 
 ::: checklist My reviews plan
 

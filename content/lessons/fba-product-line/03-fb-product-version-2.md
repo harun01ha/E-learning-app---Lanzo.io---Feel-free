@@ -3,12 +3,12 @@ slug: fb-product-version-2
 title: Product version 2 from reviews
 summary: "Turn your reviews and returns into a better product, and launch version 2 without losing your reviews."
 outcome: "You have a version 2 brief for your supplier based on your top three complaints."
-estMinutes: 55
+estMinutes: 40
 difficulty: medium
 estCostText: New samples and possibly tooling
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Small improvements can usually stay on the same listing; a materially different product needs a new ASIN. Check Amazon's rules for product changes. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Small improvements can usually stay on the same listing; a materially different product needs a new ASIN. Check Amazon's rules for product changes. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: Managing customer returns",
@@ -43,35 +43,46 @@ Your 1- to 3-star reviews and return reasons are free product research. Fixing t
 - **Small improvement** (better material, clearer instructions): usually the same listing.
 - **Clearly different product** (new size, new function): a new listing.
 
-::: step Group your complaints
-Top three by count.
+## Do it, step by step
 
-**You know it worked when** complaints are grouped.
+::: step 1. Group your complaints
+
+1. Export 1-3 star reviews and returns comments; group them (seal, size, smell...).
+2. Pick the top three by count.
+
+**You know it worked when** you have three main complaints.
 :::
 
-::: step Write the brief
-For each: the problem, the fix, how you'll test it.
+::: step 2. Write the brief
 
-**You know it worked when** a brief is sent.
+1. For each complaint write the change and how to test it. Example: 'Seal leaks' = double zip; test: fill water, shake 10 times, no leak.
+2. Add photos of the problem.
+
+**You know it worked when** your v2 brief is ready.
 :::
 
-::: step Order samples
-Test them yourself for the exact complaint.
+::: step 3. Order samples
 
-**You know it worked when** samples are ordered.
+1. Send the brief to your supplier and order 2-3 samples.
+2. Test against the brief.
+
+**You know it worked when** samples pass the tests.
 :::
 
-::: step Update the listing
-Photos and text must match version 2.
+::: step 4. Update the listing
 
-**You know it worked when** the listing is updated.
+1. Decide same listing (small improvement) or new listing (big change).
+2. Update images and bullets to show the improvement.
+
+**You know it worked when** the listing shows v2.
 :::
 
 ## If something goes wrong
 
-- **Supplier cannot change it:** find another.
-- **Cost increase:** adjust price.
-- **Test samples.**
+- **Supplier cannot change:** ask another supplier.
+- **Cost increases:** check profit.
+- **Old stock left:** sell it first.
+- **Reviews still mention old issue:** add 'New version' in images.
 
 ::: checklist Version 2
 

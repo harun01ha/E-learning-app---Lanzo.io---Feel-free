@@ -3,12 +3,12 @@ slug: fba-storage-aged-stock-fees
 title: "Storage, aged stock and what to do with stock that doesn't sell"
 summary: "Keep storage costs low through the year and in Q4, and know your options for slow stock: discount, remove, liquidate or dispose."
 outcome: You know your monthly storage cost and have a plan for any stock older than 6 months.
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-06. Monthly storage standard size $0.78 per cubic foot Jan to Sep, $2.40 Oct to Dec (Fee Math copy of 2026 rates). Aged inventory surcharges from 12 months, higher from 15 months; new 15% liquidation referral fee plus processing fee from 15 Jan 2026; storage utilisation surcharge, new sellers exempt for the first year (Acadia; sell.amazon.com/incentives). Confirm in Seller Central.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checked 2026-11-06. Monthly storage standard size $0.78 per cubic foot Jan to Sep, $2.40 Oct to Dec (Fee Math copy of 2026 rates). Aged inventory surcharges from 12 months, higher from 15 months; new 15% liquidation referral fee plus processing fee from 15 Jan 2026; storage utilisation surcharge, new sellers exempt for the first year (Acadia; sell.amazon.com/incentives). Confirm in Seller Central. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Fee Math: Amazon FBA fees 2026",
@@ -65,35 +65,44 @@ Don't leave stock untouched for a year hoping it will sell. Every month it sits,
 
 ## Do it, step by step
 
-::: step 1. Check monthly storage
-Open Reports, Fulfilment, Storage fees and note the last bill.
+::: step 1. Calculate monthly storage
 
-**You know it worked when** the amount is written.
+1. Units x cubic feet per unit x monthly rate. Example from the lesson: 300 units at the standard rate is about $22 a month off-season, $67 in Q4.
+2. Use **Reports**, **Fulfillment**, **Storage fees** to check real charges.
+
+**You know it worked when** you know your monthly storage cost.
 :::
 
 ::: step 2. Find aged stock
-Open Inventory, Inventory Age and list units that are old.
 
-**You know it worked when** a list exists.
+1. Open **Inventory**, **Inventory Age** (or FBA Inventory with the age columns).
+2. Write units over 180 days and over 365 days.
+
+**You know it worked when** you know aged units by bucket.
 :::
 
-::: step 3. Choose an option for slow stock
-Decide between discount, removal, liquidation or disposal for each item.
+::: step 3. Pick an option for slow stock
 
-**You know it worked when** each slow item has an option.
+1. Discount or coupon first; then removal (ship back) or liquidation.
+2. Create a removal in **Inventory**, **Manage FBA Inventory**, **Create removal order**.
+
+**You know it worked when** every aged unit has a plan.
 :::
 
 ::: step 4. Plan Q4
-Plan stock and fees for the peak season.
 
-**You know it worked when** a plan with dates exists.
+1. Q4 rates are higher; send only what will sell by December.
+2. Write the Q4 shipment cap.
+
+**You know it worked when** your Q4 cap is written.
 :::
 
 ## If something goes wrong
 
-- **Fees keep rising:** act on aged stock earlier.
-- **Removal costs more than the stock:** consider disposal.
-- **Check dates monthly.**
+- **Removal fee high:** compare with liquidation.
+- **Aged fees surprise you:** check the age report monthly.
+- **Liquidation price low:** discount instead.
+- **Storage too high:** send smaller shipments more often.
 
 ::: checklist My storage plan
 

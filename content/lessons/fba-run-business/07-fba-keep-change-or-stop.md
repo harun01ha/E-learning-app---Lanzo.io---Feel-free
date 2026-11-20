@@ -3,12 +3,12 @@ slug: fba-keep-change-or-stop
 title: "Keep, change or stop: deciding what happens to your product"
 summary: Use your first months of real numbers to decide whether to reorder, improve, or wind down your product, without emotion.
 outcome: You've written a keep, change or stop decision with the reasons and next steps.
-estMinutes: 45
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Decision thresholds are this course's guidelines, consistent with the How Amazon FBA works phase profit targets and stop rules. Wind-down options (price, coupon, removal, liquidation with 15% referral fee from 2026, disposal) as in lesson 2. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Decision thresholds are this course's guidelines, consistent with the How Amazon FBA works phase profit targets and stop rules. Wind-down options (price, coupon, removal, liquidation with 15% referral fee from 2026, disposal) as in lesson 2. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Acadia: Amazon US fees in 2026",
@@ -67,35 +67,44 @@ Don't keep throwing money at a product because of what you've already spent. Tha
 
 ## Do it, step by step
 
-::: step 1. Collect the numbers
-Use the last three monthly reviews.
+::: step 1. Set the decision date
 
-**You know it worked when** three months of data exist.
+1. After 3-6 months of steady data.
+2. Put it in your calendar.
+
+**You know it worked when** the date is in your calendar.
 :::
 
-::: step 2. Use the decision table
-Match your numbers to keep, change or stop.
+::: step 2. Fill the decision table
 
-**You know it worked when** one choice is written.
+1. Profit per month, 3-month trend, review rating, hours per week, stock left.
+2. Example: profit $400 a month, falling 20% = consider change.
+
+**You know it worked when** the table is filled.
 :::
 
-::: step 3. Write the plan
-If keep, set the next steps; if change, pick one big change; if stop, follow the steps.
+::: step 3. Write next steps
 
-**You know it worked when** a plan with dates exists.
+1. Keep: reorder and scale ads. Change: version 2, price or listing. Stop: sell through, then remove leftover stock.
+2. Write three actions with dates.
+
+**You know it worked when** three dated actions are written.
 :::
 
-::: step 4. Set a review date
-Add a date to your calendar.
+::: step 4. Review again
 
-**You know it worked when** the date shows.
+1. Set a 3-month review.
+2. Write the date.
+
+**You know it worked when** the review date is set.
 :::
 
 ## If something goes wrong
 
-- **Unclear:** wait one more month.
-- **Stopping:** sell through stock first.
-- **Closing:** keep records.
+- **Unsure:** wait one more month of data.
+- **Emotionally attached:** decide with the numbers.
+- **Stopping with stock left:** discount it.
+- **Change costs too much:** stop.
 
 ::: checklist My decision
 

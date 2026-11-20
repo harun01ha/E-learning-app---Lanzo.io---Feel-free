@@ -3,12 +3,12 @@ slug: fba-checking-supplier-is-real
 title: "Checking a supplier is real and reliable"
 summary: The checks and red flags that separate real, capable suppliers from scams and from companies that can't make your product.
 outcome: Your shortlist is down to suppliers who passed basic checks, with red flags written down.
-estMinutes: 75
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Checks are common practice and this course's guidelines. Trade Assurance only protects orders paid through Alibaba (Guided Imports, Feb 2026). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checks are common practice and this course's guidelines. Trade Assurance only protects orders paid through Alibaba (Guided Imports, Feb 2026). Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Guided Imports: Alibaba Trade Assurance overview",
@@ -56,41 +56,44 @@ Don't skip the checks because a supplier is friendly and fast. Scammers are ofte
 
 ## Do it, step by step
 
-::: step 1. Open the shortlist
-List the five suppliers you want to check.
+::: step 1. Read the verification report
 
-**You know it worked when** five names are on the sheet.
+1. Open the supplier profile, click the **Verified** badge or **Company profile**, and read name, address, staff and factory size.
+2. Write anything odd in a 'Red flags' column.
+
+**You know it worked when** each supplier has the report checked.
 :::
 
-::: step 2. Run the seven checks
-For each supplier check the verified badge, name match, licence copy, products, real photos, video call and US experience.
+::: step 2. Ask for the business licence and photos
 
-**You know it worked when** each supplier has seven answers.
+1. Message: 'Could you send your business licence and a short video of this product in your factory?'
+2. Check the company name matches the profile.
+
+**You know it worked when** you have licence and photos from each serious supplier.
 :::
 
-::: step 3. Request the documents
-Message them for the licence and photos.
+::: step 3. Check focus and history
 
-**You know it worked when** replies are saved.
+1. Look at main products: do they focus on one area?
+2. Check transaction history and reviews on the profile.
+
+**You know it worked when** each supplier has a focus note.
 :::
 
-::: step 4. Hold the video call
-Book 10 minutes, ask to see the product or the factory.
+::: step 4. Cut the shortlist
 
-**You know it worked when** you saw the product or the place.
-:::
+1. Remove anyone with 2+ red flags.
+2. Keep 4-6 for quotes.
 
-::: step 5. Score each supplier
-Add a score out of 7 and mark the best two or three.
-
-**You know it worked when** a score is on each row.
+**You know it worked when** your shortlist has 4-6 suppliers.
 :::
 
 ## If something goes wrong
 
-- **They refuse a video call:** be careful.
-- **Names do not match:** drop them.
-- **Pressure to pay now:** stop.
+- **Supplier will not send a licence:** remove them.
+- **Names do not match:** ask why; remove if unclear.
+- **Video looks like stock footage:** ask for a video with today's date on paper.
+- **All fail:** search again with new words.
 
 ::: checklist Supplier checks
 

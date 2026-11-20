@@ -3,12 +3,12 @@ slug: fba-sponsored-brands-store
 title: "Sponsored Brands and your Amazon Store"
 summary: Build a free Brand Store, then test Sponsored Brands ads that show your logo and products at the top of search, using the same break-even rules as your first ads.
 outcome: Your Brand Store is live and you've run a small Sponsored Brands test with a clear stop rule.
-estMinutes: 70
+estMinutes: 45
 difficulty: medium
 estCostText: "Store is free; the example test below budgets $140"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Stores and Sponsored Brands are available to sellers enrolled in Brand Registry; Sponsored Brands formats are collection, Store spotlight (up to three Store pages) and video (6 to 45 seconds); new-to-brand covers first-time brand buyers over 12 months; Stores are free and reviewed before going live (Amazon Ads). Break-even ACoS about 42% from the How Amazon FBA works phase example. Test budget and stop rules are this course's guidelines and an example, not a recommendation for every product. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Stores and Sponsored Brands are available to sellers enrolled in Brand Registry; Sponsored Brands formats are collection, Store spotlight (up to three Store pages) and video (6 to 45 seconds); new-to-brand covers first-time brand buyers over 12 months; Stores are free and reviewed before going live (Amazon Ads). Break-even ACoS about 42% from the How Amazon FBA works phase example. Test budget and stop rules are this course's guidelines and an example, not a recommendation for every product. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Ads: Sponsored Brands",
@@ -81,41 +81,45 @@ Don't bid on your own brand name with a big budget before you need to. If nobody
 
 ## Do it, step by step
 
-::: step 1. Create the store
-In Seller Central choose Stores, Manage Stores, Create Store.
+::: step 1. Build your Store
 
-**You know it worked when** a store draft opens.
+1. **Stores**, **Manage Stores**, **Create Store**, choose your brand.
+2. Pick a template, add a home page hero image, product grid and 1 subpage.
+3. Click **Submit for publishing**.
+
+**You know it worked when** your Store is live.
 :::
 
-::: step 2. Choose a template
-Pick a simple template.
+::: step 2. Choose a format
 
-**You know it worked when** the template loads.
+1. Product collection (3 products), Store spotlight or Video.
+2. Pick the one that fits your products.
+
+**You know it worked when** a format is chosen.
 :::
 
-::: step 3. Add logo, banner and grid
-Add your logo, a banner photo and a product grid.
+::: step 3. Run a small test
 
-**You know it worked when** the preview looks complete.
+1. **Campaign Manager**, **Create campaign**, **Sponsored Brands**, $10 a day for 14 days ($140).
+2. Stop rule: ACoS above 42% after 14 days.
+
+**You know it worked when** the test is running.
 :::
 
-::: step 4. Submit
-Submit the store.
+::: step 4. Read new-to-brand
 
-**You know it worked when** the status shows In review.
-:::
+1. After 14 days check new-to-brand orders and ACoS.
+2. Keep or stop.
 
-::: step 5. Run a small test
-Create a Sponsored Brands campaign with a small budget.
-
-**You know it worked when** the campaign is enabled.
+**You know it worked when** you have a decision.
 :::
 
 ## If something goes wrong
 
-- **Store rejected:** read the reason.
-- **Ads rejected:** edit text.
-- **Small budget:** keep stop rules.
+- **Store rejected:** fix flagged images or claims.
+- **No impressions:** raise bids.
+- **ACoS high:** stop.
+- **Video rejected:** check ad rules.
 
 ::: checklist My brand ads
 

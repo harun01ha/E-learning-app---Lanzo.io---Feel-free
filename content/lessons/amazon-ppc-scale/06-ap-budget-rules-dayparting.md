@@ -3,12 +3,12 @@ slug: ap-budget-rules-dayparting
 title: Budget rules and dayparting
 summary: "Use budget rules and time-of-day patterns so your money goes to the days and hours when shoppers buy."
 outcome: "You've checked your sales by hour and day and set one budget rule."
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free, or a tool for full dayparting
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Amazon Ads offers schedule-based and performance-based budget rules. Hour-by-hour bidding usually needs third-party tools. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Amazon Ads offers schedule-based and performance-based budget rules. Hour-by-hour bidding usually needs third-party tools. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Ads: FAQs",
@@ -34,29 +34,45 @@ Dayparting means changing bids by hour. Check if your sales clearly peak at some
 
 ## Do it, step by step
 
-::: step 1. Create a rule
-Campaign Manager.
+::: step 1. Check sales by hour and day
 
-**You know it worked when** rule shows.
+1. In Campaign Manager open a campaign and look at the hourly chart if shown, or use a tool's dayparting report.
+2. Write your best 4 hours and worst 4 hours.
+
+**You know it worked when** you know your best and worst hours.
 :::
 
-::: step 2. Set dayparting
-Hours.
+::: step 2. Add one budget rule
 
-**You know it worked when** saved.
+1. Open the campaign, **Budget rules**, **Add budget rule**.
+2. Choose **Schedule** (for example +50% on Prime Day dates) or **Performance** (raise 20% when ACoS is under target).
+3. Save and check it shows as active.
+
+**You know it worked when** one rule is active.
 :::
 
-::: step 3. Check results
-Week.
+::: step 3. Test dayparting
 
-**You know it worked when** noted.
+1. With a tool or schedule, lower bids 25% in your worst hours.
+2. Run 2 weeks.
+
+**You know it worked when** the test is running.
+:::
+
+::: step 4. Review
+
+1. Compare ACoS and sales before and after.
+2. Keep only if profit improved.
+
+**You know it worked when** you have a decision.
 :::
 
 ## If something goes wrong
 
-- **Rule misfires:** edit.
-- **Missed sales:** loosen.
-- **Test.**
+- **Rule did not run:** check dates and time zone.
+- **Budget still runs out by noon:** raise budget or lower bids.
+- **No hourly data:** use a 3rd-party tool or skip dayparting.
+- **Sales dropped:** remove dayparting.
 
 ::: callout mistake
 Raising budgets on campaigns that lose money. A rule should only push more money into campaigns already below your break-even ACoS.

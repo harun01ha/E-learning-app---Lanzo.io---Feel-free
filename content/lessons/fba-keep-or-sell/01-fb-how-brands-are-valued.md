@@ -3,12 +3,12 @@ slug: fb-how-brands-are-valued
 title: How Amazon brands are valued
 summary: "Understand how buyers put a price on an Amazon business, and what makes your brand worth more."
 outcome: "You can estimate your brand's value range and know the three things that would raise it most."
-estMinutes: 55
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Small Amazon brands are usually valued as a multiple of yearly seller's discretionary earnings (SDE). 2026 marketplace data shows wide ranges, roughly 1.5x to 4x SDE depending on defensibility, trend and channel mix. No promises on value. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Small Amazon brands are usually valued as a multiple of yearly seller's discretionary earnings (SDE). 2026 marketplace data shows wide ranges, roughly 1.5x to 4x SDE depending on defensibility, trend and channel mix. No promises on value. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Flippa: Amazon FBA valuation multiples in 2026",
@@ -53,29 +53,38 @@ Even if you never sell, knowing how buyers value a brand helps you build a bette
 These are market ranges, not a promise. Real offers depend on the buyer, the market and your numbers.
 :::
 
-::: step Calculate your last 12 months' SDE
-From your monthly profit and loss.
+## Do it, step by step
 
-**You know it worked when** SDE is calculated.
+::: step 1. Calculate your last 12 months' SDE
+
+1. Take net profit for the last 12 months from your profit and loss.
+2. Add back what you paid yourself and one-off costs. Example: profit $38,000 + your pay $12,000 + one-off redesign $2,000 = SDE $52,000.
+
+**You know it worked when** you have one SDE number.
 :::
 
-::: step Estimate a range
-Low and high multiple.
+::: step 2. Estimate a range
 
-**You know it worked when** a range is written.
+1. Multiply SDE by 1.5 and by 4. Example: $78,000 to $208,000.
+2. Write it as a range, not one number.
+
+**You know it worked when** your value range is written.
 :::
 
-::: step Score yourself on the table
-Pick the three weakest points to work on.
+::: step 3. Score yourself on the table
 
-**You know it worked when** a table is filled.
+1. For each row of the raises/lowers table, mark which side you are on.
+2. Pick the three 'lowers' you can fix in 12 months (for example trademark, second product, sales outside Amazon).
+
+**You know it worked when** you have three improvement goals.
 :::
 
 ## If something goes wrong
 
 - **Numbers unclear:** use ranges.
 - **Tax questions:** ask an adviser.
-- **Do not rely on one estimate.**
+- **Do not rely on one estimate:** compare two broker calculators.
+- **Profit fell this year:** value is based on trend; explain why in your notes.
 
 ::: checklist Value
 

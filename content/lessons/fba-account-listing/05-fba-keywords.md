@@ -3,12 +3,12 @@ slug: fba-keywords
 title: "Keywords: the words buyers type"
 summary: Build a keyword list from Amazon's own search, competitors and tools, sort it by importance, and fill the hidden search terms field.
 outcome: You have a sorted keyword list and your back-end search terms filled in.
-estMinutes: 75
+estMinutes: 40
 difficulty: medium
 estCostText: "Free (or a research tool from the phase where you found your product)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US back-end search terms limit 250 bytes, spaces count; exclude competitor brands, repeats and filler words (SellerSprite guide, Jun 2026). Product Opportunity Explorer and Brand Analytics as in earlier lessons. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "US back-end search terms limit 250 bytes, spaces count; exclude competitor brands, repeats and filler words (SellerSprite guide, Jun 2026). Product Opportunity Explorer and Brand Analytics as in earlier lessons. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "SellerSprite: Amazon back-end search terms best practices 2026",
@@ -71,41 +71,44 @@ Don't stuff the same word again and again. Amazon only needs a word once, anywhe
 
 ## Do it, step by step
 
-::: step 1. Create the Keywords tab
-In your sheet add a tab named Keywords with columns Phrase, Source, Group.
+::: step 1. Collect keywords
 
-**You know it worked when** the tab exists with three columns.
+1. Use Amazon autocomplete for your main words, your competitors' titles, and a tool (for example Helium 10 Cerebro or Product Opportunity Explorer).
+2. Paste all into a sheet tab 'Keywords'.
+
+**You know it worked when** you have 50+ keywords in your sheet.
 :::
 
-::: step 2. Collect 30 to 50 phrases
-Type your main term in the Amazon search bar and write each suggestion. Add letters after it. Add competitor title words and review phrases.
+::: step 2. Sort them
 
-**You know it worked when** the tab has at least 30 phrases with a source.
+1. Add columns: search volume, relevance (high, medium, low).
+2. Sort: high relevance and high volume first.
+
+**You know it worked when** your list is sorted in priority.
 :::
 
-::: step 3. Sort into groups
-Mark 1 to 3 Main, 5 to 10 Important and the rest Long tail. Delete any that are not true for your product.
+::: step 3. Place the top keywords
 
-**You know it worked when** every phrase has a group.
+1. Use the top 3-5 in your title, the next 10 in bullets.
+2. Mark which keyword goes where.
+
+**You know it worked when** every top keyword has a place.
 :::
 
-::: step 4. Write the back-end search terms
-Combine long-tail words you did not use in title or bullets, without repeats or brands. Check bytes in a counter.
+::: step 4. Fill back-end search terms
 
-**You know it worked when** the field is under 250 bytes.
-:::
+1. In **Manage All Inventory**, **Edit**, **Keywords** tab, field **Search terms**.
+2. Add words not in the title, no commas, no repeats, under the byte limit shown (about 249 bytes).
 
-::: step 5. Enter them in the listing
-Open the listing, then Keywords tab, then Search terms and paste.
-
-**You know it worked when** Seller Central saves without a warning.
+**You know it worked when** back-end terms are saved.
 :::
 
 ## If something goes wrong
 
-- **Over the limit:** remove the least important words.
-- **Word appears twice:** remove the repeat.
-- **Not sure a phrase is true:** leave it out.
+- **Too many keywords:** focus on high relevance.
+- **Back-end over the limit:** remove repeats and plurals.
+- **Competitor brand names:** never use them.
+- **Keywords not indexed after 2 weeks:** search your ASIN + keyword to check.
 
 ::: checklist My keywords
 

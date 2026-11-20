@@ -3,12 +3,12 @@ slug: fba-returns-reimbursements
 title: "Returns: what they cost, why they happen, and getting reimbursed"
 summary: Understand how FBA returns work, read the return reasons to fix your listing or product, and claim reimbursements for returns that go wrong.
 outcome: You know your return rate and top return reasons, and you check return reimbursements monthly.
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon handles FBA returns; shoppers generally have 30 days (Teikametrics ebook, 2023, in the project sources folder). Returns processing fee applies only when a category's return-rate threshold is exceeded (Acadia, 2026). Refund administration fee keeps part of the referral fee (Amazon fee schedule; see the How Amazon FBA works phase). Customer-return reimbursement window about 60 to 120 days after refund (Sellerboard, Jul 2026). Product Opportunity Explorer shows return reasons by niche. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Amazon handles FBA returns; shoppers generally have 30 days (Teikametrics ebook, 2023, in the project sources folder). Returns processing fee applies only when a category's return-rate threshold is exceeded (Acadia, 2026). Refund administration fee keeps part of the referral fee (Amazon fee schedule; see the How Amazon FBA works phase). Customer-return reimbursement window about 60 to 120 days after refund (Sellerboard, Jul 2026). Product Opportunity Explorer shows return reasons by niche. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Acadia: Amazon US fees in 2026",
@@ -70,41 +70,44 @@ Don't ignore returns because "Amazon handles them". High return rates can trigge
 
 ## Do it, step by step
 
-::: step 1. Open the returns report
-Open Reports, Fulfilment, Customer concessions, Returns and download last month.
+::: step 1. Find your return rate
 
-**You know it worked when** a file is saved.
+1. **Reports**, **Fulfillment**, **Customer returns**, last 30 days, download.
+2. Return rate = returned units / units sold. Example: 20 / 400 = 5%.
+
+**You know it worked when** you know your return rate.
 :::
 
-::: step 2. Calculate your return rate
-Type =returns/units sold. For 20 returns and 400 units it shows 0.05.
+::: step 2. Read the reasons
 
-**You know it worked when** the example shows 5% and your own number follows.
+1. Group reasons and customer comments: defective, not as described, size, changed mind.
+2. Fix the top reason in the listing or the product brief.
+
+**You know it worked when** one fix is planned.
 :::
 
-::: step 3. Read the reasons
-Count the top reasons.
+::: step 3. Check refund reimbursements
 
-**You know it worked when** a ranked list exists.
+1. Find refunds where the item was not returned within the time limit.
+2. Open a case in **Help**, **Get support**, FBA, with order IDs.
+
+**You know it worked when** missing reimbursements have cases.
 :::
 
-::: step 4. Check reimbursements
-Look for returned units that were never added back and open cases.
+::: step 4. Track monthly
 
-**You know it worked when** cases are filed for each.
-:::
+1. Write return rate and reimbursed amount each month.
+2. Aim under 5% for most products.
 
-::: step 5. Fix the top reason
-Change the listing, product or packaging.
-
-**You know it worked when** a change is dated.
+**You know it worked when** your monthly log is up to date.
 :::
 
 ## If something goes wrong
 
-- **Return rate high:** check expectations and quality.
-- **No reimbursement:** add evidence.
-- **File within the limit.**
+- **Return rate high:** compare photos and size info with reality.
+- **Returned units unsellable:** set disposal or removal.
+- **Reimbursement refused:** send invoice proof.
+- **Reason 'no longer needed':** normal; focus on 'defective'.
 
 ::: checklist My returns
 

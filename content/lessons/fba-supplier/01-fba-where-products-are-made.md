@@ -3,12 +3,12 @@ slug: fba-where-products-are-made
 title: "Where products are made: China, other countries, or closer to home"
 summary: Understand factories versus trading companies, and how country choice changes price, tariffs and delivery time.
 outcome: You know which countries and supplier types you'll look at, and why.
-estMinutes: 35
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Supplier directories named are real public sites (Alibaba, Global Sources, Made-in-China, Thomasnet), checked 2026-11-06. US tariff levels on goods from China have changed many times since 2025; this lesson gives no rates on purpose and points to the shipping phase and the official tariff lookup. End of US de minimis for all countries from 29 Aug 2025 (White House order linked in the Your country and its rules phase).  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Supplier directories named are real public sites (Alibaba, Global Sources, Made-in-China, Thomasnet), checked 2026-11-06. US tariff levels on goods from China have changed many times since 2025; this lesson gives no rates on purpose and points to the shipping phase and the official tariff lookup. End of US de minimis for all countries from 29 Aug 2025 (White House order linked in the Your country and its rules phase). Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "The White House: Suspending duty-free de minimis treatment for all countries",
@@ -66,35 +66,36 @@ Don't choose a supplier only because their unit price is lowest. A slightly high
 
 ## Do it, step by step
 
-::: step 1. Choose where to look
-Compare the places in the lesson (China, other countries, nearer to the US) for your product and write your pick with a reason.
+::: step 1. Choose your regions
 
-**You know it worked when** your choice and reason are written.
+1. Read the region table and pick 1-2 regions for your product type. Example: silicone kitchenware = China (Guangdong, Zhejiang).
+2. Add a closer option if speed matters (for example Turkey or Portugal for EU sellers).
+
+**You know it worked when** your notes name 1-2 regions with a reason.
 :::
 
-::: step 2. Learn the supplier types
-Write the difference between a factory and a trading company in your own words.
+::: step 2. Decide factory or trading company
 
-**You know it worked when** a short note exists.
+1. Write which you prefer: factory for custom changes, trading company for flexible small orders.
+2. Plan to ask every supplier which they are.
+
+**You know it worked when** your preference is written.
 :::
 
-::: step 3. Decide which type you want
-Write factory, trader or either, and why.
+::: step 3. Set supplier rules
 
-**You know it worked when** one type is written.
-:::
+1. Write three rules, for example: 3+ years on Alibaba, Verified, main products match yours.
+2. Use them in the next lesson to filter.
 
-::: step 4. Open your supplier sheet
-Create a sheet with columns Name, Link, Type, Country, MOQ, Price, Notes.
-
-**You know it worked when** the sheet is ready for the next lesson.
+**You know it worked when** three supplier rules are written.
 :::
 
 ## If something goes wrong
 
-- **Cannot tell the type:** ask the supplier directly.
-- **Everything looks cheap:** check quality with samples.
-- **Nearby options cost more:** compare landed costs.
+- **Too many regions:** start with one.
+- **Closer suppliers too expensive:** compare landed cost, not unit price.
+- **Unsure what they are:** ask for the business licence.
+- **Product needs certification:** pick suppliers who already make for the US or EU.
 
 ::: checklist Where I'll look
 

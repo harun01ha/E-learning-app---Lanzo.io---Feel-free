@@ -3,12 +3,12 @@ slug: fba-freight-forwarders
 title: "Freight forwarders and Amazon's own shipping options"
 summary: Get comparable quotes from freight forwarders, understand what a quote includes, and compare them with Amazon Global Logistics.
 outcome: You've booked shipping with a forwarder or Amazon Global Logistics, with a written quote that covers every step.
-estMinutes: 60
+estMinutes: 40
 difficulty: medium
 estCostText: "Depends on your shipment; compare 2 to 3 quotes"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Amazon Global Logistics $200 fulfilment credit and Partner Carrier $100 inbound credit for new sellers sending eligible products within 90 days of listing (sell.amazon.com/incentives, checked 2026-11-06). Incoterms as in the Find a supplier phase (ICC). Forwarder questions are this course's own.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Amazon Global Logistics $200 fulfilment credit and Partner Carrier $100 inbound credit for new sellers sending eligible products within 90 days of listing (sell.amazon.com/incentives, checked 2026-11-06). Incoterms as in the Find a supplier phase (ICC). Forwarder questions are this course's own. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -80,35 +80,44 @@ Don't let your supplier "arrange everything" without seeing the costs. Supplier-
 
 ## Do it, step by step
 
-::: step 1. Find two or three forwarders
-Search for forwarders that handle Amazon FBA shipments.
+::: step 1. Ask 2 or 3 forwarders for a quote
 
-**You know it worked when** three names are saved.
+1. Send: carton count, size and weight, product and HTS code, pickup address, incoterm (FOB port), method (air or sea), destination 'Amazon FBA, US'.
+2. Ask for door-to-door: freight, customs clearance, bond, duties estimate, delivery to Amazon.
+
+**You know it worked when** you have 2-3 written quotes.
 :::
 
-::: step 2. Ask for quotes
-Send the same details to each.
+::: step 2. Compare line by line
 
-**You know it worked when** three quotes arrive.
+1. Make a table: freight, origin fees, customs, bond, ISF (sea), duties, delivery, total.
+2. Add anything missing from one quote.
+
+**You know it worked when** quotes are comparable.
 :::
 
-::: step 3. Compare line by line
-Compare fees, delivery date and customs help in a table.
+::: step 3. Check Amazon's own options
 
-**You know it worked when** one forwarder looks best.
+1. In **Send to Amazon**, look for Amazon Global Logistics (AGL) or partnered carrier quotes.
+2. Compare price and days.
+
+**You know it worked when** you know Amazon's price.
 :::
 
-::: step 4. Check Amazon options
-Check Amazon partnered carrier or global logistics options.
+::: step 4. Book in writing
 
-**You know it worked when** a note compares them.
+1. Confirm by email with the quote attached; send the supplier the forwarder's contact.
+2. Save the booking in your Suppliers folder.
+
+**You know it worked when** booking confirmation is saved.
 :::
 
 ## If something goes wrong
 
-- **Hidden fees:** ask for the full list.
-- **No replies:** try others.
-- **Check reviews.**
+- **Quote missing items:** ask for an all-in price.
+- **Forwarder slow to reply:** choose another.
+- **Hidden fees on the invoice:** compare with the quote and ask.
+- **AGL not offered:** use a forwarder.
 
 ::: checklist My freight booking
 

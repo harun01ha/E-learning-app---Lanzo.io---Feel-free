@@ -3,12 +3,12 @@ slug: fb-demand-forecasting
 title: Demand forecasting
 summary: "Forecast how many units you'll sell each month using your own sales history, seasons and planned promotions."
 outcome: "You have a 6-month unit forecast for your best product in a simple sheet."
-estMinutes: 55
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Method: recent daily sales average adjusted for trend, season and promotions. Amazon's Restock tool gives its own suggestion to compare. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Method: recent daily sales average adjusted for trend, season and promotions. Amazon's Restock tool gives its own suggestion to compare. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: New FBA capacity management system",
@@ -40,39 +40,50 @@ Run out of stock and you lose sales and ranking that took months to build. Order
 
 Forecast = base × days × season factor + plan extra.
 
-::: step Export your sales
-Business Reports, by ASIN, by day, last 60 days.
+## Do it, step by step
 
-**You know it worked when** a sales export is saved.
+::: step 1. Export your sales
+
+1. In **Reports**, **Business Reports**, **Detail Page Sales and Traffic by Child Item**, choose the last 90 days, click **Download (.csv)**.
+2. Or use **Inventory**, **Restock Inventory** for units sold in the last 30 days.
+
+**You know it worked when** you have 90 days of unit sales.
 :::
 
-::: step Remove stock-out days
-They hide real demand.
+::: step 2. Remove stock-out days
 
-**You know it worked when** stock-out days are marked and removed.
+1. Mark days with zero stock and remove them.
+2. Average units per day on in-stock days only. Example: 1,260 units / 84 in-stock days = 15 a day.
+
+**You know it worked when** you have a clean daily average.
 :::
 
-::: step Fill the 6-month table
-Use 1.0 as season factor when you don't know.
+::: step 3. Fill the 6-month table
 
-**You know it worked when** the six-month table has units per month.
+1. Months in rows: base daily average x days x season factor (for example 1.5 for November).
+2. Add growth if you plan more ads.
+
+**You know it worked when** your 6-month table has units per month.
 :::
 
-::: step Compare with Amazon's Restock suggestion
-If yours is very different, ask why.
+::: step 4. Compare with Amazon's Restock suggestion
 
-**You know it worked when** you noted the difference from Amazon suggestion.
-:::
+1. Open **Restock Inventory** and compare its recommended quantity with yours.
+2. Write why they differ.
 
-::: callout tip
-Update the forecast every month. A forecast you update is worth more than a perfect one you never touch.
+**You know it worked when** you know the difference.
 :::
 
 ## If something goes wrong
 
-- **Few sales:** use a wider range.
-- **Seasonality:** adjust months.
-- **Always keep a buffer.**
+- **Too little data:** use 30 days and re-check monthly.
+- **Seasonality unknown:** use Google Trends or category data.
+- **Forecast too high:** start low and reorder sooner.
+- **Stock-outs hide demand:** use sessions to estimate.
+
+::: callout tip
+Update the forecast every month. A forecast you update is worth more than a perfect one you never touch.
+:::
 
 ::: checklist Forecast
 

@@ -3,12 +3,12 @@ slug: fba-missing-stock
 title: "When stock goes missing: checking in and claiming reimbursements"
 summary: Check that Amazon received every unit, find out why units are missing, and claim reimbursements within the time limits.
 outcome: Your shipment is reconciled and any missing or damaged units have a case opened.
-estMinutes: 60
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Claim windows from Sellerboard (Jul 2026): lost or damaged in the warehouse, 60 days from when reported in the account; customer returns not returned, about 60 to 120 days after the refund; inbound discrepancy windows are short and set by Amazon after shipment close. Amazon reimburses lost or damaged inventory based on manufacturing or sourcing cost unless the seller provides cost data. Windows were shortened in late 2024. Confirm current windows in Seller Central. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Claim windows from Sellerboard (Jul 2026): lost or damaged in the warehouse, 60 days from when reported in the account; customer returns not returned, about 60 to 120 days after the refund; inbound discrepancy windows are short and set by Amazon after shipment close. Amazon reimburses lost or damaged inventory based on manufacturing or sourcing cost unless the seller provides cost data. Windows were shortened in late 2024. Confirm current windows in Seller Central. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Sellerboard: Amazon FBA reimbursements",
@@ -69,41 +69,44 @@ Don't wait for Amazon to notice everything for you. Automatic reimbursements don
 
 ## Do it, step by step
 
-::: step 1. Watch your shipment
-Open Shipping Queue and check the received count weekly.
+::: step 1. Watch your shipment close
 
-**You know it worked when** you know the status each week.
+1. Open **Shipments**, your shipment, and check status daily after delivery.
+2. Wait until 'Closed' (often 1-2 weeks).
+
+**You know it worked when** the shipment is closed.
 :::
 
-::: step 2. Find the difference
-Compare shipped and received units.
+::: step 2. Reconcile
 
-**You know it worked when** a difference is written.
+1. Open the **Reconcile** tab: compare shipped and received per SKU.
+2. Write any difference.
+
+**You know it worked when** differences are written.
 :::
 
-::: step 3. Check the four causes
-Check still receiving, your packing list, wrong listing and lost.
+::: step 3. Open a case
 
-**You know it worked when** one cause is marked.
+1. Click **Investigate** or open a case with proof: commercial invoice, packing list, carrier proof of delivery.
+2. Do it within the time limits in the lesson.
+
+**You know it worked when** a case is open for any missing units.
 :::
 
-::: step 4. Know the time limits
-Write the claim deadlines.
+::: step 4. Track reimbursements
 
-**You know it worked when** dates are in your calendar.
-:::
+1. **Reports**, **Fulfillment**, **Reimbursements** monthly.
+2. Log each amount.
 
-::: step 5. File the claim
-Open a Seller Support case with documents.
-
-**You know it worked when** a case number is saved.
+**You know it worked when** your log shows reimbursements.
 :::
 
 ## If something goes wrong
 
-- **No reply:** reply on the case thread.
-- **Claim rejected:** add evidence.
-- **Keep packing lists.**
+- **Units missing:** open a case with proof.
+- **Time limit passed:** set reminders next time.
+- **Paid less than your cost:** send invoice proof.
+- **Damaged in warehouse:** check the reimbursements report.
 
 ::: checklist My check-in
 

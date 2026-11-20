@@ -3,12 +3,12 @@ slug: fba-second-product
 title: "Your second product: when and how"
 summary: Decide if you're ready for a second product, pick one your current buyers also want, and plan the cash so your first product never runs out of stock.
 outcome: You've written whether you're ready for a second product, three ideas for the same buyers, and a cash plan for both.
-estMinutes: 50
+estMinutes: 40
 difficulty: medium
 estCostText: "Free to plan; a new product costs about as much as your first, less the one-off setup costs"
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Readiness rules are this course's guidelines, consistent with the keep decision in the Run the business phase. Variation rules (same product, differing only in things like size, colour or count) follow Amazon's variation policy; confirm the allowed themes for your category in Seller Central. One-off costs already paid (trademark, barcodes from GS1, plan) as in the Brand, safety and packaging and Seller account and listing phases. Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Readiness rules are this course's guidelines, consistent with the keep decision in the Run the business phase. Variation rules (same product, differing only in things like size, colour or count) follow Amazon's variation policy; confirm the allowed themes for your category in Seller Central. One-off costs already paid (trademark, barcodes from GS1, plan) as in the Brand, safety and packaging and Seller account and listing phases. Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: New seller incentives",
@@ -76,35 +76,44 @@ Don't launch the second product with the money for the first product's reorder. 
 
 ## Do it, step by step
 
-::: step 1. Check the four readiness points
-Check each of the four points in the lesson.
+::: step 1. Check if you are ready
 
-**You know it worked when** all four have a yes.
+1. Tick: product 1 profitable 3 months, stock stable, reviews 4+ stars, cash for both orders.
+2. If fewer than 3 ticks, improve product 1 first.
+
+**You know it worked when** your readiness is written.
 :::
 
-::: step 2. Pick a product for the same buyers
-List five ideas for the same buyer.
+::: step 2. Pick 3 ideas for the same buyers
 
-**You know it worked when** five ideas exist.
+1. Use your reviews, Brand Analytics searches and what your buyers also buy (Frequently bought together).
+2. Example for silicone bags: reusable produce bags, silicone lids, beeswax wraps.
+
+**You know it worked when** three ideas are written.
 :::
 
-::: step 3. Run the checks
-Run the same checks you used before.
+::: step 3. Run them through the same checks
 
-**You know it worked when** each idea has a score.
+1. Competition, safety, supplier and profit sheet like product 1.
+2. Choose the idea with the best score.
+
+**You know it worked when** one idea passes all checks.
 :::
 
 ::: step 4. Plan the cash
-Plan the cash for the new product without touching reorder money.
 
-**You know it worked when** a cash plan exists.
+1. Cash needed = product 1 reorder + product 2 first order + launch ads.
+2. Example: $6,000 + $4,500 + $600 = $11,100.
+
+**You know it worked when** your cash plan covers both products.
 :::
 
 ## If something goes wrong
 
-- **Not ready:** wait.
-- **Cash tight:** start small.
-- **Too many ideas:** pick one.
+- **Not ready:** improve product 1 first.
+- **Cash short:** order a smaller first batch.
+- **Ideas weak:** read competitor reviews for gaps.
+- **New supplier needed:** run supplier checks.
 
 ::: checklist Ready for product 2
 

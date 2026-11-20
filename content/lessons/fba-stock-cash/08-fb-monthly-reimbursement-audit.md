@@ -3,12 +3,12 @@ slug: fb-monthly-reimbursement-audit
 title: Monthly reimbursement audit
 summary: "Find and claim money Amazon owes you for stock it lost, damaged or never refunded correctly."
 outcome: "You've done your first reimbursement audit and filed any claims you found."
-estMinutes: 50
+estMinutes: 35
 difficulty: medium
 estCostText: Free, or a percentage if you use a service
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Claim windows have been shortened in recent years and differ by issue; check current limits in Seller Central. Common cases: lost or damaged in warehouse, inbound shortages, customer returns not received back. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Claim windows have been shortened in recent years and differ by issue; check current limits in Seller Central. Common cases: lost or damaged in warehouse, inbound shortages, customer returns not received back. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Sellerboard: Amazon FBA reimbursements",
@@ -36,39 +36,50 @@ With thousands of units moving through Amazon's warehouses, some get lost or dam
 | Item returned damaged by the buyer          | Returns report, disposition      |
 | Wrong fee (size or weight measured wrong)   | Fee preview report               |
 
-::: step Pick a day each month
-Claim windows are short. Monthly keeps you inside them.
+## Do it, step by step
 
-**You know it worked when** an event repeats monthly.
+::: step 1. Pick a day each month
+
+1. For example the 5th.
+2. Set a recurring reminder.
+
+**You know it worked when** the reminder is set.
 :::
 
-::: step Run the reports above
-For the last 30 to 60 days.
+::: step 2. Run the reports
 
-**You know it worked when** reports are exported.
+1. **Reports**, **Fulfillment**: Inventory Ledger, Reimbursements, Customer returns.
+2. Look for lost or damaged units and refunds without returns.
+
+**You know it worked when** you have a list of possible claims.
 :::
 
-::: step File cases
-One case per issue, with shipment ID, quantities and your invoices.
+::: step 3. File cases
+
+1. Open cases with proof within the time limit (60 days for some types).
+2. Write each case number.
 
 **You know it worked when** cases are filed.
 :::
 
-::: step Track results
-A simple sheet: date, case, amount claimed, amount paid.
+::: step 4. Track results
 
-**You know it worked when** a sheet shows amounts recovered.
-:::
+1. Log amounts reimbursed per month.
+2. Review quarterly.
 
-::: callout tip
-Reimbursement services do this for a share of what they recover. Worth it when you're busy, but read the contract and only give the access they need.
+**You know it worked when** your log is up to date.
 :::
 
 ## If something goes wrong
 
-- **Rejected cases:** add evidence.
-- **Time limits:** file early.
-- **Keep a log.**
+- **Amazon says already reimbursed:** check the Reimbursements report.
+- **Time limit passed:** set earlier reminders.
+- **Too many cases:** consider a reimbursement service.
+- **Proof missing:** keep invoices handy.
+
+::: callout tip
+Reimbursement services do this for a share of what they recover. Worth it when you're busy, but read the contract and only give the access they need.
+:::
 
 ::: checklist Audit
 

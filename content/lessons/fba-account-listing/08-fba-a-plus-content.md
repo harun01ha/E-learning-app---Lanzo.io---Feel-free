@@ -3,12 +3,12 @@ slug: fba-a-plus-content
 title: "A+ Content: the extra section brand owners get"
 summary: Use Brand Registry's A+ Content to add images, comparison charts and brand story to your listing.
 outcome: Your A+ Content is planned and submitted (or ready for when Brand Registry is approved).
-estMinutes: 75
+estMinutes: 40
 difficulty: medium
 estCostText: Free (needs Brand Registry)
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "A+ Content is a Brand Registry benefit: enhanced listings with videos, images and comparison charts; Amazon's internal data says Basic A+ Content can increase sales by up to 8% (sell.amazon.com/brand-registry, checked 2026-11-06). Module layout advice is this course's own.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "A+ Content is a Brand Registry benefit: enhanced listings with videos, images and comparison charts; Amazon's internal data says Basic A+ Content can increase sales by up to 8% (sell.amazon.com/brand-registry, checked 2026-11-06). Module layout advice is this course's own. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon Brand Registry",
@@ -59,41 +59,44 @@ Don't fill A+ with long paragraphs. Shoppers scan. Images and short headings do 
 
 ## Do it, step by step
 
-::: step 1. Confirm Brand Registry
-Check Brand Registry shows your brand as approved.
+::: step 1. Check what you need
 
-**You know it worked when** the Brands menu shows A+ Content.
+1. Brand Registry approved and image sizes for each module (for example 970 x 600 px header, 300 x 300 px images).
+2. If not approved yet, plan now and submit later.
+
+**You know it worked when** you know if you can submit today.
 :::
 
-::: step 2. Plan the modules
-Write the five modules: banner, three benefits, how to use, comparison chart, brand story.
+::: step 2. Build the layout
 
-**You know it worked when** each module has a heading and a sentence.
+1. **Advertising**, **A+ Content Manager**, **Start creating A+ content**, **Basic A+ content**.
+2. Add: Company logo, Standard image header with text, Three images and text (features), Comparison chart (your products).
+
+**You know it worked when** the draft has 4-5 modules filled.
 :::
 
-::: step 3. Prepare the images
-Resize your best images to the module sizes shown in the A+ builder.
+::: step 3. Follow the rules
 
-**You know it worked when** files are ready with short headings.
+1. No prices, discounts, shipping promises, reviews, competitor names or 'best'.
+2. Add alt text to every image with plain keywords.
+
+**You know it worked when** the draft passes the rules list.
 :::
 
-::: step 4. Build in the A+ Content Manager
-Open Brands, A+ Content Manager, Start creating A+ content, add modules and upload.
+::: step 4. Apply and submit
 
-**You know it worked when** the preview shows all modules.
-:::
+1. Click **Next: Apply ASINs**, add your ASIN, then **Submit for approval**.
+2. Check status after up to 7 days.
 
-::: step 5. Check the rules and submit
-Remove prices, links, named competitors and unprovable claims, then submit.
-
-**You know it worked when** the status shows Submitted.
+**You know it worked when** status shows Submitted or Approved.
 :::
 
 ## If something goes wrong
 
-- **Rejected:** read the reason and edit that module.
-- **No Brand Registry yet:** save a draft plan and apply for Brand Registry.
-- **Text too small:** enlarge it for phones.
+- **Rejected:** read the reason and fix that module only.
+- **No A+ option:** check Brand Registry.
+- **Images stretched:** use exact module sizes.
+- **Approval slow:** wait up to 7 days.
 
 ::: checklist My A+ Content
 

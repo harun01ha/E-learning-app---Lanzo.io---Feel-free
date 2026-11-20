@@ -3,12 +3,12 @@ slug: fb-amazon-capacity-limits
 title: Amazon capacity limits
 summary: "Understand how Amazon limits how much stock you can send and store, and plan shipments around it."
 outcome: "You know your current capacity limit and have a shipment plan that fits it."
-estMinutes: 50
+estMinutes: 30
 difficulty: medium
 estCostText: Free, fees if you go over
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "FBA capacity limits are set monthly per storage type, based on sales and Inventory Performance. Sellers can request more capacity with a fee or reservation in some programmes. Rules change often; check Seller Central. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "FBA capacity limits are set monthly per storage type, based on sales and Inventory Performance. Sellers can request more capacity with a fee or reservation in some programmes. Rules change often; check Seller Central. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: New FBA capacity management system",
@@ -34,39 +34,48 @@ Amazon's warehouses are shared by millions of sellers. So Amazon decides how muc
 
 ## Plan around it
 
-::: step Find your limit
-Seller Central, Inventory, FBA capacity monitor. Note the next 3 months.
+::: step 1. Find your limit
 
-**You know it worked when** the limit is written.
+1. **Inventory**, **FBA Inventory**, **Capacity Monitor**: read storage limit and current use per storage type.
+2. Write the numbers.
+
+**You know it worked when** you know your limit.
 :::
 
-::: step Compare with your forecast
-Will your forecast fit? Mark months where it won't.
+::: step 2. Compare with your forecast
 
-**You know it worked when** a note compares them.
+1. Planned units x cubic feet = space needed.
+2. Write the gap.
+
+**You know it worked when** you know if your plan fits.
 :::
 
-::: step Send smaller, more often
-Many small shipments beat one giant one that blocks your space.
+::: step 3. Send smaller, more often
 
-**You know it worked when** a plan for smaller shipments exists.
+1. Split one large shipment into 2-3 smaller ones.
+2. Plan the dates.
+
+**You know it worked when** your plan fits the limit.
 :::
 
-::: step Keep extra stock nearby
-Backup storage (next lesson) holds what Amazon can't.
+::: step 4. Keep extra stock nearby
 
-**You know it worked when** a backup place is chosen.
-:::
+1. Use AWD or a 3PL for overflow.
+2. Plan transfers every 2-4 weeks.
 
-::: callout tip
-Clear slow stock before your busy season. Removing or selling off aged units frees space for products that sell.
+**You know it worked when** overflow storage is planned.
 :::
 
 ## If something goes wrong
 
-- **Limits change:** check monthly.
-- **Over limit:** send less.
-- **Storage costs:** compare.
+- **Limit too low:** improve sell-through and IPI.
+- **Limit changes monthly:** check each month.
+- **Capacity reservation offered:** compare cost.
+- **Overflow costs:** compare AWD and 3PL.
+
+::: callout tip
+Clear slow stock before your busy season. Removing or selling off aged units frees space for products that sell.
+:::
 
 ::: checklist Capacity
 

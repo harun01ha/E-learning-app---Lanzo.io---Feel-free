@@ -3,12 +3,12 @@ slug: fba-first-ad-test
 title: "Your first ad test, with stop rules"
 summary: Set up two simple campaigns, review them weekly, and stop or change at clear points so the test can't eat your budget.
 outcome: Your first 30-day ad test is running with a written budget and stop rules.
-estMinutes: 75
+estMinutes: 45
 difficulty: medium
 estCostText: "Your launch ad budget, for example $600 over 30 days (example)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Campaign set-up and stop rules are this course's own guidelines, using the How Amazon FBA works phase example (break-even ACoS about 42%) and the $600 launch ad line in the How Amazon FBA works phase budget. Sponsored Products credits from sell.amazon.com/incentives, checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Campaign set-up and stop rules are this course's own guidelines, using the How Amazon FBA works phase example (break-even ACoS about 42%) and the $600 launch ad line in the How Amazon FBA works phase budget. Sponsored Products credits from sell.amazon.com/incentives, checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Amazon: New Seller Incentives",
@@ -81,41 +81,53 @@ Don't raise the budget in week one because "ads aren't spending". Amazon needs t
 
 ## Do it, step by step
 
-::: step 1. Open Campaign Manager
-In Seller Central open Advertising, Campaign Manager.
+::: step 1. Create the auto campaign
 
-**You know it worked when** the page opens.
+1. **Campaign Manager**, **Create campaign**, **Sponsored Products**, **Automatic targeting**.
+2. Name 'Product | SP | AUTO | Launch', daily budget $10, bidding **Dynamic - down only**, default bid at the low end of the suggestion.
+
+**You know it worked when** the auto campaign shows as Delivering.
 :::
 
-::: step 2. Create the automatic campaign
-Create a Sponsored Products campaign, automatic targeting, 10 a day, your product, named SP auto launch.
+::: step 2. Create the manual exact campaign
 
-**You know it worked when** the campaign shows as Enabled.
+1. Manual targeting, 5-10 exact keywords from your keyword list, $10 a day.
+2. Name 'Product | SP | EXACT | Launch'.
+
+**You know it worked when** the exact campaign shows as Delivering.
 :::
 
-::: step 3. Create the exact campaign
-Create a second campaign with manual targeting and exact keywords, 10 a day, named SP exact launch.
+::: step 3. Write stop rules
 
-**You know it worked when** the second campaign is Enabled.
+1. Pause a keyword after $10 spend with no sale.
+2. After 7 days, lower bids on keywords above 42% ACoS by 20%.
+3. Total test budget: $600 for 30 days.
+
+**You know it worked when** your rules are written in the PPC sheet.
 :::
 
-::: step 4. Write the start date
-Add the start date to your Launch tab.
+::: step 4. Do the weekly review
 
-**You know it worked when** the date is written.
+1. Each Monday download the search term report and apply the rules.
+2. Add negatives for wasted searches, move sellers to exact.
+
+**You know it worked when** you log a weekly review.
 :::
 
-::: step 5. Do the weekly review
-Open the search term report, add terms with 2 or more orders to the manual campaign, and pause waste.
+::: step 5. Decide on day 30
 
-**You know it worked when** you added or paused at least one target.
+1. Keep, change or stop based on ACoS, sales and organic rank.
+2. Write the decision and next budget.
+
+**You know it worked when** your day-30 decision is written.
 :::
 
 ## If something goes wrong
 
-- **No impressions:** raise bids.
-- **Spend without orders:** apply the stop rules.
-- **Do not change daily.**
+- **No impressions:** raise bids by 20%.
+- **High ACoS:** cut weak keywords and lower bids.
+- **Budget gone by noon:** lower bids or raise budget a little.
+- **Sales but no profit:** check break-even and price.
 
 ::: checklist My ad test
 

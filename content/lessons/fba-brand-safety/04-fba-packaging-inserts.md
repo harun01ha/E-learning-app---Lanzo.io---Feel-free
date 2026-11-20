@@ -3,12 +3,12 @@ slug: fba-packaging-inserts
 title: "Packaging and inserts Amazon accepts"
 summary: Design small, strong packaging that keeps fees low and passes Amazon's checks, with an insert that helps buyers without breaking review rules.
 outcome: Your packaging spec and insert are written and sent to your supplier.
-estMinutes: 50
+estMinutes: 40
 difficulty: medium
 estCostText: "Usually included in the unit price, or a few cents more per unit (ask your supplier)"
 accessTier: premium
 reviewDueAt: 2027-05-06
-verifyNotes: "Poly bags at least 1.5 mil, suffocation warning on bags with an opening of 5 inches or more (Stratosphere Prep, Feb 2026, matching Amazon's long-standing rule in its 2016 prep guide). Amazon's US prep service ended 1 Jan 2026 (SP-API changelog). Country-of-origin marking is a US Customs requirement. Review-request rules: Amazon bans asking for positive reviews or offering anything for a review (Amazon customer product reviews policy, see the launch phase). Checked 2026-11-06.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Poly bags at least 1.5 mil, suffocation warning on bags with an opening of 5 inches or more (Stratosphere Prep, Feb 2026, matching Amazon's long-standing rule in its 2016 prep guide). Amazon's US prep service ended 1 Jan 2026 (SP-API changelog). Country-of-origin marking is a US Customs requirement. Review-request rules: Amazon bans asking for positive reviews or offering anything for a review (Amazon customer product reviews policy, see the launch phase). Checked 2026-11-06. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Stratosphere Prep: Amazon poly bag rules 2026",
@@ -86,41 +86,44 @@ Don't design a big, beautiful box to impress buyers. On Amazon, buyers choose fr
 
 ## Do it, step by step
 
-::: step 1. Choose packaging
-Choose small and strong packaging.
+::: step 1. Choose the packaging
 
-**You know it worked when** a spec is written.
+1. Small and strong: poly bag or box that survives a 3 ft drop on each side.
+2. Poly bags with an opening of 5 inches or more need a printed suffocation warning; at least 1.5 mil thick.
+
+**You know it worked when** your packaging type is chosen.
 :::
 
-::: step 2. Check bag and box rules
-Check poly bag warnings and box strength.
+::: step 2. Write the required words
 
-**You know it worked when** a checklist is ticked.
+1. Brand, product name, quantity, 'Made in China' (or country), warnings, care.
+2. Leave a clear space for the barcode label.
+
+**You know it worked when** the text list is complete.
 :::
 
-::: step 3. Add required words
-Add the required wording to the package.
+::: step 3. Design the insert card
 
-**You know it worked when** the text is on the artwork.
+1. Thank you, how to use in 3 steps, care, help contact (email), neutral review line: 'Your honest review helps us improve.'
+2. Size: A6 or 4 x 6 inches; design in Canva.
+
+**You know it worked when** the insert is designed and has no review incentive.
 :::
 
-::: step 4. Design the insert card
-Design an insert that follows the rules.
+::: step 4. Send the spec to your supplier
 
-**You know it worked when** a card is made.
-:::
+1. One page: packaging type, size, material, print colours, required text, label placement, insert.
+2. Ask for a photo of the finished pack before mass production.
 
-::: step 5. Send the spec
-Send the spec to the supplier.
-
-**You know it worked when** the supplier confirms.
+**You know it worked when** the supplier confirms the spec with a photo.
 :::
 
 ## If something goes wrong
 
-- **Insert asks for reviews:** remove it.
-- **Box too big:** reduce size.
-- **Check the sample.**
+- **Drop test fails:** add padding or a stronger box.
+- **Insert asks for 5 stars:** rewrite it.
+- **Country of origin missing:** add it before shipping.
+- **Box too big:** shrink it to lower FBA fees.
 
 ::: checklist My packaging
 

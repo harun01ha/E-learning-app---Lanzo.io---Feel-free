@@ -3,12 +3,12 @@ slug: fba-inbound-placement-choices
 title: "Inbound placement: one warehouse or several?"
 summary: Understand how Amazon's inbound placement fee works and pick the cheapest option that suits your shipment.
 outcome: You chose a placement option for your shipment, knowing its fee and its extra shipping cost.
-estMinutes: 40
+estMinutes: 30
 difficulty: medium
 estCostText: "From $0 to about $0.68 per unit for standard-size items, depending on your choice and size (2026 ranges)"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "2026 US inbound placement fee ranges from AMZ Prep (Jan 2026 tables): small standard minimal split about $0.21 to $0.30, partial $0.12 to $0.21, Amazon-optimised $0; large standard up to 20 lb minimal $0.23 to $0.68; Amazon-optimised split needs eligible shipments (about 5 identical cartons or pallets per item); fee charged about 45 days after receipt. New seller $400 inbound placement credit within 90 days of listing (sell.amazon.com/incentives). Checked 2026-11-06; confirm in Send to Amazon.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "2026 US inbound placement fee ranges from AMZ Prep (Jan 2026 tables): small standard minimal split about $0.21 to $0.30, partial $0.12 to $0.21, Amazon-optimised $0; large standard up to 20 lb minimal $0.23 to $0.68; Amazon-optimised split needs eligible shipments (about 5 identical cartons or pallets per item); fee charged about 45 days after receipt. New seller $400 inbound placement credit within 90 days of listing (sell.amazon.com/incentives). Checked 2026-11-06; confirm in Send to Amazon. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "AMZ Prep: Inbound placement fees in 2026",
@@ -73,34 +73,43 @@ Don't pick Amazon-optimised just because it says $0. If your forwarder charges p
 ## Do it, step by step
 
 ::: step 1. Read the three options
-Write one line for each option.
 
-**You know it worked when** three lines are written.
+1. Minimal split (fewest warehouses, fee per unit), partial split, Amazon-optimized split (more warehouses, no fee).
+2. Write the fee per unit shown for each.
+
+**You know it worked when** you know the three options.
 :::
 
-::: step 2. Choose for your first shipment
-Use the guideline and the cost shown in Send to Amazon.
+::: step 2. Calculate total cost
 
-**You know it worked when** one option is chosen.
+1. Fee x units + extra shipping to more warehouses.
+2. Example: 400 x $0.21 = $84 fee vs $0 fee but 3 destinations costing $60 more shipping.
+
+**You know it worked when** you know total cost per option.
 :::
 
-::: step 3. Check the new seller credit
-Check if a credit applies to your account.
+::: step 3. Choose for your shipment
 
-**You know it worked when** you wrote yes or no.
+1. Pick the lowest total cost, not the lowest fee.
+2. Write the choice.
+
+**You know it worked when** your option is chosen.
 :::
 
-::: step 4. Check when the fee is charged
-Note the fee timing.
+::: step 4. Check credits and timing
 
-**You know it worked when** the timing is written.
+1. Check if a new-seller credit applies.
+2. Note when the fee is charged.
+
+**You know it worked when** you know credit and charge timing.
 :::
 
 ## If something goes wrong
 
-- **Fees surprise you:** read the preview.
-- **Several warehouses:** expect separate boxes.
-- **Delivery date moves:** check weekly.
+- **Fee too high:** compare optimized split.
+- **Too many warehouses for your forwarder:** use minimal split.
+- **Credit not shown:** check eligibility.
+- **Fees changed:** check the current table.
 
 ::: checklist My placement choice
 
