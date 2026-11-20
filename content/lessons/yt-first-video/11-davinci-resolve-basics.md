@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "DaVinci Resolve 21 released mid-2026 (PetaPixel, Jun 2026): free download; Studio $295 one-off adds more AI features and higher resolutions. Pages (Media, Cut, Edit, Fusion, Color, Fairlight, Deliver) are long-standing Resolve structure. Fairlight audio tools and Deliver page YouTube preset exist in the free version (Blackmagic Design). System needs vary; check Blackmagic's site. Switching guidance is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "DaVinci Resolve 21 released mid-2026 (PetaPixel, Jun 2026): free download; Studio $295 one-off adds more AI features and higher resolutions. Pages (Media, Cut, Edit, Fusion, Color, Fairlight, Deliver) are long-standing Resolve structure. Fairlight audio tools and Deliver page YouTube preset exist in the free version (Blackmagic Design). System needs vary; check Blackmagic's site. Switching guidance is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Blackmagic Design: DaVinci Resolve",
@@ -74,37 +74,55 @@ Blackmagic Design offers **free official training** guides and videos on its web
 ## Do it, step by step
 
 ::: step 1. Decide whether to switch
-Use the stay or switch lists. Write your choice and the date to review.
+
+1. Read the stay or switch lists in this lesson.
+2. Stay with CapCut if it does what you need; switch if you want more control or CapCut's limits block you.
+3. Write your choice and a review date.
 
 **You know it worked when** a decision and date are written.
 :::
 
 ::: step 2. Install Resolve
-Download the free version from the Blackmagic Design site and open it.
+
+1. Go to the Blackmagic Design website and download DaVinci Resolve (the free version, not Studio).
+2. Install it and open it.
+3. Check your computer meets the system requirements.
 
 **You know it worked when** the Resolve project window opens.
 :::
 
 ::: step 3. Create the project
-Create a project, open Project Settings and set 1920 x 1080 and your frame rate.
+
+1. Click New Project and name it.
+2. Open File, Project Settings and set 1920 x 1080 and your frame rate (for example 30).
+3. Click Save.
 
 **You know it worked when** the timeline shows 1080p.
 :::
 
 ::: step 4. Cut a voiceover
-On the Media page import the voiceover, on the Edit page drag it to the timeline, use the Blade tool to cut mistakes.
+
+1. On the Media page, import the voiceover.
+2. On the Edit page, drag it to the timeline.
+3. Use the Blade tool (B) to cut mistakes, then delete them and close gaps.
 
 **You know it worked when** a one-minute voice clip is clean.
 :::
 
 ::: step 5. Add a visual and a title
-Add a clip above and a Titles item from the Effects library.
+
+1. Drag a clip onto the track above.
+2. Open the Effects library, Titles, and drag a Text item onto the timeline.
+3. Type your title in the Inspector.
 
 **You know it worked when** both appear in the preview.
 :::
 
 ::: step 6. Export
-On the Deliver page choose the YouTube preset, 1080p, H.264 and click Add to Render Queue, then Render All.
+
+1. Open the Deliver page and choose the YouTube preset, 1080p, H.264.
+2. Click Add to Render Queue, then Render All.
+3. Play the file.
 
 **You know it worked when** a rendered file plays correctly.
 :::
@@ -112,8 +130,9 @@ On the Deliver page choose the YouTube preset, 1080p, H.264 and click Add to Ren
 ## If something goes wrong
 
 - **Computer is slow:** use CapCut for now.
-- **Tools confuse you:** follow the free official beginner training.
+- **Tools confuse you:** follow Blackmagic's free official beginner training.
 - **Export fails:** check disk space.
+- **Wrong frame rate:** set it before importing; it's hard to change later.
 
 ::: callout tip
 Do your **next** video in Resolve alongside CapCut (same project in both) only if you have time. Otherwise, switch on a short, simple video first.

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube: additional channels are an advanced feature (9890437); creating channels to get around restrictions can terminate all related channels (2802032); linked channels with 3 copyright strikes affect each other (2814000); one AdSense for YouTube account per payee, can be linked to several channels (11602441). Decision guidance is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube: additional channels are an advanced feature (9890437); creating channels to get around restrictions can terminate all related channels (2802032); linked channels with 3 copyright strikes affect each other (2814000); one AdSense for YouTube account per payee, can be linked to several channels (11602441). Decision guidance is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Community Guidelines strike basics",
@@ -63,34 +63,47 @@ Starting a second channel because the first is slow. Most slow channels need bet
 ## Do it, step by step
 
 ::: step 1. Review the first channel
-Look at its growth in Analytics.
 
-**You know it worked when** you have the numbers.
+1. Check: is channel 1 growing, profitable and running with SOPs and help?
+2. Note your weekly hours on channel 1.
+3. If channel 1 still needs all your time, write "not yet".
+
+**You know it worked when** you've written the state of channel 1 in 3 lines.
 :::
 
 ::: step 2. Check the conditions
-See if a second channel makes sense.
 
-**You know it worked when** yes or no is written.
+1. Conditions to start a second channel: channel 1 steady for 3 months, at least 5 free hours a week, budget for 10 test videos.
+2. Mark each yes or no.
+3. If any is no, write a date to check again.
+
+**You know it worked when** each condition is marked and a recheck date is set if needed.
 :::
 
 ::: step 3. Check the rules
-Read the policy on repetitive content.
 
-**You know it worked when** you know the limits.
+1. Each channel needs its own original content; uploading the same videos on several channels breaks the spam and reused-content rules.
+2. Each channel's monetization is reviewed separately.
+3. Use a separate Brand Account for the new channel.
+
+**You know it worked when** you know the second channel must have its own original videos.
 :::
 
 ::: step 4. Decide
-Choose and date it.
 
-**You know it worked when** the decision is written.
+1. Write go, not yet, or no, with one reason.
+2. If go, plan 10 videos with a review date, like you did for channel 1.
+3. If not yet, write what has to change first.
+
+**You know it worked when** a written decision with a reason and a date exists.
 :::
 
 ## If something goes wrong
 
-- **Unsure:** wait six months.
-- **Time short:** keep one.
-- **Do not copy your own videos.**
+- **Channel 1 slowed after starting channel 2:** pause channel 2 for a month and fix channel 1.
+- **Same audience on both channels:** a second channel should be a different topic or format.
+- **Not enough time:** outsource on channel 1 first.
+- **Tempted to re-upload translations or copies:** make original content or use multi-language audio on channel 1 instead.
 
 ::: checklist Second channel decision
 

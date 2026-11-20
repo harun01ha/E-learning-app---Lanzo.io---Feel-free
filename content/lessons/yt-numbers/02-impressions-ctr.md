@@ -3,12 +3,12 @@ slug: yt-impressions-ctr
 title: Impressions and click-through rate
 summary: Understand what an impression is, what click-through rate measures, YouTube's own typical range, why CTR falls as a video spreads, and what to change when it's low.
 outcome: You can read your impressions and CTR correctly and decide whether your title and thumbnail need work.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help (9314486): impression = thumbnail shown over 1 second with at least half visible on YouTube surfaces (Home, search, feeds, Up Next, playlists); not counted: external embeds, mobile web, YouTube Kids, Music, cards/end screens, notifications, background tabs. CTR FAQ (7628154): half of all channels and videos have impressions CTR between 2% and 10%; new channels and videos under 100 views vary more; CTR naturally drops when a video reaches broader audiences such as Home. Diagnosis table is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube Help (9314486): impression = thumbnail shown over 1 second with at least half visible on YouTube surfaces (Home, search, feeds, Up Next, playlists); not counted: external embeds, mobile web, YouTube Kids, Music, cards/end screens, notifications, background tabs. CTR FAQ (7628154): half of all channels and videos have impressions CTR between 2% and 10%; new channels and videos under 100 views vary more; CTR naturally drops when a video reaches broader audiences such as Home. Diagnosis table is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Impressions and click-through rate",
@@ -68,35 +68,48 @@ Comparing your CTR with numbers in a YouTuber's video ("you need 10%!"). YouTube
 
 ## Do it, step by step
 
-::: step 1. Open the data
-In Analytics, Content, Reach see impressions and CTR.
+::: step 1. Open the reach data
 
-**You know it worked when** both show.
+1. In YouTube Studio, open Content, click the Analytics icon on your video, then the Reach tab.
+2. Note impressions and impressions click-through rate (CTR) for the first 7 days.
+3. Scroll to Impressions and how they led to watch time to see how many impressions came from Home, search and suggested.
+
+**You know it worked when** the video's 7-day impressions, CTR and top impression source are in your tracking sheet.
 :::
 
-::: step 2. Compare with your average
-Write your usual CTR.
+::: step 2. Compare with your own average
 
-**You know it worked when** a baseline exists.
+1. In Analytics, Content tab, set the range to Last 90 days to see your channel's typical CTR.
+2. Remember YouTube's guide: half of all channels and videos have a CTR between 2% and 10%.
+3. Mark the video as above or below your own average, for example "4.1% vs average 5.3%: below".
+
+**You know it worked when** you have written whether the video's CTR is above or below your average.
 :::
 
-::: step 3. Diagnose
-Use the guide in the lesson.
+::: step 3. Diagnose with the table
 
-**You know it worked when** a cause is noted.
+1. Use the diagnose table in this lesson: low impressions and low CTR means the packaging isn't working; high impressions with lower CTR is often normal spreading.
+2. Always read CTR together with impressions, never alone.
+3. Write your diagnosis in one line in the notes column.
+
+**You know it worked when** one diagnosis line is written for the video.
 :::
 
-::: step 4. Improve
-Change the title or thumbnail.
+::: step 4. Improve the packaging
 
-**You know it worked when** a change is dated.
+1. If packaging is the problem, make one new thumbnail (bigger subject, fewer words, stronger contrast) or one new title.
+2. Upload it in Content, Details, or use Test and compare (next lesson) if you have advanced features.
+3. Note the change date and check the CTR again 7 days later.
+
+**You know it worked when** the new title or thumbnail is live and the change date is in your sheet.
 :::
 
 ## If something goes wrong
 
-- **CTR very high on few impressions:** wait.
-- **CTR drops with growth:** this can be normal.
-- **No clickbait.**
+- **CTR dropped as views grew:** that's normal when YouTube shows the video to new, wider audiences.
+- **Very few impressions:** the video may be too new or too niche; check retention and give it 28 days.
+- **CTR very high but views tiny:** the audience is mostly subscribers or your channel page; it's not a full picture yet.
+- **Changed the thumbnail many times in a week:** change only once and wait 7 days, or you can't tell what worked.
 
 ::: checklist Impressions and CTR
 

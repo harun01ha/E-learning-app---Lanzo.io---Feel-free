@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "General practice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "General practice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Trello: Kanban boards",
@@ -33,34 +33,47 @@ Working week to week means one bad week breaks your schedule. Batching keeps a b
 ## Do it, step by step
 
 ::: step 1. Pick a batch day
-Choose a day.
 
-**You know it worked when** it is in your calendar.
+1. Pick one day a week for batching one stage, for example Monday scripts.
+2. Block 3 to 4 hours in your calendar.
+3. Turn off notifications during it.
+
+**You know it worked when** a weekly batch block is in your calendar.
 :::
 
 ::: step 2. Fill the calendar
-Add next month videos.
 
-**You know it worked when** the calendar is full.
+1. Fill 2 months of publish dates with topics.
+2. Mark which batch day covers which video.
+3. Aim to finish videos 2 weeks before they publish.
+
+**You know it worked when** a 2-month calendar exists.
 :::
 
 ::: step 3. Do the batch
-Script or edit several at once.
 
-**You know it worked when** three are done.
+1. On the batch day, do the same stage for 2 to 4 videos.
+2. Use your SOP.
+3. Move the cards on your board.
+
+**You know it worked when** 2 or more videos moved forward in one session.
 :::
 
 ::: step 4. Review
-Check the pace.
 
-**You know it worked when** a note exists.
+1. After 4 weeks, check if you're 2 weeks ahead.
+2. Adjust batch sizes.
+3. Keep one buffer video ready.
+
+**You know it worked when** you're 2 weeks ahead.
 :::
 
 ## If something goes wrong
 
-- **Batch too big:** reduce.
-- **Ideas run out:** research.
-- **Rest.**
+- **Fell behind:** skip one publish date and catch up.
+- **Batch day interrupted:** move it, don't cancel it.
+- **Burnout:** smaller batches.
+- **Calendar too rigid:** keep one open slot a month.
 
 ::: checklist Batching
 

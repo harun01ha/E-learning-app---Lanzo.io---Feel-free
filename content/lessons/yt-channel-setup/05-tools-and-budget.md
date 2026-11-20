@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: "Free; optional microphone about $30 to $60"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "CapCut (AllAble, 8 Oct 2026): Free includes desktop/mobile/web editing, auto captions (limited minutes), 1080p export; Pro-marked assets add a watermark; Standard about $9.99/month and Pro about $19.99/month on the US App Store (read 28 Sep 2026), prices vary by region. DaVinci Resolve 21 free download, Studio $295 one-off (PetaPixel, Jun 2026). Google Flow: 50 free credits a day without subscription; AI Plus/Pro/Ultra add monthly credits (Flow Help 16526234). Higgsfield: Free plan has no commercial use; Starter $15/month (Higgsfield pricing 24 Oct 2026). vidIQ free plan (the Niche and channel idea phase). Microphone range is our estimate. Budget limits are our guideline. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "CapCut (AllAble, 8 Oct 2026): Free includes desktop/mobile/web editing, auto captions (limited minutes), 1080p export; Pro-marked assets add a watermark; Standard about $9.99/month and Pro about $19.99/month on the US App Store (read 28 Sep 2026), prices vary by region. DaVinci Resolve 21 free download, Studio $295 one-off (PetaPixel, Jun 2026). Google Flow: 50 free credits a day without subscription; AI Plus/Pro/Ultra add monthly credits (Flow Help 16526234). Higgsfield: Free plan has no commercial use; Starter $15/month (Higgsfield pricing 24 Oct 2026). vidIQ free plan (the Niche and channel idea phase). Microphone range is our estimate. Budget limits are our guideline. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "AllAble: CapCut pricing 2026",
@@ -79,35 +79,48 @@ Buying a year of five AI tools on day one because a course recommended them. Mos
 
 ## Do it, step by step
 
-::: step 1. List the tool stack
-Write one free tool for each job: script, voice, editing and thumbnails.
+::: step 1. List your tool stack
 
-**You know it worked when** the stack is written.
+1. Copy the tool table from this lesson into a sheet with three columns: step, tool you'll use now, paid upgrade later.
+2. Choose one free tool per step, for example Claude free for scripts, Audacity for voice, CapCut free for editing and Canva free for thumbnails.
+3. Leave the paid column empty unless you already pay for something.
+
+**You know it worked when** every step in the table has exactly one free tool.
 :::
 
 ::: step 2. Test the free versions
-Open each tool and make one tiny test.
 
-**You know it worked when** each has a test result.
+1. Install or open each tool and do one tiny test: record 30 seconds of voice in Audacity, cut a 20-second clip in CapCut and make one test thumbnail in Canva.
+2. Note any limits you hit, such as watermarks, export quality or daily AI credits.
+3. In CapCut, avoid anything marked Pro: one Pro effect can add a watermark to the whole export.
+
+**You know it worked when** you exported one short test file from each tool with no watermark.
 :::
 
-::: step 3. Set a monthly budget
-Write a spending limit you can afford.
+::: step 3. Set a monthly budget limit
 
-**You know it worked when** the number is written.
+1. Write one number you won't go above in the first 3 months, for example $0 to $20 a month.
+2. Add a rule: a paid tool only when it saves you at least 2 hours a week, or when a free limit blocks you every week.
+3. Write the budget at the top of your money sheet (you'll build it in the Get paid phase).
+
+**You know it worked when** a monthly limit and the rule for paying are written down.
 :::
 
-::: step 4. Review each quarter
-Add a calendar date.
+::: step 4. Review every quarter
 
-**You know it worked when** the date repeats.
+1. Add a calendar reminder every 3 months called "Tool review".
+2. In the review, list every paid tool, its cost, and whether you used it every week.
+3. Cancel any tool you didn't use for a month, and check each tool's own pricing page before renewing, because prices change.
+
+**You know it worked when** a repeating calendar reminder exists with these three checks in it.
 :::
 
 ## If something goes wrong
 
-- **Tool needs a card:** check the free plan first.
-- **Too many tools:** keep three.
-- **Check licences for commercial use.**
+- **Free AI credits run out mid-video:** finish the rest with stock footage or screen recordings, or wait for the next day's free credits.
+- **Watermark on the CapCut export:** remove the Pro effect or template from the timeline and export again.
+- **Tool subscriptions add up:** list them in your money sheet; most channels need only one paid tool in the first months.
+- **Computer too slow for editing:** use CapCut on the phone, or lower the preview quality in the editor.
 
 ::: checklist Tools and budget
 

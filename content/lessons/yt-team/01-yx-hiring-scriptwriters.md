@@ -3,12 +3,12 @@ slug: yx-hiring-scriptwriters
 title: "Hiring and testing scriptwriters"
 summary: "Find a scriptwriter who matches your style, using a paid test and a clear brief."
 outcome: "You have a script brief, a paid test task and a shortlist of writers."
-estMinutes: 35
+estMinutes: 40
 difficulty: medium
 estCostText: Paid test, for example $30-$80 per writer
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Rates are rough examples and vary by niche and experience. Marketplaces per their sites. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Rates are rough examples and vary by niche and experience. Marketplaces per their sites. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Upwork: Hire freelancers",
@@ -45,35 +45,48 @@ You are responsible for what your channel publishes. Check facts, and never publ
 
 ## Do it, step by step
 
-::: step 1. Write the brief
-Write topic, length, style and rules.
+::: step 1. Write the script brief
 
-**You know it worked when** a brief exists.
+1. In a Google Doc, write the channel promise, who the viewer is, the tone (for example calm and curious), and the length: about 1,500 words for a 10-minute video.
+2. Add the structure you use (hook, 3 to 5 sections, ending) and the source rules: every fact needs a link to a reliable source.
+3. Attach 2 of your best scripts as examples, and say that AI drafts are fine only if every fact is checked and the text is rewritten in the channel voice.
+
+**You know it worked when** a one-page brief with structure, sources rule and 2 examples is saved.
 :::
 
 ::: step 2. Run a paid test
-Pay for one script.
 
-**You know it worked when** you have a sample.
+1. Post the job on Upwork or a creator job board and shortlist 3 writers whose samples are in a similar niche.
+2. Pay each for the same short task, for example the hook and first section (about 300 words), at their normal rate.
+3. Give everyone the same brief, topic and deadline (for example 3 days).
+
+**You know it worked when** 3 writers have the same paid test and deadline.
 :::
 
-::: step 3. Review
-Use your checklist.
+::: step 3. Review the tests
 
-**You know it worked when** a score is written.
+1. Score each from 1 to 5 on hook, facts, channel voice and pacing; read it aloud to hear the pacing.
+2. Click 3 of their source links to check they say what the script says.
+3. Paste a few sentences into a search engine to check they weren't copied.
+
+**You know it worked when** each test has 4 scores and a source check.
 :::
 
 ::: step 4. Hire or pass
-Decide.
 
-**You know it worked when** a decision is made.
+1. Hire the highest score for 1 full script, and agree price, deadline, revisions (1 to 2 rounds) and that you own the script once paid.
+2. If no one scored at least 4 on facts, keep writing yourself and try again later.
+3. Review the arrangement after 3 scripts using your video retention numbers.
+
+**You know it worked when** a writer is hired in writing, or you've decided to keep writing.
 :::
 
 ## If something goes wrong
 
-- **Plagiarism:** run a check.
-- **Slow:** set deadlines.
-- **Keep quality high.**
+- **Facts are wrong:** ask for a source link after every claim and check a few each time.
+- **Script sounds generic:** send 2 more examples with notes on what makes them sound like your channel.
+- **Missed deadlines:** set the deadline 5 days before your recording day.
+- **Too expensive:** write the hook and ending yourself and outsource only the research and body.
 
 ::: checklist Scriptwriter
 

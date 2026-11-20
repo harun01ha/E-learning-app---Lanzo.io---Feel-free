@@ -3,12 +3,12 @@ slug: yx-project-management
 title: "Project management in Notion or Trello"
 summary: "Track every video from idea to upload on one board your whole team uses."
 outcome: "You have a production board with stages, owners and deadlines."
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free plans available
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Free plans per each tool's site; limits change. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Free plans per each tool's site; limits change. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - { label: "Trello", url: "https://trello.com/", note: Free boards }
 ---
@@ -45,34 +45,47 @@ Notion and Trello both have free plans. Pick one and stick with it. The tool mat
 ## Do it, step by step
 
 ::: step 1. Create the board
-In Notion or Trello create a board.
 
-**You know it worked when** columns exist.
+1. Create a free board in Trello, Notion or ClickUp with one column per stage: idea, script, voice, edit, thumbnail, review, scheduled, published.
+2. Add a description to each column with a link to its SOP.
+3. Add labels for each team member.
+
+**You know it worked when** a board with stage columns and SOP links exists.
 :::
 
 ::: step 2. Add video cards
-Add one card per video.
 
-**You know it worked when** cards exist.
+1. Create one card per planned video with the title and publish date.
+2. Add a checklist to each card from your review checklist.
+3. Assign the owner of the current stage.
+
+**You know it worked when** every planned video has a card with a date, checklist and owner.
 :::
 
 ::: step 3. Invite the team
-Share access.
 
-**You know it worked when** members can see it.
+1. Invite each helper to the board (board access only, not your other accounts).
+2. Explain in one message: move the card when your stage is done and comment with the file link.
+3. Turn on notifications for cards assigned to them.
+
+**You know it worked when** each helper has moved at least one card.
 :::
 
 ::: step 4. Hold a weekly check
-Add a 15-minute meeting.
 
-**You know it worked when** it repeats.
+1. Book a 15-minute weekly check on the same day.
+2. Look at cards that haven't moved for 3 days or more.
+3. Fix the blocker or move the publish date.
+
+**You know it worked when** a weekly 15-minute check is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Board messy:** archive done cards.
-- **People ignore it:** keep it simple.
-- **One place for everything.**
+- **Cards not updated:** ask for status only on the board, not in chat.
+- **Too many tools:** keep everything on one board.
+- **Missed deadlines:** set stage deadlines with 2 buffer days.
+- **Different time zones:** write every deadline in one time zone, for example UTC.
 
 ::: checklist Board
 

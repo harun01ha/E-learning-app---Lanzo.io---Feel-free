@@ -3,12 +3,12 @@ slug: yt-name-handle-branding
 title: Name, handle and branding in Canva
 summary: Choose a channel name and handle that fit your angle, then make a profile picture, banner and simple brand style in Canva's free plan, at YouTube's sizes.
 outcome: You have a channel name, a handle, a profile picture, a banner and a one-page brand style.
-estMinutes: 35
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Handles (YouTube Help 11585688): usually 3-30 characters, letters or numbers, underscores, hyphens, periods allowed (not first or last), unique, can't look like a URL or phone number. Branding (10456525): banner minimum 2048 x 1152 px, safe area 1235 x 338 px, recommended 2560 x 1440, max 6 MB; profile picture JPG, GIF, BMP or PNG (no animated GIF), up to 15 MB, shows at 98 x 98; watermark square at least 150 x 150, under 1 MB. Canva Free has YouTube templates; Pro price not quoted (changes). Trademark check is general information. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Handles (YouTube Help 11585688): usually 3-30 characters, letters or numbers, underscores, hyphens, periods allowed (not first or last), unique, can't look like a URL or phone number. Branding (10456525): banner minimum 2048 x 1152 px, safe area 1235 x 338 px, recommended 2560 x 1440, max 6 MB; profile picture JPG, GIF, BMP or PNG (no animated GIF), up to 15 MB, shows at 98 x 98; watermark square at least 150 x 150, under 1 MB. Canva Free has YouTube templates; Pro price not quoted (changes). Trademark check is general information. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Manage your channel branding",
@@ -77,34 +77,48 @@ Using another brand's logo style, a famous character or a celebrity photo. It's 
 ## Do it, step by step
 
 ::: step 1. Choose a name
-Write 5 names and pick one that is short and fits your topic.
 
-**You know it worked when** one name is chosen.
+1. Paste the AI prompt from this lesson with your angle sentence into ChatGPT, Claude or Gemini and get 20 names.
+2. Keep your top 3 and search each on YouTube and Google. Then search the exact name in the USPTO trademark search (US) and EUIPO eSearch (EU) for media or education brands.
+3. Say each name aloud to a friend once, and ask them to spell it back. Keep the one they spell right.
+
+**You know it worked when** one name is chosen, searched and spelled correctly by a friend.
 :::
 
-::: step 2. Check the handle
-In YouTube Studio open Customization, Basic info and type your handle.
+::: step 2. Check and set the handle
 
-**You know it worked when** the handle shows as available.
+1. In YouTube Studio, open Customization, then Basic info, and find Handle.
+2. Type your name without spaces, for example @calmhistory. YouTube shows a green tick if it is free; if not, try a small change such as @calmhistorytv.
+3. Click Publish (top right) to save the name and handle.
+
+**You know it worked when** your channel link youtube.com/@yourhandle opens your channel.
 :::
 
-::: step 3. Make the logo and banner in Canva
-Open canva.com and use the YouTube channel art template sized 2048 by 1152.
+::: step 3. Make the profile picture and banner in Canva
 
-**You know it worked when** two files are downloaded.
+1. In Canva (free), search the templates for YouTube profile picture and YouTube banner. Pick a simple one and change it to your 2 colours and 2 fonts.
+2. Profile picture: 800 x 800 pixels with one simple symbol or 1 to 2 letters; check it is still clear at the size of a fingernail. Banner: 2,560 x 1,440 pixels with your name and one line about the channel in the middle 1,546 x 423 pixel safe area.
+3. Download both as PNG and upload them in YouTube Studio, Customization, Branding.
+
+**You know it worked when** the picture and banner look right on your phone and on a computer, with nothing cut off.
 :::
 
-::: step 4. Save your style page
-Write your colours, fonts and logo in one page.
+::: step 4. Save a one-page style page
 
-**You know it worked when** the style page exists.
+1. In a Google Doc or Canva page, write your 2 colour codes (for example #1F3A5F and #F2B33D) and your 2 font names.
+2. Add the profile picture, banner and one example thumbnail style.
+3. Save it in your channel folder so every future thumbnail and video uses the same look.
+
+**You know it worked when** a style page with colours, fonts and images is saved in your channel folder.
 :::
 
 ## If something goes wrong
 
-- **Handle taken:** add a word.
-- **Banner cut off on phone:** keep text in the centre.
-- **Use only images you have the right to use.**
+- **Every name you like is taken:** add a calm descriptive word (Daily, Simply, Studio) or combine two words from your angle.
+- **Handle not accepted:** remove spaces and symbols at the start or end, and keep it 3 to 30 characters.
+- **Banner text cut off on phones:** move all text into the middle safe area of the Canva template.
+- **Canva element shows a crown icon:** it's a Pro element; swap it for a free one so you don't pay or get a watermark.
+- **Name looks close to a real brand:** choose another now; renaming after 100 videos is much harder.
 
 ::: checklist Brand ready
 

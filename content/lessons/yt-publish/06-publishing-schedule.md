@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Rhythm, batching and post-upload routine are our guidelines. 10-video test from the Niche and channel idea phase lesson 7. Partner Program first level requires 3 public uploads in 90 days (13429240). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Rhythm, batching and post-upload routine are our guidelines. 10-video test from the Niche and channel idea phase lesson 7. Partner Program first level requires 3 public uploads in 90 days (13429240). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Expanded YouTube Partner Program",
@@ -72,34 +72,47 @@ Uploading daily for two weeks, burning out, and disappearing for two months. Con
 ## Do it, step by step
 
 ::: step 1. Choose a rhythm
-Write the number of videos per week.
 
-**You know it worked when** the rhythm is written.
+1. Pick a rhythm you can keep for 3 months, for example 1 long video a week or 1 every 2 weeks.
+2. Use your real hours: if one video takes 8 hours and you have 5 hours a week, it's 1 every 2 weeks.
+3. Pick the day and time (Analytics, Audience, When your viewers are on YouTube).
+
+**You know it worked when** your rhythm, day and time are written.
 :::
 
 ::: step 2. Plan 10 videos
-Write titles and dates.
 
-**You know it worked when** ten rows exist.
+1. From your 20 video ideas, pick 10 and put them in a calendar with publish dates.
+2. Mix search and browse videos.
+3. Add the working title next to each date.
+
+**You know it worked when** a 10-video calendar with dates and titles exists.
 :::
 
-::: step 3. Batch
-Block time for a batch.
+::: step 3. Batch the work
 
-**You know it worked when** the time is in your calendar.
+1. Do the same step for several videos at once: research and scripts for 3 videos one week, voice for 3 the next, editing after.
+2. Keep a buffer of at least 1 finished video before you publish weekly.
+3. Track each video's stage in a simple table: idea, script, voice, edit, thumbnail, scheduled.
+
+**You know it worked when** your table shows the stage of every planned video and at least one is ready ahead.
 :::
 
-::: step 4. After upload
-Reply to comments in the first hour.
+::: step 4. After-upload routine
 
-**You know it worked when** you do it.
+1. In the first 24 hours: reply to comments, pin a comment, share the link once where it fits.
+2. After 48 hours: check CTR and early retention.
+3. After 7 days: fill the tracking sheet row.
+
+**You know it worked when** the after-upload routine is written as a checklist.
 :::
 
 ## If something goes wrong
 
-- **Falling behind:** reduce the rhythm.
-- **No ideas:** use research.
-- **Consistency beats speed.**
+- **Missed a week:** don't apologise in a video; just publish the next one on schedule.
+- **Schedule too ambitious:** go to 1 video every 2 weeks; consistency beats speed.
+- **No buffer:** pause new ideas and finish one extra video before the next publish date.
+- **Burnout:** batch more and cut steps that don't change results.
 
 ::: checklist Schedule
 

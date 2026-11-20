@@ -3,12 +3,12 @@ slug: yt-end-screens-cards-playlists
 title: "End screens, cards and playlists: keep viewers watching"
 summary: Use end screens, cards and playlists to send viewers from one video to the next, following YouTube's rules on timing and limits.
 outcome: Your video has an end screen and at least one card, and your playlists are set up as viewing paths.
-estMinutes: 30
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "End screens (YouTube Help 6388789): video at least 25 seconds; last 5 to 20 seconds; up to four elements on 16:9; types video/playlist, subscribe, channel, external website (YPP only); not on made-for-kids videos. Cards (6140493): up to five per video; video, playlist, channel, link (YPP only); not on made-for-kids. Viewing path advice is ours. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "End screens (YouTube Help 6388789): video at least 25 seconds; last 5 to 20 seconds; up to four elements on 16:9; types video/playlist, subscribe, channel, external website (YPP only); not on made-for-kids videos. Cards (6140493): up to five per video; video, playlist, channel, link (YPP only); not on made-for-kids. Viewing path advice is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Add end screens to videos",
@@ -74,34 +74,47 @@ An end screen over the last 20 seconds of important content. Viewers can't see i
 ## Do it, step by step
 
 ::: step 1. Add an end screen
-Open the video, Editor, End screen.
 
-**You know it worked when** an element is added.
+1. In the upload flow or in Content, Details, Video elements, click End screen.
+2. Choose a template with 1 video (Best for viewer) and 1 subscribe element.
+3. Set it to cover the last 10 to 20 seconds, and in your edit leave that space without important text.
+
+**You know it worked when** the end screen preview shows a video and the subscribe button.
 :::
 
 ::: step 2. Add a card
-Open Cards.
 
-**You know it worked when** a card is added.
+1. In Video elements, click Cards, then Add, and choose Video or Playlist.
+2. Place the card where you mention a related topic, for example at 4:30 when you say "I covered aqueducts in another video".
+3. Write a short teaser text for the card.
+
+**You know it worked when** one card is set at a moment where it's mentioned.
 :::
 
 ::: step 3. Link a playlist
-Add the playlist.
 
-**You know it worked when** it shows.
+1. Add the video to a playlist that works as a viewing path (for example "Ancient engineering, in order").
+2. In Content, Playlists, order the videos so each leads to the next.
+3. Use the playlist as the end screen element for series videos.
+
+**You know it worked when** the playlist plays the videos in a logical order.
 :::
 
-::: step 4. Test
-Watch to the end.
+::: step 4. Test as a viewer
 
-**You know it worked when** the links work.
+1. Open the public video on your phone and skip to the last 20 seconds.
+2. Check the end screen elements don't cover important visuals.
+3. Tap the card and check it opens the right video.
+
+**You know it worked when** end screen and card both work on your phone.
 :::
 
 ## If something goes wrong
 
-- **End screen unavailable:** video needs 25 seconds.
-- **Cards not showing:** wait.
-- **Do not overload.**
+- **End screen option greyed out:** the video must be at least 25 seconds long, and made-for-kids videos can't have end screens.
+- **End screen covers text:** move elements or add 10 more seconds of simple visuals at the end.
+- **Cards don't show:** cards appear as a small teaser; viewers on some devices see them less.
+- **Playlist order wrong:** open the playlist and drag videos into order, or set manual ordering.
 
 ::: checklist Viewer paths
 

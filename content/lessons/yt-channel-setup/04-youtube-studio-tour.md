@@ -3,12 +3,12 @@ slug: yt-studio-tour
 title: A tour of YouTube Studio
 summary: Find your way around YouTube Studio, the dashboard where you upload, edit details, read analytics, answer comments, manage copyright and later earn money.
 outcome: You know where each main tool in YouTube Studio is and what you'll use it for.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Studio sections as of Nov 2026 (Dashboard, Content, Analytics, Community/Comments, Subtitles, Copyright, Earn, Customization, Audio Library, Settings). Names and positions change; the lesson tells students to check YouTube's help pages. Feature eligibility at Settings > Channel (9890437). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube Studio sections as of Nov 2026 (Dashboard, Content, Analytics, Community/Comments, Subtitles, Copyright, Earn, Customization, Audio Library, Settings). Names and positions change; the lesson tells students to check YouTube's help pages. Feature eligibility at Settings > Channel (9890437). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Navigate YouTube Studio",
@@ -74,34 +74,47 @@ Uploading from the phone app with no description or custom thumbnail "just to ge
 ## Do it, step by step
 
 ::: step 1. Open Studio
-Go to studio.youtube.com.
 
-**You know it worked when** your dashboard shows.
+1. On a computer, go to studio.youtube.com signed in with your channel account. Check the channel picture in the top right is your channel, not your personal one.
+2. Install the YouTube Studio app on your phone and sign in with the same account.
+3. Bookmark studio.youtube.com in your browser.
+
+**You know it worked when** the Dashboard shows your channel name and picture.
 :::
 
 ::: step 2. Visit each section
-Click Content, Analytics, Comments and Settings once.
 
-**You know it worked when** you can name what each does.
+1. Click each item in the left menu once, using the table in this lesson as your map: Dashboard, Content, Analytics, Community or Comments, Subtitles, Copyright, Earn, Customization, Audio Library.
+2. In each one, write one line in your notes about what you see, for example "Content: my videos list, empty for now".
+3. Open Audio Library and play one free track so you know where your music will come from.
+
+**You know it worked when** you have one line of notes per section.
 :::
 
 ::: step 3. Set upload defaults
-Open Settings, Upload defaults and set category, language and visibility.
 
-**You know it worked when** the defaults are saved.
+1. Click Settings (bottom left), then Upload defaults.
+2. In Basic info, add a default description ending (for example your channel line and "Business enquiries: your email") and set visibility to Private, so nothing goes public by accident.
+3. In Advanced settings, set the category (for example Education), video language and caption certification, then click Save.
+
+**You know it worked when** a test upload would open with your default description and Private visibility.
 :::
 
-::: step 4. Check feature level
-Open Settings, Channel, Feature eligibility and note what is unlocked.
+::: step 4. Check your feature level
 
-**You know it worked when** your level is written.
+1. In Settings, open Channel, then Feature eligibility.
+2. Check that Intermediate features say Enabled. Note what Advanced features need (channel history or ID or video verification).
+3. Write the current level in your security record from the first lesson of this phase.
+
+**You know it worked when** your notes show which feature level you have and what's missing for the next.
 :::
 
 ## If something goes wrong
 
-- **Features locked:** verify your phone number.
-- **Studio in another language:** change in Settings.
-- **Come back monthly.**
+- **Studio opens the wrong channel:** click your profile picture, Switch account, and choose the channel's Brand Account.
+- **A menu item is missing:** menu names change over time. Use YouTube Help and search the section name.
+- **Upload defaults not applied:** they only apply to new uploads, not to videos you already uploaded.
+- **Advanced features locked:** they unlock with time and channel history, or with ID or video verification under Feature eligibility.
 
 ::: checklist Studio ready
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Hook importance (first 30 seconds) is also stressed in the Faceless YouTube Blueprint starter PDF (2023) Harun supplied; patterns and prompt are ours. Retention graphs in Studio show where viewers leave (the Learn from your numbers phase). Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Hook importance (first 30 seconds) is also stressed in the Faceless YouTube Blueprint starter PDF (2023) Harun supplied; patterns and prompt are ours. Retention graphs in Studio show where viewers leave (the Learn from your numbers phase). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -55,40 +55,56 @@ Right after the hook, give a short **roadmap** in one sentence ("First, the reci
 ## Do it, step by step
 
 ::: step 1. Finish the script first
-Write the hook last, after the script is done, so you know the best moment.
 
-**You know it worked when** the script is complete.
+1. Write and fact-check the whole script before the hook.
+2. Mark the most surprising fact or moment in the script; that's often your best hook material.
+3. Write the title and thumbnail idea next to the script so the hook can confirm them.
+
+**You know it worked when** the script is complete and the strongest moment is marked.
 :::
 
 ::: step 2. Generate hook options
-Paste the hook prompt with the title, promise and first section. Ask for 8 hooks in different patterns.
+
+1. Paste the hook prompt from this lesson into your AI assistant with your title, promise and first section.
+2. Ask for 8 hooks using different patterns: surprising fact, question, story in the middle, before and after, and so on.
+3. Copy all 8 into a note.
 
 **You know it worked when** eight hooks are in your note.
 :::
 
 ::: step 3. Pick and rewrite three
-Choose three that use different patterns and rewrite each in your own words.
 
-**You know it worked when** three hooks are written in your voice.
+1. Choose 3 hooks that use different patterns.
+2. Rewrite each in your own words, in short spoken sentences.
+3. Cut any greeting, channel intro or "in this video" line.
+
+**You know it worked when** three hooks are written in your voice with no greeting.
 :::
 
 ::: step 4. Test each hook
-Read each aloud with a timer. It should reach the point in under 20 seconds, and the first sentence should make you curious.
+
+1. Read each one aloud with a phone timer.
+2. Check two things: it reaches the point in under 20 seconds, and the first sentence makes you curious.
+3. Ask a friend which one makes them want to keep watching.
 
 **You know it worked when** your chosen hook passes both checks.
 :::
 
 ::: step 5. Add the roadmap line
-Right after the hook write one sentence that tells what is coming.
 
-**You know it worked when** the hook plus roadmap fits in about 30 seconds.
+1. Right after the hook, write one sentence that says what's coming, for example "We'll follow one road from quarry to legion, in three steps."
+2. Read hook plus roadmap aloud.
+3. Trim until it fits in about 30 seconds.
+
+**You know it worked when** hook plus roadmap fit in about 30 seconds.
 :::
 
 ## If something goes wrong
 
 - **The hook feels boring:** start in the middle of the story or with the surprising fact.
-- **It does not match the title:** change the hook, or the title.
-- **You want a greeting:** delete it. Viewers who do not know you leave.
+- **It doesn't match the title:** change the hook, or the title, so they tell one story.
+- **You want a greeting:** delete it; viewers who don't know you leave.
+- **Hook gives away the whole answer:** hint at it and deliver it later.
 
 ::: callout tip
 Write your hook last, after the script is done. You'll know the most interesting moment in the video and can tease it.

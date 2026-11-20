@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to plan
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Readiness rules and order are our guidelines, consistent with the approved route decision to make videos solo first and hire later (Harun, 2026-11-07). The 2026 course transcript recommends hiring from day one; we deliberately don't. No income claims. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Readiness rules and order are our guidelines, consistent with the approved route decision to make videos solo first and hire later (Harun, 2026-11-07). The 2026 course transcript recommends hiring from day one; we deliberately don't. No income claims. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -65,34 +65,47 @@ Hiring a full "automation team" (writer, voice, editor, thumbnail designer) at o
 ## Do it, step by step
 
 ::: step 1. Check readiness
-Answer the readiness questions in the lesson.
 
-**You know it worked when** you know yes or no.
+1. Outsource only if: you publish on a steady rhythm, income covers the cost (or you accept it as an investment with a set limit), and you have the SOP for that task.
+2. Check your money sheet for the last 3 months' profit.
+3. Write yes or not yet for each condition.
+
+**You know it worked when** each readiness condition is marked yes or not yet.
 :::
 
 ::: step 2. Choose the first task
-Pick the task you like least or that takes most time.
 
-**You know it worked when** one task is chosen.
+1. Pick a task that takes many hours, is easy to check, and isn't your channel's core voice. Editing or thumbnails are common first choices.
+2. Keep the script and final review yourself at first: they decide the channel's quality.
+3. Write the task and the hours it frees per video.
+
+**You know it worked when** one task is chosen with the hours it saves.
 :::
 
 ::: step 3. Set a budget
-Write a monthly amount.
 
-**You know it worked when** the budget is written.
+1. Find typical prices on Upwork or Fiverr for that task in your niche, for example $30 to $120 per edited 10-minute video.
+2. Set a maximum per video and per month that stays inside your profit, for example $60 per video, $240 a month.
+3. Write when you'd stop: for example if quality drops for 2 videos in a row.
+
+**You know it worked when** a per-video and monthly maximum are written.
 :::
 
 ::: step 4. Start small
-Hire for one video.
 
-**You know it worked when** a test is set.
+1. Hire for 1 video first, as a paid test.
+2. Use the SOP and the review checklist from this phase.
+3. After 4 videos, compare your time saved and the video results.
+
+**You know it worked when** one paid test video is booked.
 :::
 
 ## If something goes wrong
 
-- **Cash short:** wait.
-- **Quality drops:** add a checklist.
-- **Do not outsource everything.**
+- **Can't afford help yet:** batch the work and keep improving SOPs; outsourcing can wait.
+- **Quality drops:** go back to the SOP, add examples, and give clear feedback once.
+- **Spending more time managing than saved:** pick a more experienced freelancer or a simpler task.
+- **Unsure what to pay:** look at 5 public price lists and pick the middle.
 
 ::: checklist Outsourcing decision
 

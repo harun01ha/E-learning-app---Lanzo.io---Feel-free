@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube AI disclosure (14328491): realistic AI people, places, events and AI music need 'AI use: Yes'; auto-labelling via YouTube tools, C2PA metadata or detection; penalties for consistent non-disclosure. SynthID in all Gemini Omni videos (Google blog 19 May 2026; AI Studio docs). Inauthentic content and July 2026 clarification (1311392; Logie, secondary). Higgsfield ownership (2 Aug 2026): you own outputs, paid plans no watermark, don't use others' likeness without permission, Free plan no commercial use (pricing 24 Oct 2026). Flow: realistic depictions of identifiable real people restricted (Simpliaxis Oct 2026, secondary); 18+. EU AI Act Art 50 deepfake disclosure from 2 Aug 2026. Billing complaints (Dealroom Feb 2026). Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube AI disclosure (14328491): realistic AI people, places, events and AI music need 'AI use: Yes'; auto-labelling via YouTube tools, C2PA metadata or detection; penalties for consistent non-disclosure. SynthID in all Gemini Omni videos (Google blog 19 May 2026; AI Studio docs). Inauthentic content and July 2026 clarification (1311392; Logie, secondary). Higgsfield ownership (2 Aug 2026): you own outputs, paid plans no watermark, don't use others' likeness without permission, Free plan no commercial use (pricing 24 Oct 2026). Flow: realistic depictions of identifiable real people restricted (Simpliaxis Oct 2026, secondary); 18+. EU AI Act Art 50 deepfake disclosure from 2 Aug 2026. Billing complaints (Dealroom Feb 2026). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Disclosing use of altered or synthetic content",
@@ -103,39 +103,56 @@ From **2 August 2026**, the EU AI Act requires that **deepfakes** are clearly di
 ## Do it, step by step
 
 ::: step 1. Open the checklist
-Create a note called "AI rules check" with the eight headings of the lesson.
+
+1. Create a note called AI rules check.
+2. Add the 8 headings from this lesson: YouTube AI label, watermarks, people, brands and copyright, plans and commercial use, monetization rules, EU audiences, billing safety.
+3. Make one copy per video.
 
 **You know it worked when** eight headings are listed.
 :::
 
 ::: step 2. Fill it for your video
-For each heading write what applies: label, watermarks, people, brands, plan licence, monetization, EU, billing.
+
+1. For each heading write what applies, for example "People: no real people; fictional fisherman only".
+2. Check for watermarks you're not allowed to remove.
+3. Check no brand logos or famous characters appear.
 
 **You know it worked when** every heading has an answer.
 :::
 
 ::: step 3. Check your plan licence
-Open the tool pricing page and confirm commercial use for your plan. Save a screenshot.
 
-**You know it worked when** the licence line is saved.
+1. Open the tool's pricing or terms page and confirm commercial use for your plan.
+2. Save a screenshot with the date.
+3. Store it in your licences folder.
+
+**You know it worked when** the licence screenshot is saved.
 :::
 
 ::: step 4. Set the YouTube AI label
-In YouTube Studio under Details, Altered content, choose Yes if the video has realistic AI visuals or audio.
+
+1. In YouTube Studio, Details, Show more, Altered content, choose Yes if the video has realistic AI visuals or audio.
+2. Add the AI line to the description.
+3. Check the setting matches your note.
 
 **You know it worked when** the setting matches your note.
 :::
 
 ::: step 5. Save the final check
-Keep the note and repeat it for each video.
+
+1. Save the note in the video's folder.
+2. Repeat it for every video.
+3. Re-check tool terms every 3 months.
 
 **You know it worked when** the check exists in your folder.
 :::
 
 ## If something goes wrong
 
-- **You are not sure:** disclose.
+- **Not sure if it's realistic:** disclose.
 - **A tool changed its terms:** re-check the licence.
+- **Watermark appears:** check plan rules before removing anything.
+- **Real person look-alike:** regenerate.
 
 ::: callout mistake
 Presenting an AI "reconstruction" of a real historical event as authentic footage. Label it, every time.

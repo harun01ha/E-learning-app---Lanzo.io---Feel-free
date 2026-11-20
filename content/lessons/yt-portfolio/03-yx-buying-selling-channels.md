@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Channel ownership transfer via Brand Account ownership per YouTube Help. Buying or selling accounts for spam or to fake engagement breaks YouTube rules. Not legal advice; check current YouTube Terms. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Channel ownership transfer via Brand Account ownership per YouTube Help. Buying or selling accounts for spam or to fake engagement breaks YouTube rules. Not legal advice; check current YouTube Terms. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Manage channel access",
@@ -52,34 +52,47 @@ Never give your password or 2-step codes to a buyer before payment is safely in 
 ## Do it, step by step
 
 ::: step 1. Read the rules
-Check YouTube terms on transfers.
 
-**You know it worked when** you know the limits.
+1. Read YouTube's Help pages on Brand Account ownership transfer and its spam rules.
+2. Buying channels to spam or fake engagement breaks the rules.
+3. Note that the channel transfers by changing the Brand Account's primary owner.
+
+**You know it worked when** you know how ownership transfer works.
 :::
 
 ::: step 2. List the warning signs
-Use the lesson list.
 
-**You know it worked when** a list exists.
+1. Warning signs: seller won't show Analytics live, views from unusual countries, past strikes, sudden subscriber spikes.
+2. Asking for payment outside an escrow service is a red flag.
+3. Write your list.
+
+**You know it worked when** your warning signs list is written.
 :::
 
 ::: step 3. Check the analytics
-Ask for screen sharing proof.
 
-**You know it worked when** the numbers are verified.
+1. Ask for a live screen share of YouTube Studio Analytics (not screenshots).
+2. Check traffic sources, countries, revenue and strikes.
+3. Compare the last 12 months, not only the best month.
+
+**You know it worked when** you've seen live analytics.
 :::
 
 ::: step 4. Use a safe process
-Use an escrow service.
 
-**You know it worked when** a plan is written.
+1. Use a trusted escrow service for payment.
+2. Transfer ownership through Brand Account settings.
+3. Never give passwords or 2-Step codes before payment is safely in escrow.
+
+**You know it worked when** you know the safe transfer steps.
 :::
 
 ## If something goes wrong
 
-- **Seller refuses proof:** walk away.
-- **Too good to be true:** it is.
-- **Not legal or financial advice.**
+- **Seller refuses a screen share:** walk away.
+- **Channel loses monetization after purchase:** check the history for strikes before buying.
+- **Buyer wants your password:** use Brand Account transfer only.
+- **Too good a price:** it's likely a scam.
 
 ::: checklist Channel deals
 

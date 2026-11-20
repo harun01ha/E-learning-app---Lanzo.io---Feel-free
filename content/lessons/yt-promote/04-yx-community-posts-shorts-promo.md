@@ -3,12 +3,12 @@ slug: yx-community-posts-shorts-promo
 title: "Community posts and Shorts as promotion"
 summary: "Use posts and Shorts to remind your subscribers about new videos and keep them close between uploads."
 outcome: "You post at least one community post and one Short for every long video."
-estMinutes: 30
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Posts feature (formerly Community tab) per YouTube Help; eligibility rules change. Check in Studio. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Posts feature (formerly Community tab) per YouTube Help; eligibility rules change. Check in Studio. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Create posts",
@@ -40,34 +40,47 @@ Read the answers to your polls. They are free topic research for your topic bank
 ## Do it, step by step
 
 ::: step 1. Plan the post
-Write the post for the new video.
 
-**You know it worked when** the text is written.
+1. For each long video, plan one community post: a poll, a picture with a question, or a short text teaser.
+2. Write it the day before upload.
+3. Example: a poll "Which ancient city should be next? A, B, C".
+
+**You know it worked when** a community post is written for the next video.
 :::
 
 ::: step 2. Post it
-In Studio use Create, Post.
 
-**You know it worked when** the post is live.
+1. In YouTube Studio or the YouTube app, tap Create, then Post.
+2. Post 1 to 2 days after the long video, with the video link.
+3. Reply to the first comments.
+
+**You know it worked when** the post is live with the link.
 :::
 
 ::: step 3. Make a Short
-Post a Short teaser.
 
-**You know it worked when** it is live.
+1. Make one Short from the long video, as in the Shorts funnel lesson.
+2. Link the long video as the related video.
+3. Post it within a week.
+
+**You know it worked when** a Short is live linked to the long video.
 :::
 
 ::: step 4. Check results
-Look at the clicks.
 
-**You know it worked when** a note exists.
+1. After a week, check post reach and Short views.
+2. Note which post types got the most engagement.
+3. Repeat the best type.
+
+**You know it worked when** results are logged.
 :::
 
 ## If something goes wrong
 
-- **Low engagement:** change the format.
-- **Too many posts:** reduce.
-- **Be useful.**
+- **Posts option missing:** community posts need some channel features; check Feature eligibility.
+- **Low reach:** use polls; they often get more replies.
+- **Short gets views, video doesn't:** make the Short a teaser.
+- **No time:** do just the Short.
 
 ::: checklist Posts and Shorts
 

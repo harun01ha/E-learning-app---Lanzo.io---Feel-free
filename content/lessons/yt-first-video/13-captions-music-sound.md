@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help automatic captions (6373554): machine-generated, quality varies, review and edit in Studio > Subtitles; recommends adding your own captions. CapCut free auto captions limited to about 10 minutes per video (AllAble, Oct 2026). YouTube Audio Library licences (the Faceless content rules phase lesson 3). Music level guideline (about 20 to 30 dB below voice / -20 to -30 dB) is ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube Help automatic captions (6373554): machine-generated, quality varies, review and edit in Studio > Subtitles; recommends adding your own captions. CapCut free auto captions limited to about 10 minutes per video (AllAble, Oct 2026). YouTube Audio Library licences (the Faceless content rules phase lesson 3). Music level guideline (about 20 to 30 dB below voice / -20 to -30 dB) is ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Use automatic captioning",
@@ -70,37 +70,55 @@ Open the claim in Studio. You can **replace the song** with an Audio Library tra
 ## Do it, step by step
 
 ::: step 1. Choose licensed music
-Open the YouTube Audio Library and pick a track for the mood. Note whether it needs a credit.
 
-**You know it worked when** the track and licence are logged.
+1. Open YouTube Studio, Audio Library, and filter by mood and length.
+2. Pick a track and check whether it needs a credit.
+3. Log the track name, artist and licence in your sources log.
+
+**You know it worked when** the track and its licence are logged.
 :::
 
 ::: step 2. Set the music level
-Place it under the voice, about 20 to 30 dB lower, and lower it more when speaking.
+
+1. Place music under the voice, about 20 to 30 dB lower than the voice.
+2. Lower it more when speaking, raise it slightly in pauses.
+3. Check on a phone speaker.
 
 **You know it worked when** the voice is clear on a phone speaker.
 :::
 
 ::: step 3. Add sound effects
-Add a whoosh, click or pop where it has meaning.
+
+1. Add a whoosh, click or pop only where it has meaning, for example a map zoom.
+2. Use effects from the Audio Library or a licensed pack.
+3. Keep them quieter than the voice.
 
 **You know it worked when** effects are used a few times, not everywhere.
 :::
 
 ::: step 4. Upload and open Subtitles
-Upload the video, then open YouTube Studio, Subtitles and pick your video.
+
+1. Upload the video as Private or Scheduled.
+2. In YouTube Studio, open Subtitles and pick your video.
+3. Wait for automatic captions if they aren't ready.
 
 **You know it worked when** the caption editor shows your video.
 :::
 
 ::: step 5. Fix the captions
-Edit the automatic captions, or paste your script as a transcript and let YouTube match the timing.
+
+1. Edit the automatic captions, or paste your script as a transcript and let YouTube match the timing.
+2. Check names, numbers and places.
+3. Publish the captions.
 
 **You know it worked when** names and numbers read correctly.
 :::
 
 ::: step 6. Save credits
-Add credits to the description and sources log.
+
+1. Add music and sound credits to the description.
+2. Add them to your sources log.
+3. Save licence proof in the licences folder.
 
 **You know it worked when** credits are saved.
 :::
@@ -108,8 +126,9 @@ Add credits to the description and sources log.
 ## If something goes wrong
 
 - **Captions out of sync:** re-time the transcript.
-- **Content ID claim:** replace the track in Studio.
+- **Content ID claim on music:** replace the track in Studio's editor.
 - **Music too loud:** lower it more.
+- **Auto captions missing:** wait a few hours or upload your own file.
 
 ::: callout mistake
 Music so loud that the voice is hard to follow. Test on a phone speaker: if you have to strain, lower the music.

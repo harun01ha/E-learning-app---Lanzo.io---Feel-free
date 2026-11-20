@@ -3,12 +3,12 @@ slug: yx-running-second-channel
 title: "Running a second channel"
 summary: "Launch a second channel only when the first runs without you, and share your team and systems."
 outcome: "You have a go or no-go decision and, if go, a launch plan using your existing systems."
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Readiness rules are our guidelines. Multiple channels can be managed from one Google account via Brand Accounts; check YouTube Help. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Readiness rules are our guidelines. Multiple channels can be managed from one Google account via Brand Accounts; check YouTube Help. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Manage channel access",
@@ -40,34 +40,47 @@ Say yes to all of these first:
 ## Do it, step by step
 
 ::: step 1. Check readiness
-Answer the questions.
 
-**You know it worked when** you know yes or no.
+1. Channel 1 runs with SOPs and needs fewer hours than before.
+2. You have at least 5 free hours a week and budget for 10 test videos.
+3. Mark go or no-go.
+
+**You know it worked when** a go or no-go is written.
 :::
 
 ::: step 2. Pick a different topic
-Choose a clearly separate topic.
 
-**You know it worked when** one is chosen.
+1. Choose a topic where your skills transfer but the audience is new.
+2. Score 3 options with the topic research method.
+3. Never re-upload channel 1 videos.
+
+**You know it worked when** one topic is chosen with a score.
 :::
 
 ::: step 3. Create the channel
-Create it as a Brand Account.
 
-**You know it worked when** the channel exists.
+1. Create a new Brand Account channel, with 2-Step Verification.
+2. Reuse your brand process: name, handle, profile picture, banner.
+3. Add team members with limited roles.
+
+**You know it worked when** the new channel exists and is secured.
 :::
 
 ::: step 4. Make a plan
-Write the first ten videos.
 
-**You know it worked when** a list exists.
+1. Plan 10 videos with dates.
+2. Reuse your SOPs, adjusted for the topic.
+3. Set a 90-day review.
+
+**You know it worked when** a 10-video plan and review date exist.
 :::
 
 ## If something goes wrong
 
-- **Time short:** pause.
-- **Content too similar:** change.
-- **Keep each channel original.**
+- **Channel 1 suffers:** pause channel 2.
+- **Same audience:** pick a more different topic.
+- **Not enough help:** hire for channel 1 first.
+- **Reused content flags:** make each video original.
 
 ::: checklist Second channel
 

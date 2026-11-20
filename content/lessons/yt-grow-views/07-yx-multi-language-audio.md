@@ -3,12 +3,12 @@ slug: yx-multi-language-audio
 title: "Multi-language audio tracks"
 summary: "Add dubbed audio in other languages to reach viewers who don't speak English."
 outcome: "You have decided if dubbing is worth it and tested one dubbed video."
-estMinutes: 30
+estMinutes: 35
 difficulty: medium
 estCostText: Free to test; human dubbing costs extra
 accessTier: premium
 reviewDueAt: 2027-02-14
-verifyNotes: "Multi-language audio and auto-dubbing per YouTube Help. Availability depends on channel; check Studio. Costs are rough. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Multi-language audio and auto-dubbing per YouTube Help. Availability depends on channel; check Studio. Costs are rough. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Add multi-language audio tracks",
@@ -43,34 +43,47 @@ Don't publish a translation nobody checked. Ask a native speaker to review the f
 ## Do it, step by step
 
 ::: step 1. Pick one language
-Choose one with demand.
 
-**You know it worked when** one is chosen.
+1. In Analytics, Audience, check viewer countries and languages, or pick a big language for your niche like Spanish or German.
+2. Choose 1 language to test.
+3. Check if YouTube's automatic dubbing is available for your channel, or plan a human or AI dub.
+
+**You know it worked when** one test language and method are chosen.
 :::
 
-::: step 2. Create the track
-In Studio open the video, Subtitles and add an audio track.
+::: step 2. Create the audio track
 
-**You know it worked when** the track is added.
+1. Translate the script and record or generate the dubbed voice, matching the timing.
+2. Have a native speaker check the text and audio.
+3. Export one audio file matching the full video length.
+
+**You know it worked when** a checked audio file in the new language exists.
 :::
 
 ::: step 3. Test on one video
-Do it for one video.
 
-**You know it worked when** one video is live.
+1. In YouTube Studio, open the video, then Languages (or Subtitles), and add the audio track in the new language.
+2. Add a translated title and description too.
+3. Pick a video that already performs well.
+
+**You know it worked when** the video shows the new audio track option.
 :::
 
 ::: step 4. Check the result
-See views by language.
 
-**You know it worked when** a note is saved.
+1. After 30 days, check views by audio track or by country in Analytics.
+2. Compare the cost (time or money) with extra views.
+3. Decide to scale, keep testing or stop.
+
+**You know it worked when** you've written a scale, test or stop decision.
 :::
 
 ## If something goes wrong
 
-- **Quality poor:** use a better voice.
-- **No views:** stop.
-- **Check rights for translations.**
+- **Audio option missing:** multi-language audio isn't available on every channel yet; use translated subtitles instead.
+- **Timing off:** shorten the translated script so it fits.
+- **Dub sounds robotic:** have a native speaker review, or use a human voice.
+- **Few extra views:** try another language or a more popular video.
 
 ::: checklist Dubbing test
 

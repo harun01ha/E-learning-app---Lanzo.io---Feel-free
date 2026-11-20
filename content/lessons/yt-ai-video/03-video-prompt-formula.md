@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Google AI Studio Gemini Omni docs: describe camera, lighting and mood; say 'single continuous shot' or 'no scene cuts' to avoid extra shots; negatives as plain statements ('No dialogue'); timing with 'After 3 seconds' or [0-3s]; give exact words for on-screen text; keep edit prompts simple and add 'Keep everything else the same'; tags for first/last frame and references; 16:9 or 9:16. Google blog Gemini Omni (19 May 2026): state duration, aspect ratio, frame rate, camera work, sequence and timing, and what not to show. Flow Help (16353334): be specific about subject, action, environment, lighting and style; refer to provided ingredients; Gemini can help write prompts. Higgsfield Cinema Studio 4.0 guide (27 Oct 2026): subject, setting, action, sequence in short sentences in order; don't repeat settings in prose; avoid conflicts; fit action to duration; long form uses labelled sections incl. timed shots and 'positive locks'. Popcorn help: style keywords first for consistency. Templates are ours. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Google AI Studio Gemini Omni docs: describe camera, lighting and mood; say 'single continuous shot' or 'no scene cuts' to avoid extra shots; negatives as plain statements ('No dialogue'); timing with 'After 3 seconds' or [0-3s]; give exact words for on-screen text; keep edit prompts simple and add 'Keep everything else the same'; tags for first/last frame and references; 16:9 or 9:16. Google blog Gemini Omni (19 May 2026): state duration, aspect ratio, frame rate, camera work, sequence and timing, and what not to show. Flow Help (16353334): be specific about subject, action, environment, lighting and style; refer to provided ingredients; Gemini can help write prompts. Higgsfield Cinema Studio 4.0 guide (27 Oct 2026): subject, setting, action, sequence in short sentences in order; don't repeat settings in prose; avoid conflicts; fit action to duration; long form uses labelled sections incl. timed shots and 'positive locks'. Popcorn help: style keywords first for consistency. Templates are ours. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Google AI Studio: Generate and edit videos with Gemini Omni Flash",
@@ -118,40 +118,56 @@ Then **edit it yourself**: the AI doesn't know your research (check clothing, ob
 ## Do it, step by step
 
 ::: step 1. Pick one shot
-Choose one line of your script with a visual marked A.
 
-**You know it worked when** you know the one moment you are prompting.
+1. Choose one line of your script that you marked A (AI clip) in your visuals plan.
+2. Write what the viewer should see in one plain sentence.
+3. Check the clip length the tool will make, usually 4 to 8 seconds.
+
+**You know it worked when** you know the one moment you are prompting and its length.
 :::
 
 ::: step 2. Fill the nine parts
-Write subject, action, setting, camera, lighting, style, sound, timing and format, and what not to show, one line each.
 
-**You know it worked when** nine lines are written.
+1. Write one line each: subject, action, setting, camera, lighting, style, sound, timing and format, and what not to show.
+2. Be concrete: "an old fisherman in a yellow raincoat" beats "a man".
+3. Use your camera and lighting words from the next lesson for the camera and lighting lines.
+
+**You know it worked when** nine lines are written for the shot.
 :::
 
 ::: step 3. Join them into one prompt
-Combine the lines into 3 to 6 sentences. Add "single continuous shot" and your negatives, such as "No text, no modern objects".
 
-**You know it worked when** the prompt reads clearly aloud.
+1. Combine the lines into 3 to 6 sentences in the order subject, action, setting, camera, lighting, style.
+2. Add "single continuous shot" and your negatives, such as "No text, no modern objects".
+3. Read it aloud: if you stumble, simplify.
+
+**You know it worked when** the prompt reads clearly aloud in 3 to 6 sentences.
 :::
 
 ::: step 4. Fit the action to the length
-Check the clip length. Keep to two or three actions for 8 seconds.
 
-**You know it worked when** the action fits the time.
+1. Count the actions in the prompt. For 8 seconds keep 2 or 3 actions at most, for example "walks to the window, stops, looks out".
+2. Remove anything that would need a second scene.
+3. Generate at draft quality and check the timing.
+
+**You know it worked when** the draft clip shows all the actions without rushing.
 :::
 
 ::: step 5. Save it as a template
-Copy the prompt to a document called "Prompt templates" and mark the words you change per shot.
 
-**You know it worked when** you can reuse it by changing a few words.
+1. Copy the final prompt into a document called Prompt templates.
+2. Mark in bold the words you'd change for another shot (subject, action, setting).
+3. Add one template per common shot type in your niche.
+
+**You know it worked when** you can make a new prompt by changing a few bold words.
 :::
 
 ## If something goes wrong
 
 - **The clip adds cuts:** add "single continuous shot, no scene cuts".
-- **Text appears wrong:** remove text from the prompt and add it in your editor.
-- **Too many ideas:** keep one shot, one idea.
+- **Text appears wrong or garbled:** remove text from the prompt and add it in your editor.
+- **Too many ideas in one clip:** keep one shot, one idea.
+- **The model ignores the style:** move the style words earlier in the prompt and repeat them in each prompt.
 
 ::: callout tip
 Save every prompt that works in a "prompt library" document, with the model, settings and a screenshot. After a few videos, most of your prompts will be quick edits of saved ones.

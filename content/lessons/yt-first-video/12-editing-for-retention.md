@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Retention (average view duration, audience retention graph) is shown in YouTube Studio Analytics (the Learn from your numbers phase). Techniques and timings (pattern break every 20 to 40 seconds, cut pauses over about 0.5 seconds) are our guidelines based on common creator practice. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Retention (average view duration, audience retention graph) is shown in YouTube Studio Analytics (the Learn from your numbers phase). Techniques and timings (pattern break every 20 to 40 seconds, cut pauses over about 0.5 seconds) are our guidelines based on common creator practice. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Measure key moments for audience retention",
@@ -70,32 +70,47 @@ After publishing, YouTube Studio shows an **audience retention** graph for each 
 
 ## Do it, step by step
 
-::: step 1. Cut off-promise parts
-Watch your cut and at each section ask if it moves the viewer toward the promise. Delete what does not.
+::: step 1. Cut parts that don't serve the promise
+
+1. Watch your first cut and at each section ask: does this move the viewer toward the promise in the title?
+2. Delete or shorten what doesn't.
+3. Note the new length.
 
 **You know it worked when** your video is 10 to 20% shorter.
 :::
 
 ::: step 2. Tighten pauses
-Delete pauses longer than half a second, breaths and clicks.
+
+1. Delete pauses longer than half a second, breaths and mouth clicks.
+2. Keep a short pause before key reveals.
+3. Listen at normal speed.
 
 **You know it worked when** the voice flows without dead air.
 :::
 
 ::: step 3. Add pattern breaks
-Mark every 20 to 40 seconds and add a new visual type, zoom, sound or text callout.
+
+1. Add a marker every 20 to 40 seconds on the timeline.
+2. At each marker add a change: new visual type, a zoom, a sound or a text callout.
+3. Avoid effects without a reason.
 
 **You know it worked when** markers show a change at least every 40 seconds.
 :::
 
 ::: step 4. Add one or two open loops
-Add a line that raises a question and place its answer later.
+
+1. Add a line that raises a question, for example "But that wasn't the strangest part."
+2. Place the answer later in the video.
+3. Check every loop is closed.
 
 **You know it worked when** each loop is answered.
 :::
 
 ::: step 5. Shorten the ending
-Deliver the promise, point to one next video and stop.
+
+1. Deliver the promise, point to one next video and stop.
+2. Remove long goodbyes.
+3. Add the end screen in the last 10 to 20 seconds.
 
 **You know it worked when** the ending is under 20 seconds.
 :::
@@ -103,8 +118,9 @@ Deliver the promise, point to one next video and stop.
 ## If something goes wrong
 
 - **Cuts feel too fast:** keep pauses before key reveals.
-- **Too many effects:** remove effects without a reason.
-- **You do not know what to cut:** read your retention graph after publishing.
+- **Too many effects:** remove any effect without a reason.
+- **Don't know what to cut:** read your retention graph after publishing.
+- **Video too short now:** that's fine; length should fit the topic.
 
 ::: callout mistake
 Adding loud whooshes, flashes and zooms everywhere to "boost retention". It tires viewers. Change things for a reason.

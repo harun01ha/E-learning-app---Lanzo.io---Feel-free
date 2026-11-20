@@ -3,12 +3,12 @@ slug: yx-hiring-editors
 title: "Hiring editors"
 summary: "Hire a video editor who follows your style guide and hits your deadlines."
 outcome: "You have an editing style guide and a tested editor."
-estMinutes: 35
+estMinutes: 40
 difficulty: medium
 estCostText: Paid test edit
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Rates vary by region and skill. Process is ours. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Rates vary by region and skill. Process is ours. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Upwork: Hire freelancers",
@@ -46,35 +46,48 @@ Make sure your editor uses only music and footage you have a licence for, and ke
 
 ## Do it, step by step
 
-::: step 1. Write the style guide
-Add fonts, music and pace.
+::: step 1. Write the editing style guide
 
-**You know it worked when** a guide exists.
+1. List your fonts, colours, caption style, music rules (only from your licence list) and pacing rule, for example a new visual every 5 to 8 seconds.
+2. Link 2 example videos with timestamps of moments you like, for example "3:10: map zoom style".
+3. Add export settings: 1080p or 4K, MP4 (H.264), 30 fps, file name date_title.mp4.
+
+**You know it worked when** a style guide with examples and export settings is saved.
 :::
 
-::: step 2. Send a test
-Pay for one edit.
+::: step 2. Send a paid test
 
-**You know it worked when** a sample arrives.
+1. Shortlist 2 to 3 editors whose portfolios match your style.
+2. Send the same 1 to 2 minute section with your voice file, script and assets in a shared Google Drive folder.
+3. Pay their normal rate and set a deadline, for example 3 days.
+
+**You know it worked when** each editor has the same files, brief and deadline.
 :::
 
-::: step 3. Review
-Compare with the guide.
+::: step 3. Review the tests
 
-**You know it worked when** notes are written.
+1. Watch each test with your quality checklist and headphones.
+2. Score pacing, style match and mistakes (typos, sound levels, wrong visuals) from 1 to 5.
+3. Ask for a list of every music and stock clip used, with its licence.
+
+**You know it worked when** each test has scores and a licence list.
 :::
 
 ::: step 4. Hire
-Agree on rate and turnaround.
 
-**You know it worked when** the terms are written.
+1. Hire the best editor for 1 full video and agree price, deadline, revision rounds and ownership in writing.
+2. Give access to a shared folder only, never your YouTube password.
+3. Review after 3 videos with retention numbers.
+
+**You know it worked when** an editor is hired with a written agreement and folder access.
 :::
 
 ## If something goes wrong
 
-- **Poor sample:** thank and try another.
-- **Files lost:** use shared storage.
-- **Check music licences.**
+- **Style drifts over time:** update the style guide with new examples and share it again.
+- **Unlicensed music or clips:** require the licence list with every delivery and reject videos without it.
+- **Slow delivery:** agree deliveries 3 days before your publish date.
+- **Too expensive:** edit long videos yourself and outsource Shorts first.
 
 ::: checklist Editor
 

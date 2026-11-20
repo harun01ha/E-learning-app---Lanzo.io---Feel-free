@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Flow (Help 16526234, 7 Nov 2026): free 50 credits/day; Omni Flash 1.2 1 cr/s at 360p, 3 cr/s at 720p; Veo 3.1 Lite 10 per clip; AI Pro +1,000/month (US $19.99, Fello AI Sep 2026); upscale to 720p/1080p free for subscribers up to 10 s. Higgsfield (pricing explained 24 Oct 2026; aliteq 7 Nov 2026): Starter $15/200, Plus $49/1,000; Kling 3.0 720p 1.5 cr/s sound off; Seedance 2.5 720p 7 cr/s; Cinema Studio 4.0 10 s 720p with audio 70 credits. Retry factor 2 to 3 is our estimate. Worked example is illustrative, labelled. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Flow (Help 16526234, 7 Nov 2026): free 50 credits/day; Omni Flash 1.2 1 cr/s at 360p, 3 cr/s at 720p; Veo 3.1 Lite 10 per clip; AI Pro +1,000/month (US $19.99, Fello AI Sep 2026); upscale to 720p/1080p free for subscribers up to 10 s. Higgsfield (pricing explained 24 Oct 2026; aliteq 7 Nov 2026): Starter $15/200, Plus $49/1,000; Kling 3.0 720p 1.5 cr/s sound off; Seedance 2.5 720p 7 cr/s; Cinema Studio 4.0 10 s 720p with audio 70 credits. Retry factor 2 to 3 is our estimate. Worked example is illustrative, labelled. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Google Flow Help: Manage your Flow credits",
@@ -88,39 +88,56 @@ Add a **credits** column to your shot list. After each video, total it and work 
 ## Do it, step by step
 
 ::: step 1. Count your seconds
-From the shot list add up seconds of AI video needed.
 
-**You know it worked when** you have a total in seconds.
+1. From your shot list, add up the Seconds column for AI clips only.
+2. Split drafts and finals: you'll pay for both.
+3. Write the total, for example 120 seconds.
+
+**You know it worked when** you have a total of AI seconds.
 :::
 
 ::: step 2. Look up the cost per second
-Read the credits per second for your model and resolution. Check the live cost in the tool.
 
-**You know it worked when** you have a cost per second.
+1. Read the credits per second for your model and resolution in this lesson's table, for example Flow Omni Flash 1.2 at 720p is 3 credits a second.
+2. Check the live cost in the tool before generating, because prices change.
+3. Note draft cost and final cost separately.
+
+**You know it worked when** you have a draft and a final cost per second.
 :::
 
 ::: step 3. Apply the formula
-Type =seconds*credits*retries. For 60 seconds at 3 credits with 2.5 retries it shows 450.
+
+1. In your sheet, type =seconds*credits*retries.
+2. Example: 60 seconds at 3 credits with 2.5 retries = 450.
+3. Do it for drafts and finals and add them, like the lesson's example: 240 + 360 = about 600 credits.
 
 **You know it worked when** the example gives 450 and your total shows.
 :::
 
-::: step 4. Convert to money
-Divide by the price per credit on your plan.
+::: step 4. Convert to money or days
 
-**You know it worked when** you know the cost in dollars or euros.
+1. Divide by the free daily credits (for example 50 a day) to see the days needed.
+2. Or compare with plan credits, for example 1,000 extra a month.
+3. Write if you need a paid plan.
+
+**You know it worked when** you know the cost in money or free days.
 :::
 
 ::: step 5. Pick savings
-Choose three of the seven ways to spend less and write them down.
 
-**You know it worked when** three savings are written.
+1. Choose 3 of the 7 ways in this lesson: plan first, draft cheap, images before video, AI only where motion matters, sound off, cheaper models for simple shots, use free daily credits.
+2. Write how each changes your total.
+3. Recalculate.
+
+**You know it worked when** three savings are written and the new total is lower.
 :::
 
 ## If something goes wrong
 
 - **Cost too high:** use more images with motion and fewer clips.
-- **Retries explode:** write better prompts before generating.
+- **Retries explode:** write better prompts and test images before video.
+- **Prices changed:** check the tool's live cost.
+- **Free credits wasted:** use them every day you work on a video.
 
 ::: callout warning
 Set a monthly AI budget (the "Set up your channel" phase) and stick to it. Credits, top-ups and "unlimited" offers make it easy to overspend. Never buy yearly AI plans before you've finished at least five videos.

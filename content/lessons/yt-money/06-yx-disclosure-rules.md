@@ -3,12 +3,12 @@ slug: yx-disclosure-rules
 title: "Disclosure rules (US FTC and EU)"
 summary: "Disclose sponsors, affiliate links and free products correctly in the US and EU."
 outcome: "You have a disclosure routine for every type of paid mention."
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "FTC Disclosures 101 and EU influencer legal hub. YouTube paid promotion checkbox (154235). Not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "FTC Disclosures 101 and EU influencer legal hub. YouTube paid promotion checkbox (154235). Not legal advice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "FTC: Disclosures 101 for social media influencers",
@@ -56,34 +56,47 @@ The EU and US both expect disclosure to be clear and easy to see. A disclosure o
 ## Do it, step by step
 
 ::: step 1. List your income types
-Write ads, affiliate, sponsors.
 
-**You know it worked when** the list exists.
+1. List every paid mention you have: sponsors, affiliate links, free products, your own products.
+2. Note which videos have each.
+3. Mark any you haven't disclosed yet.
+
+**You know it worked when** a list of income types and videos exists.
 :::
 
-::: step 2. Write disclosure lines
-Write one per type.
+::: step 2. Write the disclosure lines
 
-**You know it worked when** lines are saved.
+1. Sponsor spoken: "This video is sponsored by [brand]." Affiliate written: "Some links are affiliate links; I earn a commission at no extra cost to you."
+2. Free product: "[Brand] sent me this for free; they didn't see the video before upload."
+3. Own product: "This is my own product."
+
+**You know it worked when** 4 disclosure lines are saved in your templates.
 :::
 
 ::: step 3. Add them to uploads
-Use the paid promotion checkbox for sponsors.
 
-**You know it worked when** the checkbox is ticked when needed.
+1. In YouTube Studio, tick Paid promotion for sponsors and paid product placements.
+2. Put the written line above links in the description.
+3. Say the spoken line at the start of the sponsored part.
+
+**You know it worked when** every upload with paid content has spoken, written and Studio disclosures.
 :::
 
-::: step 4. Review
-Check older videos.
+::: step 4. Review older videos
 
-**You know it worked when** gaps are fixed.
+1. Every 3 months, check videos with affiliate or sponsor content.
+2. Add missing disclosures.
+3. Keep the rules from the FTC (US) and EU consumer law in mind: clear and easy to notice.
+
+**You know it worked when** a quarterly check is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Unsure rules:** read FTC and EU guidance.
-- **Old videos without disclosure:** edit them.
-- **Not legal advice.**
+- **Forgot the Paid promotion box:** edit the video and tick it.
+- **Sponsor asks you to skip disclosure:** refuse; it's against YouTube's rules and the law.
+- **Viewers complain about ads:** keep sponsor parts short and useful.
+- **Unsure if something counts as paid:** if you got money, a free product or a commission, disclose it.
 
 ::: checklist Disclosure
 

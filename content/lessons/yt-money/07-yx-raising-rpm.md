@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "RPM definition per YouTube Help (9314357). Benchmarks by niche from Outlierkit; no earnings are promised. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "RPM definition per YouTube Help (9314357). Benchmarks by niche from Outlierkit; no earnings are promised. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Revenue per mille (RPM)",
@@ -49,34 +49,47 @@ Don't stretch videos just to pass 8 minutes. If retention drops, YouTube shows t
 ## Do it, step by step
 
 ::: step 1. Find your RPM
-In Studio open Analytics, Revenue and write RPM.
 
-**You know it worked when** a number is saved.
+1. In YouTube Studio, Analytics, Revenue, find RPM (revenue per 1,000 views, after YouTube's share).
+2. Note your channel RPM for the last 28 and 90 days.
+3. RPM differs from CPM, which is what advertisers pay before YouTube's share.
+
+**You know it worked when** your channel RPM is written.
 :::
 
 ::: step 2. Compare by video
-Find the high and low videos.
 
-**You know it worked when** the table exists.
+1. In Analytics, Content, add the RPM column (or open each video's Revenue tab).
+2. List your 10 videos with the highest and lowest RPM.
+3. Look at topic, length and audience country for each.
+
+**You know it worked when** your top and bottom RPM videos are compared.
 :::
 
 ::: step 3. Pick one change
-For example topic or length.
 
-**You know it worked when** one change is chosen.
+1. Pick one change from this lesson: topics advertisers value more, videos over 8 minutes with mid-rolls at natural pauses, or audiences in higher-paying countries.
+2. Don't stretch videos just to pass 8 minutes.
+3. Write the change and which videos it applies to.
+
+**You know it worked when** one RPM change is chosen.
 :::
 
-::: step 4. Test
-Apply to the next videos.
+::: step 4. Test it
 
-**You know it worked when** results are checked in a month.
+1. Apply the change to the next 4 videos.
+2. Compare RPM and total revenue with the 4 before.
+3. Keep it only if retention and total revenue held up.
+
+**You know it worked when** 4 videos have been compared.
 :::
 
 ## If something goes wrong
 
-- **RPM drops in some months:** this is normal.
-- **Never click your own ads.**
-- **Check the policy.**
+- **RPM dropped in January:** advertisers spend less after the holidays; it's seasonal.
+- **Longer videos lost viewers:** go back to the natural length.
+- **Mid-rolls annoy viewers:** place fewer, at natural pauses.
+- **RPM column missing:** it appears only for monetized channels.
 
 ::: checklist RPM
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Valuation method (multiple of average monthly profit) is common for small online businesses; multiples vary widely. No values are promised. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Valuation method (multiple of average monthly profit) is common for small online businesses; multiples vary widely. No values are promised. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Revenue per mille (RPM)",
@@ -41,34 +41,47 @@ Even if you never sell, knowing what makes a channel valuable shows you what to 
 ## Do it, step by step
 
 ::: step 1. Collect the numbers
-Write monthly profit.
 
-**You know it worked when** the number is written.
+1. Note average monthly profit over the last 6 to 12 months from your money sheet.
+2. Note views trend, income sources, and hours needed.
+3. Note any risks: one video making most income, one source of income.
+
+**You know it worked when** average monthly profit and risks are written.
 :::
 
 ::: step 2. Apply a multiple
-Use a range from the lesson.
 
-**You know it worked when** a value range exists.
+1. Small online businesses are often valued at a multiple of average monthly profit; multiples vary widely.
+2. Example only: $500 monthly profit times a multiple of 20 to 30 gives a $10,000 to $15,000 range.
+3. Write a low and high estimate.
+
+**You know it worked when** a value range is written.
 :::
 
-::: step 3. List the raisers
-Note what raises the multiple.
+::: step 3. List what raises it
 
-**You know it worked when** a list exists.
+1. Steady or growing views, several income sources, SOPs and a team, evergreen videos.
+2. Mark which you have.
+3. Pick the weakest.
+
+**You know it worked when** your list of value raisers is marked.
 :::
 
 ::: step 4. Write an action
-Pick one action.
 
-**You know it worked when** it is dated.
+1. Choose one action to raise value in the next 3 months.
+2. Put it in your calendar.
+3. Redo the estimate yearly.
+
+**You know it worked when** one action and a yearly reminder exist.
 :::
 
 ## If something goes wrong
 
-- **Value is a guess:** treat it as a range.
-- **Income unstable:** the multiple drops.
-- **Not financial advice.**
+- **Profit varies a lot:** use 12 months.
+- **One video makes most income:** lower the multiple.
+- **Don't plan to sell:** the same raisers make the channel safer.
+- **Unsure about value:** ask a broker or accountant.
 
 ::: checklist Value
 

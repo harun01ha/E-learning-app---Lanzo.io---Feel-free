@@ -3,12 +3,12 @@ slug: yt-titles
 title: Titles that get the right clicks
 summary: Finalise a title that is clear, honest and clickable, works for search or browse, and fits on a phone screen, with a checklist and a test process.
 outcome: Your first video has a final title, and you have a title checklist for every upload.
-estMinutes: 30
+estMinutes: 25
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Title length guideline (about 60 characters visible on most phones) and patterns are ours/common practice. YouTube A/B testing covers titles, thumbnails or both (answer 16391400). Misleading metadata is covered by YouTube's spam, deceptive practices and scams policy (Help 2801973). Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Title length guideline (about 60 characters visible on most phones) and patterns are ours/common practice. YouTube A/B testing covers titles, thumbnails or both (answer 16391400). Misleading metadata is covered by YouTube's spam, deceptive practices and scams policy (Help 2801973). Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Spam policy",
@@ -61,35 +61,48 @@ Changing the title five times in the first day. Give a video at least a few days
 
 ## Do it, step by step
 
-::: step 1. Pick the job
-Write what the viewer gets.
+::: step 1. Pick the title's job
 
-**You know it worked when** a sentence is written.
+1. Decide if your video is a search video (answers a question people type) or a browse video (story or curiosity).
+2. For search, type your topic into the YouTube search bar and note the suggestions that appear, for example "how roman roads were built".
+3. For browse, write the single most surprising fact in the video.
+
+**You know it worked when** you've written search or browse and the main words or fact.
 :::
 
 ::: step 2. Write five titles
-Make five versions.
 
-**You know it worked when** five titles exist.
+1. Write 5 different titles: for search, start with the words people type; for browse, lead with the intrigue.
+2. Use numbers, names or places, for example "How Roman roads survived 2,000 years".
+3. Ask your AI assistant for 10 more and keep the best 2.
+
+**You know it worked when** you have 5 to 7 titles in a list.
 :::
 
-::: step 3. Check the list
-Use the title checklist.
+::: step 3. Check against the list
 
-**You know it worked when** one passes.
+1. Check each title against the 6-point checklist in this lesson: clear, specific, about 60 characters or less, honest, matches the thumbnail, natural language.
+2. Count characters (Google Docs, Tools, Word count, or paste into a character counter).
+3. Cross out any title that promises something the video doesn't deliver in the first minutes.
+
+**You know it worked when** one final title passes all 6 checks.
 :::
 
-::: step 4. Save it
-Enter it in Studio.
+::: step 4. Save it and your checklist
 
-**You know it worked when** the title is saved.
+1. Paste the final title into your upload notes and keep the runner-up for an A/B test later.
+2. Save the 6-point checklist in your upload template.
+3. After 7 days, check CTR to see how the title did.
+
+**You know it worked when** the final title, runner-up and checklist are saved.
 :::
 
 ## If something goes wrong
 
-- **Too long:** keep the start strong.
-- **Misleading:** change it.
-- **Test later.**
+- **Title cut off on phones:** move the key words to the start and shorten to about 60 characters.
+- **Title sounds like clickbait:** add a concrete detail from the video and remove words like "shocking".
+- **Can't choose between two:** use the one that matches the thumbnail best, and A/B test later.
+- **Search title sounds boring:** add one specific number or result.
 
 ::: checklist Final title
 

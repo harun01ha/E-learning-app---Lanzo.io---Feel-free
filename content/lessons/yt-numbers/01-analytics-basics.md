@@ -3,12 +3,12 @@ slug: yt-analytics-basics
 title: YouTube Studio analytics basics
 summary: Learn the handful of numbers in YouTube Studio that matter for a new faceless channel, where to find them, and when to look so data helps rather than stresses you.
 outcome: You know where your key numbers live and you have a simple tracking sheet for every video.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Studio Analytics tabs (Overview, Content, Audience, and Revenue for YPP) and metrics (views, watch time, impressions, impressions CTR, average view duration, traffic sources) per YouTube Help (9314486 impressions, 9314355 traffic sources, 9314415 retention). New-channel data is noisy below about 100 views (7628154). Check times (48 hours, 7 days, 28 days) and tracking sheet are our guidelines. Checked 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube Studio Analytics tabs (Overview, Content, Audience, and Revenue for YPP) and metrics (views, watch time, impressions, impressions CTR, average view duration, traffic sources) per YouTube Help (9314486 impressions, 9314355 traffic sources, 9314415 retention). New-channel data is noisy below about 100 views (7628154). Check times (48 hours, 7 days, 28 days) and tracking sheet are our guidelines. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Impressions and click-through rate FAQ",
@@ -83,34 +83,47 @@ Deciding a niche is "dead" after two videos with low views. That's not enough da
 ## Do it, step by step
 
 ::: step 1. Open Analytics
-In Studio click Analytics.
 
-**You know it worked when** the overview opens.
+1. On a computer, go to studio.youtube.com and click Analytics in the left menu.
+2. Click through the tabs at the top: Overview, Content, Audience (and Revenue if you're in the Partner Program).
+3. Set the date range (top right) to Last 28 days so numbers are comparable.
+
+**You know it worked when** you see the Overview tab with views, watch time and subscribers for the last 28 days.
 :::
 
-::: step 2. Find the six numbers
-Note views, watch time, impressions, CTR, retention and subscribers.
+::: step 2. Find the six numbers for one video
 
-**You know it worked when** six values are written.
+1. Open Content in the left menu, hover over your latest video and click the Analytics (bar chart) icon.
+2. In Reach, find Impressions and Impressions click-through rate; in Engagement, find Average view duration and the audience retention graph.
+3. Back in Reach, open Traffic source types; in Overview, note watch time (hours) and subscribers gained.
+
+**You know it worked when** you've found all six numbers for one video and written them down.
 :::
 
 ::: step 3. Create the tracking sheet
-Make a sheet with one row a week.
 
-**You know it worked when** the first row is filled.
+1. In Google Sheets, make one row per video with columns: date, title, impressions, CTR, average view duration, average % viewed, top traffic source, watch hours, subscribers gained, notes.
+2. Fill the row for your latest video using the 7-day numbers (in the video's Analytics, set the range to First 7 days).
+3. Add a notes column entry, for example "Hook too slow, drop at 0:20".
+
+**You know it worked when** the sheet has one full row for your latest video.
 :::
 
-::: step 4. Choose a time to look
-Pick a weekly slot.
+::: step 4. Choose when to look
 
-**You know it worked when** it is in your calendar.
+1. Set reminders for each upload: after 48 hours (first signal), after 7 days (fill the sheet) and after 28 days (full picture).
+2. Don't open Analytics more than once a day; numbers in the first hours change a lot and mean little.
+3. Write the 3 check times in your post-upload routine.
+
+**You know it worked when** your calendar has the 48-hour, 7-day and 28-day checks for the next video.
 :::
 
 ## If something goes wrong
 
-- **Numbers jump:** small channels are noisy.
-- **Delayed data:** wait two days.
-- **Do not check hourly.**
+- **Numbers show 0 or a dash:** new videos can take up to 48 hours to show full data; wait.
+- **Revenue tab missing:** it appears only after you join the Partner Program.
+- **Numbers differ between pages:** check the date range and whether you're looking at the channel or one video.
+- **Feeling bad about low numbers:** compare with your own earlier videos, not with big channels.
 
 ::: checklist Analytics basics
 

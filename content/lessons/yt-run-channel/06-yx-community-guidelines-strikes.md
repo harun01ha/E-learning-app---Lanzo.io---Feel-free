@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "First violation usually brings a warning; 3 strikes in 90 days ends the channel. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "First violation usually brings a warning; 3 strikes in 90 days ends the channel. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Community Guidelines strike basics",
@@ -42,34 +42,47 @@ Strikes limit uploads and can end a channel. Faceless niches like news, true cri
 ## Do it, step by step
 
 ::: step 1. List risky areas
-Note them from the lesson.
 
-**You know it worked when** a list exists.
+1. List topics in your niche that touch rules: violence, medical claims, dangerous acts, misinformation.
+2. Read YouTube's Community Guidelines for those.
+3. Write how you'll handle each.
+
+**You know it worked when** a list of risky areas exists.
 :::
 
 ::: step 2. Check a warning
-Open the notice in Studio.
 
-**You know it worked when** you know the reason.
+1. A first issue often gives a warning; the next ones become strikes.
+2. Read the email: which policy and which video.
+3. Check Studio for the details.
+
+**You know it worked when** you know where warnings appear.
 :::
 
 ::: step 3. Respond
-Fix or appeal.
 
-**You know it worked when** a response is sent.
+1. If wrong, appeal in Studio with a clear reason.
+2. If right, fix or remove the video.
+3. Take the policy training if offered.
+
+**You know it worked when** you know how to appeal or fix.
 :::
 
 ::: step 4. Prevent
-Add a checklist before upload.
 
-**You know it worked when** the list exists.
+1. Add checks to your review checklist.
+2. Add context for educational content.
+3. Avoid misleading thumbnails.
+
+**You know it worked when** your checklist covers risky areas.
 :::
 
 ## If something goes wrong
 
-- **Strike:** read the policy and the dates.
-- **Appeal denied:** accept and learn.
-- **Do not repeat the mistake.**
+- **Strike for historical violence:** add educational context.
+- **Appeal rejected:** accept and learn.
+- **Unclear policy:** use Help Center examples.
+- **Several strikes:** pause and review all videos.
 
 ::: checklist Guidelines
 

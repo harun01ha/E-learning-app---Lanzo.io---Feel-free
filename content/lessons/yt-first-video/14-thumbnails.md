@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "YouTube Help custom thumbnails (72431): videos 16:9, 3840 x 2160 recommended, minimum width 640 px; JPG or PNG; up to 50 MB on desktop (2 MB on mobile); account must be verified; must follow Community Guidelines (violations can mean removal and a strike). A/B testing of titles and thumbnails covered in the Learn from your numbers phase (answer 16391400). AI image use and label rules (14328491). Design rules are our guidance. Checked 2026-11-07.  Steps added 2026-11-17; YouTube and YouTube Studio screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "YouTube Help custom thumbnails (72431): videos 16:9, 3840 x 2160 recommended, minimum width 640 px; JPG or PNG; up to 50 MB on desktop (2 MB on mobile); account must be verified; must follow Community Guidelines (violations can mean removal and a strike). A/B testing of titles and thumbnails covered in the Learn from your numbers phase (answer 16391400). AI image use and label rules (14328491). Design rules are our guidance. Checked 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Add video thumbnails",
@@ -74,46 +74,65 @@ Make a **second** thumbnail with a different idea (a different subject or differ
 ## Do it, step by step
 
 ::: step 1. Open a blank design
-In Canva create a 1280 x 720 design or use a YouTube thumbnail template.
 
-**You know it worked when** the canvas shows 16:9.
+1. In Canva, click Create a design and choose YouTube Thumbnail (1280 x 720).
+2. Or start from a template and change it to your brand colours and fonts.
+3. Look at 5 competitor thumbnails for ideas, but don't copy them.
+
+**You know it worked when** the canvas shows 16:9 at 1280 x 720.
 :::
 
 ::: step 2. Add the main image
-Use a frame from your video, a stock photo or an AI image. Remove or simplify the background.
 
-**You know it worked when** one main subject is visible.
+1. Use a frame from your video, a licensed stock photo or an AI image.
+2. Use Background Remover (or crop) to simplify the background.
+3. Make the subject big: it should fill about a third of the image.
+
+**You know it worked when** one main subject is clearly visible.
 :::
 
 ::: step 3. Add words
-Add zero to four large words in your brand font that add to the title.
+
+1. Add 0 to 4 large words in your brand font that add to the title, not repeat it.
+2. Place them where YouTube's time stamp (bottom right) won't cover them.
+3. Zoom out to check them at phone size.
 
 **You know it worked when** text is readable at a phone-thumbnail size.
 :::
 
 ::: step 4. Make it stand out
-Add an outline or glow and check contrast.
+
+1. Add an outline, shadow or glow to the subject.
+2. Check contrast between subject and background.
+3. Zoom Canva to 20% to see it small.
 
 **You know it worked when** the subject stands out when shrunk.
 :::
 
 ::: step 5. Download thumbnail A and B
-Download both as PNG or JPG. B has a different subject or words.
+
+1. Download A as PNG or JPG (under 2 MB).
+2. Make B with a different subject or words.
+3. Name them clearly.
 
 **You know it worked when** two files are saved.
 :::
 
 ::: step 6. Upload
-In YouTube Studio open the video, click Upload thumbnail, and pick A.
+
+1. In YouTube Studio, open the video's Details.
+2. Click Upload thumbnail and pick A.
+3. Save B for Test and compare later.
 
 **You know it worked when** the thumbnail shows on the video page.
 :::
 
 ## If something goes wrong
 
-- **Cannot upload:** verify your account by phone first.
+- **Can't upload a custom thumbnail:** verify your phone number first.
 - **Looks cluttered:** remove elements until it reads in one second.
 - **Misleading:** change it to match the video.
+- **File too big:** export as JPG.
 
 ::: callout mistake
 Fake red arrows and circles around things that aren't in the video, shocked faces or fake "LEAKED" stamps. People click, feel tricked, and leave.

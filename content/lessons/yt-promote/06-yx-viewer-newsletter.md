@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to start on most email tools
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Free plans and limits vary by tool. GDPR consent applies to EU subscribers; CAN-SPAM in the US. Check current rules. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Free plans and limits vary by tool. GDPR consent applies to EU subscribers; CAN-SPAM in the US. Check current rules. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "FTC: CAN-SPAM Act compliance guide",
@@ -47,34 +47,47 @@ You don't own your YouTube subscribers. If the algorithm changes or your channel
 ## Do it, step by step
 
 ::: step 1. Choose a tool
-Pick a free email tool.
 
-**You know it worked when** an account exists.
+1. Pick a free newsletter tool such as MailerLite, Kit (ConvertKit) or Beehiiv.
+2. Check its free plan limits (subscribers and emails per month).
+3. Create an account with your channel email.
+
+**You know it worked when** a newsletter account exists.
 :::
 
 ::: step 2. Make a signup form
-Create a form.
 
-**You know it worked when** the form works.
+1. Create a simple landing page with a reason to join, for example "Get the sources and maps from each video".
+2. Ask only for an email and first name.
+3. Turn on double opt-in (EU GDPR friendly).
+
+**You know it worked when** the signup page works and sends a confirm email.
 :::
 
 ::: step 3. Add the link
-Put it in descriptions.
 
-**You know it worked when** it is live.
+1. Add the link to every description and your channel links.
+2. Mention it in a video once a month.
+3. Pin it in a comment on your top video.
+
+**You know it worked when** the link is on your channel and top videos.
 :::
 
 ::: step 4. Send the first email
-Write a short issue.
 
-**You know it worked when** it is sent.
+1. Write a short welcome: who you are, what they'll get, and your best video.
+2. Set it as the automatic welcome email.
+3. Plan one email per new video or one a month.
+
+**You know it worked when** the welcome email is set and the first newsletter is sent.
 :::
 
 ## If something goes wrong
 
-- **Spam folder:** ask people to reply.
-- **Unsubscribes:** normal.
-- **Follow email law.**
+- **Few sign-ups:** offer a useful free extra.
+- **Emails go to spam:** verify your sending domain in the tool's settings.
+- **Unsubscribes:** normal; send only useful emails.
+- **GDPR worry:** use double opt-in and a clear privacy note.
 
 ::: checklist Newsletter
 

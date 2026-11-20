@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Tax forms and copyright ownership basics (US circular 30 on works made for hire, IRS W-8BEN for foreign contractors). Not legal or tax advice; ask an accountant. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Tax forms and copyright ownership basics (US circular 30 on works made for hire, IRS W-8BEN for foreign contractors). Not legal or tax advice; ask an accountant. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "IRS: About Form W-8BEN",
@@ -51,34 +51,47 @@ Give team members their own access in YouTube Studio with the lowest role they n
 ## Do it, step by step
 
 ::: step 1. Write who owns the work
-Put it in the contract.
 
-**You know it worked when** the clause is written.
+1. Use a simple work-for-hire agreement: once paid, you own the scripts, edits, thumbnails and voice recordings for any use.
+2. Add confidentiality (no sharing unreleased videos) and that they can't reuse the work for others.
+3. Both sign, by e-signature or PDF.
+
+**You know it worked when** each team member has a signed agreement.
 :::
 
 ::: step 2. Choose a pay method
-Pick a safe method.
 
-**You know it worked when** one is chosen.
+1. Pay through the platform you hired on (Upwork, Fiverr) or through Wise or PayPal.
+2. Agree the pay per video, the due date (for example within 7 days of delivery) and the currency.
+3. Ask for an invoice for every payment.
+
+**You know it worked when** a pay method, due date and invoice rule are agreed.
 :::
 
 ::: step 3. Give limited access
-Use roles, not the password.
 
-**You know it worked when** access is set.
+1. Share work through shared folders and the project board.
+2. If someone needs YouTube Studio, add them in Settings, Permissions with the lowest role that works.
+3. Remove access the day someone stops working with you.
+
+**You know it worked when** everyone has only the access they need.
 :::
 
 ::: step 4. Keep records
-Save contracts and payments.
 
-**You know it worked when** a folder exists.
+1. Save agreements, invoices and payment receipts in your business folder.
+2. Add each payment to your money sheet.
+3. Ask an accountant which forms you need for contractors where you live.
+
+**You know it worked when** this month's agreements and invoices are saved.
 :::
 
 ## If something goes wrong
 
-- **Dispute:** use the contract.
-- **Payment fees:** compare.
-- **Not legal or tax advice.**
+- **Freelancer reuses your work elsewhere:** remind them of the agreement and ask them to remove it.
+- **Payment dispute:** pay through a platform with buyer protection.
+- **Access left open after someone left:** remove it in Permissions now.
+- **Unsure about tax forms:** ask an accountant.
 
 ::: checklist Team admin
 

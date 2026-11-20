@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Each community sets its own self-promotion rules; always read them first. Pinterest website claim per Pinterest Help. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Each community sets its own self-promotion rules; always read them first. Pinterest website claim per Pinterest Help. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Pinterest Help: Claim your website",
@@ -52,34 +52,47 @@ Never post the same link in many places at once, or use fake accounts to upvote 
 ## Do it, step by step
 
 ::: step 1. Read the rules
-Read each community rules page.
 
-**You know it worked when** you know the limits.
+1. Find 5 communities where your viewers gather: subreddits, Facebook groups, forums, Discord servers.
+2. Read each one's rules about self-promotion.
+3. Note which allow links and on which days.
+
+**You know it worked when** 5 communities and their rules are listed.
 :::
 
 ::: step 2. Be helpful first
-Answer questions without links for a week.
 
-**You know it worked when** you have helpful posts.
+1. Answer questions and add value for 1 to 2 weeks before sharing anything.
+2. Use your real knowledge from your research.
+3. Don't post links yet.
+
+**You know it worked when** you've helped in each community several times.
 :::
 
 ::: step 3. Share when allowed
-Share only when it helps.
 
-**You know it worked when** one post is made.
+1. Share one video that answers a question people there ask.
+2. Write a short summary, not just a link.
+3. Follow the rules exactly.
+
+**You know it worked when** one useful post with your video is shared.
 :::
 
 ::: step 4. Check results
-Use Analytics traffic sources.
 
-**You know it worked when** a note exists.
+1. Check Analytics, Traffic source, External for views from each site.
+2. Note replies and votes.
+3. Keep the 2 best communities.
+
+**You know it worked when** results per community are logged.
 :::
 
 ## If something goes wrong
 
-- **Post removed:** accept it.
-- **Banned:** leave.
-- **Never spam.**
+- **Post removed:** reread the rules and ask a moderator.
+- **Called spam:** share less often and add more value.
+- **No views:** the topic may not fit; try another video.
+- **Banned:** respect it and move on.
 
 ::: checklist Communities
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Paid test
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Voice cloning and synthetic content disclosure per YouTube Help (14328491). Rights terms are a checklist, not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Voice cloning and synthetic content disclosure per YouTube Help (14328491). Rights terms are a checklist, not legal advice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "YouTube Help: Disclosing altered or synthetic content",
@@ -47,34 +47,47 @@ If you use a realistic synthetic voice of a real person or realistic altered con
 ## Do it, step by step
 
 ::: step 1. Choose an approach
-Pick AI voice or a person.
 
-**You know it worked when** one is chosen.
+1. Compare 3 options: your own voice (free, most personal), a hired voice actor (paid per finished minute), or a licensed AI voice (cheap, must be labelled where realistic).
+2. Write cost per video, quality and how easy it is to keep the same voice for years.
+3. Pick one.
+
+**You know it worked when** one voice approach is chosen with the reason.
 :::
 
-::: step 2. Write the brief
-Include tone and pace.
+::: step 2. Write the voice brief
 
-**You know it worked when** a brief exists.
+1. Describe tone (warm, calm), pace (for example 150 words a minute), accent, and the delivery format (WAV, 48 kHz, no music).
+2. Attach a 1-minute sample script.
+3. Add pronunciation notes for names and places.
+
+**You know it worked when** a voice brief is saved.
 :::
 
 ::: step 3. Test a sample
-Get a sample.
 
-**You know it worked when** it matches.
+1. Pay 2 to 3 voice actors (for example on Voices.com, Fiverr or Upwork) for the same 1-minute sample.
+2. Listen on phone speakers and on headphones.
+3. Check for background noise and mistakes.
+
+**You know it worked when** one voice is chosen from the samples.
 :::
 
-::: step 4. Agree rights
-Write who owns the recording.
+::: step 4. Agree the rights
 
-**You know it worked when** it is in writing.
+1. Agree in writing: use on YouTube and other platforms, for how long, and the price per finished minute or per video.
+2. Add that you will not clone their voice with AI without their written consent.
+3. Save the agreement in your business folder.
+
+**You know it worked when** voice rights and price are in writing.
 :::
 
 ## If something goes wrong
 
-- **Voice sounds off:** try another.
-- **Disclose AI if needed:** check the rules.
-- **Not legal advice.**
+- **Voice sounds different between videos:** send the same reference clip each time.
+- **Tempted to use an AI voice of a real person:** don't, without their written consent.
+- **Audio has noise or echo:** ask for a re-record; that should be part of the price.
+- **Voice actor stops working:** keep a backup voice tested in advance.
 
 ::: checklist Voice
 
