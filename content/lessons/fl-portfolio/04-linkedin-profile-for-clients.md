@@ -3,12 +3,12 @@ slug: linkedin-profile-for-clients
 title: Your LinkedIn profile for clients
 summary: How to turn a job-seeker LinkedIn profile into one that attracts clients, section by section, plus a simple posting habit.
 outcome: Your LinkedIn profile speaks to clients, and you've planned your first three posts.
-estMinutes: 30
+estMinutes: 45
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Profile sections general; LinkedIn Help has an article 'Create a LinkedIn Service Page' (page could not be opened from our tools on 2026-11-07, so steps are not repeated here). Posting habit is our guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Profile sections general; LinkedIn Help has an article 'Create a LinkedIn Service Page' (page could not be opened from our tools on 2026-11-07, so steps are not repeated here). Posting habit is our guidance. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -56,28 +56,47 @@ Posting AI-written generic content with no personal experience. People scroll pa
 ## Do it, step by step
 
 ::: step 1. Update each section
-Template.
 
-**You know it worked when** done.
+1. Open LinkedIn, click your photo, View profile, and edit each section.
+2. About: who you help and the result, how you work, a call to action.
+3. Featured: add your case studies and portfolio.
+
+**You know it worked when** each section speaks to clients.
 :::
 
 ::: step 2. Add a headline
-Value.
 
-**You know it worked when** written.
+1. Use your one-line pitch, for example "I build booking-ready websites for clinics".
+2. Avoid job-seeker words like "open to work" if you want clients.
+3. Save.
+
+**You know it worked when** your headline is your pitch.
 :::
 
-::: step 3. Post weekly
-Habit.
+::: step 3. Plan three posts
 
-**You know it worked when** scheduled.
+1. Plan 2 posts a week for 8 weeks.
+2. Ideas: a tip, a case study, a lesson learned.
+3. Write the first 3.
+
+**You know it worked when** three posts are written.
+:::
+
+::: step 4. Post weekly
+
+1. Post on the same days each week.
+2. Reply to comments.
+3. Track messages.
+
+**You know it worked when** the first post is live.
 :::
 
 ## If something goes wrong
 
-- **No views:** post consistently.
-- **Profile mismatch:** align.
-- **Be honest.**
+- **No engagement:** comment on others' posts first.
+- **Not sure what to post:** answer client questions.
+- **Profile looks like a CV:** rewrite for clients.
+- **Too busy:** post once a week.
 
 ::: checklist Profile ready
 

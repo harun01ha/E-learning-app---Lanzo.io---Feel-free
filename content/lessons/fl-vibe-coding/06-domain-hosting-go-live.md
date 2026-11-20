@@ -3,12 +3,12 @@ slug: domain-hosting-go-live
 title: Domain, hosting and going live
 summary: What a domain and hosting are, who should own them, how to connect a domain to a site built with AI tools, and the go-live checklist.
 outcome: You know how to put a client site live on the client's own domain, and your practice site is published online.
-estMinutes: 40
+estMinutes: 45
 difficulty: medium
 estCostText: Free to publish on a tool's address; a domain costs roughly $10 to $20 a year
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Domain price is a rough example range; check registrars. Ownership rule is our guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Domain price is a rough example range; check registrars. Ownership rule is our guidance. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -54,28 +54,47 @@ Make a short "website details" document for the client: where the domain is regi
 ## Do it, step by step
 
 ::: step 1. Pick domain and hosting
-Compare.
 
-**You know it worked when** chosen.
+1. Domain: the address, bought yearly in the client's name.
+2. Hosting: often included in the website tool.
+3. Note costs and renewal dates.
+
+**You know it worked when** domain and hosting are chosen.
 :::
 
 ::: step 2. Connect
-Follow steps.
 
-**You know it worked when** connected.
+1. In your tool, find custom domain and enter the domain.
+2. The client adds the DNS records, or gives you team access.
+3. Wait minutes to a day or two.
+
+**You know it worked when** the domain points to the site.
 :::
 
 ::: step 3. Go-live checklist
-Tick.
 
-**You know it worked when** site live.
+1. Check https (padlock).
+2. Check every page and form.
+3. Check on phone.
+
+**You know it worked when** the site is live and secure.
+:::
+
+::: step 4. Publish your practice site
+
+1. Publish your practice site online.
+2. Add it to your portfolio.
+3. Write a website details document.
+
+**You know it worked when** your practice site is online.
 :::
 
 ## If something goes wrong
 
-- **DNS slow:** wait up to a day.
-- **Client owns domain:** register in their name.
-- **Keep logins.**
+- **DNS not working:** wait and check records.
+- **No padlock:** check SSL settings.
+- **Domain in your name:** transfer to the client.
+- **Site down:** check hosting status.
 
 ::: checklist Practice site live
 

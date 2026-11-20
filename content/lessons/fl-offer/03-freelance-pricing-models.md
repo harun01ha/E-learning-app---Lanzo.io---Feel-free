@@ -3,12 +3,12 @@ slug: freelance-pricing-models
 title: "Pricing models: hourly, fixed, value-based and retainer"
 summary: The four ways freelancers charge, when each fits, and why beginners should usually move from hourly to fixed prices quickly.
 outcome: You know which pricing model to use for your first offer and why.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Models and guidance drawn from the Bonsai, Jam Pan, Workhoppers and Elon guides (research only), written in our words. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Models and guidance drawn from the Bonsai, Jam Pan, Workhoppers and Elon guides (research only), written in our words. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -43,28 +43,47 @@ Milestones protect both sides on bigger fixed-price projects: for example 50% up
 ## Do it, step by step
 
 ::: step 1. Read the four models
-Learn.
 
-**You know it worked when** named.
+1. Read the four models in this lesson: hourly, fixed price, value-based and retainer.
+2. Write one sentence for each: who carries the risk and when it fits.
+3. Note that milestones (for example 50% upfront and 50% on delivery) protect both sides on fixed-price projects.
+
+**You know it worked when** you can explain each model in one sentence.
 :::
 
-::: step 2. Choose one
-For your service.
+::: step 2. Choose one for your first offer
 
-**You know it worked when** chosen.
+1. For first projects, use fixed price for packages, and hourly only when the scope is truly unclear.
+2. After 3 to 5 similar projects, your time estimates are safer.
+3. Write your choice and why.
+
+**You know it worked when** your first pricing model is written with a reason.
 :::
 
 ::: step 3. Do the value example
-Numbers.
 
-**You know it worked when** done.
+1. Follow the example: an automation saves the owner 3 hours a week; at $50 an hour that's about $600 a month of time saved.
+2. Do the same sum for your service.
+3. Use it to explain the price, not to promise results.
+
+**You know it worked when** you have a value sum for your service.
+:::
+
+::: step 4. Plan the retainer
+
+1. Write what you could offer after delivery: a care plan, monthly support or content.
+2. Note a rough monthly price.
+3. Add it as a line in your offer doc.
+
+**You know it worked when** a retainer idea is in your offer doc.
 :::
 
 ## If something goes wrong
 
-- **Hourly caps income:** consider fixed.
-- **Unsure:** start fixed.
-- **Review.**
+- **Client wants hourly:** offer a fixed package or a capped number of hours.
+- **Fixed price ran over time:** tighten the scope and add 30% buffer next time.
+- **Value sum feels too big:** use conservative numbers.
+- **Milestones refused:** ask for at least a deposit.
 
 ::: checklist Before you continue
 

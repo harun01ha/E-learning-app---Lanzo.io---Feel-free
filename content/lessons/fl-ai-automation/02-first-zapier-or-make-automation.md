@@ -3,12 +3,12 @@ slug: first-zapier-or-make-automation
 title: Your first automation in Zapier or Make
 summary: Build a working form-to-spreadsheet-to-email automation step by step on a free plan, and learn the habits (naming, test data, filters) that make automations reliable.
 outcome: You have a working automation that adds form entries to a spreadsheet and sends an email.
-estMinutes: 45
+estMinutes: 60
 difficulty: medium
 estCostText: Free plans
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Steps are general because each tool's screens change; free plan limits change, so check the pricing page. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Steps are general because each tool's screens change; free plan limits change, so check the pricing page. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -50,35 +50,48 @@ An email step sends real emails. Always test with your own address first, and ch
 
 ## Do it, step by step
 
-::: step 1. Open the tool
-Create an account on Zapier or Make.
+::: step 1. Create the form and sheet
 
-**You know it worked when** dashboard opens.
+1. Create a Google Form with name, email and "What do you need help with?".
+2. Create a Google Sheet with matching column headers: Name, Email, Need, Date.
+3. Sign up for a free Zapier or Make account.
+
+**You know it worked when** the form, sheet and automation account exist.
 :::
 
-::: step 2. Build the trigger and action
-Choose an app trigger and one action.
+::: step 2. Build the trigger and actions
 
-**You know it worked when** the scenario shows connected.
+1. Start a new automation and choose Google Forms "new response" as the trigger; connect your Google account when asked.
+2. Submit a test entry with fake details and load it as sample data.
+3. Add "add row" to the sheet and map each field; add an email step using the form's email and their name; add a notification to yourself.
+
+**You know it worked when** the automation has a trigger and three actions mapped.
 :::
 
 ::: step 3. Test
-Run it once.
 
-**You know it worked when** the result appears.
+1. Run the test for each step.
+2. Check the sheet has a new row, the test email arrived, and you got the notification.
+3. Fix any field that landed in the wrong column.
+
+**You know it worked when** a test entry goes through every step correctly.
 :::
 
 ::: step 4. Turn it on
-Switch it on.
 
-**You know it worked when** shows active.
+1. Publish or turn on the automation.
+2. Submit one more real-looking entry.
+3. Check the run history shows success.
+
+**You know it worked when** the automation runs on its own and the history shows success.
 :::
 
 ## If something goes wrong
 
-- **Connection error:** reconnect the app.
-- **Task limit:** check the free plan.
-- **Use test data.**
+- **Trigger finds no data:** submit a new form entry after connecting, then reload sample data.
+- **Fields in the wrong columns:** remap each field in the sheet step.
+- **Email not received:** check spam and the recipient field.
+- **Free plan limits reached:** check task limits on the pricing page.
 
 ::: checklist First automation working
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Cal.com: Scheduling",
@@ -37,28 +37,47 @@ Bigger clients negotiate as a habit. If you drop your price at the first push, t
 ## Do it, step by step
 
 ::: step 1. Prepare trades
-What you give.
 
-**You know it worked when** list.
+1. Use the table: lower price means smaller scope; faster delivery means a rush fee; payment in 60 days means a higher price or 50% upfront.
+2. Write your trades.
+3. Know your walk-away price.
+
+**You know it worked when** a trades list and walk-away price exist.
 :::
 
 ::: step 2. Use the pushback script
-Practice.
 
-**You know it worked when** used.
+1. When asked for a lower price, say: "I can do that by reducing X."
+2. Never drop price without changing something.
+3. Stay calm.
+
+**You know it worked when** your pushback script is saved.
 :::
 
 ::: step 3. Record the result
-Notes.
 
-**You know it worked when** written.
+1. Note what was asked and what you agreed.
+2. Note the final price.
+3. Learn for next time.
+
+**You know it worked when** the result is recorded.
+:::
+
+::: step 4. Follow up in writing
+
+1. Send a summary of the agreed terms.
+2. Update the SOW.
+3. Get approval.
+
+**You know it worked when** agreed terms are in writing.
 :::
 
 ## If something goes wrong
 
-- **Pressure:** pause.
-- **Discount asked:** trade scope.
-- **Walk away if needed.**
+- **Client pushes hard:** use your walk-away price.
+- **Feeling pressure:** take a day.
+- **Agreed too low:** learn and raise next time.
+- **Procurement wants a discount:** offer a payment-term trade.
 
 ::: checklist Negotiation
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Handover pack, care plan contents and example prices are our guidelines; label prices as examples. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Handover pack, care plan contents and example prices are our guidelines; label prices as examples. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -53,29 +53,48 @@ Find one experienced developer you can refer red projects to. Some will pay a re
 
 ## Do it, step by step
 
-::: step 1. Prepare the pack
-Docs.
+::: step 1. Prepare the handover pack
 
-**You know it worked when** ready.
+1. Include access, website details document, how-to video, test results, not included, next steps.
+2. All accounts in the client's name.
+3. Record a 5 to 10 minute how-to video.
+
+**You know it worked when** the handover pack is ready.
 :::
 
 ::: step 2. Offer a care plan
-Price.
 
-**You know it worked when** offered.
+1. Use the tiers: Basic (50 to 100 a month), Standard (150 to 300), Growth (400+).
+2. Write what each includes.
+3. Offer it at handover.
+
+**You know it worked when** a care plan offer is sent.
 :::
 
 ::: step 3. Know when to call a developer
-Limits.
 
-**You know it worked when** listed.
+1. Call one for security issues, complex features or broken code you can't fix.
+2. Have a developer contact.
+3. Be honest with the client.
+
+**You know it worked when** you know when to refer.
+:::
+
+::: step 4. Close the project
+
+1. Get sign-off.
+2. Send the final invoice.
+3. Remove your access.
+
+**You know it worked when** the project is closed.
 :::
 
 ## If something goes wrong
 
-- **Client edits break things:** offer care.
-- **Out of depth:** call a developer.
-- **Keep backups.**
+- **Client can't edit text:** make a shorter video.
+- **Care plan refused:** offer later.
+- **Something breaks after handover:** quote a fix.
+- **Code too complex:** refer to a developer.
 
 ::: checklist Skill track done
 

@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Pitch formula is a common pattern (also in the Elon University guide, research only). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Pitch formula is a common pattern (also in the Elon University guide, research only). Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -42,28 +42,47 @@ Say it to three people. Ask them to repeat back what you do. If they can't, simp
 ## Do it, step by step
 
 ::: step 1. Use the formula
-I help X do Y.
 
-**You know it worked when** written.
+1. Write: "I help [client] get [result] with [service]."
+2. Example: "I help podcasters turn each episode into 10 short clips for social media."
+3. Write 3 versions.
+
+**You know it worked when** three pitch versions are written.
 :::
 
 ::: step 2. Make the 30-second version
-Short.
 
-**You know it worked when** written.
+1. Pitch, one proof point, how you work in one line, a soft invitation.
+2. Read it aloud with a timer.
+3. Cut to 30 seconds.
+
+**You know it worked when** a 30-second introduction exists.
 :::
 
 ::: step 3. Test on two people
-Ask.
 
-**You know it worked when** feedback.
+1. Say it to 2 people.
+2. Ask them to repeat what you do.
+3. Fix what they got wrong.
+
+**You know it worked when** two people could repeat your pitch.
+:::
+
+::: step 4. Use it everywhere
+
+1. Put it in your LinkedIn headline, portfolio and proposals.
+2. Use it in calls.
+3. Update it after projects.
+
+**You know it worked when** your pitch is everywhere.
 :::
 
 ## If something goes wrong
 
-- **Confusing:** simplify.
-- **Too general:** niche.
-- **Test again.**
+- **Too vague:** name the client type.
+- **Too long:** cut to 15 words.
+- **People confused:** use their words.
+- **Feels salesy:** say it like you'd explain to a friend.
 
 ::: checklist Portfolio and profile done
 

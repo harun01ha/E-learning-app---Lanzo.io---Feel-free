@@ -3,12 +3,12 @@ slug: difficult-clients
 title: Difficult clients
 summary: The common types of difficult clients, the early warning signs, and calm scripts for handling each one without losing your temper or your profit.
 outcome: You have a red-flag list and scripts for the four most common difficult situations.
-estMinutes: 30
+estMinutes: 20
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Types and scripts are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Types and scripts are ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -62,28 +62,47 @@ Write things down. After any call, send a short summary. Most disagreements are 
 ## Do it, step by step
 
 ::: step 1. Spot the type
-Common types.
 
-**You know it worked when** named.
+1. Use the table: the vague one, the scope creeper, the slow payer, the disrespectful one.
+2. Match your situation.
+3. Read the suggested action.
+
+**You know it worked when** you've named the type.
 :::
 
 ::: step 2. Use a script
-Calm.
 
-**You know it worked when** used.
+1. Use the scripts in this lesson, staying calm and factual.
+2. Point to the scope and agreement.
+3. Put it in writing.
+
+**You know it worked when** you've replied with a script.
 :::
 
-::: step 3. Check red flags next time
-Before starting.
+::: step 3. Set a boundary
 
-**You know it worked when** list.
+1. For rude or threatening clients, set a calm boundary.
+2. If it continues, end the project (lesson 4).
+3. Keep records.
+
+**You know it worked when** your boundary message is saved.
+:::
+
+::: step 4. Check red flags next time
+
+1. Add red flags to your discovery notes.
+2. Two or more: consider saying no.
+3. Review after each hard project.
+
+**You know it worked when** red flags are in your discovery checklist.
 :::
 
 ## If something goes wrong
 
-- **Abuse:** end work.
-- **Unclear:** write it down.
-- **Protect yourself.**
+- **You reacted angrily:** apologise for the tone and restate the facts.
+- **Client won't decide:** offer two options.
+- **Threat of bad review:** stay professional.
+- **Burnout:** end the project properly.
 
 ::: checklist Before you continue
 

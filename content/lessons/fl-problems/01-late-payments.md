@@ -3,12 +3,12 @@ slug: late-payments-what-to-do
 title: "Late payments: reminder, final notice, next steps"
 summary: A calm step-by-step process for late invoices, with message templates, and the rules that help freelancers in the EU and in New York.
 outcome: You have a late-payment process and templates ready before you ever need them.
-estMinutes: 30
+estMinutes: 25
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "EU Directive 2011/7/EU (EUR-Lex, checked 2026-11-07): B2B interest from 30 days after invoice receipt if no date agreed; rate at least reference rate + 8 points; at least EUR 40 recovery compensation; contractual periods normally not over 60 days. NYC DCWP Freelance Isn't Free page: contracts of $800+ (incl. within 120 days) in writing; pay within 30 days of completion if no date; anti-retaliation. NY State expanded protections announced 22 Nov 2023. General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "EU Directive 2011/7/EU (EUR-Lex, checked 2026-11-07): B2B interest from 30 days after invoice receipt if no date agreed; rate at least reference rate + 8 points; at least EUR 40 recovery compensation; contractual periods normally not over 60 days. NYC DCWP Freelance Isn't Free page: contracts of $800+ (incl. within 120 days) in writing; pay within 30 days of completion if no date; anti-retaliation. NY State expanded protections announced 22 Nov 2023. General information, not legal advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "EUR-Lex: Directive 2011/7/EU on late payment"
     url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011L0007
@@ -68,29 +68,48 @@ General information, not legal advice. Rules differ by country, state and contra
 
 ## Do it, step by step
 
-::: step 1. Prevent first
-Deposit.
+::: step 1. Prevent it first
 
-**You know it worked when** in terms.
+1. Use deposits or milestones, clear due dates, and send the final invoice the day of sign-off.
+2. Put late-payment terms in your agreement.
+3. Keep files until paid if your agreement allows.
+
+**You know it worked when** your agreement has due dates and late-payment terms.
 :::
 
-::: step 2. Send a reminder
-Template.
+::: step 2. Send reminders on schedule
 
-**You know it worked when** sent.
+1. 3 days before due: a friendly reminder with the invoice.
+2. 7 days late: a firmer note asking for a payment date.
+3. 14 days late: pause ongoing work if your agreement allows.
+
+**You know it worked when** your reminder templates are saved.
 :::
 
-::: step 3. Send final notice
-Template.
+::: step 3. Send the final notice
 
-**You know it worked when** sent.
+1. At 30 days late, send a written final notice: amount, deadline, next step.
+2. In the EU, business clients may owe interest under the Late Payment Directive if no date was agreed (from 30 days).
+3. Keep all messages.
+
+**You know it worked when** a final notice template is saved.
+:::
+
+::: step 4. Decide the next step
+
+1. Options: payment plan, small claims, or a collection service.
+2. Weigh the cost against the amount.
+3. Ask a local adviser for big amounts.
+
+**You know it worked when** you know your options.
 :::
 
 ## If something goes wrong
 
-- **No reply:** next steps in the lesson.
-- **Disputed:** talk.
-- **Not legal advice.**
+- **Client says "next week" again:** ask for a specific date in writing.
+- **Client disappears:** send the final notice by email and post.
+- **Marketplace client:** use the platform's process.
+- **Feeling stressed:** follow the process; it's not personal.
 
 ::: checklist Late payment kit
 

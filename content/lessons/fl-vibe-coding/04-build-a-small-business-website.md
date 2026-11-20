@@ -3,12 +3,12 @@ slug: build-a-small-business-website
 title: Build a small business website step by step
 summary: A step-by-step build of your practice website with an AI tool, from the first prompt to a finished, mobile-friendly site, with the checks to do at each step.
 outcome: You have a finished practice website, clearly labelled as a practice project, ready to test.
-estMinutes: 50
+estMinutes: 480
 difficulty: medium
 estCostText: Free plan of your chosen tool
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Steps are tool-agnostic. Labelling rule follows the route decision (practice projects labelled). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Steps are tool-agnostic. Labelling rule follows the route decision (practice projects labelled). Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -49,28 +49,47 @@ Using real business names, logos or reviews for practice sites without permissio
 ## Do it, step by step
 
 ::: step 1. Start the project
-Open the tool.
 
-**You know it worked when** project opens.
+1. Start with your context prompt from lesson 3.
+2. Build the layout: header, footer and empty sections.
+3. Check on a phone-sized view.
+
+**You know it worked when** the layout shows on phone view.
 :::
 
 ::: step 2. Build the pages
-Home, services, contact.
 
-**You know it worked when** pages exist.
+1. Build one section at a time, checking mobile and desktop.
+2. Add real-looking content and licensed stock photos.
+3. Add extra pages: Treatments, About, Contact.
+
+**You know it worked when** all pages are built.
 :::
 
-::: step 3. Fix problems
-Describe the issue.
+::: step 3. Make it consistent and label it
 
-**You know it worked when** page looks right.
+1. Ask the AI to list inconsistent fonts, colours or buttons and fix them.
+2. Add a footer label: "Practice project by [your name]. Not a real business."
+3. Review as a customer: book in under 30 seconds on your phone.
+
+**You know it worked when** the site is consistent, labelled and bookable in 30 seconds.
+:::
+
+::: step 4. Fix problems and time yourself
+
+1. When the AI gets stuck, restore a version or rephrase one fix.
+2. Note the total hours.
+3. Use it to price later.
+
+**You know it worked when** you know how long a site takes.
 :::
 
 ## If something goes wrong
 
-- **AI stuck:** simplify the prompt.
-- **Broken layout:** revert.
-- **Save versions.**
+- **AI stuck in a loop:** restore and try a simpler prompt.
+- **Layout breaks on phone:** fix one section at a time.
+- **Photo licence unclear:** use another photo.
+- **Too slow:** limit pages.
 
 ::: checklist Practice site built
 

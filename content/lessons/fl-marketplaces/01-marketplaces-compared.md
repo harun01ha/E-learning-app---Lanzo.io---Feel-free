@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free to join; fees taken from earnings; Upwork Connects cost extra
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checked 2026-11-07: Upwork Help (service fee 0-15% per contract, locked when proposal/offer/contract is sent; Connects $0.15 each). Fiverr guide dated 3 Aug 2026 (20% commission incl. extras; funds held 14 days, 7 for Top Rated, Seller Plus Premium and Pro). Contra (free profile, commission-free payments). Freelancer.com and PeoplePerHour fees not checked: students must check their fee pages. Fees change; recheck before teaching.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checked 2026-11-07: Upwork Help (service fee 0-15% per contract, locked when proposal/offer/contract is sent; Connects $0.15 each). Fiverr guide dated 3 Aug 2026 (20% commission incl. extras; funds held 14 days, 7 for Top Rated, Seller Plus Premium and Pro). Contra (free profile, commission-free payments). Freelancer.com and PeoplePerHour fees not checked: students must check their fee pages. Fees change; recheck before teaching. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Upwork Help, Freelancer Service Fee
     url: https://support.upwork.com/hc/en-us/articles/211062538
@@ -71,28 +71,47 @@ Fees feel high, but marketplaces bring clients, payment protection and trust. Co
 ## Do it, step by step
 
 ::: step 1. Read the comparison
-Table.
 
-**You know it worked when** you read it.
+1. Read the two kinds: job boards (Upwork, you send proposals) and service shops (Fiverr, clients buy your gig).
+2. Read the table of main options.
+3. Note which fits your offer.
+
+**You know it worked when** you know the two kinds.
 :::
 
 ::: step 2. Check current fees
-Open each fee page.
 
-**You know it worked when** fees noted.
+1. Upwork: service fee 0% to 15% per contract, shown when you get an offer. Fiverr: 20% of each order.
+2. Work the example: a $500 project leaves $400 on Fiverr and $450 on Upwork at 10%.
+3. Check each site's current fee page.
+
+**You know it worked when** you know what you keep from a $500 project on each.
 :::
 
 ::: step 3. Choose one
-Pick one.
 
-**You know it worked when** chosen.
+1. Choose one marketplace to start.
+2. Pick the one with jobs in your niche.
+3. Write why.
+
+**You know it worked when** one marketplace is chosen.
+:::
+
+::: step 4. Set a test period
+
+1. Plan 4 weeks of work on it.
+2. Set a review date.
+3. Keep direct outreach going.
+
+**You know it worked when** a 4-week test is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Fees changed:** use the page.
-- **Too many:** one first.
-- **Read terms.**
+- **Fees feel high:** include them in prices.
+- **Too many freelancers:** narrow your niche.
+- **Fees changed:** check the help page.
+- **Can't decide:** start with the one with more jobs in your niche.
 
 ::: checklist Marketplace chosen
 

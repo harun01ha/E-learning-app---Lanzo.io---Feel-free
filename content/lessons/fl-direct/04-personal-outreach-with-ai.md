@@ -3,12 +3,12 @@ slug: personal-outreach-with-ai
 title: Personal outreach with AI help, without sounding like a robot
 summary: A short outreach message structure, how to use AI to research and draft without losing the personal touch, and how to measure what works.
 outcome: You have an outreach template and have sent your first 20 personal messages.
-estMinutes: 30
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Message structure and metrics are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Message structure and metrics are our guidelines. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -50,28 +50,47 @@ Track per 20 messages: replies, positive replies, calls booked. Our guideline: a
 ## Do it, step by step
 
 ::: step 1. Draft the message
-Under 100 words.
 
-**You know it worked when** drafted.
+1. Use the 6 parts in under 100 words: their business specifically, why it matters, what you do, proof, small ask, opt-out line.
+2. Example opening: "I was looking at Example Physio's website on my phone and noticed booking takes five taps."
+3. Use AI to suggest wording, but write the specific observation yourself after looking.
+
+**You know it worked when** a message template under 100 words is saved.
 :::
 
-::: step 2. Add the free insight
-One real observation.
+::: step 2. Add the small free insight
 
-**You know it worked when** added.
+1. Offer a 2-minute screen video or a 3-point list of observations, not a full redesign.
+2. Record it with Loom or your phone's screen recorder.
+3. Keep it to what you saw and one idea to fix it.
+
+**You know it worked when** you've made one short insight for a top lead.
 :::
 
 ::: step 3. Check and send
-Edit by hand.
 
-**You know it worked when** sent.
+1. Read each message before sending: is the observation true and specific?
+2. Check it follows your outreach rules.
+3. Send 20 personal messages this week and log each in the tracker.
+
+**You know it worked when** 20 personal messages are sent and logged.
+:::
+
+::: step 4. Learn from replies
+
+1. After 2 weeks, count replies.
+2. Compare which openings got replies.
+3. Update the template.
+
+**You know it worked when** your template is updated from real replies.
 :::
 
 ## If something goes wrong
 
-- **Sounds robotic:** rewrite.
-- **Facts wrong:** verify.
-- **Do not send in bulk.**
+- **AI wrote something untrue:** always check the business yourself; never send an AI guess.
+- **No replies:** make the first line more specific and the ask smaller.
+- **Takes too long per message:** limit research to 5 minutes per lead.
+- **Lead asks for the full fix for free:** offer a paid Starter package.
 
 ::: checklist Outreach running
 

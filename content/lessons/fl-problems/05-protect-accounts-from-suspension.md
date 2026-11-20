@@ -3,12 +3,12 @@ slug: protect-accounts-from-suspension
 title: Protecting your accounts from suspension and takeover
 summary: The habits that keep marketplace, payment, email and AI tool accounts safe from bans, hacks and lockouts, and what to do if something goes wrong.
 outcome: Your key accounts have two-step login, recovery options and a backup of your work and client list.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Practices are general security and platform-compliance advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Practices are general security and platform-compliance advice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -46,28 +46,47 @@ Your freelance business lives in a few accounts: email, a marketplace, payments,
 ## Do it, step by step
 
 ::: step 1. Read the avoid list
-Suspension.
 
-**You know it worked when** read.
+1. Avoid: off-platform payments, multiple accounts, sharing accounts, fake reviews.
+2. Read your marketplace terms.
+3. Write your never list.
+
+**You know it worked when** your never list is written.
 :::
 
 ::: step 2. Secure the accounts
-2-step.
 
-**You know it worked when** on.
+1. Turn on two-step login for email and marketplaces.
+2. Use a password manager.
+3. Add recovery options.
+
+**You know it worked when** two-step login is on everywhere.
 :::
 
 ::: step 3. Save backups
-Contacts.
 
-**You know it worked when** saved.
+1. Export your client list and work samples monthly.
+2. Keep a second client channel.
+3. Store backups in the cloud and a drive.
+
+**You know it worked when** backups exist.
+:::
+
+::: step 4. Plan for problems
+
+1. Hacked: change passwords from a clean device, revoke sessions, contact support.
+2. Suspended: appeal calmly with facts; don't create a new account.
+3. Write the steps.
+
+**You know it worked when** a recovery plan is written.
 :::
 
 ## If something goes wrong
 
-- **Suspended:** follow the appeal.
-- **Hacked:** recover at once.
-- **Keep records.**
+- **Locked out:** use recovery codes.
+- **Suspended:** use the official appeal.
+- **Clients can't reach you:** use your second channel.
+- **Phishing email:** don't click.
 
 ::: checklist the "When things go wrong" phase milestone
 

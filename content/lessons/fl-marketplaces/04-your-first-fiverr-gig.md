@@ -3,12 +3,12 @@ slug: your-first-fiverr-gig
 title: Your first Fiverr gig
 summary: Turn your three-tier offer into a Fiverr gig, with a clear title, packages, description, requirements and FAQ.
 outcome: Your first gig is published with three packages.
-estMinutes: 40
+estMinutes: 60
 difficulty: easy
 estCostText: Free to list; Fiverr keeps 20% of each order
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Fiverr guide (3 Aug 2026): 20% commission including extras; funds held 14 days after completion (7 for some levels). Gig sections general; check Fiverr Help for current gig editor steps. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Fiverr guide (3 Aug 2026): 20% commission including extras; funds held 14 days after completion (7 for some levels). Gig sections general; check Fiverr Help for current gig editor steps. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Fiverr: Fiverr vs Upwork guide (3 Aug 2026)"
     url: https://www.fiverr.com/resources/guides/business/fiverr-vs-upwork
@@ -48,28 +48,47 @@ Only show real work in gig images. Practice projects must be labelled. No fake s
 ## Do it, step by step
 
 ::: step 1. Open Fiverr seller
-Create gig.
 
-**You know it worked when** editor opens.
+1. Go to fiverr.com, sign up and switch to selling.
+2. Fill your seller profile.
+3. Turn on two-step login.
+
+**You know it worked when** your seller profile exists.
 :::
 
-::: step 2. Fill sections
-Title, packages.
+::: step 2. Fill the gig sections
 
-**You know it worked when** saved.
+1. Title starting "I will", for example "I will automate your website leads into your CRM with n8n".
+2. Packages: your three tiers adjusted for the 20% fee.
+3. FAQ: 4 to 6 real questions.
+
+**You know it worked when** all gig sections are filled.
 :::
 
-::: step 3. Publish
-Click.
+::: step 3. Add visuals
 
-**You know it worked when** gig live.
+1. Add a gig image or video showing the result.
+2. Use your case studies.
+3. No stock images of others' work.
+
+**You know it worked when** gig visuals are added.
+:::
+
+::: step 4. Publish
+
+1. Click Publish.
+2. Check the gig page.
+3. Share the link.
+
+**You know it worked when** the gig is live.
 :::
 
 ## If something goes wrong
 
-- **Gig not approved:** edit.
-- **Prices too low:** raise.
-- **Read rules.**
+- **Gig denied:** check the guidelines.
+- **Price too low after fee:** raise it.
+- **No orders:** improve title words.
+- **Delivery time too short:** add days.
 
 ::: checklist Gig published
 

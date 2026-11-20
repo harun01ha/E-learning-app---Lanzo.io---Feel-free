@@ -3,12 +3,12 @@ slug: quality-checks-before-delivery
 title: Quality checks before you deliver
 summary: A three-pass quality check (brief, function, polish) for any deliverable, with special checks for AI-assisted work.
 outcome: You have a quality checklist you run before every delivery.
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checklist is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checklist is ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -52,29 +52,48 @@ Wait a few hours (or overnight) before your final pass. Fresh eyes catch more.
 
 ## Do it, step by step
 
-::: step 1. Do three passes
-Content, detail, final.
+::: step 1. Pass 1: brief
 
-**You know it worked when** passes done.
+1. Compare the work with the brief and scope, line by line.
+2. Tick every deliverable.
+3. Note anything missing.
+
+**You know it worked when** every deliverable in the scope is ticked.
 :::
 
-::: step 2. Check AI parts
-Facts and tone.
+::: step 2. Pass 2: function
 
-**You know it worked when** checked.
+1. Test that everything works: links, forms, automations with test data, files open.
+2. Test on phone and computer.
+3. Fix what fails.
+
+**You know it worked when** everything works on phone and computer.
 :::
 
-::: step 3. Deliver
-Send.
+::: step 3. Pass 3: polish
 
-**You know it worked when** sent.
+1. Check spelling, consistent style and clear file names like ClientName_Homepage_v2.pdf.
+2. Read it once as the client.
+3. Fix small issues.
+
+**You know it worked when** the work is polished and named.
+:::
+
+::: step 4. Check AI parts and deliver
+
+1. Check AI-assisted parts for wrong facts and made-up details.
+2. Check labels where needed.
+3. Deliver with a short note of what's included.
+
+**You know it worked when** AI parts are checked and the delivery note is sent.
 :::
 
 ## If something goes wrong
 
-- **Rushed:** schedule review time.
-- **Facts wrong:** verify.
-- **Sleep on it.**
+- **Found a big issue late:** tell the client and give a new date.
+- **Rushing:** never skip pass 2.
+- **Client finds a bug:** fix it fast and add a check to your list.
+- **AI made up a fact:** remove it and check sources.
 
 ::: checklist Quality routine ready
 

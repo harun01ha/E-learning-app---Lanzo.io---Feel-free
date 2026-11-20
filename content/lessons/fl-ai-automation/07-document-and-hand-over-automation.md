@@ -3,12 +3,12 @@ slug: document-and-hand-over-automation
 title: Documenting and handing over an automation
 summary: The one-page automation document, account ownership, a handover call, and how to turn automation projects into monthly support.
 outcome: You have an automation handover template and your practice project is fully documented.
-estMinutes: 35
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Template and support plan structure are ours; any prices are examples. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Template and support plan structure are ours; any prices are examples. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -49,29 +49,48 @@ Automation clients often need small changes and checks. Offer a support plan (th
 
 ## Do it, step by step
 
-::: step 1. Write the one pager
-Purpose, steps and owner.
+::: step 1. Write the one-pager
 
-**You know it worked when** document exists.
+1. Fill: name and purpose, trigger, steps, apps and accounts, costs, if it breaks.
+2. Example purpose: "Wholesale enquiries: saves about 3 hours a week."
+3. Keep it to one page.
+
+**You know it worked when** the one-page document is written.
 :::
 
 ::: step 2. Agree ownership
-Who owns accounts.
 
-**You know it worked when** written.
+1. All accounts in the client's name, paid by the client.
+2. You're a team member with your own login.
+3. Transfer anything in your name.
+
+**You know it worked when** ownership is agreed and accounts are in the client's name.
 :::
 
 ::: step 3. Hold the handover call
-20 minutes.
 
-**You know it worked when** done.
+1. Show it working with a live test.
+2. Walk through the document; show how to pause and where alerts go.
+3. Agree next: support plan or end.
+
+**You know it worked when** the handover call is done.
+:::
+
+::: step 4. Save the template
+
+1. Save the document as a template.
+2. Add a short video.
+3. Store in the client folder.
+
+**You know it worked when** the template is saved.
 :::
 
 ## If something goes wrong
 
-- **Client ignores docs:** record a video.
-- **Accounts in your name:** move them.
-- **Offer monthly support.**
+- **Client can't follow the doc:** add a video.
+- **Accounts in your name:** transfer them.
+- **Client wants changes after:** quote them.
+- **No support plan:** offer one.
 
 ::: checklist Skill track done
 

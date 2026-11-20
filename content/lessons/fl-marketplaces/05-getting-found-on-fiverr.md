@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Search advice is general good practice; Fiverr doesn't publish its ranking formula. First-order plan is our guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Search advice is general good practice; Fiverr doesn't publish its ranking formula. First-order plan is our guidance. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -50,28 +50,47 @@ Fiverr has a paid ads option for gigs. Wait until your gig has real orders and r
 ## Do it, step by step
 
 ::: step 1. Find buyer words
-Search.
 
-**You know it worked when** words noted.
+1. Search Fiverr for your service and note words in top gig titles.
+2. Note search suggestions.
+3. List 5 buyer words.
+
+**You know it worked when** 5 buyer words are listed.
 :::
 
 ::: step 2. Update the gig
-Title, tags and images.
 
-**You know it worked when** updated.
+1. Use buyer words in the title, description and tags.
+2. Keep it natural.
+3. Save.
+
+**You know it worked when** the gig uses buyer words.
 :::
 
 ::: step 3. Plan first orders
-Steps.
 
-**You know it worked when** plan.
+1. Tell your network the gig is live, without asking for fake orders.
+2. Share the link on LinkedIn and your portfolio.
+3. Reply to messages within a few hours.
+
+**You know it worked when** a first orders plan is written.
+:::
+
+::: step 4. Deliver well
+
+1. Over-deliver on quality, not scope.
+2. Thank buyers.
+3. Invite an honest review.
+
+**You know it worked when** your delivery routine is written.
 :::
 
 ## If something goes wrong
 
-- **No views:** change title.
-- **Do not buy reviews.**
-- **Be patient.**
+- **No impressions:** change title words.
+- **Clicks but no orders:** improve visuals and price.
+- **Slow replies hurt:** use the app.
+- **Fake order offers:** refuse.
 
 ::: checklist Gig optimised
 

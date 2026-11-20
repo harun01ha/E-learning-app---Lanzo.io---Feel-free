@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "US Copyright Office Part 2 report (Jan 2025, summarised by Authors Alliance 20 Feb 2025): purely AI-generated material without sufficient human control is not protected; human selection, arrangement and modification can be. EU AI Act Article 50 disclosure for deepfakes from 2 Aug 2026. Policy wording follows the route decision on honest AI use (Harun, 2026-11-07). General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "US Copyright Office Part 2 report (Jan 2025, summarised by Authors Alliance 20 Feb 2025): purely AI-generated material without sufficient human control is not protected; human selection, arrangement and modification can be. EU AI Act Article 50 disclosure for deepfakes from 2 Aug 2026. Policy wording follows the route decision on honest AI use (Harun, 2026-11-07). General information, not legal advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "Authors Alliance: the US Copyright Office report on AI and copyrightability (Feb 2025)"
     url: "https://www.authorsalliance.org/2025/02/20/copyrightability-and-artificial-intelligence-a-new-report-from-the-u-s-copyright-office/"
@@ -61,28 +61,47 @@ Some clients ban AI completely in their contracts. Read contracts carefully and 
 ## Do it, step by step
 
 ::: step 1. Write the confidentiality rule
-What may go into AI tools.
 
-**You know it worked when** rule written.
+1. Decide what can go into AI tools: no client personal data or secrets unless the client agrees and the tool's terms allow it.
+2. Use business plans or settings that don't train on your data where possible.
+3. Write it as 2 to 3 lines.
+
+**You know it worked when** a confidentiality rule is written.
 :::
 
 ::: step 2. Check the copyright point
-What the client owns.
 
-**You know it worked when** noted.
+1. Read the note: the US Copyright Office's 2025 report says purely AI-generated material, without enough human control, isn't protected by copyright.
+2. Tell clients which parts are your human work.
+3. Avoid promising full copyright on purely AI-made parts.
+
+**You know it worked when** you can explain what the client owns.
 :::
 
 ::: step 3. Add the disclosure line
-To your agreement.
 
-**You know it worked when** added.
+1. Add a line to your proposals: how you use AI and that you check everything.
+2. Label realistic AI images, video and voices where platforms or law require (for example EU AI Act Article 50 for deepfakes).
+3. Save it as your AI policy.
+
+**You know it worked when** a short AI policy is saved.
+:::
+
+::: step 4. Share it with clients
+
+1. Attach the policy to proposals.
+2. Follow it on every project.
+3. Update it when tools change.
+
+**You know it worked when** the policy is attached to your proposal template.
 :::
 
 ## If something goes wrong
 
-- **Client forbids AI:** respect it.
-- **Unsure:** ask a lawyer.
-- **Not legal advice.**
+- **Client bans AI:** price for the extra time.
+- **Tool terms unclear:** don't upload client data.
+- **Client asks for full copyright:** explain the AI parts honestly.
+- **Forgot to label AI content:** add the label now.
 
 ::: checklist AI policy ready
 

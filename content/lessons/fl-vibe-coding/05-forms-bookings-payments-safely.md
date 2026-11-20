@@ -3,12 +3,12 @@ slug: forms-bookings-payments-safely
 title: Forms, bookings and payments without leaking secrets
 summary: How to add contact forms, booking and payments using trusted services instead of custom code, how secret keys work, and the privacy basics for personal data.
 outcome: Your practice site has a working form or booking link using a trusted service, with no secrets in the website code.
-estMinutes: 40
+estMinutes: 60
 difficulty: medium
 estCostText: Free plans usually enough
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Supabase docs (checked 2026-11-07): enable RLS on every table in an exposed schema; never use a secret key in the browser; secret key bypasses RLS. GDPR points are general information. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Supabase docs (checked 2026-11-07): enable RLS on every table in an exposed schema; never use a secret key in the browser; secret key bypasses RLS. GDPR points are general information. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Supabase Docs, Row Level Security
     url: https://supabase.com/docs/guides/database/postgres/row-level-security
@@ -62,28 +62,47 @@ When a form collects names, emails or phone numbers:
 ## Do it, step by step
 
 ::: step 1. Pick trusted services
-For forms and payments.
 
-**You know it worked when** chosen.
+1. Use trusted services for forms, bookings and payments, for example a form service, a booking tool and Stripe Payment Links.
+2. Avoid building your own login or payment code.
+3. List them in your build plan.
+
+**You know it worked when** trusted services are chosen.
 :::
 
 ::: step 2. Keep secrets safe
-Never in front-end code.
 
-**You know it worked when** confirmed.
+1. Public keys can be in website code only if access rules are set correctly.
+2. Secret keys must never be in website code visitors download.
+3. Store secrets in the tool's secret settings.
+
+**You know it worked when** no secret key is in the website code.
 :::
 
-::: step 3. Test
-With test data.
+::: step 3. Add privacy basics
 
-**You know it worked when** works.
+1. Add a privacy note on forms.
+2. Collect only what you need.
+3. Check EU visitors are covered (GDPR).
+
+**You know it worked when** forms have a privacy note.
+:::
+
+::: step 4. Test
+
+1. Submit with your details and check the inbox.
+2. Try empty, wrong email and long messages.
+3. Ask the AI to list every key and where it's stored, and check.
+
+**You know it worked when** all tests pass.
 :::
 
 ## If something goes wrong
 
-- **Key exposed:** rotate it.
-- **Payments:** use the provider test mode.
-- **Privacy basics apply.**
+- **Form doesn't send:** check the service settings.
+- **Secret key found in code:** remove it and rotate the key.
+- **Booking link broken on phone:** test the embed.
+- **Payment test fails:** use test mode.
 
 ::: checklist Features safely added
 

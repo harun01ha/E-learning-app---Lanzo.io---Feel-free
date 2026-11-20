@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Upwork Terms of Use (checked 2026-11-07): 3.3 no asking for free work in proposals; 3.5 'You can't go around us', no sharing contact details before a contract. Fiverr has similar rules; check its Terms of Service and Community Standards. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Upwork Terms of Use (checked 2026-11-07): 3.3 no asking for free work in proposals; 3.5 'You can't go around us', no sharing contact details before a contract. Fiverr has similar rules; check its Terms of Service and Community Standards. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Upwork Terms of Use
     url: https://www.upwork.com/legal
@@ -50,29 +50,48 @@ Using a VPN to pretend to be in another country, or letting someone else use you
 
 ## Do it, step by step
 
-::: step 1. Read the rules
-Key ones.
+::: step 1. Read the rules that matter most
 
-**You know it worked when** listed.
+1. Read the main rules in this lesson for your marketplace.
+2. On Upwork: clients can't ask for free or nearly free work as part of a proposal (Terms of Use 3.3), and you can't take a client found on Upwork off the platform to avoid fees or share contact details before a contract (3.5).
+3. Open Fiverr's Terms of Service and Community Standards if you use Fiverr, and note any rule about contact details and payments.
+
+**You know it worked when** you can name the 3 or 4 rules that could get your account in trouble.
 :::
 
-::: step 2. Write your replies
-Off-platform requests.
+::: step 2. Write your reply templates
 
-**You know it worked when** written.
+1. Write a reply for "Let's move to WhatsApp": "Happy to help. I keep all messages and payments here until we have a contract."
+2. Write a reply for free test work: "I don't do unpaid tests, but here's a similar project and I can start with a small paid milestone."
+3. Save both as saved replies in the marketplace's messages.
+
+**You know it worked when** two saved replies exist in your marketplace inbox.
 :::
 
-::: step 3. Check your account
-One account only.
+::: step 3. Write your never list
 
-**You know it worked when** confirmed.
+1. List what you'll never do: share contact details before a contract, take payment off-platform, pay to get a job, create a second account, or trade reviews.
+2. Keep it next to your proposal template.
+3. Read it when a client pushes.
+
+**You know it worked when** a never list of at least 5 items is saved.
+:::
+
+::: step 4. Check your account health
+
+1. Open your account or profile health page (for example Upwork's account settings or Fiverr's seller dashboard).
+2. Fix any warning or missing verification.
+3. Check two-step login is on.
+
+**You know it worked when** your account shows no warnings and two-step login is on.
 :::
 
 ## If something goes wrong
 
-- **Client asks to pay outside:** decline.
-- **Duplicate account:** close.
-- **Read terms.**
+- **Client insists on moving off-platform:** decline politely; many scams start this way.
+- **You received a warning:** read the reason, fix it, and don't argue in messages.
+- **Unsure if something breaks a rule:** check the help centre or ask support before doing it.
+- **Account suspended:** use the official appeal with facts; don't open a new account.
 
 ::: checklist My never list
 

@@ -3,12 +3,12 @@ slug: ai-steps-costs-and-keys
 title: "Adding AI steps: model costs, API keys and keeping them safe"
 summary: How to add an AI step to an automation (sorting, summarising, drafting), write instructions that give reliable results, estimate the cost, and handle API keys safely.
 outcome: Your practice automation has an AI step with clear instructions, a cost estimate and a safely stored key.
-estMinutes: 40
+estMinutes: 45
 difficulty: medium
 estCostText: A few dollars of AI usage for testing
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "AI providers price per amount of text (tokens) and change prices often; students must check the provider's pricing page. Key-handling rules are standard practice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "AI providers price per amount of text (tokens) and change prices often; students must check the provider's pricing page. Key-handling rules are standard practice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -59,29 +59,48 @@ To estimate:
 
 ## Do it, step by step
 
-::: step 1. Pick an AI step
-Choose a simple task.
+::: step 1. Pick an AI step and write instructions
 
-**You know it worked when** chosen.
+1. Pick one job from the table, for example sorting enquiries.
+2. Write instructions: role and goal, exact options ("Reply with only one word: Sales, Support, Partnership or Spam"), examples, what to do when unsure ("reply Review") and a fixed format.
+3. Add the AI step to your practice automation.
+
+**You know it worked when** your AI step has instructions with options and a fallback.
 :::
 
 ::: step 2. Store the key safely
-Use the tool secret store.
 
-**You know it worked when** key is not in text.
+1. Create an API key in the AI provider's dashboard.
+2. Store it in the automation tool's credentials or connections, never in a sheet, document or chat.
+3. Set a monthly spending limit in the provider's billing settings.
+
+**You know it worked when** the key is stored only in credentials and a spending limit is set.
 :::
 
-::: step 3. Estimate cost
-Price per run times volume.
+::: step 3. Test with 20 examples
 
-**You know it worked when** number written.
+1. Run 20 real-looking examples.
+2. Count mistakes.
+3. Improve instructions and test again.
+
+**You know it worked when** 20 examples are tested and mistakes counted.
+:::
+
+::: step 4. Estimate cost
+
+1. Run the step 10 times with typical inputs.
+2. Check the provider's usage page for the cost.
+3. Multiply by expected monthly runs and add it to your quote.
+
+**You know it worked when** a monthly cost estimate is written.
 :::
 
 ## If something goes wrong
 
-- **Key leaked:** revoke and create a new one.
-- **Costs rise:** set a limit.
-- **Never share keys.**
+- **AI gives long answers:** ask for one word only.
+- **Wrong category often:** add more examples.
+- **Key leaked:** revoke it immediately and create a new one.
+- **Costs higher than expected:** use a smaller model or fewer runs.
 
 ::: checklist AI step added
 

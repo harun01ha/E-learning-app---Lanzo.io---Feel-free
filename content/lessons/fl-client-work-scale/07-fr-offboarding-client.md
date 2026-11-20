@@ -3,12 +3,12 @@ slug: fr-offboarding-client
 title: Offboarding a client well
 summary: "End a project or contract cleanly: files, access, final invoice and a warm goodbye that leaves the door open."
 outcome: "You have an offboarding checklist you use at the end of every client relationship."
-estMinutes: 30
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Remove your access to client systems at the end, and hand over passwords safely. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Remove your access to client systems at the end, and hand over passwords safely. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Bitwarden: Password sharing",
@@ -34,28 +34,47 @@ How you end matters as much as how you start. A clean goodbye brings referrals a
 ## Do it, step by step
 
 ::: step 1. Follow the checklist
-Handover and access.
 
-**You know it worked when** ticked.
+1. Deliver all files, transfer accounts to the client, remove your access.
+2. Send final invoice.
+3. Archive your copy.
+
+**You know it worked when** every offboarding item is ticked.
 :::
 
 ::: step 2. Send the final message
-Thank and next steps.
 
-**You know it worked when** sent.
+1. Thank them, list what was delivered and how to reach you.
+2. Mention your care plan.
+3. Keep it warm.
+
+**You know it worked when** the final message is sent.
 :::
 
 ::: step 3. Ask for feedback
-One question.
 
-**You know it worked when** asked.
+1. Ask 2 questions: what went well and what to improve.
+2. Ask for a review if happy.
+3. Log the answers.
+
+**You know it worked when** feedback is requested.
+:::
+
+::: step 4. Plan to check in
+
+1. Set a check-in in 3 months.
+2. Add to your past clients list.
+3. Note possible future work.
+
+**You know it worked when** a 3-month check-in is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Client angry:** stay polite.
-- **Access left open:** remove.
-- **Keep records.**
+- **Client ending on bad terms:** stay professional.
+- **Accounts still in your name:** transfer now.
+- **Final invoice unpaid:** follow your late-payment process.
+- **Client wants to return:** welcome them.
 
 ::: checklist Offboarding
 

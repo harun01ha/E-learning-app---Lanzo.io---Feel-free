@@ -3,12 +3,12 @@ slug: fr-hiring-vetting
 title: Hiring and vetting
 summary: "Find and test freelancers before trusting them with client work."
 outcome: "You've run a paid test task with at least two candidates."
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Paid test tasks
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Always pay for test tasks. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Always pay for test tasks. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Upwork: Hire freelancers",
@@ -35,28 +35,47 @@ One unreliable subcontractor can cost you a client. A short, paid test shows ski
 ## Do it, step by step
 
 ::: step 1. Write the role
-Task and pay.
 
-**You know it worked when** role written.
+1. Write a short brief: the task, deadline, budget and the tools used.
+2. Add 2 examples of the quality you expect.
+3. Post it on Upwork, a niche job board or your network.
+
+**You know it worked when** the role brief is posted.
 :::
 
-::: step 2. Run a paid test
-Pay for a small task.
+::: step 2. Shortlist and run a paid test
 
-**You know it worked when** a sample exists.
+1. Shortlist 2 to 4 people whose portfolios fit your quality.
+2. Give each the same small real-world task, paid at their normal rate.
+3. Set the same deadline for all.
+
+**You know it worked when** at least two candidates are doing the same paid test.
 :::
 
-::: step 3. Check references
-Ask for two.
+::: step 3. Score the results
 
-**You know it worked when** checked.
+1. Score 1 to 5 on quality, speed, communication and following the brief, using the table in this lesson.
+2. Add the totals.
+3. Note anything you'd have to fix before a client sees it.
+
+**You know it worked when** each candidate has a total score.
+:::
+
+::: step 4. Check references and start small
+
+1. Ask the top candidate for one past client you can contact, or check marketplace reviews.
+2. Start with one project, not a long commitment.
+3. Review after that project.
+
+**You know it worked when** references are checked and one project is agreed.
 :::
 
 ## If something goes wrong
 
-- **Weak sample:** try another.
-- **No references:** start small.
-- **Check identity for payment.**
+- **No candidate scores well:** pay them, thank them, and post the role again with clearer examples.
+- **Candidate asks for unpaid test:** always pay; unpaid tests are unfair and attract the wrong people.
+- **Great test, poor real work:** give one written feedback round, then decide.
+- **Communication slow:** agree reply times in the agreement.
 
 ::: checklist Vetting
 

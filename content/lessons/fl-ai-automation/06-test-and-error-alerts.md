@@ -3,12 +3,12 @@ slug: automation-testing-error-alerts
 title: Testing, error alerts and what happens when something breaks
 summary: How to test an automation properly, set up alerts so failures are noticed, handle apps that change, and plan what the client does when something stops.
 outcome: Your practice automation has an error alert and a written "if it breaks" plan.
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Testing and alert practices are general; tool menus differ. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Testing and alert practices are general; tool menus differ. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -58,28 +58,47 @@ Building an automation and never looking at it again. Check every client automat
 ## Do it, step by step
 
 ::: step 1. Test properly
-Use edge cases.
 
-**You know it worked when** tests recorded.
+1. Test normal entries, empty fields, wrong formats and very long text.
+2. Test the AI step with 20 examples.
+3. Write results in a test sheet.
+
+**You know it worked when** a test sheet with results exists.
 :::
 
-::: step 2. Add an alert
-Send an email on error.
+::: step 2. Add an error alert
 
-**You know it worked when** alert tested.
+1. Turn on the tool's error notifications so failed runs email you and the client.
+2. In n8n, set an error workflow that sends the workflow name and error.
+3. Add a weekly heartbeat: "X entries processed this week".
+
+**You know it worked when** an error alert and heartbeat are set.
 :::
 
-::: step 3. Write the plan
-What if it breaks.
+::: step 3. Write the "if it breaks" plan
 
-**You know it worked when** plan written.
+1. Who gets the alert; what the client does manually meanwhile.
+2. How to contact you and your response time.
+3. How to pause the automation.
+
+**You know it worked when** the plan is written.
+:::
+
+::: step 4. Check after app changes
+
+1. Note apps change their fields.
+2. Test monthly.
+3. Update the plan.
+
+**You know it worked when** a monthly test is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Alerts spam:** filter.
-- **App changes:** retest monthly.
-- **Keep logs.**
+- **No alert arrived but it failed:** check notification settings.
+- **Heartbeat stopped:** check the run history.
+- **Client panics:** follow the plan.
+- **App changed a field:** remap and retest.
 
 ::: checklist Ready for real use
 

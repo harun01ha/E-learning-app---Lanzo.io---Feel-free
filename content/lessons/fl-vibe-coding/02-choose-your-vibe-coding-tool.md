@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free plans; paid plans about $20 to $25 a month
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Tools and plans change often; students must check current pricing and terms. Comparison criteria are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Tools and plans change often; students must check current pricing and terms. Comparison criteria are ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -51,28 +51,47 @@ Building the client's site on your own personal account and plan. If you stop wo
 ## Do it, step by step
 
 ::: step 1. Ask the five questions
-Per tool.
 
-**You know it worked when** answered.
+1. Ease, control, hosting, ownership, cost.
+2. Write them as table columns.
+3. Add 3 tools as rows.
+
+**You know it worked when** a comparison table exists.
 :::
 
 ::: step 2. Compare the options
-Table.
 
-**You know it worked when** compared.
+1. Compare website builders with AI, AI app builders (Lovable, Bolt, Replit, v0) and AI code editors.
+2. Check free plans and export options on each pricing page.
+3. Fill the table.
+
+**You know it worked when** the table is filled.
 :::
 
 ::: step 3. Pick one
-Beginner choice.
 
-**You know it worked when** chosen.
+1. No coding: a website builder with AI or an AI app builder.
+2. Some interest: AI app builder, later a code editor.
+3. Already code: AI code editor.
+
+**You know it worked when** one tool is chosen.
+:::
+
+::: step 4. Open a free account
+
+1. Sign up with your business email.
+2. Turn on two-step login.
+3. Build a test page in the first hour.
+
+**You know it worked when** a test page exists.
 :::
 
 ## If something goes wrong
 
-- **Prices change:** check pages.
-- **Hard to use:** switch.
-- **Free trial first.**
+- **Tool locks code:** check export.
+- **Free plan too small:** use it for practice only.
+- **Overwhelmed:** pick the easiest.
+- **Client pays later:** note costs in the handover.
 
 ::: checklist Tool chosen
 

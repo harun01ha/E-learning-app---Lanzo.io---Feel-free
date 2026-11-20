@@ -3,12 +3,12 @@ slug: n8n-basics
 title: "n8n basics: cloud vs self-hosted, and when each fits"
 summary: What makes n8n different, the choice between n8n Cloud and self-hosting, and a first workflow, so you can offer more complex and AI-heavy automations.
 outcome: You've built a first n8n workflow and can explain to a client whether cloud or self-hosted suits them.
-estMinutes: 40
+estMinutes: 60
 difficulty: medium
 estCostText: Free trial or free self-hosted Community edition; servers cost extra
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "n8n Docs, Hosting (checked 2026-11-07): self-host with Docker Compose and others on many cloud providers; free Community edition without a licence key; Business/Enterprise with keys; n8n Cloud separate. Recommendations are our guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "n8n Docs, Hosting (checked 2026-11-07): self-host with Docker Compose and others on many cloud providers; free Community edition without a licence key; Business/Enterprise with keys; n8n Cloud separate. Recommendations are our guidance. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: n8n Docs, Hosting n8n
     url: https://docs.n8n.io/hosting/
@@ -57,28 +57,47 @@ n8n shows the data going in and out of each step. Click through them every time 
 ## Do it, step by step
 
 ::: step 1. Choose cloud or self-hosted
-Compare costs and effort.
 
-**You know it worked when** chosen.
+1. Compare the table: n8n Cloud handles updates and backups; self-hosted keeps data where the server is but needs maintenance.
+2. For client work, use n8n Cloud until you're confident running servers.
+3. Write which fits a client with strict data rules and which fits a small business.
+
+**You know it worked when** you can explain cloud vs self-hosted to a client.
 :::
 
 ::: step 2. Create a workflow
-Add a trigger and a node.
 
-**You know it worked when** workflow exists.
+1. Sign up for n8n Cloud (trial) and create a new workflow.
+2. Add a trigger (for example a form or webhook) and a Google Sheets node to add a row.
+3. Connect accounts through n8n's credentials, not by pasting passwords into nodes.
+
+**You know it worked when** a workflow with a trigger and one action exists.
 :::
 
 ::: step 3. Run a test
-Execute.
 
-**You know it worked when** output shows.
+1. Click Test workflow and send test data.
+2. Check each node shows green and the output.
+3. Fix any red node by reading its error.
+
+**You know it worked when** the test run completes with all nodes green.
+:::
+
+::: step 4. Activate and save
+
+1. Turn the workflow to Active.
+2. Name it clearly, for example "Wholesale enquiries v1".
+3. Export a copy of the workflow file as a backup.
+
+**You know it worked when** the workflow is active and backed up.
 :::
 
 ## If something goes wrong
 
-- **Self-hosting is hard:** use cloud.
-- **Credentials error:** re-add.
-- **Back up workflows.**
+- **Red node error:** read the error message; most are missing fields or permissions.
+- **Credentials fail:** reconnect the account in Credentials.
+- **Trial ends:** check plan prices or move practice work to self-hosted locally.
+- **Self-hosted server not updated:** that's a security risk; use cloud for clients.
 
 ::: checklist Before you continue
 

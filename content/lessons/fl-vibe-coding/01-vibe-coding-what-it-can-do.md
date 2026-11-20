@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Traffic-light rule is our guidance for beginners. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Traffic-light rule is our guidance for beginners. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -47,28 +47,47 @@ Be open with clients: "I build fast, modern websites using AI tools, then test a
 ## Do it, step by step
 
 ::: step 1. Learn the traffic-light rule
-Green, amber, red.
 
-**You know it worked when** explained.
+1. Green: simple websites and small tools you can build and test. Amber: logins, forms and payments using trusted services. Red: complex apps with sensitive data.
+2. As a beginner, take green, take amber carefully, and refer red to an experienced developer.
+3. Write the rule on a sticky note.
+
+**You know it worked when** you can sort a request into green, amber or red.
 :::
 
-::: step 2. List what AI builds well
-Items.
+::: step 2. List what AI builders do well
 
-**You know it worked when** listed.
+1. Landing pages, small business sites, simple tools and prototypes.
+2. Write 3 examples in your niche.
+3. Note how long each might take.
+
+**You know it worked when** a list of green examples exists.
 :::
 
 ::: step 3. List what to avoid
-Items.
 
-**You know it worked when** listed.
+1. Security rules for databases and logins, large projects, exact designs, long-term updates.
+2. Remember the CVE-2025-48757 example of insecure database settings.
+3. Write your red list.
+
+**You know it worked when** a red list is written.
+:::
+
+::: step 4. Sort three requests
+
+1. Take 3 example client requests.
+2. Sort each green, amber or red.
+3. Write what you'd reply.
+
+**You know it worked when** three requests are sorted with replies.
 :::
 
 ## If something goes wrong
 
-- **Client expects too much:** set limits.
-- **Security issues:** use trusted services.
-- **Test everything.**
+- **Client wants a big app:** refer it or build a small first version.
+- **Not sure of the colour:** treat it as amber or red.
+- **AI made it look easy:** test the last 20%.
+- **Security worries:** use trusted services.
 
 ::: checklist Before you continue
 

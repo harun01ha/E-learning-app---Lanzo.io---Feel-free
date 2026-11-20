@@ -3,12 +3,12 @@ slug: first-testimonials-honestly
 title: Getting your first testimonials the honest way
 summary: Who you can honestly ask for testimonials before and after your first clients, how to ask, and the rules against fake or bought reviews.
 outcome: You have a testimonial request template and know what's allowed.
-estMinutes: 25
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC final rule on consumer reviews and testimonials (announced 14 Aug 2024) bans fake reviews, including by people who don't exist or have no real experience. Marketplace review rules: check each platform. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "FTC final rule on consumer reviews and testimonials (announced 14 Aug 2024) bans fake reviews, including by people who don't exist or have no real experience. Marketplace review rules: check each platform. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "FTC final rule banning fake reviews and testimonials (14 Aug 2024)"
     url: https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials
@@ -49,28 +49,47 @@ Save every kind message clients send ("This is perfect, thank you!"). With permi
 ## Do it, step by step
 
 ::: step 1. List who to ask
-People.
 
-**You know it worked when** list.
+1. List people you've done real work for, including practice projects with people you know.
+2. Only people with real experience of your work.
+3. Write 3 names.
+
+**You know it worked when** three names are listed.
 :::
 
 ::: step 2. Send the ask
-Template.
 
-**You know it worked when** sent.
+1. Use a short message asking for an honest 2 to 3 sentence testimonial.
+2. Ask a guiding question: "What changed after the project?"
+3. Make it easy to reply.
+
+**You know it worked when** asks are sent.
 :::
 
-::: step 3. Use with permission
-Display.
+::: step 3. Follow the rules
 
-**You know it worked when** published.
+1. Never write or edit testimonials yourself.
+2. Never pay for or swap reviews.
+3. In the US, the FTC's 2024 rule bans fake and AI-generated testimonials.
+
+**You know it worked when** you know the rules.
+:::
+
+::: step 4. Use with permission
+
+1. Ask permission to use their name and photo.
+2. Add it to your portfolio.
+3. Save the permission message.
+
+**You know it worked when** a testimonial is on your portfolio with permission.
 :::
 
 ## If something goes wrong
 
-- **No reply:** ask once more.
-- **Never write your own.**
-- **Follow rules.**
+- **No reply:** follow up once.
+- **Testimonial is vague:** ask one specific question.
+- **Wants anonymity:** use first name and job.
+- **Tempted to write one yourself:** don't.
 
 ::: checklist Testimonials plan
 

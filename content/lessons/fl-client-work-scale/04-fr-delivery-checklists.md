@@ -3,12 +3,12 @@ slug: fr-delivery-checklists
 title: Delivery checklists
 summary: "Write a checklist for each service you deliver, so quality stays high whether you're rushed, tired or have help."
 outcome: "Your main service has a written delivery checklist used on every project."
-estMinutes: 30
+estMinutes: 25
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Builds on Quality checks before delivery. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Builds on Quality checks before delivery. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Trello: Kanban boards",
@@ -35,28 +35,47 @@ Pilots use checklists not because they forget how to fly, but because small slip
 ## Do it, step by step
 
 ::: step 1. Copy the example
-Adapt it.
 
-**You know it worked when** checklist exists.
+1. Copy the example checklist from this lesson.
+2. Put it in a doc or as a checklist on your project cards.
+3. Read each line.
+
+**You know it worked when** the example checklist is copied.
 :::
 
 ::: step 2. Add your checks
-Per service.
 
-**You know it worked when** added.
+1. Add checks from mistakes you've made before.
+2. Add checks for AI parts.
+3. Keep it to 10 to 20 lines.
+
+**You know it worked when** your checklist has 10 to 20 lines.
 :::
 
-::: step 3. Use it
-On a delivery.
+::: step 3. Use it every time
 
-**You know it worked when** ticked.
+1. Tick every line before delivery.
+2. Don't deliver with an unticked line.
+3. Save the ticked list in the project folder.
+
+**You know it worked when** your last delivery has a ticked checklist.
+:::
+
+::: step 4. Update it
+
+1. Add a line when a mistake slips through.
+2. Remove lines that never matter.
+3. Date each version.
+
+**You know it worked when** the checklist has a version date.
 :::
 
 ## If something goes wrong
 
-- **Checklist ignored:** shorten.
-- **Missed items:** add them.
-- **Review quarterly.**
+- **Checklist too long:** split into before and after delivery.
+- **Forgot to use it:** add it to the project card template.
+- **Mistake still slipped through:** add a specific check.
+- **Team ignores it:** make it part of review.
 
 ::: checklist Delivery checklist
 

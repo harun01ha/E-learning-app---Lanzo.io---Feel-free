@@ -3,12 +3,12 @@ slug: project-tools-and-updates
 title: Simple project tools and a weekly update rhythm
 summary: How to plan a project in simple steps, which free tools help, and a short weekly update format that keeps clients calm and informed.
 outcome: You have a project board template and an update message template.
-estMinutes: 30
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Tools named as examples; update format is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Tools named as examples; update format is ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -45,29 +45,48 @@ For bigger projects, a short screen-recorded video update (2 minutes) showing pr
 
 ## Do it, step by step
 
-::: step 1. Set the board
-Columns.
+::: step 1. Set up the board
 
-**You know it worked when** exists.
+1. Create a board in Trello, Notion or a sheet with 4 columns: To do, Doing, Waiting for client, Done.
+2. Add a card for each deliverable and milestone.
+3. Share it with the client if they like that.
+
+**You know it worked when** the project board exists with all deliverables.
 :::
 
 ::: step 2. Write the weekly update
-Five minutes.
 
-**You know it worked when** sent.
+1. Each week, send a 5-minute update: done this week, next week, what you need from them, any risks.
+2. Use the same template every time.
+3. For bigger projects, record a 2-minute screen video instead of a call.
+
+**You know it worked when** the first weekly update is sent.
 :::
 
 ::: step 3. Share bad news early
-Explain.
 
-**You know it worked when** done.
+1. If something will be late, tell the client as soon as you know.
+2. Give the reason, the new date and what you're doing about it.
+3. Never wait until the deadline.
+
+**You know it worked when** you have a bad-news template saved.
+:::
+
+::: step 4. Use waiting for client
+
+1. Move cards to Waiting for client when you need their input.
+2. Mention them in the weekly update.
+3. Adjust dates if they're late.
+
+**You know it worked when** waiting items are tracked.
 :::
 
 ## If something goes wrong
 
-- **Client chases:** send updates earlier.
-- **Tool too complex:** use a sheet.
-- **Keep a rhythm.**
+- **Client doesn't read updates:** keep them short, with the ask at the top.
+- **Too many tools:** use one board and email.
+- **Client changes priorities:** update the board and timeline in writing.
+- **You're behind:** tell them now, not later.
 
 ::: checklist Rhythm set
 

@@ -3,12 +3,12 @@ slug: saying-no-and-ending
 title: Saying no and ending a client relationship
 summary: When to turn down work, how to say no politely, and how to end an existing client relationship professionally and within your agreement.
 outcome: You have scripts for declining work and ending a project, and know what your agreement says about cancellation.
-estMinutes: 25
+estMinutes: 20
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Scripts are ours; cancellation terms come from the shared contracts lesson. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Scripts are ours; cancellation terms come from the shared contracts lesson. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -51,28 +51,47 @@ Have a referral ready for work you decline. Other freelancers will send work bac
 ## Do it, step by step
 
 ::: step 1. Decide when to say no
-Rules.
 
-**You know it worked when** written.
+1. Say no with two or more red flags, work outside your skills, or price below your minimum.
+2. Write your rule.
+3. Trust it.
+
+**You know it worked when** your say-no rule is written.
 :::
 
 ::: step 2. Write the decline
-Template.
 
-**You know it worked when** written.
+1. Use a polite template: thanks, not a fit, maybe a referral.
+2. Keep it short.
+3. Save it.
+
+**You know it worked when** a decline template is saved.
 :::
 
 ::: step 3. Write the ending message
-Template.
 
-**You know it worked when** written.
+1. Check your agreement's notice period.
+2. Finish or hand over current work, tell them in writing, invoice for work done.
+3. Hand over files and remove your access.
+
+**You know it worked when** an ending template is saved.
+:::
+
+::: step 4. When to end immediately
+
+1. End immediately for threats, illegal requests or non-payment beyond terms.
+2. Keep records.
+3. Use the platform's process if on a marketplace.
+
+**You know it worked when** you know when to end immediately.
 :::
 
 ## If something goes wrong
 
-- **Client angry:** stay calm.
-- **Immediate end:** follow terms.
-- **Not legal advice.**
+- **Feel guilty saying no:** it protects your time.
+- **Client argues:** repeat calmly.
+- **Mid-project ending:** invoice for work done.
+- **Need the money:** check the red flags first.
 
 ::: checklist Before you continue
 

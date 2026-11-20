@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Tracker stages and weekly routine are ours (a simple CRM is recommended in the Elon guide, research only). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Tracker stages and weekly routine are ours (a simple CRM is recommended in the Elon guide, research only). Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -55,28 +55,47 @@ Your tracker holds personal data. Keep it private, don't share it, and delete pe
 ## Do it, step by step
 
 ::: step 1. Make the tracker
-Columns.
 
-**You know it worked when** exists.
+1. Create a sheet with columns: lead, contact, source, stage, last contact, next step, next date, value, notes.
+2. Use the 8 stages: lead, contacted, replied, call booked, proposal sent, won, lost (with reason), not now (revisit date).
+3. Add every lead from your list.
+
+**You know it worked when** all leads are in the tracker with a stage.
 :::
 
 ::: step 2. Run the weekly routine
-45 minutes.
 
-**You know it worked when** done.
+1. Every Friday, sort by next date and do every follow-up due.
+2. Move leads through stages.
+3. Count new contacts, replies, calls and wins.
+
+**You know it worked when** this week's follow-ups are done and counted.
 :::
 
 ::: step 3. Keep it tidy
-Update status.
 
-**You know it worked when** current.
+1. Mark lost leads with a reason.
+2. Set revisit dates for not now.
+3. Archive old leads after 6 months.
+
+**You know it worked when** the tracker has no lead without a next date.
+:::
+
+::: step 4. Review monthly
+
+1. Look at which source brought most wins.
+2. Spend more time there.
+3. Try a free CRM only if you have more than about 100 leads.
+
+**You know it worked when** a monthly review note is written.
 :::
 
 ## If something goes wrong
 
-- **Tracker stale:** schedule time.
-- **Too complex:** simplify.
-- **Data private.**
+- **Forgot follow-ups:** set a recurring Friday reminder.
+- **Too many columns:** keep the ones you use.
+- **Leads stuck in replied:** offer a call.
+- **Tracker out of date:** update right after each contact.
 
 ::: checklist the "Getting clients directly" phase milestone
 

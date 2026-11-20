@@ -3,12 +3,12 @@ slug: client-onboarding
 title: "Onboarding: agreement, deposit, kickoff and brief"
 summary: The steps between "yes" and starting work (signed agreement, first payment, access, kickoff call and a confirmed brief) and a welcome email template.
 outcome: You have an onboarding checklist and a welcome email template.
-estMinutes: 35
+estMinutes: 30
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Onboarding steps are ours; contract and invoice basics are in the shared lessons. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Onboarding steps are ours; contract and invoice basics are in the shared lessons. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -53,28 +53,47 @@ Starting "just to get ahead" before the deposit arrives. If the client disappear
 ## Do it, step by step
 
 ::: step 1. Send the agreement and invoice
-Use your template.
 
-**You know it worked when** both sent.
+1. Send the agreement from the shared lesson "Contracts in plain words", with the scope of work attached.
+2. Send the deposit or first milestone invoice at the same time; on marketplaces, ask the client to fund the milestone.
+3. Don't start work yet.
+
+**You know it worked when** the agreement and invoice are sent.
 :::
 
-::: step 2. Wait for the deposit
-Check your account.
+::: step 2. Wait for the deposit, then welcome
 
-**You know it worked when** deposit received.
+1. Start only when the deposit is paid or the milestone is funded.
+2. Send the welcome email template: what happens next, what you need, how you'll update them.
+3. Ask the client to add you as a user to their tools; never accept passwords by email or chat.
+
+**You know it worked when** the deposit is in and the welcome email is sent.
 :::
 
 ::: step 3. Hold the kickoff call
-Use the brief form.
 
-**You know it worked when** brief filled.
+1. Book 20 to 30 minutes.
+2. Confirm goal, deliverables, timeline and who gives feedback.
+3. Send a short summary for them to reply "confirmed".
+
+**You know it worked when** the client confirmed the brief in writing.
+:::
+
+::: step 4. Set up your folder and tracker
+
+1. Create a client folder with brief, agreement, files and deliverables.
+2. Add the project to your board.
+3. Put milestones in your calendar.
+
+**You know it worked when** the client folder and board are set up.
 :::
 
 ## If something goes wrong
 
-- **No deposit:** do not start.
-- **Brief vague:** ask.
-- **Not legal advice.**
+- **Client sends a password:** ask them to add you as a user instead and to change the password.
+- **Deposit late:** don't start; remind politely.
+- **Many people give feedback:** agree one decision-maker on the kickoff call.
+- **Client skips kickoff:** send the summary by email and ask for confirmation.
 
 ::: checklist Onboarding template ready
 

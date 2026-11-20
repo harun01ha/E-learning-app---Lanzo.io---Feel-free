@@ -3,12 +3,12 @@ slug: find-leads
 title: "Find leads: LinkedIn, Google Maps and business lists"
 summary: How to build a list of 50 businesses that fit your offer, with a reason why each one probably needs you, using free sources.
 outcome: You have a lead list of 50 businesses with a note on each.
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Method is ours. Scraping tools not taught because of platform terms and privacy rules. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Method is ours. Scraping tools not taught because of platform terms and privacy rules. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -48,28 +48,47 @@ Don't buy email lists or use tools that scrape personal data from platforms. It 
 ## Do it, step by step
 
 ::: step 1. Choose a source
-LinkedIn or Google Maps.
 
-**You know it worked when** chosen.
+1. Pick one source from this lesson: Google Maps for local businesses, LinkedIn, directories in your niche, or job boards that show admin pain.
+2. Search your niche and city, for example "physiotherapy clinic Berlin".
+3. Open a Google Sheet for your leads.
+
+**You know it worked when** one source is chosen and your lead sheet is open.
 :::
 
-::: step 2. Collect 20 leads
-Note the signals.
+::: step 2. Collect twenty leads
 
-**You know it worked when** twenty rows.
+1. For each business, note name, website, contact route and one signal from this lesson, for example "booking takes five taps on phone".
+2. Use the signals for your service: slow mobile sites, admin job ads, repeated questions in reviews, or ads with few creatives.
+3. Collect 20 today and 30 more this week until you have 50.
+
+**You know it worked when** 20 leads with a signal each are in the sheet.
 :::
 
 ::: step 3. Rank them
-Top five.
 
-**You know it worked when** five chosen.
+1. Score each lead 1 to 3 on fit (are they your client type?) and signal (how clear is the problem?).
+2. Sort by total score.
+3. Mark the top 10 for outreach this week.
+
+**You know it worked when** the top 10 leads are marked.
+:::
+
+::: step 4. Keep the list growing
+
+1. Add 10 new leads each week.
+2. Remove businesses that closed or don't fit.
+3. Note where your best leads came from.
+
+**You know it worked when** a weekly lead-finding block is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Wrong contacts:** refine.
-- **Data private:** use public info only.
-- **Follow local law.**
+- **Can't find signals:** open the site on your phone and try to book or contact them.
+- **List of random businesses:** go back to one niche and one city or country.
+- **No contact details:** use the contact form or call the business.
+- **Leads all look too big:** look for businesses with 1 to 20 staff.
 
 ::: checklist Lead list ready
 

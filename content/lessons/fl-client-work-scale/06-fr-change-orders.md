@@ -3,12 +3,12 @@ slug: fr-change-orders
 title: Change orders for new requests
 summary: "Handle extra requests with a short change order, so you get paid for new work without arguing."
 outcome: "You have a change order template and a polite script for extra requests."
-estMinutes: 30
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Builds on Revisions and scope creep. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Builds on Revisions and scope creep. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "US Copyright Office: Works made for hire (Circular 30)",
@@ -38,28 +38,47 @@ sources:
 ## Do it, step by step
 
 ::: step 1. Spot the new request
-Compare with scope.
 
-**You know it worked when** labelled.
+1. Check if the request is in the scope.
+2. If not, it's a change.
+3. Thank the client for the idea.
+
+**You know it worked when** you've identified a change.
 :::
 
 ::: step 2. Write the change order
-Price and time.
 
-**You know it worked when** written.
+1. Fill request, work, price, time and approval, for example add a blog section, $600, +5 working days.
+2. Keep it short.
+3. Save it.
+
+**You know it worked when** a change order is written.
 :::
 
-::: step 3. Send
-Get approval.
+::: step 3. Send it
 
-**You know it worked when** approved.
+1. Use the polite script: "Happy to add that. Here's what it involves."
+2. Ask for written approval.
+3. Start only after approval.
+
+**You know it worked when** the change order is sent.
+:::
+
+::: step 4. Update the plan
+
+1. Update the scope and timeline.
+2. Update the board.
+3. Add the amount to the invoice.
+
+**You know it worked when** the scope and invoice are updated.
 :::
 
 ## If something goes wrong
 
-- **Client resists:** explain the scope.
-- **Small tweak:** decide to include.
-- **Write it down.**
+- **Client says it's small:** quote it anyway or include it once as goodwill, in writing.
+- **Client upset:** point kindly to the scope.
+- **Many small changes:** bundle them.
+- **Started without approval:** stop and get it.
 
 ::: checklist Change orders
 
