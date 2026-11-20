@@ -3,12 +3,12 @@ slug: repeat-clients-and-referrals
 title: Repeat clients and referrals
 summary: A simple system to stay in touch with past clients, spot their next need, and earn referrals without being pushy.
 outcome: You have a past-client check-in routine and a referral habit.
-estMinutes: 25
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Routine is ours. Any referral reward must be honest and disclosed where relevant. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Routine is ours. Any referral reward must be honest and disclosed where relevant. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -47,28 +47,47 @@ A simple, honest referral thank-you (a handwritten note, a small gift or a disco
 ## Do it, step by step
 
 ::: step 1. List past clients
-Ten.
 
-**You know it worked when** list.
+1. List every past client with the project and date.
+2. Note how happy they were.
+3. Mark the best ones.
+
+**You know it worked when** a past client list exists.
 :::
 
 ::: step 2. Send check-ins
-Short.
 
-**You know it worked when** sent.
+1. 30 days after delivery: "How's it working?"
+2. Every 3 months: something useful, like a tip or idea.
+3. Put reminders in your calendar.
+
+**You know it worked when** check-in reminders are set.
 :::
 
-::: step 3. Ask for referrals
-One line.
+::: step 3. Spot the next need
 
-**You know it worked when** sent.
+1. Listen for new problems in replies.
+2. Offer a next project or care plan.
+3. Log it.
+
+**You know it worked when** a next need is noted.
+:::
+
+::: step 4. Ask for referrals
+
+1. Ask happy clients for one introduction.
+2. Make it easy with a blurb.
+3. Thank them.
+
+**You know it worked when** a referral ask is sent.
 :::
 
 ## If something goes wrong
 
-- **No reply:** wait.
-- **Pushy:** soften.
-- **Give first.**
+- **Client doesn't reply:** keep the 3-month rhythm.
+- **Feels pushy:** lead with something useful.
+- **No new needs:** wait.
+- **Referral didn't buy:** thank the referrer anyway.
 
 ::: checklist Routine set
 

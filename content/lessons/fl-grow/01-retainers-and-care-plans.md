@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Retainer structures and example prices are ours and labelled examples. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Retainer structures and example prices are ours and labelled examples. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -51,29 +51,48 @@ Send a short monthly report: what you did, what you noticed, one suggestion. It 
 
 ## Do it, step by step
 
-::: step 1. Choose a type
-From the lesson.
+::: step 1. Choose a retainer type
 
-**You know it worked when** chosen.
+1. Pick from the table: fixed deliverables (for example 2 new automations a month) or an hours bank (up to 10 hours a month).
+2. Choose the one that fits your service.
+3. Write what's included.
+
+**You know it worked when** a retainer type and contents are written.
 :::
 
-::: step 2. Write terms
-Scope and price.
+::: step 2. Write the terms
 
-**You know it worked when** written.
+1. Add minimum term (for example 3 months), notice (for example 30 days), payment in advance, and what happens to unused hours.
+2. Add response times.
+3. Keep it to one page.
+
+**You know it worked when** the terms are written.
 :::
 
-::: step 3. Offer it
-To one client.
+::: step 3. Price it
 
-**You know it worked when** sent.
+1. Example: 6 hours a month x $50 = $300; retainer at $280 a month, paid in advance.
+2. Check it's above your minimum.
+3. Write the price.
+
+**You know it worked when** the retainer price is set.
+:::
+
+::: step 4. Offer it
+
+1. Offer it at the 30-day check-in: "How's it working? Would ongoing support help?"
+2. Send the one page.
+3. Follow up once.
+
+**You know it worked when** the retainer is offered to one client.
 :::
 
 ## If something goes wrong
 
-- **Declined:** try smaller.
-- **Scope creep:** write limits.
-- **Not legal advice.**
+- **Client says no:** offer it again at the next need.
+- **Hours always exceeded:** raise the plan or charge extra.
+- **Hours unused:** decide if they roll over.
+- **Too many retainers:** cap them.
 
 ::: checklist Retainer ready
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Cal.com: Scheduling",
@@ -36,28 +36,47 @@ Custom quotes take time and make clients hesitate. A productised service ("Landi
 ## Do it, step by step
 
 ::: step 1. Pick the service
-Repeatable.
 
-**You know it worked when** chosen.
+1. Pick a service you've done 3 or more times.
+2. Note what's always the same.
+3. Choose a clear result.
+
+**You know it worked when** a service is chosen.
 :::
 
 ::: step 2. Define it
-Scope and price.
 
-**You know it worked when** defined.
+1. Fill: name, for whom, what's in, what's out, timeline, price. Example: Launch Page Sprint, 10 working days, $2,500.
+2. Write it as one page.
+3. Add the steps.
+
+**You know it worked when** a one-page productised offer exists.
 :::
 
-::: step 3. Test
-One client.
+::: step 3. Test it
 
-**You know it worked when** delivered.
+1. Offer it to 3 past clients or leads.
+2. Track responses.
+3. Adjust.
+
+**You know it worked when** it's offered to 3 people.
+:::
+
+::: step 4. Add it to your site
+
+1. Add a page with a buy or book button.
+2. Add FAQ.
+3. Share it.
+
+**You know it worked when** the offer is on your site.
 :::
 
 ## If something goes wrong
 
-- **Scope creeps:** limit.
-- **Price low:** raise.
-- **Document.**
+- **Clients want custom:** quote custom separately.
+- **Takes longer than planned:** tighten scope.
+- **No buyers:** check price and audience.
+- **Too many requests:** raise the price.
 
 ::: checklist Productised
 

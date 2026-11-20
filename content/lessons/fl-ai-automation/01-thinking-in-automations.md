@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Method and 'worth automating' rules are our guidance. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Method and 'worth automating' rules are our guidance. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -57,29 +57,48 @@ Before quoting, measure: how many times a week does this happen, and how long do
 
 ## Do it, step by step
 
-::: step 1. Map a process
-Write each step on paper.
+::: step 1. Map a real process
 
-**You know it worked when** steps are listed.
+1. Pick one process a business does often, for example handling a wholesale enquiry from a website form.
+2. Write every step in order, like the lesson's example: enquiry arrives (trigger), owner reads it, copies data to a sheet, emails the price list, sets a follow-up reminder.
+3. Write the result at the end: "buyer has prices; owner has a record and a reminder".
+
+**You know it worked when** the process is written as numbered steps from trigger to result.
 :::
 
-::: step 2. Mark automatable steps
-Circle repetitive ones.
+::: step 2. Mark the steps to automate
 
-**You know it worked when** marked.
+1. Mark steps that are repeated often, rule-based, or boring and error-prone, like copying data.
+2. Mark judgement steps AI can do with checks, such as sorting messages, with "AI + human approval".
+3. Mark steps that must stay human, like sending a final quote.
+
+**You know it worked when** every step is marked automate, AI with approval, or human.
 :::
 
-::: step 3. Write trigger and result
-One line each.
+::: step 3. Write the trigger and result
 
-**You know it worked when** written.
+1. Write the trigger in one line, for example "new form response".
+2. Write the result the owner wants in one line.
+3. Estimate the time saved per week, for example 15 enquiries x 10 minutes = 2.5 hours.
+
+**You know it worked when** trigger, result and time saved are written.
+:::
+
+::: step 4. Draw it simply
+
+1. Draw boxes and arrows on paper or in a free tool like Excalidraw.
+2. Label each box with the app it uses (form, sheet, email).
+3. Keep the drawing for the build in the next lesson.
+
+**You know it worked when** a simple drawing of the automation exists.
 :::
 
 ## If something goes wrong
 
-- **Too complex:** shrink.
-- **Unclear steps:** watch a person do it.
-- **Start with one.**
+- **Process has too many steps:** automate the 2 or 3 most repeated ones first.
+- **Owner can't describe the steps:** watch them do it once and write it down.
+- **Everything needs judgement:** start with copying data, the safest win.
+- **Not sure it's worth it:** if it happens less than weekly, it may not be.
 
 ::: checklist Before you continue
 

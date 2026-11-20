@@ -3,12 +3,12 @@ slug: marketplace-disputes
 title: Marketplace disputes
 summary: How disputes and payment protection generally work on marketplaces, how to prepare evidence, and how to resolve problems before they become disputes.
 outcome: You know how to protect yourself on your chosen marketplace if a client won't pay or asks for a refund.
-estMinutes: 30
+estMinutes: 20
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "General description; each platform's dispute, mediation and protection rules differ and change. Students must read current Upwork and Fiverr Help. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "General description; each platform's dispute, mediation and protection rules differ and change. Students must read current Upwork and Fiverr Help. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -46,28 +46,47 @@ Never threaten a client over reviews, and never agree to remove or change a revi
 ## Do it, step by step
 
 ::: step 1. Learn the protection
-General.
 
-**You know it worked when** understood.
+1. Fixed-price: the client funds a milestone before you start; money releases on approval or automatically after a review period.
+2. Hourly: some platforms protect hours tracked with their tracker.
+3. Read your marketplace's dispute page.
+
+**You know it worked when** you know how protection works.
 :::
 
 ::: step 2. Keep records
-Messages.
 
-**You know it worked when** kept.
+1. Only start funded milestones.
+2. Keep all messages and scope changes on the platform.
+3. Deliver through the platform with a note.
+
+**You know it worked when** your records are on the platform.
 :::
 
 ::: step 3. Try to solve first
-Message.
 
-**You know it worked when** sent.
+1. Talk to the client calmly.
+2. Offer a fix within scope or a fair partial refund.
+3. Put the agreement in writing.
+
+**You know it worked when** you've tried to solve it.
+:::
+
+::: step 4. Use the dispute process
+
+1. If no agreement, open the platform's dispute or mediation.
+2. Submit evidence: brief, approvals, delivery messages.
+3. Note any fees.
+
+**You know it worked when** you know the dispute steps.
 :::
 
 ## If something goes wrong
 
-- **Dispute opens:** reply with evidence.
-- **Lost:** learn.
-- **Follow the platform process.**
+- **Client asks for refund after approval:** check the platform rules.
+- **Off-platform agreement:** may not count.
+- **Dispute lost:** learn and update your habits.
+- **Unsure:** contact support.
 
 ::: checklist Protected
 

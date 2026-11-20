@@ -3,12 +3,12 @@ slug: website-chatbot-from-business-info
 title: A website chatbot that answers from the business's own information
 summary: Build a practice chatbot that answers only from a business's FAQ and pages, says it's an AI, hands over to a person, and refuses topics it shouldn't touch.
 outcome: You have a working practice chatbot that passes a 30-question test.
-estMinutes: 45
+estMinutes: 90
 difficulty: medium
 estCostText: Free trials; small AI usage costs
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "EU AI Act Article 50(1): people must be informed they are interacting with an AI system unless obvious; applies from 2 Aug 2026. Build steps are tool-agnostic. General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "EU AI Act Article 50(1): people must be informed they are interacting with an AI system unless obvious; applies from 2 Aug 2026. Build steps are tool-agnostic. General information, not legal advice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: EU AI Act Article 50 (transparency duties)
     url: https://artificialintelligenceact.eu/article/50/
@@ -58,28 +58,47 @@ Tell users it's an AI. In the EU, the AI Act requires this from 2 August 2026 un
 ## Do it, step by step
 
 ::: step 1. Collect the information
-Gather FAQs and policies.
 
-**You know it worked when** a document exists.
+1. Write a knowledge base document with the 20 to 30 questions from your niche assignment and clear answers.
+2. Add opening hours, prices, location and contact.
+3. Mark anything the bot must never answer, like medical advice.
+
+**You know it worked when** a clear knowledge base document exists.
 :::
 
 ::: step 2. Build the bot
-Use a chatbot tool.
 
-**You know it worked when** bot answers.
+1. Choose a no-code chatbot platform, or an n8n or Make workflow with a chat trigger and an AI step.
+2. Write instructions: answer only from the knowledge base, keep answers under 80 words, say when you don't know.
+3. Connect the knowledge base and add handover: a contact link or an email to the team.
+
+**You know it worked when** the bot answers from the knowledge base and offers contact.
 :::
 
 ::: step 3. Run the 30-question test
-Ask 30 questions.
 
-**You know it worked when** results are scored.
+1. Ask 15 questions in the FAQ, 10 not in the FAQ, and 5 tricky ones.
+2. Score each: correct, says it doesn't know, or wrong.
+3. Fix instructions and retest.
+
+**You know it worked when** the bot passes the 30-question test.
+:::
+
+::: step 4. Embed it
+
+1. Embed it on your practice website.
+2. Test on phone.
+3. Label it as an AI assistant.
+
+**You know it worked when** the bot works on your practice site.
 :::
 
 ## If something goes wrong
 
-- **Wrong answers:** add info.
-- **Made-up facts:** restrict to the document.
-- **Add a human contact.**
+- **Bot invents answers:** tell it to answer only from the knowledge base and say "I don't know".
+- **Answers too long:** set a word limit.
+- **Personal data in chats:** add a privacy note.
+- **Bot breaks on phone:** check the embed code.
 
 ::: checklist Practice chatbot ready
 

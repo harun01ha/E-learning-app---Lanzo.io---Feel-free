@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free to start
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Product ideas are ours; no income claims. Links to other routes in this app. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Product ideas are ours; no income claims. Links to other routes in this app. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -49,28 +49,47 @@ Products and services feed each other: DIY buyers who struggle often hire you fo
 ## Do it, step by step
 
 ::: step 1. Pick an idea
-By service.
 
-**You know it worked when** chosen.
+1. Pick one problem clients ask about again and again.
+2. Choose a product form: template, guide, mini-course.
+3. Write it.
+
+**You know it worked when** one product idea is written.
 :::
 
 ::: step 2. Check the rules
-Rules in the lesson.
 
-**You know it worked when** read.
+1. Never sell client work or data.
+2. Check tool terms for selling templates.
+3. No income claims.
+
+**You know it worked when** the idea passes the rules.
 :::
 
 ::: step 3. Test small
-One version.
 
-**You know it worked when** published.
+1. Make a simple version in a weekend.
+2. Offer it to your network and past clients first.
+3. Set a target, for example 5 sales.
+
+**You know it worked when** a simple version is offered.
+:::
+
+::: step 4. Decide
+
+1. Keep, improve or drop based on sales and feedback.
+2. Write the decision.
+3. Add support details.
+
+**You know it worked when** a decision is written.
 :::
 
 ## If something goes wrong
 
-- **No buyers:** change.
-- **Support load:** write FAQ.
-- **Test before building more.**
+- **No sales:** ask why.
+- **Support too much:** improve the guide.
+- **Takes too long:** make it smaller.
+- **Tool terms forbid:** pick another format.
 
 ::: checklist Product idea
 

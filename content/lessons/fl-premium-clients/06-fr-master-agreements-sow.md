@@ -3,12 +3,12 @@ slug: fr-master-agreements-sow
 title: Master agreements and statements of work
 summary: "Use a master agreement for the legal terms and short statements of work for each project, so repeat work is quick to start."
 outcome: "You understand MSA and SOW and have a SOW template."
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free, lawyer for the master agreement
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "MSA holds terms (payment, IP, liability, confidentiality); each SOW holds scope, timeline, price. Not legal advice. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "MSA holds terms (payment, IP, liability, confidentiality); each SOW holds scope, timeline, price. Not legal advice. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "US Copyright Office: Works made for hire (Circular 30)",
@@ -38,28 +38,47 @@ Big clients send their own. Watch for: payment in 60 to 90 days, unlimited liabi
 ## Do it, step by step
 
 ::: step 1. Learn MSA and SOW
-Difference.
 
-**You know it worked when** explained.
+1. MSA (master agreement): signed once; covers payment terms, IP, confidentiality, liability, ending.
+2. SOW (statement of work): per project; scope, timeline, price, contacts, acceptance.
+3. Write each in one line.
+
+**You know it worked when** you can explain MSA and SOW.
 :::
 
 ::: step 2. Read one carefully
-Highlight.
 
-**You know it worked when** marked.
+1. Read a client MSA.
+2. Watch for payment in 60 to 90 days, unlimited liability, non-compete, owning your tools.
+3. Mark each.
+
+**You know it worked when** risky clauses are marked.
 :::
 
 ::: step 3. Write a comment list
-Questions.
 
-**You know it worked when** sent.
+1. List changes you'd ask for.
+2. Send them politely.
+3. Ask a lawyer for big deals.
+
+**You know it worked when** a comment list is sent.
+:::
+
+::: step 4. Make a SOW template
+
+1. Write a SOW template from your scope page.
+2. Add acceptance criteria.
+3. Save it.
+
+**You know it worked when** a SOW template exists.
 :::
 
 ## If something goes wrong
 
-- **Terms heavy:** ask a lawyer.
-- **Payment terms long:** adjust.
-- **Not legal advice.**
+- **Client won't change terms:** decide if the risk is worth it.
+- **Unlimited liability:** ask for a cap.
+- **Payment 90 days:** ask for a higher price or deposit.
+- **Unclear:** ask a lawyer.
 
 ::: checklist Agreements
 

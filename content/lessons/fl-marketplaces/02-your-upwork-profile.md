@@ -3,12 +3,12 @@ slug: your-upwork-profile
 title: Your Upwork profile
 summary: Set up an Upwork profile that wins trust, section by section, from title and overview to portfolio, skills, rate and identity verification.
 outcome: Your Upwork profile is complete and submitted for approval.
-estMinutes: 40
+estMinutes: 60
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Profile sections general; advice draws on Upwork's own freelancer guide (2015, research only; old fee information not used). Upwork reviews new profiles and may not approve all of them; check current Upwork Help for steps. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Profile sections general; advice draws on Upwork's own freelancer guide (2015, research only; old fee information not used). Upwork reviews new profiles and may not approve all of them; check current Upwork Help for steps. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Upwork Help, Freelancer Service Fee
     url: https://support.upwork.com/hc/en-us/articles/211062538
@@ -58,28 +58,47 @@ One account per person. Never create a second account, share an account, or let 
 ## Do it, step by step
 
 ::: step 1. Create the account
-upwork.com.
 
-**You know it worked when** account exists.
+1. Go to upwork.com and sign up as a freelancer.
+2. Use your real name and verify your email.
+3. Turn on two-step login.
+
+**You know it worked when** your account exists with two-step login.
 :::
 
 ::: step 2. Fill each section
-Use the template.
 
-**You know it worked when** profile complete.
+1. Title: your specific service, for example "AI Automation Specialist, Make & n8n".
+2. Overview: first 2 lines who you help and the result, then how you work, proof and a call to action.
+3. Add portfolio items, skills, rate and a real photo.
+
+**You know it worked when** every section is filled.
 :::
 
-::: step 3. Submit for approval
-Click submit.
+::: step 3. Add a video (optional)
 
-**You know it worked when** status pending or approved.
+1. Record 60 seconds: your face and your pitch.
+2. Good light and clear sound.
+3. Upload it.
+
+**You know it worked when** a video is uploaded or skipped.
+:::
+
+::: step 4. Submit for approval
+
+1. Submit the profile.
+2. Wait for approval.
+3. If refused, improve and resubmit.
+
+**You know it worked when** the profile is submitted.
 :::
 
 ## If something goes wrong
 
-- **Rejected:** read the reason.
-- **Photo issues:** use a clear photo.
-- **Be honest.**
+- **Profile refused:** add a niche skill and portfolio.
+- **Too generic:** name one service.
+- **Rate unclear:** set your minimum.
+- **Photo rejected:** use a clear face photo.
 
 ::: checklist Upwork profile done
 

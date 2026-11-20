@@ -3,12 +3,12 @@ slug: revisions-and-scope-creep
 title: Handling revisions and scope creep
 summary: How to collect feedback in one round, separate fixes from new requests, and handle extra work politely with change requests.
 outcome: You have feedback and change-request templates and know how to use them.
-estMinutes: 30
+estMinutes: 25
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Templates are ours; ties to the scope-of-work lesson in the Your offer and price phase. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Templates are ours; ties to the scope-of-work lesson in the Your offer and price phase. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -54,28 +54,47 @@ Saying yes to every small extra to be nice. Ten "small" extras can double the pr
 ## Do it, step by step
 
 ::: step 1. Collect feedback in one round
-Ask for one list.
 
-**You know it worked when** list exists.
+1. Ask for one combined list of feedback per round.
+2. Give a deadline, for example 5 working days.
+3. Use a shared doc for comments.
+
+**You know it worked when** feedback arrives as one list.
 :::
 
 ::: step 2. Sort each request
-Revision or new.
 
-**You know it worked when** sorted.
+1. Mark each item: fix (inside scope), change (inside revision rounds) or new request (outside scope).
+2. Count the rounds used.
+3. Reply with what you'll do.
+
+**You know it worked when** each item is sorted.
 :::
 
 ::: step 3. Send a change request
-For new items.
 
-**You know it worked when** sent.
+1. For new requests, send a change request: what, price, new date.
+2. Get written approval before starting.
+3. Update the scope.
+
+**You know it worked when** a change request is sent for new work.
+:::
+
+::: step 4. After the last round
+
+1. Say clearly when the last included round is done.
+2. Offer extra rounds at your extras price.
+3. Move to sign-off.
+
+**You know it worked when** the client knows revisions are complete.
 :::
 
 ## If something goes wrong
 
-- **Endless rounds:** cap them.
-- **Vague feedback:** ask examples.
-- **Be firm and kind.**
+- **Client sends feedback in many messages:** combine them and confirm.
+- **Endless small changes:** count them as a round.
+- **Client upset about extra cost:** point to the scope kindly.
+- **Unclear feedback:** ask for examples.
 
 ::: checklist Templates ready
 

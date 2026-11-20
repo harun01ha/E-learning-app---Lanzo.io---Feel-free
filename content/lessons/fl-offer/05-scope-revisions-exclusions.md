@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Template draws on contract checklists in the LCF and Elon guides (research only). General information, not legal advice. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Template draws on contract checklists in the LCF and Elon guides (research only). General information, not legal advice. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -57,28 +57,47 @@ Delays by the client matter too. Write: "If content or feedback arrives late, th
 ## Do it, step by step
 
 ::: step 1. Write the scope page
-One page.
 
-**You know it worked when** exists.
+1. Use the 8 parts: project goal, deliverables, revisions, timeline, client provides, not included, extras, acceptance.
+2. Be specific, for example "5 pages: Home, Services, About, Prices, Contact".
+3. Keep it to one page.
+
+**You know it worked when** a one-page scope template is saved.
 :::
 
 ::: step 2. Define revisions
-Number.
 
-**You know it worked when** written.
+1. Write: "Two rounds of changes. A round is one combined list of feedback."
+2. Write what counts as a new request instead.
+3. Add how long the client has to give feedback.
+
+**You know it worked when** your revision rule is written.
 :::
 
-::: step 3. Add extras
-Prices.
+::: step 3. Add extras and prices
 
-**You know it worked when** listed.
+1. List common extras with prices, for example extra page $120.
+2. Add an hourly rate for small extra work.
+3. Put the list at the bottom of the scope.
+
+**You know it worked when** an extras price list is in the scope.
+:::
+
+::: step 4. Add acceptance
+
+1. Write how the project counts as finished, for example "approved, or no feedback within 7 days of delivery".
+2. Ask clients to confirm the scope before you start.
+3. Save signed scopes in the project folder.
+
+**You know it worked when** acceptance is defined and the scope is confirmed by the client.
 :::
 
 ## If something goes wrong
 
-- **Client pushes:** point to scope.
-- **Unclear:** rewrite.
-- **Not legal advice.**
+- **Client keeps adding requests:** point to the scope and quote extras.
+- **Feedback arrives in many messages:** ask for one combined list.
+- **Client goes silent:** use the acceptance rule.
+- **Scope unclear:** run a discovery call first.
 
 ::: checklist Scope template ready
 

@@ -3,12 +3,12 @@ slug: raising-your-freelance-prices
 title: Raising your prices
 summary: Signs it's time to raise prices, how much and how often (our guidelines), and how to tell new and existing clients.
 outcome: You have a price-review rule and a message template for existing clients.
-estMinutes: 25
+estMinutes: 20
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Signals, increase ranges and notice periods are our guidelines. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Signals, increase ranges and notice periods are our guidelines. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -48,28 +48,47 @@ Raising prices for new clients only while staying stuck at old prices for your b
 ## Do it, step by step
 
 ::: step 1. Check the signs
-Demand and capacity.
 
-**You know it worked when** decided.
+1. Signs: booked 3 or more weeks ahead, clients say yes without questions, better results to show.
+2. Tick the true ones.
+3. Two or more: raise.
+
+**You know it worked when** you know if it's time.
 :::
 
 ::: step 2. Choose the rise
-Percent.
 
-**You know it worked when** written.
+1. New clients: raise 10% to 25% and test for a month.
+2. Existing clients: at most once or twice a year, with notice.
+3. Retainers: at renewal.
+
+**You know it worked when** the new prices are set.
 :::
 
 ::: step 3. Tell clients
-Template.
 
-**You know it worked when** sent.
+1. Use the template with about 30 days' notice.
+2. Thank them.
+3. Offer to talk.
+
+**You know it worked when** clients are told.
+:::
+
+::: step 4. Raise value too
+
+1. Add something useful, such as faster delivery or a report.
+2. Update your offer.
+3. Show new results.
+
+**You know it worked when** your offer has one new value item.
 :::
 
 ## If something goes wrong
 
-- **Client leaves:** acceptable.
-- **Too big:** step it.
-- **Give notice.**
+- **Client leaves:** replace them with new clients at the new price.
+- **Fear:** raise for new clients first.
+- **No one accepts:** go back halfway.
+- **Still booked out:** raise again.
 
 ::: checklist Price rule set
 

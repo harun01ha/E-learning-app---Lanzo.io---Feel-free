@@ -3,12 +3,12 @@ slug: portfolio-without-clients
 title: A portfolio without clients, using labelled practice projects
 summary: How to choose and build three practice projects that answer real job posts, how to label them honestly, and why they work better than free work for strangers.
 outcome: You have a plan for three labelled practice projects, at least one finished.
-estMinutes: 35
+estMinutes: 60
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Labelling and no-free-work rules follow the route decisions approved by Harun 2026-11-07. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Labelling and no-free-work rules follow the route decisions approved by Harun 2026-11-07. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -57,28 +57,47 @@ Build each practice project to the same standard as paid work: test it, document
 ## Do it, step by step
 
 ::: step 1. Choose three projects
-Practice.
 
-**You know it worked when** chosen.
+1. Pick 3 practice projects that match your offer, for example a booking website for a made-up clinic.
+2. Each should show one result your clients want.
+3. Write them in a list.
+
+**You know it worked when** three practice projects are listed.
 :::
 
-::: step 2. Label honestly
-Practice project.
+::: step 2. Label them honestly
 
-**You know it worked when** labelled.
+1. Mark each as "practice project" or "concept".
+2. Don't use real brand names as if they were clients.
+3. Add the label in the title and description.
+
+**You know it worked when** every project is labelled.
 :::
 
 ::: step 3. Make them
-Finish.
 
-**You know it worked when** done.
+1. Finish at least one this week.
+2. Time yourself.
+3. Save screenshots and a short video.
+
+**You know it worked when** one project is finished with visuals.
+:::
+
+::: step 4. Look for real projects
+
+1. Offer a small paid project to people you know.
+2. Prefer paid or discounted over free.
+3. Ask for permission to show it.
+
+**You know it worked when** you've asked one person you know.
 :::
 
 ## If something goes wrong
 
-- **No ideas:** use a local business.
-- **Too long:** keep short.
-- **Never claim fake clients.**
+- **No ideas:** copy a real business type, not a real brand.
+- **Takes too long:** make it smaller.
+- **Friend wants free work:** offer a discount.
+- **Practice looks fake:** use real problems.
 
 ::: checklist Before you continue
 

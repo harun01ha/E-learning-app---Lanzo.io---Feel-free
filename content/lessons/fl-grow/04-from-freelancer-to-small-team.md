@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "General guidance; worker classification and contract rules differ by country (general information, not legal advice). Agency growth idea appears in the Bonsai guide (research only). Marketplace subcontracting rules: check the platform. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "General guidance; worker classification and contract rules differ by country (general information, not legal advice). Agency growth idea appears in the Bonsai guide (research only). Marketplace subcontracting rules: check the platform. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -47,28 +47,47 @@ On marketplaces, check whether subcontracting is allowed under your contract and
 ## Do it, step by step
 
 ::: step 1. Check the signs
-When it makes sense.
 
-**You know it worked when** checked.
+1. Signs: turning work away, admin taking over, a clear repeatable task.
+2. Tick the true ones.
+3. Decide yes or not yet.
+
+**You know it worked when** a decision is written.
 :::
 
 ::: step 2. Plan subcontracting
-Safe steps.
 
-**You know it worked when** plan.
+1. Start small with one well-defined task paid fairly.
+2. Written agreement: scope, deadline, pay, confidentiality, rights pass to you.
+3. Check your client agreement allows subcontracting.
+
+**You know it worked when** a subcontracting plan exists.
 :::
 
 ::: step 3. Test with one helper
-One project.
 
-**You know it worked when** done.
+1. Give one paid test task.
+2. Check all work before the client sees it.
+3. Pay on time.
+
+**You know it worked when** one test task is done.
+:::
+
+::: step 4. Be honest with clients
+
+1. Tell clients you work with a small trusted team.
+2. Apply the same AI and data rules.
+3. Stay responsible for quality.
+
+**You know it worked when** clients know about the team.
 :::
 
 ## If something goes wrong
 
-- **Quality dips:** review.
-- **Costs:** track.
-- **Not legal advice.**
+- **Quality drops:** check all work and give feedback.
+- **Client agreement bans subcontracting:** ask permission.
+- **Helper late:** keep buffers.
+- **Client pays late:** still pay the helper on time.
 
 ::: checklist Before you continue
 

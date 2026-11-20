@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Test list is our guidance. PageSpeed Insights is Google's free speed test. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Test list is our guidance. PageSpeed Insights is Google's free speed test. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -62,28 +62,47 @@ Only testing on your own laptop. Most small business website visitors are on pho
 ## Do it, step by step
 
 ::: step 1. Test on mobile
-Phone.
 
-**You know it worked when** fine.
+1. Open every page on a phone.
+2. Check buttons, menus and forms.
+3. Fix layout issues.
+
+**You know it worked when** every page works on a phone.
 :::
 
 ::: step 2. Test speed and links
-Tools.
 
-**You know it worked when** pass.
+1. Run main pages in PageSpeed Insights (pagespeed.web.dev), focusing on mobile.
+2. Click every link.
+3. Fix broken links and big images.
+
+**You know it worked when** speed is checked and no links are broken.
 :::
 
-::: step 3. Test privacy
-Cookie and policy.
+::: step 3. Test accessibility and privacy
 
-**You know it worked when** done.
+1. Check text size, contrast and image alt text.
+2. Check privacy notes and no secrets in code.
+3. Check content spelling.
+
+**You know it worked when** accessibility and privacy checks pass.
+:::
+
+::: step 4. Ask AI to help test
+
+1. Ask: "Act as a strict tester. List 20 things that could break."
+2. Check each yourself.
+3. Save the checklist.
+
+**You know it worked when** the checklist is saved.
 :::
 
 ## If something goes wrong
 
-- **Slow:** compress images.
-- **Broken links:** fix.
-- **Retest after edits.**
+- **Low mobile score:** compress images.
+- **Broken link:** fix or remove.
+- **Low contrast:** darken text.
+- **AI test finds nothing:** test manually.
 
 ::: checklist Practice site passes
 

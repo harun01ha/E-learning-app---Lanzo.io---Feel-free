@@ -3,12 +3,12 @@ slug: your-first-freelance-prices
 title: Your first prices (our guidelines, with US and EU examples)
 summary: Set your first package prices using three inputs (your minimum rate, the time it takes, and what the market pays), with a starter-price rule and a plan to raise it.
 outcome: Your three tiers have prices, and you have a written rule for your first price increase.
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "All prices are labelled examples; the method and intro-price rule are our guidelines. Uses the minimum rate from the shared lesson. Upwork Terms of Use 3.3 (checked 2026-11-07): clients can't ask freelancers to submit work for little or no payment as part of a proposal. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "All prices are labelled examples; the method and intro-price rule are our guidelines. Uses the minimum rate from the shared lesson. Upwork Terms of Use 3.3 (checked 2026-11-07): clients can't ask freelancers to submit work for little or no payment as part of a proposal. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Upwork Terms of Use (section 3.3)
     url: https://www.upwork.com/legal
@@ -62,28 +62,47 @@ No free work for strangers. Upwork's Terms of Use say clients can't ask freelanc
 ## Do it, step by step
 
 ::: step 1. Collect the three inputs
-Costs and time.
 
-**You know it worked when** three numbers.
+1. Write your minimum hourly rate from the basics phase.
+2. Write your real hours per package from your timed practice projects, plus 30% for client communication.
+3. Write the market range you saw in your niche test.
+
+**You know it worked when** the three inputs are written.
 :::
 
 ::: step 2. Do the sum
-Worked example.
 
-**You know it worked when** price shows.
+1. Floor price = minimum hourly rate x real hours. Example: $40 x 16 hours = $640.
+2. Compare with the market range, for example $500 to $2,000.
+3. Set a first price above the floor and inside the range, for example $750.
+
+**You know it worked when** each tier has a price above its floor.
 :::
 
-::: step 3. Apply the intro rule
-Limit.
+::: step 3. Apply the intro-price rule
 
-**You know it worked when** written.
+1. Write the rule from this lesson for raising your price after your first projects.
+2. For example: raise by 10% to 20% after 3 projects with good reviews.
+3. Put the rule in your offer doc.
+
+**You know it worked when** a written price-raise rule exists.
+:::
+
+::: step 4. Add the prices
+
+1. Add prices to your tier table.
+2. Use "from" prices on your portfolio if you prefer.
+3. Check marketplace prices include the fee.
+
+**You know it worked when** your tier table has prices.
 :::
 
 ## If something goes wrong
 
-- **Too low:** raise.
-- **Too high:** test.
-- **Example figures only.**
+- **Floor is above the market range:** narrow the offer or speed up your process.
+- **Feel the price is too high:** check the floor; below it you work at a loss.
+- **Clients say too expensive:** offer Starter, not a discount.
+- **Different currencies:** set USD and EUR prices separately.
 
 ::: checklist Prices set
 

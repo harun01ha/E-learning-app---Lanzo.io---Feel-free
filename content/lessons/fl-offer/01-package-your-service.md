@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Offer template is ours; adapted from general guidance in the Bonsai and Elon University guides (research only). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Offer template is ours; adapted from general guidance in the Bonsai and Elon University guides (research only). Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -46,29 +46,48 @@ Use the client words you collected in the "Choose your niche, with AI in mind" p
 
 ## Do it, step by step
 
-::: step 1. Use the template
-Fill.
+::: step 1. Fill the offer template
 
-**You know it worked when** done.
+1. Copy the template from this lesson into a Google Doc: client type, problem, result, deliverables, timeline, price, not included.
+2. Fill each row for your first service, using the example as a guide: "Every enquiry sorted, logged and answered within 5 minutes, without copy-paste."
+3. Leave the price as "fixed price, set in lesson 4" for now.
+
+**You know it worked when** every row of the template is filled for your service.
 :::
 
-::: step 2. Check the rules
-Good package.
+::: step 2. Check the four rules
 
-**You know it worked when** passes.
+1. One client type and one result, not "for any business".
+2. Deliverables you can count ("one automation, one test report") and a clear finish line.
+3. A "not included" list; rewrite any row that breaks a rule.
+
+**You know it worked when** your offer passes all four rules.
 :::
 
 ::: step 3. Name it
-Clear.
 
-**You know it worked when** named.
+1. Give the package a name that says the result, for example "Lead Autopilot for clinics" or "Booking-ready website in 10 days".
+2. Avoid jargon the client wouldn't search for.
+3. Read the name to a friend and ask what they think they'd get.
+
+**You know it worked when** a friend can guess what the package delivers from its name.
+:::
+
+::: step 4. Save it as your main offer
+
+1. Save the doc as "Offer v1" in your business folder.
+2. Copy the one-line result to your notes for your pitch and portfolio.
+3. Plan to review it after your first 3 projects.
+
+**You know it worked when** Offer v1 is saved and the review is in your calendar.
 :::
 
 ## If something goes wrong
 
-- **Too broad:** narrow.
-- **Unclear price:** fix.
-- **Test.**
+- **Offer feels too narrow:** that's good at the start; you can add offers later.
+- **Can't count the deliverables:** break the work into things you hand over, such as files, pages or reports.
+- **Not sure of the timeline:** time a practice project and add 30%.
+- **Client asks for something outside the package:** quote it as an extra.
 
 ::: checklist Offer written
 

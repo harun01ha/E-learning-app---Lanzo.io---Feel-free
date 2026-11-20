@@ -3,12 +3,12 @@ slug: brief-to-build-plan
 title: Turn a client brief into a build plan and good prompts
 summary: How to turn a client's wishes into a one-page build plan (pages, sections, content, features), and how to write prompts that get good results from AI builders in fewer tries.
 outcome: You have a build plan template and a set of prompt patterns you can reuse on every project.
-estMinutes: 35
+estMinutes: 30
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Templates and prompt patterns are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Templates and prompt patterns are ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -51,28 +51,47 @@ Keep a document per project with the context prompt, the style rules and the pla
 ## Do it, step by step
 
 ::: step 1. Write the plan
-One page.
 
-**You know it worked when** exists.
+1. Fill the one-page build plan: business, goal, audience, pages, home sections, style, content, integrations.
+2. Example audience: "Adults 30 to 65 with back or sports injuries, within 10 km".
+3. Save it.
+
+**You know it worked when** a one-page build plan exists.
 :::
 
 ::: step 2. Write prompts
-Patterns.
 
-**You know it worked when** saved.
+1. Context first, then one section at a time.
+2. Give concrete details: "Text at least 18 px on mobile. Button colour #1D5FA8."
+3. Use real content; fix one thing per message.
+
+**You know it worked when** prompts follow the patterns.
 :::
 
 ::: step 3. Keep a project prompt file
-Notes.
 
-**You know it worked when** file exists.
+1. Save your context prompt and each working prompt.
+2. Note what worked.
+3. Reuse on the next project.
+
+**You know it worked when** a prompt file exists.
+:::
+
+::: step 4. Save versions
+
+1. Save working versions before big changes.
+2. Name them by date.
+3. Go back if something breaks.
+
+**You know it worked when** versions are saved.
 :::
 
 ## If something goes wrong
 
-- **AI ignores rules:** shorten prompts.
-- **Plan changes:** update.
-- **Version your work.**
+- **AI forgets decisions:** paste the context prompt again.
+- **Design keeps changing:** fix one thing per message.
+- **Content invented:** paste real text.
+- **Broke a working part:** restore a saved version.
 
 ::: checklist Before you continue
 

@@ -3,12 +3,12 @@ slug: pricing-ai-assisted-work
 title: "Pricing AI-assisted work: charge for the result"
 summary: How to price fairly when AI makes you faster, how to handle AI tool costs, and how to talk honestly with clients about using AI without lowering your value.
 outcome: You know how to price and explain AI-assisted work honestly.
-estMinutes: 30
+estMinutes: 25
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Guidance follows the route decision on honest AI use (approved by Harun 2026-11-07). Example wording is ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Guidance follows the route decision on honest AI use (approved by Harun 2026-11-07). Example wording is ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -53,28 +53,47 @@ Some clients ask for "no AI" (for example, for copyright reasons). Respect it, a
 ## Do it, step by step
 
 ::: step 1. Price the result
-Not minutes.
 
-**You know it worked when** set.
+1. Remember: if AI cuts a 10-hour job to 3 hours and you charge hourly, you earn 70% less.
+2. Price by the result and package, not the minutes.
+3. Keep your fixed prices when AI speeds you up.
+
+**You know it worked when** your offer prices are for results, not hours.
 :::
 
 ::: step 2. Add tool costs
-Include.
 
-**You know it worked when** included.
+1. List the AI tools and API costs per project.
+2. Add them to the price or the client's own account.
+3. Note who owns the accounts.
+
+**You know it worked when** tool costs are in your price.
 :::
 
-::: step 3. Be honest about AI
-Line in the agreement.
+::: step 3. Be honest about AI use
 
-**You know it worked when** written.
+1. Add a line to your offer: "I use AI tools to speed up drafts; I check and edit everything."
+2. Never say "100% handmade" if AI did much of it.
+3. Tell clients where AI is used in what they receive.
+
+**You know it worked when** your offer has an honest AI line.
+:::
+
+::: step 4. Check the client's rules
+
+1. Ask if the client has rules about AI use.
+2. Follow them.
+3. Note it in the scope.
+
+**You know it worked when** the scope notes any AI rules.
 :::
 
 ## If something goes wrong
 
-- **Client wants lower price:** explain value.
-- **Clients forbid AI:** respect.
-- **Review.**
+- **Client wants a discount because of AI:** explain they pay for the result and your checking.
+- **API costs grow:** set a monthly cap or use the client's account.
+- **Client bans AI:** price for the extra time.
+- **AI output wrong:** always check before delivery.
 
 ::: checklist Offer and price done
 

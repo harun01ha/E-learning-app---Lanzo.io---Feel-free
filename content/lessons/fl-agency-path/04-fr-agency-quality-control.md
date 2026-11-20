@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Builds on Delivery checklists. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Builds on Delivery checklists. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "Trello: Kanban boards",
@@ -33,29 +33,48 @@ Track the number of review rounds per person. Those who need fewer get more work
 
 ## Do it, step by step
 
-::: step 1. Write the flow
-Draft, review, fix, send.
+::: step 1. Write the review flow
 
-**You know it worked when** written.
+1. Copy the 5-step flow: subcontractor uses your checklist, marks the card "Ready for review", you check against brief and checklist, one written feedback round, then to the client.
+2. Add it to your project board as columns.
+3. Share it with every subcontractor.
+
+**You know it worked when** the review flow is on your board and shared.
 :::
 
-::: step 2. Create a checklist
-Add checks.
+::: step 2. Create the delivery checklist
 
-**You know it worked when** checklist exists.
+1. List 10 to 15 checks for your main service, for example "all links work", "tested on phone", "spelling checked".
+2. Add checks for AI-assisted parts: facts checked, no invented details.
+3. Save it as a template.
+
+**You know it worked when** a delivery checklist with 10 to 15 checks exists.
 :::
 
-::: step 3. Run it
-On one project.
+::: step 3. Run it on every delivery
 
-**You know it worked when** done.
+1. Check every delivery yourself before the client sees it.
+2. Write feedback in one combined list.
+3. Track how many rounds each subcontractor needs.
+
+**You know it worked when** every delivery this month passed your review.
+:::
+
+::: step 4. Improve it
+
+1. When a mistake reaches a client, add a check for it.
+2. Review the checklist monthly.
+3. Share updates with the team.
+
+**You know it worked when** the checklist has a version date.
 :::
 
 ## If something goes wrong
 
-- **Reviews slow:** set deadlines.
-- **Errors slip:** add checks.
-- **Keep a record.**
+- **No time to review everything:** reduce the number of projects; review isn't optional.
+- **Same mistakes keep coming:** add examples to the checklist.
+- **Subcontractor skips the checklist:** make it a condition of payment.
+- **Client finds an error:** fix it fast and add a check.
 
 ::: checklist Quality
 

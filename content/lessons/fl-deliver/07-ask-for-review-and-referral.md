@@ -3,12 +3,12 @@ slug: ask-for-review-and-referral
 title: Asking for a review and a referral
 summary: When and how to ask happy clients for an honest review, a testimonial and an introduction, within platform rules and the law.
 outcome: You have review, testimonial and referral request templates.
-estMinutes: 25
+estMinutes: 20
 difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC 2024 rule bans fake reviews and testimonials; referral rewards should be disclosed where they influence recommendations (see shared disclosure lesson). Marketplace review rules: check each platform. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "FTC 2024 rule bans fake reviews and testimonials; referral rewards should be disclosed where they influence recommendations (see shared disclosure lesson). Marketplace review rules: check each platform. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "FTC final rule banning fake reviews and testimonials (14 Aug 2024)"
     url: https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials
@@ -48,28 +48,47 @@ Give before you ask: share a useful tip for their business, or recommend them to
 ## Do it, step by step
 
 ::: step 1. Pick the moment
-After a happy message.
 
-**You know it worked when** chosen.
+1. Ask right after the client says they're happy, usually at sign-off or the 30-day check-in.
+2. Check the project went well.
+3. Prepare the templates.
+
+**You know it worked when** you know when to ask.
 :::
 
 ::: step 2. Ask for a review
-Send the template.
 
-**You know it worked when** sent.
+1. Ask for an honest review on the marketplace or Google, or a testimonial.
+2. Never ask for 5 stars or offer something in return.
+3. Give a simple guiding question.
+
+**You know it worked when** the review ask is sent.
 :::
 
 ::: step 3. Ask for an introduction
-One line.
 
-**You know it worked when** sent.
+1. Ask: "Do you know one other business owner who might need this?"
+2. Send a short blurb they can forward.
+3. Thank them.
+
+**You know it worked when** the referral ask is sent.
+:::
+
+::: step 4. Use with permission
+
+1. Add the testimonial to your portfolio with permission.
+2. Thank the client.
+3. Log the referral.
+
+**You know it worked when** the testimonial is published with permission.
 :::
 
 ## If something goes wrong
 
-- **No reply:** ask once more.
-- **Pressure:** avoid.
-- **Follow platform rules.**
+- **No review:** remind once.
+- **Review is negative:** reply calmly.
+- **Client says no one comes to mind:** ask again in 3 months.
+- **Tempted to offer a discount for a review:** don't.
 
 ::: checklist the "Delivering great work" phase milestone
 

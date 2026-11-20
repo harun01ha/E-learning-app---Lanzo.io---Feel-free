@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Time plan, buffer and goals are our guidelines. No income claims. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Time plan, buffer and goals are our guidelines. No income claims. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -54,28 +54,47 @@ Celebrate progress, not just income: first paid client, first repeat client, fir
 ## Do it, step by step
 
 ::: step 1. Plan a week
-Sustainable.
 
-**You know it worked when** plan.
+1. Split your week: client work 50% to 70%, finding clients 15% to 30%, admin about 10%, learning about 10%.
+2. Block it in your calendar.
+3. Set end times.
+
+**You know it worked when** your weekly blocks are in your calendar.
 :::
 
-::: step 2. Protect energy
-Rules.
+::: step 2. Protect your energy
 
-**You know it worked when** written.
+1. Take short breaks every 90 minutes.
+2. Set work hours and reply times.
+3. Keep one day off.
+
+**You know it worked when** energy rules are written.
 :::
 
 ::: step 3. Write the 90-day plan
-Goals.
 
-**You know it worked when** plan.
+1. Where I am now: clients, monthly income, pipeline, main channel.
+2. Goals for 90 days and the 3 actions.
+3. One page.
+
+**You know it worked when** a one-page 90-day plan exists.
+:::
+
+::: step 4. Review
+
+1. Review every 2 weeks.
+2. Adjust.
+3. Set the next 90-day date.
+
+**You know it worked when** review dates are set.
 :::
 
 ## If something goes wrong
 
-- **Overwhelmed:** cut goals.
-- **Plan unused:** review weekly.
-- **Rest.**
+- **Working every evening:** cut low-paying work.
+- **Plan too big:** keep 3 actions.
+- **Off track:** adjust, don't quit.
+- **Tired:** take a full day off.
 
 ::: checklist Route complete
 

@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: "Connects at $0.15 each; number needed varies by job"
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Upwork Help (checked 2026-11-07): Connects $0.15 each; number needed shown on each job and can change; refunded only if client cancels before hire or Upwork removes the post. Upwork Terms 3.3: clients can't ask for free work in proposals. Weekly goal is our guideline.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Upwork Help (checked 2026-11-07): Connects $0.15 each; number needed shown on each job and can change; refunded only if client cancels before hire or Upwork removes the post. Upwork Terms 3.3: clients can't ask for free work in proposals. Weekly goal is our guideline. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: Upwork Help, Understanding and using Connects
     url: https://support.upwork.com/hc/en-us/articles/211062898
@@ -61,29 +61,48 @@ Our guideline: send 3 to 5 well-chosen proposals a day you work on it, for 4 wee
 
 ## Do it, step by step
 
-::: step 1. Pick jobs
-Filter.
+::: step 1. Pick the right jobs
 
-**You know it worked when** five chosen.
+1. Use filters: payment verified, clear description, budget above your floor.
+2. Skip jobs asking for free work.
+3. Save searches for your niche.
+
+**You know it worked when** a saved search with filters exists.
 :::
 
 ::: step 2. Write a proposal
-Under 150 words.
 
-**You know it worked when** sent.
+1. Under 150 words: first line about them, how you'd do it, proof, a question, next step.
+2. Example first line: "You need your Shopify orders to flow into Google Sheets without copy-paste."
+3. Personalise every one.
+
+**You know it worked when** a proposal template exists.
 :::
 
 ::: step 3. Track Connects
-Spent.
 
-**You know it worked when** tracked.
+1. Connects cost $0.15 each; each job shows how many it needs.
+2. Track Connects spent and replies.
+3. Send 3 to 5 proposals a day you work on it.
+
+**You know it worked when** Connects and replies are tracked.
+:::
+
+::: step 4. Review after 30 proposals
+
+1. If no replies after 30, change your profile or proposal.
+2. Note what worked.
+3. Keep going.
+
+**You know it worked when** a review is planned.
 :::
 
 ## If something goes wrong
 
-- **No replies:** improve first lines.
-- **Connects run out:** pause.
-- **No unpaid work.**
+- **No replies:** shorten and personalise.
+- **Connects running out:** apply to fewer, better jobs.
+- **Client asks for free work:** decline.
+- **Job looks like a scam:** report it.
 
 ::: checklist Proposal system ready
 

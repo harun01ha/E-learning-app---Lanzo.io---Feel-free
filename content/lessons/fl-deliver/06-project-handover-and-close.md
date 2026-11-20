@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Checklist is ours; ties to handover lessons in the Skill track: vibe coding websites and tools (optional) and Skill track: AI automation (optional) phases. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Checklist is ours; ties to handover lessons in the Skill track: vibe coding websites and tools (optional) and Skill track: AI automation (optional) phases. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -39,28 +39,47 @@ Put a reminder in your calendar 30 days after delivery to check in: "How's every
 ## Do it, step by step
 
 ::: step 1. Use the close checklist
-Tick.
 
-**You know it worked when** done.
+1. Go through the 9 items: final delivery, access in the client's name, documentation, sign-off, final invoice, remove your access, archive, close the marketplace contract, next step.
+2. Tick each one.
+3. Save the checklist as a template.
+
+**You know it worked when** every close item is ticked.
 :::
 
 ::: step 2. Send the sign-off message
-Template.
 
-**You know it worked when** sent.
+1. Ask the client to confirm in writing that the project is complete.
+2. List what was delivered.
+3. Mention the acceptance rule from your scope.
+
+**You know it worked when** the client confirmed completion.
 :::
 
 ::: step 3. Send the final invoice
-Due date.
 
-**You know it worked when** sent.
+1. Send the final invoice the same day as sign-off.
+2. Include due date and payment details.
+3. Log it.
+
+**You know it worked when** the final invoice is sent.
+:::
+
+::: step 4. Offer the next step
+
+1. Offer a care plan or the next project.
+2. Remove your access unless there's an ongoing agreement.
+3. Archive your copy.
+
+**You know it worked when** a next offer is sent and access is removed.
 :::
 
 ## If something goes wrong
 
-- **No sign-off:** set a deadline.
-- **Files missing:** send again.
-- **Keep a copy.**
+- **Client won't sign off:** use the acceptance rule.
+- **Accounts in your name:** transfer them now.
+- **Final invoice late:** send a reminder.
+- **Client wants more after close:** quote it.
 
 ::: checklist Close checklist ready
 

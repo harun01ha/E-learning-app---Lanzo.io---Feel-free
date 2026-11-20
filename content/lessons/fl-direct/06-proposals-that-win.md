@@ -3,12 +3,12 @@ slug: proposals-that-win
 title: Proposals that win
 summary: A one- to two-page proposal structure for direct clients, with options, clear terms, and how to send and follow it up.
 outcome: You have a proposal template ready to send after any discovery call.
-estMinutes: 35
+estMinutes: 45
 difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Proposal structure is ours, drawing on the Bonsai and Elon guides (research only). Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Proposal structure is ours, drawing on the Bonsai and Elon guides (research only). Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -48,28 +48,47 @@ Three options with a recommended middle one usually helps the client choose. You
 ## Do it, step by step
 
 ::: step 1. Use the structure
-Problem, plan, price.
 
-**You know it worked when** draft exists.
+1. Write the 9 parts: their situation, goal, approach, options with your recommendation, timeline, what you need, terms, proof, next step.
+2. Use their words from the call for the situation.
+3. Keep it to 1 to 2 pages.
+
+**You know it worked when** a proposal template with all 9 parts is saved.
 :::
 
-::: step 2. Send well
-Short email and link.
+::: step 2. Fill it for a real lead
 
-**You know it worked when** sent.
+1. Mark your recommended tier clearly.
+2. Add terms: 50% to start, 50% on delivery, revisions and what's not included.
+3. Add one relevant case study.
+
+**You know it worked when** the proposal is filled for one lead.
 :::
 
-::: step 3. Follow up
-After three days.
+::: step 3. Send it well
 
-**You know it worked when** done.
+1. Send it as a PDF or a shared doc within the promised time.
+2. Write a 3-line email: thanks, attached proposal, the next step ("Reply 'yes' with your chosen option").
+3. Log the date.
+
+**You know it worked when** the proposal is sent with a clear next step.
+:::
+
+::: step 4. Follow up
+
+1. Follow up after 3 working days with a short note.
+2. Offer a 10-minute call to answer questions.
+3. Mark won or lost with the reason.
+
+**You know it worked when** a follow-up is scheduled.
 :::
 
 ## If something goes wrong
 
-- **No reply:** ask one question.
-- **Price pushback:** adjust scope.
-- **Keep it short.**
+- **Client picks the cheapest option:** that's fine; deliver well and offer upgrades later.
+- **Asks for a discount:** remove scope instead of lowering the price.
+- **No reply:** follow up once, then mark not now with a revisit date.
+- **Proposal too long:** cut to the 9 parts.
 
 ::: checklist Proposal template ready
 

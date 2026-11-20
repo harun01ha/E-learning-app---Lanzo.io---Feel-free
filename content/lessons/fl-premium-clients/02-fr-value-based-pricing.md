@@ -8,7 +8,7 @@ difficulty: hard
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-05-14
-verifyNotes: "Value-based pricing needs a clear, measurable outcome and an honest conversation; no guarantees of results. Written 2026-11-14.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Value-based pricing needs a clear, measurable outcome and an honest conversation; no guarantees of results. Written 2026-11-14. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - {
       label: "FTC endorsement guides: what people are asking",
@@ -42,29 +42,48 @@ Never promise a result you can't control. Price on likely value, don't guarantee
 
 ## Do it, step by step
 
-::: step 1. Estimate the value
-Numbers.
+::: step 1. Ask about value
 
-**You know it worked when** written.
+1. On the call, ask: "What would solving this be worth to you this year?"
+2. Ask for their numbers: visitors, conversion rate, average sale.
+3. Write them down.
+
+**You know it worked when** you have the client's numbers.
 :::
 
-::: step 2. Set the price
-Percent.
+::: step 2. Estimate the value
 
-**You know it worked when** set.
+1. Use their numbers, for example they expect $60,000 more sales a year.
+2. Use conservative estimates.
+3. Write the sum.
+
+**You know it worked when** a value estimate is written.
 :::
 
-::: step 3. Present
-Use value.
+::: step 3. Set the price
 
-**You know it worked when** presented.
+1. Price as a share of value, often 10% to 20%, for example $6,000 to $9,000.
+2. Check it's above your hourly minimum.
+3. Create 3 options.
+
+**You know it worked when** three priced options exist.
+:::
+
+::: step 4. Present it
+
+1. Show the value first, then the options.
+2. Recommend one.
+3. Explain what's included.
+
+**You know it worked when** the proposal is presented.
 :::
 
 ## If something goes wrong
 
-- **No data:** ask the client.
-- **Hard sell:** offer tiers.
-- **Be honest.**
+- **Client won't share numbers:** use industry averages, clearly labelled.
+- **Price seems too high:** show the value sum.
+- **Value is small:** use your normal packages.
+- **Results not guaranteed:** say so honestly.
 
 ::: checklist Value pricing
 

@@ -8,7 +8,7 @@ difficulty: easy
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "Tier structure is common practice (Fiverr gigs use Basic/Standard/Premium packages); examples are ours. Reviewed 2026-11-07.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "Tier structure is common practice (Fiverr gigs use Basic/Standard/Premium packages); examples are ours. Reviewed 2026-11-07. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources: []
 ---
 
@@ -43,29 +43,48 @@ A Starter tier so cheap it loses money, "to get reviews". You get clients who on
 
 ## Do it, step by step
 
-::: step 1. Define tiers
-Starter, standard, premium.
+::: step 1. Define three tiers
 
-**You know it worked when** three defined.
+1. Use the example table: Starter (one-page site, 1 round of changes, 5 days), Standard (up to 5 pages, 2 rounds, 10 days, handover video), Premium (up to 8 pages, copywriting, speed work, 1 month of care plan).
+2. Rewrite it for your service with the same structure.
+3. Put the differences in a table so clients compare easily.
+
+**You know it worked when** a three-tier table exists for your service.
 :::
 
-::: step 2. Set prices
-Each.
+::: step 2. Set prices for each tier
 
-**You know it worked when** set.
+1. Leave exact numbers for lesson 4, but set the order: Starter lowest, Standard your main offer, Premium highest.
+2. Make sure Starter is still profitable at your minimum hourly rate.
+3. Give Premium something valuable like support or strategy, not just more pages.
+
+**You know it worked when** each tier has a price position and passes the profit check.
 :::
 
-::: step 3. Check rules
-Differences clear.
+::: step 3. Check the rules
 
-**You know it worked when** checked.
+1. Standard should be the one you'd most like to sell.
+2. Each tier's differences are named clearly.
+3. Remove any tier item you can't deliver well.
+
+**You know it worked when** your tiers follow the four rules.
+:::
+
+::: step 4. Adjust for marketplaces
+
+1. If you'll sell on Fiverr, plan Basic, Standard and Premium the same way.
+2. Remember the marketplace fee when you price later.
+3. Save the table for your gig and your portfolio.
+
+**You know it worked when** the tier table is saved for your portfolio and gig.
 :::
 
 ## If something goes wrong
 
-- **Tiers similar:** differ more.
-- **Middle never sells:** adjust.
-- **Test.**
+- **Clients always pick Starter:** make Standard clearly better value.
+- **Premium never sells:** add a time-saving extra or support.
+- **Too many differences to explain:** show 4 to 6 rows only.
+- **Starter loses money:** reduce what it includes.
 
 ::: checklist Tiers ready
 

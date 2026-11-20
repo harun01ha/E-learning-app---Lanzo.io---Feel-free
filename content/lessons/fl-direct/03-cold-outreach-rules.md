@@ -8,7 +8,7 @@ difficulty: medium
 estCostText: Free
 accessTier: premium
 reviewDueAt: 2027-02-06
-verifyNotes: "FTC CAN-SPAM guide (checked 2026-11-07): no B2B exception; accurate headers; non-deceptive subject; disclose it's an ad; physical postal address; opt-out; honour within 10 business days. EU Directive 2002/58/EC Article 13 (EUR-Lex): email marketing to individuals needs prior consent (existing-customer exception); for legal persons, national law decides. General information, not legal advice.  Steps and checks added 2026-11-17; platform, printer and tool screens are from memory and search snippets because help pages could not be opened. Re-check before public launch."
+verifyNotes: "FTC CAN-SPAM guide (checked 2026-11-07): no B2B exception; accurate headers; non-deceptive subject; disclose it's an ad; physical postal address; opt-out; honour within 10 business days. EU Directive 2002/58/EC Article 13 (EUR-Lex): email marketing to individuals needs prior consent (existing-customer exception); for legal persons, national law decides. General information, not legal advice. Full click-by-click steps written 2026-11-20 from the lesson content, platform knowledge and search snippets; help-centre pages could not be opened, so screen names are described by area. Re-check click paths before public launch."
 sources:
   - label: "FTC: CAN-SPAM Act compliance guide for business"
     url: https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business
@@ -58,29 +58,48 @@ What this means in practice for EU leads:
 
 ## Do it, step by step
 
-::: step 1. Read the rules
-CAN-SPAM and EU rules.
+::: step 1. Read the rules for your leads' country
 
-**You know it worked when** you can list them.
+1. US (CAN-SPAM): accurate sender info, honest subject line, say it's an advertisement, include a postal address, explain how to opt out and honour opt-outs within 10 business days.
+2. EU: under the ePrivacy Directive, marketing emails to individuals generally need prior consent; rules for business addresses differ by country.
+3. Check the rules where your leads are, not just where you live.
+
+**You know it worked when** you know which rules apply to your leads.
 :::
 
-::: step 2. Write your rules
-Our outreach rules.
+::: step 2. Write your own outreach rules
 
-**You know it worked when** written.
+1. Write 5 rules, for example: personal messages only, no bought lists, opt-out line in every email, stop after one follow-up, keep a do-not-contact list.
+2. For EU individuals, prefer safer routes: the business contact form, a LinkedIn note or a phone call to the business.
+3. Save the rules next to your templates.
+
+**You know it worked when** five outreach rules are saved.
 :::
 
 ::: step 3. Check a message
-Against the rules.
 
-**You know it worked when** passes.
+1. Take your outreach template and tick each rule.
+2. Add your postal address and an opt-out line, for example "Not relevant? Reply 'no' and I won't contact you again."
+3. Remove any trick subject lines like "Re:".
+
+**You know it worked when** your template passes every rule.
+:::
+
+::: step 4. Keep a do-not-contact list
+
+1. Create a tab in your lead sheet called Do not contact.
+2. Add anyone who opts out the same day.
+3. Check it before every outreach session.
+
+**You know it worked when** a do-not-contact tab exists.
 :::
 
 ## If something goes wrong
 
-- **EU stricter:** use legitimate interest carefully.
-- **Unsubscribe missing:** add.
-- **Not legal advice.**
+- **Not sure if an address is personal or business:** treat it as personal and use the contact form.
+- **Someone complains:** apologise, add them to do not contact, and stop.
+- **Emails go to spam:** send fewer, more personal emails from a real domain.
+- **Rules unclear in your country:** ask a local adviser; this lesson isn't legal advice.
 
 ::: checklist Rules ready
 
