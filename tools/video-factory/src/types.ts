@@ -34,7 +34,14 @@ export type Scene =
   | (SceneBase & { kind: "list"; title: string; items: string[] })
   | (SceneBase & { kind: "myth"; myth: string; truth: string })
   | (SceneBase & { kind: "number"; value: string; text: string })
-  | (SceneBase & { kind: "cta"; text: string })
+  | (SceneBase & {
+      kind: "cta";
+      text: string;
+      /** Button text. Defaults to "Free on Lanzo · link in bio". */
+      badge?: string;
+    })
+  // Lanzo talks: big mascot, the captions carry the words.
+  | (SceneBase & { kind: "talk" })
   // Runify-style meme: one picture, one short relatable line on top.
   // `image` is a file in assets/ (your own photo, a free stock photo, or an
   // AI picture with no real-looking people). Without it, Lanzo fills the frame.
