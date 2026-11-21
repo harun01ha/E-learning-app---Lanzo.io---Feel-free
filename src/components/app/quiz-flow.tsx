@@ -348,9 +348,11 @@ function QuizResult({
             <RouteIntro
               key={intro.slug}
               data={intro}
-              route={topOutline}
-              setup={setup}
-              onStart={() => start(intro.slug)}
+              onStart={() => {
+                // The wall opens the roadmap; the learner starts from there.
+                chooseRoute(intro.slug);
+                router.push(`/learn/routes/${intro.slug}`);
+              }}
               auto={false}
             />
           </div>

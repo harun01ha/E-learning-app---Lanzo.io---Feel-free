@@ -2,16 +2,13 @@
 
 import { ArrowLeft, ArrowRight, Info, X } from "lucide-react";
 import Image from "next/image";
-import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
-import { type RouteIntroData, startHref } from "@/lib/learn/route-math";
-import type { RouteOutline } from "@/lib/learn/types";
+import type { RouteIntroData } from "@/lib/learn/route-math";
 import { type Pose, poseSrc } from "@/lib/mascot/mascot";
 import { cn } from "@/lib/utils";
 
 import { feedback } from "./feedback";
-import { useProgress } from "./progress";
 import { useSettings } from "./settings";
 import { localDay } from "@/lib/learn/local-day";
 
@@ -42,30 +39,26 @@ export function markSeen(slug: string) {
  */
 export function RouteIntro({
   data,
-  route,
-  setup,
   onStart,
   auto = true,
   openCount = 0,
 }: {
   data: RouteIntroData;
-  /** The route and the one-time setup, to send "Start" to the next lesson. */
-  route: RouteOutline;
-  setup: RouteOutline | null;
-  /** What "Start the route" does instead (the quiz also picks the route). */
+  /**
+   * What "Start the route" does. Without it (on the roadmap) the wall just
+   * closes on the map, so the learner picks the first lesson there.
+   */
   onStart?: () => void;
   /** Open by itself the first time (the roadmap). Off on the quiz result. */
   auto?: boolean;
   /** Opens the intro each time this goes up (the quiz result's Start). */
   openCount?: number;
 }) {
-  const progress = useProgress();
   const [open, setOpen] = useState(false);
   const [i, setI] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const touch = useRef<number | null>(null);
-  const router = useRouter();
   const settings = useSettings();
   const showShark = !settings || settings.mascot !== false;
 
@@ -113,8 +106,12 @@ export function RouteIntro({
     feedback("complete");
     close();
     if (onStart) return onStart();
-    const href = startHref(route, setup, progress?.done ?? {});
-    if (href) router.push(href);
+    // Land on the map with the next lesson in view, not inside a lesson.
+    requestAnimationFrame(() =>
+      document
+        .querySelector('[aria-label="Phases"] [aria-current="step"]')
+        ?.scrollIntoView({ block: "center" }),
+    );
   };
 
   return (

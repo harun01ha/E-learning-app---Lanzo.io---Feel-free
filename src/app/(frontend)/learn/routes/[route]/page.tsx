@@ -67,11 +67,7 @@ async function Roadmap({
                       {route.summary}
                     </p>
                   )}
-                  <RouteIntro
-                    data={introData(route)}
-                    route={outline(route)}
-                    setup={setup}
-                  />
+                  <RouteIntro data={introData(route)} />
                 </header>
               }
               route={outline(route)}
