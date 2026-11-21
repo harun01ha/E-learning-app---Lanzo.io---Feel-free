@@ -94,7 +94,7 @@ If the top idea passes, write "Chosen product" with its total score, margin, ROI
 - **No idea passes.** That's normal. Go back to the ideas lesson. It's cheaper than starting with a weak product.
 
 ::: callout tip
-If your top idea makes more with FBA than FBM, that's useful to know. You can still sell it, through our Amazon FBA route or later as a hybrid (the "Run it like a real business" phase).
+If your top idea makes more with FBA than FBM, that's useful to know. You can still sell it, through our Amazon FBA route or later as a hybrid (the "Prime, FBA and your second product" phase).
 :::
 
 ::: callout mistake

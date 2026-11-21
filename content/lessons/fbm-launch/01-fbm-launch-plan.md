@@ -51,7 +51,7 @@ Many of Amazon's new seller incentives start counting when you **first list**, n
 - Sponsored Products credits: start a campaign within **90 days** of listing
 - Coupon credit: create a coupon within **90 days** of listing
 
-The credits for sending stock to Amazon's warehouses are for FBA, so they don't apply to you unless you later add FBA (the "Run it like a real business" phase).
+The credits for sending stock to Amazon's warehouses are for FBA, so they don't apply to you unless you later add FBA (the "Prime, FBA and your second product" phase).
 
 ::: callout tip
 Change **one thing a week**. If you change the price, the main photo and your bids on the same day, you won't know which one worked.

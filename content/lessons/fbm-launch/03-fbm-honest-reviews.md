@@ -64,7 +64,7 @@ On each order in Seller Central there's a **Request a Review** button. It sends 
 
 Vine sends your product free to trusted reviewers who write honest reviews. It needs the Professional plan, Brand Registry, **an FBA offer** and fewer than 30 reviews.
 
-So FBM-only sellers can't use it directly. Some brand owners send a **small batch to FBA** just for Vine, while shipping all normal orders themselves. That adds FBA set-up, fees ($0 for up to 2 units, $75 for 3 to 10, $200 for 11 to 30 in the US) and the units themselves. For a first product, our guideline is to start with Request a Review and look at Vine again in the "Run it like a real business" phase, when you consider FBA alongside FBM.
+So FBM-only sellers can't use it directly. Some brand owners send a **small batch to FBA** just for Vine, while shipping all normal orders themselves. That adds FBA set-up, fees ($0 for up to 2 units, $75 for 3 to 10, $200 for 11 to 30 in the US) and the units themselves. For a first product, our guideline is to start with Request a Review and look at Vine again in the "Prime, FBA and your second product" phase, when you consider FBA alongside FBM.
 
 ## Earning good seller feedback
 

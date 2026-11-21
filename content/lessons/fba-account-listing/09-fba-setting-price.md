@@ -33,7 +33,7 @@ Use your profit sheet from the phase on how Amazon FBA and FBM work (the FBA or 
 
 ## Example
 
-Using the example from the FBA route's "How Amazon FBA works" phase with real-looking costs:
+Using this course's example product with real-looking costs:
 
 - Target price: **$24.99** (30% margin after ads)
 - Launch price: **$21.99** (about $5.12 profit after ads, 23% margin)
