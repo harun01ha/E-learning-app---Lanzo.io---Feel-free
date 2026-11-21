@@ -86,7 +86,7 @@ Our stop rules, decided before you see any results:
 3. **Early warning:** if a shop problem appears during the test (a bad review, a misprint, a late order), pause the ads and fix it first.
 
 ::: callout tip
-Even a test that loses money teaches you something: which listings get clicks. Note them. Those designs are your best candidates for more variations in the "Run it like a real business" phase.
+Even a test that loses money teaches you something: which listings get clicks. Note them. Those designs are your best candidates for more variations in the "Build a winning catalogue" phase.
 :::
 
 ::: callout mistake

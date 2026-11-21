@@ -27,12 +27,12 @@ Our guideline: decide after **3 monthly reviews**, with at least **20 listings**
 
 ## Your choices
 
-| You see                                                                  | Our suggestion                                                                                   |
-| ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
-| Steady orders and real profit per order close to your price sheet        | **Keep and grow:** more designs like your best sellers (the "Run it like a real business" phase) |
-| Visits and favourites, but few orders, or profit much lower than planned | **Change one big thing:** price, product, print company or niche, then review again in 2 months  |
-| Very few visits after 3 months of work on keywords, Pinterest and videos | **Change niche or stop:** the niche may be too small or too crowded                              |
-| You've hit your money limit, or the work no longer fits your life        | **Stop, at least for now**                                                                       |
+| You see                                                                  | Our suggestion                                                                                  |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
+| Steady orders and real profit per order close to your price sheet        | **Keep and grow:** more designs like your best sellers (the "Build a winning catalogue" phase)  |
+| Visits and favourites, but few orders, or profit much lower than planned | **Change one big thing:** price, product, print company or niche, then review again in 2 months |
+| Very few visits after 3 months of work on keywords, Pinterest and videos | **Change niche or stop:** the niche may be too small or too crowded                             |
+| You've hit your money limit, or the work no longer fits your life        | **Stop, at least for now**                                                                      |
 
 ::: callout warning
 Don't keep spending to "win back" what you've spent. That money is gone whatever you do next. Decide only on what the next month is likely to bring.

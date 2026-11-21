@@ -23,13 +23,7 @@ In most print-on-demand shops, a few designs bring most of the sales. Finding th
 
 ## What to look at (last 90 days)
 
-| Number             | Where                          | Why                                  |
-| ------------------ | ------------------------------ | ------------------------------------ |
-| Orders per listing | Stats → listings               | Your sellers                         |
-| Visits per listing | Stats → listings               | Interest                             |
-| Conversion rate    | Orders ÷ visits                | How well the listing sells once seen |
-| Search terms       | Stats → how shoppers found you | The words buyers use                 |
-| Traffic sources    | Stats                          | Etsy search, ads, Pinterest, social  |
+You know these screens from "Reading your Etsy stats" in the "Get your first visitors" phase: visits, orders, conversion rate and "How shoppers found you". What changes now is the time span. A week tells you whether a listing is found. Ninety days tell you which designs really sell.
 
 ## Sort listings into four groups
 

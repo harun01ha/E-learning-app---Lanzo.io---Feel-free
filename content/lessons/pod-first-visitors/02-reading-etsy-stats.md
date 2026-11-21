@@ -46,12 +46,12 @@ Visits update a few times a day, and Etsy removes bot visits at the end of the d
 
 These are our rules of thumb for a new shop:
 
-| What you see             | What it probably means          | What to try                                                         |
-| ------------------------ | ------------------------------- | ------------------------------------------------------------------- |
-| Few views                | Buyers don't find it            | Keywords, title, tags, category (lesson 1)                          |
-| Views but few favourites | Found, but not attractive       | First photo, mockup, price                                          |
-| Favourites but no orders | Liked, but something stops them | Price, shipping cost, delivery time, size chart                     |
-| Orders                   | It works                        | Make more designs like it (the "Run it like a real business" phase) |
+| What you see             | What it probably means          | What to try                                                       |
+| ------------------------ | ------------------------------- | ----------------------------------------------------------------- |
+| Few views                | Buyers don't find it            | Keywords, title, tags, category (lesson 1)                        |
+| Views but few favourites | Found, but not attractive       | First photo, mockup, price                                        |
+| Favourites but no orders | Liked, but something stops them | Price, shipping cost, delivery time, size chart                   |
+| Orders                   | It works                        | Make more designs like it (the "Build a winning catalogue" phase) |
 
 ::: step Start a weekly log
 Add a "Weekly stats" tab to your price sheet. Every week, on the same day, write the visits, views, favourites and orders for each listing. Note anything you changed that week.
