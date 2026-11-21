@@ -191,6 +191,7 @@ phases:
           - ur-brand-communication-rules
           - ur-raw-footage-policy
           - ur-gear-upgrades-pay-back
+          - ugc-monthly-numbers
   - slug: ugc-better-results
     title: Better results for brands
     outcome: You understand ad numbers, deliver hook variations and formats brands buy, and add affiliate income on TikTok Shop and Amazon.
@@ -225,37 +226,19 @@ phases:
         title: Win bigger clients
         lessons:
           - ur-agencies-as-clients
-          - ur-pitching-retainer
+          - ugc-retainers
           - ur-case-studies-real-numbers
           - ur-ugc-platforms-compared
           - ur-outreach-at-scale
       - slug: ur-big-deal
         title: Price and contracts
         lessons:
-          - ur-pricing-paid-usage
-          - ur-negotiating-contracts
-  - ref: team-systems-automation
-
-  - slug: ugc-grow
-    title: Grow
-    outcome: You know how to win retainers, charge for ads from your account and performance deals, raise your rates, read your monthly numbers and decide your next step.
-    accessTier: premium
-    milestone:
-      title: Decision made with real numbers
-      description: You have reviewed at least one month of numbers and written a clear decision to keep going, change one thing or stop.
-    modules:
-      - slug: ugc-grow-offers
-        title: Bigger and better deals
-        lessons:
-          - ugc-retainers
           - ugc-whitelisting-spark-ads
+          - ur-pricing-paid-usage
           - ugc-performance-deals
+          - ur-negotiating-contracts
           - ugc-raising-rates
-      - slug: ugc-grow-review
-        title: Review and decide
-        lessons:
-          - ugc-monthly-numbers
-          - ugc-keep-change-or-stop
+  - ref: team-systems-automation
 
   - slug: ugc-beyond-videos
     title: Grow beyond your own videos
@@ -273,4 +256,5 @@ phases:
           - ur-creative-strategist-work
           - ur-own-organic-channel
           - ur-mixing-income-sources
+          - ugc-keep-change-or-stop
           - ur-next-12-months

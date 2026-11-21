@@ -28,6 +28,8 @@ A video used as a paid ad for a year is worth much more than one posted once. Cl
 
 ## A pricing grid (example)
 
+How whitelisting and Spark Ads work, and the limits to set, are in the lesson just before this one. Here you put prices on them:
+
 | Add-on                       | Price                       |
 | ---------------------------- | --------------------------- |
 | Organic use only             | Included                    |
