@@ -18,6 +18,8 @@ It's easy to feel busy and think things are going well, or feel slow and think t
 
 ## The monthly sheet
 
+Your profit and loss comes from "Your monthly profit and loss" (the "Run it like a real business" phase). This sheet adds the numbers only a creator needs: hours, outreach and earnings per hour.
+
 | Line                                   | Example month (example figures) |
 | -------------------------------------- | ------------------------------- |
 | Income received                        | $1,140                          |

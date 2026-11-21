@@ -36,7 +36,7 @@ Watch for wording that lets the brand use your face, voice or "likeness" to **tr
 
 ### 4. Whitelisting or Spark Ads without a separate fee
 
-Running ads through **your** account is a separate service (the "Run it like a real business" phase). If the contract includes it, it should have a fee and a time limit.
+Running ads through **your** account is a separate service (the "Bigger clients" phase). If the contract includes it, it should have a fee and a time limit.
 
 ### 5. Unlimited revisions or "until satisfied"
 

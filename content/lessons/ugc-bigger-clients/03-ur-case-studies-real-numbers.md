@@ -23,6 +23,8 @@ sources:
 
 ## Short case study
 
+You wrote your first case study in "Case studies as content" (the "Market yourself: organic, content and paid ads" phase). For bigger clients, lead with the brand's own ad numbers:
+
 1. **Brand and product** (with permission, or "a skincare brand").
 2. **Goal:** e.g. lower cost per purchase.
 3. **What you made:** formats, hooks.

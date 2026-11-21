@@ -117,7 +117,7 @@ Write one sentence: "I show [products] really working in [real place]". This is 
 - **You can't spot AI videos.** Look for labels like "AI generated" or ask the brand. Don't guess in public.
 
 ::: callout warning
-Ignore anyone who promises a set income from UGC. We don't, and the rules in this course don't allow us to. Many beginners take months to land a first paid job, and some don't. The "Run it like a real business" phase helps you decide with real numbers whether to keep going.
+Ignore anyone who promises a set income from UGC. We don't, and the rules in this course don't allow us to. Many beginners take months to land a first paid job, and some don't. The "Grow beyond your own videos" phase helps you decide with real numbers whether to keep going.
 :::
 
 ::: check What do reported UGC price ranges tell you?
