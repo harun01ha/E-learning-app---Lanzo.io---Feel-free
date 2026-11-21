@@ -21,7 +21,7 @@ Many courses tell you to hire a team from day one. We don't, because you'd be pa
 You're ready to outsource when most of these are true:
 
 - You've made at least **10 to 20** videos yourself
-- You have **SOPs** for the task you'll hand over (lesson 1)
+- You have **SOPs** for the task you'll hand over (the "Team, systems and automation" phase shows how to write one)
 - You know what **good** looks like for that task, and can explain why
 - The channel shows **traction** (growing views, a clear best-performing format) or you have a budget you can afford to lose
 - Your **time** is the main limit on making more videos
@@ -50,7 +50,7 @@ Example (illustrative): if editing takes you 8 hours a video and an editor costs
 
 ## Start small
 
-- One person, one task, **one test video** (next lesson)
+- One person, one task, **one test video** (the hiring lessons in this phase)
 - Then a few videos on a per-video price
 - Only longer-term arrangements after it works
 
@@ -61,6 +61,17 @@ Never hand over your **script and research** to someone else while also using AI
 ::: callout mistake
 Hiring a full "automation team" (writer, voice, editor, thumbnail designer) at once. Costs multiply, quality is hard to control, and the channel loses its own voice.
 :::
+
+## Where to find people
+
+| Platform                | How it works                                                    | Costs to know (2026)                                                                       |
+| ----------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| **Upwork**              | Global marketplace, contracts and payments through the platform | Clients pay a marketplace fee (a few percent) plus a small fee per new contract            |
+| **OnlineJobs.ph**       | Job board for remote workers in the Philippines                 | Free plan can post jobs but **can't contact or hire**; paid plans about $69 to $99 a month |
+| **Fiverr and similar**  | Fixed-price "gigs"                                              | Service fees on each order                                                                 |
+| **Creator communities** | Referrals from other creators                                   | Usually none                                                                               |
+
+Fees change; check each platform's own pages.
 
 ## Do it, step by step
 
@@ -94,7 +105,7 @@ Hiring a full "automation team" (writer, voice, editor, thumbnail designer) at o
 ::: step 4. Start small
 
 1. Hire for 1 video first, as a paid test.
-2. Use the SOP and the review checklist from this phase.
+2. Use the SOP and the quality review checklist from this phase.
 3. After 4 videos, compare your time saved and the video results.
 
 **You know it worked when** one paid test video is booked.

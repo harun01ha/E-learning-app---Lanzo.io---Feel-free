@@ -28,13 +28,7 @@ Two channels with the same views can earn very different amounts. RPM (revenue p
 
 ## What moves RPM
 
-| Factor           | Why                                                      |
-| ---------------- | -------------------------------------------------------- |
-| Topic            | Advertisers pay more to reach buyers (finance, software) |
-| Viewer countries | US and Western EU viewers usually bring higher ad rates  |
-| Video length     | Videos over 8 minutes can have mid-roll ads              |
-| Time of year     | Ad rates usually rise before the holidays                |
-| Shorts vs long   | Shorts pay much less per view                            |
+You met the five levers in "RPM vs CPM, and why your niche matters" (the "How YouTube works" phase): topic, viewer countries, video length, time of year, and Shorts versus long videos. Now you have real numbers, so you can see which one moves yours.
 
 ## Honest ways to raise it
 

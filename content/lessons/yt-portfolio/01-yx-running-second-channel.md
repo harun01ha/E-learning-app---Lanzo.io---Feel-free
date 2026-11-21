@@ -21,6 +21,17 @@ sources:
 A second channel can double your income using the same team and systems. Started too early, it halves your attention and both channels suffer.
 :::
 
+## Grow the first channel first? (usually yes)
+
+Signs you should keep focusing on channel one:
+
+- It's still **growing**, even slowly
+- You haven't reached the **Partner Program** yet
+- You still have **many ideas** and a clear best format
+- Adding a second upload per week is possible with your team or time
+
+Growing one channel builds one audience, one brand and one set of numbers. Two half-fed channels often both stall.
+
 ## Are you ready?
 
 Say yes to all of these first:
@@ -36,6 +47,14 @@ Say yes to all of these first:
 - Reuse your systems, not your videos.
 - Give it 20 to 30 videos before judging it.
 - Track each channel's costs and income separately.
+
+## Rules to know
+
+- **Additional channels** are an advanced feature in YouTube.
+- One person usually has **one AdSense for YouTube** account, which can be linked to several channels.
+- **Linked channels share risk:** three copyright strikes on one can affect the others.
+- **Never** start a new channel to get around a strike or a penalty; YouTube can terminate all related channels.
+- Each channel must meet the **originality rules** on its own. Copying channel one's template into a new niche is not original.
 
 ## Do it, step by step
 

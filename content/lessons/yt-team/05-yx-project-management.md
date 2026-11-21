@@ -42,6 +42,21 @@ Each card is one video, with: owner, due date, links to files, the brief.
 Notion and Trello both have free plans. Pick one and stick with it. The tool matters less than everyone using it.
 :::
 
+## The SOPs behind each stage
+
+Write each stage of your board as an SOP, the way you learned in "Write your first step-by-step process (SOP)" (the "Team, systems and automation" phase). A faceless channel needs about eight:
+
+| SOP                        | Main contents (from this route)                                                                                                                                                                 |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1. Idea and package**    | Where ideas come from, promise sentence, 10 titles, thumbnail sketch (the "Niche and channel idea" and "Make your first video" phases)                                                          |
+| **2. Research and script** | AI outline prompt, fact-check rules, rewrite rules, check prompt, two-column format (the "Make your first video" phase)                                                                         |
+| **3. Voice**               | Mic and room setup, recording steps, Audacity chain or AI voice settings (the "Make your first video" phase)                                                                                    |
+| **4. Visuals and AI**      | Visual type rules, shot list, prompt library, model choices, credit budget, consistency rules (the "Make your first video" and "Make visuals with AI video: Google Flow and Higgsfield" phases) |
+| **5. Edit**                | CapCut steps, retention passes, music levels, captions, export settings (the "Make your first video" phase)                                                                                     |
+| **6. Thumbnail**           | Brand fonts and colours, layout rules, A and B versions (the "Make your first video" phase)                                                                                                     |
+| **7. Upload**              | Description template, upload settings, AI and paid promotion boxes, end screens, Shorts (the "Upload and publish" phase)                                                                        |
+| **8. Review**              | Tracking sheet at 7 and 28 days, retention notes (the "Learn from your numbers" phase)                                                                                                          |
+
 ## Do it, step by step
 
 ::: step 1. Create the board

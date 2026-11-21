@@ -112,7 +112,7 @@ Skipping the review and just "keeping going" on autopilot, or quitting on a bad 
 - **Numbers are tiny:** 10 videos is still early; look at which videos did relatively better, not absolute numbers.
 - **One viral video skews everything:** look at the median video, not the average.
 - **Can't decide:** change only one thing for the next 10 videos so you can see its effect.
-- **Want to quit:** finish the review first; the Keep, change or stop lesson in the Grow phase helps you decide calmly.
+- **Want to quit:** finish the review first; the Keep, change or stop lesson in the "Your channel as an asset" phase helps you decide calmly.
 
 ::: checklist 90-day review
 

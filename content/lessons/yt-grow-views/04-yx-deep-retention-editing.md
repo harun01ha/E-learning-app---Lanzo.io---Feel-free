@@ -23,12 +23,7 @@ YouTube recommends videos that people keep watching. Small edits that stop peopl
 
 ## Read the retention graph
 
-| Shape                    | Usually means                         | Fix                                 |
-| ------------------------ | ------------------------------------- | ----------------------------------- |
-| Big drop in first 30 sec | The start doesn't match the thumbnail | Show the promise in the first lines |
-| Slow steady slide        | Pace is too slow                      | Cut repeats and pauses              |
-| Sudden dip mid-video     | A boring or confusing part            | Shorten it or add a visual          |
-| Spike                    | People rewatch                        | Do more of that                     |
+You learned to read the shapes in "Read audience retention graphs" (the "Learn from your numbers" phase): an early drop, a slow slide, a sudden dip and a spike. Here you turn what the graph shows into editing rules your whole team follows.
 
 ## Editing rules most channels use
 

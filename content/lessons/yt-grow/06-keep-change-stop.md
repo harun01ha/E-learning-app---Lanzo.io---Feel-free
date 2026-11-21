@@ -25,12 +25,12 @@ Every business needs moments where you step back and choose deliberately. Keepin
 
 ## Choose
 
-| Choose     | When                                                                   | Next step                                                                        |
-| ---------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| **Keep**   | Numbers trending up, costs under control, you enjoy it                 | Six-month plan: rhythm, one improvement focus, maybe a first helper (this phase) |
-| **Change** | Some formats or topics clearly work, most don't; or costs are too high | Change angle, format, length or AI use; re-run a 10-video test                   |
-| **Pause**  | Life is too busy right now, but the channel has potential              | Set a return date; post a short update; keep the channel and SOPs                |
-| **Stop**   | Little traction after a fair test and changes, or you don't enjoy it   | Wrap up cleanly (below) and take your skills elsewhere                           |
+| Choose     | When                                                                   | Next step                                                                                                 |
+| ---------- | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| **Keep**   | Numbers trending up, costs under control, you enjoy it                 | Six-month plan: rhythm, one improvement focus, maybe a first helper (the "Build your channel team" phase) |
+| **Change** | Some formats or topics clearly work, most don't; or costs are too high | Change angle, format, length or AI use; re-run a 10-video test                                            |
+| **Pause**  | Life is too busy right now, but the channel has potential              | Set a return date; post a short update; keep the channel and SOPs                                         |
+| **Stop**   | Little traction after a fair test and changes, or you don't enjoy it   | Wrap up cleanly (below) and take your skills elsewhere                                                    |
 
 Stopping after a fair test isn't failure. You've learned research, writing, voice, editing, AI video and analytics, skills that are valuable in many other routes.
 
