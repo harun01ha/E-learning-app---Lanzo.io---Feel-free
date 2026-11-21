@@ -284,7 +284,6 @@ phases:
           - kx-errors-new-edition
           - kx-content-warnings-account
           - kx-piracy-copycats
-          - kx-tax-forms-earnings
   - ref: marketing-that-sells
   - slug: kdp-ads-scale
     title: Book ads at scale
@@ -318,7 +317,6 @@ phases:
           - kx-reader-magnet-newsletter
           - kx-bookfunnel-tools
           - kx-back-matter-next-book
-          - kx-advance-reader-team
           - kx-series-read-through
           - kx-reader-community
           - kx-selling-books-directly
@@ -353,8 +351,9 @@ phases:
           - kx-new-covers-slow-books
           - kx-box-sets-bundles
           - kx-large-print-companions
+          - kdp-hardcover-expanded
           - kx-seasonal-books
-          - kx-translation-foreign-rights
+          - kdp-translations
   - slug: kdp-outsourcing
     title: Outsourcing books
     outcome: Ghostwriters, editors, designers and illustrators help you publish more, with clear rights and quality checks.
@@ -390,30 +389,6 @@ phases:
           - kx-ingramspark
           - kx-wide-or-select-numbers
 
-  - slug: kdp-grow
-    title: Grow your catalogue
-    outcome: You have a plan for book two, know which extra formats, languages and stores fit your books, and decided what to outsource and whether to keep, change or stop.
-    accessTier: premium
-    milestone:
-      title: Six-month growth plan
-      description: You chose your second book, decided on hardcover, audio, translation and wide for your catalogue, and wrote a keep, change or stop plan for the next six months.
-    modules:
-      - slug: kdp-grow-catalogue
-        title: More books, more formats
-        lessons:
-          - kdp-book-two-series
-          - kdp-hardcover-expanded
-          - kdp-audiobooks
-      - slug: kdp-grow-reach
-        title: More readers
-        lessons:
-          - kdp-translations
-          - kdp-selling-wide
-      - slug: kdp-grow-decide
-        title: Decide
-        lessons:
-          - kdp-outsource-keep-stop
-
   - slug: kdp-long-term-rights
     title: Long-term rights
     outcome: Audio, licensing and good records turn your catalogue into a long-term asset.
@@ -428,3 +403,4 @@ phases:
           - kx-audiobooks-at-scale
           - kx-licensing-rights
           - kx-catalogue-long-term-value
+          - kdp-outsource-keep-stop

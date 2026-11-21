@@ -1,6 +1,6 @@
 ---
 slug: kx-audiobooks-at-scale
-title: "Audiobooks at scale"
+title: "Audiobooks: AI voice or a narrator"
 summary: "Turn your catalogue into audiobooks with narrators or allowed AI voices, and choose distribution."
 outcome: "You've chosen which books get audio first and how."
 estMinutes: 35
@@ -25,6 +25,13 @@ sources:
 ::: why
 Audiobook listeners are a separate market. A series in audio earns again from the same stories.
 :::
+
+## Does your book fit audio?
+
+- **Good fit:** non-fiction you read start to finish, stories, self-help.
+- **Poor fit:** activity books, workbooks heavy with tables or forms, books that depend on images.
+
+Virtual Voice (Amazon's AI narration) is an invite-only beta in the US (November 2026), priced $3.99 to $14.99 with a 40% royalty. Listen to the whole result and fix pronunciation before you publish.
 
 ## Options
 

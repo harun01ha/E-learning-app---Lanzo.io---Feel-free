@@ -23,6 +23,8 @@ The moment a reader finishes your book is when they're most excited. If the next
 
 ## Order of back-matter
 
+You wrote back pages for your first book in **Front and back matter that sells the next book** (the "Write your book" phase). Now make one template for every book, in this order:
+
 1. Short thank-you.
 2. **Next book:** cover, 2 lines, link.
 3. Newsletter offer with the magnet.

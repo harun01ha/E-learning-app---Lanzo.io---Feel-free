@@ -40,6 +40,10 @@ Notice what it does: free copy, no requirement, honest review mentioned as an op
 - **Ebook file:** send a PDF or EPUB directly, or use a file-delivery service for authors.
 - **Paperback:** order author copies (the "Publish your book" phase) and post them. More expensive, but useful for activity books.
 
+::: callout tip
+Keep this list after launch. For every next book, invite the same readers first: a team that already likes your books is the fastest way to honest early reviews.
+:::
+
 ## Timing (our guideline)
 
 | When                    | What                                                  |

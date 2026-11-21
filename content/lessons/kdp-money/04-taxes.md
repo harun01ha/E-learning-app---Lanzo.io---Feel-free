@@ -38,12 +38,7 @@ Look at a **Payments** report for Amazon.com. If US tax was withheld:
 
 ## The forms Amazon sends
 
-| You are…                        | Form                                | When          |
-| ------------------------------- | ----------------------------------- | ------------- |
-| US person                       | 1099-MISC (if over $10 in the year) | by 31 January |
-| Non-US person with US royalties | 1042-S                              | by 15 March   |
-
-Your royalties are still taxable even if you don't get a form.
+You met these in **Business and tax basics** (the "Rules and set-up" phase): US authors get a **1099-MISC** by 31 January, non-US authors with US royalties a **1042-S** by 15 March. Your royalties are still taxable even if you don't get a form.
 
 ## Set money aside (our guideline)
 
@@ -66,6 +61,12 @@ Keep every receipt in your costs tab (lesson 3).
 ::: callout warning
 General information only, not tax or legal advice. Tax rules depend on where you live and change often. Speak to a qualified adviser before your royalties become regular income.
 :::
+
+## Once a year
+
+- Check your tax interview is still correct (address, tax status, an unexpired W-8BEN).
+- Download the year's royalty and payment reports from KDP Reports.
+- Put them with your cost receipts and send everything to your accountant.
 
 ## Do it, step by step
 

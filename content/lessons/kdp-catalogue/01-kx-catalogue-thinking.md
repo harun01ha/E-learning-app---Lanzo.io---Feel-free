@@ -30,6 +30,21 @@ Most authors earn from many books, not one hit. Each new book in the same genre 
 
 Stay in one genre or topic long enough to build readers.
 
+## Choose your next book from your numbers (our guideline)
+
+Use your 90-day review (the "Numbers and money" phase):
+
+| What happened with book one                      | Good next book                                                              |
+| ------------------------------------------------ | --------------------------------------------------------------------------- |
+| Sold steadily, good reviews                      | **Same readers, next need** (volume 2, a related topic)                     |
+| Some sales, readers asked for something specific | Write **that** (reviews often tell you)                                     |
+| Few sales, but you learned the process           | **New idea**, validated with the "Find your book idea" phase before writing |
+
+Examples of natural "next books":
+
+- _100 Large Print Word Searches_ → _Volume 2_, or _Large Print Sudoku_ for the same readers
+- _The Calm Budget_ → _The Calm Budget for Couples_ or a workbook version
+
 ## Do it, step by step
 
 ::: step 1. Map your current books
