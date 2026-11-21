@@ -36,6 +36,25 @@ It's easier to sell to someone who just bought than to find a new buyer. A helpf
 
 Keep upsells related and optional. Never pre-tick boxes.
 
+## Fair bundles
+
+A bundle groups products that are used together. In Payhip you can create a bundle from products already in your store.
+
+Example (prices are examples only):
+
+| Product                      | Alone                    |
+| ---------------------------- | ------------------------ |
+| 4-week meal plan guide       | $15                      |
+| Meal planning spreadsheet    | $19                      |
+| Batch cooking checklist pack | $9                       |
+| **Bundle**                   | **$33** (instead of $43) |
+
+Rules:
+
+- **The "instead of" price must be real.** Each product must actually sell at that price on its own.
+- **Only bundle what belongs together.** Don't stuff in weak extras to make the bundle look bigger.
+- **Tell people what they already own.** If someone bought one part, consider a coupon for the rest.
+
 ## Do it, step by step
 
 ::: step 1. Pick the upsell

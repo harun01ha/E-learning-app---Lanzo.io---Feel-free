@@ -34,6 +34,31 @@ Memberships turn one-time buyers into monthly income. But they need fresh value 
 
 Yes if you enjoy creating regularly and your topic changes or needs ongoing help. No if your product is "done once".
 
+## Other live offers: group programs and coaching
+
+| Offer                     | What it is                                                  | Your time           |
+| ------------------------- | ----------------------------------------------------------- | ------------------- |
+| Paid community            | A group space where buyers ask questions and share progress | Ongoing, every week |
+| Group program             | A few weeks of live calls with a small group                | Fixed blocks        |
+| 1-to-1 coaching or review | Personal calls or feedback on their work                    | High per person     |
+
+## Signs to wait
+
+- You have few buyers yet.
+- You'd be teaching something you haven't done yourself.
+- You'd need to promise outcomes to sell it.
+
+## Keep it honest
+
+- Sell **help and support**, never guaranteed results or income.
+- Say exactly what's included: how many calls, how long, how fast you reply.
+- Have a clear refund and cancellation policy.
+- If it's a subscription, make cancelling easy and remind people before they're charged again.
+
+::: callout tip
+Start small: a one-time group call for buyers, at a low price or free. If people show up and get value, you've validated the idea before committing to weekly work.
+:::
+
 ## Do it, step by step
 
 ::: step 1. Decide if it fits

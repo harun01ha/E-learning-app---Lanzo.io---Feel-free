@@ -35,13 +35,7 @@ If not, go back to your free channel. That's the right move, not a failure.
 
 ## Pick one platform
 
-Use the platform where your organic content already works:
-
-- **Pinterest ads** if Pinterest is your channel.
-- **Meta (Instagram/Facebook) ads** if short videos on Instagram work.
-- **TikTok ads** if TikTok is your channel.
-
-Boost or promote a post that already did well without money. That's your best starting ad.
+How each ad platform works is in the "Marketing that sells: organic, UGC and paid ads" phase. For a first test, use the platform where your organic content already works (Pinterest, Instagram or TikTok), and promote a post that already did well without money. That's your best starting ad.
 
 ## Rules that apply to ads
 
