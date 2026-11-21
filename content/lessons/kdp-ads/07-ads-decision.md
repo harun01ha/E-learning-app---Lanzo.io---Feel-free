@@ -50,7 +50,7 @@ Ads don't fix a book readers don't want. If every target fails, the problem is u
 :::
 
 ::: callout tip
-Ads often work better once you have **more than one book**: a reader who likes book one may buy book two without another ad click. That's one reason the "Run it like a real business" phase is about growing a catalogue.
+Ads often work better once you have **more than one book**: a reader who likes book one may buy book two without another ad click. That's one reason the "Catalogue strategy" phase is about growing a catalogue.
 :::
 
 ## Do it, step by step

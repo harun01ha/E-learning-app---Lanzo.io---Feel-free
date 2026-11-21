@@ -47,7 +47,7 @@ Keep a simple table for every fact a reader relies on:
 
 - Use **original sources** (official sites, the law, the manufacturer), not blogs repeating each other.
 - For health, money or legal topics, add a clear note that the book is general information, not professional advice.
-- Note dates: you'll update the book when facts change (the "Run it like a real business" phase).
+- Note dates: you'll update the book when facts change (the "Run a publishing business" phase).
 
 ## When to pay for help
 

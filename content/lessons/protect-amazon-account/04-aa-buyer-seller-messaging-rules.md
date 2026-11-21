@@ -26,6 +26,10 @@ sources:
 On your own store you can email customers about anything. On Amazon you cannot. Amazon owns the customer relationship, and breaking its message rules is one of the fastest ways to get a warning.
 :::
 
+## Where you left off
+
+You already answer buyers with saved templates (your route's customer messages lesson). This lesson is the rulebook behind them: check every template you have against it.
+
 ## Before you start
 
 - **Seller Central** open at **Messages**.
@@ -49,15 +53,15 @@ On your own store you can email customers about anything. On Amazon you cannot. 
 ::: step 1. Open your inbox
 
 1. In Seller Central click the envelope icon or go to **Messages** (Buyer-Seller Messages).
-2. Turn on email notifications under **Settings**, **Notification Preferences**, **Messaging**.
+2. Check that email notifications are on under **Settings**, **Notification Preferences**, **Messaging**.
 3. Answer every open buyer message within 24 hours; that counts toward your Account Health.
 
 **You know it worked when** the inbox shows zero unanswered messages older than 24 hours.
 :::
 
-::: step 2. Write five templates
+::: step 2. Complete your five templates
 
-1. Click **Manage Templates** (in Messages) and create: 1) Where is my order, 2) How to use the product, 3) Damaged or wrong item, 4) Return question, 5) Delivery problem.
+1. Click **Manage Templates** (in Messages). Keep the templates you already have and add any that are missing: 1) Where is my order, 2) How to use the product, 3) Damaged or wrong item, 4) Return question, 5) Delivery problem.
 2. Each template: greeting, answer in 2-3 lines, one clear next step, your shop name. Example for damaged item: 'Sorry it arrived broken. Please reply with a photo and we will send a replacement or refund, your choice.'
 3. No links, no logos, no marketing lines.
 

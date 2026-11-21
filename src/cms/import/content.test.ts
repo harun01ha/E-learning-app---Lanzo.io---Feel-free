@@ -91,9 +91,9 @@ describe("content folder", () => {
         ...outlines.filter((o) => o.route?.slug === slug),
       ]).size;
     expect(count("shopify-dropshipping")).toBe(151);
-    expect(count("print-on-demand")).toBe(143);
-    expect(count("amazon-fba")).toBe(164);
-    expect(count("amazon-fbm")).toBe(168);
+    expect(count("print-on-demand")).toBe(142);
+    expect(count("amazon-fba")).toBe(163);
+    expect(count("amazon-fbm")).toBe(167);
     expect(count("ugc-creator")).toBe(120);
     expect(count("faceless-youtube")).toBe(135);
     expect(count("amazon-kdp")).toBe(155);
