@@ -26,7 +26,7 @@ How a project ends is what clients remember. A clean handover with everything or
 6. **Remove your access** to their tools, unless you have an ongoing agreement.
 7. **Archive:** keep a copy of your work and agreement for your records (and for your portfolio, if permitted).
 8. **Close the contract** on the marketplace, if used.
-9. **Next step:** offer the care plan or next project (the "Run it like a real business" phase).
+9. **Next step:** offer the care plan or next project (the "Recurring income" phase).
 
 ## Sign-off message
 

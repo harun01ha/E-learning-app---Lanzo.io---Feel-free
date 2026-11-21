@@ -35,6 +35,8 @@ Track it in your client tracker with a "next check-in" date.
 
 ## Referrals
 
+You asked for your first referral at the end of a project ("Asking for a review and a referral", the "Delivering great work" phase). Now make it a habit:
+
 - Ask after each successful project (the "Delivering great work" phase).
 - Make it easy: give them a sentence they can forward.
 - Thank every referrer, whether or not the referral becomes a client.

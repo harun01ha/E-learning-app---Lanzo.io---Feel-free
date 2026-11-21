@@ -99,7 +99,7 @@ Our rules for beginners:
 
 ## Maintenance
 
-Websites need updates, backups, domain renewals and fixes. Agree in writing who looks after the site after delivery. A monthly care plan is a good repeat service (the "Run it like a real business" phase).
+Websites need updates, backups, domain renewals and fixes. Agree in writing who looks after the site after delivery. A monthly care plan is a good repeat service (the "Recurring income" phase).
 
 ::: callout tip
 The "Skill track: vibe coding websites and tools (optional)" phase is an optional step-by-step track: you build a practice small-business website with an AI builder and hand it over properly. Do it if this niche scores high for you.

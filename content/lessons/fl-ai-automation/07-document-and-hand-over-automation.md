@@ -45,7 +45,7 @@ An undocumented automation is a black box. If you're unavailable, the client is 
 
 ## Monthly support
 
-Automation clients often need small changes and checks. Offer a support plan (the "Run it like a real business" phase covers retainers): monthly run-history check, fixes after app changes, and a set number of hours for improvements.
+Automation clients often need small changes and checks. Offer a support plan (the "Recurring income" phase covers retainers): monthly run-history check, fixes after app changes, and a set number of hours for improvements.
 
 ## Do it, step by step
 
