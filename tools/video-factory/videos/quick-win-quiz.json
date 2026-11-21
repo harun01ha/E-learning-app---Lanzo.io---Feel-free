@@ -1,0 +1,31 @@
+{
+  "id": "quick-win-quiz",
+  "voice": "bm_george",
+  "theme": "dark",
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "Don't know *which* online business fits you?",
+      "say": "Don't know which online business fits you? Do this today.",
+      "pose": "hello"
+    },
+    {
+      "kind": "list",
+      "title": "Answer *3* honest questions",
+      "items": ["Hours per week?", "Money to start?", "Camera or *no camera*?"],
+      "say": "Answer three honest questions. How many hours a week do you have? How much money can you start with? And are you happy on camera, or not?"
+    },
+    {
+      "kind": "point",
+      "label": "Then",
+      "text": "Pick *one* route and ignore the rest for 30 days",
+      "say": "Then pick one route, and ignore everything else for thirty days.",
+      "pose": "go"
+    },
+    {
+      "kind": "cta",
+      "text": "Take the free 2-minute quiz",
+      "say": "Lanzo's free two minute quiz does this for you. Link in bio."
+    }
+  ]
+}

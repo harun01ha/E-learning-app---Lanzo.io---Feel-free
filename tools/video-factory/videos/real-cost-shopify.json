@@ -1,0 +1,43 @@
+{
+  "id": "real-cost-shopify",
+  "voice": "am_michael",
+  "theme": "dark",
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "What a Shopify store *really* costs in month one",
+      "say": "What does a Shopify store really cost in month one? Here are the real numbers.",
+      "pose": "thinking"
+    },
+    {
+      "kind": "point",
+      "label": "Store",
+      "text": "Shopify Basic: about *$39* a month",
+      "say": "The store itself. Shopify Basic is about thirty-nine dollars a month on the monthly plan in the US."
+    },
+    {
+      "kind": "point",
+      "label": "Domain",
+      "text": "Your own .com: about *$15* a year",
+      "say": "A dot com domain is about fifteen dollars a year."
+    },
+    {
+      "kind": "point",
+      "label": "Samples",
+      "text": "Test products: *$30 to $60*",
+      "say": "Order samples before you sell. Budget thirty to sixty dollars."
+    },
+    {
+      "kind": "number",
+      "value": "~$100",
+      "text": "to open the doors. Ads come *later*.",
+      "say": "So about one hundred dollars to open the doors. Ads come later, once you know what sells.",
+      "pose": "win"
+    },
+    {
+      "kind": "cta",
+      "text": "Every step, in order. *No guesswork.*",
+      "say": "Lanzo walks you through every step, in order. It's free. Link in bio."
+    }
+  ]
+}

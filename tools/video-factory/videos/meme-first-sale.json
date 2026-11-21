@@ -1,0 +1,12 @@
+{
+  "id": "meme-first-sale",
+  "voice": "none",
+  "scenes": [
+    {
+      "kind": "meme",
+      "text": "POV: your side hustle made its first *$12* and you're acting like you just went public",
+      "pose": "win",
+      "seconds": 7
+    }
+  ]
+}

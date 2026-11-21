@@ -1,0 +1,12 @@
+{
+  "id": "meme-tutorial-loop",
+  "voice": "none",
+  "scenes": [
+    {
+      "kind": "meme",
+      "text": "me after watching my 47th \"how to start a side hustle\" video and still starting *nothing*",
+      "pose": "thinking",
+      "seconds": 7
+    }
+  ]
+}
