@@ -38,6 +38,7 @@ const THEMES = {
     muted: "rgba(255,255,255,0.72)",
     card: "rgba(255,255,255,0.08)",
     cardBorder: "rgba(255,255,255,0.14)",
+    accent: "#f5b82e",
   },
   light: {
     bgTop: "#eef0ff",
@@ -47,9 +48,13 @@ const THEMES = {
     muted: "rgba(26,27,46,0.68)",
     card: "rgba(255,255,255,0.9)",
     cardBorder: "rgba(79,70,229,0.18)",
+    accent: "#4f46e5",
   },
 };
 const GOLD = "#f5b82e";
+// Highlight colour for *starred* words: gold on dark, indigo on light
+// (gold on a light background is hard to read).
+const Accent = React.createContext(GOLD);
 const INDIGO = "#4f46e5";
 const GREEN = "#22a06b";
 const RED = "#e5484d";
@@ -65,20 +70,23 @@ export const FPS = 30;
 export const totalFrames = (spec: VideoSpec) =>
   spec.scenes.reduce((sum, s) => sum + (s.frames ?? 90), 0);
 
-/** Renders *gold* words. */
-const Rich: React.FC<{ text: string }> = ({ text }) => (
-  <>
-    {text.split(/(\*[^*]+\*)/g).map((part, i) =>
-      part.startsWith("*") && part.endsWith("*") ? (
-        <span key={i} style={{ color: GOLD }}>
-          {part.slice(1, -1)}
-        </span>
-      ) : (
-        <React.Fragment key={i}>{part}</React.Fragment>
-      ),
-    )}
-  </>
-);
+/** Renders *highlighted* words. */
+const Rich: React.FC<{ text: string }> = ({ text }) => {
+  const accent = React.useContext(Accent);
+  return (
+    <>
+      {text.split(/(\*[^*]+\*)/g).map((part, i) =>
+        part.startsWith("*") && part.endsWith("*") ? (
+          <span key={i} style={{ color: accent }}>
+            {part.slice(1, -1)}
+          </span>
+        ) : (
+          <React.Fragment key={i}>{part}</React.Fragment>
+        ),
+      )}
+    </>
+  );
+};
 
 const usePop = (delay = 0) => {
   const frame = useCurrentFrame();
@@ -199,7 +207,7 @@ const SceneView: React.FC<{ scene: Scene; t: Theme }> = ({ scene, t }) => {
       content = (
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
           <Big size={260} t={t}>
-            <span style={{ color: GOLD }}>{scene.value}</span>
+            <span style={{ color: t.accent }}>{scene.value}</span>
           </Big>
           <Big size={76} t={t} delay={8}>
             <Rich text={scene.text} />
@@ -229,7 +237,7 @@ const SceneView: React.FC<{ scene: Scene; t: Theme }> = ({ scene, t }) => {
                   gap: 24,
                 }}
               >
-                <span style={{ color: GOLD }}>✓</span>
+                <span style={{ color: t.accent }}>✓</span>
                 <span>
                   <Rich text={item} />
                 </span>
@@ -291,6 +299,13 @@ const SceneView: React.FC<{ scene: Scene; t: Theme }> = ({ scene, t }) => {
       break;
     case "meme":
       break;
+    case "talk":
+      content = (
+        <div style={{ display: "flex", justifyContent: "center" }}>
+          <Mascot pose={scene.pose ?? "main"} size={760} />
+        </div>
+      );
+      break;
     case "cta":
       content = (
         <div
@@ -326,8 +341,9 @@ const SceneView: React.FC<{ scene: Scene; t: Theme }> = ({ scene, t }) => {
               padding: "22px 56px",
             }}
           >
-            Free on Lanzo · link in bio
+            {scene.badge ?? "Free on Lanzo · link in bio"}
           </div>
+          {scene.pose ? <Mascot pose={scene.pose} size={420} /> : null}
         </div>
       );
       break;
@@ -336,13 +352,16 @@ const SceneView: React.FC<{ scene: Scene; t: Theme }> = ({ scene, t }) => {
   if (scene.kind === "meme") {
     return (
       <AbsoluteFill>
-        <Meme scene={scene} />
+        <Accent.Provider value={GOLD}>
+          <Meme scene={scene} />
+        </Accent.Provider>
         {scene.audio ? <Html5Audio src={staticFile(scene.audio)} /> : null}
       </AbsoluteFill>
     );
   }
 
-  const withMascot = Boolean(scene.pose) && scene.kind !== "cta";
+  const withMascot =
+    Boolean(scene.pose) && scene.kind !== "cta" && scene.kind !== "talk";
   return (
     <AbsoluteFill>
       <div
@@ -601,23 +620,25 @@ export const Short: React.FC<VideoSpec> = (spec) => {
   let from = 0;
   return (
     <AbsoluteFill style={{ backgroundColor: t.bgBottom }}>
-      <Background t={t} />
-      {spec.scenes.map((scene, i) => {
-        const frames = scene.frames ?? 90;
-        const start = from;
-        from += frames;
-        const say =
-          scene.say ?? ("text" in scene ? scene.text.replace(/\*/g, "") : "");
-        return (
-          <Sequence key={i} from={start} durationInFrames={frames}>
-            <SceneView scene={{ ...scene, frames }} t={t} />
-            {spec.captions !== false && say ? (
-              <Captions text={say} frames={frames} />
-            ) : null}
-          </Sequence>
-        );
-      })}
-      {spec.scenes.some((s) => s.kind !== "meme") ? <ProgressBar /> : null}
+      <Accent.Provider value={t.accent}>
+        <Background t={t} />
+        {spec.scenes.map((scene, i) => {
+          const frames = scene.frames ?? 90;
+          const start = from;
+          from += frames;
+          const say =
+            scene.say ?? ("text" in scene ? scene.text.replace(/\*/g, "") : "");
+          return (
+            <Sequence key={i} from={start} durationInFrames={frames}>
+              <SceneView scene={{ ...scene, frames }} t={t} />
+              {spec.captions !== false && say ? (
+                <Captions text={say} frames={frames} />
+              ) : null}
+            </Sequence>
+          );
+        })}
+        {spec.scenes.some((s) => s.kind !== "meme") ? <ProgressBar /> : null}
+      </Accent.Provider>
     </AbsoluteFill>
   );
 };

@@ -1,0 +1,757 @@
+{
+  "brand": {
+    "app": "Lanzo",
+    "tagline": "Stop consuming content. Start building.",
+    "mascot": "Lanzo, a cobalt shark with a yellow lightning-bolt fin (never 'your shark')",
+    "colours": {
+      "cobalt": "#3B5BDB",
+      "yellow": "#F5B82E",
+      "off_white": "#F6F5F1"
+    }
+  },
+  "assembly": "hook.spoken + hook.payoff + meat.bridge[hook.level] + meat.body + cta.spoken",
+  "rules": [
+    "No income promises or 'I made $X' lines. Talk about actions, costs and steps.",
+    "No fake testimonials. Testimonial meat uses real beta feedback with permission only.",
+    "No AI-generated people presented as real. The shark and an AI voice are fine.",
+    "US and EU examples only.",
+    "No platform logos (Amazon, Shopify...). Names in text or voice are fine.",
+    "Check every fact_check note before rendering a video that uses it."
+  ],
+  "levels": {
+    "problem": {
+      "name": "Problem aware",
+      "share": "40% (20 hooks)",
+      "who": "Knows they want something of their own, feels stuck, has watched a lot of side-hustle content, has not started.",
+      "why": "This is Lanzo's core buyer: 18-29, saves videos, starts nothing. Their pain ('I consume, I don't build') is exactly the tagline, so hooks name the pain and the meat shows the way out."
+    },
+    "solution": {
+      "name": "Solution aware",
+      "share": "40% (20 hooks)",
+      "who": "Already knows the models (dropshipping, Amazon, YouTube, freelancing) and that courses and gurus exist. Comparing, sceptical, scared of wasting money.",
+      "why": "The side-hustle feed is full of these people. They search model vs model and real costs. Honest comparisons earn trust and saves, which is how a zero-budget account grows."
+    },
+    "product": {
+      "name": "Product aware",
+      "share": "20% (10 hooks)",
+      "who": "Has seen Lanzo (a video, the shark, a friend's invite) but does not know if it is for them.",
+      "why": "Every follower and commenter becomes product aware fast. These hooks answer 'is this another course?' and turn warm viewers into beta testers."
+    }
+  },
+  "skipped_levels": {
+    "Unaware": "Viewers who do not feel any need yet. Reaching them takes broad, paid reach and many touches; with a zero budget that money and time is better spent on people already looking.",
+    "Most aware": "Viewers who know Lanzo and only need the deal. There is no price, no public launch and no offer yet, so there is nothing honest to put in a deal video. Add these hooks at launch (founding price, 7-day trial)."
+  },
+  "hooks": [
+    {
+      "id": "H01",
+      "level": "problem",
+      "pattern": "callout",
+      "spoken": "If you've watched a hundred side hustle videos and started zero, this one's for you.",
+      "on_screen": "100 videos watched. 0 started.",
+      "payoff": "Watching feels like progress because you learn something. But nothing changes until you do one small thing with your own hands.",
+      "visual": "Phone scrolling through saved videos, counter ticking up; freeze on '0 started'.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H02",
+      "level": "problem",
+      "pattern": "pov",
+      "spoken": "POV: it's 1 a.m. and you're watching your fourth 'how I started my business' video.",
+      "on_screen": "POV: 1 a.m., video #4",
+      "payoff": "Their story isn't your plan. You don't need another origin story, you need your own step one.",
+      "visual": "Dark room, phone glow, video thumbnails stacking up.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H03",
+      "level": "problem",
+      "pattern": "question",
+      "spoken": "Why does everyone else seem to know which business to start, except you?",
+      "on_screen": "Everyone knows what to start... except me?",
+      "payoff": "They don't. Most people just picked one and started small. Picking is a skill, and there are three questions that make it easy.",
+      "visual": "Split screen: confident creators vs one person staring at a blank notes app.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H04",
+      "level": "problem",
+      "pattern": "contrarian",
+      "spoken": "Saving business videos feels like progress. It isn't.",
+      "on_screen": "Saved ≠ started",
+      "payoff": "A saved video is a promise to your future self. The only thing that counts is an action you finish today.",
+      "visual": "Saved folder bursting with 300+ videos, then the folder slams shut.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H05",
+      "level": "problem",
+      "pattern": "contrarian",
+      "spoken": "You don't need more motivation. You need a next step small enough to do tonight.",
+      "on_screen": "Motivation is not the problem",
+      "payoff": "Motivation runs out by Wednesday. A 15-minute task doesn't need motivation, it just needs 15 minutes.",
+      "visual": "Lanzo shark (go pose) pointing at a tiny checkbox.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H06",
+      "level": "problem",
+      "pattern": "list",
+      "spoken": "Three signs you're stuck in tutorial mode, not business mode.",
+      "on_screen": "3 signs you're in tutorial mode",
+      "payoff": "One: you know five business models but tried none. Two: your notes are full, your calendar isn't. Three: you're waiting to feel ready.",
+      "visual": "Three cards flip in one by one.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H07",
+      "level": "problem",
+      "pattern": "mistake",
+      "spoken": "The biggest beginner mistake isn't picking the wrong business. It's picking five.",
+      "on_screen": "Mistake: picking 5 businesses",
+      "payoff": "Five half-started ideas teach you nothing. One idea pushed to a real test teaches you everything.",
+      "visual": "Five browser tabs (store, YouTube, Amazon...) closing until one is left.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H08",
+      "level": "problem",
+      "pattern": "question",
+      "spoken": "Dropshipping, Amazon, YouTube, freelancing... which one is actually for you?",
+      "on_screen": "Which one is for YOU?",
+      "payoff": "It depends on three things: how much you can spend, how many hours you have each week, and whether you'd show your face.",
+      "visual": "Nine route icons spinning like a slot machine, slowing down.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H09",
+      "level": "problem",
+      "pattern": "relatable",
+      "spoken": "Every guru says 'just start'. Nobody tells you start with what.",
+      "on_screen": "'Just start.' ...with WHAT?",
+      "payoff": "Start with the smallest real action in one business model. Not 'build a brand'. Something like 'list ten product ideas'.",
+      "visual": "Guru-style quote card with a big red question mark stamped on it.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H10",
+      "level": "problem",
+      "pattern": "objection",
+      "spoken": "Too busy for a side business? Fair. Do you have fifteen minutes?",
+      "on_screen": "No time? Got 15 min?",
+      "payoff": "Fifteen minutes a day is almost two hours a week. That's enough for a first real test if every minute goes on doing, not watching.",
+      "visual": "Phone clock showing 15:00 timer starting.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H11",
+      "level": "problem",
+      "pattern": "pattern_interrupt",
+      "spoken": "Stop. Close the twelve tabs about starting a business.",
+      "on_screen": "STOP. Close the 12 tabs.",
+      "payoff": "Twelve tabs means twelve opinions and zero decisions. One plan, one next action, that's it.",
+      "visual": "Laptop screen with 12 tabs; they close with a satisfying sound.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H12",
+      "level": "problem",
+      "pattern": "callout",
+      "spoken": "Working nine to five, want something of your own, no idea where to begin?",
+      "on_screen": "9-5 + no idea where to begin?",
+      "payoff": "You don't need to quit anything. Start with a route that fits evenings and weekends, and with tests that cost little or nothing.",
+      "visual": "Office desk to evening couch transition.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H13",
+      "level": "problem",
+      "pattern": "fear",
+      "spoken": "Scared of losing money on your first online business? Good. Let's not.",
+      "on_screen": "Scared to lose money? Good.",
+      "payoff": "Some routes start near zero, like freelancing or publishing a book. Others need stock or ads. Know which is which before you pay for anything.",
+      "visual": "Wallet closing; shark gives a thumbs-up.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H14",
+      "level": "problem",
+      "pattern": "pov",
+      "spoken": "POV: you finally have a free Sunday and still don't know what to build.",
+      "on_screen": "POV: free Sunday, no plan",
+      "payoff": "A free day without a plan becomes a scrolling day. Decide the one task tonight, then Sunday is just doing it.",
+      "visual": "Calendar with 'SUNDAY' circled, hours ticking away.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H15",
+      "level": "problem",
+      "pattern": "question",
+      "spoken": "Your notes app is full of business ideas. How many have you actually tested?",
+      "on_screen": "Ideas: 47. Tested: 0",
+      "payoff": "An idea is untested until a stranger sees it. Testing can be tiny: one post, one product mockup, one offer to one person.",
+      "visual": "Notes app scrolling through long idea list.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H16",
+      "level": "problem",
+      "pattern": "myth",
+      "spoken": "Myth: you need money to start online. Truth: some routes do, some don't.",
+      "on_screen": "Need money to start? Depends.",
+      "payoff": "Freelancing, UGC samples and Amazon KDP can start with almost nothing. Amazon FBA needs stock before you sell. Know the difference first.",
+      "visual": "MYTH / TRUTH stamp animation.",
+      "topic": "costs",
+      "fact_check": "KDP: free to publish (Amazon KDP help). FBA: you buy and ship inventory to Amazon before selling."
+    },
+    {
+      "id": "H17",
+      "level": "problem",
+      "pattern": "question",
+      "spoken": "What would you build if someone just told you step one?",
+      "on_screen": "If someone gave you step 1...",
+      "payoff": "Most people don't need a genius idea. They need the first step written down so clearly that they can't overthink it.",
+      "visual": "Blank page; 'Step 1' types itself out.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H18",
+      "level": "problem",
+      "pattern": "mascot",
+      "spoken": "This shark has one rule: stop consuming content.",
+      "on_screen": "Rule #1: stop consuming content",
+      "payoff": "Lanzo's rule sounds strange from a video, we know. Watch this one, then put your phone down and do one thing.",
+      "visual": "Lanzo shark (main pose) taps a 'Rule #1' sign.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H19",
+      "level": "problem",
+      "pattern": "relatable",
+      "spoken": "If 'I'll start Monday' has been your plan for six Mondays, watch this.",
+      "on_screen": "'I'll start Monday' x6",
+      "payoff": "Monday isn't the problem. The task is too big. Shrink it until it fits into today.",
+      "visual": "Calendar flipping through six Mondays with the same sticky note.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H20",
+      "level": "problem",
+      "pattern": "empathy",
+      "spoken": "You're not lazy. You're overloaded with options.",
+      "on_screen": "Not lazy. Overloaded.",
+      "payoff": "Too many choices freeze anyone. Narrow it to one route and one action, and the energy comes back.",
+      "visual": "Wall of options shrinking to one glowing card.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H21",
+      "level": "solution",
+      "pattern": "warning",
+      "spoken": "Before you pay for a business course, watch this.",
+      "on_screen": "Before you buy a course...",
+      "payoff": "A course teaches you. It doesn't make you do it. Check if it gives you actions with an end point, not just hours of video.",
+      "visual": "Checkout screen; finger hovers over 'Buy', pauses.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H22",
+      "level": "solution",
+      "pattern": "versus",
+      "spoken": "Dropshipping or print on demand: which one fits a total beginner?",
+      "on_screen": "Dropshipping vs POD",
+      "payoff": "Dropshipping sells existing products and lives on ads and supplier speed. Print on demand sells your designs, so it's slower to test but easier to own.",
+      "visual": "Split screen: product box vs t-shirt design.",
+      "topic": "dropshipping,print-on-demand",
+      "fact_check": ""
+    },
+    {
+      "id": "H23",
+      "level": "solution",
+      "pattern": "secret",
+      "spoken": "What nobody tells you about Amazon FBA before you order stock.",
+      "on_screen": "Amazon FBA: before you order stock",
+      "payoff": "You pay for stock, shipping to Amazon, FBA fees and storage before the first sale. Check fees and category rules first, not after.",
+      "visual": "Warehouse boxes stacking; fee labels appear on each box.",
+      "topic": "amazon-fba",
+      "fact_check": "FBA fees and storage fees: Amazon Seller Central fee pages; some categories need approval."
+    },
+    {
+      "id": "H24",
+      "level": "solution",
+      "pattern": "versus",
+      "spoken": "Amazon FBA or FBM? The difference decides how much you risk upfront.",
+      "on_screen": "FBA or FBM?",
+      "payoff": "With FBA, Amazon stores and ships your stock, so you buy and send stock first. With FBM, you ship orders yourself, so you can start smaller.",
+      "visual": "Two paths: Amazon warehouse vs packing at home.",
+      "topic": "amazon-fba,amazon-fbm",
+      "fact_check": ""
+    },
+    {
+      "id": "H25",
+      "level": "solution",
+      "pattern": "myth",
+      "spoken": "Faceless YouTube is real. 'Easy money' faceless YouTube is not.",
+      "on_screen": "Faceless YouTube: real, not easy",
+      "payoff": "You still need a niche, scripts, editing and patience. Channels only earn from YouTube after they qualify for the Partner Program.",
+      "visual": "Faceless channel thumbnails; 'EASY $$$' text gets crossed out.",
+      "topic": "faceless-youtube",
+      "fact_check": "YouTube Partner Program eligibility thresholds: YouTube Help 'YPP overview and eligibility'."
+    },
+    {
+      "id": "H26",
+      "level": "solution",
+      "pattern": "cost_reveal",
+      "spoken": "Amazon KDP costs nothing to upload. Here's what it really costs you.",
+      "on_screen": "KDP: $0 to upload. But...",
+      "payoff": "It costs time: research, writing or designing, a cover that doesn't look homemade. Free to publish, not free of work.",
+      "visual": "Book cover appears; price tag '$0' flips to a clock.",
+      "topic": "amazon-kdp",
+      "fact_check": "KDP: free to publish, Amazon takes its share from royalties."
+    },
+    {
+      "id": "H27",
+      "level": "solution",
+      "pattern": "how_to",
+      "spoken": "UGC creator without being an influencer? Here's how brands actually hire.",
+      "on_screen": "UGC: no followers needed",
+      "payoff": "Brands pay for the video, not your audience. They look at a portfolio of sample videos, so step one is making two or three samples.",
+      "visual": "Phone on tripod filming a product on a kitchen table.",
+      "topic": "ugc-creator",
+      "fact_check": ""
+    },
+    {
+      "id": "H28",
+      "level": "solution",
+      "pattern": "reason",
+      "spoken": "Freelancing is one of the cheapest business models to test. Here's why.",
+      "on_screen": "Cheapest model to test?",
+      "payoff": "You sell a skill you already have, so there's no stock and no ads. One honest offer to one potential client is a real test.",
+      "visual": "Laptop with a short offer message being typed.",
+      "topic": "freelancing",
+      "fact_check": ""
+    },
+    {
+      "id": "H29",
+      "level": "solution",
+      "pattern": "contrarian",
+      "spoken": "Courses teach you. They don't make you do it. That's the gap.",
+      "on_screen": "Courses teach. They don't make you DO.",
+      "payoff": "Most people finish a course and start nothing. What closes the gap is a next action with a clear 'done', every single day.",
+      "visual": "Progress bar '100% watched' next to '0 actions done'.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H30",
+      "level": "solution",
+      "pattern": "secret",
+      "spoken": "Every free webinar ends with a pitch. Here's what they skip.",
+      "on_screen": "What the free webinar skips",
+      "payoff": "They skip the boring part: the first thirty days of setup, small tests and things that don't work yet. That's the part that matters.",
+      "visual": "Webinar countdown timer; 'BUY NOW' banner slides in.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H31",
+      "level": "solution",
+      "pattern": "cost_reveal",
+      "spoken": "The real costs of a Shopify store, before your first sale.",
+      "on_screen": "Shopify: real costs before sale #1",
+      "payoff": "Plan for the monthly plan, a domain, apps and test ads. The trap is the monthly apps you forget about. Write every cost down before you start.",
+      "visual": "Receipt printing line by line.",
+      "topic": "dropshipping",
+      "fact_check": "Shopify pricing page for current plan prices if a number is added on screen."
+    },
+    {
+      "id": "H32",
+      "level": "solution",
+      "pattern": "myth",
+      "spoken": "Print on demand: no inventory. Not no work.",
+      "on_screen": "POD: no stock ≠ no work",
+      "payoff": "You still need designs people want, good mockups and a way to get seen. Skipping inventory removes risk, not effort.",
+      "visual": "T-shirt mockups appearing; 'NO WORK' label peels off.",
+      "topic": "print-on-demand",
+      "fact_check": ""
+    },
+    {
+      "id": "H33",
+      "level": "solution",
+      "pattern": "mistake",
+      "spoken": "AI digital products are everywhere. Most skip the step that sells them.",
+      "on_screen": "AI products: the step everyone skips",
+      "payoff": "They make the product first and look for buyers second. Flip it: find a question people already ask, then build the answer.",
+      "visual": "AI-generated planner pages flying out; one gets stamped 'WHO ASKED?'.",
+      "topic": "digital-products-ai",
+      "fact_check": ""
+    },
+    {
+      "id": "H34",
+      "level": "solution",
+      "pattern": "contrarian",
+      "spoken": "Most 'learn business' apps reward you for watching. That's backwards.",
+      "on_screen": "Rewarded for watching = backwards",
+      "payoff": "Points for watching make you a better watcher. Progress should come from things you actually did: a listing, an offer, a first post.",
+      "visual": "Trophy for 'videos watched' gets swapped for a checkmark 'offer sent'.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H35",
+      "level": "solution",
+      "pattern": "quiz",
+      "spoken": "Which online business fits you? Answer three questions honestly.",
+      "on_screen": "3 questions. 1 business.",
+      "payoff": "How much can you spend without stress? How many hours a week do you really have? Would you show your face on camera?",
+      "visual": "Three question cards, each with a tap animation.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H36",
+      "level": "solution",
+      "pattern": "secret",
+      "spoken": "Gurus show the result. They skip the boring first thirty days.",
+      "on_screen": "What happens in the first 30 days",
+      "payoff": "The first month is choosing, setting up, testing small and fixing. It's boring, and it's where almost everyone quits.",
+      "visual": "Highlight reel vs a calendar of small checkmarks.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H37",
+      "level": "solution",
+      "pattern": "list",
+      "spoken": "Three online businesses you can start with almost no money.",
+      "on_screen": "3 near-$0 starts",
+      "payoff": "Freelancing a skill you already have. UGC sample videos with your phone. Publishing a low-content book on Amazon KDP.",
+      "visual": "Three icons pop in; each gets a '$0-ish' tag.",
+      "topic": "freelancing,ugc-creator,amazon-kdp",
+      "fact_check": "Near-zero start costs only; no earnings claims."
+    },
+    {
+      "id": "H38",
+      "level": "solution",
+      "pattern": "contrarian",
+      "spoken": "Starting a business isn't hard. Choosing one is.",
+      "on_screen": "Starting: easy. Choosing: hard.",
+      "payoff": "Once you've chosen, the next steps are mostly known. Most people get stuck at the menu, not in the kitchen.",
+      "visual": "Huge restaurant menu; finger points at one dish.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H39",
+      "level": "solution",
+      "pattern": "framework",
+      "spoken": "A roadmap beats motivation. Here's what a real one looks like.",
+      "on_screen": "Roadmap > motivation",
+      "payoff": "A real roadmap has phases, small lessons and one action per lesson, each with a clear 'done'. You always know the next step.",
+      "visual": "Winding path with checkpoints lighting up.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H40",
+      "level": "solution",
+      "pattern": "framework",
+      "spoken": "The fifteen-minute rule that gets beginners unstuck.",
+      "on_screen": "The 15-minute rule",
+      "payoff": "Pick one action you can finish in fifteen minutes today. Not 'start a store'. 'Write ten product ideas' or 'set up a seller account'.",
+      "visual": "15-minute timer; shark taps the start button.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H41",
+      "level": "product",
+      "pattern": "explainer",
+      "spoken": "You've seen the shark. Here's what Lanzo actually does, in thirty seconds.",
+      "on_screen": "What Lanzo does (30s)",
+      "payoff": "Lanzo picks a business route with you, then gives you one small lesson and one real action at a time until you launch.",
+      "visual": "Lanzo shark (hello pose) waves, then app screens flash by.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H42",
+      "level": "product",
+      "pattern": "objection",
+      "spoken": "Is Lanzo another course? No. Here's the difference.",
+      "on_screen": "Another course? No.",
+      "payoff": "A course gives you videos. Lanzo gives you a to-do: short lessons, each ending in an action you tick off when it's done in real life.",
+      "visual": "'COURSE' label crossed out, 'TO-DO' label appears.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H43",
+      "level": "product",
+      "pattern": "value",
+      "spoken": "Here's what you get in Lanzo before you spend anything.",
+      "on_screen": "Free: what's inside",
+      "payoff": "The quiz, your route, and a fifteen-minute Quick win on every route are free, up to your first real milestone.",
+      "visual": "App screens: quiz, roadmap, Quick win checkmark.",
+      "topic": "general",
+      "fact_check": "Matches freemium plan: free up to the first milestone per route. Update if pricing changes."
+    },
+    {
+      "id": "H44",
+      "level": "product",
+      "pattern": "versus",
+      "spoken": "Lanzo versus YouTube: same information? Not quite.",
+      "on_screen": "Lanzo vs YouTube",
+      "payoff": "YouTube has the information, scattered, in random order, with ads. Lanzo puts it in order, for one route, and asks you to act after each step.",
+      "visual": "Messy video grid collapsing into one clean roadmap.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H45",
+      "level": "product",
+      "pattern": "day_one",
+      "spoken": "Day one in Lanzo: here's what actually happens.",
+      "on_screen": "Day 1 in Lanzo",
+      "payoff": "Two-minute quiz, a matched route, a short intro, then your first fifteen-minute Quick win. You end day one having done something real.",
+      "visual": "Screen recording of the first-run flow, fast-cut.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H46",
+      "level": "product",
+      "pattern": "build_in_public",
+      "spoken": "Our beta testers asked for one thing. So we built it.",
+      "on_screen": "Testers asked. We built it.",
+      "payoff": "They wanted a to-do list, not more reading. Now every lesson's action lands in your To-do tab.",
+      "visual": "To-do tab filling with tasks, checkmarks landing.",
+      "topic": "general",
+      "fact_check": "Real: friends-beta feedback 2026-11-14 asked for a to-do list; shipped in PR #121."
+    },
+    {
+      "id": "H47",
+      "level": "product",
+      "pattern": "anti_pitch",
+      "spoken": "Who Lanzo is NOT for.",
+      "on_screen": "Lanzo is NOT for you if...",
+      "payoff": "Not for you if you want get-rich-quick, or if you just want more videos to watch. It's for people ready to do one small thing a day.",
+      "visual": "Red X cards: 'get rich quick', 'just watching'. Green check: 'doing'.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H48",
+      "level": "product",
+      "pattern": "curiosity",
+      "spoken": "Lanzo has over nine hundred lessons. You only ever see the next one.",
+      "on_screen": "900+ lessons. You see 1.",
+      "payoff": "Too much choice is what kept you stuck. So the app hides the noise and shows only your next step.",
+      "visual": "Huge lesson wall blurs; one card stays sharp.",
+      "topic": "general",
+      "fact_check": "939 lessons across 9 routes as of 2026-11-21."
+    },
+    {
+      "id": "H49",
+      "level": "product",
+      "pattern": "mascot",
+      "spoken": "Why is the Lanzo mascot a shark?",
+      "on_screen": "Why a shark?",
+      "payoff": "Because Lanzo is built for doers: keep moving, one small bite at a time.",
+      "visual": "Lanzo shark swims in, takes a bite out of a giant to-do list.",
+      "topic": "general",
+      "fact_check": ""
+    },
+    {
+      "id": "H50",
+      "level": "product",
+      "pattern": "recap",
+      "spoken": "Still thinking about Lanzo? Here's the two-minute version.",
+      "on_screen": "Lanzo in 2 minutes",
+      "payoff": "Take a quiz, get one route, do one fifteen-minute action. If it's not for you, you've lost two minutes.",
+      "visual": "Stopwatch at 2:00 next to the app home screen.",
+      "topic": "general",
+      "fact_check": ""
+    }
+  ],
+  "meats": [
+    {
+      "id": "M1",
+      "type": "demonstration",
+      "name": "Screen demo: from quiz to first action",
+      "format": "Screen recording of the real app (phone, 9:16) with voiceover and big captions. Optional: hand holding the phone.",
+      "bridge": {
+        "problem": "So here's how to get unstuck in the next fifteen minutes. Watch.",
+        "solution": "So instead of another comparison video, let me show you how to choose and start.",
+        "product": "Let me just show you the app."
+      },
+      "body": "This is Lanzo. A two-minute quiz on your budget, your hours and the camera matches you to one of nine business routes. Then a roadmap of short lessons, each ending in one real action, like this fifteen-minute Quick win. Do it, tick it, done. No feed. Just the next step.",
+      "shots": [
+        "0-3s: app opens, Lanzo shark says hi",
+        "3-8s: quiz questions tapped quickly",
+        "8-12s: route result screen",
+        "12-17s: roadmap scroll",
+        "17-23s: lesson with action step, tap 'Did it'",
+        "23-26s: To-do tab with checkmark and medal pop-up"
+      ],
+      "assets": "Real screen recordings from the live app (beta account). Never fake screens or numbers.",
+      "rules": "Show only features that are live. Blur tester names."
+    },
+    {
+      "id": "M2",
+      "type": "testimonial",
+      "name": "Real beta feedback (honest testimonial)",
+      "format": "Founder or narrator voice over real WhatsApp feedback screenshots (names and photos blurred, permission asked) plus the app screens that changed because of it.",
+      "bridge": {
+        "problem": "We had the same problem in mind when we built Lanzo, so we handed it to friends first.",
+        "solution": "We didn't want another course, so we let real beginners test it before anyone else.",
+        "product": "Don't take our word for it. Here's what our first testers told us."
+      },
+      "body": "We gave the first version to friends and asked them to be brutal. They were. Home felt empty. They wanted colourful badges and, above all, a to-do list. So we rebuilt it: a Today home, a To-do tab, and medals you earn by doing, not watching. [OPTIONAL REAL QUOTE: one sentence from a tester, with written permission.] It's still in beta, and testers shape what's next.",
+      "shots": [
+        "0-4s: WhatsApp-style message bubbles (real, blurred) appear",
+        "4-10s: old home screen with 'too empty' note",
+        "10-18s: new Today home, To-do tab, medals (before/after wipe)",
+        "18-24s: optional real quote card with first name or initials only (with permission)",
+        "24-27s: 'Still in beta' tag with Lanzo shark"
+      ],
+      "assets": "Before/after screenshots in /mnt/project-files/app-beta/ (step-1, today-home, home-visual).",
+      "rules": "Only real feedback, with permission. No AI-generated people or voices presented as real testers. No results or income claims from testers. Remove the bracketed quote line if no approved quote exists."
+    },
+    {
+      "id": "M3",
+      "type": "educational",
+      "name": "Teach the 3-question method, then show Lanzo does it",
+      "format": "Talking head or faceless text-on-screen. Teaches something useful on its own, then names Lanzo as the shortcut.",
+      "bridge": {
+        "problem": "Here's what actually gets you moving. Three questions.",
+        "solution": "Here's how to choose without buying anything. Three questions.",
+        "product": "Here's the thinking behind how Lanzo picks your route."
+      },
+      "body": "One: what can you spend without stress? If it's very little, skip models that need stock first. Two: how many hours a week, honestly? Three: would you show your face? If not, cross out routes that need it. Pick one from what's left and do the smallest real action. Lanzo's quiz does exactly this, then hands you that first action.",
+      "shots": [
+        "0-6s: big '1' + wallet icon, text 'Spend without stress?'",
+        "6-11s: big '2' + clock icon, 'Real hours per week?'",
+        "11-16s: big '3' + camera icon, 'Show your face?'",
+        "16-21s: list of routes, non-fitting ones crossed out, one left",
+        "21-27s: Lanzo quiz result screen"
+      ],
+      "assets": "Route illustrations from the app (own art, no platform logos).",
+      "rules": "General guidance only; no earnings figures. The 'under a hundred' line is a rule of thumb, say it as one."
+    },
+    {
+      "id": "M4",
+      "type": "story",
+      "name": "The 'you' story: from saved videos to first action",
+      "format": "Second-person story (it's the viewer's story, not invented results). Cinematic B-roll or simple illustrations, warm voiceover.",
+      "bridge": {
+        "problem": "Let me tell you a story you might know.",
+        "solution": "Let me tell you how this usually goes.",
+        "product": "Here's the story Lanzo was built for."
+      },
+      "body": "You save a video about someone's online business. Then another. Then fifty. You know every model, but your week looks the same. Then one night, instead of saving, you answer a few questions, pick one route and do one fifteen-minute task. Small, but finally yours. That's what Lanzo is for: turning someday into a next step.",
+      "shots": [
+        "0-5s: thumb tapping 'save' again and again",
+        "5-10s: saved folder overflowing",
+        "10-13s: same week calendar repeating",
+        "13-20s: phone switches to Lanzo quiz, route picked",
+        "20-25s: tick on first task, Lanzo shark win pose",
+        "25-28s: tagline 'Stop consuming content. Start building.'"
+      ],
+      "assets": "Stock-free B-roll you film yourself (hands, phone, desk) or simple illustrations. No AI people shown as real.",
+      "rules": "Never invent a 'student who made $X'. The story ends at the first action, not at money."
+    },
+    {
+      "id": "M5",
+      "type": "faceless",
+      "name": "Faceless: Lanzo shark explains it (text + motion)",
+      "format": "Fully faceless: Lanzo shark poses, kinetic captions and app screens. Built by the local video factory (Remotion + TTS voice).",
+      "bridge": {
+        "problem": "Okay. Here's the way out.",
+        "solution": "Okay. Here's the honest shortcut.",
+        "product": "Okay. Quick tour."
+      },
+      "body": "Step one: a short quiz matches you with one of nine business routes. Step two: follow the roadmap, short lessons in order. Step three: each lesson ends with a real action. Do it, tick it, earn a medal. Stop consuming content. Start building.",
+      "shots": [
+        "0-4s: shark-01-hello, caption 'Step 1'",
+        "4-9s: quiz screen inside a phone frame",
+        "9-14s: shark-02-go pointing at roadmap",
+        "14-20s: action step + shark-03-win with confetti",
+        "20-23s: logo + tagline"
+      ],
+      "assets": "Shark poses in /mnt/project-files/brand/mascot/app/ (shark-01-hello ... shark-10-rest, transparent PNG/WebP). Brand colours: cobalt #3B5BDB, yellow #F5B82E, off-white #F6F5F1.",
+      "rules": "AI voice is fine for the shark/narrator; never present it as a real person. Disclose AI voice if the platform asks (TikTok AI-generated content label).",
+      "fact_check": "Quiz has 8 questions (src/lib/learn/quiz.ts, 2026-11-21); the script avoids a number on purpose."
+    }
+  ],
+  "ctas": [
+    {
+      "id": "C1",
+      "name": "Take the 2-minute quiz",
+      "status": "NEEDS the public quiz page (proposed, not built yet). Until then use C2.",
+      "spoken": "Your move: take the free two-minute quiz, link in bio. It rules out businesses that don't fit your money and time. Do it now, before you save another video. Just taps, no card. Next, you get your route and your first fifteen-minute action.",
+      "on_screen": "Free 2-min quiz → link in bio",
+      "parts": {
+        "what": "Take the free two-minute quiz (link in bio).",
+        "why": "It rules out businesses that don't fit your money and time.",
+        "when": "Now, before you save another video.",
+        "how_easy": "Just taps, no card needed.",
+        "next": "You get your route and your first 15-minute action."
+      },
+      "end_card": "Lanzo icon + 'Find your route in 2 minutes'"
+    },
+    {
+      "id": "C2",
+      "name": "Comment START for a beta invite",
+      "status": "READY NOW (personal invite links from admin Beta > Testers).",
+      "spoken": "Want in? Comment START for a free beta invite. Testers shape what we build, and spots this round are limited. It's one word. Then open your link and do your first Quick win today.",
+      "on_screen": "Comment START for a beta invite",
+      "parts": {
+        "what": "Comment START.",
+        "why": "Testers shape the app.",
+        "when": "This round, while spots last.",
+        "how_easy": "One word.",
+        "next": "Invite link → home screen → first Quick win today."
+      },
+      "end_card": "Shark holding phone: 'Comment START'",
+      "rules": "Reply by DM with a personal invite link. Keep 'limited' true: only say it while the round has a cap."
+    },
+    {
+      "id": "C3",
+      "name": "Follow and save: one win at a time",
+      "status": "READY NOW (no link needed; best for fresh accounts).",
+      "spoken": "Save this and follow: one fifteen-minute business step, three times a week. Small steps you do beat big plans you don't. Do today's before the next drops. Nothing to sign up for. Next video: your next step.",
+      "on_screen": "Save + follow: one 15-min win, 3x a week",
+      "parts": {
+        "what": "Save this and follow.",
+        "why": "Small done steps beat big plans.",
+        "when": "Do today's step before the next video.",
+        "how_easy": "Nothing to sign up for.",
+        "next": "The next video gives the next step."
+      },
+      "end_card": "Shark go pose: 'Next step drops soon'",
+      "rules": "Match '3 times a week' to the real posting schedule."
+    }
+  ],
+  "combo_count": 750
+}

@@ -36,6 +36,30 @@ Set `"voice": "none"` for videos meant to carry a **trending sound**: render
 without voice, then pick the sound inside TikTok when posting (TikTok only lets
 you add its licensed sounds in the app). Each scene then lasts `"seconds"`.
 
+## Videos from the script library (hook + meat + CTA)
+
+The script library (50 hooks x 5 meats x 3 CTAs = 750 videos) is copied in
+`library/library.json`. The source and the readable list live in the project
+files at `marketing/video-scripts/` (`lanzo-video-scripts.html`). Refresh the
+copy here when the library changes.
+
+Pick combinations by id and the factory builds them:
+
+```bash
+npm run combo -- H07-M5-C2 H12-M3-C3     # full videos, about 45-60 s
+npm run combo -- --short H07-M5-C2       # hook + payoff + CTA, 15-20 s
+npm run combo -- --only-specs H07-M5-C2  # write the specs to videos/combos/ only
+```
+
+- Each meat has its own visuals (`MEAT_SCENES` in `scripts/combo.mjs`): M1 app
+  tour, M2 before and after, M3 the three questions, M4 the "you" story, M5
+  Step 1-2-3. Voice-over follows the library text word for word.
+- C1 is refused until the public quiz page exists (the library marks it
+  "NEEDS"). C2 says "spots are limited": only post it while a beta round has a cap.
+- M2's "[OPTIONAL REAL QUOTE]" sentence is always dropped. Real tester quotes
+  need written permission first.
+- Fact-check notes from the library are printed while building. Read them.
+
 ## Brand rules for every video
 
 - Lanzo is a shark called Lanzo, never "your shark".
