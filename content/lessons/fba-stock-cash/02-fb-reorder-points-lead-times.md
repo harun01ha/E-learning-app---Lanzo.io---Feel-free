@@ -26,25 +26,13 @@ sources:
 Most stock-outs are not bad luck. They happen because the seller counted only production time and forgot freight, customs and Amazon check-in. The reorder point turns this into one number you can watch.
 :::
 
-## Total lead time
+## Where you left off
 
-| Step                 | Typical range (sea freight) |
-| -------------------- | --------------------------- |
-| Production           | 15 to 40 days               |
-| Freight to US or EU  | 25 to 45 days               |
-| Customs and delivery | 3 to 10 days                |
-| Amazon check-in      | 5 to 20 days                |
-| **Total**            | **50 to 115 days**          |
+You worked out a reorder point for your first product in "Restocking and inventory health" (the "Run the business" phase): **daily sales × total lead time + safety stock**. At scale two things change. You have several products, and you have real lead times from past orders instead of guesses. This lesson turns the formula into a written number and an alert for every product.
 
-Use your own real numbers from your last order.
-
-## The formula
-
-**Reorder point = daily sales × total lead time + safety stock**
-
-Safety stock covers delays and sales spikes. A simple start: 2 to 4 weeks of sales.
-
-Example: 10 units a day × 80 days + 280 units safety = **1,080 units**. When stock (at Amazon + on the way) falls to 1,080, place the order.
+::: callout tip
+Total lead time is production + inspection + freight + customs and delivery + Amazon check-in. With sea freight it is often 50 to 115 days. Use the dates from your last order, not the supplier's promise.
+:::
 
 ## Do it, step by step
 

@@ -28,6 +28,8 @@ Random discounts train buyers to wait and eat your margin. A planned calendar pu
 
 ## The year at a glance
 
+How coupons, Prime discounts and deals work, and what they cost, is in "Coupons and deals" (the "Launch" phase). Here you plan them across the year.
+
 | Month               | Event                         |
 | ------------------- | ----------------------------- |
 | January             | New year, fitness, organising |
