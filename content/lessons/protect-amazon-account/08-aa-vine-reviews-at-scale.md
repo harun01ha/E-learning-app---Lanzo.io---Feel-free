@@ -39,6 +39,8 @@ When you launch your fifth product, you'll be tempted to "speed up" reviews. Fak
 
 ## The allowed toolkit
 
+You used Request a Review, and Vine if you could, on your first launch (your route's honest reviews lesson). The difference now is repeating them on every new product:
+
 | Method                  | When                          | Note                                                                   |
 | ----------------------- | ----------------------------- | ---------------------------------------------------------------------- |
 | Vine                    | New product, under 30 reviews | Trusted reviewers get a free unit, reviews are honest, can be negative |

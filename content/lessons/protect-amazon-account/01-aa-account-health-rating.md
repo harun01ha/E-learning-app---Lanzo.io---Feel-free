@@ -33,6 +33,8 @@ Your Amazon account is your whole business. If it is deactivated, your listings 
 
 ## The score in one table
 
+You already open Account Health every week (your route's account health lesson). This lesson explains the score behind that page and what moves it.
+
 | Rating      | Colour | What it means                              |
 | ----------- | ------ | ------------------------------------------ |
 | 200 to 1000 | Green  | Healthy. Keep doing what you do            |

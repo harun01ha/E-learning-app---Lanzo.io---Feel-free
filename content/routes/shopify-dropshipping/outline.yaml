@@ -51,6 +51,7 @@ phases:
           - checking-demand-and-competition
           - scoring-your-shortlist
           - run-the-numbers-on-your-top-pick
+          - what-it-costs-to-start
       - slug: dropshipping-find-product-ground-rules
         title: Before you go on
         lessons:
