@@ -80,7 +80,7 @@ describe("content folder", () => {
     // "Import and publish" only publishes what a roadmap uses.
     const used = usedContent(outlines);
     expect(lessons.filter((l) => !used.lessons.has(l.slug))).toEqual([]);
-    expect(used.lessons.size).toBe(958);
+    expect(used.lessons.size).toBe(957);
   });
 
   it("has the expected number of lessons per route", () => {
@@ -90,7 +90,7 @@ describe("content folder", () => {
         ...shared,
         ...outlines.filter((o) => o.route?.slug === slug),
       ]).size;
-    expect(count("shopify-dropshipping")).toBe(152);
+    expect(count("shopify-dropshipping")).toBe(151);
     expect(count("print-on-demand")).toBe(148);
     expect(count("amazon-fba")).toBe(166);
     expect(count("amazon-fbm")).toBe(170);

@@ -44,7 +44,7 @@ App stores are full of apps promising more sales. Each one adds a monthly cost, 
 | Send orders to your supplier             | The supplier app you chose in the "Supplier and delivery" phase                 | Now                                                                     | See the "Supplier options compared" lesson |
 | Track sales from your ad platform        | The platform's official app (Facebook & Instagram, TikTok, or Google & YouTube) | The "Paid ads on every major platform" phase, only your chosen platform | Free to install; you pay for ads           |
 | Collect **real** reviews later           | A reviews app with a free plan, for example Judge.me                            | After your first orders                                                 | Free plan available                        |
-| Email (order follow-ups, abandoned cart) | Shopify Email                                                                   | The "Run it like a real business" phase                                 | First 10,000 emails a month free           |
+| Email (order follow-ups, abandoned cart) | Shopify Email                                                                   | The "Grow after your first test" phase                                  | First 10,000 emails a month free           |
 
 That's it. Shopify already includes checkout, order emails, basic analytics, discount codes and policy pages.
 

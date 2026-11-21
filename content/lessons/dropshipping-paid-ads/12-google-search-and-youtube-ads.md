@@ -55,7 +55,7 @@ Your vertical videos from the "Videos and organic TikTok" phase can run as YouTu
 | You want to reach people who use YouTube more than TikTok    | You haven't set up conversion tracking (see "Google: a Shopping test campaign") |
 
 ::: callout tip
-Think of YouTube ads as a **second platform**, not part of your first test. If your Meta or TikTok test finds a winning video, a Demand Gen campaign with that video is a natural next step (the "Run it like a real business" phase).
+Think of YouTube ads as a **second platform**, not part of your first test. If your Meta or TikTok test finds a winning video, a Demand Gen campaign with that video is a natural next step (the "Grow after your first test" phase).
 :::
 
 ::: callout mistake

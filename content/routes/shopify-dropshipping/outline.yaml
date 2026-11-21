@@ -151,10 +151,6 @@ phases:
           - google-merchant-center
           - google-shopping-test-campaign
           - google-search-and-youtube-ads
-      - slug: dropshipping-other-ads
-        title: Other platforms (optional)
-        lessons:
-          - pinterest-and-snapchat-ads
 
   - slug: dropshipping-launch
     title: Launch and read the numbers
@@ -181,6 +177,22 @@ phases:
           - stop-change-or-continue
 
   # Part 2: Run and scale (approved by Harun on 2026-11-14).
+  - slug: dropshipping-after-first-test
+    title: Grow after your first test
+    outcome: You know how to grow what works, or try again with what you learned.
+    accessTier: premium
+    milestone:
+      title: Next step planned
+    modules:
+      - slug: dropshipping-next-steps
+        title: Next steps
+        lessons:
+          - scaling-a-winner
+          - testing-a-second-product
+          - email-and-abandoned-cart
+          - second-platform-or-country
+          - when-to-stop-and-what-you-keep
+
   - ref: run-like-a-business
   - slug: dropshipping-daily-operations
     title: Daily operations
@@ -277,23 +289,8 @@ phases:
           - ds-stock-us-eu-warehouse
           - ds-quality-control-bulk
           - ds-own-branded-product
-  - ref: team-systems-automation
 
-  - slug: dropshipping-after-first-test
-    title: Grow after your first test
-    outcome: You know how to grow what works, or try again with what you learned.
-    accessTier: premium
-    milestone:
-      title: Next step planned
-    modules:
-      - slug: dropshipping-next-steps
-        title: Next steps
-        lessons:
-          - scaling-a-winner
-          - testing-a-second-product
-          - email-and-abandoned-cart
-          - second-platform-or-country
-          - when-to-stop-and-what-you-keep
+  - ref: team-systems-automation
 
   - slug: dropshipping-plan-the-year
     title: Plan the year and the long term
