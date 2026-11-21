@@ -23,6 +23,8 @@ With several books, total royalties hide the truth. One book may carry the catal
 
 ## The sheet
 
+Add a monthly tab to the profit sheet you built in **Profit sheet per book** (the "Numbers and money" phase), with one row per book per month:
+
 | Book | Ebook | Paperback | KU pages | Royalties | Ad spend | Profit |
 | ---- | ----- | --------- | -------- | --------- | -------- | ------ |
 

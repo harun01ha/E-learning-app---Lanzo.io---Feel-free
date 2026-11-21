@@ -23,12 +23,24 @@ Series readers buy the next book without thinking. A clear promise, matching cov
 
 ## The plan
 
+You listed follow-up books in **Plan a series from day one** (the "Find your book idea" phase). Now turn them into a real plan:
+
 | Part           | Example                                   |
 | -------------- | ----------------------------------------- |
 | Promise        | Cosy mysteries in a seaside bakery        |
 | Length         | 5 books                                   |
 | Covers         | Same style, colour changes per book       |
 | Release rhythm | Every 3 months, or 3 books close together |
+
+## Connect your books
+
+- Add a link to book two in book one's back page (the "Reviews and launch" phase) once it's live.
+- Update A+ Content with a **comparison chart** of your books.
+- Readers who follow your author page can be told by Amazon about the new book.
+
+::: callout warning
+Low-content books (journals, planners) without an ISBN **can't** be added to a series. Use your own ISBN if a series matters for that format.
+:::
 
 ## Do it, step by step
 

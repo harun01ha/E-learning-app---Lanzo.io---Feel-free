@@ -28,13 +28,7 @@ BSR is the only free number Amazon shows that hints at sales. Read correctly, it
 
 ## Where to find it
 
-Open any book's page and scroll to **Product details**. You'll see something like:
-
-> Best Sellers Rank: #16,025 in Books, #42 in Coloring Books for Grown-Ups
-
-- The first number is the rank in **all books** in that store.
-- The others are ranks inside smaller categories.
-- **Lower is better.** #1 is the bestselling book in the store right now.
+You found it in your quick win: on a book page, under **Product details**, the **Best Sellers Rank**. The first number is the rank in all books in that store, the others are ranks in smaller categories, and **lower is better**.
 
 ## How Amazon describes it
 

@@ -27,10 +27,7 @@ This is the biggest ebook decision you'll make. KDP Select gives you extra reach
 
 ## What KDP Select means
 
-- **Exclusive ebook:** for 90 days your ebook may only be sold through KDP (public library lending is allowed). The paperback can still be sold anywhere.
-- **Renews automatically** every 90 days unless you untick it.
-- **Kindle+:** subscribers (Kindle+ is the new name for Kindle Unlimited since October 2026) read your book for free and you are paid per page read, from a shared monthly fund.
-- **Promotion tools:** Kindle Countdown Deals (a time-limited discount, on Amazon.com and Amazon.co.uk) and Free Book Promotion (up to **5 free days** per 90-day period).
+You learned how it works in **Kindle+ and KDP Select explained** (the "How KDP works" phase): the ebook is exclusive to Amazon for 90 days, the term renews unless you untick it, Kindle+ readers pay you per page read, and you get free days or Countdown Deals. The paperback can be sold anywhere.
 
 ## Going wide
 

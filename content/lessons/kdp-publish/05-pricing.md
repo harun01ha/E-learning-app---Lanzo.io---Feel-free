@@ -28,46 +28,16 @@ sources:
 Price decides two things: whether a reader buys, and how much you keep. A few cents' difference can move you into a different royalty band. Do the maths once, in a sheet, before you publish.
 :::
 
-## The two formulas
+## The maths, in short
+
+You learned the formulas in **Royalties and printing costs** (the "How KDP works" phase). In short:
+
+- **Ebook (70% option, $2.99 to $12.99):** royalty = 70% × (list price − delivery cost).
+- **Paperback:** royalty = rate × list price − printing cost. On Amazon.com the rate is **50% at $9.98 or less** and **60% at $9.99 or more** (EU: €9.98 / €9.99, UK: £7.98 / £7.99).
+
+Now use them on your own book: check your page count and trim size, and work out the royalty at three prices in your sheet.
 
 **See this screen:** [KDP Help: Print Book Pricing Page](https://kdp.amazon.com/en_US/help/topic/G8BKPU9AGVZSF9QF)
-**Ebook (70% option):** royalty = 70% × (list price − delivery cost)
-Delivery cost depends on file size. For a text-only book it is usually a few cents.
-
-**Paperback:** royalty = royalty rate × list price − printing cost
-On Amazon.com the rate is **50% at $9.98 or less** and **60% at $9.99 or more** (EU: €9.98 / €9.99, UK: £7.98 / £7.99).
-
-## Worked examples
-
-_All examples are illustrations using KDP's published rates as of November 2026. Check KDP's royalty calculator for your own book._
-
-**Ebook, The Calm Budget (small file, about $0.06 delivery):**
-
-| List price | Rate | Royalty per sale   |
-| ---------- | ---- | ------------------ |
-| $0.99      | 35%  | about $0.35        |
-| $2.99      | 70%  | 0.7 × 2.93 ≈ $2.05 |
-| $4.99      | 70%  | 0.7 × 4.93 ≈ $3.45 |
-
-The 70% band runs from **$2.99 to $12.99** on Amazon.com.
-
-**Paperback, 200 pages, black ink, 6 × 9 in (regular trim):**
-Printing cost = $1 + 200 × $0.012 = **$3.40**
-
-| List price | Rate | Royalty                 |
-| ---------- | ---- | ----------------------- |
-| $9.98      | 50%  | 4.99 − 3.40 = **$1.59** |
-| $12.99     | 60%  | 7.79 − 3.40 = **$4.39** |
-
-**Activity book, 100 pages, black ink, 8.5 × 11 in (large trim):**
-Printing cost = **$2.84** (flat for 24–110 pages)
-
-| List price | Rate | Royalty                 |
-| ---------- | ---- | ----------------------- |
-| $7.99      | 50%  | 4.00 − 2.84 = **$1.16** |
-| $9.99      | 60%  | 5.99 − 2.84 = **$3.15** |
-
-Look at the jump at $9.99: one cent more for the reader nearly triples the royalty in this example.
 
 ## How to choose (our guideline)
 

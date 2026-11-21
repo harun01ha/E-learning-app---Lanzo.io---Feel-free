@@ -36,6 +36,17 @@ Kindle Unlimited can be a big share of income, but only with exclusivity. Wide s
 
 If KU is a large part of income, leaving is risky. If it's small, wide may grow more.
 
+## Switching safely from KDP Select
+
+1. In KDP, **untick automatic renewal** for the ebook.
+2. Wait until the current 90-day term **ends**.
+3. Only then publish the ebook in other stores.
+4. Remove any "read free on Kindle+" wording from your marketing.
+
+::: callout warning
+Publishing the ebook in another store while it's still enrolled in KDP Select breaks the exclusivity rule. Also remember: links to other ebook stores aren't allowed inside your Kindle ebook.
+:::
+
 ## Do it, step by step
 
 ::: step 1. Fill the table for each series
