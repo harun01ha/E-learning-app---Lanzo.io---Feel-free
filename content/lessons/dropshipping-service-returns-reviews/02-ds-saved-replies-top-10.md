@@ -25,6 +25,8 @@ Around ten questions make up most messages in a dropshipping store. Answering ea
 
 ## The usual top 10
 
+Start from the reply templates you saved in **Customer service** (the "Launch and read the numbers" phase): move them into your help desk, then complete the list.
+
 1. Where is my order?
 2. My tracking has not changed
 3. Can I change my address?

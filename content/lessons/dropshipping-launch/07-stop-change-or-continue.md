@@ -34,11 +34,11 @@ Decide when **one** of these is true:
 
 Use your real cost per purchase (CPP) from Shopify orders (see "Reading the numbers"), your break-even (BE) and target.
 
-| Your result                                                     | Decision     | Next step                                                                                                                                      |
-| --------------------------------------------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| CPP at or below **target**, with several sales                  | **Continue** | Keep the winning ads running. Read the "Run it like a real business" phase, the "Scaling a winner carefully" lesson, before raising the budget |
-| CPP between target and **BE**, or one clearly fixable weak step | **Change**   | Fix the **one** weakest step (see "Reading the numbers") and run a second, smaller test with new budget and the same stop rules                |
-| CPP above BE with no fixable weak step, or no sales             | **Stop**     | Stop this product. Go back to the "Find a product" phase and test your next product from the scoring table                                     |
+| Your result                                                     | Decision     | Next step                                                                                                                          |
+| --------------------------------------------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| CPP at or below **target**, with several sales                  | **Continue** | Keep the winning ads running. Read "Scaling a winner carefully" (the "Grow after your first test" phase) before raising the budget |
+| CPP between target and **BE**, or one clearly fixable weak step | **Change**   | Fix the **one** weakest step (see "Reading the numbers") and run a second, smaller test with new budget and the same stop rules    |
+| CPP above BE with no fixable weak step, or no sales             | **Stop**     | Stop this product. Go back to the "Find a product" phase and test your next product from the scoring table                         |
 
 ### What "change" means
 
@@ -60,7 +60,7 @@ Most first tests don't find a winner. That's expected, and this course says so f
 Your next test starts at the "Find a product" phase and skips everything else. It's faster and cheaper than the first.
 
 ::: callout warning
-Don't "save" a failing test by raising the budget. If a product loses money at $30 a day, it usually loses more at $100 a day. Spend more only on what already works (the "Run it like a real business" phase).
+Don't "save" a failing test by raising the budget. If a product loses money at $30 a day, it usually loses more at $100 a day. Spend more only on what already works (see "Scaling a winner carefully").
 :::
 
 ::: callout mistake

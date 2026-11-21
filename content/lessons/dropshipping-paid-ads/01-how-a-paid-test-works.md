@@ -98,7 +98,7 @@ Don't pick the platform with "the cheapest clicks". Cheap clicks from people who
 
 ## You'll still learn all three
 
-The next lessons teach Meta, TikTok and Google in full, and Pinterest and Snapchat in short. Read all of them: understanding the others helps you later (the "Run it like a real business" phase). But **set up and run only your chosen platform** for this first test.
+The next lessons teach Meta, TikTok and Google in full. Read all of them: understanding the others helps you later (Pinterest, Snapchat and the rest come in the "Marketing that sells" phase). But **set up and run only your chosen platform** for this first test.
 
 ## If something goes wrong
 

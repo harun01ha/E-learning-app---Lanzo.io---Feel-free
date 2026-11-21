@@ -50,6 +50,8 @@ When a seller keeps paying for an ad week after week, it is a sign (not proof) t
 
 ::: step 1. Open the library and set it up
 
+Same set-up as in your quick win:
+
 1. Go to [facebook.com/ads/library](https://www.facebook.com/ads/library/). You don't need to log in.
 2. Click the **country** box and choose the country you plan to sell in (the US or one EU country).
 3. Click **Ad category** and choose **All ads**.
