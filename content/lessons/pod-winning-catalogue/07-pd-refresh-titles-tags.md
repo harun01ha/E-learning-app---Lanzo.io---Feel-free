@@ -34,10 +34,12 @@ Many good designs fail because buyers never see them. A listing with weak titles
 
 ## Update in this order
 
-1. **Title:** clear, readable, main search phrase near the start. No keyword stuffing.
-2. **Tags:** use all available tags with different multi-word phrases.
-3. **First photo:** clear product, readable design, no clutter.
-4. **Attributes:** colour, occasion, recipient, so Etsy can match more searches.
+The rules are the ones from "Titles and tags that get found" in the "Open your Etsy shop" phase: main phrase first, all 13 tags, phrases of two or three words, written for people. What's new is fixing listings that already exist, in this order:
+
+1. **Title**
+2. **Tags**
+3. **First photo:** clear product, readable design, no clutter
+4. **Attributes:** colour, occasion, recipient, so Etsy can match more searches
 
 ## Measure
 

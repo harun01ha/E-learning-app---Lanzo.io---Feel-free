@@ -28,6 +28,8 @@ Your hours limit how many designs you make. A good freelance designer can double
 
 ## The brief
 
+You wrote your first brief in "Hiring a designer without trouble" (the "Make designs that sell" phase). At scale, turn it into a template you reuse for every design:
+
 | Section            | Example                                                                 |
 | ------------------ | ----------------------------------------------------------------------- |
 | Concept            | "Okayest cyclist, retro badge style"                                    |

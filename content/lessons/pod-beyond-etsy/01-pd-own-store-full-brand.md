@@ -26,6 +26,16 @@ sources:
 Etsy brings buyers but owns the relationship. Your own store lets you build a real brand, collect emails with consent, and keep more of each sale. It also means you must bring every visitor yourself. Build it when you have proven designs and a traffic plan.
 :::
 
+## Etsy and your own store compared
+
+|                 | Etsy                                   | Your own Shopify store                       |
+| --------------- | -------------------------------------- | -------------------------------------------- |
+| Visitors        | Etsy search brings buyers              | You bring every visitor (ads, social, email) |
+| Monthly cost    | No monthly plan needed                 | Shopify plan from $29 a month (yearly, US)   |
+| Fees per sale   | Etsy's transaction and processing fees | Card processing fees; no Etsy fees           |
+| Your brand      | Your shop inside Etsy                  | Your own name, domain and design             |
+| Customer emails | Not yours to market to                 | Yours, with consent                          |
+
 ## When it makes sense
 
 - You have winners on Etsy with steady sales.
@@ -45,6 +55,14 @@ Etsy brings buyers but owns the relationship. Your own store lets you build a re
 ## Run both
 
 Keep Etsy as a source of buyers. Use the store for brand fans, bundles and email. Keep prices similar, so buyers don't feel tricked.
+
+## Paid ads for the store
+
+On Etsy, Etsy brings the buyers. On your own store, you pay for most of them. Before any ad, work out your break-even cost per sale with the "Your break-even cost per purchase" lesson in "The money in plain numbers" phase, using your print company's cost. Then follow the paid ads lessons in the "Marketing that sells: organic, UGC and paid ads" phase, on one platform first.
+
+::: callout tip
+Raise your order value with bundles (two mugs), a matching product or free shipping over a threshold. A bigger order gives you more room to pay for each sale.
+:::
 
 ## Do it, step by step
 

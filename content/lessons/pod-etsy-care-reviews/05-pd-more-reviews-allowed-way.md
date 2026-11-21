@@ -34,10 +34,7 @@ Etsy already asks buyers for reviews. Most never leave one unless the experience
 
 ## Not allowed
 
-- Discounts, freebies or giveaways in exchange for reviews
-- Asking only happy buyers
-- Asking friends or family to buy and review
-- Asking buyers to change a review in exchange for a refund
+The rules from "Getting reviews the honest way" (the "Get your first visitors" phase) still apply: no rewards for reviews, no asking only happy buyers, no friends or family, and never a refund in exchange for changing a review.
 
 ## Do it, step by step
 

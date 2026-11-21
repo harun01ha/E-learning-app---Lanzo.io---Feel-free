@@ -275,26 +275,6 @@ phases:
           - pd-retiring-listings
   - ref: team-systems-automation
 
-  - slug: pod-grow
-    title: Grow
-    outcome: You've chosen your next growth step, from more designs to your own store, another marketplace or an email list.
-    accessTier: premium
-    milestone:
-      title: Growth step planned
-      description: Your next growth step is chosen and planned with your own numbers.
-    modules:
-      - slug: pod-grow-etsy
-        title: Grow what works
-        lessons:
-          - pod-more-designs-that-work
-      - slug: pod-grow-beyond
-        title: Beyond Etsy
-        lessons:
-          - pod-own-shopify-store
-          - pod-paid-ads-own-store
-          - pod-other-marketplaces
-          - pod-email-list-returning-customers
-
   - slug: pod-beyond-etsy
     title: Beyond Etsy
     outcome: You know the bigger next moves, from your own brand store and other marketplaces to bulk orders, printing yourself or selling the shop.

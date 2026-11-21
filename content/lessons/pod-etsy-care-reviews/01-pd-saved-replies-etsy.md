@@ -1,8 +1,8 @@
 ---
 slug: pd-saved-replies-etsy
 title: Saved replies for Etsy messages
-summary: Write saved replies for the questions Etsy buyers ask most, and set up Etsy's automatic messages.
-outcome: You have eight saved replies in Etsy and your automatic messages set up.
+summary: "Add saved replies for the questions that come with more orders, and set up Etsy's automatic messages."
+outcome: You have nine saved replies in Etsy and your automatic messages set up.
 estMinutes: 35
 difficulty: easy
 estCostText: Free
@@ -21,24 +21,18 @@ sources:
 Most Etsy messages are the same eight questions. Saved replies let you answer in seconds, keep your reply time fast for Star Seller, and make sure every buyer gets the same correct information.
 :::
 
-## The usual eight
+## Start from your five
+
+In "Answering customer messages" (the "Orders, customers and decisions" phase) you saved five replies: where's my order, which size, change of address, damaged or misprinted, and custom versions. Keep them. With more orders, four more questions come up again and again:
 
 1. Will it arrive by {date}?
 2. Can I change the personalisation?
-3. Where is my order?
-4. What size should I choose?
-5. The print or colour is not what I expected
-6. The item arrived damaged or wrong
-7. Can I return it?
-8. Do you do custom or bulk orders?
+3. The print or colour is not what I expected
+4. Can I return it?
 
-## Example: size question
+## Example: colour not as expected
 
-> Hi {name}, thanks for asking! Our shirts are a unisex fit. If you're between sizes, most people choose the larger one. The size chart is in the photos: measure a shirt you love lying flat and compare the width. Happy to help if you send me those numbers!
-
-## Example: damaged item
-
-> Hi {name}, I'm so sorry it arrived like this. Could you send one photo? I'll send a free replacement straight away, no need to return it.
+> Hi {name}, thanks for telling me. Screens show colours a little differently, but I want you to be happy with it. Could you send me a photo in daylight? If it's a print fault, I'll send a free replacement straight away.
 
 ## Automatic messages
 
@@ -46,20 +40,20 @@ Set up Etsy's automatic messages for order confirmation and shipping, with your 
 
 ## Do it, step by step
 
-::: step 1. Write the eight replies
+::: step 1. Write the four new replies
 
-1. Write a reply for each of the usual eight questions, using the two examples as a model.
+1. Write a reply for each of the four new questions, using your five saved replies and the colour example as a model.
 2. Each: greeting with name, answer in 2-3 lines, next step, your name.
 
-**You know it worked when** eight replies are written.
+**You know it worked when** four new replies are written.
 :::
 
 ::: step 2. Save them in Etsy messages
 
 1. Open **Messages**, start a reply, click the saved replies icon, then **Manage** and **Add**.
-2. Name them clearly: '01 Arrive by date', '02 Change personalisation'...
+2. Name them clearly: '06 Arrive by date', '07 Change personalisation'...
 
-**You know it worked when** eight saved replies show in the list.
+**You know it worked when** nine saved replies show in the list.
 :::
 
 ::: step 3. Set up automatic messages
