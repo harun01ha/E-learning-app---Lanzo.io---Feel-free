@@ -1,0 +1,30 @@
+{
+  "id": "app-showcase",
+  "voice": "none",
+  "captions": false,
+  "scenes": [
+    {
+      "kind": "screen",
+      "text": "*Pick*",
+      "image": "app/quiz-result.png",
+      "seconds": 3
+    },
+    {
+      "kind": "screen",
+      "text": "*Follow*",
+      "image": "app/path.png",
+      "seconds": 3
+    },
+    {
+      "kind": "screen",
+      "text": "*Earn*",
+      "image": "app/medals.png",
+      "seconds": 3
+    },
+    {
+      "kind": "cta",
+      "text": "Your first online business, step by step",
+      "seconds": 3
+    }
+  ]
+}

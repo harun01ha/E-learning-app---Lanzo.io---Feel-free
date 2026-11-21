@@ -1,0 +1,40 @@
+{
+  "id": "myth-need-money",
+  "voice": "af_heart",
+  "theme": "light",
+  "scenes": [
+    {
+      "kind": "hook",
+      "text": "\"You need *thousands* to start online\"",
+      "say": "You need thousands of dollars to start an online business. Right?",
+      "pose": "oops"
+    },
+    {
+      "kind": "myth",
+      "myth": "You need money for inventory",
+      "truth": "Freelancing and UGC need *$0* of stock",
+      "say": "Myth: you need money for inventory. Reality: freelancing and U G C content need zero dollars of stock."
+    },
+    {
+      "kind": "list",
+      "title": "Start with what you have",
+      "items": [
+        "A phone",
+        "A free portfolio page",
+        "*One* skill people pay for"
+      ],
+      "say": "Start with what you have. A phone. A free portfolio page. And one skill people already pay for."
+    },
+    {
+      "kind": "hook",
+      "text": "Spend money *after* the first sale, not before",
+      "say": "Spend money after your first sale. Not before.",
+      "pose": "encouraging"
+    },
+    {
+      "kind": "cta",
+      "text": "Stop consuming. *Start building.*",
+      "say": "Stop consuming content. Start building. Lanzo is free, link in bio."
+    }
+  ]
+}

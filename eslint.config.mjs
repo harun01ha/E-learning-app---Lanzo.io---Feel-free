@@ -16,6 +16,8 @@ const eslintConfig = defineConfig([
     "src/app/(payload)/**",
     "src/payload-types.ts",
     "src/migrations/**",
+    // Separate tool with its own package.json and dependencies:
+    "tools/**",
   ]),
 ]);
 
