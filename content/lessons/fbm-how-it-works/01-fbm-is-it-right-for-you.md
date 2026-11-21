@@ -31,7 +31,7 @@ sources:
 With FBM (Fulfilled by Merchant), Amazon finds you buyers but you do everything after the click: storing stock, packing, buying labels, shipping on time, answering buyers and handling returns. It saves Amazon's warehouse fees, but it turns your home into a small warehouse. Better to know that now than after the boxes arrive.
 :::
 
-## What you'll do every week
+## Your jobs every week
 
 | Job                        | How often                                  |
 | -------------------------- | ------------------------------------------ |

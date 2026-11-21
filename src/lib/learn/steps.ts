@@ -4,7 +4,7 @@ import type { Lesson } from "@/payload-types";
  * Splits a lesson into short steps, one per screen, so nobody faces a wall
  * of text:
  *
- * 1. "Before you start": the summary, the result and why it matters.
+ * 1. "What you'll do": the summary, the result and why it matters.
  * 2. One step per "##" heading in the text, and one per instruction step.
  * 3. Tips, pictures, resources and tools stay with the step they follow.
  * 4. Each checklist and each task is a step of its own.
@@ -77,7 +77,7 @@ export function buildSteps(
   lesson: Pick<Lesson, "blocks" | "estMinutes">,
 ): StepSpec[] {
   const steps: StepSpec[] = [
-    { kind: "intro", title: "Before you start", minutes: 0 },
+    { kind: "intro", title: "What you'll do", minutes: 0 },
   ];
   let current = null as ContentStep | null;
   let untitled = 0;

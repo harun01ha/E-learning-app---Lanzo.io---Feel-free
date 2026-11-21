@@ -47,7 +47,7 @@ describe("buildSteps", () => {
       ],
     });
     expect(steps.map((s) => [s.kind, s.title])).toEqual([
-      ["intro", "Before you start"],
+      ["intro", "What you'll do"],
       ["content", "The basics"],
       ["content", "Set up"],
       ["content", "Example"],
@@ -68,7 +68,7 @@ describe("buildSteps", () => {
       ] as never,
     });
     expect(steps.map((s) => s.title)).toEqual([
-      "Before you start",
+      "What you'll do",
       "Open the site",
       "Sign up",
     ]);
