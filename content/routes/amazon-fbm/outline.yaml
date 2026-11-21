@@ -269,21 +269,19 @@ phases:
           - fm-3pl-decision-numbers
 
   - slug: fbm-grow
-    title: Grow
-    outcome: You know your next step, whether that's Prime, a 3PL, adding FBA, a second channel or a second product, and you've planned it with real numbers.
+    title: Prime, FBA and your second product
+    outcome: You've decided on Seller Fulfilled Prime, adding FBA and a second product, each with real numbers.
     accessTier: premium
     milestone:
-      title: Growth plan written
-      description: You compared your growth options with your own numbers and wrote one next step with a date.
+      title: Next step written
+      description: You compared Prime, FBA and a second product with your own numbers and wrote one next step with a date.
     modules:
       - slug: fbm-grow-shipping
-        title: Ship faster and bigger
+        title: Prime and FBA
         lessons:
           - fbm-seller-fulfilled-prime
-          - fbm-moving-to-3pl
           - fbm-hybrid-with-fba
       - slug: fbm-grow-sales
-        title: More channels and products
+        title: Your second product
         lessons:
-          - fbm-other-marketplaces
           - fbm-second-product

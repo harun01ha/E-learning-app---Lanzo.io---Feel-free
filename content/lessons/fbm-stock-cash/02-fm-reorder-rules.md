@@ -23,6 +23,8 @@ FBM sellers have one advantage over FBA: no Amazon check-in delay. Your stock is
 
 ## Two numbers per product
 
+You met the reorder point in "Reordering when the stock is in your home" (the "Run the business month by month" phase). Now you add an order quantity and write both for every product:
+
 **Reorder point = daily sales × lead time (days) + safety stock**
 
 **Order quantity = forecast for the next order cycle**, limited by your space and cash.

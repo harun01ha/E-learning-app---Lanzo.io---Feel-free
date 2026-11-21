@@ -46,7 +46,7 @@ A small coupon badge in search gives buyers a reason to try a new product. But s
 | Lightning Deals, Best Deals   | Rarely at launch: need sales history, good ratings and Amazon's approval |
 | Promo codes and "buy 2, save" | Yes, set in Promotions                                                   |
 
-Coupons need the Professional plan and a seller rating of at least 3.5 stars. Seller Central tells you if a product isn't eligible when you create one. With Seller Fulfilled Prime (the "Run it like a real business" phase), the Prime options open up.
+Coupons need the Professional plan and a seller rating of at least 3.5 stars. Seller Central tells you if a product isn't eligible when you create one. With Seller Fulfilled Prime (the "Prime, FBA and your second product" phase), the Prime options open up.
 
 ## What a 10% coupon costs per sale (example)
 

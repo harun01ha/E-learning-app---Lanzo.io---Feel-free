@@ -28,6 +28,8 @@ Promotions sell more, but in FBM you pack every extra order yourself. A calendar
 
 ## Plan each promotion
 
+How coupons and deals work is in "Coupons and deals for FBM listings" (the "Launch your product" phase). Here you plan them across the year:
+
 | Event          | Month       | Tool           | Profit/unit | Extra orders/day you can pack |
 | -------------- | ----------- | -------------- | ----------- | ----------------------------- |
 | Prime Day      | July        | Coupon         |             |                               |

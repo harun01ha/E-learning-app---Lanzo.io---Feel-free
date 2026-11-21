@@ -40,6 +40,18 @@ Amazon is the biggest, but not the only place people shop. eBay and Walmart brin
 
 Run your profit sheet for each channel: price, fee, shipping, packaging, returns. A channel with lower fees but more returns may earn less.
 
+## Keep your Amazon price safe
+
+Since July 2026, Amazon ranks offers partly on a competitive price, including prices elsewhere. Selling **cheaper** on another site can cost you the Featured Offer on Amazon (the "Launch your product" phase). Keep your price the same or higher elsewhere.
+
+::: callout tip
+Add one channel at a time, and only once your Amazon routine runs smoothly. A second channel doubles your messages, returns and rules.
+:::
+
+::: callout mistake
+Don't list all your stock on two channels with no sync. One oversold order means a cancellation, and cancellations count on both.
+:::
+
 ## Do it, step by step
 
 ::: step 1. Compare fees and rules

@@ -26,6 +26,16 @@ sources:
 At some point, packing every order yourself limits growth. A 3PL (third-party logistics warehouse) does it for a fee. It can be cheaper than you think once you count your own time, or more expensive than you hoped. Do the numbers.
 :::
 
+## Signs it's time (our guidelines)
+
+- You regularly ship more than about **20 to 30 orders a day**, or packing takes over 2 hours daily.
+- Your stock doesn't fit at home, or a reorder won't.
+- You can't take a holiday without setting listings inactive.
+- You want Seller Fulfilled Prime and need warehouses in more than one region.
+- Your hours are better spent on a second product.
+
+If none of these is true, home is probably still the better choice.
+
 ## Cost per order
 
 | Cost                                         | Do it yourself | 3PL |
@@ -41,11 +51,27 @@ At some point, packing every order yourself limits growth. A 3PL (third-party lo
 
 Value your own time honestly. If you could earn $25 an hour on growth work, packing costs you $25 an hour.
 
-## Other questions
+## Questions to ask each 3PL
 
-- Can the 3PL connect to all your channels?
-- How fast do they ship? Do they meet Amazon's delivery promises?
-- What happens in peak weeks?
+1. Can you connect to **Amazon Seller Central** and pull orders automatically?
+2. What's your **cutoff time** for same-day shipping? Do you ship on weekends?
+3. Which carriers do you use, and can labels be bought through Amazon's **Buy Shipping** for claims protection?
+4. What's your error rate (wrong item, wrong address), and what happens when you make one?
+5. Do you have warehouses in more than one region?
+6. What's the minimum monthly charge, and how long is the contract?
+7. How do returns work?
+
+## Moving without missing orders
+
+1. Pick a quiet week, not November.
+2. Send most of your stock to the 3PL, keep a little at home.
+3. Raise your handling time by a day for the switch week.
+4. Test with a few orders, then hand over everything.
+5. Check your shipping numbers daily for the first two weeks.
+
+::: callout mistake
+Don't sign a long contract with high minimums for your first 3PL. Start month to month, even if the per-order price is a bit higher.
+:::
 
 ## Do it, step by step
 

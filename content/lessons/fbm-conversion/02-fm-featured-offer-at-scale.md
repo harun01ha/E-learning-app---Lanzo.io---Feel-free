@@ -28,6 +28,8 @@ Most Amazon buyers click "Add to cart" without looking at other offers. If you'r
 
 ## What helps you win
 
+What decides the Featured Offer is in "Keeping the Featured Offer on your own listing" (the "Launch your product" phase). In short:
+
 | Factor         | What to do                                          |
 | -------------- | --------------------------------------------------- |
 | Total price    | Price plus shipping, competitive with other offers  |

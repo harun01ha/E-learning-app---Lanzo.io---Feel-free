@@ -68,7 +68,7 @@ Add a tab "Monthly", one column per month:
 | Margin                                               | 15%         |
 | TACoS                                                | 15%         |
 
-The same month with FBA, in the FBA route's example, made about $780 before your time, against $607 here. That gap is why the "Run it like a real business" phase looks at moving a light product to FBA once it sells.
+The same month with FBA, in the FBA route's example, made about $780 before your time, against $607 here. That gap is why the "Prime, FBA and your second product" phase looks at moving a light product to FBA once it sells.
 
 ## Five questions each month
 

@@ -28,6 +28,8 @@ Peak weeks can bring three to five times your normal orders. When you pack every
 
 ## The peak plan
 
+Your first holiday plan came from "Getting through the holiday peak" (the "Run the business month by month" phase). With more products and more orders, write it as one table:
+
 | Area           | Plan                                              |
 | -------------- | ------------------------------------------------- |
 | Dates          | Black Friday to Christmas cut-off                 |
