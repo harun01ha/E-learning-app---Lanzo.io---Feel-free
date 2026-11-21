@@ -31,11 +31,20 @@ sources:
 If you don't own your scripts, edits and thumbnails, a freelancer could later claim them. And paying people in many countries needs a clean, recorded system.
 :::
 
-## Own the work
+## Own the work: the agreement (general information)
 
-- Have every team member sign a short agreement: the work they make for your channel belongs to you once paid, and they can't reuse it elsewhere.
-- Ask them to confirm everything they use (music, images, fonts) is licensed.
-- Keep signed copies in one folder.
+Through the platform or in a simple written agreement:
+
+- What they deliver, format and deadline
+- Price, payment timing, revision rounds
+- **Rights:** all work made for your channel belongs to you (transfer of copyright, or a broad licence)
+- **Confidentiality:** scripts and unreleased videos stay private
+- **Rules:** only licensed or your own assets, no AI clones of real people, follow your AI and disclosure rules
+- How either side can end it
+
+Long-term, full-time arrangements may count as **employment** in some countries. If someone works only for you, many hours a week, ask an accountant or lawyer.
+
+Keep signed copies in one folder.
 
 ## Pay safely
 
@@ -44,9 +53,24 @@ If you don't own your scripts, edits and thumbnails, a freelancer could later cl
 - Keep a record of every payment for your accountant.
 - US businesses usually collect a W-9 from US freelancers and a W-8BEN from foreign ones. EU businesses follow their own country's rules. Ask an accountant.
 
-## Access
+## Give access safely
 
-Give team members their own access in YouTube Studio with the lowest role they need. Never share your password.
+- **Never share your Google password** or sign-in codes.
+- Use **YouTube Studio > Settings > Permissions** to invite people with a role:
+  - **Editor (Limited):** can upload and edit, can't see revenue or manage permissions. Good for editors who upload.
+  - **Subtitle editor:** only captions.
+  - **Viewer (Limited):** sees data, can't change anything.
+- Keep **Owner** and **Manager** for yourself.
+- Share files through a shared folder, not by giving access to your accounts.
+- Remove access as soon as someone stops working with you.
+
+::: callout warning
+Anyone asking for your login "to upload faster" or "to set up monetization" is a red flag. Real helpers work with permission roles.
+:::
+
+::: callout mistake
+Hiring the cheapest applicant with no test task. You'll spend more time fixing their work than doing it yourself.
+:::
 
 ## Do it, step by step
 

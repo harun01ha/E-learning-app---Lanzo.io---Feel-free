@@ -28,10 +28,7 @@ Faceless channels use lots of footage, music and images. One unlicensed clip can
 
 ## Claim vs strike
 
-| Type             | Effect                                        |
-| ---------------- | --------------------------------------------- |
-| Content ID claim | Revenue may go to the owner, or video blocked |
-| Copyright strike | Takedown; 3 strikes can end the channel       |
+The difference is in "Claims, strikes and appeals: what they mean and what to do" (the "Faceless content rules" phase). In short: a Content ID claim costs you money on one video, while a copyright strike takes the video down, and three strikes can end the channel. With more videos and helpers, prevention matters more than reaction.
 
 ## Prevention
 

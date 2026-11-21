@@ -316,33 +316,14 @@ phases:
       - slug: yx-team
         title: Your team
         lessons:
+          - yt-what-to-outsource-first
           - yx-hiring-scriptwriters
           - yx-hiring-editors
           - yx-hiring-thumbnail-designers
           - yx-voice-talent
           - yx-project-management
           - yx-paying-team-rights
-
-  - slug: yt-grow
-    title: Grow and outsource
-    outcome: You can document your process, decide what to outsource, hire and manage helpers safely, keep your channel original, and make a clear decision about its future.
-    accessTier: premium
-    milestone:
-      title: Next six months decided
-      description: You have SOPs, a quality review checklist, an outsourcing decision, a second-channel decision and a written keep, change, pause or stop plan.
-    modules:
-      - slug: yt-grow-team
-        title: Process and team
-        lessons:
-          - yt-sops
-          - yt-what-to-outsource-first
-          - yt-hiring-freelancers
           - yt-quality-control
-      - slug: yt-grow-decide
-        title: What next
-        lessons:
-          - yt-second-channel
-          - yt-keep-change-stop
 
   - slug: yt-portfolio
     title: Your channel as an asset
@@ -350,7 +331,7 @@ phases:
     accessTier: premium
     milestone:
       title: Channel future planned
-      description: You have estimated your channel's value, set up a business folder and scheduled a yearly review.
+      description: You have estimated your channel's value, set up a business folder, scheduled a yearly review and written a keep, change or stop plan for the next six months.
     modules:
       - slug: yx-portfolio
         title: Channels as assets
@@ -360,3 +341,4 @@ phases:
           - yx-buying-selling-channels
           - yx-channel-valuation
           - yx-channel-business-asset
+          - yt-keep-change-stop
