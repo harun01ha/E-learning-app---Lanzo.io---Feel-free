@@ -344,7 +344,7 @@ phases:
           - dx-testimonials-honestly
           - dx-upsells-downsells
           - dx-price-tests
-          - dx-own-affiliate-program
+          - affiliates-both-ways
   - slug: dp-grow-audience
     title: Grow your audience
     outcome: A weekly content engine, collaborations, SEO and creator partnerships grow your audience steadily.
@@ -360,6 +360,7 @@ phases:
           - dx-collaborations-podcasts
           - dx-seo-at-scale
           - dx-creator-partnerships
+          - small-paid-ads-test
   - slug: dp-bigger-products
     title: Bigger products
     outcome: You've planned higher-value products, from a flagship course to memberships and business licences, on a clear product ladder.
@@ -371,6 +372,7 @@ phases:
       - slug: dx-big-courses
         title: Courses and memberships
         lessons:
+          - your-product-ladder
           - dx-flagship-course
           - dx-cohort-courses
           - dx-memberships-communities
@@ -380,7 +382,6 @@ phases:
         lessons:
           - dx-team-business-licences
           - dx-selling-to-companies
-          - dx-product-ladder-updated
   - slug: dp-customer-success
     title: Customer success
     outcome: Buyers start fast, get results and stay subscribed, and their feedback shapes what you build next.
@@ -400,11 +401,11 @@ phases:
   - ref: team-systems-automation
   - slug: dp-scale-ai
     title: Scale with AI and helpers
-    outcome: AI and contract designers help you do more, with honest labelling and quality checks on everything.
+    outcome: AI and contract designers help you do more, with honest labelling and quality checks on everything, and your next 90 days are planned.
     accessTier: premium
     milestone:
       title: Helpers in place
-      description: You have an AI repurposing workflow, a tested designer and a quality checklist for every release.
+      description: You have an AI repurposing workflow, a tested designer, a quality checklist for every release and a written plan for your next 90 days.
     modules:
       - slug: dx-ai
         title: AI and helpers
@@ -413,26 +414,6 @@ phases:
           - dx-ai-repurposing-pipeline
           - dx-contract-designers
           - dx-quality-checks
-
-  - slug: dp-grow
-    title: Grow and keep going
-    outcome: You planned your product ladder, bundles and updates, set up honest affiliates, decided on ads and live offers, and have a sustainable 90-day plan.
-    accessTier: premium
-    milestone:
-      title: Your next 90 days are planned
-      description: Your product ladder, update policy, affiliate rules and weekly rhythm are written, and your next 90-day goal is in your calendar.
-    modules:
-      - slug: dp-grow-products
-        title: Grow your products
-        lessons:
-          - your-product-ladder
-          - bundles-and-updates
-          - affiliates-both-ways
-      - slug: dp-grow-next
-        title: Next steps
-        lessons:
-          - small-paid-ads-test
-          - community-or-coaching-later
           - your-next-90-days
 
 tools:

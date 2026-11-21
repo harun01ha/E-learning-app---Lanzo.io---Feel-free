@@ -45,6 +45,15 @@ Our guidelines for fair terms:
 
 Good affiliates are often your happiest buyers, people in the same niche with a blog or channel, or creators of complementary products.
 
+## Terms to set
+
+| Term          | Example                                           |
+| ------------- | ------------------------------------------------- |
+| Commission    | 30 to 50% for digital products                    |
+| Cookie length | 30 days                                           |
+| Payout        | Monthly, after refund period                      |
+| Rules         | Disclose, no paid ads on your brand name, no spam |
+
 ## Way 2: you recommend tools
 
 You'll naturally mention tools like your email tool, design app or Payhip. Many have affiliate programs.
