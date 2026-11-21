@@ -37,6 +37,10 @@ Put the draft away for **a few days**. Then:
 - **Read aloud:** Word, Google Docs and most phones can read text to you. You'll hear mistakes your eyes skip.
 - **Search for your weak spots:** words you overuse, double spaces, "the the".
 
+::: tool Grammarly
+Grammar and spelling checks.
+:::
+
 ## Fact-check log
 
 Keep a simple table for every fact a reader relies on:

@@ -79,6 +79,10 @@ Don't stuff the same word again and again. Amazon only needs a word once, anywhe
 **You know it worked when** you have 50+ keywords in your sheet.
 :::
 
+::: tool Helium 10
+Paid Amazon research tool. Try Amazon's free explorer first.
+:::
+
 ::: step 2. Sort them
 
 1. Add columns: search volume, relevance (high, medium, low).

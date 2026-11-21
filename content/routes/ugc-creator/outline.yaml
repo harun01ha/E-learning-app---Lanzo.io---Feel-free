@@ -258,3 +258,24 @@ phases:
           - ur-mixing-income-sources
           - ugc-keep-change-or-stop
           - ur-next-12-months
+tools:
+  - {
+      name: "Billo",
+      url: "https://billo.app",
+      costText: "Free for creators [verify]",
+    }
+  - {
+      name: "Insense",
+      url: "https://insense.pro",
+      costText: "Free for creators [verify]",
+    }
+  - {
+      name: "Collabstr",
+      url: "https://collabstr.com",
+      costText: "Free for creators; brands pay per order [verify]",
+    }
+  - {
+      name: "Carrd",
+      url: "https://carrd.co",
+      costText: "Free plan; Pro is a small yearly fee [verify]",
+    }

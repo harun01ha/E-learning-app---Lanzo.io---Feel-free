@@ -252,3 +252,29 @@ phases:
           - fb-how-brands-are-valued
           - fb-books-ready-for-buyer
           - fb-keep-or-sell
+tools:
+  - {
+      name: "Helium 10",
+      url: "https://www.helium10.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Jungle Scout",
+      url: "https://www.junglescout.com",
+      costText: "Paid plans [verify]",
+    }
+  - {
+      name: "SellerSprite",
+      url: "https://www.sellersprite.com",
+      costText: "Free trial, then a paid plan [verify]",
+    }
+  - {
+      name: "Sellerboard",
+      url: "https://sellerboard.com",
+      costText: "Free trial, then a paid plan [verify]",
+    }
+  - {
+      name: "Alibaba",
+      url: "https://www.alibaba.com",
+      costText: "Free to search; you pay suppliers directly",
+    }

@@ -32,6 +32,34 @@ There are dozens of AI building tools and new ones every month. Jumping between 
 | Website builders with AI (Webflow, Framer, Wix, Squarespace) | High          | Medium (visual editor) | Yes                    | Limited                  |
 | AI code editors and agents (Cursor, Claude Code, Copilot)    | Medium to low | High                   | No, you choose hosting | Yes, it's your code      |
 
+::: tool Webflow
+Visual website builder.
+:::
+
+::: tool Cursor
+AI code editor.
+:::
+
+::: tool v0
+AI website and interface builder.
+:::
+
+::: tool Replit
+Build and host apps with AI help.
+:::
+
+::: tool Bolt
+Build web apps by chatting with AI.
+:::
+
+::: tool Lovable
+Build websites and apps by chatting with AI.
+:::
+
+::: tool Framer
+Website builder with AI help.
+:::
+
 Check each tool's current website, because features and plans change often.
 
 ## Our recommendation for beginners

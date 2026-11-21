@@ -41,6 +41,10 @@ In the Shopify admin open **Apps**, then the Shopify App Store, and search "prod
 **You know it worked when** the app opens inside your admin and shows a setup checklist.
 :::
 
+::: tool Judge.me
+A Shopify review app.
+:::
+
 ::: step 2. Time the request
 In the app's settings look for the request timing (often "send review request after X days"). Do not count from the order date. Use delivery date if the app can read tracking, or the order date plus your delivery window upper end plus 5 days. Example: delivery range 7 to 12 days, so set 17 days.
 

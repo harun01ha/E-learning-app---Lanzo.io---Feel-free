@@ -46,6 +46,10 @@ A $3,000 project sounds better than a $1,500 one, until you see it took four tim
 **You know it worked when** this week's time is tracked by client.
 :::
 
+::: tool Toggl Track
+Time tracking.
+:::
+
 ::: step 2. Calculate the effective hourly rate
 
 1. Effective rate = amount paid divided by hours.

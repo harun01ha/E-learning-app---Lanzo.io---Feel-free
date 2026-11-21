@@ -26,6 +26,9 @@ sources:
 CapCut is great to start, but some creators outgrow it or don't want to depend on its free-plan limits. DaVinci Resolve is a professional editor with a very capable **free** version. It's harder to learn, so it's worth knowing when the switch pays off.
 :::
 
+::: tool DaVinci Resolve
+:::
+
 ## Should you switch? (our guideline)
 
 Stay with CapCut if:

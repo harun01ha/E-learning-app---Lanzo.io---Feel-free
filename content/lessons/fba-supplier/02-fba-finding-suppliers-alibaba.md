@@ -26,6 +26,10 @@ sources:
 Alibaba lists thousands of suppliers for almost any product, and many sell the same item. A clear search method gets you from thousands to ten good candidates in an evening, without falling for the cheapest-looking listing.
 :::
 
+::: tool Alibaba
+Where you search for and shortlist suppliers.
+:::
+
 ## Set up your buyer account
 
 1. Create a free buyer account on alibaba.com with a business email if you have one.

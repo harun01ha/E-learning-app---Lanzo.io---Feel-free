@@ -342,3 +342,46 @@ phases:
           - yx-channel-valuation
           - yx-channel-business-asset
           - yt-keep-change-stop
+tools:
+  - {
+      name: "CapCut",
+      url: "https://www.capcut.com",
+      costText: "Free; Pro is paid [verify]",
+    }
+  - {
+      name: "Higgsfield",
+      url: "https://higgsfield.ai",
+      costText: "Paid credits; a few free credits to try [verify]",
+    }
+  - {
+      name: "vidIQ",
+      url: "https://vidiq.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "ElevenLabs",
+      url: "https://elevenlabs.io",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Descript",
+      url: "https://www.descript.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Epidemic Sound",
+      url: "https://www.epidemicsound.com",
+      costText: "Paid subscription [verify]",
+    }
+  - {
+      name: "Artlist",
+      url: "https://artlist.io",
+      costText: "Paid subscription [verify]",
+    }
+  - {
+      name: "DaVinci Resolve",
+      url: "https://www.blackmagicdesign.com/products/davinciresolve",
+      costText: "Free; Studio version is paid",
+    }
+  - { name: "OBS Studio", url: "https://obsproject.com", costText: "Free" }
+  - { name: "Pexels", url: "https://www.pexels.com", costText: "Free" }

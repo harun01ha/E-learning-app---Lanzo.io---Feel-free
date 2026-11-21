@@ -36,6 +36,9 @@ Your eyes on Etsy show you what exists. A keyword tool adds a rough number: how 
 
 eRank is a popular Etsy keyword tool with a **free plan** (a few keyword lookups a day, enough for this lesson). Paid plans start at a few dollars a month; you don't need one now.
 
+::: tool eRank
+:::
+
 ::: callout warning
 Keyword tools **estimate**. Etsy doesn't publish exact search numbers. Use the numbers to compare your niches with each other, not as a promise of sales.
 :::

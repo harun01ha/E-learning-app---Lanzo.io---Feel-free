@@ -41,6 +41,18 @@ Ask 3 short questions: company, what they need, budget range. You'll arrive prep
 - **A free booking tool** account such as Calendly or Cal.com.
 - **A website builder or one-page tool** (your own site, Carrd, Notion or Framer).
 
+::: tool Cal.com
+Booking page for calls.
+:::
+
+::: tool Calendly
+Booking page for calls.
+:::
+
+::: tool Framer
+Website builder with AI help.
+:::
+
 ## Do it, step by step
 
 ::: step 1. Set up the booking tool

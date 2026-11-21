@@ -28,6 +28,10 @@ Clients judge you on small things: the email you write from, how easy it is to b
 | Notes and to-dos | One place for tasks and client notes                                     | Notion, Google Docs, Trello                      |
 | Video calls      | A tool that works in the browser                                         | Google Meet, Zoom, Microsoft Teams               |
 
+::: tool Notion
+Notes, documents and simple databases.
+:::
+
 ## A simple folder system
 
 ```

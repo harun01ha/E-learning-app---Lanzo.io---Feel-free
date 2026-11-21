@@ -55,6 +55,9 @@ Have these four things next to you. With them, the sign-up takes about ten minut
 - **Your selling country** from the "Your country and its rules" phase. It decides your currency.
 - **A payment card.** Shopify asks for it when you pick a plan, even while the trial is running.
 
+::: tool Shopify
+:::
+
 ::: callout tip
 Do this lesson on a laptop if you can. The Shopify admin works on a phone, but the settings pages are much easier to find on a bigger screen.
 :::

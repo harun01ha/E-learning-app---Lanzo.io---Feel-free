@@ -26,6 +26,9 @@ sources:
 Bookshops and libraries order through distributors, not Amazon. IngramSpark puts your print book in their catalogues. It matters most for non-fiction, children's books and local authors.
 :::
 
+::: tool IngramSpark
+:::
+
 ## Key points
 
 | Point                     | Note                                  |

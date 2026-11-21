@@ -26,6 +26,12 @@ sources:
 Amazon is the biggest, but not the only place people shop. eBay and Walmart bring different buyers. As an FBM seller you can serve them from the same shelves.
 :::
 
+::: tool Walmart Marketplace
+:::
+
+::: tool eBay
+:::
+
 ## Compare
 
 | Point    | eBay                                                    | Walmart Marketplace                       |

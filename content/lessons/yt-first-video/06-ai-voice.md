@@ -38,6 +38,10 @@ Our recommendation remains your own voice where you can: it's more personal and 
 
 **ElevenLabs** is a widely used example. As of October 2026:
 
+::: tool ElevenLabs
+AI voices for narration.
+:::
+
 | Plan    | Price (monthly)      | Commercial use                              |
 | ------- | -------------------- | ------------------------------------------- |
 | Free    | $0 (limited credits) | **No commercial licence**                   |

@@ -55,6 +55,10 @@ With one channel, Amazon knows your stock. With three, each one thinks it has al
 **You know it worked when** one tool is chosen.
 :::
 
+::: tool Veeqo
+Amazon's own free shipping and stock software.
+:::
+
 ::: step 3. Connect and map
 
 1. Connect Amazon, Shopify and eBay or Walmart, then map each SKU.

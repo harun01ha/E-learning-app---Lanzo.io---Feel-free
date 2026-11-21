@@ -37,6 +37,10 @@ Sending ebook files by email confuses many readers. Delivery tools get the book 
 **You know it worked when** your plan is chosen.
 :::
 
+::: tool BookFunnel
+Delivers ebooks to readers and advance readers.
+:::
+
 ::: step 2. Upload your magnet
 
 1. Create a book, upload EPUB and PDF, add the cover.

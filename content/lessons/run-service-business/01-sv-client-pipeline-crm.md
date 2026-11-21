@@ -40,6 +40,10 @@ Each card has: name, value, **next step** and **date**.
 - **A list of every lead and client** you have talked to, old ones too.
 - **A free tool:** Google Sheets, Trello or Notion.
 
+::: tool Notion
+Notes, documents and simple databases.
+:::
+
 ## Do it, step by step
 
 ::: step 1. Create the board

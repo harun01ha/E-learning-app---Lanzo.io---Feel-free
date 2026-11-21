@@ -285,3 +285,20 @@ phases:
         title: Your second product
         lessons:
           - fbm-second-product
+tools:
+  - {
+      name: "ShipStation",
+      url: "https://www.shipstation.com",
+      costText: "Free trial, then a paid plan [verify]",
+    }
+  - { name: "Veeqo", url: "https://www.veeqo.com", costText: "Free [verify]" }
+  - {
+      name: "eBay",
+      url: "https://www.ebay.com/sl/sell",
+      costText: "Fees per listing and per sale [verify]",
+    }
+  - {
+      name: "Walmart Marketplace",
+      url: "https://marketplace.walmart.com",
+      costText: "No monthly fee; fee per sale [verify]",
+    }

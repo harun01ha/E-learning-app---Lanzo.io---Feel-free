@@ -63,6 +63,10 @@ The cover is the one place where paying for skill often pays back. But for many 
   - Whether AI was used (you need to know for the disclosure)
 - Pay through the platform's protected payment or in milestones.
 
+::: tool Fiverr
+Marketplace to hire freelancers or sell gigs.
+:::
+
 ::: callout mistake
 Accepting a cover without asking where the images came from. If the designer used an unlicensed image, **your** book gets the complaint.
 :::

@@ -25,6 +25,7 @@ import {
   totalMinutes,
 } from "@/lib/learn/route-math";
 import { buildSteps, type StepSpec } from "@/lib/learn/steps";
+import { withoutReviewTags } from "@/lib/learn/review-tags";
 import type { Lesson } from "@/payload-types";
 
 export const metadata = { title: "Lesson" };
@@ -204,7 +205,7 @@ function Intro({ lesson }: { lesson: Lesson }) {
   const meta = [
     lesson.estMinutes && `About ${lesson.estMinutes} min`,
     lesson.difficulty && difficultyText[lesson.difficulty],
-    lesson.estCostText && `Cost: ${lesson.estCostText}`,
+    lesson.estCostText && `Cost: ${withoutReviewTags(lesson.estCostText)}`,
   ].filter(Boolean);
 
   return (
