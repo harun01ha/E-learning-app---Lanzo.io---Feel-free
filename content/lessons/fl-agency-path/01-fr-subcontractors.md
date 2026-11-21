@@ -21,6 +21,12 @@ sources:
 When you're fully booked, you can raise prices, say no, or get help. Subcontracting is the first step toward an agency: other freelancers do parts of the work, you manage the client and the quality.
 :::
 
+## When it makes sense
+
+- You regularly turn down good work
+- Part of your work could be done by someone else to your standard (for example editing, testing, content)
+- Your margin can pay someone fairly and still leave profit
+
 ## What to subcontract first
 
 | Good to pass on                   | Keep yourself (at first)      |
@@ -29,9 +35,19 @@ When you're fully booked, you can raise prices, say no, or get help. Subcontract
 | Skills you don't have             | Strategy and final review     |
 | Overflow in busy weeks            | Anything you can't check well |
 
-## Be transparent
+## Subcontract safely
 
-Check your client contracts: some need approval before you subcontract. If a client asks who works on their project, tell the truth.
+1. **Start small:** one well-defined task, paid fairly.
+2. **Written agreement** with the subcontractor: scope, deadline, pay, confidentiality, and that rights in the work pass to you (so you can pass them to the client).
+3. **Check your client agreement** allows subcontracting. Some ban it or require permission.
+4. **Be honest with clients:** "I work with a small trusted team; I manage and check everything."
+5. **You check all work** before the client sees it. You're responsible.
+6. **Data rules:** subcontractors follow the same AI and data rules as you (the "Delivering great work" phase).
+7. **Pay on time,** even if the client pays late. Your reputation depends on it.
+
+::: callout warning
+Worker classification rules (who counts as a contractor vs an employee) differ by country and can be strict. If someone works only for you, on your schedule, for a long time, ask an accountant or adviser. General information, not legal advice.
+:::
 
 ## Do it, step by step
 

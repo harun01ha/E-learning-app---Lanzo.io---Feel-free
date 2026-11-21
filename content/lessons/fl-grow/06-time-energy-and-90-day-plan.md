@@ -29,6 +29,8 @@ Plus at least one full day off each week.
 
 ## Protect your energy
 
+The full set of boundaries is in "Avoiding burnout: hours, boundaries and holidays" (the "Run a service business" phase). Pick the ones you need most this quarter:
+
 - Fixed working hours and a reply-time promise
 - Notifications off outside working hours
 - Short breaks every 90 minutes

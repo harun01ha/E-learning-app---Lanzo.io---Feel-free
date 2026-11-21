@@ -309,6 +309,7 @@ phases:
         lessons:
           - fr-moving-to-bigger-clients
           - fr-value-based-pricing
+          - raising-your-freelance-prices
           - fr-productised-services
           - fr-positioning-specialist
       - slug: fr-prem-deal
@@ -319,7 +320,7 @@ phases:
           - fr-negotiating
   - slug: fl-recurring-income
     title: Recurring income
-    outcome: More of your income repeats every month through care plans, subscriptions and growing retainers.
+    outcome: More of your income repeats every month through retainers, care plans, subscriptions, repeat clients and small products.
     accessTier: premium
     milestone:
       title: Recurring offer live
@@ -328,39 +329,21 @@ phases:
       - slug: fr-rec
         title: Monthly income
         lessons:
+          - freelance-retainers
           - fr-maintenance-care-plans
           - fr-subscription-services
           - fr-moving-retainers-up
-  - ref: team-systems-automation
-
-  - slug: fl-grow
-    title: Grow your freelance business
-    outcome: You know how to add retainers, raise prices, keep past clients close, work with others, create products and plan the next 90 days without burning out.
-    accessTier: premium
-    milestone:
-      title: 90-day plan written
-      description: You have a retainer offer, a price-review rule, a past-client routine and a written 90-day growth plan.
-    modules:
-      - slug: fl-grow-income
-        title: Steadier income
-        lessons:
-          - freelance-retainers
-          - raising-your-freelance-prices
           - repeat-clients-and-referrals
-      - slug: fl-grow-scale
-        title: Grow beyond your hours
-        lessons:
-          - from-freelancer-to-small-team
           - products-from-your-service
-          - time-energy-and-90-day-plan
+  - ref: team-systems-automation
 
   - slug: fl-agency-path
     title: The agency path
-    outcome: You know how to grow beyond yourself with subcontractors, good margins, quality control and the right contracts.
+    outcome: You know how to grow beyond yourself with subcontractors, good margins, quality control and the right contracts, and you have a 90-day plan.
     accessTier: premium
     milestone:
       title: Agency path chosen
-      description: You've tested a subcontractor, calculated your margins and have a subcontractor agreement ready.
+      description: You've tested a subcontractor, calculated your margins, have a subcontractor agreement ready and wrote your 90-day plan.
     modules:
       - slug: fr-agency-team
         title: Build the team
@@ -376,3 +359,4 @@ phases:
           - fr-project-management-team
           - fr-agency-insurance-legal
           - fr-white-label-agencies
+          - time-energy-and-90-day-plan
