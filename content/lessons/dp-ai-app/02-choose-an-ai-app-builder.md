@@ -42,6 +42,14 @@ Every builder looks magic in a demo. The differences show up later: when you nee
 | **Lovable**                 | Free plan with about 5 credits a day; Pro from about $25 a month. Often paired with Supabase for the database                                                                     |
 | **Bolt, Replit and others** | Similar idea; compare on the six points above                                                                                                                                     |
 
+::: tool Base44
+Build small apps by chatting with AI.
+:::
+
+::: tool Lovable
+Build websites and apps by chatting with AI.
+:::
+
 Prices, credits and plan names change often. Open each pricing page before you choose.
 
 ## Watch the credits

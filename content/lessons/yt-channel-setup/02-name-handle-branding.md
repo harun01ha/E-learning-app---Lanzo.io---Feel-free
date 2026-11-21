@@ -50,6 +50,9 @@ Your handle is your **@name** and part of your channel link.
 
 Canva's free plan has YouTube templates and is enough to start.
 
+::: tool Canva
+:::
+
 **1. Pick two colours and two fonts.** One main colour, one accent. One bold font for titles, one simple font for text. Write them down (colour codes and font names).
 
 **2. Profile picture.** A simple logo or symbol, readable at tiny size: it shows at **98 x 98 pixels**. Avoid words except one or two letters. Use PNG or JPG.

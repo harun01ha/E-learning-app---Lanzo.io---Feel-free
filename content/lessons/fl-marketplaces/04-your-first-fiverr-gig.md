@@ -19,6 +19,10 @@ sources:
 On Fiverr, your gig is your shop window. Clients compare gigs side by side and buy without talking to you first. A clear gig with good packages does the selling for you.
 :::
 
+::: tool Fiverr
+Marketplace to hire freelancers or sell gigs.
+:::
+
 ## Gig sections
 
 | Section        | What to do                                                                        |

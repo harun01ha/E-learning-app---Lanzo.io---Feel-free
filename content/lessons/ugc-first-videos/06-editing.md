@@ -31,6 +31,10 @@ Good editing makes an average take look professional, and bad editing ruins a gr
 
 **See this screen:** [CapCut: Tutorial for beginners](https://www.capcut.com/resource/capcut-tutorial-for-beginners)
 
+::: tool CapCut
+Free video editor on phone and computer.
+:::
+
 ### 1. Pick your best takes
 
 Watch each sentence's takes and keep the best one. Delete the rest from the timeline.

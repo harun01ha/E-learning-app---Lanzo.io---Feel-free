@@ -26,6 +26,10 @@ sources:
 Editing is where your script, voice and visuals become a video. CapCut's free desktop app is the easiest serious editor for beginners. Following a fixed order makes even a 12-minute video manageable.
 :::
 
+::: tool CapCut
+Free video editor on phone and computer.
+:::
+
 ## Before you start
 
 - Install **CapCut desktop** from CapCut's official site and sign in.

@@ -41,6 +41,16 @@ The platform decides your fees, who handles tax, how your shop looks and whether
 | **Etsy**                                   | $0.20 listing, 6.5% transaction, plus payment fees (US)                      | Etsy collects tax in many places                    | Yes, big marketplace       | A second channel later; crowded with cheap downloads           |
 | **Your own site** (with Stripe or similar) | Hosting plus payment fees                                                    | **No, you handle it**                               | No                         | Later, with help on tax                                        |
 
+::: tool Payhip
+:::
+
+::: tool Gumroad
+:::
+
+::: tool Stan Store
+A link-in-bio shop for creators.
+:::
+
 All prices change; check each site before deciding.
 
 ## Why we start on Payhip

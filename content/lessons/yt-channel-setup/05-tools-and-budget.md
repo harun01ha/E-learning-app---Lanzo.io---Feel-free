@@ -50,6 +50,18 @@ Tool lists online make faceless YouTube look expensive. It doesn't need to be. S
 | Music and sound         | YouTube Audio Library                              | Paid music library                                                                                        |
 | Thumbnails and branding | **Canva** free                                     | Canva Pro                                                                                                 |
 
+::: tool ElevenLabs
+AI voices for narration.
+:::
+
+::: tool vidIQ
+YouTube research: outliers, keywords and ideas.
+:::
+
+::: tool CapCut
+Free video editor on phone and computer.
+:::
+
 Prices change often, and some differ by country. Always check the tool's own pricing page before you pay.
 
 ## Things to know before you pick

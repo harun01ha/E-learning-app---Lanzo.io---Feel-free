@@ -62,6 +62,14 @@ User-generated content (UGC) means videos made by real people, not by the brand.
 
 ## Do it, step by step
 
+::: tool Insense
+UGC and creator marketplace.
+:::
+
+::: tool Collabstr
+Creator marketplace.
+:::
+
 ::: step 1. Search for creators
 On TikTok and Instagram search "your niche + review", "your niche + unboxing" and "UGC". Open the profiles whose videos match your buyer. Paste each profile link into your sheet. Keep going until you have 10.
 

@@ -55,6 +55,14 @@ At 5 orders a day, buying labels one by one is fine. At 30, it eats your morning
 **You know it worked when** your comparison is filled.
 :::
 
+::: tool Veeqo
+Amazon's own free shipping and stock software.
+:::
+
+::: tool ShipStation
+Shipping labels and orders from all your channels.
+:::
+
 ::: step 3. Try one for a week
 
 1. Connect Amazon and ship 10-20 orders through it.

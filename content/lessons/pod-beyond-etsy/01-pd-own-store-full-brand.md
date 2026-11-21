@@ -36,6 +36,9 @@ Etsy brings buyers but owns the relationship. Your own store lets you build a re
 | Your brand      | Your shop inside Etsy                  | Your own name, domain and design             |
 | Customer emails | Not yours to market to                 | Yours, with consent                          |
 
+::: tool Shopify
+:::
+
 ## When it makes sense
 
 - You have winners on Etsy with steady sales.

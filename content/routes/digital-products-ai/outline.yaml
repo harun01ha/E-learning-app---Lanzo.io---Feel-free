@@ -422,3 +422,38 @@ tools:
       url: "https://payhip.com",
       costText: "Free plan with a 5% fee; paid plans lower the fee [verify]",
     }
+  - {
+      name: "MailerLite",
+      url: "https://www.mailerlite.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Kit",
+      url: "https://kit.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Stan Store",
+      url: "https://stan.store",
+      costText: "Free trial, then a paid plan [verify]",
+    }
+  - {
+      name: "Gumroad",
+      url: "https://gumroad.com",
+      costText: "No monthly fee; fee per sale [verify]",
+    }
+  - {
+      name: "Gamma",
+      url: "https://gamma.app",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Base44",
+      url: "https://base44.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Everbee",
+      url: "https://everbee.io",
+      costText: "Free plan; paid plans for more [verify]",
+    }

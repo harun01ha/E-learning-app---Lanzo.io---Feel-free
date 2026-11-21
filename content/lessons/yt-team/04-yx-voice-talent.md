@@ -73,6 +73,10 @@ If you use a realistic synthetic voice of a real person or realistic altered con
 **You know it worked when** one voice is chosen from the samples.
 :::
 
+::: tool Fiverr
+Marketplace to hire freelancers or sell gigs.
+:::
+
 ::: step 4. Agree the rights
 
 1. Agree in writing: use on YouTube and other platforms, for how long, and the price per finished minute or per video.

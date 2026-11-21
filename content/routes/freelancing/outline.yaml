@@ -360,3 +360,94 @@ phases:
           - fr-agency-insurance-legal
           - fr-white-label-agencies
           - time-energy-and-90-day-plan
+tools:
+  - {
+      name: "Fiverr",
+      url: "https://www.fiverr.com",
+      costText: "Free to join; you pay per job",
+    }
+  - {
+      name: "Upwork",
+      url: "https://www.upwork.com",
+      costText: "Free to join; fees per contract [verify]",
+    }
+  - {
+      name: "Framer",
+      url: "https://www.framer.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Wise",
+      url: "https://wise.com",
+      costText: "Free account; fee per transfer [verify]",
+    }
+  - {
+      name: "Make",
+      url: "https://www.make.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Zapier",
+      url: "https://zapier.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "n8n",
+      url: "https://n8n.io",
+      costText: "Free to self-host; Cloud is paid [verify]",
+    }
+  - {
+      name: "Lovable",
+      url: "https://lovable.dev",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Bolt",
+      url: "https://bolt.new",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Replit",
+      url: "https://replit.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "v0",
+      url: "https://v0.app",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Cursor",
+      url: "https://cursor.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Webflow",
+      url: "https://webflow.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Notion",
+      url: "https://www.notion.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "LinkedIn",
+      url: "https://www.linkedin.com",
+      costText: "Free; Premium is paid",
+    }
+  - {
+      name: "Toggl Track",
+      url: "https://toggl.com/track",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Calendly",
+      url: "https://calendly.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Cal.com",
+      url: "https://cal.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }

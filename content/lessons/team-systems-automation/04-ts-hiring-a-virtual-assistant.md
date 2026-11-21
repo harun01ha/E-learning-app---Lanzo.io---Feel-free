@@ -29,6 +29,14 @@ A good assistant can give you back 5 to 10 hours a week. A bad hire costs money,
 | Specialist groups and communities       | Ecommerce, YouTube or book-specific assistants who already know the tools |
 | People you know                         | Trust, but treat it as a real job anyway                                  |
 
+::: tool Upwork
+Marketplace to hire freelancers or find clients.
+:::
+
+::: tool Fiverr
+Marketplace to hire freelancers or sell gigs.
+:::
+
 ## Write a clear job post
 
 Include: the exact tasks (copy from your SOP), hours per week, time zone overlap you need, tools used, how you will pay, and a short question that proves they read it ("Start your reply with your favourite tool for X").

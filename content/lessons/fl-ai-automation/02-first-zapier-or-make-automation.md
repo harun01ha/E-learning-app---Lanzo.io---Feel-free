@@ -22,6 +22,14 @@ Your first automation teaches the pattern behind every other one: trigger, conne
 
 You'll need: a free Zapier or Make account, a free form tool (Google Forms or similar), a Google Sheet, and your work email.
 
+::: tool Zapier
+Connect apps and build automations.
+:::
+
+::: tool Make
+Connect apps and build automations.
+:::
+
 ## Step by step
 
 **See this screen:** [Zapier Help: Zap workflows quick start guide](https://help.zapier.com/hc/en-us/articles/22234847450893-Zap-workflows-quick-start-guide)

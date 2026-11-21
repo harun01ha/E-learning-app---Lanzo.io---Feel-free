@@ -48,6 +48,14 @@ You need a seller account to open it. If you don't have one yet, use option 2 no
 
 The two best-known tools are **Helium 10** and **Jungle Scout**. Prices from a March 2026 comparison:
 
+::: tool Jungle Scout
+Paid Amazon research tool.
+:::
+
+::: tool Helium 10
+Paid Amazon research tool. Try Amazon's free explorer first.
+:::
+
 | Tool         | Free option                       | Cheapest paid plan                                 |
 | ------------ | --------------------------------- | -------------------------------------------------- |
 | Helium 10    | Free plan with limited searches   | Platinum: $129 a month, or $99 a month paid yearly |
@@ -89,6 +97,10 @@ Don't buy a course or "secret list" of winning products. If a product is on a li
 :::
 
 ## Do it, step by step
+
+::: tool SellerSprite
+Amazon research data: sales estimates and keywords.
+:::
 
 ::: step 1. Choose one tool and set a reminder
 If you have a seller account open Product Opportunity Explorer. If not, choose one paid tool's free plan or one-month plan. Write the tool, price and the cancel date, and set a reminder one day before.

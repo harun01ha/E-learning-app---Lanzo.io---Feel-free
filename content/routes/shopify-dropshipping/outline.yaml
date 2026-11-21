@@ -339,3 +339,63 @@ tools:
       url: "https://www.shopify.com",
       costText: "Free trial, then a paid plan [verify]",
     }
+  - {
+      name: "AutoDS",
+      url: "https://www.autods.com",
+      costText: "Free trial, then a paid plan [verify]",
+    }
+  - {
+      name: "DSers",
+      url: "https://www.dsers.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "Zendrop",
+      url: "https://www.zendrop.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "CJdropshipping",
+      url: "https://cjdropshipping.com",
+      costText: "Free to use; you pay for products and shipping [verify]",
+    }
+  - {
+      name: "Spocket",
+      url: "https://www.spocket.co",
+      costText: "Free trial, then a paid plan [verify]",
+    }
+  - {
+      name: "AliExpress",
+      url: "https://www.aliexpress.com",
+      costText: "Free to use; you pay for the products",
+    }
+  - {
+      name: "Judge.me",
+      url: "https://judge.me",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "QuickBooks",
+      url: "https://quickbooks.intuit.com",
+      costText: "Free trial, then a paid plan [verify]",
+    }
+  - {
+      name: "Xero",
+      url: "https://www.xero.com",
+      costText: "Free trial, then a paid plan [verify]",
+    }
+  - {
+      name: "Wave",
+      url: "https://www.waveapps.com",
+      costText: "Free plan; paid add-ons [verify]",
+    }
+  - {
+      name: "1Password",
+      url: "https://1password.com",
+      costText: "Free trial, then a paid plan [verify]",
+    }
+  - {
+      name: "Bitwarden",
+      url: "https://bitwarden.com",
+      costText: "Free; Premium is a small yearly fee [verify]",
+    }

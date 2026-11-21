@@ -38,6 +38,18 @@ Platforms bring jobs without pitching, but often pay less and take a cut. Direct
 
 ## Do it, step by step
 
+::: tool Billo
+UGC marketplace.
+:::
+
+::: tool Insense
+UGC and creator marketplace.
+:::
+
+::: tool Collabstr
+Creator marketplace.
+:::
+
 ::: step 1. List three platforms
 
 1. Pick 3 UGC platforms with jobs in your niche and country.

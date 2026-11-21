@@ -404,3 +404,54 @@ phases:
           - kx-licensing-rights
           - kx-catalogue-long-term-value
           - kdp-outsource-keep-stop
+tools:
+  - {
+      name: "Book Bolt",
+      url: "https://bookbolt.io",
+      costText: "Paid plans [verify]",
+    }
+  - {
+      name: "Publisher Rocket",
+      url: "https://publisherrocket.com",
+      costText: "Paid [verify]",
+    }
+  - {
+      name: "Atticus",
+      url: "https://www.atticus.io",
+      costText: "One-time payment [verify]",
+    }
+  - {
+      name: "Vellum",
+      url: "https://vellum.pub",
+      costText: "One-time payment, Mac only [verify]",
+    }
+  - {
+      name: "Grammarly",
+      url: "https://www.grammarly.com",
+      costText: "Free plan; paid plans for more [verify]",
+    }
+  - {
+      name: "BookFunnel",
+      url: "https://bookfunnel.com",
+      costText: "Paid plans [verify]",
+    }
+  - {
+      name: "Draft2Digital",
+      url: "https://www.draft2digital.com",
+      costText: "Free; takes a share of each sale [verify]",
+    }
+  - {
+      name: "IngramSpark",
+      url: "https://www.ingramspark.com",
+      costText: "Free to set up; print costs per book [verify]",
+    }
+  - {
+      name: "ACX",
+      url: "https://www.acx.com",
+      costText: "Free to use [verify]",
+    }
+  - {
+      name: "Reedsy",
+      url: "https://reedsy.com",
+      costText: "Free to browse; you pay the professional",
+    }

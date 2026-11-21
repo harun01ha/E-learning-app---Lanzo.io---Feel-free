@@ -21,6 +21,9 @@ sources:
 Canva is free, works in a browser or on your phone, and is enough to make clean text designs. Text designs are where most beginners should start. This lesson takes you from a blank page to a downloaded file.
 :::
 
+::: tool Canva
+:::
+
 ## Before you start: Canva's rules for selling
 
 Canva's own licensing guide says Free and Pro users can sell designs on printed products like mugs, posters and bags, with conditions:

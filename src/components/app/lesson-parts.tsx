@@ -2,6 +2,7 @@ import { ExternalLink, PlayCircle, Wrench } from "lucide-react";
 
 import { Callout } from "@/components/learn/callout";
 import { affiliateUrl } from "@/lib/learn/affiliate";
+import { withoutReviewTags } from "@/lib/learn/review-tags";
 import type { LessonBlock, Part } from "@/lib/learn/steps";
 import type { Media, Resource, Tool } from "@/payload-types";
 
@@ -141,7 +142,9 @@ function Block({ block }: { block: LessonBlock }) {
               </p>
               <p className="font-semibold">{t.name}</p>
               {t.costText && (
-                <p className="text-muted-foreground text-sm">{t.costText}</p>
+                <p className="text-muted-foreground text-sm">
+                  {withoutReviewTags(t.costText)}
+                </p>
               )}
               {block.note && (
                 <p className="mt-1 text-base leading-relaxed">{block.note}</p>

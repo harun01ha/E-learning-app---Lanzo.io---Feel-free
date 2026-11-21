@@ -38,6 +38,10 @@ Placing every order by hand works for 5 orders a week, not 50. Copying addresses
 - **A payment method** for the supplier. Use a card with a limit you are comfortable with, not your main card.
 - **About 45 minutes**, and one real order to test with (you can order your own product).
 
+::: tool DSers
+Connects AliExpress to Shopify and places orders for you.
+:::
+
 ## What to automate
 
 | Task                       | What to look for in the app's settings                              |
@@ -54,6 +58,10 @@ Placing every order by hand works for 5 orders a week, not 50. Copying addresses
 Open the Shopify App Store from your admin (**Apps**, then **Shopify App Store**), search for the app your supplier works best with (DSers for AliExpress; AutoDS or Spocket for other networks), and install it. Follow its sign-in to connect your supplier account.
 
 **You know it worked when** the app opens inside your Shopify admin and shows your products.
+:::
+
+::: tool AutoDS
+Imports products and places supplier orders for your store.
 :::
 
 ::: step 2. Map every variant
