@@ -22,10 +22,7 @@ sources:
 Start with something real: find products that sellers are paying to advertise right now, and check if the numbers could work. It takes 15 minutes and costs nothing.
 :::
 
-## What you'll do
-
-1. Find three products in a free ad library.
-2. Run a quick money check on one of them.
+## Before you start
 
 You are not choosing your product today. You are learning to see products the way a seller does.
 

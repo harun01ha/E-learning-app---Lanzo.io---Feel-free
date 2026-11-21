@@ -768,7 +768,7 @@ function StepBar({
             )}
           />
         );
-        const label = `Step ${i + 1}: ${i === 0 ? "Before you start" : x.title}${
+        const label = `Step ${i + 1}: ${i === 0 ? "What you'll do" : x.title}${
           state === "done" ? " (done)" : state === "current" ? " (current)" : ""
         }`;
         return (

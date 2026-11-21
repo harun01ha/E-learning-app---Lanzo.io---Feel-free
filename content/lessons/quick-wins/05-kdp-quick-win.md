@@ -22,10 +22,6 @@ sources:
 The biggest KDP mistake is spending weeks on a book nobody searches for. Amazon shows a free clue on every book page: the Best Sellers Rank. Today you'll use it on real books, before you write a single word.
 :::
 
-## What you'll do
-
-Pick one topic, look at three books in it, and decide if that kind of book sells.
-
 ## Before you start
 
 - **A laptop or phone** with a browser (no account needed to look).

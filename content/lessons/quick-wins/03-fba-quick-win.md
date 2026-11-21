@@ -27,10 +27,6 @@ sources:
 Many new Amazon sellers find out about fees after they've paid for stock. You'll do it the other way round: before you look for a product, you'll see what Amazon really keeps from one sale, using Amazon's own free tool.
 :::
 
-## What you'll do
-
-Pick one real product on Amazon, put it in the Revenue Calculator, and read what is left after fees. You don't need a seller account.
-
 ## Before you start
 
 - **A laptop or phone** with a browser.
