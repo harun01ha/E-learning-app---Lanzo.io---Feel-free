@@ -32,6 +32,8 @@ This lesson is **general information**, not tax or legal advice. VAT and product
 
 ## The paperwork
 
+You met the VAT basics in "Selling in more Amazon marketplaces and their VAT" (the "Protect and grow your Amazon account" phase). Storing FBA stock in the EU adds more paperwork. The full list:
+
 | What                       | In plain words                                                                                                                                                 |
 | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **VAT registration**       | Needed in **each country where your stock is stored**, and you file VAT returns there                                                                          |

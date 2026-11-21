@@ -70,7 +70,7 @@ Amazon handles the boxes, but **you're still the business owner**. If a product 
 - **Prime badge.** FBA products can show fast Prime delivery, which many Amazon shoppers filter for.
 - **No packing at home.** You never touch individual orders.
 - **Amazon's customer service** handles delivery problems and returns.
-- **Multi-Channel Fulfilment.** Amazon can also ship orders from your own website using the same stock (the "Run it like a real business" phase).
+- **Multi-Channel Fulfilment.** Amazon can also ship orders from your own website using the same stock (the "Europe and selling beyond Amazon" phase).
 
 ## What it costs you
 

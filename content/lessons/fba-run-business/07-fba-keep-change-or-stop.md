@@ -39,7 +39,7 @@ These are this course's guidelines:
 
 - Reorder before your reorder point.
 - Negotiate a better price for a bigger order, but don't overstock (capacity limits, storage fees).
-- Start thinking about a second product for the same buyers (the "Run it like a real business" phase).
+- Start thinking about a second product for the same buyers (the "Product line and brand" phase).
 
 ## If you change
 

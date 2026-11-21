@@ -28,6 +28,8 @@ Amazon's warehouses are shared by millions of sellers. So Amazon decides how muc
 
 ## What decides your limit
 
+You first looked at your limit in "Restocking and inventory health" (the "Run the business" phase). With more products and bigger orders, it can become the thing that stops you growing. Three things decide it:
+
 - **Sales history:** products that sell fast earn more space.
 - **Inventory Performance:** stock sitting too long lowers your score and your space.
 - **Storage type:** standard size, oversize, apparel, footwear and dangerous goods have separate limits.

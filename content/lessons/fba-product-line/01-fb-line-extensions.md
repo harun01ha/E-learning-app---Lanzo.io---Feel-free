@@ -26,6 +26,17 @@ sources:
 A brand with one product is fragile: one new competitor or one policy problem and sales stop. A second product for the same buyer is cheaper to launch than a random new one. You already know the customer, the keywords and the supplier.
 :::
 
+## Are you ready?
+
+These are this course's guidelines. Say yes to all four before you order:
+
+1. Your first product got a **keep** decision (the "Run the business" phase) and has stayed there for at least a month.
+2. You can pay for its **next reorder** without touching the money for the new product.
+3. Your monthly review takes you under an hour and nothing is on fire (account health green, stock in place).
+4. You have the time: a new product means research, samples, a listing and a launch again.
+
+If one answer is no, fix that first. More of a product that works is often better than a new one.
+
 ## Kinds of extension
 
 | Type             | Example (bamboo cutting board)      |
@@ -40,6 +51,29 @@ A brand with one product is fragile: one new competitor or one policy problem an
 | Idea      | Demand (1-5) | Fit with brand (1-5) | Profit (1-5) | Total |
 | --------- | ------------ | -------------------- | ------------ | ----- |
 | Board oil | 4            | 5                    | 3            | 12    |
+
+## Plan the cash
+
+Some costs you won't pay twice: the trademark (if the new product fits the same class), the GS1 barcode prefix if you bought a range, and the plan fee. Most costs you will: stock, freight, duties, prep, photos and launch ads.
+
+Add a tab "Two products" to your sheet:
+
+| Line                         | Product 1 | Product 2  |
+| ---------------------------- | --------- | ---------- |
+| Next order cost              |           |            |
+| Date you pay it              |           |            |
+| Launch costs (photos, ads)   | —         |            |
+| Cash in from sales per month |           | 0 at first |
+
+Check that your cash never goes below zero in any month, with product 1's reorder paid first.
+
+::: callout tip
+Ask your current supplier first. You already trust their quality and they know your packaging. A second factory is fine when your supplier doesn't make the product well.
+:::
+
+::: callout mistake
+Don't launch the second product with the money for the first product's reorder. A stock-out on a product that sells costs you ranking that takes weeks to win back.
+:::
 
 ## Do it, step by step
 
