@@ -200,6 +200,7 @@ phases:
         lessons:
           - fb-coupons-deals-calendar
           - fb-outside-traffic-brand-referral
+          - fba-sponsored-brands-store
           - fb-tracking-your-rank
   - slug: fba-product-line
     title: Product line and brand
@@ -224,23 +225,17 @@ phases:
   - ref: team-systems-automation
 
   - slug: fba-grow
-    title: Grow
-    outcome: A written plan for your next step, based on your numbers, not on hype.
+    title: Europe and selling beyond Amazon
+    outcome: You know what it takes to sell in Europe and to ship orders from other channels with your Amazon stock, and you've decided now, later or not at all.
     accessTier: premium
     milestone:
-      title: Growth plan chosen
-      description: You picked one growth step (second product, Europe, outside traffic, brand ads or other channels), checked its cost and rules, and wrote a 90-day plan.
+      title: Next market or channel decided
+      description: You listed the EU paperwork, checked Multi-Channel Fulfillment costs for your product, and wrote a now, later or never decision for each.
     modules:
       - slug: fba-grow-range
-        title: Grow your range and markets
+        title: New markets and channels
         lessons:
-          - fba-second-product
           - fba-selling-in-europe
-      - slug: fba-grow-traffic
-        title: Grow traffic and channels
-        lessons:
-          - fba-outside-traffic
-          - fba-sponsored-brands-store
           - fba-multi-channel-fulfillment
 
   - slug: fba-keep-or-sell
