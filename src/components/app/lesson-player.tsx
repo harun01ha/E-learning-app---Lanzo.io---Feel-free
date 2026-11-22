@@ -366,7 +366,7 @@ export function LessonPlayer(p: Props) {
 
   return (
     <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pb-32 lg:max-w-2xl">
-      <header className="bg-background/95 sticky top-0 z-10 -mx-4 px-4 pt-1 pb-3 backdrop-blur lg:pt-4">
+      <header className="bg-background/95 sticky top-[env(safe-area-inset-top)] z-10 -mx-4 px-4 pt-1 pb-3 backdrop-blur lg:pt-4">
         <div className="flex items-center gap-1">
           <Link
             href={backHref}

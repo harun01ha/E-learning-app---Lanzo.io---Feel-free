@@ -49,4 +49,35 @@ describe("access", () => {
     });
     expect(accessFlags({ PREMIUM_LOCKS: "yes" }).locks).toBe(false);
   });
+
+  it("ends an Apple membership a day after its end date", () => {
+    const iso = (days: number) =>
+      new Date(now + days * 86_400_000).toISOString();
+    const member = (until: string, status = "active") =>
+      accessFor(
+        {
+          kind: "tester",
+          plan: "premium",
+          premiumUntil: until,
+          billingSource: "apple",
+          billingStatus: status,
+        },
+        on,
+        now,
+      );
+    expect(member(iso(20))).toMatchObject({
+      premium: true,
+      billing: "apple",
+      cancelled: false,
+    });
+    expect(member(iso(3), "trial").storeTrial).toBe(true);
+    expect(member(iso(5), "cancelled").cancelled).toBe(true);
+    expect(member(iso(-0.5)).premium).toBe(true);
+    expect(member(iso(-2))).toMatchObject({ premium: false, billing: null });
+  });
+
+  it("treats premium given in the admin as a gift with no end date", () => {
+    const a = accessFor({ kind: "tester", plan: "premium" }, on, now);
+    expect(a).toMatchObject({ premium: true, billing: "gift", renews: null });
+  });
 });

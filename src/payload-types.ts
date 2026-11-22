@@ -628,14 +628,18 @@ export interface Pack {
   _status?: ('draft' | 'published') | null;
 }
 /**
- * Add a friend, save, then copy their invite link and send it to them (WhatsApp is fine). Opening the link signs them in to the app.
+ * Everyone with a Lanzo account. To invite a friend: add them, save, then copy their invite link and send it (WhatsApp is fine). People who sign up in the iPhone app appear here by themselves.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "testers".
  */
 export interface Tester {
   id: number;
-  name: string;
+  /**
+   * People who sign up in the iPhone app may leave this empty.
+   */
+  name?: string | null;
+  source?: ('invite' | 'app') | null;
   /**
    * Optional. Only for your own records for now.
    */
@@ -648,6 +652,13 @@ export interface Tester {
    * Premium opens every lesson for this person. Only matters once the premium locks are switched on.
    */
   plan?: ('free' | 'premium') | null;
+  billingSource?: ('apple' | 'web' | 'gift') | null;
+  billingStatus?: ('trial' | 'active' | 'cancelled' | 'billing_issue' | 'expired') | null;
+  billingProduct?: string | null;
+  /**
+   * Apple renews it. Empty with Plan = Premium means Premium with no end date.
+   */
+  premiumUntil?: string | null;
   /**
    * Set when the person starts their 7-day trial in the app. Clear it to let them try again.
    */
@@ -1210,9 +1221,14 @@ export interface MediaSelect<T extends boolean = true> {
  */
 export interface TestersSelect<T extends boolean = true> {
   name?: T;
+  source?: T;
   email?: T;
   active?: T;
   plan?: T;
+  billingSource?: T;
+  billingStatus?: T;
+  billingProduct?: T;
+  premiumUntil?: T;
   trialStartedAt?: T;
   inviteLink?: T;
   newLink?: T;

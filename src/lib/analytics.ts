@@ -25,6 +25,12 @@ export type AnalyticsEvent =
   | "paywall_viewed"
   | "trial_started"
   | "upgrade_tapped"
+  | "plan_selected"
+  | "purchase_done"
+  | "purchase_cancelled"
+  | "purchase_failed"
+  | "restore_tapped"
+  | "paywall_closed"
   | "preorder_joined";
 
 const MAX_QUEUE = 50;

@@ -53,7 +53,7 @@ export async function getViewer(): Promise<Viewer | null> {
     return null;
   return {
     id: String(tester.id),
-    name: tester.name,
+    name: tester.name ?? null,
     email: tester.email ?? null,
     kind: "tester",
     access: accessFor(
@@ -61,6 +61,9 @@ export async function getViewer(): Promise<Viewer | null> {
         kind: "tester",
         plan: tester.plan,
         trialStartedAt: tester.trialStartedAt,
+        premiumUntil: tester.premiumUntil,
+        billingSource: tester.billingSource,
+        billingStatus: tester.billingStatus,
       },
       accessFlags(process.env),
     ),

@@ -23,16 +23,18 @@ function siteOrigin(req: PayloadRequest) {
   return `${proto}://${host}`;
 }
 
-// Friends testing the student app before public launch. Each one gets a
-// personal invite link; opening it signs them in on that phone.
+// Everyone who uses the student app: friends invited to the beta (personal
+// invite link) and people who sign up in the iPhone app. Each account has a
+// secret link token; it is what signs a phone in.
 export const Testers: CollectionConfig = {
   slug: "testers",
+  labels: { singular: "Member", plural: "Members" },
   admin: {
     group: "Beta",
     useAsTitle: "name",
-    defaultColumns: ["name", "active", "lastSignIn"],
+    defaultColumns: ["name", "source", "plan", "active", "lastSignIn"],
     description:
-      "Add a friend, save, then copy their invite link and send it to them (WhatsApp is fine). Opening the link signs them in to the app.",
+      "Everyone with a Lanzo account. To invite a friend: add them, save, then copy their invite link and send it (WhatsApp is fine). People who sign up in the iPhone app appear here by themselves.",
   },
   access: { read: isAdmin, create: isAdmin, update: isAdmin, delete: isAdmin },
   hooks: {
@@ -45,7 +47,25 @@ export const Testers: CollectionConfig = {
     ],
   },
   fields: [
-    { name: "name", type: "text", required: true },
+    {
+      name: "name",
+      type: "text",
+      admin: {
+        description:
+          "People who sign up in the iPhone app may leave this empty.",
+      },
+    },
+    {
+      name: "source",
+      label: "Joined through",
+      type: "select",
+      defaultValue: "invite",
+      options: [
+        { label: "Invite link", value: "invite" },
+        { label: "iPhone app sign-up", value: "app" },
+      ],
+      admin: { readOnly: true },
+    },
     {
       name: "email",
       type: "email",
@@ -73,6 +93,55 @@ export const Testers: CollectionConfig = {
         description:
           "Premium opens every lesson for this person. Only matters once the premium locks are switched on.",
       },
+    },
+    {
+      type: "collapsible",
+      label: "Membership",
+      admin: {
+        initCollapsed: true,
+        description:
+          "Filled in by Apple payments (through RevenueCat). You only need to change Plan to give someone Premium for free.",
+      },
+      fields: [
+        {
+          name: "billingSource",
+          label: "Paid through",
+          type: "select",
+          options: [
+            { label: "Apple (iPhone app)", value: "apple" },
+            { label: "Web", value: "web" },
+            { label: "Given by the team", value: "gift" },
+          ],
+        },
+        {
+          name: "billingStatus",
+          label: "Status",
+          type: "select",
+          options: [
+            { label: "Apple free trial", value: "trial" },
+            { label: "Active", value: "active" },
+            { label: "Cancelled (runs to the end date)", value: "cancelled" },
+            { label: "Payment problem", value: "billing_issue" },
+            { label: "Ended", value: "expired" },
+          ],
+        },
+        {
+          name: "billingProduct",
+          label: "Product",
+          type: "text",
+          admin: { readOnly: true },
+        },
+        {
+          name: "premiumUntil",
+          label: "Paid until",
+          type: "date",
+          admin: {
+            date: { pickerAppearance: "dayAndTime" },
+            description:
+              "Apple renews it. Empty with Plan = Premium means Premium with no end date.",
+          },
+        },
+      ],
     },
     {
       name: "trialStartedAt",

@@ -13,8 +13,10 @@ import {
   Move,
   Palette,
   RotateCcw,
+  Smartphone,
   Sparkles,
   Target,
+  Trash2,
   Type,
   Volume2,
 } from "lucide-react";
@@ -257,8 +259,11 @@ export function SettingsPanel({
   canSignOut,
   install,
   plan = null,
+  manageUrl = null,
 }: {
   canSignOut: boolean;
+  /** Where the member manages their subscription (Apple's page), if billed. */
+  manageUrl?: string | null;
   /** The plan's name when premium locks are on (links to the offer). */
   plan?: string | null;
   /** The "Add to home screen" card, shown just before Account. */
@@ -429,6 +434,24 @@ export function SettingsPanel({
             value="Free beta"
           />
         )}
+        {manageUrl && (
+          <a
+            href={manageUrl}
+            className={cn(
+              rowBase,
+              "focus-visible:ring-ring/50 focus-visible:ring-[3px] focus-visible:ring-inset",
+            )}
+          >
+            <RowIcon Icon={Gem} tone="bg-gray-500" />
+            <span className="min-w-0 flex-1 font-medium">
+              Manage or cancel (billed by Apple)
+            </span>
+            <ArrowRight
+              className="text-muted-foreground size-4 shrink-0"
+              aria-hidden="true"
+            />
+          </a>
+        )}
       </Group>
 
       <Group title="Help and legal">
@@ -450,9 +473,7 @@ export function SettingsPanel({
 
       <AccountGroup canSignOut={canSignOut} />
 
-      <p className="text-muted-foreground mt-8 text-center text-xs">
-        Lanzo · private beta
-      </p>
+      <p className="text-muted-foreground mt-8 text-center text-xs">Lanzo</p>
     </>
   );
 }
@@ -472,7 +493,8 @@ function SignOut() {
           <p className="text-mistake-ink text-sm font-semibold">
             Sign out on this phone? Your lessons, ticks and to-dos stay saved in
             your account. Your notes are only on this phone and will be removed.
-            Your invite link signs you back in.
+            Only your sign-in link gets you back in: copy it first with
+            &quot;Use Lanzo on another phone&quot;.
           </p>
           <div className="flex gap-2">
             <button
@@ -568,7 +590,116 @@ function AccountGroup({ canSignOut }: { canSignOut: boolean }) {
           </span>
         </button>
       )}
+      {canSignOut && <CopySignInLink />}
       {canSignOut && <SignOut />}
+      {canSignOut && <DeleteAccount />}
     </Group>
+  );
+}
+
+/** Copies the member's own sign-in link, to open Lanzo on another phone. */
+function CopySignInLink() {
+  const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
+  return (
+    <button
+      type="button"
+      onClick={async () => {
+        try {
+          const r = await fetch("/api/account/link", { cache: "no-store" });
+          const { link } = (await r.json()) as { link: string };
+          await navigator.clipboard.writeText(link);
+          setState("copied");
+        } catch {
+          setState("failed");
+        }
+      }}
+      className={cn(
+        rowBase,
+        "focus-visible:ring-ring/50 focus-visible:ring-[3px] focus-visible:ring-inset",
+      )}
+    >
+      <RowIcon Icon={Smartphone} tone="bg-indigo-600" />
+      <span className="min-w-0 flex-1">
+        <span className="block font-medium">Use Lanzo on another phone</span>
+        <span
+          className="text-muted-foreground block text-sm"
+          aria-live="polite"
+        >
+          {state === "copied"
+            ? "Sign-in link copied. Keep it private: it opens your account."
+            : state === "failed"
+              ? "Couldn't copy. Check your connection and try again."
+              : "Copies your private sign-in link"}
+        </span>
+      </span>
+    </button>
+  );
+}
+
+/** Deletes the account for good, after a clear confirm step. */
+function DeleteAccount() {
+  const [confirm, setConfirm] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false);
+  if (!confirm)
+    return (
+      <button
+        type="button"
+        onClick={() => setConfirm(true)}
+        className={cn(
+          rowBase,
+          "text-destructive focus-visible:ring-ring/50 focus-visible:ring-[3px] focus-visible:ring-inset",
+        )}
+      >
+        <RowIcon Icon={Trash2} tone="bg-red-600" />
+        <span className="min-w-0 flex-1 font-medium">Delete my account</span>
+      </button>
+    );
+  return (
+    <div className="bg-mistake-soft space-y-3 p-4">
+      <p className="text-mistake-ink text-sm font-semibold">
+        Delete your account for good? Your progress, to-dos and toolkit are
+        erased and can&apos;t come back. If you pay through Apple, also cancel
+        in your iPhone&apos;s Settings &gt; Apple ID &gt; Subscriptions:
+        deleting here doesn&apos;t stop Apple&apos;s billing.
+      </p>
+      {failed && (
+        <p role="alert" className="text-mistake-ink text-sm">
+          That didn&apos;t work. Check your connection and try again.
+        </p>
+      )}
+      <div className="flex gap-2">
+        <button
+          type="button"
+          onClick={() => setConfirm(false)}
+          className="focus-visible:ring-ring/50 bg-card h-11 flex-1 rounded-full border text-sm font-semibold outline-none focus-visible:ring-[3px]"
+        >
+          Keep my account
+        </button>
+        <button
+          type="button"
+          disabled={busy}
+          onClick={async () => {
+            setBusy(true);
+            setFailed(false);
+            const r = await fetch("/api/account/delete", {
+              method: "POST",
+            }).catch(() => null);
+            if (!r?.ok) {
+              setBusy(false);
+              setFailed(true);
+              return;
+            }
+            await saveAndClearThisPhone().catch(() => {});
+            // A full load: every screen must see the new sign-in state.
+            // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+            window.location.assign("/learn");
+          }}
+          className="focus-visible:ring-ring/50 bg-destructive h-11 flex-1 rounded-full text-sm font-semibold text-white outline-none focus-visible:ring-[3px] disabled:opacity-60"
+        >
+          {busy ? "Deleting…" : "Delete for good"}
+        </button>
+      </div>
+    </div>
   );
 }

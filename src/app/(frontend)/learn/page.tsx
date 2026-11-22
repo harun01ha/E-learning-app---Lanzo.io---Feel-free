@@ -55,7 +55,6 @@ async function Home({ viewer }: { viewer: Viewer }) {
         setup={setup && outline(setup)}
       />
       <p className="text-muted-foreground mt-10 text-center text-sm lg:hidden">
-        Private beta ·{" "}
         <Link href="/privacy" className="underline underline-offset-4">
           Privacy
         </Link>

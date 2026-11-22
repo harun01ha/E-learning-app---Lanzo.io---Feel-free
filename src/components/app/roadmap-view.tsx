@@ -35,8 +35,6 @@ type PhaseView = RouteOutline["phases"][number] & {
   state: State;
   /** Premium phase and this account is on the free plan. */
   locked: boolean;
-  /** Show the "Free" label (only when some phases are locked). */
-  showFree: boolean;
 };
 
 /**
@@ -76,7 +74,6 @@ export function RoadmapView({
     modules: modules[i] ?? [],
     n: i + 1,
     locked: !canOpen(access, p.free !== false),
-    showFree: access.locks && !access.premium && p.free !== false,
     state: p.lessons.every((l) => done[l.slug])
       ? "done"
       : p.lessons.some((l) => l.slug === next)
@@ -110,11 +107,8 @@ export function RoadmapView({
       : nextLesson && currentPhase?.locked
         ? {
             href: `/learn/premium?route=${route.slug}`,
-            eyebrow: "Free part done",
-            title:
-              access.trial === "none"
-                ? "Try the rest free for 7 days"
-                : "Unlock the rest",
+            eyebrow: "Next phase is Premium",
+            title: "Unlock the rest of your route",
             minutes: 0,
           }
         : nextLesson && {
@@ -212,7 +206,7 @@ export function RoadmapView({
       </ol>
 
       {button && (
-        <div className="bg-background/95 fixed inset-x-0 bottom-16 z-10 border-t px-4 py-2.5 backdrop-blur lg:hidden">
+        <div className="bg-background/95 fixed inset-x-0 bottom-[calc(4rem+env(safe-area-inset-bottom))] z-10 border-t px-4 py-2.5 backdrop-blur lg:hidden">
           {startButton("mx-auto max-w-xl")}
         </div>
       )}
@@ -427,11 +421,6 @@ function Phase({
             Phase {phase.n}
             {phase.state === "done" && " · Done"}
             {current && " · You're here"}
-            {phase.showFree && phase.state !== "done" && (
-              <span className="bg-success-soft text-success-ink rounded-full px-2 py-0.5 text-[0.7rem] tracking-normal normal-case">
-                Free
-              </span>
-            )}
             {phase.locked && (
               <span className="bg-reward-soft text-reward-ink inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[0.7rem] tracking-normal normal-case">
                 <Lock className="size-3" aria-hidden="true" />

@@ -4,6 +4,7 @@ import { MoreVertical, Share, SquarePlus, X } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { localDay } from "@/lib/learn/local-day";
+import { isNativeApp } from "./native";
 
 const DISMISS_KEY = "obapp:install-dismissed";
 
@@ -96,8 +97,10 @@ export function InstallCard({ always = false }: { always?: boolean }) {
       // Storage blocked: show it.
     }
     // Reads the browser once after the first paint, which the server can't.
+    // Inside the iPhone app it's already an app: nothing to install.
+    const d = detect();
     // eslint-disable-next-line react-hooks/set-state-in-effect
-    setState({ ...detect(), dismissed });
+    setState({ ...d, installed: d.installed || isNativeApp(), dismissed });
     const onPrompt = (e: Event) => {
       e.preventDefault();
       setPrompt(e as InstallPrompt);

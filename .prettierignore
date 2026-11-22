@@ -6,3 +6,6 @@ coverage
 src/app/(payload)
 src/payload-types.ts
 src/migrations
+
+# Native iPhone project (Xcode files)
+ios

@@ -16,15 +16,24 @@
     "check": "npm run lint && npm run typecheck && npm run test",
     "payload": "payload",
     "vercel-build": "if [ \"$VERCEL_ENV\" = production ]; then payload migrate; fi && next build",
-    "content:import": "payload run scripts/import-content.ts"
+    "content:import": "payload run scripts/import-content.ts",
+    "ios:sync": "cap sync ios",
+    "ios:open": "cap open ios"
   },
   "dependencies": {
+    "@capacitor/app": "8.1.2",
+    "@capacitor/core": "8.6.0",
+    "@capacitor/haptics": "8.0.2",
+    "@capacitor/local-notifications": "8.3.1",
+    "@capacitor/splash-screen": "8.0.2",
+    "@capacitor/status-bar": "8.0.4",
     "@payloadcms/db-postgres": "^3.92.0",
     "@payloadcms/email-nodemailer": "^3.92.0",
     "@payloadcms/next": "^3.92.0",
     "@payloadcms/richtext-lexical": "^3.92.0",
     "@payloadcms/storage-vercel-blob": "^3.92.0",
     "@payloadcms/ui": "^3.92.0",
+    "@revenuecat/purchases-capacitor": "14.1.0",
     "@sentry/nextjs": "^11.9.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -42,6 +51,8 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@capacitor/cli": "8.6.0",
+    "@capacitor/ios": "8.6.0",
     "@tailwindcss/turbopack": "^4",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^7.0.1",

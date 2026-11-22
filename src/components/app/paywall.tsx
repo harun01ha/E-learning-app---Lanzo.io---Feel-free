@@ -1,300 +1,561 @@
 "use client";
 
-import { ArrowRight, Check, Lock, X } from "lucide-react";
+import {
+  ArrowRight,
+  Bell,
+  Check,
+  Crown,
+  Map as MapIcon,
+  Package,
+  Rocket,
+  Unlock,
+  X,
+} from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 
 import { track } from "@/lib/analytics";
+import {
+  PLANS,
+  type PlanId,
+  chargeDate,
+  perMonth,
+  savePercent,
+} from "@/lib/billing/plans";
 import { type Access, TRIAL_DAYS } from "@/lib/learn/access";
 import type { PaywallData } from "@/lib/learn/paywall";
 import { cn } from "@/lib/utils";
 
 import { feedback } from "./feedback";
+import {
+  buy,
+  canBuyInApp,
+  redeemCode,
+  restore,
+  scheduleTrialReminder,
+  type StorePrice,
+  storePrices,
+} from "./native";
 import { useProgress } from "./progress";
 import { SharkPose } from "./shark";
 
 const primaryButton =
-  "bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-5 text-base font-semibold outline-none focus-visible:ring-[3px] disabled:opacity-60";
+  "bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-5 text-base font-semibold shadow-lg shadow-primary/25 outline-none focus-visible:ring-[3px] disabled:opacity-60 active:scale-[0.98] transition-transform";
+const smallLink =
+  "text-muted-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-2 text-xs font-medium underline-offset-4 outline-none hover:underline focus-visible:ring-[3px]";
+
+/** Apple's standard licence: the Terms of Use every App Store app may use. */
+const TERMS_URL =
+  "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
 
 /**
- * The paywall. It shows value before it asks: what the learner has already
- * built, what opens next, then one button. No countdowns, no fake prices,
- * no pressure: the free part stays free.
+ * The paywall. Built the way the best-converting subscription apps do it:
+ * personal headline, what opens (not a feature list), the yearly plan picked
+ * first with its real saving, the free trial explained day by day with a
+ * reminder before any charge, and one big button. Honest on purpose: no
+ * countdowns, no fake discounts, no made-up reviews, and the close button is
+ * always there.
  *
- * - No trial used yet: "Start my 7 free days" (no card).
- * - Payments switched on (PAYMENTS_LIVE): the plan picker and payment step.
- * - Trial over and payments off: says premium opens soon.
+ * - In the iPhone app: Apple's payment sheet (through RevenueCat).
+ * - On the web: the no-card 7-day trial if it's unused, otherwise a pointer
+ *   to the iPhone app until web payments open.
  */
 export function Paywall({
   access,
   data,
   backHref,
   nextHref,
+  memberId,
 }: {
   access: Access;
   data: PaywallData;
   /** Where the close button goes. */
   backHref: string;
-  /** Where to go once the trial starts (default: stay and refresh). */
+  /** Where to go once unlocked (default: stay and refresh). */
   nextHref?: string;
+  /** The RevenueCat customer id ("lanzo-12"), or null for team accounts. */
+  memberId: string | null;
 }) {
   const router = useRouter();
   const progress = useProgress();
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<string | null>(null);
-  const [plan, setPlan] = useState<"yearly" | "monthly">("yearly");
+  const [busy, setBusy] = useState<null | "buy" | "restore">(null);
+  const [message, setMessage] = useState<string | null>(null);
+  const [plan, setPlan] = useState<PlanId>("yearly");
+  const [native, setNative] = useState(false);
+  const [store, setStore] = useState<Partial<Record<PlanId, StorePrice>>>({});
   const route = data.route;
 
   useEffect(() => {
     track("paywall_viewed", { route: route?.slug ?? null });
-  }, [route?.slug]);
+    const inApp = canBuyInApp() && Boolean(memberId);
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the app shell is only known in the browser
+    setNative(inApp);
+    if (inApp) void storePrices(memberId!).then(setStore);
+  }, [route?.slug, memberId]);
 
   const done = progress ? Object.keys(progress.done).length : 0;
-  const actions = progress ? Object.keys(progress.built).length : 0;
   const freeDone =
     route && progress
-      ? route.freeLessons.every((s) => progress.done[s]) &&
-        route.freeLessons.length > 0
+      ? route.freeLessons.length > 0 &&
+        route.freeLessons.every((s) => progress.done[s])
       : false;
 
-  const startTrial = async () => {
-    setBusy(true);
-    setError(null);
+  // Real local prices from Apple when we have them; ours otherwise.
+  const yearly = store.yearly ?? {
+    price: data.prices.yearly ?? PLANS.yearly.price,
+    amount: PLANS.yearly.amount,
+    currency: "USD",
+  };
+  const monthly = store.monthly ?? {
+    price: data.prices.monthly ?? PLANS.monthly.price,
+    amount: PLANS.monthly.amount,
+    currency: "USD",
+  };
+  const save = savePercent(yearly.amount, monthly.amount);
+  const trialDays = plan === "yearly" ? PLANS.yearly.trialDays : 0;
+  const chosen = plan === "yearly" ? yearly : monthly;
+
+  const unlocked = async () => {
+    // RevenueCat may need a moment to see Apple's receipt: ask a few times.
+    for (let i = 0; i < 4; i++) {
+      const r = await fetch("/api/billing/refresh", { method: "POST" }).catch(
+        () => null,
+      );
+      const body = (await r?.json().catch(() => null)) as {
+        premium?: boolean;
+      } | null;
+      if (body?.premium) return true;
+      await new Promise((ok) => setTimeout(ok, 1200 * (i + 1)));
+    }
+    return false;
+  };
+
+  const goOn = () => {
+    if (nextHref) router.push(nextHref);
+    router.refresh();
+  };
+
+  const purchase = async () => {
+    if (!memberId) return;
+    setBusy("buy");
+    setMessage(null);
+    track("upgrade_tapped", { plan, native: true });
+    const result = await buy(memberId, plan);
+    if (result === "cancelled") {
+      track("purchase_cancelled", { plan });
+      setBusy(null);
+      return;
+    }
+    if (result === "failed") {
+      track("purchase_failed", { plan });
+      setMessage("Apple couldn't finish the payment. Nothing was charged.");
+      setBusy(null);
+      return;
+    }
     feedback("unlock");
-    track("trial_started", { route: route?.slug ?? null });
+    track("purchase_done", { plan, trial: trialDays > 0 });
+    if (trialDays > 0) void scheduleTrialReminder(trialDays);
+    if (await unlocked()) goOn();
+    else {
+      setMessage(
+        "Payment done. Unlocking is taking a moment: tap Restore purchases if lessons stay locked.",
+      );
+      setBusy(null);
+    }
+  };
+
+  const restorePurchases = async () => {
+    if (!memberId) return;
+    setBusy("restore");
+    setMessage(null);
+    track("restore_tapped");
+    const ok = (await restore(memberId)) && (await unlocked());
+    if (ok) {
+      feedback("unlock");
+      goOn();
+    } else {
+      setMessage("No Lanzo Premium found for this Apple ID.");
+      setBusy(null);
+    }
+  };
+
+  const startWebTrial = async () => {
+    setBusy("buy");
+    setMessage(null);
+    feedback("unlock");
+    track("trial_started", { route: route?.slug ?? null, native: false });
     try {
       const r = await fetch("/api/trial", { method: "POST" });
       if (!r.ok) throw new Error();
-      if (nextHref) router.push(nextHref);
-      router.refresh();
+      goOn();
     } catch {
-      setError("That didn't work. Check your connection and try again.");
-      setBusy(false);
+      setMessage("That didn't work. Check your connection and try again.");
+      setBusy(null);
     }
   };
 
-  const pay = async () => {
-    setBusy(true);
-    setError(null);
-    track("upgrade_tapped", { plan });
-    try {
-      const r = await fetch("/api/checkout", {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({ plan }),
-      });
-      const body = (await r.json().catch(() => null)) as {
-        url?: string;
-      } | null;
-      if (r.ok && body?.url) window.location.assign(body.url);
-      else throw new Error();
-    } catch {
-      setError("Payments aren't open yet. Nothing was charged.");
-      setBusy(false);
-    }
-  };
+  if (access.premium)
+    return (
+      <Shell backHref={backHref}>
+        <div className="animate-rise-in mt-4 text-center">
+          <SharkPose pose="win" size={140} className="mx-auto" />
+          <h1 className="font-display mt-3 text-3xl leading-tight font-bold">
+            {access.trial === "active"
+              ? `Free trial: ${access.trialDaysLeft} ${access.trialDaysLeft === 1 ? "day" : "days"} left`
+              : "You have Lanzo Premium"}
+          </h1>
+          <p className="text-muted-foreground mt-2 text-base">
+            Every route, lesson and toolkit is open.
+          </p>
+        </div>
+        <div className="mt-auto pt-8">
+          <Link href={nextHref ?? backHref} className={primaryButton}>
+            Keep building
+            <ArrowRight className="size-5" aria-hidden="true" />
+          </Link>
+        </div>
+      </Shell>
+    );
 
-  const title = access.premium
-    ? "You have Lanzo Premium"
-    : freeDone
-      ? `You finished the free part of ${route!.name}`
-      : route
-        ? `Unlock all of ${route.name}`
-        : "Build your whole business";
+  const webTrial = !native && access.trial === "none";
+  const title = freeDone
+    ? `You finished the free part of ${route!.name}`
+    : route
+      ? `Build all of your ${route.name} business`
+      : "Build your whole business with Lanzo";
 
   const opens = [
-    route && route.lockedLessons > 0
-      ? `${route.lockedLessons} more lessons in ${route.name}, to your first result and beyond`
-      : null,
-    `All ${data.routes} routes and ${data.lessons} lessons. Switch any time`,
-    "Every toolkit pack: templates, checklists and spreadsheets",
-    "Run and scale: what to do after the first sale",
-  ].filter((x): x is string => Boolean(x));
-
-  const trialOffer = !access.premium && access.trial === "none";
-  const canPay = !access.premium && access.payments && !trialOffer;
+    {
+      icon: Unlock,
+      text:
+        route && route.lockedLessons > 0
+          ? `${route.lockedLessons} more lessons in ${route.name}, step by step`
+          : "Every lesson, step by step",
+    },
+    {
+      icon: MapIcon,
+      text: `All ${data.routes} business routes. Switch any time`,
+    },
+    { icon: Package, text: "Every toolkit: templates, checklists, sheets" },
+    { icon: Rocket, text: "Run and scale: what to do after the first sale" },
+  ];
 
   return (
-    <main className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-1 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
-      <Link
-        href={backHref}
-        className="focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 self-start rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
-      >
-        <X className="size-5" aria-hidden="true" />
-        Close
-      </Link>
-
-      <div className="animate-rise-in mt-2 text-center">
-        <SharkPose pose="pack" size={132} className="mx-auto" />
-        <p className="text-reward-ink mt-2 text-xs font-bold tracking-wide uppercase">
+    <Shell
+      backHref={backHref}
+      onClose={() => track("paywall_closed", { route: route?.slug ?? null })}
+      restore={native ? restorePurchases : undefined}
+      busy={busy}
+    >
+      <div className="animate-rise-in text-center">
+        <SharkPose pose="pack" size={112} className="mx-auto" />
+        <p className="text-reward-ink mt-1 inline-flex items-center gap-1 text-xs font-bold tracking-wide uppercase">
+          <Crown className="size-3.5" aria-hidden="true" />
           Lanzo Premium
         </p>
-        <h1 className="font-display mt-1 text-[1.7rem] leading-tight font-bold">
+        <h1 className="font-display mt-1 text-[1.65rem] leading-[1.15] font-bold text-balance">
           {title}
         </h1>
-        {done > 0 && !access.premium && (
-          <p className="text-muted-foreground mt-2 text-base">
-            So far you&apos;ve finished{" "}
+        {done > 0 && (
+          <p className="text-muted-foreground mt-2 text-base text-balance">
+            You&apos;ve finished{" "}
             <strong className="text-foreground">
               {done} {done === 1 ? "lesson" : "lessons"}
             </strong>
-            {actions > 0 && (
-              <>
-                {" "}
-                and done{" "}
-                <strong className="text-foreground">
-                  {actions} real {actions === 1 ? "action" : "actions"}
-                </strong>
-              </>
-            )}
-            . Keep that going.
+            . Don&apos;t stop at the start.
           </p>
         )}
       </div>
 
-      <section
-        aria-labelledby="opens"
-        className="bg-card mt-5 rounded-3xl border p-5"
-      >
-        <h2 id="opens" className="text-sm font-semibold">
-          {access.premium ? "What you have" : "What opens"}
-        </h2>
-        <ul className="mt-3 space-y-3">
-          {opens.map((o) => (
-            <li key={o} className="flex items-start gap-3">
-              <span className="bg-success text-success-foreground mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full">
-                <Check
-                  className="size-3.5"
-                  strokeWidth={3}
-                  aria-hidden="true"
-                />
-              </span>
-              <span className="text-base leading-snug">{o}</span>
-            </li>
-          ))}
-        </ul>
-        {route && route.nextPhases.length > 0 && !access.premium && (
-          <>
-            <h3 className="text-muted-foreground mt-5 text-xs font-bold tracking-wide uppercase">
-              Next in {route.name}
-            </h3>
-            <ul className="mt-2 space-y-1.5">
-              {route.nextPhases.map((p) => (
-                <li
-                  key={p}
-                  className="flex items-center gap-2.5 text-base leading-snug font-medium"
-                >
-                  <Lock
-                    className="text-reward-ink size-4 shrink-0"
-                    aria-hidden="true"
-                  />
-                  {p}
-                </li>
-              ))}
-            </ul>
-          </>
-        )}
-      </section>
+      <ul className="mt-5 space-y-2.5" aria-label="What opens">
+        {opens.map(({ icon: Icon, text }) => (
+          <li key={text} className="flex items-center gap-3">
+            <span className="bg-primary-soft text-primary-ink flex size-8 shrink-0 items-center justify-center rounded-xl">
+              <Icon className="size-4" aria-hidden="true" />
+            </span>
+            <span className="text-[0.95rem] leading-snug font-medium">
+              {text}
+            </span>
+          </li>
+        ))}
+      </ul>
 
-      {canPay && (data.prices.yearly || data.prices.monthly) && (
-        <fieldset className="mt-4 grid grid-cols-2 gap-3">
+      {webTrial ? (
+        <p className="text-muted-foreground mt-5 text-center text-sm">
+          After your free week, Premium is {yearly.price} a year or{" "}
+          {monthly.price} a month in the Lanzo iPhone app.
+        </p>
+      ) : (
+        <fieldset className="mt-5 space-y-2.5">
           <legend className="sr-only">Choose a plan</legend>
-          {(
-            [
-              ["yearly", "Yearly", data.prices.yearly, "a year · best value"],
-              ["monthly", "Monthly", data.prices.monthly, "a month"],
-            ] as const
-          ).map(
-            ([id, label, price, per]) =>
-              price && (
-                <label
-                  key={id}
-                  className={cn(
-                    "bg-card has-focus-visible:ring-ring/50 block cursor-pointer rounded-2xl border-2 p-4 has-focus-visible:ring-[3px]",
-                    plan === id ? "border-primary" : "border-border",
-                  )}
-                >
-                  <input
-                    type="radio"
-                    name="plan"
-                    className="sr-only"
-                    checked={plan === id}
-                    onChange={() => setPlan(id)}
-                  />
-                  <span className="block text-sm font-semibold">{label}</span>
-                  <span className="font-display block text-2xl font-bold">
-                    {price}
-                  </span>
-                  <span className="text-muted-foreground block text-xs">
-                    {per}
-                  </span>
-                </label>
-              ),
-          )}
+          <PlanOption
+            id="yearly"
+            selected={plan === "yearly"}
+            onSelect={() => {
+              setPlan("yearly");
+              track("plan_selected", { plan: "yearly" });
+            }}
+            title="Yearly"
+            badge={save > 0 ? `Save ${save}%` : "Best value"}
+            price={yearly.price}
+            per="year"
+            note={`${PLANS.yearly.trialDays} days free · just ${perMonth(yearly.amount, yearly.currency)}/month`}
+          />
+          <PlanOption
+            id="monthly"
+            selected={plan === "monthly"}
+            onSelect={() => {
+              setPlan("monthly");
+              track("plan_selected", { plan: "monthly" });
+            }}
+            title="Monthly"
+            price={monthly.price}
+            per="month"
+            note="Cancel any time"
+          />
         </fieldset>
       )}
 
-      <div className="mt-auto pt-6">
-        {error && (
-          <p role="alert" className="text-mistake-ink mb-3 text-center text-sm">
-            {error}
+      {trialDays > 0 && (native || !webTrial) && (
+        <TrialTimeline days={trialDays} price={yearly.price} />
+      )}
+
+      <div className="bg-background/95 sticky bottom-0 -mx-4 mt-5 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur">
+        {message && (
+          <p role="alert" className="text-mistake-ink mb-2 text-center text-sm">
+            {message}
           </p>
         )}
-        {access.premium ? (
-          <>
-            {access.trial === "active" && (
-              <p className="mb-3 text-center text-base font-medium">
-                Free trial: {access.trialDaysLeft}{" "}
-                {access.trialDaysLeft === 1 ? "day" : "days"} left. Everything
-                is open.
-              </p>
-            )}
-            <Link href={nextHref ?? backHref} className={primaryButton}>
-              Keep building
-              <ArrowRight className="size-5" aria-hidden="true" />
-            </Link>
-          </>
-        ) : trialOffer ? (
+        {native ? (
           <>
             <button
               type="button"
-              disabled={busy}
-              onClick={startTrial}
+              disabled={busy !== null}
+              onClick={purchase}
+              className={primaryButton}
+            >
+              {busy === "buy"
+                ? "Opening Apple…"
+                : trialDays > 0
+                  ? `Start my ${trialDays}-day free trial`
+                  : "Continue"}
+              {busy !== "buy" && (
+                <ArrowRight className="size-5" aria-hidden="true" />
+              )}
+            </button>
+            <p className="text-muted-foreground mt-2 text-center text-xs leading-relaxed">
+              {trialDays > 0
+                ? `${trialDays} days free, then ${chosen.price} a year. Cancel any time in Settings.`
+                : `${chosen.price} a month. Renews monthly. Cancel any time in Settings.`}
+            </p>
+          </>
+        ) : webTrial ? (
+          <>
+            <button
+              type="button"
+              disabled={busy !== null}
+              onClick={startWebTrial}
               className={primaryButton}
             >
               Start my {TRIAL_DAYS} free days
               <ArrowRight className="size-5" aria-hidden="true" />
             </button>
-            <p className="text-muted-foreground mt-3 text-center text-sm">
+            <p className="text-muted-foreground mt-2 text-center text-xs">
               No card needed. Nothing is charged when it ends.
             </p>
           </>
-        ) : canPay ? (
-          <button
-            type="button"
-            disabled={busy}
-            onClick={pay}
-            className={primaryButton}
-          >
-            Continue
-            <ArrowRight className="size-5" aria-hidden="true" />
-          </button>
         ) : (
           <>
-            <p className="bg-reward-soft text-reward-ink rounded-2xl p-4 text-center text-base font-medium">
-              Your free trial has ended. Premium opens soon. Everything you
-              built stays yours.
+            <p className="bg-reward-soft text-reward-ink rounded-2xl p-3 text-center text-sm font-medium">
+              Premium is sold in the Lanzo iPhone app. Web payments open soon.
+              Everything you built stays yours.
             </p>
             <Link href={backHref} className={cn(primaryButton, "mt-3")}>
               Back to my route
             </Link>
           </>
         )}
-        <p className="text-muted-foreground mt-3 text-center text-xs">
-          Free forever: every route up to its first milestone.
-        </p>
       </div>
+
+      <nav
+        aria-label="Purchase links"
+        className="flex flex-wrap items-center justify-center gap-x-1"
+      >
+        {native && (
+          <button
+            type="button"
+            className={smallLink}
+            onClick={() => memberId && void redeemCode(memberId)}
+          >
+            Redeem code
+          </button>
+        )}
+        <a
+          href={TERMS_URL}
+          className={smallLink}
+          target="_blank"
+          rel="noreferrer"
+        >
+          Terms of Use
+        </a>
+        <Link href="/privacy" className={smallLink}>
+          Privacy
+        </Link>
+      </nav>
+    </Shell>
+  );
+}
+
+function Shell({
+  children,
+  backHref,
+  onClose,
+  restore,
+  busy,
+}: {
+  children: React.ReactNode;
+  backHref: string;
+  onClose?: () => void;
+  restore?: () => void;
+  busy?: string | null;
+}) {
+  return (
+    <main
+      data-paywall
+      className="from-primary-soft/70 via-background to-background mx-auto flex w-full max-w-xl flex-1 flex-col bg-gradient-to-b px-4 pt-1"
+    >
+      <div className="flex items-center justify-between">
+        <Link
+          href={backHref}
+          onClick={onClose}
+          aria-label="Close"
+          className="bg-card/80 focus-visible:ring-ring/50 -ml-1 inline-flex size-11 items-center justify-center rounded-full border outline-none focus-visible:ring-[3px]"
+        >
+          <X className="size-5" aria-hidden="true" />
+        </Link>
+        {restore && (
+          <button
+            type="button"
+            onClick={restore}
+            disabled={Boolean(busy)}
+            className="text-muted-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
+          >
+            {busy === "restore" ? "Restoring…" : "Restore"}
+          </button>
+        )}
+      </div>
+      {children}
     </main>
+  );
+}
+
+function PlanOption({
+  id,
+  selected,
+  onSelect,
+  title,
+  badge,
+  price,
+  per,
+  note,
+}: {
+  id: PlanId;
+  per: "year" | "month";
+  selected: boolean;
+  onSelect: () => void;
+  title: string;
+  badge?: string;
+  price: string;
+  note: string;
+}) {
+  return (
+    <label
+      className={cn(
+        "bg-card has-focus-visible:ring-ring/50 relative flex min-h-16 cursor-pointer flex-wrap items-center gap-3 rounded-2xl border-2 px-4 py-3 transition-colors has-focus-visible:ring-[3px]",
+        selected ? "border-primary bg-primary-soft/40" : "border-border",
+      )}
+    >
+      <input
+        type="radio"
+        name="plan"
+        value={id}
+        className="sr-only"
+        checked={selected}
+        onChange={onSelect}
+      />
+      <span
+        aria-hidden="true"
+        className={cn(
+          "flex size-6 shrink-0 items-center justify-center rounded-full border-2",
+          selected
+            ? "border-primary bg-primary text-primary-foreground"
+            : "border-border",
+        )}
+      >
+        {selected && <Check className="size-3.5" strokeWidth={3} />}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="flex items-center gap-2">
+          <span className="font-semibold">{title}</span>
+          {badge && (
+            <span className="bg-reward text-reward-foreground rounded-full px-2 py-0.5 text-[0.7rem] font-bold">
+              {badge}
+            </span>
+          )}
+        </span>
+        <span className="text-muted-foreground block text-sm">{note}</span>
+      </span>
+      <span className="shrink-0 text-right leading-tight">
+        <span className="font-display block text-lg font-bold tabular-nums">
+          {price}
+        </span>
+        <span className="text-muted-foreground block text-xs">/{per}</span>
+      </span>
+    </label>
+  );
+}
+
+/** How the free trial works, day by day: the promise that earns the tap. */
+function TrialTimeline({ days, price }: { days: number; price: string }) {
+  const steps = [
+    {
+      icon: Unlock,
+      when: "Today",
+      what: "Everything opens. Keep building.",
+    },
+    {
+      icon: Bell,
+      when: `Day ${days - 2}`,
+      what: "We remind you the trial is ending.",
+    },
+    {
+      icon: Crown,
+      when: `Day ${days} · ${chargeDate(days)}`,
+      what: `You pay ${price} for the year. Cancel before and pay nothing.`,
+    },
+  ];
+  return (
+    <section aria-label="How the free trial works" className="mt-4">
+      <ol className="relative space-y-3 pl-1">
+        <span
+          aria-hidden="true"
+          className="from-primary to-reward absolute top-4 bottom-4 left-[1.05rem] w-0.5 bg-gradient-to-b"
+        />
+        {steps.map(({ icon: Icon, when, what }) => (
+          <li key={when} className="relative flex items-start gap-3">
+            <span className="bg-primary text-primary-foreground relative flex size-8 shrink-0 items-center justify-center rounded-full">
+              <Icon className="size-4" aria-hidden="true" />
+            </span>
+            <span className="min-w-0 pt-0.5">
+              <span className="block text-sm font-semibold">{when}</span>
+              <span className="text-muted-foreground block text-sm leading-snug">
+                {what}
+              </span>
+            </span>
+          </li>
+        ))}
+      </ol>
+    </section>
   );
 }
