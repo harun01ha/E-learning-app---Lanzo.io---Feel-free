@@ -10234,6 +10234,138 @@
       "checkConstraints": {},
       "isRLSEnabled": false
     },
+    "payload.preorders": {
+      "name": "preorders",
+      "schema": "payload",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "serial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "email": {
+          "name": "email",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "kind": {
+          "name": "kind",
+          "type": "enum_preorders_kind",
+          "typeSchema": "payload",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'list'"
+        },
+        "founding_spot": {
+          "name": "founding_spot",
+          "type": "numeric",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "source": {
+          "name": "source",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "country": {
+          "name": "country",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "notes": {
+          "name": "notes",
+          "type": "varchar",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp(3) with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp(3) with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "preorders_email_idx": {
+          "name": "preorders_email_idx",
+          "columns": [
+            {
+              "expression": "email",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "preorders_founding_spot_idx": {
+          "name": "preorders_founding_spot_idx",
+          "columns": [
+            {
+              "expression": "founding_spot",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "preorders_updated_at_idx": {
+          "name": "preorders_updated_at_idx",
+          "columns": [
+            {
+              "expression": "updated_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "preorders_created_at_idx": {
+          "name": "preorders_created_at_idx",
+          "columns": [
+            {
+              "expression": "created_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {},
+      "isRLSEnabled": false
+    },
     "payload.users_sessions": {
       "name": "users_sessions",
       "schema": "payload",
@@ -10689,6 +10821,12 @@
           "primaryKey": false,
           "notNull": false
         },
+        "preorders_id": {
+          "name": "preorders_id",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": false
+        },
         "users_id": {
           "name": "users_id",
           "type": "integer",
@@ -10922,6 +11060,21 @@
           "method": "btree",
           "with": {}
         },
+        "payload_locked_documents_rels_preorders_id_idx": {
+          "name": "payload_locked_documents_rels_preorders_id_idx",
+          "columns": [
+            {
+              "expression": "preorders_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
         "payload_locked_documents_rels_users_id_idx": {
           "name": "payload_locked_documents_rels_users_id_idx",
           "columns": [
@@ -11114,6 +11267,20 @@
           "schemaTo": "payload",
           "columnsFrom": [
             "learner_progress_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        },
+        "payload_locked_documents_rels_preorders_fk": {
+          "name": "payload_locked_documents_rels_preorders_fk",
+          "tableFrom": "payload_locked_documents_rels",
+          "tableTo": "preorders",
+          "schemaTo": "payload",
+          "columnsFrom": [
+            "preorders_id"
           ],
           "columnsTo": [
             "id"
@@ -11841,6 +12008,14 @@
         "billing_issue",
         "expired"
       ]
+    },
+    "payload.enum_preorders_kind": {
+      "name": "enum_preorders_kind",
+      "schema": "payload",
+      "values": [
+        "list",
+        "founding"
+      ]
     }
   },
   "schemas": {
@@ -11855,6 +12030,6 @@
     "tables": {},
     "columns": {}
   },
-  "id": "8015f1d8-2530-4884-aed3-30e49c19318a",
+  "id": "98be1768-263e-4683-b02f-a0eb3c6de2fb",
   "prevId": "00000000-0000-0000-0000-000000000000"
 }

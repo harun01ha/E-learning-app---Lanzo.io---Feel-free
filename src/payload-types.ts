@@ -79,6 +79,7 @@ export interface Config {
     media: Media;
     testers: Tester;
     'learner-progress': LearnerProgress;
+    preorders: Preorder;
     users: User;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -99,6 +100,7 @@ export interface Config {
     media: MediaSelect<false> | MediaSelect<true>;
     testers: TestersSelect<false> | TestersSelect<true>;
     'learner-progress': LearnerProgressSelect<false> | LearnerProgressSelect<true>;
+    preorders: PreordersSelect<false> | PreordersSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -703,6 +705,35 @@ export interface LearnerProgress {
   createdAt: string;
 }
 /**
+ * Everyone who left their email on the pre-order page. Use Filters > Joined as to see only founding members. Nobody has paid: founding members get a private Apple link on launch day.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "preorders".
+ */
+export interface Preorder {
+  id: number;
+  email: string;
+  kind: 'list' | 'founding';
+  /**
+   * Their place among the first 100. Set by the page, in the order people reserved.
+   */
+  foundingSpot?: number | null;
+  /**
+   * Where the visit came from, if the link said so (for example "tiktok" from lanzo.io/?ref=tiktok).
+   */
+  source?: string | null;
+  /**
+   * Two-letter country, guessed from the connection.
+   */
+  country?: string | null;
+  /**
+   * Your own notes. Never shown to the person.
+   */
+  notes?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
@@ -800,6 +831,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'learner-progress';
         value: number | LearnerProgress;
+      } | null)
+    | ({
+        relationTo: 'preorders';
+        value: number | Preorder;
       } | null)
     | ({
         relationTo: 'users';
@@ -1216,6 +1251,20 @@ export interface LearnerProgressSelect<T extends boolean = true> {
   checksRight?: T;
   lastActive?: T;
   data?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "preorders_select".
+ */
+export interface PreordersSelect<T extends boolean = true> {
+  email?: T;
+  kind?: T;
+  foundingSpot?: T;
+  source?: T;
+  country?: T;
+  notes?: T;
   updatedAt?: T;
   createdAt?: T;
 }

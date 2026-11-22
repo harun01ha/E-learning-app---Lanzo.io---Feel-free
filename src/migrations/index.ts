@@ -8,6 +8,7 @@ import * as migration_20261113_104037_route_intro from './20261113_104037_route_
 import * as migration_20261113_153704_testers from './20261113_153704_testers';
 import * as migration_20261113_155827_learner_progress from './20261113_155827_learner_progress';
 import * as migration_20261116_150657_premium_access from './20261116_150657_premium_access';
+import * as migration_20261122_132010_preorders from './20261122_132010_preorders';
 import * as migration_20261122_134537_membership_and_signup from './20261122_134537_membership_and_signup';
 
 export const migrations = [
@@ -62,8 +63,13 @@ export const migrations = [
     name: '20261116_150657_premium_access',
   },
   {
+    up: migration_20261122_132010_preorders.up,
+    down: migration_20261122_132010_preorders.down,
+    name: '20261122_132010_preorders',
+  },
+  {
     up: migration_20261122_134537_membership_and_signup.up,
     down: migration_20261122_134537_membership_and_signup.down,
-    name: '20261122_134537_membership_and_signup'
+    name: '20261122_134537_membership_and_signup',
   },
 ];

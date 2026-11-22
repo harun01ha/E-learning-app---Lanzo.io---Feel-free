@@ -17,6 +17,7 @@ import { Media } from "@/cms/collections/media";
 import { Modules } from "@/cms/collections/modules";
 import { Packs } from "@/cms/collections/packs";
 import { Phases } from "@/cms/collections/phases";
+import { Preorders } from "@/cms/collections/preorders";
 import { Resources } from "@/cms/collections/resources";
 import { Roadmaps } from "@/cms/collections/roadmaps";
 import { Testers } from "@/cms/collections/testers";
@@ -72,6 +73,7 @@ export default buildConfig({
     Media,
     Testers,
     LearnerProgress,
+    Preorders,
     Users,
   ],
   // English first; the other languages are ready for later translations.

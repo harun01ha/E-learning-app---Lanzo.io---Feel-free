@@ -3,12 +3,21 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Privacy",
-  description: "What Lanzo saves during the private beta, and why.",
+  description:
+    "What Lanzo saves before launch and during the private beta, and why.",
 };
 
 // Plain-language privacy notice for the friends beta. A full policy comes
 // before the public launch (docs/decisions.md, 2026-11-13).
 const sections: { title: string; points: string[] }[] = [
+  {
+    title: "If you join the list or reserve a founding spot",
+    points: [
+      "We save your email, which option you picked, your founding spot number, the date, the country your connection comes from, and the link you arrived from (for example a TikTok link).",
+      "We use it only to email you about Lanzo's launch and, for founding members, to send your private launch-day link. No payment details are asked for or saved.",
+      "To be removed, reply to any email from us or use the unsubscribe link in it. We delete you within 30 days.",
+    ],
+  },
   {
     title: "What we save in your account",
     points: [
@@ -60,7 +69,7 @@ export default function PrivacyPage() {
   return (
     <main className="mx-auto w-full max-w-xl flex-1 px-4 py-10">
       <Link
-        href="/learn"
+        href="/"
         className="text-muted-foreground focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-2 rounded-full px-2 text-sm outline-none focus-visible:ring-[3px]"
       >
         <ArrowLeft className="size-4" aria-hidden="true" />
@@ -70,7 +79,7 @@ export default function PrivacyPage() {
         Privacy
       </h1>
       <p className="text-muted-foreground mt-3 text-lg leading-relaxed">
-        Lanzo is in private testing with invited friends. This page says, in
+        Lanzo is in private testing and opens on iPhone soon. This page says, in
         plain words, what we save and why. A full privacy policy comes before
         the public launch.
       </p>
@@ -85,7 +94,7 @@ export default function PrivacyPage() {
         </section>
       ))}
       <p className="text-muted-foreground mt-10 text-sm">
-        Last updated 13 November 2026 (private beta).
+        Last updated 22 November 2026 (pre-launch).
       </p>
     </main>
   );

@@ -30,7 +30,8 @@ export type AnalyticsEvent =
   | "purchase_cancelled"
   | "purchase_failed"
   | "restore_tapped"
-  | "paywall_closed";
+  | "paywall_closed"
+  | "preorder_joined";
 
 const MAX_QUEUE = 50;
 let client: PostHog | null = null;
