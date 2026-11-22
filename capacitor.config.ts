@@ -1,0 +1,44 @@
+import type { CapacitorConfig } from "@capacitor/cli";
+
+/**
+ * The Lanzo iPhone app. It is the same app as the website: the iPhone shell
+ * opens the live site and adds what only a real app has (Apple payments,
+ * notifications, haptics, its own icon and splash). See docs/ios-app.md.
+ *
+ * LANZO_APP_URL points the shell at another copy (a Vercel preview, or your
+ * laptop) for testing. Default: the live site.
+ */
+const appUrl = (
+  process.env.LANZO_APP_URL ?? "https://online-business-app.vercel.app"
+).replace(/\/$/, "");
+
+const config: CapacitorConfig = {
+  appId: "io.lanzo.app",
+  appName: "Lanzo",
+  // Shown only when the live site can't be reached (no connection).
+  webDir: "ios-shell",
+  // The server knows it's the app by this, e.g. to allow sign-up.
+  appendUserAgent: "LanzoApp/1.0",
+  backgroundColor: "#fcfcfb",
+  server: {
+    url: `${appUrl}/learn`,
+    cleartext: appUrl.startsWith("http://"),
+    errorPath: "index.html",
+  },
+  ios: {
+    contentInset: "never",
+    scheme: "Lanzo",
+    limitsNavigationsToAppBoundDomains: false,
+  },
+  plugins: {
+    SplashScreen: {
+      launchShowDuration: 600,
+      launchAutoHide: true,
+      backgroundColor: "#4338ca",
+      showSpinner: false,
+    },
+    LocalNotifications: { iconColor: "#4338ca" },
+  },
+};
+
+export default config;

@@ -47,13 +47,11 @@ async function Catalog() {
 function RouteCard({ route }: { route: RouteNode }) {
   const lessons = lessonsOf(route);
   const budget = budgetText(route.budget);
-  const free = route.phases.some((p) => p.free);
   // One line of facts, the same order on every card.
   const facts = [
     `${lessons.length} lessons`,
     formatDuration(totalMinutes(lessons)),
     budget && `${budget} to start`,
-    free && "Free to start",
   ].filter(Boolean);
 
   return (

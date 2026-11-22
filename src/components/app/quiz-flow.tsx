@@ -288,7 +288,7 @@ function QuizResult({
           {
             title: milestone.milestone || milestone.title,
             text: freeLessons
-              ? `Your first real milestone. Free up to here: ${freeLessons} lessons.`
+              ? `Your first real milestone, ${freeLessons} lessons in.`
               : "Your first real milestone.",
             done: milestone.lessons.every((l) => done[l.slug]),
           },

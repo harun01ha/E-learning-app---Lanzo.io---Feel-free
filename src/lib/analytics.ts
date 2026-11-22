@@ -24,7 +24,13 @@ export type AnalyticsEvent =
   | "plan_committed"
   | "paywall_viewed"
   | "trial_started"
-  | "upgrade_tapped";
+  | "upgrade_tapped"
+  | "plan_selected"
+  | "purchase_done"
+  | "purchase_cancelled"
+  | "purchase_failed"
+  | "restore_tapped"
+  | "paywall_closed";
 
 const MAX_QUEUE = 50;
 let client: PostHog | null = null;

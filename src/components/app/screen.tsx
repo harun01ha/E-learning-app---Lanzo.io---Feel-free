@@ -22,7 +22,7 @@ export function Screen({
   return (
     <main
       className={cn(
-        "mx-auto w-full max-w-xl flex-1 px-4 pt-5 pb-28 lg:px-10 lg:pt-10 lg:pb-16",
+        "mx-auto w-full max-w-xl flex-1 px-4 pt-5 pb-[calc(7rem+env(safe-area-inset-bottom))] lg:px-10 lg:pt-10 lg:pb-16",
         wide ? "lg:max-w-6xl" : "lg:max-w-3xl",
       )}
     >

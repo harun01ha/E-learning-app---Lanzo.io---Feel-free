@@ -54,6 +54,9 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
+  // Draw under the iPhone's notch and home bar; screens pad themselves with
+  // the safe-area insets (body top, tab bar bottom).
+  viewportFit: "cover",
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#fcfcfb" },
     { media: "(prefers-color-scheme: dark)", color: "#1a1b20" },
@@ -71,7 +74,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: SETTINGS_SCRIPT }} />
       </head>
-      <body className="flex min-h-full flex-col font-sans">{children}</body>
+      <body className="flex min-h-full flex-col pt-[env(safe-area-inset-top)] font-sans">
+        {children}
+      </body>
     </html>
   );
 }

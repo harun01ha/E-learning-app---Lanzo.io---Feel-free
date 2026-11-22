@@ -1,0 +1,123 @@
+"use client";
+
+import { ArrowRight, Map as MapIcon, Rocket, Sparkles } from "lucide-react";
+import Link from "next/link";
+import { useState } from "react";
+
+import { InviteLinkForm } from "./invite-link-form";
+import { SharkPose } from "./shark";
+
+const primaryButton =
+  "bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-5 text-base font-semibold shadow-lg shadow-primary/25 outline-none focus-visible:ring-[3px] disabled:opacity-60 active:scale-[0.98] transition-transform";
+
+/**
+ * The first screen of the iPhone app for someone new: one button, no forms.
+ * "Get started" makes the account on the spot; the quiz comes next.
+ */
+export function Welcome() {
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [returning, setReturning] = useState(false);
+
+  const start = async () => {
+    setBusy(true);
+    setError(null);
+    try {
+      const r = await fetch("/api/start", { method: "POST" });
+      if (!r.ok) throw new Error(String(r.status));
+      // Straight into the quiz: the welcome already said what Lanzo does.
+      // A full load: every screen must see the new sign-in state.
+      // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+      window.location.assign("/learn/quiz");
+    } catch {
+      setError("That didn't work. Check your connection and try again.");
+      setBusy(false);
+    }
+  };
+
+  return (
+    <main
+      data-locked
+      className="from-primary-soft/70 via-background to-background mx-auto flex w-full max-w-xl flex-1 flex-col bg-gradient-to-b px-5 pt-10 pb-[max(1.5rem,env(safe-area-inset-bottom))]"
+    >
+      <div className="animate-rise-in flex flex-1 flex-col justify-center text-center">
+        <SharkPose
+          pose="hello"
+          size={168}
+          className="mx-auto [@media(max-height:700px)]:!size-28"
+        />
+        <h1 className="font-display mt-4 text-[2rem] leading-[1.1] font-bold text-balance">
+          Build your first online business
+        </h1>
+        <p className="text-muted-foreground mt-3 text-lg text-balance">
+          Stop consuming content. Start building, one small step a day.
+        </p>
+        <ul className="mx-auto mt-6 space-y-3 text-left [@media(max-height:700px)]:hidden">
+          {[
+            [Sparkles, "A 2-minute quiz finds the business that fits you"],
+            [MapIcon, "A clear roadmap, one short lesson at a time"],
+            [Rocket, "Real actions, from first idea to first sale"],
+          ].map(([Icon, text]) => {
+            const I = Icon as typeof Sparkles;
+            return (
+              <li key={text as string} className="flex items-center gap-3">
+                <span className="bg-primary-soft text-primary-ink flex size-9 shrink-0 items-center justify-center rounded-xl">
+                  <I className="size-4.5" aria-hidden="true" />
+                </span>
+                <span className="text-base font-medium">{text as string}</span>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+
+      <div className="mt-8">
+        {error && (
+          <p role="alert" className="text-mistake-ink mb-3 text-center text-sm">
+            {error}
+          </p>
+        )}
+        <button
+          type="button"
+          onClick={start}
+          disabled={busy}
+          className={primaryButton}
+        >
+          {busy ? "Setting up…" : "Get started"}
+          {!busy && <ArrowRight className="size-5" aria-hidden="true" />}
+        </button>
+        {returning ? (
+          <>
+            <InviteLinkForm />
+            <p className="text-muted-foreground mt-2 text-sm">
+              On your other phone: Profile, then &quot;Use Lanzo on another
+              phone&quot;, copies this link.
+            </p>
+          </>
+        ) : (
+          <button
+            type="button"
+            onClick={() => setReturning(true)}
+            className="text-muted-foreground focus-visible:ring-ring/50 mt-2 inline-flex h-11 w-full items-center justify-center rounded-full text-sm font-medium outline-none focus-visible:ring-[3px]"
+          >
+            I already have an account
+          </button>
+        )}
+        <p className="text-muted-foreground mt-2 text-center text-xs">
+          By continuing you agree to the{" "}
+          <a
+            className="underline underline-offset-4"
+            href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+          >
+            Terms of Use
+          </a>{" "}
+          and{" "}
+          <Link href="/privacy" className="underline underline-offset-4">
+            Privacy
+          </Link>
+          .
+        </p>
+      </div>
+    </main>
+  );
+}

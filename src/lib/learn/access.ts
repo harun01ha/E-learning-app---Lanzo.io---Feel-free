@@ -3,11 +3,13 @@
  * phases marked free). Premium: everything. A 7-day free trial gives full
  * access once per account.
  *
- * Two switches, both off during the friends beta:
+ * Two switches:
  * - PREMIUM_LOCKS=on   locks the premium phases for free accounts.
- * - PAYMENTS_LIVE=on   shows the payment step (needs the trade licence and
- *                      Stripe first). Off: the paywall offers the trial and
- *                      says payments open soon.
+ * - PAYMENTS_LIVE=on   lets people pay on the web (not used at launch: the
+ *                      iPhone app sells through Apple whatever this says).
+ *
+ * Paid access comes from Apple (through RevenueCat) or is given by the team
+ * in the admin. An Apple membership carries an end date; a given one doesn't.
  */
 export const TRIAL_DAYS = 7;
 const DAY_MS = 86_400_000;
@@ -20,8 +22,16 @@ export type Access = {
   trial: "none" | "active" | "ended";
   /** Whole days left in the trial (0 unless active). */
   trialDaysLeft: number;
-  /** Can people pay yet? */
+  /** Can people pay on the web? (The iPhone app always sells through Apple.) */
   payments: boolean;
+  /** Who bills this member, when they pay. */
+  billing: "apple" | "web" | "gift" | null;
+  /** Apple's own free trial is running (first charge not taken yet). */
+  storeTrial: boolean;
+  /** When the paid period ends or renews (ISO), if known. */
+  renews: string | null;
+  /** The member turned auto-renew off: access ends at `renews`. */
+  cancelled: boolean;
 };
 
 export type AccessFlags = { locks: boolean; payments: boolean };
@@ -40,6 +50,9 @@ export function accessFor(
     kind: "team" | "tester";
     plan?: string | null;
     trialStartedAt?: string | null;
+    premiumUntil?: string | null;
+    billingSource?: string | null;
+    billingStatus?: string | null;
   },
   flags: AccessFlags,
   now = Date.now(),
@@ -51,13 +64,28 @@ export function accessFor(
     ? 0
     : Math.ceil((started + TRIAL_DAYS * DAY_MS - now) / DAY_MS);
   const trial = Number.isNaN(started) ? "none" : left > 0 ? "active" : "ended";
-  const paid = account.kind === "team" || account.plan === "premium";
+  const until = account.premiumUntil ? Date.parse(account.premiumUntil) : NaN;
+  // A day of grace after the end date: Apple renewals can land a little late.
+  const current = Number.isNaN(until) || until + DAY_MS > now;
+  const paid =
+    account.kind === "team" || (account.plan === "premium" && current);
+  const source = account.billingSource;
+  const billing =
+    account.kind === "team" || account.plan !== "premium"
+      ? null
+      : source === "apple" || source === "web"
+        ? source
+        : "gift";
   return {
     locks: flags.locks,
     premium: !flags.locks || paid || trial === "active",
     trial,
     trialDaysLeft: trial === "active" ? left : 0,
     payments: flags.payments,
+    billing: paid ? billing : null,
+    storeTrial: paid && account.billingStatus === "trial",
+    renews: paid && !Number.isNaN(until) ? account.premiumUntil! : null,
+    cancelled: paid && account.billingStatus === "cancelled",
   };
 }
 
@@ -73,4 +101,8 @@ export const openAccess: Access = {
   trial: "none",
   trialDaysLeft: 0,
   payments: false,
+  billing: null,
+  storeTrial: false,
+  renews: null,
+  cancelled: false,
 };

@@ -1,14 +1,18 @@
 import { Lock } from "lucide-react";
+import { headers } from "next/headers";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
+import { signupAllowed } from "@/lib/learn/signup";
 import { getViewer, type Viewer } from "@/lib/learn/viewer";
 
 import { InviteLinkForm } from "./invite-link-form";
+import { Welcome } from "./welcome";
 
 /**
- * Shows its content only to people allowed into the private beta: invited
- * testers and the team.
+ * Shows its content only to signed-in people: members and the team. Someone
+ * new sees the Welcome screen in the iPhone app (one tap makes an account),
+ * or the private-beta screen on the website.
  */
 export async function Gate({
   children,
@@ -18,7 +22,12 @@ export async function Gate({
   next: string;
 }) {
   const viewer = await getViewer();
-  if (!viewer) return <PrivateBeta next={next} />;
+  if (!viewer)
+    return signupAllowed((await headers()).get("user-agent"), process.env) ? (
+      <Welcome />
+    ) : (
+      <PrivateBeta next={next} />
+    );
   return children(viewer);
 }
 

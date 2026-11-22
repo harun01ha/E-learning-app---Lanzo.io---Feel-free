@@ -4,6 +4,7 @@ import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { Paywall } from "@/components/app/paywall";
 import { findRoute, loadCatalog } from "@/lib/learn/catalog";
 import { paywallData } from "@/lib/learn/paywall";
+import { appUserId } from "@/lib/billing/revenuecat";
 
 export const metadata = { title: "Premium" };
 
@@ -34,6 +35,7 @@ async function Premium({ searchParams }: { searchParams: Search }) {
           <Paywall
             access={viewer.access}
             data={paywallData(catalog, route, process.env)}
+            memberId={viewer.kind === "tester" ? appUserId(viewer.id) : null}
             backHref={back}
             nextHref={back}
           />

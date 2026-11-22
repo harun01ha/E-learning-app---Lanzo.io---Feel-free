@@ -15,6 +15,7 @@ import { canOpen } from "@/lib/learn/access";
 import { findRoute, loadCatalog } from "@/lib/learn/catalog";
 import { withAffiliateLinks } from "@/lib/learn/affiliate";
 import { paywallData } from "@/lib/learn/paywall";
+import { appUserId } from "@/lib/billing/revenuecat";
 import { loadLesson } from "@/lib/learn/lesson";
 import { loadAffiliateLinks, loadPacks } from "@/lib/learn/packs";
 import {
@@ -70,6 +71,7 @@ async function LessonScreen({ params }: { params: Params }) {
             <Paywall
               access={viewer.access}
               data={paywallData(catalog, route, process.env)}
+              memberId={viewer.kind === "tester" ? appUserId(viewer.id) : null}
               backHref={`/learn/routes/${route.slug}`}
             />
           );
