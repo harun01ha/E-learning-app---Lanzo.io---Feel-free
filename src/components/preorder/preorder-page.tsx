@@ -1,9 +1,20 @@
-import { Compass, ListChecks, ShieldCheck, Smartphone } from "lucide-react";
+import {
+  ArrowUp,
+  Compass,
+  ListChecks,
+  ShieldCheck,
+  Smartphone,
+} from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
 import { LAUNCH_WHEN, REGULAR_MONTHLY, REGULAR_YEARLY } from "./offer";
+import { PhoneDemo } from "./phone-demo";
 import { PreorderForm } from "./preorder-form";
+import { Reveal } from "./reveal";
+import { showcaseRoutes } from "./routes";
+import { RoutesShowcase } from "./routes-showcase";
+import { WordRotator } from "./word-rotator";
 
 const inside = [
   {
@@ -76,7 +87,7 @@ export function PreorderPage() {
         </Link>
       </header>
 
-      <main className="mx-auto grid w-full max-w-5xl flex-1 gap-10 px-4 pt-8 pb-16 sm:px-6 sm:pt-14 lg:grid-cols-[1fr_440px] lg:items-start lg:gap-14">
+      <main className="mx-auto grid w-full max-w-5xl flex-1 grid-cols-[minmax(0,1fr)] gap-10 px-4 pt-8 pb-16 sm:px-6 sm:pt-14 lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start lg:gap-14">
         <section aria-labelledby="hero-title" className="animate-rise-in">
           <p className="bg-card text-muted-foreground inline-flex items-center gap-2 rounded-full border py-1 pr-3 pl-1.5 text-xs font-semibold">
             <span className="bg-foreground text-background flex size-5 items-center justify-center rounded-full">
@@ -86,26 +97,38 @@ export function PreorderPage() {
           </p>
           <h1
             id="hero-title"
-            className="font-display mt-5 text-[2.6rem] leading-[1.02] font-bold tracking-tight text-balance sm:text-6xl"
+            className="font-display mt-5 text-[2.1rem] leading-[1.04] font-bold tracking-tight min-[360px]:text-[2.4rem] sm:text-[3.5rem]"
           >
             Stop consuming content.{" "}
-            <span className="text-primary">Start building.</span>
+            <span className="block">Start building your</span>
+            <WordRotator />
           </h1>
           <p className="text-muted-foreground mt-4 max-w-lg text-lg leading-relaxed text-pretty">
             Lanzo finds the online business that fits your budget and time, then
             walks you to your first launch in short, practical steps.
           </p>
 
-          <ul className="mt-8 hidden gap-5 lg:grid">
-            {inside.map(({ Icon, title, body }) => (
-              <Feature key={title} Icon={Icon} title={title} body={body} />
+          <dl className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
+            {[
+              {
+                value: String(showcaseRoutes.length),
+                label: "business routes",
+              },
+              { value: "900+", label: "short lessons" },
+              { value: "US + EU", label: "real examples" },
+            ].map((s) => (
+              <div key={s.label} className="flex items-baseline gap-1.5">
+                <dd className="font-display text-2xl font-bold">{s.value}</dd>
+                <dt className="text-muted-foreground text-sm">{s.label}</dt>
+              </div>
             ))}
-          </ul>
+          </dl>
         </section>
 
         <section
+          id="join"
           aria-label="Join Lanzo before launch"
-          className="relative mt-16 lg:sticky lg:top-28 lg:mt-24"
+          className="relative mt-16 scroll-mt-28 lg:sticky lg:top-28 lg:mt-24"
         >
           <Image
             src="/mascot/shark-go.webp"
@@ -118,34 +141,88 @@ export function PreorderPage() {
           <PreorderForm />
         </section>
 
-        <section aria-labelledby="inside-title" className="lg:hidden">
-          <h2 id="inside-title" className="sr-only">
-            What&apos;s inside Lanzo
-          </h2>
-          <ul className="grid gap-5">
-            {inside.map(({ Icon, title, body }) => (
-              <Feature key={title} Icon={Icon} title={title} body={body} />
-            ))}
-          </ul>
+        <section
+          aria-labelledby="routes-title"
+          className="scroll-mt-6 lg:col-span-2"
+          id="routes"
+        >
+          <Reveal>
+            <p className="text-primary-ink text-xs font-semibold tracking-wide uppercase">
+              The routes
+            </p>
+            <h2
+              id="routes-title"
+              className="font-display mt-1 text-3xl font-bold tracking-tight text-balance sm:text-4xl"
+            >
+              {showcaseRoutes.length} ways to start. One fits you.
+            </h2>
+            <p className="text-muted-foreground mt-2 max-w-2xl text-lg leading-relaxed">
+              Each route takes you from zero to your first launch, then on to
+              running and growing it. Not sure which one? A 2-minute quiz picks
+              it with you.
+            </p>
+            <div className="mt-6">
+              <RoutesShowcase />
+            </div>
+          </Reveal>
+        </section>
+
+        <section aria-labelledby="inside-title" className="lg:col-span-2">
+          <Reveal className="bg-card/60 grid grid-cols-[minmax(0,1fr)] items-center gap-10 rounded-[32px] border p-6 sm:p-10 lg:grid-cols-[minmax(0,1fr)_300px]">
+            <div>
+              <p className="text-primary-ink text-xs font-semibold tracking-wide uppercase">
+                How it works
+              </p>
+              <h2
+                id="inside-title"
+                className="font-display mt-1 text-3xl font-bold tracking-tight text-balance"
+              >
+                Less watching. More doing.
+              </h2>
+              <ul className="mt-6 grid gap-5">
+                {inside.map(({ Icon, title, body }) => (
+                  <Feature key={title} Icon={Icon} title={title} body={body} />
+                ))}
+              </ul>
+            </div>
+            <PhoneDemo />
+          </Reveal>
         </section>
 
         <section aria-labelledby="faq-title" className="lg:col-span-2">
-          <h2
-            id="faq-title"
-            className="font-display text-2xl font-bold tracking-tight"
-          >
-            Questions
-          </h2>
-          <dl className="mt-4 grid gap-3 lg:grid-cols-3">
-            {faqs.map((f) => (
-              <div key={f.q} className="bg-card rounded-3xl border p-5">
-                <dt className="font-semibold">{f.q}</dt>
-                <dd className="text-muted-foreground mt-1.5 text-[15px] leading-relaxed">
-                  {f.a}
-                </dd>
-              </div>
-            ))}
-          </dl>
+          <Reveal>
+            <h2
+              id="faq-title"
+              className="font-display text-2xl font-bold tracking-tight"
+            >
+              Questions
+            </h2>
+            <dl className="mt-4 grid gap-3 lg:grid-cols-3">
+              {faqs.map((f) => (
+                <div key={f.q} className="bg-card rounded-3xl border p-5">
+                  <dt className="font-semibold">{f.q}</dt>
+                  <dd className="text-muted-foreground mt-1.5 text-[15px] leading-relaxed">
+                    {f.a}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </Reveal>
+        </section>
+
+        <section className="lg:col-span-2">
+          <Reveal className="flex flex-col items-center gap-4 py-4 text-center">
+            <h2 className="font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">
+              Your business won&apos;t build itself.
+            </h2>
+            <a
+              href="#join"
+              className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 inline-flex h-14 items-center gap-2 rounded-full px-7 text-base font-semibold transition-colors outline-none focus-visible:ring-[3px]"
+            >
+              Save my spot
+              <ArrowUp className="size-4" aria-hidden="true" />
+            </a>
+          </Reveal>
         </section>
       </main>
 
