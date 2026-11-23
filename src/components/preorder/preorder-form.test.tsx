@@ -24,7 +24,7 @@ describe("PreorderForm", () => {
     expect(
       screen.getByRole("radio", { name: /early access list/i }),
     ).toBeInTheDocument();
-    expect(await screen.findByText("87 of 100 left")).toBeInTheDocument();
+    expect(await screen.findByText("87 left")).toBeInTheDocument();
     expect(screen.getByText(/nothing to pay today/i)).toBeInTheDocument();
   });
 
