@@ -128,7 +128,7 @@ export function PreorderPage() {
         <section
           id="join"
           aria-label="Join Lanzo before launch"
-          className="relative mt-16 scroll-mt-28 lg:sticky lg:top-28 lg:mt-24"
+          className="relative mt-16 scroll-mt-28 lg:mt-24"
         >
           <Image
             src="/mascot/shark-go.webp"
