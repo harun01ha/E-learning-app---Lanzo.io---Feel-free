@@ -10,6 +10,7 @@ import * as migration_20261113_155827_learner_progress from './20261113_155827_l
 import * as migration_20261116_150657_premium_access from './20261116_150657_premium_access';
 import * as migration_20261122_132010_preorders from './20261122_132010_preorders';
 import * as migration_20261122_134537_membership_and_signup from './20261122_134537_membership_and_signup';
+import * as migration_20261123_173115_sign_in_accounts from './20261123_173115_sign_in_accounts';
 
 export const migrations = [
   {
@@ -71,5 +72,10 @@ export const migrations = [
     up: migration_20261122_134537_membership_and_signup.up,
     down: migration_20261122_134537_membership_and_signup.down,
     name: '20261122_134537_membership_and_signup',
+  },
+  {
+    up: migration_20261123_173115_sign_in_accounts.up,
+    down: migration_20261123_173115_sign_in_accounts.down,
+    name: '20261123_173115_sign_in_accounts'
   },
 ];

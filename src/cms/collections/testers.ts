@@ -69,7 +69,56 @@ export const Testers: CollectionConfig = {
     {
       name: "email",
       type: "email",
-      admin: { description: "Optional. Only for your own records for now." },
+      index: true,
+      admin: {
+        description:
+          "The email this person signs in with (checked with a 6-digit code), or the one Apple or Google gave us.",
+      },
+    },
+    {
+      type: "collapsible",
+      label: "Sign-in",
+      admin: {
+        initCollapsed: true,
+        description:
+          "Filled in when the person saves their account with Apple, Google or email.",
+      },
+      fields: [
+        {
+          name: "accountSavedAt",
+          label: "Account saved",
+          type: "date",
+          admin: {
+            readOnly: true,
+            date: { pickerAppearance: "dayAndTime" },
+          },
+        },
+        {
+          name: "signedUpWith",
+          label: "Saved with",
+          type: "select",
+          options: [
+            { label: "Email code", value: "email" },
+            { label: "Apple", value: "apple" },
+            { label: "Google", value: "google" },
+          ],
+          admin: { readOnly: true },
+        },
+        {
+          name: "appleId",
+          label: "Apple account id",
+          type: "text",
+          index: true,
+          admin: { readOnly: true },
+        },
+        {
+          name: "googleId",
+          label: "Google account id",
+          type: "text",
+          index: true,
+          admin: { readOnly: true },
+        },
+      ],
     },
     {
       name: "active",

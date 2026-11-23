@@ -4,7 +4,10 @@ import { ArrowRight, Map as MapIcon, Rocket, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 
+import type { SignInMethods } from "@/lib/auth/methods";
+
 import { InviteLinkForm } from "./invite-link-form";
+import { SaveAccount } from "./save-account";
 import { SharkPose } from "./shark";
 
 const primaryButton =
@@ -15,7 +18,7 @@ const primaryButton =
  * "Get started" makes the account on the spot and opens Home, where the
  * quiz and the routes are both one tap away (Harun, 2026-11-23).
  */
-export function Welcome() {
+export function Welcome({ methods }: { methods: SignInMethods }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [returning, setReturning] = useState(false);
@@ -35,6 +38,25 @@ export function Welcome() {
       setBusy(false);
     }
   };
+
+  const anyMethod =
+    methods.email || methods.apple || Boolean(methods.google.web);
+  if (returning && anyMethod)
+    return (
+      <SaveAccount
+        methods={methods}
+        mode="signin"
+        next="/learn"
+        onBack={() => setReturning(false)}
+      >
+        <details className="text-muted-foreground text-center text-sm">
+          <summary className="inline-flex h-11 cursor-pointer items-center">
+            Have a sign-in link instead?
+          </summary>
+          <InviteLinkForm />
+        </details>
+      </SaveAccount>
+    );
 
   return (
     <main

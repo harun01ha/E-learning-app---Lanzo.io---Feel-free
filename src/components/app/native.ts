@@ -143,3 +143,62 @@ export async function scheduleTrialReminder(trialDays: number) {
     // A missing reminder must never break the purchase.
   }
 }
+
+export type SocialResult =
+  { idToken: string; name: string | null } | "cancelled" | "failed";
+
+// Wrapped for the same reason as purchases(): never return the plugin itself.
+async function social() {
+  const { SocialLogin } = await import("@capgo/capacitor-social-login");
+  return { S: SocialLogin };
+}
+
+/**
+ * Apple's or Google's own sign-in sheet, inside the iPhone app. Gives back
+ * the token our server checks.
+ */
+export async function nativeSignIn(
+  provider: "apple" | "google",
+  google: { web: string | null; ios: string | null },
+): Promise<SocialResult> {
+  if (!isNativeApp()) return "failed";
+  try {
+    const { S } = await social();
+    if (provider === "apple") {
+      await S.initialize({ apple: {} });
+      const res = await S.login({
+        provider: "apple",
+        options: { scopes: ["email", "name"] },
+      });
+      const r = res.result as {
+        idToken?: string | null;
+        profile?: { givenName?: string | null };
+      };
+      return r.idToken
+        ? { idToken: r.idToken, name: r.profile?.givenName ?? null }
+        : "failed";
+    }
+    if (!google.ios) return "failed";
+    await S.initialize({
+      google: {
+        iOSClientId: google.ios,
+        iOSServerClientId: google.web ?? undefined,
+        mode: "online",
+      },
+    });
+    const res = await S.login({
+      provider: "google",
+      options: { scopes: ["email", "profile"] },
+    });
+    const r = res.result as {
+      idToken?: string | null;
+      profile?: { givenName?: string | null };
+    };
+    return r.idToken
+      ? { idToken: r.idToken, name: r.profile?.givenName ?? null }
+      : "failed";
+  } catch (e) {
+    const msg = String((e as { message?: string })?.message ?? e);
+    return /cancel/i.test(msg) ? "cancelled" : "failed";
+  }
+}

@@ -80,6 +80,7 @@ export interface Config {
     testers: Tester;
     'learner-progress': LearnerProgress;
     preorders: Preorder;
+    'sign-in-codes': SignInCode;
     users: User;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
@@ -101,6 +102,7 @@ export interface Config {
     testers: TestersSelect<false> | TestersSelect<true>;
     'learner-progress': LearnerProgressSelect<false> | LearnerProgressSelect<true>;
     preorders: PreordersSelect<false> | PreordersSelect<true>;
+    'sign-in-codes': SignInCodesSelect<false> | SignInCodesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
@@ -641,9 +643,13 @@ export interface Tester {
   name?: string | null;
   source?: ('invite' | 'app') | null;
   /**
-   * Optional. Only for your own records for now.
+   * The email this person signs in with (checked with a 6-digit code), or the one Apple or Google gave us.
    */
   email?: string | null;
+  accountSavedAt?: string | null;
+  signedUpWith?: ('email' | 'apple' | 'google') | null;
+  appleId?: string | null;
+  googleId?: string | null;
   /**
    * Untick to lock this friend out. Their link and their signed-in phones stop working.
    */
@@ -730,6 +736,19 @@ export interface Preorder {
    * Your own notes. Never shown to the person.
    */
   notes?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "sign-in-codes".
+ */
+export interface SignInCode {
+  id: number;
+  email: string;
+  codeHash: string;
+  expiresAt: string;
+  attempts?: number | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -835,6 +854,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'preorders';
         value: number | Preorder;
+      } | null)
+    | ({
+        relationTo: 'sign-in-codes';
+        value: number | SignInCode;
       } | null)
     | ({
         relationTo: 'users';
@@ -1223,6 +1246,10 @@ export interface TestersSelect<T extends boolean = true> {
   name?: T;
   source?: T;
   email?: T;
+  accountSavedAt?: T;
+  signedUpWith?: T;
+  appleId?: T;
+  googleId?: T;
   active?: T;
   plan?: T;
   billingSource?: T;
@@ -1265,6 +1292,18 @@ export interface PreordersSelect<T extends boolean = true> {
   source?: T;
   country?: T;
   notes?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "sign-in-codes_select".
+ */
+export interface SignInCodesSelect<T extends boolean = true> {
+  email?: T;
+  codeHash?: T;
+  expiresAt?: T;
+  attempts?: T;
   updatedAt?: T;
   createdAt?: T;
 }

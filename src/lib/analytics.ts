@@ -31,7 +31,9 @@ export type AnalyticsEvent =
   | "purchase_failed"
   | "restore_tapped"
   | "paywall_closed"
-  | "preorder_joined";
+  | "preorder_joined"
+  | "account_prompt_viewed"
+  | "account_saved";
 
 const MAX_QUEUE = 50;
 let client: PostHog | null = null;
