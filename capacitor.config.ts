@@ -38,6 +38,11 @@ const config: CapacitorConfig = {
       showSpinner: false,
     },
     LocalNotifications: { iconColor: "#4338ca" },
+    // Sign in with Apple and Google only: Facebook and X are left out of
+    // the app entirely (smaller app, no Facebook code).
+    SocialLogin: {
+      providers: { apple: true, google: true, facebook: false, twitter: false },
+    },
   },
 };
 

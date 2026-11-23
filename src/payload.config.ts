@@ -20,6 +20,7 @@ import { Phases } from "@/cms/collections/phases";
 import { Preorders } from "@/cms/collections/preorders";
 import { Resources } from "@/cms/collections/resources";
 import { Roadmaps } from "@/cms/collections/roadmaps";
+import { SignInCodes } from "@/cms/collections/sign-in-codes";
 import { Testers } from "@/cms/collections/testers";
 import { Tools } from "@/cms/collections/tools";
 import { Users } from "@/cms/collections/users";
@@ -74,6 +75,7 @@ export default buildConfig({
     Testers,
     LearnerProgress,
     Preorders,
+    SignInCodes,
     Users,
   ],
   // English first; the other languages are ready for later translations.

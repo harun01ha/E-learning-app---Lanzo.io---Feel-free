@@ -1,6 +1,8 @@
 import { cookies, headers } from "next/headers";
 import { connection } from "next/server";
 
+import { isSaved } from "@/lib/auth/account";
+
 import { type Access, accessFlags, accessFor } from "./access";
 import { cms } from "./payload";
 import { linkFingerprint, readSession, TESTER_COOKIE } from "./tester-session";
@@ -14,6 +16,11 @@ export type Viewer = {
   kind: "team" | "tester";
   /** What this account can open (free, trial or premium). */
   access: Access;
+  /**
+   * Saved with Apple, Google or email (or invited by the team), so it can be
+   * found again on another phone. A one-tap "Get started" account is not.
+   */
+  saved: boolean;
 };
 
 /**
@@ -33,6 +40,7 @@ export async function getViewer(): Promise<Viewer | null> {
       email: user.email,
       kind: "team",
       access: accessFor({ kind: "team" }, accessFlags(process.env)),
+      saved: true,
     };
 
   const session = readSession((await cookies()).get(TESTER_COOKIE)?.value);
@@ -56,6 +64,7 @@ export async function getViewer(): Promise<Viewer | null> {
     name: tester.name ?? null,
     email: tester.email ?? null,
     kind: "tester",
+    saved: isSaved(tester),
     access: accessFor(
       {
         kind: "tester",

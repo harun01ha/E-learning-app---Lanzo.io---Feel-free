@@ -22,6 +22,7 @@ const sections: { title: string; points: string[] }[] = [
     title: "What we save in your account",
     points: [
       "Your name, and your email if you gave it to the person who invited you.",
+      'How you saved your account: your email (checked with a 6-digit code we email you), or the account id and, if they share them, the email and first name that Apple or Google send us when you choose "Continue with Apple" or "Continue with Google". We never get your Apple or Google password.',
       "Your progress: lessons finished, ticks, quick-check answers, actions you confirmed, your to-do list, your quiz answers, the route you chose, and the reason and weekly goal you set with your plan.",
       "When you last used the app.",
     ],

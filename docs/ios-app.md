@@ -86,8 +86,53 @@ Redeploy after adding them.
 3. For review, fill in: screenshots (6.9" iPhone), description, keywords,
    support URL, privacy policy URL (`/privacy`), the privacy questions (we
    save progress tied to an anonymous account; analytics with PostHog; crash
-   reports with Sentry), and a review note: "Tap Get started; no login
-   needed. Premium: paywall from any locked lesson."
+   reports with Sentry; email if they save the account with it), and a
+   review note: "Tap Get started; the account is saved (Apple, Google or
+   email) before the first lesson. Premium: paywall from any locked lesson."
+
+## Sign-in: Apple, Google and email
+
+A one-tap "Get started" account must be saved before the first lesson
+(screen "Save your progress"). Each way of saving turns itself on when its
+settings are in Vercel; with none set, the screen never shows. To switch the
+requirement off while keeping the buttons: `ACCOUNT_REQUIRED=off`.
+
+**Email (6-digit code)**: uses the same email settings as password resets.
+Either a Gmail address with an app password, or Resend (resend.com, free up
+to 3,000 emails a month; Resend > SMTP gives these values):
+
+| Name        | Value                                           |
+| ----------- | ----------------------------------------------- |
+| `SMTP_HOST` | `smtp.gmail.com` or `smtp.resend.com`           |
+| `SMTP_PORT` | `465`                                           |
+| `SMTP_USER` | your Gmail address, or `resend`                 |
+| `SMTP_PASS` | the Gmail app password, or the Resend API key   |
+| `SMTP_FROM` | the sender, e.g. `Lanzo <hello@yourdomain.com>` |
+
+**Google** (console.cloud.google.com, free)
+
+1. New project "Lanzo". APIs & Services > OAuth consent screen: External,
+   app name Lanzo, support email, logo, privacy link. Publish it.
+2. Credentials > Create OAuth client ID, twice:
+   - **Web application**, name "Lanzo web". Authorised JavaScript origins: the
+     site address (and `http://localhost:3000`). Copy the client id.
+   - **iOS**, bundle id `io.lanzo.app`. Copy the client id and the
+     "iOS URL scheme" (starts `com.googleusercontent.apps.`).
+3. Vercel: `NEXT_PUBLIC_GOOGLE_WEB_CLIENT_ID` and
+   `NEXT_PUBLIC_GOOGLE_IOS_CLIENT_ID`. Redeploy.
+4. Xcode: App target > Info > URL Types > +, URL Schemes = the iOS URL scheme
+   from step 2. Build again. (Without it, Google's sheet can't come back.)
+
+**Apple** (needs the paid developer account)
+
+1. developer.apple.com > Identifiers > `io.lanzo.app` > tick "Sign in with
+   Apple". Save.
+2. Xcode: App target > Signing & Capabilities > + Capability > Sign in with
+   Apple. Build again.
+3. Vercel: `NEXT_PUBLIC_APPLE_SIGNIN=on`. Redeploy. (Apple's rule: an app
+   that offers Google must offer Apple too, so do this before review.)
+
+Admin: Beta > Members > a member > Sign-in shows how they saved the account.
 
 ## How the pieces fit
 

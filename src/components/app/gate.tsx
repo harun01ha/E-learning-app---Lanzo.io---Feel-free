@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
+import { signInMethods } from "@/lib/auth/methods";
 import { signupAllowed } from "@/lib/learn/signup";
 import { getViewer, type Viewer } from "@/lib/learn/viewer";
 
@@ -24,7 +25,7 @@ export async function Gate({
   const viewer = await getViewer();
   if (!viewer)
     return signupAllowed((await headers()).get("user-agent"), process.env) ? (
-      <Welcome />
+      <Welcome methods={signInMethods(process.env)} />
     ) : (
       <PrivateBeta next={next} />
     );

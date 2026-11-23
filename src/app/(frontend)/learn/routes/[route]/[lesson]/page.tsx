@@ -10,6 +10,8 @@ import {
   type RouteStart,
 } from "@/components/app/lesson-player";
 import { Paywall } from "@/components/app/paywall";
+import { SaveAccount } from "@/components/app/save-account";
+import { accountRequired, signInMethods } from "@/lib/auth/methods";
 import { RichText, rootNodes } from "@/components/app/rich-text";
 import { canOpen } from "@/lib/learn/access";
 import { findRoute, loadCatalog } from "@/lib/learn/catalog";
@@ -64,6 +66,16 @@ async function LessonScreen({ params }: { params: Params }) {
         const next = all[i + 1];
         const isSetup = route.slug === SETUP_SLUG;
         const inPhase = phaseLessons(place.phase);
+        // A one-tap account must be saved (Apple, Google or email) before
+        // the first lesson, so progress is never lost with the phone.
+        if (!viewer.saved && accountRequired(process.env))
+          return (
+            <SaveAccount
+              methods={signInMethods(process.env)}
+              next={`/learn/routes/${route.slug}/${slug}`}
+              backHref={`/learn/routes/${route.slug}`}
+            />
+          );
         // Premium lessons: the lesson itself is never sent to a free
         // account. They get the paywall, with the trial if it's unused.
         if (!isSetup && !canOpen(viewer.access, place.phase.free))
