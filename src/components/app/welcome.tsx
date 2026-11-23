@@ -12,7 +12,8 @@ const primaryButton =
 
 /**
  * The first screen of the iPhone app for someone new: one button, no forms.
- * "Get started" makes the account on the spot; the quiz comes next.
+ * "Get started" makes the account on the spot and opens Home, where the
+ * quiz and the routes are both one tap away (Harun, 2026-11-23).
  */
 export function Welcome() {
   const [busy, setBusy] = useState(false);
@@ -25,10 +26,10 @@ export function Welcome() {
     try {
       const r = await fetch("/api/start", { method: "POST" });
       if (!r.ok) throw new Error(String(r.status));
-      // Straight into the quiz: the welcome already said what Lanzo does.
+      // Home first: the learner looks around, then picks the quiz or a route.
       // A full load: every screen must see the new sign-in state.
       // eslint-disable-next-line @next/next/no-location-assign-relative-destination
-      window.location.assign("/learn/quiz");
+      window.location.assign("/learn");
     } catch {
       setError("That didn't work. Check your connection and try again.");
       setBusy(false);
