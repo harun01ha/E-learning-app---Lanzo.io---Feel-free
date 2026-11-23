@@ -6,7 +6,7 @@ import { useEffect, useId, useState } from "react";
 import { track } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 
-import { FOUNDING_PRICE, FOUNDING_SPOTS, REGULAR_YEARLY } from "./offer";
+import { FOUNDING_PRICE, REGULAR_YEARLY } from "./offer";
 
 type Kind = "list" | "founding";
 type Done =
@@ -114,8 +114,8 @@ export function PreorderForm() {
               foundingGone
                 ? "All taken"
                 : left === null
-                  ? `First ${FOUNDING_SPOTS} only`
-                  : `${left} of ${FOUNDING_SPOTS} left`
+                  ? "Limited spots"
+                  : `${left} left`
             }
             featured
           >
