@@ -2,7 +2,7 @@
 
 import { ArrowRight, Map as MapIcon, Rocket, Sparkles } from "lucide-react";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import type { SignInMethods } from "@/lib/auth/methods";
 
@@ -22,6 +22,12 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [returning, setReturning] = useState(false);
+  // After signing out the app opens /learn?signin: straight to log in.
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).has("signin"))
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setReturning(true);
+  }, []);
 
   const start = async () => {
     setBusy(true);
@@ -49,6 +55,19 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
         next="/learn"
         onBack={() => setReturning(false)}
       >
+        <button
+          type="button"
+          onClick={start}
+          disabled={busy}
+          className="text-primary-ink focus-visible:ring-ring/50 inline-flex h-11 w-full items-center justify-center rounded-full text-sm font-semibold outline-none focus-visible:ring-[3px]"
+        >
+          {busy ? "Setting up…" : "New to Lanzo? Start without an account"}
+        </button>
+        {error && (
+          <p role="alert" className="text-mistake-ink text-center text-sm">
+            {error}
+          </p>
+        )}
         <details className="text-muted-foreground text-center text-sm">
           <summary className="inline-flex h-11 cursor-pointer items-center">
             Have a sign-in link instead?
@@ -123,7 +142,7 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
             onClick={() => setReturning(true)}
             className="text-muted-foreground focus-visible:ring-ring/50 mt-2 inline-flex h-11 w-full items-center justify-center rounded-full text-sm font-medium outline-none focus-visible:ring-[3px]"
           >
-            I already have an account
+            Log in or create an account
           </button>
         )}
         <p className="text-muted-foreground mt-2 text-center text-xs">
