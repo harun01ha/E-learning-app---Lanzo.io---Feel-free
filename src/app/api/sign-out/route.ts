@@ -1,11 +1,12 @@
-import { NextResponse, type NextRequest } from "next/server";
+import { NextResponse } from "next/server";
 
 import { TESTER_COOKIE } from "@/lib/learn/tester-session";
 
-// Signs a beta tester out on this phone. Their invite link still works, so
-// they can sign back in with it.
-export function POST(request: NextRequest) {
-  const response = NextResponse.redirect(new URL("/", request.url), 303);
+// Signs this phone out. Called with fetch, then the app reloads at /learn
+// (the welcome screen). No redirect: inside the iPhone app a form post that
+// lands on another page was opened in Safari as a "download".
+export function POST() {
+  const response = NextResponse.json({ ok: true });
   response.cookies.delete(TESTER_COOKIE);
   return response;
 }

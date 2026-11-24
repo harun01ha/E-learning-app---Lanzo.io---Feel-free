@@ -24,6 +24,9 @@ const config: CapacitorConfig = {
     url: `${appUrl}/learn`,
     cleartext: appUrl.startsWith("http://"),
     errorPath: "index.html",
+    // The whole site stays inside the app (sign-out, privacy, sign-in links).
+    // Without it every page outside /learn opened in Safari.
+    allowNavigation: [new URL(appUrl).host, "lanzo.io", "*.lanzo.io"],
   },
   ios: {
     contentInset: "never",
