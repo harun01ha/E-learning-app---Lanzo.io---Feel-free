@@ -23,7 +23,7 @@ import {
   perMonth,
   savePercent,
 } from "@/lib/billing/plans";
-import { type Access, TRIAL_DAYS } from "@/lib/learn/access";
+import type { Access } from "@/lib/learn/access";
 import type { PaywallData } from "@/lib/learn/paywall";
 import { cn } from "@/lib/utils";
 
@@ -32,6 +32,7 @@ import {
   buy,
   canBuyInApp,
   redeemCode,
+  reminderDay,
   restore,
   scheduleTrialReminder,
   type StorePrice,
@@ -58,7 +59,7 @@ const TERMS_URL =
  * always there.
  *
  * - In the iPhone app: Apple's payment sheet (through RevenueCat).
- * - On the web: the no-card 7-day trial if it's unused, otherwise a pointer
+ * - On the web: a pointer
  *   to the iPhone app until web payments open.
  */
 export function Paywall({
@@ -180,21 +181,6 @@ export function Paywall({
     }
   };
 
-  const startWebTrial = async () => {
-    setBusy("buy");
-    setMessage(null);
-    feedback("unlock");
-    track("trial_started", { route: route?.slug ?? null, native: false });
-    try {
-      const r = await fetch("/api/trial", { method: "POST" });
-      if (!r.ok) throw new Error();
-      goOn();
-    } catch {
-      setMessage("That didn't work. Check your connection and try again.");
-      setBusy(null);
-    }
-  };
-
   if (access.premium)
     return (
       <Shell backHref={backHref}>
@@ -218,7 +204,6 @@ export function Paywall({
       </Shell>
     );
 
-  const webTrial = !native && access.trial === "none";
   const title = freeDone
     ? `You finished the free part of ${route!.name}`
     : route
@@ -281,45 +266,36 @@ export function Paywall({
         ))}
       </ul>
 
-      {webTrial ? (
-        <p className="text-muted-foreground mt-5 text-center text-sm">
-          After your free week, Premium is {yearly.price} a year or{" "}
-          {monthly.price} a month in the Lanzo iPhone app.
-        </p>
-      ) : (
-        <fieldset className="mt-5 space-y-2.5">
-          <legend className="sr-only">Choose a plan</legend>
-          <PlanOption
-            id="yearly"
-            selected={plan === "yearly"}
-            onSelect={() => {
-              setPlan("yearly");
-              track("plan_selected", { plan: "yearly" });
-            }}
-            title="Yearly"
-            badge={save > 0 ? `Save ${save}%` : "Best value"}
-            price={yearly.price}
-            per="year"
-            note={`${PLANS.yearly.trialDays} days free · just ${perMonth(yearly.amount, yearly.currency)}/month`}
-          />
-          <PlanOption
-            id="monthly"
-            selected={plan === "monthly"}
-            onSelect={() => {
-              setPlan("monthly");
-              track("plan_selected", { plan: "monthly" });
-            }}
-            title="Monthly"
-            price={monthly.price}
-            per="month"
-            note="Cancel any time"
-          />
-        </fieldset>
-      )}
+      <fieldset className="mt-5 space-y-2.5">
+        <legend className="sr-only">Choose a plan</legend>
+        <PlanOption
+          id="yearly"
+          selected={plan === "yearly"}
+          onSelect={() => {
+            setPlan("yearly");
+            track("plan_selected", { plan: "yearly" });
+          }}
+          title="Yearly"
+          badge={save > 0 ? `Save ${save}%` : "Best value"}
+          price={yearly.price}
+          per="year"
+          note={`${PLANS.yearly.trialDays > 0 ? `${PLANS.yearly.trialDays} days free · ` : ""}just ${perMonth(yearly.amount, yearly.currency)}/month`}
+        />
+        <PlanOption
+          id="monthly"
+          selected={plan === "monthly"}
+          onSelect={() => {
+            setPlan("monthly");
+            track("plan_selected", { plan: "monthly" });
+          }}
+          title="Monthly"
+          price={monthly.price}
+          per="month"
+          note="Cancel any time"
+        />
+      </fieldset>
 
-      {trialDays > 0 && (native || !webTrial) && (
-        <TrialTimeline days={trialDays} price={yearly.price} />
-      )}
+      {trialDays > 0 && <TrialTimeline days={trialDays} price={yearly.price} />}
 
       <div className="bg-background/95 sticky bottom-0 -mx-4 mt-5 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur">
         {message && (
@@ -348,21 +324,6 @@ export function Paywall({
               {trialDays > 0
                 ? `${trialDays} days free, then ${chosen.price} a year. Cancel any time in Settings.`
                 : `${chosen.price} a month. Renews monthly. Cancel any time in Settings.`}
-            </p>
-          </>
-        ) : webTrial ? (
-          <>
-            <button
-              type="button"
-              disabled={busy !== null}
-              onClick={startWebTrial}
-              className={primaryButton}
-            >
-              Start my {TRIAL_DAYS} free days
-              <ArrowRight className="size-5" aria-hidden="true" />
-            </button>
-            <p className="text-muted-foreground mt-2 text-center text-xs">
-              No card needed. Nothing is charged when it ends.
             </p>
           </>
         ) : (
@@ -526,7 +487,7 @@ function TrialTimeline({ days, price }: { days: number; price: string }) {
     },
     {
       icon: Bell,
-      when: `Day ${days - 2}`,
+      when: reminderDay(days) === 1 ? "Tomorrow" : `Day ${reminderDay(days)}`,
       what: "We remind you the trial is ending.",
     },
     {

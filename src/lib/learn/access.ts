@@ -1,7 +1,8 @@
 /**
  * Who can open what. Free: every route up to its first real milestone (the
- * phases marked free). Premium: everything. A 7-day free trial gives full
- * access once per account.
+ * phases marked free). Premium: everything. The old no-card 7-day trial
+ * (removed 2026-11-24) still runs out for accounts that started it; new
+ * trials are Apple's own, card first, on the yearly plan.
  *
  * Two switches:
  * - PREMIUM_LOCKS=on   locks the premium phases for free accounts.
