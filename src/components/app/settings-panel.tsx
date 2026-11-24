@@ -23,7 +23,7 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { type ReactNode, useId, useRef, useState } from "react";
+import { type ReactNode, useId, useState } from "react";
 
 import { GOAL_OPTIONS } from "@/lib/learn/profile";
 import { poseSrc } from "@/lib/mascot/mascot";
@@ -485,16 +485,16 @@ export function SettingsPanel({
 function SignOut() {
   const [confirm, setConfirm] = useState(false);
   const [busy, setBusy] = useState(false);
-  const form = useRef<HTMLFormElement>(null);
   return (
-    <form ref={form} action="/api/sign-out" method="post">
+    <div>
       {confirm ? (
         <div className="bg-mistake-soft space-y-3 p-4">
           <p className="text-mistake-ink text-sm font-semibold">
             Sign out on this phone? Your lessons, ticks and to-dos stay saved in
             your account. Your notes are only on this phone and will be removed.
-            Only your sign-in link gets you back in: copy it first with
-            &quot;Use Lanzo on another phone&quot;.
+            To get back in, use the Apple, Google or email you saved your
+            account with, or your sign-in link (&quot;Use Lanzo on another
+            phone&quot;).
           </p>
           <div className="flex gap-2">
             <button
@@ -510,7 +510,12 @@ function SignOut() {
               onClick={async () => {
                 setBusy(true);
                 await saveAndClearThisPhone();
-                form.current?.submit();
+                await fetch("/api/sign-out", { method: "POST" }).catch(
+                  () => null,
+                );
+                // A full load at the welcome screen, inside the app.
+                // eslint-disable-next-line @next/next/no-location-assign-relative-destination
+                window.location.assign("/learn");
               }}
               className="focus-visible:ring-ring/50 bg-destructive h-11 flex-1 rounded-full text-sm font-semibold text-white outline-none focus-visible:ring-[3px] disabled:opacity-60"
             >
@@ -533,7 +538,7 @@ function SignOut() {
           </span>
         </button>
       )}
-    </form>
+    </div>
   );
 }
 
