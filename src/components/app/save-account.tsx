@@ -163,14 +163,14 @@ export function SaveAccount({
             ? "Check your email"
             : mode === "save"
               ? "Save your progress"
-              : "Welcome back"}
+              : "Log in or sign up"}
         </h1>
         <p className="text-muted-foreground mt-3 text-lg text-balance">
           {step === "code"
             ? `We sent a 6-digit code to ${email}.`
             : mode === "save"
               ? "Create your free account to start your route. Your quiz result and every lesson you finish are kept, on any phone."
-              : "Sign in the way you did before."}
+              : "Already have an account? We open it. New here? We create one for you, free."}
         </p>
       </div>
 

@@ -513,9 +513,9 @@ function SignOut() {
                 await fetch("/api/sign-out", { method: "POST" }).catch(
                   () => null,
                 );
-                // A full load at the welcome screen, inside the app.
+                // A full load at the log-in screen, inside the app.
                 // eslint-disable-next-line @next/next/no-location-assign-relative-destination
-                window.location.assign("/learn");
+                window.location.assign("/learn?signin");
               }}
               className="focus-visible:ring-ring/50 bg-destructive h-11 flex-1 rounded-full text-sm font-semibold text-white outline-none focus-visible:ring-[3px] disabled:opacity-60"
             >
