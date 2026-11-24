@@ -28,7 +28,8 @@ export const PLANS: Record<PlanId, Plan> = {
     price: "$79.99",
     amount: 79.99,
     per: "year",
-    trialDays: 7,
+    // Harun 2026-11-24: 3 days, card first (Apple), yearly only.
+    trialDays: 3,
   },
   monthly: {
     id: "monthly",

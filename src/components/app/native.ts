@@ -116,12 +116,17 @@ export async function redeemCode(appUserId: string) {
   }
 }
 
+/** The trial day of the "trial ends tomorrow" reminder (day 2 of 3). */
+export function reminderDay(trialDays: number) {
+  return Math.max(1, trialDays - 1);
+}
+
 /**
- * The promise on the paywall: a reminder two days before the trial ends.
+ * The promise on the paywall: a reminder the day before the trial ends.
  * A notification on the phone itself, so it works without our server.
  */
 export async function scheduleTrialReminder(trialDays: number) {
-  if (!isNativeApp() || trialDays < 3) return;
+  if (!isNativeApp() || trialDays < 2) return;
   try {
     const { LocalNotifications } =
       await import("@capacitor/local-notifications");
@@ -131,10 +136,10 @@ export async function scheduleTrialReminder(trialDays: number) {
       notifications: [
         {
           id: 7001,
-          title: "Your Lanzo trial ends in 2 days",
+          title: "Your Lanzo trial ends tomorrow",
           body: "Nothing to do if you're staying. To cancel, open Settings > Apple ID > Subscriptions.",
           schedule: {
-            at: new Date(Date.now() + (trialDays - 2) * 86_400_000),
+            at: new Date(Date.now() + reminderDay(trialDays) * 86_400_000),
           },
         },
       ],

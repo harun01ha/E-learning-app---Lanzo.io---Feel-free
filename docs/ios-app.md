@@ -42,7 +42,7 @@ Tip: Claude can do steps 2 to 4 for you through Remote Control on your Mac.
    bundle id `io.lanzo.app`, SKU `lanzo-ios`.
 2. Monetization > Subscriptions: create a group "Lanzo Premium" with two
    auto-renewable subscriptions, ids exactly:
-   - `lanzo_premium_yearly`: 1 year, $79.99. Introductory offer: free, 1 week,
+   - `lanzo_premium_yearly`: 1 year, $79.99. Introductory offer: free, 3 days,
      new subscribers.
    - `lanzo_premium_monthly`: 1 month, $12.99.
 3. Founding members: on the yearly subscription, Offer Codes > create
