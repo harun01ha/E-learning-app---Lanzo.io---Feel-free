@@ -8,9 +8,10 @@ import type { CapacitorConfig } from "@capacitor/cli";
  * LANZO_APP_URL points the shell at another copy (a Vercel preview, or your
  * laptop) for testing. Default: the live site.
  */
-const appUrl = (
-  process.env.LANZO_APP_URL ?? "https://online-business-app.vercel.app"
-).replace(/\/$/, "");
+const appUrl = (process.env.LANZO_APP_URL ?? "https://lanzo.io").replace(
+  /\/$/,
+  "",
+);
 
 const config: CapacitorConfig = {
   appId: "io.lanzo.app",
@@ -26,7 +27,15 @@ const config: CapacitorConfig = {
     errorPath: "index.html",
     // The whole site stays inside the app (sign-out, privacy, sign-in links).
     // Without it every page outside /learn opened in Safari.
-    allowNavigation: [new URL(appUrl).host, "lanzo.io", "*.lanzo.io"],
+    // The old Vercel address stays allowed for links shared before lanzo.io.
+    allowNavigation: [
+      ...new Set([
+        new URL(appUrl).host,
+        "lanzo.io",
+        "*.lanzo.io",
+        "online-business-app.vercel.app",
+      ]),
+    ],
   },
   ios: {
     contentInset: "never",

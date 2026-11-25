@@ -115,7 +115,9 @@ to 3,000 emails a month; Resend > SMTP gives these values):
    app name Lanzo, support email, logo, privacy link. Publish it.
 2. Credentials > Create OAuth client ID, twice:
    - **Web application**, name "Lanzo web". Authorised JavaScript origins: the
-     site address (and `http://localhost:3000`). Copy the client id.
+     site address `https://lanzo.io` (plus the old
+     `https://online-business-app.vercel.app` and `http://localhost:3000`).
+     Copy the client id.
    - **iOS**, bundle id `io.lanzo.app`. Copy the client id and the
      "iOS URL scheme" (starts `com.googleusercontent.apps.`).
 3. Vercel: `NEXT_PUBLIC_GOOGLE_WEB_CLIENT_ID` and
