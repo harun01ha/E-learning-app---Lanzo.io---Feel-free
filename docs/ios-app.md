@@ -120,8 +120,10 @@ to 3,000 emails a month; Resend > SMTP gives these values):
      "iOS URL scheme" (starts `com.googleusercontent.apps.`).
 3. Vercel: `NEXT_PUBLIC_GOOGLE_WEB_CLIENT_ID` and
    `NEXT_PUBLIC_GOOGLE_IOS_CLIENT_ID`. Redeploy.
-4. Xcode: App target > Info > URL Types > +, URL Schemes = the iOS URL scheme
-   from step 2. Build again. (Without it, Google's sheet can't come back.)
+4. The iOS URL scheme goes in `ios/App/App/Info.plist` (`CFBundleURLTypes`).
+   Done on 2026-11-25 for the Lanzo iOS client. If the iOS client is ever
+   recreated, update that scheme too. (Without it, Google's sheet can't come
+   back to the app.)
 
 **Apple** (needs the paid developer account)
 
