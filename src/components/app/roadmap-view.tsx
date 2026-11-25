@@ -241,7 +241,7 @@ function pathThrough(from: number, to: number) {
 /**
  * The lessons of one phase as a winding path of dots: green for done, a
  * big pulsing one for the next lesson, hollow for the ones ahead. The
- * phase's medal waits at the end of the path.
+ * phase's milestone waits at the end of the path.
  */
 function LessonPath({
   phase,
@@ -361,7 +361,7 @@ function LessonPath({
           />
           <span className="min-w-0 flex-1">
             <span className="text-reward-ink block text-xs font-bold tracking-wide uppercase">
-              {phase.state === "done" ? "Medal earned" : "Phase medal"}
+              {phase.state === "done" ? "Milestone reached" : "Milestone"}
             </span>
             <span className="line-clamp-2 text-sm leading-snug font-medium">
               {phase.milestone || phase.outcome || phase.title}
@@ -435,7 +435,7 @@ function Phase({
             {phase.state === "done"
               ? `${phase.lessons.length} lessons done`
               : current
-                ? `${left} ${left === 1 ? "lesson" : "lessons"} to the medal`
+                ? `${left} ${left === 1 ? "lesson" : "lessons"} to the milestone`
                 : `${phase.lessons.length} lessons · ${formatDuration(totalMinutes(phase.lessons))}`}
           </span>
           {phase.state !== "upcoming" && (

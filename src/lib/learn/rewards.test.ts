@@ -7,7 +7,8 @@ import {
   builderRecord,
   everMetGoal,
   questsCompleted,
-  routeBadges,
+  routeMedals,
+  weeksOnPlan,
   weeklyQuests,
   weeklyStreak,
 } from "./rewards";
@@ -147,16 +148,51 @@ describe("weeklyStreak", () => {
 });
 
 describe("badges", () => {
-  it("earns badges from milestones, not taps", () => {
+  it("gives only the Quick win badge in the free part", () => {
+    // A whole free part: quick win, 16 lessons, 15 actions, 50 first-try
+    // checks, 4 phases.
+    const lessons = [
+      "quick-win-r",
+      ...Array.from({ length: 15 }, (_, i) => `l${i}`),
+    ];
     const input = {
-      done: { "quick-win-r": today },
-      built: {},
+      done: Object.fromEntries(lessons.map((l) => [l, today])),
+      built: Object.fromEntries(lessons.slice(0, 15).map((l) => [l, {}])),
+      checks: Object.fromEntries(
+        Array.from({ length: 50 }, (_, i) => [`x#${i}`, CHECK_SCORE.firstTry]),
+      ),
+    };
+    const streak = weeklyStreak(input.done, today, 3);
+    const earned = badges(input, [route], streak)
+      .filter((b) => b.earned)
+      .map((b) => b.id);
+    expect(earned).toEqual(["quick-win"]);
+  });
+
+  it("gives bronze once there's real, steady work", () => {
+    const lessons = Array.from({ length: 25 }, (_, i) => `l${i}`);
+    const input = {
+      done: Object.fromEntries(lessons.map((l) => [l, today])),
+      built: Object.fromEntries(lessons.map((l) => [l, {}])),
       checks: {},
     };
     const streak = weeklyStreak(input.done, today, 3);
-    const list = badges(input, [route], null, streak, false);
-    const earned = list.filter((b) => b.earned).map((b) => b.id);
-    expect(earned).toEqual(["first-lesson", "quick-win"]);
+    const list = badges(input, [route], streak);
+    expect(list.find((b) => b.id === "first-action")?.tier).toBe(1);
+    expect(list.find((b) => b.id === "ten-lessons")?.tier).toBe(1);
+  });
+});
+
+describe("weeksOnPlan", () => {
+  it("counts every week the goal was met", () => {
+    const done = {
+      a: "2026-10-27",
+      b: "2026-11-03",
+      c: "2026-11-04",
+      d: "2026-11-10",
+    };
+    expect(weeksOnPlan(done, 1)).toBe(3);
+    expect(weeksOnPlan(done, 2)).toBe(1);
   });
 });
 
@@ -178,65 +214,43 @@ describe("tiered", () => {
   });
 });
 
-describe("routeBadges", () => {
-  const r = {
+describe("routeMedals", () => {
+  const p = (title: string, slugs: string[], free = false) => ({
+    title,
+    outcome: "",
+    milestone: "",
+    free,
+    lessons: slugs.map((slug) => ({ slug, title: slug, minutes: 5 })),
+  });
+  const r: RouteOutline = {
     slug: "kdp",
     name: "Amazon KDP",
     phases: [
-      {
-        title: "Your quick win",
-        outcome: "",
-        milestone: "",
-        lessons: [{ slug: "q", title: "q", minutes: 5 }],
-      },
-      {
-        title: "Pick a niche",
-        outcome: "",
-        milestone: "",
-        lessons: [
-          { slug: "a", title: "a", minutes: 5 },
-          { slug: "b", title: "b", minutes: 5 },
-        ],
-      },
+      p("Your quick win", ["q"], true),
+      p("Pick a niche", ["a", "b"], true),
+      p("Three", ["c"]),
+      p("Four", ["d"]),
+      p("Five", ["e"]),
+      p("Six", ["f"]),
     ],
   };
-  it("gives a started route one badge per phase plus one for the route", () => {
-    const [kdp] = routeBadges(
-      [r],
-      { kdp: "2026-11-13" },
-      { q: "2026-11-13", a: "2026-11-13" },
-    );
-    expect(kdp.badges.map((b) => [b.title, b.earned])).toEqual([
-      ["Your quick win", true],
-      ["Pick a niche", false],
-      ["Route complete", false],
-    ]);
+  const started = { kdp: "2026-11-13" };
+  const tier = (done: Record<string, string>) =>
+    routeMedals([r], started, done)[0].medal.tier;
+
+  it("gives nothing for the Quick win alone", () => {
+    expect(tier({ q: "d" })).toBe(0);
+  });
+  it("gives bronze for the whole free part", () => {
+    expect(tier({ q: "d", a: "d", b: "d" })).toBe(1);
+  });
+  it("gives silver at half the route and gold for all of it", () => {
+    expect(tier({ q: "d", a: "d", b: "d", c: "d" })).toBe(2);
+    expect(
+      tier({ q: "d", a: "d", b: "d", c: "d", d: "d", e: "d", f: "d" }),
+    ).toBe(3);
   });
   it("leaves out routes the learner hasn't started", () => {
-    expect(routeBadges([r], {}, {})).toEqual([]);
-  });
-  it("lists the route with the most lessons done first", () => {
-    const yt = {
-      ...r,
-      slug: "yt",
-      name: "YouTube",
-      phases: [
-        {
-          title: "Basics",
-          outcome: "",
-          milestone: "",
-          lessons: ["y1", "y2"].map((slug) => ({
-            slug,
-            title: slug,
-            minutes: 5,
-          })),
-        },
-      ],
-    };
-    const started = { kdp: "d", yt: "d" };
-    const order = (done: Record<string, string>) =>
-      routeBadges([r, yt], started, done).map((g) => g.route);
-    expect(order({ q: "d" })).toEqual(["kdp", "yt"]);
-    expect(order({ q: "d", y1: "d", y2: "d" })).toEqual(["yt", "kdp"]);
+    expect(routeMedals([r], {}, {})).toEqual([]);
   });
 });

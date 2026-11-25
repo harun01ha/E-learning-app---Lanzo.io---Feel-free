@@ -12,10 +12,10 @@ import Link from "next/link";
 import { useState } from "react";
 
 import { ProgressRing } from "@/components/learn/progress";
-import { LEVELS, levelBar, routeLevel } from "@/lib/learn/dashboard";
 import { outlineSlugs, percentDone } from "@/lib/learn/route-math";
 import { lessonsDoneIn } from "@/lib/learn/profile";
 import type { Badge } from "@/lib/learn/rewards";
+import { RANKS, XP, type Level, type XpBreakdown } from "@/lib/learn/xp";
 import type { PackData, RouteOutline } from "@/lib/learn/types";
 import { cn } from "@/lib/utils";
 
@@ -52,8 +52,11 @@ export function ProgressView({
   const started = routes
     .filter((x) => progress.routes[x.slug])
     .sort((a, b) => lessonsDoneIn(b, done) - lessonsDoneIn(a, done));
-  const allBadges = [...r.badges, ...r.routeBadges.flatMap((g) => g.badges)];
-  const earned = allBadges.filter((b) => b.earned).length;
+  const earned = r.badges.filter((b) => b.earned).length;
+  const medals = r.routeMedals.map((m) => ({
+    ...m.medal,
+    how: m.medal.earned ? m.medal.how : "Finish the free part for bronze.",
+  }));
   const built = Object.entries(progress.built)
     .sort((a, b) => b[1].day.localeCompare(a[1].day))
     .slice(0, 5);
@@ -75,10 +78,9 @@ export function ProgressView({
       </div>
     );
 
-  const main = started[0] ?? null;
   return (
     <>
-      {main && <LevelCard route={main} done={done} />}
+      <LevelCard level={r.level} xp={r.xp} />
 
       <section aria-labelledby="recap" className="mt-4">
         <h2 id="recap" className="sr-only">
@@ -148,7 +150,9 @@ export function ProgressView({
           <ul className="mt-3 space-y-3">
             {started.map((route) => {
               const percent = percentDone(outlineSlugs(route), done);
-              const level = routeLevel(route, done);
+              const medal = r.routeMedals.find(
+                (m) => m.route === route.slug,
+              )?.medal;
               return (
                 <li key={route.slug}>
                   <Link
@@ -159,7 +163,9 @@ export function ProgressView({
                     <span className="min-w-0 flex-1">
                       <span className="block font-semibold">{route.name}</span>
                       <span className="text-reward-ink block text-sm font-semibold">
-                        {level.name}
+                        {medal?.tier
+                          ? `${TIER_NAMES[medal.tier]} medal`
+                          : "Medal: finish the free part"}
                       </span>
                     </span>
                     <ProgressRing
@@ -176,27 +182,32 @@ export function ProgressView({
         </section>
       )}
 
+      {medals.length > 0 && (
+        <section aria-labelledby="medals" className="mt-8">
+          <h2 id="medals" className="font-display text-lg font-bold">
+            Route medals
+          </h2>
+          <p className="text-muted-foreground mt-1 text-sm">
+            One per route. Bronze for the free part, silver for half the route,
+            gold for all of it.
+          </p>
+          <BadgeGrid badges={medals} />
+        </section>
+      )}
+
       <section aria-labelledby="badges" className="mt-8">
         <div className="flex items-baseline justify-between gap-3">
           <h2 id="badges" className="font-display text-lg font-bold">
-            Medals
+            Badges
           </h2>
           <span className="text-muted-foreground text-sm tabular-nums">
-            {earned} of {allBadges.length}
+            {earned} of {r.badges.length}
           </span>
         </div>
+        <p className="text-muted-foreground mt-1 text-sm">
+          Hard on purpose. Each level takes real, steady work.
+        </p>
         <BadgeGrid badges={r.badges} />
-        {r.routeBadges.map((g) => (
-          <div key={g.route} className="mt-6">
-            <h3 className="flex items-baseline justify-between gap-3 font-semibold">
-              {g.name}
-              <span className="text-muted-foreground text-sm font-normal tabular-nums">
-                {g.badges.filter((b) => b.earned).length} of {g.badges.length}
-              </span>
-            </h3>
-            <BadgeGrid badges={g.badges} />
-          </div>
-        ))}
       </section>
 
       <Toolkit
@@ -214,7 +225,7 @@ const MEDALS_SHOWN = 6;
 
 function BadgeGrid({ badges }: { badges: Badge[] }) {
   const [all, setAll] = useState(false);
-  const tierName = ["", "Bronze", "Silver", "Gold"];
+  const tierName = TIER_NAMES;
   // Earned first, then the ones still to win, in their usual order.
   const sorted = [
     ...badges.filter((b) => b.earned),
@@ -302,110 +313,131 @@ function RecapTile({
   );
 }
 
-const LEVEL_TONES = ["#38BDF8", "#818CF8", "#F59E0B", "#10B981"];
+const TIER_NAMES = ["", "Bronze", "Silver", "Gold"];
 
-/** The main route as an XP-style bar: level now, the next one, how far. */
-function LevelCard({
-  route,
-  done,
-}: {
-  route: RouteOutline;
-  done: Record<string, string>;
-}) {
-  const bar = levelBar(route, done);
-  const { level } = bar;
-  const next = level.next;
+/** One colour per rank, for the level emblem and the rank ladder. */
+const RANK_TONES = [
+  "#38BDF8",
+  "#818CF8",
+  "#A78BFA",
+  "#F472B6",
+  "#FB923C",
+  "#F59E0B",
+  "#10B981",
+  "#14B8A6",
+  "#EF4444",
+  "#EAB308",
+];
+
+/** The learner's level: XP bar to the next level, and the ranks ahead. */
+function LevelCard({ level, xp }: { level: Level; xp: XpBreakdown }) {
+  const rankIndex = RANKS.findIndex((x) => x.name === level.rank.name);
+  const [open, setOpen] = useState(false);
+  const earn = [
+    { label: "Lesson finished", xp: XP.lesson },
+    { label: "Real action confirmed", xp: XP.action },
+    { label: "Phase finished", xp: XP.phase },
+    { label: "Week on plan", xp: XP.week },
+    { label: "Quick check right first try", xp: 5 },
+  ];
   return (
     <section
       aria-labelledby="level"
       className="bg-primary text-primary-foreground mt-6 rounded-3xl p-5"
     >
       <div className="flex items-center gap-4">
-        <LevelEmblem n={level.level + 1} />
+        <LevelEmblem n={level.level} tone={RANK_TONES[rankIndex]} />
         <div className="min-w-0">
           <p className="text-xs font-bold tracking-wide uppercase opacity-85">
-            Level {level.level + 1} · {route.name}
+            Level {level.level} of 100
           </p>
           <h2
             id="level"
             className="font-display text-3xl leading-tight font-bold"
           >
-            {level.name}
+            {level.rank.name}
           </h2>
-          <p className="text-sm opacity-90">{level.about}</p>
+          <p className="text-sm opacity-90">{level.rank.about}</p>
         </div>
       </div>
       <div
         role="progressbar"
-        aria-label={next ? `Progress to ${next.name}` : "Route complete"}
-        aria-valuenow={bar.toNextPercent}
+        aria-label={`Progress to level ${level.level + 1}`}
+        aria-valuenow={level.percent}
         aria-valuemin={0}
         aria-valuemax={100}
         className="mt-5 h-4 overflow-hidden rounded-full bg-white/25"
       >
         <div
           className="h-full rounded-full bg-gradient-to-r from-amber-300 to-amber-400 transition-[width] duration-500 ease-out"
-          style={{ width: `${Math.max(4, bar.toNextPercent)}%` }}
+          style={{ width: `${Math.max(4, level.percent)}%` }}
         />
       </div>
       <div className="mt-2 flex flex-wrap items-center justify-between gap-x-2 text-sm">
-        <span className="font-semibold">{level.name}</span>
-        <span className="opacity-90">
-          {next && bar.toNext !== null
-            ? `${bar.toNext} lesson${bar.toNext === 1 ? "" : "s"} to ${next.name}`
+        <span className="font-semibold tabular-nums">
+          {xp.total.toLocaleString("en-US")} XP
+        </span>
+        <span className="tabular-nums opacity-90">
+          {level.toNext !== null
+            ? `${level.toNext.toLocaleString("en-US")} XP to level ${level.level + 1}`
             : "Top level reached"}
         </span>
       </div>
-      <ol
-        className="mt-4 flex flex-wrap items-center justify-between gap-y-2"
-        aria-label="Levels"
+      {level.nextRank && (
+        <p className="mt-3 text-sm opacity-90">
+          Next rank:{" "}
+          <span className="font-semibold">{level.nextRank.name}</span> at level{" "}
+          {level.nextRank.from}.
+        </p>
+      )}
+      <button
+        type="button"
+        aria-expanded={open}
+        onClick={() => setOpen(!open)}
+        className="focus-visible:ring-ring/50 mt-3 inline-flex h-11 items-center rounded-full text-sm font-semibold underline underline-offset-4 outline-none focus-visible:ring-[3px]"
       >
-        {LEVELS.map((l, i) => (
-          <li key={l.name} className="flex flex-col items-center gap-1">
-            <span
-              aria-hidden="true"
-              className={cn(
-                "flex size-8 items-center justify-center rounded-full text-sm font-bold",
-                i <= level.level ? "text-white" : "bg-white/15 text-white/70",
-              )}
-              style={
-                i <= level.level ? { background: LEVEL_TONES[i] } : undefined
-              }
-            >
-              {i < level.level ? (
-                <Check className="size-4" strokeWidth={3} />
-              ) : (
-                i + 1
-              )}
-            </span>
-            <span
-              className={cn(
-                "text-[0.7rem] font-semibold",
-                i > level.level && "opacity-90",
-              )}
-            >
-              {l.name}
-              <span className="sr-only">
-                {i < level.level
-                  ? " (reached)"
-                  : i === level.level
-                    ? " (now)"
-                    : ""}
-              </span>
-            </span>
-          </li>
-        ))}
-      </ol>
-      <p className="mt-4 text-sm opacity-90">
-        {bar.done} of {bar.total} lessons in {route.name}
-      </p>
+        {open ? "Hide how levels work" : "How to earn XP"}
+      </button>
+      {open && (
+        <div className="mt-2 space-y-4">
+          <ul className="space-y-1.5 text-sm">
+            {earn.map((e) => (
+              <li key={e.label} className="flex justify-between gap-3">
+                <span>{e.label}</span>
+                <span className="font-semibold tabular-nums">+{e.xp} XP</span>
+              </li>
+            ))}
+          </ul>
+          <ol className="grid grid-cols-2 gap-1.5 text-sm" aria-label="Ranks">
+            {RANKS.map((x, i) => (
+              <li
+                key={x.name}
+                className={cn(
+                  "flex items-center gap-2 rounded-xl px-2 py-1.5",
+                  i === rankIndex ? "bg-white/20 font-semibold" : "opacity-90",
+                )}
+              >
+                <span
+                  aria-hidden="true"
+                  className="size-3 shrink-0 rounded-full"
+                  style={{ background: RANK_TONES[i] }}
+                />
+                <span className="min-w-0 flex-1">{x.name}</span>
+                <span className="tabular-nums opacity-85">
+                  {x.from === 100 ? "100" : `${x.from}+`}
+                </span>
+                {i === rankIndex && <span className="sr-only">(you)</span>}
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
     </section>
   );
 }
 
-/** A round emblem with the level number, in the level's colour. */
-function LevelEmblem({ n }: { n: number }) {
-  const tone = LEVEL_TONES[n - 1] ?? LEVEL_TONES[0];
+/** A round emblem with the level number, in the rank's colour. */
+function LevelEmblem({ n, tone }: { n: number; tone: string }) {
   return (
     <svg
       viewBox="0 0 100 100"
@@ -430,7 +462,7 @@ function LevelEmblem({ n }: { n: number }) {
         y={52}
         textAnchor="middle"
         dominantBaseline="central"
-        fontSize={42}
+        fontSize={n >= 100 ? 32 : 42}
         fontWeight={800}
         fill="#fff"
       >
