@@ -71,11 +71,11 @@ export function coachLine(
     };
 
   // One lesson from a badge.
-  if (input.reward?.kind === "badge" && input.reward.left.startsWith("1 "))
+  if (input.reward?.kind === "milestone" && input.reward.left.startsWith("1 "))
     return {
       id: "badge-close",
       pose: "win",
-      line: `One lesson to your “${input.reward.title}” badge.`,
+      line: `One lesson to finish “${input.reward.title}”.`,
     };
 
   // Quick checks going wrong a lot: slow down on the key ideas.

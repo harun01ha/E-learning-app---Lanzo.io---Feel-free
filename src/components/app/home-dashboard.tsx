@@ -427,7 +427,7 @@ function RouteCard({
   );
 }
 
-/** The pack or badge the learner is closest to on their main route. */
+/** The pack or milestone the learner is closest to on their main route. */
 function RewardCard({ reward }: { reward: NextReward }) {
   return (
     <Link
@@ -765,7 +765,7 @@ function RoutePath({ route }: { route: RouteOutline }) {
       </h2>
       <p className="text-muted-foreground mt-1 text-sm">
         {phases.length} phases, from idea to a real business. Each one ends with
-        a medal.
+        a real milestone.
       </p>
       <ol className="mt-4">
         {shown.map((p, i) => (

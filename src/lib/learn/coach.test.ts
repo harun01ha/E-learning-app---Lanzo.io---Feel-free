@@ -68,14 +68,14 @@ describe("coachLine", () => {
     );
   });
 
-  it("points at a badge one lesson away", () => {
+  it("points at a phase one lesson from done", () => {
     const line = coachLine(
       {
         ...base,
         reward: {
-          kind: "badge",
+          kind: "milestone",
           title: "Pick a niche",
-          left: "1 lesson left to earn this badge.",
+          left: "1 lesson left to finish this phase.",
           href: "/",
         },
       },

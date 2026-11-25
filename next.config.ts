@@ -24,9 +24,32 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // A Lanzo-styled page for addresses that match nothing (app/global-not-found.tsx).
   experimental: { globalNotFound: true },
-  // Lesson files are read at runtime by the CMS import endpoint.
+  // Lesson files are read at runtime by the CMS import endpoint (a Payload
+  // endpoint, served by the catch-all CMS API route).
   outputFileTracingIncludes: {
-    "/api/**": ["./content/**/*"],
+    "/api/\\[\\.\\.\\.slug\\]": ["./content/**/*"],
+  },
+  // Smaller server functions start faster. Without these, every page's
+  // function carried ~90 MB on Vercel: lesson images, docs, the iPhone
+  // project and image tools for other systems (Vercel runs on glibc x64).
+  // The learner screens never read lesson files: they come from the database.
+  outputFileTracingExcludes: {
+    "/**": [
+      "./node_modules/@img/sharp-libvips-linuxmusl-x64/**/*",
+      "./node_modules/@img/sharp-linuxmusl-x64/**/*",
+      "./node_modules/@img/sharp-wasm32/**/*",
+      "./media/**/*",
+      "./docs/**/*",
+      "./ios/**/*",
+      "./android/**/*",
+      "./tools/**/*",
+      "./*.tsbuildinfo",
+      "./package-lock.json",
+    ],
+    "/learn{,/**}": ["./content/**/*", "./src/**/*"],
+    "/": ["./content/**/*", "./src/**/*"],
+    "/api/{account,auth,billing,checkout,download,health,preorder,progress,sign-out,start}{,/**}":
+      ["./content/**/*", "./src/**/*"],
   },
   turbopack: {
     rules: {

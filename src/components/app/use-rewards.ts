@@ -2,21 +2,23 @@
 
 import {
   badges,
-  everMetGoal,
+  builderRecord,
+  phasesDone,
+  routeMedals,
   weeklyQuests,
   weeklyStreak,
-  builderRecord,
-  routeBadges,
+  weeksOnPlan,
 } from "@/lib/learn/rewards";
 import type { RouteOutline } from "@/lib/learn/types";
+import { levelFor, xpTotal } from "@/lib/learn/xp";
 
 import { useJourney } from "./journey";
 import { useProgress } from "./progress";
 import { localDay } from "@/lib/learn/local-day";
 
 /**
- * The Builder record, streak, quests and badges for this learner, or null
- * before storage loads.
+ * The Builder record, level, streak, quests, badges and route medals for
+ * this learner, or null before storage loads.
  */
 export function useRewards(routes: RouteOutline[], setup: RouteOutline | null) {
   const progress = useProgress();
@@ -33,22 +35,25 @@ export function useRewards(routes: RouteOutline[], setup: RouteOutline | null) {
   const all = setup ? [setup, ...routes] : routes;
   const streak = weeklyStreak(progress.done, today, goal);
   const record = builderRecord(input, all);
-  const list = badges(
-    input,
-    routes,
-    setup,
-    streak,
-    everMetGoal(progress.done, goal),
-  );
-  const quests = weeklyQuests(input, today);
-  const byRoute = routeBadges(routes, progress.routes, progress.done);
+  const xp = xpTotal({
+    lessons: record.lessons,
+    actions: record.actions,
+    checkPoints: Object.values(input.checks).reduce(
+      (t, n) => t + (Number(n) || 0),
+      0,
+    ),
+    phases: phasesDone(all, progress.done),
+    weeks: weeksOnPlan(progress.done, goal),
+  });
   return {
     record,
+    xp,
+    level: levelFor(xp.total),
     streak,
-    badges: list,
-    routeBadges: byRoute,
+    badges: badges(input, routes, streak),
+    routeMedals: routeMedals(routes, progress.routes, progress.done),
     goal,
-    quests,
+    quests: weeklyQuests(input, today),
     built: progress.built,
   };
 }

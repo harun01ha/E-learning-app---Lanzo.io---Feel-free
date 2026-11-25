@@ -2,57 +2,12 @@ import { describe, expect, it } from "vitest";
 
 import {
   addDays,
-  levelBar,
   nextReward,
-  routeLevel,
   weekMessage,
   weekStart,
   weekStats,
 } from "./dashboard";
 import type { PackData, RouteOutline } from "./types";
-
-const phase = (title: string, slugs: string[]) => ({
-  title,
-  outcome: "",
-  milestone: "",
-  lessons: slugs.map((slug) => ({ slug, title: slug, minutes: 10 })),
-});
-const route: RouteOutline = {
-  slug: "r",
-  name: "R",
-  phases: [
-    phase("One", ["a", "b"]),
-    phase("Two", ["c"]),
-    phase("Three", ["d"]),
-    phase("Four", ["e"]),
-  ],
-};
-
-describe("routeLevel", () => {
-  it("climbs with whole phases done", () => {
-    expect(routeLevel(route, {}).name).toBe("Explorer");
-    expect(routeLevel(route, { a: 1 }).name).toBe("Explorer");
-    expect(routeLevel(route, { a: 1, b: 1 }).name).toBe("Builder");
-    expect(routeLevel(route, { a: 1, b: 1, c: 1 }).name).toBe("Launcher");
-    expect(routeLevel(route, { a: 1, b: 1, c: 1, d: 1, e: 1 }).name).toBe(
-      "Operator",
-    );
-  });
-
-  it("says what unlocks the next level", () => {
-    expect(routeLevel(route, { a: 1 }).next).toEqual({
-      name: "Builder",
-      phasesNeeded: 1,
-      phaseTitle: "One",
-    });
-    expect(routeLevel(route, { a: 1, b: 1 }).next).toEqual({
-      name: "Launcher",
-      phasesNeeded: 1,
-      phaseTitle: "Two",
-    });
-    expect(routeLevel(route, { a: 1, b: 1, c: 1, d: 1, e: 1 }).next).toBeNull();
-  });
-});
 
 describe("weekly plan", () => {
   it("finds the Monday of a week", () => {
@@ -141,45 +96,16 @@ describe("nextReward", () => {
       href: "/learn/routes/kdp/q",
     });
   });
-  it("then at the badge of the phase in progress", () => {
+  it("then at the end of the phase in progress", () => {
     expect(nextReward(r, [pack], { q: "d", a: "d" }, { q: {} })).toEqual({
-      kind: "badge",
+      kind: "milestone",
       id: "kdp:phase-2",
       title: "Pick a niche",
-      left: "1 lesson left to earn this badge.",
+      left: "1 lesson left to finish this phase.",
       href: "/learn/routes/kdp/b",
     });
   });
   it("is empty when the route is finished", () => {
     expect(nextReward(r, [], { q: "d", a: "d", b: "d" }, {})).toBeNull();
-  });
-});
-
-describe("levelBar", () => {
-  const r = {
-    slug: "x",
-    name: "X",
-    phases: [1, 2, 3, 4].map((n) => ({
-      title: `P${n}`,
-      outcome: "",
-      milestone: "",
-      lessons: [
-        { slug: `${n}a`, title: "", minutes: 5 },
-        { slug: `${n}b`, title: "", minutes: 5 },
-      ],
-    })),
-  };
-  it("marks each level where its phases end", () => {
-    const bar = levelBar(r, { "1a": 1 });
-    expect(bar.marks.map((m) => m.at)).toEqual([0, 25, 50, 100]);
-    expect(bar).toMatchObject({ done: 1, total: 8, toNext: 1 });
-    expect(bar.level.name).toBe("Explorer");
-  });
-  it("counts lessons to the next level", () => {
-    const bar = levelBar(r, { "1a": 1, "1b": 1 });
-    expect(bar.level.name).toBe("Builder");
-    expect(bar.toNext).toBe(2);
-    expect(bar.toNextPercent).toBe(0);
-    expect(levelBar(r, { "1a": 1, "1b": 1, "2a": 1 }).toNextPercent).toBe(50);
   });
 });

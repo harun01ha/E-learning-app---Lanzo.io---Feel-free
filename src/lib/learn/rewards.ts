@@ -163,106 +163,87 @@ export function tiered(
   };
 }
 
-const PLAN_SLUGS = [
-  "your-money-plan",
-  "your-weekly-time-plan",
-  "honest-business-rules",
-];
+/**
+ * Badges for real effort, made hard on purpose (founder, 2026-11-25): in the
+ * free part of a route only the Quick win badge can be earned. The others
+ * need far more work than the free part holds (about 16 lessons, 15 actions,
+ * 50 quick checks and 4 phases per route), so each one means something.
+ */
+export const BADGE_STEPS = {
+  actions: [25, 75, 150],
+  firstTry: [60, 150, 300],
+  lessons: [25, 75, 150],
+  phases: [6, 12, 20],
+  streak: [6, 12, 26],
+} as const satisfies Record<string, [number, number, number]>;
 
-/** Badges for real milestones, in the order a learner usually earns them. */
 export function badges(
   input: RewardInput,
   routes: RouteOutline[],
-  setup: RouteOutline | null,
   streak: Streak,
-  everMetGoal: boolean,
 ): Badge[] {
   const lessons = Object.keys(input.done).length;
-  // Since 2026-11-17 the money plan, time plan and rules are a phase inside
-  // each route, not a separate setup; older saved content may still have it.
-  const setupSlugs = setup
-    ? setup.phases.flatMap((p) => p.lessons.map((l) => l.slug))
-    : PLAN_SLUGS;
   const firstTry = Object.values(input.checks).filter(
     (n) => n >= CHECK_SCORE.firstTry,
   ).length;
   const phases = phasesDone(routes, input.done);
-  const routeDone = routes.some((r) => {
-    const all = r.phases.flatMap((p) => p.lessons);
-    return all.length > 0 && all.every((l) => input.done[l.slug]);
-  });
+  const steps = (k: keyof typeof BADGE_STEPS) =>
+    [...BADGE_STEPS[k]] as [number, number, number];
+  const tiers = (k: keyof typeof BADGE_STEPS) =>
+    BADGE_STEPS[k].join(", ").replace(/, (\d+)$/, " and $1");
   return [
-    {
-      id: "first-lesson",
-      title: "First step",
-      how: "Finish your first lesson.",
-      earned: lessons >= 1,
-    },
-    {
-      id: "setup",
-      title: "Ground rules set",
-      how: "Finish your money plan, your time plan and the business rules.",
-      earned: setupSlugs.length > 0 && setupSlugs.every((s) => input.done[s]),
-    },
     {
       id: "quick-win",
       title: "Quick win",
-      how: "Finish the Quick win lesson of any route.",
+      how: "Finish the Quick win of a route.",
       earned: Object.keys(input.done).some((s) => s.startsWith("quick-win-")),
     },
     {
       id: "first-action",
       title: "Doer",
-      how: "Confirm real actions: 1 for bronze, 10 silver, 30 gold.",
-      ...tiered(Object.keys(input.built).length, [1, 10, 30], "actions"),
+      how: `Real actions done: ${tiers("actions")}.`,
+      ...tiered(Object.keys(input.built).length, steps("actions"), "actions"),
+    },
+    {
+      id: "ten-lessons",
+      title: "Learner",
+      how: `Lessons finished: ${tiers("lessons")}.`,
+      ...tiered(lessons, steps("lessons"), "lessons"),
     },
     {
       id: "sharp",
       title: "Sharp",
-      how: "Quick checks right first try: 5 bronze, 25 silver, 75 gold.",
-      ...tiered(firstTry, [5, 25, 75], "first-try checks"),
-    },
-    {
-      id: "week-goal",
-      title: "On plan",
-      how: "Meet your weekly goal once.",
-      earned: everMetGoal,
+      how: `Quick checks right first try: ${tiers("firstTry")}.`,
+      ...tiered(firstTry, steps("firstTry"), "first-try checks"),
     },
     {
       id: "phase",
-      title: "Milestone",
-      how: "Finish every lesson in a phase.",
-      earned: phases >= 1,
-    },
-    {
-      id: "ten-lessons",
-      title: "Lessons done",
-      how: "Finish lessons: 10 for bronze, 50 silver, 150 gold.",
-      ...tiered(lessons, [10, 50, 150], "lessons"),
+      title: "Milestones",
+      how: `Whole phases finished: ${tiers("phases")}.`,
+      ...tiered(phases, steps("phases"), "phases"),
     },
     {
       id: "streak-4",
       title: "Steady",
-      how: "Meet your weekly goal 4 weeks in a row.",
-      earned: streak.weeks >= 4,
-    },
-    {
-      id: "route-done",
-      title: "Route complete",
-      how: "Finish every lesson in a route.",
-      earned: routeDone,
+      how: `Weeks in a row on plan: ${tiers("streak")}.`,
+      ...tiered(streak.weeks, steps("streak"), "weeks on plan"),
     },
   ];
 }
 
-/** Whether any week so far reached the goal. */
-export function everMetGoal(done: Record<string, string>, goal: number) {
+/** Weeks so far where the weekly goal was met (in a row or not). */
+export function weeksOnPlan(done: Record<string, string>, goal: number) {
   const perWeek = new Map<string, number>();
   for (const day of Object.values(done)) {
     const w = weekStart(day.slice(0, 10));
     perWeek.set(w, (perWeek.get(w) ?? 0) + 1);
   }
-  return [...perWeek.values()].some((n) => n >= goal);
+  return [...perWeek.values()].filter((n) => n >= Math.max(1, goal)).length;
+}
+
+/** Whether any week so far reached the goal. */
+export function everMetGoal(done: Record<string, string>, goal: number) {
+  return weeksOnPlan(done, goal) > 0;
 }
 
 export type Quest = {
@@ -329,48 +310,53 @@ export function questsCompleted(input: RewardInput): number {
   return total;
 }
 
-export type RouteBadges = { route: string; name: string; badges: Badge[] };
+export type RouteMedal = { route: string; name: string; medal: Badge };
 
 /**
- * Each route's own badges, made from its content so a new route brings its
- * own: one per phase (the Quick win phase counts as one) and one for the
- * whole route. Only for routes the learner has started, so the list stays
- * short, with the route they've done the most lessons in first.
+ * One medal per route, in three levels (founder, 2026-11-25: one medal for
+ * the whole free part, then harder ones): bronze for the free part, silver
+ * for half the route's phases, gold for the whole route. Only for routes the
+ * learner has started, with the route they've done the most lessons in first.
  */
-export function routeBadges(
+export function routeMedals(
   routes: RouteOutline[],
   started: Record<string, unknown>,
   done: Record<string, unknown>,
-): RouteBadges[] {
+): RouteMedal[] {
   const doneIn = (r: RouteOutline) =>
     r.phases.flatMap((p) => p.lessons).filter((l) => done[l.slug]).length;
-  return (
-    routes
-      .filter((r) => started[r.slug])
-      // The route with the most lessons done first.
-      .sort((a, b) => doneIn(b) - doneIn(a))
-      .map((r) => {
-        const finished = (lessons: { slug: string }[]) =>
-          lessons.length > 0 && lessons.every((l) => done[l.slug]);
-        const phases = r.phases.filter((p) => p.lessons.length > 0);
-        return {
-          route: r.slug,
-          name: r.name,
-          badges: [
-            ...phases.map((p, i) => ({
-              id: `${r.slug}:phase-${i + 1}`,
-              title: p.title,
-              how: `Finish phase ${i + 1}.`,
-              earned: finished(p.lessons),
-            })),
-            {
-              id: `${r.slug}:route`,
-              title: "Route complete",
-              how: "Finish every lesson in this route.",
-              earned: finished(phases.flatMap((p) => p.lessons)),
-            },
-          ],
-        };
-      })
-  );
+  return routes
+    .filter((r) => started[r.slug])
+    .sort((a, b) => doneIn(b) - doneIn(a))
+    .map((r) => {
+      const phases = r.phases.filter((p) => p.lessons.length > 0);
+      const finished = (p: (typeof phases)[number]) =>
+        p.lessons.every((l) => done[l.slug]);
+      const free = phases.filter((p) => p.free !== false);
+      const freeDone = free.length > 0 && free.every(finished);
+      const count = phases.filter(finished).length;
+      const half = Math.max(free.length + 1, Math.ceil(phases.length / 2));
+      const all = phases.length > 0 && count === phases.length;
+      const tier = all ? 3 : freeDone && count >= half ? 2 : freeDone ? 1 : 0;
+      const next =
+        tier === 0
+          ? "Finish the free part of the route for bronze."
+          : tier === 1
+            ? `${half - count} more phase${half - count === 1 ? "" : "s"} for silver.`
+            : tier === 2
+              ? `${phases.length - count} more phase${phases.length - count === 1 ? "" : "s"} for gold.`
+              : null;
+      return {
+        route: r.slug,
+        name: r.name,
+        medal: {
+          id: `${r.slug}:medal`,
+          title: r.name,
+          how: "Bronze: the free part. Silver: half the route. Gold: all of it.",
+          earned: tier > 0,
+          tier,
+          next,
+        },
+      };
+    });
 }

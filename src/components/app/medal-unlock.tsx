@@ -9,8 +9,11 @@ import { Medal } from "./medal";
 import { Shark } from "./shark";
 import { useRewards } from "./use-rewards";
 
-/** Medals (and levels) already shown to the learner on this phone. */
+/** Badges and route medals already shown to the learner on this phone. */
 export const MEDALS_KEY = "obapp:medals";
+
+/** Bumped when badges change, so old "seen" marks don't hide new ones. */
+const VERSION = "v2";
 
 type Won = {
   key: string;
@@ -41,8 +44,16 @@ function writeSeen(keys: string[]) {
 
 const TIER = ["", "Bronze", "Silver", "Gold"];
 
+/** What each route medal level was earned for. */
+const ROUTE_TIER = [
+  "",
+  "You finished the free part of the route.",
+  "You're through half the route.",
+  "You finished the whole route.",
+];
+
 /**
- * The unlock moment: when a new medal (or a new level of one) is earned,
+ * The unlock moment: when a new badge or medal (or a new level of one) is earned,
  * it pops up once, with a sound, the next time Home or Progress opens.
  */
 export function MedalUnlock({
@@ -59,13 +70,15 @@ export function MedalUnlock({
   const won: Won[] = r
     ? [
         ...r.badges.map((b) => ({ ...b, sub: b.how })),
-        ...r.routeBadges.flatMap((g) =>
-          g.badges.map((b) => ({ ...b, sub: g.name })),
-        ),
+        ...r.routeMedals.map((m) => ({
+          ...m.medal,
+          title: `${m.name} medal`,
+          sub: ROUTE_TIER[m.medal.tier ?? 0],
+        })),
       ]
         .filter((b) => b.earned)
         .map((b) => ({
-          key: `${b.id}@${b.tier ?? 1}`,
+          key: `${VERSION}:${b.id}@${b.tier ?? 1}`,
           id: b.id,
           title: b.title,
           sub: b.sub,
@@ -77,9 +90,10 @@ export function MedalUnlock({
   useEffect(() => {
     if (!r || shown) return;
     const seen = readSeen();
-    // First time on this phone: what's already earned isn't news.
-    if (seen === null) {
-      writeSeen(won.map((w) => w.key));
+    // First time on this phone, or first time with the harder medals of
+    // 2026-11-25: what's already earned isn't news.
+    if (seen === null || !seen.includes(VERSION)) {
+      writeSeen([VERSION, ...won.map((w) => w.key)]);
       return;
     }
     const fresh = won.find((w) => !seen.includes(w.key));
@@ -109,7 +123,8 @@ export function MedalUnlock({
     >
       <div className="bg-card animate-rise-in w-full max-w-sm rounded-3xl border p-6 text-center shadow-xl">
         <p className="text-reward-ink text-xs font-bold tracking-wide uppercase">
-          New medal{shown.tier > 1 ? ` · ${TIER[shown.tier]}` : ""}
+          {shown.id.endsWith(":medal") ? "New medal" : "New badge"}
+          {shown.tier > 0 ? ` · ${TIER[shown.tier]}` : ""}
         </p>
         <div className="mt-4 flex justify-center">
           <span className="animate-shark-pop rounded-full">
