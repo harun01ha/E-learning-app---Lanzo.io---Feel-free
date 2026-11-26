@@ -12,6 +12,7 @@ import * as migration_20261122_132010_preorders from './20261122_132010_preorder
 import * as migration_20261122_134537_membership_and_signup from './20261122_134537_membership_and_signup';
 import * as migration_20261123_173115_sign_in_accounts from './20261123_173115_sign_in_accounts';
 import * as migration_20261126_105655_review_board from './20261126_105655_review_board';
+import * as migration_20261126_110853_beta_web_signup from './20261126_110853_beta_web_signup';
 
 export const migrations = [
   {
@@ -82,6 +83,11 @@ export const migrations = [
   {
     up: migration_20261126_105655_review_board.up,
     down: migration_20261126_105655_review_board.down,
-    name: '20261126_105655_review_board'
+    name: '20261126_105655_review_board',
+  },
+  {
+    up: migration_20261126_110853_beta_web_signup.up,
+    down: migration_20261126_110853_beta_web_signup.down,
+    name: '20261126_110853_beta_web_signup'
   },
 ];

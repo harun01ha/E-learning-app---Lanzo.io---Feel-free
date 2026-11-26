@@ -13,12 +13,16 @@ export function inviteToken(text: string): string | null {
  * screen: on an iPhone it doesn't share the sign-in with Safari, and a link
  * tapped in WhatsApp always opens in the browser.
  */
-export function InviteLinkForm() {
+export function InviteLinkForm({
+  label = "Have an invite link? Paste it here",
+}: {
+  label?: string;
+}) {
   const [value, setValue] = useState("");
   const [wrong, setWrong] = useState(false);
   return (
     <form
-      className="mt-8"
+      className="mt-6"
       onSubmit={(e) => {
         e.preventDefault();
         const token = inviteToken(value);
@@ -29,7 +33,7 @@ export function InviteLinkForm() {
       }}
     >
       <label htmlFor="invite" className="font-semibold">
-        Have an invite link? Paste it here
+        {label}
       </label>
       <input
         id="invite"

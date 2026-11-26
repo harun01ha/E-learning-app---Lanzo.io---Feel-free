@@ -35,7 +35,7 @@ function layout(
   const body = paragraphs
     .map(
       (p) =>
-        `<p style="font-size:16px;line-height:1.5;margin:0 0 14px">${escape(p)}</p>`,
+        `<p style="font-size:16px;line-height:1.5;margin:0 0 14px;overflow-wrap:anywhere">${escape(p)}</p>`,
     )
     .join("\n");
   const cta = button
@@ -101,6 +101,21 @@ export function welcomeEmail(name?: string | null): Email {
       "Start with your quick win. It takes a few minutes and gets you moving today.",
     ],
     { label: "Open Lanzo", href: `${site()}/learn` },
+  );
+}
+
+/** Asked for the beta on lanzo.io/learn: their personal link. */
+export function betaLinkEmail(link: string): Email {
+  return email(
+    "Your Lanzo beta link",
+    "You're in the Lanzo beta.",
+    [
+      "Tap the button to open Lanzo. It signs you in on this phone, no password needed.",
+      "Using Lanzo from your home screen? Copy this link and paste it into the box on the Lanzo screen:",
+      link,
+      "Keep this email: the link is personal and works on any phone you use. Please don't share it.",
+    ],
+    { label: "Start testing Lanzo", href: link },
   );
 }
 

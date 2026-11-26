@@ -19,6 +19,13 @@ const sections: { title: string; points: string[] }[] = [
     ],
   },
   {
+    title: "If you ask for a beta link",
+    points: [
+      "We save your email and create your Lanzo test account, then email you your personal link. The link is only ever emailed, never shown on the page.",
+      "We use your email for your link and for Lanzo news. To be removed, reply to any email from us.",
+    ],
+  },
+  {
     title: "What we save in your account",
     points: [
       "Your name, and your email if you gave it to the person who invited you.",

@@ -63,6 +63,7 @@ export const Testers: CollectionConfig = {
       options: [
         { label: "Invite link", value: "invite" },
         { label: "iPhone app sign-up", value: "app" },
+        { label: "Beta sign-up on the website", value: "web" },
       ],
       admin: { readOnly: true },
     },
