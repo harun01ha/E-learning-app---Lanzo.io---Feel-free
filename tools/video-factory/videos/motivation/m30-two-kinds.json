@@ -7,28 +7,19 @@
     {
       "kind": "figure",
       "art": "crossroads",
-      "labels": [
-        "Watch",
-        "Build"
-      ],
+      "labels": ["Watch", "Build"],
       "text": "Two kinds of *people.*",
       "say": "Two kinds of people. People who watch videos about building, and people who build."
     },
     {
       "kind": "figure",
       "art": "crossroads",
-      "labels": [
-        "Watch",
-        "Build"
-      ],
+      "labels": ["Watch", "Build"],
       "say": "Same day, same hours, same phone. Different choice. Which one are you tonight?"
     },
     {
       "kind": "outro",
-      "images": [
-        "app/latest/badge.jpg",
-        "app/latest/progress.jpg"
-      ],
+      "images": ["app/latest/badge.jpg", "app/latest/progress.jpg"],
       "say": "Stop watching. Start building. lanzo.io."
     }
   ]

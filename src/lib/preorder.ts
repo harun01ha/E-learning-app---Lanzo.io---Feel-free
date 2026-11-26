@@ -70,6 +70,8 @@ export async function savePreorder(
   payload: Payload,
   input: PreorderInput,
   country: string | null,
+  /** Called once when this is a new sign-up or a newly reserved spot. */
+  onNew?: (result: PreorderResult) => void,
 ): Promise<PreorderResult> {
   const { docs } = await payload.find({
     collection: "preorders",
@@ -99,7 +101,12 @@ export async function savePreorder(
         },
         overrideAccess: true,
       });
-    return { kind: "list", spotsLeft: await spotsLeft(payload) };
+    const result: PreorderResult = {
+      kind: "list",
+      spotsLeft: await spotsLeft(payload),
+    };
+    if (!existing) onNew?.(result);
+    return result;
   }
 
   // A founding spot. Two people can press at the same moment; the database
@@ -118,6 +125,7 @@ export async function savePreorder(
           },
           overrideAccess: true,
         });
+      if (!existing) onNew?.({ kind: "full", spotsLeft: 0 });
       return { kind: "full", spotsLeft: 0 };
     }
     try {
@@ -140,7 +148,13 @@ export async function savePreorder(
           },
           overrideAccess: true,
         });
-      return { kind: "founding", spot, spotsLeft: await spotsLeft(payload) };
+      const result: PreorderResult = {
+        kind: "founding",
+        spot,
+        spotsLeft: await spotsLeft(payload),
+      };
+      onNew?.(result);
+      return result;
     } catch (error) {
       if (attempt === 3) throw error;
     }

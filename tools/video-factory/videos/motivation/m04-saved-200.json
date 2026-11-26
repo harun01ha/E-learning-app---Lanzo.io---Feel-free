@@ -9,34 +9,23 @@
       "art": "scroll",
       "text": "Saved 200 videos.\nStarted *0.*",
       "say": "Saved two hundred videos. Started zero.",
-      "labels": [
-        "Saved",
-        "Started"
-      ]
+      "labels": ["Saved", "Started"]
     },
     {
       "kind": "figure",
       "art": "scroll",
-      "labels": [
-        "Saved",
-        "Started"
-      ],
+      "labels": ["Saved", "Started"],
       "say": "Your saved folder is a graveyard of good intentions. Every one of those videos was someone else doing the work."
     },
     {
       "kind": "figure",
       "art": "stairs",
-      "labels": [
-        "Tonight"
-      ],
+      "labels": ["Tonight"],
       "say": "Pick one thing. Do the first step. Tonight."
     },
     {
       "kind": "outro",
-      "images": [
-        "app/latest/badge.jpg",
-        "app/latest/progress.jpg"
-      ],
+      "images": ["app/latest/badge.jpg", "app/latest/progress.jpg"],
       "say": "Lanzo gives you the first step. Free early list at lanzo.io."
     }
   ]

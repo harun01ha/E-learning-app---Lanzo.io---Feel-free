@@ -25,11 +25,30 @@
     "from": "app",
     "nav": "app/m01/nav.png",
     "screens": [
-      { "image": "app/b2/plan.png", "text": "The information,\n*without the guru.*" },
-      { "image": "app/b2/roadmap-amazon-fba.png", "text": "Every step,\n*in order.*", "from": "e" },
-      { "image": "app/m01/routes.png", "text": "*9 real*\nbusinesses.", "from": "n" },
-      { "image": "app/b2/lesson.png", "text": "What to do.\n*How* to do it.", "from": "h" },
-      { "image": "app/b2/action.png", "text": "Know exactly\nwhat to do *next.*", "from": "y" }
+      {
+        "image": "app/b2/plan.png",
+        "text": "The information,\n*without the guru.*"
+      },
+      {
+        "image": "app/b2/roadmap-amazon-fba.png",
+        "text": "Every step,\n*in order.*",
+        "from": "e"
+      },
+      {
+        "image": "app/m01/routes.png",
+        "text": "*9 real*\nbusinesses.",
+        "from": "n"
+      },
+      {
+        "image": "app/b2/lesson.png",
+        "text": "What to do.\n*How* to do it.",
+        "from": "h"
+      },
+      {
+        "image": "app/b2/action.png",
+        "text": "Know exactly\nwhat to do *next.*",
+        "from": "y"
+      }
     ],
     "end": { "from": "end", "text": "No secrets.\n*No hype.*" },
     "bg": "radial-gradient(circle at 50% 50%, #4a3510 0%, #1a1206 45%, #000 80%)"

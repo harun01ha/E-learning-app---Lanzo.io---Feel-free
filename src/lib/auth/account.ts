@@ -1,5 +1,8 @@
 // Server only.
+import { after } from "next/server";
+
 import { newInviteToken } from "@/cms/collections/testers";
+import { sendQuietly, welcomeEmail } from "@/lib/emails";
 import { cms } from "@/lib/learn/payload";
 import type { Tester } from "@/payload-types";
 
@@ -124,6 +127,7 @@ export async function signInWith(
       overrideAccess: true,
       depth: 0,
     });
+    welcome(tester);
     return { tester };
   }
   const row = plan.kind === "attach" ? current! : found!;
@@ -139,7 +143,16 @@ export async function signInWith(
     overrideAccess: true,
     depth: 0,
   });
+  // The first time this account is saved is when the person registered.
+  if (!row.accountSavedAt) welcome(tester);
   return { tester };
+}
+
+/** The welcome email, sent after the sign-in answer so nobody waits. */
+function welcome(tester: Tester) {
+  const to = tester.email;
+  if (!to) return;
+  after(async () => sendQuietly(await cms(), to, welcomeEmail(tester.name)));
 }
 
 /** Is this account saved (can it be found again on another phone)? */

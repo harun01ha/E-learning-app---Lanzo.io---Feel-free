@@ -126,4 +126,15 @@ describe("pre-order sign-ups", () => {
     expect(result).toEqual({ kind: "full", spotsLeft: 0 });
     expect(rows.at(-1)).toMatchObject({ email: "late@x.co", kind: "list" });
   });
+
+  it("asks for one confirmation email per new sign-up or new spot", async () => {
+    const { payload } = fakePayload();
+    const sent: string[] = [];
+    const note = (r: { kind: string }) => sent.push(r.kind);
+    await savePreorder(payload, input("a@b.co", "list"), null, note);
+    await savePreorder(payload, input("a@b.co", "list"), null, note);
+    await savePreorder(payload, input("a@b.co", "founding"), null, note);
+    await savePreorder(payload, input("a@b.co", "founding"), null, note);
+    expect(sent).toEqual(["list", "founding"]);
+  });
 });

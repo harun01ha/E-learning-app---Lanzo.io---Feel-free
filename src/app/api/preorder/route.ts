@@ -1,5 +1,6 @@
-import { connection, NextResponse, type NextRequest } from "next/server";
+import { after, connection, NextResponse, type NextRequest } from "next/server";
 
+import { foundingEmail, listEmail, sendQuietly } from "@/lib/emails";
 import { cms } from "@/lib/learn/payload";
 import { preorderInput, savePreorder, spotsLeft } from "@/lib/preorder";
 
@@ -51,10 +52,20 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ kind: "list", spotsLeft: null });
 
   const country = request.headers.get("x-vercel-ip-country");
+  const payload = await cms();
   const result = await savePreorder(
-    await cms(),
+    payload,
     parsed.data,
     country && /^[A-Z]{2}$/.test(country) ? country : null,
+    // A confirmation email, sent after the answer so nobody waits for it.
+    (saved) =>
+      after(() =>
+        sendQuietly(
+          payload,
+          parsed.data.email,
+          saved.kind === "founding" ? foundingEmail(saved.spot) : listEmail(),
+        ),
+      ),
   );
   return NextResponse.json(result);
 }

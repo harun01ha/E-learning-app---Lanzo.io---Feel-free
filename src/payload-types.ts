@@ -666,7 +666,7 @@ export interface Tester {
    */
   premiumUntil?: string | null;
   /**
-   * Set when the person starts their 7-day trial in the app. Clear it to let them try again.
+   * The old no-card 7-day trial (removed 24 Nov 2026). Only set for people who started it before.
    */
   trialStartedAt?: string | null;
   /**
