@@ -1,0 +1,69 @@
+{
+  "id": "m17-compare",
+  "voice": "flow/m17-compare/voice.mp3",
+  "music": "flow/music-quiet-resolve.mp3",
+  "musicVolume": 0.14,
+  "clipVolume": 0.55,
+  "script": "[serious] You're comparing your day one... to someone else's year five. [pause] Of course you feel behind. [pause] Your only competition is who you were yesterday. [pause] Stop scrolling. Start building your first online store. Your first digital product. Your first Amazon brand. [pause] Lanzo shows you how. Pick a route. One step a day. Start free at Lanzo dot io.",
+  "cues": {
+    "stop": "Stop",
+    "start": "Start",
+    "app": "Lanzo",
+    "pick": "Pick",
+    "road": "step",
+    "end": "free",
+    "r0": "online",
+    "r1": "digital",
+    "r2": "Amazon"
+  },
+  "clipsEnd": "stop",
+  "clips": [
+    {
+      "video": "flow/m17-compare/clip.mp4"
+    }
+  ],
+  "card": {
+    "from": "stop",
+    "text": "Stop\nscrolling."
+  },
+  "routes": {
+    "from": "start",
+    "lead": "Start building\nyour first",
+    "items": [
+      {
+        "from": "start",
+        "word": "online store",
+        "image": "flow/routes/store.jpg"
+      },
+      {
+        "from": "r1",
+        "word": "digital product",
+        "image": "flow/routes/digital.jpg"
+      },
+      {
+        "from": "r2",
+        "word": "Amazon brand",
+        "image": "flow/routes/amazon.jpg"
+      }
+    ]
+  },
+  "showcase": {
+    "from": "app",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      {
+        "image": "app/m01/routes.png",
+        "text": "Pick a *route.*"
+      },
+      {
+        "image": "app/b2/roadmap-amazon-fba.png",
+        "from": "road",
+        "text": "*One step* a day."
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}

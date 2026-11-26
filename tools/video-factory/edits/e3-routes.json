@@ -1,0 +1,44 @@
+{
+  "id": "e3-routes",
+  "voice": "flow/e3-routes/voice.mp3",
+  "music": "flow/music-quiet-resolve.mp3",
+  "musicVolume": 0.12,
+  "script": "Lanzo has nine routes. Each one is a real online business. [pause] Shopify dropshipping. Print on demand. Amazon FBA. Amazon FBM. Amazon KDP. Faceless YouTube. UGC creator. Freelancing. Digital products with AI. [pause] Each route takes you from zero to your first launch, then shows you how to run it and grow it. [pause] Hundreds of lessons, in the right order. [pause] Pick one. Start free at Lanzo dot io.",
+  "cues": {
+    "t": "takes",
+    "h": "Hundreds",
+    "p": "Pick",
+    "end": "free",
+    "first": "Lanzo"
+  },
+  "clips": [],
+  "showcase": {
+    "from": "first",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      {
+        "image": "app/m01/routes.png",
+        "text": "*9 routes.*\n9 real businesses."
+      },
+      {
+        "image": "app/m01/roadmap.png",
+        "text": "Zero to *launch.*\nThen run it and grow it.",
+        "from": "t"
+      },
+      {
+        "image": "app/b2/lesson.png",
+        "text": "Hundreds of lessons,\n*in order.*",
+        "from": "h"
+      },
+      {
+        "image": "app/b2/plan.png",
+        "text": "Pick *one.*",
+        "from": "p"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "e1-what",
+  "voice": "flow/e1-what/voice.mp3",
+  "music": "flow/music-quiet-resolve.mp3",
+  "musicVolume": 0.12,
+  "script": "Want to start an online business, but don't know where to begin? [pause] That's what Lanzo is for. [pause] Answer eight quick questions, and Lanzo matches you with a business that fits your time, your money and your skills. [pause] Then you get a roadmap, step by step, from zero to your first launch. [pause] Short lessons. Clear tasks. One step a day. [pause] Start free at Lanzo dot io.",
+  "cues": {
+    "q": "Answer",
+    "m": "matches",
+    "t": "Then",
+    "s": "Short",
+    "end": "free",
+    "first": "Want"
+  },
+  "clips": [],
+  "showcase": {
+    "from": "first",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      {
+        "image": "app/m01/routes.png",
+        "text": "Don't know where\n*to begin?*"
+      },
+      {
+        "image": "app/b2/quiz.png",
+        "text": "Answer *8 questions.*",
+        "from": "q"
+      },
+      {
+        "image": "app/b2/plan.png",
+        "text": "Get the business\nthat *fits you.*",
+        "from": "m"
+      },
+      {
+        "image": "app/b2/roadmap-print-on-demand.png",
+        "text": "Your *roadmap,*\nstep by step.",
+        "from": "t"
+      },
+      {
+        "image": "app/b2/lesson.png",
+        "text": "Short lessons.\n*Clear tasks.*",
+        "from": "s"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}
