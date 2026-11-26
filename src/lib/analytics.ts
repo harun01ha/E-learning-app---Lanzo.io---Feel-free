@@ -36,12 +36,15 @@ export type AnalyticsEvent =
   | "account_saved";
 
 const MAX_QUEUE = 50;
+const OFF_KEY = "lanzo:no-analytics";
 let client: PostHog | null = null;
+let off = false;
 const queue: [AnalyticsEvent, EventProps | undefined][] = [];
 
 /** Counts one step. Never throws: analytics must not break the app. */
 export function track(event: AnalyticsEvent, props?: EventProps) {
   try {
+    if (off) return;
     if (client) client.capture(event, props);
     else if (queue.length < MAX_QUEUE) queue.push([event, props]);
   } catch {
@@ -52,6 +55,11 @@ export function track(event: AnalyticsEvent, props?: EventProps) {
 /** Loads PostHog once the browser is idle, then sends anything queued. */
 export function startAnalytics(token: string | undefined, host: string) {
   if (!token || typeof window === "undefined") return;
+  if (trackingSwitchedOff()) {
+    off = true;
+    queue.length = 0;
+    return;
+  }
   const load = async () => {
     try {
       const { default: posthog } = await import("posthog-js");
@@ -83,9 +91,46 @@ export function startAnalytics(token: string | undefined, host: string) {
   else window.addEventListener("load", later, { once: true });
 }
 
+/**
+ * The team's own devices: opening any page with ?notrack stops this browser
+ * from being counted (kept in this browser only), and ?track turns counting
+ * back on. Returns true when counting is off.
+ */
+export function trackingSwitchedOff(): boolean {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    if (params.has("notrack")) {
+      localStorage.setItem(OFF_KEY, "1");
+      notice("This browser is no longer counted in Lanzo's visitor stats.");
+    } else if (params.has("track")) {
+      localStorage.removeItem(OFF_KEY);
+      notice("This browser is counted in Lanzo's visitor stats again.");
+    }
+    return localStorage.getItem(OFF_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
+/** A small message at the bottom of the screen that goes away by itself. */
+function notice(text: string) {
+  const show = () => {
+    const el = document.createElement("div");
+    el.textContent = text;
+    el.setAttribute("role", "status");
+    el.style.cssText =
+      "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9999;max-width:calc(100% - 32px);padding:10px 16px;border-radius:999px;background:#16181a;color:#fff;font:600 14px/1.3 system-ui,sans-serif;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.25)";
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 5000);
+  };
+  if (document.body) show();
+  else window.addEventListener("DOMContentLoaded", show, { once: true });
+}
+
 /** For tests: forget the loaded client and queue. */
 export function resetAnalyticsForTests() {
   client = null;
+  off = false;
   queue.length = 0;
 }
 
