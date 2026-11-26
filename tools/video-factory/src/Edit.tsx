@@ -49,6 +49,8 @@ export type EditSpec = {
   /** The app in a phone: each screen scrolls top to bottom, then the site. */
   showcase?: {
     from: string;
+    /** CSS background behind the phone and the end card. */
+    bg?: string;
     /** App tab bar kept still at the bottom of the phone. */
     nav?: string;
     /** ratio = height / width, filled in by scripts/edit.mjs. */
@@ -284,6 +286,7 @@ const PhoneScroll: React.FC<{
 
 const Showcase: React.FC<{
   nav?: string;
+  bg?: string;
   screens: {
     image: string;
     text: string;
@@ -291,12 +294,13 @@ const Showcase: React.FC<{
     until: number;
     ratio: number;
   }[];
-}> = ({ screens, nav }) => {
+}> = ({ screens, nav, bg }) => {
   const frame = useCurrentFrame();
   return (
     <AbsoluteFill
       style={{
-        background: "radial-gradient(circle at 50% 55%, #2a2a2a, #000 70%)",
+        background:
+          bg ?? "radial-gradient(circle at 50% 55%, #2a2a2a, #000 70%)",
         alignItems: "center",
       }}
     >
@@ -339,7 +343,7 @@ const Showcase: React.FC<{
 };
 
 /** Last card: the icon, one line and the site. */
-const EndCard: React.FC<{ text: string }> = ({ text }) => {
+const EndCard: React.FC<{ text: string; bg?: string }> = ({ text, bg }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = (d: number) => {
@@ -352,7 +356,8 @@ const EndCard: React.FC<{ text: string }> = ({ text }) => {
   return (
     <AbsoluteFill
       style={{
-        background: "radial-gradient(circle at 50% 45%, #262626, #000 70%)",
+        background:
+          bg ?? "radial-gradient(circle at 50% 45%, #262626, #000 70%)",
         alignItems: "center",
         justifyContent: "center",
         gap: 50,
@@ -532,10 +537,14 @@ export const Edit: React.FC<EditSpec> = (spec) => {
             from={story}
             durationInFrames={at(spec.showcase.end.from) - story}
           >
-            <Showcase screens={shots} nav={spec.showcase.nav} />
+            <Showcase
+              screens={shots}
+              nav={spec.showcase.nav}
+              bg={spec.showcase.bg}
+            />
           </Sequence>
           <Sequence from={at(spec.showcase.end.from)}>
-            <EndCard text={spec.showcase.end.text} />
+            <EndCard text={spec.showcase.end.text} bg={spec.showcase.bg} />
           </Sequence>
         </>
       ) : (

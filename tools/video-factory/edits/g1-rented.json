@@ -1,0 +1,45 @@
+{
+  "id": "g1-rented",
+  "voice": "flow/g1-rented/voice.mp3",
+  "music": "flow/music-midnight-prestige.mp3",
+  "musicVolume": 0.22,
+  "clipVolume": 0.45,
+  "script": "[serious] The car. The mansion. The screenshots. [pause] Then a course for thousands... that never shows you how. [pause] We built Lanzo to do the opposite. [pause] Every step, in order. What to do, how to do it, and what it costs. [pause] No secrets. No hype. Start free at Lanzo dot io.",
+  "cues": {
+    "app": "We",
+    "e": "Every",
+    "w": "What",
+    "end": "No"
+  },
+  "clipsEnd": "app",
+  "clips": [
+    {
+      "video": "flow/g1-rented/clip.mp4"
+    }
+  ],
+  "showcase": {
+    "from": "app",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      {
+        "image": "app/m01/routes.png",
+        "text": "We built Lanzo\nto do the *opposite.*"
+      },
+      {
+        "image": "app/b2/roadmap-amazon-fba.png",
+        "text": "Every step,\n*in order.*",
+        "from": "e"
+      },
+      {
+        "image": "app/b2/lesson.png",
+        "text": "What to do.\n*How* to do it.",
+        "from": "w"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "No secrets.\n*No hype.*"
+    },
+    "bg": "radial-gradient(circle at 50% 50%, #4a3510 0%, #1a1206 45%, #000 80%)"
+  }
+}

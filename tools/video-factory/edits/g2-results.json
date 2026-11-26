@@ -1,0 +1,51 @@
+{
+  "id": "g2-results",
+  "voice": "flow/g2-results/voice.mp3",
+  "music": "flow/music-sovereign-heritage.mp3",
+  "musicVolume": 0.22,
+  "clipVolume": 0.45,
+  "script": "[serious] They show you the results. Never the steps. [pause] And when they finally teach, it's the basics you could find for free. [pause] Lanzo is the steps. [pause] Nine real businesses. Hundreds of lessons, in the right order. [pause] You'll know exactly what to do next. Start free at Lanzo dot io.",
+  "cues": {
+    "app": "Lanzo",
+    "n": "Nine",
+    "h": "Hundreds",
+    "y": "You'll",
+    "end": "free#2"
+  },
+  "clipsEnd": "app",
+  "clips": [
+    {
+      "video": "flow/g2-results/clip.mp4"
+    }
+  ],
+  "showcase": {
+    "from": "app",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      {
+        "image": "app/m01/roadmap.png",
+        "text": "Lanzo is\n*the steps.*"
+      },
+      {
+        "image": "app/m01/routes.png",
+        "text": "*9 real*\nbusinesses.",
+        "from": "n"
+      },
+      {
+        "image": "app/b2/lesson.png",
+        "text": "Hundreds of lessons,\n*in the right order.*",
+        "from": "h"
+      },
+      {
+        "image": "app/b2/action.png",
+        "text": "Know exactly\nwhat to do *next.*",
+        "from": "y"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    },
+    "bg": "radial-gradient(circle at 50% 50%, #4a3510 0%, #1a1206 45%, #000 80%)"
+  }
+}
