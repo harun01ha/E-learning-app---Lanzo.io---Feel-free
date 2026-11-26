@@ -28,6 +28,14 @@ const sections: { title: string; points: string[] }[] = [
     ],
   },
   {
+    title: "If you post on Requests and reviews",
+    points: [
+      "We save what you write, the username you choose, the date, and which posts you vote for, linked to your Lanzo account so each person votes once.",
+      "Your post and username are public on lanzo.io/review. Your email, name and account are never shown.",
+      "We may hide posts that are spam or unkind. Deleting your account deletes your posts and votes.",
+    ],
+  },
+  {
     title: "What stays on your phone only",
     points: [
       "Your notes in lessons. They are never sent to us, and signing out removes them from the phone.",
@@ -95,7 +103,7 @@ export default function PrivacyPage() {
         </section>
       ))}
       <p className="text-muted-foreground mt-10 text-sm">
-        Last updated 22 November 2026 (pre-launch).
+        Last updated 26 November 2026 (pre-launch).
       </p>
     </main>
   );

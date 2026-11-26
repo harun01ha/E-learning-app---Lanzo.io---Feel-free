@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { cms } from "@/lib/learn/payload";
 import { TESTER_COOKIE } from "@/lib/learn/tester-session";
 import { getViewer } from "@/lib/learn/viewer";
+import { removeMemberReviews } from "@/lib/reviews";
 
 // Deletes the signed-in member's account and saved progress for good, as
 // Apple requires for apps with sign-up. An Apple subscription is cancelled
@@ -17,6 +18,7 @@ export async function POST() {
     where: { owner: { equals: `tester:${viewer.id}` } },
     overrideAccess: true,
   });
+  await removeMemberReviews(payload, Number(viewer.id));
   await payload.delete({
     collection: "testers",
     id: viewer.id,

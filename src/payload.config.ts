@@ -18,6 +18,7 @@ import { Modules } from "@/cms/collections/modules";
 import { Packs } from "@/cms/collections/packs";
 import { Phases } from "@/cms/collections/phases";
 import { Preorders } from "@/cms/collections/preorders";
+import { Reviews, ReviewVotes } from "@/cms/collections/reviews";
 import { Resources } from "@/cms/collections/resources";
 import { Roadmaps } from "@/cms/collections/roadmaps";
 import { SignInCodes } from "@/cms/collections/sign-in-codes";
@@ -75,6 +76,8 @@ export default buildConfig({
     Testers,
     LearnerProgress,
     Preorders,
+    Reviews,
+    ReviewVotes,
     SignInCodes,
     Users,
   ],

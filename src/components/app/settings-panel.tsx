@@ -9,6 +9,7 @@ import {
   Handshake,
   Lock,
   LogOut,
+  Megaphone,
   type LucideIcon,
   Move,
   Palette,
@@ -455,6 +456,12 @@ export function SettingsPanel({
       </Group>
 
       <Group title="Help and legal">
+        <LinkRow
+          href="/review"
+          Icon={Megaphone}
+          tone="bg-amber-500"
+          label="Requests and reviews"
+        />
         <LinkRow
           href="/privacy"
           Icon={Lock}
