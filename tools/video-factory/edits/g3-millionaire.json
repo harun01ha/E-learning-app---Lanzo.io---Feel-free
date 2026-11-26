@@ -1,0 +1,46 @@
+{
+  "id": "g3-millionaire",
+  "voice": "flow/g3-millionaire/voice.mp3",
+  "music": "flow/music-midnight-prestige.mp3",
+  "musicVolume": 0.22,
+  "clipVolume": 0.45,
+  "script": "[serious] Join my course and you'll be a millionaire. [pause] Nobody can promise you that. [pause] What you can get is a clear plan, real numbers, and the next step. [pause] That's why we built Lanzo. The information, without the guru. [pause] Start free at Lanzo dot io.",
+  "cues": {
+    "app": "What",
+    "r": "real",
+    "x": "next",
+    "end": "That's"
+  },
+  "clipsEnd": "app",
+  "clips": [
+    {
+      "video": "flow/g3-millionaire/clip.mp4",
+      "trim": 2.0
+    }
+  ],
+  "showcase": {
+    "from": "app",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      {
+        "image": "app/b2/plan.png",
+        "text": "A clear *plan.*"
+      },
+      {
+        "image": "app/b2/roadmap-print-on-demand.png",
+        "text": "Real *numbers.*",
+        "from": "r"
+      },
+      {
+        "image": "app/b2/home.png",
+        "text": "The *next step.*",
+        "from": "x"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "The information,\n*without the guru.*"
+    },
+    "bg": "radial-gradient(circle at 50% 50%, #4a3510 0%, #1a1206 45%, #000 80%)"
+  }
+}
