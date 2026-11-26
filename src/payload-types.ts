@@ -80,6 +80,8 @@ export interface Config {
     testers: Tester;
     'learner-progress': LearnerProgress;
     preorders: Preorder;
+    reviews: Review;
+    'review-votes': ReviewVote;
     'sign-in-codes': SignInCode;
     users: User;
     'payload-kv': PayloadKv;
@@ -102,6 +104,8 @@ export interface Config {
     testers: TestersSelect<false> | TestersSelect<true>;
     'learner-progress': LearnerProgressSelect<false> | LearnerProgressSelect<true>;
     preorders: PreordersSelect<false> | PreordersSelect<true>;
+    reviews: ReviewsSelect<false> | ReviewsSelect<true>;
+    'review-votes': ReviewVotesSelect<false> | ReviewVotesSelect<true>;
     'sign-in-codes': SignInCodesSelect<false> | SignInCodesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
@@ -740,6 +744,46 @@ export interface Preorder {
   createdAt: string;
 }
 /**
+ * What members posted on lanzo.io/review, with their votes. Tick "Hidden" to take a post off the page.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "reviews".
+ */
+export interface Review {
+  id: number;
+  text: string;
+  username: string;
+  /**
+   * The Lanzo account that posted it.
+   */
+  author: number | Tester;
+  /**
+   * People who agree. Updated by the page.
+   */
+  votes?: number | null;
+  /**
+   * Hidden posts don't show on the page.
+   */
+  hidden?: boolean | null;
+  /**
+   * Optional. Shown under the post as "Lanzo team", for example "Planned" or "Done in the last update".
+   */
+  reply?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "review-votes".
+ */
+export interface ReviewVote {
+  id: number;
+  review: number | Review;
+  voter: number | Tester;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "sign-in-codes".
  */
@@ -854,6 +898,14 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'preorders';
         value: number | Preorder;
+      } | null)
+    | ({
+        relationTo: 'reviews';
+        value: number | Review;
+      } | null)
+    | ({
+        relationTo: 'review-votes';
+        value: number | ReviewVote;
       } | null)
     | ({
         relationTo: 'sign-in-codes';
@@ -1292,6 +1344,30 @@ export interface PreordersSelect<T extends boolean = true> {
   source?: T;
   country?: T;
   notes?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "reviews_select".
+ */
+export interface ReviewsSelect<T extends boolean = true> {
+  text?: T;
+  username?: T;
+  author?: T;
+  votes?: T;
+  hidden?: T;
+  reply?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "review-votes_select".
+ */
+export interface ReviewVotesSelect<T extends boolean = true> {
+  review?: T;
+  voter?: T;
   updatedAt?: T;
   createdAt?: T;
 }
