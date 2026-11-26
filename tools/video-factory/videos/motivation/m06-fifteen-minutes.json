@@ -15,17 +15,12 @@
     {
       "kind": "figure",
       "art": "calendar",
-      "labels": [
-        "Day"
-      ],
+      "labels": ["Day"],
       "say": "Fifteen minutes of real work, every day. In a month, that's a business taking shape."
     },
     {
       "kind": "outro",
-      "images": [
-        "app/latest/badge.jpg",
-        "app/latest/progress.jpg"
-      ],
+      "images": ["app/latest/badge.jpg", "app/latest/progress.jpg"],
       "say": "One route. One step a day. lanzo.io."
     }
   ]

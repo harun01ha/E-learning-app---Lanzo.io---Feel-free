@@ -8,9 +8,7 @@
       "kind": "figure",
       "art": "stack",
       "count": 100,
-      "labels": [
-        "Step"
-      ],
+      "labels": ["Step"],
       "text": "It *compounds.*",
       "say": "It compounds. One step looks like nothing."
     },
@@ -18,17 +16,12 @@
       "kind": "figure",
       "art": "stack",
       "count": 100,
-      "labels": [
-        "Steps"
-      ],
+      "labels": ["Steps"],
       "say": "Thirty steps look like a store. A hundred look like a business. Don't judge day one. Stack the days."
     },
     {
       "kind": "outro",
-      "images": [
-        "app/latest/badge.jpg",
-        "app/latest/progress.jpg"
-      ],
+      "images": ["app/latest/badge.jpg", "app/latest/progress.jpg"],
       "say": "One route. One step a day. lanzo.io."
     }
   ]
