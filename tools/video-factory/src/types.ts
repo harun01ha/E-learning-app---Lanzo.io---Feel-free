@@ -2,6 +2,8 @@
 // The make script adds `audio` and `frames` to each scene after it records
 // the voice, so the video is always exactly as long as the voice-over.
 
+import type { Art } from "./Figures";
+
 export type Pose =
   | "hello"
   | "go"
@@ -41,7 +43,30 @@ export type Scene =
   | (SceneBase & { kind: "meme"; text: string; image?: string })
   // App showcase: one big word over a phone showing a real app screenshot
   // (assets/app/...). Tall screenshots scroll slowly.
-  | (SceneBase & { kind: "screen"; text: string; image: string });
+  | (SceneBase & { kind: "screen"; text: string; image: string })
+  // Black-and-white stick-figure story (see Figures.tsx), with a line on top.
+  // `labels` name the two sides / counters, e.g. ["Perfectionist", "Action taker"].
+  | (SceneBase & {
+      kind: "figure";
+      art: Art;
+      text?: string;
+      labels?: string[];
+      count?: number;
+    })
+  // Full-screen free stock footage (assets/footage/...), darkened, one line on top.
+  | (SceneBase & { kind: "broll"; video: string; text?: string })
+  // Lock-in timer: a big clock running from `from` to `to` (minutes) over
+  // footage or the desk figure. `label` e.g. "Day 12 · lock in".
+  | (SceneBase & {
+      kind: "timer";
+      label: string;
+      from?: number;
+      to: number;
+      text?: string;
+      video?: string;
+    })
+  // Ending: the latest app screens in a phone, the slogan and lanzo.io.
+  | (SceneBase & { kind: "outro"; images: string[]; text?: string });
 
 export type VideoSpec = {
   id: string;
@@ -49,7 +74,13 @@ export type VideoSpec = {
    * (add a trending sound inside TikTok instead). */
   voice?: string;
   speed?: number;
-  theme?: "dark" | "light";
+  /** "mono" = black and white, cinematic (no sound effects, no progress bar). */
+  theme?: "dark" | "light" | "mono";
+  /** Background music: "rise" | "night" | "focus" (made by scripts/music.py)
+   * or a file name in assets/music/ (e.g. a free Pixabay track). */
+  music?: string;
+  /** Music loudness under the voice, 0 to 1. Default 0.12. */
+  musicVolume?: number;
   /** Show burned-in captions (on by default). */
   captions?: boolean;
   scenes: Scene[];

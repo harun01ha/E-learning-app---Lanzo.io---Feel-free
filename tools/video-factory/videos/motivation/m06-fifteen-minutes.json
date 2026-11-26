@@ -1,0 +1,34 @@
+{
+  "id": "m06-fifteen-minutes",
+  "voice": "deep",
+  "theme": "mono",
+  "music": "focus",
+  "scenes": [
+    {
+      "kind": "timer",
+      "label": "Lock in \u00b7 Day 1",
+      "from": 0,
+      "to": 15,
+      "text": "Fifteen *minutes.*",
+      "say": "Fifteen minutes. That's all it takes to start. Not a weekend. Not a course."
+    },
+    {
+      "kind": "figure",
+      "art": "calendar",
+      "labels": [
+        "Day"
+      ],
+      "text": "Every day for *a month.*",
+      "say": "Fifteen minutes of real work, every day. In a month, that's a business taking shape."
+    },
+    {
+      "kind": "outro",
+      "images": [
+        "app/latest/home.jpg",
+        "app/latest/roadmap.jpg",
+        "app/latest/progress.jpg"
+      ],
+      "say": "One route. One step a day. lanzo.io."
+    }
+  ]
+}
