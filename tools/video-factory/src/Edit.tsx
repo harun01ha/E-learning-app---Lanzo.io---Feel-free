@@ -29,7 +29,7 @@ export type EditSpec = {
   music?: string;
   musicVolume?: number;
   /** Video clips in assets/, played in order until the ending. */
-  clips: { video: string; trim?: number; labels?: Label[] }[];
+  clips: { video: string; trim?: number; labels?: Label[]; from?: string }[];
   /** Keep the clips' own sound (e.g. bricks) at this volume. Off if unset. */
   clipVolume?: number;
   /** Named moments: cue name -> spoken word ("Stop", "Lanzo#2"). */
@@ -412,6 +412,13 @@ export const Edit: React.FC<EditSpec> = (spec) => {
   const clipsEnd = spec.clipsEnd ? at(spec.clipsEnd) : story;
   const slot = Math.floor(clipsEnd / Math.max(1, spec.clips.length));
   const words = (spec.words ?? []).filter((w) => w.t * FPS < clipsEnd);
+  // A clip may start on a spoken cue; otherwise clips share the time evenly.
+  const clipStart = (i: number) => {
+    const c = spec.clips[i];
+    return i === 0 ? 0 : c.from ? at(c.from) : i * slot;
+  };
+  const clipEnd = (i: number) =>
+    i + 1 < spec.clips.length ? clipStart(i + 1) : clipsEnd;
   const routeEnd = story;
   const routes = spec.routes
     ? spec.routes.items.map((r, i, all) => ({
@@ -439,15 +446,13 @@ export const Edit: React.FC<EditSpec> = (spec) => {
       {spec.clips.map((c, i) => (
         <Sequence
           key={i}
-          from={i * slot}
-          durationInFrames={
-            i === spec.clips.length - 1 ? clipsEnd - i * slot : slot
-          }
+          from={clipStart(i)}
+          durationInFrames={clipEnd(i) - clipStart(i)}
         >
           <Clip
             video={c.video}
             trim={c.trim}
-            slot={slot}
+            slot={clipEnd(i) - clipStart(i)}
             volume={spec.clipVolume}
             labels={c.labels}
           />

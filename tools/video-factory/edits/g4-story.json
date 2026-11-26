@@ -1,0 +1,37 @@
+{
+  "id": "g4-story",
+  "voice": "flow/g4-story/voice.mp3",
+  "music": "flow/music-midnight-prestige.mp3",
+  "musicVolume": 0.22,
+  "clipVolume": 0.45,
+  "script": "[serious] The car. The mansion. The screenshots. They show you the results... never the steps. [pause] Then they sell you a course for thousands. And when they finally teach, it's the basics you could find for free. [pause] Join my course and you'll be a millionaire. Nobody can promise you that. [pause] That's why we built Lanzo. The information, without the guru. [pause] Every step, in order. Nine real businesses. Hundreds of lessons. What to do, how to do it, and what it costs. [pause] You'll know exactly what to do next. No secrets. No hype. Start free at Lanzo dot io.",
+  "cues": {
+    "c2": "Then",
+    "c3": "Join",
+    "app": "That's",
+    "e": "Every",
+    "n": "Nine",
+    "h": "Hundreds",
+    "y": "You'll#2",
+    "end": "No"
+  },
+  "clipsEnd": "app",
+  "clips": [
+    { "video": "flow/g1-rented/clip.mp4" },
+    { "video": "flow/g2-results/clip.mp4", "from": "c2" },
+    { "video": "flow/g3-millionaire/clip.mp4", "from": "c3", "trim": 1.5 }
+  ],
+  "showcase": {
+    "from": "app",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      { "image": "app/b2/plan.png", "text": "The information,\n*without the guru.*" },
+      { "image": "app/b2/roadmap-amazon-fba.png", "text": "Every step,\n*in order.*", "from": "e" },
+      { "image": "app/m01/routes.png", "text": "*9 real*\nbusinesses.", "from": "n" },
+      { "image": "app/b2/lesson.png", "text": "What to do.\n*How* to do it.", "from": "h" },
+      { "image": "app/b2/action.png", "text": "Know exactly\nwhat to do *next.*", "from": "y" }
+    ],
+    "end": { "from": "end", "text": "No secrets.\n*No hype.*" },
+    "bg": "radial-gradient(circle at 50% 50%, #4a3510 0%, #1a1206 45%, #000 80%)"
+  }
+}
