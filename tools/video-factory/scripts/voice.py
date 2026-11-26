@@ -6,6 +6,8 @@ Prints a JSON list with, per scene, the spoken text and its length in seconds.
 
 import json
 import re
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -27,6 +29,29 @@ def say_text(scene: dict) -> str:
     return scene.get("text", "")
 
 
+# "deep" = an authoritative narrator: a blend of Kokoro's two deepest male
+# voices, then a slight pitch drop, warmth and compression with ffmpeg.
+DEEP_BLEND = {"am_onyx": 0.6, "am_michael": 0.4}
+
+
+def deepen(path: Path) -> None:
+    if not shutil.which("ffmpeg"):
+        return
+    tmp = path.with_suffix(".tmp.wav")
+    subprocess.run(
+        [
+            "ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-af",
+            "asetrate=24000*0.94,aresample=24000,atempo=1/0.94,"
+            "bass=g=4:f=110,treble=g=-2:f=7000,"
+            "acompressor=threshold=-18dB:ratio=3:attack=5:release=120,"
+            "volume=1.6,alimiter=limit=0.95",
+            str(tmp),
+        ],
+        check=True,
+    )
+    tmp.replace(path)
+
+
 def main() -> None:
     spec_path, out_dir, model_dir = sys.argv[1:4]
     spec = json.loads(Path(spec_path).read_text())
@@ -41,7 +66,11 @@ def main() -> None:
         print(json.dumps([{"say": "", "seconds": 0} for _ in spec["scenes"]]))
         return
     speed = spec.get("speed", 1.08)
+    deep = voice == "deep"
     lang = "en-gb" if voice.startswith("b") else "en-us"
+    if deep:
+        voice = sum(kokoro.get_voice_style(v) * w for v, w in DEEP_BLEND.items())
+        speed = spec.get("speed", 0.92)
     lengths = []
     for i, scene in enumerate(spec["scenes"]):
         text = re.sub(r"\*", "", say_text(scene)).strip()
@@ -50,6 +79,8 @@ def main() -> None:
             continue
         samples, rate = kokoro.create(text, voice=voice, speed=speed, lang=lang)
         sf.write(out / f"scene-{i}.wav", samples, rate)
+        if deep:
+            deepen(out / f"scene-{i}.wav")
         lengths.append({"say": text, "seconds": len(samples) / rate})
     print(json.dumps(lengths))
 

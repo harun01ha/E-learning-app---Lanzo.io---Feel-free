@@ -1,0 +1,37 @@
+{
+  "id": "m36-compounds",
+  "voice": "deep",
+  "theme": "mono",
+  "music": "focus",
+  "scenes": [
+    {
+      "kind": "figure",
+      "art": "stack",
+      "count": 1,
+      "labels": [
+        "Step"
+      ],
+      "text": "It *compounds.*",
+      "say": "It compounds. One step looks like nothing."
+    },
+    {
+      "kind": "figure",
+      "art": "stack",
+      "count": 100,
+      "labels": [
+        "Steps"
+      ],
+      "text": "Don't judge day one.\n*Stack the days.*",
+      "say": "Thirty steps look like a store. A hundred look like a business. Don't judge day one. Stack the days."
+    },
+    {
+      "kind": "outro",
+      "images": [
+        "app/latest/home.jpg",
+        "app/latest/roadmap.jpg",
+        "app/latest/progress.jpg"
+      ],
+      "say": "One route. One step a day. lanzo.io."
+    }
+  ]
+}

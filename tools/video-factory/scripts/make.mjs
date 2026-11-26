@@ -58,6 +58,12 @@ for (const [name, file] of Object.entries(fonts)) {
   );
 }
 
+// Original background music (generated once, no licence needed).
+execFileSync(python, [
+  path.join(root, "scripts/music.py"),
+  path.join(publicDir, "music"),
+]);
+
 const slidesMode = process.argv.includes("--slides");
 const args = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const specs = (
@@ -89,7 +95,8 @@ const prepared = specs.map((file) => {
     const { say, seconds } = lines[i];
     const min =
       scene.seconds ??
-      (scene.kind === "meme" ? 6 : scene.kind === "list" ? 3.5 : 2.5);
+      { meme: 6, list: 3.5, outro: 4.5, figure: 4, timer: 4 }[scene.kind] ??
+      2.5;
     return {
       ...scene,
       say,

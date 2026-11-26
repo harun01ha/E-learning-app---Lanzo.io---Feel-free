@@ -1,0 +1,37 @@
+{
+  "id": "m30-two-kinds",
+  "voice": "deep",
+  "theme": "mono",
+  "music": "night",
+  "scenes": [
+    {
+      "kind": "figure",
+      "art": "crossroads",
+      "labels": [
+        "Watch",
+        "Build"
+      ],
+      "text": "Two kinds of *people.*",
+      "say": "Two kinds of people. People who watch videos about building, and people who build."
+    },
+    {
+      "kind": "figure",
+      "art": "crossroads",
+      "labels": [
+        "Watch",
+        "Build"
+      ],
+      "text": "Same phone.\n*Different choice.*",
+      "say": "Same day, same hours, same phone. Different choice. Which one are you tonight?"
+    },
+    {
+      "kind": "outro",
+      "images": [
+        "app/latest/home.jpg",
+        "app/latest/roadmap.jpg",
+        "app/latest/progress.jpg"
+      ],
+      "say": "Stop watching. Start building. lanzo.io."
+    }
+  ]
+}
