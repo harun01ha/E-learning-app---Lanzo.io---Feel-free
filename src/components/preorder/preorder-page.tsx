@@ -83,7 +83,7 @@ export function PreorderPage() {
           href="/learn"
           className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
         >
-          Beta tester? Open app
+          Want to be a beta tester?
         </Link>
       </header>
 

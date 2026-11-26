@@ -1,4 +1,4 @@
-import { Lock } from "lucide-react";
+import { FlaskConical, Lock } from "lucide-react";
 import { headers } from "next/headers";
 import Link from "next/link";
 import type { ReactNode } from "react";
@@ -7,6 +7,7 @@ import { signInMethods } from "@/lib/auth/methods";
 import { signupAllowed } from "@/lib/learn/signup";
 import { getViewer, type Viewer } from "@/lib/learn/viewer";
 
+import { BetaSignupForm } from "./beta-signup-form";
 import { InviteLinkForm } from "./invite-link-form";
 import { Welcome } from "./welcome";
 
@@ -33,8 +34,9 @@ export async function Gate({
 }
 
 /**
- * Shown to anyone who isn't signed in. Friends get in through their personal
- * invite link; the team logs in to the content admin.
+ * Shown on the website to anyone who isn't signed in. They leave their email
+ * and get their personal invite link by email (or paste a link they have);
+ * the team logs in to the content admin.
  */
 export function PrivateBeta({
   next = "/learn",
@@ -49,19 +51,29 @@ export function PrivateBeta({
       className="mx-auto flex w-full max-w-xl flex-1 flex-col justify-center px-4 py-16"
     >
       <span className="bg-primary-soft text-primary-ink flex size-14 items-center justify-center rounded-2xl">
-        <Lock className="size-7" aria-hidden="true" />
+        {expired ? (
+          <Lock className="size-7" aria-hidden="true" />
+        ) : (
+          <FlaskConical className="size-7" aria-hidden="true" />
+        )}
       </span>
       <h1 className="font-display mt-5 text-3xl leading-tight font-bold">
         {expired
           ? "This invite link doesn't work"
-          : "Lanzo is in private testing"}
+          : "Want to be a beta tester?"}
       </h1>
       <p className="text-muted-foreground mt-3 text-lg leading-relaxed">
         {expired
-          ? "It may have been replaced by a new one. Ask the person who invited you to send your link again."
-          : "Friends who test the app get a personal invite link. Open it, or paste it below, and you're in."}
+          ? "It may have been replaced by a new one. Leave your email and we'll send you a fresh link."
+          : "Lanzo is in private testing before it opens on iPhone. Leave your email and we'll send you a personal link to start testing today."}
       </p>
-      <InviteLinkForm />
+      <BetaSignupForm />
+      <div className="text-muted-foreground mt-8 flex items-center gap-3 text-sm">
+        <span className="bg-border h-px flex-1" aria-hidden="true" />
+        Already have your link?
+        <span className="bg-border h-px flex-1" aria-hidden="true" />
+      </div>
+      <InviteLinkForm label="Paste your beta link here" />
       <Link
         href="/"
         className="text-muted-foreground focus-visible:ring-ring/50 mt-4 inline-flex h-11 items-center justify-center rounded-full text-sm outline-none focus-visible:ring-[3px]"

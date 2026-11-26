@@ -645,7 +645,7 @@ export interface Tester {
    * People who sign up in the iPhone app may leave this empty.
    */
   name?: string | null;
-  source?: ('invite' | 'app') | null;
+  source?: ('invite' | 'app' | 'web') | null;
   /**
    * The email this person signs in with (checked with a 6-digit code), or the one Apple or Google gave us.
    */
