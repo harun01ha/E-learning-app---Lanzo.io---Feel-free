@@ -758,7 +758,7 @@ export const Outro: React.FC<{ scene: Extract<Scene, { kind: "outro" }> }> = ({
   return (
     <AbsoluteFill
       style={{
-        background: "radial-gradient(circle at 50% 45%, #1e1a5a, #000 70%)",
+        background: "radial-gradient(circle at 50% 45%, #262626, #000 70%)",
         alignItems: "center",
       }}
     >
@@ -784,7 +784,7 @@ export const Outro: React.FC<{ scene: Extract<Scene, { kind: "outro" }> }> = ({
           height: 860,
           borderRadius: 68,
           border: "14px solid #22223a",
-          boxShadow: "0 0 140px rgba(99,91,255,0.55)",
+          boxShadow: "0 0 140px rgba(255,255,255,0.18)",
           overflow: "hidden",
           background: "#fff",
           position: "relative",

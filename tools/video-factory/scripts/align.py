@@ -60,20 +60,41 @@ def main() -> None:
     total = sum(weights)
     # Phrase boundaries: after punctuation.
     bounds = [i + 1 for i, w in enumerate(words[:-1]) if re.search(r"[.,!?;:…]$", w)]
+    # Match phrase boundaries to pauses in order (dynamic programming):
+    # cost = distance from the expected time; sentence ends prefer long pauses.
+    guesses = [start + (end - start) * sum(weights[:b]) / total for b in bounds]
+    strong = [bool(re.search(r"[.!?…]$", words[b - 1])) for b in bounds]
+    nb, npz = len(bounds), len(pauses)
+    INF = float("inf")
+    skip = 0.9
+    best = [[INF] * (npz + 1) for _ in range(nb + 1)]
+    back = [[None] * (npz + 1) for _ in range(nb + 1)]
+    for j in range(npz + 1):
+        best[0][j] = 0.0
+    for i in range(1, nb + 1):
+        for j in range(npz + 1):
+            # boundary i unmatched
+            if best[i - 1][j] + skip < best[i][j]:
+                best[i][j] = best[i - 1][j] + skip
+                back[i][j] = (i - 1, j, None)
+            # boundary i matched to pause j-1
+            if j > 0:
+                a0, z0 = pauses[j - 1]
+                length = z0 - a0
+                c = abs((a0 + z0) / 2 - guesses[i - 1]) - (min(length, 0.6) if strong[i - 1] else min(length, 0.3))
+                for jj in range(j):
+                    v = best[i - 1][jj] + c
+                    if v < best[i][j]:
+                        best[i][j] = v
+                        back[i][j] = (i - 1, jj, j - 1)
+    j = min(range(npz + 1), key=lambda k: best[nb][k])
     times = {}
-    used = set()
-    for b in bounds:
-        guess = start + (end - start) * sum(weights[:b]) / total
-        best = None
-        for k, (a, z) in enumerate(pauses):
-            if k in used:
-                continue
-            d = abs((a + z) / 2 - guess)
-            if best is None or d < best[0]:
-                best = (d, k)
-        if best and best[0] < 1.2:
-            used.add(best[1])
-            times[b] = pauses[best[1]][1]  # next phrase starts when speech resumes
+    i = nb
+    while i > 0 and back[i][j]:
+        pi, pj, matched = back[i][j]
+        if matched is not None:
+            times[bounds[i - 1]] = pauses[matched][1]
+        i, j = pi, pj
     anchors = [(0, start)]
     for b, t in sorted(times.items()):
         if t > anchors[-1][1] + 0.1:
