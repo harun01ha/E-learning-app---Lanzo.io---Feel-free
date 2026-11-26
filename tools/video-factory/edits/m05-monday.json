@@ -1,0 +1,69 @@
+{
+  "id": "m05-monday",
+  "voice": "flow/m05-monday/voice.mp3",
+  "music": "flow/music-quiet-resolve.mp3",
+  "musicVolume": 0.14,
+  "clipVolume": 0.55,
+  "script": "[serious] You said Monday. [pause] Then the first of the month. [pause] Then January. [pause] The calendar was never the problem. [pause] Stop waiting. Start building your first online store. Your first digital product. Your first faceless channel. [pause] Lanzo shows you the first step. Pick a route. Follow the roadmap. Start free at Lanzo dot io.",
+  "cues": {
+    "stop": "Stop",
+    "start": "Start",
+    "app": "Lanzo",
+    "pick": "Pick",
+    "road": "Follow",
+    "end": "free",
+    "r0": "online",
+    "r1": "digital",
+    "r2": "faceless"
+  },
+  "clipsEnd": "stop",
+  "clips": [
+    {
+      "video": "flow/m05-monday/clip.mp4"
+    }
+  ],
+  "card": {
+    "from": "stop",
+    "text": "Stop\nwaiting."
+  },
+  "routes": {
+    "from": "start",
+    "lead": "Start building\nyour first",
+    "items": [
+      {
+        "from": "start",
+        "word": "online store",
+        "image": "flow/routes/store.jpg"
+      },
+      {
+        "from": "r1",
+        "word": "digital product",
+        "image": "flow/routes/digital.jpg"
+      },
+      {
+        "from": "r2",
+        "word": "faceless channel",
+        "image": "flow/routes/youtube.jpg"
+      }
+    ]
+  },
+  "showcase": {
+    "from": "app",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      {
+        "image": "app/m01/routes.png",
+        "text": "Pick a *route.*"
+      },
+      {
+        "image": "app/b2/roadmap-digital-products-ai.png",
+        "from": "road",
+        "text": "Follow the *roadmap.*"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}

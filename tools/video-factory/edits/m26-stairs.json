@@ -1,0 +1,69 @@
+{
+  "id": "m26-stairs",
+  "voice": "flow/m26-stairs/voice.mp3",
+  "music": "flow/music-quiet-resolve.mp3",
+  "musicVolume": 0.14,
+  "clipVolume": 0.55,
+  "script": "[serious] One wants to jump straight to the top. [pause] The other takes one small step a day. [pause] Guess who gets there. [pause] Stop jumping. Start building your first faceless channel. Your first UGC deals. Your first book. [pause] Lanzo breaks it into small steps. Pick a route. Follow the roadmap. Start free at Lanzo dot io.",
+  "cues": {
+    "stop": "Stop",
+    "start": "Start",
+    "app": "Lanzo",
+    "pick": "Pick",
+    "road": "Follow",
+    "end": "free",
+    "r0": "faceless",
+    "r1": "UGC",
+    "r2": "book"
+  },
+  "clipsEnd": "stop",
+  "clips": [
+    {
+      "video": "flow/m26-stairs/clip.mp4"
+    }
+  ],
+  "card": {
+    "from": "stop",
+    "text": "Stop\njumping."
+  },
+  "routes": {
+    "from": "start",
+    "lead": "Start building\nyour first",
+    "items": [
+      {
+        "from": "start",
+        "word": "faceless channel",
+        "image": "flow/routes/youtube.jpg"
+      },
+      {
+        "from": "r1",
+        "word": "UGC deals",
+        "image": "flow/routes/ugc.jpg"
+      },
+      {
+        "from": "r2",
+        "word": "book",
+        "image": "flow/routes/book.jpg"
+      }
+    ]
+  },
+  "showcase": {
+    "from": "app",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      {
+        "image": "app/m01/routes.png",
+        "text": "Pick a *route.*"
+      },
+      {
+        "image": "app/b2/roadmap-faceless-youtube.png",
+        "from": "road",
+        "text": "Follow the *roadmap.*\nSmall steps."
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}

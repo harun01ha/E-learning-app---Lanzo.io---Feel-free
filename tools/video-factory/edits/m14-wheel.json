@@ -1,0 +1,69 @@
+{
+  "id": "m14-wheel",
+  "voice": "flow/m14-wheel/voice.mp3",
+  "music": "flow/music-quiet-resolve.mp3",
+  "musicVolume": 0.14,
+  "clipVolume": 0.55,
+  "script": "[serious] Learn a little. Feel good. Watch another one. [pause] Learn a little more. Watch another one. [pause] A year passes. Nothing exists. [pause] Stop watching. Start building your first Amazon brand. Your first print shop. Your first freelance career. [pause] Lanzo gives you the order. Pick a route. One step a day. Start free at Lanzo dot io.",
+  "cues": {
+    "stop": "Stop",
+    "start": "Start",
+    "app": "Lanzo",
+    "pick": "Pick",
+    "road": "step",
+    "end": "free",
+    "r0": "Amazon",
+    "r1": "print",
+    "r2": "freelance"
+  },
+  "clipsEnd": "stop",
+  "clips": [
+    {
+      "video": "flow/m14-wheel/clip.mp4"
+    }
+  ],
+  "card": {
+    "from": "stop",
+    "text": "Stop\nwatching."
+  },
+  "routes": {
+    "from": "start",
+    "lead": "Start building\nyour first",
+    "items": [
+      {
+        "from": "start",
+        "word": "Amazon brand",
+        "image": "flow/routes/amazon.jpg"
+      },
+      {
+        "from": "r1",
+        "word": "print shop",
+        "image": "flow/routes/pod.jpg"
+      },
+      {
+        "from": "r2",
+        "word": "freelance career",
+        "image": "flow/routes/freelance.jpg"
+      }
+    ]
+  },
+  "showcase": {
+    "from": "app",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      {
+        "image": "app/m01/routes.png",
+        "text": "Pick a *route.*"
+      },
+      {
+        "image": "app/b2/roadmap-freelancing.png",
+        "from": "road",
+        "text": "*One step* a day."
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}

@@ -237,8 +237,10 @@ const PhoneScroll: React.FC<{
   nav?: string;
 }> = ({ image, frames, ratio, nav }) => {
   const frame = useCurrentFrame();
-  const W = 600;
-  const H = 1130;
+  // A tall page scrolls in a 600 x 1130 phone; a single screen fits whole.
+  const tall = ratio > 2.4;
+  const W = tall ? 600 : 540;
+  const H = tall ? 1130 : Math.round(540 * ratio);
   // Scroll from the top to the bottom of the picture, easing at both ends.
   const p = interpolate(frame, [8, frames - 6], [0, 1], {
     extrapolateLeft: "clamp",
@@ -270,7 +272,7 @@ const PhoneScroll: React.FC<{
           transform: `translateY(${-travel * eased}px)`,
         }}
       />
-      {nav ? (
+      {nav && tall ? (
         <Img
           src={staticFile(`assets/${nav}`)}
           style={{ position: "absolute", bottom: 0, width: "100%" }}
@@ -403,7 +405,7 @@ export const Edit: React.FC<EditSpec> = (spec) => {
   };
   const story = spec.showcase ? at(spec.showcase.from) : outroStart;
   const clipsEnd = spec.clipsEnd ? at(spec.clipsEnd) : story;
-  const slot = Math.floor(clipsEnd / spec.clips.length);
+  const slot = Math.floor(clipsEnd / Math.max(1, spec.clips.length));
   const words = (spec.words ?? []).filter((w) => w.t * FPS < clipsEnd);
   const routeEnd = story;
   const routes = spec.routes
@@ -467,14 +469,16 @@ export const Edit: React.FC<EditSpec> = (spec) => {
           </div>
         </Sequence>
       ) : null}
-      <Sequence durationInFrames={clipsEnd}>
-        <Captions
-          text={words.map((w) => w.w).join(" ")}
-          frames={clipsEnd}
-          mono
-          timed={words}
-        />
-      </Sequence>
+      {clipsEnd > 0 ? (
+        <Sequence durationInFrames={clipsEnd}>
+          <Captions
+            text={words.map((w) => w.w).join(" ")}
+            frames={clipsEnd}
+            mono
+            timed={words}
+          />
+        </Sequence>
+      ) : null}
       {spec.card ? (
         <Sequence
           from={at(spec.card.from)}

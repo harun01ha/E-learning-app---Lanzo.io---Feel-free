@@ -1,0 +1,69 @@
+{
+  "id": "m04-saved",
+  "voice": "flow/m04-saved/voice.mp3",
+  "music": "flow/music-quiet-resolve.mp3",
+  "musicVolume": 0.14,
+  "clipVolume": 0.55,
+  "script": "[serious] Two hundred saved videos. Zero started. [pause] Every one of them is someone else doing the work. [pause] And you keep scrolling. [pause] Stop saving. Start building your first print on demand shop. Your first Amazon book. Your first freelance client. [pause] Lanzo turns it into steps. Pick a route. Do one step a day. Start free at Lanzo dot io.",
+  "cues": {
+    "stop": "Stop",
+    "start": "Start",
+    "app": "Lanzo",
+    "pick": "Pick",
+    "road": "Do",
+    "end": "free",
+    "r0": "print",
+    "r1": "Amazon",
+    "r2": "freelance"
+  },
+  "clipsEnd": "stop",
+  "clips": [
+    {
+      "video": "flow/m04-saved/clip.mp4"
+    }
+  ],
+  "card": {
+    "from": "stop",
+    "text": "Stop\nsaving."
+  },
+  "routes": {
+    "from": "start",
+    "lead": "Start building\nyour first",
+    "items": [
+      {
+        "from": "start",
+        "word": "print on demand shop",
+        "image": "flow/routes/pod.jpg"
+      },
+      {
+        "from": "r1",
+        "word": "Amazon book",
+        "image": "flow/routes/book.jpg"
+      },
+      {
+        "from": "r2",
+        "word": "freelance client",
+        "image": "flow/routes/freelance.jpg"
+      }
+    ]
+  },
+  "showcase": {
+    "from": "app",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      {
+        "image": "app/m01/routes.png",
+        "text": "Pick a *route.*"
+      },
+      {
+        "image": "app/b2/roadmap-print-on-demand.png",
+        "from": "road",
+        "text": "Do *one step* a day."
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}

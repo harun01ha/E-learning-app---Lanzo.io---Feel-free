@@ -4,7 +4,10 @@
   "music": "flow/music-quiet-resolve.mp3",
   "musicVolume": 0.18,
   "hook": "It's going to be *ugly.*",
-  "clips": [{ "video": "flow/m20/clip1.mp4" }, { "video": "flow/m20/clip2.mp4" }],
+  "clips": [
+    { "video": "flow/m20/clip1.mp4" },
+    { "video": "flow/m20/clip2.mp4" }
+  ],
   "outro": { "images": ["app/latest/badge.jpg", "app/latest/progress.jpg"] },
   "script": "It's going to be ugly. Your first store will be ugly. Your first listing will be ugly. Your first video... will be cringe. Good. Ugly and live beats perfect and imaginary. Stop watching. Start building. Lanzo dot io."
 }

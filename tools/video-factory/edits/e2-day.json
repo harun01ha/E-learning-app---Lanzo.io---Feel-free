@@ -1,0 +1,62 @@
+{
+  "id": "e2-day",
+  "voice": "flow/e2-day/voice.mp3",
+  "music": "flow/music-quiet-resolve.mp3",
+  "musicVolume": 0.12,
+  "script": "Here's how a day in Lanzo works. [pause] Open the app, and Home shows you today's step. [pause] Read a short lesson, about fifteen minutes. [pause] Then do the task. It goes on your to-do list. [pause] Tick it off, earn XP and medals, and watch your progress grow. [pause] Tomorrow, the next step is waiting. [pause] Start free at Lanzo dot io.",
+  "cues": {
+    "r": "Read",
+    "t": "Then",
+    "g": "goes",
+    "k": "Tick",
+    "w": "watch",
+    "n": "Tomorrow",
+    "end": "free",
+    "first": "Here's"
+  },
+  "clips": [],
+  "showcase": {
+    "from": "first",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      {
+        "image": "app/b2/home.png",
+        "text": "A day in *Lanzo.*"
+      },
+      {
+        "image": "app/b2/lesson.png",
+        "text": "A short *lesson.*",
+        "from": "r"
+      },
+      {
+        "image": "app/b2/action.png",
+        "text": "Do the *task.*",
+        "from": "t"
+      },
+      {
+        "image": "app/b2/todo.png",
+        "text": "It lands on\nyour *to-do list.*",
+        "from": "g"
+      },
+      {
+        "image": "app/b2/badge.png",
+        "text": "Tick it off.\nEarn *medals.*",
+        "from": "k"
+      },
+      {
+        "image": "app/b2/progress.png",
+        "text": "Watch your\n*progress* grow.",
+        "from": "w"
+      },
+      {
+        "image": "app/b2/roadmap-print-on-demand.png",
+        "text": "Tomorrow,\nthe *next step.*",
+        "from": "n"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}
