@@ -9,6 +9,7 @@ pause, then spread the words inside a phrase by their syllables.
 """
 
 import json
+import os
 import re
 import subprocess
 import sys
@@ -66,7 +67,7 @@ def main() -> None:
     strong = [bool(re.search(r"[.!?…]$", words[b - 1])) for b in bounds]
     nb, npz = len(bounds), len(pauses)
     INF = float("inf")
-    skip = 0.9
+    skip = float(os.environ.get("ALIGN_SKIP", "2.0"))
     best = [[INF] * (npz + 1) for _ in range(nb + 1)]
     back = [[None] * (npz + 1) for _ in range(nb + 1)]
     for j in range(npz + 1):

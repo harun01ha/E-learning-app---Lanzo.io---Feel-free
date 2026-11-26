@@ -64,10 +64,43 @@ const specs = files.map((file) => {
   const hit = late.find(
     (w) => w.w.toLowerCase().replace(/[^a-z]/g, "") === cue,
   );
+  // Named cues: "Stop" = first time the word is said, "Lanzo#2" = second.
+  const norm = (w) => w.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const times = {};
+  for (const [name, cueWord] of Object.entries(spec.cues ?? {})) {
+    const [word, nth = "1"] = cueWord.split("#");
+    const found = words.filter((w) => norm(w.w) === norm(word))[
+      Number(nth) - 1
+    ];
+    if (!found)
+      throw new Error(`Cue ${name}: "${cueWord}" is not in the script`);
+    times[name] = Math.max(0, found.t - 0.08);
+  }
+  // Phone screenshots scroll top to bottom: we need their shape.
+  for (const screen of spec.showcase?.screens ?? []) {
+    const [w, h] = execFileSync(
+      "ffprobe",
+      [
+        "-v",
+        "error",
+        "-show_entries",
+        "stream=width,height",
+        "-of",
+        "csv=p=0",
+        path.join(root, "assets", screen.image),
+      ],
+      { encoding: "utf8" },
+    )
+      .trim()
+      .split(",")
+      .map(Number);
+    screen.ratio = h / w;
+  }
   return {
     ...spec,
     duration,
     words,
+    times,
     outroAt: hit ? hit.t - 0.1 : duration - 3.5,
   };
 });
