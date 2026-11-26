@@ -21,14 +21,12 @@
         "Perfectionist",
         "Action taker"
       ],
-      "text": "Ugly and live beats\n*perfect and imaginary.*",
       "say": "Your first store will be ugly. Your first listing will be ugly. Your first video will be cringe. Good. Ugly and live beats perfect and imaginary."
     },
     {
       "kind": "outro",
       "images": [
-        "app/latest/home.jpg",
-        "app/latest/roadmap.jpg",
+        "app/latest/badge.jpg",
         "app/latest/progress.jpg"
       ],
       "say": "Stop watching. Start building. lanzo.io."

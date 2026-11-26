@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition } from "remotion";
 
+import { Edit, editFrames, type EditSpec } from "./Edit";
 import { FPS, Short, totalFrames } from "./Short";
 import type { VideoSpec } from "./types";
 
@@ -17,16 +18,30 @@ const preview: VideoSpec = {
 };
 
 export const Root: React.FC = () => (
-  <Composition
-    id="Short"
-    component={Short as unknown as React.FC<Record<string, unknown>>}
-    width={1080}
-    height={1920}
-    fps={FPS}
-    durationInFrames={totalFrames(preview)}
-    defaultProps={preview as unknown as Record<string, unknown>}
-    calculateMetadata={({ props }) => ({
-      durationInFrames: totalFrames(props as unknown as VideoSpec),
-    })}
-  />
+  <>
+    <Composition
+      id="Edit"
+      component={Edit as unknown as React.FC<Record<string, unknown>>}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={300}
+      defaultProps={{ id: "edit", voice: "", clips: [], outro: { images: [] } }}
+      calculateMetadata={({ props }) => ({
+        durationInFrames: editFrames(props as unknown as EditSpec),
+      })}
+    />
+    <Composition
+      id="Short"
+      component={Short as unknown as React.FC<Record<string, unknown>>}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={totalFrames(preview)}
+      defaultProps={preview as unknown as Record<string, unknown>}
+      calculateMetadata={({ props }) => ({
+        durationInFrames: totalFrames(props as unknown as VideoSpec),
+      })}
+    />
+  </>
 );

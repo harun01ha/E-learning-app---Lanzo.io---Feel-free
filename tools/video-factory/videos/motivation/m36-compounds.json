@@ -7,7 +7,7 @@
     {
       "kind": "figure",
       "art": "stack",
-      "count": 1,
+      "count": 100,
       "labels": [
         "Step"
       ],
@@ -21,14 +21,12 @@
       "labels": [
         "Steps"
       ],
-      "text": "Don't judge day one.\n*Stack the days.*",
       "say": "Thirty steps look like a store. A hundred look like a business. Don't judge day one. Stack the days."
     },
     {
       "kind": "outro",
       "images": [
-        "app/latest/home.jpg",
-        "app/latest/roadmap.jpg",
+        "app/latest/badge.jpg",
         "app/latest/progress.jpg"
       ],
       "say": "One route. One step a day. lanzo.io."

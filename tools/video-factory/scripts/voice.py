@@ -11,6 +11,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+import numpy as np
 import soundfile as sf
 from kokoro_onnx import Kokoro
 
@@ -27,6 +28,21 @@ def say_text(scene: dict) -> str:
     if scene["kind"] == "point":
         return scene["text"]
     return scene.get("text", "")
+
+
+def syllables(word: str) -> float:
+    """Rough speaking weight of a word: vowel groups, plus a pause after punctuation."""
+    w = re.sub(r"[^a-z]", "", word.lower())
+    n = max(1, len(re.findall(r"[aeiouy]+", w)) - (1 if w.endswith("e") and len(w) > 3 else 0))
+    return n + (0.8 if re.search(r"[,.;:!?]$", word) else 0) + 0.35
+
+
+def trim(samples: np.ndarray, floor: float = 0.01) -> np.ndarray:
+    """Cut the silence Kokoro leaves before and after a sentence."""
+    loud = np.where(np.abs(samples) > floor)[0]
+    if not len(loud):
+        return samples
+    return samples[max(0, loud[0] - 600) : loud[-1] + 1200]
 
 
 # "deep" = an authoritative narrator: a blend of Kokoro's two deepest male
@@ -77,11 +93,33 @@ def main() -> None:
         if not text:
             lengths.append({"say": "", "seconds": 0})
             continue
-        samples, rate = kokoro.create(text, voice=voice, speed=speed, lang=lang)
+        # One sentence at a time, so subtitles follow the real voice timing.
+        parts, words, t = [], [], 0.0
+        rate = 24000
+        for sentence in re.split(r"(?<=[.!?])\s+", text):
+            if not sentence.strip():
+                continue
+            samples, rate = kokoro.create(
+                sentence, voice=voice, speed=speed, lang=lang
+            )
+            samples = trim(samples)
+            dur = len(samples) / rate
+            ws = sentence.split()
+            weights = [syllables(w) for w in ws]
+            acc = 0.0
+            for w, k in zip(ws, weights):
+                words.append({"w": w, "t": round(t + dur * acc / sum(weights), 3)})
+                acc += k
+            gap = np.zeros(int(rate * 0.28), dtype=samples.dtype)
+            parts += [samples, gap]
+            t += dur + 0.28
+        samples = np.concatenate(parts)
         sf.write(out / f"scene-{i}.wav", samples, rate)
         if deep:
             deepen(out / f"scene-{i}.wav")
-        lengths.append({"say": text, "seconds": len(samples) / rate})
+        lengths.append(
+            {"say": text, "seconds": len(samples) / rate, "words": words}
+        )
     print(json.dumps(lengths))
 
 

@@ -81,7 +81,7 @@ export const totalFrames = (spec: VideoSpec) =>
   spec.scenes.reduce((sum, s) => sum + (s.frames ?? 90), 0);
 
 /** Renders *gold* words. */
-const Rich: React.FC<{ text: string }> = ({ text }) => (
+export const Rich: React.FC<{ text: string }> = ({ text }) => (
   <>
     {text.split(/(\*[^*]+\*)/g).map((part, i) =>
       part.startsWith("*") && part.endsWith("*") ? (
@@ -179,7 +179,11 @@ const Card: React.FC<{
   </div>
 );
 
-const SceneView: React.FC<{ scene: Scene; t: Theme }> = ({ scene, t }) => {
+const SceneView: React.FC<{
+  scene: Scene;
+  t: Theme;
+  seg?: { offset: number; span: number };
+}> = ({ scene, t, seg }) => {
   const { durationInFrames } = useVideoConfig();
   const frames = scene.frames ?? durationInFrames;
   const body = { fontFamily: BODY, color: t.muted, fontWeight: 500 };
@@ -413,14 +417,18 @@ const SceneView: React.FC<{ scene: Scene; t: Theme }> = ({ scene, t }) => {
             position: "absolute",
             left: 0,
             right: 0,
-            top: 440,
+            top: 400,
             height: 1000,
+            transform: "scale(1.18)",
+            transformOrigin: "50% 70%",
           }}
         >
           <FigureArt
             art={scene.art}
             labels={scene.labels}
             count={scene.count}
+            offset={seg?.offset}
+            span={seg?.span}
           />
         </div>
         <div
@@ -741,7 +749,7 @@ const Timer: React.FC<{
 };
 
 /** Ending: the real, latest app screens cycling in a phone + slogan + site. */
-const Outro: React.FC<{ scene: Extract<Scene, { kind: "outro" }> }> = ({
+export const Outro: React.FC<{ scene: Extract<Scene, { kind: "outro" }> }> = ({
   scene,
 }) => {
   const frame = useCurrentFrame();
@@ -784,7 +792,7 @@ const Outro: React.FC<{ scene: Extract<Scene, { kind: "outro" }> }> = ({
       >
         {scene.images.map((img, i) => {
           const start = i * per;
-          const opacity = interpolate(frame, [start - 6, start + 6], [0, 1], {
+          const opacity = interpolate(frame, [start - 3, start + 3], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           });
@@ -827,22 +835,28 @@ const Outro: React.FC<{ scene: Extract<Scene, { kind: "outro" }> }> = ({
 };
 
 /** Word-by-word captions, timed in proportion to word length. */
-const Captions: React.FC<{ text: string; frames: number; mono?: boolean }> = ({
-  text,
-  frames,
-  mono = false,
-}) => {
+export const Captions: React.FC<{
+  text: string;
+  frames: number;
+  mono?: boolean;
+  timed?: { w: string; t: number }[];
+}> = ({ text, frames, mono = false, timed }) => {
   const frame = useCurrentFrame();
-  const words = text.split(/\s+/).filter(Boolean);
+  // Exact word times from the voice when we have them, else an estimate.
+  const words = timed
+    ? timed.map((x) => x.w)
+    : text.split(/\s+/).filter(Boolean);
   const weights = words.map((w) => w.length + 2);
   const total = weights.reduce((a, b) => a + b, 0);
   const speakFrames = Math.max(1, frames - 10);
   let acc = 0;
-  const starts = weights.map((w) => {
-    const s = (acc / total) * speakFrames;
-    acc += w;
-    return s;
-  });
+  const starts = timed
+    ? timed.map((x) => x.t * FPS)
+    : weights.map((w) => {
+        const s = (acc / total) * speakFrames;
+        acc += w;
+        return s;
+      });
   let current = 0;
   starts.forEach((s, i) => {
     if (frame >= s) current = i;
@@ -932,6 +946,28 @@ export const Short: React.FC<VideoSpec> = (spec) => {
   const t = THEMES[spec.theme ?? "dark"];
   const total = totalFrames(spec);
   let from = 0;
+  // Consecutive figure scenes with the same art are one continuous story.
+  const segs: { offset: number; span: number }[] = [];
+  spec.scenes.forEach((scene, i) => {
+    const prev = spec.scenes[i - 1];
+    const f = scene.frames ?? 90;
+    if (
+      i > 0 &&
+      scene.kind === "figure" &&
+      prev.kind === "figure" &&
+      prev.art === scene.art
+    ) {
+      const p = segs[i - 1];
+      segs.push({ offset: p.offset + (prev.frames ?? 90), span: 0 });
+    } else {
+      segs.push({ offset: 0, span: 0 });
+    }
+  });
+  for (let i = segs.length - 1; i >= 0; i--) {
+    const f = spec.scenes[i].frames ?? 90;
+    const next = segs[i + 1];
+    segs[i].span = next && next.offset > 0 ? next.span : segs[i].offset + f;
+  }
   return (
     <AbsoluteFill style={{ backgroundColor: t.bgBottom }}>
       <Background t={t} />
@@ -944,9 +980,14 @@ export const Short: React.FC<VideoSpec> = (spec) => {
           ("text" in scene && scene.text ? scene.text.replace(/\*/g, "") : "");
         return (
           <Sequence key={i} from={start} durationInFrames={frames}>
-            <SceneView scene={{ ...scene, frames }} t={t} />
+            <SceneView scene={{ ...scene, frames }} t={t} seg={segs[i]} />
             {spec.captions !== false && say && scene.kind !== "outro" ? (
-              <Captions text={say} frames={frames} mono={t.mono} />
+              <Captions
+                text={say}
+                frames={frames}
+                mono={t.mono}
+                timed={scene.words}
+              />
             ) : null}
           </Sequence>
         );

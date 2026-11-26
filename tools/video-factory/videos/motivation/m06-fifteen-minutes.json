@@ -18,14 +18,12 @@
       "labels": [
         "Day"
       ],
-      "text": "Every day for *a month.*",
       "say": "Fifteen minutes of real work, every day. In a month, that's a business taking shape."
     },
     {
       "kind": "outro",
       "images": [
-        "app/latest/home.jpg",
-        "app/latest/roadmap.jpg",
+        "app/latest/badge.jpg",
         "app/latest/progress.jpg"
       ],
       "say": "One route. One step a day. lanzo.io."

@@ -102,9 +102,9 @@ const walk = (phase: number): Pose => {
 
 // Bent over, hands down in front (placing or polishing a brick).
 const bend = (t: number, reach = 0): Pose => ({
-  tilt: 55 + Math.sin(t) * 4,
+  tilt: 40 + Math.sin(t) * 4,
   head: 5,
-  armL: [18 + reach + Math.sin(t) * 10, 8],
+  armL: [12 + reach + Math.sin(t) * 12, 6],
   armR: [28 + reach + Math.sin(t + 0.8) * 10, 4],
   legL: [-14, 22],
   legR: [10, 16],
@@ -169,10 +169,15 @@ export const FigureArt: React.FC<{
   art: Art;
   labels?: string[];
   count?: number;
-}> = ({ art, labels = [], count }) => {
-  const frame = useCurrentFrame();
+  /** Frames already shown by earlier scenes of the same story, and the
+   * story's total length, so counters keep going across sentences. */
+  offset?: number;
+  span?: number;
+}> = ({ art, labels = [], count, offset = 0, span }) => {
+  const frame = useCurrentFrame() + offset;
   const { durationInFrames } = useVideoConfig();
-  const p = Math.min(1, frame / Math.max(1, durationInFrames - 15));
+  const total = span ?? durationInFrames;
+  const p = Math.min(1, frame / Math.max(1, total - 15));
   const ground = 860;
 
   let body: React.ReactNode = null;
@@ -235,7 +240,7 @@ export const FigureArt: React.FC<{
       const fx = x0 + 60 + pos * sw;
       const fy =
         ground -
-        140 -
+        106 -
         i * sh -
         Math.sin(Math.min(f, 1) * Math.PI) * 20 -
         (f > 0.5 ? sh * (f - 0.5) * 2 : 0);
