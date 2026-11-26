@@ -92,7 +92,7 @@ const prepared = specs.map((file) => {
       .pop(),
   );
   spec.scenes = spec.scenes.map((scene, i) => {
-    const { say, seconds } = lines[i];
+    const { say, seconds, words } = lines[i];
     const min =
       scene.seconds ??
       { meme: 6, list: 3.5, outro: 4.5, figure: 4, timer: 4 }[scene.kind] ??
@@ -100,6 +100,7 @@ const prepared = specs.map((file) => {
     return {
       ...scene,
       say,
+      words,
       audio: seconds ? `gen/${spec.id}/scene-${i}.wav` : undefined,
       frames: Math.ceil(Math.max(seconds ? seconds + 0.45 : 0, min) * FPS),
     };

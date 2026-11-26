@@ -1,0 +1,72 @@
+{
+  "id": "m01-bricks",
+  "voice": "flow/m01-bricks/voice.mp3",
+  "music": "flow/music-quiet-resolve.mp3",
+  "musicVolume": 0.14,
+  "clipVolume": 0.55,
+  "script": "[serious] Two people. Same bricks. [pause] The perfectionist spends all day making one brick perfect. The action taker just starts building. [pause] A year later... one has a perfect brick. The other has a house. [pause] Stop watching. Start building your first online store. Your first faceless YouTube channel. Your first Amazon brand. Your first UGC deals. [pause] Lanzo shows you how. Pick a route. Follow the roadmap, one step a day. Start free at Lanzo dot io.",
+  "cues": {
+    "stop": "Stop",
+    "start": "Start",
+    "store": "online",
+    "youtube": "faceless",
+    "amazon": "Amazon",
+    "ugc": "UGC",
+    "app": "Lanzo",
+    "follow": "Follow",
+    "end": "free"
+  },
+  "clipsEnd": "stop",
+  "clips": [
+    {
+      "video": "flow/m01-bricks/clip2.mp4",
+      "labels": [
+        { "text": "PERFECTIONIST", "x": 270, "y": 1300, "from": 0.3 },
+        { "text": "ACTION TAKER", "x": 740, "y": 1300, "from": 0.3 }
+      ]
+    },
+    {
+      "video": "flow/m01-bricks/clip1.mp4",
+      "labels": [
+        { "text": "PERFECTIONIST", "x": 290, "y": 860 },
+        { "text": "ACTION TAKER", "x": 790, "y": 680, "from": 5.2 }
+      ]
+    }
+  ],
+  "card": { "from": "stop", "text": "Stop\nwatching." },
+  "routes": {
+    "from": "start",
+    "lead": "Start building\nyour first",
+    "items": [
+      {
+        "from": "start",
+        "word": "online store",
+        "image": "flow/m01-bricks/store.jpg"
+      },
+      {
+        "from": "youtube",
+        "word": "faceless channel",
+        "image": "flow/m01-bricks/youtube.jpg"
+      },
+      {
+        "from": "amazon",
+        "word": "Amazon brand",
+        "image": "flow/m01-bricks/amazon.jpg"
+      },
+      { "from": "ugc", "word": "UGC deals", "image": "flow/m01-bricks/ugc.jpg" }
+    ]
+  },
+  "showcase": {
+    "from": "app",
+    "nav": "app/m01/nav.png",
+    "screens": [
+      { "image": "app/m01/routes.png", "text": "Pick a *route.*" },
+      {
+        "image": "app/m01/roadmap.png",
+        "from": "follow",
+        "text": "Follow the *roadmap.*\nOne step a day."
+      }
+    ],
+    "end": { "from": "end", "text": "Start *free.*" }
+  }
+}

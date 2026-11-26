@@ -8,7 +8,11 @@
       "kind": "figure",
       "art": "scroll",
       "text": "Saved 200 videos.\nStarted *0.*",
-      "say": "Saved two hundred videos. Started zero."
+      "say": "Saved two hundred videos. Started zero.",
+      "labels": [
+        "Saved",
+        "Started"
+      ]
     },
     {
       "kind": "figure",
@@ -17,7 +21,6 @@
         "Saved",
         "Started"
       ],
-      "text": "A graveyard of *good intentions.*",
       "say": "Your saved folder is a graveyard of good intentions. Every one of those videos was someone else doing the work."
     },
     {
@@ -26,14 +29,12 @@
       "labels": [
         "Tonight"
       ],
-      "text": "Pick *one* thing.",
       "say": "Pick one thing. Do the first step. Tonight."
     },
     {
       "kind": "outro",
       "images": [
-        "app/latest/home.jpg",
-        "app/latest/roadmap.jpg",
+        "app/latest/badge.jpg",
         "app/latest/progress.jpg"
       ],
       "say": "Lanzo gives you the first step. Free early list at lanzo.io."

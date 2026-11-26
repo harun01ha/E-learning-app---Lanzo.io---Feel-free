@@ -21,14 +21,12 @@
         "Watch",
         "Build"
       ],
-      "text": "Same phone.\n*Different choice.*",
       "say": "Same day, same hours, same phone. Different choice. Which one are you tonight?"
     },
     {
       "kind": "outro",
       "images": [
-        "app/latest/home.jpg",
-        "app/latest/roadmap.jpg",
+        "app/latest/badge.jpg",
         "app/latest/progress.jpg"
       ],
       "say": "Stop watching. Start building. lanzo.io."

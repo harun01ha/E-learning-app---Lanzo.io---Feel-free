@@ -27,6 +27,8 @@ type SceneBase = {
   /** Filled in by the make script. */
   audio?: string;
   frames?: number;
+  /** Word start times in seconds (from the voice), for exact subtitles. */
+  words?: { w: string; t: number }[];
 };
 
 // On-screen text: wrap words in *stars* to colour them gold.
