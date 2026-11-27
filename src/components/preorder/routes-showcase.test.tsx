@@ -20,4 +20,14 @@ describe("RoutesShowcase", () => {
       screen.getByRole("button", { name: /content creation/i }),
     ).toHaveAttribute("aria-pressed", "true");
   });
+
+  it("opens the app from every route card, like Start free", () => {
+    render(<RoutesShowcase />);
+    const links = within(screen.getByRole("list")).getAllByRole("link");
+    expect(links).toHaveLength(showcaseRoutes.length);
+    for (const link of links) expect(link).toHaveAttribute("href", "/learn");
+    expect(
+      screen.getByRole("link", { name: /faceless youtube: start free/i }),
+    ).toBeInTheDocument();
+  });
 });

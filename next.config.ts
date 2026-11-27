@@ -2,9 +2,18 @@ import type { NextConfig } from "next";
 import { withPayload } from "@payloadcms/next/withPayload";
 import { withSentryConfig } from "@sentry/nextjs/config";
 
-// Security headers applied to every route. A full Content-Security-Policy is
-// added later (M3), once auth, analytics and payment hosts are known.
+// Security headers applied to every route. The Content-Security-Policy only
+// sets the rules that can't break scripts or payments: no other site may
+// show Lanzo inside a frame, no plugins, no <base> tricks, and forms post
+// to Lanzo only. Script and connection rules come later, once every outside
+// service is listed.
 const securityHeaders = [
+  {
+    key: "Content-Security-Policy",
+    value:
+      "frame-ancestors 'none'; base-uri 'self'; object-src 'none'; form-action 'self'",
+  },
+  { key: "Cross-Origin-Opener-Policy", value: "same-origin-allow-popups" },
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
   { key: "X-Frame-Options", value: "DENY" },

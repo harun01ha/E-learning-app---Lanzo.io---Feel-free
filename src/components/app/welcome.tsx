@@ -34,6 +34,13 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
     setError(null);
     try {
       const r = await fetch("/api/start", { method: "POST" });
+      if (r.status === 429) {
+        setError(
+          "Lots of people just started from this network. Wait a few minutes and try again.",
+        );
+        setBusy(false);
+        return;
+      }
       if (!r.ok) throw new Error(String(r.status));
       // Home first: the learner looks around, then picks the quiz or a route.
       // A full load: every screen must see the new sign-in state.

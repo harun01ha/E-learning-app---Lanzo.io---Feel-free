@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 
 import { newInviteToken } from "@/cms/collections/testers";
+import { clientIp } from "@/lib/auth/session";
 import { cms } from "@/lib/learn/payload";
 import { makeLimiter, signupAllowed } from "@/lib/learn/signup";
 import {
@@ -9,7 +10,9 @@ import {
   TESTER_COOKIE_MAX_AGE,
 } from "@/lib/learn/tester-session";
 
-const allow = makeLimiter();
+// Phones on the same mobile network, office or school wifi often share one
+// internet address, so the brake is generous: it only stops scripts.
+const allow = makeLimiter(40);
 
 // "Get started" in the iPhone app: makes a new account on the spot (no
 // email, no password) and signs this phone in. The account's secret link
@@ -17,11 +20,7 @@ const allow = makeLimiter();
 export async function POST(request: NextRequest) {
   if (!signupAllowed(request.headers.get("user-agent"), process.env))
     return NextResponse.json({ error: "invite-only" }, { status: 403 });
-  const ip =
-    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ??
-    request.headers.get("x-real-ip") ??
-    "local";
-  if (!allow(ip))
+  if (!allow(clientIp(request.headers)))
     return NextResponse.json({ error: "too-many" }, { status: 429 });
   const payload = await cms();
   const token = newInviteToken();

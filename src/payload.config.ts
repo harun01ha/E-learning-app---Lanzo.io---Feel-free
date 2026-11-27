@@ -49,7 +49,22 @@ const smtp = process.env.SMTP_HOST
     })
   : undefined;
 
+// The websites the content admin is used from. A logged-in admin's cookie is
+// only accepted from these, so another site can't act as the admin.
+const adminOrigins = [
+  "https://lanzo.io",
+  "https://www.lanzo.io",
+  "https://online-business-app.vercel.app",
+  process.env.NEXT_PUBLIC_SITE_URL,
+  process.env.VERCEL_URL && `https://${process.env.VERCEL_URL}`,
+  process.env.VERCEL_BRANCH_URL && `https://${process.env.VERCEL_BRANCH_URL}`,
+  process.env.NODE_ENV !== "production" && "http://localhost:3000",
+]
+  .filter((o): o is string => Boolean(o))
+  .map((o) => o.replace(/\/$/, ""));
+
 export default buildConfig({
+  csrf: [...new Set(adminOrigins)],
   admin: {
     user: Users.slug,
     importMap: { baseDir: path.resolve(dirname) },

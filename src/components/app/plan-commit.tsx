@@ -59,11 +59,22 @@ export function PlanCommit({
   const [own, setOwn] = useState("");
   const [goal, setGoal] = useState<number>(3);
 
+  // Closing it ourselves must not count as "Later" (which goes Home).
+  const quietClose = useRef(false);
   useEffect(() => {
     const d = dialog.current;
     if (!d) return;
+    const shut = () => {
+      if (!d.open) return;
+      quietClose.current = true;
+      d.close();
+    };
     if (open && !d.open) d.showModal();
-    if (!open && d.open) d.close();
+    if (!open) shut();
+    // "Start my first lesson" moves to the lesson while this screen stays
+    // hidden behind it (so Back returns here). A hidden modal still blocks
+    // every tap on the lesson, so it closes when its screen is hidden.
+    return shut;
   }, [open]);
 
   useEffect(() => {
@@ -87,7 +98,10 @@ export function PlanCommit({
   return (
     <dialog
       ref={dialog}
-      onClose={onLater}
+      onClose={() => {
+        if (quietClose.current) quietClose.current = false;
+        else onLater();
+      }}
       aria-labelledby="commit-title"
       className="bg-background text-foreground m-0 h-dvh max-h-none w-full max-w-none p-0 backdrop:bg-transparent"
     >

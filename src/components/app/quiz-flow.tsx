@@ -452,7 +452,10 @@ function QuizResult({
             ? `the setup · ${formatDuration(setupLeft[0].minutes)}`
             : "my first lesson"
         }
-        onStart={() => start(top.slug)}
+        onStart={() => {
+          setCommitting(false);
+          start(top.slug);
+        }}
         onLater={() => router.push("/learn")}
       />
       <div className="mt-3 grid grid-cols-2 gap-3">
