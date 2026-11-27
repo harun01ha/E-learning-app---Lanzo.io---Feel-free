@@ -57,6 +57,8 @@ export function HeroQuiz({ id }: { id?: string }) {
   const journey = useJourney();
   const [index, setIndex] = useState<number | null>(null);
   const [picked, setPicked] = useState<string | null>(null);
+  // "I already know my route": the 9 routes instead of the questions.
+  const [choosing, setChoosing] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const moved = useRef(false);
@@ -95,6 +97,19 @@ export function HeroQuiz({ id }: { id?: string }) {
   // Before the browser's saved answers are read: the first question, so the
   // page never jumps and works before scripts load.
   const at = index ?? 0;
+
+  if (choosing)
+    return (
+      <div id={id} ref={box} className={shell}>
+        <PickRoute
+          headingRef={heading}
+          onBack={() => {
+            moved.current = true;
+            setChoosing(false);
+          }}
+        />
+      </div>
+    );
 
   if (journey && index !== null && index >= QUIZ.length)
     return (
@@ -198,6 +213,105 @@ export function HeroQuiz({ id }: { id?: string }) {
       </ul>
       <p className="text-muted-foreground mt-4 text-sm">
         2 minutes · free · no card. Your answers find the route that fits you.
+      </p>
+      <button
+        type="button"
+        onClick={() => {
+          moved.current = true;
+          setChoosing(true);
+          window.setTimeout(() => heading.current?.focus(), 0);
+        }}
+        className="text-primary-ink focus-visible:ring-ring/50 mt-1 -ml-1 inline-flex h-11 items-center gap-1 rounded-full px-1 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+      >
+        I already know my route
+        <ArrowRight className="size-4" aria-hidden="true" />
+      </button>
+    </div>
+  );
+}
+
+/** Skips the quiz: pick a route, then log in and land on its roadmap. */
+function PickRoute({
+  headingRef,
+  onBack,
+}: {
+  headingRef: React.RefObject<HTMLHeadingElement | null>;
+  onBack: () => void;
+}) {
+  const [busy, setBusy] = useState<string | null>(null);
+  const pick = (slug: string) => {
+    if (busy) return;
+    setBusy(slug);
+    chooseRoute(slug);
+    track("start_free_tapped", { from: "hero_pick_route", route: slug });
+    window.location.assign(startHref(slug));
+  };
+  return (
+    <div className="animate-rise-in">
+      <div className="flex items-center justify-between gap-3">
+        <p className="text-primary-ink text-xs font-bold tracking-wide uppercase">
+          Pick your route
+        </p>
+        <button
+          type="button"
+          onClick={onBack}
+          className="text-muted-foreground focus-visible:ring-ring/50 -my-2 -mr-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
+        >
+          <ArrowLeft className="size-4" aria-hidden="true" />
+          Take the quiz
+        </button>
+      </div>
+      <h2
+        ref={headingRef}
+        tabIndex={-1}
+        id="hero-pick-title"
+        className="font-display mt-1.5 text-xl leading-snug font-bold outline-none sm:text-2xl"
+      >
+        Which business do you want to build?
+      </h2>
+      <ul
+        aria-labelledby="hero-pick-title"
+        className="mt-4 grid gap-2.5 sm:grid-cols-2"
+      >
+        {showcaseRoutes.map((r) => (
+          <li key={r.slug}>
+            <button
+              type="button"
+              disabled={busy !== null}
+              onClick={() => pick(r.slug)}
+              className={cn(
+                "tap-box focus-visible:ring-ring/50 flex min-h-14 w-full items-center justify-between gap-3 rounded-2xl px-4 py-2 text-left outline-none focus-visible:ring-[3px] disabled:cursor-wait",
+                busy === r.slug
+                  ? "bg-primary-soft text-primary-ink"
+                  : "bg-background hover:bg-muted",
+                busy && busy !== r.slug && "opacity-60",
+              )}
+            >
+              <span className="min-w-0">
+                <span className="block text-base leading-snug font-semibold">
+                  {r.name}
+                </span>
+                <span className="text-muted-foreground block text-xs">
+                  {r.track}
+                </span>
+              </span>
+              {busy === r.slug ? (
+                <LoaderCircle
+                  className="size-5 shrink-0 animate-spin"
+                  aria-hidden="true"
+                />
+              ) : (
+                <ArrowRight
+                  className="text-muted-foreground size-4 shrink-0"
+                  aria-hidden="true"
+                />
+              )}
+            </button>
+          </li>
+        ))}
+      </ul>
+      <p className="text-muted-foreground mt-4 text-sm">
+        Free account · no card. You can switch routes any time.
       </p>
     </div>
   );
