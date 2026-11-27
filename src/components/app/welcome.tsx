@@ -22,10 +22,16 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [returning, setReturning] = useState(false);
-  // After signing out the app opens /learn?signin: straight to log in.
+  // Where to land once in: the screen that asked (a route's roadmap from
+  // the home page quiz), or Home.
+  const [next, setNext] = useState("/learn");
+  // After signing out the app opens /learn?signin: straight to log in. The
+  // home page quiz opens a roadmap with ?signin the same way.
   useEffect(() => {
+    const path = window.location.pathname;
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (/^\/learn(\/[\w-]+)*$/.test(path)) setNext(path);
     if (new URLSearchParams(window.location.search).has("signin"))
-      // eslint-disable-next-line react-hooks/set-state-in-effect
       setReturning(true);
   }, []);
 
@@ -44,8 +50,7 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
       if (!r.ok) throw new Error(String(r.status));
       // Home first: the learner looks around, then picks the quiz or a route.
       // A full load: every screen must see the new sign-in state.
-      // eslint-disable-next-line @next/next/no-location-assign-relative-destination
-      window.location.assign("/learn");
+      window.location.assign(next);
     } catch {
       setError("That didn't work. Check your connection and try again.");
       setBusy(false);
@@ -59,7 +64,7 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
       <SaveAccount
         methods={methods}
         mode="signin"
-        next="/learn"
+        next={next}
         onBack={() => setReturning(false)}
       >
         <button

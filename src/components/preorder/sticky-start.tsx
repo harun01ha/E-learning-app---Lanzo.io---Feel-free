@@ -3,12 +3,11 @@
 import { ArrowRight } from "lucide-react";
 import { useEffect, useState } from "react";
 
+import { track } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 
-import { StartLink } from "./start-link";
-
 /**
- * On phones, a "Start free" bar slides up from the bottom once the big
+ * On phones, a "Find your business" bar slides up from the bottom once the big
  * button at the top has scrolled away, and hides again near the end of the
  * page where the closing button is. Watches elements by id.
  */
@@ -47,14 +46,15 @@ export function StickyStart({
         shown ? "translate-y-0" : "pointer-events-none translate-y-full",
       )}
     >
-      <StartLink
-        from="sticky_bar"
+      <a
+        href={`#${heroId}`}
+        onClick={() => track("start_free_tapped", { from: "sticky_bar" })}
         tabIndex={shown ? undefined : -1}
         className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 mx-auto flex h-13 max-w-md items-center justify-center gap-2 rounded-full px-6 text-base font-semibold shadow-lg outline-none focus-visible:ring-[3px]"
       >
-        Start free · find your business
+        Find your business · free quiz
         <ArrowRight className="size-5" aria-hidden="true" />
-      </StartLink>
+      </a>
     </div>
   );
 }

@@ -1,11 +1,4 @@
-import {
-  ArrowRight,
-  Check,
-  Compass,
-  Flame,
-  ListChecks,
-  ShieldCheck,
-} from "lucide-react";
+import { ArrowRight, Check, ShieldCheck } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -21,24 +14,6 @@ import { RoutesShowcase } from "./routes-showcase";
 import { StartLink } from "./start-link";
 import { StickyStart } from "./sticky-start";
 import { WordRotator } from "./word-rotator";
-
-const steps = [
-  {
-    Icon: Compass,
-    title: "Take the 2-minute quiz",
-    body: "Tell Lanzo your budget, your free time and what you're good at. It matches you to the route that fits.",
-  },
-  {
-    Icon: ListChecks,
-    title: "Follow your roadmap",
-    body: "900+ short lessons, each ending in one real action. From your first idea to your first launch, then growing it.",
-  },
-  {
-    Icon: Flame,
-    title: "Do one small step a day",
-    body: "Ten minutes is enough. Your streak, medals and Lanzo keep you going until it's live.",
-  },
-];
 
 const honest = [
   "Real costs before you spend a cent",
@@ -111,12 +86,12 @@ export function PreorderPage() {
           >
             Sign in
           </Link>
-          <StartLink
-            from="header"
+          <a
+            href="#hero-cta"
             className="bg-foreground text-background focus-visible:ring-ring/50 hidden h-11 items-center rounded-full px-5 text-sm font-semibold outline-none focus-visible:ring-[3px] sm:inline-flex"
           >
             Start free
-          </StartLink>
+          </a>
         </nav>
       </header>
 
@@ -177,6 +152,22 @@ export function PreorderPage() {
           </div>
         </section>
 
+        {/* Phones: the app showcase right under the quiz. */}
+        <section aria-labelledby="inside-title" className="-mt-6 lg:hidden">
+          <Reveal className="text-center">
+            <h2
+              id="inside-title"
+              className="font-display text-2xl font-bold tracking-tight"
+            >
+              See inside the app
+            </h2>
+            <p className="text-muted-foreground mt-1 text-base">
+              Your match, your roadmap, one real step at a time.
+            </p>
+            <PhoneDemo className="mt-5 text-left" />
+          </Reveal>
+        </section>
+
         <section
           aria-labelledby="routes-title"
           className="scroll-mt-6"
@@ -193,57 +184,11 @@ export function PreorderPage() {
               {showcaseRoutes.length} ways to start. One fits you.
             </h2>
             <p className="text-muted-foreground mt-2 max-w-2xl text-lg leading-relaxed">
-              Tap any route to start free. Not sure which one? The 2-minute quiz
-              picks it with you.
+              Tap any route to start free. Not sure which one? The quiz at the
+              top picks it with you.
             </p>
             <div className="mt-6">
               <RoutesShowcase />
-            </div>
-          </Reveal>
-        </section>
-
-        <section aria-labelledby="how-title">
-          <Reveal className="bg-card/60 grid grid-cols-[minmax(0,1fr)] items-center gap-10 rounded-[32px] border p-6 sm:p-10 lg:grid-cols-[minmax(0,1fr)_300px]">
-            <div>
-              <p className="text-primary-ink text-xs font-semibold tracking-wide uppercase">
-                How it works
-              </p>
-              <h2
-                id="how-title"
-                className="font-display mt-1 text-3xl font-bold tracking-tight text-balance"
-              >
-                Less watching. More doing.
-              </h2>
-              <ol className="mt-6 grid gap-5">
-                {steps.map(({ Icon, title, body }, i) => (
-                  <Step
-                    key={title}
-                    n={i + 1}
-                    Icon={Icon}
-                    title={title}
-                    body={body}
-                  />
-                ))}
-              </ol>
-              <StartLink
-                from="how_it_works"
-                className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 shadow-primary/25 mt-8 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-8 text-lg font-semibold shadow-lg transition-colors outline-none focus-visible:ring-[3px] active:scale-[0.98] sm:w-auto"
-              >
-                Take the quiz, free
-                <ArrowRight className="size-5" aria-hidden="true" />
-              </StartLink>
-            </div>
-            <div className="lg:hidden">
-              <PhoneDemo />
-            </div>
-            <div className="hidden justify-center lg:flex">
-              <Image
-                src="/mascot/shark-main.webp"
-                alt="Lanzo the shark"
-                width={260}
-                height={260}
-                className="drop-shadow-md"
-              />
             </div>
           </Reveal>
         </section>
@@ -333,13 +278,13 @@ export function PreorderPage() {
             <p className="text-muted-foreground max-w-md text-lg">
               Two minutes from now you could know which one to start.
             </p>
-            <StartLink
-              from="closing"
+            <a
+              href="#hero-cta"
               className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 shadow-primary/25 inline-flex h-14 items-center justify-center gap-2 rounded-full px-8 text-lg font-semibold shadow-lg transition-colors outline-none focus-visible:ring-[3px] active:scale-[0.98]"
             >
-              Start free
+              Take the 2-minute quiz
               <ArrowRight className="size-5" aria-hidden="true" />
-            </StartLink>
+            </a>
           </Reveal>
         </section>
       </main>
@@ -367,34 +312,5 @@ export function PreorderPage() {
 
       <StickyStart heroId="hero-cta" endId="end" />
     </div>
-  );
-}
-
-function Step({
-  n,
-  Icon,
-  title,
-  body,
-}: {
-  n: number;
-  Icon: typeof Compass;
-  title: string;
-  body: string;
-}) {
-  return (
-    <li className="flex gap-4">
-      <span className="bg-primary-soft text-primary-ink relative flex size-11 shrink-0 items-center justify-center rounded-2xl">
-        <Icon className="size-5" aria-hidden="true" />
-        <span className="bg-primary text-primary-foreground absolute -top-1.5 -right-1.5 flex size-5 items-center justify-center rounded-full text-[11px] font-bold">
-          {n}
-        </span>
-      </span>
-      <span>
-        <span className="font-display block text-lg font-bold">{title}</span>
-        <span className="text-muted-foreground mt-0.5 block text-[15px] leading-relaxed">
-          {body}
-        </span>
-      </span>
-    </li>
   );
 }
