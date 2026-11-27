@@ -6,7 +6,7 @@
  *
  * Two switches:
  * - PREMIUM_LOCKS=on   locks the premium phases for free accounts.
- * - PAYMENTS_LIVE=on   lets people pay on the web (not used at launch: the
+ * - PAYMENTS_LIVE=on   lets people pay on the website through Paddle (the
  *                      iPhone app sells through Apple whatever this says).
  *
  * Paid access comes from Apple (through RevenueCat) or is given by the team

@@ -13,6 +13,7 @@ import * as migration_20261122_134537_membership_and_signup from './20261122_134
 import * as migration_20261123_173115_sign_in_accounts from './20261123_173115_sign_in_accounts';
 import * as migration_20261126_105655_review_board from './20261126_105655_review_board';
 import * as migration_20261126_110853_beta_web_signup from './20261126_110853_beta_web_signup';
+import * as migration_20261127_175022_web_payments from './20261127_175022_web_payments';
 
 export const migrations = [
   {
@@ -88,6 +89,11 @@ export const migrations = [
   {
     up: migration_20261126_110853_beta_web_signup.up,
     down: migration_20261126_110853_beta_web_signup.down,
-    name: '20261126_110853_beta_web_signup'
+    name: '20261126_110853_beta_web_signup',
+  },
+  {
+    up: migration_20261127_175022_web_payments.up,
+    down: migration_20261127_175022_web_payments.down,
+    name: '20261127_175022_web_payments'
   },
 ];

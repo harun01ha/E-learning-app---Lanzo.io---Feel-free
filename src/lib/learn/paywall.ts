@@ -1,6 +1,17 @@
 import { lessonsOf } from "./route-math";
 import type { Catalog, RouteNode } from "./types";
 
+/** Website payments (Paddle), when they're switched on. */
+export type WebOffer = {
+  /** The founding plan, when it's set up in Paddle. */
+  founding: {
+    /** Can this member pick it now (spots left, or they reserved one)? */
+    open: boolean;
+    left: number;
+    reserved: boolean;
+  } | null;
+};
+
 /** What the paywall shows: real numbers from the published content. */
 export type PaywallData = {
   routes: number;

@@ -59,7 +59,9 @@ export default function ProfilePage() {
                 manageUrl={
                   a.billing === "apple"
                     ? "https://apps.apple.com/account/subscriptions"
-                    : null
+                    : a.billing === "web"
+                      ? "/api/billing/portal"
+                      : null
                 }
                 install={<InstallCard always />}
               />

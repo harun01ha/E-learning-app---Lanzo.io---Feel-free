@@ -18,6 +18,8 @@ import { findRoute, loadCatalog } from "@/lib/learn/catalog";
 import { withAffiliateLinks } from "@/lib/learn/affiliate";
 import { paywallData } from "@/lib/learn/paywall";
 import { appUserId } from "@/lib/billing/revenuecat";
+import { webOffer } from "@/lib/billing/web";
+import { cms } from "@/lib/learn/payload";
 import { loadLesson } from "@/lib/learn/lesson";
 import { loadAffiliateLinks, loadPacks } from "@/lib/learn/packs";
 import {
@@ -85,6 +87,12 @@ async function LessonScreen({ params }: { params: Params }) {
               data={paywallData(catalog, route, process.env)}
               memberId={viewer.kind === "tester" ? appUserId(viewer.id) : null}
               backHref={`/learn/routes/${route.slug}`}
+              web={
+                viewer.kind === "tester"
+                  ? await webOffer(await cms(), process.env, viewer.email)
+                  : null
+              }
+              saved={viewer.saved}
             />
           );
         // The last setup lesson leads into the first lesson of the chosen

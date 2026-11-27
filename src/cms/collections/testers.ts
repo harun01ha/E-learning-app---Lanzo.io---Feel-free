@@ -150,7 +150,7 @@ export const Testers: CollectionConfig = {
       admin: {
         initCollapsed: true,
         description:
-          "Filled in by Apple payments (through RevenueCat). You only need to change Plan to give someone Premium for free.",
+          "Filled in by payments: Apple (through RevenueCat) or the website (through Paddle). You only need to change Plan to give someone Premium for free.",
       },
       fields: [
         {
@@ -168,7 +168,7 @@ export const Testers: CollectionConfig = {
           label: "Status",
           type: "select",
           options: [
-            { label: "Apple free trial", value: "trial" },
+            { label: "Free trial (card given)", value: "trial" },
             { label: "Active", value: "active" },
             { label: "Cancelled (runs to the end date)", value: "cancelled" },
             { label: "Payment problem", value: "billing_issue" },
@@ -182,13 +182,29 @@ export const Testers: CollectionConfig = {
           admin: { readOnly: true },
         },
         {
+          name: "paddleCustomerId",
+          label: "Paddle customer",
+          type: "text",
+          admin: {
+            readOnly: true,
+            description: "Set when this person pays on the website.",
+          },
+        },
+        {
+          name: "paddleSubscriptionId",
+          label: "Paddle subscription",
+          type: "text",
+          index: true,
+          admin: { readOnly: true },
+        },
+        {
           name: "premiumUntil",
           label: "Paid until",
           type: "date",
           admin: {
             date: { pickerAppearance: "dayAndTime" },
             description:
-              "Apple renews it. Empty with Plan = Premium means Premium with no end date.",
+              "Apple or Paddle renews it. Empty with Plan = Premium means Premium with no end date.",
           },
         },
       ],

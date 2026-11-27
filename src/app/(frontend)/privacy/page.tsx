@@ -3,8 +3,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Privacy",
-  description:
-    "What Lanzo saves before launch and during the private beta, and why.",
+  description: "What Lanzo saves, and why.",
 };
 
 // Plain-language privacy notice for the friends beta. A full policy comes
@@ -32,6 +31,14 @@ const sections: { title: string; points: string[] }[] = [
       'How you saved your account: your email (checked with a 6-digit code we email you), or the account id and, if they share them, the email and first name that Apple or Google send us when you choose "Continue with Apple" or "Continue with Google". We never get your Apple or Google password.',
       "Your progress: lessons finished, ticks, quick-check answers, actions you confirmed, your to-do list, your quiz answers, the route you chose, and the reason and weekly goal you set with your plan.",
       "When you last used the app.",
+    ],
+  },
+  {
+    title: "If you pay for Premium",
+    points: [
+      "On the website, Paddle (our reseller and Merchant of Record) takes the payment. Your card details go to Paddle only and never reach us. Paddle's privacy notice applies to what it collects for the payment, tax and fraud checks.",
+      "Paddle tells us your Paddle customer and subscription numbers, which plan you chose, whether it is active, trialing or cancelled, and when it renews. We save these on your account so Premium opens on every device.",
+      "In the iPhone app, Apple takes the payment and RevenueCat tells us the same kind of details. We never see your Apple ID password or card.",
     ],
   },
   {
@@ -68,15 +75,14 @@ const sections: { title: string; points: string[] }[] = [
   {
     title: "Where it's kept",
     points: [
-      "On the services that run the app: Vercel (the website and lesson pictures), Supabase (the database, in the EU), Sentry (error reports) and PostHog (visit counts, in the EU).",
+      "On the services that run the app: Vercel (the website and lesson pictures), Supabase (the database, in the EU), Sentry (error reports) and PostHog (visit counts, in the EU). Payments: Paddle on the website, Apple and RevenueCat in the iPhone app.",
     ],
   },
   {
     title: "Your choices",
     points: [
       'To clear your progress, go to Profile and tap "Start over from zero". It clears it on your phone and in your account.',
-      "To have your account deleted completely, or to see what we saved, message the person who invited you. We'll do it within 30 days.",
-      "When the beta ends, we delete testers' accounts unless you choose to keep yours.",
+      "To have your account deleted completely, use Delete account in Profile, or email lanzo.io.app@gmail.com to see what we saved. We answer within 30 days.",
     ],
   },
 ];
@@ -95,9 +101,8 @@ export default function PrivacyPage() {
         Privacy
       </h1>
       <p className="text-muted-foreground mt-3 text-lg leading-relaxed">
-        Lanzo is in private testing and opens on iPhone soon. This page says, in
-        plain words, what we save and why. A full privacy policy comes before
-        the public launch.
+        This page says, in plain words, what Lanzo saves and why. Lanzo is run
+        by Harun Hamed (lanzo.io.app@gmail.com).
       </p>
       {sections.map((s) => (
         <section key={s.title} className="mt-8">
@@ -110,7 +115,7 @@ export default function PrivacyPage() {
         </section>
       ))}
       <p className="text-muted-foreground mt-10 text-sm">
-        Last updated 26 November 2026 (pre-launch).
+        Last updated 27 November 2026.
       </p>
     </main>
   );
