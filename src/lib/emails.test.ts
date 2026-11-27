@@ -6,7 +6,7 @@ describe("automatic emails", () => {
   it("confirms a founding spot with its number and price", () => {
     const e = foundingEmail(14);
     expect(e.subject).toBe("Founding spot #14 is yours");
-    expect(e.text).toContain("$49.99/year");
+    expect(e.text).toContain("$69.99/year");
     expect(e.html).toContain("Nothing to pay today.");
   });
 

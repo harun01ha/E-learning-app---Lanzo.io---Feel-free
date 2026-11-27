@@ -23,9 +23,9 @@ const body = (sub: Record<string, unknown>, expires = later) => ({
 });
 
 describe("plans", () => {
-  it("shows the yearly plan as about 48% cheaper and $6.66 a month", () => {
-    expect(savePercent(PLANS.yearly.amount, PLANS.monthly.amount)).toBe(48);
-    expect(perMonth(PLANS.yearly.amount)).toBe("$6.66");
+  it("shows the yearly plan as about 16% cheaper and $24.99 a month", () => {
+    expect(savePercent(PLANS.yearly.amount, PLANS.monthly.amount)).toBe(16);
+    expect(perMonth(PLANS.yearly.amount)).toBe("$24.99");
   });
 });
 

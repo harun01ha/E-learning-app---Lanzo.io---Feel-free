@@ -2,7 +2,7 @@
  * The pre-order page's sign-ups (server-only logic, used by /api/preorder).
  *
  * Two ways to join: the free early-access list, or a founding spot that
- * holds $49.99/year for when the app opens. No money changes hands here.
+ * holds $69.99/year for when the app opens. No money changes hands here.
  */
 import type { Payload } from "payload";
 import { z } from "zod";

@@ -7,7 +7,7 @@ import { FOUNDING, PLANS, perMonth, savePercent } from "@/lib/billing/plans";
 export const metadata = {
   title: "Pricing",
   description:
-    "Lanzo is free to start. Premium opens every route: $12.99 a month or $79.99 a year.",
+    "Lanzo is free to start. Premium opens every route: $29.99 a month or $299.99 a year.",
 };
 
 const plans = [

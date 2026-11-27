@@ -2,7 +2,7 @@ import { FOUNDING_SPOTS } from "@/components/preorder/offer";
 
 /**
  * Lanzo Premium: one subscription that opens every route. Prices decided by
- * Harun on 2026-11-22 (see docs/decisions.md). In the iPhone app the real,
+ * Harun on 2026-11-22, raised on 2026-11-27 (see docs/decisions.md). In the iPhone app the real,
  * local price always comes from Apple; these are the fallbacks shown on the
  * web and before the App Store answers.
  *
@@ -14,7 +14,7 @@ export type Plan = {
   id: PlanId;
   /** The App Store product id. */
   productId: string;
-  /** Price as shown, e.g. "$79.99". */
+  /** Price as shown, e.g. "$299.99". */
   price: string;
   /** Price in US dollars, for the "per month" and "save" maths. */
   amount: number;
@@ -27,8 +27,8 @@ export const PLANS: Record<PlanId, Plan> = {
   yearly: {
     id: "yearly",
     productId: "lanzo_premium_yearly",
-    price: "$79.99",
-    amount: 79.99,
+    price: "$299.99",
+    amount: 299.99,
     per: "year",
     // Harun 2026-11-24: 3 days, card first (Apple), yearly only.
     trialDays: 3,
@@ -36,8 +36,8 @@ export const PLANS: Record<PlanId, Plan> = {
   monthly: {
     id: "monthly",
     productId: "lanzo_premium_monthly",
-    price: "$12.99",
-    amount: 12.99,
+    price: "$29.99",
+    amount: 29.99,
     per: "month",
     trialDays: 0,
   },
@@ -47,13 +47,13 @@ export const PLANS: Record<PlanId, Plan> = {
 export const ENTITLEMENT = "premium";
 
 /**
- * Founding members: $49.99/year while they stay. 20 spots (Harun
+ * Founding members: $69.99/year while they stay. 20 spots (Harun
  * 2026-11-27), counted across pre-order reservations and web payments.
  * The total is never shown to people, only how many are left.
  */
 export const FOUNDING = {
-  price: "$49.99",
-  amount: 49.99,
+  price: "$69.99",
+  amount: 69.99,
   seats: FOUNDING_SPOTS,
 };
 
