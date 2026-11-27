@@ -59,7 +59,7 @@ export default function TermsPage() {
           title: "Free and Premium",
           points: [
             "The first part of every route is free, with no time limit.",
-            `Lanzo Premium opens every route, lesson and toolkit. It costs ${PLANS.monthly.price} a month or ${PLANS.yearly.price} a year (US dollars). The first ${FOUNDING.seats} founding members pay ${FOUNDING.price} a year for as long as their subscription keeps running without a break.`,
+            `Lanzo Premium opens every route, lesson and toolkit. It costs ${PLANS.monthly.price} a month or ${PLANS.yearly.price} a year (US dollars). A limited number of founding members pay ${FOUNDING.price} a year for as long as their subscription keeps running without a break.`,
             "Sales tax or VAT is added where the law requires it, and shown before you pay.",
             `The yearly plan starts with a ${PLANS.yearly.trialDays}-day free trial. You give a card at the start, and you are charged when the trial ends unless you cancel before then.`,
             "Subscriptions renew automatically at the end of each month or year until you cancel. You can cancel any time: on the website in Profile > Manage or cancel; in the iPhone app in your Apple ID settings. Premium stays open until the end of the period you paid for.",

@@ -1,3 +1,5 @@
+import { FOUNDING_SPOTS } from "@/components/preorder/offer";
+
 /**
  * Lanzo Premium: one subscription that opens every route. Prices decided by
  * Harun on 2026-11-22 (see docs/decisions.md). In the iPhone app the real,
@@ -44,8 +46,16 @@ export const PLANS: Record<PlanId, Plan> = {
 /** The entitlement id that RevenueCat grants for either plan. */
 export const ENTITLEMENT = "premium";
 
-/** Founding members: first 100, $49.99 for the first year (Apple offer code). */
-export const FOUNDING = { price: "$49.99", amount: 49.99, seats: 100 };
+/**
+ * Founding members: $49.99/year while they stay. 20 spots (Harun
+ * 2026-11-27), counted across pre-order reservations and web payments.
+ * The total is never shown to people, only how many are left.
+ */
+export const FOUNDING = {
+  price: "$49.99",
+  amount: 49.99,
+  seats: FOUNDING_SPOTS,
+};
 
 /** "$6.67" a month for the yearly plan. */
 export function perMonth(amount: number, currency = "USD") {

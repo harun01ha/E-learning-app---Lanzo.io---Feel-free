@@ -43,7 +43,7 @@ const plans = [
     name: "Founding member",
     price: FOUNDING.price,
     per: "/year",
-    note: `First ${FOUNDING.seats} members only`,
+    note: "Limited spots",
     points: [
       "Everything in Premium",
       "This price for as long as you stay subscribed",

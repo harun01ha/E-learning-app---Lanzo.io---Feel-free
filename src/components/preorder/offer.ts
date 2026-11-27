@@ -2,7 +2,8 @@
 // Safe for the browser: prices only, no secrets.
 
 /** How many founding spots exist. */
-export const FOUNDING_SPOTS = 100;
+// Harun 2026-11-27: 20 founding spots (was 100). Never show the total.
+export const FOUNDING_SPOTS = 20;
 export const FOUNDING_PRICE = "$49.99";
 export const REGULAR_YEARLY = "$79.99";
 export const REGULAR_MONTHLY = "$12.99";

@@ -31,7 +31,7 @@ export type PreorderInput = z.infer<typeof preorderInput>;
 export type PreorderResult =
   | { kind: "list"; spotsLeft: number }
   | { kind: "founding"; spot: number; spotsLeft: number }
-  // Asked for a founding spot after all 100 were gone: put on the list.
+  // Asked for a founding spot after all spots were gone: put on the list.
   | { kind: "full"; spotsLeft: 0 };
 
 export async function spotsLeft(payload: Payload) {
