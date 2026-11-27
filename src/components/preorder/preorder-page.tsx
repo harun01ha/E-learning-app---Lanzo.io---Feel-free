@@ -11,7 +11,6 @@ import { HeroQuiz } from "./hero-quiz";
 import { Reveal } from "./reveal";
 import { showcaseRoutes } from "./routes";
 import { RoutesShowcase } from "./routes-showcase";
-import { StartLink } from "./start-link";
 import { StickyStart } from "./sticky-start";
 import { WordRotator } from "./word-rotator";
 
@@ -127,16 +126,6 @@ export function PreorderPage() {
             <div className="mt-7 max-w-xl">
               <HeroQuiz id="hero-cta" />
             </div>
-            <p className="text-muted-foreground mt-4 flex flex-wrap items-center gap-x-1 text-sm">
-              Know what you want?
-              <StartLink
-                from="hero"
-                className="text-primary-ink focus-visible:ring-ring/50 inline-flex h-11 items-center gap-1 rounded-full px-1 font-semibold outline-none focus-visible:ring-[3px]"
-              >
-                Start free without the quiz
-                <ArrowRight className="size-4" aria-hidden="true" />
-              </StartLink>
-            </p>
           </div>
 
           <div className="relative hidden lg:block">

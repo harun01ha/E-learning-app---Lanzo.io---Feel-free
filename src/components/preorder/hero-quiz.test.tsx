@@ -94,4 +94,18 @@ describe("home page quiz", () => {
       screen.getByRole("heading", { name: QUIZ[0].question }),
     ).toBeInTheDocument();
   });
+
+  it("lets someone who knows their route skip the quiz", async () => {
+    render(<HeroQuiz />);
+    await screen.findByRole("heading", { name: QUIZ[0].question });
+    fireEvent.click(
+      screen.getByRole("button", { name: /I already know my route/ }),
+    );
+    const route = showcaseRoutes[2];
+    fireEvent.click(
+      screen.getByRole("button", { name: new RegExp(route.name) }),
+    );
+    expect(assign).toHaveBeenCalledWith(startHref(route.slug));
+    expect(journey().chosen).toBe(route.slug);
+  });
 });
