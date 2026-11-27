@@ -1,6 +1,11 @@
 import { NextResponse, type NextRequest } from "next/server";
 
-import { paddleConfig, verifySignature } from "@/lib/billing/paddle";
+import {
+  callerIp,
+  paddleConfig,
+  paddleIps,
+  verifySignature,
+} from "@/lib/billing/paddle";
 import { syncPaddleSubscription } from "@/lib/billing/web";
 import { cms } from "@/lib/learn/payload";
 
@@ -11,6 +16,11 @@ import { cms } from "@/lib/learn/payload";
 export async function POST(request: NextRequest) {
   const config = paddleConfig(process.env);
   if (!config) return NextResponse.json({ error: "off" }, { status: 404 });
+  // Only Paddle's own servers may call this (their list, read from Paddle).
+  const allowed = await paddleIps(config);
+  const ip = callerIp(request.headers);
+  if (allowed && (!ip || !allowed.has(ip)))
+    return NextResponse.json({ error: "forbidden" }, { status: 403 });
   const raw = await request.text();
   if (
     !verifySignature(

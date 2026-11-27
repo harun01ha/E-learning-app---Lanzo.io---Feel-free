@@ -11,6 +11,7 @@ type PaddleJs = {
   Environment: { set: (env: string) => void };
   Initialize: (opts: {
     token: string;
+    pwCustomer?: { id: string };
     eventCallback?: (e: PaddleEvent) => void;
   }) => void;
   Checkout: {
@@ -58,12 +59,18 @@ export async function initPaddle(
   token: string,
   environment: "sandbox" | "production",
   onEvent?: (e: PaddleEvent) => void,
+  /** The member's Paddle customer id (ctm_…), for Paddle Retain. */
+  customerId?: string | null,
 ) {
   const paddle = await loadPaddle();
   listener = onEvent ?? null;
   if (!initialised) {
     if (environment === "sandbox") paddle.Environment.set("sandbox");
-    paddle.Initialize({ token, eventCallback: (e) => listener?.(e) });
+    paddle.Initialize({
+      token,
+      eventCallback: (e) => listener?.(e),
+      ...(customerId ? { pwCustomer: { id: customerId } } : {}),
+    });
     initialised = true;
   }
   return paddle;
@@ -93,26 +100,32 @@ export async function webCheckout(
     priceId?: string;
     email?: string | null;
     customData?: Record<string, string>;
+    paddleCustomerId?: string | null;
   } | null;
   if (!r?.ok || !body?.clientToken || !body.priceId)
     return { kind: "error", reason: body?.error ?? "failed" };
 
   return new Promise<CheckoutResult>((resolve) => {
     let paid: string | null = null;
-    initPaddle(body.clientToken!, body.environment ?? "sandbox", (e) => {
-      if (e.name === "checkout.completed") {
-        paid = e.data?.transaction_id ?? "unknown";
-        // Paddle shows its own "thank you" for a moment, then we take over.
-        window.setTimeout(() => {
-          window.Paddle?.Checkout.close();
-          resolve({ kind: "paid", transactionId: paid! });
-        }, 1500);
-      }
-      if (e.name === "checkout.closed")
-        resolve(
-          paid ? { kind: "paid", transactionId: paid } : { kind: "closed" },
-        );
-    })
+    initPaddle(
+      body.clientToken!,
+      body.environment ?? "sandbox",
+      (e) => {
+        if (e.name === "checkout.completed") {
+          paid = e.data?.transaction_id ?? "unknown";
+          // Paddle shows its own "thank you" for a moment, then we take over.
+          window.setTimeout(() => {
+            window.Paddle?.Checkout.close();
+            resolve({ kind: "paid", transactionId: paid! });
+          }, 1500);
+        }
+        if (e.name === "checkout.closed")
+          resolve(
+            paid ? { kind: "paid", transactionId: paid } : { kind: "closed" },
+          );
+      },
+      body.paddleCustomerId,
+    )
       .then((paddle) =>
         paddle.Checkout.open({
           items: [{ priceId: body.priceId!, quantity: 1 }],

@@ -541,6 +541,42 @@
 }
 
 /*
+ * Computers and tablets in landscape: the one-column, full-screen steps
+ * (welcome, sign-in, quiz, paywall, route intro) sit in a framed card in the
+ * middle of the screen, so they look made for the big screen instead of a
+ * phone column floating on an empty page. Phones never get any of this.
+ */
+@media (min-width: 1024px) {
+  [data-focus-card] {
+    flex: 0 0 auto;
+    height: auto;
+    min-height: min(720px, calc(100dvh - 5rem));
+    max-width: 36rem;
+    margin-block: 2.5rem;
+    border: 1px solid var(--border);
+    border-radius: 2rem;
+    background-color: var(--card);
+    box-shadow:
+      0 1px 2px rgb(0 0 0 / 0.04),
+      0 24px 60px -24px rgb(0 0 0 / 0.18);
+    padding-inline: 2rem;
+    padding-bottom: 2rem;
+    overflow: clip;
+  }
+  dialog:has(> [data-focus-card]) {
+    display: flex;
+    align-items: center;
+    background-color: var(--muted);
+  }
+  dialog:has(> [data-focus-card]):not([open]) {
+    display: none;
+  }
+  [data-focus-card] [data-focus-sticky] {
+    background-color: color-mix(in oklch, var(--background) 95%, transparent);
+  }
+}
+
+/*
  * Pre-order page: the rotating word in the headline and the little phone
  * that plays a lesson (src/components/preorder). One 8 s loop; the last
  * frame is the finished lesson, which is what reduced motion shows.

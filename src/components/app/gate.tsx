@@ -48,6 +48,7 @@ export function PrivateBeta({
   return (
     <main
       data-locked
+      data-focus-card
       className="mx-auto flex w-full max-w-xl flex-1 flex-col justify-center px-4 py-16"
     >
       <span className="bg-primary-soft text-primary-ink flex size-14 items-center justify-center rounded-2xl">

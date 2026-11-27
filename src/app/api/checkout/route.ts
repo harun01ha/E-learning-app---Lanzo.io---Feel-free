@@ -43,7 +43,20 @@ export async function POST(request: NextRequest) {
   )
     return NextResponse.json({ error: "founding-full" }, { status: 409 });
 
+  // Paddle Retain recognises returning customers by their Paddle id.
+  const tester = await (
+    await cms()
+  )
+    .findByID({
+      collection: "testers",
+      id: viewer.id,
+      depth: 0,
+      disableErrors: true,
+      overrideAccess: true,
+    })
+    .catch(() => null);
   return NextResponse.json({
+    paddleCustomerId: tester?.paddleCustomerId ?? null,
     environment: config.environment,
     clientToken: config.clientToken,
     priceId,
