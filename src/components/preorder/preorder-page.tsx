@@ -11,14 +11,10 @@ import Link from "next/link";
 
 import { legalInfo } from "@/lib/legal";
 
-import {
-  FOUNDING_PRICE,
-  LAUNCH_WHEN,
-  REGULAR_MONTHLY,
-  REGULAR_YEARLY,
-} from "./offer";
+import { FOUNDING_PRICE, REGULAR_MONTHLY, REGULAR_YEARLY } from "./offer";
 import { PhoneDemo } from "./phone-demo";
 import { PlansCard } from "./plans-card";
+import { HeroQuiz } from "./hero-quiz";
 import { Reveal } from "./reveal";
 import { showcaseRoutes } from "./routes";
 import { RoutesShowcase } from "./routes-showcase";
@@ -61,8 +57,8 @@ const faqs = [
     a: `${REGULAR_MONTHLY}/month or ${REGULAR_YEARLY}/year (3 days free on yearly). Founding members (limited spots) pay ${FOUNDING_PRICE}/year for as long as they stay. Cancel any time, with a 14-day money-back guarantee.`,
   },
   {
-    q: "Is there an app?",
-    a: `Lanzo works in any phone browser today. The iPhone app comes in ${LAUNCH_WHEN}, and Android in early 2027. Your account and progress carry over.`,
+    q: "Do I need to download anything?",
+    a: "No. Lanzo works in the browser on your phone or computer. On a phone, add it to your Home Screen and it opens like an app. Your progress is saved to your account, on every device.",
   },
 ];
 
@@ -148,38 +144,24 @@ export function PreorderPage() {
               <span className="block">Start building your</span>
               <WordRotator />
             </h1>
-            <p className="text-muted-foreground mt-4 max-w-xl text-lg leading-relaxed text-pretty">
+            <p className="text-muted-foreground mt-4 hidden max-w-xl text-lg leading-relaxed text-pretty sm:block">
               Lanzo finds the online business that fits your budget and time,
               then walks you to your first launch in short, practical steps.
             </p>
 
-            <div className="mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:items-center">
-              <StartLink
-                id="hero-cta"
-                from="hero"
-                className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 shadow-primary/25 inline-flex h-14 items-center justify-center gap-2 rounded-full px-8 text-lg font-semibold shadow-lg transition-colors outline-none focus-visible:ring-[3px] active:scale-[0.98]"
-              >
-                Start free
-                <ArrowRight className="size-5" aria-hidden="true" />
-              </StartLink>
-              <a
-                href="#routes"
-                className="text-foreground bg-card hover:bg-muted focus-visible:ring-ring/50 inline-flex h-14 items-center justify-center rounded-full border px-6 text-base font-semibold outline-none focus-visible:ring-[3px]"
-              >
-                See the routes
-              </a>
+            <div className="mt-7 max-w-xl">
+              <HeroQuiz id="hero-cta" />
             </div>
-            <ul className="text-muted-foreground mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm">
-              {["Free", "No card needed", "Phone or computer"].map((x) => (
-                <li key={x} className="inline-flex items-center gap-1.5">
-                  <Check
-                    className="text-primary-ink size-4"
-                    aria-hidden="true"
-                  />
-                  {x}
-                </li>
-              ))}
-            </ul>
+            <p className="text-muted-foreground mt-4 flex flex-wrap items-center gap-x-1 text-sm">
+              Know what you want?
+              <StartLink
+                from="hero"
+                className="text-primary-ink focus-visible:ring-ring/50 inline-flex h-11 items-center gap-1 rounded-full px-1 font-semibold outline-none focus-visible:ring-[3px]"
+              >
+                Start free without the quiz
+                <ArrowRight className="size-4" aria-hidden="true" />
+              </StartLink>
+            </p>
           </div>
 
           <div className="relative hidden lg:block">

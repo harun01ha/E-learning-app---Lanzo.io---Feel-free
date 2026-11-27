@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 
 import { newInviteToken } from "@/cms/collections/testers";
-import { clientIp } from "@/lib/auth/session";
+import { clientIp, currentTester } from "@/lib/auth/session";
 import { cms } from "@/lib/learn/payload";
 import { makeLimiter, signupAllowed } from "@/lib/learn/signup";
 import {
@@ -18,6 +18,9 @@ const allow = makeLimiter(40);
 // email, no password) and signs this phone in. The account's secret link
 // (Profile > Use Lanzo on another phone) signs other phones in.
 export async function POST(request: NextRequest) {
+  // Already signed in on this browser (for example answering the home
+  // page's first quiz question again): keep that account, never a second one.
+  if (await currentTester()) return NextResponse.json({ ok: true });
   if (!signupAllowed(request.headers.get("user-agent"), process.env))
     return NextResponse.json({ error: "invite-only" }, { status: 403 });
   if (!allow(clientIp(request.headers)))
