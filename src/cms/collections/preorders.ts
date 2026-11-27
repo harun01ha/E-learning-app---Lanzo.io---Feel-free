@@ -6,7 +6,7 @@ import { isAdmin } from "../access";
 
 // People who signed up on the pre-order page (the home page) before launch.
 // Two kinds: the free early-access list, and founding members who reserved
-// $49.99/year for when the app opens. Nobody pays anything here: founding
+// $69.99/year for when the app opens. Nobody pays anything here: founding
 // members get a private link to buy through Apple on launch day.
 export const Preorders: CollectionConfig = {
   slug: "preorders",
@@ -36,7 +36,7 @@ export const Preorders: CollectionConfig = {
       defaultValue: "list",
       options: [
         { label: "Early-access list (free)", value: "list" },
-        { label: "Founding member ($49.99/yr)", value: "founding" },
+        { label: "Founding member ($69.99/yr)", value: "founding" },
       ],
     },
     {

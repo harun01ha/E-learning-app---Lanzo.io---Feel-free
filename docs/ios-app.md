@@ -42,11 +42,11 @@ Tip: Claude can do steps 2 to 4 for you through Remote Control on your Mac.
    bundle id `io.lanzo.app`, SKU `lanzo-ios`.
 2. Monetization > Subscriptions: create a group "Lanzo Premium" with two
    auto-renewable subscriptions, ids exactly:
-   - `lanzo_premium_yearly`: 1 year, $79.99. Introductory offer: free, 3 days,
+   - `lanzo_premium_yearly`: 1 year, $299.99. Introductory offer: free, 3 days,
      new subscribers.
-   - `lanzo_premium_monthly`: 1 month, $12.99.
+   - `lanzo_premium_monthly`: 1 month, $29.99.
 3. Founding members: on the yearly subscription, Offer Codes > create
-   "Founding 100": pay up front, 1 year, $49.99, 100 one-time codes. Send one
+   "Founding": pay up front, 1 year, $69.99, 20 one-time codes. Send one
    code to each founding pre-order. They redeem it in the app (paywall >
    Redeem code).
 4. Agreements, Tax and Banking: accept the Paid Apps agreement and add bank

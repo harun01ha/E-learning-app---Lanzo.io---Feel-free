@@ -363,7 +363,7 @@ export function Paywall({
             }
             price={FOUNDING.price}
             per="year"
-            note={`First ${FOUNDING.seats} members · this price while you stay`}
+            note="Limited spots · this price while you stay"
           />
         )}
         <PlanOption

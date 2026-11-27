@@ -10,7 +10,6 @@ import Link from "next/link";
 
 import {
   FOUNDING_PRICE,
-  FOUNDING_SPOTS,
   LAUNCH_WHEN,
   REGULAR_MONTHLY,
   REGULAR_YEARLY,
@@ -47,7 +46,7 @@ const faqs = [
   },
   {
     q: "What does Premium cost?",
-    a: `${REGULAR_MONTHLY}/month or ${REGULAR_YEARLY}/year (3 days free on yearly). The first ${FOUNDING_SPOTS} founding members pay ${FOUNDING_PRICE}/year for as long as they stay. Cancel any time, with a 14-day money-back guarantee.`,
+    a: `${REGULAR_MONTHLY}/month or ${REGULAR_YEARLY}/year (3 days free on yearly). Founding members (limited spots) pay ${FOUNDING_PRICE}/year for as long as they stay. Cancel any time, with a 14-day money-back guarantee.`,
   },
   {
     q: "Is there an app?",

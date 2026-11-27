@@ -2,7 +2,7 @@
  * The pre-order page's sign-ups (server-only logic, used by /api/preorder).
  *
  * Two ways to join: the free early-access list, or a founding spot that
- * holds $49.99/year for when the app opens. No money changes hands here.
+ * holds $69.99/year for when the app opens. No money changes hands here.
  */
 import type { Payload } from "payload";
 import { z } from "zod";
@@ -31,7 +31,7 @@ export type PreorderInput = z.infer<typeof preorderInput>;
 export type PreorderResult =
   | { kind: "list"; spotsLeft: number }
   | { kind: "founding"; spot: number; spotsLeft: number }
-  // Asked for a founding spot after all 100 were gone: put on the list.
+  // Asked for a founding spot after all spots were gone: put on the list.
   | { kind: "full"; spotsLeft: 0 };
 
 export async function spotsLeft(payload: Payload) {

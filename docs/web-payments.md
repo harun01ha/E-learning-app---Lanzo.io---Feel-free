@@ -34,9 +34,9 @@ Inside the iPhone app the web checkout never shows (Apple's rules).
 | `NEXT_PUBLIC_PADDLE_CLIENT_TOKEN` | Client-side token (`test_…` sandbox, `live_…` real). Redeploy after changing it |
 | `PADDLE_API_KEY`                  | API key (secret)                                                                |
 | `PADDLE_WEBHOOK_SECRET`           | The webhook's secret key, `pdl_ntfset_…` (secret)                               |
-| `PADDLE_PRICE_YEARLY`             | Price id `pri_…` for $79.99/year with a 3-day trial                             |
-| `PADDLE_PRICE_MONTHLY`            | Price id for $12.99/month                                                       |
-| `PADDLE_PRICE_FOUNDING`           | Price id for $49.99/year (optional; hides founding when empty)                  |
+| `PADDLE_PRICE_YEARLY`             | Price id `pri_…` for $299.99/year with a 3-day trial                            |
+| `PADDLE_PRICE_MONTHLY`            | Price id for $29.99/month                                                       |
+| `PADDLE_PRICE_FOUNDING`           | Price id for $69.99/year (optional; hides founding when empty)                  |
 
 The checkout stays hidden until `PAYMENTS_LIVE=on` and the first six are set.
 Sandbox and live are separate Paddle accounts with separate keys and price ids:
@@ -48,8 +48,8 @@ swap all of them together.
 
 1. **Catalog > Products > New product**: "Lanzo Premium", tax category
    "Standard digital goods".
-2. Add three prices in USD: Yearly $79.99 every 1 year with a 3-day trial;
-   Monthly $12.99 every 1 month; Founding $49.99 every 1 year. Copy each
+2. Add three prices in USD: Yearly $299.99 every 1 year with a 3-day trial;
+   Monthly $29.99 every 1 month; Founding $69.99 every 1 year. Copy each
    price id (`pri_…`).
 3. **Developer tools > Authentication**: create a client-side token and an
    API key (read and write).
