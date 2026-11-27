@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 
 import { showcaseRoutes } from "./routes";
 import { RoutesShowcase } from "./routes-showcase";
+import { START_HREF } from "./start-link";
 
 describe("RoutesShowcase", () => {
   it("shows all 9 routes, then only one type when picked", () => {
@@ -21,13 +22,10 @@ describe("RoutesShowcase", () => {
     ).toHaveAttribute("aria-pressed", "true");
   });
 
-  it("opens the app from every route card, like Start free", () => {
+  it("makes every route card do exactly what Start free does", () => {
     render(<RoutesShowcase />);
     const links = within(screen.getByRole("list")).getAllByRole("link");
     expect(links).toHaveLength(showcaseRoutes.length);
-    for (const link of links) expect(link).toHaveAttribute("href", "/learn");
-    expect(
-      screen.getByRole("link", { name: /faceless youtube: start free/i }),
-    ).toBeInTheDocument();
+    for (const link of links) expect(link).toHaveAttribute("href", START_HREF);
   });
 });

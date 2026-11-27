@@ -1,13 +1,13 @@
 "use client";
 
 import { ArrowRight } from "lucide-react";
-import Link from "next/link";
 import { useState } from "react";
 
 import { RouteArt } from "@/components/app/route-art";
 import { cn } from "@/lib/utils";
 
 import { showcaseRoutes, tracks, type Track } from "./routes";
+import { StartLink } from "./start-link";
 
 export function RoutesShowcase() {
   const [track, setTrack] = useState<Track | "All">("All");
@@ -66,35 +66,35 @@ export function RoutesShowcase() {
             style={{ animationDelay: `${i * 60}ms` }}
             className="animate-rise-in w-[78%] shrink-0 snap-start sm:w-auto"
           >
-            {/* Every route card starts the app, exactly like "Start free". */}
-            <Link
-              href="/learn"
-              aria-label={`${r.name}: start free`}
-              className="bg-card group focus-visible:ring-ring/50 block h-full rounded-3xl border p-2 transition-transform duration-200 ease-out outline-none hover:-translate-y-1 focus-visible:ring-[3px]"
+            {/* Every route card does exactly what "Start free" does. */}
+            <StartLink
+              from="route_card"
+              route={r.slug}
+              className="bg-card group focus-visible:ring-ring/50 hover:border-primary/40 flex h-full flex-col rounded-3xl border p-2 transition-[transform,box-shadow,border-color] duration-200 ease-out outline-none hover:-translate-y-1 hover:shadow-lg focus-visible:ring-[3px] active:scale-[0.98]"
             >
               <RouteArt
                 slug={r.slug}
                 className="h-32 transition-transform duration-300 ease-out group-hover:scale-[1.02]"
               />
-              <div className="p-3">
-                <p className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">
+              <span className="flex flex-1 flex-col p-3">
+                <span className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">
                   {r.track} · {r.phases} phases
-                </p>
+                </span>
                 <h3 className="font-display mt-1 text-lg leading-tight font-bold">
                   {r.name}
                 </h3>
-                <p className="text-muted-foreground mt-1 text-[15px] leading-snug">
+                <span className="text-muted-foreground mt-1 block flex-1 text-[15px] leading-snug">
                   {r.line}
-                </p>
+                </span>
                 <span className="text-primary-ink mt-3 inline-flex items-center gap-1 text-sm font-semibold">
                   Start free
                   <ArrowRight
-                    className="size-4 transition-transform duration-200 ease-out group-hover:translate-x-0.5"
+                    className="size-4 transition-transform duration-200 group-hover:translate-x-0.5"
                     aria-hidden="true"
                   />
                 </span>
-              </div>
-            </Link>
+              </span>
+            </StartLink>
           </li>
         ))}
       </ul>
