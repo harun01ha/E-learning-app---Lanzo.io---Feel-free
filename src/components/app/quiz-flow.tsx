@@ -127,7 +127,10 @@ export function QuizFlow({
   };
 
   return (
-    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-1 pb-10 lg:pt-8">
+    <div
+      data-focus-card
+      className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-1 pb-10 lg:pt-8"
+    >
       <header className="flex flex-wrap items-center justify-between gap-x-2">
         <Link
           href="/learn"
@@ -314,7 +317,10 @@ function QuizResult({
   const intro = intros.find((x) => x.slug === best.slug);
 
   return (
-    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-1 pb-10 lg:pt-8">
+    <div
+      data-focus-card
+      className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-1 pb-10 lg:pt-8"
+    >
       <header className="flex flex-wrap items-center justify-between gap-x-2">
         <Link
           href="/learn"

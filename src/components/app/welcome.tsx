@@ -80,6 +80,7 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
   return (
     <main
       data-locked
+      data-focus-card
       className="from-primary-soft/70 via-background to-background mx-auto flex w-full max-w-xl flex-1 flex-col bg-gradient-to-b px-5 pt-10 pb-[max(1.5rem,env(safe-area-inset-bottom))]"
     >
       <div className="animate-rise-in flex flex-1 flex-col justify-center text-center">

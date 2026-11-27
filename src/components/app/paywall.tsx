@@ -397,7 +397,10 @@ export function Paywall({
         <TrialTimeline days={trialDays} price={yearly.price} web={onWeb} />
       )}
 
-      <div className="bg-background/95 sticky bottom-0 -mx-4 mt-5 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur">
+      <div
+        data-focus-sticky
+        className="bg-background/95 sticky bottom-0 -mx-4 mt-5 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur"
+      >
         {message && (
           <p role="alert" className="text-mistake-ink mb-2 text-center text-sm">
             {message}
@@ -524,6 +527,7 @@ function Shell({
   return (
     <main
       data-paywall
+      data-focus-card
       className="from-primary-soft/70 via-background to-background mx-auto flex w-full max-w-xl flex-1 flex-col bg-gradient-to-b px-4 pt-1"
     >
       <div className="flex items-center justify-between">
