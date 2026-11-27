@@ -3,7 +3,6 @@ import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { HomeDashboard } from "@/components/app/home-dashboard";
-import { InstallCard } from "@/components/app/install-card";
 import { MedalUnlock } from "@/components/app/medal-unlock";
 import { Greeting } from "@/components/app/greeting";
 import { Screen } from "@/components/app/screen";
@@ -49,7 +48,6 @@ async function Home({ viewer }: { viewer: Viewer }) {
         packs={packs}
         first={firstPaint}
       />
-      <InstallCard />
       <MedalUnlock
         routes={routes.map(outline)}
         setup={setup && outline(setup)}

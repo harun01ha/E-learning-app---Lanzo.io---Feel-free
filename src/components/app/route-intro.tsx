@@ -91,10 +91,10 @@ export function RouteIntro({
     setOpen(false);
   };
 
-  const screens: { pose: Pose; title: string }[] = [
-    { pose: "thinking", title: `What is ${data.name}?` },
-    { pose: "go", title: "Your path" },
-    { pose: "win", title: "Where you'll end up" },
+  const screens: { pose: Pose; title: string; tab: string }[] = [
+    { pose: "thinking", title: `What is ${data.name}?`, tab: "What it is" },
+    { pose: "go", title: "Your path", tab: "Your path" },
+    { pose: "win", title: "Where you'll end up", tab: "The result" },
   ];
   const last = i === screens.length - 1;
   const go = (to: number) => {
@@ -132,20 +132,53 @@ export function RouteIntro({
       >
         <div
           data-focus-card
-          className="mx-auto flex h-full max-w-md flex-col px-6 pt-[max(1rem,env(safe-area-inset-top))] pb-[max(1.5rem,env(safe-area-inset-bottom))]"
-          onTouchStart={(e) => (touch.current = e.touches[0].clientX)}
-          onTouchEnd={(e) => {
+          className="mx-auto flex h-full max-w-md flex-col px-6 pt-[max(1rem,env(safe-area-inset-top))] pb-[max(1.5rem,env(safe-area-inset-bottom))] lg:select-none"
+          // Swipe with a finger, or drag with the mouse on a computer.
+          onPointerDown={(e) => {
+            if (e.pointerType === "mouse" && e.button !== 0) return;
+            touch.current = e.clientX;
+          }}
+          onPointerUp={(e) => {
             if (touch.current === null) return;
-            const dx = e.changedTouches[0].clientX - touch.current;
+            const dx = e.clientX - touch.current;
             touch.current = null;
             if (dx < -50) go(i + 1);
             if (dx > 50) go(i - 1);
           }}
+          onPointerCancel={() => (touch.current = null)}
+          // Arrow keys on a keyboard.
+          onKeyDown={(e) => {
+            if (e.key === "ArrowRight") go(i + 1);
+            if (e.key === "ArrowLeft") go(i - 1);
+          }}
         >
           <div className="flex items-center justify-between">
-            <p className="text-muted-foreground text-sm tabular-nums">
+            <p className="text-muted-foreground text-sm tabular-nums lg:hidden">
               {i + 1} of {screens.length}
             </p>
+            {/* On a computer: the three screens as tabs you can click. */}
+            <div
+              className="bg-muted hidden gap-1 rounded-full p-1 lg:flex"
+              role="group"
+              aria-label="Jump to"
+            >
+              {screens.map((s, k) => (
+                <button
+                  key={s.title}
+                  type="button"
+                  onClick={() => go(k)}
+                  aria-current={k === i ? "step" : undefined}
+                  className={cn(
+                    "focus-visible:ring-ring/50 h-9 rounded-full px-3 text-sm font-semibold outline-none focus-visible:ring-[3px]",
+                    k === i
+                      ? "bg-card text-foreground shadow-sm"
+                      : "text-muted-foreground hover:text-foreground",
+                  )}
+                >
+                  {s.tab}
+                </button>
+              ))}
+            </div>
             <button
               type="button"
               onClick={close}
@@ -218,14 +251,7 @@ export function RouteIntro({
                       {k + 1}
                     </span>
                     <div className="min-w-0">
-                      <p className="leading-snug font-semibold">
-                        {p.title}
-                        {p.free && (
-                          <span className="bg-success-soft text-success-ink ml-2 rounded-full px-2 py-0.5 align-middle text-[0.7rem] font-semibold">
-                            Free
-                          </span>
-                        )}
-                      </p>
+                      <p className="leading-snug font-semibold">{p.title}</p>
                       {p.outcome && (
                         <p className="text-muted-foreground mt-0.5 line-clamp-2 text-sm leading-snug">
                           {p.outcome}

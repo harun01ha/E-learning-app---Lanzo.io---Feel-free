@@ -42,7 +42,7 @@ const inside = [
 const faqs = [
   {
     q: "Is Lanzo free?",
-    a: "Yes, to start. The quiz and the first part of every route are free, with no card and no time limit. Open it in your phone's browser and add it to your home screen.",
+    a: "Yes, to start. The quiz and the first part of every route are free, with no card and no time limit. Use it in any browser, on your phone or computer.",
   },
   {
     q: "What does Premium cost?",

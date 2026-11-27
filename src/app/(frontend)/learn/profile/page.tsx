@@ -1,7 +1,6 @@
 import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
-import { InstallCard } from "@/components/app/install-card";
 import { Screen } from "@/components/app/screen";
 import { SettingsPanel } from "@/components/app/settings-panel";
 
@@ -63,7 +62,6 @@ export default function ProfilePage() {
                       ? "/api/billing/portal"
                       : null
                 }
-                install={<InstallCard always />}
               />
             </Screen>
           );
