@@ -31,6 +31,12 @@ export function BadgeUnlock({
       chime();
     }
     if (!open && d.open) d.close();
+    // A screen left open is kept hidden when the learner moves to another
+    // page (so Back returns to it). A hidden modal still blocks every tap on
+    // the new page, so it closes whenever its screen is hidden or removed.
+    return () => {
+      if (d.open) d.close();
+    };
   }, [open]);
 
   return (
