@@ -2,6 +2,8 @@ import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
+import { legalInfo } from "@/lib/legal";
+
 export type LegalSection = { title: string; points: ReactNode[] };
 
 /** The plain-language layout shared by Terms, Refunds, Pricing, Privacy. */
@@ -53,6 +55,7 @@ export function LegalPage({
           ["/terms", "Terms"],
           ["/refunds", "Refunds"],
           ["/privacy", "Privacy"],
+          [`mailto:${legalInfo(process.env).email}`, "Contact"],
         ].map(([href, label]) => (
           <Link
             key={href}

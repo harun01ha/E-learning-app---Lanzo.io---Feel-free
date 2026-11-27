@@ -73,3 +73,21 @@ swap all of them together.
    Vercel values with the live ones (token starts with `live_`).
 4. Move Vercel to Pro ($20/month): the free Hobby plan doesn't allow
    commercial use.
+
+## Live catalog (created 2026-11-27)
+
+Product `pro_01m8f52abpfmhz5xjp0mzbkkfn` "Lanzo Premium" (Standard digital goods).
+
+| Plan     | Live price id                    | What                            |
+| -------- | -------------------------------- | ------------------------------- |
+| Monthly  | `pri_01m8f53mdg887x5sx88dax1p9h` | $29.99 every month              |
+| Yearly   | `pri_01m8f55f6hyzy0c67nhw4kraah` | $299.99 every year, 3-day trial |
+| Founding | `pri_01m8f56df470vs3y2nyv4kj98z` | $69.99 every year               |
+
+Live webhook: `https://lanzo.io/api/billing/paddle`, `transaction.completed`
+and all `subscription.*` events. Its secret goes into `PADDLE_WEBHOOK_SECRET`
+only when the live keys replace the sandbox ones (never recreate the
+destination: that changes the secret).
+
+The webhook also refuses callers that aren't on Paddle's own list of sender
+addresses (`/ips` on Paddle's API, fetched live and cached for an hour).

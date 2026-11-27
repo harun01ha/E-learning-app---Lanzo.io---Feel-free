@@ -8,6 +8,8 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 
+import { legalInfo } from "@/lib/legal";
+
 import {
   FOUNDING_PRICE,
   LAUNCH_WHEN,
@@ -255,6 +257,7 @@ export function PreorderPage() {
             ["/terms", "Terms"],
             ["/refunds", "Refunds"],
             ["/privacy", "Privacy"],
+            [`mailto:${legalInfo(process.env).email}`, "Contact"],
           ].map(([href, label]) => (
             <Link
               key={href}
