@@ -192,6 +192,49 @@ export function paddleRowUpdate(
   return { ...m, ...ids };
 }
 
+/**
+ * Paddle's current webhook sender addresses, from Paddle itself (never a
+ * hard-coded list: Paddle can change them). Cached for an hour. Null when
+ * Paddle can't be reached; the signature check still protects the webhook.
+ */
+let ipCache: { at: number; env: string; ips: Set<string> } | null = null;
+export async function paddleIps(
+  config: Pick<PaddleConfig, "environment">,
+  now = Date.now(),
+): Promise<Set<string> | null> {
+  if (
+    ipCache &&
+    ipCache.env === config.environment &&
+    now - ipCache.at < 3_600_000
+  )
+    return ipCache.ips;
+  try {
+    const r = await fetch(`${apiBase(config)}/ips`, {
+      cache: "no-store",
+      signal: AbortSignal.timeout(5000),
+    });
+    if (!r.ok) return null;
+    const body = (await r.json()) as { data?: { ipv4_cidrs?: string[] } };
+    const ips = new Set(
+      (body.data?.ipv4_cidrs ?? []).map((c) => c.replace(/\/32$/, "")),
+    );
+    if (ips.size === 0) return null;
+    ipCache = { at: now, env: config.environment, ips };
+    return ips;
+  } catch {
+    return null;
+  }
+}
+
+/** The caller's address as Vercel reports it. */
+export function callerIp(headers: Headers) {
+  return (
+    headers.get("x-real-ip")?.trim() ||
+    headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
+    null
+  );
+}
+
 async function paddleGet<T>(config: PaddleConfig, path: string) {
   try {
     const r = await fetch(`${apiBase(config)}${path}`, {
