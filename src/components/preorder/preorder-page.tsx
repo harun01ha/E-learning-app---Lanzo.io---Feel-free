@@ -1,9 +1,10 @@
 import {
   ArrowRight,
+  Check,
   Compass,
+  Flame,
   ListChecks,
   ShieldCheck,
-  Smartphone,
 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -21,24 +22,33 @@ import { PlansCard } from "./plans-card";
 import { Reveal } from "./reveal";
 import { showcaseRoutes } from "./routes";
 import { RoutesShowcase } from "./routes-showcase";
+import { StartLink } from "./start-link";
+import { StickyStart } from "./sticky-start";
 import { WordRotator } from "./word-rotator";
 
-const inside = [
+const steps = [
   {
     Icon: Compass,
-    title: "Find your business",
-    body: "A 2-minute quiz matches your budget, time and skills to one of 9 proven online business routes.",
+    title: "Take the 2-minute quiz",
+    body: "Tell Lanzo your budget, your free time and what you're good at. It matches you to the route that fits.",
   },
   {
     Icon: ListChecks,
-    title: "Build it step by step",
-    body: "900+ short lessons that end in a real action, from your first idea to your first launch.",
+    title: "Follow your roadmap",
+    body: "900+ short lessons, each ending in one real action. From your first idea to your first launch, then growing it.",
   },
   {
-    Icon: ShieldCheck,
-    title: "Honest from day one",
-    body: "Real costs before you spend, stop rules before you buy ads. No income promises, no hype.",
+    Icon: Flame,
+    title: "Do one small step a day",
+    body: "Ten minutes is enough. Your streak, medals and Lanzo keep you going until it's live.",
   },
+];
+
+const honest = [
+  "Real costs before you spend a cent",
+  "Stop rules before you buy ads",
+  "No income promises, no hype",
+  "Examples from the US and EU",
 ];
 
 const faqs = [
@@ -70,7 +80,7 @@ export function PreorderPage() {
         }}
       />
 
-      <header className="mx-auto flex w-full max-w-5xl items-center justify-between px-4 pt-4 sm:px-6">
+      <header className="mx-auto flex w-full max-w-6xl items-center justify-between gap-2 px-4 pt-4 sm:px-6">
         <Link
           href="/"
           className="focus-visible:ring-ring/50 -ml-1 inline-flex h-11 items-center gap-2 rounded-full px-1 outline-none focus-visible:ring-[3px]"
@@ -86,92 +96,113 @@ export function PreorderPage() {
             Lanzo
           </span>
         </Link>
-        <Link
-          href="/learn"
-          className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
-        >
-          Sign in
-        </Link>
+        <nav aria-label="Main" className="flex items-center gap-1">
+          <a
+            href="#routes"
+            className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 hidden h-11 items-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px] sm:inline-flex"
+          >
+            Routes
+          </a>
+          <Link
+            href="/pricing"
+            className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 hidden h-11 items-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px] sm:inline-flex"
+          >
+            Pricing
+          </Link>
+          <Link
+            href="/learn"
+            className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
+          >
+            Sign in
+          </Link>
+          <StartLink
+            from="header"
+            className="bg-foreground text-background focus-visible:ring-ring/50 hidden h-11 items-center rounded-full px-5 text-sm font-semibold outline-none focus-visible:ring-[3px] sm:inline-flex"
+          >
+            Start free
+          </StartLink>
+        </nav>
       </header>
 
-      <main className="mx-auto grid w-full max-w-5xl flex-1 grid-cols-[minmax(0,1fr)] gap-10 px-4 pt-8 pb-16 sm:px-6 sm:pt-14 lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start lg:gap-14">
-        <section aria-labelledby="hero-title" className="animate-rise-in">
-          <p className="bg-card text-muted-foreground inline-flex items-center gap-2 rounded-full border py-1 pr-3 pl-1.5 text-xs font-semibold">
-            <span className="bg-foreground text-background flex size-5 items-center justify-center rounded-full">
-              <Smartphone className="size-3" aria-hidden="true" />
-            </span>
-            Free to start · iPhone app in {LAUNCH_WHEN}
-          </p>
-          <h1
-            id="hero-title"
-            className="font-display mt-5 text-[2.1rem] leading-[1.04] font-bold tracking-tight min-[360px]:text-[2.4rem] sm:text-[3.5rem]"
-          >
-            Stop consuming content.{" "}
-            <span className="block">Start building your</span>
-            <WordRotator />
-          </h1>
-          <p className="text-muted-foreground mt-4 max-w-lg text-lg leading-relaxed text-pretty">
-            Lanzo finds the online business that fits your budget and time, then
-            walks you to your first launch in short, practical steps.
-          </p>
+      <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col gap-20 px-4 pt-8 pb-16 sm:px-6 sm:pt-14 lg:gap-28">
+        <section
+          aria-labelledby="hero-title"
+          className="grid grid-cols-[minmax(0,1fr)] items-center gap-10 lg:grid-cols-[minmax(0,1fr)_380px] lg:gap-16"
+        >
+          <div className="animate-rise-in">
+            <p className="bg-card text-muted-foreground inline-flex items-center gap-2 rounded-full border py-1 pr-3 pl-1 text-xs font-semibold">
+              <Image
+                src="/mascot/shark-hello.webp"
+                alt=""
+                width={24}
+                height={24}
+                className="rounded-full"
+              />
+              Free to start · {showcaseRoutes.length} business routes
+            </p>
+            <h1
+              id="hero-title"
+              className="font-display mt-5 text-[2.1rem] leading-[1.04] font-bold tracking-tight min-[360px]:text-[2.4rem] sm:text-[3.5rem] lg:text-[3.9rem]"
+            >
+              Stop consuming content.{" "}
+              <span className="block">Start building your</span>
+              <WordRotator />
+            </h1>
+            <p className="text-muted-foreground mt-4 max-w-xl text-lg leading-relaxed text-pretty">
+              Lanzo finds the online business that fits your budget and time,
+              then walks you to your first launch in short, practical steps.
+            </p>
 
-          <div className="mt-6 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:items-center">
-            <Link
-              href="/learn"
-              className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 shadow-primary/25 inline-flex h-14 items-center justify-center gap-2 rounded-full px-8 text-lg font-semibold shadow-lg transition-colors outline-none focus-visible:ring-[3px]"
-            >
-              Start free
-              <ArrowRight className="size-5" aria-hidden="true" />
-            </Link>
-            <Link
-              href="/pricing"
-              className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center justify-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
-            >
-              No card needed · See plans
-            </Link>
+            <div className="mt-7 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:items-center">
+              <StartLink
+                id="hero-cta"
+                from="hero"
+                className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 shadow-primary/25 inline-flex h-14 items-center justify-center gap-2 rounded-full px-8 text-lg font-semibold shadow-lg transition-colors outline-none focus-visible:ring-[3px] active:scale-[0.98]"
+              >
+                Start free
+                <ArrowRight className="size-5" aria-hidden="true" />
+              </StartLink>
+              <a
+                href="#routes"
+                className="text-foreground bg-card hover:bg-muted focus-visible:ring-ring/50 inline-flex h-14 items-center justify-center rounded-full border px-6 text-base font-semibold outline-none focus-visible:ring-[3px]"
+              >
+                See the routes
+              </a>
+            </div>
+            <ul className="text-muted-foreground mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+              {["Free", "No card needed", "Phone or computer"].map((x) => (
+                <li key={x} className="inline-flex items-center gap-1.5">
+                  <Check
+                    className="text-primary-ink size-4"
+                    aria-hidden="true"
+                  />
+                  {x}
+                </li>
+              ))}
+            </ul>
           </div>
 
-          <dl className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
-            {[
-              {
-                value: String(showcaseRoutes.length),
-                label: "business routes",
-              },
-              { value: "900+", label: "short lessons" },
-              { value: "US + EU", label: "real examples" },
-            ].map((s) => (
-              <div key={s.label} className="flex items-baseline gap-1.5">
-                <dd className="font-display text-2xl font-bold">{s.value}</dd>
-                <dt className="text-muted-foreground text-sm">{s.label}</dt>
-              </div>
-            ))}
-          </dl>
-        </section>
-
-        <section
-          id="join"
-          aria-label="Start with Lanzo"
-          className="relative mt-16 scroll-mt-28 lg:mt-24"
-        >
-          <Image
-            src="/mascot/shark-go.webp"
-            alt="Lanzo the shark, pointing at you"
-            width={112}
-            height={112}
-            priority
-            className="absolute -top-[86px] right-2 drop-shadow-sm sm:-top-24 sm:size-[124px]"
-          />
-          <PlansCard />
+          <div className="relative hidden lg:block">
+            <Image
+              src="/mascot/shark-go.webp"
+              alt="Lanzo the shark, pointing at you"
+              width={132}
+              height={132}
+              priority
+              className="absolute -top-10 -left-16 z-10 drop-shadow-md"
+            />
+            <PhoneDemo />
+          </div>
         </section>
 
         <section
           aria-labelledby="routes-title"
-          className="scroll-mt-6 lg:col-span-2"
+          className="scroll-mt-6"
           id="routes"
         >
           <Reveal>
             <p className="text-primary-ink text-xs font-semibold tracking-wide uppercase">
-              The routes
+              Pick a route
             </p>
             <h2
               id="routes-title"
@@ -180,9 +211,8 @@ export function PreorderPage() {
               {showcaseRoutes.length} ways to start. One fits you.
             </h2>
             <p className="text-muted-foreground mt-2 max-w-2xl text-lg leading-relaxed">
-              Each route takes you from zero to your first launch, then on to
-              running and growing it. Not sure which one? A 2-minute quiz picks
-              it with you.
+              Tap any route to start free. Not sure which one? The 2-minute quiz
+              picks it with you.
             </p>
             <div className="mt-6">
               <RoutesShowcase />
@@ -190,29 +220,99 @@ export function PreorderPage() {
           </Reveal>
         </section>
 
-        <section aria-labelledby="inside-title" className="lg:col-span-2">
+        <section aria-labelledby="how-title">
           <Reveal className="bg-card/60 grid grid-cols-[minmax(0,1fr)] items-center gap-10 rounded-[32px] border p-6 sm:p-10 lg:grid-cols-[minmax(0,1fr)_300px]">
             <div>
               <p className="text-primary-ink text-xs font-semibold tracking-wide uppercase">
                 How it works
               </p>
               <h2
-                id="inside-title"
+                id="how-title"
                 className="font-display mt-1 text-3xl font-bold tracking-tight text-balance"
               >
                 Less watching. More doing.
               </h2>
-              <ul className="mt-6 grid gap-5">
-                {inside.map(({ Icon, title, body }) => (
-                  <Feature key={title} Icon={Icon} title={title} body={body} />
+              <ol className="mt-6 grid gap-5">
+                {steps.map(({ Icon, title, body }, i) => (
+                  <Step
+                    key={title}
+                    n={i + 1}
+                    Icon={Icon}
+                    title={title}
+                    body={body}
+                  />
                 ))}
-              </ul>
+              </ol>
+              <StartLink
+                from="how_it_works"
+                className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 shadow-primary/25 mt-8 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-8 text-lg font-semibold shadow-lg transition-colors outline-none focus-visible:ring-[3px] active:scale-[0.98] sm:w-auto"
+              >
+                Take the quiz, free
+                <ArrowRight className="size-5" aria-hidden="true" />
+              </StartLink>
             </div>
-            <PhoneDemo />
+            <div className="lg:hidden">
+              <PhoneDemo />
+            </div>
+            <div className="hidden justify-center lg:flex">
+              <Image
+                src="/mascot/shark-main.webp"
+                alt="Lanzo the shark"
+                width={260}
+                height={260}
+                className="drop-shadow-md"
+              />
+            </div>
           </Reveal>
         </section>
 
-        <section aria-labelledby="faq-title" className="lg:col-span-2">
+        <section
+          id="join"
+          aria-labelledby="free-title"
+          className="grid scroll-mt-6 grid-cols-[minmax(0,1fr)] items-start gap-10 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16"
+        >
+          <Reveal>
+            <p className="text-primary-ink text-xs font-semibold tracking-wide uppercase">
+              Free, for real
+            </p>
+            <h2
+              id="free-title"
+              className="font-display mt-1 text-3xl font-bold tracking-tight text-balance sm:text-4xl"
+            >
+              Start today. Pay only if you want to go further.
+            </h2>
+            <p className="text-muted-foreground mt-3 max-w-xl text-lg leading-relaxed">
+              The quiz and the first part of every route are free, with no time
+              limit. Premium opens the full roadmap when you&apos;re ready.
+            </p>
+            <div className="mt-6 flex items-start gap-4">
+              <span className="bg-primary-soft text-primary-ink flex size-11 shrink-0 items-center justify-center rounded-2xl">
+                <ShieldCheck className="size-5" aria-hidden="true" />
+              </span>
+              <div>
+                <p className="font-display text-lg font-bold">
+                  Honest from day one
+                </p>
+                <ul className="mt-2 grid gap-1.5 sm:grid-cols-2 sm:gap-x-6">
+                  {honest.map((x) => (
+                    <li key={x} className="flex gap-2 text-[15px]">
+                      <Check
+                        className="text-primary-ink mt-0.5 size-4 shrink-0"
+                        aria-hidden="true"
+                      />
+                      {x}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </Reveal>
+          <Reveal>
+            <PlansCard />
+          </Reveal>
+        </section>
+
+        <section aria-labelledby="faq-title">
           <Reveal>
             <h2
               id="faq-title"
@@ -233,23 +333,36 @@ export function PreorderPage() {
           </Reveal>
         </section>
 
-        <section className="lg:col-span-2">
+        <section id="end" aria-labelledby="end-title">
           <Reveal className="flex flex-col items-center gap-4 py-4 text-center">
-            <h2 className="font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">
+            <Image
+              src="/mascot/shark-win.webp"
+              alt=""
+              width={120}
+              height={120}
+              className="drop-shadow-sm"
+            />
+            <h2
+              id="end-title"
+              className="font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl"
+            >
               Your business won&apos;t build itself.
             </h2>
-            <Link
-              href="/learn"
-              className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 inline-flex h-14 items-center gap-2 rounded-full px-8 text-lg font-semibold transition-colors outline-none focus-visible:ring-[3px]"
+            <p className="text-muted-foreground max-w-md text-lg">
+              Two minutes from now you could know which one to start.
+            </p>
+            <StartLink
+              from="closing"
+              className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 shadow-primary/25 inline-flex h-14 items-center justify-center gap-2 rounded-full px-8 text-lg font-semibold shadow-lg transition-colors outline-none focus-visible:ring-[3px] active:scale-[0.98]"
             >
               Start free
               <ArrowRight className="size-5" aria-hidden="true" />
-            </Link>
+            </StartLink>
           </Reveal>
         </section>
       </main>
 
-      <footer className="text-muted-foreground mx-auto flex w-full max-w-5xl flex-wrap items-center justify-between gap-2 border-t px-4 py-6 text-sm sm:px-6">
+      <footer className="text-muted-foreground mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-2 border-t px-4 pt-6 pb-28 text-sm sm:px-6 lg:pb-6">
         <span>© 2026 Lanzo</span>
         <nav aria-label="Legal" className="flex flex-wrap gap-x-1">
           {[
@@ -269,23 +382,30 @@ export function PreorderPage() {
           ))}
         </nav>
       </footer>
+
+      <StickyStart heroId="hero-cta" endId="end" />
     </div>
   );
 }
 
-function Feature({
+function Step({
+  n,
   Icon,
   title,
   body,
 }: {
+  n: number;
   Icon: typeof Compass;
   title: string;
   body: string;
 }) {
   return (
     <li className="flex gap-4">
-      <span className="bg-primary-soft text-primary-ink flex size-11 shrink-0 items-center justify-center rounded-2xl">
+      <span className="bg-primary-soft text-primary-ink relative flex size-11 shrink-0 items-center justify-center rounded-2xl">
         <Icon className="size-5" aria-hidden="true" />
+        <span className="bg-primary text-primary-foreground absolute -top-1.5 -right-1.5 flex size-5 items-center justify-center rounded-full text-[11px] font-bold">
+          {n}
+        </span>
       </span>
       <span>
         <span className="font-display block text-lg font-bold">{title}</span>
