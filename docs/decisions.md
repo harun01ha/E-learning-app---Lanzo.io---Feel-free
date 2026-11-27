@@ -110,3 +110,18 @@ Newest first.
 
 > > > > > > > origin/main
 > > > > > > > | 2026-11-28 | Home page hero = the quiz's first question (real `QUIZ[0]`, 4 answers). One tap saves the answer, makes the free account (or keeps the one this browser has: `/api/start` no longer makes a second account for a signed-in browser) and opens the quiz at question 2. "Start free without the quiz" stays under it; route cards and sticky bar unchanged (still exactly Start free). FAQ no longer announces an iPhone app date (Harun, 2026-11-27) | 40 visitors in 4 days, 5 opened the app: answering a question about yourself is an easier first step than "sign up" | A headline swap only; sending the answer through the URL (the journey is already in this browser's storage) |
+
+## 2026-11-28: The whole quiz on the home page, then log in
+
+Harun asked for the home page quiz to run right there, show the route it
+found (like the result screen in the app), and send "Get started" straight
+to log in / sign up. The quiz now runs fully in the browser (no account
+until "Get started"); answers are kept in the same place the app keeps them,
+so the app shows the same result after logging in. "Get started" opens the
+route's roadmap with `?signin`, which shows "Log in or sign up" to someone
+signed out and lands them on that roadmap once they're in. While they read
+their result, the page quietly loads that roadmap once to wake the server,
+so log in opens faster. Route cards still do exactly what "Start free" does.
+The phone on the right is now a moving showcase of four app screens (match,
+roadmap, lesson step, progress), drawn in code so it stays light. "How it
+works" was removed; the header, closing and sticky buttons lead to the quiz.

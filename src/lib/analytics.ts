@@ -13,6 +13,7 @@ export type EventProps = Record<string, string | number | boolean | null>;
 export type AnalyticsEvent =
   | "quiz_started"
   | "quiz_finished"
+  | "home_quiz_result"
   | "route_chosen"
   | "heard_from"
   | "lesson_started"

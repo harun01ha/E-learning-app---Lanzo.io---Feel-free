@@ -687,3 +687,51 @@
     animation: demo-milestone 8s ease-out infinite both;
   }
 }
+
+/* Home page app showcase: the roadmap drifts up, the level bar fills and
+   the badge pops, within the few seconds each screen shows. */
+@keyframes demo-drift {
+  0%,
+  12% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-38%);
+  }
+}
+@keyframes demo-level {
+  from {
+    width: 40%;
+  }
+  to {
+    width: 68%;
+  }
+}
+@keyframes demo-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.demo-level {
+  width: 68%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .demo-drift {
+    animation: demo-drift 4.2s ease-in-out both;
+  }
+  .demo-level {
+    animation: demo-level 1.6s 0.4s ease-out both;
+  }
+  .demo-pop {
+    animation: demo-pop 0.5s 1.4s ease-out both;
+  }
+}

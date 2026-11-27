@@ -1,55 +1,97 @@
-import { fireEvent, render, screen, waitFor } from "@testing-library/react";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { act, fireEvent, render, screen } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
 import { JOURNEY_KEY } from "@/components/app/journey";
-import { QUIZ } from "@/lib/learn/quiz";
+import { QUIZ, rankRoutes } from "@/lib/learn/quiz";
 
-import { HeroQuiz, QUIZ_HREF } from "./hero-quiz";
+import { APP_ORDER, HeroQuiz, startHref } from "./hero-quiz";
+import { showcaseRoutes } from "./routes";
 
 const assign = vi.fn();
 
-function setup(status: number) {
+beforeEach(() => {
+  vi.useFakeTimers({ shouldAdvanceTime: true });
   vi.stubGlobal(
     "fetch",
-    vi.fn(async () => new Response("{}", { status })),
+    vi.fn(async () => new Response("{}")),
   );
   Object.defineProperty(window, "location", {
     configurable: true,
     value: { ...window.location, assign },
   });
-  render(<HeroQuiz />);
-}
+});
 
 afterEach(() => {
+  vi.useRealTimers();
   vi.unstubAllGlobals();
   assign.mockClear();
   localStorage.clear();
 });
 
+const journey = () => JSON.parse(localStorage.getItem(JOURNEY_KEY) ?? "{}");
+
+async function answerAll() {
+  for (const q of QUIZ) {
+    const heading = await screen.findByRole("heading", { name: q.question });
+    expect(heading).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: q.options[0].label }));
+    await act(async () => {
+      vi.advanceTimersByTime(300);
+    });
+  }
+}
+
 describe("home page quiz", () => {
-  it("shows the quiz's real first question", () => {
-    setup(200);
+  it("knows every route the app ranks", () => {
+    expect([...APP_ORDER].sort()).toEqual(
+      showcaseRoutes.map((r) => r.slug).sort(),
+    );
+  });
+
+  it("asks every question on the page, without leaving it", async () => {
+    render(<HeroQuiz />);
+    await answerAll();
+    expect(assign).not.toHaveBeenCalled();
+    // No account is made yet: the only request warms up the roadmap page.
+    expect(fetch).not.toHaveBeenCalledWith("/api/start", expect.anything());
+    expect(vi.mocked(fetch).mock.calls.map((c) => c[0])).toEqual([
+      expect.stringMatching(/^\/learn\/routes\/[\w-]+\?signin$/),
+    ]);
+    expect(Object.keys(journey().answers)).toHaveLength(QUIZ.length);
+    expect(journey().quizDone).toBeTruthy();
+  });
+
+  it("shows the matched route, then Get started opens log in for it", async () => {
+    render(<HeroQuiz />);
+    await answerAll();
+    const answers = Object.fromEntries(
+      QUIZ.map((q) => [q.id, q.options[0].id]),
+    );
+    const [best] = rankRoutes(answers, APP_ORDER);
+    const name = showcaseRoutes.find((r) => r.slug === best.slug)!.name;
+    expect(screen.getByRole("heading", { name })).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole("button", { name: /Get started/ }));
+    expect(assign).toHaveBeenCalledWith(startHref(best.slug));
+    expect(startHref(best.slug)).toBe(`/learn/routes/${best.slug}?signin`);
+    expect(journey().chosen).toBe(best.slug);
+  });
+
+  it("goes back a question", async () => {
+    render(<HeroQuiz />);
+    await screen.findByRole("heading", { name: QUIZ[0].question });
+    fireEvent.click(
+      screen.getByRole("button", { name: QUIZ[0].options[1].label }),
+    );
+    await act(async () => {
+      vi.advanceTimersByTime(300);
+    });
+    expect(
+      screen.getByRole("heading", { name: QUIZ[1].question }),
+    ).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: /Back/ }));
     expect(
       screen.getByRole("heading", { name: QUIZ[0].question }),
     ).toBeInTheDocument();
-    expect(screen.getAllByRole("button")).toHaveLength(QUIZ[0].options.length);
-  });
-
-  it("keeps the answer, starts the account and continues at question 2", async () => {
-    setup(200);
-    fireEvent.click(screen.getByRole("button", { name: /Up to \$300/ }));
-    await waitFor(() => expect(assign).toHaveBeenCalledWith(QUIZ_HREF));
-    expect(fetch).toHaveBeenCalledWith("/api/start", { method: "POST" });
-    const journey = JSON.parse(localStorage.getItem(JOURNEY_KEY) ?? "{}");
-    expect(journey.answers).toEqual({ [QUIZ[0].id]: "low" });
-  });
-
-  it("explains a busy network instead of moving on", async () => {
-    setup(429);
-    fireEvent.click(screen.getByRole("button", { name: /Almost nothing/ }));
-    expect(await screen.findByRole("alert")).toHaveTextContent(
-      /Lots of people/,
-    );
-    expect(assign).not.toHaveBeenCalled();
   });
 });
