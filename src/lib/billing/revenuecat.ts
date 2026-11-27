@@ -120,6 +120,9 @@ export function rowUpdate(
     current.billingSource !== "apple" &&
     current.billingSource !== "web";
   if (given && m.plan === "free") return null;
+  // A website (Paddle) membership is kept up to date by Paddle, not by
+  // RevenueCat, so "nothing bought in the App Store" never removes it.
+  if (current.billingSource === "web" && m.plan === "free") return null;
   if (m.plan === "free" && !current.billingSource && current.plan !== "premium")
     return null;
   return m;

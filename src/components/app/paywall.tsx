@@ -17,6 +17,7 @@ import { useEffect, useState } from "react";
 
 import { track } from "@/lib/analytics";
 import {
+  FOUNDING,
   PLANS,
   type PlanId,
   chargeDate,
@@ -24,10 +25,11 @@ import {
   savePercent,
 } from "@/lib/billing/plans";
 import type { Access } from "@/lib/learn/access";
-import type { PaywallData } from "@/lib/learn/paywall";
+import type { PaywallData, WebOffer } from "@/lib/learn/paywall";
 import { cn } from "@/lib/utils";
 
 import { feedback } from "./feedback";
+import { webCheckout } from "./paddle";
 import {
   buy,
   canBuyInApp,
@@ -59,8 +61,9 @@ const TERMS_URL =
  * always there.
  *
  * - In the iPhone app: Apple's payment sheet (through RevenueCat).
- * - On the web: a pointer
- *   to the iPhone app until web payments open.
+ * - On the website: Paddle's checkout window when web payments are on
+ *   (`web`), with the founding plan while spots are left; otherwise a
+ *   pointer to the iPhone app.
  */
 export function Paywall({
   access,
@@ -68,6 +71,8 @@ export function Paywall({
   backHref,
   nextHref,
   memberId,
+  web = null,
+  saved = true,
 }: {
   access: Access;
   data: PaywallData;
@@ -77,12 +82,19 @@ export function Paywall({
   nextHref?: string;
   /** The RevenueCat customer id ("lanzo-12"), or null for team accounts. */
   memberId: string | null;
+  /** Website payments, when they're on. */
+  web?: WebOffer | null;
+  /** The account is saved (has an email), so it can pay on the website. */
+  saved?: boolean;
 }) {
   const router = useRouter();
   const progress = useProgress();
   const [busy, setBusy] = useState<null | "buy" | "restore">(null);
   const [message, setMessage] = useState<string | null>(null);
-  const [plan, setPlan] = useState<PlanId>("yearly");
+  const foundingOpen = Boolean(web?.founding?.open);
+  const [plan, setPlan] = useState<PlanId | "founding">(
+    foundingOpen ? "founding" : "yearly",
+  );
   const [native, setNative] = useState(false);
   const [store, setStore] = useState<Partial<Record<PlanId, StorePrice>>>({});
   const route = data.route;
@@ -115,7 +127,14 @@ export function Paywall({
   };
   const save = savePercent(yearly.amount, monthly.amount);
   const trialDays = plan === "yearly" ? PLANS.yearly.trialDays : 0;
-  const chosen = plan === "yearly" ? yearly : monthly;
+  const chosen =
+    plan === "founding"
+      ? { price: FOUNDING.price, amount: FOUNDING.amount, currency: "USD" }
+      : plan === "yearly"
+        ? yearly
+        : monthly;
+  // Website payments show only outside the iPhone app (Apple's rules).
+  const onWeb = !native && Boolean(web);
 
   const unlocked = async () => {
     // RevenueCat may need a moment to see Apple's receipt: ask a few times.
@@ -142,6 +161,7 @@ export function Paywall({
     setBusy("buy");
     setMessage(null);
     track("upgrade_tapped", { plan, native: true });
+    if (plan === "founding") return;
     const result = await buy(memberId, plan);
     if (result === "cancelled") {
       track("purchase_cancelled", { plan });
@@ -161,6 +181,65 @@ export function Paywall({
     else {
       setMessage(
         "Payment done. Unlocking is taking a moment: tap Restore purchases if lessons stay locked.",
+      );
+      setBusy(null);
+    }
+  };
+
+  const unlockedWeb = async (transactionId: string) => {
+    // Ask Paddle about this payment: a few tries while it finishes.
+    for (let i = 0; i < 5; i++) {
+      const r = await fetch("/api/billing/refresh", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ transactionId }),
+      }).catch(() => null);
+      const body = (await r?.json().catch(() => null)) as {
+        premium?: boolean;
+      } | null;
+      if (body?.premium) return true;
+      await new Promise((ok) => setTimeout(ok, 1500 * (i + 1)));
+    }
+    return false;
+  };
+
+  const purchaseWeb = async () => {
+    if (!saved) {
+      // Pay only with a saved account, so Premium can't be lost with the
+      // browser. The premium page asks them to save it first.
+      router.push(
+        `/learn/premium${route ? `?route=${encodeURIComponent(route.slug)}` : ""}`,
+      );
+      return;
+    }
+    setBusy("buy");
+    setMessage(null);
+    track("upgrade_tapped", { plan, native: false });
+    const result = await webCheckout(plan);
+    if (result.kind === "closed") {
+      track("purchase_cancelled", { plan, web: true });
+      setBusy(null);
+      return;
+    }
+    if (result.kind === "error") {
+      track("purchase_failed", { plan, web: true, reason: result.reason });
+      setMessage(
+        result.reason === "founding-full"
+          ? "The founding spots just ran out. Pick yearly or monthly."
+          : result.reason === "already-premium"
+            ? "You already have Premium."
+            : "The payment window didn't open. Check your connection and try again. Nothing was charged.",
+      );
+      setBusy(null);
+      if (result.reason === "already-premium") router.refresh();
+      return;
+    }
+    feedback("unlock");
+    track("purchase_done", { plan, trial: trialDays > 0, web: true });
+    if (await unlockedWeb(result.transactionId)) goOn();
+    else {
+      setMessage(
+        "Payment done. Unlocking is taking a moment: refresh this page in a minute. Paddle has emailed your receipt.",
       );
       setBusy(null);
     }
@@ -268,6 +347,25 @@ export function Paywall({
 
       <fieldset className="mt-5 space-y-2.5">
         <legend className="sr-only">Choose a plan</legend>
+        {onWeb && foundingOpen && (
+          <PlanOption
+            id="founding"
+            selected={plan === "founding"}
+            onSelect={() => {
+              setPlan("founding");
+              track("plan_selected", { plan: "founding" });
+            }}
+            title="Founding member"
+            badge={
+              web?.founding?.reserved
+                ? "Your spot"
+                : `${web?.founding?.left ?? 0} left`
+            }
+            price={FOUNDING.price}
+            per="year"
+            note={`First ${FOUNDING.seats} members · this price while you stay`}
+          />
+        )}
         <PlanOption
           id="yearly"
           selected={plan === "yearly"}
@@ -295,7 +393,9 @@ export function Paywall({
         />
       </fieldset>
 
-      {trialDays > 0 && <TrialTimeline days={trialDays} price={yearly.price} />}
+      {trialDays > 0 && (
+        <TrialTimeline days={trialDays} price={yearly.price} web={onWeb} />
+      )}
 
       <div className="bg-background/95 sticky bottom-0 -mx-4 mt-5 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur">
         {message && (
@@ -303,7 +403,36 @@ export function Paywall({
             {message}
           </p>
         )}
-        {native ? (
+        {onWeb ? (
+          <>
+            <button
+              type="button"
+              disabled={busy !== null}
+              onClick={purchaseWeb}
+              className={primaryButton}
+            >
+              {busy === "buy"
+                ? "Opening secure checkout…"
+                : !saved
+                  ? "Save my account to continue"
+                  : trialDays > 0
+                    ? `Start my ${trialDays}-day free trial`
+                    : "Continue to payment"}
+              {busy !== "buy" && (
+                <ArrowRight className="size-5" aria-hidden="true" />
+              )}
+            </button>
+            <p className="text-muted-foreground mt-2 text-center text-xs leading-relaxed">
+              {trialDays > 0
+                ? `${trialDays} days free, then ${chosen.price} a year.`
+                : plan === "monthly"
+                  ? `${chosen.price} a month. Renews monthly.`
+                  : `${chosen.price} a year. Renews yearly.`}{" "}
+              Cancel any time in Profile. Payments by Paddle, with a 14-day
+              refund.
+            </p>
+          </>
+        ) : native ? (
           <>
             <button
               type="button"
@@ -352,14 +481,25 @@ export function Paywall({
             Redeem code
           </button>
         )}
-        <a
-          href={TERMS_URL}
-          className={smallLink}
-          target="_blank"
-          rel="noreferrer"
-        >
-          Terms of Use
-        </a>
+        {onWeb ? (
+          <>
+            <Link href="/terms" className={smallLink}>
+              Terms
+            </Link>
+            <Link href="/refunds" className={smallLink}>
+              Refunds
+            </Link>
+          </>
+        ) : (
+          <a
+            href={TERMS_URL}
+            className={smallLink}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Terms of Use
+          </a>
+        )}
         <Link href="/privacy" className={smallLink}>
           Privacy
         </Link>
@@ -421,7 +561,7 @@ function PlanOption({
   per,
   note,
 }: {
-  id: PlanId;
+  id: PlanId | "founding";
   per: "year" | "month";
   selected: boolean;
   onSelect: () => void;
@@ -478,18 +618,33 @@ function PlanOption({
 }
 
 /** How the free trial works, day by day: the promise that earns the tap. */
-function TrialTimeline({ days, price }: { days: number; price: string }) {
+function TrialTimeline({
+  days,
+  price,
+  web = false,
+}: {
+  days: number;
+  price: string;
+  web?: boolean;
+}) {
   const steps = [
     {
       icon: Unlock,
       when: "Today",
       what: "Everything opens. Keep building.",
     },
-    {
-      icon: Bell,
-      when: reminderDay(days) === 1 ? "Tomorrow" : `Day ${reminderDay(days)}`,
-      what: "We remind you the trial is ending.",
-    },
+    web
+      ? {
+          icon: Bell,
+          when: "Any day",
+          what: "Cancel in Profile with a few taps.",
+        }
+      : {
+          icon: Bell,
+          when:
+            reminderDay(days) === 1 ? "Tomorrow" : `Day ${reminderDay(days)}`,
+          what: "We remind you the trial is ending.",
+        },
     {
       icon: Crown,
       when: `Day ${days} · ${chargeDate(days)}`,

@@ -4,13 +4,13 @@ import {
   ArrowRight,
   Bell,
   BookOpen,
+  FileText,
   Gem,
   Globe,
   Handshake,
   Lock,
   LogOut,
   Megaphone,
-  type LucideIcon,
   Move,
   Palette,
   RotateCcw,
@@ -19,6 +19,7 @@ import {
   Target,
   Trash2,
   Type,
+  type LucideIcon,
   Volume2,
 } from "lucide-react";
 import Image from "next/image";
@@ -263,7 +264,8 @@ export function SettingsPanel({
   manageUrl = null,
 }: {
   canSignOut: boolean;
-  /** Where the member manages their subscription (Apple's page), if billed. */
+  /** Where the member manages their subscription (Apple's page, or our
+   * link to Paddle's page for website payments), if billed. */
   manageUrl?: string | null;
   /** The plan's name when premium locks are on (links to the offer). */
   plan?: string | null;
@@ -445,7 +447,9 @@ export function SettingsPanel({
           >
             <RowIcon Icon={Gem} tone="bg-gray-500" />
             <span className="min-w-0 flex-1 font-medium">
-              Manage or cancel (billed by Apple)
+              {manageUrl.startsWith("/")
+                ? "Manage or cancel (billed by Paddle)"
+                : "Manage or cancel (billed by Apple)"}
             </span>
             <ArrowRight
               className="text-muted-foreground size-4 shrink-0"
@@ -467,6 +471,12 @@ export function SettingsPanel({
           Icon={Lock}
           tone="bg-gray-500"
           label="Privacy: what we save"
+        />
+        <LinkRow
+          href="/terms"
+          Icon={FileText}
+          tone="bg-gray-500"
+          label="Terms and refunds"
         />
         <LinkRow
           href="/learn/affiliate-links"

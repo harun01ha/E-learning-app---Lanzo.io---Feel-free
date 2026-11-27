@@ -25,6 +25,7 @@ export type AnalyticsEvent =
   | "paywall_viewed"
   | "trial_started"
   | "upgrade_tapped"
+  | "start_free_tapped"
   | "plan_selected"
   | "purchase_done"
   | "purchase_cancelled"

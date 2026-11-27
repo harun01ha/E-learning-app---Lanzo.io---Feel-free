@@ -200,7 +200,7 @@ function SideMenu({
       </ul>
 
       <p className="text-muted-foreground mt-auto px-2 text-xs leading-relaxed">
-        Private beta. Your progress is saved to your account.
+        Your progress is saved to your account.
       </p>
     </nav>
   );

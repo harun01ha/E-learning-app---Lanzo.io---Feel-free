@@ -8,6 +8,7 @@ import type { Payload } from "payload";
 import { z } from "zod";
 
 import { FOUNDING_SPOTS } from "@/components/preorder/offer";
+import { foundingTaken } from "@/lib/billing/web";
 
 export { FOUNDING_SPOTS };
 
@@ -32,15 +33,6 @@ export type PreorderResult =
   | { kind: "founding"; spot: number; spotsLeft: number }
   // Asked for a founding spot after all 100 were gone: put on the list.
   | { kind: "full"; spotsLeft: 0 };
-
-async function foundingTaken(payload: Payload) {
-  const { totalDocs } = await payload.count({
-    collection: "preorders",
-    where: { kind: { equals: "founding" } },
-    overrideAccess: true,
-  });
-  return totalDocs;
-}
 
 export async function spotsLeft(payload: Payload) {
   return Math.max(0, FOUNDING_SPOTS - (await foundingTaken(payload)));

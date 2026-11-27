@@ -666,7 +666,12 @@ export interface Tester {
   billingStatus?: ('trial' | 'active' | 'cancelled' | 'billing_issue' | 'expired') | null;
   billingProduct?: string | null;
   /**
-   * Apple renews it. Empty with Plan = Premium means Premium with no end date.
+   * Set when this person pays on the website.
+   */
+  paddleCustomerId?: string | null;
+  paddleSubscriptionId?: string | null;
+  /**
+   * Apple or Paddle renews it. Empty with Plan = Premium means Premium with no end date.
    */
   premiumUntil?: string | null;
   /**
@@ -1307,6 +1312,8 @@ export interface TestersSelect<T extends boolean = true> {
   billingSource?: T;
   billingStatus?: T;
   billingProduct?: T;
+  paddleCustomerId?: T;
+  paddleSubscriptionId?: T;
   premiumUntil?: T;
   trialStartedAt?: T;
   inviteLink?: T;

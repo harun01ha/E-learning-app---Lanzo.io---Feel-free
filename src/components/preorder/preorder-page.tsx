@@ -1,5 +1,5 @@
 import {
-  ArrowUp,
+  ArrowRight,
   Compass,
   ListChecks,
   ShieldCheck,
@@ -8,9 +8,15 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 
-import { LAUNCH_WHEN, REGULAR_MONTHLY, REGULAR_YEARLY } from "./offer";
+import {
+  FOUNDING_PRICE,
+  FOUNDING_SPOTS,
+  LAUNCH_WHEN,
+  REGULAR_MONTHLY,
+  REGULAR_YEARLY,
+} from "./offer";
 import { PhoneDemo } from "./phone-demo";
-import { PreorderForm } from "./preorder-form";
+import { PlansCard } from "./plans-card";
 import { Reveal } from "./reveal";
 import { showcaseRoutes } from "./routes";
 import { RoutesShowcase } from "./routes-showcase";
@@ -36,16 +42,16 @@ const inside = [
 
 const faqs = [
   {
-    q: "When does Lanzo open?",
-    a: `On iPhone in ${LAUNCH_WHEN}. Android follows in early 2027.`,
+    q: "Is Lanzo free?",
+    a: "Yes, to start. The quiz and the first part of every route are free, with no card and no time limit. Open it in your phone's browser and add it to your home screen.",
   },
   {
-    q: "Will I be charged if I reserve a founding spot?",
-    a: "No. There is no card and no payment on this page. On launch day you get a private link to start your year through the App Store, and only then do you decide.",
+    q: "What does Premium cost?",
+    a: `${REGULAR_MONTHLY}/month or ${REGULAR_YEARLY}/year (3 days free on yearly). The first ${FOUNDING_SPOTS} founding members pay ${FOUNDING_PRICE}/year for as long as they stay. Cancel any time, with a 14-day money-back guarantee.`,
   },
   {
-    q: "What will Lanzo cost after launch?",
-    a: `The first part of every route is free. Full access is ${REGULAR_MONTHLY}/month or ${REGULAR_YEARLY}/year. Founding members keep their price for as long as they stay.`,
+    q: "Is there an app?",
+    a: `Lanzo works in any phone browser today. The iPhone app comes in ${LAUNCH_WHEN}, and Android in early 2027. Your account and progress carry over.`,
   },
 ];
 
@@ -83,7 +89,7 @@ export function PreorderPage() {
           href="/learn"
           className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
         >
-          Want to be a beta tester?
+          Sign in
         </Link>
       </header>
 
@@ -93,7 +99,7 @@ export function PreorderPage() {
             <span className="bg-foreground text-background flex size-5 items-center justify-center rounded-full">
               <Smartphone className="size-3" aria-hidden="true" />
             </span>
-            Coming to iPhone · {LAUNCH_WHEN}
+            Free to start · iPhone app in {LAUNCH_WHEN}
           </p>
           <h1
             id="hero-title"
@@ -107,6 +113,22 @@ export function PreorderPage() {
             Lanzo finds the online business that fits your budget and time, then
             walks you to your first launch in short, practical steps.
           </p>
+
+          <div className="mt-6 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:items-center">
+            <Link
+              href="/learn"
+              className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 shadow-primary/25 inline-flex h-14 items-center justify-center gap-2 rounded-full px-8 text-lg font-semibold shadow-lg transition-colors outline-none focus-visible:ring-[3px]"
+            >
+              Start free
+              <ArrowRight className="size-5" aria-hidden="true" />
+            </Link>
+            <Link
+              href="/pricing"
+              className="text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center justify-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
+            >
+              No card needed · See plans
+            </Link>
+          </div>
 
           <dl className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
             {[
@@ -127,7 +149,7 @@ export function PreorderPage() {
 
         <section
           id="join"
-          aria-label="Join Lanzo before launch"
+          aria-label="Start with Lanzo"
           className="relative mt-16 scroll-mt-28 lg:mt-24"
         >
           <Image
@@ -138,7 +160,7 @@ export function PreorderPage() {
             priority
             className="absolute -top-[86px] right-2 drop-shadow-sm sm:-top-24 sm:size-[124px]"
           />
-          <PreorderForm />
+          <PlansCard />
         </section>
 
         <section
@@ -215,25 +237,35 @@ export function PreorderPage() {
             <h2 className="font-display text-3xl font-bold tracking-tight text-balance sm:text-4xl">
               Your business won&apos;t build itself.
             </h2>
-            <a
-              href="#join"
-              className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 inline-flex h-14 items-center gap-2 rounded-full px-7 text-base font-semibold transition-colors outline-none focus-visible:ring-[3px]"
+            <Link
+              href="/learn"
+              className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 inline-flex h-14 items-center gap-2 rounded-full px-8 text-lg font-semibold transition-colors outline-none focus-visible:ring-[3px]"
             >
-              Save my spot
-              <ArrowUp className="size-4" aria-hidden="true" />
-            </a>
+              Start free
+              <ArrowRight className="size-5" aria-hidden="true" />
+            </Link>
           </Reveal>
         </section>
       </main>
 
       <footer className="text-muted-foreground mx-auto flex w-full max-w-5xl flex-wrap items-center justify-between gap-2 border-t px-4 py-6 text-sm sm:px-6">
         <span>© 2026 Lanzo</span>
-        <Link
-          href="/privacy"
-          className="focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-2 outline-none focus-visible:ring-[3px]"
-        >
-          Privacy
-        </Link>
+        <nav aria-label="Legal" className="flex flex-wrap gap-x-1">
+          {[
+            ["/pricing", "Pricing"],
+            ["/terms", "Terms"],
+            ["/refunds", "Refunds"],
+            ["/privacy", "Privacy"],
+          ].map(([href, label]) => (
+            <Link
+              key={href}
+              href={href}
+              className="focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-2 outline-none focus-visible:ring-[3px]"
+            >
+              {label}
+            </Link>
+          ))}
+        </nav>
       </footer>
     </div>
   );
