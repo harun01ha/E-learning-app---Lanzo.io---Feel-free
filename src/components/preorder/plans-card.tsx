@@ -4,9 +4,8 @@ import { ArrowRight, Check, Crown } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
-import { track } from "@/lib/analytics";
-
 import { FOUNDING_PRICE, REGULAR_MONTHLY, REGULAR_YEARLY } from "./offer";
+import { StartLink } from "./start-link";
 
 /**
  * The home page's start card: Lanzo is free to start, Premium is one
@@ -52,14 +51,13 @@ export function PlansCard() {
           </li>
         ))}
       </ul>
-      <Link
-        href="/learn"
-        onClick={() => track("start_free_tapped", { from: "plans_card" })}
+      <StartLink
+        from="plans_card"
         className="bg-primary text-primary-foreground hover:bg-primary/90 focus-visible:ring-ring/50 shadow-primary/25 mt-5 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-6 text-base font-semibold shadow-lg transition-colors outline-none focus-visible:ring-[3px]"
       >
         Start free
         <ArrowRight className="size-5" aria-hidden="true" />
-      </Link>
+      </StartLink>
 
       <div className="bg-reward-soft mt-5 rounded-2xl p-4">
         <p className="text-reward-ink flex items-center justify-between gap-2 text-xs font-bold tracking-wide uppercase">
