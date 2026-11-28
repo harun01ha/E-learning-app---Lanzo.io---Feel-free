@@ -15,9 +15,8 @@ content/translations/es/packs/starter-amazon-fba.yaml           reward packs
 
 **Import and publish** loads each translation into its language. A lesson
 with no translation (or a broken one) shows in English, so nothing breaks
-while translations are under way. When an English lesson changes, update its
-translations too: the import report lists translations older than their
-English file.
+while translations are under way. When an English lesson changes, change its translations in the same pull
+request.
 
 `npm test` checks every translation against its English file: the same
 blocks in the same order, the same screenshots, links and right answers.
