@@ -3,6 +3,7 @@
  * does, not a random tip. The first rule that matches wins, so the line is
  * always about the most useful next move. No guilt, no money talk.
  */
+import { english, plural, type T } from "@/lib/i18n/translate";
 import type { Pose } from "@/lib/mascot/mascot";
 
 import { addDays, type NextReward, type WeekStats } from "./dashboard";
@@ -25,12 +26,10 @@ export type CoachInput = {
 
 export type CoachLine = { id: string; pose: Pose; line: string };
 
-const plural = (n: number, one: string, many = `${one}s`) =>
-  `${n} ${n === 1 ? one : many}`;
-
 export function coachLine(
   input: CoachInput,
   outlines: RouteOutline[],
+  t: T = english,
 ): CoachLine | null {
   const { today, week } = input;
 
@@ -39,7 +38,12 @@ export function coachLine(
     return {
       id: "open-actions",
       pose: "go",
-      line: `You finished ${plural(input.openActions, "lesson")} with the action still to do. Pick one and do it today.`,
+      line: plural(
+        t,
+        input.openActions,
+        "You finished {n} lesson with the action still to do. Pick one and do it today.",
+        "You finished {n} lessons with the action still to do. Pick one and do it today.",
+      ),
     };
 
   // A followed route that went quiet while another one is active.
@@ -57,7 +61,10 @@ export function coachLine(
       return {
         id: "quiet-route",
         pose: "welcome-back",
-        line: `You haven't opened ${quiet.name} in ${days} days. 10 minutes on it today?`,
+        line: t(
+          "You haven't opened {route} in {n} days. 10 minutes on it today?",
+          { route: quiet.name, n: days },
+        ),
       };
   }
 
@@ -67,15 +74,23 @@ export function coachLine(
     return {
       id: "week-goal",
       pose: "encouraging",
-      line: `${plural(left, "lesson")} to reach this week's goal, with ${plural(week.daysLeft, "day")} left. You've got this.`,
+      line: t(
+        "{lessons} to reach this week's goal, with {days} left. You've got this.",
+        {
+          lessons: plural(t, left, "{n} lesson", "{n} lessons"),
+          days: plural(t, week.daysLeft, "{n} day", "{n} days"),
+        },
+      ),
     };
 
   // One lesson from a badge.
-  if (input.reward?.kind === "milestone" && input.reward.left.startsWith("1 "))
+  if (input.reward?.kind === "milestone" && input.reward.lessonsLeft === 1)
     return {
       id: "badge-close",
       pose: "win",
-      line: `One lesson to finish “${input.reward.title}”.`,
+      line: t("One lesson to finish “{title}”.", {
+        title: input.reward.title,
+      }),
     };
 
   // Quick checks going wrong a lot: slow down on the key ideas.
@@ -86,7 +101,9 @@ export function coachLine(
       return {
         id: "checks",
         pose: "thinking",
-        line: "Quick checks are tricky lately. Read the key idea box twice before you answer.",
+        line: t(
+          "Quick checks are tricky lately. Read the key idea box twice before you answer.",
+        ),
       };
   }
 
@@ -97,8 +114,13 @@ export function coachLine(
       pose: "win",
       line:
         week.count > week.goal
-          ? `${plural(week.count, "lesson")} this week, past your goal. Keep the actions coming.`
-          : "Weekly goal done. Anything more this week is a bonus.",
+          ? plural(
+              t,
+              week.count,
+              "{n} lesson this week, past your goal. Keep the actions coming.",
+              "{n} lessons this week, past your goal. Keep the actions coming.",
+            )
+          : t("Weekly goal done. Anything more this week is a bonus."),
     };
 
   return null;

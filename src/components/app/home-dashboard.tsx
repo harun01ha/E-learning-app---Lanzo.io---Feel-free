@@ -95,6 +95,7 @@ export function HomeDashboard({
   /** Reward packs, for "Next pack" on Home. */
   packs?: PackData[];
 }) {
+  const t = useT();
   const progress = useProgress();
   const journey = useJourney();
   const previousVisit = usePreviousVisit();
@@ -193,7 +194,7 @@ export function HomeDashboard({
     journey.weeklyGoal,
   ).weeks;
   const back = isWelcomeBack(previousVisit, today);
-  const reward = nextReward(main, packs, progress.done, progress.built);
+  const reward = nextReward(main, packs, progress.done, progress.built, t);
   const coach = coachLine(
     {
       today,
@@ -207,6 +208,7 @@ export function HomeDashboard({
       reward,
     },
     followed,
+    t,
   );
 
   return (
@@ -218,7 +220,10 @@ export function HomeDashboard({
             seed={today}
             line={
               journey.why
-                ? `You're here to: ${journey.why.replace(/[.!]+$/, "")}. No catching up, just the next step.`
+                ? t(
+                    "You're here to: {why}. No catching up, just the next step.",
+                    { why: t(journey.why).replace(/[.!]+$/, "") },
+                  )
                 : undefined
             }
             size="md"
@@ -398,7 +403,10 @@ function RouteCard({
       <p className="mt-1 text-sm opacity-90">
         {route.name}
         {targetPhase >= 0 &&
-          ` · Phase ${targetPhase + 1} of ${route.phases.length}`}
+          t(" · Phase {n} of {total}", {
+            n: targetPhase + 1,
+            total: route.phases.length,
+          })}
       </p>
       {target ? (
         <>
@@ -406,9 +414,12 @@ function RouteCard({
             {target.title}
           </p>
           <p className="mt-1 text-sm opacity-90">
-            About {target.minutes} min
+            {t("About {n} min", { n: target.minutes })}
             {resume && resume.step > 0 && resume.steps
-              ? ` · you stopped at step ${resume.step + 1} of ${resume.steps}`
+              ? t(" · you stopped at step {n} of {total}", {
+                  n: resume.step + 1,
+                  total: resume.steps,
+                })
               : target.minutes > 12
                 ? t(" · stop any time, your place is saved")
                 : ""}
@@ -423,7 +434,7 @@ function RouteCard({
         </>
       ) : (
         <p className="font-display mt-1 text-2xl leading-tight font-bold">
-          You finished every lesson in {route.name}
+          {t("You finished every lesson in {route}", { route: route.name })}
         </p>
       )}
     </div>
@@ -432,6 +443,7 @@ function RouteCard({
 
 /** The pack or milestone the learner is closest to on their main route. */
 function RewardCard({ reward }: { reward: NextReward }) {
+  const t = useT();
   return (
     <Link
       href={reward.href}
@@ -454,9 +466,9 @@ function RewardCard({ reward }: { reward: NextReward }) {
       )}
       <span className="min-w-0 flex-1">
         <span className="text-reward-ink block text-xs font-bold tracking-wide uppercase">
-          Next {reward.kind}
+          {reward.kind === "pack" ? t("Next pack") : t("Next medal")}
         </span>
-        <span className="block font-semibold">{reward.title}</span>
+        <span className="block font-semibold">{t(reward.title)}</span>
         <span className="text-muted-foreground block text-sm leading-snug">
           {reward.left}
         </span>
@@ -531,7 +543,9 @@ function Welcome({ started }: { started: boolean }) {
             </span>
             <span className="min-w-0">
               <span className="block font-semibold">
-                <span className="sr-only">Step {i + 1}: </span>
+                <span className="sr-only">
+                  {t("Step {n}: ", { n: i + 1 })}
+                </span>
                 {title}
               </span>
               <span className="text-muted-foreground block text-base leading-snug">
@@ -625,15 +639,20 @@ function SetupCard({
       <div className={heroCard}>
         <p className="flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase opacity-85">
           <ShieldCheck className="size-4" aria-hidden="true" />
-          Before you begin · {count} of {lessons.length} done
+          {t("Before you begin · {n} of {total} done", {
+            n: count,
+            total: lessons.length,
+          })}
         </p>
         <h2 id="setup" className={heroTitle}>
           {target.title}
         </h2>
         <p className="mt-1 text-sm opacity-90">
-          About {target.minutes} min
+          {t("About {n} min", { n: target.minutes })}
           {left.length > 1 &&
-            ` · whole setup: about ${formatDuration(totalMinutes(left))} left`}
+            t(" · whole setup: about {time} left", {
+              time: formatDuration(totalMinutes(left), t),
+            })}
         </p>
         {/* On the coloured card a light bar reads better than the usual one. */}
         <div
@@ -656,7 +675,7 @@ function SetupCard({
       </div>
       {routeName && (
         <p className="text-muted-foreground mt-3 text-center text-sm">
-          Then you go straight into {routeName}.
+          {t("Then you go straight into {route}.", { route: routeName })}
         </p>
       )}
     </section>
@@ -688,8 +707,11 @@ function FirstMoves({
     {
       title: t("Set your limits"),
       text: setupTotal
-        ? `${setupDone} of ${setupTotal} short setup lessons: money, time, rules.`
-        : "Money, time and rules, done once.",
+        ? t("{n} of {total} short setup lessons: money, time, rules.", {
+            n: setupDone,
+            total: setupTotal,
+          })
+        : t("Money, time and rules, done once."),
       done: setupTotal > 0 && setupDone >= setupTotal,
     },
     {
@@ -698,7 +720,7 @@ function FirstMoves({
       done: routeStarted,
     },
     // No separate setup any more: the route itself opens with the Quick win.
-  ].filter((m) => setupTotal > 0 || m.title !== "Set your limits");
+  ].filter((m) => setupTotal > 0 || m.title !== t("Set your limits"));
   const current = moves.findIndex((m) => !m.done);
   return (
     <section
@@ -715,8 +737,10 @@ function FirstMoves({
         >
           <Footprints className="size-4" />
         </span>
-        Your first {moves.length} moves · {moves.filter((m) => m.done).length}{" "}
-        of {moves.length}
+        {t("Your first {n} moves · {done} of {n}", {
+          n: moves.length,
+          done: moves.filter((m) => m.done).length,
+        })}
       </h2>
       <ol className="mt-3 space-y-3">
         {moves.map((m, i) => (
@@ -769,11 +793,13 @@ function RoutePath({ route }: { route: RouteOutline }) {
   return (
     <section aria-labelledby="route-path" className="mt-8">
       <h2 id="route-path" className="font-display text-lg font-bold">
-        Where {route.name} takes you
+        {t("Where {route} takes you", { route: route.name })}
       </h2>
       <p className="text-muted-foreground mt-1 text-sm">
-        {phases.length} phases, from idea to a real business. Each one ends with
-        a real milestone.
+        {t(
+          "{n} phases, from idea to a real business. Each one ends with a real milestone.",
+          { n: phases.length },
+        )}
       </p>
       <ol className="mt-4">
         {shown.map((p, i) => (
@@ -792,7 +818,7 @@ function RoutePath({ route }: { route: RouteOutline }) {
             />
             <span className="min-w-0 pt-1">
               <span className="text-muted-foreground block text-xs font-bold tracking-wide uppercase">
-                Phase {i + 1}
+                {t("Phase {n}", { n: i + 1 })}
                 {i === 0 && t(" · you start here")}
               </span>
               <span className="block font-semibold">{p.title}</span>
@@ -811,7 +837,7 @@ function RoutePath({ route }: { route: RouteOutline }) {
           onClick={() => setAll(true)}
           className="text-primary-ink focus-visible:ring-ring/50 mt-3 inline-flex h-11 items-center gap-1 rounded-full text-sm font-semibold outline-none focus-visible:ring-[3px]"
         >
-          Show all {phases.length} phases
+          {t("Show all {n} phases", { n: phases.length })}
         </button>
       )}
     </section>
@@ -839,7 +865,8 @@ function BusinessSoFar({ progress }: { progress: Progress }) {
         >
           <Hammer className="size-4" />
         </span>
-        Your business so far{built.length ? ` · ${built.length}` : ""}
+        {t("Your business so far")}
+        {built.length ? ` · ${built.length}` : ""}
       </h2>
       {built.length ? (
         <ul className="mt-3 space-y-2">

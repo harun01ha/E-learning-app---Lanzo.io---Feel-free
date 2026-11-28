@@ -10,6 +10,7 @@ import { cn } from "@/lib/utils";
 
 import { setWeeklyGoal } from "./journey";
 import { useT } from "@/components/app/i18n";
+import { plural } from "@/lib/i18n/translate";
 
 const GOALS = GOAL_OPTIONS;
 const HINT_KEY = "obapp:goal-hint";
@@ -139,16 +140,21 @@ export function WeekCard({
         <div className="min-w-0">
           <p className="font-semibold">
             {week.count > week.goal
-              ? `${week.count} lessons this week`
-              : `${week.count} of ${week.goal} lessons`}
+              ? t("{n} lessons this week", { n: week.count })
+              : t("{n} of {goal} lessons", { n: week.count, goal: week.goal })}
             <span className="sr-only"> {t("done this week")}</span>
           </p>
           <p className="text-muted-foreground text-base leading-snug">
-            {weekMessage(week)}
+            {weekMessage(week, t)}
           </p>
           {streak > 0 && (
             <p className="text-reward-ink mt-0.5 text-sm font-semibold">
-              {streak} week{streak === 1 ? "" : "s"} in a row on plan
+              {plural(
+                t,
+                streak,
+                "{n} week in a row on plan",
+                "{n} weeks in a row on plan",
+              )}
             </p>
           )}
         </div>
@@ -171,13 +177,13 @@ export function WeekCard({
               {d.lessons > 0 ? (
                 <Check className="size-4" strokeWidth={3} aria-hidden="true" />
               ) : (
-                <span aria-hidden="true">{d.label}</span>
+                <span aria-hidden="true">{t("MTWTFSS")[i] ?? d.label}</span>
               )}
               <span className="sr-only">
-                {fullDay(i)}
+                {t(fullDay(i))}
                 {d.today ? t(" (today)") : ""}:{" "}
                 {d.lessons
-                  ? `${d.lessons} lesson${d.lessons === 1 ? "" : "s"}`
+                  ? plural(t, d.lessons, "{n} lesson", "{n} lessons")
                   : d.future
                     ? t("not yet")
                     : t("no lessons")}
@@ -190,10 +196,14 @@ export function WeekCard({
       {showHint && suggestion && (
         <div className="bg-primary-soft mt-4 rounded-xl p-3">
           <p className="text-base leading-snug">
-            The last 2 weeks you did about {suggestion.average} lessons a week.
+            {t("The last 2 weeks you did about {n} lessons a week.", {
+              n: suggestion.average,
+            })}{" "}
             {suggestion.direction === "up"
-              ? ` Raise your goal to ${suggestion.goal}?`
-              : ` A goal of ${suggestion.goal} may fit your weeks better.`}
+              ? t("Raise your goal to {n}?", { n: suggestion.goal })
+              : t("A goal of {n} may fit your weeks better.", {
+                  n: suggestion.goal,
+                })}
           </p>
           <div className="mt-3 flex gap-2">
             <button
@@ -205,7 +215,7 @@ export function WeekCard({
               }}
               className="bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-4 text-sm font-semibold outline-none focus-visible:ring-[3px]"
             >
-              Set {suggestion.goal} a week
+              {t("Set {n} a week", { n: suggestion.goal })}
             </button>
             <button
               type="button"
@@ -215,7 +225,7 @@ export function WeekCard({
               }}
               className="text-primary-ink focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-3 text-sm font-semibold outline-none focus-visible:ring-[3px]"
             >
-              Keep {week.goal}
+              {t("Keep {n}", { n: week.goal })}
             </button>
           </div>
         </div>
@@ -278,7 +288,7 @@ export function QuestList({
           {t("Weekly quests")}
         </span>
         <span className="tabular-nums">
-          {done} of {quests.length} done
+          {t("{n} of {total} done", { n: done, total: quests.length })}
         </span>
       </p>
       <ul className="mt-2 space-y-2">
@@ -307,9 +317,11 @@ export function QuestList({
                 q.done && "text-muted-foreground line-through",
               )}
             >
-              {q.title}
+              {t(q.title)}
               <span className="sr-only">
-                {q.done ? t(" (done)") : ` (${q.count} of ${q.target})`}
+                {q.done
+                  ? t(" (done)")
+                  : ` (${t("{n} of {total}", { n: q.count, total: q.target })})`}
               </span>
             </span>
           </li>

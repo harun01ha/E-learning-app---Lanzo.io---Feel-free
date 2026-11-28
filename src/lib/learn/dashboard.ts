@@ -1,3 +1,5 @@
+import { english, plural, type T } from "@/lib/i18n/translate";
+
 /**
  * The maths behind the Home dashboard: the weekly plan and the next reward.
  * (Levels live in xp.ts.)
@@ -77,18 +79,22 @@ export function weekStats(
 }
 
 /** One short, kind line about the week. Never guilt. */
-export function weekMessage(w: WeekStats) {
+export function weekMessage(w: WeekStats, t: T = english) {
   if (w.met)
     return w.count > w.goal
-      ? `Goal done, plus ${w.count - w.goal} extra. Nice work.`
-      : "Weekly goal done. Anything more is a bonus.";
+      ? t("Goal done, plus {n} extra. Nice work.", { n: w.count - w.goal })
+      : t("Weekly goal done. Anything more is a bonus.");
   const left = w.goal - w.count;
-  const lessons = `${left} lesson${left === 1 ? "" : "s"}`;
+  const lessons = plural(t, left, "{n} lesson", "{n} lessons");
+  const days = plural(t, w.daysLeft, "{n} day", "{n} days");
   if (w.count === 0)
     return w.daysLeft === 7
-      ? `New week. Your goal: ${lessons}.`
-      : `${lessons} to go, ${w.daysLeft} day${w.daysLeft === 1 ? "" : "s"} left. Short ones count too.`;
-  return `${lessons} to go, ${w.daysLeft} day${w.daysLeft === 1 ? "" : "s"} left.`;
+      ? t("New week. Your goal: {lessons}.", { lessons })
+      : t("{lessons} to go, {days} left. Short ones count too.", {
+          lessons,
+          days,
+        });
+  return t("{lessons} to go, {days} left.", { lessons, days });
 }
 
 export type NextReward = {
@@ -99,6 +105,8 @@ export type NextReward = {
   title: string;
   /** What's left to do, in plain words. */
   left: string;
+  /** Lessons left to the milestone (milestones only). */
+  lessonsLeft?: number;
   href: string;
 };
 
@@ -111,6 +119,7 @@ export function nextReward(
   packs: PackData[],
   done: Record<string, unknown>,
   built: Record<string, unknown>,
+  t: T = english,
 ): NextReward | null {
   const lessons = route.phases.flatMap((p) => p.lessons);
   const pack = packs.find(
@@ -123,7 +132,9 @@ export function nextReward(
     return {
       kind: "pack",
       title: pack.title,
-      left: `Do the action in “${pack.unlockedBy.title}” to unlock it.`,
+      left: t("Do the action in “{lesson}” to unlock it.", {
+        lesson: pack.unlockedBy.title,
+      }),
       href: lessonHref(route.slug, pack.unlockedBy.slug),
     };
   // Same numbering as the roadmap: phases with lessons only.
@@ -136,7 +147,13 @@ export function nextReward(
     kind: "milestone",
     id: `${route.slug}:phase-${at + 1}`,
     title: phase.title,
-    left: `${left.length} lesson${left.length === 1 ? "" : "s"} left to finish this phase.`,
+    left: plural(
+      t,
+      left.length,
+      "{n} lesson left to finish this phase.",
+      "{n} lessons left to finish this phase.",
+    ),
+    lessonsLeft: left.length,
     href: lessonHref(route.slug, left[0].slug),
   };
 }
