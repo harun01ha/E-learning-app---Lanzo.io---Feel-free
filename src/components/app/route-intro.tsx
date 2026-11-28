@@ -17,6 +17,8 @@ import { type Pose, poseSrc } from "@/lib/mascot/mascot";
 import { cn } from "@/lib/utils";
 
 import { feedback } from "./feedback";
+import { writeText } from "./local-store";
+import { accountLoaded } from "./progress-sync";
 import { useSettings } from "./settings";
 import { localDay } from "@/lib/learn/local-day";
 
@@ -34,7 +36,9 @@ export function introSeen(slug: string) {
 
 export function markSeen(slug: string) {
   try {
-    localStorage.setItem(KEY + slug, localDay());
+    // Through the store, so the account's copy is updated too: once seen,
+    // it never shows by itself again for this account, on any device.
+    writeText(KEY + slug, localDay());
   } catch {
     // Storage blocked: it may show again, which is fine.
   }
@@ -71,8 +75,16 @@ export function RouteIntro({
   const showShark = !settings || settings.mascot !== false;
 
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- whether it was seen is only known in the browser
-    if (auto && !introSeen(data.slug)) setOpen(true);
+    if (!auto) return;
+    let live = true;
+    // Wait for the account's copy first: on a new phone, or right after
+    // logging in, "seen" may only be in the account so far.
+    void accountLoaded().then(() => {
+      if (live && !introSeen(data.slug)) setOpen(true);
+    });
+    return () => {
+      live = false;
+    };
   }, [data.slug, auto]);
 
   useEffect(() => {

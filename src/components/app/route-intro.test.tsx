@@ -1,10 +1,19 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeAll, describe, expect, it, vi } from "vitest";
 
 import { introSeen, RouteIntro, type RouteIntroData } from "./route-intro";
 
 const push = vi.fn();
 vi.mock("next/navigation", () => ({ useRouter: () => ({ push }) }));
+
+// What the account's saved copy holds, applied when it "arrives".
+let fromAccount: Record<string, string> = {};
+vi.mock("./progress-sync", () => ({
+  accountLoaded: async () => {
+    for (const [k, v] of Object.entries(fromAccount))
+      localStorage.setItem(k, v);
+  },
+}));
 
 const data: RouteIntroData = {
   slug: "kdp",
@@ -28,6 +37,7 @@ beforeAll(() => {
 });
 
 afterEach(() => {
+  fromAccount = {};
   localStorage.clear();
   push.mockClear();
 });
@@ -38,10 +48,17 @@ function toLastScreen() {
 }
 
 describe("route intro wall", () => {
-  it("'Start the route' closes on the roadmap instead of opening a lesson", () => {
+  it("never opens by itself again once the account has seen it", async () => {
+    fromAccount = { "obapp:intro:kdp": "2026-11-27" };
+    const { container } = render(<RouteIntro data={data} />);
+    await new Promise((r) => setTimeout(r, 20));
+    expect(container.querySelector("dialog")!.open).toBe(false);
+  });
+
+  it("'Start the route' closes on the roadmap instead of opening a lesson", async () => {
     const { container } = render(<RouteIntro data={data} />);
     const dialog = container.querySelector("dialog")!;
-    expect(dialog.open).toBe(true);
+    await waitFor(() => expect(dialog.open).toBe(true));
 
     toLastScreen();
     fireEvent.click(screen.getByRole("button", { name: /Start the route/ }));
