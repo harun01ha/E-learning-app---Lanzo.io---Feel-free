@@ -1,6 +1,14 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, Info, X } from "lucide-react";
+import {
+  ArrowLeft,
+  ArrowRight,
+  Info,
+  Lock,
+  Star,
+  Trophy,
+  X,
+} from "lucide-react";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
@@ -235,39 +243,7 @@ export function RouteIntro({
               </ul>
             )}
 
-            {i === 1 && (
-              <ol className="mt-5">
-                {data.phases.map((p, k) => (
-                  <li key={p.title} className="relative flex gap-3 pb-4">
-                    {k < data.phases.length - 1 && (
-                      <span
-                        aria-hidden="true"
-                        className="border-border absolute top-8 bottom-0 left-[13px] border-l-2"
-                      />
-                    )}
-                    <span
-                      aria-hidden="true"
-                      className={cn(
-                        "flex size-7 shrink-0 items-center justify-center rounded-full text-xs font-bold",
-                        p.quickWin
-                          ? "bg-reward text-reward-foreground"
-                          : "bg-primary-soft text-primary-ink",
-                      )}
-                    >
-                      {k + 1}
-                    </span>
-                    <div className="min-w-0">
-                      <p className="leading-snug font-semibold">{p.title}</p>
-                      {p.outcome && (
-                        <p className="text-muted-foreground mt-0.5 line-clamp-2 text-sm leading-snug">
-                          {p.outcome}
-                        </p>
-                      )}
-                    </div>
-                  </li>
-                ))}
-              </ol>
-            )}
+            {i === 1 && <PathMap phases={data.phases} />}
 
             {i === 2 && (
               <>
@@ -334,5 +310,95 @@ export function RouteIntro({
         </div>
       </dialog>
     </>
+  );
+}
+
+/**
+ * "Your path": the route's phases as a winding map, titles only. Phases
+ * alternate left and right of one line and overlap by half a step, so even
+ * a 25-phase route fits on about one screen.
+ */
+function PathMap({ phases }: { phases: RouteIntroData["phases"] }) {
+  return (
+    <div className="relative mt-5">
+      <span
+        aria-hidden="true"
+        className="border-primary/30 absolute top-3 bottom-3 left-1/2 -translate-x-1/2 border-l-[3px] border-dashed"
+      />
+      <ol
+        className="relative grid grid-cols-2 gap-x-5"
+        style={{ gridAutoRows: "minmax(1.625rem, auto)" }}
+      >
+        {phases.map((p, k) => {
+          const left = k % 2 === 0;
+          const end = k === phases.length - 1;
+          return (
+            <li
+              key={p.title}
+              style={{
+                gridColumn: left ? 1 : 2,
+                gridRow: `${k + 1} / span 2`,
+                animationDelay: `${Math.min(k, 20) * 35}ms`,
+              }}
+              className={cn(
+                "animate-rise-in relative flex items-center gap-2 self-center",
+                left && "flex-row-reverse text-right",
+              )}
+            >
+              <span
+                aria-hidden="true"
+                className={cn(
+                  "ring-background relative z-10 flex size-6 shrink-0 items-center justify-center rounded-full text-[10px] font-bold tabular-nums ring-[3px]",
+                  left ? "-mr-[1.375rem]" : "-ml-[1.375rem]",
+                  p.quickWin
+                    ? "bg-reward text-reward-foreground"
+                    : end
+                      ? "bg-success text-success-foreground"
+                      : p.free
+                        ? "bg-primary text-primary-foreground"
+                        : "bg-muted text-muted-foreground",
+                )}
+              >
+                {p.quickWin ? (
+                  <Star className="size-3" fill="currentColor" />
+                ) : end ? (
+                  <Trophy className="size-3" />
+                ) : (
+                  k + 1
+                )}
+              </span>
+              <span
+                className={cn(
+                  "min-w-0 flex-1 text-sm leading-tight font-semibold text-balance",
+                  left ? "pr-1" : "pl-1",
+                  !p.free && !p.quickWin && "text-muted-foreground",
+                )}
+              >
+                <span className="sr-only">Phase {k + 1}: </span>
+                {p.title}
+                {!p.free && !p.quickWin && (
+                  <Lock
+                    className="ml-1 inline size-3 align-[-1px] opacity-60"
+                    aria-label="Premium"
+                  />
+                )}
+              </span>
+            </li>
+          );
+        })}
+      </ol>
+      <p className="text-muted-foreground mt-4 flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs">
+        <span className="inline-flex items-center gap-1.5">
+          <span className="bg-reward size-2.5 rounded-full" /> Quick win
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span className="bg-primary size-2.5 rounded-full" /> Free
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span className="bg-muted-foreground/40 size-2.5 rounded-full" />{" "}
+          Premium
+        </span>
+      </p>
+    </div>
   );
 }
