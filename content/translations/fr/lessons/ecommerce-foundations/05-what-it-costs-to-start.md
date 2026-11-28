@@ -27,30 +27,30 @@ Au moment de la vérification, la page de tarifs de Shopify proposait **3 jours 
 
 ## Les catégories de coûts
 
-| Catégorie                     | Payé quand                  | Comment trouver le vrai nombre                                                                                                                                                                              |
-| ----------------------------- | --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Offre de la boutique          | Chaque mois                 | Page de tarifs de Shopify, dans ton pays                                                                                                                                                                    |
-| Nom de domaine                | Chaque année                | La leçon « Nom de marque et nom de domaine »                                                                                                                                                                |
-| Produit échantillon           | Une fois par produit        | La leçon « Commande et vérifie un échantillon », auprès de ton fournisseur                                                                                                                                  |
-| Applis                        | Chaque mois                 | La leçon « Les applis : celles qu'il te faut et celles dont tu n'as pas besoin » (beaucoup ont des offres gratuites)                                                                                        |
-| Mise en place de l'activité   | Une fois, puis chaque année | Les leçons « Vendre aux États-Unis : taxe de vente, promesses de livraison et importations » et « Vendre dans l'UE : TVA, droit de rétractation et sécurité des produits », et un comptable local          |
-| Budget de test publicitaire   | Pendant le test             | La leçon « Budget et règles d'arrêt avant de dépenser », à toi de choisir                                                                                                                                   |
-| Marge de sécurité             | Mise de côté                | Environ 20% de tout ce qui précède, pour couvrir les surprises                                                                                                                                              |
+| Catégorie                   | Payé quand                  | Comment trouver le vrai nombre                                                                                                                                                                    |
+| --------------------------- | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Offre de la boutique        | Chaque mois                 | Page de tarifs de Shopify, dans ton pays                                                                                                                                                          |
+| Nom de domaine              | Chaque année                | La leçon « Nom de marque et nom de domaine »                                                                                                                                                      |
+| Produit échantillon         | Une fois par produit        | La leçon « Commande et vérifie un échantillon », auprès de ton fournisseur                                                                                                                        |
+| Applis                      | Chaque mois                 | La leçon « Les applis : celles qu'il te faut et celles dont tu n'as pas besoin » (beaucoup ont des offres gratuites)                                                                              |
+| Mise en place de l'activité | Une fois, puis chaque année | Les leçons « Vendre aux États-Unis : taxe de vente, promesses de livraison et importations » et « Vendre dans l'UE : TVA, droit de rétractation et sécurité des produits », et un comptable local |
+| Budget de test publicitaire | Pendant le test             | La leçon « Budget et règles d'arrêt avant de dépenser », à toi de choisir                                                                                                                         |
+| Marge de sécurité           | Mise de côté                | Environ 20% de tout ce qui précède, pour couvrir les surprises                                                                                                                                    |
 
 ## Exemple pas à pas : un premier test d'environ trois mois
 
 Tous les chiffres qui ne concernent pas Shopify sont des **chiffres d'exemple**.
 
-| Élément                                      | Montant  | Note                                                                                                              |
-| -------------------------------------------- | -------- | ----------------------------------------------------------------------------------------------------------------- |
-| Shopify Basic, 3 premiers mois               | $3       | Offre à $1 par mois, si elle couvre ton offre (vérifié)                                                           |
-| Shopify Basic, 4e mois si tu continues       | $39      | Facturation mensuelle (vérifié)                                                                                   |
-| Nom de domaine                               | $15      | Chiffre d'exemple                                                                                                 |
-| Produit échantillon avec livraison           | $25      | Chiffre d'exemple                                                                                                 |
-| Applis                                       | $0       | Exemple : seulement des offres gratuites au début                                                                 |
-| Budget de test publicitaire                  | $300     | Chiffre d'exemple ; tu fixes le tien dans la leçon « Budget et règles d'arrêt avant de dépenser »                 |
-| Marge de sécurité (environ 20%)              | $76      | 20% des lignes ci-dessus                                                                                          |
-| **Total**                                    | **$458** | Avant les coûts de mise en place de l'activité                                                                    |
+| Élément                                | Montant  | Note                                                                                              |
+| -------------------------------------- | -------- | ------------------------------------------------------------------------------------------------- |
+| Shopify Basic, 3 premiers mois         | $3       | Offre à $1 par mois, si elle couvre ton offre (vérifié)                                           |
+| Shopify Basic, 4e mois si tu continues | $39      | Facturation mensuelle (vérifié)                                                                   |
+| Nom de domaine                         | $15      | Chiffre d'exemple                                                                                 |
+| Produit échantillon avec livraison     | $25      | Chiffre d'exemple                                                                                 |
+| Applis                                 | $0       | Exemple : seulement des offres gratuites au début                                                 |
+| Budget de test publicitaire            | $300     | Chiffre d'exemple ; tu fixes le tien dans la leçon « Budget et règles d'arrêt avant de dépenser » |
+| Marge de sécurité (environ 20%)        | $76      | 20% des lignes ci-dessus                                                                          |
+| **Total**                              | **$458** | Avant les coûts de mise en place de l'activité                                                    |
 
 La plus grande partie de l'argent, c'est le **budget de test publicitaire**, et c'est la partie que tu contrôles. Un budget publicitaire plus petit est possible, mais il donne moins de résultats pour juger le produit. Une phase suivante montre comment tester l'intérêt d'abord avec des vidéos organiques gratuites.
 

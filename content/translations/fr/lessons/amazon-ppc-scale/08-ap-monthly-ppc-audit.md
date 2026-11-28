@@ -12,15 +12,15 @@ La récolte hebdomadaire garde les campagnes propres. L'audit mensuel pose la qu
 
 ## La liste de l'audit
 
-| Domaine               | Question                                                                                      |
-| --------------------- | --------------------------------------------------------------------------------------------- |
-| Totaux                | Dépenses, ventes issues des pubs, TACoS par rapport au mois dernier                           |
-| Produits              | Quels produits font du profit après les pubs ? Lesquels n'en font pas ?                       |
-| Campagnes             | Une campagne au-dessus de l'ACoS d'équilibre depuis 4 semaines ou plus ?                      |
-| Termes de recherche   | Des gros dépensiers sans ventes ?                                                             |
-| Emplacements          | Un emplacement bien meilleur ou bien moins bon ?                                              |
-| Marque                | La défense de marque est-elle toujours peu chère et en tête ?                                 |
-| Fiches produit        | Un produit avec de bons clics mais une faible conversion ? Corrige la fiche, pas la pub       |
+| Domaine             | Question                                                                                |
+| ------------------- | --------------------------------------------------------------------------------------- |
+| Totaux              | Dépenses, ventes issues des pubs, TACoS par rapport au mois dernier                     |
+| Produits            | Quels produits font du profit après les pubs ? Lesquels n'en font pas ?                 |
+| Campagnes           | Une campagne au-dessus de l'ACoS d'équilibre depuis 4 semaines ou plus ?                |
+| Termes de recherche | Des gros dépensiers sans ventes ?                                                       |
+| Emplacements        | Un emplacement bien meilleur ou bien moins bon ?                                        |
+| Marque              | La défense de marque est-elle toujours peu chère et en tête ?                           |
+| Fiches produit      | Un produit avec de bons clics mais une faible conversion ? Corrige la fiche, pas la pub |
 
 ## Fais-le, étape par étape
 

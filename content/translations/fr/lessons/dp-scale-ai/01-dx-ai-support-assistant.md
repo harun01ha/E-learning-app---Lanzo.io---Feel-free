@@ -12,12 +12,12 @@ La plupart des questions de support se répètent. Un assistant IA entraîné su
 
 ## Règles de mise en place
 
-| Règle                            | Pourquoi                                              |
-| -------------------------------- | ----------------------------------------------------- |
-| Signale-le comme IA              | Honnêteté et règlement européen sur l'IA              |
-| Seulement ton contenu d'aide     | Moins de mauvaises réponses                           |
-| Passage à un humain              | Remboursements, réclamations, tout ce qui est flou    |
-| Revue chaque semaine             | Vérifie les réponses, comble les manques              |
+| Règle                        | Pourquoi                                           |
+| ---------------------------- | -------------------------------------------------- |
+| Signale-le comme IA          | Honnêteté et règlement européen sur l'IA           |
+| Seulement ton contenu d'aide | Moins de mauvaises réponses                        |
+| Passage à un humain          | Remboursements, réclamations, tout ce qui est flou |
+| Revue chaque semaine         | Vérifie les réponses, comble les manques           |
 
 ## Fais-le, étape par étape
 

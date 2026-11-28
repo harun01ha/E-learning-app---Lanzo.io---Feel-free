@@ -18,12 +18,12 @@ Diese Lektion enthält allgemeine Informationen, keine Rechtsberatung. Markenanm
 
 Du meldest online beim **USPTO** (United States Patent and Trademark Office, dem US-Patent- und Markenamt) an.
 
-| Was | Detail |
-| --- | --- |
-| Grundgebühr | **350 $ pro Klasse** (eine Klasse ist eine Gruppe von Waren, zum Beispiel Küchenartikel) |
+| Was            | Detail                                                                                                                                   |
+| -------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Grundgebühr    | **350 $ pro Klasse** (eine Klasse ist eine Gruppe von Waren, zum Beispiel Küchenartikel)                                                 |
 | Zusatzgebühren | 100 $, wenn Angaben fehlen; 200 $ pro 1.000 Zeichen, wenn du eine eigene Beschreibung schreibst, statt aus der Liste des USPTO zu wählen |
-| Markenart | Eine **Wortmarke** (nur der Name) ist meist die beste erste Wahl, weil sie den Namen in jeder Schreibweise schützt |
-| Dauer | Die Eintragung dauert meist viele Monate; deine Anmeldenummer bekommst du direkt nach dem Einreichen |
+| Markenart      | Eine **Wortmarke** (nur der Name) ist meist die beste erste Wahl, weil sie den Namen in jeder Schreibweise schützt                       |
+| Dauer          | Die Eintragung dauert meist viele Monate; deine Anmeldenummer bekommst du direkt nach dem Einreichen                                     |
 
 Zwei Wege zur Anmeldung:
 
@@ -48,14 +48,14 @@ Der Markentext muss genau zu deinem Markennamen passen.
 
 ## Was Brand Registry dir bringt
 
-| Tool | Was es tut |
-| --- | --- |
-| A+ Content | Zusätzliche Bilder, Vergleichstabellen und Text in deinem Angebot |
-| Sponsored Brands und Sponsored Display | Mehr Werbearten über Sponsored Products hinaus |
-| Amazon Vine | Frühe ehrliche Bewertungen von vertrauenswürdigen Testern |
-| Brand Analytics | Such- und Kaufdaten zu deinen Produkten |
-| Brand Store | Eine kostenlose Mini-Website auf Amazon |
-| Schutz-Tools | Nachahmer und Änderungen an Angeboten melden |
+| Tool                                   | Was es tut                                                        |
+| -------------------------------------- | ----------------------------------------------------------------- |
+| A+ Content                             | Zusätzliche Bilder, Vergleichstabellen und Text in deinem Angebot |
+| Sponsored Brands und Sponsored Display | Mehr Werbearten über Sponsored Products hinaus                    |
+| Amazon Vine                            | Frühe ehrliche Bewertungen von vertrauenswürdigen Testern         |
+| Brand Analytics                        | Such- und Kaufdaten zu deinen Produkten                           |
+| Brand Store                            | Eine kostenlose Mini-Website auf Amazon                           |
+| Schutz-Tools                           | Nachahmer und Änderungen an Angeboten melden                      |
 
 ## Der Bonus für neue Marken
 

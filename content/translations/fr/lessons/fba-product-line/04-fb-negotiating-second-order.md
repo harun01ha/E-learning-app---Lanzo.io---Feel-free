@@ -12,13 +12,13 @@ Ta première commande était un test, donc le fournisseur avait le pouvoir. Main
 
 ## Quoi demander
 
-| Domaine      | Demande                                                    |
-| ------------ | ---------------------------------------------------------- |
-| Prix         | Une remise pour une plus grande quantité                   |
-| Conditions   | Un acompte plus petit, ou le solde après inspection        |
-| Qualité      | Inspection avant expédition, échantillon de référence conservé |
-| Emballage    | Des améliorations issues de tes avis, sans frais en plus   |
-| Délais       | Un créneau de production réservé avant les périodes chargées |
+| Domaine    | Demande                                                        |
+| ---------- | -------------------------------------------------------------- |
+| Prix       | Une remise pour une plus grande quantité                       |
+| Conditions | Un acompte plus petit, ou le solde après inspection            |
+| Qualité    | Inspection avant expédition, échantillon de référence conservé |
+| Emballage  | Des améliorations issues de tes avis, sans frais en plus       |
+| Délais     | Un créneau de production réservé avant les périodes chargées   |
 
 ## Comment demander
 

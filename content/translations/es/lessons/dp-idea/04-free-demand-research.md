@@ -43,9 +43,9 @@ Evita los temas que caen rápido o que solo se disparan una semana al año, salv
 
 ## Tu hoja de investigación
 
-| Idea                           | Búsquedas que encontré                                                 | Preguntas y quejas                                   | Productos que ya existen        | Tendencia  |
-| ------------------------------ | ---------------------------------------------------------------------- | ---------------------------------------------------- | ------------------------------- | ---------- |
-| Comidas preparadas para turno de noche | "comidas preparadas para enfermeras de turno de noche", "snacks para turno de noche" | "Como porquerías a las 3 de la madrugada", "no hay microondas en el trabajo" | 2 libros, algunas plantillas | Estable |
+| Idea                                   | Búsquedas que encontré                                                               | Preguntas y quejas                                                           | Productos que ya existen     | Tendencia |
+| -------------------------------------- | ------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------- | ---------------------------- | --------- |
+| Comidas preparadas para turno de noche | "comidas preparadas para enfermeras de turno de noche", "snacks para turno de noche" | "Como porquerías a las 3 de la madrugada", "no hay microondas en el trabajo" | 2 libros, algunas plantillas | Estable   |
 
 ## Hazlo, paso a paso
 

@@ -28,11 +28,11 @@ Decide cuando se cumpla **una** de estas condiciones:
 
 Usa tu coste real por compra (CPC) de los pedidos de Shopify (mira "Leer los números"), tu punto de equilibrio (PE) y tu objetivo.
 
-| Tu resultado                                                          | Decisión       | Siguiente paso                                                                                                                                    |
-| --------------------------------------------------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| CPC en el **objetivo** o por debajo, con varias ventas                | **Continuar**  | Mantén activos los anuncios ganadores. Lee "Escalar con cuidado un producto ganador" (la fase "Crece después de tu primera prueba") antes de subir el presupuesto |
-| CPC entre el objetivo y el **PE**, o un paso débil claramente arreglable | **Cambiar** | Arregla el **único** paso más débil (mira "Leer los números") y haz una segunda prueba más pequeña con presupuesto nuevo y las mismas reglas de parada |
-| CPC por encima del PE sin un paso débil arreglable, o sin ventas      | **Parar**      | Para con este producto. Vuelve a la fase "Encuentra un producto" y prueba tu siguiente producto de la tabla de puntuación                         |
+| Tu resultado                                                             | Decisión      | Siguiente paso                                                                                                                                                    |
+| ------------------------------------------------------------------------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| CPC en el **objetivo** o por debajo, con varias ventas                   | **Continuar** | Mantén activos los anuncios ganadores. Lee "Escalar con cuidado un producto ganador" (la fase "Crece después de tu primera prueba") antes de subir el presupuesto |
+| CPC entre el objetivo y el **PE**, o un paso débil claramente arreglable | **Cambiar**   | Arregla el **único** paso más débil (mira "Leer los números") y haz una segunda prueba más pequeña con presupuesto nuevo y las mismas reglas de parada            |
+| CPC por encima del PE sin un paso débil arreglable, o sin ventas         | **Parar**     | Para con este producto. Vuelve a la fase "Encuentra un producto" y prueba tu siguiente producto de la tabla de puntuación                                         |
 
 ### Qué significa "cambiar"
 

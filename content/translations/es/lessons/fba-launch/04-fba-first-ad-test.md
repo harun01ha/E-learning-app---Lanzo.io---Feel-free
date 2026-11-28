@@ -14,14 +14,14 @@ Una prueba sin límites no es una prueba, es gasto. Escribir el presupuesto, los
 
 Estas son las pautas de esta ruta, con el presupuesto de ejemplo de la fase "Cómo funciona Amazon FBA".
 
-| Elemento                    | Ejemplo                                              |
-| --------------------------- | ---------------------------------------------------- |
-| Presupuesto total           | $600 en 30 días                                      |
-| Campaña 1: automática       | $10 al día                                           |
-| Campaña 2: manual exacta    | $10 al día, en tus 5 a 10 palabras clave principales |
-| Puja inicial                | La puja sugerida por Amazon, o un poco por debajo    |
-| Revisiones                  | Cada 7 días                                          |
-| ACoS de equilibrio          | 42% (de tu hoja)                                     |
+| Elemento                 | Ejemplo                                              |
+| ------------------------ | ---------------------------------------------------- |
+| Presupuesto total        | $600 en 30 días                                      |
+| Campaña 1: automática    | $10 al día                                           |
+| Campaña 2: manual exacta | $10 al día, en tus 5 a 10 palabras clave principales |
+| Puja inicial             | La puja sugerida por Amazon, o un poco por debajo    |
+| Revisiones               | Cada 7 días                                          |
+| ACoS de equilibrio       | 42% (de tu hoja)                                     |
 
 ## Configúralo
 
@@ -58,11 +58,11 @@ Los créditos para vendedores nuevos se igualan al gasto: $50 después de $50, $
 
 ## Día 30: mantener, cambiar o parar los anuncios
 
-| Resultado                                                   | Decisión                                                                              |
-| ----------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| ACoS cerca o por debajo del equilibrio, ventas creciendo    | **Mantener**: mueve presupuesto a las mejores palabras clave                          |
-| ACoS alto pero buena conversión y llegan reseñas            | **Cambiar**: baja las pujas, quita las palabras clave débiles, haz otras 2 semanas    |
-| Pocas ventas, baja conversión, incluso con arreglos         | **Parar** los anuncios y arreglar primero la ficha o el producto (la fase "Dirigir el negocio") |
+| Resultado                                                | Decisión                                                                                        |
+| -------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| ACoS cerca o por debajo del equilibrio, ventas creciendo | **Mantener**: mueve presupuesto a las mejores palabras clave                                    |
+| ACoS alto pero buena conversión y llegan reseñas         | **Cambiar**: baja las pujas, quita las palabras clave débiles, haz otras 2 semanas              |
+| Pocas ventas, baja conversión, incluso con arreglos      | **Parar** los anuncios y arreglar primero la ficha o el producto (la fase "Dirigir el negocio") |
 
 ::: callout mistake
 No subas el presupuesto en la primera semana porque "los anuncios no gastan". Amazon necesita tiempo. Y no añadas 200 palabras clave de golpe; no podrás leer los resultados.

@@ -12,12 +12,12 @@ Kurse im eigenen Tempo werden selten zu Ende gebracht. Feste Gruppen (eine Grupp
 
 ## Eine Gruppe über 4 Wochen
 
-| Woche | Live-Session          | Aufgabe              |
-| ----- | --------------------- | -------------------- |
-| 1     | Auftakt + Schritt 1   | Einrichtungsaufgabe  |
-| 2     | Schritt 2 + Fragen    | Bauaufgabe           |
-| 3     | Schritt 3 + Feedback  | Arbeit teilen        |
-| 4     | Ergebnisse + weiter   | Abschlussaufgabe     |
+| Woche | Live-Session         | Aufgabe             |
+| ----- | -------------------- | ------------------- |
+| 1     | Auftakt + Schritt 1  | Einrichtungsaufgabe |
+| 2     | Schritt 2 + Fragen   | Bauaufgabe          |
+| 3     | Schritt 3 + Feedback | Arbeit teilen       |
+| 4     | Ergebnisse + weiter  | Abschlussaufgabe    |
 
 Begrenze die Gruppengröße, damit alle Aufmerksamkeit bekommen.
 

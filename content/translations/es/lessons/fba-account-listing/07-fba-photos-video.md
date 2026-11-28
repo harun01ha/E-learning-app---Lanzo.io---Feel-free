@@ -29,15 +29,15 @@ Una imagen principal que incumpla estas reglas puede hacer que tu anuncio quede 
 
 La mayoría de los anuncios usan 7 o más imágenes. Un buen juego para un primer producto:
 
-| N.º | Imagen | Para qué sirve |
-| --- | --- | --- |
-| 1 | Imagen principal, fondo blanco | Clics desde la búsqueda |
-| 2 | Infografía del beneficio clave | Tu mejora principal, en pocas palabras y con flechas |
-| 3 | Tamaño y dimensiones | Evita las devoluciones por "más pequeño de lo esperado" |
-| 4 | Qué incluye la caja | Expectativas claras |
-| 5 | Estilo de vida: en uso | Ayuda a los compradores a imaginarlo en su vida |
-| 6 | Primer plano de los detalles | Material, cierre, acabado |
-| 7 | Comparación o cuidado | Por qué el tuyo, o cómo limpiarlo |
+| N.º | Imagen                         | Para qué sirve                                          |
+| --- | ------------------------------ | ------------------------------------------------------- |
+| 1   | Imagen principal, fondo blanco | Clics desde la búsqueda                                 |
+| 2   | Infografía del beneficio clave | Tu mejora principal, en pocas palabras y con flechas    |
+| 3   | Tamaño y dimensiones           | Evita las devoluciones por "más pequeño de lo esperado" |
+| 4   | Qué incluye la caja            | Expectativas claras                                     |
+| 5   | Estilo de vida: en uso         | Ayuda a los compradores a imaginarlo en su vida         |
+| 6   | Primer plano de los detalles   | Material, cierre, acabado                               |
+| 7   | Comparación o cuidado          | Por qué el tuyo, o cómo limpiarlo                       |
 
 Usa tu **investigación de reseñas**: si los compradores se quejaron del tamaño, haz la imagen 3 muy clara. Si se quejaron de fugas, muestra la prueba de tu cierre.
 

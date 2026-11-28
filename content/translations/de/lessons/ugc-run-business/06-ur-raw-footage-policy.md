@@ -12,13 +12,13 @@ Rohmaterial ist wertvoll: Der Editor einer Marke kann daraus dutzende neue Anzei
 
 ## Deine Regeln
 
-| Punkt                  | Beispiel                                    |
-| ---------------------- | ------------------------------------------- |
-| Enthalten?             | Standardmäßig nicht enthalten               |
-| Preis                  | Zusatzleistung, z. B. +50 % des Videopreises |
-| Nutzung                | Gleiche Nutzungsbedingungen wie die fertigen Videos |
-| Wie lange ich es aufbewahre | 60 Tage nach der Lieferung             |
-| Format                 | Originaldateien per Link                    |
+| Punkt                       | Beispiel                                            |
+| --------------------------- | --------------------------------------------------- |
+| Enthalten?                  | Standardmäßig nicht enthalten                       |
+| Preis                       | Zusatzleistung, z. B. +50 % des Videopreises        |
+| Nutzung                     | Gleiche Nutzungsbedingungen wie die fertigen Videos |
+| Wie lange ich es aufbewahre | 60 Tage nach der Lieferung                          |
+| Format                      | Originaldateien per Link                            |
 
 ## Schritt für Schritt
 

@@ -12,13 +12,13 @@ Jeder Weg, online zu verkaufen, ist ein Abwägen zwischen Startgeld, Kontrolle u
 
 ## Die fünf häufigsten Modelle
 
-| Modell                  | Wer die Ware hat                            | Startgeld                         | Deine Kontrolle über Qualität und Lieferung | Gewinn pro Verkauf |
-| ----------------------- | ------------------------------------------- | --------------------------------- | ------------------------------------------- | ------------------ |
-| Eigene Ware, eigener Shop | Du                                        | Hoch (du kaufst die Ware zuerst)  | Hoch                                        | Höher              |
-| Amazon FBA              | Die Lager von Amazon                        | Hoch (Ware plus Amazon-Gebühren)  | Mittel                                      | Mittel             |
-| Amazon FBM              | Du, beim Verkauf auf Amazon                 | Mittel bis hoch                   | Hoch                                        | Mittel             |
-| Print on Demand         | Ein Druckpartner, der nach jeder Bestellung produziert | Niedrig                | Niedrig bis mittel                          | Niedriger          |
-| Dropshipping            | Ein Lieferant, der nach jeder Bestellung versendet | Niedrig                    | Niedrig                                     | Niedriger          |
+| Modell                    | Wer die Ware hat                                       | Startgeld                        | Deine Kontrolle über Qualität und Lieferung | Gewinn pro Verkauf |
+| ------------------------- | ------------------------------------------------------ | -------------------------------- | ------------------------------------------- | ------------------ |
+| Eigene Ware, eigener Shop | Du                                                     | Hoch (du kaufst die Ware zuerst) | Hoch                                        | Höher              |
+| Amazon FBA                | Die Lager von Amazon                                   | Hoch (Ware plus Amazon-Gebühren) | Mittel                                      | Mittel             |
+| Amazon FBM                | Du, beim Verkauf auf Amazon                            | Mittel bis hoch                  | Hoch                                        | Mittel             |
+| Print on Demand           | Ein Druckpartner, der nach jeder Bestellung produziert | Niedrig                          | Niedrig bis mittel                          | Niedriger          |
+| Dropshipping              | Ein Lieferant, der nach jeder Bestellung versendet     | Niedrig                          | Niedrig                                     | Niedriger          |
 
 ## So funktioniert Dropshipping
 

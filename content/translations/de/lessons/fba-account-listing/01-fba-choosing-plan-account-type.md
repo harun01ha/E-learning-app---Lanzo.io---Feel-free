@@ -12,11 +12,11 @@ Die Angaben bei der Registrierung (dein Name, die Geschäftsart, die Adresse und
 
 ## Tarif: Professional
 
-|                                | Individual              | Professional     |
-| ------------------------------ | ----------------------- | ---------------- |
-| Kosten                         | 0,99 $ pro verkauftem Artikel | 39,99 $ pro Monat |
-| Werbung (Sponsored Products)   | Nein                    | Ja               |
-| Anreize für neue Verkäufer     | Nein                    | Ja               |
+|                              | Individual                    | Professional      |
+| ---------------------------- | ----------------------------- | ----------------- |
+| Kosten                       | 0,99 $ pro verkauftem Artikel | 39,99 $ pro Monat |
+| Werbung (Sponsored Products) | Nein                          | Ja                |
+| Anreize für neue Verkäufer   | Nein                          | Ja                |
 
 Wähle für deine eigene Marke, mit FBA oder FBM, **Professional**. Du brauchst Werbung für den Start, und die Anreize für neue Verkäufer sind deutlich mehr wert als die Monatsgebühr, wenn du sie nutzt.
 
@@ -28,11 +28,11 @@ Du kannst dich registrieren, solange dein Produkt noch in der Produktion ist. We
 
 Wenn Amazon nach deiner Geschäftsart fragt, siehst du Optionen wie eine Unternehmensform oder **"None, I am an individual"** (Keine, ich bin eine Privatperson).
 
-|              | Als Privatperson                                         | Als eingetragenes Unternehmen                                                          |
-| ------------ | -------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| Dokumente    | Dein Ausweis und dein privates Bankkonto                 | Handelsregistereintrag bzw. Gewerbeanmeldung, das Geschäftskonto und der Ausweis des Inhabers bzw. der Inhaberin |
-| Gut für      | Klein anfangen und testen                                | Geschäftliches und Privates Geld trennen, Haftung begrenzen                            |
-| Später       | Du kannst später zum Unternehmen wechseln, aber das bedeutet Papierkram | —                                                       |
+|           | Als Privatperson                                                        | Als eingetragenes Unternehmen                                                                                    |
+| --------- | ----------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Dokumente | Dein Ausweis und dein privates Bankkonto                                | Handelsregistereintrag bzw. Gewerbeanmeldung, das Geschäftskonto und der Ausweis des Inhabers bzw. der Inhaberin |
+| Gut für   | Klein anfangen und testen                                               | Geschäftliches und Privates Geld trennen, Haftung begrenzen                                                      |
+| Später    | Du kannst später zum Unternehmen wechseln, aber das bedeutet Papierkram | —                                                                                                                |
 
 Die Phase „Dein Land und seine Regeln“ erklärt die Unternehmensformen. Wenn du schon ein Unternehmen registriert hast, nutze es hier.
 

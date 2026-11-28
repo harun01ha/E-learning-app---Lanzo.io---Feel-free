@@ -18,15 +18,15 @@ Una frase popular dice: en una fiebre del oro, los que vendían palas se hiciero
 
 ## Señales de alerta en vídeos y páginas de venta
 
-| Señal de alerta                        | Qué suele significar                                                          |
-| -------------------------------------- | ----------------------------------------------------------------------------- |
-| "Gané $500k al mes" sin detalles       | Un número que no puedes comprobar; a menudo son ingresos antes de reembolsos, comisiones y costes de anuncios |
-| "Ingresos pasivos"                     | Ignora el soporte, las actualizaciones y el marketing                         |
-| "Usa mi enlace especial para un 30 % de descuento" | Cobran una comisión por la herramienta que recomiendan            |
-| Una cuenta atrás que se reinicia       | Falsa urgencia                                                                |
-| Capturas de paneles de pagos           | Son fáciles de falsificar y muestran ventas, no beneficios                    |
-| "Cualquiera puede hacerlo en una tarde" | Crear el archivo puede llevar una tarde; venderlo lleva meses                |
-| "Reseñas de clientes" generadas con IA | Ilegal en EE. UU. según la norma de la FTC si se presentan como reales        |
+| Señal de alerta                                    | Qué suele significar                                                                                          |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| "Gané $500k al mes" sin detalles                   | Un número que no puedes comprobar; a menudo son ingresos antes de reembolsos, comisiones y costes de anuncios |
+| "Ingresos pasivos"                                 | Ignora el soporte, las actualizaciones y el marketing                                                         |
+| "Usa mi enlace especial para un 30 % de descuento" | Cobran una comisión por la herramienta que recomiendan                                                        |
+| Una cuenta atrás que se reinicia                   | Falsa urgencia                                                                                                |
+| Capturas de paneles de pagos                       | Son fáciles de falsificar y muestran ventas, no beneficios                                                    |
+| "Cualquiera puede hacerlo en una tarde"            | Crear el archivo puede llevar una tarde; venderlo lleva meses                                                 |
+| "Reseñas de clientes" generadas con IA             | Ilegal en EE. UU. según la norma de la FTC si se presentan como reales                                        |
 
 ## Qué llevarte de ellos
 

@@ -36,14 +36,14 @@ Y tres límites reales:
 
 La mayoría de los ingresos por servicios llegan de una de estas formas:
 
-| Forma                | Qué significa                                  | Ejemplo                                              |
-| -------------------- | ---------------------------------------------- | ---------------------------------------------------- |
-| Por pieza            | Un precio fijo por un elemento                 | Un vídeo de producto de 30 segundos                  |
-| Paquete              | Un conjunto de elementos por un solo precio    | Tres vídeos con dos versiones de gancho cada uno     |
-| Iguala mensual       | Un precio mensual por una cantidad fija de trabajo | Ocho vídeos al mes, pagados cada mes             |
-| Por horas            | Te pagan las horas que registras               | Tiempo de edición a una tarifa por hora acordada     |
-| Extras y añadidos    | Se cobran además del precio base               | Entrega urgente, archivos originales, derechos de uso extra |
-| Según resultados     | Parte del pago depende de los resultados       | Un bono por venta o por cada mil visualizaciones     |
+| Forma             | Qué significa                                      | Ejemplo                                                     |
+| ----------------- | -------------------------------------------------- | ----------------------------------------------------------- |
+| Por pieza         | Un precio fijo por un elemento                     | Un vídeo de producto de 30 segundos                         |
+| Paquete           | Un conjunto de elementos por un solo precio        | Tres vídeos con dos versiones de gancho cada uno            |
+| Iguala mensual    | Un precio mensual por una cantidad fija de trabajo | Ocho vídeos al mes, pagados cada mes                        |
+| Por horas         | Te pagan las horas que registras                   | Tiempo de edición a una tarifa por hora acordada            |
+| Extras y añadidos | Se cobran además del precio base                   | Entrega urgente, archivos originales, derechos de uso extra |
+| Según resultados  | Parte del pago depende de los resultados           | Un bono por venta o por cada mil visualizaciones            |
 
 Tu ruta explica qué formas encajan con tu tipo de trabajo. Quien empieza suele comenzar por pieza o con paquetes pequeños, y luego pasa a los buenos clientes a una iguala mensual.
 

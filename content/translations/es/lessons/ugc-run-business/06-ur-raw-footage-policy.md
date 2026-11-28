@@ -12,13 +12,13 @@ El material en bruto vale mucho: el editor de una marca puede sacar decenas de a
 
 ## Tu política
 
-| Punto                  | Ejemplo                                   |
-| ---------------------- | ----------------------------------------- |
-| ¿Incluido?             | No incluido por defecto                   |
-| Precio                 | Extra, p. ej. +50 % de la tarifa del vídeo |
-| Uso                    | Mismas condiciones de uso que los finales |
-| Cuánto tiempo lo guardo | 60 días después de la entrega            |
-| Formato                | Archivos originales mediante enlace       |
+| Punto                   | Ejemplo                                    |
+| ----------------------- | ------------------------------------------ |
+| ¿Incluido?              | No incluido por defecto                    |
+| Precio                  | Extra, p. ej. +50 % de la tarifa del vídeo |
+| Uso                     | Mismas condiciones de uso que los finales  |
+| Cuánto tiempo lo guardo | 60 días después de la entrega              |
+| Formato                 | Archivos originales mediante enlace        |
 
 ## Hazlo, paso a paso
 

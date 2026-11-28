@@ -12,12 +12,12 @@ Manche Leute werden deine Dateien weitergeben. Du kannst es nicht ganz verhinder
 
 ## Leichter Schutz
 
-| Schutz                                       | Wirkung                                    |
-| -------------------------------------------- | ------------------------------------------ |
-| Download-Limits                              | Weniger geteilte Links                     |
-| PDF mit E-Mail des Käufers kennzeichnen      | Leute überlegen es sich vor dem Teilen     |
-| Lizenztext in der Datei                      | Klare Regeln                               |
-| Updates nur für Käufer                       | Geleakte Versionen veralten                |
+| Schutz                                  | Wirkung                                |
+| --------------------------------------- | -------------------------------------- |
+| Download-Limits                         | Weniger geteilte Links                 |
+| PDF mit E-Mail des Käufers kennzeichnen | Leute überlegen es sich vor dem Teilen |
+| Lizenztext in der Datei                 | Klare Regeln                           |
+| Updates nur für Käufer                  | Geleakte Versionen veralten            |
 
 ## Wenn du ein Leak findest
 

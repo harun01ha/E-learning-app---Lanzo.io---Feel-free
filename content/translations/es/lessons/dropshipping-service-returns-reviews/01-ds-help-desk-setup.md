@@ -19,11 +19,11 @@ Cuando los mensajes llegan por correo, Instagram, TikTok, Facebook y chat, algun
 
 ## Opciones
 
-| Opción                                 | Va bien cuando                                                                         |
-| -------------------------------------- | -------------------------------------------------------------------------------------- |
-| **Shopify Inbox** (gratis)             | Sobre todo chat en vivo en la tienda, poco volumen                                     |
-| **Bandeja de correo compartida**       | Pocos canales, una o dos personas                                                      |
-| **App de centro de ayuda** (tickets)   | Varios canales, un ayudante, y necesitas respuestas guardadas, etiquetas e informes    |
+| Opción                               | Va bien cuando                                                                      |
+| ------------------------------------ | ----------------------------------------------------------------------------------- |
+| **Shopify Inbox** (gratis)           | Sobre todo chat en vivo en la tienda, poco volumen                                  |
+| **Bandeja de correo compartida**     | Pocos canales, una o dos personas                                                   |
+| **App de centro de ayuda** (tickets) | Varios canales, un ayudante, y necesitas respuestas guardadas, etiquetas e informes |
 
 Elige la opción más simple que cubra tus canales. Para una tienda nueva, una bandeja de correo compartida junto con Shopify Inbox suele ser suficiente.
 

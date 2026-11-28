@@ -19,11 +19,11 @@ Algunos dueños venden para empezar algo nuevo, o para llevarse el beneficio tra
 
 ## Cómo se venden las tiendas
 
-| Vía                                    | Bueno para                                                    |
-| -------------------------------------- | ------------------------------------------------------------- |
-| Marketplaces de negocios online        | Tiendas pequeñas y medianas, por tu cuenta                    |
-| Intermediarios (brokers)               | Tiendas más grandes, ayuda con la valoración y la negociación |
-| Venta privada                          | Ya conoces al comprador                                       |
+| Vía                             | Bueno para                                                    |
+| ------------------------------- | ------------------------------------------------------------- |
+| Marketplaces de negocios online | Tiendas pequeñas y medianas, por tu cuenta                    |
+| Intermediarios (brokers)        | Tiendas más grandes, ayuda con la valoración y la negociación |
+| Venta privada                   | Ya conoces al comprador                                       |
 
 ## Qué piden los compradores
 

@@ -18,21 +18,21 @@ Una factura poco clara es el motivo más fácil para que un cliente pague tarde.
 
 ## Qué lleva toda factura
 
-| Elemento                    | Ejemplo                                                   |
-| --------------------------- | --------------------------------------------------------- |
-| La palabra "Factura"        | Factura                                                   |
-| Número de factura           | 2026-003 (nunca repitas ni te saltes números)             |
-| Fecha de envío              | 7 de noviembre de 2026                                    |
-| Fecha de vencimiento        | 14 de noviembre de 2026                                   |
-| Tu nombre y dirección       | Tu nombre legal, y un nombre comercial si usas uno        |
-| Tu número fiscal            | Si tu país lo exige en las facturas                       |
-| Nombre y dirección del cliente | El nombre legal de la empresa, según el contrato       |
-| Referencia del cliente      | Su orden de compra o nombre del proyecto, si te dieron uno |
-| Qué hiciste                 | "3 x vídeos de producto de 30 segundos, 2 ganchos cada uno, 9:16" |
-| Precio por línea y total    | Con la moneda, como USD o EUR                             |
-| Anticipo ya pagado          | Réstalo, para que el saldo quede claro                    |
-| Cómo pagar                  | Datos bancarios o un enlace de pago                       |
-| Condiciones de pago         | "Pago a realizar en un plazo de 7 días"                   |
+| Elemento                       | Ejemplo                                                           |
+| ------------------------------ | ----------------------------------------------------------------- |
+| La palabra "Factura"           | Factura                                                           |
+| Número de factura              | 2026-003 (nunca repitas ni te saltes números)                     |
+| Fecha de envío                 | 7 de noviembre de 2026                                            |
+| Fecha de vencimiento           | 14 de noviembre de 2026                                           |
+| Tu nombre y dirección          | Tu nombre legal, y un nombre comercial si usas uno                |
+| Tu número fiscal               | Si tu país lo exige en las facturas                               |
+| Nombre y dirección del cliente | El nombre legal de la empresa, según el contrato                  |
+| Referencia del cliente         | Su orden de compra o nombre del proyecto, si te dieron uno        |
+| Qué hiciste                    | "3 x vídeos de producto de 30 segundos, 2 ganchos cada uno, 9:16" |
+| Precio por línea y total       | Con la moneda, como USD o EUR                                     |
+| Anticipo ya pagado             | Réstalo, para que el saldo quede claro                            |
+| Cómo pagar                     | Datos bancarios o un enlace de pago                               |
+| Condiciones de pago            | "Pago a realizar en un plazo de 7 días"                           |
 
 ### Datos extra en la UE
 

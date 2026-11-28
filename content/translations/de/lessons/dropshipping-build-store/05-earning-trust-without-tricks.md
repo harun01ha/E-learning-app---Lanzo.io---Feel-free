@@ -19,15 +19,15 @@ Ein neuer Shop hat keine Bewertungen und keinen Ruf. Besucher suchen Zeichen daf
 
 ## Echte Vertrauenssignale, die du heute hinzufügen kannst
 
-| Signal                         | Was du tun sollst                                                                                                                               |
-| ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Kontaktseite**               | Deine Support-E-Mail (aus der Lektion „Markenname und Domain"), ein Kontaktformular und deine Antwortzeit („Wir antworten werktags innerhalb von 24 Stunden") |
-| **Geschäftsangaben**           | Dein Firmen- oder rechtlicher Name, Adresse, E-Mail und, falls vorhanden, Firmen- und USt-Nummer                                                |
-| **Über-uns-Seite**             | Wer du bist und warum du angefangen hast, in ein paar ehrlichen Sätzen. Keine erfundene Gründergeschichte                                       |
-| **Klare Lieferzeit**           | Auf der Produktseite und in den Versandbedingungen (die Lektionen „Lieferzeiten und Sendungsverfolgung" und „Richtlinien-Seiten")                |
-| **Klare Garantie**             | Was genau passiert, wenn es kaputt ankommt, verloren geht oder nicht passt (siehe „Rückgaben, Rückerstattungen und Mängel")                     |
-| **Sicherer Checkout**          | Shopifys eigener Checkout. Füge keine zusätzlichen „100 % sicher"-Siegel hinzu; sie bringen nichts                                              |
-| **Einheitliche Marke**         | Derselbe Name, dasselbe Logo und dieselbe E-Mail im Shop, in E-Mails und auf Social-Media-Profilen                                              |
+| Signal                 | Was du tun sollst                                                                                                                                             |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Kontaktseite**       | Deine Support-E-Mail (aus der Lektion „Markenname und Domain"), ein Kontaktformular und deine Antwortzeit („Wir antworten werktags innerhalb von 24 Stunden") |
+| **Geschäftsangaben**   | Dein Firmen- oder rechtlicher Name, Adresse, E-Mail und, falls vorhanden, Firmen- und USt-Nummer                                                              |
+| **Über-uns-Seite**     | Wer du bist und warum du angefangen hast, in ein paar ehrlichen Sätzen. Keine erfundene Gründergeschichte                                                     |
+| **Klare Lieferzeit**   | Auf der Produktseite und in den Versandbedingungen (die Lektionen „Lieferzeiten und Sendungsverfolgung" und „Richtlinien-Seiten")                             |
+| **Klare Garantie**     | Was genau passiert, wenn es kaputt ankommt, verloren geht oder nicht passt (siehe „Rückgaben, Rückerstattungen und Mängel")                                   |
+| **Sicherer Checkout**  | Shopifys eigener Checkout. Füge keine zusätzlichen „100 % sicher"-Siegel hinzu; sie bringen nichts                                                            |
+| **Einheitliche Marke** | Derselbe Name, dasselbe Logo und dieselbe E-Mail im Shop, in E-Mails und auf Social-Media-Profilen                                                            |
 
 ## Geschäftsangaben: was das Gesetz verlangt
 

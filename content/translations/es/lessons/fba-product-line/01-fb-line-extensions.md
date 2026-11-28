@@ -23,18 +23,18 @@ Si una respuesta es no, arregla eso primero. Más de un producto que funciona su
 
 ## Tipos de extensión
 
-| Tipo                  | Ejemplo (tabla de cortar de bambú)            |
-| --------------------- | --------------------------------------------- |
-| Nuevo tamaño o pack   | Tabla pequeña, juego de tres                  |
-| Complemento           | Aceite para tablas, juego de cuchillos, soporte |
-| Mejora                | Tabla con canal para jugos y asas             |
-| Variación             | Otra madera u otro color                      |
+| Tipo                | Ejemplo (tabla de cortar de bambú)              |
+| ------------------- | ----------------------------------------------- |
+| Nuevo tamaño o pack | Tabla pequeña, juego de tres                    |
+| Complemento         | Aceite para tablas, juego de cuchillos, soporte |
+| Mejora              | Tabla con canal para jugos y asas               |
+| Variación           | Otra madera u otro color                        |
 
 ## Puntúa cada idea
 
-| Idea              | Demanda (1-5) | Encaje con la marca (1-5) | Beneficio (1-5) | Total |
-| ----------------- | ------------- | ------------------------- | --------------- | ----- |
-| Aceite para tablas | 4            | 5                         | 3               | 12    |
+| Idea               | Demanda (1-5) | Encaje con la marca (1-5) | Beneficio (1-5) | Total |
+| ------------------ | ------------- | ------------------------- | --------------- | ----- |
+| Aceite para tablas | 4             | 5                         | 3               | 12    |
 
 ## Planifica el dinero
 
@@ -42,12 +42,12 @@ Algunos costes no los pagarás dos veces: la marca registrada (si el producto nu
 
 Añade una pestaña "Dos productos" a tu hoja:
 
-| Línea                        | Producto 1 | Producto 2   |
-| ---------------------------- | ---------- | ------------ |
-| Coste del próximo pedido     |            |              |
-| Fecha en que lo pagas        |            |              |
-| Costes de lanzamiento (fotos, anuncios) | —  |              |
-| Ingresos por ventas al mes   |            | 0 al principio |
+| Línea                                   | Producto 1 | Producto 2     |
+| --------------------------------------- | ---------- | -------------- |
+| Coste del próximo pedido                |            |                |
+| Fecha en que lo pagas                   |            |                |
+| Costes de lanzamiento (fotos, anuncios) | —          |                |
+| Ingresos por ventas al mes              |            | 0 al principio |
 
 Comprueba que tu dinero nunca baje de cero en ningún mes, pagando primero la reposición del producto 1.
 

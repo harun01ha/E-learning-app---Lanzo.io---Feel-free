@@ -12,14 +12,14 @@ Tu ne peux concevoir qu'un certain nombre de modèles. Un designer qui suit ton 
 
 ## Le brief
 
-| Partie        | Exemple                                             |
-| ------------- | --------------------------------------------------- |
-| Produit       | Planificateur de repas hebdomadaire, 10 pages       |
-| Style         | Tes couleurs, polices, exemples                     |
-| Format        | Lien Canva ou Notion                                |
-| Délai         | 7 jours                                             |
-| Droits        | Tous les droits cédés à toi au paiement             |
-| Prix          | Fixe                                                |
+| Partie  | Exemple                                       |
+| ------- | --------------------------------------------- |
+| Produit | Planificateur de repas hebdomadaire, 10 pages |
+| Style   | Tes couleurs, polices, exemples               |
+| Format  | Lien Canva ou Notion                          |
+| Délai   | 7 jours                                       |
+| Droits  | Tous les droits cédés à toi au paiement       |
+| Prix    | Fixe                                          |
 
 ## Fais-le, étape par étape
 

@@ -18,12 +18,12 @@ Dein erster Anzeigentest waren ein oder zwei Kampagnen. Zum Lernen ist das okay,
 
 ## Die vier Kampagnentypen pro Produkt
 
-| Kampagne           | Targeting                                       | Aufgabe                                            |
-| ------------------ | ----------------------------------------------- | -------------------------------------------------- |
-| Recherche          | Automatisch + weitgehend passend                | Neue Suchbegriffe finden, kleines Budget           |
-| Leistung           | Genau passend, nur bewährte Begriffe            | Der größte Teil des Budgets, enge Kontrolle        |
-| Produkt-Targeting  | ASINs und Kategorien der Konkurrenz             | Auf den Seiten der Rivalen erscheinen              |
-| Markenschutz       | Dein Markenname und deine eigenen ASINs         | Käufer bei deinen Produkten halten                 |
+| Kampagne          | Targeting                               | Aufgabe                                     |
+| ----------------- | --------------------------------------- | ------------------------------------------- |
+| Recherche         | Automatisch + weitgehend passend        | Neue Suchbegriffe finden, kleines Budget    |
+| Leistung          | Genau passend, nur bewährte Begriffe    | Der größte Teil des Budgets, enge Kontrolle |
+| Produkt-Targeting | ASINs und Kategorien der Konkurrenz     | Auf den Seiten der Rivalen erscheinen       |
+| Markenschutz      | Dein Markenname und deine eigenen ASINs | Käufer bei deinen Produkten halten          |
 
 ## Ein Namenssystem
 

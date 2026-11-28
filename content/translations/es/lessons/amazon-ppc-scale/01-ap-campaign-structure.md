@@ -18,12 +18,12 @@ Tu primera prueba de anuncios fueron una o dos campañas. Está bien para aprend
 
 ## Los cuatro tipos de campaña por producto
 
-| Campaña                  | Segmentación                                  | Función                                          |
-| ------------------------ | --------------------------------------------- | ------------------------------------------------ |
-| Investigación            | Automática + concordancia amplia              | Encontrar términos de búsqueda nuevos, presupuesto pequeño |
-| Rendimiento              | Concordancia exacta, solo términos probados   | La mayor parte del presupuesto, control estricto |
-| Segmentación por producto | ASIN y categorías de la competencia          | Aparecer en las páginas de los rivales           |
-| Defensa de marca         | El nombre de tu marca y tus propios ASIN      | Mantener a los compradores en tus productos      |
+| Campaña                   | Segmentación                                | Función                                                    |
+| ------------------------- | ------------------------------------------- | ---------------------------------------------------------- |
+| Investigación             | Automática + concordancia amplia            | Encontrar términos de búsqueda nuevos, presupuesto pequeño |
+| Rendimiento               | Concordancia exacta, solo términos probados | La mayor parte del presupuesto, control estricto           |
+| Segmentación por producto | ASIN y categorías de la competencia         | Aparecer en las páginas de los rivales                     |
+| Defensa de marca          | El nombre de tu marca y tus propios ASIN    | Mantener a los compradores en tus productos                |
 
 ## Un sistema de nombres
 

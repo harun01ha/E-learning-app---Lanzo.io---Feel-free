@@ -18,23 +18,23 @@ Cette leçon donne des **informations générales**, pas des conseils fiscaux ou
 
 Tu as vu les bases de la TVA dans « Vendre sur plus de places de marché Amazon et leur TVA » (phase « Protège et développe ton compte Amazon »). Stocker du FBA dans l'UE ajoute de la paperasse. La liste complète :
 
-| Quoi                                 | En mots simples                                                                                                                                                              |
-| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Immatriculation à la TVA**         | Nécessaire dans **chaque pays où ton stock est stocké**, et tu y déposes des déclarations de TVA                                                                             |
-| **OSS**                              | Une seule déclaration pour les ventes aux consommateurs des autres pays de l'UE. Elle ne remplace **pas** l'immatriculation locale là où le stock est stocké                  |
-| **Numéro EORI**                      | Ton identifiant douanier dans l'UE, nécessaire pour importer                                                                                                                 |
-| **GPSR** (sécurité des produits)     | Depuis le 13 décembre 2024 : un **responsable dans l'UE**, ton nom et ton adresse sur le produit ou l'emballage, des informations de sécurité et des avertissements dans la langue locale |
-| **REP emballages**                   | S'enregistrer et payer pour le recyclage des emballages, par exemple le registre **LUCID** en Allemagne et les dispositifs français. Amazon peut bloquer des annonces sans cela |
-| **PPWR** (règles d'emballage)        | Nouvelles règles européennes sur les emballages applicables à partir du **12 août 2026** ; demande à ton conseiller ce qui change pour toi                                   |
-| **Règles de produit**                | Règles de l'UE pour ta catégorie, par exemple le marquage CE quand il s'applique, et les règles de contact alimentaire pour les produits de cuisine                          |
+| Quoi                             | En mots simples                                                                                                                                                                           |
+| -------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Immatriculation à la TVA**     | Nécessaire dans **chaque pays où ton stock est stocké**, et tu y déposes des déclarations de TVA                                                                                          |
+| **OSS**                          | Une seule déclaration pour les ventes aux consommateurs des autres pays de l'UE. Elle ne remplace **pas** l'immatriculation locale là où le stock est stocké                              |
+| **Numéro EORI**                  | Ton identifiant douanier dans l'UE, nécessaire pour importer                                                                                                                              |
+| **GPSR** (sécurité des produits) | Depuis le 13 décembre 2024 : un **responsable dans l'UE**, ton nom et ton adresse sur le produit ou l'emballage, des informations de sécurité et des avertissements dans la langue locale |
+| **REP emballages**               | S'enregistrer et payer pour le recyclage des emballages, par exemple le registre **LUCID** en Allemagne et les dispositifs français. Amazon peut bloquer des annonces sans cela           |
+| **PPWR** (règles d'emballage)    | Nouvelles règles européennes sur les emballages applicables à partir du **12 août 2026** ; demande à ton conseiller ce qui change pour toi                                                |
+| **Règles de produit**            | Règles de l'UE pour ta catégorie, par exemple le marquage CE quand il s'applique, et les règles de contact alimentaire pour les produits de cuisine                                       |
 
 ## Trois façons d'utiliser FBA en Europe
 
-| Option                                | Comment ça marche                                                                                                         | Paperasse                                                                                                                  |
-| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| **European Fulfilment Network (EFN)** | Stock dans un pays (souvent l'Allemagne) ; Amazon expédie aux acheteurs des autres boutiques de l'UE avec des frais transfrontaliers en plus | TVA dans le pays de stockage, OSS pour le reste                                                         |
-| **Multi-Country Inventory**           | Tu choisis dans quels pays envoyer du stock                                                                               | TVA dans chaque pays que tu choisis                                                                                        |
-| **Pan-European FBA**                  | Amazon répartit ton stock dans ses entrepôts de l'UE pour des frais locaux plus bas                                       | TVA dans **tous** les pays où le stock peut être stocké (Allemagne, France, Italie, Espagne, Pologne, Tchéquie et d'autres) |
+| Option                                | Comment ça marche                                                                                                                            | Paperasse                                                                                                                   |
+| ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| **European Fulfilment Network (EFN)** | Stock dans un pays (souvent l'Allemagne) ; Amazon expédie aux acheteurs des autres boutiques de l'UE avec des frais transfrontaliers en plus | TVA dans le pays de stockage, OSS pour le reste                                                                             |
+| **Multi-Country Inventory**           | Tu choisis dans quels pays envoyer du stock                                                                                                  | TVA dans chaque pays que tu choisis                                                                                         |
+| **Pan-European FBA**                  | Amazon répartit ton stock dans ses entrepôts de l'UE pour des frais locaux plus bas                                                          | TVA dans **tous** les pays où le stock peut être stocké (Allemagne, France, Italie, Espagne, Pologne, Tchéquie et d'autres) |
 
 Pour un premier test, EFN depuis un seul pays est le plus simple.
 

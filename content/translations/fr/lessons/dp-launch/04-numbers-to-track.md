@@ -24,26 +24,26 @@ Chaque étape fait perdre du monde. Ton travail est de trouver l'étape qui en f
 
 ## Les six chiffres
 
-| Chiffre                  | Où le trouver                                  | Ce qu'il te dit                                         |
-| ------------------------ | ---------------------------------------------- | ------------------------------------------------------- |
-| Vues ou portée           | Les statistiques de ton canal                  | Ton contenu est-il vu ?                                 |
-| Visites de tes pages     | Tableau de bord Payhip, clics sur les liens    | Ton contenu rend-il les gens curieux ?                  |
-| Inscriptions e-mail      | Ton outil d'e-mailing                          | Ton produit gratuit est-il attirant ?                   |
-| Ventes                   | Tableau de bord Payhip                         | Ton offre et ta page convainquent-elles ?               |
-| Taux de conversion       | Ventes divisées par les visites de la page produit | À quel point ta page vend bien                     |
-| Remboursements           | Tableau de bord Payhip                         | Le produit tient-il ce que la page promettait ?         |
+| Chiffre              | Où le trouver                                      | Ce qu'il te dit                                 |
+| -------------------- | -------------------------------------------------- | ----------------------------------------------- |
+| Vues ou portée       | Les statistiques de ton canal                      | Ton contenu est-il vu ?                         |
+| Visites de tes pages | Tableau de bord Payhip, clics sur les liens        | Ton contenu rend-il les gens curieux ?          |
+| Inscriptions e-mail  | Ton outil d'e-mailing                              | Ton produit gratuit est-il attirant ?           |
+| Ventes               | Tableau de bord Payhip                             | Ton offre et ta page convainquent-elles ?       |
+| Taux de conversion   | Ventes divisées par les visites de la page produit | À quel point ta page vend bien                  |
+| Remboursements       | Tableau de bord Payhip                             | Le produit tient-il ce que la page promettait ? |
 
 ## Repère l'étape la plus faible
 
 Ce sont des **fourchettes d'exemple à comparer à tes propres semaines précédentes**, pas des règles du secteur :
 
-| Si c'est bas… | Regarde…                                                               |
-| ------------- | ---------------------------------------------------------------------- |
-| Les vues      | Les accroches, les titres, la régularité des publications (ta phase canal) |
-| Les visites   | Y a-t-il un lien clair et une raison de cliquer ?                      |
-| Les inscriptions | Le titre du produit gratuit et la page d'inscription                |
-| Les ventes    | Le prix, la page produit, l'aperçu, tes e-mails de bienvenue           |
-| Beaucoup de remboursements | La qualité du produit ou une page qui promet trop         |
+| Si c'est bas…              | Regarde…                                                                   |
+| -------------------------- | -------------------------------------------------------------------------- |
+| Les vues                   | Les accroches, les titres, la régularité des publications (ta phase canal) |
+| Les visites                | Y a-t-il un lien clair et une raison de cliquer ?                          |
+| Les inscriptions           | Le titre du produit gratuit et la page d'inscription                       |
+| Les ventes                 | Le prix, la page produit, l'aperçu, tes e-mails de bienvenue               |
+| Beaucoup de remboursements | La qualité du produit ou une page qui promet trop                          |
 
 Les petits chiffres bougent beaucoup. Avec 40 visites, une vente de plus ou de moins change beaucoup ton taux de conversion. Regarde les tendances sur quatre semaines, pas un seul jour.
 

@@ -17,14 +17,14 @@ Etsy-Suchergebnisse für eine Idee für ein digitales Produkt.
 :::
 Suche auf Etsy nach deiner Idee in der Sprache der Käufer („Essensplaner Nachtschicht“, „Budgetvorlage Studienkredit“). Notiere für die ersten 20 Ergebnisse:
 
-| Was                                                                         | Was es dir sagt                                          |
-| --------------------------------------------------------------------------- | -------------------------------------------------------- |
-| Anzahl der Ergebnisse                                                       | Wie voll der Markt ist                                   |
-| Preisspanne                                                                 | Was Käufer bereit sind zu zahlen                         |
-| Anzahl der Bewertungen                                                      | Ein grobes Zeichen für Verkäufe (nicht jeder bewertet)   |
-| Die Labels **Bestseller** (Bestseller) oder **Popular now** (Gerade beliebt) | Was gerade gut läuft                                     |
-| Was die Angebotsfotos zeigen                                                | Was Käufer vor dem Kauf sehen wollen                     |
-| Die 2- und 3-Sterne-Bewertungen                                             | Was fehlt oder verwirrt                                  |
+| Was                                                                          | Was es dir sagt                                        |
+| ---------------------------------------------------------------------------- | ------------------------------------------------------ |
+| Anzahl der Ergebnisse                                                        | Wie voll der Markt ist                                 |
+| Preisspanne                                                                  | Was Käufer bereit sind zu zahlen                       |
+| Anzahl der Bewertungen                                                       | Ein grobes Zeichen für Verkäufe (nicht jeder bewertet) |
+| Die Labels **Bestseller** (Bestseller) oder **Popular now** (Gerade beliebt) | Was gerade gut läuft                                   |
+| Was die Angebotsfotos zeigen                                                 | Was Käufer vor dem Kauf sehen wollen                   |
+| Die 2- und 3-Sterne-Bewertungen                                              | Was fehlt oder verwirrt                                |
 
 ## Lies die Signale
 

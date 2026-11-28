@@ -21,11 +21,11 @@ Ein Shop mit nur einem Produkt hängt an einem Lieferanten, einer Anzeige und ei
 
 Deine jetzige Kundschaft vertraut dir schon. Frag dich: „Was braucht diese Person noch?“
 
-| Aktuelles Produkt  | Passende Produkte für dieselbe Zielgruppe                                  |
-| ------------------ | -------------------------------------------------------------------------- |
-| Haltungskorrektur  | Schreibtischständer, Lendenkissen, Monitorerhöhung                         |
-| Tierhaarentferner  | Nachfüllrollen für Fusselroller, Fellpflege-Handschuh, Autositzbezug       |
-| LED-Sonnenuntergangslampe | Smarte Glühbirnen, Wanddeko, Raumspray                              |
+| Aktuelles Produkt         | Passende Produkte für dieselbe Zielgruppe                            |
+| ------------------------- | -------------------------------------------------------------------- |
+| Haltungskorrektur         | Schreibtischständer, Lendenkissen, Monitorerhöhung                   |
+| Tierhaarentferner         | Nachfüllrollen für Fusselroller, Fellpflege-Handschuh, Autositzbezug |
+| LED-Sonnenuntergangslampe | Smarte Glühbirnen, Wanddeko, Raumspray                               |
 
 ## Schritt für Schritt
 

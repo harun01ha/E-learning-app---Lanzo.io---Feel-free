@@ -12,11 +12,11 @@ Un créateur qui utilise vraiment ton planificateur peut vendre plus en une seul
 
 ## Types de partenariat
 
-| Type                | Tu donnes                | Tu obtiens                       |
-| ------------------- | ------------------------ | -------------------------------- |
-| Affiliation         | Commission par vente     | Des ventes                       |
-| Publication sponsorisée | Un tarif             | De la portée                     |
-| Produit co-créé     | Partage des revenus      | Son audience + son expertise     |
+| Type                    | Tu donnes            | Tu obtiens                   |
+| ----------------------- | -------------------- | ---------------------------- |
+| Affiliation             | Commission par vente | Des ventes                   |
+| Publication sponsorisée | Un tarif             | De la portée                 |
+| Produit co-créé         | Partage des revenus  | Son audience + son expertise |
 
 ## Fais-le, étape par étape
 

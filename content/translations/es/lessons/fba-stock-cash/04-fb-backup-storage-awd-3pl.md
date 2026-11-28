@@ -12,13 +12,13 @@ Cuando pides por contenedor, la mayor parte no puede ir directamente a Amazon. N
 
 ## Compara
 
-| Punto               | AWD (Amazon)                    | 3PL (almacén independiente)                  |
-| ------------------- | ------------------------------- | -------------------------------------------- |
-| Rellena FBA         | Automático                      | Tú creas los envíos                          |
-| Otros canales       | Algunas opciones multicanal     | Normalmente fácil: Shopify, Walmart, mayoristas |
-| Control             | Las reglas de Amazon            | Tu contrato                                  |
-| Dónde               | Sobre todo EE. UU.              | EE. UU., UE, donde sea                       |
-| Riesgo              | Todos los huevos en la cesta de Amazon | Un socio más que gestionar            |
+| Punto         | AWD (Amazon)                           | 3PL (almacén independiente)                     |
+| ------------- | -------------------------------------- | ----------------------------------------------- |
+| Rellena FBA   | Automático                             | Tú creas los envíos                             |
+| Otros canales | Algunas opciones multicanal            | Normalmente fácil: Shopify, Walmart, mayoristas |
+| Control       | Las reglas de Amazon                   | Tu contrato                                     |
+| Dónde         | Sobre todo EE. UU.                     | EE. UU., UE, donde sea                          |
+| Riesgo        | Todos los huevos en la cesta de Amazon | Un socio más que gestionar                      |
 
 ## Cómo decidir
 

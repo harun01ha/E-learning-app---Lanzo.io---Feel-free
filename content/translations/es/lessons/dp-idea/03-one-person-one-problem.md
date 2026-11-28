@@ -12,12 +12,12 @@ estCostText: Gratis
 
 ## De lo general a lo concreto
 
-| General (difícil de vender) | Concreto (más fácil de vender)                                                  |
-| --------------------------- | ------------------------------------------------------------------------------- |
-| Plantilla de presupuesto    | Plantilla de presupuesto para parejas que pagan préstamos de estudios con un solo sueldo |
-| Planes de comidas           | Plan de 4 semanas de comidas congeladas para padres con dos hijos menores de 5 años |
-| Plantillas para redes sociales | 30 plantillas de publicaciones de Instagram para peluquerías independientes  |
-| Sistema de productividad    | Agenda de estudio en Notion para estudiantes de enfermería que preparan exámenes |
+| General (difícil de vender)    | Concreto (más fácil de vender)                                                           |
+| ------------------------------ | ---------------------------------------------------------------------------------------- |
+| Plantilla de presupuesto       | Plantilla de presupuesto para parejas que pagan préstamos de estudios con un solo sueldo |
+| Planes de comidas              | Plan de 4 semanas de comidas congeladas para padres con dos hijos menores de 5 años      |
+| Plantillas para redes sociales | 30 plantillas de publicaciones de Instagram para peluquerías independientes              |
+| Sistema de productividad       | Agenda de estudio en Notion para estudiantes de enfermería que preparan exámenes         |
 
 ## La promesa de una frase
 

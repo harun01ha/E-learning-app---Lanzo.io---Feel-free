@@ -25,23 +25,23 @@ Après quelques jours, tu as de vrais chiffres. La question n'est pas « les chi
 
 Compare-le avec ton seuil de rentabilité (SR) et ton objectif de la leçon « Ton coût d'équilibre par achat ».
 
-| Résultat                                | Signification                                                              |
-| --------------------------------------- | -------------------------------------------------------------------------- |
-| À ton **objectif** ou en dessous        | Le test fonctionne avec ce budget. Signal fort                             |
-| Entre l'objectif et le **SR**           | Proche. De petites améliorations pourraient le rendre rentable             |
-| Au-dessus du SR, mais jusqu'à 1,5 × SR  | Pas encore rentable. Cherche l'étape faible plus bas                       |
-| Plus de 1,5 × SR, ou aucune vente       | Ça ne marche pas. L'étape faible te dit s'il faut changer ou arrêter       |
+| Résultat                               | Signification                                                        |
+| -------------------------------------- | -------------------------------------------------------------------- |
+| À ton **objectif** ou en dessous       | Le test fonctionne avec ce budget. Signal fort                       |
+| Entre l'objectif et le **SR**          | Proche. De petites améliorations pourraient le rendre rentable       |
+| Au-dessus du SR, mais jusqu'à 1,5 × SR | Pas encore rentable. Cherche l'étape faible plus bas                 |
+| Plus de 1,5 × SR, ou aucune vente      | Ça ne marche pas. L'étape faible te dit s'il faut changer ou arrêter |
 
 ## Étape 2 : trouve l'étape faible
 
 Lis l'entonnoir de haut en bas. Ce sont des **fourchettes de référence approximatives** utilisées dans ce parcours pour de petits tests de produits peu chers, pas des références officielles des plateformes ; tes résultats seront différents.
 
-| Étape                       | Calcul                                              | Référence approximative pour ce parcours | Si elle est faible, regarde…                                                                              |
-| --------------------------- | --------------------------------------------------- | ---------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| Les gens s'arrêtent et cliquent | CTR du lien                                     | Environ 1 % ou plus                      | La vidéo, surtout les 2 premières secondes (voir « Accroches et scripts courts qui vendent honnêtement ») |
-| La page se charge           | Vues de la page de destination ÷ clics sur le lien  | La plupart des clics deviennent des vues de page | La vitesse de la page, les applications lourdes, les grandes images                              |
-| Les visiteurs en veulent    | Ajouts au panier ÷ vues de la page de destination   | Quelques pour cent ou plus               | Le prix, les photos, le texte de la page produit, le délai de livraison                                   |
-| Les acheteurs finissent     | Achats ÷ ajouts au panier                           | À peu près un tiers ou plus              | La surprise des frais de port, la confiance, les moyens de paiement, les erreurs au paiement              |
+| Étape                           | Calcul                                             | Référence approximative pour ce parcours         | Si elle est faible, regarde…                                                                              |
+| ------------------------------- | -------------------------------------------------- | ------------------------------------------------ | --------------------------------------------------------------------------------------------------------- |
+| Les gens s'arrêtent et cliquent | CTR du lien                                        | Environ 1 % ou plus                              | La vidéo, surtout les 2 premières secondes (voir « Accroches et scripts courts qui vendent honnêtement ») |
+| La page se charge               | Vues de la page de destination ÷ clics sur le lien | La plupart des clics deviennent des vues de page | La vitesse de la page, les applications lourdes, les grandes images                                       |
+| Les visiteurs en veulent        | Ajouts au panier ÷ vues de la page de destination  | Quelques pour cent ou plus                       | Le prix, les photos, le texte de la page produit, le délai de livraison                                   |
+| Les acheteurs finissent         | Achats ÷ ajouts au panier                          | À peu près un tiers ou plus                      | La surprise des frais de port, la confiance, les moyens de paiement, les erreurs au paiement              |
 
 ## Schémas courants
 

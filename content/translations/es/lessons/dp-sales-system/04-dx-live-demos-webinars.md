@@ -12,12 +12,12 @@ Ver una plantilla o un curso en acción responde preguntas que una página no pu
 
 ## Una demo de 30 minutos
 
-| Minutos | Parte                                                  |
-| ------- | ------------------------------------------------------ |
-| 0-5     | Para quién es, qué van a ver                           |
-| 5-20    | Demo en directo: uso real, resultados reales           |
-| 20-27   | Preguntas                                              |
-| 27-30   | Oferta, con una fecha límite clara si es real          |
+| Minutos | Parte                                         |
+| ------- | --------------------------------------------- |
+| 0-5     | Para quién es, qué van a ver                  |
+| 5-20    | Demo en directo: uso real, resultados reales  |
+| 20-27   | Preguntas                                     |
+| 27-30   | Oferta, con una fecha límite clara si es real |
 
 Envía la grabación a todos los que se apuntaron.
 

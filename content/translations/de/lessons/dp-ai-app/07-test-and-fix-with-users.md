@@ -19,13 +19,13 @@ Ein Guide ist in einer Stunde getestet. Eine App wird erst getestet, wenn Mensch
 
 ## Worauf du achten solltest
 
-| Frage                                       | So findest du es heraus                                                      |
-| ------------------------------------------- | ---------------------------------------------------------------------------- |
-| Schließen sie die Einrichtung ab?           | Frage nach oder prüfe, ob die Konten Einrichtungsdaten haben                 |
-| Kommen sie nach einer Woche wieder?         | Frage nach oder prüfe den letzten Login, wenn dein Builder ihn anzeigt       |
-| Was verwirrt sie?                           | Ein kurzes Gespräch oder eine Nachricht nach Tag 3                           |
-| Was geht kaputt?                            | Ein Link „Problem melden" in der App                                         |
-| Würden sie zahlen? Wie viel?                | Frage am Ende                                                                |
+| Frage                               | So findest du es heraus                                                |
+| ----------------------------------- | ---------------------------------------------------------------------- |
+| Schließen sie die Einrichtung ab?   | Frage nach oder prüfe, ob die Konten Einrichtungsdaten haben           |
+| Kommen sie nach einer Woche wieder? | Frage nach oder prüfe den letzten Login, wenn dein Builder ihn anzeigt |
+| Was verwirrt sie?                   | Ein kurzes Gespräch oder eine Nachricht nach Tag 3                     |
+| Was geht kaputt?                    | Ein Link „Problem melden" in der App                                   |
+| Würden sie zahlen? Wie viel?        | Frage am Ende                                                          |
 
 ## Behebe in der richtigen Reihenfolge
 

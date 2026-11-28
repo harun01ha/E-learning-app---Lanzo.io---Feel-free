@@ -19,13 +19,13 @@ estCostText: "Gratuit, jusqu'à environ $10 à $20 par mois pour les applis de s
 
 ## L'expérience que tu construis
 
-| Moment                          | Ce que reçoit le client                                                              |
-| ------------------------------- | ------------------------------------------------------------------------------------ |
-| Après le paiement               | Confirmation de commande avec un délai de livraison honnête                          |
-| Quand le fournisseur expédie    | E-mail d'expédition avec un lien de suivi vers **ta** page de suivi                  |
-| En transit (aucun scan depuis plusieurs jours) | Une courte mise à jour « toujours en route »                          |
-| Livré                           | Confirmation, conseils d'entretien, un lien pour demander de l'aide                  |
-| En retard au-delà de ton délai  | Excuses, nouvelle estimation, possibilité d'annuler ou d'être remboursé (Mail Order Rule américaine) |
+| Moment                                         | Ce que reçoit le client                                                                              |
+| ---------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| Après le paiement                              | Confirmation de commande avec un délai de livraison honnête                                          |
+| Quand le fournisseur expédie                   | E-mail d'expédition avec un lien de suivi vers **ta** page de suivi                                  |
+| En transit (aucun scan depuis plusieurs jours) | Une courte mise à jour « toujours en route »                                                         |
+| Livré                                          | Confirmation, conseils d'entretien, un lien pour demander de l'aide                                  |
+| En retard au-delà de ton délai                 | Excuses, nouvelle estimation, possibilité d'annuler ou d'être remboursé (Mail Order Rule américaine) |
 
 ## Fais-le, étape par étape
 

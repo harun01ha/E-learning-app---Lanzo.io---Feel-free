@@ -12,13 +12,13 @@ Un lanzamiento vende una vez. Una secuencia perenne vende cada día, a cada nuev
 
 ## La secuencia de bienvenida de 5 correos
 
-| Día | Correo                  | Objetivo                                                  |
-| --- | ----------------------- | --------------------------------------------------------- |
-| 0   | Bienvenida + regalo     | Entregar lo que pidieron al apuntarse                     |
-| 2   | Tu historia             | Confianza                                                 |
-| 4   | Un logro rápido         | Valor                                                     |
-| 6   | Historia de un cliente  | Prueba                                                    |
-| 8   | Oferta                  | Venta, con un motivo claro para comprar ya si es real     |
+| Día | Correo                 | Objetivo                                              |
+| --- | ---------------------- | ----------------------------------------------------- |
+| 0   | Bienvenida + regalo    | Entregar lo que pidieron al apuntarse                 |
+| 2   | Tu historia            | Confianza                                             |
+| 4   | Un logro rápido        | Valor                                                 |
+| 6   | Historia de un cliente | Prueba                                                |
+| 8   | Oferta                 | Venta, con un motivo claro para comprar ya si es real |
 
 ## Hazlo, paso a paso
 

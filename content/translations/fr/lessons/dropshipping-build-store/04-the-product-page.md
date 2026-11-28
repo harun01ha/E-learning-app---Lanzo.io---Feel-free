@@ -22,16 +22,16 @@ Rassemble d'abord ces éléments. Écrire la page prend quelques minutes quand t
 
 ## Ce dont un acheteur a besoin, de haut en bas
 
-| Partie                      | Ce qu'il faut y mettre                                                                                                                         |
-| --------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Titre**                   | Ce que c'est, en mots simples : « Support de téléphone pour grille d'aération, déblocage à une main ». Pas « Le gadget viral n°1 ».             |
-| **Photos et vidéo**         | 5 à 8 images : tes propres photos de l'échantillon, le produit en usage, une comparaison de taille, ce qu'il y a dans la boîte                 |
-| **Prix**                    | Ton vrai prix. Dans l'UE, TVA comprise. Pas de prix barré, sauf si tu as vraiment vendu à ce prix avant (voir plus bas)                        |
-| **Ligne de livraison**      | Tout en haut de la description : « Livré en 8 à 14 jours ouvrés, avec suivi »                                                                  |
-| **Description courte**      | 3 à 5 puces : le problème résolu et les faits principaux (taille, matière, ce que ça équipe)                                                   |
-| **Détails**                 | Dimensions, matières, compatibilité, conseils d'entretien, contenu de la boîte                                                                 |
-| **FAQ**                     | « Est-ce que ça va avec… ? », « Comment le nettoyer ? », « Et s'il arrive cassé ? »                                                            |
-| **Livraison et retours**    | Un court résumé. Tu le relieras à tes pages de politiques après la leçon « Pages de politiques »                                               |
+| Partie                   | Ce qu'il faut y mettre                                                                                                              |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| **Titre**                | Ce que c'est, en mots simples : « Support de téléphone pour grille d'aération, déblocage à une main ». Pas « Le gadget viral n°1 ». |
+| **Photos et vidéo**      | 5 à 8 images : tes propres photos de l'échantillon, le produit en usage, une comparaison de taille, ce qu'il y a dans la boîte      |
+| **Prix**                 | Ton vrai prix. Dans l'UE, TVA comprise. Pas de prix barré, sauf si tu as vraiment vendu à ce prix avant (voir plus bas)             |
+| **Ligne de livraison**   | Tout en haut de la description : « Livré en 8 à 14 jours ouvrés, avec suivi »                                                       |
+| **Description courte**   | 3 à 5 puces : le problème résolu et les faits principaux (taille, matière, ce que ça équipe)                                        |
+| **Détails**              | Dimensions, matières, compatibilité, conseils d'entretien, contenu de la boîte                                                      |
+| **FAQ**                  | « Est-ce que ça va avec… ? », « Comment le nettoyer ? », « Et s'il arrive cassé ? »                                                 |
+| **Livraison et retours** | Un court résumé. Tu le relieras à tes pages de politiques après la leçon « Pages de politiques »                                    |
 
 ::: resource https://www.youtube.com/watch?v=r_9qBZUZ_XQ
 La courte vidéo de Shopify sur l'ajout d'un produit. Regarde-la une fois avant de commencer, pour savoir où est chaque champ. Ton écran peut être un peu différent, parce que Shopify met souvent à jour l'administration (vidéo en anglais).

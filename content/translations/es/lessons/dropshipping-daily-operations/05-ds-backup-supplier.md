@@ -47,13 +47,13 @@ Pide una unidad a tu propia dirección, con el mismo método de envío que usas 
 ::: step 4. Compáralo con tu proveedor principal
 Cuando llegue, pon la unidad de tu proveedor principal al lado. Puntúa cada una de 1 a 5 en tu hoja: calidad, embalaje, parecido con las fotos, tiempo de entrega. Rellena la tabla:
 
-| Elemento                 | Principal | Reserva |
-| ------------------------ | --------- | ------- |
-| Coste del producto       |           |         |
-| Coste de envío           |           |         |
-| Días de preparación      |           |         |
-| Días de entrega          |           |         |
-| Puntuación de calidad (1 a 5) |      |         |
+| Elemento                      | Principal | Reserva |
+| ----------------------------- | --------- | ------- |
+| Coste del producto            |           |         |
+| Coste de envío                |           |         |
+| Días de preparación           |           |         |
+| Días de entrega               |           |         |
+| Puntuación de calidad (1 a 5) |           |         |
 
 **Sabrás que funcionó cuando** todas las celdas estén rellenas y puedas decir cuál es mejor y por cuánto.
 :::
@@ -67,12 +67,12 @@ En tu app de dropshipping, abre el producto y busca una opción para añadir o c
 ::: step 6. Escribe tus reglas de cambio
 Copia la tabla de abajo en tu hoja y edita los días para que encajen con tu tienda.
 
-| Situación                                         | Acción                                                  |
-| ------------------------------------------------- | ------------------------------------------------------- |
-| El proveedor principal sin stock                  | Cambia de inmediato                                     |
-| Tiempo de preparación 2 o más días más lento de lo normal | Reparte los pedidos entre los dos              |
-| Suben las quejas sobre la calidad                 | Pide una muestra nueva al principal; cambia si es peor  |
-| Una subida de precio que baja de tu margen mínimo | Cambia o negocia                                        |
+| Situación                                                 | Acción                                                 |
+| --------------------------------------------------------- | ------------------------------------------------------ |
+| El proveedor principal sin stock                          | Cambia de inmediato                                    |
+| Tiempo de preparación 2 o más días más lento de lo normal | Reparte los pedidos entre los dos                      |
+| Suben las quejas sobre la calidad                         | Pide una muestra nueva al principal; cambia si es peor |
+| Una subida de precio que baja de tu margen mínimo         | Cambia o negocia                                       |
 
 **Sabrás que funcionó cuando** la tabla esté guardada donde tu revisión diaria pueda encontrarla.
 :::

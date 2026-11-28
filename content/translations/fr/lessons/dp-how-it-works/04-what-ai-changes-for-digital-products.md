@@ -27,12 +27,12 @@ Les trois vidéos disent que l'IA rend la création facile. C'est vrai, et ça j
 
 ## D'où vient ton atout maintenant
 
-| Facile à copier avec l'IA       | Difficile à copier                                                              |
-| ------------------------------- | ------------------------------------------------------------------------------- |
-| « Planificateur de budget »     | « Système de budget pour couples qui remboursent des prêts étudiants avec un seul revenu » |
-| Des conseils génériques         | Tes propres étapes, exemples, erreurs et photos                                 |
-| Un joli PDF                     | Un produit testé avec cinq vrais acheteurs et amélioré                          |
-| Une page de vente aux grandes promesses | Une page avec des limites claires, de vrais extraits et des avis honnêtes |
+| Facile à copier avec l'IA               | Difficile à copier                                                                         |
+| --------------------------------------- | ------------------------------------------------------------------------------------------ |
+| « Planificateur de budget »             | « Système de budget pour couples qui remboursent des prêts étudiants avec un seul revenu » |
+| Des conseils génériques                 | Tes propres étapes, exemples, erreurs et photos                                            |
+| Un joli PDF                             | Un produit testé avec cinq vrais acheteurs et amélioré                                     |
+| Une page de vente aux grandes promesses | Une page avec des limites claires, de vrais extraits et des avis honnêtes                  |
 
 ## Fais-le, étape par étape
 

@@ -22,16 +22,16 @@ Après quelques heures de recherche, toutes les idées commencent à avoir l'air
 
 Tu notes chaque idée de 1 (faible) à 3 (bien) sur chaque ligne. Certaines lignes comptent double parce qu'elles pèsent plus dans un premier test.
 
-| Critère                                                          | Comment noter                                                  | Poids |
-| ---------------------------------------------------------------- | -------------------------------------------------------------- | ----- |
-| Le problème est clair                                            | 3 = problème en une phrase que tout le monde comprend ; 1 = « c'est cool » | ×1 |
-| Facile à montrer en vidéo                                        | 3 = avantage visible en 5 secondes ; 1 = demande des explications | ×2 |
-| Demande (de la leçon « Vérifier la demande et la concurrence »)  | Ta note                                                        | ×2    |
-| Concurrence (de la leçon « Vérifier la demande et la concurrence ») | Ta note                                                     | ×1    |
-| Écart de prix                                                    | 3 = 4× le coût ou plus ; 2 = environ 3× ; 1 = moins de 3×      | ×2    |
-| S'expédie bien                                                   | 3 = petit, léger, incassable ; 1 = grand, fragile ou lourd     | ×1    |
-| Délai de livraison vers ton pays                                 | 3 = jusqu'à 8 jours ; 2 = 9 à 14 jours ; 1 = plus de 14 jours  | ×1    |
-| Faible risque de retour                                          | 3 = une taille, simple ; 1 = tailles, coupe ou « peut ne pas te convenir » | ×1 |
+| Critère                                                             | Comment noter                                                              | Poids |
+| ------------------------------------------------------------------- | -------------------------------------------------------------------------- | ----- |
+| Le problème est clair                                               | 3 = problème en une phrase que tout le monde comprend ; 1 = « c'est cool » | ×1    |
+| Facile à montrer en vidéo                                           | 3 = avantage visible en 5 secondes ; 1 = demande des explications          | ×2    |
+| Demande (de la leçon « Vérifier la demande et la concurrence »)     | Ta note                                                                    | ×2    |
+| Concurrence (de la leçon « Vérifier la demande et la concurrence ») | Ta note                                                                    | ×1    |
+| Écart de prix                                                       | 3 = 4× le coût ou plus ; 2 = environ 3× ; 1 = moins de 3×                  | ×2    |
+| S'expédie bien                                                      | 3 = petit, léger, incassable ; 1 = grand, fragile ou lourd                 | ×1    |
+| Délai de livraison vers ton pays                                    | 3 = jusqu'à 8 jours ; 2 = 9 à 14 jours ; 1 = plus de 14 jours              | ×1    |
+| Faible risque de retour                                             | 3 = une taille, simple ; 1 = tailles, coupe ou « peut ne pas te convenir » | ×1    |
 
 Le score maximal possible est 33 (3 × 11).
 
@@ -43,17 +43,17 @@ Les tranches de livraison ci-dessus sont un choix de ce parcours pour un premier
 
 Des notes inventées pour montrer comment fonctionne le tableau :
 
-| Critère             | Support de téléphone pour grille d'aération | Set de couvercles en silicone pour la cuisine | Lampe de bureau LED |
-| ------------------- | ------------------------------------------- | --------------------------------------------- | ------------------- |
-| Problème (×1)       | 3                                           | 2                                             | 2                   |
-| Vidéo (×2)          | 3 → 6                                       | 3 → 6                                         | 2 → 4               |
-| Demande (×2)        | 2 → 4                                       | 2 → 4                                         | 3 → 6               |
-| Concurrence (×1)    | 1                                           | 2                                             | 1                   |
-| Écart de prix (×2)  | 3 → 6                                       | 2 → 4                                         | 2 → 4               |
-| S'expédie bien (×1) | 3                                           | 3                                             | 1                   |
-| Livraison (×1)      | 2                                           | 2                                             | 2                   |
-| Risque de retour (×1) | 3                                         | 3                                             | 2                   |
-| **Total (sur 33)**  | **28**                                      | **26**                                        | **22**              |
+| Critère               | Support de téléphone pour grille d'aération | Set de couvercles en silicone pour la cuisine | Lampe de bureau LED |
+| --------------------- | ------------------------------------------- | --------------------------------------------- | ------------------- |
+| Problème (×1)         | 3                                           | 2                                             | 2                   |
+| Vidéo (×2)            | 3 → 6                                       | 3 → 6                                         | 2 → 4               |
+| Demande (×2)          | 2 → 4                                       | 2 → 4                                         | 3 → 6               |
+| Concurrence (×1)      | 1                                           | 2                                             | 1                   |
+| Écart de prix (×2)    | 3 → 6                                       | 2 → 4                                         | 2 → 4               |
+| S'expédie bien (×1)   | 3                                           | 3                                             | 1                   |
+| Livraison (×1)        | 2                                           | 2                                             | 2                   |
+| Risque de retour (×1) | 3                                           | 3                                             | 2                   |
+| **Total (sur 33)**    | **28**                                      | **26**                                        | **22**              |
 
 Ici, le support de téléphone arrive en premier. La lampe est en plus électrique, ce dont la leçon « Produits à éviter » t'avait déjà averti.
 

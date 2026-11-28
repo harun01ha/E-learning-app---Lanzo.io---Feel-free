@@ -12,10 +12,10 @@ Quand un colis passe une frontière, quelqu'un paie des droits de douane et une 
 
 ## Deux façons d'expédier un colis
 
-| Terme                           | Qui paie les droits de douane et la taxe à l'importation              | Ce que voit le client                                          |
-| ------------------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------- |
-| **DDP** (Delivered Duty Paid, livré droits acquittés) | Le côté vendeur (toi ou ton fournisseur) paie avant la livraison | Rien en plus. Le colis arrive, tout simplement                 |
-| **DAP / DDU** (droits non acquittés) | Le client paie à la livraison                                    | Une facture de la poste ou du transporteur, souvent avec des frais de gestion |
+| Terme                                                 | Qui paie les droits de douane et la taxe à l'importation         | Ce que voit le client                                                         |
+| ----------------------------------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| **DDP** (Delivered Duty Paid, livré droits acquittés) | Le côté vendeur (toi ou ton fournisseur) paie avant la livraison | Rien en plus. Le colis arrive, tout simplement                                |
+| **DAP / DDU** (droits non acquittés)                  | Le client paie à la livraison                                    | Une facture de la poste ou du transporteur, souvent avec des frais de gestion |
 
 **Pour ce parcours, utilise le DDP ou un fournisseur avec du stock dans ton pays de vente.** Une facture surprise à la porte va à l'encontre de l'esprit de la vente honnête, même si ta page de politiques la mentionne.
 

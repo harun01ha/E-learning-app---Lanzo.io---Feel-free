@@ -22,11 +22,11 @@ Adapte-la à ton produit. Un modèle pour un chef d'entreprise pourrait dire « 
 
 Certains acheteurs veulent plus de droits :
 
-| Licence           | Qui                                      | Prix habituel (exemple) |
-| ----------------- | ---------------------------------------- | ----------------------- |
-| Personnelle       | Une personne ou un foyer                 | Prix normal             |
-| Équipe ou classe  | Une équipe, une classe d'école           | 2x à 3x                 |
-| Commerciale       | Utiliser les modèles pour des clients    | 3x à 5x                 |
+| Licence          | Qui                                   | Prix habituel (exemple) |
+| ---------------- | ------------------------------------- | ----------------------- |
+| Personnelle      | Une personne ou un foyer              | Prix normal             |
+| Équipe ou classe | Une équipe, une classe d'école        | 2x à 3x                 |
+| Commerciale      | Utiliser les modèles pour des clients | 3x à 5x                 |
 
 Propose-les comme des versions séparées du produit. N'autorise jamais les acheteurs à revendre tes fichiers comme leurs propres produits.
 

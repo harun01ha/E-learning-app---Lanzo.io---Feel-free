@@ -14,12 +14,12 @@ Der Versand ist oft der zweitgrößte Kostenpunkt nach dem Produkt selbst und de
 
 Das sind typische Spannen, keine Angebote. Echte Preise und Zeiten ändern sich mit der Saison und der Route.
 
-| Art                                           | Typische Zeit von Tür zu Tür | Kosten                                  | Am besten für                                              |
-| --------------------------------------------- | ---------------------------- | --------------------------------------- | ---------------------------------------------------------- |
-| Expresskurier (DHL, FedEx, UPS)               | Etwa 5 bis 10 Tage           | Am höchsten pro kg                      | Muster und sehr kleine Bestellungen (unter etwa 100 kg)    |
-| Luftfracht                                    | Etwa 10 bis 20 Tage          | Mittel bis hoch                         | Kleine, leichte Bestellungen, die du schnell brauchst      |
-| Seefracht, geteilter Container (LCL)          | Etwa 30 bis 50 Tage          | Am niedrigsten pro kg bei größeren Mengen | Bestellungen von etwa 1 bis 15 Kubikmetern               |
-| Seefracht, ganzer Container (FCL)             | Etwa 30 bis 45 Tage          | Am niedrigsten pro Stück bei großen Bestellungen | Große Bestellungen (nicht für eine erste Bestellung) |
+| Art                                  | Typische Zeit von Tür zu Tür | Kosten                                           | Am besten für                                           |
+| ------------------------------------ | ---------------------------- | ------------------------------------------------ | ------------------------------------------------------- |
+| Expresskurier (DHL, FedEx, UPS)      | Etwa 5 bis 10 Tage           | Am höchsten pro kg                               | Muster und sehr kleine Bestellungen (unter etwa 100 kg) |
+| Luftfracht                           | Etwa 10 bis 20 Tage          | Mittel bis hoch                                  | Kleine, leichte Bestellungen, die du schnell brauchst   |
+| Seefracht, geteilter Container (LCL) | Etwa 30 bis 50 Tage          | Am niedrigsten pro kg bei größeren Mengen        | Bestellungen von etwa 1 bis 15 Kubikmetern              |
+| Seefracht, ganzer Container (FCL)    | Etwa 30 bis 45 Tage          | Am niedrigsten pro Stück bei großen Bestellungen | Große Bestellungen (nicht für eine erste Bestellung)    |
 
 ## Was entscheidet
 

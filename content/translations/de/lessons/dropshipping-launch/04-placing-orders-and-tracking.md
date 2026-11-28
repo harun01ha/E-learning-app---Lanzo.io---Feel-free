@@ -51,12 +51,12 @@ Füge die Bestellung deinem Bestell-Logbuch hinzu (siehe „Lieferzeiten und Tra
 
 ## Wenn etwas schiefgeht
 
-| Problem                                                | Was du tun kannst                                                                                                                                                    |
-| ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Lieferant hat nichts mehr auf Lager                    | Bestelle bei deinem Ersatzlieferanten (siehe „Lieferantenentscheidung“), wenn die Qualität gleich ist. Wenn nicht, sag es dem Kunden und biete eine Rückerstattung an |
+| Problem                                                | Was du tun kannst                                                                                                                                                                                |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Lieferant hat nichts mehr auf Lager                    | Bestelle bei deinem Ersatzlieferanten (siehe „Lieferantenentscheidung“), wenn die Qualität gleich ist. Wenn nicht, sag es dem Kunden und biete eine Rückerstattung an                            |
 | Lieferant kann nicht in der versprochenen Zeit liefern | Sag es dem Kunden **vor** dem versprochenen Datum und nenne ein neues Datum. In den USA verlangt die FTC-Regel außerdem, dass du die Möglichkeit anbietest, gegen volle Erstattung zu stornieren |
-| Das Tracking bewegt sich seit 7 Tagen oder mehr nicht  | Frag den Lieferanten. Sag dem Kunden, dass du es prüfst. Folge deiner Regel für verlorene Pakete (siehe „Retouren, Erstattungen und Mängel“)                         |
-| Der Kunde hat eine falsche Adresse eingegeben          | Nimm schnell Kontakt mit dem Kunden auf, bevor der Lieferant versendet                                                                                               |
+| Das Tracking bewegt sich seit 7 Tagen oder mehr nicht  | Frag den Lieferanten. Sag dem Kunden, dass du es prüfst. Folge deiner Regel für verlorene Pakete (siehe „Retouren, Erstattungen und Mängel“)                                                     |
+| Der Kunde hat eine falsche Adresse eingegeben          | Nimm schnell Kontakt mit dem Kunden auf, bevor der Lieferant versendet                                                                                                                           |
 
 ::: callout tip
 Schalte die Bestell-Benachrichtigung von Shopify auf deinem Handy ein, damit du neue Bestellungen auch an stressigen Tagen noch am selben Tag siehst.

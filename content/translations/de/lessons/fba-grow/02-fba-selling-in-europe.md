@@ -18,23 +18,23 @@ Diese Lektion bietet **allgemeine Informationen**, keine Steuer- oder Rechtsbera
 
 Die Grundlagen der Umsatzsteuer hast du in „Auf mehr Amazon-Marktplätzen verkaufen und ihre Umsatzsteuer“ kennengelernt (Phase „Schütze und erweitere dein Amazon-Konto“). Wenn du FBA-Ware in der EU lagerst, kommt mehr Papierkram dazu. Die ganze Liste:
 
-| Was                                  | In einfachen Worten                                                                                                                                                         |
-| ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Umsatzsteuer-Registrierung**       | Nötig in **jedem Land, in dem deine Ware lagert**, und du gibst dort Umsatzsteuererklärungen ab                                                                             |
-| **OSS**                              | Eine Erklärung für Verkäufe an Privatkund*innen in anderen EU-Ländern. Sie ersetzt die lokale Registrierung dort, wo die Ware lagert, **nicht**                              |
-| **EORI-Nummer**                      | Deine EU-Zollnummer, nötig für den Import                                                                                                                                   |
-| **GPSR** (Produktsicherheit)         | Seit dem 13. Dezember 2024: ein **EU-Verantwortlicher**, dein Name und deine Adresse auf Produkt oder Verpackung, Sicherheitsinformationen und Warnhinweise in der Landessprache |
-| **Verpackungs-EPR**                  | Registrierung und Zahlung für das Verpackungsrecycling, zum Beispiel das **LUCID**-Register in Deutschland und die Systeme in Frankreich. Amazon kann Angebote ohne sie sperren |
-| **PPWR** (Verpackungsregeln)         | Neue EU-Verpackungsregeln, die ab dem **12. August 2026** gelten; frag deine Beratung, was sich für dich ändert                                                              |
-| **Produktregeln**                    | EU-Regeln für deine Kategorie, zum Beispiel die CE-Kennzeichnung, wo sie gilt, und Regeln für den Kontakt mit Lebensmitteln bei Küchenprodukten                              |
+| Was                            | In einfachen Worten                                                                                                                                                              |
+| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Umsatzsteuer-Registrierung** | Nötig in **jedem Land, in dem deine Ware lagert**, und du gibst dort Umsatzsteuererklärungen ab                                                                                  |
+| **OSS**                        | Eine Erklärung für Verkäufe an Privatkund*innen in anderen EU-Ländern. Sie ersetzt die lokale Registrierung dort, wo die Ware lagert, **nicht**                                  |
+| **EORI-Nummer**                | Deine EU-Zollnummer, nötig für den Import                                                                                                                                        |
+| **GPSR** (Produktsicherheit)   | Seit dem 13. Dezember 2024: ein **EU-Verantwortlicher**, dein Name und deine Adresse auf Produkt oder Verpackung, Sicherheitsinformationen und Warnhinweise in der Landessprache |
+| **Verpackungs-EPR**            | Registrierung und Zahlung für das Verpackungsrecycling, zum Beispiel das **LUCID**-Register in Deutschland und die Systeme in Frankreich. Amazon kann Angebote ohne sie sperren  |
+| **PPWR** (Verpackungsregeln)   | Neue EU-Verpackungsregeln, die ab dem **12. August 2026** gelten; frag deine Beratung, was sich für dich ändert                                                                  |
+| **Produktregeln**              | EU-Regeln für deine Kategorie, zum Beispiel die CE-Kennzeichnung, wo sie gilt, und Regeln für den Kontakt mit Lebensmitteln bei Küchenprodukten                                  |
 
 ## Drei Wege, FBA in Europa zu nutzen
 
-| Option                                | So funktioniert es                                                                                                   | Papierkram                                                                                                                      |
-| ------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **European Fulfilment Network (EFN)** | Ware in einem Land (oft Deutschland); Amazon liefert an Käufer*innen in anderen EU-Shops gegen eine zusätzliche grenzüberschreitende Gebühr | Umsatzsteuer im Lagerland, OSS für den Rest                                                              |
-| **Multi-Country Inventory**           | Du wählst, in welche Länder du Ware schickst                                                                         | Umsatzsteuer in jedem Land, das du wählst                                                                                       |
-| **Pan-European FBA**                  | Amazon verteilt deine Ware auf seine EU-Lager für niedrigere lokale Gebühren                                         | Umsatzsteuer in **jedem** Land, in dem Ware lagern kann (Deutschland, Frankreich, Italien, Spanien, Polen, Tschechien und andere) |
+| Option                                | So funktioniert es                                                                                                                          | Papierkram                                                                                                                        |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| **European Fulfilment Network (EFN)** | Ware in einem Land (oft Deutschland); Amazon liefert an Käufer*innen in anderen EU-Shops gegen eine zusätzliche grenzüberschreitende Gebühr | Umsatzsteuer im Lagerland, OSS für den Rest                                                                                       |
+| **Multi-Country Inventory**           | Du wählst, in welche Länder du Ware schickst                                                                                                | Umsatzsteuer in jedem Land, das du wählst                                                                                         |
+| **Pan-European FBA**                  | Amazon verteilt deine Ware auf seine EU-Lager für niedrigere lokale Gebühren                                                                | Umsatzsteuer in **jedem** Land, in dem Ware lagern kann (Deutschland, Frankreich, Italien, Spanien, Polen, Tschechien und andere) |
 
 Für einen ersten Test ist EFN aus einem Land am einfachsten.
 

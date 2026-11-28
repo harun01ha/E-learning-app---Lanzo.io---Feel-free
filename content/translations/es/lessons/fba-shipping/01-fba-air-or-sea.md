@@ -14,12 +14,12 @@ El envío suele ser el segundo gasto más grande después del producto, y la may
 
 Son rangos típicos, no presupuestos. Los precios y los plazos reales cambian con la temporada y la ruta.
 
-| Método                                    | Tiempo típico de puerta a puerta | Coste                                  | Ideal para                                                 |
-| ----------------------------------------- | -------------------------------- | -------------------------------------- | ---------------------------------------------------------- |
-| Mensajería exprés (DHL, FedEx, UPS)       | Unos 5 a 10 días                 | El más alto por kg                     | Muestras y pedidos muy pequeños (menos de unos 100 kg)     |
-| Flete aéreo                               | Unos 10 a 20 días                | Medio a alto                           | Pedidos pequeños y ligeros que necesitas pronto            |
-| Flete marítimo, contenedor compartido (LCL) | Unos 30 a 50 días              | El más bajo por kg en cargas grandes   | Pedidos de aproximadamente 1 a 15 metros cúbicos           |
-| Flete marítimo, contenedor completo (FCL) | Unos 30 a 45 días                | El más bajo por unidad en pedidos grandes | Pedidos grandes (no es para un primer pedido)           |
+| Método                                      | Tiempo típico de puerta a puerta | Coste                                     | Ideal para                                             |
+| ------------------------------------------- | -------------------------------- | ----------------------------------------- | ------------------------------------------------------ |
+| Mensajería exprés (DHL, FedEx, UPS)         | Unos 5 a 10 días                 | El más alto por kg                        | Muestras y pedidos muy pequeños (menos de unos 100 kg) |
+| Flete aéreo                                 | Unos 10 a 20 días                | Medio a alto                              | Pedidos pequeños y ligeros que necesitas pronto        |
+| Flete marítimo, contenedor compartido (LCL) | Unos 30 a 50 días                | El más bajo por kg en cargas grandes      | Pedidos de aproximadamente 1 a 15 metros cúbicos       |
+| Flete marítimo, contenedor completo (FCL)   | Unos 30 a 45 días                | El más bajo por unidad en pedidos grandes | Pedidos grandes (no es para un primer pedido)          |
 
 ## Qué lo decide
 

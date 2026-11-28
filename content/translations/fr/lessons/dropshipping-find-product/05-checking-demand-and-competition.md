@@ -94,11 +94,11 @@ Un peu de concurrence est bon signe : ça prouve que les gens achètent. Ce que 
 ::: step 6. Donne deux notes et coupe
 Utilise ce tableau et écris une note de 1 à 3 dans chaque colonne.
 
-| Note       | Demande                                                         | Concurrence                                                              |
-| ---------- | --------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| 3 (bien)   | Tendance stable ou en hausse, beaucoup de vidéos récentes, beaucoup d'avis | Quelques vendeurs, vidéos différentes, prix local nettement plus élevé |
-| 2 (correct) | Saisonnier, ou quelques signaux mais pas tous                  | Beaucoup de vendeurs, mais tu peux proposer une meilleure version ou un meilleur lot |
-| 1 (faible) | Tendance en baisse, un pic viral, peu d'avis                    | La même vidéo partout, ou disponible à bas prix avec livraison le lendemain |
+| Note        | Demande                                                                    | Concurrence                                                                          |
+| ----------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| 3 (bien)    | Tendance stable ou en hausse, beaucoup de vidéos récentes, beaucoup d'avis | Quelques vendeurs, vidéos différentes, prix local nettement plus élevé               |
+| 2 (correct) | Saisonnier, ou quelques signaux mais pas tous                              | Beaucoup de vendeurs, mais tu peux proposer une meilleure version ou un meilleur lot |
+| 1 (faible)  | Tendance en baisse, un pic viral, peu d'avis                               | La même vidéo partout, ou disponible à bas prix avec livraison le lendemain          |
 
 Ensuite, **raye toutes les idées qui ont un 1 en demande**. Tu peux parfois battre la concurrence. Tu ne peux pas créer de la demande avec le budget d'un premier test.
 

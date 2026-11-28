@@ -36,11 +36,11 @@ Utilise un nom clair : `NightShift-MealPrep-Guide-v1.0.pdf`. Mets la version et 
 
 Ouvre le fichier sur :
 
-| Appareil                     | À vérifier                                                                         |
-| ---------------------------- | ---------------------------------------------------------------------------------- |
+| Appareil                      | À vérifier                                                                        |
+| ----------------------------- | --------------------------------------------------------------------------------- |
 | Téléphone (iPhone ou Android) | Texte lisible sans trop zoomer, liens fonctionnels, pages qui se chargent vite    |
-| Ordinateur                   | Mise en page correcte, liens de la table des matières fonctionnels                 |
-| Imprimante (une page)        | Les fiches de travail s'impriment en noir et blanc et tiennent en A4 et US Letter  |
+| Ordinateur                    | Mise en page correcte, liens de la table des matières fonctionnels                |
+| Imprimante (une page)         | Les fiches de travail s'impriment en noir et blanc et tiennent en A4 et US Letter |
 
 Relis ensuite chaque page une dernière fois, lentement. Corrige les fautes de frappe, les liens cassés et les pages manquantes.
 

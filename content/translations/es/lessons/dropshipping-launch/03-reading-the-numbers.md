@@ -25,23 +25,23 @@ De la fila de total de tu registro:
 
 Compáralo con tu punto de equilibrio (PE) y tu objetivo de la lección "Tu coste de equilibrio por compra".
 
-| Resultado                              | Significado                                                              |
-| -------------------------------------- | ------------------------------------------------------------------------ |
-| En tu **objetivo** o por debajo        | La prueba funciona con este presupuesto. Señal fuerte                    |
-| Entre el objetivo y el **PE**          | Cerca. Pequeñas mejoras podrían hacerla rentable                         |
-| Por encima del PE, pero hasta 1,5 × PE | Todavía no es rentable. Busca el paso débil más abajo                    |
-| Más de 1,5 × PE, o sin ventas          | No funciona. El paso débil te dice si debes cambiar o parar              |
+| Resultado                              | Significado                                                 |
+| -------------------------------------- | ----------------------------------------------------------- |
+| En tu **objetivo** o por debajo        | La prueba funciona con este presupuesto. Señal fuerte       |
+| Entre el objetivo y el **PE**          | Cerca. Pequeñas mejoras podrían hacerla rentable            |
+| Por encima del PE, pero hasta 1,5 × PE | Todavía no es rentable. Busca el paso débil más abajo       |
+| Más de 1,5 × PE, o sin ventas          | No funciona. El paso débil te dice si debes cambiar o parar |
 
 ## Paso 2: encuentra el paso débil
 
 Lee el embudo de arriba abajo. Estos son **rangos de referencia aproximados** que usa este curso para pruebas pequeñas de productos baratos, no valores oficiales de las plataformas; tus resultados serán distintos.
 
-| Paso                      | Calcula                                      | Referencia aproximada para este curso | Si es débil, mira…                                                                                    |
-| ------------------------- | -------------------------------------------- | ------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| La gente se detiene y hace clic | CTR del enlace                         | Alrededor del 1 % o más               | El vídeo, sobre todo los primeros 2 segundos (mira "Ganchos y guiones cortos que venden con honestidad") |
-| La página carga           | Visitas a la página de destino ÷ clics en el enlace | La mayoría de los clics se convierten en visitas | La velocidad de la página, las apps pesadas, las imágenes grandes                       |
-| Los visitantes lo quieren | Añadidos al carrito ÷ visitas a la página de destino | Unos pocos por ciento o más  | El precio, las fotos, el texto de la página de producto, el plazo de entrega                          |
-| Los compradores terminan  | Compras ÷ añadidos al carrito                | Más o menos un tercio o más           | La sorpresa del coste de envío, la confianza, las opciones de pago, los errores al pagar              |
+| Paso                            | Calcula                                              | Referencia aproximada para este curso            | Si es débil, mira…                                                                                       |
+| ------------------------------- | ---------------------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
+| La gente se detiene y hace clic | CTR del enlace                                       | Alrededor del 1 % o más                          | El vídeo, sobre todo los primeros 2 segundos (mira "Ganchos y guiones cortos que venden con honestidad") |
+| La página carga                 | Visitas a la página de destino ÷ clics en el enlace  | La mayoría de los clics se convierten en visitas | La velocidad de la página, las apps pesadas, las imágenes grandes                                        |
+| Los visitantes lo quieren       | Añadidos al carrito ÷ visitas a la página de destino | Unos pocos por ciento o más                      | El precio, las fotos, el texto de la página de producto, el plazo de entrega                             |
+| Los compradores terminan        | Compras ÷ añadidos al carrito                        | Más o menos un tercio o más                      | La sorpresa del coste de envío, la confianza, las opciones de pago, los errores al pagar                 |
 
 ## Patrones comunes
 

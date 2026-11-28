@@ -23,14 +23,14 @@ Si tu lis ceci tard dans la saison, fais la version légère : seulement les ét
 
 ## Le calendrier
 
-| Quand                            | Tâche                                                                                                       |
-| -------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| **Septembre**                    | Choisis tes produits vedettes, vérifie la capacité du fournisseur, commande du stock tampon, prévois les visuels |
-| **Octobre**                      | Construis ta liste d'e-mails (concours, guide cadeaux), fais les visuels de fêtes, teste des offres         |
-| **Début novembre**               | Fixe les offres et les prix, prépare e-mails et pubs, briefe tes aides                                      |
-| **Du Black Friday au Cyber Monday** | Lance les offres, surveille stock et pubs chaque jour, réponds vite                                      |
-| **Décembre**                     | Affiche clairement les **dates limites d'expédition**, passe aux cartes cadeaux après la date limite        |
-| **Janvier**                      | Saison des retours, fais le bilan des résultats                                                             |
+| Quand                               | Tâche                                                                                                            |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| **Septembre**                       | Choisis tes produits vedettes, vérifie la capacité du fournisseur, commande du stock tampon, prévois les visuels |
+| **Octobre**                         | Construis ta liste d'e-mails (concours, guide cadeaux), fais les visuels de fêtes, teste des offres              |
+| **Début novembre**                  | Fixe les offres et les prix, prépare e-mails et pubs, briefe tes aides                                           |
+| **Du Black Friday au Cyber Monday** | Lance les offres, surveille stock et pubs chaque jour, réponds vite                                              |
+| **Décembre**                        | Affiche clairement les **dates limites d'expédition**, passe aux cartes cadeaux après la date limite             |
+| **Janvier**                         | Saison des retours, fais le bilan des résultats                                                                  |
 
 ## Fais-le étape par étape
 

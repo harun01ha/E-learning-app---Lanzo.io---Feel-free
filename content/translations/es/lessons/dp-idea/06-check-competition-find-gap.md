@@ -16,13 +16,13 @@ Elige productos que sirvan a la misma persona y el mismo problema. Mira sus pág
 
 ## Rellena una comparación
 
-|                         | Competidor A       | Competidor B     | Competidor C | Mío (plan)                     |
-| ----------------------- | ------------------ | ---------------- | ------------ | ------------------------------ |
-| Para quién es           | Para todos         | Madres ocupadas  | Estudiantes  | Enfermeras de turno de noche   |
-| Formato                 | PDF de 50 páginas  | Notion           | Imprimible   | PDF + hoja con lista de la compra |
-| Precio                  | $9                 | $19              | $5           | $15 (ejemplo)                  |
-| Lo que elogian las reseñas | Diseño bonito   | Fácil de usar    | Barato       |                                |
-| Lo que echan en falta las reseñas | "Ningún plan real" | "Demasiado complejo" | "Genérico" |                       |
+|                                   | Competidor A       | Competidor B         | Competidor C | Mío (plan)                        |
+| --------------------------------- | ------------------ | -------------------- | ------------ | --------------------------------- |
+| Para quién es                     | Para todos         | Madres ocupadas      | Estudiantes  | Enfermeras de turno de noche      |
+| Formato                           | PDF de 50 páginas  | Notion               | Imprimible   | PDF + hoja con lista de la compra |
+| Precio                            | $9                 | $19                  | $5           | $15 (ejemplo)                     |
+| Lo que elogian las reseñas        | Diseño bonito      | Fácil de usar        | Barato       |                                   |
+| Lo que echan en falta las reseñas | "Ningún plan real" | "Demasiado complejo" | "Genérico"   |                                   |
 
 ## Brechas comunes que puedes cubrir
 

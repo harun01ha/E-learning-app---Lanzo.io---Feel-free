@@ -12,13 +12,13 @@ Käufer digitaler Produkte erwarten sofortigen Zugang. Wenn ein Download fehlsch
 
 ## Die 5 häufigsten Probleme
 
-| Problem                                 | Lösung                                                     |
-| --------------------------------------- | ---------------------------------------------------------- |
-| E-Mail nicht angekommen                 | Spam-Ordner prüfen; über deine Plattform erneut senden     |
-| Link abgelaufen oder Limit erreicht     | Limit zurücksetzen, erneut senden                          |
-| Datei lässt sich nicht öffnen           | Erkläre, welche App nötig ist (PDF-Reader, Notion)         |
-| Handy oder Computer                     | Manche Dateien funktionieren am Computer am besten         |
-| Falsche E-Mail-Adresse beim Bezahlen    | Bestellung bestätigen, an die richtige Adresse senden      |
+| Problem                              | Lösung                                                 |
+| ------------------------------------ | ------------------------------------------------------ |
+| E-Mail nicht angekommen              | Spam-Ordner prüfen; über deine Plattform erneut senden |
+| Link abgelaufen oder Limit erreicht  | Limit zurücksetzen, erneut senden                      |
+| Datei lässt sich nicht öffnen        | Erkläre, welche App nötig ist (PDF-Reader, Notion)     |
+| Handy oder Computer                  | Manche Dateien funktionieren am Computer am besten     |
+| Falsche E-Mail-Adresse beim Bezahlen | Bestellung bestätigen, an die richtige Adresse senden  |
 
 ## Mach es, Schritt für Schritt
 

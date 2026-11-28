@@ -12,11 +12,11 @@ estCostText: Gratis
 
 ## El plazo de entrega tiene tres partes
 
-| Parte                  | Qué es                                                        | Fuente habitual del número                              |
-| ---------------------- | ------------------------------------------------------------- | ------------------------------------------------------- |
-| Tiempo de preparación  | Días que tarda el proveedor en empaquetar y entregar el paquete | Página del proveedor ("se envía en 1 a 3 días")         |
-| Tiempo de envío        | Días en tránsito, incluida la aduana                          | Opción de envío del proveedor a tu país                 |
-| Tu propio retraso      | Tiempo antes de que **tú** envíes el pedido al proveedor      | Tú (intenta que sea el mismo día)                       |
+| Parte                 | Qué es                                                          | Fuente habitual del número                      |
+| --------------------- | --------------------------------------------------------------- | ----------------------------------------------- |
+| Tiempo de preparación | Días que tarda el proveedor en empaquetar y entregar el paquete | Página del proveedor ("se envía en 1 a 3 días") |
+| Tiempo de envío       | Días en tránsito, incluida la aduana                            | Opción de envío del proveedor a tu país         |
+| Tu propio retraso     | Tiempo antes de que **tú** envíes el pedido al proveedor        | Tú (intenta que sea el mismo día)               |
 
 **Plazo de entrega = tu retraso + preparación + envío.** Si el proveedor dice "se envía en 2 días" y "entrega de 7 a 12 días", el cliente puede esperar de 9 a 15 días, o más en fechas festivas.
 

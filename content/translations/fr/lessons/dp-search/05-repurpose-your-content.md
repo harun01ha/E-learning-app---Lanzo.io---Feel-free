@@ -14,13 +14,13 @@ Créer quelque chose de nouveau pour chaque canal chaque jour, c'est comme ça q
 
 Commence par un **contenu principal** : un article de blog ou une vidéo YouTube. Ensuite :
 
-| À partir du contenu principal | Devient                                                 |
-| ----------------------------- | ------------------------------------------------------- |
-| Les 5 points principaux       | 5 épingles (une par point)                              |
-| Le meilleur conseil           | Ton e-mail de la semaine                                |
-| Une liste de l'article        | Un carrousel ou une vidéo courte (si tu utilises aussi les réseaux) |
-| Les questions des commentaires | Ton prochain contenu principal                         |
-| Tout le sujet, amélioré       | Une section de ton prochain produit                     |
+| À partir du contenu principal  | Devient                                                             |
+| ------------------------------ | ------------------------------------------------------------------- |
+| Les 5 points principaux        | 5 épingles (une par point)                                          |
+| Le meilleur conseil            | Ton e-mail de la semaine                                            |
+| Une liste de l'article         | Un carrousel ou une vidéo courte (si tu utilises aussi les réseaux) |
+| Les questions des commentaires | Ton prochain contenu principal                                      |
+| Tout le sujet, amélioré        | Une section de ton prochain produit                                 |
 
 ## Utiliser l'IA pour remodeler
 
@@ -33,12 +33,12 @@ Relis et corrige tout, comme toujours.
 
 ## Ton calendrier sur 30 jours (exemple : canal de recherche)
 
-| Semaine | Contenu principal                                          | Réutilisation                  |
-| ------- | ---------------------------------------------------------- | ------------------------------ |
+| Semaine | Contenu principal                                            | Réutilisation                   |
+| ------- | ------------------------------------------------------------ | ------------------------------- |
 | 1       | Article : « Repas sans micro-ondes pour le travail de nuit » | 5 épingles, e-mail hebdomadaire |
-| 2       | Lot d'épingles pour le produit gratuit                     | E-mail hebdomadaire            |
-| 3       | Article : « Liste de courses pour le travail de nuit »     | 5 épingles, e-mail hebdomadaire |
-| 4       | Analyser les statistiques ; planifier le mois suivant      | E-mail hebdomadaire            |
+| 2       | Lot d'épingles pour le produit gratuit                       | E-mail hebdomadaire             |
+| 3       | Article : « Liste de courses pour le travail de nuit »       | 5 épingles, e-mail hebdomadaire |
+| 4       | Analyser les statistiques ; planifier le mois suivant        | E-mail hebdomadaire             |
 
 ## Mesure une fois par mois
 

@@ -12,11 +12,11 @@ Los datos que escribes al registrarte (tu nombre, el tipo de negocio, la direcci
 
 ## Plan: Profesional
 
-|                            | Individual              | Profesional      |
-| -------------------------- | ----------------------- | ---------------- |
-| Coste                      | 0,99 $ por artículo vendido | 39,99 $ al mes   |
-| Anuncios (Sponsored Products) | No                   | Sí               |
-| Incentivos para vendedores nuevos | No               | Sí               |
+|                                   | Individual                  | Profesional    |
+| --------------------------------- | --------------------------- | -------------- |
+| Coste                             | 0,99 $ por artículo vendido | 39,99 $ al mes |
+| Anuncios (Sponsored Products)     | No                          | Sí             |
+| Incentivos para vendedores nuevos | No                          | Sí             |
 
 Para tu propia marca, con FBA o FBM, elige **Profesional**. Necesitas anuncios para lanzar, y los incentivos para vendedores nuevos valen mucho más que la cuota mensual si los aprovechas.
 
@@ -28,11 +28,11 @@ Puedes registrarte mientras tu producto aún está en fabricación. Si no vas a 
 
 Cuando Amazon te pregunte por el tipo de negocio, verás opciones como un tipo de empresa o **"None, I am an individual"** (Ninguno, soy una persona).
 
-|             | Como persona                                             | Como empresa registrada                                                      |
-| ----------- | -------------------------------------------------------- | ---------------------------------------------------------------------------- |
-| Documentos  | Tu documento de identidad y tu cuenta bancaria personal  | El registro de la empresa, la cuenta bancaria de la empresa y el documento de identidad del titular |
-| Va bien para | Empezar en pequeño y probar                             | Separar el dinero del negocio del personal y proteger tu patrimonio          |
-| Más adelante | Puedes pasar a empresa más tarde, pero hay que hacer trámites | —                                                                      |
+|              | Como persona                                                  | Como empresa registrada                                                                             |
+| ------------ | ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Documentos   | Tu documento de identidad y tu cuenta bancaria personal       | El registro de la empresa, la cuenta bancaria de la empresa y el documento de identidad del titular |
+| Va bien para | Empezar en pequeño y probar                                   | Separar el dinero del negocio del personal y proteger tu patrimonio                                 |
+| Más adelante | Puedes pasar a empresa más tarde, pero hay que hacer trámites | —                                                                                                   |
 
 La fase "Tu país y sus reglas" explica las formas de constituir un negocio. Si ya registraste una empresa, úsala aquí.
 

@@ -20,22 +20,22 @@ Wer die Anzeigen jede Stunde ansieht, wird nervös und ändert zu früh etwas. W
 
 Mach sie jeden Tag zur gleichen Zeit, zum Beispiel morgens vor der Arbeit.
 
-| Minuten  | Aufgabe                                                                                                                                                     |
-| -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 0 bis 3  | **Shopify:** neue Bestellungen, Umsatz, Nachrichten von Kundschaft                                                                                          |
-| 3 bis 7  | **Werbetool:** Ausgaben von gestern, Klicks, In den Warenkorb und Käufe pro Anzeige. Trage sie in die Tabelle ein                                           |
-| 7 bis 10 | **Stopp-Regeln:** prüfe jede Anzeige anhand der Lektion „Budget und Stopp-Regeln, bevor du Geld ausgibst“. Schalte jede Anzeige aus, die eine Regel erreicht hat |
+| Minuten   | Aufgabe                                                                                                                                                                       |
+| --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0 bis 3   | **Shopify:** neue Bestellungen, Umsatz, Nachrichten von Kundschaft                                                                                                            |
+| 3 bis 7   | **Werbetool:** Ausgaben von gestern, Klicks, In den Warenkorb und Käufe pro Anzeige. Trage sie in die Tabelle ein                                                             |
+| 7 bis 10  | **Stopp-Regeln:** prüfe jede Anzeige anhand der Lektion „Budget und Stopp-Regeln, bevor du Geld ausgibst“. Schalte jede Anzeige aus, die eine Regel erreicht hat              |
 | 10 bis 13 | **Bestellungen:** schicke neue Bestellungen an den Lieferanten; trage die Sendungsnummer bei versendeten Bestellungen ein (siehe „Bestellungen aufgeben und Tracking senden“) |
-| 13 bis 15 | **Notizen:** ein Satz zu allem Ungewöhnlichen (abgelehnte Anzeige, Verzögerung beim Lieferanten, eine Frage von einem Kunden)                              |
+| 13 bis 15 | **Notizen:** ein Satz zu allem Ungewöhnlichen (abgelehnte Anzeige, Verzögerung beim Lieferanten, eine Frage von einem Kunden)                                                 |
 
 ## Worauf du schaust und was du ignorierst
 
-| Darauf schauen                                                        | Ignorieren (vorerst)                              |
-| --------------------------------------------------------------------- | ------------------------------------------------- |
-| Ausgaben im Vergleich zu deinen Stopp-Regeln                          | Veränderungen von Stunde zu Stunde                |
-| Käufe in **Shopify**                                                  | Likes und Reichweite                              |
-| Kosten pro Kauf in den letzten 3 Tagen                                | Die Hinweise „Lernphase“ oder „eingeschränkt“ der Plattform |
-| Klare Probleme: abgelehnte Anzeige, Fehler auf der Seite, nicht auf Lager | Kleine tägliche Schwankungen                  |
+| Darauf schauen                                                            | Ignorieren (vorerst)                                        |
+| ------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| Ausgaben im Vergleich zu deinen Stopp-Regeln                              | Veränderungen von Stunde zu Stunde                          |
+| Käufe in **Shopify**                                                      | Likes und Reichweite                                        |
+| Kosten pro Kauf in den letzten 3 Tagen                                    | Die Hinweise „Lernphase“ oder „eingeschränkt“ der Plattform |
+| Klare Probleme: abgelehnte Anzeige, Fehler auf der Seite, nicht auf Lager | Kleine tägliche Schwankungen                                |
 
 ::: callout warning
 Bei echten Problemen **handle** sofort: Die Produktseite ist kaputt, der Lieferant hat nichts mehr auf Lager, eine Anzeige wurde abgelehnt oder die Ausgaben liegen weit über deinem Tagesbudget. Pausieren, reparieren, dann neu starten.

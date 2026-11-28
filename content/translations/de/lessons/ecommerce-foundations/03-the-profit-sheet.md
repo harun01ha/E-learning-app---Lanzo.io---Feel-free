@@ -20,40 +20,40 @@ Die meisten Anfänger-Shops, die scheitern, kannten nie ihren echten Gewinn pro 
 
 Eine Zeile pro Produkt und diese Spalten:
 
-| Spalte                               | Was hineinkommt                                                                           |
-| ------------------------------------ | ----------------------------------------------------------------------------------------- |
-| A. Produkt                           | Sein Name                                                                                 |
-| B. Verkaufspreis                     | Was die Kundschaft zahlt, inklusive Versand, wenn der Versand „kostenlos“ ist             |
-| C. Steuer im Preis                   | Nur, wenn deine Preise die Mehrwertsteuer enthalten (EU). Sonst 0                         |
-| D. Umsatz                            | B − C. Das Geld, das wirklich dir gehört                                                  |
-| E. Produktkosten                     | Was der Lieferant für den Artikel berechnet                                               |
-| F. Versandkosten                     | Was der Lieferant für den Versand an deine Kundschaft berechnet                           |
-| G. Zölle und Einfuhrgebühren         | Wenn du oder dein Lieferant sie für dein Land zahlt (eine spätere Phase behandelt das)    |
-| H. Zahlungsgebühr                    | Der Prozentsatz deines Zahlungsanbieters × B, plus seine feste Gebühr                     |
-| I. Apps pro Bestellung               | Monatliche App-Kosten ÷ die Bestellungen, die du pro Monat erwartest                      |
-| J. Rückerstattungs-Puffer            | Ein Teil des Preises, den du durch Rückerstattungen und Probleme zu verlieren erwartest   |
-| K. Gesamtkosten vor Werbung          | E + F + G + H + I + J                                                                     |
-| L. Gewinn vor Werbung                | D − K                                                                                     |
-| M. Marge vor Werbung                 | L ÷ D, als Prozentsatz                                                                    |
+| Spalte                       | Was hineinkommt                                                                         |
+| ---------------------------- | --------------------------------------------------------------------------------------- |
+| A. Produkt                   | Sein Name                                                                               |
+| B. Verkaufspreis             | Was die Kundschaft zahlt, inklusive Versand, wenn der Versand „kostenlos“ ist           |
+| C. Steuer im Preis           | Nur, wenn deine Preise die Mehrwertsteuer enthalten (EU). Sonst 0                       |
+| D. Umsatz                    | B − C. Das Geld, das wirklich dir gehört                                                |
+| E. Produktkosten             | Was der Lieferant für den Artikel berechnet                                             |
+| F. Versandkosten             | Was der Lieferant für den Versand an deine Kundschaft berechnet                         |
+| G. Zölle und Einfuhrgebühren | Wenn du oder dein Lieferant sie für dein Land zahlt (eine spätere Phase behandelt das)  |
+| H. Zahlungsgebühr            | Der Prozentsatz deines Zahlungsanbieters × B, plus seine feste Gebühr                   |
+| I. Apps pro Bestellung       | Monatliche App-Kosten ÷ die Bestellungen, die du pro Monat erwartest                    |
+| J. Rückerstattungs-Puffer    | Ein Teil des Preises, den du durch Rückerstattungen und Probleme zu verlieren erwartest |
+| K. Gesamtkosten vor Werbung  | E + F + G + H + I + J                                                                   |
+| L. Gewinn vor Werbung        | D − K                                                                                   |
+| M. Marge vor Werbung         | L ÷ D, als Prozentsatz                                                                  |
 
 ## Ein durchgerechnetes Beispiel
 
 Die Zahlen unten sind **Beispielwerte**, die zeigen, wie die Tabelle funktioniert. Ersetze sie durch echte Angebote für dein Produkt. Nur die Zahlungsgebühr ist ein echter Satz: der Satz des Basic-Tarifs von Shopify für Online-Kartenzahlungen, wie er am 26. Oktober 2026 auf der US-Preisseite von Shopify stand.
 
-| Posten                                | Beispiel (US-Shop)                                              |
-| ------------------------------------- | --------------------------------------------------------------- |
-| Verkaufspreis (B)                     | $39.99                                                          |
-| Steuer im Preis (C)                   | $0 (die US-Verkaufssteuer kommt obendrauf)                      |
-| Umsatz (D)                            | $39.99                                                          |
-| Produktkosten (E)                     | $9.00                                                           |
-| Versandkosten (F)                     | $6.00                                                           |
-| Zölle (G)                             | $0 in diesem Beispiel                                           |
-| Zahlungsgebühr (H)                    | 2.9% × 39.99 + $0.30 = $1.46                                    |
-| Apps pro Bestellung (I)               | $0.50                                                           |
-| Rückerstattungs-Puffer (J)            | 5% × 39.99 = $2.00                                              |
-| **Gesamtkosten vor Werbung (K)**      | **$18.96**                                                      |
-| **Gewinn vor Werbung (L)**            | **$21.03**                                                      |
-| **Marge (M)**                         | **53%**                                                         |
+| Posten                           | Beispiel (US-Shop)                         |
+| -------------------------------- | ------------------------------------------ |
+| Verkaufspreis (B)                | $39.99                                     |
+| Steuer im Preis (C)              | $0 (die US-Verkaufssteuer kommt obendrauf) |
+| Umsatz (D)                       | $39.99                                     |
+| Produktkosten (E)                | $9.00                                      |
+| Versandkosten (F)                | $6.00                                      |
+| Zölle (G)                        | $0 in diesem Beispiel                      |
+| Zahlungsgebühr (H)               | 2.9% × 39.99 + $0.30 = $1.46               |
+| Apps pro Bestellung (I)          | $0.50                                      |
+| Rückerstattungs-Puffer (J)       | 5% × 39.99 = $2.00                         |
+| **Gesamtkosten vor Werbung (K)** | **$18.96**                                 |
+| **Gewinn vor Werbung (L)**       | **$21.03**                                 |
+| **Marge (M)**                    | **53%**                                    |
 
 Dieses Produkt lässt dir etwa $21 pro Verkauf **bevor** du dafür zahlst, Kundschaft zu finden. Die nächste Lektion zeigt, wie viel davon du für Werbung ausgeben kannst.
 
@@ -90,14 +90,14 @@ Lass D, H, J, K, L und M leer. Die Tabelle berechnet sie.
 ::: step 3. Füge die sechs Formeln hinzu
 Klicke auf jede Zelle, tippe die Formel genau so ein und drücke die Eingabetaste.
 
-| Zelle | Formel           | Was sie macht                                           |
-| ----- | ---------------- | ------------------------------------------------------- |
-| D2    | `=B2-C2`         | Umsatz: der Preis minus die Steuer darin                |
-| H2    | `=B2*0.029+0.30` | Zahlungsgebühr: 2.9% des Preises plus $0.30             |
-| J2    | `=B2*0.05`       | Rückerstattungs-Puffer: 5% des Preises                  |
-| K2    | `=SUM(E2:J2)`    | Gesamtkosten vor Werbung                                |
-| L2    | `=D2-K2`         | Gewinn vor Werbung                                      |
-| M2    | `=L2/D2`         | Marge vor Werbung                                       |
+| Zelle | Formel           | Was sie macht                               |
+| ----- | ---------------- | ------------------------------------------- |
+| D2    | `=B2-C2`         | Umsatz: der Preis minus die Steuer darin    |
+| H2    | `=B2*0.029+0.30` | Zahlungsgebühr: 2.9% des Preises plus $0.30 |
+| J2    | `=B2*0.05`       | Rückerstattungs-Puffer: 5% des Preises      |
+| K2    | `=SUM(E2:J2)`    | Gesamtkosten vor Werbung                    |
+| L2    | `=D2-K2`         | Gewinn vor Werbung                          |
+| M2    | `=L2/D2`         | Marge vor Werbung                           |
 
 Wenn deine Tabelle ein Komma für Dezimalstellen nutzt, tippe `;` statt `,` zwischen die Teile einer Formel.
 

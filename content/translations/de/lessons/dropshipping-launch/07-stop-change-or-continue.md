@@ -28,11 +28,11 @@ Entscheide, wenn **eine** dieser Bedingungen stimmt:
 
 Nimm deine echten Kosten pro Kauf (KpK) aus den Shopify-Bestellungen (siehe „Die Zahlen lesen“), dein Break-even (BE) und dein Ziel.
 
-| Dein Ergebnis                                                            | Entscheidung      | Nächster Schritt                                                                                                                                         |
-| ------------------------------------------------------------------------ | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| KpK auf oder unter dem **Ziel**, mit mehreren Verkäufen                  | **Weitermachen**  | Lass die erfolgreichen Anzeigen weiterlaufen. Lies „Ein Gewinner-Produkt vorsichtig skalieren“ (die Phase „Wachse nach deinem ersten Test“), bevor du das Budget erhöhst |
-| KpK zwischen Ziel und **BE**, oder ein klar behebbarer schwacher Schritt | **Ändern**        | Behebe den **einen** schwächsten Schritt (siehe „Die Zahlen lesen“) und mach einen zweiten, kleineren Test mit neuem Budget und denselben Stopp-Regeln   |
-| KpK über dem BE ohne behebbaren schwachen Schritt, oder keine Verkäufe  | **Stoppen**       | Stoppe dieses Produkt. Geh zurück zur Phase „Finde ein Produkt“ und teste dein nächstes Produkt aus der Bewertungstabelle                                |
+| Dein Ergebnis                                                            | Entscheidung     | Nächster Schritt                                                                                                                                                         |
+| ------------------------------------------------------------------------ | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| KpK auf oder unter dem **Ziel**, mit mehreren Verkäufen                  | **Weitermachen** | Lass die erfolgreichen Anzeigen weiterlaufen. Lies „Ein Gewinner-Produkt vorsichtig skalieren“ (die Phase „Wachse nach deinem ersten Test“), bevor du das Budget erhöhst |
+| KpK zwischen Ziel und **BE**, oder ein klar behebbarer schwacher Schritt | **Ändern**       | Behebe den **einen** schwächsten Schritt (siehe „Die Zahlen lesen“) und mach einen zweiten, kleineren Test mit neuem Budget und denselben Stopp-Regeln                   |
+| KpK über dem BE ohne behebbaren schwachen Schritt, oder keine Verkäufe   | **Stoppen**      | Stoppe dieses Produkt. Geh zurück zur Phase „Finde ein Produkt“ und teste dein nächstes Produkt aus der Bewertungstabelle                                                |
 
 ### Was „ändern“ bedeutet
 

@@ -12,11 +12,11 @@ estCostText: Kostenlos
 
 ## Die Lieferzeit hat drei Teile
 
-| Teil                  | Was es ist                                                   | Typische Quelle der Zahl                              |
-| --------------------- | ------------------------------------------------------------ | ----------------------------------------------------- |
-| Bearbeitungszeit      | Tage, bis der Lieferant das Paket verpackt und übergeben hat | Seite des Lieferanten („Versand innerhalb von 1 bis 3 Tagen“) |
-| Versandzeit           | Tage im Transport, einschließlich Zoll                       | Versandoption des Lieferanten in dein Land            |
-| Deine eigene Verzögerung | Zeit, bis **du** die Bestellung an den Lieferanten schickst | Du (Ziel: am selben Tag)                              |
+| Teil                     | Was es ist                                                   | Typische Quelle der Zahl                                      |
+| ------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------- |
+| Bearbeitungszeit         | Tage, bis der Lieferant das Paket verpackt und übergeben hat | Seite des Lieferanten („Versand innerhalb von 1 bis 3 Tagen“) |
+| Versandzeit              | Tage im Transport, einschließlich Zoll                       | Versandoption des Lieferanten in dein Land                    |
+| Deine eigene Verzögerung | Zeit, bis **du** die Bestellung an den Lieferanten schickst  | Du (Ziel: am selben Tag)                                      |
 
 **Lieferzeit = deine Verzögerung + Bearbeitung + Versand.** Wenn der Lieferant „Versand in 2 Tagen“ und „Lieferung in 7 bis 12 Tagen“ sagt, kann der Kunde 9 bis 15 Tage warten, rund um Feiertage auch länger.
 

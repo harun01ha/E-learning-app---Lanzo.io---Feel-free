@@ -20,11 +20,11 @@ Eine erste Kampagne sollte **einfach** sein: ein Ziel, eine Zielgruppe, ein paar
 
 ## Die Struktur
 
-| Ebene               | Was du einstellst                                         | Dein erster Test                                                                                           |
-| ------------------- | --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| **Kampagne**        | Das Ziel und (standardmäßig) das Budget                   | Ziel **Umsatz**; Tagesbudget aus der Lektion „Budget und Stopp-Regeln, bevor du Geld ausgibst“              |
-| **Anzeigengruppe**  | Wer die Anzeigen sieht, wo, und was als Erfolg zählt      | Dein Verkaufsland, Erwachsene ab 18, Conversion-Ereignis **Purchase**                                      |
-| **Anzeigen**        | Die Videos und der Text                                   | 3 bis 5 deiner besten Videos aus der Phase „Videos und organisches TikTok“                                 |
+| Ebene              | Was du einstellst                                    | Dein erster Test                                                                               |
+| ------------------ | ---------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| **Kampagne**       | Das Ziel und (standardmäßig) das Budget              | Ziel **Umsatz**; Tagesbudget aus der Lektion „Budget und Stopp-Regeln, bevor du Geld ausgibst“ |
+| **Anzeigengruppe** | Wer die Anzeigen sieht, wo, und was als Erfolg zählt | Dein Verkaufsland, Erwachsene ab 18, Conversion-Ereignis **Purchase**                          |
+| **Anzeigen**       | Die Videos und der Text                              | 3 bis 5 deiner besten Videos aus der Phase „Videos und organisches TikTok“                     |
 
 ## Baue sie
 

@@ -20,13 +20,13 @@ Ein Standardprodukt kann jeder kopieren, und Konkurrenten können deinen Preis m
 
 ## Was sich ändert, wenn es deine Marke ist
 
-| Bereich            | Vorher (Standard)        | Nachher (deine Marke)                                                      |
-| ------------------ | ------------------------ | -------------------------------------------------------------------------- |
-| Produkt            | Design des Lieferanten   | Dein Logo, deine Farben, kleine Verbesserungen aus den Bewertungen         |
-| Verpackung         | Standard                 | Deine Verpackung und deine Beilagen                                        |
-| Bestellgröße       | Eins nach dem anderen    | Mindestbestellmengen (oft Hunderte Stück)                                  |
-| Rechtliche Rolle   | Wiederverkäufer          | Markeninhaber, bei Sicherheit und Kennzeichnung oft wie ein Hersteller behandelt |
-| Schutz             | Keiner                   | Marke, und bei Amazon die Brand Registry                                   |
+| Bereich          | Vorher (Standard)      | Nachher (deine Marke)                                                            |
+| ---------------- | ---------------------- | -------------------------------------------------------------------------------- |
+| Produkt          | Design des Lieferanten | Dein Logo, deine Farben, kleine Verbesserungen aus den Bewertungen               |
+| Verpackung       | Standard               | Deine Verpackung und deine Beilagen                                              |
+| Bestellgröße     | Eins nach dem anderen  | Mindestbestellmengen (oft Hunderte Stück)                                        |
+| Rechtliche Rolle | Wiederverkäufer        | Markeninhaber, bei Sicherheit und Kennzeichnung oft wie ein Hersteller behandelt |
+| Schutz           | Keiner                 | Marke, und bei Amazon die Brand Registry                                         |
 
 ## Schritt für Schritt
 

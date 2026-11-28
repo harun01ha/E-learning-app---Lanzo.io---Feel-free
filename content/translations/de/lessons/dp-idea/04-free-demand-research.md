@@ -43,9 +43,9 @@ Meide Themen, die schnell fallen oder nur eine Woche im Jahr hochschnellen, es s
 
 ## Deine Recherche-Tabelle
 
-| Idee                                  | Gefundene Suchanfragen                                                        | Fragen und Beschwerden                                      | Bestehende Produkte         | Trend  |
-| ------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------- | --------------------------- | ------ |
-| Essen vorkochen für die Nachtschicht  | „Essen vorkochen Pflegekraft Nachtschicht“, „Snacks Nachtschicht“             | „Ich esse nachts um 3 nur Junkfood“, „keine Mikrowelle bei der Arbeit“ | 2 Bücher, einige Vorlagen | Stabil |
+| Idee                                 | Gefundene Suchanfragen                                            | Fragen und Beschwerden                                                 | Bestehende Produkte       | Trend  |
+| ------------------------------------ | ----------------------------------------------------------------- | ---------------------------------------------------------------------- | ------------------------- | ------ |
+| Essen vorkochen für die Nachtschicht | „Essen vorkochen Pflegekraft Nachtschicht“, „Snacks Nachtschicht“ | „Ich esse nachts um 3 nur Junkfood“, „keine Mikrowelle bei der Arbeit“ | 2 Bücher, einige Vorlagen | Stabil |
 
 ## Mach es, Schritt für Schritt
 

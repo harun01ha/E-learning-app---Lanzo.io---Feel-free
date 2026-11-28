@@ -14,14 +14,14 @@ Un test sans limites n'est pas un test, c'est de la dépense. Écrire le budget,
 
 Ce sont les repères de ce parcours, avec le budget d'exemple de la phase « Comment fonctionne Amazon FBA ».
 
-| Élément                     | Exemple                                                 |
-| --------------------------- | ------------------------------------------------------- |
-| Budget total                | $600 sur 30 jours                                       |
-| Campagne 1 : automatique    | $10 par jour                                            |
-| Campagne 2 : manuelle exacte | $10 par jour, sur tes 5 à 10 mots-clés principaux      |
-| Enchère de départ           | L'enchère suggérée par Amazon, ou un peu en dessous     |
-| Revues                      | Tous les 7 jours                                        |
-| ACoS d'équilibre            | 42 % (de ta feuille)                                    |
+| Élément                      | Exemple                                             |
+| ---------------------------- | --------------------------------------------------- |
+| Budget total                 | $600 sur 30 jours                                   |
+| Campagne 1 : automatique     | $10 par jour                                        |
+| Campagne 2 : manuelle exacte | $10 par jour, sur tes 5 à 10 mots-clés principaux   |
+| Enchère de départ            | L'enchère suggérée par Amazon, ou un peu en dessous |
+| Revues                       | Tous les 7 jours                                    |
+| ACoS d'équilibre             | 42 % (de ta feuille)                                |
 
 ## Mets-le en place
 
@@ -58,11 +58,11 @@ Les crédits pour nouveaux vendeurs sont égalés à ce que tu dépenses : $50 a
 
 ## Au jour 30 : garder, changer ou arrêter les pubs
 
-| Résultat                                                      | Décision                                                                                 |
-| ------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| ACoS proche ou sous l'équilibre, ventes en hausse             | **Garder** : déplace le budget vers les meilleurs mots-clés                              |
-| ACoS élevé mais bonne conversion et des avis arrivent         | **Changer** : baisse les enchères, coupe les mots-clés faibles, continue 2 semaines      |
-| Peu de ventes, faible conversion, même avec des corrections   | **Arrêter** les pubs et corriger d'abord la fiche ou le produit (la phase « Gérer l'activité ») |
+| Résultat                                                    | Décision                                                                                        |
+| ----------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| ACoS proche ou sous l'équilibre, ventes en hausse           | **Garder** : déplace le budget vers les meilleurs mots-clés                                     |
+| ACoS élevé mais bonne conversion et des avis arrivent       | **Changer** : baisse les enchères, coupe les mots-clés faibles, continue 2 semaines             |
+| Peu de ventes, faible conversion, même avec des corrections | **Arrêter** les pubs et corriger d'abord la fiche ou le produit (la phase « Gérer l'activité ») |
 
 ::: callout mistake
 N'augmente pas le budget la première semaine parce que « les pubs ne dépensent pas ». Amazon a besoin de temps. Et n'ajoute pas 200 mots-clés d'un coup ; tu ne pourras pas lire les résultats.

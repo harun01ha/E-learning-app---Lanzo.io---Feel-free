@@ -20,15 +20,15 @@ Wenn du in mehrere Länder gleichzeitig verkaufst, vervielfachen sich die Regeln
 
 Wähle zwei oder drei Kandidatenländer (zum Beispiel: dein Wohnland, die USA und ein EU-Land). Bewerte jedes von 1 (schlecht) bis 3 (gut):
 
-| Frage                                                                                                                                                                                                                     | Land A | Land B | Land C |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------ | ------ |
-| Kann ich dort mit meiner aktuellen oder geplanten Aufstellung legal verkaufen?                                                                                                                                            |        |        |        |
-| Kann ich von dort Zahlungen annehmen (siehe die Lektion „Was der Start kostet“ deiner Route)?                                                                                                                            |        |        |        |
-| Können meine wahrscheinlichen Lieferanten dorthin in einer Zeit liefern, die ich versprechen kann?                                                                                                                        |        |        |        |
-| Verstehe ich die wichtigsten Regeln (die Lektionen „Verkaufen in die USA: Verkaufssteuer, Lieferversprechen und Importe“ und „Verkaufen in die EU: Mehrwertsteuer, Widerrufsrecht und Produktsicherheit“)?                |        |        |        |
-| Spreche ich die Sprache gut genug für Seiten und Support?                                                                                                                                                                 |        |        |        |
-| Gibt es genug Nachfrage? (eine spätere Phase prüft das pro Produkt)                                                                                                                                                       |        |        |        |
-| **Summe**                                                                                                                                                                                                                 |        |        |        |
+| Frage                                                                                                                                                                                                      | Land A | Land B | Land C |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------ | ------ |
+| Kann ich dort mit meiner aktuellen oder geplanten Aufstellung legal verkaufen?                                                                                                                             |        |        |        |
+| Kann ich von dort Zahlungen annehmen (siehe die Lektion „Was der Start kostet“ deiner Route)?                                                                                                              |        |        |        |
+| Können meine wahrscheinlichen Lieferanten dorthin in einer Zeit liefern, die ich versprechen kann?                                                                                                         |        |        |        |
+| Verstehe ich die wichtigsten Regeln (die Lektionen „Verkaufen in die USA: Verkaufssteuer, Lieferversprechen und Importe“ und „Verkaufen in die EU: Mehrwertsteuer, Widerrufsrecht und Produktsicherheit“)? |        |        |        |
+| Spreche ich die Sprache gut genug für Seiten und Support?                                                                                                                                                  |        |        |        |
+| Gibt es genug Nachfrage? (eine spätere Phase prüft das pro Produkt)                                                                                                                                        |        |        |        |
+| **Summe**                                                                                                                                                                                                  |        |        |        |
 
 ## So entscheidest du
 

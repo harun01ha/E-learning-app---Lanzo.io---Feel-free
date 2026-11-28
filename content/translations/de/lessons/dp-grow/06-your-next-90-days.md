@@ -14,13 +14,13 @@ Du hast die Route geschafft: Du hast ein Produkt, einen Shop, eine Liste und ein
 
 Für jemanden mit etwa 5 bis 8 Stunden pro Woche (ein Beispiel, passe es an dein Leben an):
 
-| Tag             | Aufgabe                                             | Zeit      |
-| --------------- | --------------------------------------------------- | --------- |
-| Montag          | Content für die Woche erstellen (im Block)          | 2 Std.    |
-| Mittwoch        | Posten, auf Kommentare und Nachrichten antworten    | 1 Std.    |
-| Freitag         | Wöchentliche E-Mail an deine Liste                  | 1 Std.    |
-| Sonntag         | Wöchentlicher Blick auf die Zahlen + eine Verbesserung | 30 Min. |
-| Beliebiger Tag  | Am nächsten Produkt oder einem Update arbeiten      | 1 bis 2 Std. |
+| Tag            | Aufgabe                                                | Zeit         |
+| -------------- | ------------------------------------------------------ | ------------ |
+| Montag         | Content für die Woche erstellen (im Block)             | 2 Std.       |
+| Mittwoch       | Posten, auf Kommentare und Nachrichten antworten       | 1 Std.       |
+| Freitag        | Wöchentliche E-Mail an deine Liste                     | 1 Std.       |
+| Sonntag        | Wöchentlicher Blick auf die Zahlen + eine Verbesserung | 30 Min.      |
+| Beliebiger Tag | Am nächsten Produkt oder einem Update arbeiten         | 1 bis 2 Std. |
 
 Die genauen Tage sind egal. Wichtig ist, es jede Woche zu tun.
 

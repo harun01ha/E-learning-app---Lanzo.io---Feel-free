@@ -62,11 +62,11 @@ Lies drei Zellen und sag jede laut als Satz:
 
 Diese Route nutzt diese Regeln für einen ersten Test. Es sind unsere Richtwerte, so gewählt, dass sie Platz für Fehler lassen, keine Branchengesetze.
 
-| Ergebnis                                                                                         | Entscheidung                                                                                         |
-| ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- |
-| Gewinn vor Anzeigen **$15 / 15 € oder mehr** und Marge vor Anzeigen **40 % oder mehr**           | **Bestanden.** Das ist dein Testprodukt                                                              |
-| Gewinn vor Anzeigen $10 bis $15 oder Marge 30 % bis 40 %                                         | **Grenzfall.** Probiere einen höheren Preis oder ein Bundle (2 zu einem niedrigeren Preis pro Stück) und rechne neu |
-| Weniger als das                                                                                  | **Durchgefallen.** Streiche es und rechne deine Nummer 2 aus der Bewertungstabelle durch             |
+| Ergebnis                                                                               | Entscheidung                                                                                                        |
+| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Gewinn vor Anzeigen **$15 / 15 € oder mehr** und Marge vor Anzeigen **40 % oder mehr** | **Bestanden.** Das ist dein Testprodukt                                                                             |
+| Gewinn vor Anzeigen $10 bis $15 oder Marge 30 % bis 40 %                               | **Grenzfall.** Probiere einen höheren Preis oder ein Bundle (2 zu einem niedrigeren Preis pro Stück) und rechne neu |
+| Weniger als das                                                                        | **Durchgefallen.** Streiche es und rechne deine Nummer 2 aus der Bewertungstabelle durch                            |
 
 Warum diese Zahlen? Auf den meisten Werbeplattformen bekommt ein neuer Shop selten einen Verkauf für nur ein paar Dollar Werbung. Wenn jeder Verkauf vor Anzeigen weniger als etwa $15 übrig lässt, bleibt sehr wenig Spielraum, um den Kunden zu bezahlen.
 

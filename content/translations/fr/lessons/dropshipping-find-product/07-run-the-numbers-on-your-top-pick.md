@@ -62,11 +62,11 @@ Lis trois cellules, et dis chacune à voix haute sous forme de phrase :
 
 Ce parcours utilise ces règles pour un premier test. Ce sont nos repères, choisis pour laisser de la place aux erreurs, pas des lois du secteur.
 
-| Résultat                                                                                       | Décision                                                                                           |
-| ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
-| Le profit avant pubs est de **$15 / 15 € ou plus**, et la marge avant pubs de **40 % ou plus** | **Réussi.** C'est ton produit de test                                                              |
-| Le profit avant pubs est de $10 à $15, ou la marge de 30 % à 40 %                              | **Limite.** Essaie un prix plus élevé ou un lot (2 pour un prix inférieur chacun) et recalcule     |
-| Moins que ça                                                                                   | **Raté.** Écarte-le et passe ton numéro 2 du tableau de notation                                   |
+| Résultat                                                                                       | Décision                                                                                       |
+| ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| Le profit avant pubs est de **$15 / 15 € ou plus**, et la marge avant pubs de **40 % ou plus** | **Réussi.** C'est ton produit de test                                                          |
+| Le profit avant pubs est de $10 à $15, ou la marge de 30 % à 40 %                              | **Limite.** Essaie un prix plus élevé ou un lot (2 pour un prix inférieur chacun) et recalcule |
+| Moins que ça                                                                                   | **Raté.** Écarte-le et passe ton numéro 2 du tableau de notation                               |
 
 Pourquoi ces chiffres ? Sur la plupart des plateformes publicitaires, une nouvelle boutique obtient rarement une vente avec seulement quelques dollars de pubs. Si chaque vente laisse moins d'environ $15 avant pubs, il y a très peu de marge pour payer le client.
 

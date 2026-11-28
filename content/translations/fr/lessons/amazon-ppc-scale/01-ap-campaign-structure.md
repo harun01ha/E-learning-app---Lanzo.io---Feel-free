@@ -18,12 +18,12 @@ Ton premier test de publicité, c'était une ou deux campagnes. C'est bien pour 
 
 ## Les quatre types de campagne par produit
 
-| Campagne                | Ciblage                                         | Rôle                                              |
-| ----------------------- | ----------------------------------------------- | ------------------------------------------------- |
-| Recherche               | Automatique + correspondance large              | Trouver de nouveaux termes de recherche, petit budget |
-| Performance             | Correspondance exacte, termes éprouvés seulement | La plus grande partie du budget, contrôle serré   |
-| Ciblage de produits     | ASIN et catégories des concurrents              | Apparaître sur les pages des concurrents          |
-| Défense de la marque    | Ton nom de marque et tes propres ASIN           | Garder les acheteurs sur tes produits             |
+| Campagne             | Ciblage                                          | Rôle                                                  |
+| -------------------- | ------------------------------------------------ | ----------------------------------------------------- |
+| Recherche            | Automatique + correspondance large               | Trouver de nouveaux termes de recherche, petit budget |
+| Performance          | Correspondance exacte, termes éprouvés seulement | La plus grande partie du budget, contrôle serré       |
+| Ciblage de produits  | ASIN et catégories des concurrents               | Apparaître sur les pages des concurrents              |
+| Défense de la marque | Ton nom de marque et tes propres ASIN            | Garder les acheteurs sur tes produits                 |
 
 ## Un système de noms
 

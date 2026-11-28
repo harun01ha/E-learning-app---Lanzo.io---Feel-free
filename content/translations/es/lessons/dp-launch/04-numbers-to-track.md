@@ -24,26 +24,26 @@ Cada paso pierde gente. Tu trabajo es encontrar el paso que más pierde.
 
 ## Los seis números
 
-| Número                   | Dónde encontrarlo                          | Qué te dice                                            |
-| ------------------------ | ------------------------------------------ | ------------------------------------------------------ |
-| Vistas o alcance         | Las analíticas de tu canal                 | ¿Se está viendo tu contenido?                          |
-| Visitas a tus páginas    | Panel de Payhip, clics en enlaces          | ¿Tu contenido despierta curiosidad?                    |
-| Registros de correo      | Tu herramienta de correo                   | ¿Es atractivo tu producto gratis?                      |
-| Ventas                   | Panel de Payhip                            | ¿Convencen tu oferta y tu página?                      |
-| Tasa de conversión       | Ventas divididas entre visitas a la página del producto | Qué tan bien vende tu página              |
-| Reembolsos               | Panel de Payhip                            | ¿Cumple el producto lo que prometía la página?         |
+| Número                | Dónde encontrarlo                                       | Qué te dice                                    |
+| --------------------- | ------------------------------------------------------- | ---------------------------------------------- |
+| Vistas o alcance      | Las analíticas de tu canal                              | ¿Se está viendo tu contenido?                  |
+| Visitas a tus páginas | Panel de Payhip, clics en enlaces                       | ¿Tu contenido despierta curiosidad?            |
+| Registros de correo   | Tu herramienta de correo                                | ¿Es atractivo tu producto gratis?              |
+| Ventas                | Panel de Payhip                                         | ¿Convencen tu oferta y tu página?              |
+| Tasa de conversión    | Ventas divididas entre visitas a la página del producto | Qué tan bien vende tu página                   |
+| Reembolsos            | Panel de Payhip                                         | ¿Cumple el producto lo que prometía la página? |
 
 ## Interpreta el paso más débil
 
 Estos son **rangos de ejemplo para comparar con tus propias semanas anteriores**, no reglas del sector:
 
-| Si esto es bajo… | Mira…                                                                  |
-| ---------------- | ---------------------------------------------------------------------- |
-| Vistas           | Ganchos, títulos, constancia al publicar (tu fase de canal)            |
-| Visitas          | ¿Hay un enlace claro y una razón para hacer clic?                      |
-| Registros        | El título del producto gratis y la página de registro                  |
-| Ventas           | Precio, página del producto, vista previa, tus correos de bienvenida   |
-| Muchos reembolsos | La calidad del producto o una página que promete de más               |
+| Si esto es bajo…  | Mira…                                                                |
+| ----------------- | -------------------------------------------------------------------- |
+| Vistas            | Ganchos, títulos, constancia al publicar (tu fase de canal)          |
+| Visitas           | ¿Hay un enlace claro y una razón para hacer clic?                    |
+| Registros         | El título del producto gratis y la página de registro                |
+| Ventas            | Precio, página del producto, vista previa, tus correos de bienvenida |
+| Muchos reembolsos | La calidad del producto o una página que promete de más              |
 
 Los números pequeños se mueven mucho. Con 40 visitas, una venta más o menos cambia mucho tu tasa de conversión. Fíjate en las tendencias de cuatro semanas, no en un solo día.
 

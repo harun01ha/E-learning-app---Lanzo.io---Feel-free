@@ -12,10 +12,10 @@ La mayoría de los compradores miran varios productos antes de comprar. Sponsore
 
 ## Dos pruebas útiles
 
-| Prueba                      | Quién lo ve                                   | Sirve para                                              |
-| --------------------------- | --------------------------------------------- | ------------------------------------------------------- |
-| Segmentación por producto   | Compradores en páginas concretas de la competencia | Captar visitas de la competencia donde ganas en precio o reseñas     |
-| Remarketing de visitas      | Compradores que vieron tu producto hace poco  | Recuperar a quienes no compraron                        |
+| Prueba                    | Quién lo ve                                        | Sirve para                                                       |
+| ------------------------- | -------------------------------------------------- | ---------------------------------------------------------------- |
+| Segmentación por producto | Compradores en páginas concretas de la competencia | Captar visitas de la competencia donde ganas en precio o reseñas |
+| Remarketing de visitas    | Compradores que vieron tu producto hace poco       | Recuperar a quienes no compraron                                 |
 
 ## Hazlo, paso a paso
 

@@ -20,16 +20,16 @@ Dein erster Test ist ein Lerntest. Du willst ein Produkt, das dir mit kleinem Bu
 
 Ein gutes erstes Testprodukt besteht **alle acht** Checks. Lass diese Liste für den Rest der Phase offen.
 
-| Check                            | Was es bedeutet                                                                       | Warum es für dich wichtig ist                                                            |
-| -------------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| 1. Löst ein klares Problem       | Du kannst in einem Satz sagen, welches Problem es löst oder was es leichter macht     | Klare Probleme machen klare Anzeigen und klare Produktseiten                             |
-| 2. Leicht im Video zu zeigen     | Der Nutzen ist in 5 Sekunden auf einem Handybildschirm sichtbar                       | Du drehst deine eigenen Videos in der Phase „Videos und organisches TikTok“              |
-| 3. Nicht leicht vor Ort zu finden | Man bekommt es nicht im Supermarkt nebenan günstiger                                 | Sonst gibt es keinen Grund, auf die Lieferung zu warten                                  |
-| 4. Gesunder Preisabstand         | Der Verkaufspreis liegt etwa beim 3-Fachen (oder mehr) von Produkt plus Versandkosten | Lässt Platz für Gebühren, Erstattungen und Anzeigen (das prüfst du genau)                |
-| 5. Verkaufspreis $20 bis $60     | Für die meisten ein Impulskaufpreis, aber hoch genug, um echten Gewinn pro Verkauf zu lassen | Sehr billige Produkte können keine Anzeigen bezahlen; teure brauchen Vertrauen    |
-| 6. Lässt sich gut versenden      | Klein, leicht, nicht zerbrechlich, keine Flüssigkeiten, keine Batterien, wenn möglich | Günstigerer Versand, weniger kaputte Pakete, weniger Zollprobleme                        |
-| 7. Sicher und erlaubt            | Kein Sicherheitsrisiko, keine Gesundheitsversprechen, keine Marken oder Figuren, die dir nicht gehören | Die Lektion „Produkte, die du meiden solltest“ erklärt das genau; es kann deine Konten sperren lassen |
-| 8. Eine Größe, wenige Varianten  | Idealerweise ein Modell oder ein paar Farben. Keine Kleidergrößen für deinen ersten Test | Größen bringen Rücksendungen und Bestandschaos                                        |
+| Check                             | Was es bedeutet                                                                                        | Warum es für dich wichtig ist                                                                         |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------- |
+| 1. Löst ein klares Problem        | Du kannst in einem Satz sagen, welches Problem es löst oder was es leichter macht                      | Klare Probleme machen klare Anzeigen und klare Produktseiten                                          |
+| 2. Leicht im Video zu zeigen      | Der Nutzen ist in 5 Sekunden auf einem Handybildschirm sichtbar                                        | Du drehst deine eigenen Videos in der Phase „Videos und organisches TikTok“                           |
+| 3. Nicht leicht vor Ort zu finden | Man bekommt es nicht im Supermarkt nebenan günstiger                                                   | Sonst gibt es keinen Grund, auf die Lieferung zu warten                                               |
+| 4. Gesunder Preisabstand          | Der Verkaufspreis liegt etwa beim 3-Fachen (oder mehr) von Produkt plus Versandkosten                  | Lässt Platz für Gebühren, Erstattungen und Anzeigen (das prüfst du genau)                             |
+| 5. Verkaufspreis $20 bis $60      | Für die meisten ein Impulskaufpreis, aber hoch genug, um echten Gewinn pro Verkauf zu lassen           | Sehr billige Produkte können keine Anzeigen bezahlen; teure brauchen Vertrauen                        |
+| 6. Lässt sich gut versenden       | Klein, leicht, nicht zerbrechlich, keine Flüssigkeiten, keine Batterien, wenn möglich                  | Günstigerer Versand, weniger kaputte Pakete, weniger Zollprobleme                                     |
+| 7. Sicher und erlaubt             | Kein Sicherheitsrisiko, keine Gesundheitsversprechen, keine Marken oder Figuren, die dir nicht gehören | Die Lektion „Produkte, die du meiden solltest“ erklärt das genau; es kann deine Konten sperren lassen |
+| 8. Eine Größe, wenige Varianten   | Idealerweise ein Modell oder ein paar Farben. Keine Kleidergrößen für deinen ersten Test               | Größen bringen Rücksendungen und Bestandschaos                                                        |
 
 ::: callout tip
 Die „3-Fach“-Regel in Check 4 ist nur ein Schnellfilter für diese Phase. Die Lektion „Rechne die Zahlen deiner Top-Wahl durch“ ersetzt sie durch dein echtes Gewinn-Sheet. Ein Produkt kann den Schnellfilter bestehen und trotzdem bei den echten Zahlen durchfallen.

@@ -19,13 +19,13 @@ Jede Bestellung von Hand aufzugeben funktioniert bei 5 Bestellungen pro Woche, n
 
 ## Was du automatisieren kannst
 
-| Aufgabe                        | Wonach du in den App-Einstellungen suchst                                          |
-| ------------------------------ | ---------------------------------------------------------------------------------- |
-| Bestellungen beim Lieferanten aufgeben | Zuerst Sammelbestellung („place all“); automatische Bestellung erst später  |
-| Tracking zurück zu Shopify     | Automatische Tracking-Synchronisierung, mit Benachrichtigung des Kunden            |
-| Bestandsänderungen             | Eine Warnung oder automatisch „ausverkauft“, wenn der Bestand beim Lieferanten null ist |
-| Preisänderungen                | Eine Warnung oder eine automatische Aktualisierung mit einer Mindestmargen-Regel   |
-| Varianten-Zuordnung            | Jede Shopify-Variante mit der genau passenden Lieferantenvariante verknüpft        |
+| Aufgabe                                | Wonach du in den App-Einstellungen suchst                                               |
+| -------------------------------------- | --------------------------------------------------------------------------------------- |
+| Bestellungen beim Lieferanten aufgeben | Zuerst Sammelbestellung („place all“); automatische Bestellung erst später              |
+| Tracking zurück zu Shopify             | Automatische Tracking-Synchronisierung, mit Benachrichtigung des Kunden                 |
+| Bestandsänderungen                     | Eine Warnung oder automatisch „ausverkauft“, wenn der Bestand beim Lieferanten null ist |
+| Preisänderungen                        | Eine Warnung oder eine automatische Aktualisierung mit einer Mindestmargen-Regel        |
+| Varianten-Zuordnung                    | Jede Shopify-Variante mit der genau passenden Lieferantenvariante verknüpft             |
 
 ## Mach es Schritt für Schritt
 

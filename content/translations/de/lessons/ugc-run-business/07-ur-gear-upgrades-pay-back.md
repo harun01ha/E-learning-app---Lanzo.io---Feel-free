@@ -22,9 +22,9 @@ Nach deinem ersten guten Monat ist es verlockend, eine neue Kamera zu kaufen. Ab
 
 **Amortisation (Monate) = Kosten ÷ zusätzlicher Gewinn pro Monat oder gesparte Zeit (in Geld)**
 
-| Artikel       | Kosten | Extra pro Monat              | Amortisation |
-| ------------- | ------ | ---------------------------- | ------------ |
-| Führungslicht | $90    | $60 (schnellere Drehs)       | 1,5          |
+| Artikel       | Kosten | Extra pro Monat        | Amortisation |
+| ------------- | ------ | ---------------------- | ------------ |
+| Führungslicht | $90    | $60 (schnellere Drehs) | 1,5          |
 
 ## Schritt für Schritt
 

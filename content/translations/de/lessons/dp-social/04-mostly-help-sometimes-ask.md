@@ -80,7 +80,7 @@ Wenn du Tools mit einem Affiliate-Link empfiehlst, sag es klar (zum Beispiel „
 - **Follower sinken nach Aufrufen:** Gib mehr Hilfe.
 - **Keine Anmeldungen:** Mach die Aufrufe klarer.
 - **Es wirkt verkäuferisch:** Zeig, statt zu erzählen.
-- **Noch keine Ergebnisse von Käufer*innen:** Zeig deine eigene Nutzung.
+- **Noch keine Ergebnisse von Käufer\*innen:** Zeig deine eigene Nutzung.
 
 ::: checklist Bevor du weitermachst
 

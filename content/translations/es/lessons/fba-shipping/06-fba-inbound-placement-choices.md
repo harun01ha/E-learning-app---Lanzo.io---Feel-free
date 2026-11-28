@@ -14,11 +14,11 @@ Amazon quiere que tu mercancía esté repartida por todo el país para que los p
 
 **Mira esta pantalla:** [Amazon: Send to Amazon simplifies shipments](https://sell.amazon.com/blog/send-to-amazon-shipment-creation)
 
-| Opción                    | Qué pasa                                  | Tarifa de ejemplo, estándar pequeño | Tu transporte extra               |
-| ------------------------- | ----------------------------------------- | ----------------------------------- | --------------------------------- |
-| División mínima           | Lo envías todo a **un** lugar             | Unos $0.21 a $0.30 por unidad       | El más bajo: una sola entrega     |
-| División parcial          | Envías a **2 o 3** lugares                | Unos $0.12 a $0.21 por unidad       | Medio                             |
-| División optimizada por Amazon | Envías a **4 o más** lugares         | **$0**                              | El más alto: varias entregas      |
+| Opción                         | Qué pasa                      | Tarifa de ejemplo, estándar pequeño | Tu transporte extra           |
+| ------------------------------ | ----------------------------- | ----------------------------------- | ----------------------------- |
+| División mínima                | Lo envías todo a **un** lugar | Unos $0.21 a $0.30 por unidad       | El más bajo: una sola entrega |
+| División parcial               | Envías a **2 o 3** lugares    | Unos $0.12 a $0.21 por unidad       | Medio                         |
+| División optimizada por Amazon | Envías a **4 o más** lugares  | **$0**                              | El más alto: varias entregas  |
 
 Los artículos más grandes pagan más: en artículos estándar grandes de hasta 20 lb, la división mínima puede llegar a unos $0.68 por unidad. Amazon te muestra la tarifa exacta de tu envío antes de que confirmes.
 
@@ -31,10 +31,10 @@ Calcula los dos costes de cada opción:
 
 Ejemplo para 400 unidades estándar pequeñas (precios de transporte de ejemplo):
 
-| Opción                | Tarifa de ubicación | Transporte extra                   | Total |
-| --------------------- | ------------------- | ---------------------------------- | ----- |
-| División mínima       | 400 × $0.25 = $100  | $0                                 | $100  |
-| Optimizada por Amazon | $0                  | 3 entregas extra × $60 = $180      | $180  |
+| Opción                | Tarifa de ubicación | Transporte extra              | Total |
+| --------------------- | ------------------- | ----------------------------- | ----- |
+| División mínima       | 400 × $0.25 = $100  | $0                            | $100  |
+| Optimizada por Amazon | $0                  | 3 entregas extra × $60 = $180 | $180  |
 
 Aquí, un solo lugar sale más barato. Con envíos más grandes o entregas extra más baratas, la respuesta puede cambiar.
 

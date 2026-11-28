@@ -22,12 +22,12 @@ Diese Videos wirken oft am vertrauenswürdigsten, weil sie das echte Produkt zei
 
 ## KI-Tools nutzen
 
-| Art des Tools                | Nutzung                                                                       | Regel                                                                    |
-| ---------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| KI-Stimme                    | Dein Skript mit einer natürlichen Stimme lesen, oder ein Klon **deiner eigenen** Stimme | Klone nur deine eigene Stimme; folge den Einwilligungsschritten des Tools |
-| KI-Avatar                    | Ein Moderator auf Basis von **dir** oder ein klar erfundener Moderator        | Kennzeichne ihn („KI-Avatar von mir“ oder „KI-Moderator“)               |
-| KI-B-Roll und -Bilder        | Punkte veranschaulichen                                                       | Zeig keine erfundenen Ergebnisse oder erfundene Kund*innen               |
-| Automatische Untertitel und Schnitt | Das Schneiden beschleunigen                                            | Prüf die Untertitel auf Fehler                                           |
+| Art des Tools                       | Nutzung                                                                                 | Regel                                                                     |
+| ----------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| KI-Stimme                           | Dein Skript mit einer natürlichen Stimme lesen, oder ein Klon **deiner eigenen** Stimme | Klone nur deine eigene Stimme; folge den Einwilligungsschritten des Tools |
+| KI-Avatar                           | Ein Moderator auf Basis von **dir** oder ein klar erfundener Moderator                  | Kennzeichne ihn („KI-Avatar von mir“ oder „KI-Moderator“)                 |
+| KI-B-Roll und -Bilder               | Punkte veranschaulichen                                                                 | Zeig keine erfundenen Ergebnisse oder erfundene Kund*innen                |
+| Automatische Untertitel und Schnitt | Das Schneiden beschleunigen                                                             | Prüf die Untertitel auf Fehler                                            |
 
 ## Kennzeichnungen der Plattformen
 

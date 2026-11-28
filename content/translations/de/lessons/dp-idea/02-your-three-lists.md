@@ -42,11 +42,11 @@ Später in dieser Phase prüfst du das richtig. Markiere jetzt erst einmal jeden
 
 Deine besten Ideen stehen auf allen drei Listen: **Du weißt es, du hast es gelöst, und Menschen zahlen dafür**. Kreise drei ein.
 
-| Idee                                              | Ich weiß es | Ich habe es gelöst              | Menschen zahlen                  | Behalten? |
-| ------------------------------------------------- | ----------- | ------------------------------- | -------------------------------- | --------- |
-| Essen vorkochen für Menschen im Schichtdienst     | Ja          | Ja (3 Jahre Nachtschichten)     | Ja (Bücher, Apps, Vorlagen)      | Ja        |
-| Steine sammeln                                    | Ja          | Nein                            | Nein                             | Nein      |
-| Einen Etsy-Shop einrichten                        | Etwas       | Ja (mein eigener Shop)          | Ja                               | Ja        |
+| Idee                                          | Ich weiß es | Ich habe es gelöst          | Menschen zahlen             | Behalten? |
+| --------------------------------------------- | ----------- | --------------------------- | --------------------------- | --------- |
+| Essen vorkochen für Menschen im Schichtdienst | Ja          | Ja (3 Jahre Nachtschichten) | Ja (Bücher, Apps, Vorlagen) | Ja        |
+| Steine sammeln                                | Ja          | Nein                        | Nein                        | Nein      |
+| Einen Etsy-Shop einrichten                    | Etwas       | Ja (mein eigener Shop)      | Ja                          | Ja        |
 
 ## Mach es, Schritt für Schritt
 

@@ -12,16 +12,16 @@ La verificación de identidad es la puerta para vender. Si los documentos no coi
 
 ## Lo que necesitas
 
-| Qué | Notas |
-| --- | --- |
+| Qué                            | Notas                                                                                           |
+| ------------------------------ | ----------------------------------------------------------------------------------------------- |
 | Documento de identidad oficial | Pasaporte o documento nacional de identidad, sin caducar, con foto clara de las cuatro esquinas |
-| Correo electrónico | Uno que vayas a conservar; mejor si es un correo de negocio |
-| Tarjeta de crédito | Debe funcionar a nivel internacional; Amazon le cobra las tarifas si tu saldo no las cubre |
-| Cuenta bancaria | Para tus pagos; a tu nombre o al de tu empresa |
-| Registro de la empresa | Solo si te registras como empresa |
-| Comprobante de domicilio | Un extracto bancario o de tarjeta de los **últimos 180 días** |
-| Información fiscal | Se explica en la próxima lección |
-| Número de teléfono | Para códigos y verificación |
+| Correo electrónico             | Uno que vayas a conservar; mejor si es un correo de negocio                                     |
+| Tarjeta de crédito             | Debe funcionar a nivel internacional; Amazon le cobra las tarifas si tu saldo no las cubre      |
+| Cuenta bancaria                | Para tus pagos; a tu nombre o al de tu empresa                                                  |
+| Registro de la empresa         | Solo si te registras como empresa                                                               |
+| Comprobante de domicilio       | Un extracto bancario o de tarjeta de los **últimos 180 días**                                   |
+| Información fiscal             | Se explica en la próxima lección                                                                |
+| Número de teléfono             | Para códigos y verificación                                                                     |
 
 ## Paso a paso
 

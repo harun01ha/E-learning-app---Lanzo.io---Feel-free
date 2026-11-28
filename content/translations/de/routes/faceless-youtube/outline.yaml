@@ -317,7 +317,7 @@ phases:
     accessTier: premium
     milestone:
       title: Zukunft des Kanals geplant
-      description: Du hast den Wert deines Kanals geschätzt, einen Ordner für das Geschäft angelegt, eine jährliche Auswertung terminiert und einen Plan für die nächsten sechs Monate geschrieben: behalten, ändern oder stoppen.
+      description: "Du hast den Wert deines Kanals geschätzt, einen Ordner für das Geschäft angelegt, eine jährliche Auswertung terminiert und einen Plan für die nächsten sechs Monate geschrieben: behalten, ändern oder stoppen."
     modules:
       - slug: yx-portfolio
         title: Kanäle als Wert

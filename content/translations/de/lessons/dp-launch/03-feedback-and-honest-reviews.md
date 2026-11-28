@@ -35,11 +35,11 @@ Einfache Fragen bringen mehr Antworten als eine lange Umfrage.
 
 ## Nutze, was du hörst
 
-| Was sie gesagt haben                                | Was zu tun ist                                         |
-| --------------------------------------------------- | ------------------------------------------------------ |
-| „Abschnitt 3 war verwirrend“ (2 oder mehr Personen) | Schreibe Abschnitt 3 in Version 1.1 neu                |
+| Was sie gesagt haben                                | Was zu tun ist                                                |
+| --------------------------------------------------- | ------------------------------------------------------------- |
+| „Abschnitt 3 war verwirrend“ (2 oder mehr Personen) | Schreibe Abschnitt 3 in Version 1.1 neu                       |
 | „Ich wünschte, es gäbe eine vegetarische Version“   | Setze es auf die Liste für Version 2 oder das nächste Produkt |
-| „Die Einkaufsliste hat mir so viel Zeit gespart“    | Nutze diese Worte auf der Produktseite                 |
+| „Die Einkaufsliste hat mir so viel Zeit gespart“    | Nutze diese Worte auf der Produktseite                        |
 
 ## Mach es, Schritt für Schritt
 

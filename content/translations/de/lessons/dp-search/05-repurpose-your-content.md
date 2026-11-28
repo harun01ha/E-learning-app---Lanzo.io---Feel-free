@@ -14,13 +14,13 @@ Jeden Tag für jeden Kanal etwas Neues zu erstellen, ist der Weg zum Ausbrennen.
 
 Starte mit einem **Hauptinhalt**: einem Blogartikel oder einem YouTube-Video. Dann:
 
-| Aus dem Hauptinhalt           | Wird zu                                                 |
-| ----------------------------- | ------------------------------------------------------- |
-| Den 5 Hauptpunkten            | 5 Pins (einer pro Punkt)                                |
-| Dem besten Tipp               | Deiner wöchentlichen E-Mail                             |
-| Einer Liste im Artikel        | Einem Karussell oder Kurzvideo (wenn du auch Social Media nutzt) |
-| Fragen aus den Kommentaren    | Deinem nächsten Hauptinhalt                             |
-| Dem ganzen Thema, verbessert  | Einem Abschnitt in deinem nächsten Produkt              |
+| Aus dem Hauptinhalt          | Wird zu                                                          |
+| ---------------------------- | ---------------------------------------------------------------- |
+| Den 5 Hauptpunkten           | 5 Pins (einer pro Punkt)                                         |
+| Dem besten Tipp              | Deiner wöchentlichen E-Mail                                      |
+| Einer Liste im Artikel       | Einem Karussell oder Kurzvideo (wenn du auch Social Media nutzt) |
+| Fragen aus den Kommentaren   | Deinem nächsten Hauptinhalt                                      |
+| Dem ganzen Thema, verbessert | Einem Abschnitt in deinem nächsten Produkt                       |
 
 ## KI zum Umformen nutzen
 
@@ -33,12 +33,12 @@ Füge deinen fertigen Artikel oder das Transkript deines Videos in einen KI-Chat
 
 ## Dein 30-Tage-Kalender (Beispiel: Suchkanal)
 
-| Woche | Hauptinhalt                                                | Weiterverwendung               |
-| ----- | ---------------------------------------------------------- | ------------------------------ |
-| 1     | Artikel: „Gerichte ohne Mikrowelle für die Nachtschicht“   | 5 Pins, wöchentliche E-Mail    |
-| 2     | Pin-Block für das kostenlose Produkt                       | Wöchentliche E-Mail            |
-| 3     | Artikel: „Einkaufsliste für die Nachtschicht“              | 5 Pins, wöchentliche E-Mail    |
-| 4     | Statistiken prüfen; nächsten Monat planen                  | Wöchentliche E-Mail            |
+| Woche | Hauptinhalt                                              | Weiterverwendung            |
+| ----- | -------------------------------------------------------- | --------------------------- |
+| 1     | Artikel: „Gerichte ohne Mikrowelle für die Nachtschicht“ | 5 Pins, wöchentliche E-Mail |
+| 2     | Pin-Block für das kostenlose Produkt                     | Wöchentliche E-Mail         |
+| 3     | Artikel: „Einkaufsliste für die Nachtschicht“            | 5 Pins, wöchentliche E-Mail |
+| 4     | Statistiken prüfen; nächsten Monat planen                | Wöchentliche E-Mail         |
 
 ## Miss einmal im Monat
 

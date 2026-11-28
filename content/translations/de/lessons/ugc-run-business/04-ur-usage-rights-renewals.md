@@ -12,9 +12,9 @@ Dein Gesicht in der Werbung von jemand anderem ist jeden Monat Geld wert, in dem
 
 ## Die Übersicht
 
-| Marke | Video | Nutzung            | Start  | Ende   | Verlängerungspreis | Status |
-| ----- | ----- | ------------------ | ------ | ------ | ------------------ | ------ |
-| Glow  | 3     | Bezahlt, 3 Monate  | 1. Jan | 31. Mär | $150/Video        | Fällig |
+| Marke | Video | Nutzung           | Start  | Ende    | Verlängerungspreis | Status |
+| ----- | ----- | ----------------- | ------ | ------- | ------------------ | ------ |
+| Glow  | 3     | Bezahlt, 3 Monate | 1. Jan | 31. Mär | $150/Video         | Fällig |
 
 ## Verlängerungsnachricht
 

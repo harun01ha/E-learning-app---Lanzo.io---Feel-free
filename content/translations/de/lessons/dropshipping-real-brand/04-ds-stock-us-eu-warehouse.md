@@ -26,15 +26,15 @@ Lieferung in 2 bis 5 Tagen statt in 2 Wochen verändert alles: weniger „Wo ist
 
 ## Die Kosten zum Vergleichen
 
-| Kosten                       | Pro                              |
-| ---------------------------- | -------------------------------- |
-| Produkt                      | Stück                            |
-| Fracht zum Lager             | Sendung, auf das Stück umgelegt  |
-| Einfuhrzoll und Umsatzsteuer | Sendung                          |
-| Wareneingang                 | Karton, Palette oder Stück       |
-| Lagerung                     | Palette oder Fach pro Monat      |
-| Kommissionierung und Verpackung | Bestellung und Artikel        |
-| Lokales Porto                | Bestellung                       |
+| Kosten                          | Pro                             |
+| ------------------------------- | ------------------------------- |
+| Produkt                         | Stück                           |
+| Fracht zum Lager                | Sendung, auf das Stück umgelegt |
+| Einfuhrzoll und Umsatzsteuer    | Sendung                         |
+| Wareneingang                    | Karton, Palette oder Stück      |
+| Lagerung                        | Palette oder Fach pro Monat     |
+| Kommissionierung und Verpackung | Bestellung und Artikel          |
+| Lokales Porto                   | Bestellung                      |
 
 ## Schritt für Schritt
 

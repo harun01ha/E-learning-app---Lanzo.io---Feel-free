@@ -19,12 +19,12 @@ La gente rara vez compra a un desconocido a primera vista. Un producto gratis le
 
 ## Ejemplos
 
-| Producto de pago                                    | Producto gratis de inicio                                           |
-| --------------------------------------------------- | ------------------------------------------------------------------- |
-| Guía de preparación de comidas para turnos de noche | "5 comidas sin microondas para tu próximo turno" (2 páginas)        |
-| Hoja de cálculo de presupuesto para parejas         | "La lista para tu cita de dinero de 10 minutos"                     |
-| 30 plantillas de Instagram para panaderías          | "5 plantillas gratis para las publicaciones de este mes"            |
-| Planificador de estudio en Notion para estudiantes de enfermería | "Página de cuenta atrás para exámenes" (Notion)        |
+| Producto de pago                                                 | Producto gratis de inicio                                    |
+| ---------------------------------------------------------------- | ------------------------------------------------------------ |
+| Guía de preparación de comidas para turnos de noche              | "5 comidas sin microondas para tu próximo turno" (2 páginas) |
+| Hoja de cálculo de presupuesto para parejas                      | "La lista para tu cita de dinero de 10 minutos"              |
+| 30 plantillas de Instagram para panaderías                       | "5 plantillas gratis para las publicaciones de este mes"     |
+| Planificador de estudio en Notion para estudiantes de enfermería | "Página de cuenta atrás para exámenes" (Notion)              |
 
 ## Créalo
 

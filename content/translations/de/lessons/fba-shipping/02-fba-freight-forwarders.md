@@ -32,16 +32,16 @@ Schick jedem dieselben Angaben:
 
 ## Vergleiche die Angebote Zeile für Zeile
 
-| Zeile                    | Spediteur A | Spediteur B | AGL |
-| ------------------------ | ----------- | ----------- | --- |
-| Fracht                   |             |             |     |
-| Kosten am Abgangsort     |             |             |     |
-| Zollabfertigung          |             |             |     |
-| Zölle (Schätzung)        |             |             |     |
-| Bürgschaft und ISF       |             |             |     |
-| Lieferung zu Amazon      |             |             |     |
-| **Gesamt**               |             |             |     |
-| Zeit bis Amazon          |             |             |     |
+| Zeile                | Spediteur A | Spediteur B | AGL |
+| -------------------- | ----------- | ----------- | --- |
+| Fracht               |             |             |     |
+| Kosten am Abgangsort |             |             |     |
+| Zollabfertigung      |             |             |     |
+| Zölle (Schätzung)    |             |             |     |
+| Bürgschaft und ISF   |             |             |     |
+| Lieferung zu Amazon  |             |             |     |
+| **Gesamt**           |             |             |     |
+| Zeit bis Amazon      |             |             |     |
 
 ::: callout warning
 **„DDP all-in“-Preise, die sehr günstig wirken,** können bedeuten, dass der Spediteur den Wert deiner Ware beim Zoll zu niedrig angibt. Das ist illegal, und als Importeur kannst du dafür verantwortlich gemacht werden. Frag, wie die Zölle berechnet werden, und lass dir die Zollanmeldungen geben.

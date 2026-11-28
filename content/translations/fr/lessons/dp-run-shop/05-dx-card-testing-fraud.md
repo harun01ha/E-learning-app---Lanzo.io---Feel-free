@@ -19,12 +19,12 @@ Les produits numériques peu chers sont une cible favorite des testeurs de carte
 
 ## Protections
 
-| Protection                      | Où                                          |
-| ------------------------------- | ------------------------------------------- |
-| CAPTCHA au paiement             | Réglages de la plateforme ou des paiements  |
-| Règles antifraude               | Bloque les tentatives multiples par carte   |
-| Prix minimum                    | Évite les produits à 0,50 $                 |
-| Surveille les commandes du jour | Routine hebdomadaire                        |
+| Protection                      | Où                                         |
+| ------------------------------- | ------------------------------------------ |
+| CAPTCHA au paiement             | Réglages de la plateforme ou des paiements |
+| Règles antifraude               | Bloque les tentatives multiples par carte  |
+| Prix minimum                    | Évite les produits à 0,50 $                |
+| Surveille les commandes du jour | Routine hebdomadaire                       |
 
 ## Si ça arrive
 

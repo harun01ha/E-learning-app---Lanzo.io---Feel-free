@@ -12,11 +12,11 @@ Der Preis entscheidet, ob Leute kaufen und ob du Geld verdienst. Zu hoch, und ei
 
 ## Drei Preise zum Aufschreiben
 
-| Preis | Was es ist | Wie du ihn findest |
-| --- | --- | --- |
-| **Zielpreis** | Dort willst du langfristig verkaufen | Im normalen Bereich der ersten Seite, und er erfüllt deine Ziele für Marge und ROI |
-| **Startpreis** | Etwas niedriger, solange du keine Bewertungen hast | Unsere Faustregel: 10 bis 15 % unter dem Ziel, aber über deiner Untergrenze |
-| **Untergrenze** | Das Tiefste, auf das du je gehst | Der Preis, bei dem der Gewinn nach Werbung in deiner Tabelle null ist |
+| Preis           | Was es ist                                         | Wie du ihn findest                                                                 |
+| --------------- | -------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| **Zielpreis**   | Dort willst du langfristig verkaufen               | Im normalen Bereich der ersten Seite, und er erfüllt deine Ziele für Marge und ROI |
+| **Startpreis**  | Etwas niedriger, solange du keine Bewertungen hast | Unsere Faustregel: 10 bis 15 % unter dem Ziel, aber über deiner Untergrenze        |
+| **Untergrenze** | Das Tiefste, auf das du je gehst                   | Der Preis, bei dem der Gewinn nach Werbung in deiner Tabelle null ist              |
 
 Nutze deine Gewinntabelle aus der Phase dazu, wie Amazon FBA und FBM funktionieren (der Tab FBA oder FBM), mit deinen echten Kosten, um jeden Preis zu finden.
 

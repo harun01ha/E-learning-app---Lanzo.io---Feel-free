@@ -32,16 +32,16 @@ Envía a cada uno los mismos datos:
 
 ## Compara los presupuestos línea por línea
 
-| Línea                    | Transitario A | Transitario B | AGL |
-| ------------------------ | ------------- | ------------- | --- |
-| Flete                    |               |               |     |
-| Gastos de origen         |               |               |     |
-| Despacho de aduana       |               |               |     |
-| Aranceles (estimación)   |               |               |     |
-| Fianza e ISF             |               |               |     |
-| Entrega en Amazon        |               |               |     |
-| **Total**                |               |               |     |
-| Tiempo hasta Amazon      |               |               |     |
+| Línea                  | Transitario A | Transitario B | AGL |
+| ---------------------- | ------------- | ------------- | --- |
+| Flete                  |               |               |     |
+| Gastos de origen       |               |               |     |
+| Despacho de aduana     |               |               |     |
+| Aranceles (estimación) |               |               |     |
+| Fianza e ISF           |               |               |     |
+| Entrega en Amazon      |               |               |     |
+| **Total**              |               |               |     |
+| Tiempo hasta Amazon    |               |               |     |
 
 ::: callout warning
 **Los precios "DDP todo incluido" que parecen muy baratos** pueden significar que el transitario declara tu mercancía a la aduana por menos de su valor. Eso es ilegal y, como importador, te pueden hacer responsable. Pregunta cómo se calculan los aranceles y pide los documentos de la declaración de aduana.

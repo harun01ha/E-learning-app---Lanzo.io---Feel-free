@@ -12,9 +12,9 @@ Suchtraffic kommt über Jahre hinweg weiter. Ein Plan aus hilfreichen Artikeln, 
 
 ## Der Plan
 
-| Artikel                          | Suchanfrage                  | Verlinktes Produkt  |
-| -------------------------------- | ---------------------------- | ------------------- |
-| Wie du ein Monatsbudget planst   | „Monatsbudget Vorlage“       | Budgetplaner        |
+| Artikel                        | Suchanfrage            | Verlinktes Produkt |
+| ------------------------------ | ---------------------- | ------------------ |
+| Wie du ein Monatsbudget planst | „Monatsbudget Vorlage“ | Budgetplaner       |
 
 12 Artikel, einer pro Woche oder zwei im Monat.
 

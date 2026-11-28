@@ -12,13 +12,13 @@ Deine erste Bestellung war ein Test, also hatte der Lieferant die Macht. Jetzt h
 
 ## Worum du bitten kannst
 
-| Bereich      | Bitte                                                     |
-| ------------ | --------------------------------------------------------- |
-| Preis        | Einen Mengenrabatt bei größerer Menge                     |
-| Bedingungen  | Kleinere Anzahlung oder Restzahlung nach der Prüfung      |
-| Qualität     | Prüfung vor dem Versand, Goldmuster wird aufbewahrt       |
-| Verpackung   | Verbesserungen aus deinen Bewertungen, ohne Aufpreis      |
-| Zeit         | Ein Produktionsplatz, der vor der Hochsaison gebucht ist  |
+| Bereich     | Bitte                                                    |
+| ----------- | -------------------------------------------------------- |
+| Preis       | Einen Mengenrabatt bei größerer Menge                    |
+| Bedingungen | Kleinere Anzahlung oder Restzahlung nach der Prüfung     |
+| Qualität    | Prüfung vor dem Versand, Goldmuster wird aufbewahrt      |
+| Verpackung  | Verbesserungen aus deinen Bewertungen, ohne Aufpreis     |
+| Zeit        | Ein Produktionsplatz, der vor der Hochsaison gebucht ist |
 
 ## Wie du fragst
 

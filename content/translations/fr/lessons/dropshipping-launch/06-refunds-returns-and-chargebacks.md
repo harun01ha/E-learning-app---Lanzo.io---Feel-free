@@ -33,12 +33,12 @@ Shopify rembourse sur le moyen de paiement d'origine.
 
 Quand rembourser (d'après ta politique, de la leçon « Pages de politiques ») :
 
-| Cas                           | Action habituelle                                                                                               |
-| ----------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| Article cassé ou erroné       | Remplace ou rembourse après une photo ; fais une réclamation auprès de ton fournisseur (voir « Retours, remboursements et défauts ») |
-| Colis perdu                   | Après ton délai de colis perdu, renvoie ou rembourse                                                            |
-| Changement d'avis (UE)        | Rembourse dans les 14 jours après avoir été prévenu ; tu peux attendre le retour de l'article ou la preuve de son envoi |
-| Changement d'avis (États-Unis) | Comme le dit ta politique publiée                                                                              |
+| Cas                            | Action habituelle                                                                                                                    |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Article cassé ou erroné        | Remplace ou rembourse après une photo ; fais une réclamation auprès de ton fournisseur (voir « Retours, remboursements et défauts ») |
+| Colis perdu                    | Après ton délai de colis perdu, renvoie ou rembourse                                                                                 |
+| Changement d'avis (UE)         | Rembourse dans les 14 jours après avoir été prévenu ; tu peux attendre le retour de l'article ou la preuve de son envoi              |
+| Changement d'avis (États-Unis) | Comme le dit ta politique publiée                                                                                                    |
 
 Note chaque remboursement dans ta feuille de bénéfices : si ton taux de remboursement est plus élevé que ta marge prévue pour les remboursements (voir « La feuille de bénéfices »), ton vrai bénéfice est plus bas que tu ne le pensais.
 
@@ -52,10 +52,10 @@ Si une demande d'information arrive et que tu es d'accord que le client doit ré
 
 ### Répondre ou accepter
 
-| Choix          | Quand                                                              | Ce qui se passe                                                                             |
-| -------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------- |
-| **Accepter**   | Le client a raison (jamais livré, vraiment défectueux)             | L'argent lui revient ; les frais ne sont pas remboursés                                     |
-| **Contester**  | Tu as des preuves (livré, politique respectée)                     | Tu envoies les preuves avant la date limite ; la banque décide et sa décision est définitive |
+| Choix         | Quand                                                  | Ce qui se passe                                                                              |
+| ------------- | ------------------------------------------------------ | -------------------------------------------------------------------------------------------- |
+| **Accepter**  | Le client a raison (jamais livré, vraiment défectueux) | L'argent lui revient ; les frais ne sont pas remboursés                                      |
+| **Contester** | Tu as des preuves (livré, politique respectée)         | Tu envoies les preuves avant la date limite ; la banque décide et sa décision est définitive |
 
 Les preuves sont généralement à fournir **7 à 21 jours** après le litige. Shopify Payments ajoute automatiquement les détails de la commande, les adresses et le suivi. Ajoute ce que tu as d'autre : confirmation de livraison, tes messages avec le client, ta politique de remboursement telle qu'elle apparaît au paiement, captures d'écran de la page produit. Rends les documents clairs et lisibles en noir et blanc.
 

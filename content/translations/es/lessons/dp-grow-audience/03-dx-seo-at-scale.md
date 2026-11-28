@@ -12,9 +12,9 @@ El tráfico de búsqueda sigue llegando durante años. Un plan de artículos út
 
 ## El plan
 
-| Artículo                              | Pregunta de búsqueda                 | Producto enlazado        |
-| ------------------------------------- | ------------------------------------ | ------------------------ |
-| Cómo planificar un presupuesto mensual | "plantilla de presupuesto mensual"   | Planificador de presupuesto |
+| Artículo                               | Pregunta de búsqueda               | Producto enlazado           |
+| -------------------------------------- | ---------------------------------- | --------------------------- |
+| Cómo planificar un presupuesto mensual | "plantilla de presupuesto mensual" | Planificador de presupuesto |
 
 12 artículos, uno por semana o dos al mes.
 

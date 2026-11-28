@@ -21,11 +21,11 @@ La primera generación es la parte fácil. Los 20 cambios siguientes deciden si 
 
 ## Peticiones buenas y malas
 
-| Mala                | Buena                                                                                    |
-| ------------------- | ---------------------------------------------------------------------------------------- |
-| "Hazlo mejor"       | "Haz más grande el texto de la pantalla principal y el botón verde"                      |
-| "Arregla todo"      | "Cuando cierro sesión y vuelvo a entrar, mis comidas guardadas desaparecen. Arregla solo esto" |
-| "Añade IA"          | "Añade un botón que sugiera 3 ideas de cena con los alimentos que la persona marcó"     |
+| Mala           | Buena                                                                                          |
+| -------------- | ---------------------------------------------------------------------------------------------- |
+| "Hazlo mejor"  | "Haz más grande el texto de la pantalla principal y el botón verde"                            |
+| "Arregla todo" | "Cuando cierro sesión y vuelvo a entrar, mis comidas guardadas desaparecen. Arregla solo esto" |
+| "Añade IA"     | "Añade un botón que sugiera 3 ideas de cena con los alimentos que la persona marcó"            |
 
 ## Cuando la IA se atasca
 

@@ -45,12 +45,12 @@ Nimm die Hauptursache und schreib fünf Warums auf. Beispiel: Retouren sagen „
 ::: step 4. Wähl die Lösung aus der Tabelle
 Nutz diese Tabelle:
 
-| Ursache    | Lösung                                                                        |
-| ---------- | ----------------------------------------------------------------------------- |
-| Erwartung  | Echte Fotos, Größentabelle, ehrliche Beschreibung dessen, was es nicht ist    |
-| Lieferung  | Ehrlicher Zeitraum, schnellere Versandart, später Lager in den USA oder der EU |
+| Ursache    | Lösung                                                                               |
+| ---------- | ------------------------------------------------------------------------------------ |
+| Erwartung  | Echte Fotos, Größentabelle, ehrliche Beschreibung dessen, was es nicht ist           |
+| Lieferung  | Ehrlicher Zeitraum, schnellere Versandart, später Lager in den USA oder der EU       |
 | Produkt    | Besserer Lieferant, Qualitätskontrolle durch einen Agenten oder nicht mehr verkaufen |
-| Verpackung | Den Lieferanten um bessere Verpackung oder Luftpolsterfolie bitten            |
+| Verpackung | Den Lieferanten um bessere Verpackung oder Luftpolsterfolie bitten                   |
 
 Wähl eine aus. Schreib sie in einem Satz mit einem Datum auf.
 

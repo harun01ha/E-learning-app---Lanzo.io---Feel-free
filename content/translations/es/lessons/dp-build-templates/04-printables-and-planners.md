@@ -12,12 +12,12 @@ Los imprimibles son de los productos más rápidos de hacer, así que existen mi
 
 ## Ideas que destacan
 
-| Genérico                | Específico                                                                                           |
-| ----------------------- | ---------------------------------------------------------------------------------------------------- |
-| Planificador semanal    | Planificador semanal para padres con custodia compartida                                             |
-| Tabla de tareas del hogar | Tabla de tareas con dibujos para niños de 3 a 6 años que aún no saben leer                         |
-| Planificador de comidas | Planificador de comidas para familias celíacas con una lista de alimentos seguros                    |
-| Seguimiento de hábitos  | Seguimiento de ejercicios de fisioterapia para la recuperación de una operación de rodilla (con una nota de "consúltalo con tu fisioterapeuta") |
+| Genérico                  | Específico                                                                                                                                      |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Planificador semanal      | Planificador semanal para padres con custodia compartida                                                                                        |
+| Tabla de tareas del hogar | Tabla de tareas con dibujos para niños de 3 a 6 años que aún no saben leer                                                                      |
+| Planificador de comidas   | Planificador de comidas para familias celíacas con una lista de alimentos seguros                                                               |
+| Seguimiento de hábitos    | Seguimiento de ejercicios de fisioterapia para la recuperación de una operación de rodilla (con una nota de "consúltalo con tu fisioterapeuta") |
 
 ## Haz un conjunto útil, no una sola página
 

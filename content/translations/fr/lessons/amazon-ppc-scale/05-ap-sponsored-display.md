@@ -12,10 +12,10 @@ La plupart des acheteurs regardent plusieurs produits avant d'acheter. Sponsored
 
 ## Deux tests utiles
 
-| Test                        | Qui le voit                                   | Utile pour                                              |
-| --------------------------- | --------------------------------------------- | ------------------------------------------------------- |
-| Ciblage de produits         | Acheteurs sur des pages précises de concurrents | Prendre des vues là où tu gagnes sur le prix ou les avis |
-| Remarketing des vues        | Acheteurs qui ont vu ton produit récemment    | Ramener ceux qui n'ont pas acheté                       |
+| Test                 | Qui le voit                                     | Utile pour                                               |
+| -------------------- | ----------------------------------------------- | -------------------------------------------------------- |
+| Ciblage de produits  | Acheteurs sur des pages précises de concurrents | Prendre des vues là où tu gagnes sur le prix ou les avis |
+| Remarketing des vues | Acheteurs qui ont vu ton produit récemment      | Ramener ceux qui n'ont pas acheté                        |
 
 ## Fais-le, étape par étape
 

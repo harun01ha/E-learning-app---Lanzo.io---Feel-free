@@ -43,9 +43,9 @@ Sur Amazon, lis les **avis à 3 étoiles** des livres populaires sur ton sujet. 
 
 ## Ta feuille de recherche
 
-| Idée                                | Recherches trouvées                                                           | Questions et plaintes                                   | Produits existants          | Tendance |
-| ----------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------- | --------------------------- | -------- |
-| Préparer ses repas pour le travail de nuit | « préparer ses repas infirmière de nuit », « snacks travail de nuit » | « Je mange n'importe quoi à 3 h du matin », « pas de micro-ondes au travail » | 2 livres, quelques modèles | Stable |
+| Idée                                       | Recherches trouvées                                                   | Questions et plaintes                                                         | Produits existants         | Tendance |
+| ------------------------------------------ | --------------------------------------------------------------------- | ----------------------------------------------------------------------------- | -------------------------- | -------- |
+| Préparer ses repas pour le travail de nuit | « préparer ses repas infirmière de nuit », « snacks travail de nuit » | « Je mange n'importe quoi à 3 h du matin », « pas de micro-ondes au travail » | 2 livres, quelques modèles | Stable   |
 
 ## Fais-le, étape par étape
 

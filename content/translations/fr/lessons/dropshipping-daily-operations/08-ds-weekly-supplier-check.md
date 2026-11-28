@@ -47,11 +47,11 @@ Compte les commandes de la semaine dans Shopify. Pour les jours de traitement, s
 ::: step 4. Agis selon la note
 Utilise ce tableau :
 
-| Note   | Action                                                                      |
-| ------ | --------------------------------------------------------------------------- |
-| 4 à 5  | Continue. Demande un meilleur prix quand le volume est stable               |
-| 3      | Envoie une note écrite avec les chiffres et demande une correction          |
-| 1 à 2  | Déplace une partie des commandes vers ton fournisseur de secours            |
+| Note  | Action                                                             |
+| ----- | ------------------------------------------------------------------ |
+| 4 à 5 | Continue. Demande un meilleur prix quand le volume est stable      |
+| 3     | Envoie une note écrite avec les chiffres et demande une correction |
+| 1 à 2 | Déplace une partie des commandes vers ton fournisseur de secours   |
 
 Écris l'action à côté de la note dans la colonne I.
 

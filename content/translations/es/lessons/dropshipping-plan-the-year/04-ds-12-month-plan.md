@@ -19,23 +19,23 @@ Las rutinas semanales mantienen la tienda en marcha. Un plan anual decide hacia 
 
 ## El plan de una página
 
-| Parte                                | Qué escribir                                                      |
-| ------------------------------------ | ----------------------------------------------------------------- |
-| **Dónde estamos**                    | Ingresos mensuales, beneficio, productos, equipo, canales         |
-| **Dónde queremos estar en 12 meses** | 3 metas medibles (beneficio, tasa de recompra, plazo de entrega)  |
-| **Metas trimestrales**               | Una meta principal por trimestre                                  |
-| **Proyectos**                        | 1 o 2 proyectos por trimestre que acerquen la meta                |
-| **Este año no**                      | Ideas que dejas aparcadas a propósito                             |
-| **Riesgos**                          | Proveedor, cuenta de anuncios, dinero, tu tiempo                  |
+| Parte                                | Qué escribir                                                     |
+| ------------------------------------ | ---------------------------------------------------------------- |
+| **Dónde estamos**                    | Ingresos mensuales, beneficio, productos, equipo, canales        |
+| **Dónde queremos estar en 12 meses** | 3 metas medibles (beneficio, tasa de recompra, plazo de entrega) |
+| **Metas trimestrales**               | Una meta principal por trimestre                                 |
+| **Proyectos**                        | 1 o 2 proyectos por trimestre que acerquen la meta               |
+| **Este año no**                      | Ideas que dejas aparcadas a propósito                            |
+| **Riesgos**                          | Proveedor, cuenta de anuncios, dinero, tu tiempo                 |
 
 ## Trimestres de ejemplo
 
-| Trimestre | Meta principal                 | Proyectos                                             |
-| --------- | ------------------------------ | ----------------------------------------------------- |
-| T1        | Menos quejas                   | Agente, embalaje, plazos de entrega honestos          |
-| T2        | Segunda línea de productos     | Probar 3 productos relacionados, primero por correo   |
-| T3        | Entrega más rápida             | Prueba con almacén en EE. UU. con el más vendido      |
-| T4        | Temporada de fiestas rentable  | Plan de fiestas, crecimiento de la lista, ofertas     |
+| Trimestre | Meta principal                | Proyectos                                           |
+| --------- | ----------------------------- | --------------------------------------------------- |
+| T1        | Menos quejas                  | Agente, embalaje, plazos de entrega honestos        |
+| T2        | Segunda línea de productos    | Probar 3 productos relacionados, primero por correo |
+| T3        | Entrega más rápida            | Prueba con almacén en EE. UU. con el más vendido    |
+| T4        | Temporada de fiestas rentable | Plan de fiestas, crecimiento de la lista, ofertas   |
 
 Basa las metas en tus cifras reales. Nunca prometemos resultados; tu plan es una dirección que revisas cada mes.
 

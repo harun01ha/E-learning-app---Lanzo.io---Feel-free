@@ -12,11 +12,11 @@ Las variaciones ponen tamaños y colores en una sola página y comparten reseña
 
 ## ¿Variación, pack o ficha separada?
 
-| Situación                                          | Elige                    |
-| -------------------------------------------------- | ------------------------ |
-| El mismo producto, distinto tamaño o color         | Variación                |
-| Dos o más productos que se usan juntos             | Pack (ficha propia)      |
-| Un producto distinto para el mismo comprador       | Ficha separada           |
+| Situación                                    | Elige               |
+| -------------------------------------------- | ------------------- |
+| El mismo producto, distinto tamaño o color   | Variación           |
+| Dos o más productos que se usan juntos       | Pack (ficha propia) |
+| Un producto distinto para el mismo comprador | Ficha separada      |
 
 ## Reglas que debes recordar
 

@@ -19,14 +19,14 @@ Beim Dropshipping pro Bestellung trifft ein schlechter Artikel einen Kunden. Bei
 
 ## Das Produktdatenblatt
 
-| Punkt                | Beispiel                                                       |
-| -------------------- | -------------------------------------------------------------- |
-| Größe und Gewicht    | 12 x 8 x 3 cm, 180 g, plus/minus 3 %                           |
-| Material und Farbe   | ABS-Kunststoff, Pantone- oder Fotoreferenz                     |
-| Funktionstests       | Lädt in 2 Stunden voll auf, Knopf funktioniert 20 Mal          |
-| Verpackung           | Versandkarton, Beilagekarte, Luftpolsterfolie                  |
-| Etiketten            | Barcode, Sicherheitshinweise, Herkunft, EU-Adresse             |
-| Fehlergrenzen        | Unsere Faustregel: unter 2 % kleine Mängel, 0 % sicherheitsrelevante |
+| Punkt              | Beispiel                                                             |
+| ------------------ | -------------------------------------------------------------------- |
+| Größe und Gewicht  | 12 x 8 x 3 cm, 180 g, plus/minus 3 %                                 |
+| Material und Farbe | ABS-Kunststoff, Pantone- oder Fotoreferenz                           |
+| Funktionstests     | Lädt in 2 Stunden voll auf, Knopf funktioniert 20 Mal                |
+| Verpackung         | Versandkarton, Beilagekarte, Luftpolsterfolie                        |
+| Etiketten          | Barcode, Sicherheitshinweise, Herkunft, EU-Adresse                   |
+| Fehlergrenzen      | Unsere Faustregel: unter 2 % kleine Mängel, 0 % sicherheitsrelevante |
 
 ## Schritt für Schritt
 

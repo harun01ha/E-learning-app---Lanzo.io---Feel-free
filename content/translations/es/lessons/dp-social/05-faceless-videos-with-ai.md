@@ -22,12 +22,12 @@ Suelen ser los que más confianza generan, porque muestran el producto real.
 
 ## Usar herramientas de IA
 
-| Tipo de herramienta           | Uso                                                                       | Regla                                                                  |
-| ----------------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| Voz con IA                    | Lee tu guion con una voz natural, o con un clon de **tu propia** voz      | Clona solo tu propia voz; sigue los pasos de consentimiento de la herramienta |
-| Avatar con IA                 | Un presentador basado en **ti**, o un presentador claramente ficticio     | Etiquétalo ("avatar de IA mío" o "presentador de IA")                  |
-| Material de apoyo e imágenes con IA | Ilustrar puntos                                                     | No muestres resultados falsos ni clientes falsos                       |
-| Subtítulos automáticos y edición | Acelerar la edición                                                    | Revisa los subtítulos por si hay errores                               |
+| Tipo de herramienta                 | Uso                                                                   | Regla                                                                         |
+| ----------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| Voz con IA                          | Lee tu guion con una voz natural, o con un clon de **tu propia** voz  | Clona solo tu propia voz; sigue los pasos de consentimiento de la herramienta |
+| Avatar con IA                       | Un presentador basado en **ti**, o un presentador claramente ficticio | Etiquétalo ("avatar de IA mío" o "presentador de IA")                         |
+| Material de apoyo e imágenes con IA | Ilustrar puntos                                                       | No muestres resultados falsos ni clientes falsos                              |
+| Subtítulos automáticos y edición    | Acelerar la edición                                                   | Revisa los subtítulos por si hay errores                                      |
 
 ## Etiquetas de las plataformas
 

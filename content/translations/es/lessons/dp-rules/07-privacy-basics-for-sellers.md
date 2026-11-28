@@ -12,12 +12,12 @@ Tu lista de correo será tu activo más valioso. Crearla bien desde el primer d�
 
 ## Correos: las normas en resumen
 
-|                    | UE (RGPD y ePrivacy)                                                                                                              | EE. UU. (CAN-SPAM)                                                                          |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| Antes de escribir  | **Consentimiento** claro para el marketing (una casilla sin marcar o un formulario de registro de tu producto gratis que diga qué recibirán) | Puedes escribir primero, pero debes cumplir las normas de abajo                  |
-| Compradores actuales | Puedes escribirles sobre productos similares si pudieron darse de baja al comprar y en cada correo                              | Las mismas normas que para los demás                                                        |
-| Cada correo        | Baja fácil                                                                                                                        | Remitente y asunto honestos, tu dirección postal física, una baja que funcione              |
-| Bajas              | Deja de escribir de inmediato                                                                                                     | Respétalas en un máximo de 10 días laborables                                               |
+|                      | UE (RGPD y ePrivacy)                                                                                                                         | EE. UU. (CAN-SPAM)                                                             |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Antes de escribir    | **Consentimiento** claro para el marketing (una casilla sin marcar o un formulario de registro de tu producto gratis que diga qué recibirán) | Puedes escribir primero, pero debes cumplir las normas de abajo                |
+| Compradores actuales | Puedes escribirles sobre productos similares si pudieron darse de baja al comprar y en cada correo                                           | Las mismas normas que para los demás                                           |
+| Cada correo          | Baja fácil                                                                                                                                   | Remitente y asunto honestos, tu dirección postal física, una baja que funcione |
+| Bajas                | Deja de escribir de inmediato                                                                                                                | Respétalas en un máximo de 10 días laborables                                  |
 
 **Norma sencilla para esta ruta:** escribe solo a personas que se apuntaron, diles qué recibirán y pon un enlace para darse de baja en cada correo. Las herramientas de correo hacen casi todo esto por ti.
 

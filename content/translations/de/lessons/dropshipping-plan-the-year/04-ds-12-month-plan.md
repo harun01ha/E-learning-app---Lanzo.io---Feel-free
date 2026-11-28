@@ -19,23 +19,23 @@ Wöchentliche Routinen halten den Shop am Laufen. Ein Jahresplan entscheidet, wo
 
 ## Der einseitige Plan
 
-| Teil                                  | Was du schreibst                                                    |
-| ------------------------------------- | ------------------------------------------------------------------- |
-| **Wo wir stehen**                     | Monatsumsatz, Gewinn, Produkte, Team, Kanäle                        |
-| **Wo wir in 12 Monaten sein wollen**  | 3 messbare Ziele (Gewinn, Wiederkaufsrate, Lieferzeit)              |
-| **Quartalsziele**                     | Ein Hauptziel pro Quartal                                           |
-| **Projekte**                          | 1 bis 2 Projekte pro Quartal, die das Ziel voranbringen             |
-| **Nicht dieses Jahr**                 | Ideen, die du bewusst zurückstellst                                 |
-| **Risiken**                           | Lieferant, Werbekonto, Geld, deine Zeit                             |
+| Teil                                 | Was du schreibst                                        |
+| ------------------------------------ | ------------------------------------------------------- |
+| **Wo wir stehen**                    | Monatsumsatz, Gewinn, Produkte, Team, Kanäle            |
+| **Wo wir in 12 Monaten sein wollen** | 3 messbare Ziele (Gewinn, Wiederkaufsrate, Lieferzeit)  |
+| **Quartalsziele**                    | Ein Hauptziel pro Quartal                               |
+| **Projekte**                         | 1 bis 2 Projekte pro Quartal, die das Ziel voranbringen |
+| **Nicht dieses Jahr**                | Ideen, die du bewusst zurückstellst                     |
+| **Risiken**                          | Lieferant, Werbekonto, Geld, deine Zeit                 |
 
 ## Beispiel-Quartale
 
-| Quartal | Hauptziel                  | Projekte                                                   |
-| ------- | -------------------------- | ---------------------------------------------------------- |
-| Q1      | Weniger Beschwerden        | Agent, Verpackung, ehrliche Lieferzeiten                   |
-| Q2      | Zweite Produktlinie        | 3 passende Produkte testen, zuerst per E-Mail              |
-| Q3      | Schnellere Lieferung       | Test mit einem US-Lager für den Bestseller                 |
-| Q4      | Profitable Feiertagssaison | Feiertagsplan, Listenwachstum, Angebote                    |
+| Quartal | Hauptziel                  | Projekte                                      |
+| ------- | -------------------------- | --------------------------------------------- |
+| Q1      | Weniger Beschwerden        | Agent, Verpackung, ehrliche Lieferzeiten      |
+| Q2      | Zweite Produktlinie        | 3 passende Produkte testen, zuerst per E-Mail |
+| Q3      | Schnellere Lieferung       | Test mit einem US-Lager für den Bestseller    |
+| Q4      | Profitable Feiertagssaison | Feiertagsplan, Listenwachstum, Angebote       |
 
 Stütze deine Ziele auf deine echten Zahlen. Wir versprechen nie Ergebnisse; dein Plan ist eine Richtung, die du jeden Monat prüfst.
 

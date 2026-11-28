@@ -3,7 +3,7 @@ slug: launch-the-test
 title: "Lanza la prueba"
 summary: "Una última revisión antes del despegue; después enciendes tu campaña y preparas el registro que rellenarás cada día."
 outcome: "Tu campaña está activa, tu registro está listo y sabes a qué hora haces la primera revisión."
-estCostText: "Empieza a gastarse tu presupuesto diario de anuncios de la lección \"Presupuesto y reglas de parada antes de gastar\""
+estCostText: 'Empieza a gastarse tu presupuesto diario de anuncios de la lección "Presupuesto y reglas de parada antes de gastar"'
 ---
 
 ::: why

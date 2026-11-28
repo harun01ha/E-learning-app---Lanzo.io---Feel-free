@@ -21,21 +21,21 @@ Dein erster bezahlter Test soll dich nicht reich machen. Er soll **Informationen
 
 Du bezahlst eine Plattform dafür, deine Videos Menschen zu zeigen, die das Produkt vielleicht wollen. Du legst ein Budget und ein Limit fest (siehe „Budget und Stopp-Regeln, bevor du Geld ausgibst“). Nach genug Ausgaben vergleichst du deine **Kosten pro Kauf** mit deinen **Break-even-Kosten pro Kauf** aus der Lektion „Deine Break-even-Kosten pro Kauf“ und entscheidest: stoppen, ändern oder weitermachen (die Phase „Starte und lies die Zahlen“).
 
-| Ein Test **kann** dir sagen                      | Ein Test **kann nicht** sagen                          |
-| ------------------------------------------------ | ------------------------------------------------------ |
+| Ein Test **kann** dir sagen                          | Ein Test **kann nicht** sagen                                |
+| ---------------------------------------------------- | ------------------------------------------------------------ |
 | Ob dein Video Leute anhalten lässt und Klicks bringt | Ob das Produkt mit einem größeren Budget funktionieren würde |
-| Ob Besucher in den Warenkorb legen und kaufen    | Ob du monatelang profitabel sein wirst                 |
-| Grob, was dich ein Verkauf heute kostet          | Irgendetwas, wenn das Budget zu klein oder zersplittert ist |
+| Ob Besucher in den Warenkorb legen und kaufen        | Ob du monatelang profitabel sein wirst                       |
+| Grob, was dich ein Verkauf heute kostet              | Irgendetwas, wenn das Budget zu klein oder zersplittert ist  |
 
 ## Die drei großen Plattformen
 
-| Plattform                | **Meta** (Facebook, Instagram)                                           | **TikTok**                                                                                       | **Google** (Suche, Shopping, YouTube)                                                |
-| ------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
-| Wie Leute dich finden    | Du unterbrichst ihr Scrollen mit einem Video                             | Du unterbrichst ihr Scrollen mit einem Video                                                     | Sie **suchen** nach etwas oder schauen YouTube                                       |
-| Am besten für            | Produkte, die eine kurze Vorführung brauchen, viele Altersgruppen        | Produkte, die Spaß beim Anschauen machen, jüngere Zielgruppen, Videos, die organisch schon gut liefen | Produkte, nach denen Leute schon mit Namen suchen („Handyhalterung Lüftungsgitter Auto“) |
-| Was du brauchst          | Videos aus der Phase „Videos und organisches TikTok“, eine Facebook-Seite | Videos aus der Phase „Videos und organisches TikTok“, dein TikTok-Konto                         | Einen Merchant-Center-Produktfeed; für YouTube Videos                                |
-| Mindestbudget            | Wird im Werbetool festgelegt; hängt von der Währung ab                   | Tagesbudget der Kampagne über $50 und der Anzeigengruppe über $20 (TikTok-Hilfe, 26. Okt. 2026)  | Wird im Werbetool festgelegt; du wählst ein Tagesbudget                              |
-| Daten, aus denen du lernst | Detailliert, schnell                                                   | Detailliert, schnell                                                                             | Suchbegriffe, die Leute benutzt haben; langsamer zu sammeln                          |
+| Plattform                  | **Meta** (Facebook, Instagram)                                            | **TikTok**                                                                                            | **Google** (Suche, Shopping, YouTube)                                                    |
+| -------------------------- | ------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Wie Leute dich finden      | Du unterbrichst ihr Scrollen mit einem Video                              | Du unterbrichst ihr Scrollen mit einem Video                                                          | Sie **suchen** nach etwas oder schauen YouTube                                           |
+| Am besten für              | Produkte, die eine kurze Vorführung brauchen, viele Altersgruppen         | Produkte, die Spaß beim Anschauen machen, jüngere Zielgruppen, Videos, die organisch schon gut liefen | Produkte, nach denen Leute schon mit Namen suchen („Handyhalterung Lüftungsgitter Auto“) |
+| Was du brauchst            | Videos aus der Phase „Videos und organisches TikTok“, eine Facebook-Seite | Videos aus der Phase „Videos und organisches TikTok“, dein TikTok-Konto                               | Einen Merchant-Center-Produktfeed; für YouTube Videos                                    |
+| Mindestbudget              | Wird im Werbetool festgelegt; hängt von der Währung ab                    | Tagesbudget der Kampagne über $50 und der Anzeigengruppe über $20 (TikTok-Hilfe, 26. Okt. 2026)       | Wird im Werbetool festgelegt; du wählst ein Tagesbudget                                  |
+| Daten, aus denen du lernst | Detailliert, schnell                                                      | Detailliert, schnell                                                                                  | Suchbegriffe, die Leute benutzt haben; langsamer zu sammeln                              |
 
 ## So wählst du
 

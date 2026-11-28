@@ -12,13 +12,13 @@ Prompt-Sammlungen gibt es überall, und die meisten sind allgemein gehalten. Die
 
 ## Was ein Kit wertvoll macht
 
-| Schwach                        | Stark                                                                   |
-| ------------------------------ | ----------------------------------------------------------------------- |
-| 500 Prompts für alles          | 15 Prompts für Immobilienmakler:innen, die Exposés schreiben            |
-| Nur Prompts                    | Prompts plus ausgefüllte Beispiele guter Ergebnisse                     |
-| „Schreib einen Beitrag über X" | Ein Ablauf Schritt für Schritt: Briefing → Entwurf → Verbessern → Prüfen |
+| Schwach                        | Stark                                                                     |
+| ------------------------------ | ------------------------------------------------------------------------- |
+| 500 Prompts für alles          | 15 Prompts für Immobilienmakler:innen, die Exposés schreiben              |
+| Nur Prompts                    | Prompts plus ausgefüllte Beispiele guter Ergebnisse                       |
+| „Schreib einen Beitrag über X" | Ein Ablauf Schritt für Schritt: Briefing → Entwurf → Verbessern → Prüfen  |
 | Keine Anleitung                | Anweisungen, was einzufügen ist und wie man schwache Antworten verbessert |
-| Ein Tool                       | Funktioniert in jedem großen KI-Chat-Tool                               |
+| Ein Tool                       | Funktioniert in jedem großen KI-Chat-Tool                                 |
 
 ## Aufbau eines Prompt-Kits
 

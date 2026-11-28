@@ -12,15 +12,15 @@ Puedes empezar este negocio casi sin gastar, y eso también es una trampa: es f�
 
 ## Presupuesto de ejemplo
 
-| Concepto                                          | ¿Hace falta?              | Coste de ejemplo                              |
-| ------------------------------------------------- | ------------------------- | --------------------------------------------- |
-| Tienda (plan gratuito de Payhip)                  | Sí                        | $0 al mes + 5 % por venta                     |
-| Herramienta de email (un plan gratuito, como el de Kit) | Sí                  | $0 para empezar                               |
-| Asistente de chat con IA                          | Útil                      | $0 (plan gratuito) a unos $20 al mes          |
-| Herramienta de diseño (Canva gratis o de pago)    | Útil                      | $0 a unos $15 al mes, según el país           |
-| Tu propio nombre de dominio                       | Opcional                  | unos $10 a $20 al año                         |
-| Herramientas de investigación (herramientas de datos de Etsy) | Opcional      | solo pruebas gratuitas al principio           |
-| Anuncios de pago                                  | No, no antes de la fase 13 | $0                                           |
+| Concepto                                                      | ¿Hace falta?               | Coste de ejemplo                     |
+| ------------------------------------------------------------- | -------------------------- | ------------------------------------ |
+| Tienda (plan gratuito de Payhip)                              | Sí                         | $0 al mes + 5 % por venta            |
+| Herramienta de email (un plan gratuito, como el de Kit)       | Sí                         | $0 para empezar                      |
+| Asistente de chat con IA                                      | Útil                       | $0 (plan gratuito) a unos $20 al mes |
+| Herramienta de diseño (Canva gratis o de pago)                | Útil                       | $0 a unos $15 al mes, según el país  |
+| Tu propio nombre de dominio                                   | Opcional                   | unos $10 a $20 al año                |
+| Herramientas de investigación (herramientas de datos de Etsy) | Opcional                   | solo pruebas gratuitas al principio  |
+| Anuncios de pago                                              | No, no antes de la fase 13 | $0                                   |
 
 **Total de ejemplo:** $0 a unos $60 al mes. Comprueba tú mismo cada precio; cambian a menudo.
 
@@ -61,16 +61,16 @@ Evita los planes anuales hasta que hayas usado una herramienta un mes entero. Lo
 
 ## Tu plan de 90 días (ejemplo, 5 horas a la semana)
 
-| Semanas  | Qué haces                          | Listo cuando                                      |
-| -------- | ---------------------------------- | ------------------------------------------------- |
-| 1 a 3    | Encontrar la idea                  | Una idea con pruebas reales                       |
-| 4        | Tu plan, presupuesto y las normas  | Presupuesto escrito, lista de normas hecha        |
-| 5        | Planificar con IA                  | Esquema aprobado                                  |
-| 6 a 8    | Crear                              | Primera versión probada por 3 personas            |
-| 9        | Tienda                             | Tienda publicada                                  |
-| 10       | Email                              | Producto gratis de inicio y emails de bienvenida publicados |
-| 10 a 12  | Que te encuentren                  | Publicando en un canal cada semana                |
-| 13       | Lanzamiento                        | Lanzamiento hecho, primeros números revisados     |
+| Semanas | Qué haces                         | Listo cuando                                                |
+| ------- | --------------------------------- | ----------------------------------------------------------- |
+| 1 a 3   | Encontrar la idea                 | Una idea con pruebas reales                                 |
+| 4       | Tu plan, presupuesto y las normas | Presupuesto escrito, lista de normas hecha                  |
+| 5       | Planificar con IA                 | Esquema aprobado                                            |
+| 6 a 8   | Crear                             | Primera versión probada por 3 personas                      |
+| 9       | Tienda                            | Tienda publicada                                            |
+| 10      | Email                             | Producto gratis de inicio y emails de bienvenida publicados |
+| 10 a 12 | Que te encuentren                 | Publicando en un canal cada semana                          |
+| 13      | Lanzamiento                       | Lanzamiento hecho, primeros números revisados               |
 
 Si tienes más tiempo, ve más rápido. Si tienes menos, estíralo. El orden importa más que la velocidad.
 

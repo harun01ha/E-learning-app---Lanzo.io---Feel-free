@@ -12,11 +12,11 @@ Wenn ein Verkäufer Woche für Woche weiter für eine Anzeige zahlt, ist das ein
 
 ## Die drei kostenlosen Bibliotheken
 
-| Bibliothek                                                                | Zeigt                                                                | Am besten für                                                    |
-| ------------------------------------------------------------------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| [Meta Ad Library](https://www.facebook.com/ads/library/)                  | Anzeigen, die gerade auf Facebook und Instagram laufen               | Sehen, wie lange eine Anzeige schon läuft und wie viele Versionen es gibt |
-| [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) | Top Ads, trendige Hashtags, Songs und Keywords                       | Sehen, welche Produktvideos auf TikTok gut laufen                |
-| [Google Ads Transparency Center](https://adstransparency.google.com/)     | Anzeigen eines Werbetreibenden in Search, YouTube und Shopping       | Prüfen, was ein Shop auf Google bewirbt                          |
+| Bibliothek                                                                | Zeigt                                                          | Am besten für                                                             |
+| ------------------------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| [Meta Ad Library](https://www.facebook.com/ads/library/)                  | Anzeigen, die gerade auf Facebook und Instagram laufen         | Sehen, wie lange eine Anzeige schon läuft und wie viele Versionen es gibt |
+| [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) | Top Ads, trendige Hashtags, Songs und Keywords                 | Sehen, welche Produktvideos auf TikTok gut laufen                         |
+| [Google Ads Transparency Center](https://adstransparency.google.com/)     | Anzeigen eines Werbetreibenden in Search, YouTube und Shopping | Prüfen, was ein Shop auf Google bewirbt                                   |
 
 ## Bevor du startest
 

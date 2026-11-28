@@ -12,9 +12,9 @@ Jeden Tag auf allen Plattformen von null zu posten, ist erschöpfend. Ein starke
 
 ## Die Maschine
 
-| Hauptinhalt (wöchentlich) | Ableger                                           |
-| ------------------------- | ------------------------------------------------- |
-| Blogbeitrag oder Video    | 3 Kurzvideos, 5 Pins, 1 E-Mail, 1 Karussell       |
+| Hauptinhalt (wöchentlich) | Ableger                                     |
+| ------------------------- | ------------------------------------------- |
+| Blogbeitrag oder Video    | 3 Kurzvideos, 5 Pins, 1 E-Mail, 1 Karussell |
 
 ## Die Woche
 

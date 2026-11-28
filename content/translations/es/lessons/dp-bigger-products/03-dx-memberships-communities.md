@@ -12,12 +12,12 @@ Las membresías convierten a compradores de una sola vez en ingresos mensuales. 
 
 ## Qué reciben los miembros (ejemplo)
 
-| Cada mes         | Ejemplo                    |
-| ---------------- | -------------------------- |
-| Recursos nuevos  | 2 plantillas               |
-| Llamada en directo | 1 sesión de preguntas    |
-| Comunidad        | Foro o chat                |
-| Archivo          | Todos los recursos anteriores |
+| Cada mes           | Ejemplo                       |
+| ------------------ | ----------------------------- |
+| Recursos nuevos    | 2 plantillas                  |
+| Llamada en directo | 1 sesión de preguntas         |
+| Comunidad          | Foro o chat                   |
+| Archivo            | Todos los recursos anteriores |
 
 ## ¿Es para ti?
 
@@ -25,11 +25,11 @@ Sí, si disfrutas creando de forma regular y tu tema cambia o necesita ayuda con
 
 ## Otras ofertas en directo: programas de grupo y mentoría
 
-| Oferta                              | Qué es                                                                  | Tu tiempo                    |
-| ----------------------------------- | ----------------------------------------------------------------------- | ---------------------------- |
-| Comunidad de pago                   | Un espacio de grupo donde los compradores preguntan y comparten su progreso | Continuo, cada semana    |
-| Programa de grupo                   | Unas semanas de llamadas en directo con un grupo pequeño                | Bloques fijos                |
-| Mentoría o revisión individual      | Llamadas personales o comentarios sobre su trabajo                      | Alto por persona             |
+| Oferta                         | Qué es                                                                      | Tu tiempo             |
+| ------------------------------ | --------------------------------------------------------------------------- | --------------------- |
+| Comunidad de pago              | Un espacio de grupo donde los compradores preguntan y comparten su progreso | Continuo, cada semana |
+| Programa de grupo              | Unas semanas de llamadas en directo con un grupo pequeño                    | Bloques fijos         |
+| Mentoría o revisión individual | Llamadas personales o comentarios sobre su trabajo                          | Alto por persona      |
 
 ## Señales para esperar
 

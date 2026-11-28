@@ -18,12 +18,12 @@ Esta lección es información general, no asesoramiento legal. Las solicitudes d
 
 Se presenta ante la **USPTO** (la Oficina de Patentes y Marcas de EE. UU.) en línea.
 
-| Qué | Detalle |
-| --- | --- |
-| Tarifa base | **350 $ por clase** (una clase es un grupo de productos, por ejemplo utensilios de cocina) |
+| Qué           | Detalle                                                                                                                                  |
+| ------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Tarifa base   | **350 $ por clase** (una clase es un grupo de productos, por ejemplo utensilios de cocina)                                               |
 | Tarifas extra | 100 $ si falta información; 200 $ por cada 1.000 caracteres si escribes tu propia descripción en lugar de elegir de la lista de la USPTO |
-| Tipo de marca | Una **marca denominativa** (solo el nombre) suele ser la mejor primera opción, porque protege el nombre con cualquier estilo |
-| Plazo | El registro suele tardar muchos meses; tu número de solicitud llega justo después de presentarla |
+| Tipo de marca | Una **marca denominativa** (solo el nombre) suele ser la mejor primera opción, porque protege el nombre con cualquier estilo             |
+| Plazo         | El registro suele tardar muchos meses; tu número de solicitud llega justo después de presentarla                                         |
 
 Dos formas de presentarla:
 
@@ -48,14 +48,14 @@ El texto de la marca debe coincidir exactamente con el nombre de tu marca.
 
 ## Lo que te da Brand Registry
 
-| Herramienta | Qué hace |
-| --- | --- |
-| Contenido A+ | Imágenes extra, tablas comparativas y texto en tu anuncio |
-| Sponsored Brands y Sponsored Display | Más tipos de anuncios además de Sponsored Products |
-| Amazon Vine | Reseñas honestas tempranas de reseñadores de confianza |
-| Brand Analytics | Datos de búsquedas y compras de tus productos |
-| Brand Store | Un minisitio web gratuito dentro de Amazon |
-| Herramientas de protección | Denunciar copias y cambios en los anuncios |
+| Herramienta                          | Qué hace                                                  |
+| ------------------------------------ | --------------------------------------------------------- |
+| Contenido A+                         | Imágenes extra, tablas comparativas y texto en tu anuncio |
+| Sponsored Brands y Sponsored Display | Más tipos de anuncios además de Sponsored Products        |
+| Amazon Vine                          | Reseñas honestas tempranas de reseñadores de confianza    |
+| Brand Analytics                      | Datos de búsquedas y compras de tus productos             |
+| Brand Store                          | Un minisitio web gratuito dentro de Amazon                |
+| Herramientas de protección           | Denunciar copias y cambios en los anuncios                |
 
 ## El bono para marcas nuevas
 

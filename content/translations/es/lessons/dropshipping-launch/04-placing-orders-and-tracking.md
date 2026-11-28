@@ -51,12 +51,12 @@ Añade el pedido a tu registro de pedidos (mira "Plazos de envío y seguimiento"
 
 ## Cuando algo sale mal
 
-| Problema                                              | Qué hacer                                                                                                                                                         |
-| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| El proveedor se quedó sin stock                       | Pide a tu proveedor de reserva (mira "Decisión de proveedor") si la calidad es la misma. Si no, díselo al cliente y ofrécele un reembolso                          |
-| El proveedor no puede enviar en el plazo prometido    | Díselo al cliente **antes** de la fecha prometida, con una fecha nueva. En EE. UU., la norma de la FTC dice que además debes ofrecerle la opción de cancelar con reembolso completo |
-| El seguimiento no se mueve desde hace 7 días o más    | Pregunta al proveedor. Dile al cliente que lo estás revisando. Sigue tu regla de paquete perdido (mira "Devoluciones, reembolsos y defectos")                      |
-| El cliente escribió mal la dirección                  | Contacta rápido con el cliente, antes de que el proveedor envíe                                                                                                    |
+| Problema                                           | Qué hacer                                                                                                                                                                           |
+| -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| El proveedor se quedó sin stock                    | Pide a tu proveedor de reserva (mira "Decisión de proveedor") si la calidad es la misma. Si no, díselo al cliente y ofrécele un reembolso                                           |
+| El proveedor no puede enviar en el plazo prometido | Díselo al cliente **antes** de la fecha prometida, con una fecha nueva. En EE. UU., la norma de la FTC dice que además debes ofrecerle la opción de cancelar con reembolso completo |
+| El seguimiento no se mueve desde hace 7 días o más | Pregunta al proveedor. Dile al cliente que lo estás revisando. Sigue tu regla de paquete perdido (mira "Devoluciones, reembolsos y defectos")                                       |
+| El cliente escribió mal la dirección               | Contacta rápido con el cliente, antes de que el proveedor envíe                                                                                                                     |
 
 ::: callout tip
 Activa la notificación de pedidos de Shopify en tu móvil, para ver los pedidos nuevos el mismo día incluso en los días ocupados.

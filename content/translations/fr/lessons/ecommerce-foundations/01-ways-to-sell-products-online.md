@@ -12,13 +12,13 @@ Chaque façon de vendre en ligne est un compromis entre l'argent à avancer, le 
 
 ## Les cinq modèles courants
 
-| Modèle                     | Qui détient le stock                          | Argent à avancer               | Ton contrôle sur la qualité et la livraison | Bénéfice par vente |
-| -------------------------- | --------------------------------------------- | ------------------------------ | ------------------------------------------- | ------------------ |
-| Stock à toi, boutique à toi | Toi                                          | Élevé (tu achètes le stock d'abord) | Élevé                                  | Plus élevé         |
-| Amazon FBA                 | Les entrepôts d'Amazon                        | Élevé (stock plus frais Amazon) | Moyen                                      | Moyen              |
-| Amazon FBM                 | Toi, en vendant sur Amazon                    | Moyen à élevé                  | Élevé                                       | Moyen              |
-| Impression à la demande    | Un partenaire d'impression, qui fabrique après chaque commande | Faible        | Faible à moyen                              | Plus faible        |
-| Dropshipping               | Un fournisseur, qui expédie après chaque commande | Faible                     | Faible                                      | Plus faible        |
+| Modèle                      | Qui détient le stock                                           | Argent à avancer                    | Ton contrôle sur la qualité et la livraison | Bénéfice par vente |
+| --------------------------- | -------------------------------------------------------------- | ----------------------------------- | ------------------------------------------- | ------------------ |
+| Stock à toi, boutique à toi | Toi                                                            | Élevé (tu achètes le stock d'abord) | Élevé                                       | Plus élevé         |
+| Amazon FBA                  | Les entrepôts d'Amazon                                         | Élevé (stock plus frais Amazon)     | Moyen                                       | Moyen              |
+| Amazon FBM                  | Toi, en vendant sur Amazon                                     | Moyen à élevé                       | Élevé                                       | Moyen              |
+| Impression à la demande     | Un partenaire d'impression, qui fabrique après chaque commande | Faible                              | Faible à moyen                              | Plus faible        |
+| Dropshipping                | Un fournisseur, qui expédie après chaque commande              | Faible                              | Faible                                      | Plus faible        |
 
 ## Comment fonctionne le dropshipping
 

@@ -19,13 +19,13 @@ Una guía se prueba en una hora. Una app solo se prueba cuando la gente la usa d
 
 ## Qué observar
 
-| Pregunta                                  | Cómo averiguarlo                                                            |
-| ----------------------------------------- | --------------------------------------------------------------------------- |
-| ¿Terminan la configuración?               | Pregunta, o mira si las cuentas tienen datos de configuración               |
-| ¿Vuelven después de una semana?           | Pregunta, o mira el último inicio de sesión si tu constructor lo muestra    |
-| ¿Qué les confunde?                        | Una llamada breve o un mensaje después del día 3                            |
-| ¿Qué falla?                               | Un enlace de "informar de un problema" en la app                            |
-| ¿Pagarían? ¿Cuánto?                       | Pregunta al final                                                           |
+| Pregunta                        | Cómo averiguarlo                                                         |
+| ------------------------------- | ------------------------------------------------------------------------ |
+| ¿Terminan la configuración?     | Pregunta, o mira si las cuentas tienen datos de configuración            |
+| ¿Vuelven después de una semana? | Pregunta, o mira el último inicio de sesión si tu constructor lo muestra |
+| ¿Qué les confunde?              | Una llamada breve o un mensaje después del día 3                         |
+| ¿Qué falla?                     | Un enlace de "informar de un problema" en la app                         |
+| ¿Pagarían? ¿Cuánto?             | Pregunta al final                                                        |
 
 ## Arregla por orden
 

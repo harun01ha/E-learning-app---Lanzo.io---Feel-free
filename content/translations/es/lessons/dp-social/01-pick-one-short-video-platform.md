@@ -12,11 +12,11 @@ Publicar el mismo vídeo en tres apps parece eficiente, pero acabas sin aprender
 
 ## Cómo elegir
 
-| Plataforma          | Suele ir bien para                                                      | Notas                                                                                                         |
-| ------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| **TikTok**          | Adultos jóvenes, tendencias rápidas, contenido de "así lo hago yo"      | Buen descubrimiento para cuentas nuevas; las opciones de enlace en la biografía dependen del tipo de cuenta y de la región |
-| **Instagram Reels** | Productos visuales (planificadores, plantillas, diseño), pequeños negocios | Los Reels pueden llegar a quien no te sigue; enlace en la biografía y en las Stories                       |
-| **YouTube Shorts**  | Contenido para enseñar; combina bien con YouTube largo                  | Los Shorts pueden llevar a los espectadores a tus vídeos largos                                              |
+| Plataforma          | Suele ir bien para                                                         | Notas                                                                                                                      |
+| ------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **TikTok**          | Adultos jóvenes, tendencias rápidas, contenido de "así lo hago yo"         | Buen descubrimiento para cuentas nuevas; las opciones de enlace en la biografía dependen del tipo de cuenta y de la región |
+| **Instagram Reels** | Productos visuales (planificadores, plantillas, diseño), pequeños negocios | Los Reels pueden llegar a quien no te sigue; enlace en la biografía y en las Stories                                       |
+| **YouTube Shorts**  | Contenido para enseñar; combina bien con YouTube largo                     | Los Shorts pueden llevar a los espectadores a tus vídeos largos                                                            |
 
 Pregúntate: ¿dónde ven _mis_ compradores contenido sobre este problema? Busca tu tema en cada app y mira cuál tiene los vídeos y comentarios más activos y recientes.
 

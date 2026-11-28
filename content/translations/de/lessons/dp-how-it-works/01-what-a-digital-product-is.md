@@ -24,12 +24,12 @@ Die Käufer:in zahlt, bekommt einen Download-Link oder einen Login und nutzt es,
 
 ## Was es zum Business macht
 
-| Physisches Produkt                        | Digitales Produkt                                                         |
-| ----------------------------------------- | ------------------------------------------------------------------------- |
-| Du zahlst für jede Einheit, die du verkaufst | Du machst es einmal; jede weitere Kopie kostet fast nichts             |
-| Lager, Versand, Warenrücksendungen        | Kein Lager, kein Versand                                                  |
-| Margen oft 20 % bis 40 %                  | Der größte Teil des Preises bleibt nach Plattform- und Kartengebühren bei dir |
-| Ein kaputter Artikel wird zurückgeschickt | Ein verwirrendes Produkt bekommt Rückerstattungsanfragen und schlechte Bewertungen |
+| Physisches Produkt                           | Digitales Produkt                                                                  |
+| -------------------------------------------- | ---------------------------------------------------------------------------------- |
+| Du zahlst für jede Einheit, die du verkaufst | Du machst es einmal; jede weitere Kopie kostet fast nichts                         |
+| Lager, Versand, Warenrücksendungen           | Kein Lager, kein Versand                                                           |
+| Margen oft 20 % bis 40 %                     | Der größte Teil des Preises bleibt nach Plattform- und Kartengebühren bei dir      |
+| Ein kaputter Artikel wird zurückgeschickt    | Ein verwirrendes Produkt bekommt Rückerstattungsanfragen und schlechte Bewertungen |
 
 ## Was es nicht ist
 

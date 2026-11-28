@@ -12,12 +12,12 @@ Voir un modèle ou une formation en action répond à des questions qu'une page 
 
 ## Une démo de 30 minutes
 
-| Minutes | Partie                                                  |
-| ------- | ------------------------------------------------------- |
-| 0-5     | À qui c'est destiné, ce qu'ils vont voir                |
-| 5-20    | Démo en direct : usage réel, résultats réels            |
-| 20-27   | Questions                                               |
-| 27-30   | Offre, avec une date limite claire si elle est réelle   |
+| Minutes | Partie                                                |
+| ------- | ----------------------------------------------------- |
+| 0-5     | À qui c'est destiné, ce qu'ils vont voir              |
+| 5-20    | Démo en direct : usage réel, résultats réels          |
+| 20-27   | Questions                                             |
+| 27-30   | Offre, avec une date limite claire si elle est réelle |
 
 Envoie l'enregistrement à tous ceux qui se sont inscrits.
 

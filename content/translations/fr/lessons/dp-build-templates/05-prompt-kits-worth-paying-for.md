@@ -12,13 +12,13 @@ Les collections de prompts sont partout, et la plupart sont génériques. Celles
 
 ## Ce qui donne de la valeur à un kit
 
-| Faible                       | Fort                                                                   |
-| ---------------------------- | ---------------------------------------------------------------------- |
-| 500 prompts pour tout        | 15 prompts pour des agents immobiliers qui rédigent des annonces       |
-| Des prompts seulement        | Des prompts plus des exemples remplis de bons résultats                |
-| « Écris un post sur X »      | Un parcours étape par étape : brief → brouillon → amélioration → vérification |
-| Aucune consigne              | Des consignes sur quoi coller et comment corriger les réponses faibles |
-| Un seul outil                | Fonctionne dans tous les grands outils de chat IA                      |
+| Faible                  | Fort                                                                          |
+| ----------------------- | ----------------------------------------------------------------------------- |
+| 500 prompts pour tout   | 15 prompts pour des agents immobiliers qui rédigent des annonces              |
+| Des prompts seulement   | Des prompts plus des exemples remplis de bons résultats                       |
+| « Écris un post sur X » | Un parcours étape par étape : brief → brouillon → amélioration → vérification |
+| Aucune consigne         | Des consignes sur quoi coller et comment corriger les réponses faibles        |
+| Un seul outil           | Fonctionne dans tous les grands outils de chat IA                             |
 
 ## Structure d'un kit de prompts
 

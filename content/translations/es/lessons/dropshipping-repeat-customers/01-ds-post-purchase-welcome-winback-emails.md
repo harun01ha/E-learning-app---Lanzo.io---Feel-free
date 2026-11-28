@@ -20,11 +20,11 @@ Conseguir un cliente nuevo con anuncios es caro. Volver a vender a alguien que y
 
 ## Los tres flujos
 
-| Flujo            | Empieza cuando                          | Correos                                                                                                         |
-| ---------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| **Bienvenida**   | Alguien se une a tu lista (sin compra)  | 1: bienvenida + tu historia. 2: más vendidos y reseñas. 3: responde la mayor duda (entrega, devoluciones)       |
-| **Posventa**     | Se entrega el primer pedido             | 1: cómo usarlo y cuidarlo. 2: petición de reseña. 3: un producto relacionado, de 2 a 4 semanas después          |
-| **Recuperación** | Sin pedidos durante 60 a 120 días       | 1: "te echamos de menos" + novedades. 2: una razón pequeña y honesta para volver                                |
+| Flujo            | Empieza cuando                         | Correos                                                                                                   |
+| ---------------- | -------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| **Bienvenida**   | Alguien se une a tu lista (sin compra) | 1: bienvenida + tu historia. 2: más vendidos y reseñas. 3: responde la mayor duda (entrega, devoluciones) |
+| **Posventa**     | Se entrega el primer pedido            | 1: cómo usarlo y cuidarlo. 2: petición de reseña. 3: un producto relacionado, de 2 a 4 semanas después    |
+| **Recuperación** | Sin pedidos durante 60 a 120 días      | 1: "te echamos de menos" + novedades. 2: una razón pequeña y honesta para volver                          |
 
 ## Hazlo paso a paso
 

@@ -19,14 +19,14 @@ Avec le dropshipping à la commande, un mauvais article touche un client. Avec d
 
 ## La fiche produit
 
-| Élément               | Exemple                                                      |
-| --------------------- | ------------------------------------------------------------ |
-| Taille et poids       | 12 x 8 x 3 cm, 180 g, plus ou moins 3 %                      |
-| Matières et couleur   | Plastique ABS, référence Pantone ou photo                    |
-| Tests de fonction     | Se charge complètement en 2 heures, le bouton marche 20 fois |
-| Emballage             | Boîte d'expédition, carte, film à bulles                     |
-| Étiquettes            | Code-barres, avertissements de sécurité, origine, adresse dans l'UE |
-| Limites de défauts    | Notre repère : moins de 2 % mineurs, 0 % liés à la sécurité  |
+| Élément             | Exemple                                                             |
+| ------------------- | ------------------------------------------------------------------- |
+| Taille et poids     | 12 x 8 x 3 cm, 180 g, plus ou moins 3 %                             |
+| Matières et couleur | Plastique ABS, référence Pantone ou photo                           |
+| Tests de fonction   | Se charge complètement en 2 heures, le bouton marche 20 fois        |
+| Emballage           | Boîte d'expédition, carte, film à bulles                            |
+| Étiquettes          | Code-barres, avertissements de sécurité, origine, adresse dans l'UE |
+| Limites de défauts  | Notre repère : moins de 2 % mineurs, 0 % liés à la sécurité         |
 
 ## Fais-le étape par étape
 

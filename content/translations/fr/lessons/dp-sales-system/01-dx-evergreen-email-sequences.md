@@ -12,13 +12,13 @@ Un lancement vend une fois. Une séquence permanente vend tous les jours, à cha
 
 ## La séquence de bienvenue de 5 e-mails
 
-| Jour | E-mail                  | Objectif                                                     |
-| ---- | ----------------------- | ------------------------------------------------------------ |
-| 0    | Bienvenue + cadeau      | Livrer ce pour quoi ils se sont inscrits                     |
-| 2    | Ton histoire            | Confiance                                                    |
-| 4    | Une victoire rapide     | Valeur                                                       |
-| 6    | Histoire d'un client    | Preuve                                                       |
-| 8    | Offre                   | Vente, avec une vraie raison d'acheter maintenant si elle existe |
+| Jour | E-mail               | Objectif                                                         |
+| ---- | -------------------- | ---------------------------------------------------------------- |
+| 0    | Bienvenue + cadeau   | Livrer ce pour quoi ils se sont inscrits                         |
+| 2    | Ton histoire         | Confiance                                                        |
+| 4    | Une victoire rapide  | Valeur                                                           |
+| 6    | Histoire d'un client | Preuve                                                           |
+| 8    | Offre                | Vente, avec une vraie raison d'acheter maintenant si elle existe |
 
 ## Fais-le, étape par étape
 

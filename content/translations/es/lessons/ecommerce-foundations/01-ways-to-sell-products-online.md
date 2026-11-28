@@ -12,13 +12,13 @@ Cada forma de vender online tiene un equilibrio entre dinero inicial, control y 
 
 ## Los cinco modelos más comunes
 
-| Modelo                    | Quién tiene el stock                          | Dinero inicial                | Tu control sobre la calidad y la entrega | Beneficio por venta |
-| ------------------------- | --------------------------------------------- | ----------------------------- | ---------------------------------------- | ------------------- |
-| Stock propio, tienda propia | Tú                                          | Alto (compras el stock antes) | Alto                                     | Mayor               |
-| Amazon FBA                | Los almacenes de Amazon                       | Alto (stock más tarifas de Amazon) | Medio                               | Medio               |
-| Amazon FBM                | Tú, vendiendo en Amazon                       | Medio a alto                  | Alto                                     | Medio               |
-| Impresión bajo demanda    | Un socio de impresión, que fabrica tras cada pedido | Bajo                    | Bajo a medio                             | Menor               |
-| Dropshipping              | Un proveedor, que envía tras cada pedido      | Bajo                          | Bajo                                     | Menor               |
+| Modelo                      | Quién tiene el stock                                | Dinero inicial                     | Tu control sobre la calidad y la entrega | Beneficio por venta |
+| --------------------------- | --------------------------------------------------- | ---------------------------------- | ---------------------------------------- | ------------------- |
+| Stock propio, tienda propia | Tú                                                  | Alto (compras el stock antes)      | Alto                                     | Mayor               |
+| Amazon FBA                  | Los almacenes de Amazon                             | Alto (stock más tarifas de Amazon) | Medio                                    | Medio               |
+| Amazon FBM                  | Tú, vendiendo en Amazon                             | Medio a alto                       | Alto                                     | Medio               |
+| Impresión bajo demanda      | Un socio de impresión, que fabrica tras cada pedido | Bajo                               | Bajo a medio                             | Menor               |
+| Dropshipping                | Un proveedor, que envía tras cada pedido            | Bajo                               | Bajo                                     | Menor               |
 
 ## Cómo funciona el dropshipping
 

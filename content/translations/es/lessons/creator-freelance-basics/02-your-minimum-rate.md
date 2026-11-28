@@ -48,14 +48,14 @@ Como autónomo pagas tus propios impuestos. La próxima lección explica lo bás
 
 ### Ejemplo resuelto (solo cifras de ejemplo)
 
-| Línea                                  | Ejemplo            |
-| -------------------------------------- | ------------------ |
-| Dinero que quieres de este trabajo     | $1,000             |
-| Costes del negocio al mes              | $100               |
-| Subtotal                               | $1,100             |
-| Antes de impuestos (÷ 0.75)            | $1,466.67          |
-| Horas facturables al mes (6 × 4.33)    | unas 26            |
-| **Tarifa mínima por hora**             | **unos $56**       |
+| Línea                               | Ejemplo      |
+| ----------------------------------- | ------------ |
+| Dinero que quieres de este trabajo  | $1,000       |
+| Costes del negocio al mes           | $100         |
+| Subtotal                            | $1,100       |
+| Antes de impuestos (÷ 0.75)         | $1,466.67    |
+| Horas facturables al mes (6 × 4.33) | unas 26      |
+| **Tarifa mínima por hora**          | **unos $56** |
 
 ## Paso 5: conviértela en un precio por pieza
 

@@ -20,13 +20,13 @@ Un produit générique peut être copié par n'importe qui, et des concurrents p
 
 ## Ce qui change quand c'est ta marque
 
-| Domaine         | Avant (générique)       | Après (ta marque)                                                         |
-| --------------- | ----------------------- | ------------------------------------------------------------------------- |
-| Produit         | Design du fournisseur   | Ton logo, tes couleurs, de petites améliorations tirées des avis          |
-| Emballage       | Générique               | Ton emballage et tes cartes                                               |
-| Taille commande | Une à la fois           | Quantités minimales de commande (souvent des centaines d'unités)          |
-| Rôle juridique  | Revendeur               | Propriétaire de la marque, souvent traité en fabricant pour la sécurité et l'étiquetage |
-| Protection      | Aucune                  | Marque déposée, et sur Amazon le Brand Registry                           |
+| Domaine         | Avant (générique)     | Après (ta marque)                                                                       |
+| --------------- | --------------------- | --------------------------------------------------------------------------------------- |
+| Produit         | Design du fournisseur | Ton logo, tes couleurs, de petites améliorations tirées des avis                        |
+| Emballage       | Générique             | Ton emballage et tes cartes                                                             |
+| Taille commande | Une à la fois         | Quantités minimales de commande (souvent des centaines d'unités)                        |
+| Rôle juridique  | Revendeur             | Propriétaire de la marque, souvent traité en fabricant pour la sécurité et l'étiquetage |
+| Protection      | Aucune                | Marque déposée, et sur Amazon le Brand Registry                                         |
 
 ## Fais-le étape par étape
 

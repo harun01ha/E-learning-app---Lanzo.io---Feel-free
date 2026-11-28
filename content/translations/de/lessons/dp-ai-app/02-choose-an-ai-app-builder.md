@@ -21,11 +21,11 @@ In einer Demo wirkt jeder Builder wie Zauberei. Die Unterschiede zeigen sich sp�
 
 ## Beispiele (prüfe die aktuellen Angaben)
 
-| Builder                     | Hinweise aus unserer Recherche (2026)                                                                                                                                                                              |
-| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Base44**                  | Logins und Datenbank eingebaut. Stripe-Zahlungen und eigene Domains brauchen den Tarif **Builder** oder höher. Nutzt Nachrichten-Credits zum Bauen und Integrations-Credits für einige Funktionen                  |
-| **Lovable**                 | Kostenloser Tarif mit etwa 5 Credits pro Tag; Pro ab etwa 25 $ im Monat. Wird oft mit Supabase als Datenbank kombiniert                                                                                            |
-| **Bolt, Replit und andere** | Ähnliche Idee; vergleiche sie anhand der sechs Punkte oben                                                                                                                                                         |
+| Builder                     | Hinweise aus unserer Recherche (2026)                                                                                                                                                             |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Base44**                  | Logins und Datenbank eingebaut. Stripe-Zahlungen und eigene Domains brauchen den Tarif **Builder** oder höher. Nutzt Nachrichten-Credits zum Bauen und Integrations-Credits für einige Funktionen |
+| **Lovable**                 | Kostenloser Tarif mit etwa 5 Credits pro Tag; Pro ab etwa 25 $ im Monat. Wird oft mit Supabase als Datenbank kombiniert                                                                           |
+| **Bolt, Replit und andere** | Ähnliche Idee; vergleiche sie anhand der sechs Punkte oben                                                                                                                                        |
 
 Preise, Credits und Tarifnamen ändern sich oft. Öffne die Preisseite jedes Anbieters, bevor du dich entscheidest.
 

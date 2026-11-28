@@ -12,11 +12,11 @@ Dasselbe Video auf drei Apps zu posten klingt effizient, aber am Ende lernst du 
 
 ## Die Wahl
 
-| Plattform           | Oft gut für                                                          | Hinweise                                                                                                  |
-| ------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| **TikTok**          | Junge Erwachsene, schnelle Trends, „So mache ich es“-Inhalte         | Gute Reichweite für neue Konten; Link-in-Bio-Optionen hängen von Kontotyp und Region ab                   |
-| **Instagram Reels** | Visuelle Produkte (Planer, Vorlagen, Design), kleine Unternehmen     | Reels können Menschen erreichen, die dir nicht folgen; Link in der Bio und in Stories                     |
-| **YouTube Shorts**  | Lehrinhalte; passt gut zu langen YouTube-Videos                      | Shorts können Zuschauende zu deinen langen Videos führen                                                  |
+| Plattform           | Oft gut für                                                      | Hinweise                                                                                |
+| ------------------- | ---------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| **TikTok**          | Junge Erwachsene, schnelle Trends, „So mache ich es“-Inhalte     | Gute Reichweite für neue Konten; Link-in-Bio-Optionen hängen von Kontotyp und Region ab |
+| **Instagram Reels** | Visuelle Produkte (Planer, Vorlagen, Design), kleine Unternehmen | Reels können Menschen erreichen, die dir nicht folgen; Link in der Bio und in Stories   |
+| **YouTube Shorts**  | Lehrinhalte; passt gut zu langen YouTube-Videos                  | Shorts können Zuschauende zu deinen langen Videos führen                                |
 
 Frag dich: Wo schauen _meine_ Käufer*innen schon Inhalte zu diesem Problem? Such dein Thema in jeder App und sieh nach, wo es die aktivsten, neuesten Videos und Kommentare gibt.
 

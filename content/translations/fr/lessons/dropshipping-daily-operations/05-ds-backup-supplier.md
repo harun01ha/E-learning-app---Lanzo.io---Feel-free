@@ -47,13 +47,13 @@ Commande une unité à ta propre adresse, avec le même mode d'expédition que p
 ::: step 4. Compare avec ton fournisseur principal
 Quand il arrive, pose l'unité de ton fournisseur principal à côté. Note chacun de 1 à 5 dans ta feuille : qualité, emballage, ressemblance avec les photos, délai de livraison. Remplis le tableau :
 
-| Élément                  | Principal | Secours |
-| ------------------------ | --------- | ------- |
-| Coût du produit          |           |         |
-| Coût d'expédition        |           |         |
-| Jours de traitement      |           |         |
-| Jours de livraison       |           |         |
-| Note de qualité (1 à 5)  |           |         |
+| Élément                 | Principal | Secours |
+| ----------------------- | --------- | ------- |
+| Coût du produit         |           |         |
+| Coût d'expédition       |           |         |
+| Jours de traitement     |           |         |
+| Jours de livraison      |           |         |
+| Note de qualité (1 à 5) |           |         |
 
 **Tu sauras que ça a marché quand** chaque cellule est remplie et que tu peux dire lequel est meilleur, et de combien.
 :::
@@ -67,12 +67,12 @@ Dans ton appli de dropshipping, ouvre le produit et cherche une option pour ajou
 ::: step 6. Écris tes règles de bascule
 Copie le tableau ci-dessous dans ta feuille et modifie les jours pour qu'ils correspondent à ta boutique.
 
-| Déclencheur                                       | Action                                                  |
-| ------------------------------------------------- | ------------------------------------------------------- |
-| Fournisseur principal en rupture de stock         | Bascule tout de suite                                   |
-| Délai de traitement 2 jours ou plus plus lent que d'habitude | Répartis les commandes entre les deux        |
-| Les plaintes sur la qualité augmentent            | Commande un nouvel échantillon au principal ; bascule si c'est pire |
-| Hausse de prix sous ta marge plancher             | Bascule ou négocie                                      |
+| Déclencheur                                                  | Action                                                              |
+| ------------------------------------------------------------ | ------------------------------------------------------------------- |
+| Fournisseur principal en rupture de stock                    | Bascule tout de suite                                               |
+| Délai de traitement 2 jours ou plus plus lent que d'habitude | Répartis les commandes entre les deux                               |
+| Les plaintes sur la qualité augmentent                       | Commande un nouvel échantillon au principal ; bascule si c'est pire |
+| Hausse de prix sous ta marge plancher                        | Bascule ou négocie                                                  |
 
 **Tu sauras que ça a marché quand** le tableau est enregistré là où ton point quotidien peut le trouver.
 :::

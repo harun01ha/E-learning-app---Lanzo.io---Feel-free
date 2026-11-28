@@ -27,10 +27,10 @@ Il te faut un compte vendeur pour l'ouvrir. Si tu n'en as pas encore, utilise l'
 
 Les deux outils les plus connus sont **Helium 10** et **Jungle Scout**. Prix d'après une comparaison de mars 2026 :
 
-| Outil        | Option gratuite                          | Formule payante la moins chère                              |
-| ------------ | ---------------------------------------- | ----------------------------------------------------------- |
-| Helium 10    | Formule gratuite avec recherches limitées | Platinum : 129 $ par mois, ou 99 $ par mois payés à l'année |
-| Jungle Scout | Regarde son site pour les offres actuelles | Starter : 49 $ par mois, ou 29 $ par mois payés à l'année  |
+| Outil        | Option gratuite                            | Formule payante la moins chère                              |
+| ------------ | ------------------------------------------ | ----------------------------------------------------------- |
+| Helium 10    | Formule gratuite avec recherches limitées  | Platinum : 129 $ par mois, ou 99 $ par mois payés à l'année |
+| Jungle Scout | Regarde son site pour les offres actuelles | Starter : 49 $ par mois, ou 29 $ par mois payés à l'année   |
 
 Regarde le site de chaque outil pour connaître le prix du jour avant de payer.
 
@@ -51,13 +51,13 @@ Donc : **utilise un seul outil pour toutes tes idées**, pour que les erreurs so
 
 Ajoute à ton onglet « Idées » :
 
-| Colonne                                            | Source                                     |
-| -------------------------------------------------- | ------------------------------------------ |
-| Ventes mensuelles estimées des 10 premiers         | Outil                                      |
-| Revenus mensuels estimés des 10 premiers           | Outil                                      |
-| Volume de recherche du terme principal             | Outil ou Product Opportunity Explorer      |
-| La recherche est-elle en hausse, stable ou en baisse ? | Outil ou Product Opportunity Explorer  |
-| Saisonnalité                                       | Le graphique annuel d'un outil, ou Google Trends |
+| Colonne                                                | Source                                           |
+| ------------------------------------------------------ | ------------------------------------------------ |
+| Ventes mensuelles estimées des 10 premiers             | Outil                                            |
+| Revenus mensuels estimés des 10 premiers               | Outil                                            |
+| Volume de recherche du terme principal                 | Outil ou Product Opportunity Explorer            |
+| La recherche est-elle en hausse, stable ou en baisse ? | Outil ou Product Opportunity Explorer            |
+| Saisonnalité                                           | Le graphique annuel d'un outil, ou Google Trends |
 
 ::: callout tip
 **Notre repère pour un premier produit :** les 10 premiers vendeurs réunis vendent au moins environ 3,000 unités par mois, et au moins 3 d'entre eux ont moins de 500 avis. Cela suggère assez de demande pour qu'un nouveau venu décroche quelques ventes.

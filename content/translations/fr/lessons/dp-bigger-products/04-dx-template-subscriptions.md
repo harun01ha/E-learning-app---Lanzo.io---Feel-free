@@ -12,12 +12,12 @@ Si tu crées déjà des modèles régulièrement, un abonnement à la bibliothè
 
 ## Plan
 
-| Élément              | Exemple                               |
-| -------------------- | ------------------------------------- |
-| Bibliothèque         | Tous les modèles actuels              |
-| Nouveautés chaque mois | 3 nouveaux modèles                  |
-| Prix                 | Mensuel et annuel avec réduction      |
-| Plan de sorties      | 6 mois d'idées de modèles             |
+| Élément                | Exemple                          |
+| ---------------------- | -------------------------------- |
+| Bibliothèque           | Tous les modèles actuels         |
+| Nouveautés chaque mois | 3 nouveaux modèles               |
+| Prix                   | Mensuel et annuel avec réduction |
+| Plan de sorties        | 6 mois d'idées de modèles        |
 
 ## Fais-le, étape par étape
 

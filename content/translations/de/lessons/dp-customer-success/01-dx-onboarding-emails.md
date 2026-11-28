@@ -12,11 +12,11 @@ Viele Käufer:innen öffnen das Gekaufte nie. Ungenutzte Produkte bringen Rücke
 
 ## Die Serie
 
-| Tag | E-Mail                                          |
-| --- | ----------------------------------------------- |
-| 0   | Danke + „Starte hier“ in 5 Minuten              |
-| 3   | Die nützlichste Funktion oder Lektion           |
-| 7   | „Wie läuft es?“ + Link zu schneller Hilfe       |
+| Tag | E-Mail                                    |
+| --- | ----------------------------------------- |
+| 0   | Danke + „Starte hier“ in 5 Minuten        |
+| 3   | Die nützlichste Funktion oder Lektion     |
+| 7   | „Wie läuft es?“ + Link zu schneller Hilfe |
 
 ## Los geht's, Schritt für Schritt
 

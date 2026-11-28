@@ -12,11 +12,11 @@ Unternehmen zahlen gern mehr, wenn sie ein Produkt rechtmäßig mit ihrem Team t
 
 ## Lizenzstufen
 
-| Lizenz      | Wer                     | Preisidee |
-| ----------- | ----------------------- | --------- |
-| Einzel      | 1 Person                | 29 $      |
-| Team        | Bis zu 10 Personen      | 99 $      |
-| Unternehmen | Das ganze Unternehmen   | 299 $     |
+| Lizenz      | Wer                   | Preisidee |
+| ----------- | --------------------- | --------- |
+| Einzel      | 1 Person              | 29 $      |
+| Team        | Bis zu 10 Personen    | 99 $      |
+| Unternehmen | Das ganze Unternehmen | 299 $     |
 
 Schreibe die Bedingungen in einfachen Worten auf die Produktseite und in die Datei.
 

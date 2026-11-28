@@ -12,12 +12,12 @@ Deine E-Mail-Liste wird dein wertvollstes Gut. Wenn du sie von Anfang an richtig
 
 ## E-Mails: die Regeln in Kürze
 
-|                   | EU (DSGVO und ePrivacy)                                                                                                                         | USA (CAN-SPAM)                                                                        |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Bevor du mailst   | Klare **Einwilligung** für Marketing (ein nicht vorangekreuztes Kästchen oder ein Anmeldeformular für dein kostenloses Produkt, das sagt, was sie bekommen) | Du darfst zuerst mailen, musst aber die Regeln unten einhalten                 |
-| Bestehende Käufer | Du darfst sie über ähnliche Produkte anschreiben, wenn sie beim Kauf und in jeder E-Mail widersprechen konnten                                  | Dieselben Regeln wie bei allen anderen                                                |
-| Jede E-Mail       | Einfache Abmeldung                                                                                                                              | Ehrlicher Absender und ehrliche Betreffzeile, deine Postadresse, eine funktionierende Abmeldung |
-| Abmeldungen       | Sofort aufhören                                                                                                                                 | Innerhalb von 10 Werktagen umsetzen                                                   |
+|                   | EU (DSGVO und ePrivacy)                                                                                                                                     | USA (CAN-SPAM)                                                                                  |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Bevor du mailst   | Klare **Einwilligung** für Marketing (ein nicht vorangekreuztes Kästchen oder ein Anmeldeformular für dein kostenloses Produkt, das sagt, was sie bekommen) | Du darfst zuerst mailen, musst aber die Regeln unten einhalten                                  |
+| Bestehende Käufer | Du darfst sie über ähnliche Produkte anschreiben, wenn sie beim Kauf und in jeder E-Mail widersprechen konnten                                              | Dieselben Regeln wie bei allen anderen                                                          |
+| Jede E-Mail       | Einfache Abmeldung                                                                                                                                          | Ehrlicher Absender und ehrliche Betreffzeile, deine Postadresse, eine funktionierende Abmeldung |
+| Abmeldungen       | Sofort aufhören                                                                                                                                             | Innerhalb von 10 Werktagen umsetzen                                                             |
 
 **Einfache Regel für diese Route:** Schreib nur Menschen, die sich angemeldet haben, sag ihnen, was sie bekommen, und setze in jede E-Mail einen Abmeldelink. E-Mail-Tools erledigen das meiste davon für dich.
 

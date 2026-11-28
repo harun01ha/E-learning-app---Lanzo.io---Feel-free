@@ -20,12 +20,12 @@ Die sicherste Produktidee ist eine, die Menschen schon jeden Tag kaufen. Amazon 
 
 Alle findest du auf amazon.com. Öffne sie im Browser, angemeldet oder nicht; das spielt keine Rolle.
 
-| Liste              | Was sie zeigt                                                                | Gut für                                          |
-| ------------------ | ---------------------------------------------------------------------------- | ------------------------------------------------ |
-| Best Sellers (Bestseller) | Die meistverkauften Produkte jeder Abteilung, oft aktualisiert        | Nachgewiesene Nachfrage                          |
-| Movers and Shakers (Größte Gewinner) | Die größten Sprünge im Verkaufsrang in den letzten 24 Stunden | Aufsteigende Produkte                      |
-| Hot New Releases (Neuheiten) | Die meistverkauften neuen Produkte                                 | Was für neue Verkäufer*innen funktioniert        |
-| Most Wished For (Meistgewünscht) | Produkte, die Leute auf Wunschlisten setzen                    | Nachfrage, die vielleicht noch nicht gedeckt ist |
+| Liste                                | Was sie zeigt                                                  | Gut für                                          |
+| ------------------------------------ | -------------------------------------------------------------- | ------------------------------------------------ |
+| Best Sellers (Bestseller)            | Die meistverkauften Produkte jeder Abteilung, oft aktualisiert | Nachgewiesene Nachfrage                          |
+| Movers and Shakers (Größte Gewinner) | Die größten Sprünge im Verkaufsrang in den letzten 24 Stunden  | Aufsteigende Produkte                            |
+| Hot New Releases (Neuheiten)         | Die meistverkauften neuen Produkte                             | Was für neue Verkäufer*innen funktioniert        |
+| Most Wished For (Meistgewünscht)     | Produkte, die Leute auf Wunschlisten setzen                    | Nachfrage, die vielleicht noch nicht gedeckt ist |
 
 ## Der Best Sellers Rank (BSR)
 

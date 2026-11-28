@@ -18,15 +18,15 @@ Une phrase populaire dit : pendant une ruée vers l'or, ceux qui vendaient des p
 
 ## Signaux d'alerte dans les vidéos et les pages de vente
 
-| Signal d'alerte                        | Ce que ça veut dire en général                                                |
-| -------------------------------------- | ----------------------------------------------------------------------------- |
-| « J'ai gagné $500k par mois » sans détail | Un chiffre invérifiable ; souvent le chiffre d'affaires avant remboursements, frais et coûts publicitaires |
-| « Revenu passif »                      | Ignore le suivi, les mises à jour et le marketing                             |
-| « Utilise mon lien spécial pour 30 % de réduction » | Ils touchent une commission sur l'outil qu'ils recommandent      |
-| Un compte à rebours qui se remet à zéro | Fausse urgence                                                               |
-| Captures de tableaux de bord de paiement | Faciles à truquer, et elles montrent des ventes, pas du profit              |
-| « N'importe qui peut le faire en un après-midi » | Créer le fichier peut prendre un après-midi ; le vendre prend des mois |
-| De « faux avis clients » générés par IA | Illégal aux États-Unis selon la règle de la FTC s'ils sont présentés comme réels |
+| Signal d'alerte                                     | Ce que ça veut dire en général                                                                             |
+| --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| « J'ai gagné $500k par mois » sans détail           | Un chiffre invérifiable ; souvent le chiffre d'affaires avant remboursements, frais et coûts publicitaires |
+| « Revenu passif »                                   | Ignore le suivi, les mises à jour et le marketing                                                          |
+| « Utilise mon lien spécial pour 30 % de réduction » | Ils touchent une commission sur l'outil qu'ils recommandent                                                |
+| Un compte à rebours qui se remet à zéro             | Fausse urgence                                                                                             |
+| Captures de tableaux de bord de paiement            | Faciles à truquer, et elles montrent des ventes, pas du profit                                             |
+| « N'importe qui peut le faire en un après-midi »    | Créer le fichier peut prendre un après-midi ; le vendre prend des mois                                     |
+| De « faux avis clients » générés par IA             | Illégal aux États-Unis selon la règle de la FTC s'ils sont présentés comme réels                           |
 
 ## Ce qu'il faut en retenir
 

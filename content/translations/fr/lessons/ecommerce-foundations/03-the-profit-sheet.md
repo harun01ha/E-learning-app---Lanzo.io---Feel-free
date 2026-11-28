@@ -20,40 +20,40 @@ La plupart des boutiques de débutants qui échouent n'ont jamais connu leur vra
 
 Une ligne par produit, et ces colonnes :
 
-| Colonne                          | Ce qu'on y met                                                                        |
-| -------------------------------- | ------------------------------------------------------------------------------------- |
-| A. Produit                       | Son nom                                                                               |
-| B. Prix de vente                 | Ce que paie le client, livraison comprise si la livraison est « gratuite »            |
-| C. Taxe incluse dans le prix     | Seulement si tes prix incluent la TVA (UE). Sinon 0                                   |
-| D. Chiffre d'affaires            | B − C. L'argent qui est vraiment à toi                                                |
-| E. Coût du produit               | Ce que le fournisseur facture pour l'article                                          |
-| F. Coût de livraison             | Ce que le fournisseur facture pour l'expédier à ton client                            |
+| Colonne                                    | Ce qu'on y met                                                                  |
+| ------------------------------------------ | ------------------------------------------------------------------------------- |
+| A. Produit                                 | Son nom                                                                         |
+| B. Prix de vente                           | Ce que paie le client, livraison comprise si la livraison est « gratuite »      |
+| C. Taxe incluse dans le prix               | Seulement si tes prix incluent la TVA (UE). Sinon 0                             |
+| D. Chiffre d'affaires                      | B − C. L'argent qui est vraiment à toi                                          |
+| E. Coût du produit                         | Ce que le fournisseur facture pour l'article                                    |
+| F. Coût de livraison                       | Ce que le fournisseur facture pour l'expédier à ton client                      |
 | G. Droits de douane et frais d'importation | Si toi ou ton fournisseur les payez pour ton pays (une phase suivante en parle) |
-| H. Frais de paiement             | Le pourcentage de ton prestataire × B, plus ses frais fixes                           |
-| I. Applis par commande           | Coût mensuel des applis ÷ le nombre de commandes que tu attends par mois              |
-| J. Réserve pour remboursements   | Une part du prix que tu penses perdre en remboursements et en problèmes               |
-| K. Coût total avant publicités   | E + F + G + H + I + J                                                                 |
-| L. Bénéfice avant publicités     | D − K                                                                                 |
-| M. Marge avant publicités        | L ÷ D, en pourcentage                                                                 |
+| H. Frais de paiement                       | Le pourcentage de ton prestataire × B, plus ses frais fixes                     |
+| I. Applis par commande                     | Coût mensuel des applis ÷ le nombre de commandes que tu attends par mois        |
+| J. Réserve pour remboursements             | Une part du prix que tu penses perdre en remboursements et en problèmes         |
+| K. Coût total avant publicités             | E + F + G + H + I + J                                                           |
+| L. Bénéfice avant publicités               | D − K                                                                           |
+| M. Marge avant publicités                  | L ÷ D, en pourcentage                                                           |
 
 ## Un exemple pas à pas
 
 Les chiffres ci-dessous sont des **chiffres d'exemple** pour montrer comment la feuille fonctionne. Remplace-les par de vrais devis pour ton produit. Seuls les frais de paiement sont un vrai taux : celui de l'offre Basic de Shopify pour les paiements par carte en ligne, tel qu'il apparaissait sur la page de tarifs américaine de Shopify le 26 octobre 2026.
 
-| Élément                               | Exemple (boutique américaine)                          |
-| ------------------------------------- | ------------------------------------------------------ |
-| Prix de vente (B)                     | $39.99                                                 |
-| Taxe incluse dans le prix (C)         | $0 (la taxe de vente américaine s'ajoute par-dessus)   |
-| Chiffre d'affaires (D)                | $39.99                                                 |
-| Coût du produit (E)                   | $9.00                                                  |
-| Coût de livraison (F)                 | $6.00                                                  |
-| Droits de douane (G)                  | $0 dans cet exemple                                    |
-| Frais de paiement (H)                 | 2.9% × 39.99 + $0.30 = $1.46                           |
-| Applis par commande (I)               | $0.50                                                  |
-| Réserve pour remboursements (J)       | 5% × 39.99 = $2.00                                     |
-| **Total avant publicités (K)**        | **$18.96**                                             |
-| **Bénéfice avant publicités (L)**     | **$21.03**                                             |
-| **Marge (M)**                         | **53%**                                                |
+| Élément                           | Exemple (boutique américaine)                        |
+| --------------------------------- | ---------------------------------------------------- |
+| Prix de vente (B)                 | $39.99                                               |
+| Taxe incluse dans le prix (C)     | $0 (la taxe de vente américaine s'ajoute par-dessus) |
+| Chiffre d'affaires (D)            | $39.99                                               |
+| Coût du produit (E)               | $9.00                                                |
+| Coût de livraison (F)             | $6.00                                                |
+| Droits de douane (G)              | $0 dans cet exemple                                  |
+| Frais de paiement (H)             | 2.9% × 39.99 + $0.30 = $1.46                         |
+| Applis par commande (I)           | $0.50                                                |
+| Réserve pour remboursements (J)   | 5% × 39.99 = $2.00                                   |
+| **Total avant publicités (K)**    | **$18.96**                                           |
+| **Bénéfice avant publicités (L)** | **$21.03**                                           |
+| **Marge (M)**                     | **53%**                                              |
 
 Ce produit te laisse environ $21 par vente **avant** de payer pour trouver le client. La leçon suivante montre quelle part de cette somme tu peux dépenser en publicités.
 
@@ -90,14 +90,14 @@ Laisse D, H, J, K, L et M vides. La feuille les calcule.
 ::: step 3. Ajoute les six formules
 Clique sur chaque cellule, tape la formule exactement comme elle est écrite, puis appuie sur Entrée.
 
-| Cellule | Formule          | Ce qu'elle fait                                       |
-| ------- | ---------------- | ----------------------------------------------------- |
-| D2      | `=B2-C2`         | Chiffre d'affaires : le prix moins la taxe incluse    |
-| H2      | `=B2*0.029+0.30` | Frais de paiement : 2.9% du prix plus $0.30           |
-| J2      | `=B2*0.05`       | Réserve pour remboursements : 5% du prix              |
-| K2      | `=SUM(E2:J2)`    | Coût total avant publicités                           |
-| L2      | `=D2-K2`         | Bénéfice avant publicités                             |
-| M2      | `=L2/D2`         | Marge avant publicités                                |
+| Cellule | Formule          | Ce qu'elle fait                                    |
+| ------- | ---------------- | -------------------------------------------------- |
+| D2      | `=B2-C2`         | Chiffre d'affaires : le prix moins la taxe incluse |
+| H2      | `=B2*0.029+0.30` | Frais de paiement : 2.9% du prix plus $0.30        |
+| J2      | `=B2*0.05`       | Réserve pour remboursements : 5% du prix           |
+| K2      | `=SUM(E2:J2)`    | Coût total avant publicités                        |
+| L2      | `=D2-K2`         | Bénéfice avant publicités                          |
+| M2      | `=L2/D2`         | Marge avant publicités                             |
 
 Si ton tableur utilise la virgule pour les décimales, tape `;` à la place de `,` entre les parties d'une formule.
 

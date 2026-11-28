@@ -20,13 +20,13 @@ Seit **Januar 2026** bereitet Amazon in den USA keine Stücke mehr vor und etike
 
 ## Auf Kartonebene (jeder Versandkarton)
 
-| Regel      | Einzelheiten                                                                                                                  |
-| ---------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Gewicht    | In der Regel **50 lb (22,6 kg) oder weniger**. Über 50 lb braucht es „Team Lift“-Etiketten (Heben zu zweit)                   |
-| Größe      | In der Regel **25 Zoll (63,5 cm) oder weniger** an jeder Seite, außer der Artikel selbst ist größer                           |
-| Karton     | Stabiler, unbeschädigter Wellpappkarton, ordentlich zugeklebt                                                                 |
-| Inhalt     | Ein Produkt pro Karton ist für die erste Sendung am einfachsten                                                               |
-| Etiketten  | Ein **FBA-Karton-ID-Etikett** auf jedem Karton, gedruckt aus Send to Amazon (nächste Lektion), auf einer glatten Seite, nicht über einer Naht |
+| Regel     | Einzelheiten                                                                                                                                  |
+| --------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Gewicht   | In der Regel **50 lb (22,6 kg) oder weniger**. Über 50 lb braucht es „Team Lift“-Etiketten (Heben zu zweit)                                   |
+| Größe     | In der Regel **25 Zoll (63,5 cm) oder weniger** an jeder Seite, außer der Artikel selbst ist größer                                           |
+| Karton    | Stabiler, unbeschädigter Wellpappkarton, ordentlich zugeklebt                                                                                 |
+| Inhalt    | Ein Produkt pro Karton ist für die erste Sendung am einfachsten                                                                               |
+| Etiketten | Ein **FBA-Karton-ID-Etikett** auf jedem Karton, gedruckt aus Send to Amazon (nächste Lektion), auf einer glatten Seite, nicht über einer Naht |
 
 ::: callout tip
 Bitte deinen Lieferanten, **in jeden Karton gleich viele Stücke** zu packen (zum Beispiel 50). Dann geht das Formular in Send to Amazon viel schneller, und du vermeidest Zählfehler.

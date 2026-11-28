@@ -33,13 +33,13 @@ Le fonctionnement de chaque plateforme publicitaire est expliqué dans la phase 
 
 ## Un plan de test plafonné (exemple)
 
-| Élément           | Exemple                                                                                                        |
-| ----------------- | -------------------------------------------------------------------------------------------------------------- |
-| Plateforme        | Une seule                                                                                                      |
-| Budget            | Un total fixe décidé à l'avance, dépensé sur 7 à 14 jours                                                      |
-| Publicité         | Ta meilleure publication organique, qui renvoie vers la page produit ou le produit gratuit                     |
-| Mesure            | Clics, coût par clic, ventes, coût par vente                                                                   |
-| Règles d'arrêt    | Arrête si, après la moitié du budget, il y a des clics mais aucune vente ; arrête à la date de fin quoi qu'il arrive |
+| Élément        | Exemple                                                                                                              |
+| -------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Plateforme     | Une seule                                                                                                            |
+| Budget         | Un total fixe décidé à l'avance, dépensé sur 7 à 14 jours                                                            |
+| Publicité      | Ta meilleure publication organique, qui renvoie vers la page produit ou le produit gratuit                           |
+| Mesure         | Clics, coût par clic, ventes, coût par vente                                                                         |
+| Règles d'arrêt | Arrête si, après la moitié du budget, il y a des clics mais aucune vente ; arrête à la date de fin quoi qu'il arrive |
 
 Écris les règles d'arrêt **avant** de commencer, pour ne pas continuer à dépenser « juste un jour de plus ».
 

@@ -23,14 +23,14 @@ Si estás leyendo esto tarde en la temporada, haz la versión ligera: solo los p
 
 ## El calendario
 
-| Cuándo                           | Tarea                                                                                              |
-| -------------------------------- | -------------------------------------------------------------------------------------------------- |
-| **Septiembre**                   | Elige productos estrella, revisa la capacidad del proveedor, pide stock extra, planifica creativos |
-| **Octubre**                      | Crea tu lista de correo (sorteo, guía de regalos), haz creativos de fiestas, prueba ofertas        |
-| **Principios de noviembre**      | Fija ofertas y precios, prepara correos y anuncios, instruye a quien te ayude                      |
-| **Black Friday a Cyber Monday**  | Lanza las ofertas, vigila stock y anuncios a diario, responde rápido                               |
-| **Diciembre**                    | Muestra con claridad las **fechas límite de envío**, cambia a tarjetas regalo después del límite   |
-| **Enero**                        | Temporada de devoluciones, revisa los resultados                                                   |
+| Cuándo                          | Tarea                                                                                              |
+| ------------------------------- | -------------------------------------------------------------------------------------------------- |
+| **Septiembre**                  | Elige productos estrella, revisa la capacidad del proveedor, pide stock extra, planifica creativos |
+| **Octubre**                     | Crea tu lista de correo (sorteo, guía de regalos), haz creativos de fiestas, prueba ofertas        |
+| **Principios de noviembre**     | Fija ofertas y precios, prepara correos y anuncios, instruye a quien te ayude                      |
+| **Black Friday a Cyber Monday** | Lanza las ofertas, vigila stock y anuncios a diario, responde rápido                               |
+| **Diciembre**                   | Muestra con claridad las **fechas límite de envío**, cambia a tarjetas regalo después del límite   |
+| **Enero**                       | Temporada de devoluciones, revisa los resultados                                                   |
 
 ## Hazlo paso a paso
 

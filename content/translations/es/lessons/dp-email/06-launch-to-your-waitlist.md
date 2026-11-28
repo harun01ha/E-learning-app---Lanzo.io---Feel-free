@@ -28,11 +28,11 @@ Esto mantiene el interés y te da opiniones de última hora.
 
 ## Los emails de lanzamiento (se usan en la fase 12)
 
-| Email              | Cuándo                              | Contenido                                                                                  |
-| ------------------ | ----------------------------------- | ------------------------------------------------------------------------------------------ |
-| Se abren las puertas | Día del lanzamiento               | Ya está listo; qué incluye; el precio anticipado y su fecha real de fin; enlace            |
-| Respuestas         | Día 3                               | Respuestas a las preguntas de la gente; la primera reacción de un comprador (con su permiso) |
-| Último día         | Último día del precio anticipado    | Un recordatorio de que el precio anticipado termina esta noche, como estaba previsto       |
+| Email                | Cuándo                           | Contenido                                                                                    |
+| -------------------- | -------------------------------- | -------------------------------------------------------------------------------------------- |
+| Se abren las puertas | Día del lanzamiento              | Ya está listo; qué incluye; el precio anticipado y su fecha real de fin; enlace              |
+| Respuestas           | Día 3                            | Respuestas a las preguntas de la gente; la primera reacción de un comprador (con su permiso) |
+| Último día           | Último día del precio anticipado | Un recordatorio de que el precio anticipado termina esta noche, como estaba previsto         |
 
 Pasada la fecha de fin, el precio sube como dijiste. Cumplir esa promesa crea confianza para todos tus lanzamientos futuros.
 

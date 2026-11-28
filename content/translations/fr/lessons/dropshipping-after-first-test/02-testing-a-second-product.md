@@ -19,13 +19,13 @@ Ton deuxième test coûte bien moins cher que le premier. La boutique, les polit
 
 ## Ce que tu réutilises et ce que tu refais
 
-| Réutilise (aucun travail)                                                                     | Refais pour le nouveau produit                                          |
-| --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Boutique, marque, nom de domaine, thème, politiques (phase « Construis la boutique »)         | Recherche et notation du produit (phase « Trouve un produit »)          |
-| Réglages de paiement et de taxes                                                              | Vérification du fournisseur et échantillon (phase « Fournisseur et livraison ») |
-| Compte publicitaire, pixel et suivi (phase « Publicités payantes sur toutes les grandes plateformes ») | Page produit (voir « La page produit »)                        |
-| Comptes TikTok et Instagram (phase « Vidéos et TikTok organique »)                            | Vidéos et accroches (phase « Vidéos et TikTok organique »)              |
-| Tes règles d'arrêt et ton tableau de suivi                                                    | Ligne de la feuille de bénéfices, seuil de rentabilité et chiffres des règles d'arrêt |
+| Réutilise (aucun travail)                                                                              | Refais pour le nouveau produit                                                        |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------- |
+| Boutique, marque, nom de domaine, thème, politiques (phase « Construis la boutique »)                  | Recherche et notation du produit (phase « Trouve un produit »)                        |
+| Réglages de paiement et de taxes                                                                       | Vérification du fournisseur et échantillon (phase « Fournisseur et livraison »)       |
+| Compte publicitaire, pixel et suivi (phase « Publicités payantes sur toutes les grandes plateformes ») | Page produit (voir « La page produit »)                                               |
+| Comptes TikTok et Instagram (phase « Vidéos et TikTok organique »)                                     | Vidéos et accroches (phase « Vidéos et TikTok organique »)                            |
+| Tes règles d'arrêt et ton tableau de suivi                                                             | Ligne de la feuille de bénéfices, seuil de rentabilité et chiffres des règles d'arrêt |
 
 ## Fais-le, étape par étape
 

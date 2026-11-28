@@ -18,12 +18,12 @@ Beim Dropshipping kontrollierst du den Bestand nicht. Ein Gewinnerprodukt kann �
 
 ## Wenn der Bestand ausgeht
 
-| Schritt                  | Aufgabe                                                                      |
-| ------------------------ | ---------------------------------------------------------------------------- |
-| 1. Hör auf zu verkaufen  | Setze das Produkt oder die Variante auf ausverkauft; pausiere die Anzeigen sofort |
-| 2. Offene Bestellungen prüfen | Kann der Lieferant sie später versenden, oder kann es ein Ersatzlieferant? |
-| 3. Kunden informieren    | Ehrliche Nachricht mit neuem Datum und der Wahl, gegen volle Erstattung zu stornieren |
-| 4. Wechseln oder warten  | Ersatzlieferant (nächste Lektion) oder ein Nachlieferdatum vom Lieferanten   |
+| Schritt                       | Aufgabe                                                                               |
+| ----------------------------- | ------------------------------------------------------------------------------------- |
+| 1. Hör auf zu verkaufen       | Setze das Produkt oder die Variante auf ausverkauft; pausiere die Anzeigen sofort     |
+| 2. Offene Bestellungen prüfen | Kann der Lieferant sie später versenden, oder kann es ein Ersatzlieferant?            |
+| 3. Kunden informieren         | Ehrliche Nachricht mit neuem Datum und der Wahl, gegen volle Erstattung zu stornieren |
+| 4. Wechseln oder warten       | Ersatzlieferant (nächste Lektion) oder ein Nachlieferdatum vom Lieferanten            |
 
 ## Mach es Schritt für Schritt
 

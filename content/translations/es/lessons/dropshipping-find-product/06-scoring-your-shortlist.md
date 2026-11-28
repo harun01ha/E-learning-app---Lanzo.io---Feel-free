@@ -22,16 +22,16 @@ Después de unas horas de investigación, todas las ideas empiezan a parecer bue
 
 Puntúas cada idea de 1 (débil) a 3 (buena) en cada línea. Algunas líneas cuentan doble porque importan más en una primera prueba.
 
-| Criterio                                                         | Cómo puntuar                                                   | Peso |
-| ---------------------------------------------------------------- | -------------------------------------------------------------- | ---- |
-| El problema es claro                                             | 3 = problema en una frase que todo el mundo entiende; 1 = "es chulo" | ×1 |
-| Fácil de mostrar en vídeo                                        | 3 = beneficio visible en 5 segundos; 1 = necesita explicación  | ×2   |
-| Demanda (de la lección "Comprobar la demanda y la competencia")  | Tu valoración                                                  | ×2   |
-| Competencia (de la lección "Comprobar la demanda y la competencia") | Tu valoración                                               | ×1   |
-| Diferencia de precio                                             | 3 = 4× el coste o más; 2 = alrededor de 3×; 1 = menos de 3×    | ×2   |
-| Se envía bien                                                    | 3 = pequeño, ligero, irrompible; 1 = grande, frágil o pesado   | ×1   |
-| Tiempo de entrega a tu país                                      | 3 = hasta 8 días; 2 = de 9 a 14 días; 1 = más de 14 días       | ×1   |
-| Bajo riesgo de devolución                                        | 3 = una talla, sencillo; 1 = tallas, ajuste o "puede que no te funcione" | ×1 |
+| Criterio                                                            | Cómo puntuar                                                             | Peso |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------------ | ---- |
+| El problema es claro                                                | 3 = problema en una frase que todo el mundo entiende; 1 = "es chulo"     | ×1   |
+| Fácil de mostrar en vídeo                                           | 3 = beneficio visible en 5 segundos; 1 = necesita explicación            | ×2   |
+| Demanda (de la lección "Comprobar la demanda y la competencia")     | Tu valoración                                                            | ×2   |
+| Competencia (de la lección "Comprobar la demanda y la competencia") | Tu valoración                                                            | ×1   |
+| Diferencia de precio                                                | 3 = 4× el coste o más; 2 = alrededor de 3×; 1 = menos de 3×              | ×2   |
+| Se envía bien                                                       | 3 = pequeño, ligero, irrompible; 1 = grande, frágil o pesado             | ×1   |
+| Tiempo de entrega a tu país                                         | 3 = hasta 8 días; 2 = de 9 a 14 días; 1 = más de 14 días                 | ×1   |
+| Bajo riesgo de devolución                                           | 3 = una talla, sencillo; 1 = tallas, ajuste o "puede que no te funcione" | ×1   |
 
 La puntuación máxima posible es 33 (3 × 11).
 
@@ -43,17 +43,17 @@ Los tramos de entrega de arriba son una elección de este curso para una primera
 
 Puntuaciones inventadas para mostrar cómo funciona la tabla:
 
-| Criterio            | Soporte de móvil para rejilla del coche | Set de tapas de silicona para cocina | Lámpara LED de escritorio |
-| ------------------- | --------------------------------------- | ------------------------------------ | ------------------------- |
-| Problema (×1)       | 3                                       | 2                                    | 2                         |
-| Vídeo (×2)          | 3 → 6                                   | 3 → 6                                | 2 → 4                     |
-| Demanda (×2)        | 2 → 4                                   | 2 → 4                                | 3 → 6                     |
-| Competencia (×1)    | 1                                       | 2                                    | 1                         |
-| Diferencia de precio (×2) | 3 → 6                             | 2 → 4                                | 2 → 4                     |
-| Se envía bien (×1)  | 3                                       | 3                                    | 1                         |
-| Entrega (×1)        | 2                                       | 2                                    | 2                         |
-| Riesgo de devolución (×1) | 3                                 | 3                                    | 2                         |
-| **Total (de 33)**   | **28**                                  | **26**                               | **22**                    |
+| Criterio                  | Soporte de móvil para rejilla del coche | Set de tapas de silicona para cocina | Lámpara LED de escritorio |
+| ------------------------- | --------------------------------------- | ------------------------------------ | ------------------------- |
+| Problema (×1)             | 3                                       | 2                                    | 2                         |
+| Vídeo (×2)                | 3 → 6                                   | 3 → 6                                | 2 → 4                     |
+| Demanda (×2)              | 2 → 4                                   | 2 → 4                                | 3 → 6                     |
+| Competencia (×1)          | 1                                       | 2                                    | 1                         |
+| Diferencia de precio (×2) | 3 → 6                                   | 2 → 4                                | 2 → 4                     |
+| Se envía bien (×1)        | 3                                       | 3                                    | 1                         |
+| Entrega (×1)              | 2                                       | 2                                    | 2                         |
+| Riesgo de devolución (×1) | 3                                       | 3                                    | 2                         |
+| **Total (de 33)**         | **28**                                  | **26**                               | **22**                    |
 
 Aquí el soporte de móvil queda primero. La lámpara además es eléctrica, algo sobre lo que la lección "Productos que debes evitar" ya te advirtió.
 

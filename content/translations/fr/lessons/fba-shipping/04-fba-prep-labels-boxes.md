@@ -20,12 +20,12 @@ Depuis **janvier 2026**, Amazon ne prépare ni n'étiquette les unités aux Éta
 
 ## Au niveau du carton (chaque carton d'expédition)
 
-| Règle     | Détail                                                                                                                              |
-| --------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| Poids     | En général **50 lb (22,6 kg) maximum**. Au-delà de 50 lb, il faut des étiquettes « Team Lift » (levage à plusieurs)                  |
-| Taille    | En général **25 pouces (63,5 cm) maximum** sur chaque côté, sauf si l'article lui-même est plus grand                                |
-| Carton    | Carton ondulé solide, sans dommage, bien fermé avec du ruban adhésif                                                                |
-| Contenu   | Un seul produit par carton est le plus simple pour un premier envoi                                                                 |
+| Règle      | Détail                                                                                                                                          |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| Poids      | En général **50 lb (22,6 kg) maximum**. Au-delà de 50 lb, il faut des étiquettes « Team Lift » (levage à plusieurs)                             |
+| Taille     | En général **25 pouces (63,5 cm) maximum** sur chaque côté, sauf si l'article lui-même est plus grand                                           |
+| Carton     | Carton ondulé solide, sans dommage, bien fermé avec du ruban adhésif                                                                            |
+| Contenu    | Un seul produit par carton est le plus simple pour un premier envoi                                                                             |
 | Étiquettes | Une **étiquette d'ID de carton FBA** sur chaque carton, imprimée depuis Send to Amazon (leçon suivante), sur un côté plat, pas sur une jointure |
 
 ::: callout tip

@@ -19,13 +19,13 @@ Dein zweiter Test ist viel günstiger als der erste. Shop, Richtlinien, Zahlunge
 
 ## Was du wiederverwendest und was du neu machst
 
-| Wiederverwenden (keine Arbeit)                                                                | Neu machen für das neue Produkt                                         |
-| --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Shop, Marke, Domain, Theme, Richtlinien (Phase „Baue den Shop“)                               | Produktrecherche und Bewertung (Phase „Finde ein Produkt“)              |
-| Zahlungs- und Steuereinstellungen                                                             | Lieferantencheck und Muster (Phase „Lieferant und Lieferung“)           |
-| Werbekonto, Pixel und Tracking (Phase „Bezahlte Werbung auf allen großen Plattformen“)        | Produktseite (siehe „Die Produktseite“)                                 |
-| TikTok- und Instagram-Konten (Phase „Videos und organisches TikTok“)                          | Videos und Hooks (Phase „Videos und organisches TikTok“)                |
-| Deine Stopp-Regeln und dein Tracker                                                           | Zeile im Gewinn-Sheet, Break-even und Zahlen der Stopp-Regeln           |
+| Wiederverwenden (keine Arbeit)                                                         | Neu machen für das neue Produkt                               |
+| -------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| Shop, Marke, Domain, Theme, Richtlinien (Phase „Baue den Shop“)                        | Produktrecherche und Bewertung (Phase „Finde ein Produkt“)    |
+| Zahlungs- und Steuereinstellungen                                                      | Lieferantencheck und Muster (Phase „Lieferant und Lieferung“) |
+| Werbekonto, Pixel und Tracking (Phase „Bezahlte Werbung auf allen großen Plattformen“) | Produktseite (siehe „Die Produktseite“)                       |
+| TikTok- und Instagram-Konten (Phase „Videos und organisches TikTok“)                   | Videos und Hooks (Phase „Videos und organisches TikTok“)      |
+| Deine Stopp-Regeln und dein Tracker                                                    | Zeile im Gewinn-Sheet, Break-even und Zahlen der Stopp-Regeln |
 
 ## Schritt für Schritt
 

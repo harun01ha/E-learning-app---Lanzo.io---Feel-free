@@ -16,13 +16,13 @@ Choisis des produits qui s'adressent à la même personne et au même problème.
 
 ## Remplis une comparaison
 
-|                          | Concurrent A       | Concurrent B       | Concurrent C | Le mien (plan)                 |
-| ------------------------ | ------------------ | ------------------ | ------------ | ------------------------------ |
-| Pour qui                 | Tout le monde      | Mères très occupées | Étudiants   | Infirmières de nuit            |
-| Format                   | PDF de 50 pages    | Notion             | À imprimer   | PDF + feuille de liste de courses |
-| Prix                     | $9                 | $19                | $5           | $15 (exemple)                  |
-| Ce que les avis louent   | Joli design        | Facile à utiliser  | Pas cher     |                                |
-| Ce que les avis regrettent | « Aucun vrai plan » | « Trop compliqué » | « Trop générique » |                         |
+|                            | Concurrent A        | Concurrent B        | Concurrent C       | Le mien (plan)                    |
+| -------------------------- | ------------------- | ------------------- | ------------------ | --------------------------------- |
+| Pour qui                   | Tout le monde       | Mères très occupées | Étudiants          | Infirmières de nuit               |
+| Format                     | PDF de 50 pages     | Notion              | À imprimer         | PDF + feuille de liste de courses |
+| Prix                       | $9                  | $19                 | $5                 | $15 (exemple)                     |
+| Ce que les avis louent     | Joli design         | Facile à utiliser   | Pas cher           |                                   |
+| Ce que les avis regrettent | « Aucun vrai plan » | « Trop compliqué »  | « Trop générique » |                                   |
 
 ## Les manques courants que tu peux combler
 

@@ -12,10 +12,10 @@ Cuando un paquete cruza una frontera, alguien paga el arancel de importación y 
 
 ## Dos formas de enviar un paquete
 
-| Término                          | Quién paga aranceles e impuesto de importación                      | Qué ve el cliente                                                  |
-| -------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| **DDP** (Delivered Duty Paid, entrega con derechos pagados) | La parte vendedora (tú o tu proveedor) paga antes de la entrega | Nada extra. El paquete simplemente llega                           |
-| **DAP / DDU** (derechos no pagados) | El cliente paga al recibirlo                                    | Una factura de correos o del mensajero, a menudo con una tarifa de gestión |
+| Término                                                     | Quién paga aranceles e impuesto de importación                  | Qué ve el cliente                                                          |
+| ----------------------------------------------------------- | --------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| **DDP** (Delivered Duty Paid, entrega con derechos pagados) | La parte vendedora (tú o tu proveedor) paga antes de la entrega | Nada extra. El paquete simplemente llega                                   |
+| **DAP / DDU** (derechos no pagados)                         | El cliente paga al recibirlo                                    | Una factura de correos o del mensajero, a menudo con una tarifa de gestión |
 
 **En este curso, usa DDP o un proveedor con stock dentro de tu país de venta.** Una factura sorpresa en la puerta rompe el espíritu de las reglas de venta honesta, aunque tu página de políticas lo mencione.
 

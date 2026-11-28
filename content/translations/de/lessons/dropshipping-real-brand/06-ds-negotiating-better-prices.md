@@ -19,13 +19,13 @@ Eine kleine Senkung der Produktkosten geht bei jeder Bestellung direkt in den Ge
 
 ## Was du verhandeln kannst
 
-| Hebel              | Beispiel                                              |
-| ------------------ | ----------------------------------------------------- |
-| Stückpreis         | Niedrigerer Preis ab 500+ Stück im Monat              |
-| Versand            | Bessere Linie oder Rate bei gleichbleibendem Volumen  |
-| Verpackung         | Eigene Verpackung ohne Aufpreis enthalten             |
+| Hebel               | Beispiel                                             |
+| ------------------- | ---------------------------------------------------- |
+| Stückpreis          | Niedrigerer Preis ab 500+ Stück im Monat             |
+| Versand             | Bessere Linie oder Rate bei gleichbleibendem Volumen |
+| Verpackung          | Eigene Verpackung ohne Aufpreis enthalten            |
 | Zahlungsbedingungen | Wöchentliche Rechnung statt Vorkasse                 |
-| Puffer-Bestand     | Der Lieferant hält 2 Wochen Bestand für dich          |
+| Puffer-Bestand      | Der Lieferant hält 2 Wochen Bestand für dich         |
 
 ## Schritt für Schritt
 

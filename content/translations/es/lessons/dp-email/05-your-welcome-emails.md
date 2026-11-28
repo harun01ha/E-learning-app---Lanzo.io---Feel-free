@@ -12,14 +12,14 @@ La primera semana después de que alguien se apunta es cuando está más interes
 
 ## Los seis emails (enviados durante unos 7 a 10 días)
 
-| #   | Cuándo         | Objetivo               | Contenido                                                                                        |
-| --- | -------------- | ---------------------- | ------------------------------------------------------------------------------------------------ |
-| 1   | De inmediato   | Dar la bienvenida y entregar | El enlace al producto gratis, quién eres en dos líneas, qué emails pueden esperar          |
-| 2   | Día 2          | Tu historia            | Por qué te importa este problema; un error que cometiste; por qué creaste el producto            |
-| 3   | Día 4          | Ponerle nombre al problema | El problema más grande detrás del logro rápido; qué suele salir mal                          |
-| 4   | Día 5          | Valor puro             | Un consejo o método útil que puedan usar hoy. Menciona tu producto de pago en una posdata        |
-| 5   | Día 7          | Qué es posible         | Un antes y después: el tuyo, o el de un comprador real con su permiso. Sin resultados inventados |
-| 6   | Día 8          | La oferta              | Qué es el producto de pago, para quién es, para quién no es, el precio y un enlace               |
+| #   | Cuándo       | Objetivo                     | Contenido                                                                                        |
+| --- | ------------ | ---------------------------- | ------------------------------------------------------------------------------------------------ |
+| 1   | De inmediato | Dar la bienvenida y entregar | El enlace al producto gratis, quién eres en dos líneas, qué emails pueden esperar                |
+| 2   | Día 2        | Tu historia                  | Por qué te importa este problema; un error que cometiste; por qué creaste el producto            |
+| 3   | Día 4        | Ponerle nombre al problema   | El problema más grande detrás del logro rápido; qué suele salir mal                              |
+| 4   | Día 5        | Valor puro                   | Un consejo o método útil que puedan usar hoy. Menciona tu producto de pago en una posdata        |
+| 5   | Día 7        | Qué es posible               | Un antes y después: el tuyo, o el de un comprador real con su permiso. Sin resultados inventados |
+| 6   | Día 8        | La oferta                    | Qué es el producto de pago, para quién es, para quién no es, el precio y un enlace               |
 
 Si ofreces un descuento de bienvenida, ponle una fecha de fin **real** y respétala. Si no, simplemente invítales a comprar.
 

@@ -12,12 +12,12 @@ Algunas personas compartirán tus archivos. No puedes evitarlo del todo, pero s�
 
 ## Protecciones ligeras
 
-| Protección                                  | Efecto                                     |
-| ------------------------------------------- | ------------------------------------------ |
-| Límites de descarga                         | Menos enlaces compartidos                  |
-| Marca en el PDF con el correo del comprador | La gente se lo piensa antes de compartir   |
-| Texto de licencia en el archivo             | Normas claras                              |
-| Actualizaciones solo para compradores       | Las versiones filtradas se quedan viejas   |
+| Protección                                  | Efecto                                   |
+| ------------------------------------------- | ---------------------------------------- |
+| Límites de descarga                         | Menos enlaces compartidos                |
+| Marca en el PDF con el correo del comprador | La gente se lo piensa antes de compartir |
+| Texto de licencia en el archivo             | Normas claras                            |
+| Actualizaciones solo para compradores       | Las versiones filtradas se quedan viejas |
 
 ## Cuando encuentres una filtración
 

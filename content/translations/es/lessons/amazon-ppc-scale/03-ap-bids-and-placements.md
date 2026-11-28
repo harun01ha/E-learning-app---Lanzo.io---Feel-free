@@ -20,11 +20,11 @@ Usa los números de cada palabra clave cuando tenga 20 o más clics.
 
 ## Estrategia de puja
 
-| Estrategia                 | Úsala cuando                                  |
-| -------------------------- | --------------------------------------------- |
-| Dinámica, solo a la baja   | Por defecto. La más segura para la mayoría de campañas |
-| Dinámica, al alza y a la baja | Términos exactos probados con buen beneficio |
-| Fija                       | Para probar, o cuando quieres control total   |
+| Estrategia                    | Úsala cuando                                           |
+| ----------------------------- | ------------------------------------------------------ |
+| Dinámica, solo a la baja      | Por defecto. La más segura para la mayoría de campañas |
+| Dinámica, al alza y a la baja | Términos exactos probados con buen beneficio           |
+| Fija                          | Para probar, o cuando quieres control total            |
 
 ## Ubicaciones
 

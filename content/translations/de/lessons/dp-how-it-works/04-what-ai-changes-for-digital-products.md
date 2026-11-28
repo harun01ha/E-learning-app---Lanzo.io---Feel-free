@@ -27,12 +27,12 @@ Alle drei Videos sagen, KI macht das Erstellen leicht. Das stimmt, und es wirkt 
 
 ## Woher dein Vorteil jetzt kommt
 
-| Mit KI leicht zu kopieren       | Schwer zu kopieren                                                              |
-| ------------------------------- | ------------------------------------------------------------------------------- |
-| „Budgetplaner“                  | „Budget-System für Paare, die mit einem Einkommen Studienkredite abzahlen“      |
-| Allgemeine Tipps                | Deine eigenen Schritte, Beispiele, Fehler und Fotos                             |
-| Ein hübsches PDF                | Ein Produkt, das mit fünf echten Käufer:innen getestet und verbessert wurde     |
-| Eine Verkaufsseite mit großen Versprechen | Eine Seite mit klaren Grenzen, echten Beispielen und ehrlichen Bewertungen |
+| Mit KI leicht zu kopieren                 | Schwer zu kopieren                                                          |
+| ----------------------------------------- | --------------------------------------------------------------------------- |
+| „Budgetplaner“                            | „Budget-System für Paare, die mit einem Einkommen Studienkredite abzahlen“  |
+| Allgemeine Tipps                          | Deine eigenen Schritte, Beispiele, Fehler und Fotos                         |
+| Ein hübsches PDF                          | Ein Produkt, das mit fünf echten Käufer:innen getestet und verbessert wurde |
+| Eine Verkaufsseite mit großen Versprechen | Eine Seite mit klaren Grenzen, echten Beispielen und ehrlichen Bewertungen  |
 
 ## Los geht's, Schritt für Schritt
 

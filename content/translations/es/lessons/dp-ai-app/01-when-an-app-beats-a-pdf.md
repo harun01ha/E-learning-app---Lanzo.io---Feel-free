@@ -12,12 +12,12 @@ Los vídeos de origen muestran una app construida en diez minutos y prometen ing
 
 ## Cuándo una app es el mejor producto
 
-| Señal                                | Ejemplo                                                       |
-| ------------------------------------ | ------------------------------------------------------------- |
+| Señal                                     | Ejemplo                                                      |
+| ----------------------------------------- | ------------------------------------------------------------ |
 | Los compradores repiten la tarea a menudo | Planificar las comidas cada semana, registrar entrenamientos |
-| Usa sus propios datos                | Un presupuesto que se actualiza con lo que ellos introducen   |
-| Hace trabajo por ellos               | Genera un plan, calcula, avisa                                |
-| Una plantilla sería incómoda         | Demasiadas fórmulas, o tiene que funcionar en el móvil        |
+| Usa sus propios datos                     | Un presupuesto que se actualiza con lo que ellos introducen  |
+| Hace trabajo por ellos                    | Genera un plan, calcula, avisa                               |
+| Una plantilla sería incómoda              | Demasiadas fórmulas, o tiene que funcionar en el móvil       |
 
 ## Cuándo es mejor un PDF o una plantilla
 

@@ -21,11 +21,11 @@ Una tienda con un solo producto depende de un proveedor, un anuncio y una tenden
 
 Tu comprador actual ya confía en ti. Pregúntate: "¿Qué más necesita esta persona?"
 
-| Producto actual           | Productos relacionados para el mismo comprador              |
-| ------------------------- | ----------------------------------------------------------- |
-| Corrector de postura      | Soporte de escritorio, cojín lumbar, elevador de monitor    |
-| Quitapelos para mascotas  | Recambios de rodillo quitapelusas, guante de cepillado, funda para asiento de coche |
-| Lámpara LED de atardecer  | Bombillas inteligentes, decoración de pared, ambientador    |
+| Producto actual          | Productos relacionados para el mismo comprador                                      |
+| ------------------------ | ----------------------------------------------------------------------------------- |
+| Corrector de postura     | Soporte de escritorio, cojín lumbar, elevador de monitor                            |
+| Quitapelos para mascotas | Recambios de rodillo quitapelusas, guante de cepillado, funda para asiento de coche |
+| Lámpara LED de atardecer | Bombillas inteligentes, decoración de pared, ambientador                            |
 
 ## Hazlo paso a paso
 

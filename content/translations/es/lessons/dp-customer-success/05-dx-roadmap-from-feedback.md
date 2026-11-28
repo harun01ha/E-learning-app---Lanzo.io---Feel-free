@@ -12,11 +12,11 @@ Sin un plan, creas lo que te divierte, no lo que se vende. Una hoja de ruta basa
 
 ## La hoja de ruta
 
-| Mes | Crear           | Arreglar           | Dejar                  |
-| --- | --------------- | ------------------ | ---------------------- |
-| 1-2 | Lo más pedido   | La queja principal | Producto que nadie compra |
-| 3-4 |                 |                    |                        |
-| 5-6 |                 |                    |                        |
+| Mes | Crear         | Arreglar           | Dejar                     |
+| --- | ------------- | ------------------ | ------------------------- |
+| 1-2 | Lo más pedido | La queja principal | Producto que nadie compra |
+| 3-4 |               |                    |                           |
+| 5-6 |               |                    |                           |
 
 ## Hazlo, paso a paso
 

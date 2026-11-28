@@ -12,11 +12,11 @@ Le prix décide si les gens achètent et si tu gagnes de l'argent. Trop haut, un
 
 ## Trois prix à écrire
 
-| Prix | Ce que c'est | Comment le trouver |
-| --- | --- | --- |
-| **Prix cible** | Là où tu veux vendre à long terme | Dans la fourchette normale de la première page, et il respecte tes objectifs de marge et de ROI |
-| **Prix de lancement** | Un peu plus bas tant que tu n'as pas d'avis | Notre repère : 10 à 15 % sous la cible, mais au-dessus de ton plancher |
-| **Prix plancher** | Le plus bas où tu descendras | Le prix où le bénéfice après publicité est nul sur ta feuille |
+| Prix                  | Ce que c'est                                | Comment le trouver                                                                              |
+| --------------------- | ------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| **Prix cible**        | Là où tu veux vendre à long terme           | Dans la fourchette normale de la première page, et il respecte tes objectifs de marge et de ROI |
+| **Prix de lancement** | Un peu plus bas tant que tu n'as pas d'avis | Notre repère : 10 à 15 % sous la cible, mais au-dessus de ton plancher                          |
+| **Prix plancher**     | Le plus bas où tu descendras                | Le prix où le bénéfice après publicité est nul sur ta feuille                                   |
 
 Utilise ta feuille de bénéfices de la phase sur le fonctionnement d'Amazon FBA et FBM (l'onglet FBA ou FBM) avec tes coûts réels pour trouver chacun d'eux.
 

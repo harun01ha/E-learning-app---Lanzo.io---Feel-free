@@ -22,12 +22,12 @@ Ce sont souvent ceux qui inspirent le plus confiance, parce qu'ils montrent le v
 
 ## Utiliser des outils d'IA
 
-| Type d'outil                    | Usage                                                                         | Règle                                                                      |
-| ------------------------------- | ----------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| Voix IA                         | Lire ton script avec une voix naturelle, ou un clone de **ta propre** voix    | Ne clone que ta propre voix ; suis les étapes de consentement de l'outil   |
-| Avatar IA                       | Un présentateur basé sur **toi**, ou un présentateur clairement fictif        | Étiquette-le (« avatar IA de moi » ou « présentateur IA »)                 |
-| Plans de coupe et images IA     | Illustrer des points                                                          | Ne montre pas de faux résultats ni de faux clients                         |
-| Sous-titres automatiques et montage | Accélérer le montage                                                      | Vérifie les sous-titres pour repérer les erreurs                           |
+| Type d'outil                        | Usage                                                                      | Règle                                                                    |
+| ----------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| Voix IA                             | Lire ton script avec une voix naturelle, ou un clone de **ta propre** voix | Ne clone que ta propre voix ; suis les étapes de consentement de l'outil |
+| Avatar IA                           | Un présentateur basé sur **toi**, ou un présentateur clairement fictif     | Étiquette-le (« avatar IA de moi » ou « présentateur IA »)               |
+| Plans de coupe et images IA         | Illustrer des points                                                       | Ne montre pas de faux résultats ni de faux clients                       |
+| Sous-titres automatiques et montage | Accélérer le montage                                                       | Vérifie les sous-titres pour repérer les erreurs                         |
 
 ## Étiquettes des plateformes
 

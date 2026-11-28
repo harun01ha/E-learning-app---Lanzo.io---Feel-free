@@ -12,13 +12,13 @@ Grandir seul est lent. L'audience de quelqu'un d'autre, qui lui fait déjà conf
 
 ## Idées
 
-| Type                      | Exemple                                         |
-| ------------------------- | ----------------------------------------------- |
-| Pack commun               | Plusieurs créateurs vendent un pack ensemble    |
-| Contenu invité            | Un article ou une vidéo sur leur chaîne         |
-| Invité de podcast         | Enseigne une chose utile                        |
-| Concours                  | Ton produit pour leur audience                  |
-| Échange de newsletters    | Vous vous recommandez l'un l'autre              |
+| Type                   | Exemple                                      |
+| ---------------------- | -------------------------------------------- |
+| Pack commun            | Plusieurs créateurs vendent un pack ensemble |
+| Contenu invité         | Un article ou une vidéo sur leur chaîne      |
+| Invité de podcast      | Enseigne une chose utile                     |
+| Concours               | Ton produit pour leur audience               |
+| Échange de newsletters | Vous vous recommandez l'un l'autre           |
 
 ## La proposition
 

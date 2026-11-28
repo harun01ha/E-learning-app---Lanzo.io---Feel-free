@@ -21,11 +21,11 @@ La première génération, c'est la partie facile. Les 20 modifications suivante
 
 ## Bonnes et mauvaises demandes
 
-| Mauvaise            | Bonne                                                                                          |
-| ------------------- | ---------------------------------------------------------------------------------------------- |
-| « Fais mieux »      | « Agrandis le texte de l'écran principal et mets le bouton en vert »                           |
-| « Corrige tout »    | « Quand je me déconnecte puis me reconnecte, mes repas enregistrés disparaissent. Corrige seulement ça » |
-| « Ajoute de l'IA »  | « Ajoute un bouton qui propose 3 idées de dîner avec les aliments cochés par l'utilisateur »   |
+| Mauvaise           | Bonne                                                                                                    |
+| ------------------ | -------------------------------------------------------------------------------------------------------- |
+| « Fais mieux »     | « Agrandis le texte de l'écran principal et mets le bouton en vert »                                     |
+| « Corrige tout »   | « Quand je me déconnecte puis me reconnecte, mes repas enregistrés disparaissent. Corrige seulement ça » |
+| « Ajoute de l'IA » | « Ajoute un bouton qui propose 3 idées de dîner avec les aliments cochés par l'utilisateur »             |
 
 ## Quand l'IA se bloque
 

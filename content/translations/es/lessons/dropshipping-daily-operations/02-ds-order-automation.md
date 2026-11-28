@@ -19,13 +19,13 @@ Hacer cada pedido a mano funciona con 5 pedidos a la semana, no con 50. Copiar d
 
 ## Qué automatizar
 
-| Tarea                        | Qué buscar en los ajustes de la app                                          |
-| ---------------------------- | ---------------------------------------------------------------------------- |
-| Hacer pedidos al proveedor   | Primero pedidos en bloque ("place all"); pedidos automáticos solo más adelante |
-| Seguimiento de vuelta a Shopify | Sincronización automática del seguimiento, avisando al cliente            |
-| Cambios de stock             | Una alerta o un "agotado" automático cuando el stock del proveedor es cero   |
-| Cambios de precio            | Una alerta, o una actualización automática con una regla de margen mínimo    |
-| Asignación de variantes      | Cada variante de Shopify vinculada a la variante exacta del proveedor        |
+| Tarea                           | Qué buscar en los ajustes de la app                                            |
+| ------------------------------- | ------------------------------------------------------------------------------ |
+| Hacer pedidos al proveedor      | Primero pedidos en bloque ("place all"); pedidos automáticos solo más adelante |
+| Seguimiento de vuelta a Shopify | Sincronización automática del seguimiento, avisando al cliente                 |
+| Cambios de stock                | Una alerta o un "agotado" automático cuando el stock del proveedor es cero     |
+| Cambios de precio               | Una alerta, o una actualización automática con una regla de margen mínimo      |
+| Asignación de variantes         | Cada variante de Shopify vinculada a la variante exacta del proveedor          |
 
 ## Hazlo, paso a paso
 

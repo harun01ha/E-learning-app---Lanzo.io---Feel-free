@@ -80,7 +80,7 @@ Füge eine wöchentliche Aufgabe hinzu: Film oder schneide ein neues Video mit e
 ## Lass das Geschäft wachsen, nicht nur das Budget
 
 - **Erhöhe den Bestellwert:** ehrliche Bundles („2 für $X“) oder ein nützliches Zusatzangebot.
-- **Hol Käufer*innen zurück:** E-Mails an Kund*innen, die dem Marketing zugestimmt haben.
+- **Hol Käufer\*innen zurück:** E-Mails an Kund*innen, die dem Marketing zugestimmt haben.
 - **Verbessere die Seite:** füge echte Bewertungen echter Kund*innen hinzu und beantworte neue Fragen in der FAQ.
 - **Verbessere den Deal mit dem Lieferanten:** Frag bei stetigen Bestellungen nach einem besseren Preis, schnellerem Versand oder einem lokalen Lager.
 

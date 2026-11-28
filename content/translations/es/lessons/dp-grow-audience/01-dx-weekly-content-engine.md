@@ -12,9 +12,9 @@ Publicar a diario en todas las plataformas desde cero agota. Una pieza buena a l
 
 ## El motor
 
-| Pieza principal (semanal) | Derivados                                           |
-| ------------------------- | --------------------------------------------------- |
-| Artículo de blog o vídeo  | 3 vídeos cortos, 5 pines, 1 email, 1 carrusel       |
+| Pieza principal (semanal) | Derivados                                     |
+| ------------------------- | --------------------------------------------- |
+| Artículo de blog o vídeo  | 3 vídeos cortos, 5 pines, 1 email, 1 carrusel |
 
 ## La semana
 

@@ -12,16 +12,16 @@ Las primeras semanas deciden qué tan rápido aprende Amazon qué es tu producto
 
 ## El plan
 
-| Cuándo                            | Qué hacer                                                                                                                     |
-| --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| 3 semanas antes de tener stock    | Ficha completa (la fase "Cuenta de vendedor y ficha"). A+ enviado si estás en Brand Registry. Precios definidos.               |
-| Cuando recibes el stock           | Inscríbete en **Vine** (lección 5). Comprueba que la ficha muestra "En stock" y Prime.                                        |
-| Día 1                             | Empieza tu **primera prueba de anuncios** (lección 4). Anota tus números de partida.                                          |
-| Días 1 a 7                        | No cambies nada salvo errores evidentes. Usa **Request a Review** (Solicitar una reseña) en los pedidos después de la entrega. |
-| Final de la semana 1              | Primera revisión semanal (lección 7). Solo cambios pequeños en los anuncios.                                                  |
-| Días 8 a 21                       | Piensa en un **cupón** pequeño (lección 6) si la conversión es baja. Mantén el precio estable.                                |
-| Final de las semanas 2 y 3        | Revisiones semanales. Añade palabras clave negativas, ajusta las pujas.                                                       |
-| Día 30                            | Termina la prueba de anuncios. Decisión de **mantener, cambiar o parar** los anuncios. Revisa el stock para reponer (la fase "Dirigir el negocio"). |
+| Cuándo                         | Qué hacer                                                                                                                                           |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 3 semanas antes de tener stock | Ficha completa (la fase "Cuenta de vendedor y ficha"). A+ enviado si estás en Brand Registry. Precios definidos.                                    |
+| Cuando recibes el stock        | Inscríbete en **Vine** (lección 5). Comprueba que la ficha muestra "En stock" y Prime.                                                              |
+| Día 1                          | Empieza tu **primera prueba de anuncios** (lección 4). Anota tus números de partida.                                                                |
+| Días 1 a 7                     | No cambies nada salvo errores evidentes. Usa **Request a Review** (Solicitar una reseña) en los pedidos después de la entrega.                      |
+| Final de la semana 1           | Primera revisión semanal (lección 7). Solo cambios pequeños en los anuncios.                                                                        |
+| Días 8 a 21                    | Piensa en un **cupón** pequeño (lección 6) si la conversión es baja. Mantén el precio estable.                                                      |
+| Final de las semanas 2 y 3     | Revisiones semanales. Añade palabras clave negativas, ajusta las pujas.                                                                             |
+| Día 30                         | Termina la prueba de anuncios. Decisión de **mantener, cambiar o parar** los anuncios. Revisa el stock para reponer (la fase "Dirigir el negocio"). |
 
 ## Tu hoja de números de lanzamiento
 

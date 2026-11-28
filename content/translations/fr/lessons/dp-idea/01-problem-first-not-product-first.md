@@ -14,11 +14,11 @@ La plupart des premiers produits échouent parce que le vendeur s'est demandé �
 
 Chaque produit fait passer l'acheteur de sa situation actuelle à celle qu'il veut atteindre :
 
-| Où il en est maintenant                                      | Où il veut être                                       |
-| ------------------------------------------------------------ | ----------------------------------------------------- |
-| Dépense trop chaque mois, sans savoir où part l'argent       | Un budget simple qu'il consulte chaque dimanche       |
+| Où il en est maintenant                                      | Où il veut être                                             |
+| ------------------------------------------------------------ | ----------------------------------------------------------- |
+| Dépense trop chaque mois, sans savoir où part l'argent       | Un budget simple qu'il consulte chaque dimanche             |
 | Nouvelle vendeuse Etsy, ses annonces ne reçoivent aucune vue | Des annonces avec des titres, des tags et des photos clairs |
-| Enseignant qui passe ses dimanches à préparer des fiches     | Un lot prêt pour tout le trimestre                    |
+| Enseignant qui passe ses dimanches à préparer des fiches     | Un lot prêt pour tout le trimestre                          |
 
 Ton produit n'est que le **véhicule** de ce passage. Le format (PDF, modèle, appli) compte beaucoup moins que la rapidité et la clarté avec lesquelles il comble l'écart.
 

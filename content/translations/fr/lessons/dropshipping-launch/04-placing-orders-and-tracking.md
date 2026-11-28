@@ -51,12 +51,12 @@ Ajoute la commande à ton journal des commandes (voir « Délais de livraison et
 
 ## Quand quelque chose se passe mal
 
-| Problème                                                  | Que faire                                                                                                                                                            |
-| --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Le fournisseur est en rupture de stock                    | Commande chez ton fournisseur de secours (voir « Décision fournisseur ») si la qualité est la même. Sinon, préviens le client et propose-lui un remboursement        |
-| Le fournisseur ne peut pas expédier dans le délai promis  | Préviens le client **avant** la date promise, avec une nouvelle date. Aux États-Unis, la règle de la FTC dit que tu dois aussi lui proposer d'annuler avec un remboursement complet |
-| Le suivi n'a pas bougé depuis 7 jours ou plus             | Demande au fournisseur. Dis au client que tu vérifies. Applique ta règle du colis perdu (voir « Retours, remboursements et défauts »)                                |
-| Le client a saisi une mauvaise adresse                    | Contacte vite le client, avant que le fournisseur n'expédie                                                                                                          |
+| Problème                                                 | Que faire                                                                                                                                                                           |
+| -------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Le fournisseur est en rupture de stock                   | Commande chez ton fournisseur de secours (voir « Décision fournisseur ») si la qualité est la même. Sinon, préviens le client et propose-lui un remboursement                       |
+| Le fournisseur ne peut pas expédier dans le délai promis | Préviens le client **avant** la date promise, avec une nouvelle date. Aux États-Unis, la règle de la FTC dit que tu dois aussi lui proposer d'annuler avec un remboursement complet |
+| Le suivi n'a pas bougé depuis 7 jours ou plus            | Demande au fournisseur. Dis au client que tu vérifies. Applique ta règle du colis perdu (voir « Retours, remboursements et défauts »)                                               |
+| Le client a saisi une mauvaise adresse                   | Contacte vite le client, avant que le fournisseur n'expédie                                                                                                                         |
 
 ::: callout tip
 Active la notification de commande de Shopify sur ton téléphone, pour voir les nouvelles commandes le jour même, même quand tu es très occupé.

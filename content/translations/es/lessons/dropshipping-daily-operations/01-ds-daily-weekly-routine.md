@@ -18,13 +18,13 @@ En la fase de pruebas revisabas la tienda cuando te acordabas. Con pedidos todos
 
 ## Los 30 minutos diarios
 
-| Tiempo | Revisión                                                                                         |
-| ------ | ------------------------------------------------------------------------------------------------ |
+| Tiempo | Revisión                                                                                                  |
+| ------ | --------------------------------------------------------------------------------------------------------- |
 | 5 min  | **Pedidos:** todos los pedidos pagados enviados al proveedor, ninguno parado, pedidos de riesgo revisados |
-| 10 min | **Mensajes:** bandeja de entrada y centro de ayuda respondidos, con tus plantillas guardadas     |
-| 5 min  | **Seguimiento:** pedidos sin número de seguimiento pasado el tiempo de preparación del proveedor |
-| 5 min  | **Anuncios:** gasto frente a lo previsto, cualquier anuncio que haya llegado a una regla de parada |
-| 5 min  | **Dinero y avisos:** notificaciones de Shopify, del proveedor de pagos y de la cuenta de anuncios |
+| 10 min | **Mensajes:** bandeja de entrada y centro de ayuda respondidos, con tus plantillas guardadas              |
+| 5 min  | **Seguimiento:** pedidos sin número de seguimiento pasado el tiempo de preparación del proveedor          |
+| 5 min  | **Anuncios:** gasto frente a lo previsto, cualquier anuncio que haya llegado a una regla de parada        |
+| 5 min  | **Dinero y avisos:** notificaciones de Shopify, del proveedor de pagos y de la cuenta de anuncios         |
 
 ## La revisión semanal de operaciones (45 minutos)
 

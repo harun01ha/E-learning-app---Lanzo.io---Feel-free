@@ -20,12 +20,12 @@ L'idée de produit la plus sûre est celle que les gens achètent déjà tous le
 
 Toutes sont sur amazon.com. Ouvre-les dans un navigateur, connecté ou non ; peu importe.
 
-| Liste              | Ce qu'elle montre                                                              | Utile pour                                      |
-| ------------------ | ------------------------------------------------------------------------------ | ----------------------------------------------- |
-| Best Sellers (Meilleures ventes) | Les produits les plus vendus de chaque rayon, mis à jour souvent | Une demande prouvée                             |
-| Movers and Shakers (Plus fortes progressions) | Les plus fortes hausses du classement des ventes sur les dernières 24 heures | Les produits en progression |
-| Hot New Releases (Nouveautés populaires) | Les nouveaux produits les mieux vendus                       | Ce qui marche pour les nouveaux vendeurs        |
-| Most Wished For (Les plus souhaités) | Les produits que les gens ajoutent à leurs listes d'envies | Une demande peut-être pas encore satisfaite     |
+| Liste                                         | Ce qu'elle montre                                                            | Utile pour                                  |
+| --------------------------------------------- | ---------------------------------------------------------------------------- | ------------------------------------------- |
+| Best Sellers (Meilleures ventes)              | Les produits les plus vendus de chaque rayon, mis à jour souvent             | Une demande prouvée                         |
+| Movers and Shakers (Plus fortes progressions) | Les plus fortes hausses du classement des ventes sur les dernières 24 heures | Les produits en progression                 |
+| Hot New Releases (Nouveautés populaires)      | Les nouveaux produits les mieux vendus                                       | Ce qui marche pour les nouveaux vendeurs    |
+| Most Wished For (Les plus souhaités)          | Les produits que les gens ajoutent à leurs listes d'envies                   | Une demande peut-être pas encore satisfaite |
 
 ## Le Best Sellers Rank (BSR)
 

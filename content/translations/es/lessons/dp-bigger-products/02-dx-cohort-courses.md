@@ -12,12 +12,12 @@ Los cursos a tu propio ritmo tienen poca tasa de finalización. Las cohortes (un
 
 ## Una cohorte de 4 semanas
 
-| Semana | Sesión en directo     | Tarea              |
-| ------ | --------------------- | ------------------ |
-| 1      | Inicio + paso 1       | Tarea de puesta en marcha |
-| 2      | Paso 2 + preguntas    | Tarea de creación  |
-| 3      | Paso 3 + revisiones   | Compartir el trabajo |
-| 4      | Resultados + siguiente | Tarea final       |
+| Semana | Sesión en directo      | Tarea                     |
+| ------ | ---------------------- | ------------------------- |
+| 1      | Inicio + paso 1        | Tarea de puesta en marcha |
+| 2      | Paso 2 + preguntas     | Tarea de creación         |
+| 3      | Paso 3 + revisiones    | Compartir el trabajo      |
+| 4      | Resultados + siguiente | Tarea final               |
 
 Limita el tamaño del grupo para que todos reciban atención.
 

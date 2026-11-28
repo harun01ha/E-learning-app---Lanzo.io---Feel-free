@@ -12,12 +12,12 @@ Un produit peut réussir tous les contrôles de ventes et de profit et rester un
 
 ## Quatre types de limites
 
-| Type                                    | Ce que ça veut dire                                                      | Exemples                                            |
-| --------------------------------------- | ------------------------------------------------------------------------ | --------------------------------------------------- |
-| Interdit                                | Personne ne peut le vendre sur Amazon                                    | Armes à feu, tabac, contrefaçons                    |
-| Restreint                               | Autorisé seulement sous conditions                                       | Certains articles d'alimentation, d'automobile et de santé |
-| Réglementé                              | Autorisé, mais doit respecter des règles légales et afficher certaines informations | Produits avec avertissements ou certificats obligatoires |
-| Catégorie soumise à approbation (« gated ») | Tu dois faire une demande et être approuvé avant de publier          | Voir la liste ci-dessous                            |
+| Type                                        | Ce que ça veut dire                                                                 | Exemples                                                   |
+| ------------------------------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| Interdit                                    | Personne ne peut le vendre sur Amazon                                               | Armes à feu, tabac, contrefaçons                           |
+| Restreint                                   | Autorisé seulement sous conditions                                                  | Certains articles d'alimentation, d'automobile et de santé |
+| Réglementé                                  | Autorisé, mais doit respecter des règles légales et afficher certaines informations | Produits avec avertissements ou certificats obligatoires   |
+| Catégorie soumise à approbation (« gated ») | Tu dois faire une demande et être approuvé avant de publier                         | Voir la liste ci-dessous                                   |
 
 Les catégories et types de produits qui demandent souvent une approbation comprennent : automobile et sports motorisés, piles boutons et piles plates, jouets pour enfants, compléments alimentaires, épicerie et produits gastronomiques, bijoux, produits laser, dispositifs médicaux et pesticides. Les exemples d'Amazon ne forment pas une liste complète.
 

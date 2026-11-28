@@ -20,11 +20,11 @@ Gagner un nouveau client avec des pubs coûte cher. Revendre à quelqu'un qui a 
 
 ## Les trois séquences
 
-| Séquence            | Démarre quand                             | E-mails                                                                                                          |
-| ------------------- | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| **Bienvenue**       | Quelqu'un rejoint ta liste (sans achat)   | 1 : bienvenue + ton histoire. 2 : best-sellers et avis. 3 : réponds au plus gros doute (livraison, retours)      |
-| **Après-achat**     | La première commande est livrée           | 1 : comment l'utiliser et l'entretenir. 2 : demande d'avis. 3 : un produit lié, 2 à 4 semaines plus tard         |
-| **Réactivation**    | Pas de commande depuis 60 à 120 jours     | 1 : « tu nous manques » + les nouveautés. 2 : une petite raison honnête de revenir                               |
+| Séquence         | Démarre quand                           | E-mails                                                                                                     |
+| ---------------- | --------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| **Bienvenue**    | Quelqu'un rejoint ta liste (sans achat) | 1 : bienvenue + ton histoire. 2 : best-sellers et avis. 3 : réponds au plus gros doute (livraison, retours) |
+| **Après-achat**  | La première commande est livrée         | 1 : comment l'utiliser et l'entretenir. 2 : demande d'avis. 3 : un produit lié, 2 à 4 semaines plus tard    |
+| **Réactivation** | Pas de commande depuis 60 à 120 jours   | 1 : « tu nous manques » + les nouveautés. 2 : une petite raison honnête de revenir                          |
 
 ## Fais-le étape par étape
 

@@ -18,13 +18,13 @@ Un producto que usa una fuente o una imagen que no puedes vender puede ser retir
 
 ## Imágenes y gráficos
 
-| Origen                                       | ¿Normalmente vale en un producto que vendes?                                                                           |
-| -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Tus propias fotos y dibujos                  | Sí                                                                                                                     |
-| Imágenes de IA que creaste                   | Normalmente, según las condiciones de la herramienta; puede que no tengas los derechos de autor (lección anterior)     |
-| Sitios de stock con licencia comercial       | A menudo, pero muchos prohíben vender la imagen en sí o dentro de una plantilla que otras personas reutilizan. Lee la licencia |
-| Imágenes de búsquedas de Google o Pinterest  | No                                                                                                                     |
-| Personajes famosos, logotipos, nombres de marcas | No                                                                                                                 |
+| Origen                                           | ¿Normalmente vale en un producto que vendes?                                                                                   |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| Tus propias fotos y dibujos                      | Sí                                                                                                                             |
+| Imágenes de IA que creaste                       | Normalmente, según las condiciones de la herramienta; puede que no tengas los derechos de autor (lección anterior)             |
+| Sitios de stock con licencia comercial           | A menudo, pero muchos prohíben vender la imagen en sí o dentro de una plantilla que otras personas reutilizan. Lee la licencia |
+| Imágenes de búsquedas de Google o Pinterest      | No                                                                                                                             |
+| Personajes famosos, logotipos, nombres de marcas | No                                                                                                                             |
 
 ## Canva: las normas con las que tropiezan los vendedores
 

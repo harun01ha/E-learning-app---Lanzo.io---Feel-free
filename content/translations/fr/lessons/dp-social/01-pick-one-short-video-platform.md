@@ -12,11 +12,11 @@ Publier la même vidéo sur trois applis semble efficace, mais tu finis par n'en
 
 ## Choisir
 
-| Plateforme          | Souvent adaptée pour                                                   | Remarques                                                                                                   |
-| ------------------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| **TikTok**          | Jeunes adultes, tendances rapides, contenus « comment je fais »        | Bonne découverte pour les nouveaux comptes ; les options de lien en bio dépendent du type de compte et de la région |
-| **Instagram Reels** | Produits visuels (planners, modèles, design), petites entreprises      | Les Reels peuvent toucher des gens qui ne te suivent pas ; lien en bio et dans les Stories                  |
-| **YouTube Shorts**  | Contenus pédagogiques ; va bien avec YouTube en format long            | Les Shorts peuvent amener les spectateurs vers tes vidéos longues                                           |
+| Plateforme          | Souvent adaptée pour                                              | Remarques                                                                                                           |
+| ------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| **TikTok**          | Jeunes adultes, tendances rapides, contenus « comment je fais »   | Bonne découverte pour les nouveaux comptes ; les options de lien en bio dépendent du type de compte et de la région |
+| **Instagram Reels** | Produits visuels (planners, modèles, design), petites entreprises | Les Reels peuvent toucher des gens qui ne te suivent pas ; lien en bio et dans les Stories                          |
+| **YouTube Shorts**  | Contenus pédagogiques ; va bien avec YouTube en format long       | Les Shorts peuvent amener les spectateurs vers tes vidéos longues                                                   |
 
 Demande-toi : où _mes_ acheteurs regardent-ils déjà du contenu sur ce problème ? Cherche ton sujet sur chaque appli et regarde laquelle a les vidéos et les commentaires les plus actifs et les plus récents.
 

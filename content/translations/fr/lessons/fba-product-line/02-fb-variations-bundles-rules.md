@@ -12,11 +12,11 @@ Les variantes mettent les tailles et les couleurs sur une seule page et partagen
 
 ## Variante, lot ou fiche séparée ?
 
-| Situation                                        | Choisis                  |
-| ------------------------------------------------ | ------------------------ |
-| Même produit, taille ou couleur différente       | Variante                 |
-| Deux produits ou plus qui s'utilisent ensemble   | Lot (fiche propre)       |
-| Produit différent pour le même acheteur          | Fiche séparée            |
+| Situation                                      | Choisis            |
+| ---------------------------------------------- | ------------------ |
+| Même produit, taille ou couleur différente     | Variante           |
+| Deux produits ou plus qui s'utilisent ensemble | Lot (fiche propre) |
+| Produit différent pour le même acheteur        | Fiche séparée      |
 
 ## Règles à retenir
 

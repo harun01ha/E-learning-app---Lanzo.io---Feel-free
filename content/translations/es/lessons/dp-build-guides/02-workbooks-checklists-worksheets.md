@@ -12,12 +12,12 @@ Las personas que rellenan algo consiguen resultados; las que solo leen, normalme
 
 ## Cuatro tipos de páginas de acción
 
-| Tipo                 | Úsalo para                              | Ejemplo                                   |
-| -------------------- | --------------------------------------- | ----------------------------------------- |
-| Lista de comprobación | Pasos que deben hacerse todos          | "Antes de tu primera preparación para el congelador" |
-| Hoja de trabajo      | Pensar y planificar                     | "Mi patrón de turnos y horas de comida"   |
-| Seguimiento          | Hacer algo durante días o semanas       | "Seguimiento de comidas de 4 semanas"     |
-| Página de plantilla  | Rellenar una estructura ya preparada    | "Lista de la compra semanal"              |
+| Tipo                  | Úsalo para                           | Ejemplo                                              |
+| --------------------- | ------------------------------------ | ---------------------------------------------------- |
+| Lista de comprobación | Pasos que deben hacerse todos        | "Antes de tu primera preparación para el congelador" |
+| Hoja de trabajo       | Pensar y planificar                  | "Mi patrón de turnos y horas de comida"              |
+| Seguimiento           | Hacer algo durante días o semanas    | "Seguimiento de comidas de 4 semanas"                |
+| Página de plantilla   | Rellenar una estructura ya preparada | "Lista de la compra semanal"                         |
 
 ## Reglas de diseño
 

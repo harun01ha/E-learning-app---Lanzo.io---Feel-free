@@ -47,11 +47,11 @@ Règles d'une prévente honnête :
 
 ## Lire les résultats
 
-| Résultat                              | Quoi faire                                                                      |
-| ------------------------------------- | ------------------------------------------------------------------------------- |
-| Fort intérêt                          | Passe à la phase 4 et crée                                                      |
-| De l'intérêt, mais pour un autre problème | Change ta promesse pour qu'elle corresponde à ce que les gens ont dit       |
-| Peu d'intérêt                         | Essaie ta deuxième idée. C'est une réussite, pas un échec : tu as gagné des semaines |
+| Résultat                                  | Quoi faire                                                                           |
+| ----------------------------------------- | ------------------------------------------------------------------------------------ |
+| Fort intérêt                              | Passe à la phase 4 et crée                                                           |
+| De l'intérêt, mais pour un autre problème | Change ta promesse pour qu'elle corresponde à ce que les gens ont dit                |
+| Peu d'intérêt                             | Essaie ta deuxième idée. C'est une réussite, pas un échec : tu as gagné des semaines |
 
 ## Fais-le, étape par étape
 

@@ -94,11 +94,11 @@ Etwas Konkurrenz ist ein gutes Zeichen: Sie beweist, dass Leute kaufen. Was du w
 ::: step 6. Gib zwei Bewertungen und kürze
 Nutze diese Tabelle und schreibe in jede Spalte eine Bewertung von 1 bis 3.
 
-| Bewertung  | Nachfrage                                                       | Konkurrenz                                                               |
-| ---------- | --------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| 3 (gut)    | Stabiler oder steigender Trend, viele aktuelle Videos, viele Rezensionen | Wenige Verkäufer, verschiedene Videos, lokaler Preis deutlich höher |
-| 2 (okay)   | Saisonal oder einige Signale, aber nicht alle                   | Viele Verkäufer, aber du kannst eine bessere Version oder ein Bundle anbieten |
-| 1 (schwach) | Fallender Trend, ein viraler Ausschlag, wenige Rezensionen     | Überall dasselbe Video oder billig mit Lieferung am nächsten Tag erhältlich |
+| Bewertung   | Nachfrage                                                                | Konkurrenz                                                                    |
+| ----------- | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------- |
+| 3 (gut)     | Stabiler oder steigender Trend, viele aktuelle Videos, viele Rezensionen | Wenige Verkäufer, verschiedene Videos, lokaler Preis deutlich höher           |
+| 2 (okay)    | Saisonal oder einige Signale, aber nicht alle                            | Viele Verkäufer, aber du kannst eine bessere Version oder ein Bundle anbieten |
+| 1 (schwach) | Fallender Trend, ein viraler Ausschlag, wenige Rezensionen               | Überall dasselbe Video oder billig mit Lieferung am nächsten Tag erhältlich   |
 
 Streiche dann **jede Idee mit einer 1 bei der Nachfrage**. Konkurrenz kannst du manchmal schlagen. Nachfrage kannst du mit dem Budget eines ersten Tests nicht erzeugen.
 

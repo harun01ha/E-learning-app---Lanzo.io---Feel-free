@@ -21,11 +21,11 @@ Los anuncios gastan dinero mientras duermes. Sin reglas escritas de antemano, lo
 
 Necesitas tu **coste de equilibrio por compra** (PE) de la lección "Tu coste de equilibrio por compra". En el ejemplo de la fase "El dinero en números sencillos", el PE era de unos $21.
 
-| Número                       | Regla general en este curso                                                                  | Ejemplo (PE = $21)                |
-| ---------------------------- | -------------------------------------------------------------------------------------------- | --------------------------------- |
-| **Presupuesto diario**       | Al menos el mínimo de la plataforma. A menudo de 1 a 2 × PE al día                           | De $20 a $40 al día               |
-| **Presupuesto total de prueba** | Suficiente para que cada anuncio gaste unas 2 × PE, y al menos de 5 a 7 días              | 3 anuncios × $42 = unos $130 a $250 |
-| **Límite máximo**            | Lo máximo que gastarás en toda esta prueba, según tu plan de dinero (mira "Tu plan de dinero") | Por ejemplo $300                |
+| Número                          | Regla general en este curso                                                                    | Ejemplo (PE = $21)                  |
+| ------------------------------- | ---------------------------------------------------------------------------------------------- | ----------------------------------- |
+| **Presupuesto diario**          | Al menos el mínimo de la plataforma. A menudo de 1 a 2 × PE al día                             | De $20 a $40 al día                 |
+| **Presupuesto total de prueba** | Suficiente para que cada anuncio gaste unas 2 × PE, y al menos de 5 a 7 días                   | 3 anuncios × $42 = unos $130 a $250 |
+| **Límite máximo**               | Lo máximo que gastarás en toda esta prueba, según tu plan de dinero (mira "Tu plan de dinero") | Por ejemplo $300                    |
 
 Son pautas de este curso para una primera prueba pequeña, no reglas de las plataformas. Si el presupuesto total de prueba no cabe dentro de tu límite máximo, usa menos anuncios o espera a que tu presupuesto lo permita.
 
@@ -37,12 +37,12 @@ El mínimo de la plataforma puede obligarte a un presupuesto diario mayor. TikTo
 
 Escríbelas exactamente, con tu propio PE:
 
-| Situación                                                                                              | Acción                                                         |
-| ------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------- |
-| Un anuncio ha gastado **1 × PE** y casi no tiene clics                                                 | Apaga ese anuncio. El vídeo no detiene a la gente              |
-| Un anuncio ha gastado **2 × PE** sin **ninguna compra**                                                | Apaga ese anuncio                                              |
-| Un anuncio tiene compras, pero el coste por compra está **por encima del PE** tras gastar **3 × PE**  | Apágalo, o prueba un vídeo nuevo para el mismo producto        |
-| El coste por compra de un anuncio está **en tu objetivo o por debajo** (mira "Tu coste de equilibrio por compra") | Déjalo activo. No lo toques durante unos días       |
+| Situación                                                                                                         | Acción                                                  |
+| ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Un anuncio ha gastado **1 × PE** y casi no tiene clics                                                            | Apaga ese anuncio. El vídeo no detiene a la gente       |
+| Un anuncio ha gastado **2 × PE** sin **ninguna compra**                                                           | Apaga ese anuncio                                       |
+| Un anuncio tiene compras, pero el coste por compra está **por encima del PE** tras gastar **3 × PE**              | Apágalo, o prueba un vídeo nuevo para el mismo producto |
+| El coste por compra de un anuncio está **en tu objetivo o por debajo** (mira "Tu coste de equilibrio por compra") | Déjalo activo. No lo toques durante unos días           |
 
 ## Reglas de parada para toda la prueba
 

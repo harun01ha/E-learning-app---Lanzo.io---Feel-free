@@ -34,11 +34,11 @@ Wenn dir die Tools von Amazon anbieten, die Sendung **abzugleichen**, nutze sie.
 
 Das sind die Zeitfenster, die für 2026 genannt werden. Amazon hat sie Ende 2024 verkürzt, sieh also in Seller Central nach den aktuellen Regeln.
 
-| Problem                                                  | Typische Frist für den Antrag                                                                                |
-| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| Stücke fehlen in einer eingehenden Sendung               | Kurz, von Amazon nach dem Abschluss der Sendung festgelegt; sieh die Frist auf der Seite deiner Sendung nach |
-| Im Lager verloren oder beschädigt                        | **60 Tage**, ab dem Zeitpunkt, an dem es in deinem Konto erscheint (manche werden automatisch erstattet)      |
-| Ein Kunde wurde erstattet, hat den Artikel aber nicht zurückgeschickt | Etwa 60 Tage nach Ende der Rückgabefrist, grob 60 bis 120 Tage nach der Erstattung              |
+| Problem                                                               | Typische Frist für den Antrag                                                                                |
+| --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Stücke fehlen in einer eingehenden Sendung                            | Kurz, von Amazon nach dem Abschluss der Sendung festgelegt; sieh die Frist auf der Seite deiner Sendung nach |
+| Im Lager verloren oder beschädigt                                     | **60 Tage**, ab dem Zeitpunkt, an dem es in deinem Konto erscheint (manche werden automatisch erstattet)     |
+| Ein Kunde wurde erstattet, hat den Artikel aber nicht zurückgeschickt | Etwa 60 Tage nach Ende der Rückgabefrist, grob 60 bis 120 Tage nach der Erstattung                           |
 
 ::: callout tip
 Stell dir eine **monatliche Erinnerung**, um deine Bestandskorrekturen und die Erstattungsberichte zu prüfen. Viele Verkäufer verpassen Geld, einfach weil sie nie nachsehen.

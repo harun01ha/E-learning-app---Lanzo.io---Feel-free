@@ -42,11 +42,11 @@ Tu vérifieras sérieusement plus tard dans cette phase. Pour l'instant, marque 
 
 Tes meilleures idées apparaissent dans les trois listes : **tu les connais, tu les as résolues, et les gens paient pour ça**. Entoure-en trois.
 
-| Idée                                          | Je connais | Je l'ai résolu                | Les gens paient                      | Je garde ? |
-| --------------------------------------------- | ---------- | ----------------------------- | ------------------------------------ | ---------- |
-| Préparer ses repas pour les gens qui font les 3×8 | Oui    | Oui (3 ans de nuits)          | Oui (livres, applis, modèles)        | Oui        |
-| Collection de cailloux                        | Oui        | Non                           | Non                                  | Non        |
-| Ouvrir une boutique Etsy                      | Un peu     | Oui (ma propre boutique)      | Oui                                  | Oui        |
+| Idée                                              | Je connais | Je l'ai résolu           | Les gens paient               | Je garde ? |
+| ------------------------------------------------- | ---------- | ------------------------ | ----------------------------- | ---------- |
+| Préparer ses repas pour les gens qui font les 3×8 | Oui        | Oui (3 ans de nuits)     | Oui (livres, applis, modèles) | Oui        |
+| Collection de cailloux                            | Oui        | Non                      | Non                           | Non        |
+| Ouvrir une boutique Etsy                          | Un peu     | Oui (ma propre boutique) | Oui                           | Oui        |
 
 ## Fais-le, étape par étape
 

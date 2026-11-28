@@ -20,11 +20,11 @@ Una primera campaña debe ser **sencilla**: un objetivo, un público, unos pocos
 
 ## La estructura
 
-| Nivel            | Qué configuras                                          | Tu primera prueba                                                                                              |
-| ---------------- | ------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| **Campaña**      | El objetivo y (por defecto) el presupuesto              | Objetivo **Ventas**; presupuesto diario de la lección "Presupuesto y reglas de parada antes de gastar"          |
-| **Conjunto de anuncios** | Quién ve los anuncios, dónde, y qué cuenta como éxito | Tu país de venta, adultos de 18 años o más, evento de conversión **Purchase**                                |
-| **Anuncios**     | Los vídeos y el texto                                   | De 3 a 5 de tus mejores vídeos de la fase "Vídeos y TikTok orgánico"                                           |
+| Nivel                    | Qué configuras                                        | Tu primera prueba                                                                                      |
+| ------------------------ | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| **Campaña**              | El objetivo y (por defecto) el presupuesto            | Objetivo **Ventas**; presupuesto diario de la lección "Presupuesto y reglas de parada antes de gastar" |
+| **Conjunto de anuncios** | Quién ve los anuncios, dónde, y qué cuenta como éxito | Tu país de venta, adultos de 18 años o más, evento de conversión **Purchase**                          |
+| **Anuncios**             | Los vídeos y el texto                                 | De 3 a 5 de tus mejores vídeos de la fase "Vídeos y TikTok orgánico"                                   |
 
 ## Constrúyela
 

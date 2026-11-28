@@ -14,12 +14,12 @@ In Videos heißt es oft: „$27 mal 13 Verkäufe am Tag sind $10.000 im Monat.�
 
 Du verkaufst einen Leitfaden für $27 im kostenlosen Payhip-Tarif an eine Käufer:in in den USA.
 
-| Posten                                                   | Betrag (Beispiel)   |
-| -------------------------------------------------------- | ------------------- |
-| Preis                                                    | $27.00              |
-| Payhip-Gebühr (5 % im kostenlosen Tarif)                 | −$1.35              |
-| Karten- oder PayPal-Abwicklung (etwa 2,9 % + $0.30)      | −$1.08              |
-| **Du behältst**                                          | **etwa $24.57**     |
+| Posten                                              | Betrag (Beispiel) |
+| --------------------------------------------------- | ----------------- |
+| Preis                                               | $27.00            |
+| Payhip-Gebühr (5 % im kostenlosen Tarif)            | −$1.35            |
+| Karten- oder PayPal-Abwicklung (etwa 2,9 % + $0.30) | −$1.08            |
+| **Du behältst**                                     | **etwa $24.57**   |
 
 Bei manchen Käufer:innen kommen Umsatzsteuer oder MwSt. obendrauf. Bei Payhip wird die digitale MwSt. der EU und des Vereinigten Königreichs von Payhip eingezogen und abgeführt, sie ist also nicht dein Geld und taucht nicht in deinem Auszahlungsbetrag auf.
 

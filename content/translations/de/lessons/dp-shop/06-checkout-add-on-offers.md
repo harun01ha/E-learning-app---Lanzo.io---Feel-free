@@ -12,12 +12,12 @@ Eine*n Käufer*in zu gewinnen ist der schwierigste und teuerste Teil. Ihm oder i
 
 ## Die wichtigsten Arten
 
-| Art                           | Was es ist                                             | Beispiel                                     |
-| ----------------------------- | ------------------------------------------------------ | -------------------------------------------- |
-| **Bundle**                    | Mehrere Produkte zusammen zu einem niedrigeren Gesamtpreis | Ratgeber + Einkaufsliste + Rezeptkarten  |
-| **Zusatzangebot (Order Bump)** | Ein kleiner Extra-Artikel an der Kasse                | „Füge den 4-Wochen-Essenstracker für $7 hinzu“ |
-| **Cross-Sell**                | Ein verwandtes Produkt, das während oder nach dem Kauf gezeigt wird | „Wer das gekauft hat, nutzt auch …“ |
-| **Upgrade**                   | Eine größere Version, die nach dem Kauf angeboten wird | Der Ratgeber plus die Video-Anleitung        |
+| Art                            | Was es ist                                                          | Beispiel                                       |
+| ------------------------------ | ------------------------------------------------------------------- | ---------------------------------------------- |
+| **Bundle**                     | Mehrere Produkte zusammen zu einem niedrigeren Gesamtpreis          | Ratgeber + Einkaufsliste + Rezeptkarten        |
+| **Zusatzangebot (Order Bump)** | Ein kleiner Extra-Artikel an der Kasse                              | „Füge den 4-Wochen-Essenstracker für $7 hinzu“ |
+| **Cross-Sell**                 | Ein verwandtes Produkt, das während oder nach dem Kauf gezeigt wird | „Wer das gekauft hat, nutzt auch …“            |
+| **Upgrade**                    | Eine größere Version, die nach dem Kauf angeboten wird              | Der Ratgeber plus die Video-Anleitung          |
 
 ## Regeln für ehrliche Zusatzangebote
 
@@ -85,7 +85,7 @@ Schau dir die Fragen deiner Tester*innen an. Wenn mehrere gefragt haben „Gibt 
 ## Wenn etwas nicht klappt
 
 - **Niemand nimmt es:** Mach es enger mit dem Produkt verwandt.
-- **Käufer*innen sind verwirrt:** Beschreib es in einfacheren Worten.
+- **Käufer\*innen sind verwirrt:** Beschreib es in einfacheren Worten.
 - **Rückerstattungen beim Zusatzangebot:** Prüf, ob es den Preis wert ist.
 - **Zu viele Angebote:** Behalte nur eins.
 

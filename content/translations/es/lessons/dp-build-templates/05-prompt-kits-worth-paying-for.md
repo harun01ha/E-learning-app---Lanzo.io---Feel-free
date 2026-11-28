@@ -12,13 +12,13 @@ Las colecciones de prompts están por todas partes, y la mayoría son genéricas
 
 ## Qué hace valioso a un kit
 
-| Débil                        | Fuerte                                                              |
-| ---------------------------- | ------------------------------------------------------------------- |
-| 500 prompts para todo        | 15 prompts para agentes inmobiliarios que redactan anuncios         |
-| Solo prompts                 | Prompts más ejemplos rellenados de buenos resultados                |
+| Débil                             | Fuerte                                                           |
+| --------------------------------- | ---------------------------------------------------------------- |
+| 500 prompts para todo             | 15 prompts para agentes inmobiliarios que redactan anuncios      |
+| Solo prompts                      | Prompts más ejemplos rellenados de buenos resultados             |
 | "Escribe una publicación sobre X" | Un flujo paso a paso: resumen → borrador → mejora → comprobación |
-| Sin orientación              | Instrucciones sobre qué pegar y cómo corregir respuestas flojas     |
-| Una sola herramienta         | Funciona en cualquier herramienta de chat con IA importante         |
+| Sin orientación                   | Instrucciones sobre qué pegar y cómo corregir respuestas flojas  |
+| Una sola herramienta              | Funciona en cualquier herramienta de chat con IA importante      |
 
 ## Estructura de un kit de prompts
 

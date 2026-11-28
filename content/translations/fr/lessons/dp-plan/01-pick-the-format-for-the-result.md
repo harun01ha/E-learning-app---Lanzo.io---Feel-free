@@ -19,13 +19,13 @@ Les acheteurs ne veulent pas lire 80 pages ni regarder 6 heures de vidéo. Ils v
 
 ## Associe le résultat à un format
 
-| Résultat de l'acheteur                           | Meilleur premier format                     |
-| ------------------------------------------------ | ------------------------------------------- |
-| « Comprendre les étapes et éviter les erreurs »  | Guide avec check-lists                      |
-| « Avoir un plan rempli pour ma situation »       | Cahier d'exercices ou modèle à remplir      |
-| « Suivre quelque chose chaque semaine »          | Tableur ou modèle Notion                    |
-| « Avoir quelque chose à imprimer et à utiliser tous les jours » | Document à imprimer          |
-| « Que ça se fasse tout seul, automatiquement »   | Petite appli (phase 7, en option)           |
+| Résultat de l'acheteur                                          | Meilleur premier format                |
+| --------------------------------------------------------------- | -------------------------------------- |
+| « Comprendre les étapes et éviter les erreurs »                 | Guide avec check-lists                 |
+| « Avoir un plan rempli pour ma situation »                      | Cahier d'exercices ou modèle à remplir |
+| « Suivre quelque chose chaque semaine »                         | Tableur ou modèle Notion               |
+| « Avoir quelque chose à imprimer et à utiliser tous les jours » | Document à imprimer                    |
+| « Que ça se fasse tout seul, automatiquement »                  | Petite appli (phase 7, en option)      |
 
 ## Combine, mais reste petit
 

@@ -18,12 +18,12 @@ Las tiendas de apps están llenas de apps que prometen más ventas. Cada una añ
 
 ## La lista corta
 
-| Necesidad                                       | App                                                                                   | Cuándo                                                                              | Coste el 26 oct 2026                         |
-| ----------------------------------------------- | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | -------------------------------------------- |
-| Enviar pedidos a tu proveedor                   | La app del proveedor que elegiste en la fase "Proveedor y entrega"                    | Ahora                                                                               | Mira la lección "Opciones de proveedor comparadas" |
-| Medir las ventas desde tu plataforma de anuncios | La app oficial de la plataforma (Facebook & Instagram, TikTok o Google & YouTube)    | La fase "Anuncios de pago en las principales plataformas", solo la plataforma que elijas | Gratis de instalar; pagas por los anuncios |
-| Recoger reseñas **reales** más adelante         | Una app de reseñas con plan gratuito, por ejemplo Judge.me                            | Después de tus primeros pedidos                                                     | Hay plan gratuito                            |
-| Correo (seguimiento de pedidos, carrito abandonado) | Shopify Email                                                                     | La fase "Crecer tras tu primera prueba"                                             | Los primeros 10,000 correos al mes son gratis |
+| Necesidad                                           | App                                                                               | Cuándo                                                                                   | Coste el 26 oct 2026                               |
+| --------------------------------------------------- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| Enviar pedidos a tu proveedor                       | La app del proveedor que elegiste en la fase "Proveedor y entrega"                | Ahora                                                                                    | Mira la lección "Opciones de proveedor comparadas" |
+| Medir las ventas desde tu plataforma de anuncios    | La app oficial de la plataforma (Facebook & Instagram, TikTok o Google & YouTube) | La fase "Anuncios de pago en las principales plataformas", solo la plataforma que elijas | Gratis de instalar; pagas por los anuncios         |
+| Recoger reseñas **reales** más adelante             | Una app de reseñas con plan gratuito, por ejemplo Judge.me                        | Después de tus primeros pedidos                                                          | Hay plan gratuito                                  |
+| Correo (seguimiento de pedidos, carrito abandonado) | Shopify Email                                                                     | La fase "Crecer tras tu primera prueba"                                                  | Los primeros 10,000 correos al mes son gratis      |
 
 Eso es todo. Shopify ya incluye el pago, los correos de pedido, analíticas básicas, códigos de descuento y páginas de políticas.
 

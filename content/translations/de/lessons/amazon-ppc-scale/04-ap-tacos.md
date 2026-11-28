@@ -17,12 +17,12 @@ Der ACoS betrachtet nur Verkäufe, die durch Anzeigen kamen. Gute Anzeigen heben
 
 ## Was der Trend dir sagt
 
-| ACoS     | TACoS    | Bedeutung                                                        |
-| -------- | -------- | ---------------------------------------------------------------- |
-| Stabil   | Sinkend  | Organische Verkäufe wachsen. Die Werbung wirkt gut               |
-| Stabil   | Steigend | Du hängst mehr an der Werbung. Prüfe Ranking und Listing         |
+| ACoS     | TACoS    | Bedeutung                                                          |
+| -------- | -------- | ------------------------------------------------------------------ |
+| Stabil   | Sinkend  | Organische Verkäufe wachsen. Die Werbung wirkt gut                 |
+| Stabil   | Steigend | Du hängst mehr an der Werbung. Prüfe Ranking und Listing           |
 | Steigend | Steigend | Die Werbung wird weniger effizient. Ernte, streiche Geldverbrenner |
-| Sinkend  | Sinkend  | Gesund, vielleicht ist Platz, mehr auszugeben                    |
+| Sinkend  | Sinkend  | Gesund, vielleicht ist Platz, mehr auszugeben                      |
 
 Viele etablierte Produkte laufen mit einem TACoS von etwa 5 bis 15 %. Bei Launches kann er eine Zeit lang viel höher sein. Dein Ziel hängt von deiner Marge ab.
 

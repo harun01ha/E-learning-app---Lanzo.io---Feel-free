@@ -21,11 +21,11 @@ Anzeigen geben Geld aus, während du schläfst. Ohne vorher aufgeschriebene Rege
 
 Du brauchst deine **Break-even-Kosten pro Kauf** (BE) aus der Lektion „Deine Break-even-Kosten pro Kauf“. Im Beispiel aus der Phase „Das Geld in einfachen Zahlen“ lag das BE bei etwa $21.
 
-| Zahl                   | Faustregel in dieser Route                                                              | Beispiel (BE = $21)                 |
-| ---------------------- | --------------------------------------------------------------------------------------- | ----------------------------------- |
-| **Tagesbudget**        | Mindestens das Minimum der Plattform. Oft 1 bis 2 × BE pro Tag                          | $20 bis $40 am Tag                  |
-| **Gesamtes Testbudget** | Genug, dass jede Anzeige etwa 2 × BE ausgibt, und mindestens 5 bis 7 Tage              | 3 Anzeigen × $42 = etwa $130 bis $250 |
-| **Hartes Limit**       | Das Meiste, was du für diesen ganzen Test ausgibst, aus deinem Geldplan (siehe „Dein Geldplan“) | Zum Beispiel $300           |
+| Zahl                    | Faustregel in dieser Route                                                                      | Beispiel (BE = $21)                   |
+| ----------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------- |
+| **Tagesbudget**         | Mindestens das Minimum der Plattform. Oft 1 bis 2 × BE pro Tag                                  | $20 bis $40 am Tag                    |
+| **Gesamtes Testbudget** | Genug, dass jede Anzeige etwa 2 × BE ausgibt, und mindestens 5 bis 7 Tage                       | 3 Anzeigen × $42 = etwa $130 bis $250 |
+| **Hartes Limit**        | Das Meiste, was du für diesen ganzen Test ausgibst, aus deinem Geldplan (siehe „Dein Geldplan“) | Zum Beispiel $300                     |
 
 Das sind die Richtwerte dieser Route für einen kleinen ersten Test, keine Regeln der Plattformen. Wenn das gesamte Testbudget nicht in dein hartes Limit passt, nimm weniger Anzeigen oder warte, bis dein Budget es erlaubt.
 
@@ -37,12 +37,12 @@ Das Minimum der Plattform kann ein höheres Tagesbudget erzwingen. TikTok verlan
 
 Schreibe sie genau auf, mit deinem eigenen BE:
 
-| Situation                                                                                              | Maßnahme                                                          |
-| ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- |
-| Eine Anzeige hat **1 × BE** ausgegeben und kaum Klicks                                                 | Schalte diese Anzeige aus. Das Video lässt die Leute nicht anhalten |
-| Eine Anzeige hat **2 × BE** ausgegeben, **ohne Kauf**                                                  | Schalte diese Anzeige aus                                         |
-| Eine Anzeige hat Käufe, aber die Kosten pro Kauf liegen nach **3 × BE** Ausgaben **über dem BE**       | Schalte sie aus oder teste ein neues Video für dasselbe Produkt   |
-| Die Kosten pro Kauf einer Anzeige liegen **auf oder unter deinem Ziel** (siehe „Deine Break-even-Kosten pro Kauf“) | Lass sie laufen. Fass sie ein paar Tage nicht an      |
+| Situation                                                                                                          | Maßnahme                                                            |
+| ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------- |
+| Eine Anzeige hat **1 × BE** ausgegeben und kaum Klicks                                                             | Schalte diese Anzeige aus. Das Video lässt die Leute nicht anhalten |
+| Eine Anzeige hat **2 × BE** ausgegeben, **ohne Kauf**                                                              | Schalte diese Anzeige aus                                           |
+| Eine Anzeige hat Käufe, aber die Kosten pro Kauf liegen nach **3 × BE** Ausgaben **über dem BE**                   | Schalte sie aus oder teste ein neues Video für dasselbe Produkt     |
+| Die Kosten pro Kauf einer Anzeige liegen **auf oder unter deinem Ziel** (siehe „Deine Break-even-Kosten pro Kauf“) | Lass sie laufen. Fass sie ein paar Tage nicht an                    |
 
 ## Stopp-Regeln für den ganzen Test
 

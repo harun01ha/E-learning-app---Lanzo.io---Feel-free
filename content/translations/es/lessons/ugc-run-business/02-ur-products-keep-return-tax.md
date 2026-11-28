@@ -12,11 +12,11 @@ Los productos gratis parecen un extra. Pero en muchos lugares cuentan como pago,
 
 ## Acuerda antes de que llegue la caja
 
-| Pregunta                  | Qué escribir en el acuerdo                                     |
-| ------------------------- | -------------------------------------------------------------- |
-| ¿Me lo quedo o lo devuelvo? | Me lo quedo, o lo devuelvo en X días a costa de la marca     |
-| ¿El producto es el pago?  | Normalmente no: producto + tarifa                              |
-| ¿Quién paga el envío?     | La marca                                                       |
+| Pregunta                    | Qué escribir en el acuerdo                               |
+| --------------------------- | -------------------------------------------------------- |
+| ¿Me lo quedo o lo devuelvo? | Me lo quedo, o lo devuelvo en X días a costa de la marca |
+| ¿El producto es el pago?    | Normalmente no: producto + tarifa                        |
+| ¿Quién paga el envío?       | La marca                                                 |
 
 ## Anota cada producto
 

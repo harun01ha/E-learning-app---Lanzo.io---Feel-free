@@ -19,13 +19,13 @@ estCostText: "Gratis, hasta unos $10 a $20 al mes en apps de seguimiento [verify
 
 ## La experiencia que estás creando
 
-| Momento                         | Lo que recibe el cliente                                                            |
-| ------------------------------- | ----------------------------------------------------------------------------------- |
-| Después de pagar                | Confirmación del pedido con un plazo de entrega honesto                             |
-| Cuando el proveedor envía       | Correo de envío con un enlace de seguimiento a **tu** página de seguimiento         |
-| En tránsito (sin escaneos en varios días) | Una breve actualización de "sigue en camino"                              |
-| Entregado                       | Confirmación, consejos de uso y un enlace para pedir ayuda                          |
-| Retrasado más allá de tu plazo  | Disculpa, nueva estimación, opción de cancelar o recibir un reembolso (Mail Order Rule de EE. UU.) |
+| Momento                                   | Lo que recibe el cliente                                                                           |
+| ----------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| Después de pagar                          | Confirmación del pedido con un plazo de entrega honesto                                            |
+| Cuando el proveedor envía                 | Correo de envío con un enlace de seguimiento a **tu** página de seguimiento                        |
+| En tránsito (sin escaneos en varios días) | Una breve actualización de "sigue en camino"                                                       |
+| Entregado                                 | Confirmación, consejos de uso y un enlace para pedir ayuda                                         |
+| Retrasado más allá de tu plazo            | Disculpa, nueva estimación, opción de cancelar o recibir un reembolso (Mail Order Rule de EE. UU.) |
 
 ## Hazlo, paso a paso
 

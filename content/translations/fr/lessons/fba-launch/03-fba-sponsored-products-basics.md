@@ -19,17 +19,17 @@ Sur Amazon, les pubs ne sont pas facultatives pour un nouveau produit. Mais elle
 
 ## Les chiffres à connaître
 
-| Terme                      | Signification                                      |
-| -------------------------- | -------------------------------------------------- |
-| Impressions                | Combien de fois ta pub a été affichée              |
-| Clics                      | Combien de fois on a cliqué dessus                 |
-| CTR (taux de clic)         | Clics ÷ impressions                                |
-| CPC (coût par clic)        | Prix moyen payé par clic                           |
-| Taux de conversion         | Commandes ÷ clics                                  |
-| Dépenses publicitaires     | Total dépensé en pubs                              |
-| Ventes publicitaires       | Ventes qu'Amazon attribue à tes pubs               |
-| **ACoS**                   | Dépenses pub ÷ ventes pub. Plus bas, c'est mieux   |
-| TACoS                      | Dépenses pub ÷ **toutes** les ventes (pubs et naturelles) |
+| Terme                  | Signification                                             |
+| ---------------------- | --------------------------------------------------------- |
+| Impressions            | Combien de fois ta pub a été affichée                     |
+| Clics                  | Combien de fois on a cliqué dessus                        |
+| CTR (taux de clic)     | Clics ÷ impressions                                       |
+| CPC (coût par clic)    | Prix moyen payé par clic                                  |
+| Taux de conversion     | Commandes ÷ clics                                         |
+| Dépenses publicitaires | Total dépensé en pubs                                     |
+| Ventes publicitaires   | Ventes qu'Amazon attribue à tes pubs                      |
+| **ACoS**               | Dépenses pub ÷ ventes pub. Plus bas, c'est mieux          |
+| TACoS                  | Dépenses pub ÷ **toutes** les ventes (pubs et naturelles) |
 
 ## Ton ACoS d'équilibre
 
@@ -46,18 +46,18 @@ Pendant le lancement, il est normal de rester au-dessus de l'équilibre quelques
 
 ## Deux types de campagne
 
-| Type             | Comment ça marche                                                                        | Bien pour                                          |
-| ---------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| **Automatique**  | Amazon choisit les recherches et les produits où t'afficher, selon ta fiche              | Découvrir quelles recherches convertissent         |
-| **Manuelle**     | Tu choisis les mots-clés (ou les produits) et les enchères                               | Dépenser plus sur les recherches dont tu sais qu'elles marchent |
+| Type            | Comment ça marche                                                           | Bien pour                                                       |
+| --------------- | --------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| **Automatique** | Amazon choisit les recherches et les produits où t'afficher, selon ta fiche | Découvrir quelles recherches convertissent                      |
+| **Manuelle**    | Tu choisis les mots-clés (ou les produits) et les enchères                  | Dépenser plus sur les recherches dont tu sais qu'elles marchent |
 
 ## Trois types de correspondance de mots-clés (manuel)
 
-| Correspondance | S'affiche pour                                            | Exemple avec le mot-clé « silicone food bags » |
-| -------------- | --------------------------------------------------------- | ---------------------------------------------- |
-| Large (Broad)  | Les recherches qui contiennent des mots liés, dans n'importe quel ordre | « reusable bags for food silicone »  |
-| Expression (Phrase) | Les recherches qui contiennent l'expression          | « large silicone food bags »                   |
-| Exacte (Exact) | Cette recherche exacte (et ses variantes proches)         | « silicone food bags »                         |
+| Correspondance      | S'affiche pour                                                          | Exemple avec le mot-clé « silicone food bags » |
+| ------------------- | ----------------------------------------------------------------------- | ---------------------------------------------- |
+| Large (Broad)       | Les recherches qui contiennent des mots liés, dans n'importe quel ordre | « reusable bags for food silicone »            |
+| Expression (Phrase) | Les recherches qui contiennent l'expression                             | « large silicone food bags »                   |
+| Exacte (Exact)      | Cette recherche exacte (et ses variantes proches)                       | « silicone food bags »                         |
 
 Les **mots-clés négatifs** empêchent ta pub de s'afficher pour des recherches qui font perdre de l'argent (par exemple « paper » ou « plastic »).
 

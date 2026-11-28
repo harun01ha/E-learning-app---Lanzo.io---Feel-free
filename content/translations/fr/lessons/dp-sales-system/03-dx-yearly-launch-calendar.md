@@ -12,12 +12,12 @@ Des lancements au hasard donnent des revenus au hasard. Un calendrier espace les
 
 ## Un exemple d'année
 
-| Mois      | Événement                                                      |
-| --------- | -------------------------------------------------------------- |
-| Janvier   | Lancement d'un planificateur de nouvelle année ou de productivité |
-| Avril     | Mise à jour du produit + promotion par e-mail                  |
-| Août      | Pack de rentrée (école ou travail)                             |
-| Novembre  | Vente du Black Friday                                          |
+| Mois     | Événement                                                         |
+| -------- | ----------------------------------------------------------------- |
+| Janvier  | Lancement d'un planificateur de nouvelle année ou de productivité |
+| Avril    | Mise à jour du produit + promotion par e-mail                     |
+| Août     | Pack de rentrée (école ou travail)                                |
+| Novembre | Vente du Black Friday                                             |
 
 Laisse des mois entre les deux pour créer et produire du contenu.
 

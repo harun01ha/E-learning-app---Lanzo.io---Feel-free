@@ -18,16 +18,16 @@ Chaque plateforme examine ta publicité **et la page vers laquelle elle renvoie*
 
 ## Règles que toutes les plateformes partagent
 
-| Règle                                    | Ce que ça signifie pour toi                                                                                                     |
-| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Pas de promesses exagérées**           | Ne promets pas des résultats que le produit ne peut pas donner. La politique de TikTok interdit les publicités qui « promettent ou exagèrent des résultats » |
-| **Pas d'avant/après trompeur**           | Un avant/après qui exagère les résultats est interdit ; pour les produits de santé et de corps, souvent tout avant/après        |
-| **La publicité et la page doivent correspondre** | Même produit, même prix, même offre. Une publicité qui dit « -50 % » alors que la page dit -30 % est refusée            |
-| **Pas de produits restreints**           | Les groupes de produits de la leçon « Produits à éviter » sont restreints ou interdits sur toutes les plateformes               |
-| **Pas d'attaques personnelles ni de honte** | Ne laisse pas entendre que la personne a un problème avec son corps, son argent ou sa vie (« Vous êtes en surpoids ? »)      |
-| **Une page de destination honnête qui fonctionne** | La page doit se charger, fonctionner sur téléphone, afficher des coordonnées et des politiques, et avoir un paiement qui marche |
-| **Pas de faux boutons ni d'astuces**     | Pas de faux boutons « lecture » ou « fermer » dans la vidéo, pas de fenêtres pop-up trompeuses                                  |
-| **Le contenu est à toi**                 | Utilise tes propres vidéos et de la musique sous licence (les leçons « Filme tes propres vidéos avec l'échantillon » et « Monter sur ton téléphone ») |
+| Règle                                              | Ce que ça signifie pour toi                                                                                                                                  |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Pas de promesses exagérées**                     | Ne promets pas des résultats que le produit ne peut pas donner. La politique de TikTok interdit les publicités qui « promettent ou exagèrent des résultats » |
+| **Pas d'avant/après trompeur**                     | Un avant/après qui exagère les résultats est interdit ; pour les produits de santé et de corps, souvent tout avant/après                                     |
+| **La publicité et la page doivent correspondre**   | Même produit, même prix, même offre. Une publicité qui dit « -50 % » alors que la page dit -30 % est refusée                                                 |
+| **Pas de produits restreints**                     | Les groupes de produits de la leçon « Produits à éviter » sont restreints ou interdits sur toutes les plateformes                                            |
+| **Pas d'attaques personnelles ni de honte**        | Ne laisse pas entendre que la personne a un problème avec son corps, son argent ou sa vie (« Vous êtes en surpoids ? »)                                      |
+| **Une page de destination honnête qui fonctionne** | La page doit se charger, fonctionner sur téléphone, afficher des coordonnées et des politiques, et avoir un paiement qui marche                              |
+| **Pas de faux boutons ni d'astuces**               | Pas de faux boutons « lecture » ou « fermer » dans la vidéo, pas de fenêtres pop-up trompeuses                                                               |
+| **Le contenu est à toi**                           | Utilise tes propres vidéos et de la musique sous licence (les leçons « Filme tes propres vidéos avec l'échantillon » et « Monter sur ton téléphone »)        |
 
 ## Vérifie ta publicité avant de l'envoyer
 

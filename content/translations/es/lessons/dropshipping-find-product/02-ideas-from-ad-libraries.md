@@ -12,11 +12,11 @@ Cuando un vendedor sigue pagando un anuncio semana tras semana, es una señal (n
 
 ## Las tres bibliotecas gratuitas
 
-| Biblioteca                                                                | Muestra                                                              | Lo mejor para                                                    |
-| ------------------------------------------------------------------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| [Meta Ad Library](https://www.facebook.com/ads/library/)                  | Anuncios que se están emitiendo ahora en Facebook e Instagram        | Ver cuánto tiempo lleva un anuncio activo y cuántas versiones tiene |
-| [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) | Top Ads, hashtags, canciones y palabras clave en tendencia           | Ver qué vídeos de producto funcionan bien en TikTok              |
-| [Google Ads Transparency Center](https://adstransparency.google.com/)     | Anuncios de un anunciante en Search, YouTube y Shopping              | Comprobar qué anuncia una tienda en Google                       |
+| Biblioteca                                                                | Muestra                                                       | Lo mejor para                                                       |
+| ------------------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------- |
+| [Meta Ad Library](https://www.facebook.com/ads/library/)                  | Anuncios que se están emitiendo ahora en Facebook e Instagram | Ver cuánto tiempo lleva un anuncio activo y cuántas versiones tiene |
+| [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) | Top Ads, hashtags, canciones y palabras clave en tendencia    | Ver qué vídeos de producto funcionan bien en TikTok                 |
+| [Google Ads Transparency Center](https://adstransparency.google.com/)     | Anuncios de un anunciante en Search, YouTube y Shopping       | Comprobar qué anuncia una tienda en Google                          |
 
 ## Antes de empezar
 

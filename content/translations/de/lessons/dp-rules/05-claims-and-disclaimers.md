@@ -16,13 +16,13 @@ In den USA verlangt die FTC, dass Werbung **wahr, nicht irreführend und durch B
 
 ## Themen mit höherem Risiko
 
-| Thema                             | Riskante Aussage                              | Sicherere Formulierung                                                                                         |
-| --------------------------------- | --------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Abnehmen und Fitness              | „Nimm in 30 Tagen 10 kg ab"                   | „Ein 30-Tage-Plan mit kurzen Workouts für zu Hause. Ergebnisse sind unterschiedlich; sprich vorher mit deinem Arzt." |
-| Gesundheit und Ernährung          | „Bringt deine Hormone in Ordnung"             | „Ein Essensplaner für Menschen, die eine ärztlich abgestimmte Ernährung befolgen."                             |
-| Geld und Business                 | „Verdiene 1.000 $ in deinem ersten Monat"     | „Ein Schritt-für-Schritt-Plan, um ein erstes Angebot aufzusetzen und zu testen. Es wird kein Einkommen garantiert." |
-| Psychische Gesundheit             | „Heilt Angst"                                 | „Journal-Fragen für ruhigere Abende. Kein Ersatz für professionelle Hilfe."                                    |
-| Schwangerschaft, Babys, Kinder    | „Sicher nach der Geburt" (ohne Belege)        | Vermeide es, außer eine qualifizierte Fachperson hat es geprüft, und nenne, wer                                |
+| Thema                          | Riskante Aussage                          | Sicherere Formulierung                                                                                               |
+| ------------------------------ | ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Abnehmen und Fitness           | „Nimm in 30 Tagen 10 kg ab"               | „Ein 30-Tage-Plan mit kurzen Workouts für zu Hause. Ergebnisse sind unterschiedlich; sprich vorher mit deinem Arzt." |
+| Gesundheit und Ernährung       | „Bringt deine Hormone in Ordnung"         | „Ein Essensplaner für Menschen, die eine ärztlich abgestimmte Ernährung befolgen."                                   |
+| Geld und Business              | „Verdiene 1.000 $ in deinem ersten Monat" | „Ein Schritt-für-Schritt-Plan, um ein erstes Angebot aufzusetzen und zu testen. Es wird kein Einkommen garantiert."  |
+| Psychische Gesundheit          | „Heilt Angst"                             | „Journal-Fragen für ruhigere Abende. Kein Ersatz für professionelle Hilfe."                                          |
+| Schwangerschaft, Babys, Kinder | „Sicher nach der Geburt" (ohne Belege)    | Vermeide es, außer eine qualifizierte Fachperson hat es geprüft, und nenne, wer                                      |
 
 ## Haftungsausschlüsse
 

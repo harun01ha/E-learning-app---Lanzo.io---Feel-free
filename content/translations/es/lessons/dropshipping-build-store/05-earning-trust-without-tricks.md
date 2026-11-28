@@ -19,15 +19,15 @@ Una tienda nueva no tiene reseñas ni reputación. Los visitantes buscan señale
 
 ## Señales de confianza reales que puedes añadir hoy
 
-| Señal                          | Qué hacer                                                                                                                                         |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Página de contacto**         | Tu correo de atención al cliente (de la lección "Nombre de marca y dominio"), un formulario de contacto y tu plazo de respuesta ("Respondemos en 24 horas en días laborables") |
-| **Datos del negocio**          | El nombre de tu negocio o tu nombre legal, dirección, correo y, si los tienes, los números de empresa y de IVA                                    |
-| **Página Acerca de**           | Quién eres y por qué empezaste, en unas pocas frases honestas. Sin historia de fundador inventada                                                 |
-| **Plazo de entrega claro**     | En la página de producto y en la política de envíos (las lecciones "Plazos de envío y seguimiento" y "Páginas de políticas")                       |
-| **Garantía clara**             | Qué pasa exactamente si llega roto, se pierde o no se ajusta (mira "Devoluciones, reembolsos y defectos")                                          |
-| **Pago seguro**                | El propio pago de Shopify. No añadas sellos extra de "100% seguro"; no aportan nada                                                               |
-| **Marca coherente**            | El mismo nombre, logo y correo en la tienda, en los correos y en los perfiles sociales                                                            |
+| Señal                      | Qué hacer                                                                                                                                                                      |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Página de contacto**     | Tu correo de atención al cliente (de la lección "Nombre de marca y dominio"), un formulario de contacto y tu plazo de respuesta ("Respondemos en 24 horas en días laborables") |
+| **Datos del negocio**      | El nombre de tu negocio o tu nombre legal, dirección, correo y, si los tienes, los números de empresa y de IVA                                                                 |
+| **Página Acerca de**       | Quién eres y por qué empezaste, en unas pocas frases honestas. Sin historia de fundador inventada                                                                              |
+| **Plazo de entrega claro** | En la página de producto y en la política de envíos (las lecciones "Plazos de envío y seguimiento" y "Páginas de políticas")                                                   |
+| **Garantía clara**         | Qué pasa exactamente si llega roto, se pierde o no se ajusta (mira "Devoluciones, reembolsos y defectos")                                                                      |
+| **Pago seguro**            | El propio pago de Shopify. No añadas sellos extra de "100% seguro"; no aportan nada                                                                                            |
+| **Marca coherente**        | El mismo nombre, logo y correo en la tienda, en los correos y en los perfiles sociales                                                                                         |
 
 ## Datos del negocio: lo que pide la ley
 

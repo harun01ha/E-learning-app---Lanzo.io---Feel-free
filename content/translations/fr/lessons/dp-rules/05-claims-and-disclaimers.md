@@ -16,13 +16,13 @@ Aux États-Unis, la FTC exige que la publicité soit **véridique, non trompeuse
 
 ## Sujets à plus haut risque
 
-| Sujet                              | Promesse risquée                              | Formulation plus sûre                                                                                   |
-| ---------------------------------- | --------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| Perte de poids et forme physique   | « Perds 10 kg en 30 jours »                   | « Un plan de 30 jours de courtes séances à la maison. Les résultats varient ; demande d'abord l'avis de ton médecin. » |
-| Santé et alimentation              | « Répare tes hormones »                       | « Un planificateur de repas pour les personnes qui suivent un régime validé par leur médecin. »         |
-| Argent et business                 | « Gagne 1 000 $ dès ton premier mois »        | « Un plan étape par étape pour lancer et tester une première offre. Aucun revenu n'est garanti. »       |
-| Santé mentale                      | « Guérit l'anxiété »                          | « Des idées de journal pour des soirées plus calmes. Ne remplace pas l'aide d'un professionnel. »       |
-| Grossesse, bébés, enfants          | « Sans danger après l'accouchement » (sans preuve) | À éviter, sauf si un professionnel qualifié l'a relu, et dis qui                                   |
+| Sujet                            | Promesse risquée                                   | Formulation plus sûre                                                                                                  |
+| -------------------------------- | -------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Perte de poids et forme physique | « Perds 10 kg en 30 jours »                        | « Un plan de 30 jours de courtes séances à la maison. Les résultats varient ; demande d'abord l'avis de ton médecin. » |
+| Santé et alimentation            | « Répare tes hormones »                            | « Un planificateur de repas pour les personnes qui suivent un régime validé par leur médecin. »                        |
+| Argent et business               | « Gagne 1 000 $ dès ton premier mois »             | « Un plan étape par étape pour lancer et tester une première offre. Aucun revenu n'est garanti. »                      |
+| Santé mentale                    | « Guérit l'anxiété »                               | « Des idées de journal pour des soirées plus calmes. Ne remplace pas l'aide d'un professionnel. »                      |
+| Grossesse, bébés, enfants        | « Sans danger après l'accouchement » (sans preuve) | À éviter, sauf si un professionnel qualifié l'a relu, et dis qui                                                       |
 
 ## Avertissements
 

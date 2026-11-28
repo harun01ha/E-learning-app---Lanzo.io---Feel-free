@@ -20,11 +20,11 @@ Nutze die eigenen Zahlen jedes Keywords, sobald es 20+ Klicks hat.
 
 ## Gebotsstrategie
 
-| Strategie                    | Nutze sie, wenn                                 |
-| ---------------------------- | ----------------------------------------------- |
-| Dynamisch, nur senken        | Standard. Am sichersten für die meisten Kampagnen |
-| Dynamisch, erhöhen und senken | Bewährte exakte Begriffe mit gutem Gewinn      |
-| Fest                         | Zum Testen oder wenn du volle Kontrolle willst  |
+| Strategie                     | Nutze sie, wenn                                   |
+| ----------------------------- | ------------------------------------------------- |
+| Dynamisch, nur senken         | Standard. Am sichersten für die meisten Kampagnen |
+| Dynamisch, erhöhen und senken | Bewährte exakte Begriffe mit gutem Gewinn         |
+| Fest                          | Zum Testen oder wenn du volle Kontrolle willst    |
 
 ## Platzierungen
 

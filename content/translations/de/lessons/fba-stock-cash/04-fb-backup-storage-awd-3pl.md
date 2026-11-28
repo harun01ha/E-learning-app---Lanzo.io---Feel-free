@@ -12,13 +12,13 @@ Wenn du containerweise bestellst, kann das meiste nicht direkt zu Amazon. Es bra
 
 ## Vergleiche
 
-| Punkt            | AWD (Amazon)                        | 3PL (unabhängiges Lager)                          |
-| ---------------- | ----------------------------------- | ------------------------------------------------- |
-| Füllt FBA auf    | Automatisch                         | Du erstellst die Sendungen                        |
-| Andere Kanäle    | Einige Multichannel-Optionen        | Meist einfach: Shopify, Walmart, Großhandel       |
-| Kontrolle        | Die Regeln von Amazon               | Dein Vertrag                                      |
-| Wo               | Meist USA                           | USA, EU, überall                                  |
-| Risiko           | Alle Eier in Amazons Korb           | Ein weiterer Partner, den du managen musst        |
+| Punkt         | AWD (Amazon)                 | 3PL (unabhängiges Lager)                    |
+| ------------- | ---------------------------- | ------------------------------------------- |
+| Füllt FBA auf | Automatisch                  | Du erstellst die Sendungen                  |
+| Andere Kanäle | Einige Multichannel-Optionen | Meist einfach: Shopify, Walmart, Großhandel |
+| Kontrolle     | Die Regeln von Amazon        | Dein Vertrag                                |
+| Wo            | Meist USA                    | USA, EU, überall                            |
+| Risiko        | Alle Eier in Amazons Korb    | Ein weiterer Partner, den du managen musst  |
 
 ## Wie du entscheidest
 

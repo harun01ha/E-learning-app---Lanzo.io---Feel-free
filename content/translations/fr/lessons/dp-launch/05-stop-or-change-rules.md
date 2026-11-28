@@ -14,13 +14,13 @@ La plupart des débutants abandonnent après deux semaines calmes ou continuent 
 
 Utilise tes chiffres hebdomadaires pour trouver l'étape faible, puis change la plus petite chose qui pourrait la réparer :
 
-| Problème (pendant au moins 4 semaines) | Change d'abord                                         |
-| -------------------------------------- | ------------------------------------------------------ |
-| Peu de gens voient ton contenu         | Les accroches, les sujets ou le rythme de publication  |
-| Les gens le voient mais ne visitent pas | Un lien plus clair et une raison de cliquer           |
-| Les visiteurs ne s'inscrivent pas      | Le titre du produit gratuit ou la page d'inscription   |
-| Les inscrits n'achètent pas            | La page produit, l'aperçu, le prix, les e-mails de bienvenue |
-| Les acheteurs demandent des remboursements | Le produit lui-même, ou les promesses de la page   |
+| Problème (pendant au moins 4 semaines)     | Change d'abord                                               |
+| ------------------------------------------ | ------------------------------------------------------------ |
+| Peu de gens voient ton contenu             | Les accroches, les sujets ou le rythme de publication        |
+| Les gens le voient mais ne visitent pas    | Un lien plus clair et une raison de cliquer                  |
+| Les visiteurs ne s'inscrivent pas          | Le titre du produit gratuit ou la page d'inscription         |
+| Les inscrits n'achètent pas                | La page produit, l'aperçu, le prix, les e-mails de bienvenue |
+| Les acheteurs demandent des remboursements | Le produit lui-même, ou les promesses de la page             |
 
 ## Nos repères pour les changements plus importants
 

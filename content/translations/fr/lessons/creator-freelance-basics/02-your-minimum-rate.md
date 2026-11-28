@@ -48,14 +48,14 @@ En tant qu'indépendant, tu paies tes propres impôts. La prochaine leçon expli
 
 ### Exemple détaillé (chiffres d'exemple seulement)
 
-| Ligne                                    | Exemple              |
-| ---------------------------------------- | -------------------- |
-| Argent que tu veux de ce travail         | $1,000               |
-| Frais d'activité par mois                | $100                 |
-| Sous-total                               | $1,100               |
-| Avant impôts (÷ 0.75)                    | $1,466.67            |
-| Heures facturables par mois (6 × 4.33)   | environ 26           |
-| **Tarif horaire minimum**                | **environ $56**      |
+| Ligne                                  | Exemple         |
+| -------------------------------------- | --------------- |
+| Argent que tu veux de ce travail       | $1,000          |
+| Frais d'activité par mois              | $100            |
+| Sous-total                             | $1,100          |
+| Avant impôts (÷ 0.75)                  | $1,466.67       |
+| Heures facturables par mois (6 × 4.33) | environ 26      |
+| **Tarif horaire minimum**              | **environ $56** |
 
 ## Étape 5 : transforme-le en prix par pièce
 

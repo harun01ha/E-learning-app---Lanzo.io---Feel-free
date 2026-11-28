@@ -12,12 +12,12 @@ estCostText: Gratuit
 
 ## Du général au précis
 
-| Général (difficile à vendre) | Précis (plus facile à vendre)                                                 |
-| ---------------------------- | ----------------------------------------------------------------------------- |
-| Modèle de budget             | Modèle de budget pour couples qui remboursent un prêt étudiant avec un seul revenu |
-| Plans de repas               | Plan de 4 semaines de repas surgelés pour parents de deux enfants de moins de 5 ans |
-| Modèles pour les réseaux sociaux | 30 modèles de posts Instagram pour les salons de coiffure indépendants    |
-| Système de productivité      | Planning d'étude Notion pour étudiants en soins infirmiers qui préparent leurs examens |
+| Général (difficile à vendre)     | Précis (plus facile à vendre)                                                          |
+| -------------------------------- | -------------------------------------------------------------------------------------- |
+| Modèle de budget                 | Modèle de budget pour couples qui remboursent un prêt étudiant avec un seul revenu     |
+| Plans de repas                   | Plan de 4 semaines de repas surgelés pour parents de deux enfants de moins de 5 ans    |
+| Modèles pour les réseaux sociaux | 30 modèles de posts Instagram pour les salons de coiffure indépendants                 |
+| Système de productivité          | Planning d'étude Notion pour étudiants en soins infirmiers qui préparent leurs examens |
 
 ## La promesse en une phrase
 

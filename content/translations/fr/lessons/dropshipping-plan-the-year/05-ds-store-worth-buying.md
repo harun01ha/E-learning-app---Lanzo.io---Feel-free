@@ -19,14 +19,14 @@ Même si tu ne vends jamais, construire une boutique que quelqu'un voudrait ache
 
 ## Six critères de valeur
 
-| Critère                           | Faible                                    | Fort                                                     |
-| --------------------------------- | ----------------------------------------- | -------------------------------------------------------- |
-| **Historique de profit**          | Quelques bons mois                        | Plus de 12 mois de profit régulier et enregistré         |
-| **Dépendance au propriétaire**    | Toi seul sais comment ça marche           | Des SOP et des aides gèrent les tâches quotidiennes      |
-| **Mix de trafic**                 | Une seule plateforme de pub               | Pubs, trafic naturel, e-mail et clients qui reviennent   |
-| **Produit et fournisseur**        | Un produit tendance, un fournisseur       | Une gamme de produits, des fournisseurs de secours, une marque à toi |
-| **Marque et actifs**              | Un nom générique                          | Marque déposée, domaine, comptes sociaux, liste d'e-mails |
-| **Comptes propres**               | Argent perso et pro mélangé               | Comptes séparés, compte de résultat, impôts déclarés     |
+| Critère                        | Faible                              | Fort                                                                 |
+| ------------------------------ | ----------------------------------- | -------------------------------------------------------------------- |
+| **Historique de profit**       | Quelques bons mois                  | Plus de 12 mois de profit régulier et enregistré                     |
+| **Dépendance au propriétaire** | Toi seul sais comment ça marche     | Des SOP et des aides gèrent les tâches quotidiennes                  |
+| **Mix de trafic**              | Une seule plateforme de pub         | Pubs, trafic naturel, e-mail et clients qui reviennent               |
+| **Produit et fournisseur**     | Un produit tendance, un fournisseur | Une gamme de produits, des fournisseurs de secours, une marque à toi |
+| **Marque et actifs**           | Un nom générique                    | Marque déposée, domaine, comptes sociaux, liste d'e-mails            |
+| **Comptes propres**            | Argent perso et pro mélangé         | Comptes séparés, compte de résultat, impôts déclarés                 |
 
 Les acheteurs valorisent en général les petites boutiques en ligne comme un multiple du profit annuel, et ce multiple monte avec ces critères. Les fourchettes varient beaucoup et aucun chiffre ici n'est une promesse.
 

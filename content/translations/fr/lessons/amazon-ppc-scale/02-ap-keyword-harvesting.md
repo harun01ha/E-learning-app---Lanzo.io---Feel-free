@@ -12,12 +12,12 @@ Tes campagnes de recherche trouvent les termes que les acheteurs utilisent vraim
 
 ## Règles hebdomadaires (exemple)
 
-| Situation                                           | Action                           |
-| --------------------------------------------------- | -------------------------------- |
-| 2 commandes ou plus, ACoS sous le seuil d'équilibre | Passer en exact (Performance)    |
-| 15 clics ou plus, 0 commande                        | Ajouter en négatif exact         |
-| Terme sans rapport (autre produit, gratuit, occasion) | Négatif d'expression           |
-| Bon terme, ACoS un peu élevé                        | Garder, baisser l'enchère de 10 % |
+| Situation                                             | Action                            |
+| ----------------------------------------------------- | --------------------------------- |
+| 2 commandes ou plus, ACoS sous le seuil d'équilibre   | Passer en exact (Performance)     |
+| 15 clics ou plus, 0 commande                          | Ajouter en négatif exact          |
+| Terme sans rapport (autre produit, gratuit, occasion) | Négatif d'expression              |
+| Bon terme, ACoS un peu élevé                          | Garder, baisser l'enchère de 10 % |
 
 Adapte les chiffres à ton propre taux de conversion. Si en général 1 clic sur 10 débouche sur un achat, 15 clics sans aucune vente sont un signal clair.
 

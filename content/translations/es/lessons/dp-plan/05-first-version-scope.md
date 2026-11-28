@@ -28,12 +28,12 @@ Ponlo en una "lista de la versión 2" para no perder las ideas.
 
 ## Escribe tu alcance
 
-|                 | Versión 1                             | Lista de la versión 2                    |
-| --------------- | ------------------------------------- | ---------------------------------------- |
-| Pieza principal | Guía de 20 páginas                    | Recorrido en vídeo                       |
-| Ayuda           | Hoja de lista de la compra            | Tarjetas de recetas                      |
+|                 | Versión 1                                   | Lista de la versión 2                 |
+| --------------- | ------------------------------------------- | ------------------------------------- |
+| Pieza principal | Guía de 20 páginas                          | Recorrido en vídeo                    |
+| Ayuda           | Hoja de lista de la compra                  | Tarjetas de recetas                   |
 | Temas           | Preparación del domingo, 12 comidas, snacks | Versión vegetariana, versión familiar |
-| Diseño          | Diseño limpio en Canva                | Ilustraciones a medida                   |
+| Diseño          | Diseño limpio en Canva                      | Ilustraciones a medida                |
 
 ## Fija una fecha de fin
 

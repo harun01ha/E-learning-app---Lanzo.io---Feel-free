@@ -26,15 +26,15 @@ Livrer en 2 à 5 jours au lieu de 2 semaines change tout : moins de messages « 
 
 ## Les coûts à comparer
 
-| Coût                          | Par                              |
-| ----------------------------- | -------------------------------- |
-| Produit                       | Unité                            |
-| Fret jusqu'à l'entrepôt       | Expédition, répartie par unité   |
-| Droits de douane et TVA à l'importation | Expédition             |
-| Réception                     | Carton, palette ou unité         |
-| Stockage                      | Palette ou bac par mois          |
-| Préparation et emballage      | Commande et article              |
-| Affranchissement local        | Commande                         |
+| Coût                                    | Par                            |
+| --------------------------------------- | ------------------------------ |
+| Produit                                 | Unité                          |
+| Fret jusqu'à l'entrepôt                 | Expédition, répartie par unité |
+| Droits de douane et TVA à l'importation | Expédition                     |
+| Réception                               | Carton, palette ou unité       |
+| Stockage                                | Palette ou bac par mois        |
+| Préparation et emballage                | Commande et article            |
+| Affranchissement local                  | Commande                       |
 
 ## Fais-le étape par étape
 

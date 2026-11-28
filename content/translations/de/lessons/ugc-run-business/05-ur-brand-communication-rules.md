@@ -12,15 +12,15 @@ Vage Briefings und endlose Feedbackrunden sind die größten Zeitfresser bei UGC
 
 ## So arbeiten wir zusammen
 
-| Schritt     | Regel                                                         |
-| ----------- | ------------------------------------------------------------- |
-| Briefing    | Produkt, Zielgruppe, Kernbotschaft, Muss-Aussagen, No-Gos     |
-| Rückfragen  | Innerhalb von 1 Werktag nach dem Briefing                     |
-| Skript      | Vor dem Dreh freigegeben                                      |
-| Feedback    | Eine gesammelte Runde, schriftlich                            |
-| Korrekturen | Wie vereinbart inklusive; zusätzliche Runden kosten extra     |
+| Schritt     | Regel                                                            |
+| ----------- | ---------------------------------------------------------------- |
+| Briefing    | Produkt, Zielgruppe, Kernbotschaft, Muss-Aussagen, No-Gos        |
+| Rückfragen  | Innerhalb von 1 Werktag nach dem Briefing                        |
+| Skript      | Vor dem Dreh freigegeben                                         |
+| Feedback    | Eine gesammelte Runde, schriftlich                               |
+| Korrekturen | Wie vereinbart inklusive; zusätzliche Runden kosten extra        |
 | Aussagen    | Ich sage nur, was stimmt; Gesundheitsversprechen brauchen Belege |
-| Zeitplan    | Lieferung X Tage nach Ankunft des Produkts                    |
+| Zeitplan    | Lieferung X Tage nach Ankunft des Produkts                       |
 
 ## Schritt für Schritt
 

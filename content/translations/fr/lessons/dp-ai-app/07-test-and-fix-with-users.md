@@ -19,13 +19,13 @@ Un guide se teste en une heure. Une appli ne se teste que quand les gens l'utili
 
 ## Ce qu'il faut observer
 
-| Question                                   | Comment le savoir                                                              |
-| ------------------------------------------ | ------------------------------------------------------------------------------ |
-| Finissent-ils la configuration ?           | Demande, ou regarde si les comptes ont des données de configuration           |
-| Reviennent-ils après une semaine ?         | Demande, ou regarde la dernière connexion si ton outil l'affiche               |
-| Qu'est-ce qui les perd ?                   | Un court appel ou un message après le jour 3                                   |
-| Qu'est-ce qui casse ?                      | Un lien « signaler un problème » dans l'appli                                  |
-| Paieraient-ils ? Combien ?                 | Demande à la fin                                                               |
+| Question                           | Comment le savoir                                                   |
+| ---------------------------------- | ------------------------------------------------------------------- |
+| Finissent-ils la configuration ?   | Demande, ou regarde si les comptes ont des données de configuration |
+| Reviennent-ils après une semaine ? | Demande, ou regarde la dernière connexion si ton outil l'affiche    |
+| Qu'est-ce qui les perd ?           | Un court appel ou un message après le jour 3                        |
+| Qu'est-ce qui casse ?              | Un lien « signaler un problème » dans l'appli                       |
+| Paieraient-ils ? Combien ?         | Demande à la fin                                                    |
 
 ## Corrige dans l'ordre
 

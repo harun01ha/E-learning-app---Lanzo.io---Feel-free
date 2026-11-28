@@ -12,10 +12,10 @@ Wenn deiner Kampagne um 14 Uhr das Budget ausgeht, verpasst du den Abend, an dem
 
 ## Zwei Arten von Regeln
 
-| Regeltyp    | Beispiel                                      |
-| ----------- | --------------------------------------------- |
-| Zeitplan    | +50 % Budget vom 20. bis 30. November         |
-| Leistung    | +20 % Budget, wenn der ACoS unter 25 % liegt  |
+| Regeltyp | Beispiel                                     |
+| -------- | -------------------------------------------- |
+| Zeitplan | +50 % Budget vom 20. bis 30. November        |
+| Leistung | +20 % Budget, wenn der ACoS unter 25 % liegt |
 
 ## Dayparting
 

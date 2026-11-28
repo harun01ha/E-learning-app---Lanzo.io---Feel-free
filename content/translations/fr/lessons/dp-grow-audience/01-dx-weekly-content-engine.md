@@ -12,9 +12,9 @@ Publier tous les jours sur toutes les plateformes en partant de zéro est épuis
 
 ## Le moteur
 
-| Contenu principal (hebdomadaire) | Déclinaisons                                        |
-| -------------------------------- | --------------------------------------------------- |
-| Article de blog ou vidéo         | 3 vidéos courtes, 5 pins, 1 e-mail, 1 carrousel     |
+| Contenu principal (hebdomadaire) | Déclinaisons                                    |
+| -------------------------------- | ----------------------------------------------- |
+| Article de blog ou vidéo         | 3 vidéos courtes, 5 pins, 1 e-mail, 1 carrousel |
 
 ## La semaine
 

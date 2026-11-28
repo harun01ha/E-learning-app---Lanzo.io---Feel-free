@@ -20,22 +20,22 @@ Regarder les publicités toutes les heures rend nerveux et pousse à tout change
 
 Fais-la à la même heure chaque jour, par exemple le matin avant le travail.
 
-| Minutes  | Tâche                                                                                                                                                       |
-| -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 0 à 3    | **Shopify :** nouvelles commandes, chiffre d'affaires, messages de clients                                                                                  |
-| 3 à 7    | **Outil publicitaire :** dépenses d'hier, clics, ajouts au panier et achats par publicité. Note-les dans le suivi                                          |
-| 7 à 10   | **Règles d'arrêt :** compare chaque publicité à la leçon « Budget et règles d'arrêt avant de dépenser ». Désactive toute publicité qui a atteint une règle |
-| 10 à 13  | **Commandes :** envoie les nouvelles commandes au fournisseur ; ajoute le numéro de suivi aux commandes expédiées (voir « Passer les commandes et envoyer le suivi ») |
-| 13 à 15  | **Notes :** une phrase sur tout ce qui sort de l'ordinaire (publicité refusée, retard du fournisseur, question d'un client)                                |
+| Minutes | Tâche                                                                                                                                                                 |
+| ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0 à 3   | **Shopify :** nouvelles commandes, chiffre d'affaires, messages de clients                                                                                            |
+| 3 à 7   | **Outil publicitaire :** dépenses d'hier, clics, ajouts au panier et achats par publicité. Note-les dans le suivi                                                     |
+| 7 à 10  | **Règles d'arrêt :** compare chaque publicité à la leçon « Budget et règles d'arrêt avant de dépenser ». Désactive toute publicité qui a atteint une règle            |
+| 10 à 13 | **Commandes :** envoie les nouvelles commandes au fournisseur ; ajoute le numéro de suivi aux commandes expédiées (voir « Passer les commandes et envoyer le suivi ») |
+| 13 à 15 | **Notes :** une phrase sur tout ce qui sort de l'ordinaire (publicité refusée, retard du fournisseur, question d'un client)                                           |
 
 ## Quoi regarder, et quoi ignorer
 
-| Regarde                                                           | Ignore (pour l'instant)                          |
-| ----------------------------------------------------------------- | ------------------------------------------------ |
-| Les dépenses par rapport à tes règles d'arrêt                     | Les variations d'heure en heure                  |
-| Les achats dans **Shopify**                                       | Les mentions J'aime et la portée                 |
-| Le coût par achat sur les 3 derniers jours                        | Les mentions « apprentissage » ou « limité » de la plateforme |
-| Les vrais problèmes : publicité refusée, erreur de page, rupture de stock | Les petites hausses et baisses du quotidien |
+| Regarde                                                                   | Ignore (pour l'instant)                                       |
+| ------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| Les dépenses par rapport à tes règles d'arrêt                             | Les variations d'heure en heure                               |
+| Les achats dans **Shopify**                                               | Les mentions J'aime et la portée                              |
+| Le coût par achat sur les 3 derniers jours                                | Les mentions « apprentissage » ou « limité » de la plateforme |
+| Les vrais problèmes : publicité refusée, erreur de page, rupture de stock | Les petites hausses et baisses du quotidien                   |
 
 ::: callout warning
 **Agis** tout de suite en cas de vrai problème : la page produit est cassée, le fournisseur est en rupture de stock, une publicité a été refusée ou les dépenses dépassent largement ton budget quotidien. Mets en pause, répare, puis relance.

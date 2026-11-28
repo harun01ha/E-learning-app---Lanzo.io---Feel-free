@@ -12,12 +12,12 @@ Käufer:innen, die Ergebnisse erzielen, schreiben Bewertungen, kaufen wieder und
 
 ## Hilfen
 
-| Hilfe                 | Beispiel                            |
-| --------------------- | ----------------------------------- |
-| Schnellstart          | 1 Seite: die ersten 15 Minuten      |
-| Ausgefülltes Beispiel | Eine ausgefüllte Vorlage            |
-| Video-Anleitung       | 5-Minuten-Bildschirmaufnahme        |
-| Checkliste            | Schritte bis zum Ziel               |
+| Hilfe                 | Beispiel                       |
+| --------------------- | ------------------------------ |
+| Schnellstart          | 1 Seite: die ersten 15 Minuten |
+| Ausgefülltes Beispiel | Eine ausgefüllte Vorlage       |
+| Video-Anleitung       | 5-Minuten-Bildschirmaufnahme   |
+| Checkliste            | Schritte bis zum Ziel          |
 
 ## Los geht's, Schritt für Schritt
 

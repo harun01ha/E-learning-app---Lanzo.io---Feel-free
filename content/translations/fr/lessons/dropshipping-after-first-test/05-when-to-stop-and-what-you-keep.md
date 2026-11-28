@@ -70,14 +70,14 @@ Mets en pause ou ferme ton offre Shopify, désinstalle les applis payantes et d�
 
 ## Ce que tu gardes
 
-| Compétence ou acquis                                            | Où c'est utile ensuite                                        |
-| --------------------------------------------------------------- | ------------------------------------------------------------- |
-| Économie unitaire : feuille de bénéfices, seuil de rentabilité  | Toute activité qui vend quelque chose                         |
-| Recherche et test de produits                                   | Impression à la demande, Amazon, ta propre marque             |
-| Filmer et monter des vidéos courtes                             | UGC, contenu court, gestion de réseaux sociaux                |
-| Gérer et lire des publicités payantes                           | Toute activité en ligne ; aussi une compétence que les clients paient |
-| Service client et politiques                                    | Toute boutique ou tout service                                |
-| Marque, comptes sociaux et liste d'e-mails (avec consentement)  | Une future boutique dans la même niche                        |
+| Compétence ou acquis                                           | Où c'est utile ensuite                                                |
+| -------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Économie unitaire : feuille de bénéfices, seuil de rentabilité | Toute activité qui vend quelque chose                                 |
+| Recherche et test de produits                                  | Impression à la demande, Amazon, ta propre marque                     |
+| Filmer et monter des vidéos courtes                            | UGC, contenu court, gestion de réseaux sociaux                        |
+| Gérer et lire des publicités payantes                          | Toute activité en ligne ; aussi une compétence que les clients paient |
+| Service client et politiques                                   | Toute boutique ou tout service                                        |
+| Marque, comptes sociaux et liste d'e-mails (avec consentement) | Une future boutique dans la même niche                                |
 
 ## Si quelque chose ne va pas
 

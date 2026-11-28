@@ -14,11 +14,11 @@ Amazon veut que ton stock soit réparti dans tout le pays pour que les commandes
 
 **Regarde cet écran :** [Amazon: Send to Amazon simplifies shipments](https://sell.amazon.com/blog/send-to-amazon-shipment-creation)
 
-| Option                       | Ce qui se passe                              | Exemple de frais, petit standard | Ton transport supplémentaire        |
-| ---------------------------- | -------------------------------------------- | -------------------------------- | ----------------------------------- |
-| Répartition minimale         | Tu envoies tout à **un** seul endroit        | Environ $0.21 à $0.30 par unité  | Le plus bas : une seule livraison   |
-| Répartition partielle        | Tu envoies à **2 ou 3** endroits             | Environ $0.12 à $0.21 par unité  | Moyen                               |
-| Répartition optimisée par Amazon | Tu envoies à **4 endroits ou plus**      | **$0**                           | Le plus élevé : plusieurs livraisons |
+| Option                           | Ce qui se passe                       | Exemple de frais, petit standard | Ton transport supplémentaire         |
+| -------------------------------- | ------------------------------------- | -------------------------------- | ------------------------------------ |
+| Répartition minimale             | Tu envoies tout à **un** seul endroit | Environ $0.21 à $0.30 par unité  | Le plus bas : une seule livraison    |
+| Répartition partielle            | Tu envoies à **2 ou 3** endroits      | Environ $0.12 à $0.21 par unité  | Moyen                                |
+| Répartition optimisée par Amazon | Tu envoies à **4 endroits ou plus**   | **$0**                           | Le plus élevé : plusieurs livraisons |
 
 Les articles plus grands paient plus : pour les grands articles standard jusqu'à 20 lb, la répartition minimale peut atteindre environ $0.68 par unité. Amazon affiche les frais exacts de ton envoi avant que tu confirmes.
 
@@ -31,10 +31,10 @@ Calcule les deux coûts pour chaque option :
 
 Exemple pour 400 petites unités standard (prix de fret donnés à titre d'exemple) :
 
-| Option                | Frais de répartition | Fret supplémentaire                  | Total |
-| --------------------- | -------------------- | ------------------------------------ | ----- |
-| Répartition minimale  | 400 × $0.25 = $100   | $0                                   | $100  |
-| Optimisée par Amazon  | $0                   | 3 livraisons en plus × $60 = $180    | $180  |
+| Option               | Frais de répartition | Fret supplémentaire               | Total |
+| -------------------- | -------------------- | --------------------------------- | ----- |
+| Répartition minimale | 400 × $0.25 = $100   | $0                                | $100  |
+| Optimisée par Amazon | $0                   | 3 livraisons en plus × $60 = $180 | $180  |
 
 Ici, un seul endroit coûte moins cher. Avec des envois plus gros ou des livraisons supplémentaires moins chères, la réponse peut s'inverser.
 

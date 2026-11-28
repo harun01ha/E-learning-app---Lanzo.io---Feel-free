@@ -18,16 +18,16 @@ Cada plataforma revisa tu anuncio **y la página a la que lleva**. Un anuncio re
 
 ## Reglas que comparten todas las plataformas
 
-| Regla                                  | Qué significa para ti                                                                                                         |
-| -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| **Nada de afirmaciones exageradas**    | No prometas resultados que el producto no puede dar. La política de TikTok prohíbe los anuncios que "prometen o exageran resultados" |
-| **Nada de antes y después engañosos**  | Se prohíbe el antes y después que exagera resultados; en productos de salud y cuerpo, a menudo cualquier antes y después       |
-| **El anuncio y la página deben coincidir** | El mismo producto, el mismo precio, la misma oferta. Un anuncio que dice "50 % de descuento" cuando la página dice 30 % se rechaza |
-| **Nada de productos restringidos**     | Los grupos de productos de la lección "Productos que debes evitar" están restringidos o prohibidos en todas las plataformas    |
-| **Nada de ataques personales ni humillaciones** | No insinúes que quien mira tiene un problema con su cuerpo, su dinero o su vida ("¿Tienes sobrepeso?")              |
-| **Una página de destino que funcione y sea honesta** | La página debe cargar, funcionar en móviles, mostrar datos de contacto y políticas, y tener un pago que funcione  |
-| **Nada de botones falsos ni trucos**   | Sin falsos botones de "reproducir" o "cerrar" en el vídeo, sin ventanas emergentes engañosas                                  |
-| **El contenido es tuyo**               | Usa tus propios vídeos y música con licencia (las lecciones "Graba tus propios vídeos con la muestra" y "Edición en el móvil") |
+| Regla                                                | Qué significa para ti                                                                                                                |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| **Nada de afirmaciones exageradas**                  | No prometas resultados que el producto no puede dar. La política de TikTok prohíbe los anuncios que "prometen o exageran resultados" |
+| **Nada de antes y después engañosos**                | Se prohíbe el antes y después que exagera resultados; en productos de salud y cuerpo, a menudo cualquier antes y después             |
+| **El anuncio y la página deben coincidir**           | El mismo producto, el mismo precio, la misma oferta. Un anuncio que dice "50 % de descuento" cuando la página dice 30 % se rechaza   |
+| **Nada de productos restringidos**                   | Los grupos de productos de la lección "Productos que debes evitar" están restringidos o prohibidos en todas las plataformas          |
+| **Nada de ataques personales ni humillaciones**      | No insinúes que quien mira tiene un problema con su cuerpo, su dinero o su vida ("¿Tienes sobrepeso?")                               |
+| **Una página de destino que funcione y sea honesta** | La página debe cargar, funcionar en móviles, mostrar datos de contacto y políticas, y tener un pago que funcione                     |
+| **Nada de botones falsos ni trucos**                 | Sin falsos botones de "reproducir" o "cerrar" en el vídeo, sin ventanas emergentes engañosas                                         |
+| **El contenido es tuyo**                             | Usa tus propios vídeos y música con licencia (las lecciones "Graba tus propios vídeos con la muestra" y "Edición en el móvil")       |
 
 ## Revisa tu anuncio antes de enviarlo
 

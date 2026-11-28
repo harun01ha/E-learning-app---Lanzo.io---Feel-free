@@ -12,16 +12,16 @@ In den ersten Wochen entscheidet sich, wie schnell Amazon versteht, was dein Pro
 
 ## Der Plan
 
-| Wann                              | Was zu tun ist                                                                                                                  |
-| --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| 3 Wochen vor dem Verkaufsstart    | Angebot fertig (die Phase „Verkäuferkonto und Angebot“). A+ eingereicht, falls du in Brand Registry bist. Preise festgelegt.    |
-| Wenn die Ware ankommt             | Melde dich bei **Vine** an (Lektion 5). Prüfe, dass das Angebot „Auf Lager“ und Prime zeigt.                                    |
-| Tag 1                             | Starte deinen **ersten Werbetest** (Lektion 4). Notiere deine Startzahlen.                                                      |
-| Tage 1 bis 7                      | Ändere nichts außer offensichtlichen Fehlern. Nutze **Request a Review** (Bewertung anfordern) bei Bestellungen nach der Lieferung. |
-| Ende von Woche 1                  | Erste Wochenauswertung (Lektion 7). Nur kleine Änderungen an der Werbung.                                                       |
-| Tage 8 bis 21                     | Denk an einen kleinen **Coupon** (Lektion 6), wenn die Conversion niedrig ist. Halte den Preis stabil.                          |
-| Ende von Woche 2 und 3            | Wochenauswertungen. Füge ausschließende Keywords hinzu, passe die Gebote an.                                                    |
-| Tag 30                            | Der Werbetest endet. Entscheidung **behalten, ändern oder stoppen** für die Werbung. Prüfe den Bestand für das Nachbestellen (die Phase „Das Geschäft führen“). |
+| Wann                           | Was zu tun ist                                                                                                                                                  |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 3 Wochen vor dem Verkaufsstart | Angebot fertig (die Phase „Verkäuferkonto und Angebot“). A+ eingereicht, falls du in Brand Registry bist. Preise festgelegt.                                    |
+| Wenn die Ware ankommt          | Melde dich bei **Vine** an (Lektion 5). Prüfe, dass das Angebot „Auf Lager“ und Prime zeigt.                                                                    |
+| Tag 1                          | Starte deinen **ersten Werbetest** (Lektion 4). Notiere deine Startzahlen.                                                                                      |
+| Tage 1 bis 7                   | Ändere nichts außer offensichtlichen Fehlern. Nutze **Request a Review** (Bewertung anfordern) bei Bestellungen nach der Lieferung.                             |
+| Ende von Woche 1               | Erste Wochenauswertung (Lektion 7). Nur kleine Änderungen an der Werbung.                                                                                       |
+| Tage 8 bis 21                  | Denk an einen kleinen **Coupon** (Lektion 6), wenn die Conversion niedrig ist. Halte den Preis stabil.                                                          |
+| Ende von Woche 2 und 3         | Wochenauswertungen. Füge ausschließende Keywords hinzu, passe die Gebote an.                                                                                    |
+| Tag 30                         | Der Werbetest endet. Entscheidung **behalten, ändern oder stoppen** für die Werbung. Prüfe den Bestand für das Nachbestellen (die Phase „Das Geschäft führen“). |
 
 ## Dein Launch-Zahlenblatt
 

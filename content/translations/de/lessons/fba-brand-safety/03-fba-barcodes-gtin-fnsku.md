@@ -12,10 +12,10 @@ Jedes Produkt braucht einen echten Barcode, um auf Amazon eingestellt zu werden.
 
 ## Zwei Arten von Barcodes
 
-| Barcode | Was es ist | Woher er kommt |
-| --- | --- | --- |
-| **GTIN** (in den USA oft ein UPC, in Europa eine EAN) | Eine weltweite Produktnummer | Gekauft bei **GS1**, der offiziellen Stelle |
-| **FNSKU** | Amazons eigene Etikettennummer für **deine** Einheiten in **deinem** Konto | Kostenlos in Seller Central erzeugt |
+| Barcode                                               | Was es ist                                                                 | Woher er kommt                              |
+| ----------------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------- |
+| **GTIN** (in den USA oft ein UPC, in Europa eine EAN) | Eine weltweite Produktnummer                                               | Gekauft bei **GS1**, der offiziellen Stelle |
+| **FNSKU**                                             | Amazons eigene Etikettennummer für **deine** Einheiten in **deinem** Konto | Kostenlos in Seller Central erzeugt         |
 
 Um ein neues Angebot zu erstellen, braucht Amazon normalerweise eine **GTIN**. Amazon prüft GTINs in der Datenbank von GS1.
 
@@ -43,12 +43,12 @@ Du brauchst nur die **GTIN**. FNSKU-Etiketten und die Änderungen von 2026 zu Co
 
 ## Was du bei deinem ersten Produkt tun solltest
 
-| Deine Situation beim Versand | Barcode auf jeder Einheit |
-| --- | --- |
-| Du versendest jede Bestellung selbst (FBM) | Nur GTIN |
-| Brand Registry erledigt, GTIN auf den Karton gedruckt | Nur GTIN |
-| Brand Registry noch nicht erledigt | FNSKU-Etikett auf jeder Einheit |
-| Du bist unsicher | FNSKU-Etikett auf jeder Einheit (wird immer akzeptiert) |
+| Deine Situation beim Versand                          | Barcode auf jeder Einheit                               |
+| ----------------------------------------------------- | ------------------------------------------------------- |
+| Du versendest jede Bestellung selbst (FBM)            | Nur GTIN                                                |
+| Brand Registry erledigt, GTIN auf den Karton gedruckt | Nur GTIN                                                |
+| Brand Registry noch nicht erledigt                    | FNSKU-Etikett auf jeder Einheit                         |
+| Du bist unsicher                                      | FNSKU-Etikett auf jeder Einheit (wird immer akzeptiert) |
 
 ::: callout tip
 Die einfachste sichere Wahl für eine erste Bestellung: **Drucke die GTIN auf den Karton und lass die Fabrik das FNSKU-Etikett darüberkleben**, damit nur ein Barcode gescannt werden kann. Schicke dem Lieferanten die FNSKU-Etikettendatei aus Seller Central, sobald dein Angebot existiert (die Phase „Verkäuferkonto und Angebot“), und mache „richtiges Etikett auf jeder Einheit“ zu einem Punkt deiner Prüfliste.

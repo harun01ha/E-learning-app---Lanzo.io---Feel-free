@@ -12,10 +12,10 @@ Wenn ein Paket eine Grenze überquert, zahlt jemand Einfuhrzoll und Einfuhrsteue
 
 ## Zwei Arten, ein Paket zu versenden
 
-| Begriff                         | Wer Zoll und Einfuhrsteuer zahlt                                    | Was der Kunde sieht                                            |
-| ------------------------------- | ------------------------------------------------------------------- | -------------------------------------------------------------- |
-| **DDP** (Delivered Duty Paid, verzollt geliefert) | Die Verkäuferseite (du oder dein Lieferant) zahlt vor der Lieferung | Nichts extra. Das Paket kommt einfach an                   |
-| **DAP / DDU** (unverzollt)      | Der Kunde zahlt bei der Lieferung                                   | Eine Rechnung von der Post oder dem Kurier, oft plus Bearbeitungsgebühr |
+| Begriff                                           | Wer Zoll und Einfuhrsteuer zahlt                                    | Was der Kunde sieht                                                     |
+| ------------------------------------------------- | ------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| **DDP** (Delivered Duty Paid, verzollt geliefert) | Die Verkäuferseite (du oder dein Lieferant) zahlt vor der Lieferung | Nichts extra. Das Paket kommt einfach an                                |
+| **DAP / DDU** (unverzollt)                        | Der Kunde zahlt bei der Lieferung                                   | Eine Rechnung von der Post oder dem Kurier, oft plus Bearbeitungsgebühr |
 
 **Nutz in diesem Kurs DDP oder einen Lieferanten mit Lagerbestand in deinem Verkaufsland.** Eine Überraschungsrechnung an der Haustür verstößt gegen den Geist des ehrlichen Verkaufens, auch wenn deine Richtlinien-Seite sie erwähnt.
 

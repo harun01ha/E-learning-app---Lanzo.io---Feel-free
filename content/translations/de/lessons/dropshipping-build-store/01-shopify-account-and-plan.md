@@ -99,11 +99,11 @@ Wähle die Shop-Währung sorgfältig. Vor deinem ersten Verkauf kannst du sie se
 
 ## Welcher Tarif?
 
-| Tarif    | Preis (USA, monatlich / jährlich pro Monat) | Kartengebühr online (USA) | Für einen ersten Test?                          |
-| -------- | ------------------------------------------- | ------------------------- | ----------------------------------------------- |
-| Basic    | $39 / $29                                   | 2.9% + 30¢                | **Ja.** Alles, was du für ein Produkt brauchst  |
-| Grow     | $105 / $79                                  | 2.7% + 30¢                | Nein. Lohnt sich erst bei höheren Umsätzen      |
-| Advanced | $399 / $299                                 | 2.5% + 30¢                | Nein                                            |
+| Tarif    | Preis (USA, monatlich / jährlich pro Monat) | Kartengebühr online (USA) | Für einen ersten Test?                         |
+| -------- | ------------------------------------------- | ------------------------- | ---------------------------------------------- |
+| Basic    | $39 / $29                                   | 2.9% + 30¢                | **Ja.** Alles, was du für ein Produkt brauchst |
+| Grow     | $105 / $79                                  | 2.7% + 30¢                | Nein. Lohnt sich erst bei höheren Umsätzen     |
+| Advanced | $399 / $299                                 | 2.5% + 30¢                | Nein                                           |
 
 Preise von Shopifys US-Preisseite vom 26. Oktober 2026. An diesem Tag bot Shopify **3 Tage gratis, dann $1 pro Monat für 3 Monate** an. Prüfe bei der Anmeldung, was gerade angeboten wird.
 

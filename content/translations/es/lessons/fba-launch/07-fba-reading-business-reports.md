@@ -15,23 +15,23 @@ estCostText: Gratis
 **Mira esta pantalla:** [Amazon: 5 ways to use Amazon seller dashboards and tools](https://sell.amazon.com/blog/amazon-seller-dashboard)
 En Seller Central: **Reports → Business Reports → Detail Page Sales and Traffic by Child Item** (Informes → Informes de negocio → Ventas y tráfico de la página de detalles por artículo secundario).
 
-| Columna                 | Significado                                                           |
-| ----------------------- | --------------------------------------------------------------------- |
-| Sessions                | Visitas a tu ficha (una persona en un día cuenta una vez)             |
-| Page views              | Todas las cargas de página                                            |
-| Units ordered           | Unidades vendidas                                                     |
-| Unit session percentage | Unidades pedidas ÷ sesiones: tu **tasa de conversión**                |
+| Columna                 | Significado                                               |
+| ----------------------- | --------------------------------------------------------- |
+| Sessions                | Visitas a tu ficha (una persona en un día cuenta una vez) |
+| Page views              | Todas las cargas de página                                |
+| Units ordered           | Unidades vendidas                                         |
+| Unit session percentage | Unidades pedidas ÷ sesiones: tu **tasa de conversión**    |
 
 Pon el rango de fechas en los últimos 7 días y compara cada semana en tu pestaña Lanzamiento.
 
 ## Diagnostica el problema
 
-| Lo que ves                                               | Problema probable                     | Qué arreglar                                                     |
-| -------------------------------------------------------- | ------------------------------------- | ---------------------------------------------------------------- |
-| Muy pocas sesiones, los anuncios tienen pocas impresiones | Poca visibilidad                     | Pujas o presupuesto de anuncios; palabras clave; relevancia del título |
-| Los anuncios tienen muchas impresiones pero pocos clics (CTR bajo) | Tu ficha no destaca en la búsqueda | Imagen principal, título, precio, número de reseñas       |
-| Muchas sesiones, baja conversión                         | La gente visita pero no compra        | Imágenes, viñetas, precio, reseñas, A+                           |
-| Buena conversión, y luego devoluciones o malas reseñas   | El producto decepciona                | El producto, las instrucciones o lo que promete la ficha         |
+| Lo que ves                                                         | Problema probable                  | Qué arreglar                                                           |
+| ------------------------------------------------------------------ | ---------------------------------- | ---------------------------------------------------------------------- |
+| Muy pocas sesiones, los anuncios tienen pocas impresiones          | Poca visibilidad                   | Pujas o presupuesto de anuncios; palabras clave; relevancia del título |
+| Los anuncios tienen muchas impresiones pero pocos clics (CTR bajo) | Tu ficha no destaca en la búsqueda | Imagen principal, título, precio, número de reseñas                    |
+| Muchas sesiones, baja conversión                                   | La gente visita pero no compra     | Imágenes, viñetas, precio, reseñas, A+                                 |
+| Buena conversión, y luego devoluciones o malas reseñas             | El producto decepciona             | El producto, las instrucciones o lo que promete la ficha               |
 
 ## Pautas aproximadas
 

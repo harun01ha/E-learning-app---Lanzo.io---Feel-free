@@ -28,10 +28,10 @@ Ein einziger falscher Fakt in einem bezahlten Produkt, etwa eine falsche Steuerr
 
 ## Dein Faktenprotokoll
 
-| Fakt in meinem Produkt                                  | Quelle        | Geprüft am   | In Ordnung? |
-| ------------------------------------------------------- | ------------- | ------------ | ----------- |
-| Die Gebühr beim kostenlosen Payhip-Tarif beträgt 5 %    | payhip.com    | 7. Nov. 2026 | Ja          |
-| „Studien zeigen, dass Nachtschichten das Snacken verdoppeln“ | Keine gefunden | 7. Nov. 2026 | Entfernt |
+| Fakt in meinem Produkt                                       | Quelle         | Geprüft am   | In Ordnung? |
+| ------------------------------------------------------------ | -------------- | ------------ | ----------- |
+| Die Gebühr beim kostenlosen Payhip-Tarif beträgt 5 %         | payhip.com     | 7. Nov. 2026 | Ja          |
+| „Studien zeigen, dass Nachtschichten das Snacken verdoppeln“ | Keine gefunden | 7. Nov. 2026 | Entfernt    |
 
 ## Themen, bei denen besondere Sorgfalt nötig ist
 

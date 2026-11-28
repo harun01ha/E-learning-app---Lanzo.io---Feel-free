@@ -87,3 +87,5 @@ sheet uses a comma for decimals, type `;` instead of `,` between the parts.
 
 German quotes in front matter: inside a double-quoted YAML value, never close
 a quote with a plain `"`. Use „…“ (the closing mark is the curly “).
+
+French: "ghostwriter" is "prête-plume" (never "nègre littéraire", which is offensive).

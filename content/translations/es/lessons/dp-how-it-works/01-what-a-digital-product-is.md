@@ -24,12 +24,12 @@ El comprador paga, recibe un enlace de descarga o un acceso, y lo usa para conse
 
 ## Qué lo convierte en un negocio
 
-| Producto físico                          | Producto digital                                                          |
-| ---------------------------------------- | ------------------------------------------------------------------------- |
-| Pagas por cada unidad que vendes         | Lo creas una vez; cada copia extra cuesta casi nada                       |
-| Existencias, envíos, devoluciones de mercancía | Sin existencias, sin envíos                                         |
-| Márgenes a menudo del 20 % al 40 %       | La mayor parte del precio es tuya después de las comisiones de plataforma y tarjeta |
-| Un artículo roto se devuelve             | Un producto confuso recibe solicitudes de reembolso y malas reseñas       |
+| Producto físico                                | Producto digital                                                                    |
+| ---------------------------------------------- | ----------------------------------------------------------------------------------- |
+| Pagas por cada unidad que vendes               | Lo creas una vez; cada copia extra cuesta casi nada                                 |
+| Existencias, envíos, devoluciones de mercancía | Sin existencias, sin envíos                                                         |
+| Márgenes a menudo del 20 % al 40 %             | La mayor parte del precio es tuya después de las comisiones de plataforma y tarjeta |
+| Un artículo roto se devuelve                   | Un producto confuso recibe solicitudes de reembolso y malas reseñas                 |
 
 ## Qué no es
 

@@ -12,11 +12,11 @@ Sans plan, tu crées ce qui t'amuse, pas ce qui se vend. Une feuille de route is
 
 ## La feuille de route
 
-| Mois | Créer           | Corriger             | Abandonner                   |
-| ---- | --------------- | -------------------- | ---------------------------- |
+| Mois | Créer           | Corriger              | Abandonner                    |
+| ---- | --------------- | --------------------- | ----------------------------- |
 | 1-2  | Le plus demandé | La plainte principale | Produit que personne n'achète |
-| 3-4  |                 |                      |                              |
-| 5-6  |                 |                      |                              |
+| 3-4  |                 |                       |                               |
+| 5-6  |                 |                       |                               |
 
 ## Fais-le, étape par étape
 

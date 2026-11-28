@@ -47,11 +47,11 @@ Regeln für einen fairen Vorverkauf:
 
 ## Die Ergebnisse lesen
 
-| Ergebnis                                | Was zu tun ist                                                                  |
-| --------------------------------------- | ------------------------------------------------------------------------------- |
-| Starkes Interesse                       | Gehe zu Phase 4 und baue                                                        |
-| Interesse, aber an einem anderen Problem | Ändere dein Versprechen passend zu dem, was die Leute gesagt haben             |
-| Wenig Interesse                         | Probiere deine zweite Idee. Das ist ein Erfolg, kein Misserfolg: Du hast Wochen gespart |
+| Ergebnis                                 | Was zu tun ist                                                                          |
+| ---------------------------------------- | --------------------------------------------------------------------------------------- |
+| Starkes Interesse                        | Gehe zu Phase 4 und baue                                                                |
+| Interesse, aber an einem anderen Problem | Ändere dein Versprechen passend zu dem, was die Leute gesagt haben                      |
+| Wenig Interesse                          | Probiere deine zweite Idee. Das ist ein Erfolg, kein Misserfolg: Du hast Wochen gespart |
 
 ## Mach es, Schritt für Schritt
 

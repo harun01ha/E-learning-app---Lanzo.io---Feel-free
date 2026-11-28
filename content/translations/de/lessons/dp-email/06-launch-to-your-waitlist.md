@@ -28,11 +28,11 @@ Das hält das Interesse hoch und gibt dir Feedback in letzter Minute.
 
 ## Die Launch-E-Mails (werden in Phase 12 genutzt)
 
-| E-Mail           | Wann                               | Inhalt                                                                                      |
-| ---------------- | ---------------------------------- | ------------------------------------------------------------------------------------------- |
-| Die Türen öffnen | Launch-Tag                         | Es ist fertig; was drin ist; Frühpreis und sein echtes Enddatum; Link                       |
-| Antworten        | Tag 3                              | Antworten auf Fragen, die Leute gestellt haben; die erste Reaktion einer Käufer:in (mit Erlaubnis) |
-| Letzter Tag      | Letzter Tag des Frühpreises        | Eine Erinnerung, dass der Frühpreis heute Abend endet, wie geplant                          |
+| E-Mail           | Wann                        | Inhalt                                                                                             |
+| ---------------- | --------------------------- | -------------------------------------------------------------------------------------------------- |
+| Die Türen öffnen | Launch-Tag                  | Es ist fertig; was drin ist; Frühpreis und sein echtes Enddatum; Link                              |
+| Antworten        | Tag 3                       | Antworten auf Fragen, die Leute gestellt haben; die erste Reaktion einer Käufer:in (mit Erlaubnis) |
+| Letzter Tag      | Letzter Tag des Frühpreises | Eine Erinnerung, dass der Frühpreis heute Abend endet, wie geplant                                 |
 
 Nach dem Enddatum steigt der Preis, wie du gesagt hast. Dieses Versprechen zu halten schafft Vertrauen für jeden künftigen Launch.
 

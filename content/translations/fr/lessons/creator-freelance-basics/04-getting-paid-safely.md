@@ -18,13 +18,13 @@ Le pire en freelance, ce n'est pas un prix bas. C'est de faire le travail et de 
 
 ## Les principales façons dont les clients paient
 
-| Moyen                                            | Bien pour                                    | Attention à                                                                      |
-| ------------------------------------------------ | -------------------------------------------- | -------------------------------------------------------------------------------- |
-| Via une place de marché                          | Premiers travaux avec des inconnus           | La plateforme prend une part ; tu suis ses règles                                |
-| Virement bancaire (ACH aux États-Unis, SEPA dans l'UE) | Clients réguliers dans ta propre région | Lent ou cher entre pays ; impossible de récupérer l'argent en cas d'erreur   |
-| Facture PayPal                                   | Clients d'autres pays                        | Les frais et la marge de change peuvent être élevés                              |
-| Facture Stripe (carte ou prélèvement bancaire)   | Clients qui veulent payer par carte          | Frais de carte ; un client peut contester un paiement par carte                  |
-| Compte multidevise (par exemple Wise)            | Être payé en USD ou EUR depuis l'étranger    | Vérifie les frais et les limites pour ton pays                                   |
+| Moyen                                                  | Bien pour                                 | Attention à                                                                |
+| ------------------------------------------------------ | ----------------------------------------- | -------------------------------------------------------------------------- |
+| Via une place de marché                                | Premiers travaux avec des inconnus        | La plateforme prend une part ; tu suis ses règles                          |
+| Virement bancaire (ACH aux États-Unis, SEPA dans l'UE) | Clients réguliers dans ta propre région   | Lent ou cher entre pays ; impossible de récupérer l'argent en cas d'erreur |
+| Facture PayPal                                         | Clients d'autres pays                     | Les frais et la marge de change peuvent être élevés                        |
+| Facture Stripe (carte ou prélèvement bancaire)         | Clients qui veulent payer par carte       | Frais de carte ; un client peut contester un paiement par carte            |
+| Compte multidevise (par exemple Wise)                  | Être payé en USD ou EUR depuis l'étranger | Vérifie les frais et les limites pour ton pays                             |
 
 ### À quoi ressemblent les frais (exemples américains, vérifiés en novembre 2026)
 

@@ -20,12 +20,12 @@ La idea de producto más segura es la que la gente ya compra todos los días. Am
 
 Todas están en amazon.com. Ábrelas en el navegador, con sesión iniciada o sin ella; da igual.
 
-| Lista              | Qué muestra                                                                 | Sirve para                                   |
-| ------------------ | --------------------------------------------------------------------------- | -------------------------------------------- |
-| Best Sellers (Más vendidos) | Los productos más vendidos de cada departamento, actualizados a menudo | Demanda comprobada                           |
-| Movers and Shakers (Los que más suben) | Las mayores subidas en el ranking de ventas en las últimas 24 horas | Productos en ascenso                |
-| Hot New Releases (Novedades más populares) | Los productos nuevos más vendidos                    | Lo que funciona para vendedores nuevos       |
-| Most Wished For (Más deseados) | Productos que la gente añade a sus listas de deseos           | Demanda que quizá aún no está cubierta       |
+| Lista                                      | Qué muestra                                                            | Sirve para                             |
+| ------------------------------------------ | ---------------------------------------------------------------------- | -------------------------------------- |
+| Best Sellers (Más vendidos)                | Los productos más vendidos de cada departamento, actualizados a menudo | Demanda comprobada                     |
+| Movers and Shakers (Los que más suben)     | Las mayores subidas en el ranking de ventas en las últimas 24 horas    | Productos en ascenso                   |
+| Hot New Releases (Novedades más populares) | Los productos nuevos más vendidos                                      | Lo que funciona para vendedores nuevos |
+| Most Wished For (Más deseados)             | Productos que la gente añade a sus listas de deseos                    | Demanda que quizá aún no está cubierta |
 
 ## El Best Sellers Rank (BSR)
 

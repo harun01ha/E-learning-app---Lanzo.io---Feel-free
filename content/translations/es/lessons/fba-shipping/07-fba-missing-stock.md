@@ -34,11 +34,11 @@ Cuando las herramientas de Amazon te ofrezcan **conciliar** el envío, úsalas. 
 
 Estos son los plazos que se han publicado para 2026. Amazon los acortó a finales de 2024, así que consulta Seller Central para ver las reglas actuales.
 
-| Problema                                              | Plazo típico para reclamar                                                                             |
-| ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| Faltan unidades de un envío entrante                  | Corto, y lo fija Amazon cuando se cierra el envío; consulta el plazo en la página de tu envío           |
-| Perdidas o dañadas en el almacén                      | **60 días** desde que aparece en tu cuenta (algunas se reembolsan automáticamente)                     |
-| Se reembolsó a un cliente pero no devolvió el artículo | Unos 60 días después del plazo de devolución, aproximadamente de 60 a 120 días después del reembolso  |
+| Problema                                               | Plazo típico para reclamar                                                                           |
+| ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- |
+| Faltan unidades de un envío entrante                   | Corto, y lo fija Amazon cuando se cierra el envío; consulta el plazo en la página de tu envío        |
+| Perdidas o dañadas en el almacén                       | **60 días** desde que aparece en tu cuenta (algunas se reembolsan automáticamente)                   |
+| Se reembolsó a un cliente pero no devolvió el artículo | Unos 60 días después del plazo de devolución, aproximadamente de 60 a 120 días después del reembolso |
 
 ::: callout tip
 Pon un **recordatorio mensual** para revisar tus ajustes de inventario y tus informes de reembolsos. Muchos vendedores pierden dinero simplemente porque nunca miran.

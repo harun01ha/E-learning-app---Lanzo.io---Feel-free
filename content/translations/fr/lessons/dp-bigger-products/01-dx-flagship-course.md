@@ -12,13 +12,13 @@ Les petits produits montrent ce que les gens veulent. Une formation phare va plu
 
 ## Prépare-la
 
-| Étape      | À faire                                                                    |
-| ---------- | -------------------------------------------------------------------------- |
-| Promesse   | Un résultat clair, p. ex. « Gère tes finances en 30 minutes par semaine »  |
-| Modules    | 5 à 8, chacun étant une étape vers le résultat                             |
-| Leçons     | Courtes, chacune avec une fiche de travail ou une tâche                    |
-| Preuve     | Ton produit le plus vendu montre qu'il y a une demande                     |
-| Valider    | Liste d'attente ou prévente auprès de ta liste                             |
+| Étape    | À faire                                                                   |
+| -------- | ------------------------------------------------------------------------- |
+| Promesse | Un résultat clair, p. ex. « Gère tes finances en 30 minutes par semaine » |
+| Modules  | 5 à 8, chacun étant une étape vers le résultat                            |
+| Leçons   | Courtes, chacune avec une fiche de travail ou une tâche                   |
+| Preuve   | Ton produit le plus vendu montre qu'il y a une demande                    |
+| Valider  | Liste d'attente ou prévente auprès de ta liste                            |
 
 ## Fais-le, étape par étape
 

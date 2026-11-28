@@ -18,13 +18,13 @@ Pendant la phase de test, tu regardais ta boutique quand tu y pensais. Avec des 
 
 ## Les 30 minutes quotidiennes
 
-| Durée  | Vérification                                                                                          |
-| ------ | ----------------------------------------------------------------------------------------------------- |
+| Durée  | Vérification                                                                                                      |
+| ------ | ----------------------------------------------------------------------------------------------------------------- |
 | 5 min  | **Commandes :** toutes les commandes payées envoyées au fournisseur, aucune bloquée, commandes à risque examinées |
-| 10 min | **Messages :** boîte de réception et service d'aide traités, avec tes modèles enregistrés            |
-| 5 min  | **Suivi :** commandes sans suivi après le délai de traitement du fournisseur                          |
-| 5 min  | **Pubs :** dépenses par rapport au plan, toute pub qui a atteint une règle d'arrêt                   |
-| 5 min  | **Argent et alertes :** notifications de Shopify, du prestataire de paiement et du compte publicitaire |
+| 10 min | **Messages :** boîte de réception et service d'aide traités, avec tes modèles enregistrés                         |
+| 5 min  | **Suivi :** commandes sans suivi après le délai de traitement du fournisseur                                      |
+| 5 min  | **Pubs :** dépenses par rapport au plan, toute pub qui a atteint une règle d'arrêt                                |
+| 5 min  | **Argent et alertes :** notifications de Shopify, du prestataire de paiement et du compte publicitaire            |
 
 ## La revue hebdomadaire des opérations (45 minutes)
 

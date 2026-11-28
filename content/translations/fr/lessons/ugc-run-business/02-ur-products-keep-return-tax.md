@@ -12,11 +12,11 @@ Les produits gratuits ressemblent à un bonus. Mais à beaucoup d'endroits, ils 
 
 ## Mets-toi d'accord avant l'arrivée du colis
 
-| Question                   | À écrire dans l'accord                                        |
-| -------------------------- | ------------------------------------------------------------- |
-| Garder ou renvoyer ?       | Garder, ou renvoyer sous X jours aux frais de la marque       |
-| Le produit est-il un paiement ? | En général non : produit + tarif                         |
-| Qui paie l'envoi ?         | La marque                                                     |
+| Question                        | À écrire dans l'accord                                  |
+| ------------------------------- | ------------------------------------------------------- |
+| Garder ou renvoyer ?            | Garder, ou renvoyer sous X jours aux frais de la marque |
+| Le produit est-il un paiement ? | En général non : produit + tarif                        |
+| Qui paie l'envoi ?              | La marque                                               |
 
 ## Note chaque produit
 

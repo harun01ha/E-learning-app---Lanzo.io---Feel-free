@@ -12,13 +12,13 @@ Los compradores de productos digitales esperan acceso inmediato. Cuando una desc
 
 ## Los 5 problemas principales
 
-| Problema                                  | Solución                                                  |
-| ----------------------------------------- | --------------------------------------------------------- |
-| No llegó el correo                        | Revisa el spam; reenvíalo desde tu plataforma             |
-| El enlace caducó o se alcanzó el límite   | Restablece el límite y reenvía                            |
-| No puede abrir el archivo                 | Explica qué app necesita (lector de PDF, Notion)          |
-| Móvil frente a ordenador                  | Algunos archivos funcionan mejor en un ordenador          |
-| Correo equivocado al pagar                | Confirma el pedido y envíalo al correo correcto           |
+| Problema                                | Solución                                         |
+| --------------------------------------- | ------------------------------------------------ |
+| No llegó el correo                      | Revisa el spam; reenvíalo desde tu plataforma    |
+| El enlace caducó o se alcanzó el límite | Restablece el límite y reenvía                   |
+| No puede abrir el archivo               | Explica qué app necesita (lector de PDF, Notion) |
+| Móvil frente a ordenador                | Algunos archivos funcionan mejor en un ordenador |
+| Correo equivocado al pagar              | Confirma el pedido y envíalo al correo correcto  |
 
 ## Hazlo, paso a paso
 

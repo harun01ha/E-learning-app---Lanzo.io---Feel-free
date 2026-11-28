@@ -21,13 +21,13 @@ Chaque outil fait ça à sa façon. Base44, par exemple, demande son abonnement 
 
 ## Teste chaque cas (en mode test)
 
-| Cas                              | Ce qui doit se passer                                                           |
-| -------------------------------- | ------------------------------------------------------------------------------- |
-| Un nouvel utilisateur paie       | Il a accès tout de suite et reçoit un reçu                                      |
-| L'utilisateur résilie            | Il garde l'accès jusqu'à la fin de la période payée, puis le perd               |
-| Le paiement échoue               | Il reçoit un message ; l'accès s'arrête après le délai de grâce que tu choisis  |
-| Remboursement                    | L'accès est retiré, l'argent est rendu                                          |
-| L'utilisateur change d'offre     | Le prix et l'accès se mettent à jour correctement                               |
+| Cas                          | Ce qui doit se passer                                                          |
+| ---------------------------- | ------------------------------------------------------------------------------ |
+| Un nouvel utilisateur paie   | Il a accès tout de suite et reçoit un reçu                                     |
+| L'utilisateur résilie        | Il garde l'accès jusqu'à la fin de la période payée, puis le perd              |
+| Le paiement échoue           | Il reçoit un message ; l'accès s'arrête après le délai de grâce que tu choisis |
+| Remboursement                | L'accès est retiré, l'argent est rendu                                         |
+| L'utilisateur change d'offre | Le prix et l'accès se mettent à jour correctement                              |
 
 ## Taxes : une différence importante
 

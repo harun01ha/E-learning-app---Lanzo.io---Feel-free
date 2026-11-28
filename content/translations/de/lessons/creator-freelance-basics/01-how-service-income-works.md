@@ -36,14 +36,14 @@ Und drei echte Grenzen:
 
 Die meisten Einnahmen aus Dienstleistungen haben eine dieser Formen:
 
-| Form                    | Was es bedeutet                              | Beispiel                                             |
-| ----------------------- | -------------------------------------------- | ---------------------------------------------------- |
-| Pro Stück               | Ein fester Preis für ein Ergebnis            | Ein 30-Sekunden-Produktvideo                         |
-| Paket                   | Ein Bündel von Ergebnissen für einen Preis   | Drei Videos mit je zwei Hook-Versionen               |
-| Retainer                | Ein Monatspreis für eine festgelegte Menge Arbeit | Acht Videos im Monat, jeden Monat bezahlt       |
-| Stundenweise            | Du wirst für die erfassten Stunden bezahlt   | Schnittzeit zu einem vereinbarten Stundensatz        |
-| Extras und Zusatzoptionen | Werden zusätzlich zum Grundpreis berechnet | Eilauslieferung, Rohdateien, zusätzliche Nutzungsrechte |
-| Erfolgsabhängig         | Ein Teil der Bezahlung hängt vom Ergebnis ab | Ein Bonus pro Verkauf oder pro tausend Aufrufe       |
+| Form                      | Was es bedeutet                                   | Beispiel                                                |
+| ------------------------- | ------------------------------------------------- | ------------------------------------------------------- |
+| Pro Stück                 | Ein fester Preis für ein Ergebnis                 | Ein 30-Sekunden-Produktvideo                            |
+| Paket                     | Ein Bündel von Ergebnissen für einen Preis        | Drei Videos mit je zwei Hook-Versionen                  |
+| Retainer                  | Ein Monatspreis für eine festgelegte Menge Arbeit | Acht Videos im Monat, jeden Monat bezahlt               |
+| Stundenweise              | Du wirst für die erfassten Stunden bezahlt        | Schnittzeit zu einem vereinbarten Stundensatz           |
+| Extras und Zusatzoptionen | Werden zusätzlich zum Grundpreis berechnet        | Eilauslieferung, Rohdateien, zusätzliche Nutzungsrechte |
+| Erfolgsabhängig           | Ein Teil der Bezahlung hängt vom Ergebnis ab      | Ein Bonus pro Verkauf oder pro tausend Aufrufe          |
 
 Deine Route erklärt, welche Formen zu deiner Art von Arbeit passen. Anfänger starten meist mit Pro Stück oder kleinen Paketen und stellen gute Kunden später auf einen Retainer um.
 

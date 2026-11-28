@@ -19,13 +19,13 @@ estCostText: "Kostenlos bis etwa $10 bis $20 im Monat für Tracking-Apps [verify
 
 ## Das Erlebnis, das du aufbaust
 
-| Moment                          | Was der Kunde bekommt                                                                   |
-| ------------------------------- | --------------------------------------------------------------------------------------- |
-| Nach dem Checkout               | Bestellbestätigung mit einem ehrlichen Lieferfenster                                    |
-| Wenn der Lieferant versendet    | Versand-E-Mail mit einem Tracking-Link zu **deiner** Tracking-Seite                     |
-| Unterwegs (tagelang kein Scan)  | Ein kurzes „Noch unterwegs“-Update                                                      |
-| Geliefert                       | Bestätigung, Pflegetipps, ein Link, um Hilfe zu bekommen                                |
-| Später als dein Fenster         | Entschuldigung, neue Schätzung, Möglichkeit zu stornieren oder Geld zurückzubekommen (US Mail Order Rule) |
+| Moment                         | Was der Kunde bekommt                                                                                     |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------- |
+| Nach dem Checkout              | Bestellbestätigung mit einem ehrlichen Lieferfenster                                                      |
+| Wenn der Lieferant versendet   | Versand-E-Mail mit einem Tracking-Link zu **deiner** Tracking-Seite                                       |
+| Unterwegs (tagelang kein Scan) | Ein kurzes „Noch unterwegs“-Update                                                                        |
+| Geliefert                      | Bestätigung, Pflegetipps, ein Link, um Hilfe zu bekommen                                                  |
+| Später als dein Fenster        | Entschuldigung, neue Schätzung, Möglichkeit zu stornieren oder Geld zurückzubekommen (US Mail Order Rule) |
 
 ## Mach es Schritt für Schritt
 

@@ -27,11 +27,11 @@ Les fournisseurs de place de marché sont parfaits pour tester : pas de commande
 
 ## Les étapes suivantes
 
-| Étape                                       | Ce qui change                                                                      | Risque                         |
-| ------------------------------------------- | ---------------------------------------------------------------------------------- | ------------------------------ |
-| **Agent d'achat privé**                     | L'agent achète, contrôle et expédie pour toi, souvent plus vite et avec un emballage personnalisé | Faible : toujours à la commande |
-| **Stock en gros dans un entrepôt aux États-Unis ou dans l'UE** | Tu achètes le stock à l'avance ; livraison locale rapide | Moyen : de l'argent dans le stock |
-| **Ton propre produit de marque**            | Logo, emballage, parfois des changements sur le produit                            | Plus élevé : commandes minimales |
+| Étape                                                          | Ce qui change                                                                                     | Risque                            |
+| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | --------------------------------- |
+| **Agent d'achat privé**                                        | L'agent achète, contrôle et expédie pour toi, souvent plus vite et avec un emballage personnalisé | Faible : toujours à la commande   |
+| **Stock en gros dans un entrepôt aux États-Unis ou dans l'UE** | Tu achètes le stock à l'avance ; livraison locale rapide                                          | Moyen : de l'argent dans le stock |
+| **Ton propre produit de marque**                               | Logo, emballage, parfois des changements sur le produit                                           | Plus élevé : commandes minimales  |
 
 La plupart des boutiques avancent étape par étape. Les prochaines leçons couvrent chacune d'elles.
 

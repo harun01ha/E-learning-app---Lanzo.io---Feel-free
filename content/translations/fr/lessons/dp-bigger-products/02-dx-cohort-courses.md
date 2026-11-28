@@ -12,12 +12,12 @@ Les formations à son rythme ont un faible taux d'achèvement. Les cohortes (un 
 
 ## Une cohorte de 4 semaines
 
-| Semaine | Séance en direct      | Tâche                    |
-| ------- | --------------------- | ------------------------ |
-| 1       | Lancement + étape 1   | Tâche de mise en place   |
-| 2       | Étape 2 + questions   | Tâche de création        |
-| 3       | Étape 3 + retours     | Partage du travail       |
-| 4       | Résultats + suite     | Tâche finale             |
+| Semaine | Séance en direct    | Tâche                  |
+| ------- | ------------------- | ---------------------- |
+| 1       | Lancement + étape 1 | Tâche de mise en place |
+| 2       | Étape 2 + questions | Tâche de création      |
+| 3       | Étape 3 + retours   | Partage du travail     |
+| 4       | Résultats + suite   | Tâche finale           |
 
 Limite la taille du groupe pour que chacun reçoive de l'attention.
 

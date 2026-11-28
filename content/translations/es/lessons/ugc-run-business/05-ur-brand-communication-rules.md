@@ -2,7 +2,7 @@
 slug: ur-brand-communication-rules
 title: "Reglas de comunicación con las marcas"
 summary: "Acuerda con cada marca cómo funcionan los briefs, los comentarios, las aprobaciones y los cambios, para que los proyectos vayan sin problemas."
-outcome: "Tienes una hoja de una página con \"cómo trabajamos juntos\" que envías a cada marca."
+outcome: 'Tienes una hoja de una página con "cómo trabajamos juntos" que envías a cada marca.'
 estCostText: Gratis
 ---
 
@@ -12,15 +12,15 @@ Los briefs vagos y las rondas de comentarios interminables son lo que más tiemp
 
 ## Cómo trabajamos juntos
 
-| Paso          | Regla                                                       |
-| ------------- | ----------------------------------------------------------- |
-| Brief         | Producto, público, mensaje clave, qué decir, qué evitar     |
-| Preguntas     | En 1 día laborable desde el brief                           |
-| Guion         | Aprobado antes de grabar                                    |
-| Comentarios   | Una sola ronda conjunta, por escrito                        |
-| Revisiones    | Incluidas según lo acordado; las rondas extra se pagan      |
-| Afirmaciones  | Solo digo lo que es verdad; las afirmaciones de salud necesitan pruebas |
-| Plazo         | Entrega X días después de que llegue el producto            |
+| Paso         | Regla                                                                   |
+| ------------ | ----------------------------------------------------------------------- |
+| Brief        | Producto, público, mensaje clave, qué decir, qué evitar                 |
+| Preguntas    | En 1 día laborable desde el brief                                       |
+| Guion        | Aprobado antes de grabar                                                |
+| Comentarios  | Una sola ronda conjunta, por escrito                                    |
+| Revisiones   | Incluidas según lo acordado; las rondas extra se pagan                  |
+| Afirmaciones | Solo digo lo que es verdad; las afirmaciones de salud necesitan pruebas |
+| Plazo        | Entrega X días después de que llegue el producto                        |
 
 ## Hazlo, paso a paso
 

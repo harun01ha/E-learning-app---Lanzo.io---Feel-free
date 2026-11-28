@@ -19,11 +19,11 @@ Diese Lektion enthält allgemeine Informationen, keine Steuerberatung. Steuern h
 **Sieh dir diesen Bildschirm an:** [Amazon: Seller registration in 5 steps](https://sell.amazon.com/sell/registration-guide)
 In Seller Central bittet Amazon dich, ein **Steuerinterview** (tax interview) auszufüllen. Es füllt das passende US-Formular für dich aus:
 
-| Du bist | Formular |
-| --- | --- |
-| US-Staatsbürger/in, in den USA ansässig oder ein US-Unternehmen | **W-9** |
-| Eine Privatperson außerhalb der USA | **W-8BEN** |
-| Ein Unternehmen außerhalb der USA | **W-8BEN-E** |
+| Du bist                                                         | Formular     |
+| --------------------------------------------------------------- | ------------ |
+| US-Staatsbürger/in, in den USA ansässig oder ein US-Unternehmen | **W-9**      |
+| Eine Privatperson außerhalb der USA                             | **W-8BEN**   |
+| Ein Unternehmen außerhalb der USA                               | **W-8BEN-E** |
 
 Verwende denselben rechtlichen Namen und dieselbe Adresse wie bei der Registrierung. Bewahre eine Kopie auf.
 

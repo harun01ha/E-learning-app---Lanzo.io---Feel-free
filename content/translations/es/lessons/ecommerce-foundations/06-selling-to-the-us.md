@@ -44,13 +44,13 @@ EE. UU. no tiene un impuesto nacional sobre ventas. Cada estado fija el suyo. Ti
 
 Ejemplos de la referencia fiscal de EE. UU. de Shopify (comprobada el 26 de octubre de 2026):
 
-| Estado     | Umbral de nexo económico                |
-| ---------- | --------------------------------------- |
-| Arizona    | $100,000 en ventas                      |
-| Georgia    | $100,000 en ventas o 200 pedidos        |
-| Alabama    | $250,000 en ventas                      |
-| California | $500,000 en ventas                      |
-| Nueva York | $500,000 en ventas y 100 pedidos        |
+| Estado     | Umbral de nexo económico         |
+| ---------- | -------------------------------- |
+| Arizona    | $100,000 en ventas               |
+| Georgia    | $100,000 en ventas o 200 pedidos |
+| Alabama    | $250,000 en ventas               |
+| California | $500,000 en ventas               |
+| Nueva York | $500,000 en ventas y 100 pedidos |
 
 En una primera prueba, es muy improbable que llegues a estos niveles. Pero si vives en un estado de EE. UU. con impuesto sobre ventas, probablemente tengas nexo en casa desde el primer día. Cuando estés registrado en un estado, los ajustes de impuestos de Shopify pueden cobrar su impuesto sobre ventas al pagar.
 

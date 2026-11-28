@@ -20,11 +20,11 @@ Einen neuen Kunden über Anzeigen zu gewinnen ist teuer. Jemandem noch einmal zu
 
 ## Die drei Abläufe
 
-| Ablauf             | Startet, wenn                           | E-Mails                                                                                                           |
-| ------------------ | --------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| **Willkommen**     | Jemand trägt sich in deine Liste ein (ohne Kauf) | 1: Willkommen + deine Geschichte. 2: Bestseller und Bewertungen. 3: den größten Zweifel ausräumen (Lieferung, Retouren) |
-| **Nachkauf**       | Die erste Bestellung ist zugestellt     | 1: Anwendung und Pflege. 2: Bitte um Bewertung. 3: ein passendes Produkt, 2 bis 4 Wochen später                  |
-| **Rückgewinnung**  | Seit 60 bis 120 Tagen keine Bestellung  | 1: „Wir vermissen dich“ + Neuigkeiten. 2: ein kleiner, ehrlicher Grund zurückzukommen                             |
+| Ablauf            | Startet, wenn                                    | E-Mails                                                                                                                 |
+| ----------------- | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| **Willkommen**    | Jemand trägt sich in deine Liste ein (ohne Kauf) | 1: Willkommen + deine Geschichte. 2: Bestseller und Bewertungen. 3: den größten Zweifel ausräumen (Lieferung, Retouren) |
+| **Nachkauf**      | Die erste Bestellung ist zugestellt              | 1: Anwendung und Pflege. 2: Bitte um Bewertung. 3: ein passendes Produkt, 2 bis 4 Wochen später                         |
+| **Rückgewinnung** | Seit 60 bis 120 Tagen keine Bestellung           | 1: „Wir vermissen dich“ + Neuigkeiten. 2: ein kleiner, ehrlicher Grund zurückzukommen                                   |
 
 ## Schritt für Schritt
 

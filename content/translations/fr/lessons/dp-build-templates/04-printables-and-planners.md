@@ -12,12 +12,12 @@ Les imprimables font partie des produits les plus rapides à fabriquer, donc des
 
 ## Des idées qui se démarquent
 
-| Générique                | Précis                                                                                             |
-| ------------------------ | -------------------------------------------------------------------------------------------------- |
-| Planificateur hebdomadaire | Planificateur hebdomadaire pour parents en garde partagée                                        |
-| Tableau des tâches ménagères | Tableau de tâches en images pour enfants de 3 à 6 ans qui ne savent pas encore lire            |
-| Planificateur de repas   | Planificateur de repas pour familles cœliaques avec une liste d'aliments sûrs                      |
-| Suivi d'habitudes        | Suivi d'exercices de kinésithérapie pour la rééducation après une opération du genou (avec une note « demande à ton kiné ») |
+| Générique                    | Précis                                                                                                                      |
+| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Planificateur hebdomadaire   | Planificateur hebdomadaire pour parents en garde partagée                                                                   |
+| Tableau des tâches ménagères | Tableau de tâches en images pour enfants de 3 à 6 ans qui ne savent pas encore lire                                         |
+| Planificateur de repas       | Planificateur de repas pour familles cœliaques avec une liste d'aliments sûrs                                               |
+| Suivi d'habitudes            | Suivi d'exercices de kinésithérapie pour la rééducation après une opération du genou (avec une note « demande à ton kiné ») |
 
 ## Fais un ensemble utile, pas une seule page
 

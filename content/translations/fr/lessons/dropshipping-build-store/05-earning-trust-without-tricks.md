@@ -19,15 +19,15 @@ Une nouvelle boutique n'a ni avis ni réputation. Les visiteurs cherchent des si
 
 ## De vrais signes de confiance à ajouter aujourd'hui
 
-| Signe                          | Ce qu'il faut faire                                                                                                                              |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Page Contact**               | Ton e-mail de support (de la leçon « Nom de marque et domaine »), un formulaire de contact et ton délai de réponse (« Nous répondons sous 24 heures en semaine ») |
-| **Informations d'entreprise**  | Le nom de ton entreprise ou ton nom légal, adresse, e-mail et, si tu les as, numéros d'entreprise et de TVA                                      |
-| **Page À propos**              | Qui tu es et pourquoi tu t'es lancé, en quelques phrases honnêtes. Pas d'histoire de fondateur inventée                                          |
-| **Fourchette de livraison claire** | Sur la page produit et dans la politique de livraison (les leçons « Délais de livraison et suivi » et « Pages de politiques »)               |
-| **Garantie claire**            | Ce qui se passe exactement si le produit arrive cassé, se perd ou ne convient pas (voir « Retours, remboursements et défauts »)                  |
-| **Paiement sécurisé**          | Le paiement propre à Shopify. N'ajoute pas de badges « 100 % sécurisé » en plus ; ils n'apportent rien                                           |
-| **Marque cohérente**           | Le même nom, logo et e-mail sur la boutique, dans les e-mails et sur les profils sociaux                                                         |
+| Signe                              | Ce qu'il faut faire                                                                                                                                               |
+| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Page Contact**                   | Ton e-mail de support (de la leçon « Nom de marque et domaine »), un formulaire de contact et ton délai de réponse (« Nous répondons sous 24 heures en semaine ») |
+| **Informations d'entreprise**      | Le nom de ton entreprise ou ton nom légal, adresse, e-mail et, si tu les as, numéros d'entreprise et de TVA                                                       |
+| **Page À propos**                  | Qui tu es et pourquoi tu t'es lancé, en quelques phrases honnêtes. Pas d'histoire de fondateur inventée                                                           |
+| **Fourchette de livraison claire** | Sur la page produit et dans la politique de livraison (les leçons « Délais de livraison et suivi » et « Pages de politiques »)                                    |
+| **Garantie claire**                | Ce qui se passe exactement si le produit arrive cassé, se perd ou ne convient pas (voir « Retours, remboursements et défauts »)                                   |
+| **Paiement sécurisé**              | Le paiement propre à Shopify. N'ajoute pas de badges « 100 % sécurisé » en plus ; ils n'apportent rien                                                            |
+| **Marque cohérente**               | Le même nom, logo et e-mail sur la boutique, dans les e-mails et sur les profils sociaux                                                                          |
 
 ## Informations d'entreprise : ce que demande la loi
 

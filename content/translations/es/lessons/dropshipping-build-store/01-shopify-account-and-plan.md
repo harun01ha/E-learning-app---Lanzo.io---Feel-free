@@ -99,11 +99,11 @@ Elige con cuidado la moneda de la tienda. Antes de tu primera venta puedes cambi
 
 ## ¿Qué plan?
 
-| Plan     | Precio (EE. UU., mensual / anual por mes) | Tarifa de tarjeta online (EE. UU.) | ¿Para una primera prueba?                       |
-| -------- | ----------------------------------------- | ---------------------------------- | ----------------------------------------------- |
-| Basic    | $39 / $29                                 | 2.9% + 30¢                         | **Sí.** Todo lo que necesitas para un producto  |
-| Grow     | $105 / $79                                | 2.7% + 30¢                         | No. Solo compensa con ventas más altas          |
-| Advanced | $399 / $299                               | 2.5% + 30¢                         | No                                              |
+| Plan     | Precio (EE. UU., mensual / anual por mes) | Tarifa de tarjeta online (EE. UU.) | ¿Para una primera prueba?                      |
+| -------- | ----------------------------------------- | ---------------------------------- | ---------------------------------------------- |
+| Basic    | $39 / $29                                 | 2.9% + 30¢                         | **Sí.** Todo lo que necesitas para un producto |
+| Grow     | $105 / $79                                | 2.7% + 30¢                         | No. Solo compensa con ventas más altas         |
+| Advanced | $399 / $299                               | 2.5% + 30¢                         | No                                             |
 
 Precios de la página de precios de Shopify para EE. UU. del 26 de octubre de 2026. En esa fecha, Shopify ofrecía **3 días gratis y luego $1 al mes durante 3 meses**. Comprueba qué oferta hay cuando te registres.
 

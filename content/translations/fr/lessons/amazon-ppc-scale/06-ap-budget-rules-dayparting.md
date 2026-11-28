@@ -12,10 +12,10 @@ Si ta campagne n'a plus de budget à 14 h, tu rates la soirée, quand beaucoup d
 
 ## Deux types de règles
 
-| Type de règle | Exemple                                          |
-| ------------- | ------------------------------------------------ |
-| Calendrier    | +50 % de budget du 20 au 30 novembre             |
-| Performance   | +20 % de budget quand l'ACoS est sous 25 %       |
+| Type de règle | Exemple                                    |
+| ------------- | ------------------------------------------ |
+| Calendrier    | +50 % de budget du 20 au 30 novembre       |
+| Performance   | +20 % de budget quand l'ACoS est sous 25 % |
 
 ## Plages horaires (dayparting)
 

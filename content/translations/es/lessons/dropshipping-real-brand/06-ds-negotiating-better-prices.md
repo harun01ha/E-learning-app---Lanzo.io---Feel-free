@@ -19,13 +19,13 @@ Una pequeña bajada del coste del producto va directa al beneficio en cada pedid
 
 ## Qué puedes negociar
 
-| Palanca              | Ejemplo                                              |
-| -------------------- | ---------------------------------------------------- |
-| Precio por unidad    | Precio más bajo a partir de 500 unidades al mes      |
-| Envío                | Mejor línea o tarifa con volumen constante           |
-| Embalaje             | Embalaje personalizado incluido sin coste extra      |
-| Condiciones de pago  | Facturación semanal en lugar de pagar por adelantado |
-| Stock de reserva     | El proveedor guarda 2 semanas de stock para ti       |
+| Palanca             | Ejemplo                                              |
+| ------------------- | ---------------------------------------------------- |
+| Precio por unidad   | Precio más bajo a partir de 500 unidades al mes      |
+| Envío               | Mejor línea o tarifa con volumen constante           |
+| Embalaje            | Embalaje personalizado incluido sin coste extra      |
+| Condiciones de pago | Facturación semanal en lugar de pagar por adelantado |
+| Stock de reserva    | El proveedor guarda 2 semanas de stock para ti       |
 
 ## Hazlo paso a paso
 

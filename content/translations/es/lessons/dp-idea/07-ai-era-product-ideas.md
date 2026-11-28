@@ -12,14 +12,14 @@ Millones de personas usan ahora herramientas de IA pero no saben cómo conseguir
 
 ## Ideas que mantienen su valor
 
-| Idea                                              | Ejemplo                                                                                                         | Por qué paga la gente                                  |
-| ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
-| **Guía de flujo de trabajo con IA para un oficio** | "Usar IA para redactar boletines de notas en la mitad de tiempo: una guía para maestros de primaria"            | Ahorra horas cada semana, específica para su trabajo   |
-| **Kit de prompts con ejemplos y un método**        | "Kit para anuncios de Etsy: 12 prompts, ejemplos rellenados y una lista de comprobación"                        | Resultados probados y ejemplos, no solo prompts        |
-| **Plantilla inteligente**                          | Una hoja de Google Sheets que usa categorías escritas con IA para un presupuesto, o un sistema de Notion con prompts de IA integrados | Una herramienta terminada, no una lista |
-| **Pack de inicio con IA para un tipo de negocio pequeño** | "IA para peluqueros independientes: respuestas, publicaciones y mensajes de reserva"                     | Listo para usar, específico para sus clientes          |
-| **Curso sobre una herramienta para un grupo concreto** | "Canva AI para agentes inmobiliarios"                                                                       | Te ahorras la curva de aprendizaje                     |
-| **Pequeña app de IA** (fase 7, opcional)           | Un planificador de comidas que crea una semana de menús para una dieta concreta                                | Uso continuo; más trabajo de mantener                  |
+| Idea                                                      | Ejemplo                                                                                                                               | Por qué paga la gente                                |
+| --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| **Guía de flujo de trabajo con IA para un oficio**        | "Usar IA para redactar boletines de notas en la mitad de tiempo: una guía para maestros de primaria"                                  | Ahorra horas cada semana, específica para su trabajo |
+| **Kit de prompts con ejemplos y un método**               | "Kit para anuncios de Etsy: 12 prompts, ejemplos rellenados y una lista de comprobación"                                              | Resultados probados y ejemplos, no solo prompts      |
+| **Plantilla inteligente**                                 | Una hoja de Google Sheets que usa categorías escritas con IA para un presupuesto, o un sistema de Notion con prompts de IA integrados | Una herramienta terminada, no una lista              |
+| **Pack de inicio con IA para un tipo de negocio pequeño** | "IA para peluqueros independientes: respuestas, publicaciones y mensajes de reserva"                                                  | Listo para usar, específico para sus clientes        |
+| **Curso sobre una herramienta para un grupo concreto**    | "Canva AI para agentes inmobiliarios"                                                                                                 | Te ahorras la curva de aprendizaje                   |
+| **Pequeña app de IA** (fase 7, opcional)                  | Un planificador de comidas que crea una semana de menús para una dieta concreta                                                       | Uso continuo; más trabajo de mantener                |
 
 ## Ideas que normalmente no lo mantienen
 

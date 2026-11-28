@@ -24,26 +24,26 @@ Jeder Schritt verliert Menschen. Deine Aufgabe ist es, den Schritt zu finden, de
 
 ## Die sechs Zahlen
 
-| Zahl                     | Wo du sie findest                              | Was sie dir sagt                                        |
-| ------------------------ | ---------------------------------------------- | ------------------------------------------------------- |
-| Aufrufe oder Reichweite  | Die Statistiken deines Kanals                  | Wird dein Content gesehen?                              |
-| Besuche deiner Seiten    | Payhip-Dashboard, Link-Klicks                  | Macht dein Content die Leute neugierig?                 |
-| E-Mail-Anmeldungen       | Dein E-Mail-Tool                               | Ist dein kostenloses Produkt attraktiv?                 |
-| Verkäufe                 | Payhip-Dashboard                               | Überzeugen dein Angebot und deine Seite?                |
-| Konversionsrate          | Verkäufe geteilt durch Besuche der Produktseite | Wie gut deine Seite verkauft                           |
-| Rückerstattungen         | Payhip-Dashboard                               | Hält das Produkt, was die Seite versprochen hat?        |
+| Zahl                    | Wo du sie findest                               | Was sie dir sagt                                 |
+| ----------------------- | ----------------------------------------------- | ------------------------------------------------ |
+| Aufrufe oder Reichweite | Die Statistiken deines Kanals                   | Wird dein Content gesehen?                       |
+| Besuche deiner Seiten   | Payhip-Dashboard, Link-Klicks                   | Macht dein Content die Leute neugierig?          |
+| E-Mail-Anmeldungen      | Dein E-Mail-Tool                                | Ist dein kostenloses Produkt attraktiv?          |
+| Verkäufe                | Payhip-Dashboard                                | Überzeugen dein Angebot und deine Seite?         |
+| Konversionsrate         | Verkäufe geteilt durch Besuche der Produktseite | Wie gut deine Seite verkauft                     |
+| Rückerstattungen        | Payhip-Dashboard                                | Hält das Produkt, was die Seite versprochen hat? |
 
 ## Erkenne den schwächsten Schritt
 
 Das sind **Beispielbereiche zum Vergleich mit deinen eigenen früheren Wochen**, keine Branchenregeln:
 
-| Wenn das niedrig ist … | Schau auf …                                                          |
-| ---------------------- | -------------------------------------------------------------------- |
-| Aufrufe                | Einstiege, Titel, Regelmäßigkeit beim Posten (deine Kanal-Phase)     |
-| Besuche                | Gibt es einen klaren Link und einen Grund zu klicken?                |
-| Anmeldungen            | Titel des kostenlosen Produkts und Anmeldeseite                      |
-| Verkäufe               | Preis, Produktseite, Vorschau, deine Willkommens-E-Mails             |
-| Viele Rückerstattungen | Produktqualität oder eine Seite, die zu viel verspricht              |
+| Wenn das niedrig ist … | Schau auf …                                                      |
+| ---------------------- | ---------------------------------------------------------------- |
+| Aufrufe                | Einstiege, Titel, Regelmäßigkeit beim Posten (deine Kanal-Phase) |
+| Besuche                | Gibt es einen klaren Link und einen Grund zu klicken?            |
+| Anmeldungen            | Titel des kostenlosen Produkts und Anmeldeseite                  |
+| Verkäufe               | Preis, Produktseite, Vorschau, deine Willkommens-E-Mails         |
+| Viele Rückerstattungen | Produktqualität oder eine Seite, die zu viel verspricht          |
 
 Kleine Zahlen schwanken stark. Bei 40 Besuchen verändert ein Verkauf mehr oder weniger deine Konversionsrate stark. Schau auf Trends über vier Wochen, nicht auf einen einzelnen Tag.
 

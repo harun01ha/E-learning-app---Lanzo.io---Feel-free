@@ -12,12 +12,12 @@ Conseguir un comprador es la parte más difícil y más cara. Ofrecerle algo út
 
 ## Los tipos principales
 
-| Tipo                          | Qué es                                                 | Ejemplo                                      |
-| ----------------------------- | ------------------------------------------------------ | -------------------------------------------- |
-| **Paquete**                   | Varios productos juntos con un total más bajo          | Guía + lista de la compra + tarjetas de recetas |
-| **Extra (order bump)**        | Un pequeño añadido que se ofrece al pagar              | "Añade el seguimiento de comidas de 4 semanas por $7" |
-| **Venta cruzada**             | Un producto relacionado que se muestra durante o después de la compra | "Quienes compraron esto también usan…" |
-| **Mejora**                    | Una versión más completa que se ofrece después de la compra | La guía más el recorrido en vídeo        |
+| Tipo                   | Qué es                                                                | Ejemplo                                               |
+| ---------------------- | --------------------------------------------------------------------- | ----------------------------------------------------- |
+| **Paquete**            | Varios productos juntos con un total más bajo                         | Guía + lista de la compra + tarjetas de recetas       |
+| **Extra (order bump)** | Un pequeño añadido que se ofrece al pagar                             | "Añade el seguimiento de comidas de 4 semanas por $7" |
+| **Venta cruzada**      | Un producto relacionado que se muestra durante o después de la compra | "Quienes compraron esto también usan…"                |
+| **Mejora**             | Una versión más completa que se ofrece después de la compra           | La guía más el recorrido en vídeo                     |
 
 ## Reglas para extras honestos
 

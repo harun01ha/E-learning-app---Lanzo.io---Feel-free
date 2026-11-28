@@ -27,12 +27,12 @@ Los tres vídeos dicen que la IA hace que crear sea fácil. Es verdad, y corta e
 
 ## De dónde viene tu ventaja ahora
 
-| Fácil de copiar con IA          | Difícil de copiar                                                              |
-| ------------------------------- | ------------------------------------------------------------------------------ |
-| "Planificador de presupuesto"   | "Sistema de presupuesto para parejas que pagan préstamos de estudios con un solo sueldo" |
-| Consejos genéricos              | Tus propios pasos, ejemplos, errores y fotos                                   |
-| Un PDF bonito                   | Un producto probado con cinco compradores reales y mejorado                    |
-| Una página de venta con grandes promesas | Una página con límites claros, muestras reales y reseñas honestas     |
+| Fácil de copiar con IA                   | Difícil de copiar                                                                        |
+| ---------------------------------------- | ---------------------------------------------------------------------------------------- |
+| "Planificador de presupuesto"            | "Sistema de presupuesto para parejas que pagan préstamos de estudios con un solo sueldo" |
+| Consejos genéricos                       | Tus propios pasos, ejemplos, errores y fotos                                             |
+| Un PDF bonito                            | Un producto probado con cinco compradores reales y mejorado                              |
+| Una página de venta con grandes promesas | Una página con límites claros, muestras reales y reseñas honestas                        |
 
 ## Hazlo, paso a paso
 

@@ -14,12 +14,12 @@ Les vidéos disent souvent « $27 fois 13 ventes par jour, ça fait $10 000 par 
 
 Tu vends un guide à $27 sur le plan gratuit de Payhip à un acheteur aux États-Unis.
 
-| Élément                                                   | Montant (exemple)   |
-| --------------------------------------------------------- | ------------------- |
-| Prix                                                      | $27.00              |
-| Frais Payhip (5 % sur le plan gratuit)                    | −$1.35              |
-| Traitement carte ou PayPal (environ 2,9 % + $0.30)        | −$1.08              |
-| **Il te reste**                                           | **environ $24.57**  |
+| Élément                                            | Montant (exemple)  |
+| -------------------------------------------------- | ------------------ |
+| Prix                                               | $27.00             |
+| Frais Payhip (5 % sur le plan gratuit)             | −$1.35             |
+| Traitement carte ou PayPal (environ 2,9 % + $0.30) | −$1.08             |
+| **Il te reste**                                    | **environ $24.57** |
 
 La taxe sur les ventes ou la TVA s'ajoute par-dessus pour certains acheteurs. Sur Payhip, la TVA numérique de l'UE et du Royaume-Uni est collectée et payée par Payhip, donc ce n'est pas ton argent et elle n'apparaît pas dans ce que tu touches.
 

@@ -27,10 +27,10 @@ Necesitas una cuenta de vendedor para abrirla. Si todavía no tienes una, usa ah
 
 Las dos herramientas más conocidas son **Helium 10** y **Jungle Scout**. Precios de una comparativa de marzo de 2026:
 
-| Herramienta  | Opción gratuita                         | Plan de pago más barato                                       |
-| ------------ | --------------------------------------- | ------------------------------------------------------------- |
-| Helium 10    | Plan gratuito con búsquedas limitadas   | Platinum: $129 al mes, o $99 al mes pagando por año           |
-| Jungle Scout | Mira en su web las ofertas actuales     | Starter: $49 al mes, o $29 al mes pagando por año             |
+| Herramienta  | Opción gratuita                       | Plan de pago más barato                             |
+| ------------ | ------------------------------------- | --------------------------------------------------- |
+| Helium 10    | Plan gratuito con búsquedas limitadas | Platinum: $129 al mes, o $99 al mes pagando por año |
+| Jungle Scout | Mira en su web las ofertas actuales   | Starter: $49 al mes, o $29 al mes pagando por año   |
 
 Mira la web de cada herramienta para ver el precio de hoy antes de pagar.
 
@@ -51,13 +51,13 @@ Así que: **usa una sola herramienta para todas tus ideas**, de modo que los err
 
 Añade a tu pestaña "Ideas":
 
-| Columna                                             | De dónde                                   |
-| --------------------------------------------------- | ------------------------------------------ |
-| Ventas mensuales estimadas de los 10 primeros       | Herramienta                                |
-| Ingresos mensuales estimados de los 10 primeros     | Herramienta                                |
-| Volumen de búsqueda del término principal           | Herramienta o Product Opportunity Explorer |
-| ¿La búsqueda crece, está estable o baja?            | Herramienta o Product Opportunity Explorer |
-| Estacionalidad                                      | El gráfico anual de una herramienta, o Google Trends |
+| Columna                                         | De dónde                                             |
+| ----------------------------------------------- | ---------------------------------------------------- |
+| Ventas mensuales estimadas de los 10 primeros   | Herramienta                                          |
+| Ingresos mensuales estimados de los 10 primeros | Herramienta                                          |
+| Volumen de búsqueda del término principal       | Herramienta o Product Opportunity Explorer           |
+| ¿La búsqueda crece, está estable o baja?        | Herramienta o Product Opportunity Explorer           |
+| Estacionalidad                                  | El gráfico anual de una herramienta, o Google Trends |
 
 ::: callout tip
 **Nuestra pauta para un primer producto:** los 10 primeros vendedores juntos venden al menos unas 3,000 unidades al mes, y al menos 3 de ellos tienen menos de 500 reseñas. Eso indica que hay demanda suficiente para que un recién llegado consiga algunas ventas.

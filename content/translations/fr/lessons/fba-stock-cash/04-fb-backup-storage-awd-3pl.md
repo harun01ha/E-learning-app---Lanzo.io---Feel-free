@@ -12,13 +12,13 @@ Quand tu commandes par conteneur, la plus grande partie ne peut pas aller direct
 
 ## Compare
 
-| Point             | AWD (Amazon)                        | 3PL (entrepôt indépendant)                     |
-| ----------------- | ----------------------------------- | ---------------------------------------------- |
-| Réalimente FBA    | Automatique                         | Tu crées les envois                            |
-| Autres canaux     | Quelques options multicanal         | En général facile : Shopify, Walmart, grossistes |
-| Contrôle          | Les règles d'Amazon                 | Ton contrat                                    |
-| Où                | Surtout aux États-Unis              | États-Unis, UE, n'importe où                   |
-| Risque            | Tous les œufs dans le panier d'Amazon | Un partenaire de plus à gérer                |
+| Point          | AWD (Amazon)                          | 3PL (entrepôt indépendant)                       |
+| -------------- | ------------------------------------- | ------------------------------------------------ |
+| Réalimente FBA | Automatique                           | Tu crées les envois                              |
+| Autres canaux  | Quelques options multicanal           | En général facile : Shopify, Walmart, grossistes |
+| Contrôle       | Les règles d'Amazon                   | Ton contrat                                      |
+| Où             | Surtout aux États-Unis                | États-Unis, UE, n'importe où                     |
+| Risque         | Tous les œufs dans le panier d'Amazon | Un partenaire de plus à gérer                    |
 
 ## Comment décider
 

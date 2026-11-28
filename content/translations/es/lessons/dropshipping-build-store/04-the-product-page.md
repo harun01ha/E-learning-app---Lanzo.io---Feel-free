@@ -22,16 +22,16 @@ Reúne esto primero. Escribir la página lleva minutos cuando lo tienes delante.
 
 ## Lo que necesita un comprador, de arriba abajo
 
-| Parte                         | Qué poner                                                                                                                              |
-| ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| **Título**                    | Qué es, con palabras claras: "Soporte de móvil para rejilla del coche, con liberación a una mano". No "El gadget viral n.º 1".         |
-| **Fotos y vídeo**             | De 5 a 8 imágenes: tus propias fotos de la muestra, el producto en uso, una comparación de tamaño, qué viene en la caja                |
-| **Precio**                    | Tu precio real. En la UE, con IVA incluido. Sin precio tachado salvo que de verdad hayas vendido a ese precio antes (mira más abajo)   |
-| **Línea de entrega**          | Justo al principio de la descripción: "Entrega en 8 a 14 días hábiles, con seguimiento"                                                |
-| **Descripción corta**         | De 3 a 5 viñetas: el problema que resuelve y los datos principales (tamaño, material, a qué se adapta)                                 |
-| **Detalles**                  | Medidas, materiales, compatibilidad, instrucciones de cuidado, qué incluye                                                             |
-| **Preguntas frecuentes**      | "¿Sirve para…?", "¿Cómo se limpia?", "¿Y si llega roto?"                                                                               |
-| **Envíos y devoluciones**     | Un resumen corto. Lo enlazas a tus páginas de políticas después de la lección "Páginas de políticas"                                   |
+| Parte                     | Qué poner                                                                                                                            |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| **Título**                | Qué es, con palabras claras: "Soporte de móvil para rejilla del coche, con liberación a una mano". No "El gadget viral n.º 1".       |
+| **Fotos y vídeo**         | De 5 a 8 imágenes: tus propias fotos de la muestra, el producto en uso, una comparación de tamaño, qué viene en la caja              |
+| **Precio**                | Tu precio real. En la UE, con IVA incluido. Sin precio tachado salvo que de verdad hayas vendido a ese precio antes (mira más abajo) |
+| **Línea de entrega**      | Justo al principio de la descripción: "Entrega en 8 a 14 días hábiles, con seguimiento"                                              |
+| **Descripción corta**     | De 3 a 5 viñetas: el problema que resuelve y los datos principales (tamaño, material, a qué se adapta)                               |
+| **Detalles**              | Medidas, materiales, compatibilidad, instrucciones de cuidado, qué incluye                                                           |
+| **Preguntas frecuentes**  | "¿Sirve para…?", "¿Cómo se limpia?", "¿Y si llega roto?"                                                                             |
+| **Envíos y devoluciones** | Un resumen corto. Lo enlazas a tus páginas de políticas después de la lección "Páginas de políticas"                                 |
 
 ::: resource https://www.youtube.com/watch?v=r_9qBZUZ_XQ
 El vídeo corto de Shopify sobre cómo añadir un producto. Míralo una vez antes de empezar, para saber dónde está cada campo. Tu pantalla puede verse un poco distinta, porque Shopify actualiza el panel a menudo (video en inglés).

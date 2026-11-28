@@ -19,11 +19,11 @@ Certains propriétaires vendent pour lancer autre chose, ou pour encaisser le fr
 
 ## Comment les boutiques se vendent
 
-| Voie                                   | Convient pour                                                        |
-| -------------------------------------- | -------------------------------------------------------------------- |
-| Places de marché d'entreprises en ligne | Petites et moyennes boutiques, en autonomie                         |
-| Courtiers                              | Boutiques plus grandes, aide pour l'estimation et la négociation     |
-| Vente privée                           | Tu connais déjà l'acheteur                                           |
+| Voie                                    | Convient pour                                                    |
+| --------------------------------------- | ---------------------------------------------------------------- |
+| Places de marché d'entreprises en ligne | Petites et moyennes boutiques, en autonomie                      |
+| Courtiers                               | Boutiques plus grandes, aide pour l'estimation et la négociation |
+| Vente privée                            | Tu connais déjà l'acheteur                                       |
 
 ## Ce que demandent les acheteurs
 

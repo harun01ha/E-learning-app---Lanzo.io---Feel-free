@@ -19,12 +19,12 @@ Justo después de pagar, la confianza de una persona está en su punto más alto
 
 ## Qué hace buena una oferta
 
-| Buena                                                              | Mala                                  |
-| ------------------------------------------------------------------ | ------------------------------------- |
-| Claramente relacionada (recambios, funda, segundo color, accesorio) | Un producto al azar                  |
-| Precio menor que el del artículo principal                         | Más caro que lo que compraron         |
-| Un descuento justo y real                                          | Un falso precio anterior de $99       |
-| Se envía junto                                                     | Se envía por separado con mucho retraso |
+| Buena                                                               | Mala                                    |
+| ------------------------------------------------------------------- | --------------------------------------- |
+| Claramente relacionada (recambios, funda, segundo color, accesorio) | Un producto al azar                     |
+| Precio menor que el del artículo principal                          | Más caro que lo que compraron           |
+| Un descuento justo y real                                           | Un falso precio anterior de $99         |
+| Se envía junto                                                      | Se envía por separado con mucho retraso |
 
 ## Hazlo paso a paso
 

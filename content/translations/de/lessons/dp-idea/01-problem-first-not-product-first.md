@@ -14,11 +14,11 @@ Die meisten ersten Produkte scheitern, weil sich der Verkäufer gefragt hat: „
 
 Jedes Produkt bringt Käuferinnen und Käufer von dort, wo sie jetzt stehen, dorthin, wo sie hinwollen:
 
-| Wo sie jetzt stehen                                          | Wo sie hinwollen                                        |
-| ------------------------------------------------------------ | ------------------------------------------------------- |
-| Gibt jeden Monat zu viel aus, weiß nicht, wohin das Geld geht | Ein einfaches Budget, das sie jeden Sonntag anschauen   |
-| Neue Etsy-Verkäuferin, ihre Angebote bekommen keine Aufrufe  | Angebote mit klaren Titeln, Tags und Fotos              |
-| Lehrer, der seine Sonntage mit Arbeitsblättern verbringt     | Ein fertiges Set für das ganze Halbjahr                 |
+| Wo sie jetzt stehen                                           | Wo sie hinwollen                                      |
+| ------------------------------------------------------------- | ----------------------------------------------------- |
+| Gibt jeden Monat zu viel aus, weiß nicht, wohin das Geld geht | Ein einfaches Budget, das sie jeden Sonntag anschauen |
+| Neue Etsy-Verkäuferin, ihre Angebote bekommen keine Aufrufe   | Angebote mit klaren Titeln, Tags und Fotos            |
+| Lehrer, der seine Sonntage mit Arbeitsblättern verbringt      | Ein fertiges Set für das ganze Halbjahr               |
 
 Dein Produkt ist nur das **Fahrzeug** für diesen Wechsel. Das Format (PDF, Vorlage, App) ist viel weniger wichtig als die Frage, wie schnell und klar es die Lücke schließt.
 

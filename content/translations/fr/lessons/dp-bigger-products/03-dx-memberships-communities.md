@@ -12,12 +12,12 @@ Les abonnements membres transforment des acheteurs ponctuels en revenu mensuel. 
 
 ## Ce que les membres reçoivent (exemple)
 
-| Chaque mois        | Exemple                      |
-| ------------------ | ---------------------------- |
-| Nouvelles ressources | 2 modèles                  |
-| Appel en direct    | 1 séance de questions        |
-| Communauté         | Forum ou chat                |
-| Archives           | Toutes les ressources passées |
+| Chaque mois          | Exemple                       |
+| -------------------- | ----------------------------- |
+| Nouvelles ressources | 2 modèles                     |
+| Appel en direct      | 1 séance de questions         |
+| Communauté           | Forum ou chat                 |
+| Archives             | Toutes les ressources passées |
 
 ## Est-ce pour toi ?
 
@@ -25,11 +25,11 @@ Oui, si tu aimes créer régulièrement et que ton sujet évolue ou demande une 
 
 ## Autres offres en direct : programmes de groupe et coaching
 
-| Offre                               | De quoi il s'agit                                                              | Ton temps                    |
-| ----------------------------------- | ------------------------------------------------------------------------------ | ---------------------------- |
-| Communauté payante                  | Un espace de groupe où les acheteurs posent des questions et partagent leurs progrès | Continu, chaque semaine |
-| Programme de groupe                 | Quelques semaines d'appels en direct avec un petit groupe                      | Créneaux fixes               |
-| Coaching ou revue en tête à tête    | Appels personnels ou retours sur leur travail                                  | Élevé par personne           |
+| Offre                            | De quoi il s'agit                                                                    | Ton temps               |
+| -------------------------------- | ------------------------------------------------------------------------------------ | ----------------------- |
+| Communauté payante               | Un espace de groupe où les acheteurs posent des questions et partagent leurs progrès | Continu, chaque semaine |
+| Programme de groupe              | Quelques semaines d'appels en direct avec un petit groupe                            | Créneaux fixes          |
+| Coaching ou revue en tête à tête | Appels personnels ou retours sur leur travail                                        | Élevé par personne      |
 
 ## Signes qu'il faut attendre
 

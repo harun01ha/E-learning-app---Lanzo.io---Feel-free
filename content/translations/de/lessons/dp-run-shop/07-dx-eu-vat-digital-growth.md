@@ -12,11 +12,11 @@ Wenn du ein E-Book oder eine Vorlage an jemanden in Deutschland verkaufst, gilt 
 
 ## Wer zieht sie ein?
 
-| Plattformtyp                                           | Umsatzsteuer                                        |
-| ------------------------------------------------------ | --------------------------------------------------- |
-| Merchant of Record (z. B. Gumroad, Etsy)               | Die Plattform zieht sie ein und führt sie ab        |
-| Dein eigener Shop mit einem Zahlungsanbieter           | Du ziehst sie ein und führst sie ab, meist über den OSS |
-| Plattform mit Umsatzsteuer-Tools (z. B. Payhip)        | Sie berechnet; prüfe, wer meldet                    |
+| Plattformtyp                                    | Umsatzsteuer                                            |
+| ----------------------------------------------- | ------------------------------------------------------- |
+| Merchant of Record (z. B. Gumroad, Etsy)        | Die Plattform zieht sie ein und führt sie ab            |
+| Dein eigener Shop mit einem Zahlungsanbieter    | Du ziehst sie ein und führst sie ab, meist über den OSS |
+| Plattform mit Umsatzsteuer-Tools (z. B. Payhip) | Sie berechnet; prüfe, wer meldet                        |
 
 ## Der OSS in Kürze
 

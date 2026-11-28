@@ -12,10 +12,10 @@ estCostText: Kostenlos
 
 ## Die Regeln in Kürze
 
-| Wo     | Regel                                                                                                                                       |
-| ------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| EU     | 14 Tage Widerrufsrecht, außer der Käufer stimmt der sofortigen Lieferung zu und bestätigt beim Bezahlen, dass er das Recht verliert         |
-| USA    | Deine veröffentlichten Regeln gelten; sei vor dem Kauf klar                                                                                 |
+| Wo  | Regel                                                                                                                               |
+| --- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| EU  | 14 Tage Widerrufsrecht, außer der Käufer stimmt der sofortigen Lieferung zu und bestätigt beim Bezahlen, dass er das Recht verliert |
+| USA | Deine veröffentlichten Regeln gelten; sei vor dem Kauf klar                                                                         |
 
 ## Faire Regeln
 

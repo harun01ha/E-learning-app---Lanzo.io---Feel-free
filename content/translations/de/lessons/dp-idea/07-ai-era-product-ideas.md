@@ -12,14 +12,14 @@ Millionen Menschen nutzen inzwischen KI-Tools, wissen aber nicht, wie sie in ihr
 
 ## Ideen, die Wert behalten
 
-| Idee                                                 | Beispiel                                                                                                        | Warum Menschen zahlen                                  |
-| ---------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
-| **KI-Workflow-Anleitung für einen Beruf**            | „Mit KI Zeugnisse in der Hälfte der Zeit schreiben: eine Anleitung für Grundschullehrkräfte“                    | Spart jede Woche Stunden, passend zu ihrer Arbeit      |
-| **Prompt-Kit mit Beispielen und einer Methode**      | „Etsy-Angebots-Kit: 12 Prompts, ausgefüllte Beispiele und eine Checkliste“                                      | Getestete Ergebnisse und Beispiele, nicht nur Prompts  |
-| **Smarte Vorlage**                                   | Ein Google Sheet, das KI-geschriebene Kategorien für ein Budget nutzt, oder ein Notion-System mit eingebauten KI-Prompts | Ein fertiges Werkzeug, keine Liste |
-| **KI-Starterpaket für eine Art kleines Unternehmen** | „KI für selbstständige Friseurinnen und Friseure: Antworten, Beiträge und Buchungsnachrichten“                  | Sofort nutzbar, passend zu ihren Kunden                |
-| **Kurs zu einem Tool für eine bestimmte Gruppe**     | „Canva AI für Immobilienmakler“                                                                                 | Spart die Einarbeitung                                 |
-| **Kleine KI-App** (Phase 7, optional)                | Ein Essensplaner, der eine Woche Mahlzeiten für eine bestimmte Ernährungsweise erstellt                         | Dauerhafte Nutzung; mehr Arbeit im Betrieb             |
+| Idee                                                 | Beispiel                                                                                                                 | Warum Menschen zahlen                                 |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------- |
+| **KI-Workflow-Anleitung für einen Beruf**            | „Mit KI Zeugnisse in der Hälfte der Zeit schreiben: eine Anleitung für Grundschullehrkräfte“                             | Spart jede Woche Stunden, passend zu ihrer Arbeit     |
+| **Prompt-Kit mit Beispielen und einer Methode**      | „Etsy-Angebots-Kit: 12 Prompts, ausgefüllte Beispiele und eine Checkliste“                                               | Getestete Ergebnisse und Beispiele, nicht nur Prompts |
+| **Smarte Vorlage**                                   | Ein Google Sheet, das KI-geschriebene Kategorien für ein Budget nutzt, oder ein Notion-System mit eingebauten KI-Prompts | Ein fertiges Werkzeug, keine Liste                    |
+| **KI-Starterpaket für eine Art kleines Unternehmen** | „KI für selbstständige Friseurinnen und Friseure: Antworten, Beiträge und Buchungsnachrichten“                           | Sofort nutzbar, passend zu ihren Kunden               |
+| **Kurs zu einem Tool für eine bestimmte Gruppe**     | „Canva AI für Immobilienmakler“                                                                                          | Spart die Einarbeitung                                |
+| **Kleine KI-App** (Phase 7, optional)                | Ein Essensplaner, der eine Woche Mahlzeiten für eine bestimmte Ernährungsweise erstellt                                  | Dauerhafte Nutzung; mehr Arbeit im Betrieb            |
 
 ## Ideen, die meist keinen Wert behalten
 

@@ -29,15 +29,15 @@ Ein Hauptbild, das diese Regeln verletzt, kann dazu führen, dass dein Angebot u
 
 Die meisten Angebote nutzen 7 oder mehr Bilder. Ein starkes Set für ein erstes Produkt:
 
-| Nr. | Bild | Zweck |
-| --- | --- | --- |
-| 1 | Hauptbild, weißer Hintergrund | Klicks aus der Suche |
-| 2 | Infografik zum wichtigsten Vorteil | Deine wichtigste Verbesserung, in wenigen Worten und mit Pfeilen |
-| 3 | Größe und Maße | Verhindert Retouren wegen „kleiner als erwartet“ |
-| 4 | Lieferumfang | Klare Erwartungen |
-| 5 | Lifestyle: in Benutzung | Hilft Käufern, es sich in ihrem Alltag vorzustellen |
-| 6 | Detail-Nahaufnahme | Material, Verschluss, Verarbeitung |
-| 7 | Vergleich oder Pflege | Warum deins, oder wie man es reinigt |
+| Nr. | Bild                               | Zweck                                                            |
+| --- | ---------------------------------- | ---------------------------------------------------------------- |
+| 1   | Hauptbild, weißer Hintergrund      | Klicks aus der Suche                                             |
+| 2   | Infografik zum wichtigsten Vorteil | Deine wichtigste Verbesserung, in wenigen Worten und mit Pfeilen |
+| 3   | Größe und Maße                     | Verhindert Retouren wegen „kleiner als erwartet“                 |
+| 4   | Lieferumfang                       | Klare Erwartungen                                                |
+| 5   | Lifestyle: in Benutzung            | Hilft Käufern, es sich in ihrem Alltag vorzustellen              |
+| 6   | Detail-Nahaufnahme                 | Material, Verschluss, Verarbeitung                               |
+| 7   | Vergleich oder Pflege              | Warum deins, oder wie man es reinigt                             |
 
 Nutze deine **Bewertungsrecherche**: Wenn sich Käufer über die Größe beschwert haben, gestalte Bild 3 sehr klar. Wenn sie sich über Auslaufen beschwert haben, zeige deinen Dichtigkeitstest.
 

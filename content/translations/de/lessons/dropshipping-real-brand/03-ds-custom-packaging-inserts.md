@@ -20,11 +20,11 @@ Ein schlichter grauer Beutel aus einem anderen Land sagt dem Kunden: „Dropship
 
 ## Fang einfach an
 
-| Stufe                           | Was                                                          | Kosten                           |
-| ------------------------------- | ------------------------------------------------------------ | -------------------------------- |
-| 1. Beilagekarte                 | Eine Dankeskarte mit Pflegetipps und deiner Website          | Am niedrigsten                   |
-| 2. Aufkleber oder Versandbeutel mit Marke | Dein Logo auf einem Standard-Versandbeutel oder Karton | Niedrig bis mittel          |
-| 3. Eigener Karton               | Bedruckter Karton in der Größe des Produkts                  | Mittel, mit Mindestmengen        |
+| Stufe                                     | Was                                                    | Kosten                    |
+| ----------------------------------------- | ------------------------------------------------------ | ------------------------- |
+| 1. Beilagekarte                           | Eine Dankeskarte mit Pflegetipps und deiner Website    | Am niedrigsten            |
+| 2. Aufkleber oder Versandbeutel mit Marke | Dein Logo auf einem Standard-Versandbeutel oder Karton | Niedrig bis mittel        |
+| 3. Eigener Karton                         | Bedruckter Karton in der Größe des Produkts            | Mittel, mit Mindestmengen |
 
 ## Schritt für Schritt
 

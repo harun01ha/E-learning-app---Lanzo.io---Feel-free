@@ -70,14 +70,14 @@ Pausiere oder beende deinen Shopify-Tarif, deinstalliere kostenpflichtige Apps u
 
 ## Was du behältst
 
-| Fähigkeit oder Wert                                              | Wo es als Nächstes nützlich ist                               |
-| ---------------------------------------------------------------- | ------------------------------------------------------------- |
-| Stückwirtschaftlichkeit: Gewinn-Sheet, Break-even                | Jedes Geschäft, das etwas verkauft                            |
-| Produktrecherche und Tests                                       | Print on Demand, Amazon, deine eigene Marke                   |
-| Kurzvideos filmen und schneiden                                  | UGC, Kurzform-Inhalte, Social-Media-Betreuung                 |
-| Bezahlte Werbung schalten und auswerten                          | Jedes Online-Geschäft; auch eine Fähigkeit, für die Kund*innen zahlen |
-| Kundenservice und Richtlinien                                    | Jeder Shop und jede Dienstleistung                            |
-| Marke, Social-Media-Konten und E-Mail-Liste (mit Einwilligung)   | Ein künftiger Shop in derselben Nische                        |
+| Fähigkeit oder Wert                                            | Wo es als Nächstes nützlich ist                                       |
+| -------------------------------------------------------------- | --------------------------------------------------------------------- |
+| Stückwirtschaftlichkeit: Gewinn-Sheet, Break-even              | Jedes Geschäft, das etwas verkauft                                    |
+| Produktrecherche und Tests                                     | Print on Demand, Amazon, deine eigene Marke                           |
+| Kurzvideos filmen und schneiden                                | UGC, Kurzform-Inhalte, Social-Media-Betreuung                         |
+| Bezahlte Werbung schalten und auswerten                        | Jedes Online-Geschäft; auch eine Fähigkeit, für die Kund*innen zahlen |
+| Kundenservice und Richtlinien                                  | Jeder Shop und jede Dienstleistung                                    |
+| Marke, Social-Media-Konten und E-Mail-Liste (mit Einwilligung) | Ein künftiger Shop in derselben Nische                                |
 
 ## Wenn etwas nicht klappt
 

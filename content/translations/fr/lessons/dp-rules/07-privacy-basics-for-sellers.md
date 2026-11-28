@@ -12,12 +12,12 @@ Ta liste d'e-mails deviendra ton atout le plus précieux. La construire correcte
 
 ## E-mails : les règles en bref
 
-|                      | UE (RGPD et ePrivacy)                                                                                                                         | États-Unis (CAN-SPAM)                                                                   |
-| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| Avant d'écrire       | **Consentement** clair pour le marketing (une case non cochée ou un formulaire d'inscription à ton produit gratuit qui dit ce qu'ils vont recevoir) | Tu peux écrire d'abord, mais tu dois suivre les règles ci-dessous                |
-| Clients existants    | Tu peux leur écrire à propos de produits similaires s'ils ont pu refuser à l'achat et dans chaque e-mail                                      | Mêmes règles que pour les autres                                                        |
-| Chaque e-mail        | Désinscription facile                                                                                                                         | Expéditeur et objet honnêtes, ton adresse postale physique, une désinscription qui fonctionne |
-| Désinscriptions      | Arrête tout de suite                                                                                                                          | Respecte-les sous 10 jours ouvrés                                                       |
+|                   | UE (RGPD et ePrivacy)                                                                                                                               | États-Unis (CAN-SPAM)                                                                         |
+| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| Avant d'écrire    | **Consentement** clair pour le marketing (une case non cochée ou un formulaire d'inscription à ton produit gratuit qui dit ce qu'ils vont recevoir) | Tu peux écrire d'abord, mais tu dois suivre les règles ci-dessous                             |
+| Clients existants | Tu peux leur écrire à propos de produits similaires s'ils ont pu refuser à l'achat et dans chaque e-mail                                            | Mêmes règles que pour les autres                                                              |
+| Chaque e-mail     | Désinscription facile                                                                                                                               | Expéditeur et objet honnêtes, ton adresse postale physique, une désinscription qui fonctionne |
+| Désinscriptions   | Arrête tout de suite                                                                                                                                | Respecte-les sous 10 jours ouvrés                                                             |
 
 **Règle simple pour ce parcours :** n'écris qu'aux personnes qui se sont inscrites, dis-leur ce qu'elles vont recevoir et mets un lien de désinscription dans chaque e-mail. Les outils d'e-mailing font presque tout cela pour toi.
 

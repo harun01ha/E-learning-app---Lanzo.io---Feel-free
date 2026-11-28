@@ -19,12 +19,12 @@ Günstige digitale Produkte sind ein Lieblingsziel von Card-Testern: Bots machen
 
 ## Schutzmaßnahmen
 
-| Schutz                          | Wo                                          |
-| ------------------------------- | ------------------------------------------- |
-| CAPTCHA im Checkout             | Plattform- oder Zahlungseinstellungen       |
-| Betrugsregeln                   | Viele Versuche pro Karte blockieren         |
-| Mindestpreis                    | Keine Produkte für 0,50 $                   |
-| Tägliche Bestellungen im Blick  | Wöchentliche Routine                        |
+| Schutz                         | Wo                                    |
+| ------------------------------ | ------------------------------------- |
+| CAPTCHA im Checkout            | Plattform- oder Zahlungseinstellungen |
+| Betrugsregeln                  | Viele Versuche pro Karte blockieren   |
+| Mindestpreis                   | Keine Produkte für 0,50 $             |
+| Tägliche Bestellungen im Blick | Wöchentliche Routine                  |
 
 ## Wenn es passiert
 

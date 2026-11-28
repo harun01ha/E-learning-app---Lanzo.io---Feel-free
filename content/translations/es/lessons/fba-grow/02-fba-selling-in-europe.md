@@ -18,23 +18,23 @@ Esta lección es **información general**, no asesoramiento fiscal ni legal. El 
 
 Ya viste lo básico del IVA en "Vender en más marketplaces de Amazon y su IVA" (de la fase "Protege y haz crecer tu cuenta de Amazon"). Almacenar stock de FBA en la UE añade más papeleo. La lista completa:
 
-| Qué                                  | En palabras sencillas                                                                                                                                                      |
-| ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Registro de IVA**                  | Hace falta en **cada país donde se almacena tu stock**, y presentas allí las declaraciones de IVA                                                                          |
-| **OSS**                              | Una sola declaración para las ventas a consumidores de otros países de la UE. **No** sustituye al registro local donde se almacena el stock                                |
-| **Número EORI**                      | Tu identificador aduanero de la UE, necesario para importar                                                                                                                |
+| Qué                                   | En palabras sencillas                                                                                                                                                         |
+| ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Registro de IVA**                   | Hace falta en **cada país donde se almacena tu stock**, y presentas allí las declaraciones de IVA                                                                             |
+| **OSS**                               | Una sola declaración para las ventas a consumidores de otros países de la UE. **No** sustituye al registro local donde se almacena el stock                                   |
+| **Número EORI**                       | Tu identificador aduanero de la UE, necesario para importar                                                                                                                   |
 | **GPSR** (seguridad de los productos) | Desde el 13 de diciembre de 2024: un **responsable en la UE**, tu nombre y dirección en el producto o el envase, e información de seguridad y advertencias en el idioma local |
-| **EPR de envases**                   | Registrarte y pagar por el reciclaje de envases, por ejemplo el registro **LUCID** de Alemania y los sistemas de Francia. Amazon puede bloquear anuncios si no lo tienes   |
-| **PPWR** (normas de envases)         | Nuevas normas de envases de la UE que se aplican desde el **12 de agosto de 2026**; pregunta a tu asesor qué cambia para ti                                                |
-| **Normas de producto**               | Normas de la UE para tu categoría, por ejemplo el marcado CE cuando corresponda, y normas de contacto con alimentos para productos de cocina                               |
+| **EPR de envases**                    | Registrarte y pagar por el reciclaje de envases, por ejemplo el registro **LUCID** de Alemania y los sistemas de Francia. Amazon puede bloquear anuncios si no lo tienes      |
+| **PPWR** (normas de envases)          | Nuevas normas de envases de la UE que se aplican desde el **12 de agosto de 2026**; pregunta a tu asesor qué cambia para ti                                                   |
+| **Normas de producto**                | Normas de la UE para tu categoría, por ejemplo el marcado CE cuando corresponda, y normas de contacto con alimentos para productos de cocina                                  |
 
 ## Tres formas de usar FBA en Europa
 
-| Opción                                | Cómo funciona                                                                                                           | Papeleo                                                                                                                  |
-| ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| **European Fulfilment Network (EFN)** | Stock en un país (a menudo Alemania); Amazon envía a compradores de otras tiendas de la UE con una tarifa transfronteriza extra | IVA en el país de almacenamiento, OSS para el resto                                                                |
-| **Multi-Country Inventory**           | Tú eliges a qué países enviar el stock                                                                                  | IVA en cada país que elijas                                                                                              |
-| **Pan-European FBA**                  | Amazon reparte tu stock por sus almacenes de la UE para tener tarifas locales más bajas                                 | IVA en **todos** los países donde pueda almacenarse el stock (Alemania, Francia, Italia, España, Polonia, Chequia y otros) |
+| Opción                                | Cómo funciona                                                                                                                   | Papeleo                                                                                                                    |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **European Fulfilment Network (EFN)** | Stock en un país (a menudo Alemania); Amazon envía a compradores de otras tiendas de la UE con una tarifa transfronteriza extra | IVA en el país de almacenamiento, OSS para el resto                                                                        |
+| **Multi-Country Inventory**           | Tú eliges a qué países enviar el stock                                                                                          | IVA en cada país que elijas                                                                                                |
+| **Pan-European FBA**                  | Amazon reparte tu stock por sus almacenes de la UE para tener tarifas locales más bajas                                         | IVA en **todos** los países donde pueda almacenarse el stock (Alemania, Francia, Italia, España, Polonia, Chequia y otros) |
 
 Para una primera prueba, lo más simple es EFN desde un país.
 

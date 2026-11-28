@@ -23,18 +23,18 @@ Wenn eine Antwort Nein ist, kümmere dich zuerst darum. Mehr von einem Produkt, 
 
 ## Arten von Erweiterungen
 
-| Art                    | Beispiel (Bambus-Schneidebrett)              |
-| ---------------------- | -------------------------------------------- |
-| Neue Größe oder Set    | Kleines Brett, Dreierset                     |
-| Ergänzung              | Brettöl, Messerset, Aufbewahrungsständer     |
-| Verbesserung           | Brett mit Saftrille und Griffen              |
-| Variante               | Anderes Holz oder andere Farbe               |
+| Art                 | Beispiel (Bambus-Schneidebrett)          |
+| ------------------- | ---------------------------------------- |
+| Neue Größe oder Set | Kleines Brett, Dreierset                 |
+| Ergänzung           | Brettöl, Messerset, Aufbewahrungsständer |
+| Verbesserung        | Brett mit Saftrille und Griffen          |
+| Variante            | Anderes Holz oder andere Farbe           |
 
 ## Bewerte jede Idee
 
-| Idee        | Nachfrage (1-5) | Passung zur Marke (1-5) | Gewinn (1-5) | Summe |
-| ----------- | --------------- | ----------------------- | ------------ | ----- |
-| Brettöl     | 4               | 5                       | 3            | 12    |
+| Idee    | Nachfrage (1-5) | Passung zur Marke (1-5) | Gewinn (1-5) | Summe |
+| ------- | --------------- | ----------------------- | ------------ | ----- |
+| Brettöl | 4               | 5                       | 3            | 12    |
 
 ## Plane das Geld
 
@@ -42,12 +42,12 @@ Manche Kosten zahlst du nicht doppelt: die Marke (wenn das neue Produkt in diese
 
 Füge deiner Tabelle ein Blatt „Zwei Produkte“ hinzu:
 
-| Zeile                          | Produkt 1 | Produkt 2     |
-| ------------------------------ | --------- | ------------- |
-| Kosten der nächsten Bestellung |           |               |
-| Datum, an dem du sie zahlst    |           |               |
-| Launch-Kosten (Fotos, Werbung) | —         |               |
-| Einnahmen aus Verkäufen pro Monat |        | am Anfang 0   |
+| Zeile                             | Produkt 1 | Produkt 2   |
+| --------------------------------- | --------- | ----------- |
+| Kosten der nächsten Bestellung    |           |             |
+| Datum, an dem du sie zahlst       |           |             |
+| Launch-Kosten (Fotos, Werbung)    | —         |             |
+| Einnahmen aus Verkäufen pro Monat |           | am Anfang 0 |
 
 Prüfe, dass dein Geld in keinem Monat unter null fällt, wobei die Nachbestellung von Produkt 1 zuerst bezahlt wird.
 

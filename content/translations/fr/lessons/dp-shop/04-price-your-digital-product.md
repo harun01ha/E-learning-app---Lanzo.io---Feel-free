@@ -18,14 +18,14 @@ Si ton prix est trop bas, il te faut énormément de ventes, tu attires les chas
 
 ## Exemples de fourchettes de prix (notre repère, 2026)
 
-| Produit                                            | Fourchette habituelle                    |
-| -------------------------------------------------- | ---------------------------------------- |
-| Un seul fichier à imprimer ou petite checklist     | $3 à $9                                  |
-| Modèle ou lot de fichiers à imprimer               | $9 à $29                                 |
-| Guide ou cahier d'exercices avec fiches de travail | $15 à $39                                |
-| Outil de tableur ou système Notion                 | $15 à $49                                |
-| Mini-cours                                         | $29 à $99                                |
-| Petite appli                                       | $5 à $15 par mois, ou un prix annuel     |
+| Produit                                            | Fourchette habituelle                |
+| -------------------------------------------------- | ------------------------------------ |
+| Un seul fichier à imprimer ou petite checklist     | $3 à $9                              |
+| Modèle ou lot de fichiers à imprimer               | $9 à $29                             |
+| Guide ou cahier d'exercices avec fiches de travail | $15 à $39                            |
+| Outil de tableur ou système Notion                 | $15 à $49                            |
+| Mini-cours                                         | $29 à $99                            |
+| Petite appli                                       | $5 à $15 par mois, ou un prix annuel |
 
 Ce sont des points de départ. Les produits spécifiques pour des professionnels (enseignants, salons, agents immobiliers) se vendent souvent en haut de la fourchette parce qu'ils font gagner du temps de travail.
 

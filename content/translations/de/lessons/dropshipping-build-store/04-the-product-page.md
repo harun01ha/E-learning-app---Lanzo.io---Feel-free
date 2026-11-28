@@ -22,16 +22,16 @@ Sammle zuerst das hier. Die Seite zu schreiben dauert nur Minuten, wenn du alles
 
 ## Was Käufer brauchen, von oben nach unten
 
-| Teil                           | Was du hineinschreibst                                                                                                                     |
-| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Titel**                      | Was es ist, in einfachen Worten: „Handyhalterung für die Lüftung, Entriegelung mit einer Hand". Nicht „Das virale Gadget Nr. 1".           |
-| **Fotos und Video**            | 5 bis 8 Bilder: deine eigenen Fotos vom Muster, das Produkt im Einsatz, ein Größenvergleich, was in der Box ist                            |
-| **Preis**                      | Dein echter Preis. In der EU inklusive MwSt. Kein durchgestrichener Preis, außer du hast wirklich schon einmal zu diesem Preis verkauft (siehe unten) |
-| **Lieferzeile**                | Ganz oben in der Beschreibung: „Lieferung in 8 bis 14 Werktagen, mit Sendungsverfolgung"                                                  |
-| **Kurzbeschreibung**           | 3 bis 5 Stichpunkte: das Problem, das es löst, und die wichtigsten Fakten (Größe, Material, wozu es passt)                                 |
-| **Details**                    | Maße, Materialien, Kompatibilität, Pflegehinweise, Lieferumfang                                                                            |
-| **FAQ**                        | „Passt es zu…?", „Wie reinige ich es?", „Was ist, wenn es kaputt ankommt?"                                                                 |
-| **Versand und Rückgabe**       | Eine kurze Zusammenfassung. Du verlinkst sie mit deinen Richtlinien-Seiten nach der Lektion „Richtlinien-Seiten"                           |
+| Teil                     | Was du hineinschreibst                                                                                                                                |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Titel**                | Was es ist, in einfachen Worten: „Handyhalterung für die Lüftung, Entriegelung mit einer Hand". Nicht „Das virale Gadget Nr. 1".                      |
+| **Fotos und Video**      | 5 bis 8 Bilder: deine eigenen Fotos vom Muster, das Produkt im Einsatz, ein Größenvergleich, was in der Box ist                                       |
+| **Preis**                | Dein echter Preis. In der EU inklusive MwSt. Kein durchgestrichener Preis, außer du hast wirklich schon einmal zu diesem Preis verkauft (siehe unten) |
+| **Lieferzeile**          | Ganz oben in der Beschreibung: „Lieferung in 8 bis 14 Werktagen, mit Sendungsverfolgung"                                                              |
+| **Kurzbeschreibung**     | 3 bis 5 Stichpunkte: das Problem, das es löst, und die wichtigsten Fakten (Größe, Material, wozu es passt)                                            |
+| **Details**              | Maße, Materialien, Kompatibilität, Pflegehinweise, Lieferumfang                                                                                       |
+| **FAQ**                  | „Passt es zu…?", „Wie reinige ich es?", „Was ist, wenn es kaputt ankommt?"                                                                            |
+| **Versand und Rückgabe** | Eine kurze Zusammenfassung. Du verlinkst sie mit deinen Richtlinien-Seiten nach der Lektion „Richtlinien-Seiten"                                      |
 
 ::: resource https://www.youtube.com/watch?v=r_9qBZUZ_XQ
 Shopifys eigenes kurzes Video zum Hinzufügen eines Produkts. Sieh es dir einmal an, bevor du anfängst, damit du weißt, wo jedes Feld ist. Dein Bildschirm kann etwas anders aussehen, weil Shopify das Admin oft aktualisiert (Video auf Englisch).

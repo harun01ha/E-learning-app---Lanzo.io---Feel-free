@@ -20,11 +20,11 @@ Utilise les chiffres propres à chaque mot-clé dès qu'il a 20 clics ou plus.
 
 ## Stratégie d'enchères
 
-| Stratégie                   | À utiliser quand                                  |
-| --------------------------- | ------------------------------------------------- |
-| Dynamique, à la baisse seulement | Par défaut. La plus sûre pour la plupart des campagnes |
-| Dynamique, à la hausse et à la baisse | Termes exacts éprouvés avec un bon profit |
-| Fixe                        | Pour tester, ou quand tu veux un contrôle total   |
+| Stratégie                             | À utiliser quand                                       |
+| ------------------------------------- | ------------------------------------------------------ |
+| Dynamique, à la baisse seulement      | Par défaut. La plus sûre pour la plupart des campagnes |
+| Dynamique, à la hausse et à la baisse | Termes exacts éprouvés avec un bon profit              |
+| Fixe                                  | Pour tester, ou quand tu veux un contrôle total        |
 
 ## Emplacements
 

@@ -18,11 +18,11 @@ Die meisten Chargebacks im Dropshipping lauten „Artikel nicht erhalten“. Jed
 
 ## Drei häufige Probleme
 
-| Problem                   | Anzeichen                                              | Deine Schritte                                                                                 |
-| ------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
-| **Hängend**               | Seit 7+ Tagen kein neuer Scan (unser Richtwert)        | Bitte den Lieferanten, eine Nachforschung beim Transporteur zu starten; informiere den Kunden; setze ein Datum für die Entscheidung |
-| **Verloren**              | 15 bis 20 Tage kein Scan, oder der Transporteur bestätigt den Verlust | Schick neu oder erstatte dem Kunden; reklamiere beim Lieferanten oder Transporteur |
-| **An Absender zurück**    | Falsche Adresse, gescheiterte Zustellung, Zoll verweigert | Bestätige die Adresse mit dem Kunden, schick neu oder erstatte; frag den Lieferanten, was mit dem Paket passiert |
+| Problem                | Anzeichen                                                             | Deine Schritte                                                                                                                      |
+| ---------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| **Hängend**            | Seit 7+ Tagen kein neuer Scan (unser Richtwert)                       | Bitte den Lieferanten, eine Nachforschung beim Transporteur zu starten; informiere den Kunden; setze ein Datum für die Entscheidung |
+| **Verloren**           | 15 bis 20 Tage kein Scan, oder der Transporteur bestätigt den Verlust | Schick neu oder erstatte dem Kunden; reklamiere beim Lieferanten oder Transporteur                                                  |
+| **An Absender zurück** | Falsche Adresse, gescheiterte Zustellung, Zoll verweigert             | Bestätige die Adresse mit dem Kunden, schick neu oder erstatte; frag den Lieferanten, was mit dem Paket passiert                    |
 
 ## Mach es Schritt für Schritt
 

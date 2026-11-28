@@ -16,11 +16,11 @@ Deine Bewertungen mit 1 bis 3 Sternen und die Retourengründe sind kostenlose Pr
 2. Gruppiere sie: Qualität, Größe, Anleitung, fehlende Teile, Erwartungen.
 3. Zähle jede Gruppe.
 
-| Beschwerde                  | Anzahl | Lösung                                        |
-| --------------------------- | ------ | --------------------------------------------- |
-| Reißt nach dem Waschen      | 14     | Dickeres Holz, bessere Oberfläche             |
-| Kleiner als erwartet        | 9      | Größenfoto hinzufügen, vielleicht größere Größe |
-| Riecht nach Öl              | 4      | Öl für die Oberfläche wechseln                |
+| Beschwerde             | Anzahl | Lösung                                          |
+| ---------------------- | ------ | ----------------------------------------------- |
+| Reißt nach dem Waschen | 14     | Dickeres Holz, bessere Oberfläche               |
+| Kleiner als erwartet   | 9      | Größenfoto hinzufügen, vielleicht größere Größe |
+| Riecht nach Öl         | 4      | Öl für die Oberfläche wechseln                  |
 
 ## Dasselbe Angebot oder ein neues?
 

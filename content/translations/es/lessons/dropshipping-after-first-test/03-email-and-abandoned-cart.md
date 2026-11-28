@@ -20,10 +20,10 @@ El correo es el único canal que es tuyo: ninguna plataforma de anuncios puede a
 
 ## Dos tipos de correo
 
-| Tipo                 | Ejemplos                                                     | Reglas                                                                                                                                                     |
-| -------------------- | ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Transaccional**    | Confirmación de pedido, aviso de envío, reembolso            | Necesario para completar el pedido; Shopify ya los envía. En EE. UU., en gran parte están exentos de CAN-SPAM si no promocionan algo principalmente        |
-| **De marketing**     | Boletines, ofertas, productos nuevos, muchos recordatorios   | Se aplican reglas de consentimiento y de baja (ver abajo)                                                                                                  |
+| Tipo              | Ejemplos                                                   | Reglas                                                                                                                                              |
+| ----------------- | ---------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Transaccional** | Confirmación de pedido, aviso de envío, reembolso          | Necesario para completar el pedido; Shopify ya los envía. En EE. UU., en gran parte están exentos de CAN-SPAM si no promocionan algo principalmente |
+| **De marketing**  | Boletines, ofertas, productos nuevos, muchos recordatorios | Se aplican reglas de consentimiento y de baja (ver abajo)                                                                                           |
 
 ## Las reglas, en breve
 

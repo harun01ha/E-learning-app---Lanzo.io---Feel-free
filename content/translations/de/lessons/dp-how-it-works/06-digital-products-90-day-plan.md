@@ -12,15 +12,15 @@ Du kannst dieses Business fast ohne Kosten starten, und das ist auch eine Falle:
 
 ## Beispielbudget
 
-| Posten                                            | Nötig?                    | Beispielkosten                                |
-| ------------------------------------------------- | ------------------------- | --------------------------------------------- |
-| Shop (kostenloser Payhip-Tarif)                   | Ja                        | $0 im Monat + 5 % pro Verkauf                 |
-| E-Mail-Tool (ein kostenloser Tarif, wie der von Kit) | Ja                     | $0 zum Start                                  |
-| KI-Chat-Assistent                                 | Hilfreich                 | $0 (kostenlose Stufe) bis etwa $20 im Monat   |
-| Design-Tool (Canva kostenlos oder bezahlt)        | Hilfreich                 | $0 bis etwa $15 im Monat, je nach Land        |
-| Deine eigene Domain                               | Optional                  | etwa $10 bis $20 im Jahr                      |
-| Recherche-Tools (Etsy-Daten-Tools)                | Optional                  | am Anfang nur kostenlose Testphasen           |
-| Bezahlte Werbung                                  | Nein, nicht vor Phase 13  | $0                                            |
+| Posten                                               | Nötig?                   | Beispielkosten                              |
+| ---------------------------------------------------- | ------------------------ | ------------------------------------------- |
+| Shop (kostenloser Payhip-Tarif)                      | Ja                       | $0 im Monat + 5 % pro Verkauf               |
+| E-Mail-Tool (ein kostenloser Tarif, wie der von Kit) | Ja                       | $0 zum Start                                |
+| KI-Chat-Assistent                                    | Hilfreich                | $0 (kostenlose Stufe) bis etwa $20 im Monat |
+| Design-Tool (Canva kostenlos oder bezahlt)           | Hilfreich                | $0 bis etwa $15 im Monat, je nach Land      |
+| Deine eigene Domain                                  | Optional                 | etwa $10 bis $20 im Jahr                    |
+| Recherche-Tools (Etsy-Daten-Tools)                   | Optional                 | am Anfang nur kostenlose Testphasen         |
+| Bezahlte Werbung                                     | Nein, nicht vor Phase 13 | $0                                          |
 
 **Beispiel-Summe:** $0 bis etwa $60 im Monat. Prüfe jeden Preis selbst; sie ändern sich oft.
 
@@ -61,16 +61,16 @@ Vermeide Jahrestarife, bis du ein Tool einen ganzen Monat lang genutzt hast. Vid
 
 ## Dein 90-Tage-Plan (Beispiel, 5 Stunden pro Woche)
 
-| Wochen   | Was du tust                        | Fertig, wenn                                      |
-| -------- | ---------------------------------- | ------------------------------------------------- |
-| 1 bis 3  | Die Idee finden                    | Eine Idee mit echten Belegen                      |
-| 4        | Dein Plan, Budget und die Regeln   | Budget geschrieben, Regel-Checkliste erledigt     |
-| 5        | Mit KI planen                      | Gliederung freigegeben                            |
-| 6 bis 8  | Bauen                              | Erste Version von 3 Personen getestet             |
-| 9        | Shop                               | Shop online                                       |
-| 10       | E-Mail                             | Kostenloses Starterprodukt und Willkommens-E-Mails online |
-| 10 bis 12 | Gefunden werden                   | Jede Woche auf einem Kanal posten                 |
-| 13       | Launch                             | Launch durchgeführt, erste Zahlen ausgewertet     |
+| Wochen    | Was du tust                      | Fertig, wenn                                              |
+| --------- | -------------------------------- | --------------------------------------------------------- |
+| 1 bis 3   | Die Idee finden                  | Eine Idee mit echten Belegen                              |
+| 4         | Dein Plan, Budget und die Regeln | Budget geschrieben, Regel-Checkliste erledigt             |
+| 5         | Mit KI planen                    | Gliederung freigegeben                                    |
+| 6 bis 8   | Bauen                            | Erste Version von 3 Personen getestet                     |
+| 9         | Shop                             | Shop online                                               |
+| 10        | E-Mail                           | Kostenloses Starterprodukt und Willkommens-E-Mails online |
+| 10 bis 12 | Gefunden werden                  | Jede Woche auf einem Kanal posten                         |
+| 13        | Launch                           | Launch durchgeführt, erste Zahlen ausgewertet             |
 
 Wenn du mehr Zeit hast, geh schneller. Wenn du weniger hast, dehne es. Die Reihenfolge ist wichtiger als das Tempo.
 

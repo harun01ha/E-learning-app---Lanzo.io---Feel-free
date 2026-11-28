@@ -19,12 +19,12 @@ Retouren im Dropshipping sind knifflig: Der Lieferant sitzt oft in einem anderen
 
 ## Der Entscheidungsbaum
 
-| Situation                                         | Was zu tun ist                                                                                                                                                   |
-| ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Defekter, beschädigter oder falscher Artikel      | Foto, dann Ersatz oder Erstattung ohne Rücksendung. Beim Lieferanten reklamieren                                                                                 |
-| Meinungsänderung, günstiger Artikel               | Erstattung (oder Teilerstattung) ohne Rücksendung, wenn deine Richtlinie es erlaubt; sonst die Rücksendung an eine lokale Adresse akzeptieren                    |
-| Meinungsänderung, Artikel mit höherem Wert        | Rücksendung an eine **lokale Retourenadresse** (nicht an den Lieferanten im Ausland)                                                                             |
-| EU-Käufer:in innerhalb von 14 Tagen               | Muss möglich sein. Rücksendung an die lokale Adresse; Erstattung innerhalb von 14 Tagen nach der Mitteilung (du darfst auf den Artikel oder den Versandnachweis warten) |
+| Situation                                    | Was zu tun ist                                                                                                                                                          |
+| -------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Defekter, beschädigter oder falscher Artikel | Foto, dann Ersatz oder Erstattung ohne Rücksendung. Beim Lieferanten reklamieren                                                                                        |
+| Meinungsänderung, günstiger Artikel          | Erstattung (oder Teilerstattung) ohne Rücksendung, wenn deine Richtlinie es erlaubt; sonst die Rücksendung an eine lokale Adresse akzeptieren                           |
+| Meinungsänderung, Artikel mit höherem Wert   | Rücksendung an eine **lokale Retourenadresse** (nicht an den Lieferanten im Ausland)                                                                                    |
+| EU-Käufer:in innerhalb von 14 Tagen          | Muss möglich sein. Rücksendung an die lokale Adresse; Erstattung innerhalb von 14 Tagen nach der Mitteilung (du darfst auf den Artikel oder den Versandnachweis warten) |
 
 ## Wohin Retouren gehen
 

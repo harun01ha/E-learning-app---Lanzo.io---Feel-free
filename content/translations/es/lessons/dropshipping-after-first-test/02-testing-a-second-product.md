@@ -19,13 +19,13 @@ Tu segunda prueba es mucho más barata que la primera. La tienda, las políticas
 
 ## Qué reutilizas y qué repites
 
-| Reutilizas (sin trabajo)                                                                  | Repites para el producto nuevo                                          |
-| ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Tienda, marca, dominio, tema, políticas (fase "Construye la tienda")                      | Investigación y puntuación del producto (fase "Encuentra un producto")  |
-| Ajustes de pagos e impuestos                                                              | Revisión del proveedor y muestra (fase "Proveedor y entrega")           |
-| Cuenta de anuncios, píxel y seguimiento (fase "Anuncios de pago en todas las plataformas principales") | Página de producto (ver "La página de producto")           |
-| Cuentas de TikTok e Instagram (fase "Vídeos y TikTok orgánico")                           | Vídeos y ganchos (fase "Vídeos y TikTok orgánico")                      |
-| Tus reglas de parada y tu hoja de seguimiento                                             | Fila de la hoja de beneficios, punto de equilibrio y números de las reglas de parada |
+| Reutilizas (sin trabajo)                                                                               | Repites para el producto nuevo                                                       |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| Tienda, marca, dominio, tema, políticas (fase "Construye la tienda")                                   | Investigación y puntuación del producto (fase "Encuentra un producto")               |
+| Ajustes de pagos e impuestos                                                                           | Revisión del proveedor y muestra (fase "Proveedor y entrega")                        |
+| Cuenta de anuncios, píxel y seguimiento (fase "Anuncios de pago en todas las plataformas principales") | Página de producto (ver "La página de producto")                                     |
+| Cuentas de TikTok e Instagram (fase "Vídeos y TikTok orgánico")                                        | Vídeos y ganchos (fase "Vídeos y TikTok orgánico")                                   |
+| Tus reglas de parada y tu hoja de seguimiento                                                          | Fila de la hoja de beneficios, punto de equilibrio y números de las reglas de parada |
 
 ## Hazlo, paso a paso
 

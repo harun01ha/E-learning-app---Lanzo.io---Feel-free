@@ -20,15 +20,15 @@ Vendre vers plusieurs pays à la fois multiplie les règles, les délais de livr
 
 Choisis deux ou trois pays candidats (par exemple : là où tu vis, les États-Unis et un pays de l'UE). Note chacun de 1 (mauvais) à 3 (bon) :
 
-| Question                                                                                                                                                                                                                 | Pays A | Pays B | Pays C |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ | ------ | ------ |
-| Puis-je légalement y vendre avec ma configuration actuelle ou prévue ?                                                                                                                                                   |        |        |        |
-| Puis-je y encaisser des paiements (voir la leçon « Ce que coûte le démarrage » de ton parcours) ?                                                                                                                        |        |        |        |
-| Mes fournisseurs probables peuvent-ils y livrer dans un délai que je peux promettre ?                                                                                                                                    |        |        |        |
+| Question                                                                                                                                                                                                                      | Pays A | Pays B | Pays C |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------ | ------ |
+| Puis-je légalement y vendre avec ma configuration actuelle ou prévue ?                                                                                                                                                        |        |        |        |
+| Puis-je y encaisser des paiements (voir la leçon « Ce que coûte le démarrage » de ton parcours) ?                                                                                                                             |        |        |        |
+| Mes fournisseurs probables peuvent-ils y livrer dans un délai que je peux promettre ?                                                                                                                                         |        |        |        |
 | Est-ce que je comprends ses règles principales (les leçons « Vendre aux États-Unis : taxe de vente, promesses de livraison et importations » et « Vendre dans l'UE : TVA, droit de rétractation et sécurité des produits ») ? |        |        |        |
-| Est-ce que je parle assez bien la langue pour les pages et le support ?                                                                                                                                                  |        |        |        |
-| Y a-t-il assez de demande ? (une phase suivante le vérifie produit par produit)                                                                                                                                          |        |        |        |
-| **Total**                                                                                                                                                                                                                |        |        |        |
+| Est-ce que je parle assez bien la langue pour les pages et le support ?                                                                                                                                                       |        |        |        |
+| Y a-t-il assez de demande ? (une phase suivante le vérifie produit par produit)                                                                                                                                               |        |        |        |
+| **Total**                                                                                                                                                                                                                     |        |        |        |
 
 ## Comment décider
 

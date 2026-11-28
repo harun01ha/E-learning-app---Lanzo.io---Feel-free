@@ -12,11 +12,11 @@ Las empresas pagan más con gusto cuando pueden compartir un producto con su equ
 
 ## Niveles de licencia
 
-| Licencia | Quién                 | Idea de precio |
-| -------- | --------------------- | -------------- |
-| Personal | 1 persona             | 29 $           |
-| Equipo   | Hasta 10 personas     | 99 $           |
-| Empresa  | Toda la empresa       | 299 $          |
+| Licencia | Quién             | Idea de precio |
+| -------- | ----------------- | -------------- |
+| Personal | 1 persona         | 29 $           |
+| Equipo   | Hasta 10 personas | 99 $           |
+| Empresa  | Toda la empresa   | 299 $          |
 
 Escribe las condiciones con palabras sencillas en la página del producto y en el archivo.
 

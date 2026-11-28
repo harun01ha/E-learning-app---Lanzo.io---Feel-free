@@ -12,12 +12,12 @@ Un producto puede pasar todas las comprobaciones de ventas y beneficio y aun as�
 
 ## Cuatro tipos de límites
 
-| Tipo                                  | Qué significa                                                          | Ejemplos                                              |
-| ------------------------------------- | ---------------------------------------------------------------------- | ----------------------------------------------------- |
-| Prohibido                             | Nadie puede venderlo en Amazon                                         | Armas de fuego, tabaco, productos falsificados        |
-| Restringido                           | Permitido solo bajo ciertas condiciones                                | Algunos artículos de alimentación, automoción y salud |
-| Regulado                              | Permitido, pero debe cumplir normas legales y mostrar cierta información | Productos con advertencias o certificados obligatorios |
-| Categoría con aprobación ("gated")    | Debes solicitarla y que te aprueben antes de publicar                  | Mira la lista de abajo                                |
+| Tipo                               | Qué significa                                                            | Ejemplos                                               |
+| ---------------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------ |
+| Prohibido                          | Nadie puede venderlo en Amazon                                           | Armas de fuego, tabaco, productos falsificados         |
+| Restringido                        | Permitido solo bajo ciertas condiciones                                  | Algunos artículos de alimentación, automoción y salud  |
+| Regulado                           | Permitido, pero debe cumplir normas legales y mostrar cierta información | Productos con advertencias o certificados obligatorios |
+| Categoría con aprobación ("gated") | Debes solicitarla y que te aprueben antes de publicar                    | Mira la lista de abajo                                 |
 
 Las categorías y los tipos de producto que suelen necesitar aprobación incluyen: automoción y deportes de motor, pilas de botón y de moneda, juguetes infantiles, suplementos dietéticos, alimentación y productos gourmet, joyería, productos láser, dispositivos médicos y pesticidas. Los ejemplos de Amazon no son una lista completa.
 

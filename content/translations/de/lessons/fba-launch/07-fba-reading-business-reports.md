@@ -15,23 +15,23 @@ estCostText: Kostenlos
 **Sieh dir diesen Bildschirm an:** [Amazon: 5 ways to use Amazon seller dashboards and tools](https://sell.amazon.com/blog/amazon-seller-dashboard)
 In Seller Central: **Reports → Business Reports → Detail Page Sales and Traffic by Child Item** (Berichte → Geschäftsberichte → Verkäufe und Traffic der Detailseite nach untergeordnetem Artikel).
 
-| Spalte                  | Bedeutung                                                                   |
-| ----------------------- | --------------------------------------------------------------------------- |
-| Sessions                | Besuche auf deinem Angebot (eine Person an einem Tag zählt einmal)          |
-| Page views              | Alle Seitenaufrufe                                                          |
-| Units ordered           | Verkaufte Einheiten                                                         |
-| Unit session percentage | Bestellte Einheiten ÷ Sitzungen: deine **Conversion-Rate**                  |
+| Spalte                  | Bedeutung                                                          |
+| ----------------------- | ------------------------------------------------------------------ |
+| Sessions                | Besuche auf deinem Angebot (eine Person an einem Tag zählt einmal) |
+| Page views              | Alle Seitenaufrufe                                                 |
+| Units ordered           | Verkaufte Einheiten                                                |
+| Unit session percentage | Bestellte Einheiten ÷ Sitzungen: deine **Conversion-Rate**         |
 
 Stelle den Zeitraum auf die letzten 7 Tage und vergleiche jede Woche in deinem Launch-Blatt.
 
 ## Diagnostiziere das Problem
 
-| Was du siehst                                              | Wahrscheinliches Problem                     | Was zu verbessern ist                                          |
-| ---------------------------------------------------------- | -------------------------------------------- | -------------------------------------------------------------- |
-| Sehr wenige Sitzungen, die Anzeigen haben wenige Impressionen | Nicht genug Sichtbarkeit                  | Gebote oder Budget der Werbung; Keywords; Relevanz des Titels  |
-| Die Anzeigen haben viele Impressionen, aber wenige Klicks (niedrige CTR) | Dein Angebot fällt in der Suche nicht auf | Hauptbild, Titel, Preis, Anzahl der Bewertungen        |
-| Viele Sitzungen, niedrige Conversion                       | Leute besuchen es, kaufen aber nicht         | Bilder, Aufzählungspunkte, Preis, Bewertungen, A+              |
-| Gute Conversion, dann Retouren oder schlechte Bewertungen  | Das Produkt enttäuscht                       | Das Produkt, die Anleitung oder das, was das Angebot verspricht |
+| Was du siehst                                                            | Wahrscheinliches Problem                  | Was zu verbessern ist                                           |
+| ------------------------------------------------------------------------ | ----------------------------------------- | --------------------------------------------------------------- |
+| Sehr wenige Sitzungen, die Anzeigen haben wenige Impressionen            | Nicht genug Sichtbarkeit                  | Gebote oder Budget der Werbung; Keywords; Relevanz des Titels   |
+| Die Anzeigen haben viele Impressionen, aber wenige Klicks (niedrige CTR) | Dein Angebot fällt in der Suche nicht auf | Hauptbild, Titel, Preis, Anzahl der Bewertungen                 |
+| Viele Sitzungen, niedrige Conversion                                     | Leute besuchen es, kaufen aber nicht      | Bilder, Aufzählungspunkte, Preis, Bewertungen, A+               |
+| Gute Conversion, dann Retouren oder schlechte Bewertungen                | Das Produkt enttäuscht                    | Das Produkt, die Anleitung oder das, was das Angebot verspricht |
 
 ## Grobe Richtwerte
 

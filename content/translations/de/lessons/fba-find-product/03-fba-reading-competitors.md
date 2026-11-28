@@ -22,25 +22,25 @@ Gib für jede Idee die Wörter ein, die ein*e Käufer*in benutzen würde, zum Be
 
 Füg deinem Blatt „Ideen“ für die **Top-10-organischen Ergebnisse** diese Spalten hinzu:
 
-| Spalte                | Was du einträgst                                                  |
-| --------------------- | ----------------------------------------------------------------- |
-| Preis                 | Der Preis jedes Produkts                                          |
-| Bewertungen           | Anzahl der Bewertungen                                            |
-| Sterne                | Sternebewertung                                                   |
-| BSR                   | Aus Product details                                               |
-| Qualität des Angebots | 1 bis 5: Sind die Fotos klar, der Titel klar, gibt es ein Video?  |
+| Spalte                | Was du einträgst                                                 |
+| --------------------- | ---------------------------------------------------------------- |
+| Preis                 | Der Preis jedes Produkts                                         |
+| Bewertungen           | Anzahl der Bewertungen                                           |
+| Sterne                | Sternebewertung                                                  |
+| BSR                   | Aus Product details                                              |
+| Qualität des Angebots | 1 bis 5: Sind die Fotos klar, der Titel klar, gibt es ein Video? |
 
 ## Schritt 2: Lies die Signale
 
 Das sind unsere Richtwerte für ein erstes Produkt:
 
-| Signal                       | Gutes Zeichen                                                     | Warnzeichen                                              |
-| ---------------------------- | ----------------------------------------------------------------- | -------------------------------------------------------- |
-| Bewertungen auf Seite eins   | Mehrere Verkäufer mit unter 500 Bewertungen, die trotzdem gut verkaufen | Jedes Top-Produkt hat Tausende Bewertungen         |
-| Sterne                       | Mehrere Produkte mit 4.3 Sternen oder weniger                     | Alle bei 4.7+, die Käufer*innen sind schon zufrieden     |
-| Große Marken                 | Überwiegend kleine oder unbekannte Marken                         | Amazons Eigenmarken oder bekannte Marken füllen die Spitze |
-| Qualität des Angebots        | Einige schwache Fotos oder verwirrende Titel                      | Alle Angebote sehen professionell aus                    |
-| Preisspanne                  | Die Preise liegen in deinem Zielbereich                           | Ein Preiskampf nach unten: viele unter 10 $              |
+| Signal                     | Gutes Zeichen                                                           | Warnzeichen                                                |
+| -------------------------- | ----------------------------------------------------------------------- | ---------------------------------------------------------- |
+| Bewertungen auf Seite eins | Mehrere Verkäufer mit unter 500 Bewertungen, die trotzdem gut verkaufen | Jedes Top-Produkt hat Tausende Bewertungen                 |
+| Sterne                     | Mehrere Produkte mit 4.3 Sternen oder weniger                           | Alle bei 4.7+, die Käufer*innen sind schon zufrieden       |
+| Große Marken               | Überwiegend kleine oder unbekannte Marken                               | Amazons Eigenmarken oder bekannte Marken füllen die Spitze |
+| Qualität des Angebots      | Einige schwache Fotos oder verwirrende Titel                            | Alle Angebote sehen professionell aus                      |
+| Preisspanne                | Die Preise liegen in deinem Zielbereich                                 | Ein Preiskampf nach unten: viele unter 10 $                |
 
 ::: callout tip
 Du suchst **Nachfrage, die nicht voll bedient wird**: Die Leute kaufen viel, aber die Produkte haben Mängel, die Angebote sind schwach oder die Marktführer sind kleine Verkäufer. Das ist eine Lücke, die ein*e sorgfältige*r Anfänger*in füllen kann.

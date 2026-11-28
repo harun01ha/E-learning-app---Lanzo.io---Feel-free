@@ -12,14 +12,14 @@ La première semaine après une inscription est celle où les gens sont les plus
 
 ## Les six e-mails (envoyés sur environ 7 à 10 jours)
 
-| #   | Quand            | Objectif                    | Contenu                                                                                        |
-| --- | ---------------- | --------------------------- | ---------------------------------------------------------------------------------------------- |
-| 1   | Tout de suite    | Accueillir et livrer        | Le lien du produit gratuit, qui tu es en deux lignes, quels e-mails attendre                   |
-| 2   | Jour 2           | Ton histoire                | Pourquoi ce problème te tient à cœur ; une erreur que tu as faite ; pourquoi tu as créé le produit |
-| 3   | Jour 4           | Nommer le problème          | Le problème plus grand derrière la victoire rapide ; ce qui tourne mal en général              |
-| 4   | Jour 5           | De la valeur pure           | Un conseil ou une méthode utile à appliquer aujourd'hui. Mentionne ton produit payant dans un P.-S. |
-| 5   | Jour 7           | Ce qui est possible         | Un avant/après : le tien, ou celui d'un vrai acheteur avec son accord. Pas de résultats inventés |
-| 6   | Jour 8           | L'offre                     | Ce qu'est le produit payant, pour qui il est, pour qui il ne l'est pas, le prix et un lien     |
+| #   | Quand         | Objectif             | Contenu                                                                                             |
+| --- | ------------- | -------------------- | --------------------------------------------------------------------------------------------------- |
+| 1   | Tout de suite | Accueillir et livrer | Le lien du produit gratuit, qui tu es en deux lignes, quels e-mails attendre                        |
+| 2   | Jour 2        | Ton histoire         | Pourquoi ce problème te tient à cœur ; une erreur que tu as faite ; pourquoi tu as créé le produit  |
+| 3   | Jour 4        | Nommer le problème   | Le problème plus grand derrière la victoire rapide ; ce qui tourne mal en général                   |
+| 4   | Jour 5        | De la valeur pure    | Un conseil ou une méthode utile à appliquer aujourd'hui. Mentionne ton produit payant dans un P.-S. |
+| 5   | Jour 7        | Ce qui est possible  | Un avant/après : le tien, ou celui d'un vrai acheteur avec son accord. Pas de résultats inventés    |
+| 6   | Jour 8        | L'offre              | Ce qu'est le produit payant, pour qui il est, pour qui il ne l'est pas, le prix et un lien          |
 
 Si tu proposes une réduction de bienvenue, donne-lui une **vraie** date de fin et respecte-la. Sinon, invite simplement à acheter.
 

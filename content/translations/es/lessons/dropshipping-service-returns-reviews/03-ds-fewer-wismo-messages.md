@@ -22,13 +22,13 @@ Los mensajes de "¿dónde está mi pedido?" (WISMO, por "where is my order") te 
 
 ## Cinco arreglos
 
-| Arreglo                                  | Dónde                                                                          |
-| ---------------------------------------- | ------------------------------------------------------------------------------ |
-| 1. Plazo de entrega honesto              | Página de producto, carrito, pago, correo de confirmación                      |
-| 2. "Qué pasa ahora" en la confirmación   | Días de preparación, cuándo llega el seguimiento, cuánto tarda en actualizarse |
-| 3. Página de seguimiento con tu marca    | Enlace en cada correo de envío                                                 |
-| 4. Aviso de retraso por iniciativa tuya  | Se envía cuando un paquete deja de moverse                                     |
-| 5. Preguntas frecuentes en la página de contacto | Encima del formulario de contacto, con el enlace a la página de seguimiento |
+| Arreglo                                          | Dónde                                                                          |
+| ------------------------------------------------ | ------------------------------------------------------------------------------ |
+| 1. Plazo de entrega honesto                      | Página de producto, carrito, pago, correo de confirmación                      |
+| 2. "Qué pasa ahora" en la confirmación           | Días de preparación, cuándo llega el seguimiento, cuánto tarda en actualizarse |
+| 3. Página de seguimiento con tu marca            | Enlace en cada correo de envío                                                 |
+| 4. Aviso de retraso por iniciativa tuya          | Se envía cuando un paquete deja de moverse                                     |
+| 5. Preguntas frecuentes en la página de contacto | Encima del formulario de contacto, con el enlace a la página de seguimiento    |
 
 ## Hazlo, paso a paso
 

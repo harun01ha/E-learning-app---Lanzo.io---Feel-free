@@ -18,21 +18,21 @@ Une facture peu claire est la raison la plus simple pour qu'un client paie en re
 
 ## Ce que contient chaque facture
 
-| Élément                     | Exemple                                                   |
-| --------------------------- | --------------------------------------------------------- |
-| Le mot "Facture"            | Facture                                                   |
-| Numéro de facture           | 2026-003 (ne réutilise jamais un numéro et n'en saute aucun) |
-| Date d'envoi                | 7 novembre 2026                                           |
-| Date d'échéance             | 14 novembre 2026                                          |
-| Ton nom et ton adresse      | Ton nom légal, plus un nom commercial si tu en as un      |
-| Ton numéro fiscal           | Si ton pays l'exige sur les factures                      |
-| Nom et adresse du client    | La raison sociale de l'entreprise, d'après le contrat     |
-| Référence du client         | Son bon de commande ou le nom du projet, s'il en a donné un |
-| Ce que tu as fait           | "3 x vidéos produit de 30 secondes, 2 accroches chacune, 9:16" |
-| Prix par ligne et total     | Avec la devise, comme USD ou EUR                          |
-| Acompte déjà payé           | À déduire, pour que le solde soit clair                   |
-| Comment payer               | Coordonnées bancaires ou lien de paiement                 |
-| Conditions de paiement      | "Paiement dû sous 7 jours"                                |
+| Élément                  | Exemple                                                        |
+| ------------------------ | -------------------------------------------------------------- |
+| Le mot "Facture"         | Facture                                                        |
+| Numéro de facture        | 2026-003 (ne réutilise jamais un numéro et n'en saute aucun)   |
+| Date d'envoi             | 7 novembre 2026                                                |
+| Date d'échéance          | 14 novembre 2026                                               |
+| Ton nom et ton adresse   | Ton nom légal, plus un nom commercial si tu en as un           |
+| Ton numéro fiscal        | Si ton pays l'exige sur les factures                           |
+| Nom et adresse du client | La raison sociale de l'entreprise, d'après le contrat          |
+| Référence du client      | Son bon de commande ou le nom du projet, s'il en a donné un    |
+| Ce que tu as fait        | "3 x vidéos produit de 30 secondes, 2 accroches chacune, 9:16" |
+| Prix par ligne et total  | Avec la devise, comme USD ou EUR                               |
+| Acompte déjà payé        | À déduire, pour que le solde soit clair                        |
+| Comment payer            | Coordonnées bancaires ou lien de paiement                      |
+| Conditions de paiement   | "Paiement dû sous 7 jours"                                     |
 
 ### Détails supplémentaires dans l'UE
 

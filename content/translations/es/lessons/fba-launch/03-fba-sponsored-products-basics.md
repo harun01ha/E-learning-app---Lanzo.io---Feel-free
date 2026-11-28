@@ -19,17 +19,17 @@ En Amazon, los anuncios no son opcionales para un producto nuevo. Pero los anunc
 
 ## Los números que debes conocer
 
-| Término                    | Significado                                       |
-| -------------------------- | ------------------------------------------------- |
-| Impresiones                | Cuántas veces se mostró tu anuncio                |
-| Clics                      | Cuántas veces hicieron clic                       |
-| CTR (tasa de clics)        | Clics ÷ impresiones                               |
-| CPC (coste por clic)       | Precio medio pagado por clic                      |
-| Tasa de conversión         | Pedidos ÷ clics                                   |
-| Gasto en anuncios          | Total gastado en anuncios                         |
-| Ventas por anuncios        | Ventas que Amazon atribuye a tus anuncios         |
-| **ACoS**                   | Gasto en anuncios ÷ ventas por anuncios. Menos es mejor |
-| TACoS                      | Gasto en anuncios ÷ **todas** las ventas (anuncios y orgánicas) |
+| Término              | Significado                                                     |
+| -------------------- | --------------------------------------------------------------- |
+| Impresiones          | Cuántas veces se mostró tu anuncio                              |
+| Clics                | Cuántas veces hicieron clic                                     |
+| CTR (tasa de clics)  | Clics ÷ impresiones                                             |
+| CPC (coste por clic) | Precio medio pagado por clic                                    |
+| Tasa de conversión   | Pedidos ÷ clics                                                 |
+| Gasto en anuncios    | Total gastado en anuncios                                       |
+| Ventas por anuncios  | Ventas que Amazon atribuye a tus anuncios                       |
+| **ACoS**             | Gasto en anuncios ÷ ventas por anuncios. Menos es mejor         |
+| TACoS                | Gasto en anuncios ÷ **todas** las ventas (anuncios y orgánicas) |
 
 ## Tu ACoS de equilibrio
 
@@ -46,18 +46,18 @@ Durante el lanzamiento es normal estar por encima del equilibrio unas semanas pa
 
 ## Dos tipos de campaña
 
-| Tipo           | Cómo funciona                                                                        | Bueno para                                      |
-| -------------- | ------------------------------------------------------------------------------------ | ----------------------------------------------- |
-| **Automática** | Amazon elige las búsquedas y los productos donde mostrarte, según tu ficha           | Descubrir qué búsquedas convierten              |
-| **Manual**     | Tú eliges las palabras clave (o productos) y las pujas                               | Gastar más en las búsquedas que sabes que funcionan |
+| Tipo           | Cómo funciona                                                              | Bueno para                                          |
+| -------------- | -------------------------------------------------------------------------- | --------------------------------------------------- |
+| **Automática** | Amazon elige las búsquedas y los productos donde mostrarte, según tu ficha | Descubrir qué búsquedas convierten                  |
+| **Manual**     | Tú eliges las palabras clave (o productos) y las pujas                     | Gastar más en las búsquedas que sabes que funcionan |
 
 ## Tres tipos de concordancia de palabras clave (manual)
 
-| Concordancia | Se muestra para                                          | Ejemplo con la palabra clave "silicone food bags" |
-| ------------ | -------------------------------------------------------- | ------------------------------------------------- |
-| Amplia (Broad)  | Búsquedas que incluyen palabras relacionadas en cualquier orden | "reusable bags for food silicone"          |
-| De frase (Phrase) | Búsquedas que contienen la frase                       | "large silicone food bags"                        |
-| Exacta (Exact)  | Esa búsqueda exacta (y variantes cercanas)             | "silicone food bags"                              |
+| Concordancia      | Se muestra para                                                 | Ejemplo con la palabra clave "silicone food bags" |
+| ----------------- | --------------------------------------------------------------- | ------------------------------------------------- |
+| Amplia (Broad)    | Búsquedas que incluyen palabras relacionadas en cualquier orden | "reusable bags for food silicone"                 |
+| De frase (Phrase) | Búsquedas que contienen la frase                                | "large silicone food bags"                        |
+| Exacta (Exact)    | Esa búsqueda exacta (y variantes cercanas)                      | "silicone food bags"                              |
 
 Las **palabras clave negativas** evitan que tu anuncio se muestre en búsquedas que malgastan dinero (por ejemplo "paper" o "plastic").
 

@@ -18,13 +18,13 @@ Das Schlimmste im Freelancing ist nicht ein niedriger Preis. Es ist, die Arbeit 
 
 ## Die wichtigsten Wege, wie Kunden zahlen
 
-| Methode                                          | Gut für                                      | Worauf du achten musst                                                           |
-| ------------------------------------------------ | -------------------------------------------- | -------------------------------------------------------------------------------- |
-| Über einen Marktplatz                            | Erste Aufträge mit Fremden                   | Die Plattform nimmt einen Anteil; du hältst dich an ihre Regeln                  |
-| Banküberweisung (ACH in den USA, SEPA in der EU) | Wiederkehrende Kunden in deiner Region       | Über Grenzen langsam oder teuer; Geld lässt sich bei einem Fehler nicht zurückholen |
-| PayPal-Rechnung                                  | Kunden in anderen Ländern                    | Gebühren und Währungsaufschlag können hoch sein                                  |
-| Stripe-Rechnung (Karte oder Bankeinzug)          | Kunden, die per Karte zahlen wollen          | Kartengebühren; ein Kunde kann eine Kartenzahlung anfechten                      |
-| Multiwährungskonto (zum Beispiel Wise)           | Zahlungen in USD oder EUR aus dem Ausland    | Prüfe Gebühren und Limits für dein Land                                          |
+| Methode                                          | Gut für                                   | Worauf du achten musst                                                              |
+| ------------------------------------------------ | ----------------------------------------- | ----------------------------------------------------------------------------------- |
+| Über einen Marktplatz                            | Erste Aufträge mit Fremden                | Die Plattform nimmt einen Anteil; du hältst dich an ihre Regeln                     |
+| Banküberweisung (ACH in den USA, SEPA in der EU) | Wiederkehrende Kunden in deiner Region    | Über Grenzen langsam oder teuer; Geld lässt sich bei einem Fehler nicht zurückholen |
+| PayPal-Rechnung                                  | Kunden in anderen Ländern                 | Gebühren und Währungsaufschlag können hoch sein                                     |
+| Stripe-Rechnung (Karte oder Bankeinzug)          | Kunden, die per Karte zahlen wollen       | Kartengebühren; ein Kunde kann eine Kartenzahlung anfechten                         |
+| Multiwährungskonto (zum Beispiel Wise)           | Zahlungen in USD oder EUR aus dem Ausland | Prüfe Gebühren und Limits für dein Land                                             |
 
 ### Wie Gebühren aussehen (US-Beispiele, geprüft im November 2026)
 

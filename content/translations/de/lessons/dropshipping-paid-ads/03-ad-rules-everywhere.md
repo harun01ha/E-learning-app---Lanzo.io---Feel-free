@@ -18,16 +18,16 @@ Jede Plattform prüft deine Anzeige **und die Seite, auf die sie verlinkt**. Ein
 
 ## Regeln, die alle Plattformen teilen
 
-| Regel                                 | Was das für dich bedeutet                                                                                                   |
-| ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| **Keine übertriebenen Versprechen**   | Versprich keine Ergebnisse, die das Produkt nicht liefern kann. Die TikTok-Richtlinie verbietet Anzeigen, die „Ergebnisse versprechen oder übertreiben“ |
-| **Kein irreführendes Vorher-Nachher** | Ein Vorher-Nachher, das Ergebnisse übertreibt, ist verboten; bei Gesundheits- und Körperprodukten oft jedes Vorher-Nachher   |
-| **Anzeige und Seite müssen übereinstimmen** | Gleiches Produkt, gleicher Preis, gleiches Angebot. Eine Anzeige mit „50 % Rabatt“, während die Seite 30 % sagt, wird abgelehnt |
-| **Keine eingeschränkten Produkte**    | Die Produktgruppen aus der Lektion „Produkte, die du meiden solltest“ sind auf jeder Plattform eingeschränkt oder verboten  |
-| **Keine persönlichen Angriffe oder Beschämung** | Deute nicht an, dass die Person ein Problem mit Körper, Geld oder Leben hat („Bist du übergewichtig?“)            |
-| **Eine funktionierende, ehrliche Zielseite** | Die Seite muss laden, auf dem Handy funktionieren, Kontaktdaten und Richtlinien zeigen und einen funktionierenden Checkout haben |
-| **Keine falschen Buttons oder Tricks** | Keine falschen „Play“- oder „Schließen“-Buttons im Video, keine irreführenden Pop-ups                                      |
-| **Der Inhalt gehört dir**             | Nutze deine eigenen Videos und lizenzierte Musik (die Lektionen „Filme eigene Videos mit dem Muster“ und „Schneiden auf dem Handy“) |
+| Regel                                           | Was das für dich bedeutet                                                                                                                               |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Keine übertriebenen Versprechen**             | Versprich keine Ergebnisse, die das Produkt nicht liefern kann. Die TikTok-Richtlinie verbietet Anzeigen, die „Ergebnisse versprechen oder übertreiben“ |
+| **Kein irreführendes Vorher-Nachher**           | Ein Vorher-Nachher, das Ergebnisse übertreibt, ist verboten; bei Gesundheits- und Körperprodukten oft jedes Vorher-Nachher                              |
+| **Anzeige und Seite müssen übereinstimmen**     | Gleiches Produkt, gleicher Preis, gleiches Angebot. Eine Anzeige mit „50 % Rabatt“, während die Seite 30 % sagt, wird abgelehnt                         |
+| **Keine eingeschränkten Produkte**              | Die Produktgruppen aus der Lektion „Produkte, die du meiden solltest“ sind auf jeder Plattform eingeschränkt oder verboten                              |
+| **Keine persönlichen Angriffe oder Beschämung** | Deute nicht an, dass die Person ein Problem mit Körper, Geld oder Leben hat („Bist du übergewichtig?“)                                                  |
+| **Eine funktionierende, ehrliche Zielseite**    | Die Seite muss laden, auf dem Handy funktionieren, Kontaktdaten und Richtlinien zeigen und einen funktionierenden Checkout haben                        |
+| **Keine falschen Buttons oder Tricks**          | Keine falschen „Play“- oder „Schließen“-Buttons im Video, keine irreführenden Pop-ups                                                                   |
+| **Der Inhalt gehört dir**                       | Nutze deine eigenen Videos und lizenzierte Musik (die Lektionen „Filme eigene Videos mit dem Muster“ und „Schneiden auf dem Handy“)                     |
 
 ## Prüfe deine Anzeige, bevor du sie einreichst
 

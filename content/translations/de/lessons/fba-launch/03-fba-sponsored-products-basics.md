@@ -19,17 +19,17 @@ Bei Amazon ist Werbung für ein neues Produkt nicht optional. Aber Werbung kann 
 
 ## Die Zahlen, die du kennen solltest
 
-| Begriff                    | Bedeutung                                           |
-| -------------------------- | --------------------------------------------------- |
-| Impressionen               | Wie oft deine Anzeige gezeigt wurde                 |
-| Klicks                     | Wie oft sie angeklickt wurde                        |
-| CTR (Klickrate)            | Klicks ÷ Impressionen                               |
-| CPC (Kosten pro Klick)     | Durchschnittlicher Preis pro Klick                  |
-| Conversion-Rate            | Bestellungen ÷ Klicks                               |
-| Werbeausgaben              | Gesamtausgaben für Werbung                          |
-| Werbeumsatz                | Umsatz, den Amazon deinen Anzeigen zuschreibt       |
-| **ACoS**                   | Werbeausgaben ÷ Werbeumsatz. Niedriger ist besser   |
-| TACoS                      | Werbeausgaben ÷ **alle** Verkäufe (Werbung und organisch) |
+| Begriff                | Bedeutung                                                 |
+| ---------------------- | --------------------------------------------------------- |
+| Impressionen           | Wie oft deine Anzeige gezeigt wurde                       |
+| Klicks                 | Wie oft sie angeklickt wurde                              |
+| CTR (Klickrate)        | Klicks ÷ Impressionen                                     |
+| CPC (Kosten pro Klick) | Durchschnittlicher Preis pro Klick                        |
+| Conversion-Rate        | Bestellungen ÷ Klicks                                     |
+| Werbeausgaben          | Gesamtausgaben für Werbung                                |
+| Werbeumsatz            | Umsatz, den Amazon deinen Anzeigen zuschreibt             |
+| **ACoS**               | Werbeausgaben ÷ Werbeumsatz. Niedriger ist besser         |
+| TACoS                  | Werbeausgaben ÷ **alle** Verkäufe (Werbung und organisch) |
 
 ## Dein Break-even-ACoS
 
@@ -46,18 +46,18 @@ Beim Launch ist es normal, ein paar Wochen über dem Break-even zu liegen, um Ve
 
 ## Zwei Kampagnentypen
 
-| Typ             | So funktioniert es                                                              | Gut für                                         |
-| --------------- | ------------------------------------------------------------------------------- | ----------------------------------------------- |
-| **Automatisch** | Amazon wählt Suchen und Produkte aus, bei denen du erscheinst, anhand deines Angebots | Herausfinden, welche Suchen konvertieren  |
-| **Manuell**     | Du wählst Keywords (oder Produkte) und Gebote                                   | Mehr ausgeben für Suchen, von denen du weißt, dass sie funktionieren |
+| Typ             | So funktioniert es                                                                    | Gut für                                                              |
+| --------------- | ------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| **Automatisch** | Amazon wählt Suchen und Produkte aus, bei denen du erscheinst, anhand deines Angebots | Herausfinden, welche Suchen konvertieren                             |
+| **Manuell**     | Du wählst Keywords (oder Produkte) und Gebote                                         | Mehr ausgeben für Suchen, von denen du weißt, dass sie funktionieren |
 
 ## Drei Keyword-Optionen (manuell)
 
-| Option           | Wird gezeigt bei                                         | Beispiel für das Keyword „silicone food bags“ |
-| ---------------- | -------------------------------------------------------- | --------------------------------------------- |
-| Weitgehend (Broad) | Suchen mit verwandten Wörtern in beliebiger Reihenfolge | „reusable bags for food silicone“            |
-| Wortgruppe (Phrase) | Suchen, die die Wortgruppe enthalten                  | „large silicone food bags“                    |
-| Genau (Exact)    | Genau diese Suche (und enge Varianten)                   | „silicone food bags“                          |
+| Option              | Wird gezeigt bei                                        | Beispiel für das Keyword „silicone food bags“ |
+| ------------------- | ------------------------------------------------------- | --------------------------------------------- |
+| Weitgehend (Broad)  | Suchen mit verwandten Wörtern in beliebiger Reihenfolge | „reusable bags for food silicone“             |
+| Wortgruppe (Phrase) | Suchen, die die Wortgruppe enthalten                    | „large silicone food bags“                    |
+| Genau (Exact)       | Genau diese Suche (und enge Varianten)                  | „silicone food bags“                          |
 
 **Ausschließende Keywords** verhindern, dass deine Anzeige bei Suchen erscheint, die Geld verschwenden (zum Beispiel „paper“ oder „plastic“).
 

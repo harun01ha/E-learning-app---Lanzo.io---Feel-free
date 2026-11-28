@@ -12,14 +12,14 @@ Die wöchentliche Ernte hält Kampagnen sauber. Der Monatscheck stellt die grö�
 
 ## Die Check-Liste
 
-| Bereich       | Frage                                                                                           |
-| ------------- | ----------------------------------------------------------------------------------------------- |
-| Summen        | Ausgaben, Werbeumsatz, TACoS im Vergleich zum Vormonat                                          |
-| Produkte      | Welche Produkte machen nach der Werbung Gewinn? Welche nicht?                                   |
-| Kampagnen     | Liegt eine Kampagne seit 4+ Wochen über dem Break-even-ACoS?                                    |
-| Suchbegriffe  | Große Ausgaben ohne Verkäufe?                                                                   |
-| Platzierungen | Ist eine Platzierung deutlich besser oder schlechter?                                           |
-| Marke         | Ist der Markenschutz noch günstig und ganz oben?                                                |
+| Bereich       | Frage                                                                                             |
+| ------------- | ------------------------------------------------------------------------------------------------- |
+| Summen        | Ausgaben, Werbeumsatz, TACoS im Vergleich zum Vormonat                                            |
+| Produkte      | Welche Produkte machen nach der Werbung Gewinn? Welche nicht?                                     |
+| Kampagnen     | Liegt eine Kampagne seit 4+ Wochen über dem Break-even-ACoS?                                      |
+| Suchbegriffe  | Große Ausgaben ohne Verkäufe?                                                                     |
+| Platzierungen | Ist eine Platzierung deutlich besser oder schlechter?                                             |
+| Marke         | Ist der Markenschutz noch günstig und ganz oben?                                                  |
 | Listings      | Ein Produkt mit guten Klicks, aber niedriger Conversion? Repariere das Listing, nicht die Anzeige |
 
 ## Mach es, Schritt für Schritt

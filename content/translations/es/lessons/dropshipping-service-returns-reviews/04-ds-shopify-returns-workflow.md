@@ -19,12 +19,12 @@ Las devoluciones en dropshipping son complicadas: el proveedor suele estar en ot
 
 ## El árbol de decisión
 
-| Situación                                       | Qué hacer                                                                                                                                                       |
-| ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Artículo defectuoso, dañado o equivocado        | Foto, luego reemplazo o reembolso sin devolución. Reclama al proveedor                                                                                          |
-| Cambio de opinión, artículo barato              | Reembolso (o reembolso parcial) sin devolución, si tu política lo permite; si no, acepta la devolución a una dirección local                                    |
-| Cambio de opinión, artículo de más valor        | Devolución a una **dirección local de devoluciones** (no al proveedor en el extranjero)                                                                         |
-| Comprador de la UE dentro de los 14 días        | Debe permitirse. Devolución a la dirección local; reembolso en un máximo de 14 días desde su aviso (puedes esperar a recibir el artículo o la prueba de envío) |
+| Situación                                | Qué hacer                                                                                                                                                      |
+| ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Artículo defectuoso, dañado o equivocado | Foto, luego reemplazo o reembolso sin devolución. Reclama al proveedor                                                                                         |
+| Cambio de opinión, artículo barato       | Reembolso (o reembolso parcial) sin devolución, si tu política lo permite; si no, acepta la devolución a una dirección local                                   |
+| Cambio de opinión, artículo de más valor | Devolución a una **dirección local de devoluciones** (no al proveedor en el extranjero)                                                                        |
+| Comprador de la UE dentro de los 14 días | Debe permitirse. Devolución a la dirección local; reembolso en un máximo de 14 días desde su aviso (puedes esperar a recibir el artículo o la prueba de envío) |
 
 ## Adónde van las devoluciones
 

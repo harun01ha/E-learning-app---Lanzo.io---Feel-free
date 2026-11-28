@@ -19,14 +19,14 @@ Auch wenn du nie verkaufst: Einen Shop aufzubauen, den jemand kaufen wollen wür
 
 ## Sechs Wertfaktoren
 
-| Faktor                          | Schwach                                 | Stark                                                       |
-| ------------------------------- | --------------------------------------- | ----------------------------------------------------------- |
-| **Gewinnverlauf**               | Ein paar gute Monate                    | 12+ Monate mit stetigem, dokumentiertem Gewinn              |
-| **Abhängigkeit vom Inhaber**    | Nur du weißt, wie es läuft              | SOPs und Helfer erledigen die täglichen Aufgaben            |
-| **Traffic-Mix**                 | Eine einzige Werbeplattform             | Anzeigen, organisch, E-Mail und wiederkehrende Kunden       |
-| **Produkt und Lieferant**       | Ein Trendprodukt, ein Lieferant         | Eine Produktlinie, Ersatzlieferanten, eigene Marke          |
-| **Marke und Werte**             | Ein beliebiger Name                     | Marke, Domain, Social-Media-Konten, E-Mail-Liste            |
-| **Saubere Unterlagen**          | Privates und Geschäftsgeld vermischt    | Getrennte Konten, GuV, Steuern erklärt                      |
+| Faktor                       | Schwach                              | Stark                                                 |
+| ---------------------------- | ------------------------------------ | ----------------------------------------------------- |
+| **Gewinnverlauf**            | Ein paar gute Monate                 | 12+ Monate mit stetigem, dokumentiertem Gewinn        |
+| **Abhängigkeit vom Inhaber** | Nur du weißt, wie es läuft           | SOPs und Helfer erledigen die täglichen Aufgaben      |
+| **Traffic-Mix**              | Eine einzige Werbeplattform          | Anzeigen, organisch, E-Mail und wiederkehrende Kunden |
+| **Produkt und Lieferant**    | Ein Trendprodukt, ein Lieferant      | Eine Produktlinie, Ersatzlieferanten, eigene Marke    |
+| **Marke und Werte**          | Ein beliebiger Name                  | Marke, Domain, Social-Media-Konten, E-Mail-Liste      |
+| **Saubere Unterlagen**       | Privates und Geschäftsgeld vermischt | Getrennte Konten, GuV, Steuern erklärt                |
 
 Käufer bewerten kleine Online-Shops meist als Vielfaches des Jahresgewinns, und das Vielfache steigt mit diesen Faktoren. Die Spannen sind sehr unterschiedlich, und keine Zahl hier ist ein Versprechen.
 

@@ -12,11 +12,11 @@ Quand un vendeur continue de payer une pub semaine après semaine, c'est un sign
 
 ## Les trois bibliothèques gratuites
 
-| Bibliothèque                                                              | Montre                                                               | Idéale pour                                                      |
-| ------------------------------------------------------------------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| [Meta Ad Library](https://www.facebook.com/ads/library/)                  | Les pubs actuellement diffusées sur Facebook et Instagram            | Voir depuis combien de temps une pub tourne, et combien de versions existent |
-| [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) | Top Ads, hashtags, musiques et mots-clés tendance                    | Voir quelles vidéos de produits marchent bien sur TikTok         |
-| [Google Ads Transparency Center](https://adstransparency.google.com/)     | Les pubs d'un annonceur sur Search, YouTube et Shopping              | Vérifier ce qu'une boutique annonce sur Google                   |
+| Bibliothèque                                                              | Montre                                                    | Idéale pour                                                                  |
+| ------------------------------------------------------------------------- | --------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| [Meta Ad Library](https://www.facebook.com/ads/library/)                  | Les pubs actuellement diffusées sur Facebook et Instagram | Voir depuis combien de temps une pub tourne, et combien de versions existent |
+| [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) | Top Ads, hashtags, musiques et mots-clés tendance         | Voir quelles vidéos de produits marchent bien sur TikTok                     |
+| [Google Ads Transparency Center](https://adstransparency.google.com/)     | Les pubs d'un annonceur sur Search, YouTube et Shopping   | Vérifier ce qu'une boutique annonce sur Google                               |
 
 ## Avant de commencer
 

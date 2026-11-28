@@ -12,14 +12,14 @@ Vouloir être partout est le moyen le plus rapide de t'épuiser. Les vendeurs qu
 
 ## Les deux types de canaux
 
-|                                  | Recherche (Pinterest, YouTube, Google)   | Vidéos courtes (TikTok, Instagram Reels, YouTube Shorts) |
-| -------------------------------- | ---------------------------------------- | -------------------------------------------------------- |
-| Pourquoi les gens sont là        | Ils cherchent une solution               | Ils font défiler pour se divertir                        |
-| Vitesse des résultats            | Lent : souvent 2 à 6 mois                | Plus rapide, mais imprévisible                           |
-| Durée de vie d'une publication   | Des mois ou des années                   | En général quelques jours                                |
-| Temps par semaine (notre repère) | 2 à 4 heures, possible en lot            | 3 à 7 heures, publication régulière                      |
-| Montrer ton visage               | Pas nécessaire                           | Facultatif (sans visage, ça marche aussi)                |
-| Idéal si tu…                     | Préfères planifier, écrire, expliquer    | Aimes les tendances, la rapidité, la caméra ou le montage |
+|                                  | Recherche (Pinterest, YouTube, Google) | Vidéos courtes (TikTok, Instagram Reels, YouTube Shorts)  |
+| -------------------------------- | -------------------------------------- | --------------------------------------------------------- |
+| Pourquoi les gens sont là        | Ils cherchent une solution             | Ils font défiler pour se divertir                         |
+| Vitesse des résultats            | Lent : souvent 2 à 6 mois              | Plus rapide, mais imprévisible                            |
+| Durée de vie d'une publication   | Des mois ou des années                 | En général quelques jours                                 |
+| Temps par semaine (notre repère) | 2 à 4 heures, possible en lot          | 3 à 7 heures, publication régulière                       |
+| Montrer ton visage               | Pas nécessaire                         | Facultatif (sans visage, ça marche aussi)                 |
+| Idéal si tu…                     | Préfères planifier, écrire, expliquer  | Aimes les tendances, la rapidité, la caméra ou le montage |
 
 ## Comment choisir
 

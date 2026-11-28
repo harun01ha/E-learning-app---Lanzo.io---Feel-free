@@ -27,8 +27,8 @@ Du brauchst ein Verkäuferkonto, um es zu öffnen. Wenn du noch keins hast, nutz
 
 Die beiden bekanntesten Tools sind **Helium 10** und **Jungle Scout**. Preise aus einem Vergleich vom März 2026:
 
-| Tool         | Kostenlose Option                        | Günstigster Bezahltarif                                  |
-| ------------ | ---------------------------------------- | -------------------------------------------------------- |
+| Tool         | Kostenlose Option                        | Günstigster Bezahltarif                                        |
+| ------------ | ---------------------------------------- | -------------------------------------------------------------- |
 | Helium 10    | Gratis-Tarif mit begrenzten Suchen       | Platinum: 129 $ im Monat, oder 99 $ im Monat bei Jahreszahlung |
 | Jungle Scout | Aktuelle Angebote auf der Website prüfen | Starter: 49 $ im Monat, oder 29 $ im Monat bei Jahreszahlung   |
 
@@ -51,12 +51,12 @@ Also: **Nutze ein Tool für alle deine Ideen**, damit die Fehler überall gleich
 
 Füg deinem Blatt „Ideen“ hinzu:
 
-| Spalte                                              | Woher                                         |
-| --------------------------------------------------- | --------------------------------------------- |
-| Geschätzte monatliche Verkäufe der Top 10           | Tool                                          |
-| Geschätzter monatlicher Umsatz der Top 10           | Tool                                          |
-| Suchvolumen des wichtigsten Suchbegriffs            | Tool oder Product Opportunity Explorer        |
-| Wächst die Suche, bleibt sie gleich oder sinkt sie? | Tool oder Product Opportunity Explorer        |
+| Spalte                                              | Woher                                             |
+| --------------------------------------------------- | ------------------------------------------------- |
+| Geschätzte monatliche Verkäufe der Top 10           | Tool                                              |
+| Geschätzter monatlicher Umsatz der Top 10           | Tool                                              |
+| Suchvolumen des wichtigsten Suchbegriffs            | Tool oder Product Opportunity Explorer            |
+| Wächst die Suche, bleibt sie gleich oder sinkt sie? | Tool oder Product Opportunity Explorer            |
 | Saisonalität                                        | Das Jahresdiagramm eines Tools oder Google Trends |
 
 ::: callout tip

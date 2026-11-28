@@ -12,9 +12,9 @@ Le trafic de recherche continue d'arriver pendant des années. Un plan d'article
 
 ## Le plan
 
-| Article                                 | Question de recherche           | Produit lié             |
-| --------------------------------------- | ------------------------------- | ----------------------- |
-| Comment planifier un budget mensuel     | « modèle de budget mensuel »    | Planificateur de budget |
+| Article                             | Question de recherche        | Produit lié             |
+| ----------------------------------- | ---------------------------- | ----------------------- |
+| Comment planifier un budget mensuel | « modèle de budget mensuel » | Planificateur de budget |
 
 12 articles, un par semaine ou deux par mois.
 

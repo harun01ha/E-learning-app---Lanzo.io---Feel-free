@@ -27,30 +27,30 @@ Zum Zeitpunkt der Prüfung bot die Preisseite von Shopify **3 Tage kostenlos, da
 
 ## Die Kostenarten
 
-| Kostenart                | Wann bezahlt                | So findest du die echte Zahl                                                                                                                                                                        |
-| ------------------------ | --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Shop-Tarif               | Monatlich                   | Preisseite von Shopify, in deinem Land                                                                                                                                                              |
-| Domain                   | Jährlich                    | Die Lektion „Markenname und Domain“                                                                                                                                                                 |
-| Muster-Produkt           | Einmal pro Produkt          | Die Lektion „Bestelle und prüfe ein Muster“, bei deinem Lieferanten                                                                                                                                 |
-| Apps                     | Monatlich                   | Die Lektion „Apps: was du brauchst und was nicht“ (viele haben kostenlose Tarife)                                                                                                                   |
-| Geschäftsgründung        | Einmal, dann jährlich       | Die Lektionen „Verkaufen in die USA: Verkaufssteuer, Lieferversprechen und Importe“ und „Verkaufen in die EU: Mehrwertsteuer, Widerrufsrecht und Produktsicherheit“ sowie ein Steuerberater vor Ort |
-| Werbe-Testbudget         | Während des Tests           | Die Lektion „Budget und Stopp-Regeln, bevor du Geld ausgibst“, deine eigene Wahl                                                                                                                    |
-| Sicherheitspuffer        | Beiseitegelegt              | Etwa 20% von allem oben, für Überraschungen                                                                                                                                                         |
+| Kostenart         | Wann bezahlt          | So findest du die echte Zahl                                                                                                                                                                        |
+| ----------------- | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Shop-Tarif        | Monatlich             | Preisseite von Shopify, in deinem Land                                                                                                                                                              |
+| Domain            | Jährlich              | Die Lektion „Markenname und Domain“                                                                                                                                                                 |
+| Muster-Produkt    | Einmal pro Produkt    | Die Lektion „Bestelle und prüfe ein Muster“, bei deinem Lieferanten                                                                                                                                 |
+| Apps              | Monatlich             | Die Lektion „Apps: was du brauchst und was nicht“ (viele haben kostenlose Tarife)                                                                                                                   |
+| Geschäftsgründung | Einmal, dann jährlich | Die Lektionen „Verkaufen in die USA: Verkaufssteuer, Lieferversprechen und Importe“ und „Verkaufen in die EU: Mehrwertsteuer, Widerrufsrecht und Produktsicherheit“ sowie ein Steuerberater vor Ort |
+| Werbe-Testbudget  | Während des Tests     | Die Lektion „Budget und Stopp-Regeln, bevor du Geld ausgibst“, deine eigene Wahl                                                                                                                    |
+| Sicherheitspuffer | Beiseitegelegt        | Etwa 20% von allem oben, für Überraschungen                                                                                                                                                         |
 
 ## Durchgerechnetes Beispiel: ein erster Test von etwa drei Monaten
 
 Alle Zahlen, die nicht von Shopify sind, sind **Beispielwerte**.
 
-| Posten                                   | Betrag   | Hinweis                                                                                                  |
-| ---------------------------------------- | -------- | -------------------------------------------------------------------------------------------------------- |
-| Shopify Basic, erste 3 Monate            | $3       | Angebot von $1 pro Monat, wenn es deinen Tarif abdeckt (geprüft)                                         |
-| Shopify Basic, Monat 4, wenn du weitermachst | $39  | Monatliche Abrechnung (geprüft)                                                                          |
-| Domain                                   | $15      | Beispielwert                                                                                             |
-| Muster-Produkt mit Versand               | $25      | Beispielwert                                                                                             |
-| Apps                                     | $0       | Beispiel: am Anfang nur kostenlose Tarife                                                                |
-| Werbe-Testbudget                         | $300     | Beispielwert; dein eigenes legst du in der Lektion „Budget und Stopp-Regeln, bevor du Geld ausgibst“ fest |
-| Sicherheitspuffer (etwa 20%)             | $76      | 20% der Zeilen oben                                                                                      |
-| **Summe**                                | **$458** | Vor den Kosten der Geschäftsgründung                                                                     |
+| Posten                                       | Betrag   | Hinweis                                                                                                   |
+| -------------------------------------------- | -------- | --------------------------------------------------------------------------------------------------------- |
+| Shopify Basic, erste 3 Monate                | $3       | Angebot von $1 pro Monat, wenn es deinen Tarif abdeckt (geprüft)                                          |
+| Shopify Basic, Monat 4, wenn du weitermachst | $39      | Monatliche Abrechnung (geprüft)                                                                           |
+| Domain                                       | $15      | Beispielwert                                                                                              |
+| Muster-Produkt mit Versand                   | $25      | Beispielwert                                                                                              |
+| Apps                                         | $0       | Beispiel: am Anfang nur kostenlose Tarife                                                                 |
+| Werbe-Testbudget                             | $300     | Beispielwert; dein eigenes legst du in der Lektion „Budget und Stopp-Regeln, bevor du Geld ausgibst“ fest |
+| Sicherheitspuffer (etwa 20%)                 | $76      | 20% der Zeilen oben                                                                                       |
+| **Summe**                                    | **$458** | Vor den Kosten der Geschäftsgründung                                                                      |
 
 Das meiste Geld ist das **Werbe-Testbudget**, und das ist der Teil, den du steuerst. Ein kleineres Werbebudget ist möglich, liefert aber weniger Ergebnisse, an denen du das Produkt beurteilen kannst. Eine spätere Phase zeigt, wie du das Interesse zuerst mit kostenlosen organischen Videos testest.
 

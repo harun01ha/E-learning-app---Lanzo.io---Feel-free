@@ -16,11 +16,11 @@ Tus reseñas de 1 a 3 estrellas y los motivos de devolución son investigación 
 2. Agrúpalos: calidad, tamaño, instrucciones, piezas que faltan, expectativas.
 3. Cuenta cada grupo.
 
-| Queja                  | Cantidad | Arreglo                                  |
-| ---------------------- | -------- | ---------------------------------------- |
-| Se agrieta al lavarla  | 14       | Madera más gruesa, mejor acabado         |
-| Más pequeña de lo esperado | 9    | Añadir foto con el tamaño, quizá un tamaño mayor |
-| Huele a aceite         | 4        | Cambiar el aceite de acabado             |
+| Queja                      | Cantidad | Arreglo                                          |
+| -------------------------- | -------- | ------------------------------------------------ |
+| Se agrieta al lavarla      | 14       | Madera más gruesa, mejor acabado                 |
+| Más pequeña de lo esperado | 9        | Añadir foto con el tamaño, quizá un tamaño mayor |
+| Huele a aceite             | 4        | Cambiar el aceite de acabado                     |
 
 ## ¿La misma ficha o una nueva?
 

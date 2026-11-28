@@ -30,13 +30,13 @@ Chaque produit a un code du **Harmonized Tariff Schedule (HTS)** (tarif douanier
 
 Le total des droits peut être la somme de plusieurs couches :
 
-| Couche                            | Ce que c'est                                                                                                | Situation fin 2026                                                                        |
-| --------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| Droit de base (NPF)               | Le taux normal du HTS                                                                                       | S'applique à presque tout                                                                 |
-| Droits de la Section 301 (Chine)  | Droits supplémentaires sur de nombreux produits chinois, en place depuis 2018                               | Toujours en vigueur : 25 % pour beaucoup de produits, 7,5 % pour d'autres, plus pour certains secteurs |
-| Droits de la Section 232          | Droits supplémentaires sur certains matériaux et secteurs (par exemple l'acier, l'aluminium, certains meubles) | S'appliquent par produit, quel que soit le pays                                        |
-| Droits IEEPA de 2025              | Larges droits « réciproques » et autres                                                                     | **Annulés** par la Cour suprême le 20 février 2026                                        |
-| Droit de base temporaire          | Un droit de 10 % sur la plupart des importations                                                            | En vigueur de mars à juillet 2026, puis expiré                                            |
+| Couche                           | Ce que c'est                                                                                                   | Situation fin 2026                                                                                     |
+| -------------------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Droit de base (NPF)              | Le taux normal du HTS                                                                                          | S'applique à presque tout                                                                              |
+| Droits de la Section 301 (Chine) | Droits supplémentaires sur de nombreux produits chinois, en place depuis 2018                                  | Toujours en vigueur : 25 % pour beaucoup de produits, 7,5 % pour d'autres, plus pour certains secteurs |
+| Droits de la Section 232         | Droits supplémentaires sur certains matériaux et secteurs (par exemple l'acier, l'aluminium, certains meubles) | S'appliquent par produit, quel que soit le pays                                                        |
+| Droits IEEPA de 2025             | Larges droits « réciproques » et autres                                                                        | **Annulés** par la Cour suprême le 20 février 2026                                                     |
+| Droit de base temporaire         | Un droit de 10 % sur la plupart des importations                                                               | En vigueur de mars à juillet 2026, puis expiré                                                         |
 
 De nouveaux droits peuvent être annoncés à tout moment. C'est pourquoi la confirmation du commissionnaire compte.
 
@@ -56,13 +56,13 @@ Mets tes vrais droits dans ta feuille de rentabilité. Le produit atteint-il tou
 
 ## Étape 4 : Les papiers
 
-| Élément                               | Ce que c'est                                                                                                         | Qui s'en occupe                                    |
-| ------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| Facture commerciale et liste de colisage | De ton fournisseur : ce que contient l'envoi et sa valeur                                                         | Le fournisseur, vérifié par toi                    |
-| Caution douanière                     | Une garantie que les droits seront payés ; pour un seul envoi (single-entry) ou continue (un an)                     | Le commissionnaire ou le transitaire s'en charge   |
-| ISF (« 10+2 »)                        | Déclaration de sécurité pour les envois **maritimes**, à faire **au moins 24 heures avant** le chargement sur le bateau | Le transitaire ou le commissionnaire, avec tes informations |
-| Données du certificat CPSC            | Déclaration électronique pour les produits réglementés, depuis le 8 juillet 2026 (la phase « Marque, sécurité et emballage ») | Le commissionnaire, avec des données que tu fournis |
-| Marquage du pays d'origine            | « Made in China » (ou équivalent) sur le produit ou l'emballage                                                      | Le fournisseur                                     |
+| Élément                                  | Ce que c'est                                                                                                                  | Qui s'en occupe                                             |
+| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| Facture commerciale et liste de colisage | De ton fournisseur : ce que contient l'envoi et sa valeur                                                                     | Le fournisseur, vérifié par toi                             |
+| Caution douanière                        | Une garantie que les droits seront payés ; pour un seul envoi (single-entry) ou continue (un an)                              | Le commissionnaire ou le transitaire s'en charge            |
+| ISF (« 10+2 »)                           | Déclaration de sécurité pour les envois **maritimes**, à faire **au moins 24 heures avant** le chargement sur le bateau       | Le transitaire ou le commissionnaire, avec tes informations |
+| Données du certificat CPSC               | Déclaration électronique pour les produits réglementés, depuis le 8 juillet 2026 (la phase « Marque, sécurité et emballage ») | Le commissionnaire, avec des données que tu fournis         |
+| Marquage du pays d'origine               | « Made in China » (ou équivalent) sur le produit ou l'emballage                                                               | Le fournisseur                                              |
 
 ::: callout warning
 **Ne sous-déclare jamais** la valeur de ta marchandise pour payer moins de droits, même si un transitaire te le suggère. Les sanctions peuvent être bien plus élevées que les droits économisés, et elles retombent sur toi en tant qu'importateur.

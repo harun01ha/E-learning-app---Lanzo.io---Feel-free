@@ -12,19 +12,19 @@ Un lancement donne aux gens une raison de regarder maintenant, te apporte un pic
 
 ## Calendrier de lancement sur deux semaines (exemple)
 
-| Quand        | Quoi                                                                                      |
-| ------------ | ----------------------------------------------------------------------------------------- |
+| Quand        | Quoi                                                                                                       |
+| ------------ | ---------------------------------------------------------------------------------------------------------- |
 | Jour −7      | Dernière vérification du produit : fichiers, liens, reçu, politique de remboursement, case de consentement |
-| Jour −7      | E-mail à la liste d'attente : « Ça arrive la semaine prochaine. Voici un aperçu. »        |
-| Jour −3      | Publie du contenu sur le problème que résout le produit (pas encore de vente insistante)  |
-| Jour −1      | Crée le code promo ou le prix de lancement sur Payhip avec sa vraie date de fin           |
-| **Jour 0**   | Ouverture : e-mail « C'est ouvert » à la liste d'attente ; post de lancement sur ton canal |
-| Jour 1 à 2   | Réponds à chaque question ; répare tout de suite ce qui ne va pas                         |
-| Jour 3       | E-mail « Réponses » : les questions posées, ce qu'il y a dedans                           |
-| Jour 5 à 6   | Publie la vraie réaction d'un acheteur (avec son accord) ou une visite guidée du produit  |
-| Jour 7       | E-mail « Dernier jour » ; le prix de lancement s'arrête à l'heure que tu as annoncée      |
-| Jour 8       | Le prix augmente comme promis ; e-mail de remerciement aux acheteurs                      |
-| Jour 10 à 14 | Demande leur avis aux acheteurs ; passe tes chiffres en revue (leçon 4)                   |
+| Jour −7      | E-mail à la liste d'attente : « Ça arrive la semaine prochaine. Voici un aperçu. »                         |
+| Jour −3      | Publie du contenu sur le problème que résout le produit (pas encore de vente insistante)                   |
+| Jour −1      | Crée le code promo ou le prix de lancement sur Payhip avec sa vraie date de fin                            |
+| **Jour 0**   | Ouverture : e-mail « C'est ouvert » à la liste d'attente ; post de lancement sur ton canal                 |
+| Jour 1 à 2   | Réponds à chaque question ; répare tout de suite ce qui ne va pas                                          |
+| Jour 3       | E-mail « Réponses » : les questions posées, ce qu'il y a dedans                                            |
+| Jour 5 à 6   | Publie la vraie réaction d'un acheteur (avec son accord) ou une visite guidée du produit                   |
+| Jour 7       | E-mail « Dernier jour » ; le prix de lancement s'arrête à l'heure que tu as annoncée                       |
+| Jour 8       | Le prix augmente comme promis ; e-mail de remerciement aux acheteurs                                       |
+| Jour 10 à 14 | Demande leur avis aux acheteurs ; passe tes chiffres en revue (leçon 4)                                    |
 
 ::: image dp-launch-01-d.png
 Le calendrier de lancement sur deux semaines en un coup d'œil.

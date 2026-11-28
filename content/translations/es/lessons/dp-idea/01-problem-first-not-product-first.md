@@ -14,11 +14,11 @@ La mayoría de los primeros productos fracasan porque el vendedor se preguntó "
 
 Todo producto lleva al comprador de donde está ahora a donde quiere estar:
 
-| Dónde está ahora                                           | Dónde quiere estar                                    |
-| ---------------------------------------------------------- | ----------------------------------------------------- |
-| Gasta de más cada mes y no sabe en qué se va el dinero     | Un presupuesto sencillo que revisa cada domingo       |
-| Vendedora nueva en Etsy, sus anuncios no reciben visitas   | Anuncios con títulos, etiquetas y fotos claros        |
-| Docente que pasa los domingos preparando fichas de trabajo | Un conjunto listo para todo el trimestre              |
+| Dónde está ahora                                           | Dónde quiere estar                              |
+| ---------------------------------------------------------- | ----------------------------------------------- |
+| Gasta de más cada mes y no sabe en qué se va el dinero     | Un presupuesto sencillo que revisa cada domingo |
+| Vendedora nueva en Etsy, sus anuncios no reciben visitas   | Anuncios con títulos, etiquetas y fotos claros  |
+| Docente que pasa los domingos preparando fichas de trabajo | Un conjunto listo para todo el trimestre        |
 
 Tu producto es solo el **vehículo** de ese cambio. El formato (PDF, plantilla, app) importa mucho menos que la rapidez y la claridad con que cierra la brecha.
 

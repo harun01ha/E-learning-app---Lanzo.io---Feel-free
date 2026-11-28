@@ -33,12 +33,12 @@ Shopify reembolsa al método de pago original.
 
 Cuándo reembolsar (según tu política, de la lección "Páginas de políticas"):
 
-| Caso                        | Acción habitual                                                                                              |
-| --------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| Artículo roto o equivocado  | Sustituye o reembolsa tras una foto; reclama a tu proveedor (mira "Devoluciones, reembolsos y defectos")     |
-| Paquete perdido             | Tras tu plazo de paquete perdido, reenvía o reembolsa                                                        |
+| Caso                        | Acción habitual                                                                                                        |
+| --------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Artículo roto o equivocado  | Sustituye o reembolsa tras una foto; reclama a tu proveedor (mira "Devoluciones, reembolsos y defectos")               |
+| Paquete perdido             | Tras tu plazo de paquete perdido, reenvía o reembolsa                                                                  |
 | Cambio de opinión (UE)      | Reembolsa en los 14 días desde que te avisan; puedes esperar a que vuelva el artículo o a tener prueba de que se envió |
-| Cambio de opinión (EE. UU.) | Como diga tu política publicada                                                                              |
+| Cambio de opinión (EE. UU.) | Como diga tu política publicada                                                                                        |
 
 Apunta cada reembolso en tu hoja de beneficios: si tu tasa de reembolsos es mayor que tu margen para reembolsos (mira "La hoja de beneficios"), tu beneficio real es menor de lo que pensabas.
 
@@ -52,10 +52,10 @@ Si llega una consulta y estás de acuerdo en que el cliente debe recuperar su di
 
 ### Responder o aceptar
 
-| Opción         | Cuándo                                                           | Qué pasa                                                                                     |
-| -------------- | ---------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| **Aceptar**    | El cliente tiene razón (nunca se entregó, de verdad defectuoso)  | El dinero vuelve a él; la comisión no se devuelve                                            |
-| **Responder**  | Tienes pruebas (entregado, política cumplida)                    | Envías las pruebas antes de la fecha límite; decide el banco y su decisión es definitiva     |
+| Opción        | Cuándo                                                          | Qué pasa                                                                                 |
+| ------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| **Aceptar**   | El cliente tiene razón (nunca se entregó, de verdad defectuoso) | El dinero vuelve a él; la comisión no se devuelve                                        |
+| **Responder** | Tienes pruebas (entregado, política cumplida)                   | Envías las pruebas antes de la fecha límite; decide el banco y su decisión es definitiva |
 
 Las pruebas suelen tener que enviarse entre **7 y 21 días** después de la contracarga. Shopify Payments añade automáticamente los datos del pedido, las direcciones y el seguimiento. Añade lo que tengas además: confirmación de entrega, tus mensajes con el cliente, tu política de reembolsos tal como se ve al pagar, capturas de la página de producto. Haz que los documentos sean claros y se lean bien en blanco y negro.
 

@@ -21,13 +21,13 @@ Jeder Builder macht das anders. Base44 zum Beispiel braucht den Tarif Builder od
 
 ## Teste jeden Fall (im Testmodus)
 
-| Fall                          | Was passieren sollte                                                                |
-| ----------------------------- | ----------------------------------------------------------------------------------- |
-| Neue:r Nutzer:in zahlt        | Bekommt sofort Zugang und eine Quittung                                             |
-| Nutzer:in kündigt             | Behält den Zugang bis zum Ende des bezahlten Zeitraums und verliert ihn dann        |
-| Zahlung schlägt fehl          | Bekommt eine Nachricht; der Zugang endet nach der Kulanzfrist, die du wählst        |
-| Rückerstattung                | Zugang wird entzogen, Geld wird zurückgezahlt                                       |
-| Nutzer:in wechselt den Tarif  | Preis und Zugang werden korrekt aktualisiert                                        |
+| Fall                         | Was passieren sollte                                                         |
+| ---------------------------- | ---------------------------------------------------------------------------- |
+| Neue:r Nutzer:in zahlt       | Bekommt sofort Zugang und eine Quittung                                      |
+| Nutzer:in kündigt            | Behält den Zugang bis zum Ende des bezahlten Zeitraums und verliert ihn dann |
+| Zahlung schlägt fehl         | Bekommt eine Nachricht; der Zugang endet nach der Kulanzfrist, die du wählst |
+| Rückerstattung               | Zugang wird entzogen, Geld wird zurückgezahlt                                |
+| Nutzer:in wechselt den Tarif | Preis und Zugang werden korrekt aktualisiert                                 |
 
 ## Steuern: ein wichtiger Unterschied
 

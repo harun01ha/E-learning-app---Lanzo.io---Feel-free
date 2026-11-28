@@ -12,12 +12,12 @@ Certaines personnes partageront tes fichiers. Tu ne peux pas l'empêcher complè
 
 ## Protections légères
 
-| Protection                                    | Effet                                       |
-| --------------------------------------------- | ------------------------------------------- |
-| Limites de téléchargement                     | Moins de liens partagés                     |
-| Marquage du PDF avec l'e-mail de l'acheteur   | Les gens y réfléchissent avant de partager  |
-| Texte de licence dans le fichier              | Règles claires                              |
-| Mises à jour réservées aux clients            | Les versions divulguées deviennent obsolètes |
+| Protection                                  | Effet                                        |
+| ------------------------------------------- | -------------------------------------------- |
+| Limites de téléchargement                   | Moins de liens partagés                      |
+| Marquage du PDF avec l'e-mail de l'acheteur | Les gens y réfléchissent avant de partager   |
+| Texte de licence dans le fichier            | Règles claires                               |
+| Mises à jour réservées aux clients          | Les versions divulguées deviennent obsolètes |
 
 ## Quand tu trouves une fuite
 

@@ -19,14 +19,14 @@ Aunque nunca vendas, construir una tienda que alguien querría comprar la hace m
 
 ## Seis factores de valor
 
-| Factor                         | Débil                                  | Fuerte                                                  |
-| ------------------------------ | -------------------------------------- | ------------------------------------------------------- |
-| **Historial de beneficios**    | Unos pocos meses buenos                | Más de 12 meses de beneficio estable y registrado       |
-| **Dependencia del dueño**      | Solo tú sabes cómo funciona            | SOP y ayudantes se encargan de las tareas diarias       |
-| **Mezcla de tráfico**          | Una sola plataforma de anuncios        | Anuncios, tráfico orgánico, correo y clientes que repiten |
-| **Producto y proveedor**       | Un producto de moda, un proveedor      | Una línea de productos, proveedores de respaldo, marca propia |
-| **Marca y activos**            | Un nombre genérico                     | Marca registrada, dominio, redes sociales, lista de correo |
-| **Cuentas limpias**            | Dinero personal y del negocio mezclado | Cuentas separadas, cuenta de resultados, impuestos presentados |
+| Factor                      | Débil                                  | Fuerte                                                         |
+| --------------------------- | -------------------------------------- | -------------------------------------------------------------- |
+| **Historial de beneficios** | Unos pocos meses buenos                | Más de 12 meses de beneficio estable y registrado              |
+| **Dependencia del dueño**   | Solo tú sabes cómo funciona            | SOP y ayudantes se encargan de las tareas diarias              |
+| **Mezcla de tráfico**       | Una sola plataforma de anuncios        | Anuncios, tráfico orgánico, correo y clientes que repiten      |
+| **Producto y proveedor**    | Un producto de moda, un proveedor      | Una línea de productos, proveedores de respaldo, marca propia  |
+| **Marca y activos**         | Un nombre genérico                     | Marca registrada, dominio, redes sociales, lista de correo     |
+| **Cuentas limpias**         | Dinero personal y del negocio mezclado | Cuentas separadas, cuenta de resultados, impuestos presentados |
 
 Los compradores suelen valorar las tiendas online pequeñas como un múltiplo del beneficio anual, y el múltiplo sube con estos factores. Los rangos varían mucho y ningún número de aquí es una promesa.
 

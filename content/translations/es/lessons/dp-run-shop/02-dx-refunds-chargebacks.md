@@ -12,10 +12,10 @@ estCostText: Gratis
 
 ## Las normas en resumen
 
-| Dónde  | Norma                                                                                                                                  |
-| ------ | -------------------------------------------------------------------------------------------------------------------------------------- |
-| UE     | Derecho de desistimiento de 14 días, salvo que el comprador acepte la entrega inmediata y confirme en el pago que pierde ese derecho  |
-| EE. UU. | Se aplica tu política publicada; sé claro antes de la compra                                                                          |
+| Dónde   | Norma                                                                                                                                |
+| ------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| UE      | Derecho de desistimiento de 14 días, salvo que el comprador acepte la entrega inmediata y confirme en el pago que pierde ese derecho |
+| EE. UU. | Se aplica tu política publicada; sé claro antes de la compra                                                                         |
 
 ## Una política justa
 

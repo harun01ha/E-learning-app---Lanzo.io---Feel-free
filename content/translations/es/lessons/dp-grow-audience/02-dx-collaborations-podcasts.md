@@ -12,13 +12,13 @@ Crecer solo es lento. La audiencia de otra persona, que ya confía en ella, pued
 
 ## Ideas
 
-| Tipo                       | Ejemplo                                            |
-| -------------------------- | -------------------------------------------------- |
-| Pack conjunto              | Varios creadores venden un pack juntos             |
-| Contenido como invitado    | Un artículo o vídeo en su canal                    |
-| Invitado en un pódcast     | Enseña una cosa útil                               |
-| Sorteo                     | Tu producto para su audiencia                      |
-| Intercambio de newsletters | Os recomendáis mutuamente                          |
+| Tipo                       | Ejemplo                                |
+| -------------------------- | -------------------------------------- |
+| Pack conjunto              | Varios creadores venden un pack juntos |
+| Contenido como invitado    | Un artículo o vídeo en su canal        |
+| Invitado en un pódcast     | Enseña una cosa útil                   |
+| Sorteo                     | Tu producto para su audiencia          |
+| Intercambio de newsletters | Os recomendáis mutuamente              |
 
 ## La propuesta
 

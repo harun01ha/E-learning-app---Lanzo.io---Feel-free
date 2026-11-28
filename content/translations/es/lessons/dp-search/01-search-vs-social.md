@@ -12,14 +12,14 @@ Intentar estar en todas partes es la forma más rápida de quemarte. Los vendedo
 
 ## Los dos tipos de canales
 
-|                                         | Búsqueda (Pinterest, YouTube, Google)           | Vídeos cortos (TikTok, Instagram Reels, YouTube Shorts)      |
-| --------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------ |
-| Por qué está ahí la gente               | Busca una solución                              | Desliza por entretenimiento                                  |
-| Qué tan rápido llegan los resultados    | Lento: a menudo de 2 a 6 meses                  | Más rápido, pero impredecible                                |
-| Cuánto dura una publicación             | Meses o años                                    | Normalmente días                                             |
-| Tiempo por semana (nuestra guía)        | De 2 a 4 horas, se puede hacer por lotes        | De 3 a 7 horas, publicando con constancia                    |
-| Mostrar tu cara                         | No hace falta                                   | Opcional (sin cara también funciona)                         |
-| Es mejor si tú…                         | Prefieres planificar, escribir y explicar       | Disfrutas las tendencias, la rapidez y estar ante la cámara o editando |
+|                                      | Búsqueda (Pinterest, YouTube, Google)     | Vídeos cortos (TikTok, Instagram Reels, YouTube Shorts)                |
+| ------------------------------------ | ----------------------------------------- | ---------------------------------------------------------------------- |
+| Por qué está ahí la gente            | Busca una solución                        | Desliza por entretenimiento                                            |
+| Qué tan rápido llegan los resultados | Lento: a menudo de 2 a 6 meses            | Más rápido, pero impredecible                                          |
+| Cuánto dura una publicación          | Meses o años                              | Normalmente días                                                       |
+| Tiempo por semana (nuestra guía)     | De 2 a 4 horas, se puede hacer por lotes  | De 3 a 7 horas, publicando con constancia                              |
+| Mostrar tu cara                      | No hace falta                             | Opcional (sin cara también funciona)                                   |
+| Es mejor si tú…                      | Prefieres planificar, escribir y explicar | Disfrutas las tendencias, la rapidez y estar ante la cámara o editando |
 
 ## Cómo elegir
 

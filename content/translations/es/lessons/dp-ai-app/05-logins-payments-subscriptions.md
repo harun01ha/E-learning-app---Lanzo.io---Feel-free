@@ -21,13 +21,13 @@ Cada constructor lo hace de forma distinta. Base44, por ejemplo, necesita su pla
 
 ## Prueba cada caso (en modo de prueba)
 
-| Caso                         | Qué debería pasar                                                          |
-| ---------------------------- | -------------------------------------------------------------------------- |
-| Una persona nueva paga       | Obtiene acceso de inmediato y recibe un recibo                             |
-| La persona cancela           | Mantiene el acceso hasta el final del periodo pagado y luego lo pierde     |
-| El pago falla                | Recibe un mensaje; el acceso termina tras el periodo de gracia que elijas  |
-| Reembolso                    | Se le quita el acceso y se devuelve el dinero                              |
-| La persona cambia de plan    | El precio y el acceso se actualizan correctamente                          |
+| Caso                      | Qué debería pasar                                                         |
+| ------------------------- | ------------------------------------------------------------------------- |
+| Una persona nueva paga    | Obtiene acceso de inmediato y recibe un recibo                            |
+| La persona cancela        | Mantiene el acceso hasta el final del periodo pagado y luego lo pierde    |
+| El pago falla             | Recibe un mensaje; el acceso termina tras el periodo de gracia que elijas |
+| Reembolso                 | Se le quita el acceso y se devuelve el dinero                             |
+| La persona cambia de plan | El precio y el acceso se actualizan correctamente                         |
 
 ## Impuestos: una diferencia importante
 

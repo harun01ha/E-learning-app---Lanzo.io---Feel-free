@@ -12,12 +12,12 @@ Les acheteurs qui obtiennent des résultats laissent des avis, rachètent et te 
 
 ## Les aides
 
-| Aide                  | Exemple                          |
-| --------------------- | -------------------------------- |
-| Démarrage rapide      | 1 page : les 15 premières minutes |
-| Exemple complété      | Un modèle déjà rempli            |
-| Vidéo pas à pas       | Enregistrement d'écran de 5 minutes |
-| Liste de contrôle     | Les étapes pour terminer         |
+| Aide              | Exemple                             |
+| ----------------- | ----------------------------------- |
+| Démarrage rapide  | 1 page : les 15 premières minutes   |
+| Exemple complété  | Un modèle déjà rempli               |
+| Vidéo pas à pas   | Enregistrement d'écran de 5 minutes |
+| Liste de contrôle | Les étapes pour terminer            |
 
 ## Fais-le, étape par étape
 

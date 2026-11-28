@@ -19,12 +19,12 @@ Beide sollten auf dasselbe Problem zeigen.
 
 ## Vier Hook-Arten
 
-| Art              | Beispiel                                                                              |
-| ---------------- | ------------------------------------------------------------------------------------- |
-| **Problem**      | „Wenn du in der Nachtschicht um 3 Uhr morgens Junkfood isst, ist das hier für dich.“  |
-| **Ergebnis**     | „Das esse ich in einer 12-Stunden-Schicht ohne Mikrowelle.“                           |
-| **Fehler**       | „Hör auf, an deinem freien Tag Mahlzeiten vorzukochen. Mach stattdessen das.“         |
-| **Neugier**      | „Das eine Lebensmittel, das ich immer für die Nachtschicht einpacke (es ist nicht, was du denkst).“ |
+| Art          | Beispiel                                                                                            |
+| ------------ | --------------------------------------------------------------------------------------------------- |
+| **Problem**  | „Wenn du in der Nachtschicht um 3 Uhr morgens Junkfood isst, ist das hier für dich.“                |
+| **Ergebnis** | „Das esse ich in einer 12-Stunden-Schicht ohne Mikrowelle.“                                         |
+| **Fehler**   | „Hör auf, an deinem freien Tag Mahlzeiten vorzukochen. Mach stattdessen das.“                       |
+| **Neugier**  | „Das eine Lebensmittel, das ich immer für die Nachtschicht einpacke (es ist nicht, was du denkst).“ |
 
 Halte Ergebnis-Hooks ehrlich: Zeig _dein_ echtes Ergebnis, nie ein Versprechen an die Zuschauenden.
 

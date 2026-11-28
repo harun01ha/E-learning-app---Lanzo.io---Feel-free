@@ -28,12 +28,12 @@ Setze diese Dinge auf eine „Version-2-Liste“, damit du die Ideen nicht verli
 
 ## Schreibe deinen Umfang auf
 
-|                 | Version 1                             | Version-2-Liste                          |
-| --------------- | ------------------------------------- | ---------------------------------------- |
-| Hauptteil       | 20-seitige Anleitung                  | Video-Durchgang                          |
-| Hilfe           | Einkaufslisten-Blatt                  | Rezeptkarten                             |
-| Themen          | Sonntags-Vorkochen, 12 Gerichte, Snacks | Vegetarische Version, Familienversion  |
-| Design          | Sauberes Canva-Layout                 | Individuelle Illustrationen              |
+|           | Version 1                               | Version-2-Liste                       |
+| --------- | --------------------------------------- | ------------------------------------- |
+| Hauptteil | 20-seitige Anleitung                    | Video-Durchgang                       |
+| Hilfe     | Einkaufslisten-Blatt                    | Rezeptkarten                          |
+| Themen    | Sonntags-Vorkochen, 12 Gerichte, Snacks | Vegetarische Version, Familienversion |
+| Design    | Sauberes Canva-Layout                   | Individuelle Illustrationen           |
 
 ## Lege ein Fertigstellungsdatum fest
 

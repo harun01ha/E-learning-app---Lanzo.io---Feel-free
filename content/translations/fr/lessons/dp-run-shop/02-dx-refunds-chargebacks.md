@@ -12,10 +12,10 @@ estCostText: Gratuit
 
 ## Les règles en bref
 
-| Où          | Règle                                                                                                                                       |
-| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| UE          | Droit de rétractation de 14 jours, sauf si l'acheteur accepte la livraison immédiate et confirme au paiement qu'il perd ce droit            |
-| États-Unis  | Ta politique affichée s'applique ; sois clair avant l'achat                                                                                 |
+| Où         | Règle                                                                                                                            |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| UE         | Droit de rétractation de 14 jours, sauf si l'acheteur accepte la livraison immédiate et confirme au paiement qu'il perd ce droit |
+| États-Unis | Ta politique affichée s'applique ; sois clair avant l'achat                                                                      |
 
 ## Une politique juste
 

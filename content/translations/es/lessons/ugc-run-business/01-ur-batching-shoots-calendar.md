@@ -12,12 +12,12 @@ Montar las luces, ordenar el espacio y prepararte para la cámara lleva tiempo. 
 
 ## Un ritmo mensual
 
-| Día de la semana | Tarea                                       |
-| ---------------- | ------------------------------------------- |
-| Lunes            | Guiones y listas de planos de la semana     |
-| Martes           | Día de grabación (todas las marcas)         |
-| Miércoles        | Edición                                     |
-| Jueves           | Edición, revisiones                         |
+| Día de la semana | Tarea                                        |
+| ---------------- | -------------------------------------------- |
+| Lunes            | Guiones y listas de planos de la semana      |
+| Martes           | Día de grabación (todas las marcas)          |
+| Miércoles        | Edición                                      |
+| Jueves           | Edición, revisiones                          |
 | Viernes          | Entregar, facturar, proponer a nuevas marcas |
 
 ## Lista para el día de grabación

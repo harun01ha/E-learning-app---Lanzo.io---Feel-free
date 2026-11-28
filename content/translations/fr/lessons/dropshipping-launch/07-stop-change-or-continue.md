@@ -28,11 +28,11 @@ Décide quand **une** de ces conditions est vraie :
 
 Utilise ton coût réel par achat (CPA) calculé avec les commandes Shopify (voir « Lire les chiffres »), ton seuil de rentabilité (SR) et ton objectif.
 
-| Ton résultat                                                              | Décision        | Étape suivante                                                                                                                                         |
-| ------------------------------------------------------------------------- | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| CPA à l'**objectif** ou en dessous, avec plusieurs ventes                 | **Continuer**   | Garde les publicités gagnantes actives. Lis « Faire grandir un produit gagnant avec prudence » (la phase « Grandis après ton premier test ») avant d'augmenter le budget |
-| CPA entre l'objectif et le **SR**, ou une étape faible clairement corrigeable | **Changer** | Corrige **la seule** étape la plus faible (voir « Lire les chiffres ») et lance un second test, plus petit, avec un nouveau budget et les mêmes règles d'arrêt |
-| CPA au-dessus du SR sans étape faible corrigeable, ou aucune vente        | **Arrêter**     | Arrête ce produit. Retourne à la phase « Trouve un produit » et teste ton prochain produit à partir du tableau de notation                             |
+| Ton résultat                                                                  | Décision      | Étape suivante                                                                                                                                                           |
+| ----------------------------------------------------------------------------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| CPA à l'**objectif** ou en dessous, avec plusieurs ventes                     | **Continuer** | Garde les publicités gagnantes actives. Lis « Faire grandir un produit gagnant avec prudence » (la phase « Grandis après ton premier test ») avant d'augmenter le budget |
+| CPA entre l'objectif et le **SR**, ou une étape faible clairement corrigeable | **Changer**   | Corrige **la seule** étape la plus faible (voir « Lire les chiffres ») et lance un second test, plus petit, avec un nouveau budget et les mêmes règles d'arrêt           |
+| CPA au-dessus du SR sans étape faible corrigeable, ou aucune vente            | **Arrêter**   | Arrête ce produit. Retourne à la phase « Trouve un produit » et teste ton prochain produit à partir du tableau de notation                                               |
 
 ### Ce que veut dire « changer »
 

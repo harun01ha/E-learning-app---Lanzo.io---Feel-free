@@ -19,12 +19,12 @@ Juste après avoir payé, la confiance est à son maximum. Un complément pertin
 
 ## Ce qui fait une bonne offre
 
-| Bonne                                                               | Mauvaise                              |
-| ------------------------------------------------------------------- | ------------------------------------- |
-| Clairement liée (recharges, étui, deuxième couleur, accessoire)     | Un produit au hasard                  |
-| Prix inférieur à celui de l'article principal                       | Plus cher que ce qu'ils ont acheté    |
-| Une remise juste et réelle                                          | Un faux prix barré de $99             |
-| Expédié ensemble                                                    | Expédié séparément avec un long retard |
+| Bonne                                                           | Mauvaise                               |
+| --------------------------------------------------------------- | -------------------------------------- |
+| Clairement liée (recharges, étui, deuxième couleur, accessoire) | Un produit au hasard                   |
+| Prix inférieur à celui de l'article principal                   | Plus cher que ce qu'ils ont acheté     |
+| Une remise juste et réelle                                      | Un faux prix barré de $99              |
+| Expédié ensemble                                                | Expédié séparément avec un long retard |
 
 ## Fais-le étape par étape
 

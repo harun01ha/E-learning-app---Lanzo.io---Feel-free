@@ -27,30 +27,30 @@ En el momento de comprobarlo, la página de precios de Shopify ofrecía **3 día
 
 ## Las categorías de costes
 
-| Categoría                  | Se paga                | Cómo encontrar el número real                                                                                                                                                                     |
-| -------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Plan de la tienda          | Cada mes               | Página de precios de Shopify, en tu país                                                                                                                                                          |
-| Dominio                    | Cada año               | La lección "Nombre de marca y dominio"                                                                                                                                                            |
-| Producto de muestra        | Una vez por producto   | La lección "Pide y revisa una muestra", a tu proveedor                                                                                                                                            |
-| Aplicaciones               | Cada mes               | La lección "Aplicaciones: las que necesitas y las que no" (muchas tienen planes gratuitos)                                                                                                        |
-| Puesta en marcha del negocio | Una vez, luego cada año | Las lecciones "Vender a EE. UU.: impuesto sobre ventas, promesas de entrega e importaciones" y "Vender a la UE: IVA, derecho de desistimiento y seguridad de los productos", y un contable local |
-| Presupuesto de prueba de anuncios | Durante la prueba | La lección "Presupuesto y reglas de parada antes de gastar", tu propia elección                                                                                                                |
-| Colchón de seguridad       | Reservado aparte       | Alrededor del 20% de todo lo anterior, para cubrir sorpresas                                                                                                                                      |
+| Categoría                         | Se paga                 | Cómo encontrar el número real                                                                                                                                                                    |
+| --------------------------------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Plan de la tienda                 | Cada mes                | Página de precios de Shopify, en tu país                                                                                                                                                         |
+| Dominio                           | Cada año                | La lección "Nombre de marca y dominio"                                                                                                                                                           |
+| Producto de muestra               | Una vez por producto    | La lección "Pide y revisa una muestra", a tu proveedor                                                                                                                                           |
+| Aplicaciones                      | Cada mes                | La lección "Aplicaciones: las que necesitas y las que no" (muchas tienen planes gratuitos)                                                                                                       |
+| Puesta en marcha del negocio      | Una vez, luego cada año | Las lecciones "Vender a EE. UU.: impuesto sobre ventas, promesas de entrega e importaciones" y "Vender a la UE: IVA, derecho de desistimiento y seguridad de los productos", y un contable local |
+| Presupuesto de prueba de anuncios | Durante la prueba       | La lección "Presupuesto y reglas de parada antes de gastar", tu propia elección                                                                                                                  |
+| Colchón de seguridad              | Reservado aparte        | Alrededor del 20% de todo lo anterior, para cubrir sorpresas                                                                                                                                     |
 
 ## Ejemplo resuelto: una primera prueba de unos tres meses
 
 Todos los números que no son de Shopify son **cifras de ejemplo**.
 
-| Concepto                                         | Cantidad | Nota                                                                                                          |
-| ------------------------------------------------ | -------- | ------------------------------------------------------------------------------------------------------------- |
-| Shopify Basic, primeros 3 meses                  | $3       | Oferta de $1 al mes, si cubre tu plan (comprobado)                                                            |
-| Shopify Basic, mes 4 si continúas                | $39      | Facturación mensual (comprobado)                                                                              |
-| Dominio                                          | $15      | Cifra de ejemplo                                                                                              |
-| Producto de muestra con envío                    | $25      | Cifra de ejemplo                                                                                              |
-| Aplicaciones                                     | $0       | Ejemplo: solo planes gratuitos al principio                                                                   |
-| Presupuesto de prueba de anuncios                | $300     | Cifra de ejemplo; tú fijas el tuyo en la lección "Presupuesto y reglas de parada antes de gastar"             |
-| Colchón de seguridad (alrededor del 20%)         | $76      | El 20% de las líneas de arriba                                                                                |
-| **Total**                                        | **$458** | Antes de los costes de puesta en marcha del negocio                                                           |
+| Concepto                                 | Cantidad | Nota                                                                                              |
+| ---------------------------------------- | -------- | ------------------------------------------------------------------------------------------------- |
+| Shopify Basic, primeros 3 meses          | $3       | Oferta de $1 al mes, si cubre tu plan (comprobado)                                                |
+| Shopify Basic, mes 4 si continúas        | $39      | Facturación mensual (comprobado)                                                                  |
+| Dominio                                  | $15      | Cifra de ejemplo                                                                                  |
+| Producto de muestra con envío            | $25      | Cifra de ejemplo                                                                                  |
+| Aplicaciones                             | $0       | Ejemplo: solo planes gratuitos al principio                                                       |
+| Presupuesto de prueba de anuncios        | $300     | Cifra de ejemplo; tú fijas el tuyo en la lección "Presupuesto y reglas de parada antes de gastar" |
+| Colchón de seguridad (alrededor del 20%) | $76      | El 20% de las líneas de arriba                                                                    |
+| **Total**                                | **$458** | Antes de los costes de puesta en marcha del negocio                                               |
 
 La mayor parte del dinero es el **presupuesto de prueba de anuncios**, y es la parte que tú controlas. Es posible un presupuesto de anuncios más pequeño, pero da menos resultados para juzgar el producto. Una fase posterior muestra cómo probar el interés primero con vídeos orgánicos gratuitos.
 

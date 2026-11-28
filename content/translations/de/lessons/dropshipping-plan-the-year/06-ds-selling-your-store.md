@@ -19,11 +19,11 @@ Manche Inhaber verkaufen, um etwas Neues zu starten, oder um nach Jahren Arbeit 
 
 ## Wie Shops verkauft werden
 
-| Weg                              | Gut für                                                       |
-| -------------------------------- | ------------------------------------------------------------- |
-| Marktplätze für Online-Geschäfte | Kleine und mittlere Shops, auf eigene Faust                   |
-| Makler                           | Größere Shops, Hilfe bei Bewertung und Verhandlung            |
-| Privatverkauf                    | Du kennst den Käufer schon                                    |
+| Weg                              | Gut für                                            |
+| -------------------------------- | -------------------------------------------------- |
+| Marktplätze für Online-Geschäfte | Kleine und mittlere Shops, auf eigene Faust        |
+| Makler                           | Größere Shops, Hilfe bei Bewertung und Verhandlung |
+| Privatverkauf                    | Du kennst den Käufer schon                         |
 
 ## Was Käufer verlangen
 

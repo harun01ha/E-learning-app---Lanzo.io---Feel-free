@@ -12,11 +12,11 @@ El precio decide si la gente compra y si tú ganas dinero. Si es muy alto, un pr
 
 ## Tres precios para escribir
 
-| Precio | Qué es | Cómo encontrarlo |
-| --- | --- | --- |
-| **Precio objetivo** | Donde quieres vender a largo plazo | Dentro del rango normal de la primera página, y cumple tus metas de margen y ROI |
+| Precio                    | Qué es                                      | Cómo encontrarlo                                                                           |
+| ------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| **Precio objetivo**       | Donde quieres vender a largo plazo          | Dentro del rango normal de la primera página, y cumple tus metas de margen y ROI           |
 | **Precio de lanzamiento** | Un poco más bajo mientras no tienes reseñas | Nuestra pauta: entre un 10 y un 15 % por debajo del objetivo, pero por encima de tu mínimo |
-| **Precio mínimo** | Lo más bajo a lo que venderás | El precio en el que la ganancia tras los anuncios es cero en tu hoja |
+| **Precio mínimo**         | Lo más bajo a lo que venderás               | El precio en el que la ganancia tras los anuncios es cero en tu hoja                       |
 
 Usa tu hoja de ganancias de la fase sobre cómo funcionan Amazon FBA y FBM (la pestaña FBA o FBM) con tus costes reales para encontrar cada uno.
 

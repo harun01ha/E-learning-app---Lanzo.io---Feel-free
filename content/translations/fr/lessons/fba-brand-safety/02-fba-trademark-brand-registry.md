@@ -18,12 +18,12 @@ Cette leçon donne des informations générales, pas des conseils juridiques. Le
 
 Tu déposes auprès de l'**USPTO** (l'Office américain des brevets et des marques) en ligne.
 
-| Quoi | Détail |
-| --- | --- |
-| Frais de base | **350 $ par classe** (une classe est un groupe de produits, par exemple les ustensiles de cuisine) |
+| Quoi                  | Détail                                                                                                                                                     |
+| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Frais de base         | **350 $ par classe** (une classe est un groupe de produits, par exemple les ustensiles de cuisine)                                                         |
 | Frais supplémentaires | 100 $ s'il manque des informations ; 200 $ par tranche de 1 000 caractères si tu rédiges ta propre description au lieu de choisir dans la liste de l'USPTO |
-| Type de marque | Une **marque verbale** (juste le nom) est en général le meilleur premier choix, car elle protège le nom quel que soit le style |
-| Délai | L'enregistrement prend en général plusieurs mois ; ton numéro de demande arrive juste après le dépôt |
+| Type de marque        | Une **marque verbale** (juste le nom) est en général le meilleur premier choix, car elle protège le nom quel que soit le style                             |
+| Délai                 | L'enregistrement prend en général plusieurs mois ; ton numéro de demande arrive juste après le dépôt                                                       |
 
 Deux façons de déposer :
 
@@ -48,14 +48,14 @@ Le texte de la marque doit correspondre exactement au nom de ta marque.
 
 ## Ce que Brand Registry t'apporte
 
-| Outil | Ce qu'il fait |
-| --- | --- |
-| Contenu A+ | Images en plus, tableaux comparatifs et texte sur ton annonce |
-| Sponsored Brands et Sponsored Display | Plus de types de publicités en plus de Sponsored Products |
-| Amazon Vine | Des avis honnêtes précoces de testeurs de confiance |
-| Brand Analytics | Des données de recherche et d'achat sur tes produits |
-| Brand Store | Un mini-site gratuit sur Amazon |
-| Outils de protection | Signaler les copies et les modifications d'annonces |
+| Outil                                 | Ce qu'il fait                                                 |
+| ------------------------------------- | ------------------------------------------------------------- |
+| Contenu A+                            | Images en plus, tableaux comparatifs et texte sur ton annonce |
+| Sponsored Brands et Sponsored Display | Plus de types de publicités en plus de Sponsored Products     |
+| Amazon Vine                           | Des avis honnêtes précoces de testeurs de confiance           |
+| Brand Analytics                       | Des données de recherche et d'achat sur tes produits          |
+| Brand Store                           | Un mini-site gratuit sur Amazon                               |
+| Outils de protection                  | Signaler les copies et les modifications d'annonces           |
 
 ## Le bonus nouvelle marque
 

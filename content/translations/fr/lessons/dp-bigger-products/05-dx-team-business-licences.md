@@ -12,11 +12,11 @@ Les entreprises paient volontiers plus cher quand elles peuvent partager un prod
 
 ## Niveaux de licence
 
-| Licence      | Qui                    | Idée de prix |
-| ------------ | ---------------------- | ------------ |
-| Personnelle  | 1 personne             | 29 $         |
-| Équipe       | Jusqu'à 10 personnes   | 99 $         |
-| Entreprise   | Toute l'entreprise     | 299 $        |
+| Licence     | Qui                  | Idée de prix |
+| ----------- | -------------------- | ------------ |
+| Personnelle | 1 personne           | 29 $         |
+| Équipe      | Jusqu'à 10 personnes | 99 $         |
+| Entreprise  | Toute l'entreprise   | 299 $        |
 
 Écris les conditions avec des mots simples sur la page du produit et dans le fichier.
 

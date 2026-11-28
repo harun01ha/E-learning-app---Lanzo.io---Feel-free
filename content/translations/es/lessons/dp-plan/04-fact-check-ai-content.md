@@ -28,10 +28,10 @@ Un solo dato falso en un producto de pago, como una norma fiscal equivocada, un 
 
 ## Tu registro de datos
 
-| Dato en mi producto                                   | Fuente        | Comprobado el | ¿Correcto? |
-| ----------------------------------------------------- | ------------- | ------------- | ---------- |
-| La tarifa del plan gratis de Payhip es del 5 %        | payhip.com    | 7 nov 2026    | Sí         |
-| "Los estudios muestran que los turnos de noche duplican el picoteo" | No se encontró | 7 nov 2026 | Quitado |
+| Dato en mi producto                                                 | Fuente         | Comprobado el | ¿Correcto? |
+| ------------------------------------------------------------------- | -------------- | ------------- | ---------- |
+| La tarifa del plan gratis de Payhip es del 5 %                      | payhip.com     | 7 nov 2026    | Sí         |
+| "Los estudios muestran que los turnos de noche duplican el picoteo" | No se encontró | 7 nov 2026    | Quitado    |
 
 ## Temas que piden especial cuidado
 

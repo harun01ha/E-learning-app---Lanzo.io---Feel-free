@@ -18,11 +18,11 @@ La mayoría de los contracargos en dropshipping son de "artículo no recibido". 
 
 ## Tres problemas habituales
 
-| Problema                  | Señales                                                | Tus pasos                                                                                      |
-| ------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
-| **Parado**                | Ningún escaneo nuevo en 7 o más días (nuestra pauta)   | Pide al proveedor que abra una consulta con el transportista; avisa al cliente; fija una fecha para decidir |
-| **Perdido**               | Ningún escaneo en 15 a 20 días, o el transportista confirma la pérdida | Vuelve a enviar o reembolsa al cliente; reclama al proveedor o al transportista |
-| **Devuelto al remitente** | Dirección errónea, entrega fallida, aduana lo rechaza  | Confirma la dirección con el cliente, reenvía o reembolsa; pregunta al proveedor qué pasa con el paquete |
+| Problema                  | Señales                                                                | Tus pasos                                                                                                   |
+| ------------------------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| **Parado**                | Ningún escaneo nuevo en 7 o más días (nuestra pauta)                   | Pide al proveedor que abra una consulta con el transportista; avisa al cliente; fija una fecha para decidir |
+| **Perdido**               | Ningún escaneo en 15 a 20 días, o el transportista confirma la pérdida | Vuelve a enviar o reembolsa al cliente; reclama al proveedor o al transportista                             |
+| **Devuelto al remitente** | Dirección errónea, entrega fallida, aduana lo rechaza                  | Confirma la dirección con el cliente, reenvía o reembolsa; pregunta al proveedor qué pasa con el paquete    |
 
 ## Hazlo, paso a paso
 

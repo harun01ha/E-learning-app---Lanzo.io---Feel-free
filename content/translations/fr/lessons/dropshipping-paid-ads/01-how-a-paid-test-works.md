@@ -21,21 +21,21 @@ Ton premier test payant n'a pas pour but de te rendre riche. Il sert à acheter 
 
 Tu paies une plateforme pour montrer tes vidéos à des gens qui pourraient vouloir le produit. Tu fixes un budget et une limite (voir « Budget et règles d'arrêt avant de dépenser »). Quand tu as assez dépensé, tu compares ton **coût par achat** avec ton **coût d'équilibre par achat** de la leçon « Ton coût d'équilibre par achat », et tu décides : arrêter, changer ou continuer (la phase « Lance et lis les chiffres »).
 
-| Un test **peut** te dire                          | Un test **ne peut pas** te dire                          |
-| ------------------------------------------------- | -------------------------------------------------------- |
-| Si ta vidéo arrête les gens et obtient des clics  | Si le produit marcherait avec un budget plus grand       |
-| Si les visiteurs ajoutent au panier et achètent   | Si tu seras rentable pendant des mois                    |
-| À peu près ce que te coûte une vente aujourd'hui  | Rien du tout, si le budget est trop petit ou éparpillé   |
+| Un test **peut** te dire                         | Un test **ne peut pas** te dire                        |
+| ------------------------------------------------ | ------------------------------------------------------ |
+| Si ta vidéo arrête les gens et obtient des clics | Si le produit marcherait avec un budget plus grand     |
+| Si les visiteurs ajoutent au panier et achètent  | Si tu seras rentable pendant des mois                  |
+| À peu près ce que te coûte une vente aujourd'hui | Rien du tout, si le budget est trop petit ou éparpillé |
 
 ## Les trois grandes plateformes
 
-| Plateforme                  | **Meta** (Facebook, Instagram)                                             | **TikTok**                                                                                         | **Google** (Recherche, Shopping, YouTube)                                          |
-| --------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| Comment les gens te trouvent | Tu interromps leur défilement avec une vidéo                              | Tu interromps leur défilement avec une vidéo                                                       | Ils **cherchent** quelque chose, ou regardent YouTube                              |
-| Idéal pour                  | Les produits qui demandent une courte démonstration, beaucoup de tranches d'âge | Les produits amusants à regarder, les publics plus jeunes, les vidéos qui ont déjà bien marché en organique | Les produits que les gens cherchent déjà par leur nom (« support téléphone grille d'aération voiture ») |
-| Ce qu'il te faut            | Des vidéos de la phase « Vidéos et TikTok organique », une page Facebook   | Des vidéos de la phase « Vidéos et TikTok organique », ton compte TikTok                           | Un flux produits Merchant Center ; pour YouTube, des vidéos                        |
-| Budget minimum              | Défini dans l'outil publicitaire ; varie selon la devise                   | Budget quotidien de campagne supérieur à $50 et de groupe de publicités supérieur à $20 (aide TikTok, 26 oct. 2026) | Défini dans l'outil publicitaire ; tu choisis un budget quotidien |
-| Données dont tu tireras des leçons | Détaillées, rapides                                                 | Détaillées, rapides                                                                                | Les termes de recherche utilisés ; plus lentes à recueillir                        |
+| Plateforme                         | **Meta** (Facebook, Instagram)                                                  | **TikTok**                                                                                                          | **Google** (Recherche, Shopping, YouTube)                                                               |
+| ---------------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Comment les gens te trouvent       | Tu interromps leur défilement avec une vidéo                                    | Tu interromps leur défilement avec une vidéo                                                                        | Ils **cherchent** quelque chose, ou regardent YouTube                                                   |
+| Idéal pour                         | Les produits qui demandent une courte démonstration, beaucoup de tranches d'âge | Les produits amusants à regarder, les publics plus jeunes, les vidéos qui ont déjà bien marché en organique         | Les produits que les gens cherchent déjà par leur nom (« support téléphone grille d'aération voiture ») |
+| Ce qu'il te faut                   | Des vidéos de la phase « Vidéos et TikTok organique », une page Facebook        | Des vidéos de la phase « Vidéos et TikTok organique », ton compte TikTok                                            | Un flux produits Merchant Center ; pour YouTube, des vidéos                                             |
+| Budget minimum                     | Défini dans l'outil publicitaire ; varie selon la devise                        | Budget quotidien de campagne supérieur à $50 et de groupe de publicités supérieur à $20 (aide TikTok, 26 oct. 2026) | Défini dans l'outil publicitaire ; tu choisis un budget quotidien                                       |
+| Données dont tu tireras des leçons | Détaillées, rapides                                                             | Détaillées, rapides                                                                                                 | Les termes de recherche utilisés ; plus lentes à recueillir                                             |
 
 ## Comment choisir
 

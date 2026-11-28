@@ -12,11 +12,11 @@ Ohne Plan baust du, was Spaß macht, nicht, was sich verkauft. Eine Roadmap aus 
 
 ## Die Roadmap
 
-| Monat | Bauen            | Verbessern          | Streichen                      |
-| ----- | ---------------- | ------------------- | ------------------------------ |
-| 1-2   | Am meisten gewünscht | Größte Beschwerde | Produkt, das niemand kauft     |
-| 3-4   |                  |                     |                                |
-| 5-6   |                  |                     |                                |
+| Monat | Bauen                | Verbessern        | Streichen                  |
+| ----- | -------------------- | ----------------- | -------------------------- |
+| 1-2   | Am meisten gewünscht | Größte Beschwerde | Produkt, das niemand kauft |
+| 3-4   |                      |                   |                            |
+| 5-6   |                      |                   |                            |
 
 ## Los geht's, Schritt für Schritt
 

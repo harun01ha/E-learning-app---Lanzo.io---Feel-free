@@ -12,12 +12,12 @@ Deine Recherche-Kampagnen finden Begriffe, die Käufer wirklich benutzen. Ernten
 
 ## Wochenregeln (Beispiel)
 
-| Situation                                           | Aktion                              |
-| --------------------------------------------------- | ----------------------------------- |
-| 2+ Bestellungen, ACoS unter dem Break-even          | In Exakt verschieben (Leistung)     |
-| 15+ Klicks, 0 Bestellungen                          | Als negativ exakt hinzufügen        |
-| Irrelevanter Begriff (falsches Produkt, gratis, gebraucht) | Negativ Wortgruppe           |
-| Guter Begriff, ACoS etwas hoch                      | Behalten, Gebot um 10 % senken      |
+| Situation                                                  | Aktion                          |
+| ---------------------------------------------------------- | ------------------------------- |
+| 2+ Bestellungen, ACoS unter dem Break-even                 | In Exakt verschieben (Leistung) |
+| 15+ Klicks, 0 Bestellungen                                 | Als negativ exakt hinzufügen    |
+| Irrelevanter Begriff (falsches Produkt, gratis, gebraucht) | Negativ Wortgruppe              |
+| Guter Begriff, ACoS etwas hoch                             | Behalten, Gebot um 10 % senken  |
 
 Passe die Zahlen an deine eigene Conversion-Rate an. Wenn normalerweise 1 von 10 Klicks kauft, sind 15 Klicks ohne Verkauf ein klares Signal.
 

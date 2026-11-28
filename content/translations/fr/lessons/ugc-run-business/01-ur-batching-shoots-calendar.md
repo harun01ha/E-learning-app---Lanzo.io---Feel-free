@@ -12,12 +12,12 @@ Installer les lumières, ranger l'espace et te préparer devant la caméra, ça 
 
 ## Un rythme mensuel
 
-| Jour de la semaine | Tâche                                           |
-| ------------------ | ----------------------------------------------- |
-| Lundi              | Scripts et listes de plans de la semaine        |
-| Mardi              | Jour de tournage (toutes les marques)           |
-| Mercredi           | Montage                                         |
-| Jeudi              | Montage, modifications                          |
+| Jour de la semaine | Tâche                                                          |
+| ------------------ | -------------------------------------------------------------- |
+| Lundi              | Scripts et listes de plans de la semaine                       |
+| Mardi              | Jour de tournage (toutes les marques)                          |
+| Mercredi           | Montage                                                        |
+| Jeudi              | Montage, modifications                                         |
 | Vendredi           | Livrer, facturer, proposer tes services à de nouvelles marques |
 
 ## Checklist du jour de tournage

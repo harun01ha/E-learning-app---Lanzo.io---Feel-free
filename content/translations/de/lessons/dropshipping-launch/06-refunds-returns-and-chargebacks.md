@@ -33,12 +33,12 @@ Shopify erstattet auf die ursprüngliche Zahlungsmethode.
 
 Wann du erstattest (laut deiner Richtlinie, aus der Lektion „Richtlinien-Seiten“):
 
-| Fall                         | Übliche Maßnahme                                                                                              |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| Kaputter oder falscher Artikel | Ersetze oder erstatte nach einem Foto; fordere Ersatz von deinem Lieferanten (siehe „Retouren, Erstattungen und Mängel“) |
-| Verlorenes Paket             | Nach deiner Frist für verlorene Pakete: neu senden oder erstatten                                             |
-| Widerruf (EU)                | Erstatte innerhalb von 14 Tagen, nachdem du Bescheid bekommen hast; du darfst warten, bis der Artikel zurück ist oder du einen Versandnachweis hast |
-| Widerruf (USA)               | So, wie deine veröffentlichte Richtlinie es sagt                                                              |
+| Fall                           | Übliche Maßnahme                                                                                                                                    |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Kaputter oder falscher Artikel | Ersetze oder erstatte nach einem Foto; fordere Ersatz von deinem Lieferanten (siehe „Retouren, Erstattungen und Mängel“)                            |
+| Verlorenes Paket               | Nach deiner Frist für verlorene Pakete: neu senden oder erstatten                                                                                   |
+| Widerruf (EU)                  | Erstatte innerhalb von 14 Tagen, nachdem du Bescheid bekommen hast; du darfst warten, bis der Artikel zurück ist oder du einen Versandnachweis hast |
+| Widerruf (USA)                 | So, wie deine veröffentlichte Richtlinie es sagt                                                                                                    |
 
 Trage jede Erstattung in deine Gewinntabelle ein: Wenn deine Erstattungsquote höher ist als dein Puffer für Erstattungen (siehe „Die Gewinntabelle“), ist dein echter Gewinn niedriger, als du dachtest.
 
@@ -52,10 +52,10 @@ Wenn eine Anfrage kommt und du zustimmst, dass der Kunde sein Geld zurückbekomm
 
 ### Antworten oder akzeptieren
 
-| Wahl            | Wann                                                              | Was passiert                                                                                    |
-| --------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| **Akzeptieren** | Der Kunde hat recht (nie geliefert, wirklich defekt)              | Das Geld geht an ihn zurück; die Gebühr wird nicht erstattet                                    |
-| **Widersprechen** | Du hast Nachweise (geliefert, Richtlinie eingehalten)           | Du reichst Nachweise vor der Frist ein; die Bank entscheidet, und ihre Entscheidung ist endgültig |
+| Wahl              | Wann                                                  | Was passiert                                                                                      |
+| ----------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| **Akzeptieren**   | Der Kunde hat recht (nie geliefert, wirklich defekt)  | Das Geld geht an ihn zurück; die Gebühr wird nicht erstattet                                      |
+| **Widersprechen** | Du hast Nachweise (geliefert, Richtlinie eingehalten) | Du reichst Nachweise vor der Frist ein; die Bank entscheidet, und ihre Entscheidung ist endgültig |
 
 Nachweise sind meist **7 bis 21 Tage** nach der Rückbuchung fällig. Shopify Payments fügt Bestelldetails, Adressen und Tracking automatisch hinzu. Füge hinzu, was du sonst noch hast: Lieferbestätigung, deine Nachrichten mit dem Kunden, deine Rückerstattungsrichtlinie so, wie sie an der Kasse angezeigt wird, Screenshots der Produktseite. Mach die Dokumente klar und auch in Schwarz-Weiß gut lesbar.
 

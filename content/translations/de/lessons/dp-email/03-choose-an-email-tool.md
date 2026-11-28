@@ -20,11 +20,11 @@ Dein E-Mail-Tool verschickt deine Willkommens-E-Mails automatisch und hält dein
 
 ## Beispiele (2026, prüfe die aktuellen Tarife)
 
-| Tool                          | Kostenloser Tarif laut unserer Recherche                         | Hinweise                                                                           |
-| ----------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| **Kit** (früher ConvertKit)   | Bis zu 10.000 Abonnent:innen; eine automatisierte Serie angegeben | Für Creator:innen gebaut. Prüfe in deinem Konto, dass die Serie im kostenlosen Tarif läuft |
-| **MailerLite**                | 250 Abonnent:innen, 2.500 E-Mails pro Monat                      | Vor 2026 großzügiger; gut zum Testen                                               |
-| Andere                        | Unterschiedlich                                                  | Vergleiche sie anhand der fünf Punkte oben                                         |
+| Tool                        | Kostenloser Tarif laut unserer Recherche                          | Hinweise                                                                                   |
+| --------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| **Kit** (früher ConvertKit) | Bis zu 10.000 Abonnent:innen; eine automatisierte Serie angegeben | Für Creator:innen gebaut. Prüfe in deinem Konto, dass die Serie im kostenlosen Tarif läuft |
+| **MailerLite**              | 250 Abonnent:innen, 2.500 E-Mails pro Monat                       | Vor 2026 großzügiger; gut zum Testen                                                       |
+| Andere                      | Unterschiedlich                                                   | Vergleiche sie anhand der fünf Punkte oben                                                 |
 
 Kostenlose Tarife ändern sich oft, wie die Kürzung bei MailerLite 2026 zeigt. Prüfe jede Website, bevor du dich entscheidest, und danach alle paar Monate noch einmal.
 

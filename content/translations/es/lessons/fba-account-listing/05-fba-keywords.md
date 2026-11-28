@@ -22,10 +22,10 @@ Busca entre 30 y 50 frases en una pestaña nueva llamada "Palabras clave":
 
 ## Paso 2: Ordénalas
 
-| Grupo | Qué | Dónde va |
-| --- | --- | --- |
-| Principales (1 a 3) | Los términos más buscados y más exactos | Título, cerca del principio |
-| Importantes (5 a 10) | Términos fuertes con otro significado o uso | Puntos destacados y puntos clave |
+| Grupo                 | Qué                                                     | Dónde va                                                |
+| --------------------- | ------------------------------------------------------- | ------------------------------------------------------- |
+| Principales (1 a 3)   | Los términos más buscados y más exactos                 | Título, cerca del principio                             |
+| Importantes (5 a 10)  | Términos fuertes con otro significado o uso             | Puntos destacados y puntos clave                        |
 | Cola larga (el resto) | Frases concretas, sinónimos, otras formas de escribirlo | Puntos clave, descripción, términos de búsqueda ocultos |
 
 Quita todo lo que no describa con verdad **tu** producto. "Apto para lavavajillas" solo va si lo es.

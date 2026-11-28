@@ -44,13 +44,13 @@ Les États-Unis n'ont pas de taxe de vente nationale. Chaque État fixe la sienn
 
 Exemples tirés de la référence fiscale américaine de Shopify (vérifiée le 26 octobre 2026) :
 
-| État       | Seuil de nexus économique                    |
-| ---------- | -------------------------------------------- |
-| Arizona    | $100,000 de ventes                           |
-| Géorgie    | $100,000 de ventes ou 200 commandes          |
-| Alabama    | $250,000 de ventes                           |
-| Californie | $500,000 de ventes                           |
-| New York   | $500,000 de ventes et 100 commandes          |
+| État       | Seuil de nexus économique           |
+| ---------- | ----------------------------------- |
+| Arizona    | $100,000 de ventes                  |
+| Géorgie    | $100,000 de ventes ou 200 commandes |
+| Alabama    | $250,000 de ventes                  |
+| Californie | $500,000 de ventes                  |
+| New York   | $500,000 de ventes et 100 commandes |
 
 Pour un premier test, il est très peu probable que tu atteignes ces niveaux. Mais si tu habites dans un État américain avec une taxe de vente, tu as probablement un nexus chez toi dès le premier jour. Une fois que tu es enregistré dans un État, les réglages de taxes de Shopify peuvent percevoir sa taxe de vente au paiement.
 

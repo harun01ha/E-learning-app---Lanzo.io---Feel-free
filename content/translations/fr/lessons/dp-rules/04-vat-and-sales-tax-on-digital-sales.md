@@ -12,12 +12,12 @@ Les taxes sur les ventes numériques sont l'endroit où beaucoup de petits vende
 
 ## Les trois taxes à connaître
 
-| Taxe                                | Quand elle s'applique                                                                  | Qui s'en occupe sur Payhip                                                                               |
-| ----------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| **TVA de l'UE**                     | Tu vends un téléchargement à un consommateur de l'UE. Le taux est celui du pays **de l'acheteur** | Payhip la collecte, la déclare et la paie                                                      |
-| **TVA du Royaume-Uni**              | Tu vends un téléchargement à un consommateur du Royaume-Uni                            | Payhip la collecte, la déclare et la paie                                                                |
-| **Taxe de vente américaine**        | Certains États taxent les produits numériques, d'autres non                            | Payhip la collecte et la paie (depuis le 1er juillet 2026). Tu choisis la catégorie de taxe de chaque produit |
-| **Ton impôt sur le revenu**         | Sur ton bénéfice, là où tu vis                                                         | **Toi**                                                                                                  |
+| Taxe                         | Quand elle s'applique                                                                             | Qui s'en occupe sur Payhip                                                                                    |
+| ---------------------------- | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| **TVA de l'UE**              | Tu vends un téléchargement à un consommateur de l'UE. Le taux est celui du pays **de l'acheteur** | Payhip la collecte, la déclare et la paie                                                                     |
+| **TVA du Royaume-Uni**       | Tu vends un téléchargement à un consommateur du Royaume-Uni                                       | Payhip la collecte, la déclare et la paie                                                                     |
+| **Taxe de vente américaine** | Certains États taxent les produits numériques, d'autres non                                       | Payhip la collecte et la paie (depuis le 1er juillet 2026). Tu choisis la catégorie de taxe de chaque produit |
+| **Ton impôt sur le revenu**  | Sur ton bénéfice, là où tu vis                                                                    | **Toi**                                                                                                       |
 
 ## Pourquoi la plateforme compte
 

@@ -22,11 +22,11 @@ Passe sie an dein Produkt an. Eine Vorlage für Unternehmer*innen könnte stattd
 
 Manche Käufer*innen wollen mehr Rechte:
 
-| Lizenz               | Wer                                      | Üblicher Preis (Beispiel) |
-| -------------------- | ---------------------------------------- | ------------------------- |
-| Privat               | Eine Person oder ein Haushalt            | Regulärer Preis           |
-| Team oder Schulklasse | Ein Team, eine Schulklasse              | 2x bis 3x                 |
-| Kommerziell          | Die Vorlagen für Kund*innen nutzen       | 3x bis 5x                 |
+| Lizenz                | Wer                                | Üblicher Preis (Beispiel) |
+| --------------------- | ---------------------------------- | ------------------------- |
+| Privat                | Eine Person oder ein Haushalt      | Regulärer Preis           |
+| Team oder Schulklasse | Ein Team, eine Schulklasse         | 2x bis 3x                 |
+| Kommerziell           | Die Vorlagen für Kund*innen nutzen | 3x bis 5x                 |
 
 Biete diese als getrennte Versionen des Produkts an. Erlaube Käufer*innen nie, deine Dateien als eigene Produkte weiterzuverkaufen.
 

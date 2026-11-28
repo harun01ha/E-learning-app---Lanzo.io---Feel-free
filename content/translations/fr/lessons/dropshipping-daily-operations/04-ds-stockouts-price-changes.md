@@ -18,12 +18,12 @@ En dropshipping, tu ne contrôles pas le stock. Un produit gagnant peut être é
 
 ## Quand le stock est épuisé
 
-| Étape                  | Action                                                                          |
-| ---------------------- | ------------------------------------------------------------------------------- |
-| 1. Arrête de vendre    | Passe le produit ou la variante en rupture ; mets ses pubs en pause tout de suite |
-| 2. Vérifie les commandes ouvertes | Le fournisseur peut-il les expédier plus tard, ou un fournisseur de secours le peut-il ? |
-| 3. Préviens les clients | Message honnête avec une nouvelle date et le choix d'annuler avec remboursement intégral |
-| 4. Change ou attends   | Fournisseur de secours (leçon suivante), ou une date de réapprovisionnement donnée par le fournisseur |
+| Étape                             | Action                                                                                                |
+| --------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| 1. Arrête de vendre               | Passe le produit ou la variante en rupture ; mets ses pubs en pause tout de suite                     |
+| 2. Vérifie les commandes ouvertes | Le fournisseur peut-il les expédier plus tard, ou un fournisseur de secours le peut-il ?              |
+| 3. Préviens les clients           | Message honnête avec une nouvelle date et le choix d'annuler avec remboursement intégral              |
+| 4. Change ou attends              | Fournisseur de secours (leçon suivante), ou une date de réapprovisionnement donnée par le fournisseur |
 
 ## Fais-le, étape par étape
 

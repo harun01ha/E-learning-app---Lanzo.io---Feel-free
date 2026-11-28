@@ -12,12 +12,12 @@ Bei Steuern auf digitale Verkäufe geraten viele kleine Verkäufer in Schwierigk
 
 ## Die drei Steuern, die du kennen solltest
 
-| Steuer                             | Wann sie gilt                                                                          | Wer sie bei Payhip übernimmt                                                                        |
-| ---------------------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| **EU-Umsatzsteuer (MwSt.)**        | Du verkaufst einen Download an einen Verbraucher in der EU. Es gilt der Satz des **Käuferlandes** | Payhip zieht sie ein, meldet sie und führt sie ab                                        |
-| **UK-Umsatzsteuer (VAT)**          | Du verkaufst einen Download an einen Verbraucher in Großbritannien                     | Payhip zieht sie ein, meldet sie und führt sie ab                                                   |
-| **US Sales Tax**                   | Manche Bundesstaaten besteuern digitale Produkte, andere nicht                         | Payhip zieht sie ein und führt sie ab (seit dem 1. Juli 2026). Du legst die Steuerkategorie jedes Produkts fest |
-| **Deine Einkommensteuer**          | Auf deinen Gewinn, dort wo du lebst                                                    | **Du**                                                                                              |
+| Steuer                      | Wann sie gilt                                                                                     | Wer sie bei Payhip übernimmt                                                                                    |
+| --------------------------- | ------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| **EU-Umsatzsteuer (MwSt.)** | Du verkaufst einen Download an einen Verbraucher in der EU. Es gilt der Satz des **Käuferlandes** | Payhip zieht sie ein, meldet sie und führt sie ab                                                               |
+| **UK-Umsatzsteuer (VAT)**   | Du verkaufst einen Download an einen Verbraucher in Großbritannien                                | Payhip zieht sie ein, meldet sie und führt sie ab                                                               |
+| **US Sales Tax**            | Manche Bundesstaaten besteuern digitale Produkte, andere nicht                                    | Payhip zieht sie ein und führt sie ab (seit dem 1. Juli 2026). Du legst die Steuerkategorie jedes Produkts fest |
+| **Deine Einkommensteuer**   | Auf deinen Gewinn, dort wo du lebst                                                               | **Du**                                                                                                          |
 
 ## Warum die Plattform wichtig ist
 

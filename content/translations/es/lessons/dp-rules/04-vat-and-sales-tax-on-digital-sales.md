@@ -12,12 +12,12 @@ Los impuestos de las ventas digitales son donde muchos vendedores pequeños se m
 
 ## Los tres impuestos que debes conocer
 
-| Impuesto                               | Cuándo se aplica                                                                              | Quién lo gestiona en Payhip                                                                         |
-| -------------------------------------- | --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| **IVA de la UE**                       | Vendes una descarga a un consumidor de la UE. El tipo es el del país **del comprador**        | Payhip lo cobra, lo declara y lo paga                                                               |
-| **IVA del Reino Unido**                | Vendes una descarga a un consumidor del Reino Unido                                           | Payhip lo cobra, lo declara y lo paga                                                               |
-| **Impuesto sobre las ventas de EE. UU.** | Algunos estados gravan los productos digitales y otros no                                   | Payhip lo cobra y lo paga (desde el 1 de julio de 2026). Tú eliges la categoría de impuesto de cada producto |
-| **Tu impuesto sobre la renta**         | Sobre tu beneficio, donde vives                                                               | **Tú**                                                                                              |
+| Impuesto                                 | Cuándo se aplica                                                                       | Quién lo gestiona en Payhip                                                                                  |
+| ---------------------------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| **IVA de la UE**                         | Vendes una descarga a un consumidor de la UE. El tipo es el del país **del comprador** | Payhip lo cobra, lo declara y lo paga                                                                        |
+| **IVA del Reino Unido**                  | Vendes una descarga a un consumidor del Reino Unido                                    | Payhip lo cobra, lo declara y lo paga                                                                        |
+| **Impuesto sobre las ventas de EE. UU.** | Algunos estados gravan los productos digitales y otros no                              | Payhip lo cobra y lo paga (desde el 1 de julio de 2026). Tú eliges la categoría de impuesto de cada producto |
+| **Tu impuesto sobre la renta**           | Sobre tu beneficio, donde vives                                                        | **Tú**                                                                                                       |
 
 ## Por qué importa la plataforma
 

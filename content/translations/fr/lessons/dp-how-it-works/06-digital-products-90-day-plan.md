@@ -12,15 +12,15 @@ Tu peux lancer cette activité presque sans dépenser, et c'est aussi un piège 
 
 ## Budget d'exemple
 
-| Élément                                           | Nécessaire ?              | Coût d'exemple                                |
-| ------------------------------------------------- | ------------------------- | --------------------------------------------- |
-| Boutique (plan gratuit de Payhip)                 | Oui                       | $0 par mois + 5 % par vente                   |
-| Outil d'e-mailing (un plan gratuit, comme celui de Kit) | Oui                 | $0 pour commencer                             |
-| Assistant de chat IA                              | Utile                     | $0 (offre gratuite) à environ $20 par mois    |
-| Outil de design (Canva gratuit ou payant)         | Utile                     | $0 à environ $15 par mois, selon le pays      |
-| Ton propre nom de domaine                         | Facultatif                | environ $10 à $20 par an                      |
-| Outils de recherche (outils de données Etsy)      | Facultatif                | seulement des essais gratuits au début        |
-| Publicités payantes                               | Non, pas avant la phase 13 | $0                                           |
+| Élément                                                 | Nécessaire ?               | Coût d'exemple                             |
+| ------------------------------------------------------- | -------------------------- | ------------------------------------------ |
+| Boutique (plan gratuit de Payhip)                       | Oui                        | $0 par mois + 5 % par vente                |
+| Outil d'e-mailing (un plan gratuit, comme celui de Kit) | Oui                        | $0 pour commencer                          |
+| Assistant de chat IA                                    | Utile                      | $0 (offre gratuite) à environ $20 par mois |
+| Outil de design (Canva gratuit ou payant)               | Utile                      | $0 à environ $15 par mois, selon le pays   |
+| Ton propre nom de domaine                               | Facultatif                 | environ $10 à $20 par an                   |
+| Outils de recherche (outils de données Etsy)            | Facultatif                 | seulement des essais gratuits au début     |
+| Publicités payantes                                     | Non, pas avant la phase 13 | $0                                         |
 
 **Total d'exemple :** $0 à environ $60 par mois. Vérifie chaque prix toi-même ; ils changent souvent.
 
@@ -61,16 +61,16 @@ Crée huit événements de calendrier, un par ligne du tableau du plan, à parti
 
 ## Ton plan de 90 jours (exemple, 5 heures par semaine)
 
-| Semaines | Ce que tu fais                     | Terminé quand                                     |
-| -------- | ---------------------------------- | ------------------------------------------------- |
-| 1 à 3    | Trouver l'idée                     | Une idée avec de vraies preuves                   |
-| 4        | Ton plan, ton budget et les règles | Budget écrit, checklist des règles faite          |
-| 5        | Planifier avec l'IA                | Plan approuvé                                     |
-| 6 à 8    | Créer                              | Première version testée par 3 personnes           |
-| 9        | Boutique                           | Boutique en ligne                                 |
+| Semaines | Ce que tu fais                     | Terminé quand                                              |
+| -------- | ---------------------------------- | ---------------------------------------------------------- |
+| 1 à 3    | Trouver l'idée                     | Une idée avec de vraies preuves                            |
+| 4        | Ton plan, ton budget et les règles | Budget écrit, checklist des règles faite                   |
+| 5        | Planifier avec l'IA                | Plan approuvé                                              |
+| 6 à 8    | Créer                              | Première version testée par 3 personnes                    |
+| 9        | Boutique                           | Boutique en ligne                                          |
 | 10       | E-mail                             | Produit gratuit de départ et e-mails de bienvenue en ligne |
-| 10 à 12  | Être trouvé                        | Publier sur un canal chaque semaine               |
-| 13       | Lancement                          | Lancement fait, premiers chiffres examinés        |
+| 10 à 12  | Être trouvé                        | Publier sur un canal chaque semaine                        |
+| 13       | Lancement                          | Lancement fait, premiers chiffres examinés                 |
 
 Si tu as plus de temps, va plus vite. Si tu en as moins, étire-le. L'ordre compte plus que la vitesse.
 

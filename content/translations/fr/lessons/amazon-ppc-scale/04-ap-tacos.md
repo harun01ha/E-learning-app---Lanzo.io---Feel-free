@@ -17,12 +17,12 @@ L'ACoS ne regarde que les ventes venues des pubs. Mais de bonnes pubs font aussi
 
 ## Ce que la tendance t'apprend
 
-| ACoS      | TACoS     | Signification                                                            |
-| --------- | --------- | ------------------------------------------------------------------------ |
-| Stable    | En baisse | Les ventes naturelles grandissent. Les pubs marchent bien                |
-| Stable    | En hausse | Tu dépends plus des pubs. Vérifie le classement et la fiche produit      |
-| En hausse | En hausse | Les pubs sont moins efficaces. Récolte et coupe ce qui gaspille          |
-| En baisse | En baisse | Sain, il y a peut-être de la place pour dépenser plus                    |
+| ACoS      | TACoS     | Signification                                                       |
+| --------- | --------- | ------------------------------------------------------------------- |
+| Stable    | En baisse | Les ventes naturelles grandissent. Les pubs marchent bien           |
+| Stable    | En hausse | Tu dépends plus des pubs. Vérifie le classement et la fiche produit |
+| En hausse | En hausse | Les pubs sont moins efficaces. Récolte et coupe ce qui gaspille     |
+| En baisse | En baisse | Sain, il y a peut-être de la place pour dépenser plus               |
 
 Beaucoup de produits établis tournent avec un TACoS d'environ 5 à 15 %. Les lancements peuvent être bien plus hauts pendant un temps. Ton objectif dépend de ta marge.
 

@@ -12,13 +12,13 @@ Les rushes (images brutes) ont de la valeur : le monteur d'une marque peut en ti
 
 ## Ta politique
 
-| Point                | Exemple                                    |
-| -------------------- | ------------------------------------------ |
-| Inclus ?             | Non inclus par défaut                      |
-| Prix                 | En option, par ex. +50 % du tarif de la vidéo |
-| Utilisation          | Mêmes conditions d'utilisation que les vidéos finales |
-| Durée de conservation | 60 jours après la livraison               |
-| Format               | Fichiers originaux via un lien             |
+| Point                 | Exemple                                               |
+| --------------------- | ----------------------------------------------------- |
+| Inclus ?              | Non inclus par défaut                                 |
+| Prix                  | En option, par ex. +50 % du tarif de la vidéo         |
+| Utilisation           | Mêmes conditions d'utilisation que les vidéos finales |
+| Durée de conservation | 60 jours après la livraison                           |
+| Format                | Fichiers originaux via un lien                        |
 
 ## Fais-le, étape par étape
 

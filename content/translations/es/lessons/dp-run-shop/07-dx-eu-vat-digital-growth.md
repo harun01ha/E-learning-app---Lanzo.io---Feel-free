@@ -12,11 +12,11 @@ Cuando vendes un ebook o una plantilla a alguien en Alemania, se aplica el IVA a
 
 ## ¿Quién cobra?
 
-| Tipo de plataforma                                  | IVA                                              |
-| --------------------------------------------------- | ------------------------------------------------ |
-| Merchant of record (p. ej., Gumroad, Etsy)          | La plataforma lo cobra y lo paga                 |
-| Tu propia tienda con un proveedor de pagos          | Tú lo cobras y lo pagas, normalmente con el OSS  |
-| Plataforma con herramientas de IVA (p. ej., Payhip) | Lo calcula; comprueba quién lo declara           |
+| Tipo de plataforma                                  | IVA                                             |
+| --------------------------------------------------- | ----------------------------------------------- |
+| Merchant of record (p. ej., Gumroad, Etsy)          | La plataforma lo cobra y lo paga                |
+| Tu propia tienda con un proveedor de pagos          | Tú lo cobras y lo pagas, normalmente con el OSS |
+| Plataforma con herramientas de IVA (p. ej., Payhip) | Lo calcula; comprueba quién lo declara          |
 
 ## El OSS en resumen
 

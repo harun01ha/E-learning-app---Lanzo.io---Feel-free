@@ -19,12 +19,12 @@ On achète rarement à un inconnu au premier regard. Un produit gratuit leur per
 
 ## Exemples
 
-| Produit payant                                        | Produit gratuit de départ                                           |
-| ----------------------------------------------------- | ------------------------------------------------------------------- |
-| Guide de préparation de repas pour travail de nuit    | « 5 repas sans micro-ondes pour ton prochain service » (2 pages)   |
-| Tableur de budget pour couples                        | « La liste du rendez-vous argent en 10 minutes »                    |
-| 30 modèles Instagram pour boulangeries                | « 5 modèles gratuits pour les publications de ce mois-ci »          |
-| Planificateur d'études Notion pour étudiants en soins infirmiers | « Page compte à rebours des examens » (Notion)           |
+| Produit payant                                                   | Produit gratuit de départ                                        |
+| ---------------------------------------------------------------- | ---------------------------------------------------------------- |
+| Guide de préparation de repas pour travail de nuit               | « 5 repas sans micro-ondes pour ton prochain service » (2 pages) |
+| Tableur de budget pour couples                                   | « La liste du rendez-vous argent en 10 minutes »                 |
+| 30 modèles Instagram pour boulangeries                           | « 5 modèles gratuits pour les publications de ce mois-ci »       |
+| Planificateur d'études Notion pour étudiants en soins infirmiers | « Page compte à rebours des examens » (Notion)                   |
 
 ## Crée-le
 

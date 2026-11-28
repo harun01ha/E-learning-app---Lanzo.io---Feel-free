@@ -22,11 +22,11 @@ Vise 30 à 50 expressions dans un nouvel onglet « Mots-clés » :
 
 ## Étape 2 : Classe-les
 
-| Groupe | Quoi | Où le mettre |
-| --- | --- | --- |
-| Principaux (1 à 3) | Les termes les plus recherchés et les plus précis | Titre, vers le début |
-| Importants (5 à 10) | Des termes forts avec un autre sens ou un autre usage | Points forts de l'article et puces |
-| Longue traîne (le reste) | Expressions précises, synonymes, autres orthographes | Puces, description, termes de recherche cachés |
+| Groupe                   | Quoi                                                  | Où le mettre                                   |
+| ------------------------ | ----------------------------------------------------- | ---------------------------------------------- |
+| Principaux (1 à 3)       | Les termes les plus recherchés et les plus précis     | Titre, vers le début                           |
+| Importants (5 à 10)      | Des termes forts avec un autre sens ou un autre usage | Points forts de l'article et puces             |
+| Longue traîne (le reste) | Expressions précises, synonymes, autres orthographes  | Puces, description, termes de recherche cachés |
 
 Retire tout ce qui ne décrit pas **ton** produit avec vérité. « Passe au lave-vaisselle » n'y a sa place que si c'est vrai.
 

@@ -95,10 +95,10 @@ No cobres impuestos que no estás registrado para cobrar, y no ignores los impue
 
 Shopify da tres formas de probar (Centro de ayuda, 26 de octubre de 2026):
 
-| Método                                      | Coste                                              |
-| ------------------------------------------- | -------------------------------------------------- |
-| **Modo de prueba de Shopify Payments**      | Gratis. No se mueve dinero real                    |
-| **Pasarela de pago de prueba de Shopify**   | Gratis. Necesita un plan de pago                   |
+| Método                                       | Coste                                                       |
+| -------------------------------------------- | ----------------------------------------------------------- |
+| **Modo de prueba de Shopify Payments**       | Gratis. No se mueve dinero real                             |
+| **Pasarela de pago de prueba de Shopify**    | Gratis. Necesita un plan de pago                            |
 | **Pedido real, luego cancelar y reembolsar** | Tu proveedor de pagos puede quedarse con algunas comisiones |
 
 Los pasos de abajo usan el modo de prueba, que es gratis.

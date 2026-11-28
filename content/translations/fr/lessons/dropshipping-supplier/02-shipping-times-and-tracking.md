@@ -12,11 +12,11 @@ estCostText: Gratuit
 
 ## Le délai de livraison a trois parties
 
-| Partie                  | Ce que c'est                                                      | Source habituelle du chiffre                          |
-| ----------------------- | ----------------------------------------------------------------- | ----------------------------------------------------- |
-| Délai de préparation    | Jours dont le fournisseur a besoin pour emballer et remettre le colis | Page du fournisseur (« expédié sous 1 à 3 jours »)    |
-| Délai d'expédition      | Jours de transport, douane comprise                               | Option d'expédition du fournisseur vers ton pays      |
-| Ton propre retard       | Temps avant que **toi** tu envoies la commande au fournisseur     | Toi (vise le jour même)                               |
+| Partie               | Ce que c'est                                                          | Source habituelle du chiffre                       |
+| -------------------- | --------------------------------------------------------------------- | -------------------------------------------------- |
+| Délai de préparation | Jours dont le fournisseur a besoin pour emballer et remettre le colis | Page du fournisseur (« expédié sous 1 à 3 jours ») |
+| Délai d'expédition   | Jours de transport, douane comprise                                   | Option d'expédition du fournisseur vers ton pays   |
+| Ton propre retard    | Temps avant que **toi** tu envoies la commande au fournisseur         | Toi (vise le jour même)                            |
 
 **Délai de livraison = ton retard + préparation + expédition.** Si le fournisseur dit « expédié en 2 jours » et « livraison en 7 à 12 jours », le client peut attendre 9 à 15 jours, voire plus autour des fêtes.
 

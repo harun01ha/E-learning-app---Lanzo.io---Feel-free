@@ -32,12 +32,12 @@ Les bons affiliés sont souvent tes acheteurs les plus contents, des personnes d
 
 ## Conditions à fixer
 
-| Condition          | Exemple                                                                         |
-| ------------------ | ------------------------------------------------------------------------------- |
-| Commission         | 30 à 50 % pour les produits numériques                                          |
-| Durée du cookie    | 30 jours                                                                        |
-| Paiement           | Mensuel, après la période de remboursement                                      |
-| Règles             | Indiquer la publicité, pas de pubs payantes sur le nom de ta marque, pas de spam |
+| Condition       | Exemple                                                                          |
+| --------------- | -------------------------------------------------------------------------------- |
+| Commission      | 30 à 50 % pour les produits numériques                                           |
+| Durée du cookie | 30 jours                                                                         |
+| Paiement        | Mensuel, après la période de remboursement                                       |
+| Règles          | Indiquer la publicité, pas de pubs payantes sur le nom de ta marque, pas de spam |
 
 ## Voie 2 : tu recommandes des outils
 

@@ -13,19 +13,19 @@ Setzt du den Preis zu niedrig an, brauchst du riesige Verkaufszahlen, ziehst Sch
 ## Drei Ausgangspunkte
 
 1. **Konkurrenzpreise:** aus deiner Recherche auf Etsy und anderen Plattformen. Wo liegen ähnliche Produkte?
-2. **Wert für die Käufer*innen:** Was spart es ihnen? Zeit, Geld, Stress. Ein Tool, das 2 Stunden im Monat spart, ist mehr wert als eines, das 10 Minuten spart.
+2. **Wert für die Käufer\*innen:** Was spart es ihnen? Zeit, Geld, Stress. Ein Tool, das 2 Stunden im Monat spart, ist mehr wert als eines, das 10 Minuten spart.
 3. **Deine Zahlen:** was dir pro Verkauf bleibt (Phase 1) und wie viele Verkäufe dein Ziel braucht.
 
 ## Beispiele für Preisspannen (unsere Richtlinie, 2026)
 
-| Produkt                                        | Übliche Spanne                          |
-| ---------------------------------------------- | --------------------------------------- |
-| Ein einzelnes Printable oder eine kleine Checkliste | $3 bis $9                          |
-| Vorlage oder Printable-Set                     | $9 bis $29                              |
-| Ratgeber oder Workbook mit Arbeitsblättern     | $15 bis $39                             |
-| Tabellen-Tool oder Notion-System               | $15 bis $49                             |
-| Mini-Kurs                                      | $29 bis $99                             |
-| Kleine App                                     | $5 bis $15 im Monat, oder ein Jahrespreis |
+| Produkt                                             | Übliche Spanne                            |
+| --------------------------------------------------- | ----------------------------------------- |
+| Ein einzelnes Printable oder eine kleine Checkliste | $3 bis $9                                 |
+| Vorlage oder Printable-Set                          | $9 bis $29                                |
+| Ratgeber oder Workbook mit Arbeitsblättern          | $15 bis $39                               |
+| Tabellen-Tool oder Notion-System                    | $15 bis $49                               |
+| Mini-Kurs                                           | $29 bis $99                               |
+| Kleine App                                          | $5 bis $15 im Monat, oder ein Jahrespreis |
 
 Das sind Startpunkte. Spezielle Produkte für Berufsgruppen (Lehrkräfte, Salons, Immobilienmakler*innen) werden oft am oberen Ende verkauft, weil sie Arbeitszeit sparen.
 

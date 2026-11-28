@@ -18,13 +18,13 @@ In der Testphase hast du den Shop angeschaut, wenn du daran gedacht hast. Bei t�
 
 ## Die täglichen 30 Minuten
 
-| Zeit   | Check                                                                                                    |
-| ------ | -------------------------------------------------------------------------------------------------------- |
-| 5 Min. | **Bestellungen:** alle bezahlten Bestellungen an den Lieferanten geschickt, keine hängt fest, riskante Bestellungen geprüft |
-| 10 Min. | **Nachrichten:** Posteingang und Help Desk beantwortet, mit deinen gespeicherten Vorlagen               |
-| 5 Min. | **Sendungsverfolgung:** Bestellungen ohne Tracking nach der Bearbeitungszeit des Lieferanten             |
-| 5 Min. | **Anzeigen:** Ausgaben im Vergleich zum Plan, jede Anzeige, die eine Stopp-Regel erreicht hat            |
-| 5 Min. | **Geld und Meldungen:** Benachrichtigungen von Shopify, vom Zahlungsanbieter und vom Werbekonto          |
+| Zeit    | Check                                                                                                                       |
+| ------- | --------------------------------------------------------------------------------------------------------------------------- |
+| 5 Min.  | **Bestellungen:** alle bezahlten Bestellungen an den Lieferanten geschickt, keine hängt fest, riskante Bestellungen geprüft |
+| 10 Min. | **Nachrichten:** Posteingang und Help Desk beantwortet, mit deinen gespeicherten Vorlagen                                   |
+| 5 Min.  | **Sendungsverfolgung:** Bestellungen ohne Tracking nach der Bearbeitungszeit des Lieferanten                                |
+| 5 Min.  | **Anzeigen:** Ausgaben im Vergleich zum Plan, jede Anzeige, die eine Stopp-Regel erreicht hat                               |
+| 5 Min.  | **Geld und Meldungen:** Benachrichtigungen von Shopify, vom Zahlungsanbieter und vom Werbekonto                             |
 
 ## Das wöchentliche Betriebs-Review (45 Minuten)
 

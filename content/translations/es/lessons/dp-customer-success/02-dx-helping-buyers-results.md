@@ -12,12 +12,12 @@ Los compradores que consiguen resultados dejan reseñas, vuelven a comprar y te 
 
 ## Ayudas
 
-| Ayuda                | Ejemplo                           |
-| -------------------- | --------------------------------- |
-| Inicio rápido        | 1 página: los primeros 15 minutos |
-| Ejemplo resuelto     | Una plantilla ya rellenada        |
-| Vídeo explicativo    | Grabación de pantalla de 5 minutos |
-| Lista de comprobación | Pasos para terminar              |
+| Ayuda                 | Ejemplo                            |
+| --------------------- | ---------------------------------- |
+| Inicio rápido         | 1 página: los primeros 15 minutos  |
+| Ejemplo resuelto      | Una plantilla ya rellenada         |
+| Vídeo explicativo     | Grabación de pantalla de 5 minutos |
+| Lista de comprobación | Pasos para terminar                |
 
 ## Hazlo, paso a paso
 

@@ -20,22 +20,22 @@ Mirar los anuncios cada hora pone nerviosa a la gente y la lleva a cambiar cosas
 
 Hazla a la misma hora cada día, por ejemplo por la mañana antes de trabajar.
 
-| Minutos  | Tarea                                                                                                                                                  |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 0 a 3    | **Shopify:** pedidos nuevos, ingresos y mensajes de clientes                                                                                           |
-| 3 a 7    | **Herramienta de anuncios:** gasto de ayer, clics, añadidos al carrito y compras por anuncio. Anótalos en el registro                                  |
-| 7 a 10   | **Reglas de parada:** comprueba cada anuncio con la lección "Presupuesto y reglas de parada antes de gastar". Apaga cualquier anuncio que cumpla una regla |
-| 10 a 13  | **Pedidos:** envía los pedidos nuevos al proveedor; añade el número de seguimiento a los pedidos que ya salieron (mira "Hacer pedidos y enviar el seguimiento") |
-| 13 a 15  | **Notas:** una frase sobre cualquier cosa rara (anuncio rechazado, retraso del proveedor, una pregunta de un cliente)                                  |
+| Minutos | Tarea                                                                                                                                                           |
+| ------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 0 a 3   | **Shopify:** pedidos nuevos, ingresos y mensajes de clientes                                                                                                    |
+| 3 a 7   | **Herramienta de anuncios:** gasto de ayer, clics, añadidos al carrito y compras por anuncio. Anótalos en el registro                                           |
+| 7 a 10  | **Reglas de parada:** comprueba cada anuncio con la lección "Presupuesto y reglas de parada antes de gastar". Apaga cualquier anuncio que cumpla una regla      |
+| 10 a 13 | **Pedidos:** envía los pedidos nuevos al proveedor; añade el número de seguimiento a los pedidos que ya salieron (mira "Hacer pedidos y enviar el seguimiento") |
+| 13 a 15 | **Notas:** una frase sobre cualquier cosa rara (anuncio rechazado, retraso del proveedor, una pregunta de un cliente)                                           |
 
 ## Qué mirar y qué ignorar
 
-| Mira                                                           | Ignora (por ahora)                                |
-| -------------------------------------------------------------- | ------------------------------------------------- |
-| El gasto frente a tus reglas de parada                         | Los cambios hora a hora                           |
-| Las compras en **Shopify**                                     | Los "me gusta" y el alcance                       |
-| El coste por compra de los últimos 3 días                      | Las etiquetas de "aprendizaje" o "limitado" de la plataforma |
-| Problemas claros: anuncio rechazado, error en la página, sin stock | Las pequeñas subidas y bajadas diarias        |
+| Mira                                                               | Ignora (por ahora)                                           |
+| ------------------------------------------------------------------ | ------------------------------------------------------------ |
+| El gasto frente a tus reglas de parada                             | Los cambios hora a hora                                      |
+| Las compras en **Shopify**                                         | Los "me gusta" y el alcance                                  |
+| El coste por compra de los últimos 3 días                          | Las etiquetas de "aprendizaje" o "limitado" de la plataforma |
+| Problemas claros: anuncio rechazado, error en la página, sin stock | Las pequeñas subidas y bajadas diarias                       |
 
 ::: callout warning
 **Sí** actúa de inmediato ante problemas reales: la página de producto está rota, el proveedor se quedó sin stock, rechazaron un anuncio o el gasto está muy por encima de tu presupuesto diario. Pausa, arregla y vuelve a empezar.

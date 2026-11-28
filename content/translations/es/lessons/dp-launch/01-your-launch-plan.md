@@ -12,19 +12,19 @@ Un lanzamiento da a la gente un motivo para mirar ahora, te trae un impulso de v
 
 ## Calendario de lanzamiento de dos semanas (ejemplo)
 
-| Cuándo       | Qué                                                                                       |
-| ------------ | ----------------------------------------------------------------------------------------- |
-| Día −7       | Revisión final del producto: archivos, enlaces, recibo, política de reembolso, casilla de consentimiento |
-| Día −7       | Escribe a la lista de espera: "La semana que viene sale. Aquí tienes un adelanto."        |
-| Día −3       | Publica contenido sobre el problema que resuelve el producto (todavía sin vender con insistencia) |
-| Día −1       | Crea el cupón o el precio de lanzamiento en Payhip con su fecha de fin real               |
-| **Día 0**    | Apertura: correo "Abrimos" a la lista de espera; publicación de lanzamiento en tu canal   |
-| Día 1 a 2    | Responde a cada pregunta; arregla de inmediato cualquier fallo                            |
-| Día 3        | Correo de "Respuestas": las preguntas que hizo la gente, qué hay dentro                   |
-| Día 5 a 6    | Publica la reacción real de un comprador (con permiso) o un recorrido por el producto     |
-| Día 7        | Correo de "Último día"; el precio de lanzamiento termina a la hora que dijiste            |
-| Día 8        | El precio sube como prometiste; correo de agradecimiento a los compradores                |
-| Día 10 a 14  | Pide opinión a los compradores; revisa tus cifras (lección 4)                             |
+| Cuándo      | Qué                                                                                                      |
+| ----------- | -------------------------------------------------------------------------------------------------------- |
+| Día −7      | Revisión final del producto: archivos, enlaces, recibo, política de reembolso, casilla de consentimiento |
+| Día −7      | Escribe a la lista de espera: "La semana que viene sale. Aquí tienes un adelanto."                       |
+| Día −3      | Publica contenido sobre el problema que resuelve el producto (todavía sin vender con insistencia)        |
+| Día −1      | Crea el cupón o el precio de lanzamiento en Payhip con su fecha de fin real                              |
+| **Día 0**   | Apertura: correo "Abrimos" a la lista de espera; publicación de lanzamiento en tu canal                  |
+| Día 1 a 2   | Responde a cada pregunta; arregla de inmediato cualquier fallo                                           |
+| Día 3       | Correo de "Respuestas": las preguntas que hizo la gente, qué hay dentro                                  |
+| Día 5 a 6   | Publica la reacción real de un comprador (con permiso) o un recorrido por el producto                    |
+| Día 7       | Correo de "Último día"; el precio de lanzamiento termina a la hora que dijiste                           |
+| Día 8       | El precio sube como prometiste; correo de agradecimiento a los compradores                               |
+| Día 10 a 14 | Pide opinión a los compradores; revisa tus cifras (lección 4)                                            |
 
 ::: image dp-launch-01-d.png
 El calendario de lanzamiento de dos semanas de un vistazo.

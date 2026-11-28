@@ -12,13 +12,13 @@ Tu primer pedido fue una prueba, así que el proveedor tenía el poder. Ahora ti
 
 ## Qué pedir
 
-| Área       | Pide                                                     |
-| ---------- | -------------------------------------------------------- |
-| Precio     | Un descuento por una cantidad mayor                      |
-| Condiciones | Un depósito menor, o el resto después de la inspección  |
-| Calidad    | Inspección antes del envío, muestra de oro guardada      |
-| Embalaje   | Mejoras a partir de tus reseñas, sin coste adicional     |
-| Plazos     | Un hueco de producción reservado antes de las temporadas altas |
+| Área        | Pide                                                           |
+| ----------- | -------------------------------------------------------------- |
+| Precio      | Un descuento por una cantidad mayor                            |
+| Condiciones | Un depósito menor, o el resto después de la inspección         |
+| Calidad     | Inspección antes del envío, muestra de oro guardada            |
+| Embalaje    | Mejoras a partir de tus reseñas, sin coste adicional           |
+| Plazos      | Un hueco de producción reservado antes de las temporadas altas |
 
 ## Cómo pedirlo
 

@@ -14,12 +14,12 @@ Has terminado la ruta: tienes un producto, una tienda, una lista y un canal. Lo 
 
 Para alguien con unas 5 a 8 horas a la semana (es un ejemplo, adáptalo a tu vida):
 
-| Día       | Tarea                                              | Tiempo    |
-| --------- | -------------------------------------------------- | --------- |
-| Lunes     | Crear el contenido de la semana (por lotes)        | 2 h       |
-| Miércoles | Publicar, responder a comentarios y mensajes       | 1 h       |
-| Viernes   | Email semanal a tu lista                           | 1 h       |
-| Domingo   | Revisión de los números de la semana + una mejora  | 30 min    |
+| Día           | Tarea                                               | Tiempo  |
+| ------------- | --------------------------------------------------- | ------- |
+| Lunes         | Crear el contenido de la semana (por lotes)         | 2 h     |
+| Miércoles     | Publicar, responder a comentarios y mensajes        | 1 h     |
+| Viernes       | Email semanal a tu lista                            | 1 h     |
+| Domingo       | Revisión de los números de la semana + una mejora   | 30 min  |
 | Cualquier día | Trabajar en el próximo producto o una actualización | 1 a 2 h |
 
 Los días exactos no importan. Lo que importa es hacerlo cada semana.

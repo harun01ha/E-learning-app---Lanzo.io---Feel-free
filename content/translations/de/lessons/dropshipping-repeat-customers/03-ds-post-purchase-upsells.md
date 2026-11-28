@@ -19,12 +19,12 @@ Direkt nach dem Bezahlen ist das Vertrauen am höchsten. Eine passende Ergänzun
 
 ## Was ein gutes Angebot ausmacht
 
-| Gut                                                                  | Schlecht                              |
-| -------------------------------------------------------------------- | ------------------------------------- |
-| Klar passend (Nachfüllungen, Hülle, zweite Farbe, Zubehör)           | Ein zufälliges Produkt                |
-| Niedrigerer Preis als der Hauptartikel                               | Teurer als das, was sie gekauft haben |
-| Ein fairer, echter Rabatt                                            | Ein falscher „statt $99“-Preis        |
-| Wird zusammen versendet                                              | Wird getrennt und mit langer Verzögerung versendet |
+| Gut                                                        | Schlecht                                           |
+| ---------------------------------------------------------- | -------------------------------------------------- |
+| Klar passend (Nachfüllungen, Hülle, zweite Farbe, Zubehör) | Ein zufälliges Produkt                             |
+| Niedrigerer Preis als der Hauptartikel                     | Teurer als das, was sie gekauft haben              |
+| Ein fairer, echter Rabatt                                  | Ein falscher „statt $99“-Preis                     |
+| Wird zusammen versendet                                    | Wird getrennt und mit langer Verzögerung versendet |
 
 ## Schritt für Schritt
 

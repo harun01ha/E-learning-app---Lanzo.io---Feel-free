@@ -14,12 +14,12 @@ Deine ersten Käufer:innen vertrauen dir schon. Ihnen einen nächsten Schritt zu
 
 Jede Stufe löst das **nächste** Problem derselben Person. Beispiel für „vielbeschäftigte Eltern, die günstige, gesunde Abendessen wollen“ (die Preise sind nur Beispiele):
 
-| Stufe     | Produkt                                                                        | Beispielpreis |
-| --------- | ------------------------------------------------------------------------------ | ------------- |
-| Kostenlos | 1-Wochen-Plan für Abendessen + Einkaufsliste                                   | $0            |
-| Einstieg  | Leitfaden mit Essensplan für 4 Wochen                                          | $15           |
-| Kern      | Essensplanungs-System (Notion oder Tabelle) + 12 Wochen Pläne                  | $39           |
-| Größer    | Mini-Kurs: Vorkochen für die ganze Woche                                       | $79           |
+| Stufe     | Produkt                                                       | Beispielpreis |
+| --------- | ------------------------------------------------------------- | ------------- |
+| Kostenlos | 1-Wochen-Plan für Abendessen + Einkaufsliste                  | $0            |
+| Einstieg  | Leitfaden mit Essensplan für 4 Wochen                         | $15           |
+| Kern      | Essensplanungs-System (Notion oder Tabelle) + 12 Wochen Pläne | $39           |
+| Größer    | Mini-Kurs: Vorkochen für die ganze Woche                      | $79           |
 
 Du baust das nicht alles jetzt. Du schreibst es auf, damit jedes neue Produkt passt.
 

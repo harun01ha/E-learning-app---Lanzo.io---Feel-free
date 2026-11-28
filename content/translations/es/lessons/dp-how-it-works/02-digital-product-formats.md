@@ -12,15 +12,15 @@ El formato decide cuánto tarda tu primer producto, qué herramientas pagas y cu
 
 ## Los formatos comparados
 
-| Formato                         | Ejemplo                                        | Tiempo para crearlo (primera versión) | Soporte después de la venta       | ¿Buen primer producto? |
-| ------------------------------- | ---------------------------------------------- | ------------------------------------- | --------------------------------- | ---------------------- |
-| Guía o ebook (PDF)              | "Comidas preparadas para enfermeras de turno de noche" | 1 a 2 semanas                | Bajo                              | Sí                     |
-| Cuaderno de ejercicios o lista  | "Cuaderno para comprar tu primera vivienda"    | 1 semana                              | Bajo                              | Sí                     |
-| Plantilla                       | Sistema de presupuesto en Notion, publicaciones en Canva | 1 a 2 semanas              | Medio (dudas de configuración)    | Sí                     |
-| Herramienta de hoja de cálculo  | Calculadora de presupuesto de boda en Google Sheets | 1 a 2 semanas                    | Medio                             | Sí                     |
-| Imprimible                      | Tablas de rutinas para niños pequeños          | Días                                  | Bajo                              | Sí, pero hay mucha competencia |
-| Minicurso                       | 5 vídeos cortos o 7 emails                     | 2 a 4 semanas                         | Medio                             | Segundo producto       |
-| Pequeña app de IA (suscripción) | Una app de menús para una sola dieta           | 3 a 8 semanas                         | Alto (accesos, errores, cobros)   | Opcional, más adelante |
+| Formato                         | Ejemplo                                                  | Tiempo para crearlo (primera versión) | Soporte después de la venta     | ¿Buen primer producto?         |
+| ------------------------------- | -------------------------------------------------------- | ------------------------------------- | ------------------------------- | ------------------------------ |
+| Guía o ebook (PDF)              | "Comidas preparadas para enfermeras de turno de noche"   | 1 a 2 semanas                         | Bajo                            | Sí                             |
+| Cuaderno de ejercicios o lista  | "Cuaderno para comprar tu primera vivienda"              | 1 semana                              | Bajo                            | Sí                             |
+| Plantilla                       | Sistema de presupuesto en Notion, publicaciones en Canva | 1 a 2 semanas                         | Medio (dudas de configuración)  | Sí                             |
+| Herramienta de hoja de cálculo  | Calculadora de presupuesto de boda en Google Sheets      | 1 a 2 semanas                         | Medio                           | Sí                             |
+| Imprimible                      | Tablas de rutinas para niños pequeños                    | Días                                  | Bajo                            | Sí, pero hay mucha competencia |
+| Minicurso                       | 5 vídeos cortos o 7 emails                               | 2 a 4 semanas                         | Medio                           | Segundo producto               |
+| Pequeña app de IA (suscripción) | Una app de menús para una sola dieta                     | 3 a 8 semanas                         | Alto (accesos, errores, cobros) | Opcional, más adelante         |
 
 Estos plazos son nuestras pautas para alguien que trabaja unas 5 horas a la semana con ayuda de la IA. Los tuyos pueden ser distintos.
 

@@ -12,13 +12,13 @@ Les clients de produits numériques s'attendent à un accès immédiat. Quand un
 
 ## Les 5 problèmes les plus fréquents
 
-| Problème                                  | Solution                                                    |
-| ----------------------------------------- | ----------------------------------------------------------- |
-| E-mail non reçu                           | Vérifie les spams ; renvoie-le depuis ta plateforme         |
-| Lien expiré ou limite atteinte            | Réinitialise la limite et renvoie                           |
-| Impossible d'ouvrir le fichier            | Explique quelle appli il faut (lecteur PDF, Notion)         |
-| Téléphone ou ordinateur                   | Certains fichiers marchent mieux sur un ordinateur          |
-| Mauvaise adresse e-mail au paiement       | Confirme la commande et envoie à la bonne adresse           |
+| Problème                            | Solution                                            |
+| ----------------------------------- | --------------------------------------------------- |
+| E-mail non reçu                     | Vérifie les spams ; renvoie-le depuis ta plateforme |
+| Lien expiré ou limite atteinte      | Réinitialise la limite et renvoie                   |
+| Impossible d'ouvrir le fichier      | Explique quelle appli il faut (lecteur PDF, Notion) |
+| Téléphone ou ordinateur             | Certains fichiers marchent mieux sur un ordinateur  |
+| Mauvaise adresse e-mail au paiement | Confirme la commande et envoie à la bonne adresse   |
 
 ## Fais-le, étape par étape
 

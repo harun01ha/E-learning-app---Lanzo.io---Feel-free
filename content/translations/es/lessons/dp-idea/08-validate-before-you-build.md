@@ -47,11 +47,11 @@ Reglas para una preventa justa:
 
 ## Interpretar los resultados
 
-| Resultado                              | Qué hacer                                                                   |
-| -------------------------------------- | --------------------------------------------------------------------------- |
-| Mucho interés                          | Pasa a la fase 4 y crea                                                     |
-| Interés, pero en otro problema         | Cambia tu promesa para que coincida con lo que dijo la gente                |
-| Poco interés                           | Prueba tu segunda idea. Eso es un éxito, no un fracaso: te ahorraste semanas |
+| Resultado                      | Qué hacer                                                                    |
+| ------------------------------ | ---------------------------------------------------------------------------- |
+| Mucho interés                  | Pasa a la fase 4 y crea                                                      |
+| Interés, pero en otro problema | Cambia tu promesa para que coincida con lo que dijo la gente                 |
+| Poco interés                   | Prueba tu segunda idea. Eso es un éxito, no un fracaso: te ahorraste semanas |
 
 ## Hazlo, paso a paso
 

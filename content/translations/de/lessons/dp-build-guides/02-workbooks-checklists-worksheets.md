@@ -12,12 +12,12 @@ Menschen, die etwas ausfüllen, erreichen Ergebnisse; Menschen, die nur lesen, m
 
 ## Vier Arten von Aktionsseiten
 
-| Art             | Wofür                                 | Beispiel                                  |
-| --------------- | ------------------------------------- | ----------------------------------------- |
-| Checkliste      | Schritte, die alle erledigt sein müssen | „Vor deinem ersten Gefrierschrank-Vorkochen" |
-| Arbeitsblatt    | Nachdenken und Planen                 | „Mein Schichtmuster und meine Essenszeiten" |
-| Tracker         | Etwas über Tage oder Wochen tun       | „4-Wochen-Essens-Tracker"                 |
-| Vorlagenseite   | Eine fertige Struktur ausfüllen       | „Wöchentliche Einkaufsliste"              |
+| Art           | Wofür                                   | Beispiel                                     |
+| ------------- | --------------------------------------- | -------------------------------------------- |
+| Checkliste    | Schritte, die alle erledigt sein müssen | „Vor deinem ersten Gefrierschrank-Vorkochen" |
+| Arbeitsblatt  | Nachdenken und Planen                   | „Mein Schichtmuster und meine Essenszeiten"  |
+| Tracker       | Etwas über Tage oder Wochen tun         | „4-Wochen-Essens-Tracker"                    |
+| Vorlagenseite | Eine fertige Struktur ausfüllen         | „Wöchentliche Einkaufsliste"                 |
 
 ## Gestaltungsregeln
 

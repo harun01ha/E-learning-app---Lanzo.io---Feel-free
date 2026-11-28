@@ -18,15 +18,15 @@ Ein beliebter Spruch lautet: Im Goldrausch wurden die reich, die Schaufeln verka
 
 ## Warnsignale in Videos und auf Verkaufsseiten
 
-| Warnsignal                             | Was es meistens bedeutet                                                      |
-| -------------------------------------- | ----------------------------------------------------------------------------- |
+| Warnsignal                                     | Was es meistens bedeutet                                                                         |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | „Ich habe $500k im Monat gemacht“ ohne Details | Eine Zahl, die du nicht prüfen kannst; oft Umsatz vor Rückerstattungen, Gebühren und Werbekosten |
-| „Passives Einkommen“                   | Ignoriert Support, Updates und Marketing                                      |
-| „Nutze meinen Spezial-Link für 30 % Rabatt“ | Sie bekommen eine Provision für das Tool, das sie empfehlen              |
-| Ein Countdown, der sich zurücksetzt    | Falsche Dringlichkeit                                                         |
-| Screenshots von Zahlungs-Dashboards    | Leicht zu fälschen, und sie zeigen Umsatz, nicht Gewinn                       |
-| „Das kann jede:r an einem Nachmittag“  | Die Datei zu erstellen kann einen Nachmittag dauern; sie zu verkaufen dauert Monate |
-| KI-generierte „Kundenbewertungen“      | In den USA nach der FTC-Regel illegal, wenn sie als echt dargestellt werden   |
+| „Passives Einkommen“                           | Ignoriert Support, Updates und Marketing                                                         |
+| „Nutze meinen Spezial-Link für 30 % Rabatt“    | Sie bekommen eine Provision für das Tool, das sie empfehlen                                      |
+| Ein Countdown, der sich zurücksetzt            | Falsche Dringlichkeit                                                                            |
+| Screenshots von Zahlungs-Dashboards            | Leicht zu fälschen, und sie zeigen Umsatz, nicht Gewinn                                          |
+| „Das kann jede:r an einem Nachmittag“          | Die Datei zu erstellen kann einen Nachmittag dauern; sie zu verkaufen dauert Monate              |
+| KI-generierte „Kundenbewertungen“              | In den USA nach der FTC-Regel illegal, wenn sie als echt dargestellt werden                      |
 
 ## Was du von ihnen mitnimmst
 

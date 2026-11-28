@@ -20,14 +20,14 @@ Anzeigen werden nur besser, wenn die Plattform weiß, **wer gekauft hat**. Der P
 
 ## Die Bausteine
 
-| Baustein                   | Was es ist                                                                                                                      |
-| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Facebook-Seite**         | Die Seite deiner Marke. Anzeigen laufen in ihrem Namen                                                                          |
-| **Instagram-Konto**        | Das professionelle Konto deiner Marke aus der Lektion „Auf Instagram Reels und YouTube Shorts weiterverwenden“, mit der Seite verbunden |
-| **Business-Portfolio**     | Metas Container für deine Seite, dein Werbekonto, deinen Pixel und deine Leute (früher Business Manager genannt)                 |
-| **Werbekonto**             | Wo Kampagnen liegen und wo deine Karte belastet wird                                                                            |
-| **Pixel (Dataset)**        | Erfasst, was Besucher in deinem Shop tun                                                                                        |
-| **Conversions API**        | Schickt dieselben Ereignisse von den Servern von Shopify, damit Werbeblocker sie nicht verstecken können                        |
+| Baustein               | Was es ist                                                                                                                              |
+| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| **Facebook-Seite**     | Die Seite deiner Marke. Anzeigen laufen in ihrem Namen                                                                                  |
+| **Instagram-Konto**    | Das professionelle Konto deiner Marke aus der Lektion „Auf Instagram Reels und YouTube Shorts weiterverwenden“, mit der Seite verbunden |
+| **Business-Portfolio** | Metas Container für deine Seite, dein Werbekonto, deinen Pixel und deine Leute (früher Business Manager genannt)                        |
+| **Werbekonto**         | Wo Kampagnen liegen und wo deine Karte belastet wird                                                                                    |
+| **Pixel (Dataset)**    | Erfasst, was Besucher in deinem Shop tun                                                                                                |
+| **Conversions API**    | Schickt dieselben Ereignisse von den Servern von Shopify, damit Werbeblocker sie nicht verstecken können                                |
 
 ## Richte es ein
 
@@ -71,13 +71,13 @@ Du kannst es auch im Browser prüfen: Installiere die Erweiterung **Pixel Helper
 **Du erkennst, dass es geklappt hat, wenn** alle fünf Ereignisse der Tabelle unten in Test events erscheinen.
 :::
 
-| Ereignis         | Wann es auslöst               | Musst du es sehen?             |
-| ---------------- | ----------------------------- | ------------------------------ |
-| PageView         | Irgendeine Seite lädt         | Ja                             |
-| ViewContent      | Die Produktseite lädt         | Ja                             |
-| AddToCart        | In den Warenkorb geklickt     | Ja                             |
-| InitiateCheckout | Der Checkout öffnet sich      | Ja                             |
-| Purchase         | Die Bestellung ist abgeschlossen | **Ja, das wichtigste**      |
+| Ereignis         | Wann es auslöst                  | Musst du es sehen?     |
+| ---------------- | -------------------------------- | ---------------------- |
+| PageView         | Irgendeine Seite lädt            | Ja                     |
+| ViewContent      | Die Produktseite lädt            | Ja                     |
+| AddToCart        | In den Warenkorb geklickt        | Ja                     |
+| InitiateCheckout | Der Checkout öffnet sich         | Ja                     |
+| Purchase         | Die Bestellung ist abgeschlossen | **Ja, das wichtigste** |
 
 ::: callout warning
 Installiere nicht „zur Sicherheit“ einen zweiten Meta-Pixel von Hand oder mit einer anderen App. Zwei Pixel, die denselben Kauf zählen, machen deine Zahlen falsch. Nutze nur die offizielle App von Meta.

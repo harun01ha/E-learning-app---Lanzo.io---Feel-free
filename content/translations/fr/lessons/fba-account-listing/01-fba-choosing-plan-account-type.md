@@ -12,11 +12,11 @@ Les informations que tu saisis à l'inscription (ton nom, le type d'activité, l
 
 ## Forfait : Professional
 
-|                                | Individual              | Professional     |
-| ------------------------------ | ----------------------- | ---------------- |
-| Coût                           | 0,99 $ par article vendu | 39,99 $ par mois |
-| Publicités (Sponsored Products) | Non                    | Oui              |
-| Incitations pour nouveaux vendeurs | Non                 | Oui              |
+|                                    | Individual               | Professional     |
+| ---------------------------------- | ------------------------ | ---------------- |
+| Coût                               | 0,99 $ par article vendu | 39,99 $ par mois |
+| Publicités (Sponsored Products)    | Non                      | Oui              |
+| Incitations pour nouveaux vendeurs | Non                      | Oui              |
 
 Pour ta propre marque, avec FBA ou FBM, choisis **Professional**. Tu as besoin des publicités pour lancer ton produit, et les incitations pour nouveaux vendeurs valent bien plus que l'abonnement mensuel si tu en profites.
 
@@ -28,11 +28,11 @@ Tu peux t'inscrire pendant que ton produit est encore en fabrication. Si tu ne v
 
 Quand Amazon te demande ton type d'activité, tu vois des options comme un type de société ou **"None, I am an individual"** (Aucune, je suis un particulier).
 
-|               | En tant que particulier                                  | En tant qu'entreprise enregistrée                                                        |
-| ------------- | -------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| Documents     | Ta pièce d'identité et ton compte bancaire personnel     | L'immatriculation de l'entreprise, le compte bancaire de l'entreprise et la pièce d'identité du dirigeant |
-| Pratique pour | Démarrer petit et tester                                 | Séparer l'argent de l'entreprise et l'argent personnel, protéger ton patrimoine          |
-| Plus tard     | Tu peux passer en entreprise plus tard, mais il y a des démarches | —                                                                              |
+|               | En tant que particulier                                           | En tant qu'entreprise enregistrée                                                                         |
+| ------------- | ----------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| Documents     | Ta pièce d'identité et ton compte bancaire personnel              | L'immatriculation de l'entreprise, le compte bancaire de l'entreprise et la pièce d'identité du dirigeant |
+| Pratique pour | Démarrer petit et tester                                          | Séparer l'argent de l'entreprise et l'argent personnel, protéger ton patrimoine                           |
+| Plus tard     | Tu peux passer en entreprise plus tard, mais il y a des démarches | —                                                                                                         |
 
 La phase « Ton pays et ses règles » explique les formes d'entreprise. Si tu as déjà créé une entreprise, utilise-la ici.
 

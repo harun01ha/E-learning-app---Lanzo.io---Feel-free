@@ -12,12 +12,12 @@ Mitgliedschaften machen aus einmaligen Käufer:innen ein monatliches Einkommen. 
 
 ## Was Mitglieder bekommen (Beispiel)
 
-| Monatlich         | Beispiel                       |
-| ----------------- | ------------------------------ |
-| Neue Ressourcen   | 2 Vorlagen                     |
-| Live-Call         | 1 Fragerunde                   |
-| Community         | Forum oder Chat                |
-| Archiv            | Alle bisherigen Ressourcen     |
+| Monatlich       | Beispiel                   |
+| --------------- | -------------------------- |
+| Neue Ressourcen | 2 Vorlagen                 |
+| Live-Call       | 1 Fragerunde               |
+| Community       | Forum oder Chat            |
+| Archiv          | Alle bisherigen Ressourcen |
 
 ## Passt es zu dir?
 
@@ -25,11 +25,11 @@ Ja, wenn du gern regelmäßig etwas erstellst und sich dein Thema ändert oder f
 
 ## Andere Live-Angebote: Gruppenprogramme und Coaching
 
-| Angebot                              | Was es ist                                                                     | Deine Zeit                    |
-| ------------------------------------ | ------------------------------------------------------------------------------ | ----------------------------- |
-| Bezahlte Community                   | Ein Gruppenraum, in dem Käufer:innen Fragen stellen und ihren Fortschritt teilen | Laufend, jede Woche         |
-| Gruppenprogramm                      | Einige Wochen Live-Calls mit einer kleinen Gruppe                              | Feste Blöcke                  |
-| Einzelcoaching oder Feedback         | Persönliche Calls oder Feedback zu ihrer Arbeit                                | Hoch pro Person               |
+| Angebot                      | Was es ist                                                                       | Deine Zeit          |
+| ---------------------------- | -------------------------------------------------------------------------------- | ------------------- |
+| Bezahlte Community           | Ein Gruppenraum, in dem Käufer:innen Fragen stellen und ihren Fortschritt teilen | Laufend, jede Woche |
+| Gruppenprogramm              | Einige Wochen Live-Calls mit einer kleinen Gruppe                                | Feste Blöcke        |
+| Einzelcoaching oder Feedback | Persönliche Calls oder Feedback zu ihrer Arbeit                                  | Hoch pro Person     |
 
 ## Zeichen, noch zu warten
 

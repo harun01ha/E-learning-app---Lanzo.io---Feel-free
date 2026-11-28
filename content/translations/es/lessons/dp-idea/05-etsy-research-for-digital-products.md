@@ -17,14 +17,14 @@ Resultados de búsqueda de Etsy para una idea de producto digital.
 :::
 Busca tu idea en Etsy con palabras de comprador ("planificador de comidas turno de noche", "plantilla de presupuesto préstamo de estudios"). En los 20 primeros resultados, anota:
 
-| Qué                                              | Qué te dice                                           |
-| ------------------------------------------------ | ----------------------------------------------------- |
-| Número de resultados                             | Cuánta competencia hay                                |
-| Rango de precios                                 | Cuánto esperan pagar los compradores                  |
-| Número de reseñas                                | Una señal aproximada de ventas (no todos reseñan)     |
-| Etiquetas **Bestseller** (Más vendido) o **Popular now** (Popular ahora) | Lo que se vende ahora mismo |
-| Qué muestran las fotos del anuncio               | Lo que los compradores quieren ver antes de comprar   |
-| Las reseñas de 2 y 3 estrellas                   | Qué falta o qué confunde                              |
+| Qué                                                                      | Qué te dice                                         |
+| ------------------------------------------------------------------------ | --------------------------------------------------- |
+| Número de resultados                                                     | Cuánta competencia hay                              |
+| Rango de precios                                                         | Cuánto esperan pagar los compradores                |
+| Número de reseñas                                                        | Una señal aproximada de ventas (no todos reseñan)   |
+| Etiquetas **Bestseller** (Más vendido) o **Popular now** (Popular ahora) | Lo que se vende ahora mismo                         |
+| Qué muestran las fotos del anuncio                                       | Lo que los compradores quieren ver antes de comprar |
+| Las reseñas de 2 y 3 estrellas                                           | Qué falta o qué confunde                            |
 
 ## Interpreta las señales
 

@@ -14,18 +14,18 @@ An deinem ersten Produkt lernst du den ganzen Ablauf. Ein Produkt, das klein, ei
 
 Das sind die Richtwerte dieses Kurses. Amazons eigene Tipps gehen in dieselbe Richtung: leicht zu versenden, lange haltbar, markenfähig, ganzjährig gefragt und nicht eingeschränkt.
 
-| Regel                       | Unser Richtwert                                                                 | Warum                                                                                      |
-| --------------------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| Preis                       | Etwa 15 $ bis 50 $                                                              | Unter 15 $ fressen die Gebühren fast alles auf. Über 50 $ kosten Lagerbestand und Retouren mehr |
-| Größe                       | Passt in einen Schuhkarton, am besten kleines Standardmaß                       | Niedrigere Versand- und Lagergebühren                                                      |
-| Gewicht                     | Unter etwa 2 lb (900 g)                                                         | Günstigere Fracht und Gebühren                                                             |
-| Einfach                     | Keine beweglichen Teile, keine Elektronik, keine Batterien                      | Weniger Defekte, Retouren und Sicherheitsvorschriften                                      |
-| Nicht zerbrechlich          | Übersteht einen Sturz                                                           | Weniger beschädigte Einheiten und schlechte Bewertungen                                    |
-| Nicht reguliert             | Keine Lebensmittel, Nahrungsergänzung, Kosmetik, Medizin, Babyartikel oder Kinderspielzeug | Dafür brauchst du Genehmigungen, Tests oder Zertifikate                         |
-| Kein Gefahrgut              | Keine Flüssigkeiten, Sprays, Batterien, Magnete, scharfen Klingen               | Gefahrgut braucht zusätzliche Prüfung und Lagerung                                         |
-| Verkauft sich ganzjährig    | Nicht nur zu Weihnachten oder im Sommer                                         | Stetige Verkäufe helfen dir beim Lernen und Nachbestellen                                  |
-| Lässt sich verbessern       | Bewertungen zeigen klare Kritik, die du beheben kannst                          | Das ist dein Grund, warum Käufer*innen sich für dich entscheiden                           |
-| Nicht das Design einer Marke | Ein gängiger Produkttyp, keine Kopie                                           | Vermeidet Ärger mit Patenten und Marken                                                    |
+| Regel                        | Unser Richtwert                                                                            | Warum                                                                                           |
+| ---------------------------- | ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
+| Preis                        | Etwa 15 $ bis 50 $                                                                         | Unter 15 $ fressen die Gebühren fast alles auf. Über 50 $ kosten Lagerbestand und Retouren mehr |
+| Größe                        | Passt in einen Schuhkarton, am besten kleines Standardmaß                                  | Niedrigere Versand- und Lagergebühren                                                           |
+| Gewicht                      | Unter etwa 2 lb (900 g)                                                                    | Günstigere Fracht und Gebühren                                                                  |
+| Einfach                      | Keine beweglichen Teile, keine Elektronik, keine Batterien                                 | Weniger Defekte, Retouren und Sicherheitsvorschriften                                           |
+| Nicht zerbrechlich           | Übersteht einen Sturz                                                                      | Weniger beschädigte Einheiten und schlechte Bewertungen                                         |
+| Nicht reguliert              | Keine Lebensmittel, Nahrungsergänzung, Kosmetik, Medizin, Babyartikel oder Kinderspielzeug | Dafür brauchst du Genehmigungen, Tests oder Zertifikate                                         |
+| Kein Gefahrgut               | Keine Flüssigkeiten, Sprays, Batterien, Magnete, scharfen Klingen                          | Gefahrgut braucht zusätzliche Prüfung und Lagerung                                              |
+| Verkauft sich ganzjährig     | Nicht nur zu Weihnachten oder im Sommer                                                    | Stetige Verkäufe helfen dir beim Lernen und Nachbestellen                                       |
+| Lässt sich verbessern        | Bewertungen zeigen klare Kritik, die du beheben kannst                                     | Das ist dein Grund, warum Käufer*innen sich für dich entscheiden                                |
+| Nicht das Design einer Marke | Ein gängiger Produkttyp, keine Kopie                                                       | Vermeidet Ärger mit Patenten und Marken                                                         |
 
 ::: callout tip
 Denk an „langweilig und nützlich“. Küchenhelfer, Aufbewahrung und Ordnung, Zubehör für Haus und Garten, Fitnesszubehör, Haustierzubehör (kein Futter, keine Medikamente) und Bürobedarf erfüllen diese Regeln oft gut.

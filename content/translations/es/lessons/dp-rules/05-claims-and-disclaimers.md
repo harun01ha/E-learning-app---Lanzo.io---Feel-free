@@ -16,13 +16,13 @@ En EE. UU., la FTC exige que la publicidad sea **veraz, no engañosa y estar res
 
 ## Temas de mayor riesgo
 
-| Tema                              | Afirmación arriesgada                         | Texto más seguro                                                                                     |
-| --------------------------------- | --------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| Pérdida de peso y fitness         | "Pierde 10 kg en 30 días"                     | "Un plan de 30 días con entrenamientos cortos en casa. Los resultados varían; consulta antes con tu médico." |
-| Salud y dieta                     | "Arregla tus hormonas"                        | "Un planificador de comidas para personas que siguen una dieta aprobada por su médico."              |
-| Dinero y negocios                 | "Gana $1,000 tu primer mes"                   | "Un plan paso a paso para montar y probar una primera oferta. No se garantiza ningún ingreso."       |
-| Salud mental                      | "Cura la ansiedad"                            | "Preguntas para escribir un diario y tener tardes más tranquilas. No sustituye la ayuda profesional." |
-| Embarazo, bebés, niños            | "Seguro tras el parto" (sin pruebas)          | Evítalo salvo que lo haya revisado un profesional cualificado, e indica quién                        |
+| Tema                      | Afirmación arriesgada                | Texto más seguro                                                                                             |
+| ------------------------- | ------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| Pérdida de peso y fitness | "Pierde 10 kg en 30 días"            | "Un plan de 30 días con entrenamientos cortos en casa. Los resultados varían; consulta antes con tu médico." |
+| Salud y dieta             | "Arregla tus hormonas"               | "Un planificador de comidas para personas que siguen una dieta aprobada por su médico."                      |
+| Dinero y negocios         | "Gana $1,000 tu primer mes"          | "Un plan paso a paso para montar y probar una primera oferta. No se garantiza ningún ingreso."               |
+| Salud mental              | "Cura la ansiedad"                   | "Preguntas para escribir un diario y tener tardes más tranquilas. No sustituye la ayuda profesional."        |
+| Embarazo, bebés, niños    | "Seguro tras el parto" (sin pruebas) | Evítalo salvo que lo haya revisado un profesional cualificado, e indica quién                                |
 
 ## Avisos legales
 

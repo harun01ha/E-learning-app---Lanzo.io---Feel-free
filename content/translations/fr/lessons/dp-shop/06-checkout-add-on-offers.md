@@ -12,12 +12,12 @@ Trouver un acheteur est la partie la plus difficile et la plus coûteuse. Lui pr
 
 ## Les principaux types
 
-| Type                              | Ce que c'est                                         | Exemple                                         |
-| --------------------------------- | ---------------------------------------------------- | ----------------------------------------------- |
-| **Pack**                          | Plusieurs produits ensemble pour un total plus bas   | Guide + liste de courses + fiches recettes      |
-| **Complément (order bump)**       | Un petit extra proposé au paiement                   | « Ajoute le suivi de repas sur 4 semaines pour $7 » |
-| **Vente croisée**                 | Un produit lié affiché pendant ou après l'achat      | « Les personnes qui ont acheté ceci utilisent aussi… » |
-| **Version supérieure**            | Une version plus complète proposée après l'achat     | Le guide plus la visite guidée en vidéo         |
+| Type                        | Ce que c'est                                       | Exemple                                                |
+| --------------------------- | -------------------------------------------------- | ------------------------------------------------------ |
+| **Pack**                    | Plusieurs produits ensemble pour un total plus bas | Guide + liste de courses + fiches recettes             |
+| **Complément (order bump)** | Un petit extra proposé au paiement                 | « Ajoute le suivi de repas sur 4 semaines pour $7 »    |
+| **Vente croisée**           | Un produit lié affiché pendant ou après l'achat    | « Les personnes qui ont acheté ceci utilisent aussi… » |
+| **Version supérieure**      | Une version plus complète proposée après l'achat   | Le guide plus la visite guidée en vidéo                |
 
 ## Règles d'un complément honnête
 

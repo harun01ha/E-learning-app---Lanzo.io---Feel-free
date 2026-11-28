@@ -23,18 +23,18 @@ Si une réponse est non, règle ça d'abord. Plus d'un produit qui marche vaut s
 
 ## Types d'extension
 
-| Type                  | Exemple (planche à découper en bambou)       |
-| --------------------- | -------------------------------------------- |
-| Nouvelle taille ou lot | Petite planche, lot de trois                |
-| Complément            | Huile pour planche, set de couteaux, support |
-| Amélioration          | Planche avec rigole à jus et poignées        |
-| Variante              | Autre bois ou autre couleur                  |
+| Type                   | Exemple (planche à découper en bambou)       |
+| ---------------------- | -------------------------------------------- |
+| Nouvelle taille ou lot | Petite planche, lot de trois                 |
+| Complément             | Huile pour planche, set de couteaux, support |
+| Amélioration           | Planche avec rigole à jus et poignées        |
+| Variante               | Autre bois ou autre couleur                  |
 
 ## Note chaque idée
 
-| Idée                | Demande (1-5) | Cohérence avec la marque (1-5) | Bénéfice (1-5) | Total |
-| ------------------- | ------------- | ------------------------------ | -------------- | ----- |
-| Huile pour planche  | 4             | 5                              | 3              | 12    |
+| Idée               | Demande (1-5) | Cohérence avec la marque (1-5) | Bénéfice (1-5) | Total |
+| ------------------ | ------------- | ------------------------------ | -------------- | ----- |
+| Huile pour planche | 4             | 5                              | 3              | 12    |
 
 ## Planifie la trésorerie
 
@@ -42,12 +42,12 @@ Certains coûts, tu ne les paieras pas deux fois : la marque déposée (si le no
 
 Ajoute un onglet « Deux produits » à ta feuille :
 
-| Ligne                        | Produit 1 | Produit 2        |
-| ---------------------------- | --------- | ---------------- |
-| Coût de la prochaine commande |          |                  |
-| Date à laquelle tu la paies  |           |                  |
-| Coûts de lancement (photos, pubs) | —    |                  |
-| Argent encaissé par mois grâce aux ventes |  | 0 au début |
+| Ligne                                     | Produit 1 | Produit 2  |
+| ----------------------------------------- | --------- | ---------- |
+| Coût de la prochaine commande             |           |            |
+| Date à laquelle tu la paies               |           |            |
+| Coûts de lancement (photos, pubs)         | —         |            |
+| Argent encaissé par mois grâce aux ventes |           | 0 au début |
 
 Vérifie que ta trésorerie ne passe jamais sous zéro, quel que soit le mois, en payant d'abord le réapprovisionnement du produit 1.
 

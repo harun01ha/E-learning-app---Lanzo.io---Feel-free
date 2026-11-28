@@ -12,14 +12,14 @@ Tú solo puedes diseñar un número limitado de plantillas. Un diseñador que si
 
 ## El briefing
 
-| Parte         | Ejemplo                                            |
-| ------------- | -------------------------------------------------- |
-| Producto      | Planificador semanal de comidas, 10 páginas        |
-| Estilo        | Tus colores, fuentes, ejemplos                     |
-| Formato       | Enlace de Canva o Notion                           |
-| Plazo         | 7 días                                             |
-| Derechos      | Todos los derechos cedidos a ti al pagar           |
-| Precio        | Fijo                                               |
+| Parte    | Ejemplo                                     |
+| -------- | ------------------------------------------- |
+| Producto | Planificador semanal de comidas, 10 páginas |
+| Estilo   | Tus colores, fuentes, ejemplos              |
+| Formato  | Enlace de Canva o Notion                    |
+| Plazo    | 7 días                                      |
+| Derechos | Todos los derechos cedidos a ti al pagar    |
+| Precio   | Fijo                                        |
 
 ## Hazlo, paso a paso
 

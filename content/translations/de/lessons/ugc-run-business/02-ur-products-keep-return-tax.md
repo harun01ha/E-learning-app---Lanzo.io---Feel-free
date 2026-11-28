@@ -12,11 +12,11 @@ Gratisprodukte fühlen sich wie ein Bonus an. Aber an vielen Orten gelten sie al
 
 ## Kläre es mit der Marke, bevor das Paket ankommt
 
-| Frage                        | Das gehört in die Vereinbarung                                  |
-| ---------------------------- | --------------------------------------------------------------- |
-| Behalten oder zurückschicken? | Behalten, oder innerhalb von X Tagen auf Kosten der Marke zurückschicken |
-| Ist das Produkt die Bezahlung? | Meistens nein: Produkt + Honorar                              |
-| Wer zahlt den Versand?       | Die Marke                                                       |
+| Frage                          | Das gehört in die Vereinbarung                                           |
+| ------------------------------ | ------------------------------------------------------------------------ |
+| Behalten oder zurückschicken?  | Behalten, oder innerhalb von X Tagen auf Kosten der Marke zurückschicken |
+| Ist das Produkt die Bezahlung? | Meistens nein: Produkt + Honorar                                         |
+| Wer zahlt den Versand?         | Die Marke                                                                |
 
 ## Halte jedes Produkt fest
 

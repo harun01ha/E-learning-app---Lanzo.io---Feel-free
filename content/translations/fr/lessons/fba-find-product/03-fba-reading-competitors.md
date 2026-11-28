@@ -22,25 +22,25 @@ Pour chaque idée, tape les mots qu'un acheteur utiliserait, par exemple « sacs
 
 Ajoute ces colonnes à ton onglet « Idées » pour les **10 premiers résultats organiques** :
 
-| Colonne              | Ce qu'il faut écrire                                            |
-| -------------------- | --------------------------------------------------------------- |
-| Prix                 | Le prix de chaque produit                                       |
-| Avis                 | Nombre d'évaluations                                            |
-| Note                 | Note en étoiles                                                 |
-| BSR                  | Depuis Product details                                          |
+| Colonne              | Ce qu'il faut écrire                                                           |
+| -------------------- | ------------------------------------------------------------------------------ |
+| Prix                 | Le prix de chaque produit                                                      |
+| Avis                 | Nombre d'évaluations                                                           |
+| Note                 | Note en étoiles                                                                |
+| BSR                  | Depuis Product details                                                         |
 | Qualité de l'annonce | De 1 à 5 : les photos sont-elles claires, le titre clair, y a-t-il une vidéo ? |
 
 ## Étape 2 : Lis les signaux
 
 Ce sont nos repères pour un premier produit :
 
-| Signal                    | Bon signe                                                          | Signal d'alerte                                           |
-| ------------------------- | ------------------------------------------------------------------ | --------------------------------------------------------- |
-| Avis sur la première page | Plusieurs vendeurs avec moins de 500 avis qui vendent bien quand même | Tous les produits du haut ont des milliers d'avis      |
-| Notes                     | Plusieurs produits à 4.3 étoiles ou moins                          | Tous à 4.7 ou plus, les acheteurs sont déjà contents      |
-| Grandes marques           | Surtout des marques petites ou inconnues                           | Les marques d'Amazon ou des marques célèbres occupent le haut |
-| Qualité de l'annonce      | Quelques photos faibles ou des titres confus                       | Toutes les annonces ont l'air professionnelles            |
-| Écart de prix             | Les prix se regroupent dans ta fourchette cible                    | Une course vers le bas : beaucoup sous 10 $               |
+| Signal                    | Bon signe                                                             | Signal d'alerte                                               |
+| ------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------- |
+| Avis sur la première page | Plusieurs vendeurs avec moins de 500 avis qui vendent bien quand même | Tous les produits du haut ont des milliers d'avis             |
+| Notes                     | Plusieurs produits à 4.3 étoiles ou moins                             | Tous à 4.7 ou plus, les acheteurs sont déjà contents          |
+| Grandes marques           | Surtout des marques petites ou inconnues                              | Les marques d'Amazon ou des marques célèbres occupent le haut |
+| Qualité de l'annonce      | Quelques photos faibles ou des titres confus                          | Toutes les annonces ont l'air professionnelles                |
+| Écart de prix             | Les prix se regroupent dans ta fourchette cible                       | Une course vers le bas : beaucoup sous 10 $                   |
 
 ::: callout tip
 Tu cherches une **demande qui n'est pas entièrement satisfaite** : les gens achètent beaucoup, mais les produits ont des défauts, les annonces sont faibles ou les leaders sont de petits vendeurs. C'est une place qu'un débutant soigneux peut prendre.

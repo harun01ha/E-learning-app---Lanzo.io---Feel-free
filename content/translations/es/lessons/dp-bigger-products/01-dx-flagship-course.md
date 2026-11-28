@@ -12,13 +12,13 @@ Los productos pequeños demuestran lo que la gente quiere. Un curso estrella va 
 
 ## Planifícalo
 
-| Paso      | Qué hacer                                                              |
-| --------- | ---------------------------------------------------------------------- |
+| Paso      | Qué hacer                                                                 |
+| --------- | ------------------------------------------------------------------------- |
 | Promesa   | Un resultado claro, p. ej. "Lleva tus finanzas en 30 minutos a la semana" |
-| Módulos   | De 5 a 8, cada uno un paso hacia el resultado                          |
-| Lecciones | Cortas, cada una con una hoja de trabajo o una tarea                   |
-| Prueba    | Tu producto más vendido demuestra que hay demanda                      |
-| Validar   | Lista de espera o preventa a tu lista                                  |
+| Módulos   | De 5 a 8, cada uno un paso hacia el resultado                             |
+| Lecciones | Cortas, cada una con una hoja de trabajo o una tarea                      |
+| Prueba    | Tu producto más vendido demuestra que hay demanda                         |
+| Validar   | Lista de espera o preventa a tu lista                                     |
 
 ## Hazlo, paso a paso
 

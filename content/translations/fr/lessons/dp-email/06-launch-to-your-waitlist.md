@@ -28,11 +28,11 @@ Cela entretient l'intérêt et te donne des retours de dernière minute.
 
 ## Les e-mails de lancement (utilisés en phase 12)
 
-| E-mail               | Quand                              | Contenu                                                                                          |
-| -------------------- | ---------------------------------- | ------------------------------------------------------------------------------------------------ |
-| Ouverture des portes | Jour du lancement                  | C'est prêt ; ce qu'il y a dedans ; le prix anticipé et sa vraie date de fin ; le lien            |
-| Réponses             | Jour 3                             | Réponses aux questions posées ; la première réaction d'un acheteur (avec son accord)             |
-| Dernier jour         | Dernier jour du prix anticipé      | Un rappel que le prix anticipé se termine ce soir, comme prévu                                   |
+| E-mail               | Quand                         | Contenu                                                                               |
+| -------------------- | ----------------------------- | ------------------------------------------------------------------------------------- |
+| Ouverture des portes | Jour du lancement             | C'est prêt ; ce qu'il y a dedans ; le prix anticipé et sa vraie date de fin ; le lien |
+| Réponses             | Jour 3                        | Réponses aux questions posées ; la première réaction d'un acheteur (avec son accord)  |
+| Dernier jour         | Dernier jour du prix anticipé | Un rappel que le prix anticipé se termine ce soir, comme prévu                        |
 
 Après la date de fin, le prix augmente comme tu l'avais dit. Tenir cette promesse crée de la confiance pour tous tes futurs lancements.
 

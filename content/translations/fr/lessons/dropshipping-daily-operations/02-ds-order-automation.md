@@ -19,13 +19,13 @@ Passer chaque commande à la main fonctionne pour 5 commandes par semaine, pas p
 
 ## Quoi automatiser
 
-| Tâche                         | Que chercher dans les réglages de l'appli                                       |
-| ----------------------------- | ------------------------------------------------------------------------------- |
-| Passer les commandes au fournisseur | D'abord la commande groupée (« place all ») ; la commande automatique seulement plus tard |
-| Suivi renvoyé vers Shopify    | Synchronisation automatique du suivi, avec notification du client               |
-| Changements de stock          | Une alerte ou un « rupture de stock » automatique quand le stock du fournisseur est à zéro |
-| Changements de prix           | Une alerte, ou une mise à jour automatique avec une règle de marge minimale     |
-| Association des variantes     | Chaque variante Shopify reliée à la variante exacte du fournisseur              |
+| Tâche                               | Que chercher dans les réglages de l'appli                                                  |
+| ----------------------------------- | ------------------------------------------------------------------------------------------ |
+| Passer les commandes au fournisseur | D'abord la commande groupée (« place all ») ; la commande automatique seulement plus tard  |
+| Suivi renvoyé vers Shopify          | Synchronisation automatique du suivi, avec notification du client                          |
+| Changements de stock                | Une alerte ou un « rupture de stock » automatique quand le stock du fournisseur est à zéro |
+| Changements de prix                 | Une alerte, ou une mise à jour automatique avec une règle de marge minimale                |
+| Association des variantes           | Chaque variante Shopify reliée à la variante exacte du fournisseur                         |
 
 ## Fais-le, étape par étape
 

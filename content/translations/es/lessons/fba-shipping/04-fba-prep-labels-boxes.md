@@ -20,13 +20,13 @@ Desde **enero de 2026** Amazon no prepara ni etiqueta unidades en EE. UU. Tiene 
 
 ## A nivel de caja (cada caja de envío)
 
-| Regla       | Detalle                                                                                                                      |
-| ----------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Peso        | Por lo general **50 lb (22,6 kg) o menos**. Si pesa más de 50 lb, necesita etiquetas "Team Lift" (levantamiento en equipo)   |
-| Tamaño      | Por lo general **25 pulgadas (63,5 cm) o menos** por cualquier lado, salvo que el propio artículo sea más grande              |
-| Caja        | Caja de cartón corrugado resistente, sin daños y bien cerrada con cinta                                                      |
-| Contenido   | Un producto por caja es lo más sencillo para un primer envío                                                                 |
-| Etiquetas   | Una **etiqueta de ID de caja FBA** en cada caja, impresa desde Send to Amazon (próxima lección), en un lado plano y no sobre una junta |
+| Regla     | Detalle                                                                                                                                |
+| --------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Peso      | Por lo general **50 lb (22,6 kg) o menos**. Si pesa más de 50 lb, necesita etiquetas "Team Lift" (levantamiento en equipo)             |
+| Tamaño    | Por lo general **25 pulgadas (63,5 cm) o menos** por cualquier lado, salvo que el propio artículo sea más grande                       |
+| Caja      | Caja de cartón corrugado resistente, sin daños y bien cerrada con cinta                                                                |
+| Contenido | Un producto por caja es lo más sencillo para un primer envío                                                                           |
+| Etiquetas | Una **etiqueta de ID de caja FBA** en cada caja, impresa desde Send to Amazon (próxima lección), en un lado plano y no sobre una junta |
 
 ::: callout tip
 Pide a tu proveedor que empaque el **mismo número de unidades en cada caja** (por ejemplo 50). Así el formulario de Send to Amazon es mucho más rápido y evitas errores de recuento.

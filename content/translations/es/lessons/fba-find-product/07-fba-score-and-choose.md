@@ -21,13 +21,13 @@ Todo lo demás queda fuera, por muy bien que parezca. Apunta a quedarte con 3 a 
 
 ## Paso 2: Puntúa cada idea de 1 a 5
 
-| Factor                 | 1 significa                                  | 5 significa                                         | Peso  |
-| ---------------------- | -------------------------------------------- | --------------------------------------------------- | ----- |
-| Demanda                | Ventas bajas o en descenso                   | Ventas fuertes y estables todo el año               | × 3   |
-| Competencia            | Los mejores vendedores tienen miles de reseñas | Varios de los mejores vendedores con menos de 500 reseñas | × 3 |
-| Mejora                 | Sin quejas claras                            | Quejas claras y solucionables que se repiten mucho  | × 2   |
-| Tamaño y sencillez     | Voluminoso o complejo                        | Pequeño, ligero, simple                             | × 2   |
-| Potencial de marca     | Difícil construir una marca alrededor        | Encaja en una marca a la que podrías añadir productos | × 1 |
+| Factor             | 1 significa                                    | 5 significa                                               | Peso |
+| ------------------ | ---------------------------------------------- | --------------------------------------------------------- | ---- |
+| Demanda            | Ventas bajas o en descenso                     | Ventas fuertes y estables todo el año                     | × 3  |
+| Competencia        | Los mejores vendedores tienen miles de reseñas | Varios de los mejores vendedores con menos de 500 reseñas | × 3  |
+| Mejora             | Sin quejas claras                              | Quejas claras y solucionables que se repiten mucho        | × 2  |
+| Tamaño y sencillez | Voluminoso o complejo                          | Pequeño, ligero, simple                                   | × 2  |
+| Potencial de marca | Difícil construir una marca alrededor          | Encaja en una marca a la que podrías añadir productos     | × 1  |
 
 Multiplica cada puntuación por su peso y suma todo. La mejor puntuación posible es 55.
 

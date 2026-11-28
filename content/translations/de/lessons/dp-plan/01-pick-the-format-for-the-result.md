@@ -19,13 +19,13 @@ Käufer wollen keine 80 Seiten lesen und keine 6 Stunden Video schauen. Sie woll
 
 ## Ordne dem Ergebnis ein Format zu
 
-| Ergebnis des Käufers                          | Bestes erstes Format                    |
-| --------------------------------------------- | --------------------------------------- |
-| „Die Schritte verstehen und Fehler vermeiden“ | Anleitung mit Checklisten               |
-| „Einen ausgefüllten Plan für meine Situation haben“ | Arbeitsbuch oder Ausfüll-Vorlage  |
-| „Jede Woche etwas verfolgen“                  | Tabelle oder Notion-Vorlage             |
-| „Etwas zum Ausdrucken und täglichen Nutzen haben“ | Druckvorlage                        |
-| „Es automatisch für mich erledigen lassen“    | Kleine App (Phase 7, optional)          |
+| Ergebnis des Käufers                                | Bestes erstes Format             |
+| --------------------------------------------------- | -------------------------------- |
+| „Die Schritte verstehen und Fehler vermeiden“       | Anleitung mit Checklisten        |
+| „Einen ausgefüllten Plan für meine Situation haben“ | Arbeitsbuch oder Ausfüll-Vorlage |
+| „Jede Woche etwas verfolgen“                        | Tabelle oder Notion-Vorlage      |
+| „Etwas zum Ausdrucken und täglichen Nutzen haben“   | Druckvorlage                     |
+| „Es automatisch für mich erledigen lassen“          | Kleine App (Phase 7, optional)   |
 
 ## Kombiniere, aber halte es klein
 

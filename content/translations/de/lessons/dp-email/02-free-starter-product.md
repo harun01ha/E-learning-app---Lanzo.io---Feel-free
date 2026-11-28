@@ -19,12 +19,12 @@ Von Fremden kauft man selten auf den ersten Blick. Mit einem kostenlosen Produkt
 
 ## Beispiele
 
-| Bezahltes Produkt                                       | Kostenloses Starterprodukt                                      |
-| ------------------------------------------------------- | --------------------------------------------------------------- |
-| Meal-Prep-Leitfaden für Nachtschichten                  | „5 Gerichte ohne Mikrowelle für deine nächste Schicht“ (2 Seiten) |
-| Budget-Tabelle für Paare                                | „Die Checkliste für das 10-Minuten-Geld-Date“                   |
-| 30 Instagram-Vorlagen für Bäckereien                    | „5 kostenlose Vorlagen für die Beiträge dieses Monats“          |
-| Notion-Lernplaner für Pflegestudierende                 | „Prüfungs-Countdown-Seite“ (Notion)                             |
+| Bezahltes Produkt                       | Kostenloses Starterprodukt                                        |
+| --------------------------------------- | ----------------------------------------------------------------- |
+| Meal-Prep-Leitfaden für Nachtschichten  | „5 Gerichte ohne Mikrowelle für deine nächste Schicht“ (2 Seiten) |
+| Budget-Tabelle für Paare                | „Die Checkliste für das 10-Minuten-Geld-Date“                     |
+| 30 Instagram-Vorlagen für Bäckereien    | „5 kostenlose Vorlagen für die Beiträge dieses Monats“            |
+| Notion-Lernplaner für Pflegestudierende | „Prüfungs-Countdown-Seite“ (Notion)                               |
 
 ## Erstelle es
 

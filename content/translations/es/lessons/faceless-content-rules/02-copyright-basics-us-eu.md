@@ -2,7 +2,7 @@
 slug: copyright-basics-us-eu
 title: "Lo básico del copyright: uso justo en EE. UU., excepciones en la UE"
 summary: "Aprende lo básico del copyright que necesita todo creador sin cara, qué es (y qué no es) el uso justo en EE. UU. y las principales excepciones en la UE, para que dejes de adivinar con el material de otros."
-outcome: "Sabes cuándo necesitas permiso para usar material de otra persona y por qué \"di el crédito\" no lo hace legal."
+outcome: 'Sabes cuándo necesitas permiso para usar material de otra persona y por qué "di el crédito" no lo hace legal.'
 estCostText: Gratis
 ---
 

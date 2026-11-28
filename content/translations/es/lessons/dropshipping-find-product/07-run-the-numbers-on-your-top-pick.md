@@ -62,11 +62,11 @@ Lee tres celdas y di cada una en voz alta como una frase:
 
 Este curso usa estas reglas para una primera prueba. Son nuestras pautas, elegidas para dejar margen a los errores, no leyes de la industria.
 
-| Resultado                                                                                          | Decisión                                                                                              |
-| -------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
-| El beneficio antes de anuncios es de **$15 / €15 o más**, y el margen antes de anuncios del **40% o más** | **Pasa.** Es tu producto de prueba                                                              |
-| El beneficio antes de anuncios es de $10 a $15, o el margen del 30% al 40%                         | **Justo.** Prueba un precio más alto o un pack (2 por un precio menor cada uno) y vuelve a calcularlo |
-| Menos que eso                                                                                      | **No pasa.** Descártalo y calcula tu número 2 de la tabla de puntuación                               |
+| Resultado                                                                                                 | Decisión                                                                                              |
+| --------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| El beneficio antes de anuncios es de **$15 / €15 o más**, y el margen antes de anuncios del **40% o más** | **Pasa.** Es tu producto de prueba                                                                    |
+| El beneficio antes de anuncios es de $10 a $15, o el margen del 30% al 40%                                | **Justo.** Prueba un precio más alto o un pack (2 por un precio menor cada uno) y vuelve a calcularlo |
+| Menos que eso                                                                                             | **No pasa.** Descártalo y calcula tu número 2 de la tabla de puntuación                               |
 
 ¿Por qué estos números? En la mayoría de las plataformas de anuncios, una tienda nueva rara vez consigue una venta con solo unos pocos dólares de anuncios. Si cada venta deja menos de unos $15 antes de anuncios, queda muy poco margen para pagar por el cliente.
 

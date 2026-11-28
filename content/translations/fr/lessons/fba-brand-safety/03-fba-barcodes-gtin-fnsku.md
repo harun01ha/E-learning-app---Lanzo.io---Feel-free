@@ -12,10 +12,10 @@ Chaque produit a besoin d'un vrai code-barres pour être mis en vente sur Amazon
 
 ## Deux sortes de codes-barres
 
-| Code-barres | Ce que c'est | D'où il vient |
-| --- | --- | --- |
-| **GTIN** (souvent un UPC aux États-Unis, un EAN en Europe) | Un numéro de produit mondial | Acheté auprès de **GS1**, l'organisme officiel |
-| **FNSKU** | Le numéro d'étiquette propre à Amazon pour **tes** unités dans **ton** compte | Généré gratuitement dans Seller Central |
+| Code-barres                                                | Ce que c'est                                                                  | D'où il vient                                  |
+| ---------------------------------------------------------- | ----------------------------------------------------------------------------- | ---------------------------------------------- |
+| **GTIN** (souvent un UPC aux États-Unis, un EAN en Europe) | Un numéro de produit mondial                                                  | Acheté auprès de **GS1**, l'organisme officiel |
+| **FNSKU**                                                  | Le numéro d'étiquette propre à Amazon pour **tes** unités dans **ton** compte | Généré gratuitement dans Seller Central        |
 
 Pour créer une nouvelle annonce, Amazon a normalement besoin d'un **GTIN**. Amazon vérifie les GTIN dans la base de données de GS1.
 
@@ -43,12 +43,12 @@ Tu as seulement besoin du **GTIN**. Les étiquettes FNSKU et les changements de 
 
 ## Que faire pour ton premier produit
 
-| Ta situation au moment de l'expédition | Code-barres sur chaque unité |
-| --- | --- |
-| Tu expédies toi-même chaque commande (FBM) | GTIN seulement |
-| Brand Registry fait, GTIN imprimé sur la boîte | GTIN seulement |
-| Brand Registry pas encore fait | Étiquette FNSKU sur chaque unité |
-| Tu hésites | Étiquette FNSKU sur chaque unité (toujours acceptée) |
+| Ta situation au moment de l'expédition         | Code-barres sur chaque unité                         |
+| ---------------------------------------------- | ---------------------------------------------------- |
+| Tu expédies toi-même chaque commande (FBM)     | GTIN seulement                                       |
+| Brand Registry fait, GTIN imprimé sur la boîte | GTIN seulement                                       |
+| Brand Registry pas encore fait                 | Étiquette FNSKU sur chaque unité                     |
+| Tu hésites                                     | Étiquette FNSKU sur chaque unité (toujours acceptée) |
 
 ::: callout tip
 Le choix sûr le plus simple pour une première commande : **imprime le GTIN sur la boîte et demande à l'usine de coller l'étiquette FNSKU par-dessus**, pour qu'un seul code-barres puisse être scanné. Envoie au fournisseur le fichier d'étiquette FNSKU de Seller Central dès que ton annonce existe (la phase « Compte vendeur et annonce »), et fais de « bonne étiquette sur chaque unité » un point de ta liste de contrôle d'inspection.

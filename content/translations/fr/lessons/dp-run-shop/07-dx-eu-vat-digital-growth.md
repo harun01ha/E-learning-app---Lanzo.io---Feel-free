@@ -12,11 +12,11 @@ Quand tu vends un ebook ou un modèle à quelqu'un en Allemagne, la TVA allemand
 
 ## Qui collecte ?
 
-| Type de plateforme                                       | TVA                                                  |
-| -------------------------------------------------------- | ---------------------------------------------------- |
-| Merchant of record (p. ex. Gumroad, Etsy)                | La plateforme collecte et paie                       |
-| Ta propre boutique avec un prestataire de paiement       | Tu collectes et tu paies, en général via l'OSS       |
-| Plateforme avec outils de TVA (p. ex. Payhip)            | Elle calcule ; vérifie qui fait la déclaration       |
+| Type de plateforme                                 | TVA                                            |
+| -------------------------------------------------- | ---------------------------------------------- |
+| Merchant of record (p. ex. Gumroad, Etsy)          | La plateforme collecte et paie                 |
+| Ta propre boutique avec un prestataire de paiement | Tu collectes et tu paies, en général via l'OSS |
+| Plateforme avec outils de TVA (p. ex. Payhip)      | Elle calcule ; vérifie qui fait la déclaration |
 
 ## L'OSS en bref
 

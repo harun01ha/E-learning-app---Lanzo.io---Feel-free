@@ -16,13 +16,13 @@ Wähle Produkte, die dieselbe Person und dasselbe Problem ansprechen. Sieh dir i
 
 ## Fülle einen Vergleich aus
 
-|                          | Konkurrent A        | Konkurrent B       | Konkurrent C | Meins (Plan)                      |
-| ------------------------ | ------------------- | ------------------ | ------------ | --------------------------------- |
-| Für wen                  | Für alle            | Vielbeschäftigte Mütter | Studierende | Pflegekräfte im Nachtdienst    |
-| Format                   | 50-seitiges PDF     | Notion             | Zum Ausdrucken | PDF + Einkaufslisten-Blatt     |
-| Preis                    | $9                  | $19                | $5           | $15 (Beispiel)                    |
-| Was Bewertungen loben    | Schönes Design      | Einfach zu nutzen  | Billig       |                                   |
-| Was Bewertungen vermissen | „Kein echter Plan“ | „Zu kompliziert“   | „Zu allgemein“ |                                 |
+|                           | Konkurrent A       | Konkurrent B            | Konkurrent C   | Meins (Plan)                |
+| ------------------------- | ------------------ | ----------------------- | -------------- | --------------------------- |
+| Für wen                   | Für alle           | Vielbeschäftigte Mütter | Studierende    | Pflegekräfte im Nachtdienst |
+| Format                    | 50-seitiges PDF    | Notion                  | Zum Ausdrucken | PDF + Einkaufslisten-Blatt  |
+| Preis                     | $9                 | $19                     | $5             | $15 (Beispiel)              |
+| Was Bewertungen loben     | Schönes Design     | Einfach zu nutzen       | Billig         |                             |
+| Was Bewertungen vermissen | „Kein echter Plan“ | „Zu kompliziert“        | „Zu allgemein“ |                             |
 
 ## Häufige Lücken, die du füllen kannst
 

@@ -12,9 +12,9 @@ Tu cara en el anuncio de otra persona vale dinero cada mes que se emite. Si no l
 
 ## El registro
 
-| Marca | Vídeos | Uso                | Inicio | Fin    | Tarifa de renovación | Estado    |
-| ----- | ------ | ------------------ | ------ | ------ | -------------------- | --------- |
-| Glow  | 3      | De pago, 3 meses   | 1 ene  | 31 mar | $150/vídeo           | Pendiente |
+| Marca | Vídeos | Uso              | Inicio | Fin    | Tarifa de renovación | Estado    |
+| ----- | ------ | ---------------- | ------ | ------ | -------------------- | --------- |
+| Glow  | 3      | De pago, 3 meses | 1 ene  | 31 mar | $150/vídeo           | Pendiente |
 
 ## Mensaje de renovación
 

@@ -95,10 +95,10 @@ Ne collecte pas de taxe que tu n'es pas enregistré pour collecter, et n'ignore 
 
 Shopify donne trois façons de tester (Centre d'aide, 26 octobre 2026) :
 
-| Méthode                                         | Coût                                                      |
-| ----------------------------------------------- | --------------------------------------------------------- |
-| **Mode test de Shopify Payments**               | Gratuit. Aucun vrai argent ne bouge                       |
-| **Passerelle de paiement test de Shopify**      | Gratuit. Demande un abonnement payant                     |
+| Méthode                                              | Coût                                                   |
+| ---------------------------------------------------- | ------------------------------------------------------ |
+| **Mode test de Shopify Payments**                    | Gratuit. Aucun vrai argent ne bouge                    |
+| **Passerelle de paiement test de Shopify**           | Gratuit. Demande un abonnement payant                  |
 | **Vraie commande, puis annulation et remboursement** | Ton prestataire de paiement peut garder certains frais |
 
 Les étapes ci-dessous utilisent le mode test, qui est gratuit.

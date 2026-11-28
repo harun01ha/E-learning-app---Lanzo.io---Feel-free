@@ -12,14 +12,14 @@ estCostText: Kostenlos
 
 ## Die zwei Arten von Kanälen
 
-|                                  | Suche (Pinterest, YouTube, Google)         | Kurzvideos (TikTok, Instagram Reels, YouTube Shorts)      |
-| -------------------------------- | ------------------------------------------ | --------------------------------------------------------- |
-| Warum die Leute dort sind        | Sie suchen eine Lösung                     | Sie scrollen zur Unterhaltung                             |
-| Wie schnell Ergebnisse kommen    | Langsam: oft 2 bis 6 Monate                | Schneller, aber unberechenbar                             |
-| Wie lange ein Beitrag wirkt      | Monate oder Jahre                          | Meist Tage                                                |
-| Zeit pro Woche (unsere Richtlinie) | 2 bis 4 Stunden, im Block machbar        | 3 bis 7 Stunden, regelmäßiges Posten                      |
-| Dein Gesicht zeigen              | Nicht nötig                                | Optional (ohne Gesicht geht auch)                         |
-| Am besten, wenn du …             | gern planst, schreibst und erklärst        | Trends, Tempo und Kamera oder Schnitt magst               |
+|                                    | Suche (Pinterest, YouTube, Google)  | Kurzvideos (TikTok, Instagram Reels, YouTube Shorts) |
+| ---------------------------------- | ----------------------------------- | ---------------------------------------------------- |
+| Warum die Leute dort sind          | Sie suchen eine Lösung              | Sie scrollen zur Unterhaltung                        |
+| Wie schnell Ergebnisse kommen      | Langsam: oft 2 bis 6 Monate         | Schneller, aber unberechenbar                        |
+| Wie lange ein Beitrag wirkt        | Monate oder Jahre                   | Meist Tage                                           |
+| Zeit pro Woche (unsere Richtlinie) | 2 bis 4 Stunden, im Block machbar   | 3 bis 7 Stunden, regelmäßiges Posten                 |
+| Dein Gesicht zeigen                | Nicht nötig                         | Optional (ohne Gesicht geht auch)                    |
+| Am besten, wenn du …               | gern planst, schreibst und erklärst | Trends, Tempo und Kamera oder Schnitt magst          |
 
 ## So wählst du
 

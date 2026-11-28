@@ -20,16 +20,16 @@ Ton premier test est un test pour apprendre. Tu veux un produit qui te donne des
 
 Un bon premier produit à tester passe **les huit** vérifications. Garde cette liste ouverte pendant tout le reste de la phase.
 
-| Vérification                     | Ce que ça veut dire                                                                   | Pourquoi c'est important pour toi                                                        |
-| -------------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| 1. Résout un problème clair      | Tu peux dire en une phrase quel problème il règle ou ce qu'il rend plus facile        | Les problèmes clairs font des pubs claires et des pages produit claires                  |
-| 2. Facile à montrer en vidéo     | L'avantage se voit en 5 secondes sur un écran de téléphone                            | Tu tourneras tes propres vidéos dans la phase « Vidéos et TikTok organique »             |
-| 3. Pas facile à trouver près de chez soi | Les gens ne peuvent pas l'acheter moins cher au supermarché d'à côté          | Sinon, ils n'ont aucune raison d'attendre la livraison                                   |
-| 4. Bon écart de prix             | Le prix de vente fait à peu près 3 fois (ou plus) le coût du produit plus l'expédition | Laisse de la place pour les frais, les remboursements et les pubs (tu vérifieras exactement) |
-| 5. Prix de vente de $20 à $60    | Un prix d'achat d'impulsion pour la plupart des gens, mais assez élevé pour laisser un vrai profit par vente | Les produits très bon marché ne peuvent pas payer les pubs ; les chers demandent de la confiance |
-| 6. S'expédie bien                | Petit, léger, pas fragile, sans liquides, sans piles si tu peux l'éviter              | Expédition moins chère, moins de colis cassés, moins de problèmes de douane              |
-| 7. Sûr et autorisé               | Aucun risque pour la sécurité, aucune allégation de santé, aucune marque ni aucun personnage qui ne t'appartient | La leçon « Produits à éviter » détaille ce point ; ça peut faire bannir tes comptes |
-| 8. Une taille, peu de variantes  | Idéalement un seul modèle, ou quelques couleurs. Pas de tailles de vêtements pour ton premier test | Les tailles créent des retours et de la confusion sur le stock             |
+| Vérification                             | Ce que ça veut dire                                                                                              | Pourquoi c'est important pour toi                                                                |
+| ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| 1. Résout un problème clair              | Tu peux dire en une phrase quel problème il règle ou ce qu'il rend plus facile                                   | Les problèmes clairs font des pubs claires et des pages produit claires                          |
+| 2. Facile à montrer en vidéo             | L'avantage se voit en 5 secondes sur un écran de téléphone                                                       | Tu tourneras tes propres vidéos dans la phase « Vidéos et TikTok organique »                     |
+| 3. Pas facile à trouver près de chez soi | Les gens ne peuvent pas l'acheter moins cher au supermarché d'à côté                                             | Sinon, ils n'ont aucune raison d'attendre la livraison                                           |
+| 4. Bon écart de prix                     | Le prix de vente fait à peu près 3 fois (ou plus) le coût du produit plus l'expédition                           | Laisse de la place pour les frais, les remboursements et les pubs (tu vérifieras exactement)     |
+| 5. Prix de vente de $20 à $60            | Un prix d'achat d'impulsion pour la plupart des gens, mais assez élevé pour laisser un vrai profit par vente     | Les produits très bon marché ne peuvent pas payer les pubs ; les chers demandent de la confiance |
+| 6. S'expédie bien                        | Petit, léger, pas fragile, sans liquides, sans piles si tu peux l'éviter                                         | Expédition moins chère, moins de colis cassés, moins de problèmes de douane                      |
+| 7. Sûr et autorisé                       | Aucun risque pour la sécurité, aucune allégation de santé, aucune marque ni aucun personnage qui ne t'appartient | La leçon « Produits à éviter » détaille ce point ; ça peut faire bannir tes comptes              |
+| 8. Une taille, peu de variantes          | Idéalement un seul modèle, ou quelques couleurs. Pas de tailles de vêtements pour ton premier test               | Les tailles créent des retours et de la confusion sur le stock                                   |
 
 ::: callout tip
 La règle des « 3 fois » de la vérification 4 n'est qu'un filtre rapide pour cette phase. La leçon « Fais les calculs sur ton meilleur choix » la remplace par ta vraie feuille de profit. Un produit peut passer le filtre rapide et échouer quand même avec les vrais chiffres.

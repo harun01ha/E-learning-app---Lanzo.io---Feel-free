@@ -36,11 +36,11 @@ Usa un nombre claro: `NightShift-MealPrep-Guide-v1.0.pdf`. Pon la versión y "Ú
 
 Abre el archivo en:
 
-| Dispositivo                  | Qué comprobar                                                                       |
-| ---------------------------- | ----------------------------------------------------------------------------------- |
-| Móvil (iPhone o Android)     | El texto se lee sin ampliar demasiado, los enlaces funcionan, las páginas cargan rápido |
-| Ordenador                    | La maquetación es correcta, los enlaces del índice funcionan                        |
-| Impresora (una página)       | Las hojas de trabajo se imprimen en blanco y negro y caben en A4 y US Letter        |
+| Dispositivo              | Qué comprobar                                                                           |
+| ------------------------ | --------------------------------------------------------------------------------------- |
+| Móvil (iPhone o Android) | El texto se lee sin ampliar demasiado, los enlaces funcionan, las páginas cargan rápido |
+| Ordenador                | La maquetación es correcta, los enlaces del índice funcionan                            |
+| Impresora (una página)   | Las hojas de trabajo se imprimen en blanco y negro y caben en A4 y US Letter            |
 
 Después lee cada página una vez más, despacio. Arregla erratas, enlaces rotos y páginas que falten.
 

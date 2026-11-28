@@ -34,11 +34,11 @@ Quand les outils d'Amazon te proposent de **rapprocher** l'envoi, utilise-les. O
 
 Voici les délais indiqués pour 2026. Amazon les a raccourcis fin 2024 : consulte donc Seller Central pour les règles actuelles.
 
-| Problème                                                | Délai typique pour faire une demande                                                                       |
-| ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| Unités manquantes dans un envoi entrant                 | Court, fixé par Amazon après la clôture de l'envoi ; vérifie le délai sur la page de ton envoi              |
-| Perdues ou abîmées dans l'entrepôt                      | **60 jours** à partir du moment où cela apparaît dans ton compte (certaines sont remboursées automatiquement) |
-| Un client a été remboursé mais n'a pas renvoyé l'article | Environ 60 jours après le délai de retour, soit à peu près 60 à 120 jours après le remboursement          |
+| Problème                                                 | Délai typique pour faire une demande                                                                          |
+| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Unités manquantes dans un envoi entrant                  | Court, fixé par Amazon après la clôture de l'envoi ; vérifie le délai sur la page de ton envoi                |
+| Perdues ou abîmées dans l'entrepôt                       | **60 jours** à partir du moment où cela apparaît dans ton compte (certaines sont remboursées automatiquement) |
+| Un client a été remboursé mais n'a pas renvoyé l'article | Environ 60 jours après le délai de retour, soit à peu près 60 à 120 jours après le remboursement              |
 
 ::: callout tip
 Mets un **rappel mensuel** pour vérifier tes ajustements d'inventaire et tes rapports de remboursements. Beaucoup de vendeurs perdent de l'argent simplement parce qu'ils ne regardent jamais.

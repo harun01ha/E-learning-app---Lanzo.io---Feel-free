@@ -12,12 +12,12 @@ Druckvorlagen gehören zu den am schnellsten herstellbaren Produkten, daher gibt
 
 ## Ideen, die herausstechen
 
-| Allgemein            | Konkret                                                                                                    |
-| -------------------- | ---------------------------------------------------------------------------------------------------------- |
-| Wochenplaner         | Wochenplaner für Eltern mit geteiltem Sorgerecht                                                           |
-| Haushaltsplan        | Bilder-Haushaltsplan für Kinder von 3 bis 6 Jahren, die noch nicht lesen können                            |
-| Essensplaner         | Essensplaner für Familien mit Zöliakie mit einer Checkliste sicherer Lebensmittel                          |
-| Gewohnheits-Tracker  | Physio-Übungs-Tracker für die Erholung nach einer Knie-OP (mit dem Hinweis „Sprich es mit deiner Physiotherapie ab") |
+| Allgemein           | Konkret                                                                                                              |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Wochenplaner        | Wochenplaner für Eltern mit geteiltem Sorgerecht                                                                     |
+| Haushaltsplan       | Bilder-Haushaltsplan für Kinder von 3 bis 6 Jahren, die noch nicht lesen können                                      |
+| Essensplaner        | Essensplaner für Familien mit Zöliakie mit einer Checkliste sicherer Lebensmittel                                    |
+| Gewohnheits-Tracker | Physio-Übungs-Tracker für die Erholung nach einer Knie-OP (mit dem Hinweis „Sprich es mit deiner Physiotherapie ab") |
 
 ## Mach ein nützliches Set, nicht eine Seite
 

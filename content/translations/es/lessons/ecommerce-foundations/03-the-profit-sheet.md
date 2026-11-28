@@ -20,40 +20,40 @@ La mayoría de las tiendas de principiantes que fracasan nunca supieron su benef
 
 Una fila por producto y estas columnas:
 
-| Columna                          | Qué se escribe                                                                       |
-| -------------------------------- | ------------------------------------------------------------------------------------ |
-| A. Producto                      | Su nombre                                                                            |
-| B. Precio de venta               | Lo que paga el cliente, incluido el envío si el envío es "gratis"                    |
-| C. Impuesto incluido en el precio | Solo si tus precios incluyen el IVA (UE). Si no, 0                                  |
-| D. Ingresos                      | B − C. El dinero que de verdad es tuyo                                               |
-| E. Coste del producto            | Lo que te cobra el proveedor por el artículo                                         |
-| F. Coste de envío                | Lo que te cobra el proveedor por enviarlo a tu cliente                               |
-| G. Aranceles y tasas de importación | Si los pagas tú o tu proveedor para tu país (una fase posterior lo explica)       |
-| H. Comisión de pago              | El porcentaje de tu proveedor de pagos × B, más su comisión fija                     |
-| I. Aplicaciones por pedido       | Coste mensual de las aplicaciones ÷ los pedidos que esperas al mes                   |
-| J. Reserva para reembolsos       | Una parte del precio que esperas perder por reembolsos y problemas                   |
-| K. Coste total antes de anuncios | E + F + G + H + I + J                                                                |
-| L. Beneficio antes de anuncios   | D − K                                                                                |
-| M. Margen antes de anuncios      | L ÷ D, como porcentaje                                                               |
+| Columna                             | Qué se escribe                                                              |
+| ----------------------------------- | --------------------------------------------------------------------------- |
+| A. Producto                         | Su nombre                                                                   |
+| B. Precio de venta                  | Lo que paga el cliente, incluido el envío si el envío es "gratis"           |
+| C. Impuesto incluido en el precio   | Solo si tus precios incluyen el IVA (UE). Si no, 0                          |
+| D. Ingresos                         | B − C. El dinero que de verdad es tuyo                                      |
+| E. Coste del producto               | Lo que te cobra el proveedor por el artículo                                |
+| F. Coste de envío                   | Lo que te cobra el proveedor por enviarlo a tu cliente                      |
+| G. Aranceles y tasas de importación | Si los pagas tú o tu proveedor para tu país (una fase posterior lo explica) |
+| H. Comisión de pago                 | El porcentaje de tu proveedor de pagos × B, más su comisión fija            |
+| I. Aplicaciones por pedido          | Coste mensual de las aplicaciones ÷ los pedidos que esperas al mes          |
+| J. Reserva para reembolsos          | Una parte del precio que esperas perder por reembolsos y problemas          |
+| K. Coste total antes de anuncios    | E + F + G + H + I + J                                                       |
+| L. Beneficio antes de anuncios      | D − K                                                                       |
+| M. Margen antes de anuncios         | L ÷ D, como porcentaje                                                      |
 
 ## Un ejemplo resuelto
 
 Los números de abajo son **cifras de ejemplo** para mostrar cómo funciona la hoja. Cámbialos por presupuestos reales de tu producto. Solo la comisión de pago es una tarifa real: la tarifa del plan Basic de Shopify para pagos con tarjeta online, tal como aparecía en la página de precios de Shopify para EE. UU. el 26 de octubre de 2026.
 
-| Concepto                              | Ejemplo (tienda de EE. UU.)                       |
-| ------------------------------------- | ------------------------------------------------- |
-| Precio de venta (B)                   | $39.99                                            |
-| Impuesto incluido en el precio (C)    | $0 (el impuesto sobre ventas de EE. UU. se suma aparte) |
-| Ingresos (D)                          | $39.99                                            |
-| Coste del producto (E)                | $9.00                                             |
-| Coste de envío (F)                    | $6.00                                             |
-| Aranceles (G)                         | $0 en este ejemplo                                |
-| Comisión de pago (H)                  | 2.9% × 39.99 + $0.30 = $1.46                      |
-| Aplicaciones por pedido (I)           | $0.50                                             |
-| Reserva para reembolsos (J)           | 5% × 39.99 = $2.00                                |
-| **Total antes de anuncios (K)**       | **$18.96**                                        |
-| **Beneficio antes de anuncios (L)**   | **$21.03**                                        |
-| **Margen (M)**                        | **53%**                                           |
+| Concepto                            | Ejemplo (tienda de EE. UU.)                             |
+| ----------------------------------- | ------------------------------------------------------- |
+| Precio de venta (B)                 | $39.99                                                  |
+| Impuesto incluido en el precio (C)  | $0 (el impuesto sobre ventas de EE. UU. se suma aparte) |
+| Ingresos (D)                        | $39.99                                                  |
+| Coste del producto (E)              | $9.00                                                   |
+| Coste de envío (F)                  | $6.00                                                   |
+| Aranceles (G)                       | $0 en este ejemplo                                      |
+| Comisión de pago (H)                | 2.9% × 39.99 + $0.30 = $1.46                            |
+| Aplicaciones por pedido (I)         | $0.50                                                   |
+| Reserva para reembolsos (J)         | 5% × 39.99 = $2.00                                      |
+| **Total antes de anuncios (K)**     | **$18.96**                                              |
+| **Beneficio antes de anuncios (L)** | **$21.03**                                              |
+| **Margen (M)**                      | **53%**                                                 |
 
 Este producto te deja unos $21 por venta **antes** de pagar para encontrar al cliente. La próxima lección muestra cuánto de eso puedes gastar en anuncios.
 
@@ -90,14 +90,14 @@ Deja D, H, J, K, L y M vacías. La hoja las calcula.
 ::: step 3. Añade las seis fórmulas
 Haz clic en cada celda, escribe la fórmula tal cual y pulsa Intro.
 
-| Celda | Fórmula          | Qué hace                                            |
-| ----- | ---------------- | --------------------------------------------------- |
-| D2    | `=B2-C2`         | Ingresos: el precio menos el impuesto incluido      |
-| H2    | `=B2*0.029+0.30` | Comisión de pago: el 2.9% del precio más $0.30      |
-| J2    | `=B2*0.05`       | Reserva para reembolsos: el 5% del precio           |
-| K2    | `=SUM(E2:J2)`    | Coste total antes de anuncios                       |
-| L2    | `=D2-K2`         | Beneficio antes de anuncios                         |
-| M2    | `=L2/D2`         | Margen antes de anuncios                            |
+| Celda | Fórmula          | Qué hace                                       |
+| ----- | ---------------- | ---------------------------------------------- |
+| D2    | `=B2-C2`         | Ingresos: el precio menos el impuesto incluido |
+| H2    | `=B2*0.029+0.30` | Comisión de pago: el 2.9% del precio más $0.30 |
+| J2    | `=B2*0.05`       | Reserva para reembolsos: el 5% del precio      |
+| K2    | `=SUM(E2:J2)`    | Coste total antes de anuncios                  |
+| L2    | `=D2-K2`         | Beneficio antes de anuncios                    |
+| M2    | `=L2/D2`         | Margen antes de anuncios                       |
 
 Si tu hoja usa coma para los decimales, escribe `;` en lugar de `,` entre las partes de una fórmula.
 

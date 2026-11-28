@@ -19,11 +19,11 @@ Wenn Nachrichten per E-Mail, Instagram, TikTok, Facebook und Chat eintreffen, ge
 
 ## Optionen
 
-| Option                              | Passt, wenn                                                                    |
-| ----------------------------------- | ------------------------------------------------------------------------------ |
-| **Shopify Inbox** (kostenlos)       | Meist Live-Chat im Shop, kleines Volumen                                       |
-| **Gemeinsames E-Mail-Postfach**     | Wenige Kanäle, ein oder zwei Personen                                          |
-| **Helpdesk-App** (Ticket-Tool)      | Mehrere Kanäle, eine Hilfskraft, Bedarf an Textbausteinen, Tags und Berichten  |
+| Option                          | Passt, wenn                                                                   |
+| ------------------------------- | ----------------------------------------------------------------------------- |
+| **Shopify Inbox** (kostenlos)   | Meist Live-Chat im Shop, kleines Volumen                                      |
+| **Gemeinsames E-Mail-Postfach** | Wenige Kanäle, ein oder zwei Personen                                         |
+| **Helpdesk-App** (Ticket-Tool)  | Mehrere Kanäle, eine Hilfskraft, Bedarf an Textbausteinen, Tags und Berichten |
 
 Wähl die einfachste Option, die deine Kanäle abdeckt. Für einen neuen Shop reichen meistens ein gemeinsames E-Mail-Postfach und Shopify Inbox.
 

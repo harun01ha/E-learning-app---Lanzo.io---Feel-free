@@ -21,13 +21,13 @@ Alles andere fliegt raus, egal wie gut es aussieht. Ziel sind 3 bis 5 übrige Id
 
 ## Schritt 2: Bewerte jede Idee von 1 bis 5
 
-| Faktor                 | 1 bedeutet                                    | 5 bedeutet                                        | Gewicht |
-| ---------------------- | --------------------------------------------- | ------------------------------------------------- | ------- |
-| Nachfrage              | Niedrige oder fallende Verkäufe               | Starke, stetige Verkäufe das ganze Jahr           | × 3     |
-| Konkurrenz             | Die Top-Verkäufer haben Tausende Bewertungen  | Mehrere Top-Verkäufer mit unter 500 Bewertungen   | × 3     |
-| Verbesserung           | Keine klaren Beschwerden                      | Klare, behebbare Beschwerden, die oft wiederkehren | × 2    |
-| Größe und Einfachheit  | Sperrig oder kompliziert                      | Klein, leicht, einfach                            | × 2     |
-| Markenpotenzial        | Schwer, eine Marke darum aufzubauen           | Passt zu einer Marke, der du Produkte hinzufügen könntest | × 1 |
+| Faktor                | 1 bedeutet                                   | 5 bedeutet                                                | Gewicht |
+| --------------------- | -------------------------------------------- | --------------------------------------------------------- | ------- |
+| Nachfrage             | Niedrige oder fallende Verkäufe              | Starke, stetige Verkäufe das ganze Jahr                   | × 3     |
+| Konkurrenz            | Die Top-Verkäufer haben Tausende Bewertungen | Mehrere Top-Verkäufer mit unter 500 Bewertungen           | × 3     |
+| Verbesserung          | Keine klaren Beschwerden                     | Klare, behebbare Beschwerden, die oft wiederkehren        | × 2     |
+| Größe und Einfachheit | Sperrig oder kompliziert                     | Klein, leicht, einfach                                    | × 2     |
+| Markenpotenzial       | Schwer, eine Marke darum aufzubauen          | Passt zu einer Marke, der du Produkte hinzufügen könntest | × 1     |
 
 Multipliziere jede Punktzahl mit ihrem Gewicht und addiere alles. Die bestmögliche Punktzahl ist 55.
 

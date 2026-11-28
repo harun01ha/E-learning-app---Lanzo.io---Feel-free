@@ -94,11 +94,11 @@ Algo de competencia es buena señal: demuestra que la gente compra. Lo que quier
 ::: step 6. Da dos valoraciones y recorta
 Usa esta tabla y escribe una valoración de 1 a 3 en cada columna.
 
-| Valoración | Demanda                                                         | Competencia                                                              |
-| ---------- | --------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| 3 (buena)  | Tendencia estable o en subida, muchos vídeos recientes, muchas reseñas | Pocos vendedores, vídeos distintos, precio local claramente más alto |
-| 2 (normal) | Estacional, o algunas señales pero no todas                     | Muchos vendedores, pero puedes ofrecer una versión o un pack mejor       |
-| 1 (débil)  | Tendencia a la baja, un pico viral, pocas reseñas               | El mismo vídeo en todas partes, o disponible barato con entrega al día siguiente |
+| Valoración | Demanda                                                                | Competencia                                                                      |
+| ---------- | ---------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| 3 (buena)  | Tendencia estable o en subida, muchos vídeos recientes, muchas reseñas | Pocos vendedores, vídeos distintos, precio local claramente más alto             |
+| 2 (normal) | Estacional, o algunas señales pero no todas                            | Muchos vendedores, pero puedes ofrecer una versión o un pack mejor               |
+| 1 (débil)  | Tendencia a la baja, un pico viral, pocas reseñas                      | El mismo vídeo en todas partes, o disponible barato con entrega al día siguiente |
 
 Después **tacha todas las ideas con un 1 en demanda**. A veces puedes vencer a la competencia. No puedes crear demanda con el presupuesto de una primera prueba.
 

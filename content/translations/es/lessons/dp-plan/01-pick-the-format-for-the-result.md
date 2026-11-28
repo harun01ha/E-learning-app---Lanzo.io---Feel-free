@@ -19,13 +19,13 @@ Los compradores no quieren leer 80 páginas ni ver 6 horas de vídeo. Quieren el
 
 ## Empareja el resultado con un formato
 
-| Resultado del comprador                          | Mejor primer formato                      |
-| ------------------------------------------------ | ----------------------------------------- |
-| "Entender los pasos y evitar errores"            | Guía con listas de comprobación           |
-| "Tener un plan rellenado para mi situación"      | Cuaderno de trabajo o plantilla para rellenar |
-| "Hacer seguimiento de algo cada semana"          | Hoja de cálculo o plantilla de Notion     |
-| "Tener algo para imprimir y usar a diario"       | Imprimible                                |
-| "Que me lo hagan solo, automáticamente"          | Pequeña app (fase 7, opcional)            |
+| Resultado del comprador                     | Mejor primer formato                          |
+| ------------------------------------------- | --------------------------------------------- |
+| "Entender los pasos y evitar errores"       | Guía con listas de comprobación               |
+| "Tener un plan rellenado para mi situación" | Cuaderno de trabajo o plantilla para rellenar |
+| "Hacer seguimiento de algo cada semana"     | Hoja de cálculo o plantilla de Notion         |
+| "Tener algo para imprimir y usar a diario"  | Imprimible                                    |
+| "Que me lo hagan solo, automáticamente"     | Pequeña app (fase 7, opcional)                |
 
 ## Combina, pero hazlo pequeño
 

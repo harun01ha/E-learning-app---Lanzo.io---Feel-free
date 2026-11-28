@@ -18,13 +18,13 @@ Lo peor que puede pasar como freelance no es un precio bajo. Es hacer el trabajo
 
 ## Las principales formas en que pagan los clientes
 
-| Método                                          | Bueno para                                  | Ojo con                                                                          |
-| ----------------------------------------------- | ------------------------------------------- | -------------------------------------------------------------------------------- |
-| A través de un marketplace                      | Primeros trabajos con desconocidos          | La plataforma se queda una parte; sigues sus reglas                              |
+| Método                                                 | Bueno para                               | Ojo con                                                                      |
+| ------------------------------------------------------ | ---------------------------------------- | ---------------------------------------------------------------------------- |
+| A través de un marketplace                             | Primeros trabajos con desconocidos       | La plataforma se queda una parte; sigues sus reglas                          |
 | Transferencia bancaria (ACH en EE. UU., SEPA en la UE) | Clientes que repiten en tu propia región | Lenta o cara entre países; no se puede recuperar el dinero si te equivocaste |
-| Factura de PayPal                               | Clientes de otros países                    | Las comisiones y el margen de cambio pueden ser altos                            |
-| Factura de Stripe (tarjeta o débito bancario)   | Clientes que quieren pagar con tarjeta      | Comisiones de tarjeta; un cliente puede disputar un pago con tarjeta             |
-| Cuenta multidivisa (por ejemplo Wise)           | Cobrar en USD o EUR desde el extranjero     | Revisa las comisiones y los límites de tu país                                   |
+| Factura de PayPal                                      | Clientes de otros países                 | Las comisiones y el margen de cambio pueden ser altos                        |
+| Factura de Stripe (tarjeta o débito bancario)          | Clientes que quieren pagar con tarjeta   | Comisiones de tarjeta; un cliente puede disputar un pago con tarjeta         |
+| Cuenta multidivisa (por ejemplo Wise)                  | Cobrar en USD o EUR desde el extranjero  | Revisa las comisiones y los límites de tu país                               |
 
 ### Cómo son las comisiones (ejemplos de EE. UU., comprobados en noviembre de 2026)
 

@@ -16,11 +16,11 @@ Tes avis de 1 à 3 étoiles et les motifs de retour sont une étude de produit g
 2. Regroupe-les : qualité, taille, instructions, pièces manquantes, attentes.
 3. Compte chaque groupe.
 
-| Plainte                  | Nombre | Correction                                   |
-| ------------------------ | ------ | -------------------------------------------- |
-| Se fend après lavage     | 14     | Bois plus épais, meilleure finition          |
-| Plus petit que prévu     | 9      | Ajouter une photo avec la taille, peut-être une taille plus grande |
-| Sent l'huile             | 4      | Changer l'huile de finition                  |
+| Plainte              | Nombre | Correction                                                         |
+| -------------------- | ------ | ------------------------------------------------------------------ |
+| Se fend après lavage | 14     | Bois plus épais, meilleure finition                                |
+| Plus petit que prévu | 9      | Ajouter une photo avec la taille, peut-être une taille plus grande |
+| Sent l'huile         | 4      | Changer l'huile de finition                                        |
 
 ## Même fiche ou nouvelle fiche ?
 

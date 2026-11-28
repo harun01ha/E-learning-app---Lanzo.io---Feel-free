@@ -22,13 +22,13 @@ Nachrichten wie „Wo ist meine Bestellung?“ (WISMO, von „where is my order�
 
 ## Fünf Maßnahmen
 
-| Maßnahme                                      | Wo                                                                                   |
-| --------------------------------------------- | ------------------------------------------------------------------------------------ |
-| 1. Ehrlicher Lieferzeitraum                   | Produktseite, Warenkorb, Kasse, Bestätigungs-E-Mail                                  |
-| 2. „Wie geht es weiter“ in der Bestätigung    | Bearbeitungstage, wann das Tracking kommt, wie lange es bis zum ersten Update dauert |
-| 3. Tracking-Seite in deinem Look              | Link in jeder Versand-E-Mail                                                         |
-| 4. Verspätungsnachricht von dir aus           | Wird verschickt, wenn sich ein Paket nicht mehr bewegt                               |
-| 5. FAQ auf der Kontaktseite                   | Über dem Kontaktformular, mit dem Link zur Tracking-Seite                            |
+| Maßnahme                                   | Wo                                                                                   |
+| ------------------------------------------ | ------------------------------------------------------------------------------------ |
+| 1. Ehrlicher Lieferzeitraum                | Produktseite, Warenkorb, Kasse, Bestätigungs-E-Mail                                  |
+| 2. „Wie geht es weiter“ in der Bestätigung | Bearbeitungstage, wann das Tracking kommt, wie lange es bis zum ersten Update dauert |
+| 3. Tracking-Seite in deinem Look           | Link in jeder Versand-E-Mail                                                         |
+| 4. Verspätungsnachricht von dir aus        | Wird verschickt, wenn sich ein Paket nicht mehr bewegt                               |
+| 5. FAQ auf der Kontaktseite                | Über dem Kontaktformular, mit dem Link zur Tracking-Seite                            |
 
 ## So geht's, Schritt für Schritt
 

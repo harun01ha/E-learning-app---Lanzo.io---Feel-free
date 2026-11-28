@@ -12,9 +12,9 @@ Ton visage dans la publicité d'une autre personne a de la valeur chaque mois o�
 
 ## Le tableau de suivi
 
-| Marque | Vidéos | Utilisation          | Début   | Fin      | Tarif de renouvellement | Statut  |
-| ------ | ------ | -------------------- | ------- | -------- | ----------------------- | ------- |
-| Glow   | 3      | Payante, 3 mois      | 1er janv. | 31 mars | 150 $/vidéo             | À renouveler |
+| Marque | Vidéos | Utilisation     | Début     | Fin     | Tarif de renouvellement | Statut       |
+| ------ | ------ | --------------- | --------- | ------- | ----------------------- | ------------ |
+| Glow   | 3      | Payante, 3 mois | 1er janv. | 31 mars | 150 $/vidéo             | À renouveler |
 
 ## Message de renouvellement
 

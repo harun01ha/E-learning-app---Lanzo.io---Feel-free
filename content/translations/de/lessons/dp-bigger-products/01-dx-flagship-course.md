@@ -12,13 +12,13 @@ Kleine Produkte zeigen, was Menschen wollen. Ein Flaggschiff-Kurs geht tiefer, l
 
 ## Plane ihn
 
-| Schritt    | Was du tust                                                                 |
-| ---------- | --------------------------------------------------------------------------- |
+| Schritt     | Was du tust                                                                  |
+| ----------- | ---------------------------------------------------------------------------- |
 | Versprechen | Ein klares Ergebnis, z. B. „Erledige deine Finanzen in 30 Minuten pro Woche" |
-| Module     | 5 bis 8, jedes ein Schritt zum Ergebnis                                     |
-| Lektionen  | Kurz, jeweils mit einem Arbeitsblatt oder einer Aufgabe                     |
-| Beleg      | Dein meistverkauftes Produkt zeigt die Nachfrage                            |
-| Prüfen     | Warteliste oder Vorverkauf an deine Liste                                   |
+| Module      | 5 bis 8, jedes ein Schritt zum Ergebnis                                      |
+| Lektionen   | Kurz, jeweils mit einem Arbeitsblatt oder einer Aufgabe                      |
+| Beleg       | Dein meistverkauftes Produkt zeigt die Nachfrage                             |
+| Prüfen      | Warteliste oder Vorverkauf an deine Liste                                    |
 
 ## Mach es, Schritt für Schritt
 

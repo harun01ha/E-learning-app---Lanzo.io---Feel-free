@@ -20,11 +20,11 @@ Ton outil d'e-mailing envoie tes e-mails de bienvenue automatiquement et garde t
 
 ## Exemples (2026, vérifie les offres actuelles)
 
-| Outil                         | Plan gratuit d'après nos recherches                             | Remarques                                                                          |
-| ----------------------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| **Kit** (ex-ConvertKit)       | Jusqu'à 10 000 abonnés ; une séquence automatisée indiquée      | Conçu pour les créateurs. Vérifie dans ton compte que la séquence marche en gratuit |
-| **MailerLite**                | 250 abonnés, 2 500 e-mails par mois                             | Plus généreux avant 2026 ; correct pour tester                                     |
-| Autres                        | Variable                                                        | Compare-les selon les cinq points ci-dessus                                        |
+| Outil                   | Plan gratuit d'après nos recherches                        | Remarques                                                                           |
+| ----------------------- | ---------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| **Kit** (ex-ConvertKit) | Jusqu'à 10 000 abonnés ; une séquence automatisée indiquée | Conçu pour les créateurs. Vérifie dans ton compte que la séquence marche en gratuit |
+| **MailerLite**          | 250 abonnés, 2 500 e-mails par mois                        | Plus généreux avant 2026 ; correct pour tester                                      |
+| Autres                  | Variable                                                   | Compare-les selon les cinq points ci-dessus                                         |
 
 Les plans gratuits changent souvent, comme le montre la réduction de MailerLite en 2026. Vérifie chaque site avant de choisir, puis encore tous les quelques mois.
 

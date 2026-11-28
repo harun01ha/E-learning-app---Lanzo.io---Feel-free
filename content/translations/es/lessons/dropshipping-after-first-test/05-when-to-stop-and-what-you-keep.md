@@ -70,14 +70,14 @@ Pausa o cierra tu plan de Shopify, desinstala las apps de pago y decide si conse
 
 ## Qué te llevas
 
-| Habilidad o recurso                                          | Dónde es útil después                                         |
-| ------------------------------------------------------------ | ------------------------------------------------------------- |
-| Economía por unidad: hoja de beneficios, punto de equilibrio | Cualquier negocio que venda algo                              |
-| Investigación y pruebas de productos                         | Impresión bajo demanda, Amazon, tu propia marca               |
-| Grabar y editar vídeos cortos                                | UGC, contenido de formato corto, gestión de redes sociales    |
-| Gestionar y leer anuncios de pago                            | Cualquier negocio online; también una habilidad por la que pagan los clientes |
-| Atención al cliente y políticas                              | Cualquier tienda o servicio                                   |
-| Marca, cuentas sociales y lista de correo (con consentimiento) | Una futura tienda en el mismo nicho                         |
+| Habilidad o recurso                                            | Dónde es útil después                                                         |
+| -------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| Economía por unidad: hoja de beneficios, punto de equilibrio   | Cualquier negocio que venda algo                                              |
+| Investigación y pruebas de productos                           | Impresión bajo demanda, Amazon, tu propia marca                               |
+| Grabar y editar vídeos cortos                                  | UGC, contenido de formato corto, gestión de redes sociales                    |
+| Gestionar y leer anuncios de pago                              | Cualquier negocio online; también una habilidad por la que pagan los clientes |
+| Atención al cliente y políticas                                | Cualquier tienda o servicio                                                   |
+| Marca, cuentas sociales y lista de correo (con consentimiento) | Una futura tienda en el mismo nicho                                           |
 
 ## Si algo sale mal
 

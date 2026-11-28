@@ -18,12 +18,12 @@ App-Stores sind voll von Apps, die mehr Verkäufe versprechen. Jede fügt monatl
 
 ## Die Kurzliste
 
-| Bedarf                                               | App                                                                                       | Wann                                                                                         | Kosten am 26. Okt. 2026                      |
-| ---------------------------------------------------- | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------- |
-| Bestellungen an deinen Lieferanten schicken          | Die Lieferanten-App, die du in der Phase „Lieferant und Lieferung" gewählt hast           | Jetzt                                                                                        | Siehe die Lektion „Lieferanten-Optionen im Vergleich" |
-| Verkäufe von deiner Werbeplattform nachverfolgen     | Die offizielle App der Plattform (Facebook & Instagram, TikTok oder Google & YouTube)     | Die Phase „Bezahlte Anzeigen auf allen großen Plattformen", nur deine gewählte Plattform     | Kostenlos zu installieren; du zahlst für Anzeigen |
-| **Echte** Bewertungen später sammeln                 | Eine Bewertungs-App mit kostenlosem Tarif, zum Beispiel Judge.me                          | Nach deinen ersten Bestellungen                                                              | Kostenloser Tarif verfügbar                  |
-| E-Mail (Bestell-Nachfassen, abgebrochener Warenkorb) | Shopify Email                                                                             | Die Phase „Wachsen nach deinem ersten Test"                                                  | Die ersten 10,000 E-Mails im Monat kostenlos |
+| Bedarf                                               | App                                                                                   | Wann                                                                                     | Kosten am 26. Okt. 2026                               |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | ----------------------------------------------------- |
+| Bestellungen an deinen Lieferanten schicken          | Die Lieferanten-App, die du in der Phase „Lieferant und Lieferung" gewählt hast       | Jetzt                                                                                    | Siehe die Lektion „Lieferanten-Optionen im Vergleich" |
+| Verkäufe von deiner Werbeplattform nachverfolgen     | Die offizielle App der Plattform (Facebook & Instagram, TikTok oder Google & YouTube) | Die Phase „Bezahlte Anzeigen auf allen großen Plattformen", nur deine gewählte Plattform | Kostenlos zu installieren; du zahlst für Anzeigen     |
+| **Echte** Bewertungen später sammeln                 | Eine Bewertungs-App mit kostenlosem Tarif, zum Beispiel Judge.me                      | Nach deinen ersten Bestellungen                                                          | Kostenloser Tarif verfügbar                           |
+| E-Mail (Bestell-Nachfassen, abgebrochener Warenkorb) | Shopify Email                                                                         | Die Phase „Wachsen nach deinem ersten Test"                                              | Die ersten 10,000 E-Mails im Monat kostenlos          |
 
 Das ist alles. Shopify bringt Kasse, Bestell-E-Mails, einfache Statistiken, Rabattcodes und Richtlinien-Seiten schon mit.
 

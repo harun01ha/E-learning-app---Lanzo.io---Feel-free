@@ -45,12 +45,12 @@ Prends la cause principale et écris cinq pourquoi. Exemple : les retours disent
 ::: step 4. Choisis l'amélioration dans le tableau
 Utilise ce tableau :
 
-| Cause    | Amélioration                                                                 |
-| -------- | ---------------------------------------------------------------------------- |
-| Attentes | Vraies photos, tableau des tailles, description honnête de ce que le produit n'est pas |
+| Cause     | Amélioration                                                                                      |
+| --------- | ------------------------------------------------------------------------------------------------- |
+| Attentes  | Vraies photos, tableau des tailles, description honnête de ce que le produit n'est pas            |
 | Livraison | Fourchette honnête, mode d'expédition plus rapide, entrepôt aux États-Unis ou dans l'UE plus tard |
-| Produit  | Meilleur fournisseur, contrôle qualité par un agent, ou arrêter de le vendre |
-| Emballage | Demander au fournisseur un meilleur emballage ou du papier bulle            |
+| Produit   | Meilleur fournisseur, contrôle qualité par un agent, ou arrêter de le vendre                      |
+| Emballage | Demander au fournisseur un meilleur emballage ou du papier bulle                                  |
 
 Choisis-en une. Écris-la en une phrase avec une date.
 

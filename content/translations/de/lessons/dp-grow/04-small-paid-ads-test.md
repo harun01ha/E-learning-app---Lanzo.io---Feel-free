@@ -33,13 +33,13 @@ Wie jede Werbeplattform funktioniert, steht in der Phase „Marketing, das verka
 
 ## Ein Testplan mit Budgetgrenze (Beispiel)
 
-| Punkt            | Beispiel                                                                                                         |
-| ---------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Plattform        | Nur eine                                                                                                         |
-| Budget           | Eine feste Gesamtsumme, die du vorher festlegst, ausgegeben über 7 bis 14 Tage                                   |
-| Anzeige          | Dein bester organischer Beitrag, der auf die Produktseite oder das kostenlose Produkt verweist                   |
-| Messen           | Klicks, Kosten pro Klick, Verkäufe, Kosten pro Verkauf                                                           |
-| Stopp-Regeln     | Stopp, wenn es nach der Hälfte des Budgets Klicks, aber keine Verkäufe gibt; Stopp am Enddatum, egal was passiert |
+| Punkt        | Beispiel                                                                                                          |
+| ------------ | ----------------------------------------------------------------------------------------------------------------- |
+| Plattform    | Nur eine                                                                                                          |
+| Budget       | Eine feste Gesamtsumme, die du vorher festlegst, ausgegeben über 7 bis 14 Tage                                    |
+| Anzeige      | Dein bester organischer Beitrag, der auf die Produktseite oder das kostenlose Produkt verweist                    |
+| Messen       | Klicks, Kosten pro Klick, Verkäufe, Kosten pro Verkauf                                                            |
+| Stopp-Regeln | Stopp, wenn es nach der Hälfte des Budgets Klicks, aber keine Verkäufe gibt; Stopp am Enddatum, egal was passiert |
 
 Schreibe die Stopp-Regeln auf, **bevor** du startest, damit du nicht „nur noch einen Tag“ weiter Geld ausgibst.
 

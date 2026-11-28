@@ -14,13 +14,13 @@ Crear algo nuevo para cada canal cada día es la forma de quemarse. Partir de un
 
 Empieza con una **pieza principal**: un artículo de blog o un vídeo de YouTube. Después:
 
-| De la pieza principal          | Se convierte en                                          |
-| ------------------------------ | -------------------------------------------------------- |
-| Los 5 puntos principales       | 5 pines (uno por punto)                                  |
-| El mejor consejo               | Tu correo semanal                                        |
-| Una lista del artículo         | Un carrusel o un vídeo corto (si también usas redes)     |
-| Preguntas de los comentarios   | Tu siguiente pieza principal                             |
-| Todo el tema, mejorado         | Una sección de tu próximo producto                       |
+| De la pieza principal        | Se convierte en                                      |
+| ---------------------------- | ---------------------------------------------------- |
+| Los 5 puntos principales     | 5 pines (uno por punto)                              |
+| El mejor consejo             | Tu correo semanal                                    |
+| Una lista del artículo       | Un carrusel o un vídeo corto (si también usas redes) |
+| Preguntas de los comentarios | Tu siguiente pieza principal                         |
+| Todo el tema, mejorado       | Una sección de tu próximo producto                   |
 
 ## Usar IA para darle otra forma
 
@@ -33,12 +33,12 @@ Edítalo todo, como siempre.
 
 ## Tu calendario de 30 días (ejemplo: canal de búsqueda)
 
-| Semana | Pieza principal                                          | Reutilización                |
-| ------ | -------------------------------------------------------- | ---------------------------- |
-| 1      | Artículo: "Comidas sin microondas para el turno de noche" | 5 pines, correo semanal      |
-| 2      | Lote de pines para el producto gratuito                  | Correo semanal               |
-| 3      | Artículo: "Lista de la compra para el turno de noche"    | 5 pines, correo semanal      |
-| 4      | Revisar estadísticas; planificar el mes siguiente        | Correo semanal               |
+| Semana | Pieza principal                                           | Reutilización           |
+| ------ | --------------------------------------------------------- | ----------------------- |
+| 1      | Artículo: "Comidas sin microondas para el turno de noche" | 5 pines, correo semanal |
+| 2      | Lote de pines para el producto gratuito                   | Correo semanal          |
+| 3      | Artículo: "Lista de la compra para el turno de noche"     | 5 pines, correo semanal |
+| 4      | Revisar estadísticas; planificar el mes siguiente         | Correo semanal          |
 
 ## Mide una vez al mes
 

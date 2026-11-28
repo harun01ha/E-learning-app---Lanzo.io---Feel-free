@@ -13,7 +13,7 @@ Eine klare Richtlinie beendet Streit, bevor er anfängt. Sie senkt auch Rückbuc
 ## Was deine Richtlinie sagen sollte
 
 1. **Was du anbietest:** zum Beispiel eine Rückerstattung innerhalb von 14 Tagen, wenn das Produkt nicht zur Beschreibung passt oder nicht funktioniert.
-2. **EU-Käufer*innen:** dass sie an der Kasse der sofortigen Lieferung zugestimmt und damit das 14-tägige Widerrufsrecht verloren haben, und wie sie widerrufen, wenn sie dieses Recht noch haben (Link zu deinem Widerrufsformular).
+2. **EU-Käufer\*innen:** dass sie an der Kasse der sofortigen Lieferung zugestimmt und damit das 14-tägige Widerrufsrecht verloren haben, und wie sie widerrufen, wenn sie dieses Recht noch haben (Link zu deinem Widerrufsformular).
 3. **Wie man sich meldet:** deine E-Mail und was angegeben werden soll (Bestellnummer).
 4. **Wie schnell du antwortest:** zum Beispiel innerhalb von 2 Werktagen.
 5. **Was danach passiert:** Rückerstattung auf die ursprüngliche Zahlungsmethode; der Zugang zum Produkt endet.
@@ -23,7 +23,7 @@ Eine klare Richtlinie beendet Streit, bevor er anfängt. Sie senkt auch Rückbuc
 > **Rückerstattungen**
 > Wenn dieses Produkt nicht zur Beschreibung passt oder du die Dateien nicht öffnen kannst, schreib mir innerhalb von 14 Tagen an [E-Mail] mit deiner Bestellnummer, und ich behebe es oder erstatte dir den Betrag.
 >
-> **Kund*innen aus der EU:** An der Kasse hast du die sofortige Lieferung verlangt und akzeptiert, dass dein 14-tägiges Widerrufsrecht erlischt, sobald die Lieferung beginnt. Wenn du diese Einwilligung nicht gegeben hast oder noch ein Widerrufsrecht hast, kannst du hier widerrufen: [Link zum Formular].
+> **Kund\*innen aus der EU:** An der Kasse hast du die sofortige Lieferung verlangt und akzeptiert, dass dein 14-tägiges Widerrufsrecht erlischt, sobald die Lieferung beginnt. Wenn du diese Einwilligung nicht gegeben hast oder noch ein Widerrufsrecht hast, kannst du hier widerrufen: [Link zum Formular].
 >
 > Ich antworte innerhalb von 2 Werktagen.
 

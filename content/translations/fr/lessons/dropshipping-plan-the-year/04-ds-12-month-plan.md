@@ -19,23 +19,23 @@ Les routines de la semaine font tourner la boutique. Un plan annuel décide où 
 
 ## Le plan d'une page
 
-| Partie                              | Ce qu'il faut écrire                                                |
-| ----------------------------------- | ------------------------------------------------------------------- |
-| **Où nous en sommes**               | Chiffre d'affaires mensuel, profit, produits, équipe, canaux        |
+| Partie                                | Ce qu'il faut écrire                                                 |
+| ------------------------------------- | -------------------------------------------------------------------- |
+| **Où nous en sommes**                 | Chiffre d'affaires mensuel, profit, produits, équipe, canaux         |
 | **Où nous voulons être dans 12 mois** | 3 objectifs mesurables (profit, taux de réachat, délai de livraison) |
-| **Objectifs trimestriels**          | Un objectif principal par trimestre                                 |
-| **Projets**                         | 1 à 2 projets par trimestre qui font avancer l'objectif             |
-| **Pas cette année**                 | Les idées que tu mets volontairement de côté                        |
-| **Risques**                         | Fournisseur, compte pub, argent, ton temps                          |
+| **Objectifs trimestriels**            | Un objectif principal par trimestre                                  |
+| **Projets**                           | 1 à 2 projets par trimestre qui font avancer l'objectif              |
+| **Pas cette année**                   | Les idées que tu mets volontairement de côté                         |
+| **Risques**                           | Fournisseur, compte pub, argent, ton temps                           |
 
 ## Exemples de trimestres
 
-| Trimestre | Objectif principal           | Projets                                              |
-| --------- | ---------------------------- | ---------------------------------------------------- |
-| T1        | Moins de réclamations        | Agent, emballage, délais de livraison honnêtes       |
-| T2        | Deuxième gamme de produits   | Tester 3 produits liés, d'abord par e-mail           |
-| T3        | Livraison plus rapide        | Test d'entrepôt aux États-Unis avec le best-seller   |
-| T4        | Saison des fêtes rentable    | Plan des fêtes, croissance de la liste, offres       |
+| Trimestre | Objectif principal         | Projets                                            |
+| --------- | -------------------------- | -------------------------------------------------- |
+| T1        | Moins de réclamations      | Agent, emballage, délais de livraison honnêtes     |
+| T2        | Deuxième gamme de produits | Tester 3 produits liés, d'abord par e-mail         |
+| T3        | Livraison plus rapide      | Test d'entrepôt aux États-Unis avec le best-seller |
+| T4        | Saison des fêtes rentable  | Plan des fêtes, croissance de la liste, offres     |
 
 Base tes objectifs sur tes vrais chiffres. Nous ne promettons jamais de résultats ; ton plan est une direction que tu revois chaque mois.
 

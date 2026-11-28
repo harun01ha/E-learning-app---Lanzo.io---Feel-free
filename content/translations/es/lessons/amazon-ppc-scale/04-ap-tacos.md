@@ -17,12 +17,12 @@ El ACoS solo mira las ventas que vinieron de anuncios. Pero unos buenos anuncios
 
 ## Qué te dice la tendencia
 
-| ACoS     | TACoS    | Significado                                                      |
-| -------- | -------- | ---------------------------------------------------------------- |
-| Estable  | Bajando  | Las ventas orgánicas crecen. Los anuncios funcionan bien         |
-| Estable  | Subiendo | Dependes más de los anuncios. Revisa la posición y el listing    |
+| ACoS     | TACoS    | Significado                                                          |
+| -------- | -------- | -------------------------------------------------------------------- |
+| Estable  | Bajando  | Las ventas orgánicas crecen. Los anuncios funcionan bien             |
+| Estable  | Subiendo | Dependes más de los anuncios. Revisa la posición y el listing        |
 | Subiendo | Subiendo | Los anuncios son menos eficientes. Cosecha y elimina lo que malgasta |
-| Bajando  | Bajando  | Sano, quizá haya margen para gastar más                          |
+| Bajando  | Bajando  | Sano, quizá haya margen para gastar más                              |
 
 Muchos productos consolidados trabajan con un TACoS de alrededor del 5 al 15 %. Los lanzamientos pueden ser mucho más altos durante un tiempo. Tu objetivo depende de tu margen.
 

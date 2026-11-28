@@ -35,11 +35,11 @@ Las preguntas sencillas consiguen más respuestas que una encuesta larga.
 
 ## Usa lo que oyes
 
-| Lo que dijeron                                    | Qué hacer                                           |
-| ------------------------------------------------- | --------------------------------------------------- |
-| "La sección 3 era confusa" (2 o más personas)     | Reescribe la sección 3 en la versión 1.1            |
-| "Ojalá tuviera una versión vegetariana"           | Añádelo a la lista de la versión 2 o al próximo producto |
-| "La lista de la compra me ahorró muchísimo tiempo" | Usa estas palabras en la página del producto       |
+| Lo que dijeron                                     | Qué hacer                                                |
+| -------------------------------------------------- | -------------------------------------------------------- |
+| "La sección 3 era confusa" (2 o más personas)      | Reescribe la sección 3 en la versión 1.1                 |
+| "Ojalá tuviera una versión vegetariana"            | Añádelo a la lista de la versión 2 o al próximo producto |
+| "La lista de la compra me ahorró muchísimo tiempo" | Usa estas palabras en la página del producto             |
 
 ## Hazlo, paso a paso
 

@@ -12,9 +12,9 @@ Si tu campaña se queda sin presupuesto a las 2 de la tarde, pierdes la noche, c
 
 ## Dos tipos de reglas
 
-| Tipo de regla | Ejemplo                                       |
-| ------------- | --------------------------------------------- |
-| Por calendario | +50 % de presupuesto del 20 al 30 de noviembre |
+| Tipo de regla   | Ejemplo                                                      |
+| --------------- | ------------------------------------------------------------ |
+| Por calendario  | +50 % de presupuesto del 20 al 30 de noviembre               |
 | Por rendimiento | +20 % de presupuesto cuando el ACoS está por debajo del 25 % |
 
 ## Franjas horarias (dayparting)

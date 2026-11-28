@@ -19,12 +19,12 @@ Los dos deben apuntar al mismo problema.
 
 ## Cuatro tipos de gancho
 
-| Tipo            | Ejemplo                                                                              |
-| --------------- | ------------------------------------------------------------------------------------ |
-| **Problema**    | "Si comes cualquier cosa a las 3 de la mañana en el turno de noche, esto es para ti." |
-| **Resultado**   | "Esto es lo que como en un turno de 12 horas sin microondas."                        |
-| **Error**       | "Deja de preparar comidas en tu día libre. Haz esto en su lugar."                    |
-| **Curiosidad**  | "El único alimento que siempre llevo al turno de noche (no es lo que piensas)."      |
+| Tipo           | Ejemplo                                                                               |
+| -------------- | ------------------------------------------------------------------------------------- |
+| **Problema**   | "Si comes cualquier cosa a las 3 de la mañana en el turno de noche, esto es para ti." |
+| **Resultado**  | "Esto es lo que como en un turno de 12 horas sin microondas."                         |
+| **Error**      | "Deja de preparar comidas en tu día libre. Haz esto en su lugar."                     |
+| **Curiosidad** | "El único alimento que siempre llevo al turno de noche (no es lo que piensas)."       |
 
 Mantén honestos los ganchos de resultado: muestra _tu_ resultado real, nunca una promesa a quien mira.
 

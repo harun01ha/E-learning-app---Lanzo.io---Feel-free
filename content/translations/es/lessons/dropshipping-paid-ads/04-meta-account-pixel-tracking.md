@@ -20,14 +20,14 @@ Los anuncios solo mejoran si la plataforma sabe **quién compró**. El píxel y 
 
 ## Las piezas
 
-| Pieza                      | Qué es                                                                                                                              |
-| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| **Página de Facebook**     | La página de tu marca. Los anuncios se publican en su nombre                                                                        |
-| **Cuenta de Instagram**    | La cuenta profesional de tu marca de la lección "Reutilizar en Instagram Reels y YouTube Shorts", conectada a la Página             |
-| **Cartera de empresa**     | El contenedor de Meta para tu Página, tu cuenta de anuncios, tu píxel y tus personas (antes llamado Business Manager)               |
-| **Cuenta de anuncios**     | Donde viven las campañas y donde se cobra tu tarjeta                                                                                |
-| **Píxel (conjunto de datos)** | Registra lo que hacen los visitantes en tu tienda                                                                                |
-| **Conversions API**        | Envía los mismos eventos desde los servidores de Shopify, para que los bloqueadores de anuncios no puedan ocultarlos                 |
+| Pieza                         | Qué es                                                                                                                  |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| **Página de Facebook**        | La página de tu marca. Los anuncios se publican en su nombre                                                            |
+| **Cuenta de Instagram**       | La cuenta profesional de tu marca de la lección "Reutilizar en Instagram Reels y YouTube Shorts", conectada a la Página |
+| **Cartera de empresa**        | El contenedor de Meta para tu Página, tu cuenta de anuncios, tu píxel y tus personas (antes llamado Business Manager)   |
+| **Cuenta de anuncios**        | Donde viven las campañas y donde se cobra tu tarjeta                                                                    |
+| **Píxel (conjunto de datos)** | Registra lo que hacen los visitantes en tu tienda                                                                       |
+| **Conversions API**           | Envía los mismos eventos desde los servidores de Shopify, para que los bloqueadores de anuncios no puedan ocultarlos    |
 
 ## Configúralo
 
@@ -71,13 +71,13 @@ También puedes comprobarlo desde el navegador: instala la extensión **Pixel He
 **Sabrás que funcionó cuando** los cinco eventos de la tabla de abajo aparezcan en Test events.
 :::
 
-| Evento           | Cuándo se activa              | ¿Debes verlo?                  |
-| ---------------- | ----------------------------- | ------------------------------ |
-| PageView         | Carga cualquier página        | Sí                             |
-| ViewContent      | Carga la página de producto   | Sí                             |
-| AddToCart        | Se hace clic en añadir al carrito | Sí                         |
-| InitiateCheckout | Se abre el pago               | Sí                             |
-| Purchase         | Se completa el pedido         | **Sí, el más importante**      |
+| Evento           | Cuándo se activa                  | ¿Debes verlo?             |
+| ---------------- | --------------------------------- | ------------------------- |
+| PageView         | Carga cualquier página            | Sí                        |
+| ViewContent      | Carga la página de producto       | Sí                        |
+| AddToCart        | Se hace clic en añadir al carrito | Sí                        |
+| InitiateCheckout | Se abre el pago                   | Sí                        |
+| Purchase         | Se completa el pedido             | **Sí, el más importante** |
 
 ::: callout warning
 No instales un segundo píxel de Meta a mano ni con otra app "por si acaso". Dos píxeles que cuentan la misma compra hacen que tus números sean incorrectos. Usa solo la app oficial de Meta.

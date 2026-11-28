@@ -36,11 +36,11 @@ Nutze einen klaren Namen: `NightShift-MealPrep-Guide-v1.0.pdf`. Schreibe die Ver
 
 Öffne die Datei auf:
 
-| Gerät                        | Prüfe                                                                              |
-| ---------------------------- | ---------------------------------------------------------------------------------- |
-| Handy (iPhone oder Android)  | Text ohne zu starkes Zoomen lesbar, Links funktionieren, Seiten laden schnell      |
-| Computer                     | Layout korrekt, Links im Inhaltsverzeichnis funktionieren                          |
-| Drucker (eine Seite)         | Arbeitsblätter drucken in Schwarz-Weiß und passen auf A4 und US Letter             |
+| Gerät                       | Prüfe                                                                         |
+| --------------------------- | ----------------------------------------------------------------------------- |
+| Handy (iPhone oder Android) | Text ohne zu starkes Zoomen lesbar, Links funktionieren, Seiten laden schnell |
+| Computer                    | Layout korrekt, Links im Inhaltsverzeichnis funktionieren                     |
+| Drucker (eine Seite)        | Arbeitsblätter drucken in Schwarz-Weiß und passen auf A4 und US Letter        |
 
 Lies dann jede Seite noch einmal, langsam. Behebe Tippfehler, kaputte Links und fehlende Seiten.
 

@@ -95,10 +95,10 @@ Erhebe keine Steuern, für die du nicht registriert bist, und ignoriere keine, d
 
 Shopify bietet drei Wege zum Testen (Help Center, 26. Oktober 2026):
 
-| Methode                                        | Kosten                                                         |
-| ---------------------------------------------- | -------------------------------------------------------------- |
-| **Testmodus von Shopify Payments**             | Kostenlos. Es fließt kein echtes Geld                          |
-| **Shopifys Test-Zahlungs-Gateway**             | Kostenlos. Braucht einen bezahlten Tarif                       |
+| Methode                                             | Kosten                                                      |
+| --------------------------------------------------- | ----------------------------------------------------------- |
+| **Testmodus von Shopify Payments**                  | Kostenlos. Es fließt kein echtes Geld                       |
+| **Shopifys Test-Zahlungs-Gateway**                  | Kostenlos. Braucht einen bezahlten Tarif                    |
 | **Echte Bestellung, dann stornieren und erstatten** | Dein Zahlungsanbieter darf einen Teil der Gebühren behalten |
 
 Die Schritte unten nutzen den Testmodus, der kostenlos ist.

@@ -12,12 +12,12 @@ Les vidéos sources montrent une appli créée en dix minutes et promettent un r
 
 ## Quand une appli est le meilleur produit
 
-| Signal                                  | Exemple                                                       |
-| --------------------------------------- | ------------------------------------------------------------- |
-| Les acheteurs répètent souvent la tâche | Planifier les repas chaque semaine, noter ses entraînements   |
-| Elle utilise leurs propres données      | Un budget qui se met à jour avec ce qu'ils saisissent         |
-| Elle travaille à leur place             | Génère un plan, calcule, envoie des rappels                   |
-| Un modèle serait peu pratique           | Trop de formules, ou doit fonctionner sur téléphone           |
+| Signal                                  | Exemple                                                     |
+| --------------------------------------- | ----------------------------------------------------------- |
+| Les acheteurs répètent souvent la tâche | Planifier les repas chaque semaine, noter ses entraînements |
+| Elle utilise leurs propres données      | Un budget qui se met à jour avec ce qu'ils saisissent       |
+| Elle travaille à leur place             | Génère un plan, calcule, envoie des rappels                 |
+| Un modèle serait peu pratique           | Trop de formules, ou doit fonctionner sur téléphone         |
 
 ## Quand un PDF ou un modèle est préférable
 

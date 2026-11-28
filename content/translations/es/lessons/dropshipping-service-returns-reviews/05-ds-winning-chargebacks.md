@@ -23,13 +23,13 @@ Cuando un cliente disputa un pago, Shopify te envía un correo y muestra un avis
 
 ## Pruebas según el motivo
 
-| Motivo                                    | Pruebas más sólidas                                                                                                          |
-| ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| **Artículo no recibido**                  | Seguimiento con confirmación de entrega en la dirección del comprador, foto de la entrega si la hay, mensajes                |
-| **No coincide con la descripción**        | Captura de la página de producto de la fecha del pedido, fotos del artículo, tu política de devoluciones, tu oferta de reembolso al devolver |
-| **Fraudulento / no autorizado**           | Coincidencia entre facturación y envío, datos de IP y de dispositivo del pedido, pedidos anteriores, mensajes del cliente    |
-| **Duplicado o importe incorrecto**        | Registros del pedido y del pago que muestren un único cobro correcto                                                         |
-| **Abono no procesado**                    | Registro del reembolso, o la política que muestre por qué no correspondía reembolso                                          |
+| Motivo                             | Pruebas más sólidas                                                                                                                          |
+| ---------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Artículo no recibido**           | Seguimiento con confirmación de entrega en la dirección del comprador, foto de la entrega si la hay, mensajes                                |
+| **No coincide con la descripción** | Captura de la página de producto de la fecha del pedido, fotos del artículo, tu política de devoluciones, tu oferta de reembolso al devolver |
+| **Fraudulento / no autorizado**    | Coincidencia entre facturación y envío, datos de IP y de dispositivo del pedido, pedidos anteriores, mensajes del cliente                    |
+| **Duplicado o importe incorrecto** | Registros del pedido y del pago que muestren un único cobro correcto                                                                         |
+| **Abono no procesado**             | Registro del reembolso, o la política que muestre por qué no correspondía reembolso                                                          |
 
 ## Hazlo, paso a paso
 

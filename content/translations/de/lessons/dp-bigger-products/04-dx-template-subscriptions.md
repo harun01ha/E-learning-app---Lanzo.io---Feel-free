@@ -12,12 +12,12 @@ Wenn du ohnehin regelmäßig Vorlagen erstellst, macht ein Bibliotheks-Abo aus j
 
 ## Plan
 
-| Teil                       | Beispiel                              |
-| -------------------------- | ------------------------------------- |
-| Bibliothek                 | Alle aktuellen Vorlagen               |
-| Neu jeden Monat            | 3 neue Vorlagen                       |
-| Preis                      | Monatlich und ein günstigerer Jahrespreis |
-| Veröffentlichungsplan      | 6 Monate Vorlagen-Ideen               |
+| Teil                  | Beispiel                                  |
+| --------------------- | ----------------------------------------- |
+| Bibliothek            | Alle aktuellen Vorlagen                   |
+| Neu jeden Monat       | 3 neue Vorlagen                           |
+| Preis                 | Monatlich und ein günstigerer Jahrespreis |
+| Veröffentlichungsplan | 6 Monate Vorlagen-Ideen                   |
 
 ## Mach es, Schritt für Schritt
 

@@ -14,18 +14,18 @@ Ton premier produit, c'est là que tu apprends tout le processus. Un produit pet
 
 Ce sont les repères de ce cours. Les conseils d'Amazon vont dans le même sens : facile à expédier, longue durée de conservation, capable de porter une marque, qui se vend toute l'année et qui n'est pas restreint.
 
-| Règle                    | Notre repère                                                                 | Pourquoi                                                                                          |
-| ------------------------ | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Prix                     | Environ 15 $ à 50 $                                                          | En dessous de 15 $, les frais prennent presque tout. Au-dessus de 50 $, le stock et les retours coûtent plus cher |
-| Taille                   | Tient dans une boîte à chaussures, idéalement petit standard                 | Frais de préparation et de stockage plus bas                                                      |
-| Poids                    | Moins d'environ 2 lb (900 g)                                                 | Transport et frais moins chers                                                                    |
-| Simple                   | Pas de pièces mobiles, pas d'électronique, pas de piles                      | Moins de défauts, de retours et de règles de sécurité                                             |
-| Pas fragile              | Résiste à une chute                                                          | Moins d'unités abîmées et de mauvais avis                                                         |
-| Pas réglementé           | Ni nourriture, ni compléments, ni cosmétiques, ni médical, ni bébé, ni jouets pour enfants | Ils demandent des autorisations, des tests ou des certificats                       |
-| Pas de matières dangereuses | Pas de liquides, d'aérosols, de piles, d'aimants, de lames tranchantes    | Les marchandises dangereuses demandent un contrôle et un stockage supplémentaires                 |
-| Se vend toute l'année    | Pas seulement à Noël ou en été                                               | Des ventes régulières t'aident à apprendre et à réapprovisionner                                  |
-| Peut être amélioré       | Les avis montrent des plaintes claires que tu peux corriger                  | C'est ta raison pour qu'un acheteur te choisisse                                                  |
-| Pas le design d'une marque | Un type de produit courant, pas une copie                                  | Évite les problèmes de brevets et de marques déposées                                             |
+| Règle                       | Notre repère                                                                               | Pourquoi                                                                                                          |
+| --------------------------- | ------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- |
+| Prix                        | Environ 15 $ à 50 $                                                                        | En dessous de 15 $, les frais prennent presque tout. Au-dessus de 50 $, le stock et les retours coûtent plus cher |
+| Taille                      | Tient dans une boîte à chaussures, idéalement petit standard                               | Frais de préparation et de stockage plus bas                                                                      |
+| Poids                       | Moins d'environ 2 lb (900 g)                                                               | Transport et frais moins chers                                                                                    |
+| Simple                      | Pas de pièces mobiles, pas d'électronique, pas de piles                                    | Moins de défauts, de retours et de règles de sécurité                                                             |
+| Pas fragile                 | Résiste à une chute                                                                        | Moins d'unités abîmées et de mauvais avis                                                                         |
+| Pas réglementé              | Ni nourriture, ni compléments, ni cosmétiques, ni médical, ni bébé, ni jouets pour enfants | Ils demandent des autorisations, des tests ou des certificats                                                     |
+| Pas de matières dangereuses | Pas de liquides, d'aérosols, de piles, d'aimants, de lames tranchantes                     | Les marchandises dangereuses demandent un contrôle et un stockage supplémentaires                                 |
+| Se vend toute l'année       | Pas seulement à Noël ou en été                                                             | Des ventes régulières t'aident à apprendre et à réapprovisionner                                                  |
+| Peut être amélioré          | Les avis montrent des plaintes claires que tu peux corriger                                | C'est ta raison pour qu'un acheteur te choisisse                                                                  |
+| Pas le design d'une marque  | Un type de produit courant, pas une copie                                                  | Évite les problèmes de brevets et de marques déposées                                                             |
 
 ::: callout tip
 Pense « ennuyeux et utile ». Les ustensiles de cuisine, le rangement et l'organisation, les accessoires pour la maison et le jardin, les accessoires de fitness, les accessoires pour animaux (pas de nourriture ni de médicaments) et les articles de bureau respectent souvent bien ces règles.

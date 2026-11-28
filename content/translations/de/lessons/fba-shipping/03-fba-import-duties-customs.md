@@ -30,13 +30,13 @@ Jedes Produkt hat einen Code im **Harmonized Tariff Schedule (HTS)** (harmonisie
 
 Der Gesamtzoll kann aus mehreren Schichten bestehen, die sich addieren:
 
-| Schicht                           | Was es ist                                                                                                | Stand Ende 2026                                                                            |
-| --------------------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| Grundzoll (MFN)                   | Der normale Satz im HTS                                                                                   | Gilt für fast alles                                                                        |
-| Section-301-Zölle (China)         | Zusätzliche Zölle auf viele chinesische Waren, seit 2018                                                  | Weiter in Kraft: 25 % für viele Produkte, 7,5 % für andere, mehr für einige Branchen      |
-| Section-232-Zölle                 | Zusätzliche Zölle auf bestimmte Materialien und Branchen (zum Beispiel Stahl, Aluminium, einige Möbel)    | Gelten je nach Produkt, egal aus welchem Land                                              |
-| IEEPA-Zölle von 2025              | Breite „Gegenseitigkeitszölle“ und andere Zölle                                                           | Vom Obersten Gerichtshof am 20. Februar 2026 **gekippt**                                   |
-| Befristeter Basiszoll             | Ein Zoll von 10 % auf die meisten Importe                                                                 | Galt von März bis Juli 2026 und lief dann aus                                              |
+| Schicht                   | Was es ist                                                                                             | Stand Ende 2026                                                                      |
+| ------------------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------ |
+| Grundzoll (MFN)           | Der normale Satz im HTS                                                                                | Gilt für fast alles                                                                  |
+| Section-301-Zölle (China) | Zusätzliche Zölle auf viele chinesische Waren, seit 2018                                               | Weiter in Kraft: 25 % für viele Produkte, 7,5 % für andere, mehr für einige Branchen |
+| Section-232-Zölle         | Zusätzliche Zölle auf bestimmte Materialien und Branchen (zum Beispiel Stahl, Aluminium, einige Möbel) | Gelten je nach Produkt, egal aus welchem Land                                        |
+| IEEPA-Zölle von 2025      | Breite „Gegenseitigkeitszölle“ und andere Zölle                                                        | Vom Obersten Gerichtshof am 20. Februar 2026 **gekippt**                             |
+| Befristeter Basiszoll     | Ein Zoll von 10 % auf die meisten Importe                                                              | Galt von März bis Juli 2026 und lief dann aus                                        |
 
 Neue Zölle können jederzeit angekündigt werden. Deshalb zählt die Bestätigung des Zollagenten.
 
@@ -56,13 +56,13 @@ Trag deinen echten Zoll in dein Gewinnblatt ein. Erreicht das Produkt noch deine
 
 ## Schritt 4: Die Papiere
 
-| Posten                              | Was es ist                                                                                                         | Wer sich darum kümmert                        |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------ | --------------------------------------------- |
-| Handelsrechnung und Packliste       | Von deinem Lieferanten: was in der Sendung ist und was sie wert ist                                                | Lieferant, von dir geprüft                    |
-| Zollbürgschaft                      | Eine Garantie, dass die Zölle bezahlt werden; für eine Sendung (single-entry) oder durchgehend (ein Jahr)         | Zollagent oder Spediteur organisiert sie      |
-| ISF („10+2“)                        | Sicherheitsanmeldung für **Seefracht**, fällig **mindestens 24 Stunden vor** dem Verladen aufs Schiff             | Spediteur oder Zollagent, mit deinen Angaben  |
-| Daten zum CPSC-Zertifikat           | Elektronische Anmeldung für regulierte Produkte, ab 8. Juli 2026 (die Phase „Marke, Sicherheit und Verpackung“)    | Zollagent, mit Daten von dir                  |
-| Kennzeichnung des Ursprungslands    | „Made in China“ (oder Ähnliches) auf Produkt oder Verpackung                                                       | Lieferant                                     |
+| Posten                           | Was es ist                                                                                                      | Wer sich darum kümmert                       |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
+| Handelsrechnung und Packliste    | Von deinem Lieferanten: was in der Sendung ist und was sie wert ist                                             | Lieferant, von dir geprüft                   |
+| Zollbürgschaft                   | Eine Garantie, dass die Zölle bezahlt werden; für eine Sendung (single-entry) oder durchgehend (ein Jahr)       | Zollagent oder Spediteur organisiert sie     |
+| ISF („10+2“)                     | Sicherheitsanmeldung für **Seefracht**, fällig **mindestens 24 Stunden vor** dem Verladen aufs Schiff           | Spediteur oder Zollagent, mit deinen Angaben |
+| Daten zum CPSC-Zertifikat        | Elektronische Anmeldung für regulierte Produkte, ab 8. Juli 2026 (die Phase „Marke, Sicherheit und Verpackung“) | Zollagent, mit Daten von dir                 |
+| Kennzeichnung des Ursprungslands | „Made in China“ (oder Ähnliches) auf Produkt oder Verpackung                                                    | Lieferant                                    |
 
 ::: callout warning
 **Gib den Wert deiner Ware nie zu niedrig an**, um weniger Zoll zu zahlen, auch wenn ein Spediteur es vorschlägt. Die Strafen können weit höher sein als der gesparte Zoll, und sie treffen dich als Importeur.

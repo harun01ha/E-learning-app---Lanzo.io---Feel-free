@@ -44,13 +44,13 @@ Die USA haben keine bundesweite Verkaufssteuer. Jeder Bundesstaat legt seine eig
 
 Beispiele aus der US-Steuerreferenz von Shopify (geprüft am 26. Oktober 2026):
 
-| Bundesstaat | Schwelle für wirtschaftlichen Nexus     |
-| ----------- | --------------------------------------- |
-| Arizona     | $100,000 Umsatz                         |
-| Georgia     | $100,000 Umsatz oder 200 Bestellungen   |
-| Alabama     | $250,000 Umsatz                         |
-| Kalifornien | $500,000 Umsatz                         |
-| New York    | $500,000 Umsatz und 100 Bestellungen    |
+| Bundesstaat | Schwelle für wirtschaftlichen Nexus   |
+| ----------- | ------------------------------------- |
+| Arizona     | $100,000 Umsatz                       |
+| Georgia     | $100,000 Umsatz oder 200 Bestellungen |
+| Alabama     | $250,000 Umsatz                       |
+| Kalifornien | $500,000 Umsatz                       |
+| New York    | $500,000 Umsatz und 100 Bestellungen  |
 
 Bei einem ersten Test erreichst du diese Werte sehr wahrscheinlich nicht. Aber wenn du in einem US-Bundesstaat mit Verkaufssteuer wohnst, hast du zu Hause wahrscheinlich ab dem ersten Tag einen Nexus. Sobald du in einem Bundesstaat registriert bist, können die Steuereinstellungen von Shopify dessen Verkaufssteuer an der Kasse erheben.
 

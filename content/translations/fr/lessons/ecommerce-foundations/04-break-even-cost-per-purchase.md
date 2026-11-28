@@ -53,11 +53,11 @@ Il te faut ta feuille de bénéfices de la leçon précédente et cinq minutes.
 ::: step 2. Ajoute les trois formules
 Dans la ligne de l'exemple (ligne 2), clique sur chaque cellule, tape la formule et appuie sur Entrée.
 
-| Cellule | Formule   | Ce qu'elle fait                                                        |
-| ------- | --------- | ---------------------------------------------------------------------- |
-| N2      | `=L2`     | Le maximum que tu peux payer en publicités pour une vente              |
-| O2      | `=B2/L2`  | Le ROAS auquel tu ne gagnes ni ne perds                                |
-| P2      | `=L2*2/3` | Ton objectif : tu gardes un tiers du bénéfice avant publicités         |
+| Cellule | Formule   | Ce qu'elle fait                                                |
+| ------- | --------- | -------------------------------------------------------------- |
+| N2      | `=L2`     | Le maximum que tu peux payer en publicités pour une vente      |
+| O2      | `=B2/L2`  | Le ROAS auquel tu ne gagnes ni ne perds                        |
+| P2      | `=L2*2/3` | Ton objectif : tu gardes un tiers du bénéfice avant publicités |
 
 Si ton tableur utilise la virgule pour les décimales, tape `;` à la place de `,` entre les parties d'une formule.
 

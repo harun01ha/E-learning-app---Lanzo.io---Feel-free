@@ -25,11 +25,11 @@ Du behältst dasselbe Land, denselben Shop, dieselben Preise und Richtlinien. Du
 - einen neuen Test mit eigenem Budget und eigenen Stopp-Regeln (siehe „Budget und Stopp-Regeln, bevor du Geld ausgibst“) und
 - Videos, die an diese Plattform angepasst sind (siehe „Weiterverwenden auf Instagram Reels und YouTube Shorts“).
 
-| Wenn deine erste Plattform war | Eine natürliche zweite ist                 | Warum                                                     |
-| ------------------------------ | ------------------------------------------ | --------------------------------------------------------- |
-| TikTok                         | Meta (Instagram Reels) oder YouTube Shorts | Dieselben Hochkant-Videos, anderes Publikum               |
-| Meta                           | TikTok oder Google Shopping                | TikTok für jüngere Zuschauende; Google für Suchende       |
-| Google Shopping                | Meta oder TikTok                           | Menschen erreichen, die noch nicht danach suchen          |
+| Wenn deine erste Plattform war | Eine natürliche zweite ist                 | Warum                                               |
+| ------------------------------ | ------------------------------------------ | --------------------------------------------------- |
+| TikTok                         | Meta (Instagram Reels) oder YouTube Shorts | Dieselben Hochkant-Videos, anderes Publikum         |
+| Meta                           | TikTok oder Google Shopping                | TikTok für jüngere Zuschauende; Google für Suchende |
+| Google Shopping                | Meta oder TikTok                           | Menschen erreichen, die noch nicht danach suchen    |
 
 ## Option B: ein zweites Land
 

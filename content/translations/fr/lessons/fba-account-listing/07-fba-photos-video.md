@@ -29,15 +29,15 @@ Une image principale qui enfreint ces règles peut faire supprimer ton annonce d
 
 La plupart des annonces utilisent 7 images ou plus. Un bon jeu pour un premier produit :
 
-| N° | Image | À quoi elle sert |
-| --- | --- | --- |
-| 1 | Image principale, fond blanc | Les clics depuis la recherche |
-| 2 | Infographie du bénéfice clé | Ta principale amélioration, en quelques mots et avec des flèches |
-| 3 | Taille et dimensions | Évite les retours « plus petit que prévu » |
-| 4 | Contenu de la boîte | Des attentes claires |
-| 5 | Ambiance : en situation | Aide les acheteurs à l'imaginer dans leur vie |
-| 6 | Gros plan sur les détails | Matière, fermeture, finition |
-| 7 | Comparaison ou entretien | Pourquoi le tien, ou comment le nettoyer |
+| N°  | Image                        | À quoi elle sert                                                 |
+| --- | ---------------------------- | ---------------------------------------------------------------- |
+| 1   | Image principale, fond blanc | Les clics depuis la recherche                                    |
+| 2   | Infographie du bénéfice clé  | Ta principale amélioration, en quelques mots et avec des flèches |
+| 3   | Taille et dimensions         | Évite les retours « plus petit que prévu »                       |
+| 4   | Contenu de la boîte          | Des attentes claires                                             |
+| 5   | Ambiance : en situation      | Aide les acheteurs à l'imaginer dans leur vie                    |
+| 6   | Gros plan sur les détails    | Matière, fermeture, finition                                     |
+| 7   | Comparaison ou entretien     | Pourquoi le tien, ou comment le nettoyer                         |
 
 Utilise ta **recherche dans les avis** : si les acheteurs se sont plaints de la taille, rends l'image 3 très claire. S'ils se sont plaints de fuites, montre ton test de fermeture.
 

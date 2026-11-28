@@ -12,15 +12,15 @@ Les briefs flous et les séries de retours sans fin sont ce qui fait perdre le p
 
 ## Comment on travaille ensemble
 
-| Étape        | Règle                                                          |
-| ------------ | -------------------------------------------------------------- |
-| Brief        | Produit, public, message clé, à dire absolument, à éviter      |
-| Questions    | Sous 1 jour ouvré après le brief                               |
-| Script       | Validé avant le tournage                                       |
-| Retours      | Un seul tour groupé, par écrit                                 |
-| Modifications | Incluses comme convenu ; les tours en plus sont payants       |
-| Allégations  | Je dis seulement ce qui est vrai ; les allégations de santé demandent des preuves |
-| Délai        | Livraison X jours après l'arrivée du produit                   |
+| Étape         | Règle                                                                             |
+| ------------- | --------------------------------------------------------------------------------- |
+| Brief         | Produit, public, message clé, à dire absolument, à éviter                         |
+| Questions     | Sous 1 jour ouvré après le brief                                                  |
+| Script        | Validé avant le tournage                                                          |
+| Retours       | Un seul tour groupé, par écrit                                                    |
+| Modifications | Incluses comme convenu ; les tours en plus sont payants                           |
+| Allégations   | Je dis seulement ce qui est vrai ; les allégations de santé demandent des preuves |
+| Délai         | Livraison X jours après l'arrivée du produit                                      |
 
 ## Fais-le, étape par étape
 

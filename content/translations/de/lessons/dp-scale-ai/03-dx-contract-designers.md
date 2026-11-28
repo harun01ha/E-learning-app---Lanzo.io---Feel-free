@@ -12,14 +12,14 @@ Du kannst nur eine begrenzte Zahl an Vorlagen selbst gestalten. Ein Designer, de
 
 ## Das Briefing
 
-| Teil          | Beispiel                                            |
-| ------------- | --------------------------------------------------- |
-| Produkt       | Wöchentlicher Essensplaner, 10 Seiten               |
-| Stil          | Deine Farben, Schriften, Beispiele                  |
-| Format        | Canva-Link oder Notion                              |
-| Frist         | 7 Tage                                              |
-| Rechte        | Alle Rechte gehen mit der Zahlung an dich           |
-| Preis         | Festpreis                                           |
+| Teil    | Beispiel                                  |
+| ------- | ----------------------------------------- |
+| Produkt | Wöchentlicher Essensplaner, 10 Seiten     |
+| Stil    | Deine Farben, Schriften, Beispiele        |
+| Format  | Canva-Link oder Notion                    |
+| Frist   | 7 Tage                                    |
+| Rechte  | Alle Rechte gehen mit der Zahlung an dich |
+| Preis   | Festpreis                                 |
 
 ## Mach es, Schritt für Schritt
 

@@ -19,12 +19,12 @@ Les deux doivent viser le même problème.
 
 ## Quatre types d'accroches
 
-| Type              | Exemple                                                                                  |
-| ----------------- | ---------------------------------------------------------------------------------------- |
-| **Problème**      | « Si tu manges n'importe quoi à 3 h du matin pendant ta nuit de travail, c'est pour toi. » |
-| **Résultat**      | « Voilà ce que je mange pendant une garde de 12 heures sans micro-ondes. »               |
-| **Erreur**        | « Arrête de préparer tes repas pendant ton jour de repos. Fais plutôt ça. »              |
-| **Curiosité**     | « L'aliment que j'emporte toujours pour la nuit de travail (ce n'est pas ce que tu crois). » |
+| Type          | Exemple                                                                                      |
+| ------------- | -------------------------------------------------------------------------------------------- |
+| **Problème**  | « Si tu manges n'importe quoi à 3 h du matin pendant ta nuit de travail, c'est pour toi. »   |
+| **Résultat**  | « Voilà ce que je mange pendant une garde de 12 heures sans micro-ondes. »                   |
+| **Erreur**    | « Arrête de préparer tes repas pendant ton jour de repos. Fais plutôt ça. »                  |
+| **Curiosité** | « L'aliment que j'emporte toujours pour la nuit de travail (ce n'est pas ce que tu crois). » |
 
 Garde des accroches de résultat honnêtes : montre _ton_ vrai résultat, jamais une promesse faite au spectateur.
 

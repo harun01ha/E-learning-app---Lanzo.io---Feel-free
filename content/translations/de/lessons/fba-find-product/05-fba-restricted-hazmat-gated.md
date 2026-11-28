@@ -12,12 +12,12 @@ Ein Produkt kann alle Verkaufs- und Gewinnprüfungen bestehen und trotzdem eins 
 
 ## Vier Arten von Beschränkungen
 
-| Art                                       | Was es bedeutet                                                          | Beispiele                                           |
-| ----------------------------------------- | ------------------------------------------------------------------------ | --------------------------------------------------- |
-| Verboten                                  | Niemand darf es auf Amazon verkaufen                                     | Schusswaffen, Tabak, gefälschte Waren               |
-| Eingeschränkt                             | Nur unter Bedingungen erlaubt                                            | Einige Lebensmittel-, Auto- und Medizinartikel      |
-| Reguliert                                 | Erlaubt, muss aber gesetzliche Regeln erfüllen und bestimmte Angaben zeigen | Produkte mit vorgeschriebenen Warnhinweisen oder Zertifikaten |
-| Genehmigungspflichtige Kategorie („gated“) | Du musst dich bewerben und genehmigt werden, bevor du listen darfst     | Siehe die Liste unten                               |
+| Art                                        | Was es bedeutet                                                             | Beispiele                                                     |
+| ------------------------------------------ | --------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| Verboten                                   | Niemand darf es auf Amazon verkaufen                                        | Schusswaffen, Tabak, gefälschte Waren                         |
+| Eingeschränkt                              | Nur unter Bedingungen erlaubt                                               | Einige Lebensmittel-, Auto- und Medizinartikel                |
+| Reguliert                                  | Erlaubt, muss aber gesetzliche Regeln erfüllen und bestimmte Angaben zeigen | Produkte mit vorgeschriebenen Warnhinweisen oder Zertifikaten |
+| Genehmigungspflichtige Kategorie („gated“) | Du musst dich bewerben und genehmigt werden, bevor du listen darfst         | Siehe die Liste unten                                         |
 
 Zu den Kategorien und Produkttypen, die oft eine Genehmigung brauchen, gehören: Auto und Motorsport, Knopfzellen und Münzbatterien, Kinderspielzeug, Nahrungsergänzungsmittel, Lebensmittel und Feinkost, Schmuck, Laserprodukte, Medizinprodukte und Pestizide. Amazons Beispiele sind keine vollständige Liste.
 

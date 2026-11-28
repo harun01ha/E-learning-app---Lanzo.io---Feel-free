@@ -12,12 +12,12 @@ Zufällige Launches bringen zufällige Einnahmen. Ein Kalender verteilt Launches
 
 ## Ein Beispieljahr
 
-| Monat     | Ereignis                                                  |
-| --------- | --------------------------------------------------------- |
-| Januar    | Launch eines Neujahrsplaners oder Produktivitäts-Produkts |
-| April     | Produkt-Update + E-Mail-Aktion                            |
-| August    | Bundle für Schul- oder Arbeitsstart                       |
-| November  | Black-Friday-Aktion                                       |
+| Monat    | Ereignis                                                  |
+| -------- | --------------------------------------------------------- |
+| Januar   | Launch eines Neujahrsplaners oder Produktivitäts-Produkts |
+| April    | Produkt-Update + E-Mail-Aktion                            |
+| August   | Bundle für Schul- oder Arbeitsstart                       |
+| November | Black-Friday-Aktion                                       |
 
 Lass Monate dazwischen zum Bauen und für Inhalte.
 

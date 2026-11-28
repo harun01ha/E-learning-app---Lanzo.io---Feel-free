@@ -352,7 +352,7 @@ phases:
           - kdp-translations
   - slug: kdp-outsourcing
     title: "Déléguer la création de livres"
-    outcome: "Des nègres littéraires, des correcteurs, des graphistes et des illustrateurs t'aident à publier plus, avec des droits clairs et des contrôles de qualité."
+    outcome: "Des prête-plumes, des correcteurs, des graphistes et des illustrateurs t'aident à publier plus, avec des droits clairs et des contrôles de qualité."
     accessTier: premium
     milestone:
       title: "Délégation en place"

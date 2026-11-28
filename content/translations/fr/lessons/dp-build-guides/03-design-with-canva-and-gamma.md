@@ -12,11 +12,11 @@ Le design compte, mais moins que tu ne crois. Les acheteurs veulent un guide fac
 
 ## Choisis un outil
 
-| Outil                    | Idéal pour                                         | Notes                                                                                                              |
-| ------------------------ | -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| **Canva**                | Guides, cahiers d'exercices, imprimables, couvertures | Énorme bibliothèque de modèles ; l'offre gratuite suffit pour commencer. Lis les règles de vente de Canva (phase 2) |
-| **Gamma**                | Guides rapides et propres, style document, à partir de ton texte | L'IA crée des mises en page à partir de ton texte ; l'offre gratuite a des crédits limités et la marque Gamma ; export en PDF |
-| **Google Docs ou Word**  | Guides simples en texte                            | Suffisant pour une première version ; moins visuel                                                                 |
+| Outil                   | Idéal pour                                                       | Notes                                                                                                                         |
+| ----------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| **Canva**               | Guides, cahiers d'exercices, imprimables, couvertures            | Énorme bibliothèque de modèles ; l'offre gratuite suffit pour commencer. Lis les règles de vente de Canva (phase 2)           |
+| **Gamma**               | Guides rapides et propres, style document, à partir de ton texte | L'IA crée des mises en page à partir de ton texte ; l'offre gratuite a des crédits limités et la marque Gamma ; export en PDF |
+| **Google Docs ou Word** | Guides simples en texte                                          | Suffisant pour une première version ; moins visuel                                                                            |
 
 ## Un système de design simple
 

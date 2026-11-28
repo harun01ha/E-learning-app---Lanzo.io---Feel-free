@@ -20,14 +20,14 @@ Les publicités ne s'améliorent que si la plateforme sait **qui a acheté**. Le
 
 ## Les éléments
 
-| Élément                      | Ce que c'est                                                                                                                       |
-| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| **Page Facebook**            | La page de ta marque. Les publicités tournent en son nom                                                                           |
-| **Compte Instagram**         | Le compte professionnel de ta marque de la leçon « Réutiliser sur Instagram Reels et YouTube Shorts », relié à la Page             |
+| Élément                        | Ce que c'est                                                                                                                       |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| **Page Facebook**              | La page de ta marque. Les publicités tournent en son nom                                                                           |
+| **Compte Instagram**           | Le compte professionnel de ta marque de la leçon « Réutiliser sur Instagram Reels et YouTube Shorts », relié à la Page             |
 | **Portefeuille professionnel** | Le conteneur de Meta pour ta Page, ton compte publicitaire, ton pixel et tes collaborateurs (anciennement appelé Business Manager) |
-| **Compte publicitaire**      | Là où vivent les campagnes et où ta carte est débitée                                                                              |
-| **Pixel (jeu de données)**   | Suit ce que font les visiteurs sur ta boutique                                                                                     |
-| **Conversions API**          | Envoie les mêmes événements depuis les serveurs de Shopify, pour que les bloqueurs de publicités ne puissent pas les masquer       |
+| **Compte publicitaire**        | Là où vivent les campagnes et où ta carte est débitée                                                                              |
+| **Pixel (jeu de données)**     | Suit ce que font les visiteurs sur ta boutique                                                                                     |
+| **Conversions API**            | Envoie les mêmes événements depuis les serveurs de Shopify, pour que les bloqueurs de publicités ne puissent pas les masquer       |
 
 ## Mets-le en place
 
@@ -71,13 +71,13 @@ Tu peux aussi vérifier depuis le navigateur : installe l'extension **Pixel Help
 **Tu sauras que ça a marché quand** les cinq événements du tableau ci-dessous apparaissent dans Test events.
 :::
 
-| Événement        | Quand il se déclenche         | Faut-il le voir ?              |
-| ---------------- | ----------------------------- | ------------------------------ |
-| PageView         | N'importe quelle page se charge | Oui                          |
-| ViewContent      | La page produit se charge     | Oui                            |
-| AddToCart        | On clique sur ajouter au panier | Oui                          |
-| InitiateCheckout | Le paiement s'ouvre           | Oui                            |
-| Purchase         | La commande est terminée      | **Oui, le plus important**     |
+| Événement        | Quand il se déclenche           | Faut-il le voir ?          |
+| ---------------- | ------------------------------- | -------------------------- |
+| PageView         | N'importe quelle page se charge | Oui                        |
+| ViewContent      | La page produit se charge       | Oui                        |
+| AddToCart        | On clique sur ajouter au panier | Oui                        |
+| InitiateCheckout | Le paiement s'ouvre             | Oui                        |
+| Purchase         | La commande est terminée        | **Oui, le plus important** |
 
 ::: callout warning
 N'installe pas un deuxième pixel Meta à la main ou avec une autre application « par sécurité ». Deux pixels qui comptent le même achat faussent tes chiffres. Utilise uniquement l'application officielle de Meta.

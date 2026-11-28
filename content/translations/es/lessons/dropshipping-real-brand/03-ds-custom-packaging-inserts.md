@@ -20,11 +20,11 @@ Una bolsa gris sin nada, llegada de otro país, le dice al cliente "dropshipping
 
 ## Empieza simple
 
-| Nivel                            | Qué                                                     | Coste                          |
-| -------------------------------- | ------------------------------------------------------- | ------------------------------ |
-| 1. Tarjeta                       | Una tarjeta de agradecimiento con consejos de cuidado y tu web | El más bajo             |
-| 2. Pegatina o sobre con tu marca | Tu logo en un sobre o caja estándar                     | Bajo a medio                   |
-| 3. Caja personalizada            | Caja impresa a la medida del producto                   | Medio, con cantidades mínimas  |
+| Nivel                            | Qué                                                            | Coste                         |
+| -------------------------------- | -------------------------------------------------------------- | ----------------------------- |
+| 1. Tarjeta                       | Una tarjeta de agradecimiento con consejos de cuidado y tu web | El más bajo                   |
+| 2. Pegatina o sobre con tu marca | Tu logo en un sobre o caja estándar                            | Bajo a medio                  |
+| 3. Caja personalizada            | Caja impresa a la medida del producto                          | Medio, con cantidades mínimas |
 
 ## Hazlo paso a paso
 

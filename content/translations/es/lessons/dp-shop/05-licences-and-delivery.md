@@ -22,11 +22,11 @@ Ajústala a tu producto. Una plantilla para el dueño de un negocio podría deci
 
 Algunos compradores quieren más derechos:
 
-| Licencia          | Quién                                    | Precio habitual (ejemplo) |
-| ----------------- | ---------------------------------------- | ------------------------- |
-| Personal          | Una persona o un hogar                   | Precio normal             |
-| Equipo o aula     | Un equipo, una clase de un colegio       | 2x a 3x                   |
-| Comercial         | Usar las plantillas para clientes        | 3x a 5x                   |
+| Licencia      | Quién                              | Precio habitual (ejemplo) |
+| ------------- | ---------------------------------- | ------------------------- |
+| Personal      | Una persona o un hogar             | Precio normal             |
+| Equipo o aula | Un equipo, una clase de un colegio | 2x a 3x                   |
+| Comercial     | Usar las plantillas para clientes  | 3x a 5x                   |
 
 Ofrécelas como versiones separadas del producto. Nunca permitas que los compradores revendan tus archivos como productos suyos.
 

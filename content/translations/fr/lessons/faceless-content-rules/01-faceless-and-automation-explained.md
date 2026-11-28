@@ -41,10 +41,10 @@ Donc dans ce parcours, tu **fais toi-même tes premières vidéos**, avec l'IA c
 
 Tu ne gagnes de l'argent avec les publicités qu'après avoir rejoint le **Programme Partenaire YouTube (YPP)**. En 2026, il y a deux niveaux :
 
-| Niveau            | Ce que ça débloque                                              | Ce qu'il te faut                                                                                                                                  |
-| ----------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Premier niveau    | Financement par les fans (adhésions, Super Thanks), Shopping    | 500 abonnés, 3 mises en ligne publiques sur les 90 derniers jours, et 3,000 heures de visionnage en 12 mois **ou** 3 millions de vues Shorts en 90 jours |
-| Revenus publicitaires | De l'argent grâce aux publicités sur tes vidéos             | 1,000 abonnés et 4,000 heures de visionnage en 12 mois **ou** 10 millions de vues Shorts en 90 jours                                              |
+| Niveau                | Ce que ça débloque                                           | Ce qu'il te faut                                                                                                                                         |
+| --------------------- | ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Premier niveau        | Financement par les fans (adhésions, Super Thanks), Shopping | 500 abonnés, 3 mises en ligne publiques sur les 90 derniers jours, et 3,000 heures de visionnage en 12 mois **ou** 3 millions de vues Shorts en 90 jours |
+| Revenus publicitaires | De l'argent grâce aux publicités sur tes vidéos              | 1,000 abonnés et 4,000 heures de visionnage en 12 mois **ou** 10 millions de vues Shorts en 90 jours                                                     |
 
 Tu dois aussi respecter les règles de monétisation de YouTube. La phase « Se faire payer » en donne les détails.
 

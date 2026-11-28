@@ -12,13 +12,13 @@ Ein Launch verkauft einmal. Eine Evergreen-Sequenz verkauft jeden Tag, an jeden 
 
 ## Die Willkommenssequenz mit 5 E-Mails
 
-| Tag | E-Mail                  | Ziel                                                        |
-| --- | ----------------------- | ----------------------------------------------------------- |
-| 0   | Willkommen + Geschenk   | Liefern, wofür sie sich angemeldet haben                    |
-| 2   | Deine Geschichte        | Vertrauen                                                   |
-| 4   | Schneller Erfolg        | Mehrwert                                                    |
-| 6   | Kundengeschichte        | Beweis                                                      |
-| 8   | Angebot                 | Verkauf, mit klarem Grund, jetzt zu kaufen, wenn es ihn gibt |
+| Tag | E-Mail                | Ziel                                                         |
+| --- | --------------------- | ------------------------------------------------------------ |
+| 0   | Willkommen + Geschenk | Liefern, wofür sie sich angemeldet haben                     |
+| 2   | Deine Geschichte      | Vertrauen                                                    |
+| 4   | Schneller Erfolg      | Mehrwert                                                     |
+| 6   | Kundengeschichte      | Beweis                                                       |
+| 8   | Angebot               | Verkauf, mit klarem Grund, jetzt zu kaufen, wenn es ihn gibt |
 
 ## Mach es, Schritt für Schritt
 

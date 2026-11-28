@@ -107,7 +107,7 @@ phases:
     accessTier: premium
     milestone:
       title: Erster Anzeigentest abgeschlossen
-      description: Dein erster 30-Tage-Anzeigentest ist durch, du hast jede Woche Sitzungen, Conversion, Anzeigenkosten und Gewinn festgehalten und eine Entscheidung zu den Anzeigen getroffen: behalten, ändern oder stoppen.
+      description: "Dein erster 30-Tage-Anzeigentest ist durch, du hast jede Woche Sitzungen, Conversion, Anzeigenkosten und Gewinn festgehalten und eine Entscheidung zu den Anzeigen getroffen: behalten, ändern oder stoppen."
     modules:
       - slug: fba-launch-basics
         title: Grundlagen des Starts
@@ -127,7 +127,7 @@ phases:
           - fba-reading-business-reports
   - slug: fba-run-business
     title: Das Geschäft führen
-    outcome: Gesunder Lagerbestand, ein gesundes Konto, saubere Monatszahlen und eine klare Entscheidung: behalten, ändern oder stoppen.
+    outcome: "Gesunder Lagerbestand, ein gesundes Konto, saubere Monatszahlen und eine klare Entscheidung: behalten, ändern oder stoppen."
     accessTier: premium
     milestone:
       title: Erste Monatsauswertung und Entscheidung
@@ -222,11 +222,11 @@ phases:
 
   - slug: fba-grow
     title: Europa und Verkauf jenseits von Amazon
-    outcome: Du weißt, was nötig ist, um in Europa zu verkaufen und Bestellungen aus anderen Kanälen mit deinem Amazon-Lagerbestand zu versenden, und hast entschieden: jetzt, später oder gar nicht.
+    outcome: "Du weißt, was nötig ist, um in Europa zu verkaufen und Bestellungen aus anderen Kanälen mit deinem Amazon-Lagerbestand zu versenden, und hast entschieden: jetzt, später oder gar nicht."
     accessTier: premium
     milestone:
       title: Nächster Markt oder Kanal entschieden
-      description: Du hast die EU-Unterlagen aufgelistet, die Kosten von Multi-Channel Fulfillment für dein Produkt geprüft und für beides eine Entscheidung aufgeschrieben: jetzt, später oder nie.
+      description: "Du hast die EU-Unterlagen aufgelistet, die Kosten von Multi-Channel Fulfillment für dein Produkt geprüft und für beides eine Entscheidung aufgeschrieben: jetzt, später oder nie."
     modules:
       - slug: fba-grow-range
         title: Neue Märkte und Kanäle

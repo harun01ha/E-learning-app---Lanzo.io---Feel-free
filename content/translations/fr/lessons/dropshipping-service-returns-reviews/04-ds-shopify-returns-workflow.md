@@ -19,12 +19,12 @@ Les retours en dropshipping sont délicats : le fournisseur est souvent dans un 
 
 ## L'arbre de décision
 
-| Situation                                        | Que faire                                                                                                                                                         |
-| ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Article défectueux, abîmé ou erroné              | Photo, puis remplacement ou remboursement sans retour. Réclame auprès du fournisseur                                                                              |
-| Changement d'avis, article bon marché            | Remboursement (ou remboursement partiel) sans retour, si ta politique le permet ; sinon accepte le retour à une adresse locale                                    |
-| Changement d'avis, article de plus grande valeur | Retour à une **adresse de retour locale** (pas chez le fournisseur à l'étranger)                                                                                  |
-| Acheteur de l'UE dans les 14 jours               | Doit être accepté. Retour à l'adresse locale ; remboursement sous 14 jours après sa demande (tu peux attendre l'article ou la preuve d'expédition)                |
+| Situation                                        | Que faire                                                                                                                                          |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Article défectueux, abîmé ou erroné              | Photo, puis remplacement ou remboursement sans retour. Réclame auprès du fournisseur                                                               |
+| Changement d'avis, article bon marché            | Remboursement (ou remboursement partiel) sans retour, si ta politique le permet ; sinon accepte le retour à une adresse locale                     |
+| Changement d'avis, article de plus grande valeur | Retour à une **adresse de retour locale** (pas chez le fournisseur à l'étranger)                                                                   |
+| Acheteur de l'UE dans les 14 jours               | Doit être accepté. Retour à l'adresse locale ; remboursement sous 14 jours après sa demande (tu peux attendre l'article ou la preuve d'expédition) |
 
 ## Où vont les retours
 

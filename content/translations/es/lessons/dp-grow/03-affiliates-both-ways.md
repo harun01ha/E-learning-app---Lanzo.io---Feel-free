@@ -32,12 +32,12 @@ Los buenos afiliados suelen ser tus compradores más contentos, personas de tu m
 
 ## Condiciones que fijar
 
-| Condición         | Ejemplo                                                                  |
-| ----------------- | ------------------------------------------------------------------------ |
-| Comisión          | 30 a 50 % para productos digitales                                       |
-| Duración de la cookie | 30 días                                                              |
-| Pago              | Mensual, después del periodo de reembolso                                |
-| Reglas            | Avisar de que es publicidad, sin anuncios de pago con el nombre de tu marca, sin spam |
+| Condición             | Ejemplo                                                                               |
+| --------------------- | ------------------------------------------------------------------------------------- |
+| Comisión              | 30 a 50 % para productos digitales                                                    |
+| Duración de la cookie | 30 días                                                                               |
+| Pago                  | Mensual, después del periodo de reembolso                                             |
+| Reglas                | Avisar de que es publicidad, sin anuncios de pago con el nombre de tu marca, sin spam |
 
 ## Forma 2: tú recomiendas herramientas
 

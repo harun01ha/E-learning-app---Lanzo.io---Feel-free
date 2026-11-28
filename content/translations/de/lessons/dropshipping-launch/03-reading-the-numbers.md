@@ -25,23 +25,23 @@ Aus der Summenzeile deiner Tabelle:
 
 Vergleiche sie mit deinem Break-even (BE) und deinem Ziel aus der Lektion „Deine Break-even-Kosten pro Kauf“.
 
-| Ergebnis                               | Bedeutung                                                              |
-| -------------------------------------- | ---------------------------------------------------------------------- |
-| Auf oder unter deinem **Ziel**         | Der Test funktioniert mit diesem Budget. Starkes Signal                |
-| Zwischen Ziel und **BE**               | Nah dran. Kleine Verbesserungen könnten ihn profitabel machen          |
-| Über dem BE, aber bis zu 1,5 × BE      | Noch nicht profitabel. Suche unten den schwachen Schritt               |
-| Mehr als 1,5 × BE oder keine Verkäufe  | Es funktioniert nicht. Der schwache Schritt zeigt dir, ob du ändern oder stoppen sollst |
+| Ergebnis                              | Bedeutung                                                                               |
+| ------------------------------------- | --------------------------------------------------------------------------------------- |
+| Auf oder unter deinem **Ziel**        | Der Test funktioniert mit diesem Budget. Starkes Signal                                 |
+| Zwischen Ziel und **BE**              | Nah dran. Kleine Verbesserungen könnten ihn profitabel machen                           |
+| Über dem BE, aber bis zu 1,5 × BE     | Noch nicht profitabel. Suche unten den schwachen Schritt                                |
+| Mehr als 1,5 × BE oder keine Verkäufe | Es funktioniert nicht. Der schwache Schritt zeigt dir, ob du ändern oder stoppen sollst |
 
 ## Schritt 2: finde den schwachen Schritt
 
 Lies den Funnel von oben nach unten. Das sind **grobe Richtwerte**, die in dieser Route für kleine Tests mit günstigen Produkten genutzt werden, keine Benchmarks der Plattformen; deine eigenen Ergebnisse werden abweichen.
 
-| Schritt                       | Berechne                                          | Grober Richtwert für diese Route | Wenn er schwach ist, schau auf …                                                                          |
-| ----------------------------- | ------------------------------------------------- | -------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| Leute halten an und klicken   | Link-CTR                                          | Etwa 1 % oder mehr               | Das Video, besonders die ersten 2 Sekunden (siehe „Hooks und kurze Skripte, die ehrlich verkaufen“)       |
-| Die Seite lädt                | Aufrufe der Zielseite ÷ Link-Klicks               | Die meisten Klicks werden zu Seitenaufrufen | Ladegeschwindigkeit, schwere Apps, große Bilder                                                |
-| Besucher wollen es            | In den Warenkorb ÷ Aufrufe der Zielseite          | Ein paar Prozent oder mehr       | Preis, Fotos, Text der Produktseite, Lieferzeit                                                           |
-| Käufer schließen ab           | Käufe ÷ In den Warenkorb                          | Grob ein Drittel oder mehr       | Überraschung bei den Versandkosten, Vertrauen, Zahlungsarten, Fehler im Checkout                          |
+| Schritt                     | Berechne                                 | Grober Richtwert für diese Route            | Wenn er schwach ist, schau auf …                                                                    |
+| --------------------------- | ---------------------------------------- | ------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Leute halten an und klicken | Link-CTR                                 | Etwa 1 % oder mehr                          | Das Video, besonders die ersten 2 Sekunden (siehe „Hooks und kurze Skripte, die ehrlich verkaufen“) |
+| Die Seite lädt              | Aufrufe der Zielseite ÷ Link-Klicks      | Die meisten Klicks werden zu Seitenaufrufen | Ladegeschwindigkeit, schwere Apps, große Bilder                                                     |
+| Besucher wollen es          | In den Warenkorb ÷ Aufrufe der Zielseite | Ein paar Prozent oder mehr                  | Preis, Fotos, Text der Produktseite, Lieferzeit                                                     |
+| Käufer schließen ab         | Käufe ÷ In den Warenkorb                 | Grob ein Drittel oder mehr                  | Überraschung bei den Versandkosten, Vertrauen, Zahlungsarten, Fehler im Checkout                    |
 
 ## Häufige Muster
 

@@ -21,11 +21,11 @@ Une boutique avec un seul produit dépend d'un fournisseur, d'une pub et d'une t
 
 Ton acheteur actuel te fait déjà confiance. Demande-toi : « De quoi d'autre cette personne a-t-elle besoin ? »
 
-| Produit actuel               | Produits liés pour le même acheteur                                    |
-| ---------------------------- | ---------------------------------------------------------------------- |
-| Correcteur de posture        | Support de bureau, coussin lombaire, rehausseur d'écran                |
-| Brosse anti-poils d'animaux  | Recharges de rouleau anti-peluches, gant de toilettage, housse de siège auto |
-| Lampe LED coucher de soleil  | Ampoules connectées, décoration murale, spray d'ambiance               |
+| Produit actuel              | Produits liés pour le même acheteur                                          |
+| --------------------------- | ---------------------------------------------------------------------------- |
+| Correcteur de posture       | Support de bureau, coussin lombaire, rehausseur d'écran                      |
+| Brosse anti-poils d'animaux | Recharges de rouleau anti-peluches, gant de toilettage, housse de siège auto |
+| Lampe LED coucher de soleil | Ampoules connectées, décoration murale, spray d'ambiance                     |
 
 ## Fais-le étape par étape
 

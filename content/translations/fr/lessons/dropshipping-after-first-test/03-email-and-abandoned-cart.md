@@ -20,10 +20,10 @@ L'e-mail est le seul canal qui t'appartient : aucune plateforme publicitaire ne 
 
 ## Deux types d'e-mails
 
-| Type                | Exemples                                                        | Règles                                                                                                                                                         |
-| ------------------- | --------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Transactionnel**  | Confirmation de commande, suivi d'expédition, remboursement     | Nécessaire pour finaliser la commande ; Shopify les envoie déjà. Aux États-Unis, ils sont en grande partie exemptés du CAN-SPAM s'ils ne font pas surtout la promotion de quelque chose |
-| **Marketing**       | Newsletters, offres, nouveaux produits, beaucoup de rappels     | Des règles de consentement et de désinscription s'appliquent (voir ci-dessous)                                                                                 |
+| Type               | Exemples                                                    | Règles                                                                                                                                                                                  |
+| ------------------ | ----------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Transactionnel** | Confirmation de commande, suivi d'expédition, remboursement | Nécessaire pour finaliser la commande ; Shopify les envoie déjà. Aux États-Unis, ils sont en grande partie exemptés du CAN-SPAM s'ils ne font pas surtout la promotion de quelque chose |
+| **Marketing**      | Newsletters, offres, nouveaux produits, beaucoup de rappels | Des règles de consentement et de désinscription s'appliquent (voir ci-dessous)                                                                                                          |
 
 ## Les règles, en bref
 

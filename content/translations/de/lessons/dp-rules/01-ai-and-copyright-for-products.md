@@ -22,13 +22,13 @@ Auch andere Länder, darunter EU-Länder, verlangen für ein Urheberrecht die ei
 
 ## Was das für dein Produkt bedeutet
 
-| Teil des Produkts                                                                                   | Wahrscheinlich geschützt?                                 |
-| --------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| Ein Kapitel, das die KI geschrieben hat und das du unverändert eingefügt hast                       | Wahrscheinlich nicht                                      |
-| Ein Kapitel, das du geschrieben hast, mit KI als Grammatikhilfe                                     | Ja, es ist dein Text                                      |
+| Teil des Produkts                                                                                              | Wahrscheinlich geschützt?                                     |
+| -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| Ein Kapitel, das die KI geschrieben hat und das du unverändert eingefügt hast                                  | Wahrscheinlich nicht                                          |
+| Ein Kapitel, das du geschrieben hast, mit KI als Grammatikhilfe                                                | Ja, es ist dein Text                                          |
 | Deine eigene Struktur, Schritte und Beispiele, mit KI-Entwürfen für Abschnitte, die du dann umgeschrieben hast | Die menschlichen Teile und die Gesamtanordnung können es sein |
-| Ein KI-Bild, so verwendet, wie es ist                                                               | Wahrscheinlich nicht                                      |
-| Deine Fotos, deine Screenshots, deine durchgerechneten Beispiele                                    | Ja                                                        |
+| Ein KI-Bild, so verwendet, wie es ist                                                                          | Wahrscheinlich nicht                                          |
+| Deine Fotos, deine Screenshots, deine durchgerechneten Beispiele                                               | Ja                                                            |
 
 ## So machst du es zu deinem
 

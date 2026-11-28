@@ -14,18 +14,18 @@ Tu primer producto es donde aprendes todo el proceso. Un producto pequeño, simp
 
 Estas son las pautas de este curso. Los consejos de Amazon van en la misma línea: fácil de enviar, larga vida útil, capaz de llevar una marca, que se venda todo el año y que no esté restringido.
 
-| Regla                     | Nuestra pauta                                                              | Por qué                                                                          |
-| ------------------------- | -------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| Precio                    | Entre $15 y $50 aproximadamente                                            | Por debajo de $15, las tarifas se llevan casi todo. Por encima de $50, el stock y las devoluciones cuestan más |
-| Tamaño                    | Cabe en una caja de zapatos, mejor si es estándar pequeño                  | Tarifas de preparación y almacenamiento más bajas                                |
-| Peso                      | Menos de unas 2 lb (900 g)                                                 | Transporte y tarifas más baratos                                                 |
-| Simple                    | Sin piezas móviles, sin electrónica, sin baterías                          | Menos defectos, devoluciones y normas de seguridad                               |
-| No frágil                 | Aguanta una caída                                                          | Menos unidades dañadas y menos malas reseñas                                     |
-| No regulado               | No es comida, suplementos, cosméticos, productos médicos, de bebé ni juguetes infantiles | Estos necesitan aprobaciones, pruebas o certificados                |
-| Sin materiales peligrosos | Sin líquidos, aerosoles, baterías, imanes ni hojas afiladas                | Las mercancías peligrosas necesitan revisión y almacenamiento extra              |
-| Se vende todo el año      | No solo en Navidad o en verano                                             | Ventas constantes te ayudan a aprender y a reponer                               |
-| Se puede mejorar          | Las reseñas muestran quejas claras que puedes resolver                     | Es tu motivo para que un comprador te elija a ti                                 |
-| No es diseño de otra marca | Un tipo de producto común, no una copia                                   | Evita problemas de patentes y marcas registradas                                 |
+| Regla                      | Nuestra pauta                                                                            | Por qué                                                                                                        |
+| -------------------------- | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Precio                     | Entre $15 y $50 aproximadamente                                                          | Por debajo de $15, las tarifas se llevan casi todo. Por encima de $50, el stock y las devoluciones cuestan más |
+| Tamaño                     | Cabe en una caja de zapatos, mejor si es estándar pequeño                                | Tarifas de preparación y almacenamiento más bajas                                                              |
+| Peso                       | Menos de unas 2 lb (900 g)                                                               | Transporte y tarifas más baratos                                                                               |
+| Simple                     | Sin piezas móviles, sin electrónica, sin baterías                                        | Menos defectos, devoluciones y normas de seguridad                                                             |
+| No frágil                  | Aguanta una caída                                                                        | Menos unidades dañadas y menos malas reseñas                                                                   |
+| No regulado                | No es comida, suplementos, cosméticos, productos médicos, de bebé ni juguetes infantiles | Estos necesitan aprobaciones, pruebas o certificados                                                           |
+| Sin materiales peligrosos  | Sin líquidos, aerosoles, baterías, imanes ni hojas afiladas                              | Las mercancías peligrosas necesitan revisión y almacenamiento extra                                            |
+| Se vende todo el año       | No solo en Navidad o en verano                                                           | Ventas constantes te ayudan a aprender y a reponer                                                             |
+| Se puede mejorar           | Las reseñas muestran quejas claras que puedes resolver                                   | Es tu motivo para que un comprador te elija a ti                                                               |
+| No es diseño de otra marca | Un tipo de producto común, no una copia                                                  | Evita problemas de patentes y marcas registradas                                                               |
 
 ::: callout tip
 Piensa en "aburrido y útil". Utensilios de cocina, almacenamiento y orden, accesorios para casa y jardín, accesorios de fitness, accesorios para mascotas (no comida ni medicinas) y artículos de oficina suelen cumplir bien estas reglas.

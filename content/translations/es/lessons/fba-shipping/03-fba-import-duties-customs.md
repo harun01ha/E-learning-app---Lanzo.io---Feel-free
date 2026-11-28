@@ -30,13 +30,13 @@ Cada producto tiene un código del **Harmonized Tariff Schedule (HTS)** (Sistema
 
 El arancel total puede ser la suma de varias capas:
 
-| Capa                              | Qué es                                                                                                  | Situación a finales de 2026                                                          |
-| --------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| Arancel base (MFN)                | La tasa normal del HTS                                                                                  | Se aplica a casi todo                                                                |
-| Aranceles de la Sección 301 (China) | Aranceles extra sobre muchos productos chinos, vigentes desde 2018                                    | Siguen en vigor: 25 % para muchos productos, 7,5 % para otros, más para algunos sectores |
-| Aranceles de la Sección 232       | Aranceles extra sobre ciertos materiales y sectores (por ejemplo acero, aluminio, algunos muebles)      | Se aplican por producto, sea cual sea el país                                        |
-| Aranceles IEEPA de 2025           | Aranceles amplios "recíprocos" y otros                                                                  | **Anulados** por el Tribunal Supremo el 20 de febrero de 2026                        |
-| Arancel base temporal             | Un arancel del 10 % sobre la mayoría de las importaciones                                               | Estuvo vigente de marzo a julio de 2026 y luego caducó                               |
+| Capa                                | Qué es                                                                                             | Situación a finales de 2026                                                              |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Arancel base (MFN)                  | La tasa normal del HTS                                                                             | Se aplica a casi todo                                                                    |
+| Aranceles de la Sección 301 (China) | Aranceles extra sobre muchos productos chinos, vigentes desde 2018                                 | Siguen en vigor: 25 % para muchos productos, 7,5 % para otros, más para algunos sectores |
+| Aranceles de la Sección 232         | Aranceles extra sobre ciertos materiales y sectores (por ejemplo acero, aluminio, algunos muebles) | Se aplican por producto, sea cual sea el país                                            |
+| Aranceles IEEPA de 2025             | Aranceles amplios "recíprocos" y otros                                                             | **Anulados** por el Tribunal Supremo el 20 de febrero de 2026                            |
+| Arancel base temporal               | Un arancel del 10 % sobre la mayoría de las importaciones                                          | Estuvo vigente de marzo a julio de 2026 y luego caducó                                   |
 
 En cualquier momento se pueden anunciar nuevos aranceles. Por eso importa la confirmación del agente.
 
@@ -56,13 +56,13 @@ Pon tu arancel real en tu hoja de beneficios. ¿El producto sigue cumpliendo tus
 
 ## Paso 4: El papeleo
 
-| Elemento                                  | Qué es                                                                                                                | Quién se encarga                                |
-| ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
-| Factura comercial y lista de empaque      | De tu proveedor: qué hay en el envío y cuánto vale                                                                    | El proveedor; tú lo revisas                     |
-| Fianza aduanera                           | Una garantía de que se pagarán los aranceles; de un solo envío (single-entry) o continua (un año)                     | La organiza el agente o el transitario          |
-| ISF ("10+2")                              | Declaración de seguridad para envíos **marítimos**, que se presenta **al menos 24 horas antes** de cargar en el barco | El transitario o el agente, con tus datos       |
-| Datos del certificado CPSC                | Declaración electrónica para productos regulados, desde el 8 de julio de 2026 (la fase "Marca, seguridad y embalaje") | El agente, con datos que le das tú              |
-| Marcado del país de origen                | "Made in China" (o similar) en el producto o el embalaje                                                              | El proveedor                                    |
+| Elemento                             | Qué es                                                                                                                | Quién se encarga                          |
+| ------------------------------------ | --------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
+| Factura comercial y lista de empaque | De tu proveedor: qué hay en el envío y cuánto vale                                                                    | El proveedor; tú lo revisas               |
+| Fianza aduanera                      | Una garantía de que se pagarán los aranceles; de un solo envío (single-entry) o continua (un año)                     | La organiza el agente o el transitario    |
+| ISF ("10+2")                         | Declaración de seguridad para envíos **marítimos**, que se presenta **al menos 24 horas antes** de cargar en el barco | El transitario o el agente, con tus datos |
+| Datos del certificado CPSC           | Declaración electrónica para productos regulados, desde el 8 de julio de 2026 (la fase "Marca, seguridad y embalaje") | El agente, con datos que le das tú        |
+| Marcado del país de origen           | "Made in China" (o similar) en el producto o el embalaje                                                              | El proveedor                              |
 
 ::: callout warning
 **Nunca declares de menos** el valor de tu mercancía para pagar menos arancel, aunque un transitario te lo sugiera. Las sanciones pueden ser mucho mayores que el arancel que ahorras, y recaen sobre ti como importador.

@@ -12,10 +12,10 @@ Die meisten Käufer schauen sich mehrere Produkte an, bevor sie kaufen. Sponsore
 
 ## Zwei nützliche Tests
 
-| Test                    | Wer es sieht                                  | Gut dafür                                               |
-| ----------------------- | --------------------------------------------- | ------------------------------------------------------- |
-| Produkt-Targeting       | Käufer auf bestimmten Seiten der Konkurrenz   | Aufrufe holen, wo du beim Preis oder bei Bewertungen gewinnst |
-| Views-Remarketing       | Käufer, die dein Produkt kürzlich angesehen haben | Leute zurückholen, die nicht gekauft haben          |
+| Test              | Wer es sieht                                      | Gut dafür                                                     |
+| ----------------- | ------------------------------------------------- | ------------------------------------------------------------- |
+| Produkt-Targeting | Käufer auf bestimmten Seiten der Konkurrenz       | Aufrufe holen, wo du beim Preis oder bei Bewertungen gewinnst |
+| Views-Remarketing | Käufer, die dein Produkt kürzlich angesehen haben | Leute zurückholen, die nicht gekauft haben                    |
 
 ## Mach es, Schritt für Schritt
 

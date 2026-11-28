@@ -14,14 +14,14 @@ Ein Test ohne Grenzen ist kein Test, sondern Ausgaben. Wenn du Budget, Auswertun
 
 Das sind die Richtwerte dieser Route, mit dem Beispielbudget aus der Phase „So funktioniert Amazon FBA“.
 
-| Punkt                       | Beispiel                                               |
-| --------------------------- | ------------------------------------------------------ |
-| Gesamtbudget                | $600 über 30 Tage                                      |
-| Kampagne 1: automatisch     | $10 pro Tag                                            |
-| Kampagne 2: manuell, genau  | $10 pro Tag, auf deine 5 bis 10 Haupt-Keywords         |
-| Startgebot                  | Amazons Gebotsvorschlag oder etwas darunter            |
-| Auswertungen                | Alle 7 Tage                                            |
-| Break-even-ACoS             | 42 % (aus deinem Blatt)                                |
+| Punkt                      | Beispiel                                       |
+| -------------------------- | ---------------------------------------------- |
+| Gesamtbudget               | $600 über 30 Tage                              |
+| Kampagne 1: automatisch    | $10 pro Tag                                    |
+| Kampagne 2: manuell, genau | $10 pro Tag, auf deine 5 bis 10 Haupt-Keywords |
+| Startgebot                 | Amazons Gebotsvorschlag oder etwas darunter    |
+| Auswertungen               | Alle 7 Tage                                    |
+| Break-even-ACoS            | 42 % (aus deinem Blatt)                        |
 
 ## Richte es ein
 
@@ -58,11 +58,11 @@ Das Guthaben für neue Verkäufer*innen wird passend zu deinen Ausgaben gewährt
 
 ## Tag 30: Werbung behalten, ändern oder stoppen
 
-| Ergebnis                                                      | Entscheidung                                                                              |
-| ------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| ACoS nahe am oder unter dem Break-even, Verkäufe wachsen      | **Behalten**: Verschiebe Budget auf die besten Keywords                                   |
-| ACoS hoch, aber gute Conversion und Bewertungen kommen        | **Ändern**: Gebote senken, schwache Keywords streichen, weitere 2 Wochen laufen lassen    |
-| Wenige Verkäufe, niedrige Conversion, auch mit Korrekturen    | Werbung **stoppen** und zuerst Angebot oder Produkt verbessern (die Phase „Das Geschäft führen“) |
+| Ergebnis                                                   | Entscheidung                                                                                     |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| ACoS nahe am oder unter dem Break-even, Verkäufe wachsen   | **Behalten**: Verschiebe Budget auf die besten Keywords                                          |
+| ACoS hoch, aber gute Conversion und Bewertungen kommen     | **Ändern**: Gebote senken, schwache Keywords streichen, weitere 2 Wochen laufen lassen           |
+| Wenige Verkäufe, niedrige Conversion, auch mit Korrekturen | Werbung **stoppen** und zuerst Angebot oder Produkt verbessern (die Phase „Das Geschäft führen“) |
 
 ::: callout mistake
 Erhöhe das Budget nicht in der ersten Woche, nur weil „die Werbung nichts ausgibt“. Amazon braucht Zeit. Und füge nicht 200 Keywords auf einmal hinzu; du könntest die Ergebnisse nicht mehr lesen.

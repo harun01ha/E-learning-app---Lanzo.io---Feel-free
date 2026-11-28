@@ -14,12 +14,12 @@ Los vídeos suelen decir "$27 por 13 ventas al día son $10.000 al mes". La cuen
 
 Vendes una guía por $27 en el plan gratuito de Payhip a un comprador de EE. UU.
 
-| Concepto                                                | Importe (ejemplo)   |
-| ------------------------------------------------------- | ------------------- |
-| Precio                                                  | $27.00              |
-| Comisión de Payhip (5 % en el plan gratuito)            | −$1.35              |
-| Procesamiento de tarjeta o PayPal (alrededor de 2,9 % + $0.30) | −$1.08       |
-| **Te quedas con**                                       | **unos $24.57**     |
+| Concepto                                                       | Importe (ejemplo) |
+| -------------------------------------------------------------- | ----------------- |
+| Precio                                                         | $27.00            |
+| Comisión de Payhip (5 % en el plan gratuito)                   | −$1.35            |
+| Procesamiento de tarjeta o PayPal (alrededor de 2,9 % + $0.30) | −$1.08            |
+| **Te quedas con**                                              | **unos $24.57**   |
 
 A algunos compradores se les suma encima el impuesto sobre las ventas o el IVA. En Payhip, el IVA digital de la UE y del Reino Unido lo cobra y lo paga Payhip, así que no es tu dinero y no aparece en lo que te llevas.
 

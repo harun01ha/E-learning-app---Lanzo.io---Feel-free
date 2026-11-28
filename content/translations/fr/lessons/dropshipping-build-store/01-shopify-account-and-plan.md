@@ -99,11 +99,11 @@ Choisis bien la devise de la boutique. Avant ta première vente, tu peux la chan
 
 ## Quel abonnement ?
 
-| Abonnement | Prix (États-Unis, mensuel / annuel par mois) | Frais de carte en ligne (États-Unis) | Pour un premier test ?                          |
-| ---------- | -------------------------------------------- | ------------------------------------ | ----------------------------------------------- |
-| Basic      | $39 / $29                                    | 2.9% + 30¢                           | **Oui.** Tout ce qu'il faut pour un produit     |
+| Abonnement | Prix (États-Unis, mensuel / annuel par mois) | Frais de carte en ligne (États-Unis) | Pour un premier test ?                           |
+| ---------- | -------------------------------------------- | ------------------------------------ | ------------------------------------------------ |
+| Basic      | $39 / $29                                    | 2.9% + 30¢                           | **Oui.** Tout ce qu'il faut pour un produit      |
 | Grow       | $105 / $79                                   | 2.7% + 30¢                           | Non. Utile seulement avec des ventes plus hautes |
-| Advanced   | $399 / $299                                  | 2.5% + 30¢                           | Non                                             |
+| Advanced   | $399 / $299                                  | 2.5% + 30¢                           | Non                                              |
 
 Prix tirés de la page de tarifs de Shopify pour les États-Unis le 26 octobre 2026. À cette date, Shopify proposait **3 jours gratuits, puis $1 par mois pendant 3 mois**. Vérifie l'offre en cours au moment de ton inscription.
 

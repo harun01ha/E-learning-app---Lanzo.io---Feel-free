@@ -47,13 +47,13 @@ Bestelle ein Stück an deine eigene Adresse, mit derselben Versandart, die du f�
 ::: step 4. Vergleiche mit deinem Hauptlieferanten
 Wenn es ankommt, leg das Stück deines Hauptlieferanten daneben. Bewerte jedes in deinem Sheet von 1 bis 5: Qualität, Verpackung, Übereinstimmung mit den Fotos, Lieferzeit. Fülle die Tabelle aus:
 
-| Punkt                    | Haupt | Ersatz |
-| ------------------------ | ----- | ------ |
-| Produktkosten            |       |        |
-| Versandkosten            |       |        |
-| Bearbeitungstage         |       |        |
-| Liefertage               |       |        |
-| Qualitätsnote (1 bis 5)  |       |        |
+| Punkt                   | Haupt | Ersatz |
+| ----------------------- | ----- | ------ |
+| Produktkosten           |       |        |
+| Versandkosten           |       |        |
+| Bearbeitungstage        |       |        |
+| Liefertage              |       |        |
+| Qualitätsnote (1 bis 5) |       |        |
 
 **Du erkennst, dass es geklappt hat, wenn** jede Zelle ausgefüllt ist und du sagen kannst, welcher besser ist und um wie viel.
 :::
@@ -67,12 +67,12 @@ Wenn es ankommt, leg das Stück deines Hauptlieferanten daneben. Bewerte jedes i
 ::: step 6. Schreibe deine Wechselregeln
 Kopiere die Tabelle unten in dein Sheet und passe die Tage an deinen Shop an.
 
-| Auslöser                                          | Aufgabe                                                 |
-| ------------------------------------------------- | ------------------------------------------------------- |
-| Hauptlieferant nicht auf Lager                    | Sofort wechseln                                         |
-| Bearbeitungszeit 2+ Tage langsamer als üblich     | Bestellungen auf beide aufteilen                        |
-| Beschwerden über die Qualität nehmen zu           | Neues Muster beim Haupt bestellen; wechseln, wenn es schlechter ist |
-| Preiserhöhung unter deine Mindestmarge            | Wechseln oder verhandeln                                |
+| Auslöser                                      | Aufgabe                                                             |
+| --------------------------------------------- | ------------------------------------------------------------------- |
+| Hauptlieferant nicht auf Lager                | Sofort wechseln                                                     |
+| Bearbeitungszeit 2+ Tage langsamer als üblich | Bestellungen auf beide aufteilen                                    |
+| Beschwerden über die Qualität nehmen zu       | Neues Muster beim Haupt bestellen; wechseln, wenn es schlechter ist |
+| Preiserhöhung unter deine Mindestmarge        | Wechseln oder verhandeln                                            |
 
 **Du erkennst, dass es geklappt hat, wenn** die Tabelle dort gespeichert ist, wo dein täglicher Check sie finden kann.
 :::

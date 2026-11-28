@@ -23,13 +23,13 @@ Wenn ein Kunde eine Zahlung anficht, schickt Shopify dir eine E-Mail und zeigt e
 
 ## Beweise nach Grund
 
-| Grund                                      | Stärkste Beweise                                                                                                         |
-| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
-| **Artikel nicht erhalten**                 | Sendungsverfolgung mit Zustellbestätigung an die Adresse des Käufers, Zustellfoto falls vorhanden, Nachrichten           |
-| **Nicht wie beschrieben**                  | Screenshot der Produktseite vom Bestelldatum, Fotos des Artikels, deine Rückgaberichtlinie, dein Angebot zur Erstattung nach Rücksendung |
-| **Betrügerisch / nicht autorisiert**       | Übereinstimmende Rechnungs- und Lieferadresse, IP- und Geräteinfos der Bestellung, frühere Bestellungen, Kundennachrichten |
-| **Doppelt oder falscher Betrag**           | Bestell- und Zahlungsbelege, die eine einzige korrekte Abbuchung zeigen                                                  |
-| **Gutschrift nicht verarbeitet**           | Erstattungsbeleg oder die Richtlinie, die zeigt, warum keine Erstattung fällig war                                       |
+| Grund                                | Stärkste Beweise                                                                                                                         |
+| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| **Artikel nicht erhalten**           | Sendungsverfolgung mit Zustellbestätigung an die Adresse des Käufers, Zustellfoto falls vorhanden, Nachrichten                           |
+| **Nicht wie beschrieben**            | Screenshot der Produktseite vom Bestelldatum, Fotos des Artikels, deine Rückgaberichtlinie, dein Angebot zur Erstattung nach Rücksendung |
+| **Betrügerisch / nicht autorisiert** | Übereinstimmende Rechnungs- und Lieferadresse, IP- und Geräteinfos der Bestellung, frühere Bestellungen, Kundennachrichten               |
+| **Doppelt oder falscher Betrag**     | Bestell- und Zahlungsbelege, die eine einzige korrekte Abbuchung zeigen                                                                  |
+| **Gutschrift nicht verarbeitet**     | Erstattungsbeleg oder die Richtlinie, die zeigt, warum keine Erstattung fällig war                                                       |
 
 ## So geht's, Schritt für Schritt
 

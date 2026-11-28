@@ -12,15 +12,15 @@ Das Format entscheidet, wie lange dein erstes Produkt dauert, für welche Tools 
 
 ## Die Formate im Vergleich
 
-| Format                          | Beispiel                                       | Zeit bis zur ersten Version | Support nach dem Verkauf          | Gutes erstes Produkt? |
-| ------------------------------- | ---------------------------------------------- | --------------------------- | --------------------------------- | --------------------- |
-| Leitfaden oder E-Book (PDF)     | „Meal Prep für Pflegekräfte im Nachtdienst“    | 1 bis 2 Wochen              | Gering                            | Ja                    |
-| Arbeitsbuch oder Checkliste     | „Arbeitsbuch für den Kauf der ersten Wohnung“  | 1 Woche                     | Gering                            | Ja                    |
-| Vorlage                         | Notion-Budgetsystem, Canva-Social-Posts        | 1 bis 2 Wochen              | Mittel (Fragen zur Einrichtung)   | Ja                    |
-| Tabellen-Tool                   | Hochzeitsbudget-Rechner in Google Sheets       | 1 bis 2 Wochen              | Mittel                            | Ja                    |
-| Printable                       | Routine-Tafeln für Kleinkinder                 | Tage                        | Gering                            | Ja, aber viel Konkurrenz |
-| Mini-Kurs                       | 5 kurze Videos oder 7 E-Mails                  | 2 bis 4 Wochen              | Mittel                            | Zweites Produkt       |
-| Kleine KI-App (Abo)             | Eine Essensplaner-App für eine Ernährungsform  | 3 bis 8 Wochen              | Hoch (Logins, Fehler, Abrechnung) | Optional, später      |
+| Format                      | Beispiel                                      | Zeit bis zur ersten Version | Support nach dem Verkauf          | Gutes erstes Produkt?    |
+| --------------------------- | --------------------------------------------- | --------------------------- | --------------------------------- | ------------------------ |
+| Leitfaden oder E-Book (PDF) | „Meal Prep für Pflegekräfte im Nachtdienst“   | 1 bis 2 Wochen              | Gering                            | Ja                       |
+| Arbeitsbuch oder Checkliste | „Arbeitsbuch für den Kauf der ersten Wohnung“ | 1 Woche                     | Gering                            | Ja                       |
+| Vorlage                     | Notion-Budgetsystem, Canva-Social-Posts       | 1 bis 2 Wochen              | Mittel (Fragen zur Einrichtung)   | Ja                       |
+| Tabellen-Tool               | Hochzeitsbudget-Rechner in Google Sheets      | 1 bis 2 Wochen              | Mittel                            | Ja                       |
+| Printable                   | Routine-Tafeln für Kleinkinder                | Tage                        | Gering                            | Ja, aber viel Konkurrenz |
+| Mini-Kurs                   | 5 kurze Videos oder 7 E-Mails                 | 2 bis 4 Wochen              | Mittel                            | Zweites Produkt          |
+| Kleine KI-App (Abo)         | Eine Essensplaner-App für eine Ernährungsform | 3 bis 8 Wochen              | Hoch (Logins, Fehler, Abrechnung) | Optional, später         |
 
 Diese Zeitspannen sind unsere Richtwerte für jemanden, der etwa 5 Stunden pro Woche mit KI-Hilfe arbeitet. Bei dir kann es anders sein.
 

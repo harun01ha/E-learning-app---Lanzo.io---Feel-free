@@ -12,16 +12,16 @@ Die Identitätsprüfung ist das Tor zum Verkaufen. Wenn Dokumente nicht zusammen
 
 ## Was du brauchst
 
-| Was | Hinweise |
-| --- | --- |
-| Amtlicher Ausweis | Reisepass oder Personalausweis, nicht abgelaufen, mit klarem Foto, auf dem alle vier Ecken zu sehen sind |
-| E-Mail-Adresse | Eine, die du behältst; am besten eine geschäftliche |
-| Kreditkarte | Muss international funktionieren; Amazon belastet sie mit Gebühren, wenn dein Guthaben nicht reicht |
-| Bankkonto | Für deine Auszahlungen; auf deinen Namen oder den Namen deines Unternehmens |
-| Unternehmensnachweis | Nur, wenn du dich als Unternehmen registrierst |
-| Adressnachweis | Ein Konto- oder Kreditkartenauszug aus den **letzten 180 Tagen** |
-| Steuerangaben | Werden in der nächsten Lektion behandelt |
-| Telefonnummer | Für Codes und die Verifizierung |
+| Was                  | Hinweise                                                                                                 |
+| -------------------- | -------------------------------------------------------------------------------------------------------- |
+| Amtlicher Ausweis    | Reisepass oder Personalausweis, nicht abgelaufen, mit klarem Foto, auf dem alle vier Ecken zu sehen sind |
+| E-Mail-Adresse       | Eine, die du behältst; am besten eine geschäftliche                                                      |
+| Kreditkarte          | Muss international funktionieren; Amazon belastet sie mit Gebühren, wenn dein Guthaben nicht reicht      |
+| Bankkonto            | Für deine Auszahlungen; auf deinen Namen oder den Namen deines Unternehmens                              |
+| Unternehmensnachweis | Nur, wenn du dich als Unternehmen registrierst                                                           |
+| Adressnachweis       | Ein Konto- oder Kreditkartenauszug aus den **letzten 180 Tagen**                                         |
+| Steuerangaben        | Werden in der nächsten Lektion behandelt                                                                 |
+| Telefonnummer        | Für Codes und die Verifizierung                                                                          |
 
 ## Schritt für Schritt
 

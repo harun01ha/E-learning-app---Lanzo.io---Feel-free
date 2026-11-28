@@ -21,11 +21,11 @@ Die erste Generierung ist der leichte Teil. Die nächsten 20 Änderungen entsche
 
 ## Gute und schlechte Anfragen
 
-| Schlecht            | Gut                                                                                              |
-| ------------------- | ------------------------------------------------------------------------------------------------ |
-| „Mach es besser"    | „Mach den Text auf dem Hauptbildschirm größer und den Button grün"                               |
-| „Behebe alles"      | „Wenn ich mich aus- und wieder einlogge, sind meine gespeicherten Mahlzeiten weg. Behebe nur das" |
-| „Füge KI hinzu"     | „Füge einen Button hinzu, der 3 Abendessen-Ideen mit den Lebensmitteln vorschlägt, die der Nutzer angehakt hat" |
+| Schlecht         | Gut                                                                                                             |
+| ---------------- | --------------------------------------------------------------------------------------------------------------- |
+| „Mach es besser" | „Mach den Text auf dem Hauptbildschirm größer und den Button grün"                                              |
+| „Behebe alles"   | „Wenn ich mich aus- und wieder einlogge, sind meine gespeicherten Mahlzeiten weg. Behebe nur das"               |
+| „Füge KI hinzu"  | „Füge einen Button hinzu, der 3 Abendessen-Ideen mit den Lebensmitteln vorschlägt, die der Nutzer angehakt hat" |
 
 ## Wenn die KI nicht weiterkommt
 

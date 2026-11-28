@@ -12,12 +12,12 @@ Los lanzamientos al azar dan ingresos al azar. Un calendario reparte los lanzami
 
 ## Un año de ejemplo
 
-| Mes        | Evento                                              |
-| ---------- | --------------------------------------------------- |
-| Enero      | Lanzamiento de planificador de año nuevo o de productividad |
-| Abril      | Actualización de producto + promoción por correo    |
-| Agosto     | Paquete de vuelta al cole o al trabajo              |
-| Noviembre  | Oferta de Black Friday                              |
+| Mes       | Evento                                                      |
+| --------- | ----------------------------------------------------------- |
+| Enero     | Lanzamiento de planificador de año nuevo o de productividad |
+| Abril     | Actualización de producto + promoción por correo            |
+| Agosto    | Paquete de vuelta al cole o al trabajo                      |
+| Noviembre | Oferta de Black Friday                                      |
 
 Deja meses entre medias para crear y para el contenido.
 

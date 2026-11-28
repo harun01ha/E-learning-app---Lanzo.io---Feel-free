@@ -17,14 +17,14 @@ Résultats de recherche Etsy pour une idée de produit numérique.
 :::
 Cherche ton idée sur Etsy avec des mots d'acheteur (« planificateur de repas travail de nuit », « modèle de budget prêt étudiant »). Pour les 20 premiers résultats, note :
 
-| Quoi                                                         | Ce que ça te dit                                     |
-| ------------------------------------------------------------ | ---------------------------------------------------- |
-| Le nombre de résultats                                       | À quel point c'est encombré                          |
-| La fourchette de prix                                        | Ce que les acheteurs s'attendent à payer             |
-| Le nombre d'avis                                             | Un signe approximatif de ventes (tout le monde ne laisse pas d'avis) |
-| Les étiquettes **Bestseller** (Meilleure vente) ou **Popular now** (Populaire en ce moment) | Ce qui se vend en ce moment |
-| Ce que montrent les photos de l'annonce                      | Ce que les acheteurs veulent voir avant d'acheter    |
-| Les avis à 2 et 3 étoiles                                    | Ce qui manque ou ce qui prête à confusion            |
+| Quoi                                                                                        | Ce que ça te dit                                                     |
+| ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| Le nombre de résultats                                                                      | À quel point c'est encombré                                          |
+| La fourchette de prix                                                                       | Ce que les acheteurs s'attendent à payer                             |
+| Le nombre d'avis                                                                            | Un signe approximatif de ventes (tout le monde ne laisse pas d'avis) |
+| Les étiquettes **Bestseller** (Meilleure vente) ou **Popular now** (Populaire en ce moment) | Ce qui se vend en ce moment                                          |
+| Ce que montrent les photos de l'annonce                                                     | Ce que les acheteurs veulent voir avant d'acheter                    |
+| Les avis à 2 et 3 étoiles                                                                   | Ce qui manque ou ce qui prête à confusion                            |
 
 ## Lis les signaux
 

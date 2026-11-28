@@ -18,14 +18,14 @@ Un cupón muestra una etiqueta ("Ahorra 10%") bajo tu ficha en la búsqueda. El 
 
 ### Lo que cuesta por venta un cupón del 10% (ejemplo)
 
-| Concepto                                                          | Ejemplo            |
-| ----------------------------------------------------------------- | ------------------ |
-| Precio                                                            | $24.99             |
-| Descuento del 10%                                                 | −$2.50             |
-| Tarifa del 2.5% sobre el precio con descuento                     | −$0.56             |
-| Tu beneficio después de anuncios sin cupón                        | $7.58              |
-| Menor comisión de referencia y margen para problemas por el precio más bajo | +$0.46   |
-| **Beneficio después de anuncios con cupón**                       | **unos $4.98**     |
+| Concepto                                                                    | Ejemplo        |
+| --------------------------------------------------------------------------- | -------------- |
+| Precio                                                                      | $24.99         |
+| Descuento del 10%                                                           | −$2.50         |
+| Tarifa del 2.5% sobre el precio con descuento                               | −$0.56         |
+| Tu beneficio después de anuncios sin cupón                                  | $7.58          |
+| Menor comisión de referencia y margen para problemas por el precio más bajo | +$0.46         |
+| **Beneficio después de anuncios con cupón**                                 | **unos $4.98** |
 
 Más $5 una vez por cupón. Tu hoja mostrará la cifra exacta para tu producto.
 
@@ -35,10 +35,10 @@ Los vendedores nuevos pueden recibir un **crédito de cupón de $50** por crear 
 
 ## Ofertas
 
-| Tipo                       | Qué es                                             | Coste (EE. UU., fuera de grandes eventos)  |
-| -------------------------- | -------------------------------------------------- | ------------------------------------------ |
+| Tipo                       | Qué es                                                            | Coste (EE. UU., fuera de grandes eventos)               |
+| -------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------- |
 | Lightning Deal / Best Deal | Un descuento de tiempo limitado en la página de ofertas de Amazon | $70 al día más 1% de las ventas de la oferta (con tope) |
-| Prime Exclusive Discount   | Un descuento que solo ven los miembros Prime       | Consulta Seller Central                    |
+| Prime Exclusive Discount   | Un descuento que solo ven los miembros Prime                      | Consulta Seller Central                                 |
 
 Las ofertas suelen exigir historial de ventas y buenas valoraciones para poder participar. Normalmente son para **después** del lanzamiento, cuando tu producto ya tiene reseñas.
 

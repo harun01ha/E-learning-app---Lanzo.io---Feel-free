@@ -18,14 +18,14 @@ Si pones un precio demasiado bajo, necesitas cantidades enormes de ventas, atrae
 
 ## Rangos de precio de ejemplo (nuestra guía, 2026)
 
-| Producto                                      | Rango habitual                          |
-| --------------------------------------------- | --------------------------------------- |
+| Producto                                           | Rango habitual                     |
+| -------------------------------------------------- | ---------------------------------- |
 | Un solo imprimible o lista de verificación pequeña | $3 a $9                            |
-| Plantilla o conjunto de imprimibles           | $9 a $29                                |
+| Plantilla o conjunto de imprimibles                | $9 a $29                           |
 | Guía o cuaderno de trabajo con hojas de ejercicios | $15 a $39                          |
 | Herramienta de hoja de cálculo o sistema de Notion | $15 a $49                          |
-| Minicurso                                     | $29 a $99                               |
-| App pequeña                                   | $5 a $15 al mes, o un precio anual      |
+| Minicurso                                          | $29 a $99                          |
+| App pequeña                                        | $5 a $15 al mes, o un precio anual |
 
 Son puntos de partida. Los productos específicos para profesionales (docentes, salones de belleza, agentes inmobiliarios) suelen venderse en la parte alta porque les ahorran tiempo de trabajo.
 

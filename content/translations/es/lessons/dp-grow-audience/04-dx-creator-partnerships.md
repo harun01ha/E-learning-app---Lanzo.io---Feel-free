@@ -12,10 +12,10 @@ Un creador que de verdad usa tu planificador puede vender más en un solo vídeo
 
 ## Tipos de alianza
 
-| Tipo                       | Tú das              | Tú obtienes                     |
-| -------------------------- | ------------------- | ------------------------------- |
-| Afiliado                   | Comisión por venta  | Ventas                          |
-| Publicación patrocinada    | Una tarifa          | Alcance                         |
+| Tipo                        | Tú das                | Tú obtienes                   |
+| --------------------------- | --------------------- | ----------------------------- |
+| Afiliado                    | Comisión por venta    | Ventas                        |
+| Publicación patrocinada     | Una tarifa            | Alcance                       |
 | Producto creado en conjunto | Parte de los ingresos | Su audiencia + su experiencia |
 
 ## Hazlo, paso a paso

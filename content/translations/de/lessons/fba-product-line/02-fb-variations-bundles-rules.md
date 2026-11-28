@@ -12,11 +12,11 @@ Varianten bringen Größen und Farben auf eine Seite und teilen die Bewertungen.
 
 ## Variante, Set oder eigenes Angebot?
 
-| Situation                                          | Wähle                    |
-| -------------------------------------------------- | ------------------------ |
-| Dasselbe Produkt, andere Größe oder Farbe          | Variante                 |
-| Zwei oder mehr Produkte, die zusammen genutzt werden | Set (eigenes Angebot)  |
-| Anderes Produkt für dieselben Käufer*innen         | Eigenes Angebot          |
+| Situation                                            | Wähle                 |
+| ---------------------------------------------------- | --------------------- |
+| Dasselbe Produkt, andere Größe oder Farbe            | Variante              |
+| Zwei oder mehr Produkte, die zusammen genutzt werden | Set (eigenes Angebot) |
+| Anderes Produkt für dieselben Käufer*innen           | Eigenes Angebot       |
 
 ## Regeln, die du dir merken solltest
 

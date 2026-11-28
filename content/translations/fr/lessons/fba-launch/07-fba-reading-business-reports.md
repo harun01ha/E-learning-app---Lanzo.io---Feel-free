@@ -15,23 +15,23 @@ estCostText: Gratuit
 **Regarde cet écran :** [Amazon: 5 ways to use Amazon seller dashboards and tools](https://sell.amazon.com/blog/amazon-seller-dashboard)
 Dans Seller Central : **Reports → Business Reports → Detail Page Sales and Traffic by Child Item** (Rapports → Rapports d'activité → Ventes et trafic de la page détaillée par article enfant).
 
-| Colonne                 | Signification                                                              |
-| ----------------------- | -------------------------------------------------------------------------- |
-| Sessions                | Visites sur ta fiche (une personne dans une journée compte une fois)       |
-| Page views              | Tous les chargements de page                                               |
-| Units ordered           | Unités vendues                                                             |
-| Unit session percentage | Unités commandées ÷ sessions : ton **taux de conversion**                  |
+| Colonne                 | Signification                                                        |
+| ----------------------- | -------------------------------------------------------------------- |
+| Sessions                | Visites sur ta fiche (une personne dans une journée compte une fois) |
+| Page views              | Tous les chargements de page                                         |
+| Units ordered           | Unités vendues                                                       |
+| Unit session percentage | Unités commandées ÷ sessions : ton **taux de conversion**            |
 
 Règle la période sur les 7 derniers jours et compare chaque semaine dans ton onglet Lancement.
 
 ## Diagnostique le problème
 
-| Ce que tu vois                                              | Problème probable                       | Quoi corriger                                                  |
-| ----------------------------------------------------------- | --------------------------------------- | -------------------------------------------------------------- |
-| Très peu de sessions, les pubs ont peu d'impressions        | Pas assez de visibilité                 | Enchères ou budget des pubs ; mots-clés ; pertinence du titre  |
-| Les pubs ont beaucoup d'impressions mais peu de clics (CTR bas) | Ta fiche ne se démarque pas dans la recherche | Image principale, titre, prix, nombre d'avis            |
-| Beaucoup de sessions, faible conversion                     | Les gens visitent mais n'achètent pas   | Images, puces, prix, avis, A+                                  |
-| Bonne conversion, puis des retours ou de mauvais avis       | Le produit déçoit                       | Le produit, les instructions, ou ce que promet la fiche        |
+| Ce que tu vois                                                  | Problème probable                             | Quoi corriger                                                 |
+| --------------------------------------------------------------- | --------------------------------------------- | ------------------------------------------------------------- |
+| Très peu de sessions, les pubs ont peu d'impressions            | Pas assez de visibilité                       | Enchères ou budget des pubs ; mots-clés ; pertinence du titre |
+| Les pubs ont beaucoup d'impressions mais peu de clics (CTR bas) | Ta fiche ne se démarque pas dans la recherche | Image principale, titre, prix, nombre d'avis                  |
+| Beaucoup de sessions, faible conversion                         | Les gens visitent mais n'achètent pas         | Images, puces, prix, avis, A+                                 |
+| Bonne conversion, puis des retours ou de mauvais avis           | Le produit déçoit                             | Le produit, les instructions, ou ce que promet la fiche       |
 
 ## Repères approximatifs
 

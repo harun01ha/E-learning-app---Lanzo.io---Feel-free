@@ -23,14 +23,14 @@ Wenn du das spät in der Saison liest, mach die leichte Version: nur die Schritt
 
 ## Der Zeitplan
 
-| Wann                             | Aufgabe                                                                                              |
-| -------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| **September**                    | Hero-Produkte wählen, Lieferantenkapazität prüfen, Puffer-Bestand bestellen, Kreativmaterial planen |
-| **Oktober**                      | E-Mail-Liste aufbauen (Gewinnspiel, Geschenkratgeber), Feiertags-Kreativmaterial machen, Angebote testen |
-| **Anfang November**              | Angebote und Preise festlegen, E-Mails und Anzeigen vorbereiten, Helfer briefen                      |
-| **Black Friday bis Cyber Monday** | Angebote laufen lassen, Bestand und Anzeigen täglich prüfen, schnell antworten                      |
-| **Dezember**                     | **Versandschlusstermine** deutlich zeigen, nach dem Schlusstermin auf Geschenkgutscheine umstellen   |
-| **Januar**                       | Retourensaison, Ergebnisse auswerten                                                                 |
+| Wann                              | Aufgabe                                                                                                  |
+| --------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| **September**                     | Hero-Produkte wählen, Lieferantenkapazität prüfen, Puffer-Bestand bestellen, Kreativmaterial planen      |
+| **Oktober**                       | E-Mail-Liste aufbauen (Gewinnspiel, Geschenkratgeber), Feiertags-Kreativmaterial machen, Angebote testen |
+| **Anfang November**               | Angebote und Preise festlegen, E-Mails und Anzeigen vorbereiten, Helfer briefen                          |
+| **Black Friday bis Cyber Monday** | Angebote laufen lassen, Bestand und Anzeigen täglich prüfen, schnell antworten                           |
+| **Dezember**                      | **Versandschlusstermine** deutlich zeigen, nach dem Schlusstermin auf Geschenkgutscheine umstellen       |
+| **Januar**                        | Retourensaison, Ergebnisse auswerten                                                                     |
 
 ## Schritt für Schritt
 

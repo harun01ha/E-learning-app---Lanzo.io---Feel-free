@@ -22,11 +22,11 @@ Ziel sind 30 bis 50 Begriffe in einem neuen Tab „Keywords“:
 
 ## Schritt 2: Sortieren
 
-| Gruppe | Was | Wohin damit |
-| --- | --- | --- |
-| Haupt-Keywords (1 bis 3) | Die Begriffe mit dem höchsten Volumen und der größten Genauigkeit | Titel, möglichst am Anfang |
-| Wichtige (5 bis 10) | Starke Begriffe mit anderer Bedeutung oder Verwendung | Produkthighlights und Stichpunkte |
-| Long Tail (der Rest) | Konkrete Formulierungen, Synonyme, andere Schreibweisen | Stichpunkte, Beschreibung, versteckte Suchbegriffe |
+| Gruppe                   | Was                                                               | Wohin damit                                        |
+| ------------------------ | ----------------------------------------------------------------- | -------------------------------------------------- |
+| Haupt-Keywords (1 bis 3) | Die Begriffe mit dem höchsten Volumen und der größten Genauigkeit | Titel, möglichst am Anfang                         |
+| Wichtige (5 bis 10)      | Starke Begriffe mit anderer Bedeutung oder Verwendung             | Produkthighlights und Stichpunkte                  |
+| Long Tail (der Rest)     | Konkrete Formulierungen, Synonyme, andere Schreibweisen           | Stichpunkte, Beschreibung, versteckte Suchbegriffe |
 
 Streiche alles, was dein Produkt nicht wahrheitsgemäß beschreibt. „Spülmaschinenfest“ gehört nur hinein, wenn es stimmt.
 

@@ -12,12 +12,12 @@ Eine Vorlage oder einen Kurs in Aktion zu sehen beantwortet Fragen, die eine Sei
 
 ## Eine 30-Minuten-Demo
 
-| Minuten | Teil                                                     |
-| ------- | -------------------------------------------------------- |
-| 0-5     | Für wen es ist, was sie sehen werden                     |
-| 5-20    | Live-Demo: echte Nutzung, echte Ergebnisse               |
-| 20-27   | Fragen                                                   |
-| 27-30   | Angebot, mit klarer Frist, wenn sie echt ist             |
+| Minuten | Teil                                         |
+| ------- | -------------------------------------------- |
+| 0-5     | Für wen es ist, was sie sehen werden         |
+| 5-20    | Live-Demo: echte Nutzung, echte Ergebnisse   |
+| 20-27   | Fragen                                       |
+| 27-30   | Angebot, mit klarer Frist, wenn sie echt ist |
 
 Schick die Aufzeichnung an alle, die sich angemeldet haben.
 

@@ -14,13 +14,13 @@ La mayoría de los principiantes o abandonan tras dos semanas tranquilas o sigue
 
 Usa tus números semanales para encontrar el paso débil y cambia lo más pequeño que podría arreglarlo:
 
-| Problema (durante al menos 4 semanas) | Cambia primero                                          |
-| ------------------------------------- | ------------------------------------------------------- |
-| Poca gente ve tu contenido            | Ganchos, temas o ritmo de publicación                   |
-| La gente lo ve pero no visita         | Un enlace más claro y una razón para hacer clic         |
-| Los visitantes no se apuntan          | El título del producto gratis o la página de registro   |
+| Problema (durante al menos 4 semanas) | Cambia primero                                                   |
+| ------------------------------------- | ---------------------------------------------------------------- |
+| Poca gente ve tu contenido            | Ganchos, temas o ritmo de publicación                            |
+| La gente lo ve pero no visita         | Un enlace más claro y una razón para hacer clic                  |
+| Los visitantes no se apuntan          | El título del producto gratis o la página de registro            |
 | Los que se apuntan no compran         | Página del producto, vista previa, precio, correos de bienvenida |
-| Los compradores piden reembolsos      | El producto en sí, o las promesas de la página          |
+| Los compradores piden reembolsos      | El producto en sí, o las promesas de la página                   |
 
 ## Nuestras pautas para cambios más grandes
 

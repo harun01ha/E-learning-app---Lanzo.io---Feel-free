@@ -32,12 +32,12 @@ Gute Affiliates sind oft deine zufriedensten Käufer:innen, Leute aus derselben 
 
 ## Bedingungen festlegen
 
-| Bedingung         | Beispiel                                                                         |
-| ----------------- | -------------------------------------------------------------------------------- |
-| Provision         | 30 bis 50 % bei digitalen Produkten                                              |
-| Cookie-Dauer      | 30 Tage                                                                          |
-| Auszahlung        | Monatlich, nach der Rückerstattungsfrist                                         |
-| Regeln            | Werbung kennzeichnen, keine bezahlte Werbung auf deinen Markennamen, kein Spam   |
+| Bedingung    | Beispiel                                                                       |
+| ------------ | ------------------------------------------------------------------------------ |
+| Provision    | 30 bis 50 % bei digitalen Produkten                                            |
+| Cookie-Dauer | 30 Tage                                                                        |
+| Auszahlung   | Monatlich, nach der Rückerstattungsfrist                                       |
+| Regeln       | Werbung kennzeichnen, keine bezahlte Werbung auf deinen Markennamen, kein Spam |
 
 ## Weg 2: Du empfiehlst Tools
 

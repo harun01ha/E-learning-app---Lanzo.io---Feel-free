@@ -12,12 +12,12 @@ Si ya creas plantillas con regularidad, una suscripción a la biblioteca convier
 
 ## Plan
 
-| Parte                | Ejemplo                              |
-| -------------------- | ------------------------------------ |
-| Biblioteca           | Todas las plantillas actuales        |
-| Novedades cada mes   | 3 plantillas nuevas                  |
-| Precio               | Mensual y anual con descuento        |
-| Plan de lanzamientos | 6 meses de ideas de plantillas       |
+| Parte                | Ejemplo                        |
+| -------------------- | ------------------------------ |
+| Biblioteca           | Todas las plantillas actuales  |
+| Novedades cada mes   | 3 plantillas nuevas            |
+| Precio               | Mensual y anual con descuento  |
+| Plan de lanzamientos | 6 meses de ideas de plantillas |
 
 ## Hazlo, paso a paso
 

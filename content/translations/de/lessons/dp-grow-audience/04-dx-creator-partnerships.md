@@ -12,11 +12,11 @@ Eine Creator:in, die dein Planer-Produkt wirklich nutzt, kann in einem einzigen 
 
 ## Arten von Partnerschaften
 
-| Art                             | Du gibst            | Du bekommst                       |
-| ------------------------------- | ------------------- | --------------------------------- |
-| Affiliate                       | Provision pro Verkauf | Verkäufe                        |
-| Bezahlter Beitrag               | Ein Honorar         | Reichweite                        |
-| Gemeinsam entwickeltes Produkt  | Umsatzbeteiligung   | Ihr Publikum + ihre Expertise     |
+| Art                            | Du gibst              | Du bekommst                   |
+| ------------------------------ | --------------------- | ----------------------------- |
+| Affiliate                      | Provision pro Verkauf | Verkäufe                      |
+| Bezahlter Beitrag              | Ein Honorar           | Reichweite                    |
+| Gemeinsam entwickeltes Produkt | Umsatzbeteiligung     | Ihr Publikum + ihre Expertise |
 
 ## Los geht's, Schritt für Schritt
 

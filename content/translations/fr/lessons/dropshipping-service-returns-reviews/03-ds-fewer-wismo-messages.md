@@ -22,13 +22,13 @@ Les messages « où est ma commande ? » (WISMO, de « where is my order ») te 
 
 ## Cinq correctifs
 
-| Correctif                                      | Où                                                                                    |
-| ---------------------------------------------- | ------------------------------------------------------------------------------------- |
-| 1. Une fourchette de livraison honnête         | Page produit, panier, paiement, e-mail de confirmation                                |
-| 2. « Ce qui se passe ensuite » dans la confirmation | Jours de préparation, quand le suivi arrive, combien de temps il met à se mettre à jour |
-| 3. Page de suivi à ton image                   | Lien dans chaque e-mail d'expédition                                                  |
-| 4. Message de retard envoyé avant qu'on te le demande | Envoyé quand un colis n'avance plus                                            |
-| 5. FAQ sur la page de contact                  | Au-dessus du formulaire de contact, avec le lien vers la page de suivi                |
+| Correctif                                             | Où                                                                                      |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| 1. Une fourchette de livraison honnête                | Page produit, panier, paiement, e-mail de confirmation                                  |
+| 2. « Ce qui se passe ensuite » dans la confirmation   | Jours de préparation, quand le suivi arrive, combien de temps il met à se mettre à jour |
+| 3. Page de suivi à ton image                          | Lien dans chaque e-mail d'expédition                                                    |
+| 4. Message de retard envoyé avant qu'on te le demande | Envoyé quand un colis n'avance plus                                                     |
+| 5. FAQ sur la page de contact                         | Au-dessus du formulaire de contact, avec le lien vers la page de suivi                  |
 
 ## Fais-le, étape par étape
 

@@ -22,13 +22,13 @@ Otros países, incluidos los de la UE, también exigen el trabajo creativo propi
 
 ## Qué significa esto para tu producto
 
-| Parte del producto                                                                                     | ¿Probablemente protegida?                            |
-| ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------- |
-| Un capítulo que escribió la IA y que pegaste sin cambios                                               | Probablemente no                                     |
-| Un capítulo que escribiste tú, con la IA corrigiendo la gramática                                      | Sí, es tu escritura                                  |
+| Parte del producto                                                                                    | ¿Probablemente protegida?                                   |
+| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| Un capítulo que escribió la IA y que pegaste sin cambios                                              | Probablemente no                                            |
+| Un capítulo que escribiste tú, con la IA corrigiendo la gramática                                     | Sí, es tu escritura                                         |
 | Tu propia estructura, pasos y ejemplos, con la IA redactando algunas secciones que luego reescribiste | Las partes humanas y la organización general pueden estarlo |
-| Una imagen de IA usada tal cual                                                                        | Probablemente no                                     |
-| Tus fotos, tus capturas de pantalla, tus ejemplos resueltos                                            | Sí                                                   |
+| Una imagen de IA usada tal cual                                                                       | Probablemente no                                            |
+| Tus fotos, tus capturas de pantalla, tus ejemplos resueltos                                           | Sí                                                          |
 
 ## Cómo hacerlo tuyo
 

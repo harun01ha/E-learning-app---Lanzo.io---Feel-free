@@ -12,16 +12,16 @@ La vérification d'identité est la porte d'entrée pour vendre. Si les document
 
 ## Ce qu'il te faut
 
-| Élément | Remarques |
-| --- | --- |
-| Pièce d'identité officielle | Passeport ou carte d'identité nationale, en cours de validité, avec une photo nette des quatre coins |
-| Adresse e-mail | Une adresse que tu garderas ; idéalement une adresse professionnelle |
-| Carte bancaire | Elle doit fonctionner à l'international ; Amazon y prélève les frais si ton solde ne les couvre pas |
-| Compte bancaire | Pour tes versements ; à ton nom ou au nom de ton entreprise |
-| Immatriculation de l'entreprise | Seulement si tu t'inscris en tant qu'entreprise |
-| Justificatif de domicile | Un relevé bancaire ou de carte des **180 derniers jours** |
-| Informations fiscales | Expliquées dans la leçon suivante |
-| Numéro de téléphone | Pour les codes et la vérification |
+| Élément                         | Remarques                                                                                            |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| Pièce d'identité officielle     | Passeport ou carte d'identité nationale, en cours de validité, avec une photo nette des quatre coins |
+| Adresse e-mail                  | Une adresse que tu garderas ; idéalement une adresse professionnelle                                 |
+| Carte bancaire                  | Elle doit fonctionner à l'international ; Amazon y prélève les frais si ton solde ne les couvre pas  |
+| Compte bancaire                 | Pour tes versements ; à ton nom ou au nom de ton entreprise                                          |
+| Immatriculation de l'entreprise | Seulement si tu t'inscris en tant qu'entreprise                                                      |
+| Justificatif de domicile        | Un relevé bancaire ou de carte des **180 derniers jours**                                            |
+| Informations fiscales           | Expliquées dans la leçon suivante                                                                    |
+| Numéro de téléphone             | Pour les codes et la vérification                                                                    |
 
 ## Étape par étape
 

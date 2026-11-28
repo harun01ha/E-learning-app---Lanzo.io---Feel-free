@@ -19,11 +19,11 @@ Cette leçon donne des informations générales, pas des conseils fiscaux. Les i
 **Regarde cet écran :** [Amazon: Seller registration in 5 steps](https://sell.amazon.com/sell/registration-guide)
 Dans Seller Central, Amazon te demande de remplir un **entretien fiscal** (tax interview). Il remplit pour toi le bon formulaire américain :
 
-| Tu es | Formulaire |
-| --- | --- |
-| Citoyen, résident ou entreprise des États-Unis | **W-9** |
-| Un particulier hors des États-Unis | **W-8BEN** |
-| Une entreprise hors des États-Unis | **W-8BEN-E** |
+| Tu es                                          | Formulaire   |
+| ---------------------------------------------- | ------------ |
+| Citoyen, résident ou entreprise des États-Unis | **W-9**      |
+| Un particulier hors des États-Unis             | **W-8BEN**   |
+| Une entreprise hors des États-Unis             | **W-8BEN-E** |
 
 Utilise le même nom légal et la même adresse que pour ton inscription. Garde une copie.
 

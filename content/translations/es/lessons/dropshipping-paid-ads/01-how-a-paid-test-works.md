@@ -21,21 +21,21 @@ Tu primera prueba de pago no va de hacerte rico. Va de comprar **información**:
 
 Pagas a una plataforma para que muestre tus vídeos a personas que podrían querer el producto. Fijas un presupuesto y un límite (mira "Presupuesto y reglas de parada antes de gastar"). Cuando has gastado lo suficiente, comparas tu **coste por compra** con tu **coste de equilibrio por compra** de la lección "Tu coste de equilibrio por compra", y decides: parar, cambiar o continuar (la fase "Lanza y lee los números").
 
-| Una prueba **puede** decirte                          | Una prueba **no puede** decirte                                  |
-| ----------------------------------------------------- | ---------------------------------------------------------------- |
-| Si tu vídeo detiene a la gente y consigue clics       | Si el producto funcionaría con un presupuesto mayor              |
-| Si los visitantes añaden al carrito y compran         | Si serás rentable durante meses                                  |
-| Más o menos cuánto te cuesta hoy una venta            | Nada, si el presupuesto es demasiado pequeño o está repartido    |
+| Una prueba **puede** decirte                    | Una prueba **no puede** decirte                               |
+| ----------------------------------------------- | ------------------------------------------------------------- |
+| Si tu vídeo detiene a la gente y consigue clics | Si el producto funcionaría con un presupuesto mayor           |
+| Si los visitantes añaden al carrito y compran   | Si serás rentable durante meses                               |
+| Más o menos cuánto te cuesta hoy una venta      | Nada, si el presupuesto es demasiado pequeño o está repartido |
 
 ## Las tres grandes plataformas
 
-| Plataforma                | **Meta** (Facebook, Instagram)                                              | **TikTok**                                                                                         | **Google** (Búsqueda, Shopping, YouTube)                                              |
-| ------------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Cómo te encuentra la gente | Interrumpes su desplazamiento con un vídeo                                 | Interrumpes su desplazamiento con un vídeo                                                         | **Buscan** algo, o ven YouTube                                                        |
-| Ideal para                | Productos que necesitan una demostración corta, muchos grupos de edad       | Productos divertidos de ver, públicos más jóvenes, vídeos que ya funcionaron bien de forma orgánica | Productos que la gente ya busca por nombre ("soporte de móvil para rejilla del coche") |
-| Qué necesitas             | Vídeos de la fase "Vídeos y TikTok orgánico", una página de Facebook        | Vídeos de la fase "Vídeos y TikTok orgánico", tu cuenta de TikTok                                  | Un feed de productos de Merchant Center; para YouTube, vídeos                         |
-| Presupuesto mínimo        | Se fija en la herramienta de anuncios; varía según la moneda                | Presupuesto diario de campaña por encima de $50 y de grupo de anuncios por encima de $20 (ayuda de TikTok, 26 oct 2026) | Se fija en la herramienta de anuncios; tú eliges un presupuesto diario |
-| Datos de los que aprenderás | Detallados, rápidos                                                       | Detallados, rápidos                                                                                | Los términos de búsqueda que usó la gente; más lentos de reunir                       |
+| Plataforma                  | **Meta** (Facebook, Instagram)                                        | **TikTok**                                                                                                              | **Google** (Búsqueda, Shopping, YouTube)                                               |
+| --------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| Cómo te encuentra la gente  | Interrumpes su desplazamiento con un vídeo                            | Interrumpes su desplazamiento con un vídeo                                                                              | **Buscan** algo, o ven YouTube                                                         |
+| Ideal para                  | Productos que necesitan una demostración corta, muchos grupos de edad | Productos divertidos de ver, públicos más jóvenes, vídeos que ya funcionaron bien de forma orgánica                     | Productos que la gente ya busca por nombre ("soporte de móvil para rejilla del coche") |
+| Qué necesitas               | Vídeos de la fase "Vídeos y TikTok orgánico", una página de Facebook  | Vídeos de la fase "Vídeos y TikTok orgánico", tu cuenta de TikTok                                                       | Un feed de productos de Merchant Center; para YouTube, vídeos                          |
+| Presupuesto mínimo          | Se fija en la herramienta de anuncios; varía según la moneda          | Presupuesto diario de campaña por encima de $50 y de grupo de anuncios por encima de $20 (ayuda de TikTok, 26 oct 2026) | Se fija en la herramienta de anuncios; tú eliges un presupuesto diario                 |
+| Datos de los que aprenderás | Detallados, rápidos                                                   | Detallados, rápidos                                                                                                     | Los términos de búsqueda que usó la gente; más lentos de reunir                        |
 
 ## Cómo elegir
 

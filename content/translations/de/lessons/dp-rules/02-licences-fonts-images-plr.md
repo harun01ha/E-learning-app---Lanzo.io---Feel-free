@@ -18,13 +18,13 @@ Ein Produkt mit einer Schrift oder einem Bild, das du nicht verkaufen darfst, ka
 
 ## Bilder und Grafiken
 
-| Quelle                                      | Meist okay in einem Produkt, das du verkaufst?                                                                                  |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| Deine eigenen Fotos und Zeichnungen         | Ja                                                                                                                              |
-| KI-Bilder, die du erstellt hast             | Meist, nach den Bedingungen des Tools; vielleicht besitzt du kein Urheberrecht (vorherige Lektion)                              |
-| Stock-Seiten mit kommerzieller Lizenz       | Oft, aber viele verbieten, das Bild selbst oder in einer Vorlage zu verkaufen, die andere weiterverwenden. Lies die Lizenz      |
-| Bilder aus der Google-Suche oder von Pinterest | Nein                                                                                                                         |
-| Berühmte Figuren, Logos, Markennamen        | Nein                                                                                                                            |
+| Quelle                                         | Meist okay in einem Produkt, das du verkaufst?                                                                             |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Deine eigenen Fotos und Zeichnungen            | Ja                                                                                                                         |
+| KI-Bilder, die du erstellt hast                | Meist, nach den Bedingungen des Tools; vielleicht besitzt du kein Urheberrecht (vorherige Lektion)                         |
+| Stock-Seiten mit kommerzieller Lizenz          | Oft, aber viele verbieten, das Bild selbst oder in einer Vorlage zu verkaufen, die andere weiterverwenden. Lies die Lizenz |
+| Bilder aus der Google-Suche oder von Pinterest | Nein                                                                                                                       |
+| Berühmte Figuren, Logos, Markennamen           | Nein                                                                                                                       |
 
 ## Canva: Die Regeln, über die Verkäufer stolpern
 

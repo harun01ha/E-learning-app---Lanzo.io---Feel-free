@@ -12,11 +12,11 @@ Design ist wichtig, aber weniger als du denkst. Käufer:innen wollen einen Guide
 
 ## Wähle ein Tool
 
-| Tool                     | Am besten für                                      | Hinweise                                                                                                       |
-| ------------------------ | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| **Canva**                | Guides, Arbeitshefte, Druckvorlagen, Cover         | Riesige Vorlagen-Bibliothek; der kostenlose Tarif reicht zum Start. Lies Canvas Verkaufsregeln (Phase 2)       |
-| **Gamma**                | Schnelle, saubere Guides im Dokumentstil aus deinem Text | Die KI erstellt Layouts aus deinem Text; der kostenlose Tarif hat begrenzte Credits und Gamma-Branding; Export als PDF |
-| **Google Docs oder Word** | Einfache Text-Guides                              | Gut für eine erste Version; weniger visuell                                                                    |
+| Tool                      | Am besten für                                            | Hinweise                                                                                                               |
+| ------------------------- | -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| **Canva**                 | Guides, Arbeitshefte, Druckvorlagen, Cover               | Riesige Vorlagen-Bibliothek; der kostenlose Tarif reicht zum Start. Lies Canvas Verkaufsregeln (Phase 2)               |
+| **Gamma**                 | Schnelle, saubere Guides im Dokumentstil aus deinem Text | Die KI erstellt Layouts aus deinem Text; der kostenlose Tarif hat begrenzte Credits und Gamma-Branding; Export als PDF |
+| **Google Docs oder Word** | Einfache Text-Guides                                     | Gut für eine erste Version; weniger visuell                                                                            |
 
 ## Ein einfaches Design-System
 

@@ -14,12 +14,12 @@ Tes premiers acheteurs te font déjà confiance. Leur vendre une étape suivante
 
 Chaque échelon résout le **problème suivant** de la même personne. Exemple pour « parents occupés qui veulent des dîners sains et pas chers » (les prix ne sont que des exemples) :
 
-| Échelon  | Produit                                                                          | Prix d'exemple |
-| -------- | -------------------------------------------------------------------------------- | -------------- |
-| Gratuit  | Plan de dîners pour 1 semaine + liste de courses                                 | $0             |
-| Départ   | Guide de menus sur 4 semaines                                                    | $15            |
-| Central  | Système de planification des repas (Notion ou tableur) + 12 semaines de plans    | $39            |
-| Supérieur | Mini-cours : cuisiner en lots pour toute la semaine                             | $79            |
+| Échelon   | Produit                                                                       | Prix d'exemple |
+| --------- | ----------------------------------------------------------------------------- | -------------- |
+| Gratuit   | Plan de dîners pour 1 semaine + liste de courses                              | $0             |
+| Départ    | Guide de menus sur 4 semaines                                                 | $15            |
+| Central   | Système de planification des repas (Notion ou tableur) + 12 semaines de plans | $39            |
+| Supérieur | Mini-cours : cuisiner en lots pour toute la semaine                           | $79            |
 
 Tu ne crées pas tout ça maintenant. Tu l'écris pour que chaque nouveau produit trouve sa place.
 

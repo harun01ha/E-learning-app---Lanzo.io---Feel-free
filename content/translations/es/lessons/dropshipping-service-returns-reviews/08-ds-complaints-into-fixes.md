@@ -45,12 +45,12 @@ Toma la causa principal y escribe cinco porqués. Ejemplo: las devoluciones dice
 ::: step 4. Elige la mejora de la tabla
 Usa esta tabla:
 
-| Causa         | Mejora                                                                      |
-| ------------- | --------------------------------------------------------------------------- |
-| Expectativas  | Fotos reales, tabla de tallas, descripción honesta de lo que no es          |
-| Entrega       | Plazo honesto, método de envío más rápido, almacén en EE. UU. o la UE más adelante |
-| Producto      | Mejor proveedor, control de calidad por un agente, o dejar de venderlo      |
-| Embalaje      | Pedir al proveedor un mejor embalaje o plástico de burbujas                 |
+| Causa        | Mejora                                                                             |
+| ------------ | ---------------------------------------------------------------------------------- |
+| Expectativas | Fotos reales, tabla de tallas, descripción honesta de lo que no es                 |
+| Entrega      | Plazo honesto, método de envío más rápido, almacén en EE. UU. o la UE más adelante |
+| Producto     | Mejor proveedor, control de calidad por un agente, o dejar de venderlo             |
+| Embalaje     | Pedir al proveedor un mejor embalaje o plástico de burbujas                        |
 
 Elige una. Escríbela en una frase con una fecha.
 

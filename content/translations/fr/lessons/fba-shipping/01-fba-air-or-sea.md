@@ -14,12 +14,12 @@ Le transport est souvent la deuxième plus grosse dépense après le produit lui
 
 Ce sont des fourchettes typiques, pas des devis. Les prix et les délais réels changent selon la saison et la route.
 
-| Mode                                         | Délai typique de porte à porte | Coût                                 | Idéal pour                                                  |
-| -------------------------------------------- | ------------------------------ | ------------------------------------ | ----------------------------------------------------------- |
-| Transporteur express (DHL, FedEx, UPS)       | Environ 5 à 10 jours           | Le plus élevé par kg                 | Échantillons et très petites commandes (moins d'environ 100 kg) |
-| Fret aérien                                  | Environ 10 à 20 jours          | Moyen à élevé                        | Petites commandes légères dont tu as besoin vite            |
-| Fret maritime, conteneur partagé (LCL)       | Environ 30 à 50 jours          | Le plus bas par kg pour les gros volumes | Commandes d'environ 1 à 15 mètres cubes                 |
-| Fret maritime, conteneur complet (FCL)       | Environ 30 à 45 jours          | Le plus bas par unité pour les grosses commandes | Grosses commandes (pas pour une première commande) |
+| Mode                                   | Délai typique de porte à porte | Coût                                             | Idéal pour                                                      |
+| -------------------------------------- | ------------------------------ | ------------------------------------------------ | --------------------------------------------------------------- |
+| Transporteur express (DHL, FedEx, UPS) | Environ 5 à 10 jours           | Le plus élevé par kg                             | Échantillons et très petites commandes (moins d'environ 100 kg) |
+| Fret aérien                            | Environ 10 à 20 jours          | Moyen à élevé                                    | Petites commandes légères dont tu as besoin vite                |
+| Fret maritime, conteneur partagé (LCL) | Environ 30 à 50 jours          | Le plus bas par kg pour les gros volumes         | Commandes d'environ 1 à 15 mètres cubes                         |
+| Fret maritime, conteneur complet (FCL) | Environ 30 à 45 jours          | Le plus bas par unité pour les grosses commandes | Grosses commandes (pas pour une première commande)              |
 
 ## Ce qui décide
 

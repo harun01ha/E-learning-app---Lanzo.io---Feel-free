@@ -27,11 +27,11 @@ Los proveedores de marketplace son perfectos para probar: sin pedidos mínimos y
 
 ## Los siguientes escalones
 
-| Paso                                      | Qué cambia                                                                            | Riesgo                      |
-| ----------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------- |
-| **Agente de compras privado**             | El agente compra, revisa y envía por ti, a menudo más rápido y con embalaje propio    | Bajo: sigue siendo por pedido |
-| **Stock a granel en un almacén de EE. UU. o la UE** | Compras el stock por adelantado; entrega local rápida                       | Medio: dinero en stock      |
-| **Tu propio producto con marca**          | Logo, embalaje y a veces cambios en el producto                                       | Mayor: pedidos mínimos      |
+| Paso                                                | Qué cambia                                                                         | Riesgo                        |
+| --------------------------------------------------- | ---------------------------------------------------------------------------------- | ----------------------------- |
+| **Agente de compras privado**                       | El agente compra, revisa y envía por ti, a menudo más rápido y con embalaje propio | Bajo: sigue siendo por pedido |
+| **Stock a granel en un almacén de EE. UU. o la UE** | Compras el stock por adelantado; entrega local rápida                              | Medio: dinero en stock        |
+| **Tu propio producto con marca**                    | Logo, embalaje y a veces cambios en el producto                                    | Mayor: pedidos mínimos        |
 
 La mayoría de las tiendas avanzan paso a paso. Las próximas lecciones cubren cada uno.
 

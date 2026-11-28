@@ -28,12 +28,12 @@ Mets tout ça sur une « liste de la version 2 » pour ne pas perdre les idées.
 
 ## Écris ton périmètre
 
-|                  | Version 1                             | Liste de la version 2                    |
-| ---------------- | ------------------------------------- | ---------------------------------------- |
-| Pièce principale | Guide de 20 pages                     | Visite guidée en vidéo                   |
-| Complément       | Feuille de liste de courses           | Fiches recettes                          |
+|                  | Version 1                                 | Liste de la version 2                 |
+| ---------------- | ----------------------------------------- | ------------------------------------- |
+| Pièce principale | Guide de 20 pages                         | Visite guidée en vidéo                |
+| Complément       | Feuille de liste de courses               | Fiches recettes                       |
 | Sujets           | Préparation du dimanche, 12 repas, snacks | Version végétarienne, version famille |
-| Design           | Mise en page Canva épurée             | Illustrations sur mesure                 |
+| Design           | Mise en page Canva épurée                 | Illustrations sur mesure              |
 
 ## Fixe une date de fin
 

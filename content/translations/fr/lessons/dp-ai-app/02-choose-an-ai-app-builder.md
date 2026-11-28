@@ -21,11 +21,11 @@ Tous les outils ont l'air magiques dans une démo. Les différences apparaissent
 
 ## Exemples (vérifie les détails actuels)
 
-| Outil                       | Notes issues de notre recherche (2026)                                                                                                                                                                         |
-| --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Base44**                  | Connexions et base de données intégrées. Les paiements Stripe et les domaines personnalisés demandent l'abonnement **Builder** ou supérieur. Utilise des crédits de messages pour créer et des crédits d'intégration pour certaines fonctions |
-| **Lovable**                 | Offre gratuite avec environ 5 crédits par jour ; Pro à partir d'environ 25 $ par mois. Souvent associé à Supabase pour la base de données                                                                      |
-| **Bolt, Replit et autres**  | Même principe ; compare-les avec les six points ci-dessus                                                                                                                                                      |
+| Outil                      | Notes issues de notre recherche (2026)                                                                                                                                                                                                        |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Base44**                 | Connexions et base de données intégrées. Les paiements Stripe et les domaines personnalisés demandent l'abonnement **Builder** ou supérieur. Utilise des crédits de messages pour créer et des crédits d'intégration pour certaines fonctions |
+| **Lovable**                | Offre gratuite avec environ 5 crédits par jour ; Pro à partir d'environ 25 $ par mois. Souvent associé à Supabase pour la base de données                                                                                                     |
+| **Bolt, Replit et autres** | Même principe ; compare-les avec les six points ci-dessus                                                                                                                                                                                     |
 
 Les prix, les crédits et les noms d'abonnements changent souvent. Ouvre la page des tarifs de chaque outil avant de choisir.
 

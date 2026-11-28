@@ -47,11 +47,11 @@ Cuenta los pedidos de la semana en Shopify. Para los días de preparación, rest
 ::: step 4. Actúa según la puntuación
 Usa esta tabla:
 
-| Puntuación | Acción                                                                  |
-| ---------- | ----------------------------------------------------------------------- |
-| 4 a 5      | Sigue así. Pide un precio mejor cuando el volumen sea estable           |
-| 3          | Envía una nota por escrito con los números y pide que lo arreglen       |
-| 1 a 2      | Pasa una parte de los pedidos a tu proveedor de reserva                 |
+| Puntuación | Acción                                                            |
+| ---------- | ----------------------------------------------------------------- |
+| 4 a 5      | Sigue así. Pide un precio mejor cuando el volumen sea estable     |
+| 3          | Envía una nota por escrito con los números y pide que lo arreglen |
+| 1 a 2      | Pasa una parte de los pedidos a tu proveedor de reserva           |
 
 Escribe la acción junto a la puntuación en la columna I.
 

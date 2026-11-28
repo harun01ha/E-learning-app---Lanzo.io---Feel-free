@@ -20,10 +20,10 @@ E-Mail ist der eine Kanal, der dir gehört: Keine Werbeplattform kann ihn abscha
 
 ## Zwei Arten von E-Mails
 
-| Art                  | Beispiele                                                      | Regeln                                                                                                                                                       |
-| -------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Transaktional**    | Bestellbestätigung, Versandupdate, Rückerstattung              | Nötig, um die Bestellung abzuschließen; Shopify sendet sie schon. In den USA sind sie weitgehend von CAN-SPAM ausgenommen, wenn sie nicht hauptsächlich etwas bewerben |
-| **Marketing**        | Newsletter, Angebote, neue Produkte, viele Erinnerungen        | Es gelten Regeln zu Einwilligung und Abmeldung (siehe unten)                                                                                                 |
+| Art               | Beispiele                                               | Regeln                                                                                                                                                                 |
+| ----------------- | ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Transaktional** | Bestellbestätigung, Versandupdate, Rückerstattung       | Nötig, um die Bestellung abzuschließen; Shopify sendet sie schon. In den USA sind sie weitgehend von CAN-SPAM ausgenommen, wenn sie nicht hauptsächlich etwas bewerben |
+| **Marketing**     | Newsletter, Angebote, neue Produkte, viele Erinnerungen | Es gelten Regeln zu Einwilligung und Abmeldung (siehe unten)                                                                                                           |
 
 ## Die Regeln in Kürze
 

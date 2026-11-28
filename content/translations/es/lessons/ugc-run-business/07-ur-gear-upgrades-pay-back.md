@@ -22,9 +22,9 @@ Después de tu primer buen mes es tentador comprar una cámara nueva. Pero a las
 
 **Amortización (meses) = coste ÷ beneficio extra mensual o tiempo ahorrado (en dinero)**
 
-| Artículo        | Coste | Extra al mes                  | Amortización |
-| --------------- | ----- | ----------------------------- | ------------ |
-| Luz principal   | $90   | $60 (grabaciones más rápidas) | 1,5          |
+| Artículo      | Coste | Extra al mes                  | Amortización |
+| ------------- | ----- | ----------------------------- | ------------ |
+| Luz principal | $90   | $60 (grabaciones más rápidas) | 1,5          |
 
 ## Hazlo, paso a paso
 

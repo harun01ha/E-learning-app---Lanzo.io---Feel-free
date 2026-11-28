@@ -123,11 +123,11 @@ phases:
 
   - slug: fbm-launch
     title: Starte dein Produkt
-    outcome: Dein Produkt ist live, mit einem datierten Startplan, einem 30-Tage-Anzeigentest mit Stoppregeln, ehrlichen Bewertungsanfragen und einer schriftlichen Entscheidung: behalten, ändern oder stoppen.
+    outcome: "Dein Produkt ist live, mit einem datierten Startplan, einem 30-Tage-Anzeigentest mit Stoppregeln, ehrlichen Bewertungsanfragen und einer schriftlichen Entscheidung: behalten, ändern oder stoppen."
     accessTier: premium
     milestone:
       title: Erste 30 Tage ausgewertet
-      description: Du hast deinen 30-Tage-Start durchgezogen, das Featured Offer gehalten, auf ehrliche Weise um Bewertungen gebeten und auf Basis echter Zahlen eine Entscheidung aufgeschrieben: behalten, ändern oder stoppen.
+      description: "Du hast deinen 30-Tage-Start durchgezogen, das Featured Offer gehalten, auf ehrliche Weise um Bewertungen gebeten und auf Basis echter Zahlen eine Entscheidung aufgeschrieben: behalten, ändern oder stoppen."
     modules:
       - slug: fbm-launch-plan-ads
         title: Plan und Anzeigen
@@ -147,11 +147,11 @@ phases:
 
   - slug: fbm-run-business
     title: Das Geschäft Monat für Monat führen
-    outcome: Du wertest deine Zahlen jeden Monat aus, bestellst nach, bevor die Ware ausgeht, hältst dein Konto gesund, planst die Hochsaison und triffst eine klare Entscheidung: behalten, ändern oder stoppen.
+    outcome: "Du wertest deine Zahlen jeden Monat aus, bestellst nach, bevor die Ware ausgeht, hältst dein Konto gesund, planst die Hochsaison und triffst eine klare Entscheidung: behalten, ändern oder stoppen."
     accessTier: premium
     milestone:
       title: Drei Monate ausgewertet
-      description: Du hast drei Monate echte Zahlen, einen Nachbestellplan, eine grüne Kontogesundheit und eine schriftliche Entscheidung: behalten, ändern oder stoppen.
+      description: "Du hast drei Monate echte Zahlen, einen Nachbestellplan, eine grüne Kontogesundheit und eine schriftliche Entscheidung: behalten, ändern oder stoppen."
     modules:
       - slug: fbm-run-numbers-stock
         title: Zahlen und Lagerbestand

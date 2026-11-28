@@ -14,12 +14,12 @@ Tus primeros compradores ya confían en ti. Venderles un siguiente paso que los 
 
 Cada peldaño resuelve el **siguiente** problema de la misma persona. Ejemplo para "padres ocupados que quieren cenas sanas y baratas" (los precios son solo ejemplos):
 
-| Peldaño | Producto                                                                     | Precio de ejemplo |
-| ------- | ---------------------------------------------------------------------------- | ----------------- |
-| Gratis  | Plan de cenas de 1 semana + lista de la compra                               | $0                |
-| Inicial | Guía de menú de 4 semanas                                                    | $15               |
-| Central | Sistema de planificación de menús (Notion o una hoja de cálculo) + 12 semanas de planes | $39    |
-| Mayor   | Minicurso: cocinar por lotes para toda la semana                             | $79               |
+| Peldaño | Producto                                                                                | Precio de ejemplo |
+| ------- | --------------------------------------------------------------------------------------- | ----------------- |
+| Gratis  | Plan de cenas de 1 semana + lista de la compra                                          | $0                |
+| Inicial | Guía de menú de 4 semanas                                                               | $15               |
+| Central | Sistema de planificación de menús (Notion o una hoja de cálculo) + 12 semanas de planes | $39               |
+| Mayor   | Minicurso: cocinar por lotes para toda la semana                                        | $79               |
 
 No tienes que crear todo esto ahora. Lo escribes para que cada producto nuevo encaje.
 

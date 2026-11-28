@@ -12,14 +12,14 @@ Des millions de personnes utilisent maintenant des outils d'IA sans savoir comme
 
 ## Les idées qui gardent de la valeur
 
-| Idée                                               | Exemple                                                                                                    | Pourquoi les gens paient                              |
-| -------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
-| **Guide de workflow IA pour un métier**            | « Utiliser l'IA pour rédiger les bulletins en deux fois moins de temps : un guide pour les instituteurs »  | Fait gagner des heures chaque semaine, adapté à leur travail |
-| **Kit de prompts avec exemples et méthode**        | « Kit pour annonces Etsy : 12 prompts, exemples remplis et une check-list »                                | Des résultats testés et des exemples, pas seulement des prompts |
-| **Modèle intelligent**                             | Un Google Sheet qui utilise des catégories écrites par l'IA pour un budget, ou un système Notion avec des prompts d'IA intégrés | Un outil fini, pas une liste |
-| **Pack de démarrage IA pour un type de petite entreprise** | « L'IA pour les coiffeurs indépendants : réponses, posts et messages de réservation »             | Prêt à l'emploi, adapté à leurs clients               |
-| **Formation sur un outil pour un groupe précis**   | « Canva AI pour les agents immobiliers »                                                                   | Courbe d'apprentissage évitée                         |
-| **Petite appli IA** (phase 7, en option)           | Un planificateur de repas qui crée une semaine de menus pour un régime donné                               | Usage continu ; plus de travail à faire tourner       |
+| Idée                                                       | Exemple                                                                                                                         | Pourquoi les gens paient                                        |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| **Guide de workflow IA pour un métier**                    | « Utiliser l'IA pour rédiger les bulletins en deux fois moins de temps : un guide pour les instituteurs »                       | Fait gagner des heures chaque semaine, adapté à leur travail    |
+| **Kit de prompts avec exemples et méthode**                | « Kit pour annonces Etsy : 12 prompts, exemples remplis et une check-list »                                                     | Des résultats testés et des exemples, pas seulement des prompts |
+| **Modèle intelligent**                                     | Un Google Sheet qui utilise des catégories écrites par l'IA pour un budget, ou un système Notion avec des prompts d'IA intégrés | Un outil fini, pas une liste                                    |
+| **Pack de démarrage IA pour un type de petite entreprise** | « L'IA pour les coiffeurs indépendants : réponses, posts et messages de réservation »                                           | Prêt à l'emploi, adapté à leurs clients                         |
+| **Formation sur un outil pour un groupe précis**           | « Canva AI pour les agents immobiliers »                                                                                        | Courbe d'apprentissage évitée                                   |
+| **Petite appli IA** (phase 7, en option)                   | Un planificateur de repas qui crée une semaine de menus pour un régime donné                                                    | Usage continu ; plus de travail à faire tourner                 |
 
 ## Les idées qui n'en gardent généralement pas
 

@@ -53,11 +53,11 @@ Du brauchst deine Gewinntabelle aus der letzten Lektion und fünf Minuten.
 ::: step 2. Füge die drei Formeln hinzu
 Klicke in der Beispielzeile (Zeile 2) auf jede Zelle, tippe die Formel ein und drücke die Eingabetaste.
 
-| Zelle | Formel    | Was sie macht                                                      |
-| ----- | --------- | ------------------------------------------------------------------ |
-| N2    | `=L2`     | Das Meiste, was du für einen Verkauf in Werbung zahlen kannst      |
-| O2    | `=B2/L2`  | Der ROAS, bei dem du weder gewinnst noch verlierst                 |
-| P2    | `=L2*2/3` | Dein Ziel: Du behältst ein Drittel des Gewinns vor Werbung         |
+| Zelle | Formel    | Was sie macht                                                 |
+| ----- | --------- | ------------------------------------------------------------- |
+| N2    | `=L2`     | Das Meiste, was du für einen Verkauf in Werbung zahlen kannst |
+| O2    | `=B2/L2`  | Der ROAS, bei dem du weder gewinnst noch verlierst            |
+| P2    | `=L2*2/3` | Dein Ziel: Du behältst ein Drittel des Gewinns vor Werbung    |
 
 Wenn deine Tabelle ein Komma für Dezimalstellen nutzt, tippe `;` statt `,` zwischen die Teile einer Formel.
 

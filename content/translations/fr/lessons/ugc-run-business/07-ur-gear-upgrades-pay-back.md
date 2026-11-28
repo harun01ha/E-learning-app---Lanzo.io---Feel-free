@@ -22,9 +22,9 @@ Après ton premier bon mois, il est tentant d'acheter une nouvelle caméra. Mais
 
 **Délai de rentabilisation (en mois) = coût ÷ bénéfice supplémentaire par mois ou temps gagné (en argent)**
 
-| Article              | Coût | Gain par mois                  | Rentabilisation |
-| -------------------- | ---- | ------------------------------ | --------------- |
-| Lumière principale   | 90 $ | 60 $ (tournages plus rapides)  | 1,5             |
+| Article            | Coût | Gain par mois                 | Rentabilisation |
+| ------------------ | ---- | ----------------------------- | --------------- |
+| Lumière principale | 90 $ | 60 $ (tournages plus rapides) | 1,5             |
 
 ## Fais-le, étape par étape
 

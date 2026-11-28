@@ -1,7 +1,7 @@
 ---
 slug: faceless-and-automation-explained
-title: "Qué significan de verdad \"sin cara\" y \"automatización de YouTube\""
-summary: "Entiende qué es un canal sin cara, qué quiere decir la gente con \"automatización de YouTube\" y cómo son las probabilidades reales antes de invertir meses de trabajo."
+title: 'Qué significan de verdad "sin cara" y "automatización de YouTube"'
+summary: 'Entiende qué es un canal sin cara, qué quiere decir la gente con "automatización de YouTube" y cómo son las probabilidades reales antes de invertir meses de trabajo.'
 outcome: "Puedes explicar el contenido sin cara con tus propias palabras y has decidido, con los ojos abiertos, si sigues adelante."
 estCostText: Gratis
 ---
@@ -41,10 +41,10 @@ Por eso, en esta ruta **haces tú mismo tus primeros vídeos**, con la IA como a
 
 Solo ganas dinero con anuncios después de unirte al **Programa de socios de YouTube (YPP)**. En 2026 hay dos niveles:
 
-| Nivel          | Qué desbloquea                                              | Qué necesitas                                                                                                                                        |
-| -------------- | ----------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Primer nivel   | Financiación de fans (membresías, Super Thanks), Shopping   | 500 suscriptores, 3 subidas públicas en los últimos 90 días y 3,000 horas de reproducción en 12 meses **o** 3 millones de visualizaciones de Shorts en 90 días |
-| Ingresos por anuncios | Dinero de los anuncios en tus vídeos                 | 1,000 suscriptores y 4,000 horas de reproducción en 12 meses **o** 10 millones de visualizaciones de Shorts en 90 días                              |
+| Nivel                 | Qué desbloquea                                            | Qué necesitas                                                                                                                                                  |
+| --------------------- | --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Primer nivel          | Financiación de fans (membresías, Super Thanks), Shopping | 500 suscriptores, 3 subidas públicas en los últimos 90 días y 3,000 horas de reproducción en 12 meses **o** 3 millones de visualizaciones de Shorts en 90 días |
+| Ingresos por anuncios | Dinero de los anuncios en tus vídeos                      | 1,000 suscriptores y 4,000 horas de reproducción en 12 meses **o** 10 millones de visualizaciones de Shorts en 90 días                                         |
 
 También tienes que cumplir las políticas de monetización de YouTube. La fase "Cobra" explica los detalles.
 

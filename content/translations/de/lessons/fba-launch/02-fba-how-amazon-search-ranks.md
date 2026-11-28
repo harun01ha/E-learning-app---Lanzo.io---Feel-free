@@ -12,7 +12,7 @@ Die meisten Amazon-Käufer*innen kommen nie über die erste Seite der Suchergebn
 
 ## Amazon veröffentlicht seine Formel nicht
 
-Amazon hält sein Such-Ranking geheim und ändert es oft. Wer behauptet, den „genauen Algorithmus“ zu kennen, rät nur. Weitgehend einig ist man sich darüber, dass Produkte belohnt werden, die **zur Suche passen** und die **Käufer*innen auswählen und mit denen sie zufrieden sind**.
+Amazon hält sein Such-Ranking geheim und ändert es oft. Wer behauptet, den „genauen Algorithmus“ zu kennen, rät nur. Weitgehend einig ist man sich darüber, dass Produkte belohnt werden, die **zur Suche passen** und die **Käufer\*innen auswählen und mit denen sie zufrieden sind**.
 
 ## Die zwei großen Gruppen von Faktoren
 
@@ -22,7 +22,7 @@ Amazon hält sein Such-Ranking geheim und ändert es oft. Wer behauptet, den „
 - Dein Produkttyp und deine Kategorie
 - Die Wörter in deinem A+ Content und in den Bewertungen
 
-**2. Leistung: Wählen Käufer*innen es aus und gefällt es ihnen?**
+**2. Leistung: Wählen Käufer\*innen es aus und gefällt es ihnen?**
 
 - **Verkäufe**: wie viele Einheiten für diese Suche verkauft werden
 - **Conversion**: wie viele Besucher*innen kaufen

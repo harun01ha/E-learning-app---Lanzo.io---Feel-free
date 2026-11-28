@@ -19,14 +19,14 @@ Con el dropshipping por pedido, un artículo malo afecta a un cliente. Con stock
 
 ## La ficha de producto
 
-| Elemento              | Ejemplo                                                   |
-| --------------------- | --------------------------------------------------------- |
-| Tamaño y peso         | 12 x 8 x 3 cm, 180 g, más o menos un 3 %                  |
-| Materiales y color    | Plástico ABS, referencia Pantone o foto                   |
-| Pruebas de función    | Se carga del todo en 2 horas, el botón funciona 20 veces  |
-| Embalaje              | Caja de envío, tarjeta, plástico de burbujas              |
-| Etiquetas             | Código de barras, advertencias de seguridad, origen, dirección en la UE |
-| Límites de defectos   | Nuestra pauta: menos del 2 % menores, 0 % de seguridad    |
+| Elemento            | Ejemplo                                                                 |
+| ------------------- | ----------------------------------------------------------------------- |
+| Tamaño y peso       | 12 x 8 x 3 cm, 180 g, más o menos un 3 %                                |
+| Materiales y color  | Plástico ABS, referencia Pantone o foto                                 |
+| Pruebas de función  | Se carga del todo en 2 horas, el botón funciona 20 veces                |
+| Embalaje            | Caja de envío, tarjeta, plástico de burbujas                            |
+| Etiquetas           | Código de barras, advertencias de seguridad, origen, dirección en la UE |
+| Límites de defectos | Nuestra pauta: menos del 2 % menores, 0 % de seguridad                  |
 
 ## Hazlo paso a paso
 

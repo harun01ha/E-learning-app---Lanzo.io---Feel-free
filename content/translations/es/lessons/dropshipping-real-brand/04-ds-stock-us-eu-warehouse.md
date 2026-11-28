@@ -26,15 +26,15 @@ Entregar en 2 a 5 días en lugar de 2 semanas lo cambia todo: menos mensajes de 
 
 ## Los costes que comparar
 
-| Coste                    | Por                              |
-| ------------------------ | -------------------------------- |
-| Producto                 | Unidad                           |
-| Transporte al almacén    | Envío, repartido por unidad      |
-| Arancel e IVA de importación | Envío                        |
-| Recepción                | Caja, palé o unidad              |
-| Almacenaje               | Palé o estante al mes            |
-| Preparación y embalaje   | Pedido y artículo                |
-| Franqueo local           | Pedido                           |
+| Coste                        | Por                         |
+| ---------------------------- | --------------------------- |
+| Producto                     | Unidad                      |
+| Transporte al almacén        | Envío, repartido por unidad |
+| Arancel e IVA de importación | Envío                       |
+| Recepción                    | Caja, palé o unidad         |
+| Almacenaje                   | Palé o estante al mes       |
+| Preparación y embalaje       | Pedido y artículo           |
+| Franqueo local               | Pedido                      |
 
 ## Hazlo paso a paso
 

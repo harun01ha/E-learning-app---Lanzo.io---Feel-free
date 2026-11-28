@@ -21,11 +21,11 @@ Todos los constructores parecen magia en una demo. Las diferencias aparecen desp
 
 ## Ejemplos (comprueba los datos actuales)
 
-| Constructor                 | Notas de nuestra investigación (2026)                                                                                                                                                                     |
-| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Base44**                  | Inicios de sesión y base de datos incluidos. Los pagos con Stripe y los dominios propios necesitan el plan **Builder** o superior. Usa créditos de mensajes para construir y créditos de integración para algunas funciones |
-| **Lovable**                 | Plan gratuito con unos 5 créditos al día; Pro desde unos 25 $ al mes. A menudo se combina con Supabase para la base de datos                                                                              |
-| **Bolt, Replit y otros**    | Idea parecida; compáralos con los seis puntos de arriba                                                                                                                                                   |
+| Constructor              | Notas de nuestra investigación (2026)                                                                                                                                                                                       |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Base44**               | Inicios de sesión y base de datos incluidos. Los pagos con Stripe y los dominios propios necesitan el plan **Builder** o superior. Usa créditos de mensajes para construir y créditos de integración para algunas funciones |
+| **Lovable**              | Plan gratuito con unos 5 créditos al día; Pro desde unos 25 $ al mes. A menudo se combina con Supabase para la base de datos                                                                                                |
+| **Bolt, Replit y otros** | Idea parecida; compáralos con los seis puntos de arriba                                                                                                                                                                     |
 
 Los precios, créditos y nombres de planes cambian a menudo. Abre la página de precios de cada uno antes de elegir.
 

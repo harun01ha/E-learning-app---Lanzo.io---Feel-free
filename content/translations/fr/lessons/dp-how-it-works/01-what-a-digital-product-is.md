@@ -24,12 +24,12 @@ L'acheteur paie, reçoit un lien de téléchargement ou un accès, et s'en sert 
 
 ## Ce qui en fait une activité
 
-| Produit physique                          | Produit numérique                                                         |
-| ----------------------------------------- | ------------------------------------------------------------------------- |
-| Tu paies chaque unité que tu vends        | Tu le crées une fois ; chaque copie en plus ne coûte presque rien         |
-| Stock, expédition, retours de marchandises | Pas de stock, pas d'expédition                                           |
-| Marges souvent de 20 % à 40 %             | La plus grande partie du prix te reste après les frais de plateforme et de carte |
-| Un article cassé est renvoyé              | Un produit confus entraîne des demandes de remboursement et de mauvais avis |
+| Produit physique                           | Produit numérique                                                                |
+| ------------------------------------------ | -------------------------------------------------------------------------------- |
+| Tu paies chaque unité que tu vends         | Tu le crées une fois ; chaque copie en plus ne coûte presque rien                |
+| Stock, expédition, retours de marchandises | Pas de stock, pas d'expédition                                                   |
+| Marges souvent de 20 % à 40 %              | La plus grande partie du prix te reste après les frais de plateforme et de carte |
+| Un article cassé est renvoyé               | Un produit confus entraîne des demandes de remboursement et de mauvais avis      |
 
 ## Ce qu'il n'est pas
 

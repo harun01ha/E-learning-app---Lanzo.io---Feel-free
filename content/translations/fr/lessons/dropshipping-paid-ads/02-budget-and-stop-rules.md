@@ -21,11 +21,11 @@ Les publicités dépensent de l'argent pendant que tu dors. Sans règles écrite
 
 Il te faut ton **coût d'équilibre par achat** (SR) de la leçon « Ton coût d'équilibre par achat ». Dans l'exemple de la phase « L'argent en chiffres simples », le SR était d'environ $21.
 
-| Chiffre                      | Règle générale dans ce parcours                                                           | Exemple (SR = $21)                 |
-| ---------------------------- | ----------------------------------------------------------------------------------------- | ---------------------------------- |
-| **Budget quotidien**         | Au moins le minimum de la plateforme. Souvent 1 à 2 × SR par jour                         | $20 à $40 par jour                 |
-| **Budget total de test**     | Assez pour que chaque publicité dépense environ 2 × SR, et au moins 5 à 7 jours           | 3 publicités × $42 = environ $130 à $250 |
-| **Limite maximale**          | Le maximum que tu dépenseras sur tout ce test, d'après ton plan d'argent (voir « Ton plan d'argent ») | Par exemple $300     |
+| Chiffre                  | Règle générale dans ce parcours                                                                       | Exemple (SR = $21)                       |
+| ------------------------ | ----------------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| **Budget quotidien**     | Au moins le minimum de la plateforme. Souvent 1 à 2 × SR par jour                                     | $20 à $40 par jour                       |
+| **Budget total de test** | Assez pour que chaque publicité dépense environ 2 × SR, et au moins 5 à 7 jours                       | 3 publicités × $42 = environ $130 à $250 |
+| **Limite maximale**      | Le maximum que tu dépenseras sur tout ce test, d'après ton plan d'argent (voir « Ton plan d'argent ») | Par exemple $300                         |
 
 Ce sont des repères de ce parcours pour un petit premier test, pas des règles des plateformes. Si le budget total de test ne rentre pas dans ta limite maximale, utilise moins de publicités ou attends que ton budget le permette.
 
@@ -37,12 +37,12 @@ Le minimum de la plateforme peut t'obliger à un budget quotidien plus élevé. 
 
 Écris-les exactement, avec ton propre SR :
 
-| Situation                                                                                                  | Action                                                          |
-| ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
-| Une publicité a dépensé **1 × SR** et n'a presque aucun clic                                               | Désactive cette publicité. La vidéo n'arrête pas les gens       |
-| Une publicité a dépensé **2 × SR** sans **aucun achat**                                                    | Désactive cette publicité                                       |
-| Une publicité a des achats, mais le coût par achat est **au-dessus du SR** après avoir dépensé **3 × SR**  | Désactive-la, ou teste une nouvelle vidéo pour le même produit  |
-| Le coût par achat d'une publicité est **à ton objectif ou en dessous** (voir « Ton coût d'équilibre par achat ») | Laisse-la tourner. N'y touche pas pendant quelques jours   |
+| Situation                                                                                                        | Action                                                         |
+| ---------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| Une publicité a dépensé **1 × SR** et n'a presque aucun clic                                                     | Désactive cette publicité. La vidéo n'arrête pas les gens      |
+| Une publicité a dépensé **2 × SR** sans **aucun achat**                                                          | Désactive cette publicité                                      |
+| Une publicité a des achats, mais le coût par achat est **au-dessus du SR** après avoir dépensé **3 × SR**        | Désactive-la, ou teste une nouvelle vidéo pour le même produit |
+| Le coût par achat d'une publicité est **à ton objectif ou en dessous** (voir « Ton coût d'équilibre par achat ») | Laisse-la tourner. N'y touche pas pendant quelques jours       |
 
 ## Règles d'arrêt pour tout le test
 

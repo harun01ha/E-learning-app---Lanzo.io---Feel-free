@@ -20,16 +20,16 @@ Tu primera prueba es una prueba para aprender. Quieres un producto que te dé re
 
 Un buen primer producto de prueba supera **las ocho** comprobaciones. Ten esta lista abierta durante el resto de la fase.
 
-| Comprobación                     | Qué significa                                                                         | Por qué te importa                                                                       |
-| -------------------------------- | ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| 1. Resuelve un problema claro    | Puedes decir en una frase qué problema arregla o qué hace más fácil                   | Los problemas claros hacen anuncios claros y páginas de producto claras                  |
-| 2. Fácil de mostrar en vídeo     | El beneficio se ve en 5 segundos en la pantalla de un móvil                           | Grabarás tus propios vídeos en la fase "Vídeos y TikTok orgánico"                        |
-| 3. No es fácil de encontrar cerca | La gente no puede comprarlo más barato en el supermercado de al lado                 | Si no, no tienen motivo para esperar la entrega                                          |
-| 4. Buena diferencia de precio    | El precio de venta es más o menos 3 veces (o más) el coste del producto más el envío  | Deja margen para comisiones, reembolsos y anuncios (lo comprobarás con exactitud)        |
-| 5. Precio de venta de $20 a $60  | Un precio de compra por impulso para la mayoría, pero lo bastante alto para dejar beneficio real por venta | Los productos muy baratos no pueden pagar anuncios; los caros necesitan confianza |
-| 6. Se envía bien                 | Pequeño, ligero, no frágil, sin líquidos, sin baterías si puedes evitarlas            | Envío más barato, menos paquetes rotos, menos problemas de aduana                        |
-| 7. Seguro y permitido            | Sin riesgo para la seguridad, sin afirmaciones de salud, sin marcas ni personajes que no sean tuyos | La lección "Productos que debes evitar" lo explica en detalle; puede hacer que te cierren las cuentas |
-| 8. Una talla, pocas variantes    | Idealmente un solo modelo, o unos pocos colores. Sin tallas de ropa en tu primera prueba | Las tallas crean devoluciones y confusión de stock                                    |
+| Comprobación                      | Qué significa                                                                                              | Por qué te importa                                                                                    |
+| --------------------------------- | ---------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| 1. Resuelve un problema claro     | Puedes decir en una frase qué problema arregla o qué hace más fácil                                        | Los problemas claros hacen anuncios claros y páginas de producto claras                               |
+| 2. Fácil de mostrar en vídeo      | El beneficio se ve en 5 segundos en la pantalla de un móvil                                                | Grabarás tus propios vídeos en la fase "Vídeos y TikTok orgánico"                                     |
+| 3. No es fácil de encontrar cerca | La gente no puede comprarlo más barato en el supermercado de al lado                                       | Si no, no tienen motivo para esperar la entrega                                                       |
+| 4. Buena diferencia de precio     | El precio de venta es más o menos 3 veces (o más) el coste del producto más el envío                       | Deja margen para comisiones, reembolsos y anuncios (lo comprobarás con exactitud)                     |
+| 5. Precio de venta de $20 a $60   | Un precio de compra por impulso para la mayoría, pero lo bastante alto para dejar beneficio real por venta | Los productos muy baratos no pueden pagar anuncios; los caros necesitan confianza                     |
+| 6. Se envía bien                  | Pequeño, ligero, no frágil, sin líquidos, sin baterías si puedes evitarlas                                 | Envío más barato, menos paquetes rotos, menos problemas de aduana                                     |
+| 7. Seguro y permitido             | Sin riesgo para la seguridad, sin afirmaciones de salud, sin marcas ni personajes que no sean tuyos        | La lección "Productos que debes evitar" lo explica en detalle; puede hacer que te cierren las cuentas |
+| 8. Una talla, pocas variantes     | Idealmente un solo modelo, o unos pocos colores. Sin tallas de ropa en tu primera prueba                   | Las tallas crean devoluciones y confusión de stock                                                    |
 
 ::: callout tip
 La regla de "3 veces" de la comprobación 4 es solo un filtro rápido para esta fase. La lección "Haz las cuentas de tu mejor opción" la sustituye por tu hoja de beneficios real. Un producto puede pasar el filtro rápido y aun así fallar con los números reales.

@@ -32,16 +32,16 @@ Envoie à chacun les mêmes informations :
 
 ## Compare les devis ligne par ligne
 
-| Ligne                        | Transitaire A | Transitaire B | AGL |
-| ---------------------------- | ------------- | ------------- | --- |
-| Fret                         |               |               |     |
-| Frais au départ              |               |               |     |
-| Dédouanement                 |               |               |     |
-| Droits de douane (estimation)|               |               |     |
-| Caution et ISF               |               |               |     |
-| Livraison chez Amazon        |               |               |     |
-| **Total**                    |               |               |     |
-| Délai jusqu'à Amazon         |               |               |     |
+| Ligne                         | Transitaire A | Transitaire B | AGL |
+| ----------------------------- | ------------- | ------------- | --- |
+| Fret                          |               |               |     |
+| Frais au départ               |               |               |     |
+| Dédouanement                  |               |               |     |
+| Droits de douane (estimation) |               |               |     |
+| Caution et ISF                |               |               |     |
+| Livraison chez Amazon         |               |               |     |
+| **Total**                     |               |               |     |
+| Délai jusqu'à Amazon          |               |               |     |
 
 ::: callout warning
 **Les prix « DDP tout compris » qui paraissent très bas** peuvent signifier que le transitaire sous-déclare la valeur de ta marchandise à la douane. C'est illégal et, en tant qu'importateur, tu peux en être tenu responsable. Demande comment les droits sont calculés et réclame les documents de la déclaration en douane.

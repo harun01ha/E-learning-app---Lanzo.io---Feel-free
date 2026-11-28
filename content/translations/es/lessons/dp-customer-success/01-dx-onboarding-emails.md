@@ -12,11 +12,11 @@ Muchos compradores nunca abren lo que compraron. Un producto sin usar trae reemb
 
 ## La serie
 
-| Día | Email                                      |
-| --- | ------------------------------------------ |
-| 0   | Gracias + "empieza aquí" en 5 minutos      |
-| 3   | La función o lección más útil              |
-| 7   | "¿Cómo te va?" + enlace de ayuda rápida    |
+| Día | Email                                   |
+| --- | --------------------------------------- |
+| 0   | Gracias + "empieza aquí" en 5 minutos   |
+| 3   | La función o lección más útil           |
+| 7   | "¿Cómo te va?" + enlace de ayuda rápida |
 
 ## Hazlo, paso a paso
 

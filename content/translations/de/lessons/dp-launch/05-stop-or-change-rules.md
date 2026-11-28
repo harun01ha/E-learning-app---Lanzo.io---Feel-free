@@ -14,13 +14,13 @@ Die meisten Anfänger geben nach zwei ruhigen Wochen auf oder posten ein Jahr la
 
 Nutze deine Wochenzahlen, um den schwachen Schritt zu finden, und ändere dann das Kleinste, was ihn beheben könnte:
 
-| Problem (seit mindestens 4 Wochen)     | Ändere zuerst                                          |
-| -------------------------------------- | ------------------------------------------------------ |
-| Wenige Menschen sehen deinen Content   | Einstiege, Themen oder Posting-Rhythmus                |
+| Problem (seit mindestens 4 Wochen)      | Ändere zuerst                                         |
+| --------------------------------------- | ----------------------------------------------------- |
+| Wenige Menschen sehen deinen Content    | Einstiege, Themen oder Posting-Rhythmus               |
 | Menschen sehen ihn, besuchen aber nicht | Klarerer Link und ein Grund zu klicken                |
-| Besucher melden sich nicht an          | Titel des kostenlosen Produkts oder Anmeldeseite       |
-| Angemeldete kaufen nicht               | Produktseite, Vorschau, Preis, Willkommens-E-Mails     |
-| Käufer verlangen Rückerstattungen      | Das Produkt selbst oder die Versprechen auf der Seite  |
+| Besucher melden sich nicht an           | Titel des kostenlosen Produkts oder Anmeldeseite      |
+| Angemeldete kaufen nicht                | Produktseite, Vorschau, Preis, Willkommens-E-Mails    |
+| Käufer verlangen Rückerstattungen       | Das Produkt selbst oder die Versprechen auf der Seite |
 
 ## Unsere Richtlinien für größere Änderungen
 

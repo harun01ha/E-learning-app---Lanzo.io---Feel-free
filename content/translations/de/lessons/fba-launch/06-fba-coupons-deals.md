@@ -18,14 +18,14 @@ Ein Coupon zeigt in der Suche unter deinem Angebot ein Label („10 % sparen“)
 
 ### Was ein 10-%-Coupon pro Verkauf kostet (Beispiel)
 
-| Punkt                                                            | Beispiel            |
-| ---------------------------------------------------------------- | ------------------- |
-| Preis                                                            | $24.99              |
-| 10 % Rabatt                                                      | −$2.50              |
-| 2.5 % Gebühr auf den rabattierten Preis                          | −$0.56              |
-| Dein Gewinn nach Werbung ohne Coupon                             | $7.58               |
-| Niedrigere Verkaufsgebühr und Puffer für Probleme durch den niedrigeren Preis | +$0.46  |
-| **Gewinn nach Werbung mit Coupon**                               | **etwa $4.98**      |
+| Punkt                                                                         | Beispiel       |
+| ----------------------------------------------------------------------------- | -------------- |
+| Preis                                                                         | $24.99         |
+| 10 % Rabatt                                                                   | −$2.50         |
+| 2.5 % Gebühr auf den rabattierten Preis                                       | −$0.56         |
+| Dein Gewinn nach Werbung ohne Coupon                                          | $7.58          |
+| Niedrigere Verkaufsgebühr und Puffer für Probleme durch den niedrigeren Preis | +$0.46         |
+| **Gewinn nach Werbung mit Coupon**                                            | **etwa $4.98** |
 
 Plus einmalig $5 pro Coupon. Deine Tabelle zeigt dir die genaue Zahl für dein Produkt.
 
@@ -35,10 +35,10 @@ Neue Verkäufer*innen können ein **Coupon-Guthaben von $50** bekommen, wenn sie
 
 ## Angebote
 
-| Typ                        | Was es ist                                           | Kosten (USA, außerhalb großer Events)            |
-| -------------------------- | ---------------------------------------------------- | ------------------------------------------------ |
+| Typ                        | Was es ist                                               | Kosten (USA, außerhalb großer Events)                 |
+| -------------------------- | -------------------------------------------------------- | ----------------------------------------------------- |
 | Lightning Deal / Best Deal | Ein zeitlich begrenzter Rabatt auf Amazons Angebotsseite | $70 pro Tag plus 1 % des Angebotsumsatzes (gedeckelt) |
-| Prime Exclusive Discount   | Ein Rabatt, den nur Prime-Mitglieder sehen           | Prüfe in Seller Central                          |
+| Prime Exclusive Discount   | Ein Rabatt, den nur Prime-Mitglieder sehen               | Prüfe in Seller Central                               |
 
 Für Angebote braucht man oft eine Verkaufshistorie und gute Bewertungen, um teilnehmen zu können. Sie sind meistens für **nach** dem Launch, wenn dein Produkt Bewertungen hat.
 

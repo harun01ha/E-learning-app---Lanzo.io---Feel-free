@@ -18,14 +18,14 @@ Un coupon affiche un badge (« Économisez 10 % ») sous ta fiche dans la recher
 
 ### Ce que coûte un coupon de 10 % par vente (exemple)
 
-| Élément                                                       | Exemple            |
-| ------------------------------------------------------------- | ------------------ |
-| Prix                                                          | $24.99             |
-| Remise de 10 %                                                | −$2.50             |
-| Frais de 2.5 % sur le prix remisé                             | −$0.56             |
-| Ton bénéfice après pubs sans coupon                           | $7.58              |
-| Commission de référencement et marge pour problèmes plus basses grâce au prix inférieur | +$0.46 |
-| **Bénéfice après pubs avec coupon**                           | **environ $4.98**  |
+| Élément                                                                                 | Exemple           |
+| --------------------------------------------------------------------------------------- | ----------------- |
+| Prix                                                                                    | $24.99            |
+| Remise de 10 %                                                                          | −$2.50            |
+| Frais de 2.5 % sur le prix remisé                                                       | −$0.56            |
+| Ton bénéfice après pubs sans coupon                                                     | $7.58             |
+| Commission de référencement et marge pour problèmes plus basses grâce au prix inférieur | +$0.46            |
+| **Bénéfice après pubs avec coupon**                                                     | **environ $4.98** |
 
 Plus $5 une fois par coupon. Ta feuille montrera le chiffre exact pour ton produit.
 
@@ -35,10 +35,10 @@ Les nouveaux vendeurs peuvent obtenir un **crédit coupon de $50** pour avoir cr
 
 ## Offres
 
-| Type                       | Ce que c'est                                         | Coût (États-Unis, hors grands événements)     |
-| -------------------------- | ---------------------------------------------------- | --------------------------------------------- |
+| Type                       | Ce que c'est                                                     | Coût (États-Unis, hors grands événements)              |
+| -------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------ |
 | Lightning Deal / Best Deal | Une remise limitée dans le temps sur la page des offres d'Amazon | $70 par jour plus 1 % des ventes de l'offre (plafonné) |
-| Prime Exclusive Discount   | Une remise que seuls les membres Prime voient        | Vérifie dans Seller Central                   |
+| Prime Exclusive Discount   | Une remise que seuls les membres Prime voient                    | Vérifie dans Seller Central                            |
 
 Les offres demandent souvent un historique de ventes et de bonnes notes pour être acceptées. Elles sont généralement pour **après** le lancement, quand ton produit a des avis.
 

@@ -42,11 +42,11 @@ Lo comprobarás bien más adelante en esta fase. Por ahora, marca cada elemento 
 
 Tus mejores ideas aparecen en las tres listas: **lo sabes, lo has resuelto y la gente paga por ello**. Rodea tres.
 
-| Idea                                | Lo sé | Lo he resuelto                  | La gente paga                      | ¿Me la quedo? |
-| ----------------------------------- | ----- | ------------------------------- | ---------------------------------- | ------------- |
-| Cocinar por adelantado para quienes trabajan por turnos | Sí | Sí (3 años de turnos de noche) | Sí (libros, apps, plantillas) | Sí |
-| Coleccionar piedras                 | Sí    | No                              | No                                 | No            |
-| Montar una tienda en Etsy           | Algo  | Sí (mi propia tienda)           | Sí                                 | Sí            |
+| Idea                                                    | Lo sé | Lo he resuelto                 | La gente paga                 | ¿Me la quedo? |
+| ------------------------------------------------------- | ----- | ------------------------------ | ----------------------------- | ------------- |
+| Cocinar por adelantado para quienes trabajan por turnos | Sí    | Sí (3 años de turnos de noche) | Sí (libros, apps, plantillas) | Sí            |
+| Coleccionar piedras                                     | Sí    | No                             | No                            | No            |
+| Montar una tienda en Etsy                               | Algo  | Sí (mi propia tienda)          | Sí                            | Sí            |
 
 ## Hazlo, paso a paso
 

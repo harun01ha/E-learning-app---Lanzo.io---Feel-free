@@ -12,12 +12,12 @@ Die Quellvideos zeigen eine App, die in zehn Minuten gebaut wird, und verspreche
 
 ## Wann eine App das bessere Produkt ist
 
-| Signal                                       | Beispiel                                                          |
-| -------------------------------------------- | ----------------------------------------------------------------- |
-| Käufer:innen wiederholen die Aufgabe oft     | Jede Woche Mahlzeiten planen, Workouts eintragen                  |
-| Sie nutzt ihre eigenen Daten                 | Ein Budget, das sich mit ihren Eingaben aktualisiert              |
-| Sie nimmt ihnen Arbeit ab                    | Erstellt einen Plan, rechnet, erinnert                            |
-| Eine Vorlage wäre umständlich                | Zu viele Formeln, oder es muss auf dem Handy funktionieren        |
+| Signal                                   | Beispiel                                                   |
+| ---------------------------------------- | ---------------------------------------------------------- |
+| Käufer:innen wiederholen die Aufgabe oft | Jede Woche Mahlzeiten planen, Workouts eintragen           |
+| Sie nutzt ihre eigenen Daten             | Ein Budget, das sich mit ihren Eingaben aktualisiert       |
+| Sie nimmt ihnen Arbeit ab                | Erstellt einen Plan, rechnet, erinnert                     |
+| Eine Vorlage wäre umständlich            | Zu viele Formeln, oder es muss auf dem Handy funktionieren |
 
 ## Wann ein PDF oder eine Vorlage besser ist
 

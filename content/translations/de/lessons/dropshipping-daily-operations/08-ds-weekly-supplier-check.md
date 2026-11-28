@@ -47,11 +47,11 @@ Zähle die Bestellungen der Woche in Shopify. Ziehe für die Bearbeitungstage be
 ::: step 4. Handle nach der Bewertung
 Nutze diese Tabelle:
 
-| Bewertung | Aufgabe                                                                    |
-| --------- | -------------------------------------------------------------------------- |
-| 4 bis 5   | Weiter so. Bitte um einen besseren Preis, sobald das Volumen stabil ist    |
-| 3         | Schick eine schriftliche Notiz mit den Zahlen und bitte um Abhilfe         |
-| 1 bis 2   | Verlagere einen Teil der Bestellungen auf deinen Ersatzlieferanten         |
+| Bewertung | Aufgabe                                                                 |
+| --------- | ----------------------------------------------------------------------- |
+| 4 bis 5   | Weiter so. Bitte um einen besseren Preis, sobald das Volumen stabil ist |
+| 3         | Schick eine schriftliche Notiz mit den Zahlen und bitte um Abhilfe      |
+| 1 bis 2   | Verlagere einen Teil der Bestellungen auf deinen Ersatzlieferanten      |
 
 Schreibe die Aufgabe neben die Bewertung in Spalte I.
 

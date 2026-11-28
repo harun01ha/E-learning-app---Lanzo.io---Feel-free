@@ -33,13 +33,13 @@ Cómo funciona cada plataforma de anuncios está en la fase "Marketing que vende
 
 ## Un plan de prueba con tope (ejemplo)
 
-| Elemento          | Ejemplo                                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------------------------------- |
-| Plataforma        | Solo una                                                                                                        |
-| Presupuesto       | Un total fijo que decides de antemano, gastado en 7 a 14 días                                                   |
-| Anuncio           | Tu mejor publicación orgánica, que lleve a la página del producto o al producto gratis                          |
-| Qué medir         | Clics, coste por clic, ventas, coste por venta                                                                  |
-| Reglas de parada  | Para si, tras gastar la mitad del presupuesto, hay clics pero ninguna venta; para en la fecha final pase lo que pase |
+| Elemento         | Ejemplo                                                                                                              |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------- |
+| Plataforma       | Solo una                                                                                                             |
+| Presupuesto      | Un total fijo que decides de antemano, gastado en 7 a 14 días                                                        |
+| Anuncio          | Tu mejor publicación orgánica, que lleve a la página del producto o al producto gratis                               |
+| Qué medir        | Clics, coste por clic, ventas, coste por venta                                                                       |
+| Reglas de parada | Para si, tras gastar la mitad del presupuesto, hay clics pero ninguna venta; para en la fecha final pase lo que pase |
 
 Escribe las reglas de parada **antes** de empezar, para no seguir gastando "un día más".
 

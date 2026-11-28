@@ -20,13 +20,13 @@ Die meisten Anfänger:innen verbinden einen Lieferanten über eine **Shopify-App
 
 Die Preise unten stammen von der Shopify-App-Store-Seite jeder App vom **26. Oktober 2026**. Sie ändern sich oft, also prüf sie, bevor du dich anmeldest. Pro Bestellung zahlst du dem Lieferanten immer zusätzlich die Produkt- und Versandkosten.
 
-| Option                               | Von wo die Produkte versendet werden                  | App-Kosten zum Start                                                                  | Gut für                                                             | Vorsicht bei                                                             |
-| ------------------------------------ | ----------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| **AliExpress-Händler über DSers**    | Meist China; manche Händler haben lokalen Bestand     | Kostenloser Tarif verfügbar; Advanced $19.90/Monat                                    | Riesige Auswahl, niedrige Produktkosten, kostenloser Start          | Qualität und Lieferung schwanken von Händler zu Händler; du musst jeden prüfen |
-| **CJdropshipping**                   | China plus Lager in anderen Ländern                   | Keine Monatsgebühr auf der Startseite angezeigt; schau auf die Gebührenseite          | Beschaffungsanfragen, Produktfotos, einige lokale Lager             | Prüf Versandoptionen und Gebühren pro Produkt                            |
-| **Zendrop**                          | Lieferanten aus den USA und China                     | Der kostenlose Tarif erlaubt **keine** verknüpften Produkte; Beginner $29/Monat für 1 bis 20 Produkte | Auf die USA ausgerichtete Shops, später Verpackung mit eigener Marke | Du brauchst einen bezahlten Tarif, um wirklich zu verkaufen              |
-| **Spocket**                          | USA, EU und andere Länder                             | Starter $39.99/Monat (7 Tage Test)                                                    | Schnellere lokale Lieferung in den USA und der EU                   | Höhere Produktkosten; gemischte App-Bewertungen (3.6 Sterne am 26. Okt. 2026) |
-| **AutoDS**                           | Viele Lieferanten (AliExpress, USA und EU)            | Ab $26.90/Monat (3 Tage Test)                                                         | Automatisierung, sobald du mehr Produkte verkaufst                  | Mehr, als Anfänger:innen für ein Testprodukt brauchen                    |
+| Option                            | Von wo die Produkte versendet werden              | App-Kosten zum Start                                                                                  | Gut für                                                              | Vorsicht bei                                                                   |
+| --------------------------------- | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| **AliExpress-Händler über DSers** | Meist China; manche Händler haben lokalen Bestand | Kostenloser Tarif verfügbar; Advanced $19.90/Monat                                                    | Riesige Auswahl, niedrige Produktkosten, kostenloser Start           | Qualität und Lieferung schwanken von Händler zu Händler; du musst jeden prüfen |
+| **CJdropshipping**                | China plus Lager in anderen Ländern               | Keine Monatsgebühr auf der Startseite angezeigt; schau auf die Gebührenseite                          | Beschaffungsanfragen, Produktfotos, einige lokale Lager              | Prüf Versandoptionen und Gebühren pro Produkt                                  |
+| **Zendrop**                       | Lieferanten aus den USA und China                 | Der kostenlose Tarif erlaubt **keine** verknüpften Produkte; Beginner $29/Monat für 1 bis 20 Produkte | Auf die USA ausgerichtete Shops, später Verpackung mit eigener Marke | Du brauchst einen bezahlten Tarif, um wirklich zu verkaufen                    |
+| **Spocket**                       | USA, EU und andere Länder                         | Starter $39.99/Monat (7 Tage Test)                                                                    | Schnellere lokale Lieferung in den USA und der EU                    | Höhere Produktkosten; gemischte App-Bewertungen (3.6 Sterne am 26. Okt. 2026)  |
+| **AutoDS**                        | Viele Lieferanten (AliExpress, USA und EU)        | Ab $26.90/Monat (3 Tage Test)                                                                         | Automatisierung, sobald du mehr Produkte verkaufst                   | Mehr, als Anfänger:innen für ein Testprodukt brauchen                          |
 
 ::: callout tip
 Für einen ersten Test mit einem Produkt reicht meist ein kostenloser Tarif. Bezahl eine App erst, wenn sie ein Problem löst, das du wirklich hast, etwa langsame Lieferung in dein Land.
@@ -38,16 +38,16 @@ Vielleicht liest du alte Anleitungen, die **Oberlo** empfehlen. Oberlo wurde 202
 
 ## Was du zu jedem Lieferanten aufschreibst
 
-| Spalte                                   | Beispiel                           |
-| ---------------------------------------- | ---------------------------------- |
-| Lieferant und Link                       | AliExpress-Händler „X“, Link       |
-| Produktkosten                            | $8.40                              |
-| Versandkosten in dein Land               | $4.90                              |
-| Versprochene Lieferzeit                  | 7 bis 12 Tage                      |
-| Versand aus                              | China                              |
-| Bewertung und Anzahl der Bewertungen     | 4.8, 2,300 Bewertungen             |
+| Spalte                                    | Beispiel                          |
+| ----------------------------------------- | --------------------------------- |
+| Lieferant und Link                        | AliExpress-Händler „X“, Link      |
+| Produktkosten                             | $8.40                             |
+| Versandkosten in dein Land                | $4.90                             |
+| Versprochene Lieferzeit                   | 7 bis 12 Tage                     |
+| Versand aus                               | China                             |
+| Bewertung und Anzahl der Bewertungen      | 4.8, 2,300 Bewertungen            |
 | Alter des Shops / versendete Bestellungen | 5 Jahre, über 10,000 Bestellungen |
-| Fotos und Videos echter Käufer:innen     | Ja, 40 Käuferfotos                 |
+| Fotos und Videos echter Käufer:innen      | Ja, 40 Käuferfotos                |
 
 Die Zahlen im Beispiel sind erfunden. Trag deine eigenen ein.
 

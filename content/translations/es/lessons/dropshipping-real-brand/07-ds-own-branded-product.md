@@ -20,13 +20,13 @@ Un producto genérico lo puede copiar cualquiera, y la competencia puede bajar t
 
 ## Qué cambia cuando es tu marca
 
-| Área          | Antes (genérico)       | Después (tu marca)                                                       |
-| ------------- | ---------------------- | ------------------------------------------------------------------------ |
-| Producto      | Diseño del proveedor   | Tu logo, colores y pequeñas mejoras sacadas de las reseñas               |
-| Embalaje      | Genérico               | Tu embalaje y tus tarjetas                                               |
-| Tamaño pedido | Uno a uno              | Cantidades mínimas de pedido (a menudo cientos de unidades)              |
-| Papel legal   | Revendedor             | Dueño de la marca, a menudo tratado como fabricante en seguridad y etiquetado |
-| Protección    | Ninguna                | Marca registrada, y en Amazon el Brand Registry                          |
+| Área          | Antes (genérico)     | Después (tu marca)                                                            |
+| ------------- | -------------------- | ----------------------------------------------------------------------------- |
+| Producto      | Diseño del proveedor | Tu logo, colores y pequeñas mejoras sacadas de las reseñas                    |
+| Embalaje      | Genérico             | Tu embalaje y tus tarjetas                                                    |
+| Tamaño pedido | Uno a uno            | Cantidades mínimas de pedido (a menudo cientos de unidades)                   |
+| Papel legal   | Revendedor           | Dueño de la marca, a menudo tratado como fabricante en seguridad y etiquetado |
+| Protección    | Ninguna              | Marca registrada, y en Amazon el Brand Registry                               |
 
 ## Hazlo paso a paso
 

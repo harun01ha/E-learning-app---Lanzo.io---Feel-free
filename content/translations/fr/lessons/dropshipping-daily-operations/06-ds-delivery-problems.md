@@ -18,11 +18,11 @@ La plupart des rétrofacturations en dropshipping sont des « article non reçu 
 
 ## Trois problèmes fréquents
 
-| Problème                  | Signes                                                 | Tes étapes                                                                                     |
-| ------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
-| **Bloqué**                | Aucun nouveau scan depuis 7 jours ou plus (notre repère) | Demande au fournisseur d'ouvrir une enquête auprès du transporteur ; préviens le client ; fixe une date pour décider |
-| **Perdu**                 | Aucun scan depuis 15 à 20 jours, ou le transporteur confirme la perte | Renvoie le colis ou rembourse le client ; fais une réclamation auprès du fournisseur ou du transporteur |
-| **Renvoyé à l'expéditeur** | Mauvaise adresse, livraison échouée, douane refuse    | Confirme l'adresse avec le client, renvoie ou rembourse ; demande au fournisseur ce qui arrive au colis |
+| Problème                   | Signes                                                                | Tes étapes                                                                                                           |
+| -------------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| **Bloqué**                 | Aucun nouveau scan depuis 7 jours ou plus (notre repère)              | Demande au fournisseur d'ouvrir une enquête auprès du transporteur ; préviens le client ; fixe une date pour décider |
+| **Perdu**                  | Aucun scan depuis 15 à 20 jours, ou le transporteur confirme la perte | Renvoie le colis ou rembourse le client ; fais une réclamation auprès du fournisseur ou du transporteur              |
+| **Renvoyé à l'expéditeur** | Mauvaise adresse, livraison échouée, douane refuse                    | Confirme l'adresse avec le client, renvoie ou rembourse ; demande au fournisseur ce qui arrive au colis              |
 
 ## Fais-le, étape par étape
 

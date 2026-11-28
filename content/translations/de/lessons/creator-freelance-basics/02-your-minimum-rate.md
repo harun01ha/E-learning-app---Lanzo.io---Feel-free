@@ -48,14 +48,14 @@ Als Selbstständige:r zahlst du deine Steuern selbst. Die nächste Lektion erkl�
 
 ### Durchgerechnetes Beispiel (nur Beispielzahlen)
 
-| Zeile                                      | Beispiel             |
-| ------------------------------------------ | -------------------- |
-| Geld, das du aus dieser Arbeit willst      | $1,000               |
-| Geschäftskosten pro Monat                  | $100                 |
-| Zwischensumme                              | $1,100               |
-| Vor Steuern (÷ 0.75)                       | $1,466.67            |
-| Abrechenbare Stunden pro Monat (6 × 4.33)  | etwa 26              |
-| **Mindeststundensatz**                     | **etwa $56**         |
+| Zeile                                     | Beispiel     |
+| ----------------------------------------- | ------------ |
+| Geld, das du aus dieser Arbeit willst     | $1,000       |
+| Geschäftskosten pro Monat                 | $100         |
+| Zwischensumme                             | $1,100       |
+| Vor Steuern (÷ 0.75)                      | $1,466.67    |
+| Abrechenbare Stunden pro Monat (6 × 4.33) | etwa 26      |
+| **Mindeststundensatz**                    | **etwa $56** |
 
 ## Schritt 5: Mach daraus einen Preis pro Stück
 

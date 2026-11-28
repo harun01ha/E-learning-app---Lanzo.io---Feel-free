@@ -18,21 +18,21 @@ Eine unklare Rechnung ist der einfachste Grund für einen Kunden, zu spät zu za
 
 ## Was auf jede Rechnung gehört
 
-| Angabe                     | Beispiel                                                  |
-| -------------------------- | --------------------------------------------------------- |
-| Das Wort "Rechnung"        | Rechnung                                                  |
-| Rechnungsnummer            | 2026-003 (nie eine Nummer wiederverwenden oder überspringen) |
-| Datum des Versands         | 7. November 2026                                          |
-| Fälligkeitsdatum           | 14. November 2026                                         |
+| Angabe                      | Beispiel                                                            |
+| --------------------------- | ------------------------------------------------------------------- |
+| Das Wort "Rechnung"         | Rechnung                                                            |
+| Rechnungsnummer             | 2026-003 (nie eine Nummer wiederverwenden oder überspringen)        |
+| Datum des Versands          | 7. November 2026                                                    |
+| Fälligkeitsdatum            | 14. November 2026                                                   |
 | Dein Name und deine Adresse | Dein rechtlicher Name, plus ein Geschäftsname, falls du einen nutzt |
-| Deine Steuernummer         | Falls dein Land sie auf Rechnungen verlangt               |
-| Name und Adresse des Kunden | Der rechtliche Name der Firma, laut Vertrag              |
-| Referenz des Kunden        | Seine Bestellnummer oder der Projektname, falls er eine genannt hat |
-| Was du gemacht hast        | "3 x 30-Sekunden-Produktvideos, je 2 Hooks, 9:16"         |
-| Preis pro Zeile und Summe  | Mit Währung, zum Beispiel USD oder EUR                    |
-| Bereits gezahlte Anzahlung | Abziehen, damit der Restbetrag klar ist                   |
-| So wird bezahlt            | Bankdaten oder ein Zahlungslink                           |
-| Zahlungsbedingungen        | "Zahlung fällig innerhalb von 7 Tagen"                    |
+| Deine Steuernummer          | Falls dein Land sie auf Rechnungen verlangt                         |
+| Name und Adresse des Kunden | Der rechtliche Name der Firma, laut Vertrag                         |
+| Referenz des Kunden         | Seine Bestellnummer oder der Projektname, falls er eine genannt hat |
+| Was du gemacht hast         | "3 x 30-Sekunden-Produktvideos, je 2 Hooks, 9:16"                   |
+| Preis pro Zeile und Summe   | Mit Währung, zum Beispiel USD oder EUR                              |
+| Bereits gezahlte Anzahlung  | Abziehen, damit der Restbetrag klar ist                             |
+| So wird bezahlt             | Bankdaten oder ein Zahlungslink                                     |
+| Zahlungsbedingungen         | "Zahlung fällig innerhalb von 7 Tagen"                              |
 
 ### Zusätzliche Angaben in der EU
 

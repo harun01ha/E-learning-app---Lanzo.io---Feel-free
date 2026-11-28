@@ -53,10 +53,10 @@ Necesitas tu hoja de beneficios de la lección anterior y cinco minutos.
 ::: step 2. Añade las tres fórmulas
 En la fila del ejemplo (fila 2), haz clic en cada celda, escribe la fórmula y pulsa Intro.
 
-| Celda | Fórmula   | Qué hace                                                        |
-| ----- | --------- | --------------------------------------------------------------- |
-| N2    | `=L2`     | Lo máximo que puedes pagar en anuncios por una venta            |
-| O2    | `=B2/L2`  | El ROAS en el que ni ganas ni pierdes                           |
+| Celda | Fórmula   | Qué hace                                                             |
+| ----- | --------- | -------------------------------------------------------------------- |
+| N2    | `=L2`     | Lo máximo que puedes pagar en anuncios por una venta                 |
+| O2    | `=B2/L2`  | El ROAS en el que ni ganas ni pierdes                                |
 | P2    | `=L2*2/3` | Tu objetivo: te quedas con un tercio del beneficio antes de anuncios |
 
 Si tu hoja usa coma para los decimales, escribe `;` en lugar de `,` entre las partes de una fórmula.

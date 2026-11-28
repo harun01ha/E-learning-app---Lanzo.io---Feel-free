@@ -18,13 +18,13 @@ Un produit qui utilise une police ou une image que tu n'as pas le droit de vendr
 
 ## Images et graphiques
 
-| Source                                        | Généralement OK dans un produit que tu vends ?                                                                                    |
-| --------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Tes propres photos et dessins                 | Oui                                                                                                                               |
-| Images d'IA que tu as créées                  | Généralement, selon les conditions de l'outil ; tu n'as peut-être pas le droit d'auteur (leçon précédente)                        |
-| Sites d'images avec licence commerciale       | Souvent, mais beaucoup interdisent de vendre l'image elle-même ou dans un modèle que d'autres réutilisent. Lis la licence         |
-| Images de la recherche Google ou de Pinterest | Non                                                                                                                               |
-| Personnages célèbres, logos, noms de marques  | Non                                                                                                                               |
+| Source                                        | Généralement OK dans un produit que tu vends ?                                                                            |
+| --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Tes propres photos et dessins                 | Oui                                                                                                                       |
+| Images d'IA que tu as créées                  | Généralement, selon les conditions de l'outil ; tu n'as peut-être pas le droit d'auteur (leçon précédente)                |
+| Sites d'images avec licence commerciale       | Souvent, mais beaucoup interdisent de vendre l'image elle-même ou dans un modèle que d'autres réutilisent. Lis la licence |
+| Images de la recherche Google ou de Pinterest | Non                                                                                                                       |
+| Personnages célèbres, logos, noms de marques  | Non                                                                                                                       |
 
 ## Canva : les règles où les vendeurs trébuchent
 

@@ -19,11 +19,11 @@ Quand les messages arrivent par e-mail, Instagram, TikTok, Facebook et chat, cer
 
 ## Les options
 
-| Option                              | Convient quand                                                                      |
-| ----------------------------------- | ----------------------------------------------------------------------------------- |
-| **Shopify Inbox** (gratuit)         | Surtout du chat en direct sur la boutique, petit volume                             |
-| **Boîte e-mail partagée**           | Peu de canaux, une ou deux personnes                                                |
-| **App de centre d'aide** (tickets)  | Plusieurs canaux, un assistant, besoin de réponses enregistrées, d'étiquettes et de rapports |
+| Option                             | Convient quand                                                                               |
+| ---------------------------------- | -------------------------------------------------------------------------------------------- |
+| **Shopify Inbox** (gratuit)        | Surtout du chat en direct sur la boutique, petit volume                                      |
+| **Boîte e-mail partagée**          | Peu de canaux, une ou deux personnes                                                         |
+| **App de centre d'aide** (tickets) | Plusieurs canaux, un assistant, besoin de réponses enregistrées, d'étiquettes et de rapports |
 
 Choisis l'option la plus simple qui couvre tes canaux. Pour une nouvelle boutique, une boîte e-mail partagée plus Shopify Inbox suffit en général.
 

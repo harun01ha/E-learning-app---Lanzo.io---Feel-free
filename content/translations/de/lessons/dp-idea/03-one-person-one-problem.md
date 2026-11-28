@@ -12,12 +12,12 @@ estCostText: Kostenlos
 
 ## Von allgemein zu konkret
 
-| Allgemein (schwer zu verkaufen) | Konkret (leichter zu verkaufen)                                              |
-| ------------------------------- | ---------------------------------------------------------------------------- |
-| Budgetvorlage                   | Budgetvorlage für Paare, die mit einem Einkommen Studienkredite abzahlen     |
-| Essenspläne                     | 4-Wochen-Plan zum Einfrieren für Eltern mit zwei Kindern unter 5 Jahren      |
-| Vorlagen für soziale Medien     | 30 Instagram-Post-Vorlagen für unabhängige Friseursalons                     |
-| Produktivitätssystem            | Notion-Lernplaner für Pflegestudierende, die sich auf Prüfungen vorbereiten  |
+| Allgemein (schwer zu verkaufen) | Konkret (leichter zu verkaufen)                                             |
+| ------------------------------- | --------------------------------------------------------------------------- |
+| Budgetvorlage                   | Budgetvorlage für Paare, die mit einem Einkommen Studienkredite abzahlen    |
+| Essenspläne                     | 4-Wochen-Plan zum Einfrieren für Eltern mit zwei Kindern unter 5 Jahren     |
+| Vorlagen für soziale Medien     | 30 Instagram-Post-Vorlagen für unabhängige Friseursalons                    |
+| Produktivitätssystem            | Notion-Lernplaner für Pflegestudierende, die sich auf Prüfungen vorbereiten |
 
 ## Das Versprechen in einem Satz
 

@@ -23,13 +23,13 @@ Quand un client conteste un paiement, Shopify t'envoie un e-mail et affiche une 
 
 ## Les preuves selon le motif
 
-| Motif                                       | Les preuves les plus solides                                                                                              |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| **Article non reçu**                        | Suivi avec confirmation de livraison à l'adresse de l'acheteur, photo de livraison s'il y en a une, messages              |
-| **Non conforme à la description**           | Capture de la page produit à la date de la commande, photos de l'article, ta politique de retour, ton offre de remboursement après retour |
-| **Frauduleux / non autorisé**               | Facturation et livraison identiques, infos d'IP et d'appareil de la commande, commandes passées, messages du client       |
-| **Doublon ou montant incorrect**            | Relevés de la commande et du paiement montrant un seul prélèvement correct                                                |
-| **Avoir non traité**                        | Preuve du remboursement, ou la politique qui montre pourquoi aucun remboursement n'était dû                               |
+| Motif                             | Les preuves les plus solides                                                                                                              |
+| --------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| **Article non reçu**              | Suivi avec confirmation de livraison à l'adresse de l'acheteur, photo de livraison s'il y en a une, messages                              |
+| **Non conforme à la description** | Capture de la page produit à la date de la commande, photos de l'article, ta politique de retour, ton offre de remboursement après retour |
+| **Frauduleux / non autorisé**     | Facturation et livraison identiques, infos d'IP et d'appareil de la commande, commandes passées, messages du client                       |
+| **Doublon ou montant incorrect**  | Relevés de la commande et du paiement montrant un seul prélèvement correct                                                                |
+| **Avoir non traité**              | Preuve du remboursement, ou la politique qui montre pourquoi aucun remboursement n'était dû                                               |
 
 ## Fais-le, étape par étape
 

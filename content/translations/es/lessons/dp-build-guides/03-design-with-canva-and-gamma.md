@@ -12,11 +12,11 @@ El diseño importa, pero menos de lo que crees. Los compradores quieren una guí
 
 ## Elige una herramienta
 
-| Herramienta               | Ideal para                                           | Notas                                                                                                         |
-| ------------------------- | ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| **Canva**                 | Guías, cuadernos de trabajo, imprimibles, portadas   | Enorme biblioteca de plantillas; el plan gratuito basta para empezar. Lee las normas de venta de Canva (fase 2) |
-| **Gamma**                 | Guías rápidas y limpias, estilo documento, a partir de tu texto | La IA crea maquetaciones desde tu texto; el plan gratuito tiene créditos limitados y marca de Gamma; exporta PDF |
-| **Google Docs o Word**    | Guías sencillas de texto                             | Vale para una primera versión; menos visual                                                                   |
+| Herramienta            | Ideal para                                                      | Notas                                                                                                            |
+| ---------------------- | --------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| **Canva**              | Guías, cuadernos de trabajo, imprimibles, portadas              | Enorme biblioteca de plantillas; el plan gratuito basta para empezar. Lee las normas de venta de Canva (fase 2)  |
+| **Gamma**              | Guías rápidas y limpias, estilo documento, a partir de tu texto | La IA crea maquetaciones desde tu texto; el plan gratuito tiene créditos limitados y marca de Gamma; exporta PDF |
+| **Google Docs o Word** | Guías sencillas de texto                                        | Vale para una primera versión; menos visual                                                                      |
 
 ## Un sistema de diseño sencillo
 

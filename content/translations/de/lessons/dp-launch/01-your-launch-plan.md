@@ -12,19 +12,19 @@ Ein Launch gibt Menschen einen Grund, jetzt hinzuschauen, bringt dir einen Schub
 
 ## Launch-Zeitplan über zwei Wochen (Beispiel)
 
-| Wann         | Was                                                                                       |
-| ------------ | ----------------------------------------------------------------------------------------- |
-| Tag −7       | Letzte Produktprüfung: Dateien, Links, Beleg, Rückerstattungsregel, Einwilligungs-Kästchen |
-| Tag −7       | E-Mail an die Warteliste: „Nächste Woche ist es so weit. Hier ein kleiner Vorgeschmack.“  |
-| Tag −3       | Veröffentliche Inhalte über das Problem, das das Produkt löst (noch kein harter Verkauf)  |
-| Tag −1       | Lege den Launch-Gutschein oder -Preis bei Payhip mit echtem Enddatum an                   |
-| **Tag 0**    | Eröffnung: „Die Türen sind offen“-E-Mail an die Warteliste; Launch-Beitrag auf deinem Kanal |
-| Tag 1 bis 2  | Beantworte jede Frage; behebe alles, was nicht funktioniert, sofort                       |
-| Tag 3        | „Antworten“-E-Mail: die Fragen, die Menschen gestellt haben, was drin ist                 |
-| Tag 5 bis 6  | Poste die echte Reaktion eines Käufers (mit Erlaubnis) oder eine Produktvorführung        |
-| Tag 7        | „Letzter Tag“-E-Mail; der Frühpreis endet zu der Zeit, die du genannt hast                |
-| Tag 8        | Der Preis steigt wie versprochen; Dankes-E-Mail an die Käufer                             |
-| Tag 10 bis 14 | Bitte Käufer um Feedback; prüfe deine Zahlen (Lektion 4)                                 |
+| Wann          | Was                                                                                         |
+| ------------- | ------------------------------------------------------------------------------------------- |
+| Tag −7        | Letzte Produktprüfung: Dateien, Links, Beleg, Rückerstattungsregel, Einwilligungs-Kästchen  |
+| Tag −7        | E-Mail an die Warteliste: „Nächste Woche ist es so weit. Hier ein kleiner Vorgeschmack.“    |
+| Tag −3        | Veröffentliche Inhalte über das Problem, das das Produkt löst (noch kein harter Verkauf)    |
+| Tag −1        | Lege den Launch-Gutschein oder -Preis bei Payhip mit echtem Enddatum an                     |
+| **Tag 0**     | Eröffnung: „Die Türen sind offen“-E-Mail an die Warteliste; Launch-Beitrag auf deinem Kanal |
+| Tag 1 bis 2   | Beantworte jede Frage; behebe alles, was nicht funktioniert, sofort                         |
+| Tag 3         | „Antworten“-E-Mail: die Fragen, die Menschen gestellt haben, was drin ist                   |
+| Tag 5 bis 6   | Poste die echte Reaktion eines Käufers (mit Erlaubnis) oder eine Produktvorführung          |
+| Tag 7         | „Letzter Tag“-E-Mail; der Frühpreis endet zu der Zeit, die du genannt hast                  |
+| Tag 8         | Der Preis steigt wie versprochen; Dankes-E-Mail an die Käufer                               |
+| Tag 10 bis 14 | Bitte Käufer um Feedback; prüfe deine Zahlen (Lektion 4)                                    |
 
 ::: image dp-launch-01-d.png
 Der Launch-Zeitplan über zwei Wochen auf einen Blick.

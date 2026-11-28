@@ -20,11 +20,11 @@ Un simple sac gris venu d'un autre pays dit au client « dropshipping ». Une bo
 
 ## Commence simple
 
-| Niveau                          | Quoi                                                         | Coût                           |
-| ------------------------------- | ------------------------------------------------------------ | ------------------------------ |
-| 1. Carte                        | Une carte de remerciement avec des conseils d'entretien et ton site | Le plus bas             |
-| 2. Autocollant ou pochette à ta marque | Ton logo sur une pochette ou une boîte standard       | Faible à moyen                 |
-| 3. Boîte personnalisée          | Boîte imprimée à la taille du produit                        | Moyen, avec quantités minimales |
+| Niveau                                 | Quoi                                                                | Coût                            |
+| -------------------------------------- | ------------------------------------------------------------------- | ------------------------------- |
+| 1. Carte                               | Une carte de remerciement avec des conseils d'entretien et ton site | Le plus bas                     |
+| 2. Autocollant ou pochette à ta marque | Ton logo sur une pochette ou une boîte standard                     | Faible à moyen                  |
+| 3. Boîte personnalisée                 | Boîte imprimée à la taille du produit                               | Moyen, avec quantités minimales |
 
 ## Fais-le étape par étape
 

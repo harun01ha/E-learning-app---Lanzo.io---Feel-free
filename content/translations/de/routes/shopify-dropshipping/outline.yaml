@@ -1,0 +1,301 @@
+route:
+  slug: shopify-dropshipping
+  name: Shopify-Dropshipping
+  track: { slug: e-commerce, name: E-Commerce }
+  summary: "Komm von null zu einer ersten Testkampagne mit verfolgten Zahlen, bei der du ein Produkt eines Lieferanten über deinen eigenen Shopify-Shop verkaufst. Danach führst du es wie ein echtes Unternehmen: tägliche Abläufe, Rückgaben und Bewertungen, umfassendes Marketing, Stammkunden und eine echte Marke."
+  intro:
+    - title: "Was es ist"
+      text: "Du betreibst deinen eigenen Online-Shop auf Shopify. Ein Lieferant hält die Ware vor und versendet jede Bestellung direkt an deinen Kunden, du kaufst also nie Ware im Voraus."
+    - title: "Wie es Geld bringt"
+      text: "Du verkaufst ein Produkt für mehr, als der Lieferant berechnet. Was nach Produkt, Versand, Gebühren und Anzeigen übrig bleibt, gehört dir. Anzeigen sind meist der größte Kostenpunkt."
+    - title: "Was du tun wirst"
+      text: "Du findest ein Produkt, prüfst die Zahlen, baust den Shop und führst einen kleinen Anzeigentest mit Stoppregeln durch. Danach bearbeitest du Bestellungen, Rückgaben und Bewertungen, skalierst dein Marketing und baust eine Marke auf."
+roadmap:
+  title: Shopify-Dropshipping
+phases:
+  - slug: shopify-dropshipping-quick-win
+    title: Dein schneller Erfolg
+    outcome: Dein erstes echtes Ergebnis, in einer kurzen Lektion.
+    accessTier: free
+    milestone:
+      title: 3 echte Produkte gefunden und eines geprüft
+      description: Du hast drei Produkte in laufender Werbung gefunden und bei einem den schnellen Geldcheck gemacht.
+    modules:
+      - slug: shopify-dropshipping-quick-win-module
+        title: Schneller Erfolg
+        lessons:
+          - quick-win-dropshipping
+  - ref: ecommerce-money
+  - slug: dropshipping-find-product
+    title: Finde ein Produkt
+    outcome: Ein Produkt, das sicher zu verkaufen ist und deine Gewinntabelle besteht.
+    accessTier: free
+    milestone:
+      title: Produkt besteht die Prüfungen zu Sicherheit und Gewinn
+    modules:
+      - slug: dropshipping-product-ideas
+        title: Ideen sammeln
+        lessons:
+          - good-first-test-product
+          - ideas-from-ad-libraries
+          - ideas-from-tiktok-and-catalogues
+          - products-to-avoid
+      - slug: dropshipping-product-choice
+        title: Eines wählen
+        lessons:
+          - checking-demand-and-competition
+          - scoring-your-shortlist
+          - run-the-numbers-on-your-top-pick
+          - what-it-costs-to-start
+      - slug: dropshipping-find-product-ground-rules
+        title: Bevor du weitermachst
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: ecommerce-country-rules
+  - slug: dropshipping-supplier
+    title: Lieferant und Lieferung
+    outcome: Ein geprüftes Muster und ein Lieferant, dem du vertraust, mit echten Lieferzeiten.
+    accessTier: premium
+    milestone:
+      title: Muster geprüft, Lieferant gewählt
+    modules:
+      - slug: dropshipping-supplier-choice
+        title: Wähle deinen Lieferanten
+        lessons:
+          - supplier-options-compared
+          - shipping-times-and-tracking
+          - customs-and-import-duties
+          - order-and-check-a-sample
+          - returns-refunds-and-defects
+          - supplier-decision
+  - slug: dropshipping-build-store
+    title: Baue den Shop
+    outcome: Ein Shopify-Shop, der ehrlich ist, in deinem Land legal und in der Lage, eine echte Bestellung anzunehmen.
+    accessTier: premium
+    milestone:
+      title: Checkliste für den Start bestanden, Testbestellung funktioniert
+    modules:
+      - slug: dropshipping-store-setup
+        title: Einrichtung des Shops
+        lessons:
+          - shopify-account-and-plan
+          - brand-name-and-domain
+          - free-theme-setup
+      - slug: dropshipping-store-pages
+        title: Seiten und Vertrauen
+        lessons:
+          - the-product-page
+          - earning-trust-without-tricks
+          - policy-pages
+      - slug: dropshipping-store-launch-ready
+        title: Bereit zum Verkaufen
+        lessons:
+          - payments-tax-settings-and-test-order
+          - shopify-apps-you-need
+          - privacy-cookies-and-launch-checklist
+  - slug: dropshipping-videos-organic
+    title: Videos und organisches TikTok
+    outcome: Deine eigenen Produktvideos, kostenlos gepostet, mit zwei Wochen an Zahlen.
+    accessTier: premium
+    milestone:
+      title: 5 Videos gemacht, 2 Wochen organische Zahlen
+    modules:
+      - slug: dropshipping-make-videos
+        title: Mach deine Videos
+        lessons:
+          - film-your-own-videos
+          - hooks-and-scripts
+          - editing-on-your-phone
+      - slug: dropshipping-organic
+        title: Kostenlos posten
+        lessons:
+          - organic-tiktok
+          - posting-plan-and-organic-numbers
+          - reuse-on-reels-and-shorts
+  - slug: dropshipping-paid-ads
+    title: Bezahlte Werbung auf allen großen Plattformen
+    outcome: Du verstehst Anzeigen auf Meta, TikTok und Google, und eine Plattform ist bereit für deinen ersten Test.
+    accessTier: premium
+    milestone:
+      title: Eine Plattform bereit, Stoppregeln geschrieben
+    modules:
+      - slug: dropshipping-ads-basics
+        title: Bevor du Geld ausgibst
+        lessons:
+          - how-a-paid-test-works
+          - budget-and-stop-rules
+          - ad-rules-everywhere
+      - slug: dropshipping-meta-ads
+        title: Meta (Facebook und Instagram)
+        lessons:
+          - meta-account-pixel-tracking
+          - meta-test-campaign
+          - reading-meta-ads-manager
+      - slug: dropshipping-tiktok-ads
+        title: TikTok
+        lessons:
+          - tiktok-ads-account-and-pixel
+          - tiktok-test-campaign
+          - boosting-organic-tiktok-videos
+      - slug: dropshipping-google-ads
+        title: Google
+        lessons:
+          - google-merchant-center
+          - google-shopping-test-campaign
+          - google-search-and-youtube-ads
+  - slug: dropshipping-launch
+    title: Starte und lies die Zahlen
+    outcome: Dein erster Test ist gelaufen, du hast ihn gegen die Gewinnschwelle verfolgt und eine klare Entscheidung getroffen.
+    accessTier: premium
+    milestone:
+      title: Test gelaufen, Zahlen verfolgt, Entscheidung getroffen
+    modules:
+      - slug: dropshipping-run-test
+        title: Führe den Test durch
+        lessons:
+          - launch-the-test
+          - daily-15-minute-check
+          - reading-the-numbers
+      - slug: dropshipping-orders
+        title: Bestellungen und Kunden
+        lessons:
+          - placing-orders-and-tracking
+          - customer-service
+          - refunds-returns-and-chargebacks
+      - slug: dropshipping-decision
+        title: Entscheiden
+        lessons:
+          - stop-change-or-continue
+  - slug: dropshipping-after-first-test
+    title: Wachse nach deinem ersten Test
+    outcome: Du weißt, wie du ausbaust, was funktioniert, oder es mit dem Gelernten noch einmal versuchst.
+    accessTier: premium
+    milestone:
+      title: Nächster Schritt geplant
+    modules:
+      - slug: dropshipping-next-steps
+        title: Nächste Schritte
+        lessons:
+          - scaling-a-winner
+          - testing-a-second-product
+          - email-and-abandoned-cart
+          - second-platform-or-country
+          - when-to-stop-and-what-you-keep
+  - ref: run-like-a-business
+  - slug: dropshipping-daily-operations
+    title: Tägliche Abläufe
+    outcome: Bestellungen, Sendungsverfolgung, Lagerbestand und Lieferanten laufen nach einer täglichen und wöchentlichen Routine, größtenteils automatisiert, und Probleme fallen früh auf.
+    accessTier: premium
+    milestone:
+      title: Shop läuft nach einer Routine
+      description: Bestellungen und Sendungsverfolgung werden automatisch abgeglichen, du hast einen Ersatzlieferanten, und du machst eine tägliche Prüfung und eine wöchentliche Auswertung deiner Lieferanten.
+    modules:
+      - slug: ds-ops-routine
+        title: Routine und Automatisierung
+        lessons:
+          - ds-daily-weekly-routine
+          - ds-order-automation
+          - ds-tracking-page-delivery-emails
+          - ds-shopify-flow-automations
+      - slug: ds-ops-suppliers
+        title: Lagerbestand, Lieferanten und Lieferung
+        lessons:
+          - ds-stockouts-price-changes
+          - ds-backup-supplier
+          - ds-delivery-problems
+          - ds-weekly-supplier-check
+  - slug: dropshipping-service-returns-reviews
+    title: Kundenservice, Rückgaben und Bewertungen auf Shopify
+    outcome: Kundennachrichten, Rückgaben, Rückbuchungen und Bewertungen bearbeitest du in deinem Shop klar, schnell und ehrlich.
+    accessTier: premium
+    milestone:
+      title: Service, Rückgaben und Bewertungen laufen
+      description: Ein Helpdesk mit gespeicherten Antworten, ein Ablauf für Rückgaben, ein Beweispaket für Rückbuchungen und ehrliche Bewertungen, die automatisch eingesammelt werden.
+    modules:
+      - slug: ds-service
+        title: Kundenservice
+        lessons:
+          - ds-help-desk-setup
+          - ds-saved-replies-top-10
+          - ds-fewer-wismo-messages
+      - slug: ds-returns-disputes
+        title: Rückgaben und Streitfälle
+        lessons:
+          - ds-shopify-returns-workflow
+          - ds-winning-chargebacks
+      - slug: ds-reviews
+        title: Bewertungen und Verbesserungen
+        lessons:
+          - ds-reviews-with-review-app
+          - ds-photo-reviews-product-page
+          - ds-complaints-into-fixes
+  - ref: store-customers-rules
+  - ref: marketing-that-sells
+  - slug: dropshipping-repeat-customers
+    title: Bring Kunden zurück
+    outcome: E-Mails, Angebote und einfache Programme bringen Käufer zurück, und du misst, wie viel Stammkunden wert sind.
+    accessTier: premium
+    milestone:
+      title: Wiederholungskäufe gemessen und wachsend
+      description: E-Mails zur Begrüßung, nach dem Kauf und zur Rückgewinnung laufen, ein Bundle oder Upsell ist live, und dein Dashboard zeigt die Wiederkaufsrate und den Kundenwert nach 90 Tagen.
+    modules:
+      - slug: ds-retention-email
+        title: E-Mail und SMS
+        lessons:
+          - ds-post-purchase-welcome-winback-emails
+          - ds-sms-consent-rules
+          - ds-segments-who-to-email
+      - slug: ds-retention-value
+        title: Bestellwert und Treue
+        lessons:
+          - ds-post-purchase-upsells
+          - ds-bundles-order-value
+          - ds-loyalty-referral-programs
+      - slug: ds-retention-numbers
+        title: Zahlen
+        lessons:
+          - ds-customer-lifetime-value
+          - ds-retention-numbers
+  - slug: dropshipping-real-brand
+    title: Vom Dropshipping zur echten Marke
+    outcome: Du weißt, wann und wie du von Lieferanten auf Marktplätzen zu einem Agenten, lokalem Lager und deinem eigenen Markenprodukt wechselst.
+    accessTier: premium
+    milestone:
+      title: Nächster Schritt in der Beschaffung gewählt und getestet
+      description: Du hast deinen Shop bewertet, einen Beschaffungsagenten getestet, lokale Ware kalkuliert und einen Plan für ein Markenprodukt geschrieben.
+    modules:
+      - slug: ds-brand-supply
+        title: Bessere Beschaffung
+        lessons:
+          - ds-when-to-leave-aliexpress
+          - ds-private-sourcing-agent
+          - ds-custom-packaging-inserts
+          - ds-negotiating-better-prices
+      - slug: ds-brand-stock
+        title: Eigener Lagerbestand und Marke
+        lessons:
+          - ds-stock-us-eu-warehouse
+          - ds-quality-control-bulk
+          - ds-own-branded-product
+  - ref: team-systems-automation
+  - slug: dropshipping-plan-the-year
+    title: Plane das Jahr und die lange Frist
+    outcome: Du hast einen Plan für die Feiertage, einen Plan für deine Produktlinie, einen Plan für 12 Monate und weißt, was deinen Shop wertvoll macht.
+    accessTier: premium
+    milestone:
+      title: 12-Monats-Plan geschrieben
+      description: Dein Plan für die Feiertage, deine nächste Produktlinie und ein einseitiger 12-Monats-Plan sind geschrieben, und du hast die Werttreiber deines Shops bewertet.
+    modules:
+      - slug: ds-year-plan
+        title: Plane das Jahr
+        lessons:
+          - ds-black-friday-holiday-planning
+          - ds-adding-product-line
+          - ds-amazon-tiktok-shop-rules
+          - ds-12-month-plan
+      - slug: ds-year-long-term
+        title: Die lange Frist
+        lessons:
+          - ds-store-worth-buying
+          - ds-selling-your-store

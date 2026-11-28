@@ -36,14 +36,14 @@ Et trois vraies limites :
 
 La plupart des revenus de services prennent l'une de ces formes :
 
-| Forme                  | Ce que ça veut dire                            | Exemple                                              |
-| ---------------------- | ---------------------------------------------- | ---------------------------------------------------- |
-| À la pièce             | Un prix fixe pour un élément                   | Une vidéo produit de 30 secondes                     |
-| Forfait                | Un lot d'éléments pour un seul prix            | Trois vidéos avec deux versions d'accroche chacune   |
-| Abonnement mensuel     | Un prix mensuel pour une quantité de travail fixée | Huit vidéos par mois, payées chaque mois         |
-| À l'heure              | Tu es payé pour les heures que tu notes        | Temps de montage à un tarif horaire convenu          |
-| Extras et options      | Facturés en plus du prix de base               | Livraison express, fichiers bruts, droits d'usage supplémentaires |
-| À la performance       | Une partie du paiement dépend des résultats    | Une prime par vente ou pour mille vues               |
+| Forme              | Ce que ça veut dire                                | Exemple                                                           |
+| ------------------ | -------------------------------------------------- | ----------------------------------------------------------------- |
+| À la pièce         | Un prix fixe pour un élément                       | Une vidéo produit de 30 secondes                                  |
+| Forfait            | Un lot d'éléments pour un seul prix                | Trois vidéos avec deux versions d'accroche chacune                |
+| Abonnement mensuel | Un prix mensuel pour une quantité de travail fixée | Huit vidéos par mois, payées chaque mois                          |
+| À l'heure          | Tu es payé pour les heures que tu notes            | Temps de montage à un tarif horaire convenu                       |
+| Extras et options  | Facturés en plus du prix de base                   | Livraison express, fichiers bruts, droits d'usage supplémentaires |
+| À la performance   | Une partie du paiement dépend des résultats        | Une prime par vente ou pour mille vues                            |
 
 Ton parcours explique quelles formes conviennent à ton type de travail. Les débutants commencent en général à la pièce ou avec de petits forfaits, puis passent les bons clients à un abonnement mensuel.
 

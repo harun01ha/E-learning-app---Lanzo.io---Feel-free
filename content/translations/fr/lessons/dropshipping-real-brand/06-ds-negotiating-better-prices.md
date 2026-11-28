@@ -19,13 +19,13 @@ Une petite baisse du coût produit va directement dans ton profit sur chaque com
 
 ## Ce que tu peux négocier
 
-| Levier                 | Exemple                                              |
-| ---------------------- | ---------------------------------------------------- |
-| Prix unitaire          | Prix plus bas à partir de 500 unités par mois        |
+| Levier                 | Exemple                                                   |
+| ---------------------- | --------------------------------------------------------- |
+| Prix unitaire          | Prix plus bas à partir de 500 unités par mois             |
 | Expédition             | Meilleure ligne ou meilleur tarif avec un volume régulier |
-| Emballage              | Emballage personnalisé inclus sans coût en plus      |
-| Conditions de paiement | Facturation hebdomadaire au lieu de payer d'avance   |
-| Stock tampon           | Le fournisseur garde 2 semaines de stock pour toi    |
+| Emballage              | Emballage personnalisé inclus sans coût en plus           |
+| Conditions de paiement | Facturation hebdomadaire au lieu de payer d'avance        |
+| Stock tampon           | Le fournisseur garde 2 semaines de stock pour toi         |
 
 ## Fais-le étape par étape
 

@@ -12,15 +12,15 @@ Les premières semaines décident de la vitesse à laquelle Amazon comprend ce q
 
 ## Le plan
 
-| Quand                             | Quoi faire                                                                                                                       |
-| --------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| 3 semaines avant la mise en vente | Fiche complète (la phase « Compte vendeur et fiche »). A+ soumis si tu es dans Brand Registry. Prix fixés.                       |
-| À la réception du stock           | Inscris-toi à **Vine** (leçon 5). Vérifie que la fiche affiche « En stock » et Prime.                                            |
-| Jour 1                            | Lance ton **premier test publicitaire** (leçon 4). Note tes chiffres de départ.                                                  |
-| Jours 1 à 7                       | Ne change rien, sauf les erreurs évidentes. Utilise **Request a Review** (Demander un avis) sur les commandes après la livraison. |
-| Fin de la semaine 1               | Première revue hebdomadaire (leçon 7). Seulement de petits changements sur les pubs.                                             |
-| Jours 8 à 21                      | Pense à un petit **coupon** (leçon 6) si la conversion est faible. Garde le prix stable.                                         |
-| Fin des semaines 2 et 3           | Revues hebdomadaires. Ajoute des mots-clés négatifs, ajuste les enchères.                                                        |
+| Quand                             | Quoi faire                                                                                                                                                            |
+| --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 3 semaines avant la mise en vente | Fiche complète (la phase « Compte vendeur et fiche »). A+ soumis si tu es dans Brand Registry. Prix fixés.                                                            |
+| À la réception du stock           | Inscris-toi à **Vine** (leçon 5). Vérifie que la fiche affiche « En stock » et Prime.                                                                                 |
+| Jour 1                            | Lance ton **premier test publicitaire** (leçon 4). Note tes chiffres de départ.                                                                                       |
+| Jours 1 à 7                       | Ne change rien, sauf les erreurs évidentes. Utilise **Request a Review** (Demander un avis) sur les commandes après la livraison.                                     |
+| Fin de la semaine 1               | Première revue hebdomadaire (leçon 7). Seulement de petits changements sur les pubs.                                                                                  |
+| Jours 8 à 21                      | Pense à un petit **coupon** (leçon 6) si la conversion est faible. Garde le prix stable.                                                                              |
+| Fin des semaines 2 et 3           | Revues hebdomadaires. Ajoute des mots-clés négatifs, ajuste les enchères.                                                                                             |
 | Jour 30                           | Le test publicitaire se termine. Décision **garder, changer ou arrêter** pour les pubs. Vérifie le stock pour le réapprovisionnement (la phase « Gérer l'activité »). |
 
 ## Ta feuille de chiffres de lancement

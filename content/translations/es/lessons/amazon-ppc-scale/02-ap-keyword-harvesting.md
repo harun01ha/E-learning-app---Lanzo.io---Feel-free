@@ -12,12 +12,12 @@ Tus campañas de investigación encuentran los términos que los compradores usa
 
 ## Reglas semanales (ejemplo)
 
-| Situación                                         | Acción                            |
-| ------------------------------------------------- | --------------------------------- |
-| 2 o más pedidos, ACoS por debajo del equilibrio   | Pasar a exacta (Rendimiento)      |
-| 15 o más clics, 0 pedidos                         | Añadir como negativa exacta       |
-| Término irrelevante (otro producto, gratis, usado) | Negativa de frase                |
-| Buen término, ACoS algo alto                      | Mantener, bajar la puja un 10 %   |
+| Situación                                          | Acción                          |
+| -------------------------------------------------- | ------------------------------- |
+| 2 o más pedidos, ACoS por debajo del equilibrio    | Pasar a exacta (Rendimiento)    |
+| 15 o más clics, 0 pedidos                          | Añadir como negativa exacta     |
+| Término irrelevante (otro producto, gratis, usado) | Negativa de frase               |
+| Buen término, ACoS algo alto                       | Mantener, bajar la puja un 10 % |
 
 Cambia los números según tu propia tasa de conversión. Si normalmente 1 de cada 10 clics compra, 15 clics sin ninguna venta son una señal clara.
 

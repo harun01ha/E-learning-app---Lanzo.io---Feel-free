@@ -12,14 +12,14 @@ In der ersten Woche nach der Anmeldung ist das Interesse am größten. Eine Will
 
 ## Die sechs E-Mails (verschickt über etwa 7 bis 10 Tage)
 
-| #   | Wann          | Zweck                        | Inhalt                                                                                       |
-| --- | ------------- | ---------------------------- | -------------------------------------------------------------------------------------------- |
-| 1   | Sofort        | Willkommen und Lieferung     | Der Link zum kostenlosen Produkt, wer du bist in zwei Zeilen, welche E-Mails kommen          |
-| 2   | Tag 2         | Deine Geschichte             | Warum dir dieses Problem wichtig ist; ein Fehler, den du gemacht hast; warum du das Produkt gemacht hast |
-| 3   | Tag 4         | Das Problem benennen         | Das größere Problem hinter dem schnellen Erfolg; was meistens schiefgeht                     |
-| 4   | Tag 5         | Reiner Mehrwert              | Ein nützlicher Tipp oder eine Methode für heute. Erwähne dein bezahltes Produkt in einem P.S. |
-| 5   | Tag 7         | Was möglich ist              | Ein Vorher-Nachher: deines oder das einer echten Käufer:in mit Erlaubnis. Keine erfundenen Ergebnisse |
-| 6   | Tag 8         | Das Angebot                  | Was das bezahlte Produkt ist, für wen es ist, für wen nicht, der Preis und ein Link          |
+| #   | Wann   | Zweck                    | Inhalt                                                                                                   |
+| --- | ------ | ------------------------ | -------------------------------------------------------------------------------------------------------- |
+| 1   | Sofort | Willkommen und Lieferung | Der Link zum kostenlosen Produkt, wer du bist in zwei Zeilen, welche E-Mails kommen                      |
+| 2   | Tag 2  | Deine Geschichte         | Warum dir dieses Problem wichtig ist; ein Fehler, den du gemacht hast; warum du das Produkt gemacht hast |
+| 3   | Tag 4  | Das Problem benennen     | Das größere Problem hinter dem schnellen Erfolg; was meistens schiefgeht                                 |
+| 4   | Tag 5  | Reiner Mehrwert          | Ein nützlicher Tipp oder eine Methode für heute. Erwähne dein bezahltes Produkt in einem P.S.            |
+| 5   | Tag 7  | Was möglich ist          | Ein Vorher-Nachher: deines oder das einer echten Käufer:in mit Erlaubnis. Keine erfundenen Ergebnisse    |
+| 6   | Tag 8  | Das Angebot              | Was das bezahlte Produkt ist, für wen es ist, für wen nicht, der Preis und ein Link                      |
 
 Wenn du einen Willkommensrabatt anbietest, gib ihm ein **echtes** Enddatum und halte es ein. Wenn nicht, lade einfach zum Kauf ein.
 

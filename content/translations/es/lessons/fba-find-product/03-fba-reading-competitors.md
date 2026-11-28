@@ -22,25 +22,25 @@ Para cada idea, escribe las palabras que usaría un comprador, por ejemplo "bols
 
 Añade estas columnas a tu pestaña "Ideas" para los **10 primeros resultados orgánicos**:
 
-| Columna            | Qué escribir                                                       |
-| ------------------ | ------------------------------------------------------------------ |
-| Precio             | El precio de cada producto                                         |
-| Reseñas            | Número de valoraciones                                             |
-| Valoración         | Puntuación en estrellas                                            |
-| BSR                | De Product details                                                 |
-| Calidad del anuncio | De 1 a 5: ¿las fotos son claras, el título es claro, hay vídeo?  |
+| Columna             | Qué escribir                                                    |
+| ------------------- | --------------------------------------------------------------- |
+| Precio              | El precio de cada producto                                      |
+| Reseñas             | Número de valoraciones                                          |
+| Valoración          | Puntuación en estrellas                                         |
+| BSR                 | De Product details                                              |
+| Calidad del anuncio | De 1 a 5: ¿las fotos son claras, el título es claro, hay vídeo? |
 
 ## Paso 2: Lee las señales
 
 Estas son nuestras pautas para un primer producto:
 
-| Señal                    | Buena señal                                                       | Señal de alerta                                              |
-| ------------------------ | ----------------------------------------------------------------- | ------------------------------------------------------------ |
-| Reseñas en la primera página | Varios vendedores con menos de 500 reseñas que aun así venden bien | Todos los productos de arriba tienen miles de reseñas       |
-| Valoraciones             | Varios productos con 4.3 estrellas o menos                        | Todos con 4.7 o más, los compradores ya están contentos      |
-| Marcas grandes           | Sobre todo marcas pequeñas o desconocidas                         | Las marcas propias de Amazon o marcas famosas llenan la parte de arriba |
-| Calidad del anuncio      | Algunas fotos flojas o títulos confusos                           | Todos los anuncios se ven profesionales                      |
-| Rango de precios         | Los precios se concentran en tu rango objetivo                    | Una carrera a la baja: muchos por debajo de $10              |
+| Señal                        | Buena señal                                                        | Señal de alerta                                                         |
+| ---------------------------- | ------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+| Reseñas en la primera página | Varios vendedores con menos de 500 reseñas que aun así venden bien | Todos los productos de arriba tienen miles de reseñas                   |
+| Valoraciones                 | Varios productos con 4.3 estrellas o menos                         | Todos con 4.7 o más, los compradores ya están contentos                 |
+| Marcas grandes               | Sobre todo marcas pequeñas o desconocidas                          | Las marcas propias de Amazon o marcas famosas llenan la parte de arriba |
+| Calidad del anuncio          | Algunas fotos flojas o títulos confusos                            | Todos los anuncios se ven profesionales                                 |
+| Rango de precios             | Los precios se concentran en tu rango objetivo                     | Una carrera a la baja: muchos por debajo de $10                         |
 
 ::: callout tip
 Buscas **demanda que no está del todo cubierta**: la gente compra mucho, pero los productos tienen fallos, los anuncios son flojos o los líderes son vendedores pequeños. Ese es un hueco que un principiante cuidadoso puede llenar.

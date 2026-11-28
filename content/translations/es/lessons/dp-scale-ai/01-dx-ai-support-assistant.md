@@ -12,12 +12,12 @@ La mayoría de las preguntas de atención se repiten. Un asistente de IA entrena
 
 ## Normas de configuración
 
-| Norma                          | Por qué                                              |
-| ------------------------------ | ---------------------------------------------------- |
-| Etiquétalo como IA             | Honestidad y Ley de IA de la UE                      |
-| Solo tu contenido de ayuda     | Menos respuestas equivocadas                         |
-| Traspaso a una persona         | Reembolsos, quejas, cualquier cosa poco clara        |
-| Revisión semanal               | Comprueba las respuestas, rellena los huecos         |
+| Norma                      | Por qué                                       |
+| -------------------------- | --------------------------------------------- |
+| Etiquétalo como IA         | Honestidad y Ley de IA de la UE               |
+| Solo tu contenido de ayuda | Menos respuestas equivocadas                  |
+| Traspaso a una persona     | Reembolsos, quejas, cualquier cosa poco clara |
+| Revisión semanal           | Comprueba las respuestas, rellena los huecos  |
 
 ## Hazlo, paso a paso
 

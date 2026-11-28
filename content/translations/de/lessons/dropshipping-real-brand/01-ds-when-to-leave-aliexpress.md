@@ -27,11 +27,11 @@ Marktplatz-Lieferanten sind perfekt zum Testen: keine Mindestbestellmenge, kein 
 
 ## Die nächsten Stufen
 
-| Stufe                                      | Was sich ändert                                                                  | Risiko                          |
-| ------------------------------------------ | -------------------------------------------------------------------------------- | ------------------------------- |
+| Stufe                                      | Was sich ändert                                                                         | Risiko                            |
+| ------------------------------------------ | --------------------------------------------------------------------------------------- | --------------------------------- |
 | **Privater Sourcing-Agent**                | Der Agent kauft, prüft und versendet für dich, oft schneller und mit eigener Verpackung | Niedrig: weiterhin pro Bestellung |
-| **Großbestand in einem US- oder EU-Lager** | Du kaufst Bestand im Voraus; schnelle lokale Lieferung                           | Mittel: Geld im Lager gebunden  |
-| **Dein eigenes Markenprodukt**             | Logo, Verpackung, manchmal Änderungen am Produkt                                 | Höher: Mindestbestellmengen     |
+| **Großbestand in einem US- oder EU-Lager** | Du kaufst Bestand im Voraus; schnelle lokale Lieferung                                  | Mittel: Geld im Lager gebunden    |
+| **Dein eigenes Markenprodukt**             | Logo, Verpackung, manchmal Änderungen am Produkt                                        | Höher: Mindestbestellmengen       |
 
 Die meisten Shops gehen Schritt für Schritt vor. Die nächsten Lektionen behandeln jede Stufe.
 

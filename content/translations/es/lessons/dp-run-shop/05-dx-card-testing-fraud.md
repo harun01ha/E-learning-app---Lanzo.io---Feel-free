@@ -19,12 +19,12 @@ Los productos digitales baratos son un objetivo favorito de quienes prueban tarj
 
 ## Protecciones
 
-| Protección                    | Dónde                                       |
-| ----------------------------- | ------------------------------------------- |
-| CAPTCHA en el pago            | Ajustes de la plataforma o de pagos         |
-| Reglas antifraude             | Bloquea muchos intentos por tarjeta         |
-| Precio mínimo                 | Evita productos de $0.50                    |
-| Vigila los pedidos diarios    | Rutina semanal                              |
+| Protección                 | Dónde                               |
+| -------------------------- | ----------------------------------- |
+| CAPTCHA en el pago         | Ajustes de la plataforma o de pagos |
+| Reglas antifraude          | Bloquea muchos intentos por tarjeta |
+| Precio mínimo              | Evita productos de $0.50            |
+| Vigila los pedidos diarios | Rutina semanal                      |
 
 ## Si ocurre
 

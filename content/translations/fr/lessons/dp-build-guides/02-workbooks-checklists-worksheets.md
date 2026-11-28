@@ -12,12 +12,12 @@ Les gens qui remplissent quelque chose obtiennent des résultats ; ceux qui lise
 
 ## Quatre types de pages d'action
 
-| Type                   | À utiliser pour                           | Exemple                                         |
-| ---------------------- | ----------------------------------------- | ----------------------------------------------- |
-| Liste de vérification  | Des étapes qu'il faut toutes faire        | « Avant ta première préparation pour le congélateur » |
-| Fiche de travail       | Réfléchir et planifier                    | « Mes horaires de travail et mes heures de repas » |
-| Suivi                  | Faire quelque chose sur des jours ou des semaines | « Suivi des repas sur 4 semaines »      |
-| Page modèle            | Remplir une structure toute prête         | « Liste de courses de la semaine »              |
+| Type                  | À utiliser pour                                   | Exemple                                               |
+| --------------------- | ------------------------------------------------- | ----------------------------------------------------- |
+| Liste de vérification | Des étapes qu'il faut toutes faire                | « Avant ta première préparation pour le congélateur » |
+| Fiche de travail      | Réfléchir et planifier                            | « Mes horaires de travail et mes heures de repas »    |
+| Suivi                 | Faire quelque chose sur des jours ou des semaines | « Suivi des repas sur 4 semaines »                    |
+| Page modèle           | Remplir une structure toute prête                 | « Liste de courses de la semaine »                    |
 
 ## Règles de conception
 

@@ -12,15 +12,15 @@ La cosecha semanal mantiene las campañas limpias. La auditoría mensual hace la
 
 ## La lista de la auditoría
 
-| Área                  | Pregunta                                                                                  |
-| --------------------- | ----------------------------------------------------------------------------------------- |
-| Totales               | Gasto, ventas de anuncios y TACoS frente al mes pasado                                    |
-| Productos             | ¿Qué productos dan beneficio después de anuncios? ¿Cuáles no?                             |
-| Campañas              | ¿Alguna campaña con ACoS por encima del equilibrio durante 4 o más semanas?               |
-| Términos de búsqueda  | ¿Términos que gastan mucho y no venden?                                                   |
-| Ubicaciones           | ¿Alguna ubicación mucho mejor o peor?                                                     |
-| Marca                 | ¿La defensa de marca sigue barata y arriba?                                               |
-| Listings              | ¿Algún producto con buenos clics pero poca conversión? Arregla el listing, no el anuncio  |
+| Área                 | Pregunta                                                                                 |
+| -------------------- | ---------------------------------------------------------------------------------------- |
+| Totales              | Gasto, ventas de anuncios y TACoS frente al mes pasado                                   |
+| Productos            | ¿Qué productos dan beneficio después de anuncios? ¿Cuáles no?                            |
+| Campañas             | ¿Alguna campaña con ACoS por encima del equilibrio durante 4 o más semanas?              |
+| Términos de búsqueda | ¿Términos que gastan mucho y no venden?                                                  |
+| Ubicaciones          | ¿Alguna ubicación mucho mejor o peor?                                                    |
+| Marca                | ¿La defensa de marca sigue barata y arriba?                                              |
+| Listings             | ¿Algún producto con buenos clics pero poca conversión? Arregla el listing, no el anuncio |
 
 ## Hazlo, paso a paso
 

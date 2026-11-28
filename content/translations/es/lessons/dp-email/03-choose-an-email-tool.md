@@ -20,11 +20,11 @@ Tu herramienta de email envía tus emails de bienvenida de forma automática y m
 
 ## Ejemplos (2026, comprueba los planes actuales)
 
-| Herramienta                   | Plan gratuito según nuestra investigación                        | Notas                                                                              |
-| ----------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| **Kit** (antes ConvertKit)    | Hasta 10.000 suscriptores; aparece una secuencia automatizada    | Pensada para creadores. Comprueba en tu cuenta que la secuencia funciona en el plan gratuito |
-| **MailerLite**                | 250 suscriptores, 2.500 emails al mes                            | Era más generosa antes de 2026; sirve para probar                                  |
-| Otras                         | Varían                                                           | Compáralas con los cinco puntos de arriba                                          |
+| Herramienta                | Plan gratuito según nuestra investigación                     | Notas                                                                                        |
+| -------------------------- | ------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| **Kit** (antes ConvertKit) | Hasta 10.000 suscriptores; aparece una secuencia automatizada | Pensada para creadores. Comprueba en tu cuenta que la secuencia funciona en el plan gratuito |
+| **MailerLite**             | 250 suscriptores, 2.500 emails al mes                         | Era más generosa antes de 2026; sirve para probar                                            |
+| Otras                      | Varían                                                        | Compáralas con los cinco puntos de arriba                                                    |
 
 Los planes gratuitos cambian a menudo, como muestra el recorte de MailerLite en 2026. Revisa cada sitio antes de elegir y de nuevo cada pocos meses.
 

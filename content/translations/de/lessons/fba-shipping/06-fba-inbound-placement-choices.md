@@ -14,11 +14,11 @@ Amazon möchte deine Ware im ganzen Land verteilt haben, damit Bestellungen schn
 
 **Sieh dir diesen Bildschirm an:** [Amazon: Send to Amazon simplifies shipments](https://sell.amazon.com/blog/send-to-amazon-shipment-creation)
 
-| Option                       | Was passiert                              | Beispielgebühr, kleines Standard | Deine zusätzlichen Versandkosten   |
-| ---------------------------- | ----------------------------------------- | -------------------------------- | ---------------------------------- |
-| Minimale Aufteilung          | Du schickst alles an **einen** Ort        | Etwa $0.21 bis $0.30 pro Stück   | Am niedrigsten: eine Lieferung     |
-| Teilweise Aufteilung         | Du schickst an **2 oder 3** Orte          | Etwa $0.12 bis $0.21 pro Stück   | Mittel                             |
-| Von Amazon optimierte Aufteilung | Du schickst an **4 oder mehr** Orte   | **$0**                           | Am höchsten: mehrere Lieferungen   |
+| Option                           | Was passiert                        | Beispielgebühr, kleines Standard | Deine zusätzlichen Versandkosten |
+| -------------------------------- | ----------------------------------- | -------------------------------- | -------------------------------- |
+| Minimale Aufteilung              | Du schickst alles an **einen** Ort  | Etwa $0.21 bis $0.30 pro Stück   | Am niedrigsten: eine Lieferung   |
+| Teilweise Aufteilung             | Du schickst an **2 oder 3** Orte    | Etwa $0.12 bis $0.21 pro Stück   | Mittel                           |
+| Von Amazon optimierte Aufteilung | Du schickst an **4 oder mehr** Orte | **$0**                           | Am höchsten: mehrere Lieferungen |
 
 Größere Artikel zahlen mehr: Bei großen Standardartikeln bis 20 lb kann die minimale Aufteilung etwa $0.68 pro Stück erreichen. Amazon zeigt dir die genaue Gebühr für deine Sendung, bevor du bestätigst.
 
@@ -31,10 +31,10 @@ Rechne bei jeder Option beide Kosten aus:
 
 Beispiel für 400 kleine Standardstücke (Beispielpreise für Fracht):
 
-| Option                 | Verteilungsgebühr   | Zusätzliche Fracht                    | Gesamt |
-| ---------------------- | ------------------- | ------------------------------------- | ------ |
-| Minimale Aufteilung    | 400 × $0.25 = $100  | $0                                    | $100   |
-| Von Amazon optimiert   | $0                  | 3 zusätzliche Lieferungen × $60 = $180 | $180  |
+| Option               | Verteilungsgebühr  | Zusätzliche Fracht                     | Gesamt |
+| -------------------- | ------------------ | -------------------------------------- | ------ |
+| Minimale Aufteilung  | 400 × $0.25 = $100 | $0                                     | $100   |
+| Von Amazon optimiert | $0                 | 3 zusätzliche Lieferungen × $60 = $180 | $180   |
 
 Hier ist ein Ort günstiger. Bei größeren Sendungen oder billigeren zusätzlichen Lieferungen kann es umgekehrt sein.
 

@@ -14,13 +14,13 @@ Tu as terminé le parcours : tu as un produit, une boutique, une liste et un can
 
 Pour quelqu'un qui a environ 5 à 8 heures par semaine (c'est un exemple, adapte-le à ta vie) :
 
-| Jour         | Tâche                                                   | Durée     |
-| ------------ | ------------------------------------------------------- | --------- |
-| Lundi        | Créer le contenu de la semaine (en lot)                 | 2 h       |
-| Mercredi     | Publier, répondre aux commentaires et aux messages      | 1 h       |
-| Vendredi     | E-mail hebdomadaire à ta liste                          | 1 h       |
-| Dimanche     | Point hebdomadaire sur les chiffres + une amélioration  | 30 min    |
-| N'importe quel jour | Travailler sur le prochain produit ou une mise à jour | 1 à 2 h |
+| Jour                | Tâche                                                  | Durée   |
+| ------------------- | ------------------------------------------------------ | ------- |
+| Lundi               | Créer le contenu de la semaine (en lot)                | 2 h     |
+| Mercredi            | Publier, répondre aux commentaires et aux messages     | 1 h     |
+| Vendredi            | E-mail hebdomadaire à ta liste                         | 1 h     |
+| Dimanche            | Point hebdomadaire sur les chiffres + une amélioration | 30 min  |
+| N'importe quel jour | Travailler sur le prochain produit ou une mise à jour  | 1 à 2 h |
 
 Les jours exacts n'ont pas d'importance. Ce qui compte, c'est de le faire chaque semaine.
 

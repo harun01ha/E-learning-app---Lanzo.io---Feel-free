@@ -35,11 +35,11 @@ Des questions simples obtiennent plus de réponses qu'un long questionnaire.
 
 ## Utilise ce que tu entends
 
-| Ce qu'ils ont dit                                   | Quoi faire                                          |
-| --------------------------------------------------- | --------------------------------------------------- |
-| « La section 3 était confuse » (2 personnes ou plus) | Réécris la section 3 dans la version 1.1           |
-| « J'aurais aimé une version végétarienne »          | Ajoute-le à la liste de la version 2 ou au prochain produit |
-| « La liste de courses m'a fait gagner un temps fou » | Utilise ces mots sur la page du produit           |
+| Ce qu'ils ont dit                                    | Quoi faire                                                  |
+| ---------------------------------------------------- | ----------------------------------------------------------- |
+| « La section 3 était confuse » (2 personnes ou plus) | Réécris la section 3 dans la version 1.1                    |
+| « J'aurais aimé une version végétarienne »           | Ajoute-le à la liste de la version 2 ou au prochain produit |
+| « La liste de courses m'a fait gagner un temps fou » | Utilise ces mots sur la page du produit                     |
 
 ## Fais-le, étape par étape
 

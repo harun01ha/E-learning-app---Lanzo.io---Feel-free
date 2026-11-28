@@ -22,13 +22,13 @@ Les autres pays, y compris ceux de l'UE, demandent eux aussi un travail créatif
 
 ## Ce que cela change pour ton produit
 
-| Partie du produit                                                                                          | Probablement protégée ?                                   |
-| ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------- |
-| Un chapitre écrit par l'IA que tu as collé tel quel                                                        | Probablement non                                          |
-| Un chapitre que tu as écrit, avec l'IA qui corrige la grammaire                                            | Oui, c'est ton écriture                                   |
+| Partie du produit                                                                                              | Probablement protégée ?                                          |
+| -------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| Un chapitre écrit par l'IA que tu as collé tel quel                                                            | Probablement non                                                 |
+| Un chapitre que tu as écrit, avec l'IA qui corrige la grammaire                                                | Oui, c'est ton écriture                                          |
 | Ta propre structure, tes étapes et tes exemples, avec l'IA qui rédige des sections que tu as ensuite réécrites | Les parties humaines et l'organisation d'ensemble peuvent l'être |
-| Une image d'IA utilisée telle quelle                                                                       | Probablement non                                          |
-| Tes photos, tes captures d'écran, tes exemples détaillés                                                   | Oui                                                       |
+| Une image d'IA utilisée telle quelle                                                                           | Probablement non                                                 |
+| Tes photos, tes captures d'écran, tes exemples détaillés                                                       | Oui                                                              |
 
 ## Comment en faire ton produit
 

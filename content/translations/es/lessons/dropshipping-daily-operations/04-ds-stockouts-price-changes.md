@@ -18,12 +18,12 @@ En dropshipping no controlas el stock. Un producto ganador puede agotarse en tu 
 
 ## Cuando se acaba el stock
 
-| Paso                   | Acción                                                                          |
-| ---------------------- | ------------------------------------------------------------------------------- |
-| 1. Deja de vender      | Marca el producto o la variante como agotado; pausa sus anuncios de inmediato   |
-| 2. Revisa los pedidos abiertos | ¿Puede el proveedor enviarlos más tarde, o puede hacerlo un proveedor de reserva? |
-| 3. Avisa a los clientes | Mensaje honesto con una fecha nueva y la opción de cancelar con reembolso completo |
-| 4. Cambia o espera     | Proveedor de reserva (próxima lección), o una fecha de reposición del proveedor |
+| Paso                           | Acción                                                                             |
+| ------------------------------ | ---------------------------------------------------------------------------------- |
+| 1. Deja de vender              | Marca el producto o la variante como agotado; pausa sus anuncios de inmediato      |
+| 2. Revisa los pedidos abiertos | ¿Puede el proveedor enviarlos más tarde, o puede hacerlo un proveedor de reserva?  |
+| 3. Avisa a los clientes        | Mensaje honesto con una fecha nueva y la opción de cancelar con reembolso completo |
+| 4. Cambia o espera             | Proveedor de reserva (próxima lección), o una fecha de reposición del proveedor    |
 
 ## Hazlo, paso a paso
 

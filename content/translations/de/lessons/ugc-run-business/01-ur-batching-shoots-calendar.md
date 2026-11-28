@@ -12,12 +12,12 @@ Licht aufbauen, den Raum aufräumen und dich kameratauglich machen kostet Zeit. 
 
 ## Ein Monatsrhythmus
 
-| Wochentag  | Aufgabe                                          |
-| ---------- | ------------------------------------------------ |
-| Montag     | Skripte und Shotlisten für die Woche             |
-| Dienstag   | Drehtag (alle Marken)                            |
-| Mittwoch   | Schnitt                                          |
-| Donnerstag | Schnitt, Korrekturen                             |
+| Wochentag  | Aufgabe                                           |
+| ---------- | ------------------------------------------------- |
+| Montag     | Skripte und Shotlisten für die Woche              |
+| Dienstag   | Drehtag (alle Marken)                             |
+| Mittwoch   | Schnitt                                           |
+| Donnerstag | Schnitt, Korrekturen                              |
 | Freitag    | Liefern, Rechnung schreiben, neue Marken anfragen |
 
 ## Checkliste für den Drehtag

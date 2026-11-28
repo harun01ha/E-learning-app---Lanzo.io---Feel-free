@@ -25,11 +25,11 @@ Tu gardes le même pays, la même boutique, les mêmes prix et les mêmes politi
 - un nouveau test avec son propre budget et ses règles d'arrêt (voir « Budget et règles d'arrêt avant de dépenser »), et
 - des vidéos adaptées à cette plateforme (voir « Réutilise sur Instagram Reels et YouTube Shorts »).
 
-| Si ta première plateforme était | Une deuxième naturelle est                 | Pourquoi                                                    |
-| ------------------------------- | ------------------------------------------ | ----------------------------------------------------------- |
-| TikTok                          | Meta (Instagram Reels) ou YouTube Shorts   | Mêmes vidéos verticales, publics différents                 |
-| Meta                            | TikTok, ou Google Shopping                 | TikTok pour les spectateurs plus jeunes ; Google pour ceux qui cherchent |
-| Google Shopping                 | Meta ou TikTok                             | Toucher des gens qui ne le cherchent pas encore             |
+| Si ta première plateforme était | Une deuxième naturelle est               | Pourquoi                                                                 |
+| ------------------------------- | ---------------------------------------- | ------------------------------------------------------------------------ |
+| TikTok                          | Meta (Instagram Reels) ou YouTube Shorts | Mêmes vidéos verticales, publics différents                              |
+| Meta                            | TikTok, ou Google Shopping               | TikTok pour les spectateurs plus jeunes ; Google pour ceux qui cherchent |
+| Google Shopping                 | Meta ou TikTok                           | Toucher des gens qui ne le cherchent pas encore                          |
 
 ## Option B : un deuxième pays
 

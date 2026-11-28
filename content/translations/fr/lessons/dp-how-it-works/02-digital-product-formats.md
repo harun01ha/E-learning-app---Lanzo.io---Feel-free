@@ -12,15 +12,15 @@ Le format décide du temps que prendra ton premier produit, des outils que tu pa
 
 ## Les formats comparés
 
-| Format                          | Exemple                                        | Temps de création (première version) | Suivi après la vente              | Bon premier produit ? |
-| ------------------------------- | ---------------------------------------------- | ------------------------------------- | --------------------------------- | --------------------- |
-| Guide ou ebook (PDF)            | « Meal prep pour infirmières de nuit »         | 1 à 2 semaines                        | Faible                            | Oui                   |
-| Cahier d'exercices ou checklist | « Cahier pour acheter ton premier logement »   | 1 semaine                             | Faible                            | Oui                   |
-| Modèle                          | Système de budget Notion, publications Canva   | 1 à 2 semaines                        | Moyen (questions de prise en main) | Oui                  |
-| Outil de tableur                | Calculateur de budget de mariage dans Google Sheets | 1 à 2 semaines                   | Moyen                             | Oui                   |
-| Imprimable                      | Tableaux de routines pour jeunes enfants       | Quelques jours                        | Faible                            | Oui, mais très concurrentiel |
-| Mini-cours                      | 5 courtes vidéos ou 7 e-mails                  | 2 à 4 semaines                        | Moyen                             | Deuxième produit      |
-| Petite appli d'IA (abonnement)  | Une appli de menus pour un seul régime         | 3 à 8 semaines                        | Élevé (connexions, bugs, facturation) | Facultatif, plus tard |
+| Format                          | Exemple                                             | Temps de création (première version) | Suivi après la vente                  | Bon premier produit ?        |
+| ------------------------------- | --------------------------------------------------- | ------------------------------------ | ------------------------------------- | ---------------------------- |
+| Guide ou ebook (PDF)            | « Meal prep pour infirmières de nuit »              | 1 à 2 semaines                       | Faible                                | Oui                          |
+| Cahier d'exercices ou checklist | « Cahier pour acheter ton premier logement »        | 1 semaine                            | Faible                                | Oui                          |
+| Modèle                          | Système de budget Notion, publications Canva        | 1 à 2 semaines                       | Moyen (questions de prise en main)    | Oui                          |
+| Outil de tableur                | Calculateur de budget de mariage dans Google Sheets | 1 à 2 semaines                       | Moyen                                 | Oui                          |
+| Imprimable                      | Tableaux de routines pour jeunes enfants            | Quelques jours                       | Faible                                | Oui, mais très concurrentiel |
+| Mini-cours                      | 5 courtes vidéos ou 7 e-mails                       | 2 à 4 semaines                       | Moyen                                 | Deuxième produit             |
+| Petite appli d'IA (abonnement)  | Une appli de menus pour un seul régime              | 3 à 8 semaines                       | Élevé (connexions, bugs, facturation) | Facultatif, plus tard        |
 
 Ces durées sont nos repères pour quelqu'un qui travaille environ 5 heures par semaine avec l'aide de l'IA. Les tiennes peuvent différer.
 

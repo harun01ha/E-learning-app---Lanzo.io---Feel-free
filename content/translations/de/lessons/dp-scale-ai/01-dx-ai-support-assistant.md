@@ -12,12 +12,12 @@ Die meisten Support-Fragen wiederholen sich. Ein KI-Assistent, der mit deiner Hi
 
 ## Regeln für die Einrichtung
 
-| Regel                          | Warum                                                   |
-| ------------------------------ | ------------------------------------------------------- |
-| Kennzeichne ihn als KI         | Ehrlichkeit und EU AI Act                               |
-| Nur dein Hilfe-Inhalt          | Weniger falsche Antworten                               |
-| Übergabe an einen Menschen     | Rückerstattungen, Beschwerden, alles Unklare            |
-| Wöchentliche Kontrolle         | Antworten prüfen, Lücken schließen                      |
+| Regel                      | Warum                                        |
+| -------------------------- | -------------------------------------------- |
+| Kennzeichne ihn als KI     | Ehrlichkeit und EU AI Act                    |
+| Nur dein Hilfe-Inhalt      | Weniger falsche Antworten                    |
+| Übergabe an einen Menschen | Rückerstattungen, Beschwerden, alles Unklare |
+| Wöchentliche Kontrolle     | Antworten prüfen, Lücken schließen           |
 
 ## Mach es, Schritt für Schritt
 

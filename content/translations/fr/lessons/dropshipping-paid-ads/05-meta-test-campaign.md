@@ -20,11 +20,11 @@ Une première campagne doit être **simple** : un objectif, une audience, quelqu
 
 ## La structure
 
-| Niveau                   | Ce que tu règles                                         | Ton premier test                                                                                              |
-| ------------------------ | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| **Campagne**             | L'objectif et (par défaut) le budget                     | Objectif **Ventes** ; budget quotidien de la leçon « Budget et règles d'arrêt avant de dépenser »              |
-| **Ensemble de publicités** | Qui voit les publicités, où, et ce qui compte comme un succès | Ton pays de vente, adultes de 18 ans et plus, événement de conversion **Purchase**                      |
-| **Publicités**           | Les vidéos et le texte                                   | 3 à 5 de tes meilleures vidéos de la phase « Vidéos et TikTok organique »                                     |
+| Niveau                     | Ce que tu règles                                              | Ton premier test                                                                                  |
+| -------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| **Campagne**               | L'objectif et (par défaut) le budget                          | Objectif **Ventes** ; budget quotidien de la leçon « Budget et règles d'arrêt avant de dépenser » |
+| **Ensemble de publicités** | Qui voit les publicités, où, et ce qui compte comme un succès | Ton pays de vente, adultes de 18 ans et plus, événement de conversion **Purchase**                |
+| **Publicités**             | Les vidéos et le texte                                        | 3 à 5 de tes meilleures vidéos de la phase « Vidéos et TikTok organique »                         |
 
 ## Construis-la
 

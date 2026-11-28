@@ -12,13 +12,13 @@ Allein zu wachsen ist langsam. Das Publikum von jemand anderem, das dieser Perso
 
 ## Ideen
 
-| Art                    | Beispiel                                           |
-| ---------------------- | -------------------------------------------------- |
-| Bundle                 | Mehrere Creator:innen verkaufen gemeinsam ein Bundle |
-| Gastbeitrag            | Ein Beitrag oder Video auf ihrem Kanal             |
-| Podcast-Gast           | Bring eine nützliche Sache bei                     |
-| Verlosung              | Dein Produkt für ihr Publikum                      |
-| Newsletter-Tausch      | Ihr empfehlt euch gegenseitig                      |
+| Art               | Beispiel                                             |
+| ----------------- | ---------------------------------------------------- |
+| Bundle            | Mehrere Creator:innen verkaufen gemeinsam ein Bundle |
+| Gastbeitrag       | Ein Beitrag oder Video auf ihrem Kanal               |
+| Podcast-Gast      | Bring eine nützliche Sache bei                       |
+| Verlosung         | Dein Produkt für ihr Publikum                        |
+| Newsletter-Tausch | Ihr empfehlt euch gegenseitig                        |
 
 ## Die Anfrage
 

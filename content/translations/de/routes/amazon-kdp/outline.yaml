@@ -214,7 +214,7 @@ phases:
           - kdp-promote-outside
   - slug: kdp-ads
     title: Amazon Ads
-    outcome: Du verstehst, wie Buchanzeigen funktionieren, hast einen kleinen Test mit festem Budget und schriftlichen Stoppregeln durchgeführt, die Zahlen gelesen und eine klare Entscheidung getroffen: behalten, verbessern oder stoppen.
+    outcome: "Du verstehst, wie Buchanzeigen funktionieren, hast einen kleinen Test mit festem Budget und schriftlichen Stoppregeln durchgeführt, die Zahlen gelesen und eine klare Entscheidung getroffen: behalten, verbessern oder stoppen."
     accessTier: premium
     milestone:
       title: Erster Anzeigentest abgeschlossen
@@ -364,7 +364,7 @@ phases:
     accessTier: premium
     milestone:
       title: Vertrieb entschieden
-      description: Du hast für jede Reihe eine Entscheidung getroffen: Select oder breit.
+      description: "Du hast für jede Reihe eine Entscheidung getroffen: Select oder breit."
     modules:
       - slug: kx-wide
         title: Jenseits von Amazon

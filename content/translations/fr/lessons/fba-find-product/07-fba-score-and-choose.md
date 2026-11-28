@@ -21,13 +21,13 @@ Tout le reste est écarté, même si ça a l'air bien. Vise 3 à 5 idées restan
 
 ## Étape 2 : Note chaque idée de 1 à 5
 
-| Facteur                | 1 veut dire                                   | 5 veut dire                                          | Poids |
-| ---------------------- | --------------------------------------------- | ---------------------------------------------------- | ----- |
-| Demande                | Ventes faibles ou en baisse                   | Ventes fortes et régulières toute l'année            | × 3   |
-| Concurrence            | Les meilleurs vendeurs ont des milliers d'avis | Plusieurs des meilleurs vendeurs avec moins de 500 avis | × 3 |
-| Amélioration           | Aucune plainte claire                         | Plaintes claires, réparables et souvent répétées     | × 2   |
-| Taille et simplicité   | Encombrant ou complexe                        | Petit, léger, simple                                 | × 2   |
-| Potentiel de marque    | Difficile de construire une marque autour     | S'intègre à une marque à laquelle tu pourrais ajouter des produits | × 1 |
+| Facteur              | 1 veut dire                                    | 5 veut dire                                                        | Poids |
+| -------------------- | ---------------------------------------------- | ------------------------------------------------------------------ | ----- |
+| Demande              | Ventes faibles ou en baisse                    | Ventes fortes et régulières toute l'année                          | × 3   |
+| Concurrence          | Les meilleurs vendeurs ont des milliers d'avis | Plusieurs des meilleurs vendeurs avec moins de 500 avis            | × 3   |
+| Amélioration         | Aucune plainte claire                          | Plaintes claires, réparables et souvent répétées                   | × 2   |
+| Taille et simplicité | Encombrant ou complexe                         | Petit, léger, simple                                               | × 2   |
+| Potentiel de marque  | Difficile de construire une marque autour      | S'intègre à une marque à laquelle tu pourrais ajouter des produits | × 1   |
 
 Multiplie chaque note par son poids et additionne. Le meilleur score possible est 55.
 

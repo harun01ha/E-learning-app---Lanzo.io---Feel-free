@@ -41,10 +41,10 @@ Deshalb **machst du in dieser Route deine ersten Videos selbst**, mit KI als Hel
 
 Mit Werbung verdienst du erst, nachdem du dem **YouTube-Partnerprogramm (YPP)** beigetreten bist. 2026 gibt es zwei Stufen:
 
-| Stufe          | Was sie freischaltet                                          | Was du brauchst                                                                                                                                         |
-| -------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Erste Stufe    | Fan-Finanzierung (Mitgliedschaften, Super Thanks), Shopping   | 500 Abonnenten, 3 öffentliche Uploads in den letzten 90 Tagen und 3,000 Wiedergabestunden in 12 Monaten **oder** 3 Millionen Shorts-Aufrufe in 90 Tagen |
-| Werbeeinnahmen | Geld aus Werbung auf deinen Videos                            | 1,000 Abonnenten und 4,000 Wiedergabestunden in 12 Monaten **oder** 10 Millionen Shorts-Aufrufe in 90 Tagen                                             |
+| Stufe          | Was sie freischaltet                                        | Was du brauchst                                                                                                                                         |
+| -------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Erste Stufe    | Fan-Finanzierung (Mitgliedschaften, Super Thanks), Shopping | 500 Abonnenten, 3 öffentliche Uploads in den letzten 90 Tagen und 3,000 Wiedergabestunden in 12 Monaten **oder** 3 Millionen Shorts-Aufrufe in 90 Tagen |
+| Werbeeinnahmen | Geld aus Werbung auf deinen Videos                          | 1,000 Abonnenten und 4,000 Wiedergabestunden in 12 Monaten **oder** 10 Millionen Shorts-Aufrufe in 90 Tagen                                             |
 
 Du musst außerdem die Monetarisierungsrichtlinien von YouTube einhalten. Die Phase „Geld bekommen“ behandelt die Einzelheiten.
 

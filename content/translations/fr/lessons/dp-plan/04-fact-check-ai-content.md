@@ -28,9 +28,9 @@ Un seul fait faux dans un produit payant, comme une mauvaise règle fiscale, un 
 
 ## Ton journal des faits
 
-| Fait dans mon produit                                  | Source        | Vérifié le  | OK ?    |
-| ------------------------------------------------------ | ------------- | ----------- | ------- |
-| Les frais du plan gratuit de Payhip sont de 5 %        | payhip.com    | 7 nov. 2026 | Oui     |
+| Fait dans mon produit                                               | Source         | Vérifié le  | OK ?   |
+| ------------------------------------------------------------------- | -------------- | ----------- | ------ |
+| Les frais du plan gratuit de Payhip sont de 5 %                     | payhip.com     | 7 nov. 2026 | Oui    |
 | « Des études montrent que le travail de nuit double le grignotage » | Aucune trouvée | 7 nov. 2026 | Retiré |
 
 ## Sujets demandant un soin particulier
