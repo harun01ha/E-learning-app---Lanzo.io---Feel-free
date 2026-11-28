@@ -5,9 +5,11 @@ import { useEffect, useState } from "react";
 import { greeting, greetingWord } from "@/lib/learn/greeting";
 
 import { localDay, previousVisitOnce } from "./visits";
+import { useT } from "./i18n";
 
 /** "Good morning, Sara", "What's up, Sara"... in the learner's own time. */
 export function Greeting({ name }: { name: string | null }) {
+  const t = useT();
   const [word, setWord] = useState<string | null>(null);
   useEffect(() => {
     const now = new Date();
@@ -21,5 +23,5 @@ export function Greeting({ name }: { name: string | null }) {
       }),
     );
   }, []);
-  return <>{greeting(word ?? "Hello", name)}</>;
+  return <>{greeting(word ?? "Hello", name, t)}</>;
 }

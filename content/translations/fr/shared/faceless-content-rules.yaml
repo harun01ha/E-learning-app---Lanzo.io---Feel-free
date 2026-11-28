@@ -1,0 +1,22 @@
+phases:
+  - slug: faceless-content-rules
+    title: "Les règles du contenu sans visage"
+    outcome: "Tu connais les bases du droit d'auteur, où trouver du matériel que tu as le droit d'utiliser, les règles de monétisation et d'IA de YouTube, et quoi faire si une réclamation ou un avertissement arrive."
+    accessTier: premium
+    milestone:
+      title: "Règles prêtes"
+      description: "Tu as une liste de sources sûres, un modèle de journal des sources, une liste d'outils d'IA avec tes décisions sur les mentions à afficher et un plan de réponse aux réclamations et aux avertissements."
+    modules:
+      - slug: faceless-rules-what-and-copyright
+        title: "De quoi il s'agit et le droit d'auteur"
+        lessons:
+          - faceless-and-automation-explained
+          - copyright-basics-us-eu
+          - footage-music-you-can-use
+      - slug: faceless-rules-youtube
+        title: "Les règles de YouTube"
+        lessons:
+          - youtube-inauthentic-content-rules
+          - ai-tools-and-the-ai-label
+          - claims-strikes-appeals
+          - risky-reused-content-niches

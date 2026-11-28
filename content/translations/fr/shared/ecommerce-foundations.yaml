@@ -1,0 +1,30 @@
+phases:
+  - slug: ecommerce-money
+    title: "L'argent en chiffres simples"
+    outcome: "Tu comprends comment une vente en ligne fait gagner ou perdre de l'argent, et le maximum que tu peux payer pour une vente."
+    accessTier: free
+    milestone:
+      title: "Feuille de profit prête"
+      description: "Ta feuille de profit fonctionne avec un produit d'exemple et tu connais ton coût d'achat à l'équilibre."
+    modules:
+      - slug: ecommerce-money
+        title: "Comment fonctionne l'argent"
+        lessons:
+          - ways-to-sell-products-online
+          - how-money-moves
+          - the-profit-sheet
+          - break-even-cost-per-purchase
+  - slug: ecommerce-country-rules
+    title: "Ton pays et ses règles"
+    outcome: "Tu connais les règles du pays où tu vas vendre, et tu as choisi un pays."
+    accessTier: premium
+    milestone:
+      title: "Pays de vente choisi, règles connues"
+      description: "Tu as choisi un pays où vendre et tu connais ses principales règles en matière de taxes, de livraison et de protection des consommateurs."
+    modules:
+      - slug: ecommerce-country-rules
+        title: "Les règles de ton pays"
+        lessons:
+          - selling-to-the-us
+          - selling-to-the-eu
+          - pick-your-selling-country

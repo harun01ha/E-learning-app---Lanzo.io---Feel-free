@@ -1,0 +1,14 @@
+slug: starter-freelancing
+title: "Pack de démarrage Freelance"
+summary: "Ton tarif minimum calculé pour toi, un suivi de prospection et l'offre en 4 lignes."
+route: freelancing
+unlockedBy: quick-win-freelancing
+items:
+  - title: "Calculateur de tarif minimum et suivi de prospection"
+    kind: spreadsheet
+    description: "Ton prix le plus bas par heure et par pièce, plus un suivi des relances."
+    file: freelance-rate-and-outreach.xlsx
+  - title: "Ta première offre"
+    kind: checklist
+    description: "L'offre en 4 lignes et comment la comparer à de vraies missions."
+    file: freelance-first-offer.pdf

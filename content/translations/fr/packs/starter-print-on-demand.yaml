@@ -1,0 +1,14 @@
+slug: starter-print-on-demand
+title: "Pack de démarrage Impression à la demande"
+summary: "Un calculateur de profit avec les frais d'Etsy intégrés, et la vérification de propriété intellectuelle qui protège ta boutique."
+route: print-on-demand
+unlockedBy: quick-win-print-on-demand
+items:
+  - title: "Calculateur de profit Impression à la demande"
+    kind: spreadsheet
+    description: "Tu entres le prix de base, la livraison et les frais d'Etsy ; tu obtiens le profit par vente."
+    file: pod-profit-calculator.xlsx
+  - title: "Avant d'imprimer : la vérification PI"
+    kind: checklist
+    description: "Ce qu'il ne faut jamais imprimer, et comment vérifier n'importe quelle phrase en 2 minutes."
+    file: pod-ip-check.pdf

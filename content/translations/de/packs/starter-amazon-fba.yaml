@@ -1,0 +1,14 @@
+slug: starter-amazon-fba
+title: "Amazon-FBA-Starterpaket"
+summary: "Bewerte Produktideen nach Gewinn, Marge und ROI und prüfe jede auf Amazons Grenzen."
+route: amazon-fba
+unlockedBy: quick-win-amazon-fba
+items:
+  - title: "FBA-Produkt-Scorecard"
+    kind: spreadsheet
+    description: "Gebühren aus dem Revenue Calculator rein; Gewinn, Marge und ROI raus."
+    file: fba-product-scorecard.xlsx
+  - title: "Prüfung der Produktgrenzen"
+    kind: checklist
+    description: "Verboten, eingeschränkt, zulassungspflichtig und Gefahrgut, mit Hinweisen zur Prüfung."
+    file: fba-limits-check.pdf

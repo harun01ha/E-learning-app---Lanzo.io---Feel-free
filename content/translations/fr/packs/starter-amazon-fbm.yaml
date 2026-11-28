@@ -1,0 +1,14 @@
+slug: starter-amazon-fbm
+title: "Pack de démarrage Amazon FBM"
+summary: "Calcule le poids facturable et le vrai profit quand tu expédies les commandes toi-même."
+route: amazon-fbm
+unlockedBy: quick-win-amazon-fbm
+items:
+  - title: "Feuille d'expédition et de profit FBM"
+    kind: spreadsheet
+    description: "Tu entres la taille du carton ; tu obtiens le poids volumétrique, le poids facturable et le profit."
+    file: fbm-shipping-profit-sheet.xlsx
+  - title: "Vérification du coût d'expédition"
+    kind: checklist
+    description: "Les étapes pour chiffrer l'expédition avant de choisir un produit."
+    file: fbm-shipping-check.pdf

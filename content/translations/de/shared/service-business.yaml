@@ -1,0 +1,51 @@
+phases:
+  - slug: run-service-business
+    title: Führe ein Dienstleistungsgeschäft
+    outcome: Du erfasst jeden Lead und jeden Kunden, planst dein Einkommen, kennst deine tatsächliche Kapazität und schützt dich bei Eigentumsrechten, Steuern und Überlastung.
+    accessTier: premium
+    milestone:
+      title: Dienstleistungsgeschäft organisiert
+      description: Dein Pipeline-Board läuft, du hast eine Einkommensprognose für 3 Monate, feste Arbeitszeiten und klare Regeln für die Kommunikation mit Kunden.
+    modules:
+      - slug: sv-clients
+        title: Kunden und Kapazität
+        lessons:
+          - sv-client-pipeline-crm
+          - sv-forecast-income
+          - sv-capacity-clients
+          - sv-client-communication
+      - slug: sv-protect
+        title: Schütze dich
+        lessons:
+          - sv-confidentiality-ip
+          - sv-cross-border-tax
+          - sv-avoiding-burnout
+  - slug: market-yourself
+    title: "Vermarkte dich: organisch, mit Inhalten und bezahlter Werbung"
+    outcome: Kunden finden dich über Inhalte, Empfehlungen und kleine Werbetests, und du weißt, was dich jeder neue Kunde kostet.
+    accessTier: premium
+    milestone:
+      title: Marketingsystem läuft
+      description: Deine Markenseite, eine Landingpage, die Gespräche bucht, ein wöchentlicher Rhythmus für Inhalte, ein Werbetest und ein Lead-Tracker stehen.
+    modules:
+      - slug: my-organic
+        title: Organisch
+        lessons:
+          - my-personal-brand-one-page
+          - my-linkedin-organic
+          - my-tiktok-instagram-services
+          - my-youtube-podcasts-authority
+          - my-case-studies-content
+          - my-newsletter-clients-read
+      - slug: my-referrals
+        title: Empfehlungen und deine Seite
+        lessons:
+          - my-referral-partner-marketing
+          - my-landing-page-books-calls
+      - slug: my-paid
+        title: Bezahlte Werbung
+        lessons:
+          - my-meta-lead-ads-services
+          - my-google-search-ads-services
+          - my-retargeting-follow-up
+          - my-measure-leads-cost

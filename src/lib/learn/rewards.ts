@@ -10,6 +10,7 @@
  */
 import { addDays, weekStart } from "./dashboard";
 import type { RouteOutline } from "./types";
+import { english, plural, type T } from "@/lib/i18n/translate";
 
 /**
  * What a quick check stores when answered right: a first-try answer is
@@ -150,6 +151,7 @@ export function tiered(
   count: number,
   steps: [number, number, number],
   unit: string,
+  t: T = english,
 ): Pick<Badge, "earned" | "tier" | "next"> {
   const tier = steps.filter((n) => count >= n).length;
   const need = steps[tier];
@@ -159,7 +161,7 @@ export function tiered(
     next:
       need === undefined
         ? null
-        : `${need - count} more ${unit} for ${TIER_NAMES[tier]}.`,
+        : t(`{n} more ${unit} for ${TIER_NAMES[tier]}.`, { n: need - count }),
   };
 }
 
@@ -181,6 +183,7 @@ export function badges(
   input: RewardInput,
   routes: RouteOutline[],
   streak: Streak,
+  t: T = english,
 ): Badge[] {
   const lessons = Object.keys(input.done).length;
   const firstTry = Object.values(input.checks).filter(
@@ -190,43 +193,48 @@ export function badges(
   const steps = (k: keyof typeof BADGE_STEPS) =>
     [...BADGE_STEPS[k]] as [number, number, number];
   const tiers = (k: keyof typeof BADGE_STEPS) =>
-    BADGE_STEPS[k].join(", ").replace(/, (\d+)$/, " and $1");
+    BADGE_STEPS[k].join(", ").replace(/, (\d+)$/, ` ${t("and")} $1`);
   return [
     {
       id: "quick-win",
-      title: "Quick win",
-      how: "Finish the Quick win of a route.",
+      title: t("Quick win"),
+      how: t("Finish the Quick win of a route."),
       earned: Object.keys(input.done).some((s) => s.startsWith("quick-win-")),
     },
     {
       id: "first-action",
-      title: "Doer",
-      how: `Real actions done: ${tiers("actions")}.`,
-      ...tiered(Object.keys(input.built).length, steps("actions"), "actions"),
+      title: t("Doer"),
+      how: t("Real actions done: {n}.", { n: tiers("actions") }),
+      ...tiered(
+        Object.keys(input.built).length,
+        steps("actions"),
+        "actions",
+        t,
+      ),
     },
     {
       id: "ten-lessons",
-      title: "Learner",
-      how: `Lessons finished: ${tiers("lessons")}.`,
-      ...tiered(lessons, steps("lessons"), "lessons"),
+      title: t("Learner"),
+      how: t("Lessons finished: {n}.", { n: tiers("lessons") }),
+      ...tiered(lessons, steps("lessons"), "lessons", t),
     },
     {
       id: "sharp",
-      title: "Sharp",
-      how: `Quick checks right first try: ${tiers("firstTry")}.`,
-      ...tiered(firstTry, steps("firstTry"), "first-try checks"),
+      title: t("Sharp"),
+      how: t("Quick checks right first try: {n}.", { n: tiers("firstTry") }),
+      ...tiered(firstTry, steps("firstTry"), "first-try checks", t),
     },
     {
       id: "phase",
-      title: "Milestones",
-      how: `Whole phases finished: ${tiers("phases")}.`,
-      ...tiered(phases, steps("phases"), "phases"),
+      title: t("Milestones"),
+      how: t("Whole phases finished: {n}.", { n: tiers("phases") }),
+      ...tiered(phases, steps("phases"), "phases", t),
     },
     {
       id: "streak-4",
-      title: "Steady",
-      how: `Weeks in a row on plan: ${tiers("streak")}.`,
-      ...tiered(streak.weeks, steps("streak"), "weeks on plan"),
+      title: t("Steady"),
+      how: t("Weeks in a row on plan: {n}.", { n: tiers("streak") }),
+      ...tiered(streak.weeks, steps("streak"), "weeks on plan", t),
     },
   ];
 }
@@ -272,7 +280,11 @@ function activityDays(input: RewardInput) {
  * Three small quests a week, each for real work: finish lessons, confirm a
  * real-world action, answer quick checks right. They reset every Monday.
  */
-export function weeklyQuests(input: RewardInput, today: string): Quest[] {
+export function weeklyQuests(
+  input: RewardInput,
+  today: string,
+  t: T = english,
+): Quest[] {
   const week = weekStart(today);
   const days = activityDays(input);
   const inWeek = (list: string[]) =>
@@ -289,9 +301,12 @@ export function weeklyQuests(input: RewardInput, today: string): Quest[] {
     };
   };
   return [
-    make("lessons", `Finish ${QUEST_TARGETS.lessons} lessons`),
-    make("action", "Confirm 1 real action in a lesson"),
-    make("checks", `Get ${QUEST_TARGETS.checks} quick checks right`),
+    make("lessons", t("Finish {n} lessons", { n: QUEST_TARGETS.lessons })),
+    make("action", t("Confirm 1 real action in a lesson")),
+    make(
+      "checks",
+      t("Get {n} quick checks right", { n: QUEST_TARGETS.checks }),
+    ),
   ];
 }
 
@@ -322,6 +337,7 @@ export function routeMedals(
   routes: RouteOutline[],
   started: Record<string, unknown>,
   done: Record<string, unknown>,
+  t: T = english,
 ): RouteMedal[] {
   const doneIn = (r: RouteOutline) =>
     r.phases.flatMap((p) => p.lessons).filter((l) => done[l.slug]).length;
@@ -340,11 +356,21 @@ export function routeMedals(
       const tier = all ? 3 : freeDone && count >= half ? 2 : freeDone ? 1 : 0;
       const next =
         tier === 0
-          ? "Finish the free part of the route for bronze."
+          ? t("Finish the free part of the route for bronze.")
           : tier === 1
-            ? `${half - count} more phase${half - count === 1 ? "" : "s"} for silver.`
+            ? plural(
+                t,
+                half - count,
+                "{n} more phase for silver.",
+                "{n} more phases for silver.",
+              )
             : tier === 2
-              ? `${phases.length - count} more phase${phases.length - count === 1 ? "" : "s"} for gold.`
+              ? plural(
+                  t,
+                  phases.length - count,
+                  "{n} more phase for gold.",
+                  "{n} more phases for gold.",
+                )
               : null;
       return {
         route: r.slug,
@@ -352,7 +378,9 @@ export function routeMedals(
         medal: {
           id: `${r.slug}:medal`,
           title: r.name,
-          how: "Bronze: the free part. Silver: half the route. Gold: all of it.",
+          how: t(
+            "Bronze: the free part. Silver: half the route. Gold: all of it.",
+          ),
           earned: tier > 0,
           tier,
           next,

@@ -1,0 +1,53 @@
+phases:
+  - slug: run-like-a-business
+    title: "Gère ton activité comme une vraie entreprise"
+    outcome: "L'argent de ton business est séparé, ta comptabilité te prend 20 minutes par semaine, tu sais ce que tu dois en impôts, et tu fais le point sur ton activité un jour fixe."
+    accessTier: premium
+    milestone:
+      title: "Comptabilité, impôts et bilan hebdomadaire en place"
+      description: "Tu as un compte séparé, une routine de comptabilité, une règle pour mettre de côté l'argent des impôts, une décision sur la société et une heure hebdomadaire de dirigeant dans ton agenda."
+    modules:
+      - slug: rb-money-admin
+        title: "Gestion de l'argent"
+        lessons:
+          - rb-separate-business-money
+          - rb-bookkeeping-20-minutes
+          - rb-monthly-profit-and-loss
+          - rb-cash-flow-and-reserve
+      - slug: rb-tax-legal
+        title: "Impôts et aspects légaux à mesure que tu grandis"
+        lessons:
+          - rb-taxes-as-you-grow-us
+          - rb-taxes-as-you-grow-eu
+          - rb-when-to-form-a-company
+          - rb-insurance-and-protection
+      - slug: rb-rhythm
+        title: "Ton rythme"
+        lessons:
+          - rb-account-security-lockout-plan
+          - rb-weekly-owner-hour
+  - slug: team-systems-automation
+    title: "Équipe, systèmes et automatisation"
+    outcome: "Tes tâches répétitives sont écrites noir sur blanc, la première est confiée à un assistant ou à un outil, et tu vérifies le travail à un rythme fixe."
+    accessTier: premium
+    milestone:
+      title: "Première tâche déléguée avec un processus écrit"
+      description: "Une tâche que tu faisais chaque semaine est maintenant faite par un assistant ou une automatisation, selon un processus écrit, et tu la vérifies chaque semaine."
+    modules:
+      - slug: ts-systems
+        title: "Systèmes"
+        lessons:
+          - ts-write-your-first-sop
+          - ts-what-to-hand-off-first
+          - ts-one-page-dashboard
+      - slug: ts-helpers
+        title: "Assistants"
+        lessons:
+          - ts-hiring-a-virtual-assistant
+          - ts-contractor-or-employee
+          - ts-giving-access-safely
+          - ts-quality-checks-check-ins
+      - slug: ts-automation
+        title: "Automatisation"
+        lessons:
+          - ts-automate-the-boring-parts

@@ -1,0 +1,27 @@
+phases:
+  - slug: store-customers-rules
+    title: "Kunden, Rückgaben und Bewertungen: die Regeln"
+    outcome: Du kennst die US- und EU-Regeln zu Rückgaben, Erstattungen, Bewertungen, Datenschutz und Produktsicherheit, und deine Richtlinien und Antwortvorlagen halten sich daran.
+    accessTier: premium
+    milestone:
+      title: Richtlinien und Antwortvorlagen fertig
+      description: Deine Rückgaberichtlinie entspricht den US- und EU-Regeln, du hast Antwortvorlagen für verspätete, verlorene und beschädigte Bestellungen, und du weißt, was du bei einer schlechten Bewertung, einer Rückbuchung oder einer Sicherheitsbeschwerde tust.
+    modules:
+      - slug: sc-service
+        title: Service
+        lessons:
+          - sc-customer-service-repeat-buyers
+          - sc-damaged-lost-late-orders
+      - slug: sc-law
+        title: Das Recht
+        lessons:
+          - sc-returns-refunds-us
+          - sc-returns-refunds-eu
+          - sc-customer-data-privacy
+      - slug: sc-reputation
+        title: Ruf und Risiko
+        lessons:
+          - sc-reviews-what-is-legal
+          - sc-answering-bad-reviews
+          - sc-fraud-chargebacks
+          - sc-product-safety-recalls

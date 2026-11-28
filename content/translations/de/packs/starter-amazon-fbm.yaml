@@ -1,0 +1,14 @@
+slug: starter-amazon-fbm
+title: "Amazon-FBM-Starterpaket"
+summary: "Berechne das abrechenbare Versandgewicht und den echten Gewinn, wenn du Bestellungen selbst versendest."
+route: amazon-fbm
+unlockedBy: quick-win-amazon-fbm
+items:
+  - title: "FBM-Tabelle für Versand und Gewinn"
+    kind: spreadsheet
+    description: "Kartongröße rein; Volumengewicht, abrechenbares Gewicht und Gewinn raus."
+    file: fbm-shipping-profit-sheet.xlsx
+  - title: "Prüfung der Versandkosten"
+    kind: checklist
+    description: "Die Schritte, um den Versand zu kalkulieren, bevor du ein Produkt wählst."
+    file: fbm-shipping-check.pdf

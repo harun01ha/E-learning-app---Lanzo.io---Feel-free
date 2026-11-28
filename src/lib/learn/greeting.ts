@@ -1,3 +1,5 @@
+import { english, type T } from "@/lib/i18n/translate";
+
 /**
  * The Home title: a short hello that fits the moment, so the app feels
  * alive. It changes with the learner's local time, the day, and whether
@@ -41,7 +43,15 @@ export function greetingWord(input: {
 }
 
 /** The full title, with the learner's first name when we have it. */
-export function greeting(word: string, name: string | null) {
-  if (!name) return word;
-  return word === "Up late" ? `Up late, ${name}?` : `${word}, ${name}`;
+export function greeting(
+  word: string,
+  name: string | null,
+  t: T = english,
+) {
+  const happy = /^Happy (\w+)$/.exec(word);
+  const shown = happy ? t("Happy {day}", { day: t(happy[1]) }) : t(word);
+  if (!name) return shown;
+  return word === "Up late"
+    ? t("Up late, {name}?", { name })
+    : t("{greeting}, {name}", { greeting: shown, name });
 }

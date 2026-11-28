@@ -187,6 +187,7 @@ export function HomeDashboard({
       checkDays: progress.checkDays ?? {},
     },
     today,
+    t,
   );
   const streakWeeks = weeklyStreak(
     progress.done,

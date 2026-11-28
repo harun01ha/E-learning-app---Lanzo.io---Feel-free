@@ -1,0 +1,14 @@
+slug: starter-ugc-creator
+title: "UGC-Creator-Starterpaket"
+summary: "Behalte jede Marke im Blick, die du anschreibst, und bring Handy, Licht und Ton in Ordnung, bevor du filmst."
+route: ugc-creator
+unlockedBy: quick-win-ugc
+items:
+  - title: "Tracker für Markenakquise"
+    kind: spreadsheet
+    description: "Anfragen, Termine zum Nachfassen, Antworten und Preise an einem Ort."
+    file: ugc-brand-outreach-tracker.xlsx
+  - title: "Prüfung von Handy, Licht und Ton"
+    kind: checklist
+    description: "Erst die kostenlosen Verbesserungen und das eine, das sich zu kaufen lohnt."
+    file: ugc-kit-check.pdf

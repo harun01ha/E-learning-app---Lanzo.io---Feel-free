@@ -1,0 +1,14 @@
+slug: starter-shopify-dropshipping
+title: "Dropshipping-Starterpaket"
+summary: "Ein Tracker für Produkte, die du in Werbebibliotheken findest, und die Sicherheitsprüfung, die jedes Produkt bestehen muss."
+route: shopify-dropshipping
+unlockedBy: quick-win-dropshipping
+items:
+  - title: "Tracker für die Produktrecherche"
+    kind: spreadsheet
+    description: "Trage Produkte aus Werbebibliotheken ein; Gewinn und Marge rechnet er für dich aus."
+    file: dropshipping-product-tracker.xlsx
+  - title: "Die Ausschlussprüfung"
+    kind: checklist
+    description: "Marken, Versprechen, Kinder, Batterien und Rückrufe: Lass jedes Produkt hier durchlaufen."
+    file: dropshipping-avoid-check.pdf

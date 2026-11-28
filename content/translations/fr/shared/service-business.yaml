@@ -1,0 +1,51 @@
+phases:
+  - slug: run-service-business
+    title: "Gère une activité de services"
+    outcome: "Tu suis chaque prospect et chaque client, tu prévois tes revenus, tu connais ta vraie capacité de travail et tu te protèges sur la propriété, les impôts et l'épuisement."
+    accessTier: premium
+    milestone:
+      title: "Activité de services organisée"
+      description: "Ton tableau de suivi des prospects est en place, tu as une prévision de revenus sur 3 mois, des horaires de travail fixes et des règles claires de communication avec les clients."
+    modules:
+      - slug: sv-clients
+        title: "Clients et capacité"
+        lessons:
+          - sv-client-pipeline-crm
+          - sv-forecast-income
+          - sv-capacity-clients
+          - sv-client-communication
+      - slug: sv-protect
+        title: "Protège-toi"
+        lessons:
+          - sv-confidentiality-ip
+          - sv-cross-border-tax
+          - sv-avoiding-burnout
+  - slug: market-yourself
+    title: "Fais ta promotion : organique, contenu et publicités payantes"
+    outcome: "Des clients te trouvent grâce à ton contenu, aux recommandations et à de petits tests payants, et tu sais combien te coûte chaque nouveau client."
+    accessTier: premium
+    milestone:
+      title: "Système marketing lancé"
+      description: "Ta page de présentation, une page d'atterrissage qui fait réserver des appels, un rythme de contenu hebdomadaire, un test payant et un suivi des prospects sont en place."
+    modules:
+      - slug: my-organic
+        title: "Organique"
+        lessons:
+          - my-personal-brand-one-page
+          - my-linkedin-organic
+          - my-tiktok-instagram-services
+          - my-youtube-podcasts-authority
+          - my-case-studies-content
+          - my-newsletter-clients-read
+      - slug: my-referrals
+        title: "Recommandations et ta page"
+        lessons:
+          - my-referral-partner-marketing
+          - my-landing-page-books-calls
+      - slug: my-paid
+        title: "Publicités payantes"
+        lessons:
+          - my-meta-lead-ads-services
+          - my-google-search-ads-services
+          - my-retargeting-follow-up
+          - my-measure-leads-cost

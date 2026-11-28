@@ -15,6 +15,7 @@ import { levelFor, xpTotal } from "@/lib/learn/xp";
 import { useJourney } from "./journey";
 import { useProgress } from "./progress";
 import { localDay } from "@/lib/learn/local-day";
+import { useT } from "./i18n";
 
 /**
  * The Builder record, level, streak, quests, badges and route medals for
@@ -23,6 +24,7 @@ import { localDay } from "@/lib/learn/local-day";
 export function useRewards(routes: RouteOutline[], setup: RouteOutline | null) {
   const progress = useProgress();
   const journey = useJourney();
+  const t = useT();
   if (!progress || !journey) return null;
   const input = {
     done: progress.done,
@@ -50,10 +52,10 @@ export function useRewards(routes: RouteOutline[], setup: RouteOutline | null) {
     xp,
     level: levelFor(xp.total),
     streak,
-    badges: badges(input, routes, streak),
-    routeMedals: routeMedals(routes, progress.routes, progress.done),
+    badges: badges(input, routes, streak, t),
+    routeMedals: routeMedals(routes, progress.routes, progress.done, t),
     goal,
-    quests: weeklyQuests(input, today),
+    quests: weeklyQuests(input, today, t),
     built: progress.built,
   };
 }

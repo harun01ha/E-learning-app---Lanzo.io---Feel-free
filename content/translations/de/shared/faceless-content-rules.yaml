@@ -1,0 +1,22 @@
+phases:
+  - slug: faceless-content-rules
+    title: Regeln für Faceless-Inhalte
+    outcome: Du kennst die Grundlagen des Urheberrechts, weißt, woher du Material bekommst, das du nutzen darfst, kennst die Regeln von YouTube zu Monetarisierung und KI und weißt, was du tust, wenn ein Anspruch oder eine Verwarnung kommt.
+    accessTier: premium
+    milestone:
+      title: Regeln stehen
+      description: Du hast eine Liste sicherer Quellen, eine Vorlage für dein Quellenprotokoll, eine Liste von KI-Tools mit Entscheidungen zur Kennzeichnung und einen Plan für den Umgang mit Ansprüchen und Verwarnungen.
+    modules:
+      - slug: faceless-rules-what-and-copyright
+        title: Was das ist und Urheberrecht
+        lessons:
+          - faceless-and-automation-explained
+          - copyright-basics-us-eu
+          - footage-music-you-can-use
+      - slug: faceless-rules-youtube
+        title: Die Regeln von YouTube
+        lessons:
+          - youtube-inauthentic-content-rules
+          - ai-tools-and-the-ai-label
+          - claims-strikes-appeals
+          - risky-reused-content-niches

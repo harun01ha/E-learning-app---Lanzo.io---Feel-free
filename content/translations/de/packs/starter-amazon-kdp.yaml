@@ -1,0 +1,14 @@
+slug: starter-amazon-kdp
+title: "Amazon-KDP-Starterpaket"
+summary: "Vergleiche Buchideen nach Nachfrage und Konkurrenz und prüfe dein Buch anhand der Inhaltsregeln von KDP."
+route: amazon-kdp
+unlockedBy: quick-win-amazon-kdp
+items:
+  - title: "Buchideen-Prüfer"
+    kind: spreadsheet
+    description: "Ränge und Bewertungen der Top 5 rein; Nachfrage und schlagbare Konkurrenz raus."
+    file: kdp-book-idea-validator.xlsx
+  - title: "Prüfung der KDP-Inhaltsregeln"
+    kind: checklist
+    description: "Was KDP ablehnt und wie du KI ehrlich angibst."
+    file: kdp-content-rules-check.pdf

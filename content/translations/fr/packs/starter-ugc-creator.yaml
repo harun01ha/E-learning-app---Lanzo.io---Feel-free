@@ -1,0 +1,14 @@
+slug: starter-ugc-creator
+title: "Pack de démarrage Créateur UGC"
+summary: "Suis chaque marque que tu démarches, et règle téléphone, lumière et son avant de filmer."
+route: ugc-creator
+unlockedBy: quick-win-ugc
+items:
+  - title: "Suivi de prospection des marques"
+    kind: spreadsheet
+    description: "Démarchages, dates de relance, réponses et tarifs au même endroit."
+    file: ugc-brand-outreach-tracker.xlsx
+  - title: "Vérification téléphone, lumière et son"
+    kind: checklist
+    description: "D'abord les solutions gratuites, puis la seule chose qui vaut la peine d'être achetée."
+    file: ugc-kit-check.pdf

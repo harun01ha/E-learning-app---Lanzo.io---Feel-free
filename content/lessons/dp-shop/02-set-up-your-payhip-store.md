@@ -39,7 +39,12 @@ Payhip > Products > Add new digital product (example title and price, not saved)
 
 ::: image dp-shop-02-b.png
 Payhip > Account settings > Taxes: what Payhip handles for US sales tax and EU/UK digital VAT.
-::: 4. **EU consent checkbox.** Add a **custom checkout question** as a required checkbox with your consent wording from phase 2. 5. **Withdrawal option.** Create a simple online form (Payhip suggests Google Forms) where EU buyers can withdraw, and link it in your store footer and refund policy. 6. **Policies.** Add your refund policy (lesson 7), privacy notice (phase 2 notes) and terms. Free policy generators can give you a starting template; adjust it to what you actually do. 7. **Store look.** Add a logo or simple name image, one brand colour and a short "about" line: who you help and how.
+:::
+
+4. **EU consent checkbox.** Add a **custom checkout question** as a required checkbox with your consent wording from phase 2.
+5. **Withdrawal option.** Create a simple online form (Payhip suggests Google Forms) where EU buyers can withdraw, and link it in your store footer and refund policy.
+6. **Policies.** Add your refund policy (lesson 7), privacy notice (phase 2 notes) and terms. Free policy generators can give you a starting template; adjust it to what you actually do.
+7. **Store look.** Add a logo or simple name image, one brand colour and a short "about" line: who you help and how.
 
 ## Before you go live
 

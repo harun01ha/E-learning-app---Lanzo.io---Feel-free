@@ -22,7 +22,7 @@ Collections in `src/cms/collections`, tables in the `payload` schema.
 Lesson body blocks (`src/cms/blocks`): instruction step, image, callout (tip, warning, common mistake), resource, tool, checklist, assignment, text.
 
 - Order lives in the parent: a roadmap lists its phases, a phase its modules, a module its lessons. That is how one phase is shared by many roadmaps.
-- Drafts and versions on routes, roadmaps, phases, modules and lessons (20 versions kept).
+- Drafts and versions on routes, roadmaps, phases, modules and lessons (last 2 versions kept).
 - Text fields are stored per language (en, es, zh, ru); an untranslated field falls back to English.
 - Tickable tasks are the checklist items and assignments inside lessons. Learner progress (M4) will point at lesson + block id + item id, so there is no separate tasks table.
 - Content is readable through the REST API by logged-in admins only. The site reads it on the server through Payload's local API.

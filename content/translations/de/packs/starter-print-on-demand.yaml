@@ -1,0 +1,14 @@
+slug: starter-print-on-demand
+title: "Print-on-Demand-Starterpaket"
+summary: "Ein Gewinnrechner mit eingebauten Etsy-Gebühren und die Prüfung geistigen Eigentums, die deinen Shop schützt."
+route: print-on-demand
+unlockedBy: quick-win-print-on-demand
+items:
+  - title: "Gewinnrechner für Print on Demand"
+    kind: spreadsheet
+    description: "Grundpreis, Versand und Etsy-Gebühren rein, Gewinn pro Verkauf raus."
+    file: pod-profit-calculator.xlsx
+  - title: "Vor dem Druck: die IP-Prüfung"
+    kind: checklist
+    description: "Was du nie druckst und wie du jeden Spruch in 2 Minuten prüfst."
+    file: pod-ip-check.pdf

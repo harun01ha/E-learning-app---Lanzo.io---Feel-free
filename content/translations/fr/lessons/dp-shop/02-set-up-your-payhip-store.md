@@ -24,7 +24,12 @@ Payhip > **Products** (Produits) > **Add new digital product** (Ajouter un produ
 
 ::: image dp-shop-02-b.png
 Payhip > **Account settings** (Paramètres du compte) > **Taxes** : ce que Payhip gère pour la taxe de vente américaine et la TVA sur les produits numériques UE/Royaume-Uni.
-::: 4. **Case de consentement pour l'UE.** Ajoute une **question personnalisée au paiement** sous forme de case obligatoire, avec ton texte de consentement de la phase 2. 5. **Option de rétractation.** Crée un formulaire en ligne simple (Payhip suggère Google Forms) où les acheteurs de l'UE peuvent se rétracter, et mets-en le lien dans le pied de page de ta boutique et dans ta politique de remboursement. 6. **Politiques.** Ajoute ta politique de remboursement (leçon 7), ta notice de confidentialité (notes de la phase 2) et tes conditions. Des générateurs de politiques gratuits peuvent te donner un modèle de départ ; adapte-le à ce que tu fais vraiment. 7. **Apparence de la boutique.** Ajoute un logo ou une simple image avec ton nom, une couleur de marque et une courte ligne « à propos » : qui tu aides et comment.
+:::
+
+4. **Case de consentement pour l'UE.** Ajoute une **question personnalisée au paiement** sous forme de case obligatoire, avec ton texte de consentement de la phase 2.
+5. **Option de rétractation.** Crée un formulaire en ligne simple (Payhip suggère Google Forms) où les acheteurs de l'UE peuvent se rétracter, et mets-en le lien dans le pied de page de ta boutique et dans ta politique de remboursement.
+6. **Politiques.** Ajoute ta politique de remboursement (leçon 7), ta notice de confidentialité (notes de la phase 2) et tes conditions. Des générateurs de politiques gratuits peuvent te donner un modèle de départ ; adapte-le à ce que tu fais vraiment.
+7. **Apparence de la boutique.** Ajoute un logo ou une simple image avec ton nom, une couleur de marque et une courte ligne « à propos » : qui tu aides et comment.
 
 ## Avant de te lancer
 

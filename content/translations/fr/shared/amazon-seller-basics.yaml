@@ -1,0 +1,67 @@
+phases:
+  - slug: fba-supplier
+    title: "Trouve un fournisseur"
+    outcome: "Un fournisseur vérifié, un échantillon testé et une commande passée avec un paiement sécurisé et une inspection réservée."
+    accessTier: premium
+    milestone:
+      title: "Échantillon validé et commande passée"
+      description: "Tu as comparé les échantillons d'au moins deux fournisseurs, tu en as choisi un, tu as signé une commande avec des conditions claires et tu as versé l'acompte par un moyen de paiement protégé."
+    modules:
+      - slug: fba-supplier-search
+        title: "Trouver et vérifier des fournisseurs"
+        lessons:
+          - fba-where-products-are-made
+          - fba-finding-suppliers-alibaba
+          - fba-checking-supplier-is-real
+          - fba-asking-for-quotes
+      - slug: fba-supplier-order
+        title: "Les échantillons et la commande"
+        lessons:
+          - fba-samples
+          - fba-price-moq-terms
+          - fba-paying-safely-contract
+          - fba-inspection-before-shipping
+  - slug: fba-brand-safety
+    title: "Marque, sécurité et emballage"
+    outcome: "Une marque avec une marque déposée, les bons codes-barres, un emballage qui protège ton produit et les documents de sécurité dont ton produit a besoin."
+    accessTier: premium
+    milestone:
+      title: "Produit prêt pour le lancement"
+      description: "Ta marque est déposée, ton code-barres et tes étiquettes sont décidés, le cahier des charges de ton emballage est chez le fournisseur et tes documents de sécurité sont dans un dossier."
+    modules:
+      - slug: fba-brand
+        title: "Ta marque"
+        lessons:
+          - fba-brand-name
+          - fba-trademark-brand-registry
+          - fba-barcodes-gtin-fnsku
+          - fba-packaging-inserts
+      - slug: fba-safety
+        title: "Sécurité et protection"
+        lessons:
+          - fba-product-safety-us
+          - fba-product-liability-insurance
+          - fba-launch-ready-checklist
+  - slug: fba-account-listing
+    title: "Compte vendeur et fiche produit"
+    outcome: "Un compte vendeur Amazon vérifié et une fiche produit complète, prête pour ton stock."
+    accessTier: premium
+    milestone:
+      title: "Compte vérifié et fiche produit complète"
+      description: "Ton compte Professionnel a passé les contrôles d'identité, tes informations fiscales et de paiement sont renseignées, et ta fiche produit a un titre conforme, des points forts, des puces, des images et un prix."
+    modules:
+      - slug: fba-account
+        title: "Ton compte vendeur"
+        lessons:
+          - fba-choosing-plan-account-type
+          - fba-registering-identity
+          - fba-tax-payment-setup
+      - slug: fba-listing
+        title: "Ta fiche produit"
+        lessons:
+          - fba-creating-listing
+          - fba-keywords
+          - fba-title-bullets-description
+          - fba-photos-video
+          - fba-a-plus-content
+          - fba-setting-price

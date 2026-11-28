@@ -1,0 +1,14 @@
+slug: starter-faceless-youtube
+title: "Faceless-YouTube-Starterpaket"
+summary: "Finde Ausreißer-Videos schneller und wähle deine Nische anhand von Belegen."
+route: faceless-youtube
+unlockedBy: quick-win-faceless-youtube
+items:
+  - title: "Tracker für Ausreißer-Videos"
+    kind: spreadsheet
+    description: "Aufrufe rein; wie viel mehr als üblich und ob es ein Ausreißer ist."
+    file: youtube-outlier-tracker.xlsx
+  - title: "Checkliste zur Nischenentscheidung"
+    kind: checklist
+    description: "Bewerten, wählen, dich auf einen Test mit 10 Videos festlegen, und wann du nicht wechselst."
+    file: youtube-niche-decision.pdf

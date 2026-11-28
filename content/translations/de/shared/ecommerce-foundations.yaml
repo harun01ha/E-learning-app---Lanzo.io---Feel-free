@@ -1,0 +1,30 @@
+phases:
+  - slug: ecommerce-money
+    title: Das Geld in einfachen Zahlen
+    outcome: Du verstehst, wie ein Online-Verkauf Geld bringt oder kostet, und was du für einen Verkauf höchstens ausgeben darfst.
+    accessTier: free
+    milestone:
+      title: Gewinntabelle fertig
+      description: Deine Gewinntabelle funktioniert mit einem Beispielprodukt, und du kennst deine Gewinnschwelle pro Kauf.
+    modules:
+      - slug: ecommerce-money
+        title: So funktioniert das Geld
+        lessons:
+          - ways-to-sell-products-online
+          - how-money-moves
+          - the-profit-sheet
+          - break-even-cost-per-purchase
+  - slug: ecommerce-country-rules
+    title: Dein Land und seine Regeln
+    outcome: Du kennst die Regeln des Landes, in das du verkaufen wirst, und hast dich für ein Land entschieden.
+    accessTier: premium
+    milestone:
+      title: Verkaufsland gewählt, Regeln bekannt
+      description: Du hast ein Land zum Verkaufen gewählt und kennst die wichtigsten Regeln zu Steuern, Versand und Verbraucherschutz.
+    modules:
+      - slug: ecommerce-country-rules
+        title: Die Regeln deines Landes
+        lessons:
+          - selling-to-the-us
+          - selling-to-the-eu
+          - pick-your-selling-country

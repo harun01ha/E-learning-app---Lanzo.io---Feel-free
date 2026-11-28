@@ -1,0 +1,14 @@
+slug: starter-faceless-youtube
+title: "Pack de démarrage YouTube sans visage"
+summary: "Trouve plus vite les vidéos qui sortent du lot et choisis ta niche avec des preuves."
+route: faceless-youtube
+unlockedBy: quick-win-faceless-youtube
+items:
+  - title: "Suivi des vidéos qui sortent du lot"
+    kind: spreadsheet
+    description: "Tu entres les vues ; tu obtiens combien de fois la normale, et si la vidéo sort du lot."
+    file: youtube-outlier-tracker.xlsx
+  - title: "Checklist de choix de niche"
+    kind: checklist
+    description: "Note, choisis, engage-toi sur un test de 10 vidéos, et sache quand ne pas changer."
+    file: youtube-niche-decision.pdf

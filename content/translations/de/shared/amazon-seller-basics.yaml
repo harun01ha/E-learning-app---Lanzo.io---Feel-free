@@ -1,0 +1,67 @@
+phases:
+  - slug: fba-supplier
+    title: Finde einen Lieferanten
+    outcome: Ein geprüfter Lieferant, ein getestetes Muster und eine aufgegebene Bestellung mit sicherer Zahlung und gebuchter Kontrolle.
+    accessTier: premium
+    milestone:
+      title: Muster freigegeben und Bestellung aufgegeben
+      description: Du hast Muster von mindestens zwei Lieferanten verglichen, dich für einen entschieden, eine Bestellung mit klaren Bedingungen unterschrieben und die Anzahlung über eine geschützte Zahlungsart geleistet.
+    modules:
+      - slug: fba-supplier-search
+        title: Lieferanten finden und prüfen
+        lessons:
+          - fba-where-products-are-made
+          - fba-finding-suppliers-alibaba
+          - fba-checking-supplier-is-real
+          - fba-asking-for-quotes
+      - slug: fba-supplier-order
+        title: Muster und Bestellung
+        lessons:
+          - fba-samples
+          - fba-price-moq-terms
+          - fba-paying-safely-contract
+          - fba-inspection-before-shipping
+  - slug: fba-brand-safety
+    title: Marke, Sicherheit und Verpackung
+    outcome: Eine Marke mit angemeldeter Wortmarke, die richtigen Barcodes, eine Verpackung, die dein Produkt schützt, und die Sicherheitsunterlagen, die dein Produkt braucht.
+    accessTier: premium
+    milestone:
+      title: Produkt startklar
+      description: Deine Marke ist angemeldet, Barcode und Etiketten sind entschieden, deine Verpackungsvorgaben liegen beim Lieferanten und deine Sicherheitsdokumente sind in einem Ordner.
+    modules:
+      - slug: fba-brand
+        title: Deine Marke
+        lessons:
+          - fba-brand-name
+          - fba-trademark-brand-registry
+          - fba-barcodes-gtin-fnsku
+          - fba-packaging-inserts
+      - slug: fba-safety
+        title: Sicherheit und Schutz
+        lessons:
+          - fba-product-safety-us
+          - fba-product-liability-insurance
+          - fba-launch-ready-checklist
+  - slug: fba-account-listing
+    title: Verkäuferkonto und Angebot
+    outcome: Ein verifiziertes Amazon-Verkäuferkonto und ein vollständiges Angebot, bereit für deine Ware.
+    accessTier: premium
+    milestone:
+      title: Konto verifiziert und Angebot vollständig
+      description: Dein Professional-Konto hat die Identitätsprüfung bestanden, Steuer- und Zahlungsdaten sind eingerichtet, und dein Angebot hat einen regelkonformen Titel, Highlights, Aufzählungspunkte, Bilder und Preis.
+    modules:
+      - slug: fba-account
+        title: Dein Verkäuferkonto
+        lessons:
+          - fba-choosing-plan-account-type
+          - fba-registering-identity
+          - fba-tax-payment-setup
+      - slug: fba-listing
+        title: Dein Angebot
+        lessons:
+          - fba-creating-listing
+          - fba-keywords
+          - fba-title-bullets-description
+          - fba-photos-video
+          - fba-a-plus-content
+          - fba-setting-price

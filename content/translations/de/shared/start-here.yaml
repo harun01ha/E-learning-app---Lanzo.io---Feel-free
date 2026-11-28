@@ -1,0 +1,15 @@
+phases:
+  - slug: plan-and-ground-rules
+    title: Dein Plan und die Grundregeln
+    outcome: Du weißt, wie viel Geld und Zeit du einsetzt und welche Regeln du befolgst.
+    accessTier: premium
+    milestone:
+      title: Budgetgrenze und Wochenzeit festgelegt
+      description: Du hast aufgeschrieben, wie viel Geld du höchstens verlieren kannst, und deine wöchentliche Arbeitszeit blockiert.
+    modules:
+      - slug: plan-and-ground-rules
+        title: Bevor du Geld ausgibst
+        lessons:
+          - your-money-plan
+          - your-weekly-time-plan
+          - honest-business-rules

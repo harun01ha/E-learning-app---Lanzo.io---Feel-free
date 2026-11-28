@@ -1,0 +1,14 @@
+slug: starter-digital-products-ai
+title: "Starterpaket Digitale Produkte"
+summary: "Halte deine Ideen und die echten Belege dahinter fest und teste eine, bevor du sie baust."
+route: digital-products-ai
+unlockedBy: quick-win-digital-products
+items:
+  - title: "Tracker für Ideen und Belege"
+    kind: spreadsheet
+    description: "Für wen es ist, dein Versprechen, der Test und was Fremde getan haben."
+    file: digital-idea-evidence-tracker.xlsx
+  - title: "Erst prüfen, dann bauen"
+    kind: checklist
+    description: "Drei Wege, eine Idee zu testen, und wie du die Ergebnisse ehrlich liest."
+    file: digital-validate-before-you-build.pdf

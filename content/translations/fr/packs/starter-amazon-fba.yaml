@@ -1,0 +1,14 @@
+slug: starter-amazon-fba
+title: "Pack de démarrage Amazon FBA"
+summary: "Note tes idées de produits sur le profit, la marge et le ROI, et vérifie pour chacune les limites d'Amazon."
+route: amazon-fba
+unlockedBy: quick-win-amazon-fba
+items:
+  - title: "Fiche d'évaluation de produit FBA"
+    kind: spreadsheet
+    description: "Tu entres les frais du calculateur de revenus ; tu obtiens le profit, la marge et le ROI."
+    file: fba-product-scorecard.xlsx
+  - title: "Vérification des limites du produit"
+    kind: checklist
+    description: "Produits interdits, restreints, soumis à autorisation et dangereux, avec la façon de vérifier."
+    file: fba-limits-check.pdf

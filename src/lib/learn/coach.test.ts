@@ -76,6 +76,7 @@ describe("coachLine", () => {
           kind: "milestone",
           title: "Pick a niche",
           left: "1 lesson left to finish this phase.",
+          lessonsLeft: 1,
           href: "/",
         },
       },

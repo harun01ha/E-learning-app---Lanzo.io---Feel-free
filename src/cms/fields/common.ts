@@ -33,5 +33,7 @@ export const positionField: Field = {
   },
 };
 
-// Content is edited as drafts and published when ready; 20 versions are kept.
-export const draftVersions = { drafts: true, maxPerDoc: 20 } as const;
+// Content is edited as drafts and published when ready. Only the last 2
+// versions are kept (founder, 2026-11-28): every language multiplies the size
+// of each stored version, and the free database is 500 MB.
+export const draftVersions = { drafts: true, maxPerDoc: 2 } as const;

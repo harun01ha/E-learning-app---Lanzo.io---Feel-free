@@ -1,0 +1,14 @@
+slug: starter-digital-products-ai
+title: "Pack de démarrage Produits numériques"
+summary: "Note tes idées et les vraies preuves qui les appuient, et teste-en une avant de la créer."
+route: digital-products-ai
+unlockedBy: quick-win-digital-products
+items:
+  - title: "Suivi des idées et des preuves"
+    kind: spreadsheet
+    description: "Pour qui c'est, ta promesse, le test et ce que des inconnus ont fait."
+    file: digital-idea-evidence-tracker.xlsx
+  - title: "Valider avant de créer"
+    kind: checklist
+    description: "Trois façons de tester une idée, et comment lire les résultats honnêtement."
+    file: digital-validate-before-you-build.pdf

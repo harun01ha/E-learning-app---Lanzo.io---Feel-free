@@ -1,0 +1,27 @@
+phases:
+  - slug: store-customers-rules
+    title: "Clients, retours et avis : les règles"
+    outcome: "Tu connais les règles américaines et européennes sur les retours, les remboursements, les avis, la vie privée et la sécurité des produits, et tes politiques et tes modèles de réponse les respectent."
+    accessTier: premium
+    milestone:
+      title: "Politiques et modèles de réponse prêts"
+      description: "Ta politique de retours respecte les règles américaines et européennes, tu as des modèles de réponse pour les commandes en retard, perdues et abîmées, et tu sais quoi faire face à un mauvais avis, une contestation de paiement ou une plainte de sécurité."
+    modules:
+      - slug: sc-service
+        title: "Service"
+        lessons:
+          - sc-customer-service-repeat-buyers
+          - sc-damaged-lost-late-orders
+      - slug: sc-law
+        title: "La loi"
+        lessons:
+          - sc-returns-refunds-us
+          - sc-returns-refunds-eu
+          - sc-customer-data-privacy
+      - slug: sc-reputation
+        title: "Réputation et risques"
+        lessons:
+          - sc-reviews-what-is-legal
+          - sc-answering-bad-reviews
+          - sc-fraud-chargebacks
+          - sc-product-safety-recalls

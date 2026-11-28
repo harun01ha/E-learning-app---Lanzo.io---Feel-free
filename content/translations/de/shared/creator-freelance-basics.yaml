@@ -1,0 +1,22 @@
+phases:
+  - slug: creator-freelance-basics
+    title: Grundlagen für Creator und Freelancer
+    outcome: Du kennst deinen Mindestpreis, weißt, wie du bezahlt wirst, kennst die Steuergrundlagen dort, wo du lebst, und weißt, wie du mit Kunden ehrlich und sicher bleibst.
+    accessTier: premium
+    milestone:
+      title: Geschäftsgrundlagen stehen
+      description: Du hast deinen Mindestpreis, deine Zahlungsregeln, eine Rechnungsvorlage, eine Vorlage für Vereinbarungen und die Anmeldung in zwei Schritten für deine wichtigsten Konten.
+    modules:
+      - slug: creator-freelance-money
+        title: Deine Arbeit und dein Geld
+        lessons:
+          - how-service-income-works
+          - your-minimum-rate
+          - working-for-yourself-us-eu
+      - slug: creator-freelance-paperwork
+        title: Bezahlt werden und sicher bleiben
+        lessons:
+          - getting-paid-safely
+          - invoices-that-get-paid
+          - contracts-in-plain-words
+          - disclosure-rules-and-scams

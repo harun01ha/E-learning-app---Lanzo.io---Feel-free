@@ -1,0 +1,22 @@
+phases:
+  - slug: creator-freelance-basics
+    title: "Les bases du créateur et du freelance"
+    outcome: "Tu connais ton tarif minimum, la façon dont tu seras payé(e), les bases fiscales là où tu vis, et comment rester honnête et en sécurité avec tes clients."
+    accessTier: premium
+    milestone:
+      title: "Bases du business prêtes"
+      description: "Tu as ton tarif minimum, tes règles de paiement, un modèle de facture, un modèle de contrat et la connexion en deux étapes sur tes comptes principaux."
+    modules:
+      - slug: creator-freelance-money
+        title: "Ton travail et ton argent"
+        lessons:
+          - how-service-income-works
+          - your-minimum-rate
+          - working-for-yourself-us-eu
+      - slug: creator-freelance-paperwork
+        title: "Être payé(e) et rester en sécurité"
+        lessons:
+          - getting-paid-safely
+          - invoices-that-get-paid
+          - contracts-in-plain-words
+          - disclosure-rules-and-scams

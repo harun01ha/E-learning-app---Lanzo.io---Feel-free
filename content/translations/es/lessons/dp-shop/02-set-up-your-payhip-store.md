@@ -24,7 +24,12 @@ Payhip > **Products** (Productos) > **Add new digital product** (Añadir nuevo p
 
 ::: image dp-shop-02-b.png
 Payhip > **Account settings** (Ajustes de la cuenta) > **Taxes** (Impuestos): lo que Payhip gestiona del impuesto de ventas de EE. UU. y del IVA de productos digitales de la UE y el Reino Unido.
-::: 4. **Casilla de consentimiento de la UE.** Añade una **pregunta personalizada en el pago** como casilla obligatoria, con tu texto de consentimiento de la fase 2. 5. **Opción de desistimiento.** Crea un formulario online sencillo (Payhip sugiere Google Forms) donde los compradores de la UE puedan desistir, y enlázalo en el pie de tu tienda y en tu política de reembolsos. 6. **Políticas.** Añade tu política de reembolsos (lección 7), tu aviso de privacidad (notas de la fase 2) y tus términos. Los generadores gratuitos de políticas pueden darte una plantilla de partida; ajústala a lo que realmente haces. 7. **Aspecto de la tienda.** Añade un logotipo o una imagen sencilla con el nombre, un color de marca y una frase corta de "sobre mí": a quién ayudas y cómo.
+:::
+
+4. **Casilla de consentimiento de la UE.** Añade una **pregunta personalizada en el pago** como casilla obligatoria, con tu texto de consentimiento de la fase 2.
+5. **Opción de desistimiento.** Crea un formulario online sencillo (Payhip sugiere Google Forms) donde los compradores de la UE puedan desistir, y enlázalo en el pie de tu tienda y en tu política de reembolsos.
+6. **Políticas.** Añade tu política de reembolsos (lección 7), tu aviso de privacidad (notas de la fase 2) y tus términos. Los generadores gratuitos de políticas pueden darte una plantilla de partida; ajústala a lo que realmente haces.
+7. **Aspecto de la tienda.** Añade un logotipo o una imagen sencilla con el nombre, un color de marca y una frase corta de "sobre mí": a quién ayudas y cómo.
 
 ## Antes de publicar
 

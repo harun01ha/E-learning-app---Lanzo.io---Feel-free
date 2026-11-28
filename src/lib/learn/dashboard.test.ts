@@ -102,6 +102,7 @@ describe("nextReward", () => {
       id: "kdp:phase-2",
       title: "Pick a niche",
       left: "1 lesson left to finish this phase.",
+      lessonsLeft: 1,
       href: "/learn/routes/kdp/b",
     });
   });

@@ -1,0 +1,43 @@
+phases:
+  - slug: marketing-that-sells
+    title: "Un marketing qui vend : organique, UGC et publicités payantes"
+    outcome: "Tu as un plan marketing qui mélange contenu organique, vidéos de créateurs et publicités payantes sur les bonnes plateformes, un système de tests hebdomadaire et des règles claires pour savoir quand passer à l'échelle ou arrêter."
+    accessTier: premium
+    milestone:
+      title: "Plan marketing lancé et mesuré"
+      description: "Tu as choisi ton mix de canaux et ton budget, tu publies du contenu organique en lots hebdomadaires, tu travailles avec au moins un créateur, tu lances un test payant avec un système de test des créas, et tu lis les résultats au même endroit."
+    modules:
+      - slug: mk-strategy
+        title: "Stratégie"
+        lessons:
+          - mk-how-marketing-really-works
+          - mk-organic-ugc-paid-compared
+          - mk-pick-your-channel-mix
+          - mk-monthly-plan-and-budget
+      - slug: mk-organic
+        title: "Contenu organique"
+        lessons:
+          - mk-tiktok-organic-strategy
+          - mk-instagram-reels-stories
+          - mk-youtube-shorts-long-videos
+          - mk-pinterest-search-engine
+          - mk-content-pillars-weekly-batch
+          - mk-comments-dms-community
+      - slug: mk-ugc
+        title: "UGC et créateurs"
+        lessons:
+          - mk-find-and-brief-ugc-creators
+          - mk-pay-contracts-usage-rights
+          - mk-influencer-seeding-affiliates
+          - mk-spark-ads-whitelisting
+      - slug: mk-paid
+        title: "Publicités payantes"
+        lessons:
+          - mk-meta-ads-strategy
+          - mk-tiktok-ads-strategy
+          - mk-google-ads-strategy
+          - mk-pinterest-snapchat-reddit-ads
+          - mk-retargeting-across-platforms
+          - mk-creative-testing-system
+          - mk-tracking-attribution
+          - mk-scaling-paid-ads

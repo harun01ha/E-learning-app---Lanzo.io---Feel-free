@@ -1,0 +1,14 @@
+slug: starter-freelancing
+title: "Freelancing-Starterpaket"
+summary: "Dein Mindestpreis, für dich berechnet, ein Tracker für Akquise und das Angebot in 4 Zeilen."
+route: freelancing
+unlockedBy: quick-win-freelancing
+items:
+  - title: "Mindestpreis-Rechner und Akquise-Tracker"
+    kind: spreadsheet
+    description: "Dein niedrigster Preis pro Stunde und pro Stück, plus ein Tracker für Nachfassen."
+    file: freelance-rate-and-outreach.xlsx
+  - title: "Dein erstes Angebot"
+    kind: checklist
+    description: "Das Angebot in 4 Zeilen und wie du es an echten Aufträgen prüfst."
+    file: freelance-first-offer.pdf

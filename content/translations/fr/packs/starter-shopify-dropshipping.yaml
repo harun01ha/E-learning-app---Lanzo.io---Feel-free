@@ -1,0 +1,14 @@
+slug: starter-shopify-dropshipping
+title: "Pack de démarrage Dropshipping"
+summary: "Un suivi pour les produits que tu trouves dans les bibliothèques de pubs, et la vérification de sécurité que chaque produit doit réussir."
+route: shopify-dropshipping
+unlockedBy: quick-win-dropshipping
+items:
+  - title: "Suivi de recherche de produits"
+    kind: spreadsheet
+    description: "Note les produits des bibliothèques de pubs ; il calcule le profit et la marge pour toi."
+    file: dropshipping-product-tracker.xlsx
+  - title: "La vérification des produits à éviter"
+    kind: checklist
+    description: "Marques, allégations, enfants, piles et rappels : passe chaque produit par ce filtre."
+    file: dropshipping-avoid-check.pdf
