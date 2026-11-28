@@ -29,6 +29,23 @@ import {
   WORK_PREFIX,
 } from "./progress";
 
+let firstPullDone: () => void = () => {};
+const firstPull = new Promise<void>((resolve) => {
+  firstPullDone = resolve;
+});
+
+/**
+ * Resolves once this visit has read the account's saved copy (or found
+ * there is none), so a screen can check "seen before?" against the whole
+ * account, not just this phone. Gives up waiting after a few seconds.
+ */
+export function accountLoaded(waitMs = 4000): Promise<void> {
+  return Promise.race([
+    firstPull,
+    new Promise<void>((resolve) => setTimeout(resolve, waitMs)),
+  ]);
+}
+
 /** Whose progress is on this phone, so two accounts never mix. */
 const OWNER_KEY = "obapp:owner";
 const SAVE_AFTER_MS = 3000;
@@ -216,7 +233,7 @@ export function ProgressSync() {
     document.addEventListener("visibilitychange", onHide);
 
     (async () => {
-      const hadData = await pull();
+      const hadData = await pull().finally(() => firstPullDone());
       // Not signed in or offline: keep everything on the phone.
       if (hadData === null) return;
       ready = true;
