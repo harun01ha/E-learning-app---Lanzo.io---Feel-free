@@ -283,6 +283,7 @@ export function PreorderPage() {
         <nav aria-label="Legal" className="flex flex-wrap gap-x-1">
           {[
             ["/guides", "Guides"],
+            ["/answers", "Answers"],
             ["/about", "About"],
             ["/pricing", "Pricing"],
             ["/terms", "Terms"],
