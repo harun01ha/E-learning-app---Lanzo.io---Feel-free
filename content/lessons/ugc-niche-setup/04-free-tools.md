@@ -37,10 +37,6 @@ You don't need to pay for software to start. A free editor, a free design tool a
 
 CapCut is the editor most UGC creators use. It runs on phones and computers and has a free plan. In October 2026, Pro was listed at **$19.99 a month or $179.99 a year**. You don't need Pro to start.
 
-::: tool CapCut
-Free video editor on phone and computer.
-:::
-
 What to know about the free plan:
 
 - Normal exports don't add an app watermark, but many **templates end with a CapCut logo clip**. Delete it before export.

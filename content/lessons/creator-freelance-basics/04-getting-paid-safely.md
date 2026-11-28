@@ -42,10 +42,6 @@ The worst outcome in freelancing is not a low price. It is doing the work and ne
 | Stripe invoice (card or bank debit)           | Clients who want to pay by card        | Card fees; a client can dispute a card payment                                 |
 | Multi-currency account (for example Wise)     | Getting paid in USD or EUR from abroad | Check the fees and limits for your country                                     |
 
-::: tool Wise
-Receive and send money in many currencies.
-:::
-
 ### What fees look like (US examples, checked November 2026)
 
 - **PayPal invoice, paid from a PayPal balance:** 3.49% + $0.49. **Paid by card:** 2.99% + $0.49. Add **1.50%** for international payments and a **4.00%** spread if currency is converted (3.00% in some cases).

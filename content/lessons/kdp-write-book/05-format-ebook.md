@@ -45,14 +45,6 @@ An ebook isn't a fixed page: readers change the font and size, so text "reflows"
 | **Atticus**                           | About $147 one-time (Windows, Mac, web)                    | Ebook and print from one file, nice themes                                                 |
 | **Vellum**                            | About $199.99 ebook or $249.99 ebook + print, **Mac only** | Beautiful results, very easy                                                               |
 
-::: tool Vellum
-Book formatting for Mac.
-:::
-
-::: tool Atticus
-Book formatting on any computer.
-:::
-
 Paid prices are from a 2026 comparison; check the vendor's site. Start with Word plus Kindle Create.
 
 ## Prepare your Word file first

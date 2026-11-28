@@ -61,14 +61,6 @@ All numbers are **estimates** from the tool's own data, not from Amazon.
 | **Book Bolt**              | $9.99/month (Newbie) or $19.99/month (Pro), 3-day trial | Research plus interior designer for activity books      |
 | **Publisher Rocket**       | $199 one-time (may change to subscription)              | Keywords, categories and ad keyword lists               |
 
-::: tool Publisher Rocket
-Keyword and category research for books.
-:::
-
-::: tool Book Bolt
-Research and interior tools for KDP.
-:::
-
 We're not paid by any of these tools. Prices change, so check before you buy.
 
 ## Our rule for paid tools

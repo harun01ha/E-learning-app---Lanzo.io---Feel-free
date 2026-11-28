@@ -47,10 +47,6 @@ Typos and plot holes cost reviews. A good editor is one of the best investments 
 **You know it worked when** you chose an editor from samples.
 :::
 
-::: tool Reedsy
-Find editors and cover designers.
-:::
-
 ::: step 3. Agree terms
 
 1. Price per word or per book, deadline, number of passes, file format (tracked changes).

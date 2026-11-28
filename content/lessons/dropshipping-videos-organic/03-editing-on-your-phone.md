@@ -35,10 +35,6 @@ Any of these work. Use the one you find easiest:
 - your phone's **built-in** video editor, or
 - a free editing app, for example CapCut or InShot (check that it's available in your country and read its terms for commercial use).
 
-::: tool CapCut
-Free video editor on phone and computer.
-:::
-
 ## Edit step by step
 
 ::: step 1. Cut tight

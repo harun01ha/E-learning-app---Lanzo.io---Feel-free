@@ -40,9 +40,6 @@ An activity book is many pages that must look consistent and print correctly. A 
 | **Affinity, InDesign or similar** | Paid                    | Full control, long books                                        |
 | **Google Slides or PowerPoint**   | Free                    | Simple layouts if you know them well                            |
 
-::: tool Canva
-:::
-
 ## Set up the page correctly
 
 1. Decide **trim size** (most activity books: **8.5 × 11 in**).

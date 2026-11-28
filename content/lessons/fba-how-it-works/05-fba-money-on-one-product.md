@@ -91,10 +91,6 @@ The worked example as a picture: where each part of the $24.99 price goes. Examp
 
 ## Do it, step by step
 
-::: tool Sellerboard
-Tracks your real Amazon profit after fees and ads, once you sell.
-:::
-
 ::: step 1. Make the tab and headers
 In your profit sheet add a tab "FBA". In row 1 type the 13 headers A to M from the table above.
 

@@ -41,10 +41,6 @@ Outliers from **small channels** are the most useful, because the views can't co
 
 **vidIQ** has a free Chrome extension that shows extra numbers on YouTube pages, such as **views per hour** and channel stats. The free plan includes basic tools and a small number of AI credits each month. Paid plans exist; you don't need them now.
 
-::: tool vidIQ
-YouTube research: outliers, keywords and ideas.
-:::
-
 How to use it:
 
 - Install the extension from vidIQ's website and sign in.

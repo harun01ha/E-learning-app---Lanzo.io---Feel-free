@@ -57,14 +57,6 @@ Social media decides who sees your posts. Email reaches people directly. Many fr
 **You know it worked when** you can log in and the account shows zero subscribers.
 :::
 
-::: tool Kit
-Email tool made for creators.
-:::
-
-::: tool MailerLite
-Email tool with a free plan.
-:::
-
 ::: step 2. Create the sign-up form
 
 1. Find **Forms** or **Grow**, then **Create form**, and pick the simplest layout.

@@ -71,10 +71,6 @@ Hiring a full "automation team" (writer, voice, editor, thumbnail designer) at o
 | **Fiverr and similar**  | Fixed-price "gigs"                                              | Service fees on each order                                                                 |
 | **Creator communities** | Referrals from other creators                                   | Usually none                                                                               |
 
-::: tool Fiverr
-Marketplace to hire freelancers or sell gigs.
-:::
-
 Fees change; check each platform's own pages.
 
 ## Do it, step by step

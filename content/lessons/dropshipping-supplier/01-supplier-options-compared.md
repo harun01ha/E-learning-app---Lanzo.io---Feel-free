@@ -54,26 +54,6 @@ Prices below are from each app's Shopify App Store page on **26 October 2026**. 
 | **Spocket**                          | US, EU and other countries                  | Starter $39.99/month (7-day trial)                                               | Faster local delivery in the US and EU                   | Higher product cost; mixed app reviews (3.6 stars on 26 Oct 2026)      |
 | **AutoDS**                           | Many suppliers (AliExpress, US and EU)      | From $26.90/month (3-day trial)                                                  | Automation once you sell more products                   | More than a beginner needs for one test product                        |
 
-::: tool Spocket
-Suppliers mostly in the US and EU.
-:::
-
-::: tool CJdropshipping
-A supplier and agent with its own warehouses.
-:::
-
-::: tool Zendrop
-A dropshipping supplier app with US warehouses.
-:::
-
-::: tool DSers
-Connects AliExpress to Shopify and places orders for you.
-:::
-
-::: tool AutoDS
-Imports products and places supplier orders for your store.
-:::
-
 ::: callout tip
 For a first test with one product, a free plan is usually enough. Pay for an app only when it fixes a problem you actually have, like slow delivery to your country.
 :::

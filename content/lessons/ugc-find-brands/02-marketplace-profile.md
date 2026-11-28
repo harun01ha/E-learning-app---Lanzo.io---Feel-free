@@ -33,18 +33,6 @@ Platforms change often. These are examples named in a 2025 industry review, not 
 | Billo     | Brands pay from $99 per video                                               |
 | Twirl     | Brands pay from $325 per video, including full usage rights                 |
 
-::: tool Collabstr
-Creator marketplace.
-:::
-
-::: tool Insense
-UGC and creator marketplace.
-:::
-
-::: tool Billo
-UGC marketplace.
-:::
-
 Note that what **brands** pay is not what **you** receive. The platform keeps part of it.
 
 ## How to choose one

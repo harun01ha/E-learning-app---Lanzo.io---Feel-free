@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 export default async function AnswersPage() {
   const answers = await loadAnswers();
   const url = siteUrl();
-  const topics = new Map<string, Answer[]>();
+  const topics = new Map<string, Answer[]>([["How to start", []]]);
   for (const a of answers)
     topics.set(a.topic, [...(topics.get(a.topic) ?? []), a]);
 
@@ -53,28 +53,30 @@ export default async function AnswersPage() {
         first, with the details underneath.
       </p>
 
-      {[...topics].map(([topic, list]) => (
-        <section key={topic} className="mt-10">
-          <h2 className="font-display text-2xl font-bold">{topic}</h2>
-          <ul className="mt-3 divide-y border-y">
-            {list.map((a) => (
-              <li key={a.slug}>
-                <Link
-                  href={`/answers/${a.slug}`}
-                  className="focus-visible:ring-ring/50 block py-4 outline-none focus-visible:ring-[3px]"
-                >
-                  <span className="font-semibold underline-offset-4 hover:underline">
-                    {a.question}
-                  </span>
-                  <span className="text-muted-foreground mt-1 block text-sm leading-relaxed">
-                    {a.description}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-      ))}
+      {[...topics]
+        .filter(([, list]) => list.length)
+        .map(([topic, list]) => (
+          <section key={topic} className="mt-10">
+            <h2 className="font-display text-2xl font-bold">{topic}</h2>
+            <ul className="mt-3 divide-y border-y">
+              {list.map((a) => (
+                <li key={a.slug}>
+                  <Link
+                    href={`/answers/${a.slug}`}
+                    className="focus-visible:ring-ring/50 block py-4 outline-none focus-visible:ring-[3px]"
+                  >
+                    <span className="font-semibold underline-offset-4 hover:underline">
+                      {a.question}
+                    </span>
+                    <span className="text-muted-foreground mt-1 block text-sm leading-relaxed">
+                      {a.description}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
 
       <StartFree
         title="Ready to stop reading and start?"
