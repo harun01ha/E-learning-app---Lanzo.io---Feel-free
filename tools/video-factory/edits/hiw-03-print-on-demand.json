@@ -1,0 +1,77 @@
+{
+  "id": "hiw-03-print-on-demand",
+  "voice": "flow/hiw/03-voice.mp3",
+  "music": "flow/hiw/music.mp3",
+  "musicVolume": 0.13,
+  "clipVolume": 0.35,
+  "script": "How print on demand actually works. [pause] You make a design. You put it on a T-shirt in your store. Nothing is printed yet. When someone orders, a print partner prints that one shirt and ships it. You keep the difference. No stock, no boxes. [pause] Simple. The hard part is knowing what to do first. [pause] Stop watching. Start building your first print on demand brand. [pause] Lanzo gives you every step, in order. Start free at lanzo.io.",
+  "cues": {
+    "stop": "Stop",
+    "build": "building",
+    "app": "Lanzo",
+    "end": "free",
+    "mid": "When",
+    "s0": "design",
+    "s1": "Nothing",
+    "s2": "When",
+    "s3": "stock"
+  },
+  "clipsEnd": "stop",
+  "title": "How print on demand *actually* works",
+  "steps": [
+    {
+      "text": "1 \u00b7 YOU MAKE A DESIGN",
+      "at": "s0"
+    },
+    {
+      "text": "2 \u00b7 NOTHING PRINTED YET",
+      "at": "s1"
+    },
+    {
+      "text": "3 \u00b7 PRINTED WHEN ORDERED",
+      "at": "s2"
+    },
+    {
+      "text": "NO STOCK, NO BOXES",
+      "at": "s3"
+    }
+  ],
+  "clips": [
+    {
+      "video": "flow/hiw/03a.mp4"
+    },
+    {
+      "video": "flow/hiw/03b.mp4",
+      "from": "mid"
+    }
+  ],
+  "card": {
+    "from": "stop",
+    "text": "Stop\nwatching."
+  },
+  "routes": {
+    "from": "build",
+    "lead": "Start building\nyour first",
+    "items": [
+      {
+        "from": "build",
+        "word": "print on demand brand",
+        "image": "flow/hiw/03-still.jpg"
+      }
+    ]
+  },
+  "showcase": {
+    "from": "app",
+    "nav": "app/hiw/nav.png",
+    "screens": [
+      {
+        "image": "app/hiw/road-print-on-demand.png",
+        "text": "Every step,\n*in order.*"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "hiw-10-digital-products-ai",
+  "voice": "flow/hiw/10-voice.mp3",
+  "music": "flow/hiw/music.mp3",
+  "musicVolume": 0.13,
+  "clipVolume": 0.35,
+  "script": "How digital products actually work. [pause] You make one useful thing. A template, a planner or a guide. AI helps you make it faster. You put it on a store once. It can sell again and again. No stock, no shipping. [pause] Simple. The hard part is knowing what to do first. [pause] Stop watching. Start building your first digital product. [pause] Lanzo gives you every step, in order. Start free at lanzo.io.",
+  "cues": {
+    "stop": "Stop",
+    "build": "building",
+    "app": "Lanzo",
+    "end": "free",
+    "mid": "put",
+    "s0": "make",
+    "s1": "AI",
+    "s2": "put",
+    "s3": "sell"
+  },
+  "clipsEnd": "stop",
+  "title": "How digital products *actually* work",
+  "steps": [
+    {
+      "text": "1 \u00b7 MAKE IT ONCE",
+      "at": "s0"
+    },
+    {
+      "text": "2 \u00b7 AI HELPS",
+      "at": "s1"
+    },
+    {
+      "text": "3 \u00b7 LIST IT ONCE",
+      "at": "s2"
+    },
+    {
+      "text": "SELLS AGAIN AND AGAIN",
+      "at": "s3"
+    }
+  ],
+  "clips": [
+    {
+      "video": "flow/hiw/10a.mp4"
+    },
+    {
+      "video": "flow/hiw/10b.mp4",
+      "from": "mid"
+    }
+  ],
+  "card": {
+    "from": "stop",
+    "text": "Stop\nwatching."
+  },
+  "routes": {
+    "from": "build",
+    "lead": "Start building\nyour first",
+    "items": [
+      {
+        "from": "build",
+        "word": "digital product",
+        "image": "flow/hiw/10-still.jpg"
+      }
+    ]
+  },
+  "showcase": {
+    "from": "app",
+    "nav": "app/hiw/nav.png",
+    "screens": [
+      {
+        "image": "app/hiw/road-digital-products-ai.png",
+        "text": "Every step,\n*in order.*"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}

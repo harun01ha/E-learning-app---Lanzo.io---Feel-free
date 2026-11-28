@@ -1,0 +1,77 @@
+{
+  "id": "hiw-02-dropshipping-30",
+  "voice": "flow/hiw/02-voice.mp3",
+  "music": "flow/hiw/music.mp3",
+  "musicVolume": 0.13,
+  "clipVolume": 0.35,
+  "script": "Where your thirty dollars actually goes. [pause] Twelve to the supplier, with shipping. About ten to ads, to find the buyer. One or two in payment fees. What's left is your profit. Most beginners forget the ads. That's why their first store loses money. [pause] Simple. The hard part is knowing what to do first. [pause] Stop watching. Start building your first online store. [pause] Lanzo gives you every step, in order. Start free at lanzo.io.",
+  "cues": {
+    "stop": "Stop",
+    "build": "building",
+    "app": "Lanzo",
+    "end": "free",
+    "mid": "About",
+    "s0": "Twelve",
+    "s1": "About",
+    "s2": "payment",
+    "s3": "left"
+  },
+  "clipsEnd": "stop",
+  "title": "Where your *$30* actually goes",
+  "steps": [
+    {
+      "text": "SUPPLIER  \u2212$12",
+      "at": "s0"
+    },
+    {
+      "text": "ADS  \u2248 \u2212$10",
+      "at": "s1"
+    },
+    {
+      "text": "FEES  \u2248 \u2212$2",
+      "at": "s2"
+    },
+    {
+      "text": "LEFT  \u2248 $6",
+      "at": "s3"
+    }
+  ],
+  "clips": [
+    {
+      "video": "flow/hiw/02a.mp4"
+    },
+    {
+      "video": "flow/hiw/02b.mp4",
+      "from": "mid"
+    }
+  ],
+  "card": {
+    "from": "stop",
+    "text": "Stop\nwatching."
+  },
+  "routes": {
+    "from": "build",
+    "lead": "Start building\nyour first",
+    "items": [
+      {
+        "from": "build",
+        "word": "online store",
+        "image": "flow/hiw/02-still.jpg"
+      }
+    ]
+  },
+  "showcase": {
+    "from": "app",
+    "nav": "app/hiw/nav.png",
+    "screens": [
+      {
+        "image": "app/hiw/road-shopify-dropshipping.png",
+        "text": "Every step,\n*in order.*"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}
