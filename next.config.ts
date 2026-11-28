@@ -37,6 +37,13 @@ const nextConfig: NextConfig = {
   // endpoint, served by the catch-all CMS API route).
   outputFileTracingIncludes: {
     "/api/\\[\\.\\.\\.slug\\]": ["./content/**/*"],
+    // The public route guides and /llms.txt are built from the lesson files
+    // (text only, no images), in case a page is rebuilt after deploy.
+    "/{guides,about,llms.txt,llms-full.txt}{,/**}": [
+      "./content/routes/**/*",
+      "./content/shared/**/*",
+      "./content/lessons/**/*",
+    ],
   },
   // Smaller server functions start faster. Without these, every page's
   // function carried ~90 MB on Vercel: lesson images, docs, the iPhone

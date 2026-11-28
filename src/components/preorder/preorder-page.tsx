@@ -282,6 +282,8 @@ export function PreorderPage() {
         <span>© 2026 Lanzo</span>
         <nav aria-label="Legal" className="flex flex-wrap gap-x-1">
           {[
+            ["/guides", "Guides"],
+            ["/about", "About"],
             ["/pricing", "Pricing"],
             ["/terms", "Terms"],
             ["/refunds", "Refunds"],
