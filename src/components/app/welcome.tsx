@@ -75,7 +75,9 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
           disabled={busy}
           className="text-primary-ink focus-visible:ring-ring/50 inline-flex h-11 w-full items-center justify-center rounded-full text-sm font-semibold outline-none focus-visible:ring-[3px]"
         >
-          {busy ? t("Setting up…") : t("New to Lanzo? Start without an account")}
+          {busy
+            ? t("Setting up…")
+            : t("New to Lanzo? Start without an account")}
         </button>
         {error && (
           <p role="alert" className="text-mistake-ink text-center text-sm">
@@ -149,7 +151,9 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
           <>
             <InviteLinkForm />
             <p className="text-muted-foreground mt-2 text-sm">
-              {t("On your other phone: Profile, then \"Use Lanzo on another phone\", copies this link.")}
+              {t(
+                'On your other phone: Profile, then "Use Lanzo on another phone", copies this link.',
+              )}
             </p>
           </>
         ) : (

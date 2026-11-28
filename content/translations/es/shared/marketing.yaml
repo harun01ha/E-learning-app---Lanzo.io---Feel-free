@@ -1,0 +1,43 @@
+phases:
+  - slug: marketing-that-sells
+    title: "Marketing que vende: orgánico, UGC y anuncios de pago"
+    outcome: Tienes un plan de marketing que combina contenido orgánico, vídeos de creadores y anuncios de pago en las plataformas adecuadas, un sistema semanal de pruebas y reglas claras para saber cuándo escalar o parar.
+    accessTier: premium
+    milestone:
+      title: Plan de marketing en marcha y medido
+      description: Elegiste tu mezcla de canales y tu presupuesto, publicas contenido orgánico en un lote semanal, trabajas con al menos un creador, haces una prueba de pago con un sistema de pruebas de creatividades y lees los resultados en un solo lugar.
+    modules:
+      - slug: mk-strategy
+        title: Estrategia
+        lessons:
+          - mk-how-marketing-really-works
+          - mk-organic-ugc-paid-compared
+          - mk-pick-your-channel-mix
+          - mk-monthly-plan-and-budget
+      - slug: mk-organic
+        title: Contenido orgánico
+        lessons:
+          - mk-tiktok-organic-strategy
+          - mk-instagram-reels-stories
+          - mk-youtube-shorts-long-videos
+          - mk-pinterest-search-engine
+          - mk-content-pillars-weekly-batch
+          - mk-comments-dms-community
+      - slug: mk-ugc
+        title: UGC y creadores
+        lessons:
+          - mk-find-and-brief-ugc-creators
+          - mk-pay-contracts-usage-rights
+          - mk-influencer-seeding-affiliates
+          - mk-spark-ads-whitelisting
+      - slug: mk-paid
+        title: Anuncios de pago
+        lessons:
+          - mk-meta-ads-strategy
+          - mk-tiktok-ads-strategy
+          - mk-google-ads-strategy
+          - mk-pinterest-snapchat-reddit-ads
+          - mk-retargeting-across-platforms
+          - mk-creative-testing-system
+          - mk-tracking-attribution
+          - mk-scaling-paid-ads

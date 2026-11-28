@@ -1,0 +1,15 @@
+slug: starter-faceless-youtube
+title: "Pack de inicio de YouTube sin mostrar la cara"
+summary: "Encuentra vídeos atípicos más rápido y elige tu nicho con pruebas."
+route: faceless-youtube
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-faceless-youtube
+items:
+  - title: "Registro de vídeos atípicos"
+    kind: spreadsheet
+    description: "Metes las visualizaciones; obtienes cuántas veces lo habitual y si es un vídeo atípico."
+    file: youtube-outlier-tracker.xlsx
+  - title: "Lista para decidir tu nicho"
+    kind: checklist
+    description: "Puntúa, elige, comprométete con una prueba de 10 vídeos y descubre cuándo no cambiar."
+    file: youtube-niche-decision.pdf

@@ -129,7 +129,9 @@ export function Toolkit({
         </span>
       </div>
       <p className="text-muted-foreground mt-1 text-base">
-        {t("Real templates and spreadsheets. Each pack opens when you do a real step.")}
+        {t(
+          "Real templates and spreadsheets. Each pack opens when you do a real step.",
+        )}
       </p>
       <ul className="mt-3 grid grid-cols-1 gap-3 min-[300px]:grid-cols-2 sm:grid-cols-3">
         {[...unlocked, ...mine].map((p) => (

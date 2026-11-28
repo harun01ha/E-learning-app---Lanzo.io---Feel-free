@@ -1,0 +1,15 @@
+slug: starter-amazon-fba
+title: "Pack de inicio de Amazon FBA"
+summary: "Puntúa ideas de producto por beneficio, margen y ROI, y comprueba cada una frente a los límites de Amazon."
+route: amazon-fba
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-amazon-fba
+items:
+  - title: "Tabla de puntuación de productos FBA"
+    kind: spreadsheet
+    description: "Metes las tarifas de la calculadora de ingresos; obtienes beneficio, margen y ROI."
+    file: fba-product-scorecard.xlsx
+  - title: "Comprobación de límites del producto"
+    kind: checklist
+    description: "Prohibidos, restringidos, con aprobación previa y materiales peligrosos, con cómo comprobarlos."
+    file: fba-limits-check.pdf

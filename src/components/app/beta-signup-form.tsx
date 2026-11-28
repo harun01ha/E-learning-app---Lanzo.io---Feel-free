@@ -19,7 +19,9 @@ export function BetaSignupForm() {
     return (
       <div role="status" className="bg-primary-soft mt-8 rounded-2xl p-5">
         <MailCheck className="text-primary-ink size-7" aria-hidden="true" />
-        <p className="font-display mt-2 text-xl font-bold">{t("Check your email")}</p>
+        <p className="font-display mt-2 text-xl font-bold">
+          {t("Check your email")}
+        </p>
         <p className="mt-1 leading-relaxed">
           {t("We sent your beta link to")} <strong>{email}</strong>.{" "}
           {t(
@@ -79,7 +81,9 @@ export function BetaSignupForm() {
         <p id="beta-error" className="text-mistake-ink mt-2 text-sm">
           {status === "bad-email"
             ? t("That email doesn't look right. Check it and try again.")
-            : t("Couldn't send it. Check your connection and try again in a minute.")}
+            : t(
+                "Couldn't send it. Check your connection and try again in a minute.",
+              )}
         </p>
       )}
       <button

@@ -522,7 +522,9 @@ function Welcome({ started }: { started: boolean }) {
           {
             Icon: Sparkles,
             title: t("Find your business"),
-            text: t("A short quiz picks the route that fits your money and time."),
+            text: t(
+              "A short quiz picks the route that fits your money and time.",
+            ),
           },
           {
             Icon: Footprints,
@@ -532,7 +534,9 @@ function Welcome({ started }: { started: boolean }) {
           {
             Icon: ShieldCheck,
             title: t("Stay safe"),
-            text: t("You set your money limit first. No income promises, ever."),
+            text: t(
+              "You set your money limit first. No income promises, ever.",
+            ),
           },
         ].map(({ Icon, title, text }, i) => (
           <li key={title} className="flex items-start gap-3">
@@ -544,9 +548,7 @@ function Welcome({ started }: { started: boolean }) {
             </span>
             <span className="min-w-0">
               <span className="block font-semibold">
-                <span className="sr-only">
-                  {t("Step {n}: ", { n: i + 1 })}
-                </span>
+                <span className="sr-only">{t("Step {n}: ", { n: i + 1 })}</span>
                 {title}
               </span>
               <span className="text-muted-foreground block text-base leading-snug">
@@ -885,7 +887,9 @@ function BusinessSoFar({ progress }: { progress: Progress }) {
         </ul>
       ) : (
         <p className="text-muted-foreground mt-2 text-base leading-snug">
-          {t("Your first real result shows up here when you tick a lesson's action.")}
+          {t(
+            "Your first real result shows up here when you tick a lesson's action.",
+          )}
         </p>
       )}
       <Link

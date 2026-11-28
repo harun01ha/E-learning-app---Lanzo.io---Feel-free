@@ -1,0 +1,277 @@
+route:
+  slug: amazon-fbm
+  name: Amazon FBM
+  track:
+    slug: e-commerce
+    name: Comercio electrónico
+  summary: "Vende tu propio producto de marca en Amazon y empaqueta y envía cada pedido tú mismo, primero desde casa, con un presupuesto y unas reglas de parada que fijas antes de gastar. Después dirígelo como un negocio de verdad: envíos más rápidos, anuncios que escalan, más canales de venta y ayuda cuando la necesites."
+  intro:
+    - title: Qué es
+      text: Vendes tu propio producto de marca en Amazon, pero tú guardas el stock y empaquetas y envías cada pedido, al principio desde casa.
+    - title: Cómo gana dinero
+      text: Vendes por más de lo que te cuestan el producto, tu envío y las tarifas de Amazon. Enviar tú mismo significa pagar menos a Amazon pero tener más trabajo.
+    - title: Qué harás
+      text: Aprenderás cómo funciona Amazon, encontrarás y comprobarás un producto, prepararás los envíos, crearás tu ficha y lanzarás. Después protegerás tu cuenta, escalarás los anuncios, venderás en más canales y conseguirás ayuda para empaquetar.
+roadmap:
+  title: Amazon FBM
+phases:
+  - slug: amazon-fbm-quick-win
+    title: Tu victoria rápida
+    outcome: Tu primer resultado real, en una lección corta.
+    accessTier: free
+    milestone:
+      title: Las tarifas de un producto real, comprobadas
+      description: Usaste la calculadora de ingresos de Amazon con un producto real y sabes cuánto queda después de las tarifas.
+    modules:
+      - slug: amazon-fbm-quick-win-module
+        title: Victoria rápida
+        lessons:
+          - quick-win-amazon-fbm
+  - ref: ecommerce-money
+  - slug: fbm-how-it-works
+    title: Cómo funciona Amazon FBM
+    outcome: Sabes qué implica enviar tú mismo los pedidos, todas las tarifas y costes, y si un producto de ejemplo da dinero con FBM.
+    accessTier: free
+    milestone:
+      title: Seguir o no seguir según tu presupuesto
+      description: Tu hoja de beneficios muestra el beneficio de un producto de ejemplo con FBM junto al de FBA, y tu presupuesto de inicio está escrito junto al dinero que puedes permitirte perder.
+    modules:
+      - slug: fbm-basics
+        title: Bases de FBM
+        lessons:
+          - fbm-is-it-right-for-you
+          - how-amazon-fbm-works
+          - amazon-fbm-fees-2026
+      - slug: fbm-money
+        title: Tus números
+        lessons:
+          - fbm-money-on-one-product
+          - fbm-what-it-costs-to-start
+  - slug: fbm-find-product
+    title: Encuentra un producto adecuado para FBM
+    outcome: Una idea de producto que se envía bien, da dinero con FBM y pasó las comprobaciones de demanda, competencia, seguridad y patentes.
+    accessTier: free
+    milestone:
+      title: Un producto elegido y comprobado
+      description: El producto que elegiste obtuvo la mejor puntuación en tu hoja, cumple las pautas de beneficio con FBM, cuesta menos enviarlo tú que con FBA y pasó las comprobaciones de restricciones, materiales peligrosos y patentes.
+    modules:
+      - slug: fbm-product-ideas
+        title: Reúne y compara ideas
+        lessons:
+          - fbm-good-first-product
+          - fbm-ideas-and-competition
+          - fbm-shipping-cost-check
+      - slug: fbm-product-checks
+        title: Comprueba y elige
+        lessons:
+          - fbm-restrictions-hazmat-patents
+          - fbm-score-and-choose
+      - slug: fbm-find-product-ground-rules
+        title: Antes de continuar
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: ecommerce-country-rules
+  - ref: fba-supplier
+  - ref: fba-brand-safety
+  - ref: fba-account-listing
+  - slug: fbm-stock-shipping
+    title: Recibe tu stock y prepara los envíos
+    outcome: Tu stock está en tu puerta y contado, tu espacio de empaquetado funciona y tus ajustes de envíos y devoluciones están listos para el primer pedido.
+    accessTier: premium
+    milestone:
+      title: Listo para enviar el primer pedido
+      description: Tu stock llegó y lo contaste, los aranceles están pagados, un paquete de prueba llegó sin daños y a tiempo, y tu ficha muestra la cantidad real con un plazo de preparación que puedes cumplir.
+    modules:
+      - slug: fbm-stock-in
+        title: Recibe tu stock
+        lessons:
+          - fbm-freight-to-your-door
+          - fbm-import-duties-customs
+          - fbm-packing-space-tools
+      - slug: fbm-shipping-setup
+        title: Ajustes de envíos y devoluciones
+        lessons:
+          - fbm-shipping-packaging
+          - fbm-carriers-buy-shipping
+          - fbm-shipping-settings-handling-time
+          - fbm-returns-settings
+          - fbm-test-parcel-go-live
+  - slug: fbm-daily-operations
+    title: Gestiona tu día a día
+    outcome: Envías cada pedido a tiempo con la misma rutina diaria, respondes a los compradores en 24 horas y gestionas devoluciones y reclamaciones dentro de los plazos de Amazon.
+    accessTier: premium
+    milestone:
+      title: Primera semana de pedidos bien enviados
+      description: Todos los pedidos enviados a tiempo con seguimiento válido, todos los mensajes respondidos en 24 horas y tus números de Estado de la cuenta en verde.
+    modules:
+      - slug: fbm-orders
+        title: Pedidos y números
+        lessons:
+          - fbm-daily-order-routine
+          - fbm-pick-pack-confirm
+          - fbm-performance-numbers
+      - slug: fbm-buyers
+        title: Compradores, devoluciones y reclamaciones
+        lessons:
+          - fbm-customer-messages
+          - fbm-returns-refunds
+          - fbm-safe-t-claims
+          - fbm-a-to-z-claims
+  - slug: fbm-launch
+    title: Lanza tu producto
+    outcome: Tu producto está en venta con un plan de lanzamiento con fechas, una prueba de anuncios de 30 días con reglas de parada, peticiones de reseñas honestas y una decisión escrita de mantener, cambiar o parar.
+    accessTier: premium
+    milestone:
+      title: Primeros 30 días revisados
+      description: Hiciste tu lanzamiento de 30 días, mantuviste la Oferta Destacada, pediste reseñas de forma honesta y escribiste una decisión de mantener, cambiar o parar basada en números reales.
+    modules:
+      - slug: fbm-launch-plan-ads
+        title: Plan y anuncios
+        lessons:
+          - fbm-launch-plan
+          - fbm-ads-without-prime
+      - slug: fbm-launch-trust
+        title: Reseñas, descuentos y la Oferta Destacada
+        lessons:
+          - fbm-honest-reviews
+          - fbm-coupons-deals
+          - fbm-featured-offer
+      - slug: fbm-launch-review
+        title: Revisa el lanzamiento
+        lessons:
+          - fbm-first-30-days-review
+  - slug: fbm-run-business
+    title: Dirige el negocio mes a mes
+    outcome: Revisas tus números cada mes, repones antes de quedarte sin stock, mantienes tu cuenta sana, planificas la temporada alta de fin de año y tomas una decisión clara de mantener, cambiar o parar.
+    accessTier: premium
+    milestone:
+      title: Tres meses revisados
+      description: Tienes tres meses de números reales, un plan de reposición, el Estado de la cuenta en verde y una decisión escrita de mantener, cambiar o parar.
+    modules:
+      - slug: fbm-run-numbers-stock
+        title: Números y stock
+        lessons:
+          - fbm-monthly-numbers
+          - fbm-reordering-stock-at-home
+      - slug: fbm-run-health-peak
+        title: Estado de la cuenta y temporada alta
+        lessons:
+          - fbm-account-health
+          - fbm-holiday-peak
+      - slug: fbm-run-decide
+        title: Decide
+        lessons:
+          - fbm-keep-change-or-stop
+  - ref: run-like-a-business
+  - ref: protect-amazon-account
+  - slug: fbm-shipping-scale
+    title: Envíos a gran escala
+    outcome: Un software de envíos, etiquetas y embalajes más baratos, empaquetado por lotes y una rutina de devoluciones te permiten enviar muchos más pedidos a tiempo.
+    accessTier: premium
+    milestone:
+      title: Los envíos funcionan con un sistema
+      description: Los pedidos pasan por el software de envíos, preparas los pedidos por lotes, comparas tarifas para cada etiqueta y tienes un plan para las semanas de más trabajo.
+    modules:
+      - slug: fm-ship-tools
+        title: Herramientas y costes
+        lessons:
+          - fm-shipping-software
+          - fm-rate-shopping-discounts
+          - fm-cutting-packaging-cost
+      - slug: fm-ship-flow
+        title: Flujo diario y picos
+        lessons:
+          - fm-batch-picking
+          - fm-returns-corner
+          - fm-international-fbm-shipping
+          - fm-handling-peak-weeks
+  - slug: fbm-stock-cash
+    title: Stock y dinero
+    outcome: Calculas las ventas, repones según reglas, mantienes el dinero en movimiento y sabes cuándo tu stock ya no cabe en casa.
+    accessTier: premium
+    milestone:
+      title: Plan de stock listo
+      description: Tienes una previsión, reglas de reposición por producto, el número de tu ciclo de caja y un recuento de stock periódico.
+    modules:
+      - slug: fm-stock-plan
+        title: Planifica tu stock
+        lessons:
+          - fm-forecasting
+          - fm-reorder-rules
+          - fm-cash-cycle
+      - slug: fm-stock-space
+        title: Stock y espacio
+        lessons:
+          - fm-too-much-home-stock
+          - fm-garage-to-warehouse
+          - fm-stock-counts
+  - ref: store-customers-rules
+  - ref: amazon-ppc-that-scales
+  - slug: fbm-conversion
+    title: Conversión y la Oferta Destacada
+    outcome: Pruebas tus fichas, mantienes la Oferta Destacada en cada producto y planificas promociones que de verdad puedas enviar.
+    accessTier: premium
+    milestone:
+      title: Fichas probadas
+      description: Hiciste una prueba de ficha, arreglaste tu producto con la Oferta Destacada más débil y tienes un calendario de promociones.
+    modules:
+      - slug: fm-conv
+        title: Vende más con el mismo tráfico
+        lessons:
+          - fm-listing-tests
+          - fm-featured-offer-at-scale
+          - fm-deals-calendar
+  - ref: marketing-that-sells
+  - slug: fbm-more-channels
+    title: Más canales
+    outcome: Vendes el mismo stock en tu propia tienda y en otro marketplace, con un solo recuento de stock y el beneficio medido por canal.
+    accessTier: premium
+    milestone:
+      title: Segundo canal en marcha
+      description: Un segundo canal está en marcha, el stock se sincroniza entre canales y mides el beneficio por canal cada mes.
+    modules:
+      - slug: fm-chan-add
+        title: Añade canales
+        lessons:
+          - fm-own-shopify-store
+          - fm-ebay-walmart
+          - fm-stock-sync-software
+      - slug: fm-chan-manage
+        title: Gestiona los canales
+        lessons:
+          - fm-profit-per-channel
+          - fm-channel-risks
+  - ref: team-systems-automation
+  - slug: fbm-space-people
+    title: Espacio y personas
+    outcome: Montas una estación de empaquetado profesional, incorporas ayuda con seguridad, aseguras tu stock y decides sobre un 3PL con números reales.
+    accessTier: premium
+    milestone:
+      title: Listo para crecer más allá de ti
+      description: Tu proceso de empaquetado está escrito, el seguro está contratado y has tomado la decisión sobre el 3PL con números.
+    modules:
+      - slug: fm-space
+        title: Espacio y personas
+        lessons:
+          - fm-first-packing-helper
+          - fm-packing-station-process
+          - fm-insurance-stock-space
+          - fm-3pl-decision-numbers
+  - slug: fbm-grow
+    title: Prime, FBA y tu segundo producto
+    outcome: Has decidido sobre Seller Fulfilled Prime, añadir FBA y un segundo producto, cada uno con números reales.
+    accessTier: premium
+    milestone:
+      title: Siguiente paso escrito
+      description: Comparaste Prime, FBA y un segundo producto con tus propios números y escribiste un siguiente paso con fecha.
+    modules:
+      - slug: fbm-grow-shipping
+        title: Prime y FBA
+        lessons:
+          - fbm-seller-fulfilled-prime
+          - fbm-hybrid-with-fba
+      - slug: fbm-grow-sales
+        title: Tu segundo producto
+        lessons:
+          - fbm-second-product

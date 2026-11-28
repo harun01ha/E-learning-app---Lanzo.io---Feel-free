@@ -70,7 +70,9 @@ export function TodoList() {
             size="sm"
           />
           <ul className="text-muted-foreground mt-6 space-y-2 text-base leading-relaxed">
-            <li>{t("· Every lesson ends with one real action: it comes here.")}</li>
+            <li>
+              {t("· Every lesson ends with one real action: it comes here.")}
+            </li>
             <li>{t("· Big task? Open it and split it into small steps.")}</li>
             <li>{t("· Not for today? Move it to Later.")}</li>
           </ul>
@@ -139,7 +141,9 @@ function Group({
           ))}
         </ul>
       ) : (
-        <p className="text-muted-foreground mt-2 text-base">{empty && t(empty)}</p>
+        <p className="text-muted-foreground mt-2 text-base">
+          {empty && t(empty)}
+        </p>
       )}
     </section>
   );
@@ -310,7 +314,9 @@ function TodoRow({ item }: { item: TodoItem }) {
                 }
                 className="focus-visible:ring-ring/50 inline-flex h-10 items-center rounded-full border px-4 text-sm font-semibold outline-none focus-visible:ring-[3px]"
               >
-                {item.when === "today" ? t("Move to Later") : t("Move to Today")}
+                {item.when === "today"
+                  ? t("Move to Later")
+                  : t("Move to Today")}
               </button>
             )}
             {item.kind === "own" && (
@@ -498,7 +504,9 @@ export function TodayTodos({ className }: { className?: string }) {
       ) : (
         <>
           <p className="text-muted-foreground mt-2 text-base leading-snug">
-            {t("Nothing open. Each lesson's real action lands here, and you can add your own.")}
+            {t(
+              "Nothing open. Each lesson's real action lands here, and you can add your own.",
+            )}
           </p>
           <div className="mt-3">
             <AddTodo compact />

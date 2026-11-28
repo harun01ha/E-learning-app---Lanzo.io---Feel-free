@@ -1,0 +1,27 @@
+phases:
+  - slug: store-customers-rules
+    title: "Clientes, devoluciones y reseñas: las reglas"
+    outcome: Conoces las normas de EE. UU. y de la UE sobre devoluciones, reembolsos, reseñas, privacidad y seguridad de los productos, y tus políticas y plantillas de respuesta las cumplen.
+    accessTier: premium
+    milestone:
+      title: Políticas y plantillas de respuesta listas
+      description: Tu política de devoluciones cumple las normas de EE. UU. y de la UE, tienes plantillas de respuesta para pedidos tardíos, perdidos y dañados, y sabes qué hacer con una reseña negativa, un contracargo o una queja de seguridad.
+    modules:
+      - slug: sc-service
+        title: Servicio
+        lessons:
+          - sc-customer-service-repeat-buyers
+          - sc-damaged-lost-late-orders
+      - slug: sc-law
+        title: La ley
+        lessons:
+          - sc-returns-refunds-us
+          - sc-returns-refunds-eu
+          - sc-customer-data-privacy
+      - slug: sc-reputation
+        title: Reputación y riesgo
+        lessons:
+          - sc-reviews-what-is-legal
+          - sc-answering-bad-reviews
+          - sc-fraud-chargebacks
+          - sc-product-safety-recalls

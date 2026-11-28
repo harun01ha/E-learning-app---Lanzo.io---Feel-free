@@ -44,6 +44,12 @@ export const english: T = (text, vars) => fill(text, vars);
  * One or many: plural(t, n, "{n} lesson", "{n} lessons"). Both forms are
  * looked up whole, so each language words them its own way.
  */
-export function plural(t: T, n: number, one: string, many: string, vars?: Vars) {
+export function plural(
+  t: T,
+  n: number,
+  one: string,
+  many: string,
+  vars?: Vars,
+) {
   return t(n === 1 ? one : many, { n, ...vars });
 }

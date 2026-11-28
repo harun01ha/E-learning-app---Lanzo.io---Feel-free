@@ -290,7 +290,10 @@ export function RouteIntro({
                 <button
                   type="button"
                   onClick={() => go(k)}
-                  aria-label={t("Screen {n}: {title}", { n: k + 1, title: s.title })}
+                  aria-label={t("Screen {n}: {title}", {
+                    n: k + 1,
+                    title: s.title,
+                  })}
                   aria-current={k === i ? "step" : undefined}
                   className="focus-visible:ring-ring/50 flex h-11 min-w-11 items-center justify-center rounded-full px-1 outline-none focus-visible:ring-[3px]"
                 >

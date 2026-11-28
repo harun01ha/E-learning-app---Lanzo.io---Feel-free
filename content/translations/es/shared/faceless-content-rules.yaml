@@ -1,0 +1,22 @@
+phases:
+  - slug: faceless-content-rules
+    title: Reglas del contenido sin mostrar la cara
+    outcome: Conoces lo básico de los derechos de autor, dónde conseguir material que puedes usar, las reglas de monetización y de IA de YouTube, y qué hacer si llega una reclamación o un strike.
+    accessTier: premium
+    milestone:
+      title: Reglas listas
+      description: Tienes una lista de fuentes seguras, una plantilla de registro de fuentes, una lista de herramientas de IA con decisiones sobre la etiqueta y un plan de respuesta para reclamaciones y strikes.
+    modules:
+      - slug: faceless-rules-what-and-copyright
+        title: Qué es y derechos de autor
+        lessons:
+          - faceless-and-automation-explained
+          - copyright-basics-us-eu
+          - footage-music-you-can-use
+      - slug: faceless-rules-youtube
+        title: Las reglas de YouTube
+        lessons:
+          - youtube-inauthentic-content-rules
+          - ai-tools-and-the-ai-label
+          - claims-strikes-appeals
+          - risky-reused-content-niches

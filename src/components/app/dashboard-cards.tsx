@@ -160,7 +160,10 @@ export function WeekCard({
         </div>
       </div>
 
-      <ol className="mt-4 grid grid-cols-7 gap-1" aria-label={t("Days this week")}>
+      <ol
+        className="mt-4 grid grid-cols-7 gap-1"
+        aria-label={t("Days this week")}
+      >
         {week.days.map((d, i) => (
           <li key={d.date} className="flex flex-col items-center gap-1">
             <span
@@ -235,7 +238,9 @@ export function WeekCard({
 
       {editing && (
         <fieldset className="mt-4">
-          <legend className="text-sm font-semibold">{t("Lessons per week")}</legend>
+          <legend className="text-sm font-semibold">
+            {t("Lessons per week")}
+          </legend>
           <div className="mt-2 grid grid-cols-4 gap-2">
             {GOALS.map((g) => (
               <label

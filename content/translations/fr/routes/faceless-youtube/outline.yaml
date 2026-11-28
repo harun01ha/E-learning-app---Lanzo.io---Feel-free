@@ -1,0 +1,340 @@
+route:
+  slug: faceless-youtube
+  name: "YouTube sans visage"
+  track: { slug: content-creation, name: "Création de contenu" }
+  summary: "Pars de zéro et arrive à une chaîne dans une niche avec au moins 10 vidéos publiées, un processus répétable et tes chiffres suivis, sans montrer ton visage. Ensuite, gère-la comme une activité : plus de vues, de la promotion, plusieurs sources de revenus, une équipe et une chaîne que tu possèdes comme un actif."
+  intro:
+    - title: "Ce que c'est"
+      text: "Tu gères une chaîne YouTube dans une niche sans montrer ton visage, avec ta voix, des enregistrements d'écran, des visuels et des outils d'IA."
+    - title: "Comment ça rapporte"
+      text: "Quand une chaîne est éligible, YouTube partage avec toi l'argent de la publicité. Beaucoup de chaînes gagnent aussi avec des liens d'affiliation et des sponsors. Il faut d'abord beaucoup de vidéos."
+    - title: "Ce que tu vas faire"
+      text: "Tu choisis une niche, tu mets en place la chaîne et tu réalises tes 10 premières vidéos avec un processus répétable. Ensuite, tu fais grandir tes vues, tu promeus la chaîne, tu gagnes avec des sponsors et des produits, et tu montes une équipe."
+roadmap:
+  title: "YouTube sans visage"
+phases:
+  - slug: faceless-youtube-quick-win
+    title: "Ta victoire rapide"
+    outcome: "Ton premier vrai résultat, en une courte leçon."
+    accessTier: free
+    milestone:
+      title: "3 vidéos qui sortent du lot trouvées"
+      description: "Tu as trouvé trois vidéos qui dépassent les vues habituelles de leur chaîne et tu as noté pourquoi."
+    modules:
+      - slug: faceless-youtube-quick-win-module
+        title: "Victoire rapide"
+        lessons:
+          - quick-win-faceless-youtube
+
+  - slug: yt-how-it-works
+    title: "Comment fonctionne YouTube"
+    outcome: "Tu sais comment YouTube paie, ce que veut dire RPM, comment les vidéos sont recommandées, d'où viennent les vues, le rôle des Shorts, et si ce parcours te convient."
+    accessTier: free
+    milestone:
+      title: "Décision sur le parcours prise"
+      description: "Tu as une carte des revenus, cinq vraies questions de recherche dans une niche qui te plaît, un plan de format et une décision claire de continuer."
+    modules:
+      - slug: yt-money
+        title: "Comment fonctionne l'argent"
+        lessons:
+          - yt-how-youtube-pays
+          - yt-rpm-cpm-niche
+      - slug: yt-views
+        title: "Comment fonctionnent les vues"
+        lessons:
+          - yt-how-recommendations-work
+          - yt-browse-search-suggested
+          - yt-long-videos-vs-shorts
+          - yt-is-faceless-right-for-you
+
+  - slug: yt-niche-idea
+    title: "Niche et idée de chaîne"
+    outcome: "Tu as choisi une niche et un angle de chaîne clair, appuyés par une vraie recherche de vidéos qui sortent du lot, une étude de cinq chaînes et 20 idées de vidéos."
+    accessTier: free
+    milestone:
+      title: "Niche choisie"
+      description: "Tu as un journal des vidéos qui sortent du lot, une comparaison de cinq chaînes, un angle en une phrase, 20 idées de vidéos et un test de 10 vidéos écrit avec une date de bilan."
+    modules:
+      - slug: yt-niche-research
+        title: "Recherche"
+        lessons:
+          - yt-faceless-channel-types
+          - yt-find-proven-niches
+          - yt-ai-niche-research
+          - yt-study-competitors
+      - slug: yt-niche-decide
+        title: "Décide"
+        lessons:
+          - yt-channel-angle
+          - yt-20-video-ideas
+          - yt-validate-and-choose
+      - slug: yt-niche-idea-ground-rules
+        title: "Avant de continuer"
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: faceless-content-rules
+
+  - slug: yt-channel-setup
+    title: "Mets en place ta chaîne"
+    outcome: "Ta chaîne existe en tant que compte de marque protégé, avec un nom clair, une identité visuelle, une page, des playlists, des réglages par défaut dans Studio et une liste d'outils gratuits d'abord."
+    accessTier: premium
+    milestone:
+      title: "Chaîne prête"
+      description: "Ta chaîne a la validation en deux étapes, les miniatures personnalisées débloquées, une bannière et une photo de profil, une description, des playlists, des réglages d'envoi par défaut et un budget d'outils écrit."
+    modules:
+      - slug: yt-setup-account
+        title: "Compte et marque"
+        lessons:
+          - yt-account-and-security
+          - yt-name-handle-branding
+          - yt-channel-page
+      - slug: yt-setup-tools
+        title: "Studio et outils"
+        lessons:
+          - yt-studio-tour
+          - yt-tools-and-budget
+
+  - slug: yt-first-video
+    title: "Réalise ta première vidéo"
+    outcome: "Tu as réalisé une première vidéo complète étape par étape, du titre et de la recherche jusqu'au script, à la voix, aux visuels, au montage, au son, aux sous-titres et à la miniature."
+    accessTier: premium
+    milestone:
+      title: "Première vidéo terminée"
+      description: "Ta première vidéo est exportée avec les réglages de YouTube, avec un script vérifié, une voix propre, des visuels répertoriés, un montage pour la rétention, une musique sous licence et deux miniatures."
+    modules:
+      - slug: yt-video-plan
+        title: "Planifie et écris"
+        lessons:
+          - yt-packaging-first
+          - yt-research-fact-check
+          - yt-script-with-ai
+          - yt-hooks-first-30-seconds
+      - slug: yt-video-voice
+        title: "Voix"
+        lessons:
+          - yt-record-your-voice
+          - yt-ai-voice
+      - slug: yt-video-visuals
+        title: "Visuels"
+        lessons:
+          - yt-footage-screen-recording
+          - yt-choosing-visuals
+          - yt-animation-text-graphics
+      - slug: yt-video-edit
+        title: "Montage et finitions"
+        lessons:
+          - yt-edit-in-capcut
+          - yt-davinci-resolve-basics
+          - yt-editing-for-retention
+          - yt-captions-music-sound
+          - yt-thumbnails
+
+  - slug: yt-ai-video
+    title: "Crée des visuels avec la vidéo IA : Google Flow et Higgsfield"
+    outcome: "Tu sais planifier, écrire les prompts, générer, corriger et budgéter des clips vidéo IA dans Google Flow et Higgsfield, les garder cohérents et les publier dans le respect des règles."
+    accessTier: premium
+    milestone:
+      title: "Visuels IA créés"
+      description: "Les plans IA de ta première vidéo sont prévus dans une liste de plans, générés à partir d'une bibliothèque de prompts, cohérents en style, dans le budget et vérifiés par rapport aux règles."
+    modules:
+      - slug: yt-ai-video-basics
+        title: "Modèles et prompts"
+        lessons:
+          - yt-ai-video-2026
+          - yt-ai-video-models
+          - yt-video-prompt-formula
+          - yt-camera-lighting-words
+      - slug: yt-ai-video-tools
+        title: "Les outils pas à pas"
+        lessons:
+          - yt-google-flow-step-by-step
+          - yt-higgsfield-step-by-step
+          - yt-consistent-characters-style
+      - slug: yt-ai-video-production
+        title: "Production"
+        lessons:
+          - yt-script-to-shot-list
+          - yt-ai-video-credits-budget
+          - yt-ai-video-sound
+          - yt-fix-bad-generations
+          - yt-ai-video-rules
+
+  - slug: yt-publish
+    title: "Envoie et publie"
+    outcome: "Tu sais publier une vidéo avec un titre accrocheur, une description complète, les bons réglages, des parcours pour les spectateurs et des Shorts, selon un rythme que tu peux tenir."
+    accessTier: premium
+    milestone:
+      title: "Première vidéo publiée"
+      description: "Ta première vidéo est en ligne avec les bons réglages, des chapitres, des crédits, un écran de fin et au moins un Short, et tes 10 premières vidéos sont dans un calendrier."
+    modules:
+      - slug: yt-publish-details
+        title: "Les détails"
+        lessons:
+          - yt-titles
+          - yt-description-chapters-tags
+          - yt-upload-settings
+      - slug: yt-publish-growth
+        title: "Garde les spectateurs et continue"
+        lessons:
+          - yt-end-screens-cards-playlists
+          - yt-long-to-shorts
+          - yt-publishing-schedule
+
+  - slug: yt-numbers
+    title: "Apprends de tes chiffres"
+    outcome: "Tu sais lire les impressions, le taux de clic et la rétention, tester des titres et des miniatures, utiliser les commentaires comme recherche et prendre une décision claire après 90 jours."
+    accessTier: premium
+    milestone:
+      title: "Bilan à 90 jours fait"
+      description: "Ta feuille de suivi est remplie pour tes premières vidéos, tu as mené un test A/B, et tu as écrit une décision (garder, changer ou changer de niche) avec un plan pour les 90 prochains jours."
+    modules:
+      - slug: yt-numbers-read
+        title: "Lis tes chiffres"
+        lessons:
+          - yt-analytics-basics
+          - yt-impressions-ctr
+          - yt-retention-graphs
+      - slug: yt-numbers-improve
+        title: "Améliore et décide"
+        lessons:
+          - yt-ab-testing
+          - yt-comments-community
+          - yt-90-day-review
+
+  - slug: yt-get-paid
+    title: "Sois payé(e)"
+    outcome: "Tu sais comment candidater au Programme Partenaire, être payé(e) avec la bonne configuration fiscale, utiliser le financement par les fans, gagner honnêtement avec l'affiliation et les sponsors, planifier tes propres produits et suivre ton argent."
+    accessTier: premium
+    milestone:
+      title: "Plan financier prêt"
+      description: "Ta chaîne passe une auto-évaluation, tu connais ton formulaire fiscal et les questions à poser à un comptable, et tu as un plan d'affiliation, un texte de mention de partenariat et une feuille mensuelle de suivi de l'argent."
+    modules:
+      - slug: yt-get-paid-youtube
+        title: "L'argent de YouTube"
+        lessons:
+          - yt-apply-ypp
+          - yt-adsense-tax
+          - yt-fan-funding
+      - slug: yt-get-paid-beyond
+        title: "L'argent au-delà de YouTube"
+        lessons:
+          - yt-affiliate-sponsorships
+          - yt-own-products
+          - yt-monthly-money
+
+  - ref: run-like-a-business
+  - slug: yt-run-channel
+    title: "Gère ta chaîne comme une entreprise"
+    outcome: "Tu gères une chaîne de production régulière, tu vérifies tes chiffres chaque semaine et tu protèges ta chaîne contre les réclamations, les avertissements et le piratage."
+    accessTier: premium
+    milestone:
+      title: "La chaîne tourne avec un système"
+      description: "Tu as une chaîne de production, un calendrier de contenu, un journal hebdomadaire des statistiques et la sécurité de ta chaîne est vérifiée."
+    modules:
+      - slug: yx-run
+        title: "Gère et protège ta chaîne"
+        lessons:
+          - yx-production-pipeline
+          - yx-batching-content-calendar
+          - yx-weekly-analytics
+          - yx-moderating-comments
+          - yx-copyright-claims-scale
+          - yx-community-guidelines-strikes
+          - yx-protect-channel-hacks
+  - slug: yt-grow-views
+    title: "Fais grandir tes vues"
+    outcome: "Tu choisis des sujets qui ont fait leurs preuves, tu construis des séries, tu testes des miniatures, tu montes pour la rétention, tu collabores, et tu utilises les Shorts et d'autres langues pour toucher plus de spectateurs."
+    accessTier: premium
+    milestone:
+      title: "Système de croissance en marche"
+      description: "Tu as une banque de sujets notés, une série planifiée, un journal de tests de miniatures et des règles de montage écrites."
+    modules:
+      - slug: yx-views
+        title: "Plus de vues grâce à YouTube"
+        lessons:
+          - yx-topic-research-scale
+          - yx-series-playlists
+          - yx-test-compare-scale
+          - yx-deep-retention-editing
+          - yx-collaborations
+          - yx-shorts-funnel
+          - yx-multi-language-audio
+          - yx-trends-evergreen
+  - slug: yt-promote
+    title: "Promeus ta chaîne : organique et payant"
+    outcome: "Tu fais venir des spectateurs en dehors de l'algorithme grâce aux mentions, aux publications, aux communautés, à une newsletter et à de petits tests Google Ads maîtrisés."
+    accessTier: premium
+    milestone:
+      title: "Plan de promotion testé"
+      description: "Tu as testé deux canaux de promotion, lancé une newsletter et tu sais si la promotion payante fonctionne pour toi."
+    modules:
+      - slug: yx-promote
+        title: "Promeus ta chaîne"
+        lessons:
+          - yx-promotion-outside-algorithm
+          - yx-google-ads-video
+          - yx-shoutouts-cross-promo
+          - yx-community-posts-shorts-promo
+          - yx-sharing-communities
+          - yx-viewer-newsletter
+  - slug: yt-money
+    title: "Gagne plus à chaque vue"
+    outcome: "Tu gagnes de l'argent avec des sponsors, de l'affiliation, des abonnements et tes propres produits, tu les signales correctement, et tu ne dépends pas que de la publicité."
+    accessTier: premium
+    milestone:
+      title: "Revenus diversifiés"
+      description: "Tu as un kit média, des phrases de mention de partenariat, une carte des revenus et un plan pour ta prochaine source de revenus."
+    modules:
+      - slug: yx-sponsors
+        title: "Sponsors et affiliation"
+        lessons:
+          - yx-media-kit-sponsor-prices
+          - yx-sponsor-contracts
+          - yx-affiliate-scale
+          - yx-disclosure-rules
+      - slug: yx-own-income
+        title: "Tes propres revenus"
+        lessons:
+          - yx-own-digital-products
+          - yx-channel-memberships
+          - yx-raising-rpm
+          - yx-spreading-income
+  - ref: team-systems-automation
+  - slug: yt-team
+    title: "Monte l'équipe de ta chaîne"
+    outcome: "Tu recrutes et testes des scénaristes, des monteurs, des graphistes et des voix, tu les fais travailler sur un seul tableau, tu les paies en sécurité et tu possèdes leur travail."
+    accessTier: premium
+    milestone:
+      title: "Équipe en place"
+      description: "Tu as des briefs, un tableau de production et des accords de propriété signés avec ton équipe."
+    modules:
+      - slug: yx-team
+        title: "Ton équipe"
+        lessons:
+          - yt-what-to-outsource-first
+          - yx-hiring-scriptwriters
+          - yx-hiring-editors
+          - yx-hiring-thumbnail-designers
+          - yx-voice-talent
+          - yx-project-management
+          - yx-paying-team-rights
+          - yt-quality-control
+
+  - slug: yt-portfolio
+    title: "Ta chaîne comme un actif"
+    outcome: "Tu sais quand lancer une deuxième chaîne, réutiliser des formats de façon honnête, comprendre les transactions et la valeur d'une chaîne, et gérer ta chaîne comme une entreprise qui t'appartient."
+    accessTier: premium
+    milestone:
+      title: "Avenir de la chaîne planifié"
+      description: "Tu as estimé la valeur de ta chaîne, créé un dossier d'entreprise, programmé un bilan annuel et écrit un plan (garder, changer ou arrêter) pour les six prochains mois."
+    modules:
+      - slug: yx-portfolio
+        title: "Les chaînes comme actifs"
+        lessons:
+          - yx-running-second-channel
+          - yx-reusing-format-ethically
+          - yx-buying-selling-channels
+          - yx-channel-valuation
+          - yx-channel-business-asset
+          - yt-keep-change-stop

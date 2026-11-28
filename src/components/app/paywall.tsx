@@ -491,7 +491,9 @@ export function Paywall({
         ) : (
           <>
             <p className="bg-reward-soft text-reward-ink rounded-2xl p-3 text-center text-sm font-medium">
-              {t("Premium is sold in the Lanzo iPhone app. Web payments open soon. Everything you built stays yours.")}
+              {t(
+                "Premium is sold in the Lanzo iPhone app. Web payments open soon. Everything you built stays yours.",
+              )}
             </p>
             <Link href={backHref} className={cn(primaryButton, "mt-3")}>
               {t("Back to my route")}

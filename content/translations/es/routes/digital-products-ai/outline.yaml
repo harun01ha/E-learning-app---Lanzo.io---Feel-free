@@ -1,0 +1,402 @@
+route:
+  slug: digital-products-ai
+  name: Productos digitales con IA
+  track:
+    slug: digital-products
+    name: Productos digitales
+  summary: "Crea un producto digital útil con la IA como ayudante, véndelo desde tu propia tienda de Payhip y encuentra compradores con el correo electrónico y un canal principal, con reglas de venta honestas y sin promesas de ingresos. Después dirígelo como un negocio: un sistema de ventas, una audiencia más grande y productos más grandes."
+  intro:
+    - title: Qué es
+      text: Creas productos digitales como guías, plantillas o herramientas sencillas, con la IA como ayudante, y los vendes como descargas desde tu propia tienda.
+    - title: Cómo gana dinero
+      text: Entregar cada venta te cuesta casi nada, así que la mayor parte del precio es tuya después de las tarifas de la tienda. Lo difícil es encontrar compradores.
+    - title: Qué harás
+      text: Elegirás una idea, crearás un producto, abrirás una tienda en Payhip y empezarás una lista de correo. Después construirás un sistema de ventas, un marketing completo, productos más grandes y clientes contentos que vuelven a comprar.
+roadmap:
+  title: Productos digitales con IA
+phases:
+  - slug: digital-products-ai-quick-win
+    title: Tu victoria rápida
+    outcome: Tu primer resultado real, en una lección corta.
+    accessTier: free
+    milestone:
+      title: Cinco ideas y una promesa
+      description: Tienes cinco ideas de producto a partir de lo que sabes y una promesa de una frase para la mejor.
+    modules:
+      - slug: digital-products-ai-quick-win-module
+        title: Victoria rápida
+        lessons:
+          - quick-win-digital-products
+  - slug: dp-how-it-works
+    title: Cómo funciona vender productos digitales
+    outcome: Sabes qué son los productos digitales, qué formatos van bien para un primer producto, cómo funciona de verdad el dinero y cómo detectar las trampas de los gurús.
+    accessTier: free
+    milestone:
+      title: Ruta elegida y plan de 90 días escrito
+      description: Has elegido dos posibles formatos, has calculado lo que te queda por venta, has escrito un presupuesto mensual de herramientas y has puesto el plan de 13 semanas en tu calendario.
+    modules:
+      - slug: dp-the-business
+        title: El negocio
+        lessons:
+          - what-a-digital-product-is
+          - digital-product-formats
+          - digital-product-money
+      - slug: dp-your-start
+        title: Tu comienzo
+        lessons:
+          - what-ai-changes-for-digital-products
+          - spot-the-guru-traps
+          - digital-products-90-day-plan
+  - slug: dp-idea
+    title: Encuentra un producto que la gente quiera
+    outcome: Has encontrado un problema concreto de una persona concreta, has comprobado la demanda y la competencia reales y has validado una idea antes de crearla.
+    accessTier: free
+    milestone:
+      title: Una idea respaldada por pruebas reales
+      description: Tienes una promesa de una frase, una hoja de investigación, una comparación de competidores y pruebas reales de conversaciones, una lista de espera o preventas.
+    modules:
+      - slug: dp-idea-find
+        title: Encuentra ideas
+        lessons:
+          - problem-first-not-product-first
+          - your-three-lists
+          - one-person-one-problem
+      - slug: dp-idea-research
+        title: Investiga la demanda
+        lessons:
+          - free-demand-research
+          - etsy-research-for-digital-products
+          - check-competition-find-gap
+      - slug: dp-idea-decide
+        title: Decide y valida
+        lessons:
+          - ai-era-product-ideas
+          - validate-before-you-build
+      - slug: dp-idea-ground-rules
+        title: Antes de continuar
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - slug: dp-rules
+    title: Reglas antes de vender
+    outcome: Conoces las reglas de derechos de autor, licencias, derechos del comprador, impuestos, afirmaciones, reseñas y privacidad que se aplican a los productos digitales, y cómo te ayuda tu plataforma.
+    accessTier: premium
+    milestone:
+      title: Lista de reglas completada
+      description: Has empezado un registro de licencias, has redactado tu promesa de reembolso, has reescrito tu titular sin afirmaciones arriesgadas, has escrito tus reglas de venta honestas y has anotado los datos que vas a recoger.
+    modules:
+      - slug: dp-rules-what-you-sell
+        title: Lo que puedes vender
+        lessons:
+          - ai-and-copyright-for-products
+          - licences-fonts-images-plr
+      - slug: dp-rules-buyers-and-tax
+        title: Compradores e impuestos
+        lessons:
+          - buyers-rights-digital-downloads
+          - vat-and-sales-tax-on-digital-sales
+      - slug: dp-rules-honest-selling
+        title: Venta honesta y privacidad
+        lessons:
+          - claims-and-disclaimers
+          - reviews-testimonials-ai-honesty
+          - privacy-basics-for-sellers
+  - slug: dp-plan
+    title: Planifica tu producto con IA
+    outcome: Has elegido el formato, has esquematizado el producto a partir de tu propio conocimiento con ayuda de la IA, has fijado tu estilo y tu rutina de verificación de datos, y has definido el alcance de la versión 1.
+    accessTier: premium
+    milestone:
+      title: Esquema del producto aprobado por ti
+      description: Tienes el esquema, una guía de estilo de una página, un registro de datos y un alcance de la versión 1 por escrito con una fecha de entrega.
+    modules:
+      - slug: dp-plan-shape
+        title: Da forma al producto
+        lessons:
+          - pick-the-format-for-the-result
+          - outline-with-ai
+      - slug: dp-plan-quality
+        title: Que sea tuyo y correcto
+        lessons:
+          - your-voice-ai-drafts
+          - fact-check-ai-content
+          - first-version-scope
+  - slug: dp-build-guides
+    title: Crea guías y cuadernos de trabajo
+    outcome: Has escrito, diseñado, exportado y probado una guía o un cuaderno de trabajo, con vistas previas honestas listas para tu tienda.
+    accessTier: premium
+    milestone:
+      title: Primera versión terminada y probada
+      description: Tu PDF está redactado sección por sección, maquetado, con los datos verificados, probado en un móvil, un ordenador y una impresora, y tienes cinco imágenes de vista previa honestas.
+    modules:
+      - slug: dp-guides-write
+        title: Escríbelo
+        lessons:
+          - write-a-guide-with-ai
+          - workbooks-checklists-worksheets
+      - slug: dp-guides-design
+        title: Diseña y termina
+        lessons:
+          - design-with-canva-and-gamma
+          - ai-images-for-your-product
+          - export-and-test-your-pdf
+          - honest-mockups-and-previews
+  - slug: dp-build-templates
+    title: Crea plantillas y herramientas
+    outcome: Sabes crear, empaquetar y entregar productos de Notion, hojas de cálculo, Canva, imprimibles, kits de prompts o minicursos, y probarlos con usuarios reales.
+    accessTier: premium
+    milestone:
+      title: Primera versión terminada y probada
+      description: Tu plantilla o herramienta está hecha para una sola tarea, empaquetada con una página de inicio e instrucciones de entrega, probada por tres usuarios reales y mejorada.
+    modules:
+      - slug: dp-templates-tools
+        title: Plantillas y herramientas
+        lessons:
+          - notion-templates
+          - spreadsheet-tools
+          - canva-templates-for-sale
+          - printables-and-planners
+      - slug: dp-templates-more
+        title: Kits, cursos y pruebas
+        lessons:
+          - prompt-kits-worth-paying-for
+          - mini-course-video-or-email
+          - test-with-three-users
+  - slug: dp-ai-app
+    title: "Camino opcional: crea una pequeña app con IA"
+    outcome: Sabes decidir si una app encaja, elegir un creador de apps, planificar, crear, proteger, probar y gestionar con honestidad una pequeña app web de pago.
+    accessTier: premium
+    milestone:
+      title: App probada por 3 personas
+      description: La tarea principal de tu app funciona, los pagos pasan los cinco casos de prueba, pasan las cuatro comprobaciones de seguridad, al menos tres probadores la usaron durante dos semanas y las condiciones de tu suscripción están escritas.
+    modules:
+      - slug: dp-app-decide
+        title: Decide y planifica
+        lessons:
+          - when-an-app-beats-a-pdf
+          - choose-an-ai-app-builder
+          - write-the-app-plan
+      - slug: dp-app-build
+        title: Crea con seguridad
+        lessons:
+          - build-the-first-version
+          - logins-payments-subscriptions
+          - privacy-and-security-for-ai-apps
+      - slug: dp-app-run
+        title: Prueba y gestiona
+        lessons:
+          - test-and-fix-with-users
+          - running-a-subscription-honestly
+  - slug: dp-shop
+    title: Configura tu tienda
+    outcome: Tu tienda de Payhip está en marcha con pagos, ajustes de impuestos, consentimiento de la UE y opciones de desistimiento, una página de producto honesta, un precio justo, una licencia y una política de reembolso.
+    accessTier: premium
+    milestone:
+      title: Tienda en marcha con un producto
+      description: Hiciste una compra de prueba, tu página de producto y tus vistas previas están publicadas, y tu licencia, tu política de reembolso y tu aviso de privacidad están activos.
+    modules:
+      - slug: dp-shop-setup
+        title: Configura
+        lessons:
+          - where-to-sell-compared
+          - set-up-your-payhip-store
+      - slug: dp-shop-sell
+        title: Vende
+        lessons:
+          - product-page-that-sells
+          - price-your-digital-product
+          - licences-and-delivery
+          - checkout-add-on-offers
+          - your-refund-policy
+  - slug: dp-email
+    title: Tu lista de correo
+    outcome: Tienes un producto gratuito de bienvenida en Payhip, una herramienta de correo conectada con el consentimiento adecuado, una secuencia de bienvenida automática y una lista de espera lista para el lanzamiento.
+    accessTier: premium
+    milestone:
+      title: Producto gratuito de bienvenida y correos de bienvenida activos
+      description: Tu producto gratuito está en Payhip a $0, quienes se apuntan se unen a tu lista con un consentimiento claro, los seis correos de bienvenida se envían solos y tu lista de espera está activa.
+    modules:
+      - slug: dp-email-build
+        title: Crea tu lista
+        lessons:
+          - why-an-email-list-matters
+          - free-starter-product
+          - choose-an-email-tool
+          - sign-up-forms-and-consent
+      - slug: dp-email-sequences
+        title: Correos que venden
+        lessons:
+          - your-welcome-emails
+          - launch-to-your-waitlist
+  - slug: dp-search
+    title: Que te encuentren con las búsquedas
+    outcome: Has elegido tu canal principal y, si son las búsquedas, has configurado Pinterest, YouTube o tu blog de Payhip con un plan de 30 días sostenible.
+    accessTier: premium
+    milestone:
+      title: 30 días de contenido para búsquedas planificados
+      description: Elegiste un canal principal, publicaste tus primeros pines, vídeo o artículo con un enlace a tu producto gratuito y escribiste un calendario de 30 días.
+    modules:
+      - slug: dp-search-choose
+        title: Elige tu canal
+        lessons:
+          - search-vs-social
+      - slug: dp-search-channels
+        title: Canales de búsqueda
+        lessons:
+          - pinterest-for-digital-products
+          - youtube-long-form-for-sellers
+          - google-search-and-your-blog
+          - repurpose-your-content
+  - slug: dp-social
+    title: Que te encuentren con vídeos cortos
+    outcome: Si los vídeos cortos son tu canal principal, has elegido una plataforma, has investigado qué funciona, has hecho vídeos con buenos ganchos, has equilibrado ayuda y peticiones, has usado la IA con honestidad y has creado una rutina para responder.
+    accessTier: premium
+    milestone:
+      title: 30 días de publicaciones planificados
+      description: Tu perfil lleva a tu producto gratuito, tienes un banco de ideas de 25 vídeos investigados, tus primeros vídeos están publicados y tu plan de publicaciones y respuestas cubre los próximos 30 días.
+    modules:
+      - slug: dp-social-start
+        title: Empieza bien
+        lessons:
+          - pick-one-short-video-platform
+          - study-what-works-without-copying
+          - hooks-and-simple-post-formats
+      - slug: dp-social-trust
+        title: Gana confianza
+        lessons:
+          - mostly-help-sometimes-ask
+          - faceless-videos-with-ai
+          - comments-messages-keyword-replies
+  - slug: dp-launch
+    title: Lanzamiento y primeras ventas
+    outcome: Lanzaste a tu lista de espera, encontraste a tus primeros compradores, recogiste opiniones honestas y revisaste tus primeros números con reglas claras de cambiar o parar.
+    accessTier: premium
+    milestone:
+      title: Lanzamiento hecho y primeros números revisados
+      description: Tu producto se lanzó con un plan con fechas, recogiste opiniones de los compradores, revisaste tus seis números y escribiste tus reglas de cambiar o parar.
+    modules:
+      - slug: dp-launch-go
+        title: Lanzamiento
+        lessons:
+          - your-launch-plan
+          - your-first-ten-buyers
+          - feedback-and-honest-reviews
+      - slug: dp-launch-learn
+        title: Aprende de los números
+        lessons:
+          - numbers-to-track
+          - stop-or-change-rules
+  - ref: run-like-a-business
+  - slug: dp-run-shop
+    title: Gestiona la tienda
+    outcome: Las descargas, los reembolsos, las actualizaciones, la piratería, el fraude, las tarifas de la plataforma y el IVA de la UE se gestionan con calma y correctamente.
+    accessTier: premium
+    milestone:
+      title: La tienda funciona sin problemas
+      description: Tienes una página de ayuda, una política de reembolso legal, protecciones contra el fraude y sabes quién cobra el IVA de tus ventas.
+    modules:
+      - slug: dx-run-support
+        title: Compradores y atención al cliente
+        lessons:
+          - dx-download-support
+          - dx-refunds-chargebacks
+          - dx-updating-products
+      - slug: dx-run-protect
+        title: Protege y compara
+        lessons:
+          - dx-piracy-leaked-files
+          - dx-card-testing-fraud
+          - dx-fees-moving-platforms
+          - dx-eu-vat-digital-growth
+  - ref: marketing-that-sells
+  - slug: dp-sales-system
+    title: Un sistema de ventas
+    outcome: Los correos, las páginas de venta, los lanzamientos, las demostraciones, las ventas adicionales y los afiliados venden tus productos cada día, con honestidad.
+    accessTier: premium
+    milestone:
+      title: Sistema de ventas en marcha
+      description: Tu secuencia de bienvenida funciona sola, tu página de venta principal está reescrita y tu calendario de lanzamientos está fijado.
+    modules:
+      - slug: dx-sales-auto
+        title: Vende cada día
+        lessons:
+          - dx-evergreen-email-sequences
+          - dx-sales-pages-convert
+          - dx-yearly-launch-calendar
+          - dx-live-demos-webinars
+      - slug: dx-sales-more
+        title: Gana más por comprador
+        lessons:
+          - dx-testimonials-honestly
+          - dx-upsells-downsells
+          - dx-price-tests
+          - affiliates-both-ways
+  - slug: dp-grow-audience
+    title: Haz crecer tu audiencia
+    outcome: Un motor semanal de contenido, colaboraciones, SEO y alianzas con creadores hacen crecer tu audiencia de forma constante.
+    accessTier: premium
+    milestone:
+      title: Motor de audiencia en marcha
+      description: Publicas una pieza principal por semana con contenidos derivados y has propuesto 5 colaboraciones.
+    modules:
+      - slug: dx-aud
+        title: Llega a más gente
+        lessons:
+          - dx-weekly-content-engine
+          - dx-collaborations-podcasts
+          - dx-seo-at-scale
+          - dx-creator-partnerships
+          - small-paid-ads-test
+  - slug: dp-bigger-products
+    title: Productos más grandes
+    outcome: Has planificado productos de más valor, desde un curso estrella hasta membresías y licencias para empresas, en una escalera de productos clara.
+    accessTier: premium
+    milestone:
+      title: Producto más grande planificado
+      description: Tu escalera de productos está dibujada y un producto más grande está validado con tu audiencia.
+    modules:
+      - slug: dx-big-courses
+        title: Cursos y membresías
+        lessons:
+          - your-product-ladder
+          - dx-flagship-course
+          - dx-cohort-courses
+          - dx-memberships-communities
+          - dx-template-subscriptions
+      - slug: dx-big-business
+        title: Empresas y tu escalera
+        lessons:
+          - dx-team-business-licences
+          - dx-selling-to-companies
+  - slug: dp-customer-success
+    title: Éxito del cliente
+    outcome: Los compradores empiezan rápido, consiguen resultados y siguen suscritos, y sus opiniones guían lo que creas después.
+    accessTier: premium
+    milestone:
+      title: Ciclo de opiniones en marcha
+      description: Los correos de bienvenida al producto están activos, has encuestado a los compradores y has escrito una hoja de ruta a 6 meses.
+    modules:
+      - slug: dx-cs
+        title: Ayuda a los compradores a tener éxito
+        lessons:
+          - dx-onboarding-emails
+          - dx-helping-buyers-results
+          - dx-keeping-subscribers
+          - dx-surveys-feedback
+          - dx-roadmap-from-feedback
+  - ref: team-systems-automation
+  - slug: dp-scale-ai
+    title: Escala con IA y ayudantes
+    outcome: La IA y los diseñadores por encargo te ayudan a hacer más, con etiquetas honestas y controles de calidad en todo, y tus próximos 90 días están planificados.
+    accessTier: premium
+    milestone:
+      title: Ayudantes en su sitio
+      description: Tienes un flujo de trabajo con IA para reaprovechar contenido, un diseñador probado, una lista de calidad para cada versión y un plan escrito para tus próximos 90 días.
+    modules:
+      - slug: dx-ai
+        title: IA y ayudantes
+        lessons:
+          - dx-ai-support-assistant
+          - dx-ai-repurposing-pipeline
+          - dx-contract-designers
+          - dx-quality-checks
+          - your-next-90-days

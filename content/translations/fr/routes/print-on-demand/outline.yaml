@@ -1,0 +1,294 @@
+route:
+  slug: print-on-demand
+  name: "Impression à la demande"
+  track: { slug: e-commerce, name: "E-commerce" }
+  summary: "Pars de zéro et arrive à une boutique Etsy en ligne avec tes propres créations, imprimées et expédiées par une entreprise d'impression, et un petit test dont tu peux tirer des leçons. Ensuite, gère-la comme une vraie entreprise : opérations quotidiennes, avis, un catalogue gagnant, un marketing complet et d'autres endroits où vendre."
+  intro:
+    - title: "Ce que c'est"
+      text: "Tu vends tes propres créations sur des produits comme des t-shirts, des mugs et des affiches sur Etsy. Une entreprise d'impression imprime et expédie chaque commande, donc il n'y a pas de stock."
+    - title: "Comment ça rapporte"
+      text: "Tu vends plus cher que ce que te facture l'entreprise d'impression, plus les frais d'Etsy. Ce sont de bonnes créations dans une niche claire qui font les ventes."
+    - title: "Ce que tu vas faire"
+      text: "Tu trouves une niche, tu crées tes designs, tu ouvres ta boutique Etsy et tu fais un petit test. Ensuite, tu gères les commandes et les avis, tu développes un catalogue gagnant, tu en fais la promotion et tu vends au-delà d'Etsy."
+roadmap:
+  title: "Impression à la demande"
+phases:
+  - slug: print-on-demand-quick-win
+    title: "Ta victoire rapide"
+    outcome: "Ton premier vrai résultat, en une courte leçon."
+    accessTier: free
+    milestone:
+      title: "Premier design sur un produit"
+      description: "Tu as créé ton premier design dans Canva et enregistré une maquette de celui-ci sur un vrai produit."
+    modules:
+      - slug: print-on-demand-quick-win-module
+        title: "Victoire rapide"
+        lessons:
+          - quick-win-print-on-demand
+
+  - ref: ecommerce-money
+  - slug: pod-how-it-works
+    title: "Comment fonctionne l'impression à la demande"
+    outcome: "Tu sais où tu vas vendre, quelle entreprise d'impression te convient, et ce qu'une vente te laisse vraiment."
+    accessTier: free
+    milestone:
+      title: "La feuille de profit fonctionne pour un vrai produit"
+      description: "Tu as vérifié le prix de base et la livraison d'un vrai produit et ta feuille montre son profit après les frais d'Etsy."
+    modules:
+      - slug: pod-the-model
+        title: "Le modèle"
+        lessons:
+          - what-print-on-demand-is
+          - where-to-sell-print-on-demand
+          - print-companies-compared
+      - slug: pod-the-money
+        title: "L'argent"
+        lessons:
+          - pod-money-on-one-product
+          - pod-what-it-costs-to-start
+
+  - slug: pod-find-niche
+    title: "Trouve ta niche"
+    outcome: "Une niche que les gens recherchent, pour laquelle tu peux créer des designs, et qui est à l'abri des ennuis de marque déposée."
+    accessTier: free
+    milestone:
+      title: "Une niche choisie et vérifiée"
+      description: "Ta niche choisie a eu la meilleure note sur ta feuille et a passé les contrôles de demande et de marque déposée."
+    modules:
+      - slug: pod-niche-ideas
+        title: "Rassemble des idées de niches"
+        lessons:
+          - pod-a-niche-is-people
+          - pod-ideas-from-etsy-search
+          - pod-ideas-from-pinterest-tiktok-seasons
+      - slug: pod-niche-checks
+        title: "Vérifie et choisis"
+        lessons:
+          - trademarks-copyright-what-not-to-print
+          - pod-checking-demand-with-search-tools
+          - pod-score-your-niches
+      - slug: pod-find-niche-ground-rules
+        title: "Avant de continuer"
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: ecommerce-country-rules
+  - slug: pod-designs
+    title: "Crée des designs qui se vendent"
+    outcome: "Dix designs originaux prêts à imprimer pour ta niche, avec la licence de chaque police et de chaque graphique vérifiée."
+    accessTier: premium
+    milestone:
+      title: "10 designs prêts à imprimer"
+      description: "Dix designs enregistrés en fichiers d'impression à la bonne taille, avec des maquettes et une note de licence pour chacun."
+    modules:
+      - slug: pod-design-basics
+        title: "Les bases du design"
+        lessons:
+          - pod-what-makes-a-design-sell
+          - pod-design-in-canva
+          - pod-fonts-and-graphics-licences
+          - pod-ai-images-safely
+      - slug: pod-design-production
+        title: "Prêt à imprimer"
+        lessons:
+          - pod-print-files
+          - pod-hiring-a-designer
+          - pod-mockups
+          - pod-first-collection
+  - slug: pod-products
+    title: "Produits, imprimeurs et échantillons"
+    outcome: "Tes produits et ton imprimeur sont choisis, tes échantillons vérifiés en main, et chaque produit est tarifé avec un profit."
+    accessTier: premium
+    milestone:
+      title: "Échantillons vérifiés, produits tarifés"
+      description: "Tu as eu tes échantillons en main, choisi ton imprimeur pour chaque produit, et ta feuille de prix montre un profit sur chacun."
+    modules:
+      - slug: pod-product-choice
+        title: "Choisis les produits"
+        lessons:
+          - pod-best-first-products
+          - pod-print-methods
+          - pod-choosing-blanks
+      - slug: pod-printer-and-samples
+        title: "Imprimeur et échantillons"
+        lessons:
+          - pod-printer-near-buyers
+          - pod-order-and-check-samples
+          - pod-product-list-and-prices
+  - slug: pod-etsy-shop
+    title: "Ouvre ta boutique Etsy"
+    outcome: "Ta boutique Etsy est ouverte avec tes 10 premières annonces, des politiques honnêtes, les bons réglages fiscaux et les informations de sécurité des produits."
+    accessTier: premium
+    milestone:
+      title: "Boutique en ligne avec 10 annonces"
+      description: "Ta boutique a passé la checklist de lancement et tes 10 premières annonces sont en ligne."
+    modules:
+      - slug: pod-etsy-setup
+        title: "Mets en place la boutique"
+        lessons:
+          - pod-etsy-account-and-payments
+          - pod-shop-name-banner-about
+          - pod-connect-printer-to-etsy
+      - slug: pod-etsy-listings
+        title: "De super annonces"
+        lessons:
+          - pod-titles-and-tags
+          - pod-listing-photos-and-video
+          - pod-descriptions-and-production-partner
+          - pod-prices-shipping-processing
+      - slug: pod-etsy-rules
+        title: "Règles et lancement"
+        lessons:
+          - pod-shop-policies-returns
+          - pod-taxes-on-etsy
+          - pod-product-safety-and-launch-checklist
+  - slug: pod-first-visitors
+    title: "Attire tes premiers visiteurs"
+    outcome: "Ta boutique reçoit des visiteurs grâce à la recherche Etsy, à un petit test d'Etsy Ads, à Pinterest et aux vidéos courtes, et tu notes les chiffres chaque semaine."
+    accessTier: premium
+    milestone:
+      title: "Plan pour les premiers visiteurs en marche"
+      description: "Tes canaux gratuits tournent depuis deux semaines, ton test d'Etsy Ads a ses règles d'arrêt et tes chiffres sont notés."
+    modules:
+      - slug: pod-visitors-etsy
+        title: "Fais-toi trouver sur Etsy"
+        lessons:
+          - pod-how-etsy-search-works
+          - pod-reading-etsy-stats
+          - pod-etsy-ads-small-test
+      - slug: pod-visitors-outside
+        title: "Des visiteurs gratuits hors d'Etsy"
+        lessons:
+          - pod-pinterest-for-pod
+          - pod-short-videos-tiktok-reels
+      - slug: pod-visitors-plan
+        title: "Anticipe et construis la confiance"
+        lessons:
+          - pod-seasonal-calendar
+          - pod-getting-reviews-honestly
+  - slug: pod-orders-and-decisions
+    title: "Commandes, clients et décisions"
+    outcome: "Tu gères avec calme les commandes, les retards, les messages et les erreurs d'impression, tu analyses tes chiffres chaque mois et tu décides de la suite avec de vraies données."
+    accessTier: premium
+    milestone:
+      title: "Prochaine étape décidée"
+      description: "Tu as analysé tes vrais chiffres et décidé de garder, changer ou arrêter, avec une prochaine étape datée."
+    modules:
+      - slug: pod-orders-run
+        title: "Gère tes commandes"
+        lessons:
+          - pod-when-an-order-comes-in
+          - pod-tracking-and-delays
+          - pod-answering-customer-messages
+          - pod-misprints-and-reprints
+      - slug: pod-orders-decide
+        title: "Analyse et décide"
+        lessons:
+          - pod-monthly-numbers-review
+          - pod-keep-change-or-stop
+
+  - ref: run-like-a-business
+  - slug: pod-daily-operations
+    title: "Opérations quotidiennes"
+    outcome: "Les commandes, les retards de production, les commandes personnalisées et les dates limites des fêtes suivent une routine, avec un imprimeur de secours prêt."
+    accessTier: premium
+    milestone:
+      title: "La boutique suit une routine"
+      description: "Tu suis une routine quotidienne et hebdomadaire, tu as un imprimeur de secours et tu connais tes dates limites pour les fêtes."
+    modules:
+      - slug: pd-ops-routine
+        title: "Routine et production"
+        lessons:
+          - pd-weekly-routine
+          - pd-production-delays-address-errors
+          - pd-backup-print-provider
+          - pd-holiday-cutoff-dates
+      - slug: pd-ops-etsy
+        title: "Les standards d'Etsy"
+        lessons:
+          - pd-personalised-orders-workflow
+          - pd-purchase-protection-cases
+          - pd-star-seller-badge
+  - slug: pod-etsy-care-reviews
+    title: "Service client, avis et protection sur Etsy"
+    outcome: "Les messages, les remboursements, les retours et les avis sont traités vite et honnêtement, et tu sais comment protéger ta boutique et tes designs."
+    accessTier: premium
+    milestone:
+      title: "Boutique protégée"
+      description: "Tu as des réponses enregistrées, une routine pour les remboursements et les avis, et un plan pour les copieurs et les problèmes de compte."
+    modules:
+      - slug: pd-care-service
+        title: "Service et avis"
+        lessons:
+          - pd-saved-replies-etsy
+          - pd-etsy-cases-refunds
+          - pd-returns-personalised-eu
+          - pd-replying-reviews-etsy
+          - pd-more-reviews-allowed-way
+      - slug: pd-care-protect
+        title: "Protège ta boutique"
+        lessons:
+          - pd-copycats-ip-takedowns
+          - pd-suspensions-appeals
+  - ref: store-customers-rules
+  - ref: marketing-that-sells
+  - slug: pod-etsy-marketing
+    title: "Marketing au sein d'Etsy"
+    outcome: "Tu utilises Etsy Ads, Offsite Ads, les promotions et une liste e-mail autorisée comme un seul plan, en complément de ton marketing à l'extérieur."
+    accessTier: premium
+    milestone:
+      title: "Plan de promotion Etsy fixé"
+      description: "Ton budget Etsy Ads, ton calendrier de promotions et ton plan de liste e-mail sont écrits pour les trois prochains mois."
+    modules:
+      - slug: pd-etsy-mk
+        title: "Les outils d'Etsy"
+        lessons:
+          - pd-etsy-ads-beyond-test
+          - pd-etsy-offsite-ads
+          - pd-email-list-etsy-rules
+          - pd-sales-promotions-calendar
+  - slug: pod-winning-catalogue
+    title: "Construis un catalogue gagnant"
+    outcome: "Tu trouves tes best-sellers dans les chiffres, tu en fais de nouveaux produits et tu gardes le catalogue frais chaque semaine."
+    accessTier: premium
+    milestone:
+      title: "Système de catalogue en marche"
+      description: "Tu analyses tes statistiques chaque mois, tu crées des variantes de tes best-sellers lors d'une séance de design hebdomadaire et tu retires les annonces qui ne se vendent pas."
+    modules:
+      - slug: pd-cat-winners
+        title: "Développe tes best-sellers"
+        lessons:
+          - pd-find-winners-etsy-stats
+          - pd-variations-winning-designs
+          - pd-winners-new-product-types
+          - pd-seasonal-collections
+      - slug: pd-cat-system
+        title: "Un système de catalogue"
+        lessons:
+          - pd-weekly-design-batch
+          - pd-designers-at-scale
+          - pd-refresh-titles-tags
+          - pd-retiring-listings
+  - ref: team-systems-automation
+
+  - slug: pod-beyond-etsy
+    title: "Au-delà d'Etsy"
+    outcome: "Tu connais les grandes étapes suivantes, de ta propre boutique de marque et d'autres places de marché aux commandes en gros, à l'impression par toi-même ou à la vente de la boutique."
+    accessTier: premium
+    milestone:
+      title: "Prochaine grande étape choisie"
+      description: "Tu as comparé les options au-delà d'Etsy et en as choisi une avec tes propres chiffres."
+    modules:
+      - slug: pd-beyond-channels
+        title: "Nouveaux canaux"
+        lessons:
+          - pd-own-store-full-brand
+          - pd-amazon-merch-on-demand
+          - pd-other-print-marketplaces
+          - pd-bulk-orders-teams-events
+          - pd-wholesale-local-shops
+      - slug: pd-beyond-bigger
+        title: "Décisions plus grandes"
+        lessons:
+          - pd-printing-in-house
+          - pd-selling-the-shop

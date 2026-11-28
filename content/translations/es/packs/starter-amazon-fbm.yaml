@@ -1,0 +1,15 @@
+slug: starter-amazon-fbm
+title: "Pack de inicio de Amazon FBM"
+summary: "Calcula el peso facturable del envío y el beneficio real cuando envías tú los pedidos."
+route: amazon-fbm
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-amazon-fbm
+items:
+  - title: "Hoja de envío y beneficio FBM"
+    kind: spreadsheet
+    description: "Metes el tamaño de la caja; obtienes peso volumétrico, peso facturable y beneficio."
+    file: fbm-shipping-profit-sheet.xlsx
+  - title: "Comprobación del coste de envío"
+    kind: checklist
+    description: "Los pasos para calcular el precio del envío antes de elegir un producto."
+    file: fbm-shipping-check.pdf

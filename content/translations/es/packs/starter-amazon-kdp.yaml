@@ -1,0 +1,15 @@
+slug: starter-amazon-kdp
+title: "Pack de inicio de Amazon KDP"
+summary: "Compara ideas de libro según la demanda y la competencia, y comprueba tu libro frente a las reglas de contenido de KDP."
+route: amazon-kdp
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-amazon-kdp
+items:
+  - title: "Validador de ideas de libro"
+    kind: spreadsheet
+    description: "Metes el ranking y las reseñas del top 5; obtienes demanda y competencia superable."
+    file: kdp-book-idea-validator.xlsx
+  - title: "Comprobación de las reglas de contenido de KDP"
+    kind: checklist
+    description: "Lo que KDP rechaza y cómo avisar del uso de IA con honestidad."
+    file: kdp-content-rules-check.pdf

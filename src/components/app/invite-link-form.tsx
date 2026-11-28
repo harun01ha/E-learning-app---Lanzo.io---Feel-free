@@ -54,7 +54,9 @@ export function InviteLinkForm({
       />
       {wrong && (
         <p id="invite-error" className="text-mistake-ink mt-2 text-sm">
-          {t("That doesn't look like an invite link. Copy the whole link from your message and try again.")}
+          {t(
+            "That doesn't look like an invite link. Copy the whole link from your message and try again.",
+          )}
         </p>
       )}
       <button

@@ -43,11 +43,7 @@ export function greetingWord(input: {
 }
 
 /** The full title, with the learner's first name when we have it. */
-export function greeting(
-  word: string,
-  name: string | null,
-  t: T = english,
-) {
+export function greeting(word: string, name: string | null, t: T = english) {
   const happy = /^Happy (\w+)$/.exec(word);
   const shown = happy ? t("Happy {day}", { day: t(happy[1]) }) : t(word);
   if (!name) return shown;

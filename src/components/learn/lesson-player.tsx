@@ -280,13 +280,17 @@ function Completion({
 
       <dl className="mt-6 grid grid-cols-2 gap-3">
         <div className="bg-primary-soft rounded-3xl p-4 text-center">
-          <dt className="text-primary-ink text-xs font-semibold">{t("XP earned")}</dt>
+          <dt className="text-primary-ink text-xs font-semibold">
+            {t("XP earned")}
+          </dt>
           <dd className="font-display text-primary-ink mt-1 text-3xl font-bold">
             +{xp}
           </dd>
         </div>
         <div className="bg-reward-soft rounded-3xl p-4 text-center">
-          <dt className="text-reward-ink text-xs font-semibold">{t("Streak")}</dt>
+          <dt className="text-reward-ink text-xs font-semibold">
+            {t("Streak")}
+          </dt>
           <dd className="font-display text-reward-ink mt-1 inline-flex items-center gap-1 text-3xl font-bold">
             <Flame className="size-7" aria-hidden="true" />
             {streakDays + 1} days

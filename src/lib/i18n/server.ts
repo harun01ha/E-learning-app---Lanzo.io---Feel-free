@@ -9,10 +9,7 @@ import { type T, translator } from "./translate";
  */
 export async function getLocale(): Promise<Locale> {
   const [jar, list] = await Promise.all([cookies(), headers()]);
-  return pickLocale(
-    jar.get(LOCALE_COOKIE)?.value,
-    list.get("accept-language"),
-  );
+  return pickLocale(jar.get(LOCALE_COOKIE)?.value, list.get("accept-language"));
 }
 
 /** The translate function for server components. */

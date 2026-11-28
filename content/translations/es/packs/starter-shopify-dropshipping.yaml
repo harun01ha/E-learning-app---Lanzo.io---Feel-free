@@ -1,0 +1,15 @@
+slug: starter-shopify-dropshipping
+title: "Pack de inicio de dropshipping"
+summary: "Un registro de los productos que encuentras en las bibliotecas de anuncios y la comprobación de seguridad que todo producto debe pasar."
+route: shopify-dropshipping
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-dropshipping
+items:
+  - title: "Registro de investigación de productos"
+    kind: spreadsheet
+    description: "Anota productos de las bibliotecas de anuncios; calcula el beneficio y el margen por ti."
+    file: dropshipping-product-tracker.xlsx
+  - title: "La comprobación de qué evitar"
+    kind: checklist
+    description: "Marcas, afirmaciones, niños, baterías y retiradas: pasa cada producto por ella."
+    file: dropshipping-avoid-check.pdf

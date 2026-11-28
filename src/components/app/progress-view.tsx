@@ -70,7 +70,9 @@ export function ProgressView({
       <div className="mt-6 rounded-3xl border border-dashed p-6 text-center">
         <Shark moment="empty" size="md" layout="stack" />
         <p className="text-muted-foreground mt-4 text-base">
-          {t("Your level, medals and toolkit show up here after your first lesson.")}
+          {t(
+            "Your level, medals and toolkit show up here after your first lesson.",
+          )}
         </p>
         <Link
           href="/learn"
@@ -100,13 +102,17 @@ export function ProgressView({
           <RecapTile
             Icon={Hammer}
             value={r.record.actions}
-            label={r.record.actions === 1 ? t("real action") : t("real actions")}
+            label={
+              r.record.actions === 1 ? t("real action") : t("real actions")
+            }
             tone="bg-orange-500"
           />
           <RecapTile
             Icon={Flame}
             value={r.streak.weeks}
-            label={r.streak.weeks === 1 ? t("week on plan") : t("weeks on plan")}
+            label={
+              r.streak.weeks === 1 ? t("week on plan") : t("weeks on plan")
+            }
             tone="bg-rose-500"
           />
         </ul>
@@ -192,7 +198,9 @@ export function ProgressView({
             {t("Route medals")}
           </h2>
           <p className="text-muted-foreground mt-1 text-sm">
-            {t("One per route. Bronze for the free part, silver for half the route, gold for all of it.")}
+            {t(
+              "One per route. Bronze for the free part, silver for half the route, gold for all of it.",
+            )}
           </p>
           <BadgeGrid badges={medals} />
         </section>
@@ -417,7 +425,10 @@ function LevelCard({ level, xp }: { level: Level; xp: XpBreakdown }) {
               </li>
             ))}
           </ul>
-          <ol className="grid grid-cols-2 gap-1.5 text-sm" aria-label={t("Ranks")}>
+          <ol
+            className="grid grid-cols-2 gap-1.5 text-sm"
+            aria-label={t("Ranks")}
+          >
             {RANKS.map((x, i) => (
               <li
                 key={x.name}
@@ -435,7 +446,9 @@ function LevelCard({ level, xp }: { level: Level; xp: XpBreakdown }) {
                 <span className="tabular-nums opacity-85">
                   {x.from === 100 ? "100" : `${x.from}+`}
                 </span>
-                {i === rankIndex && <span className="sr-only">{t("(you)")}</span>}
+                {i === rankIndex && (
+                  <span className="sr-only">{t("(you)")}</span>
+                )}
               </li>
             ))}
           </ol>

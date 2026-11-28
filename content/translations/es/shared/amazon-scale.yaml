@@ -1,0 +1,50 @@
+phases:
+  - slug: protect-amazon-account
+    title: Protege y haz crecer tu cuenta de Amazon
+    outcome: Tu cuenta se mantiene sana, tu marca está protegida de revendedores no autorizados y de falsificaciones, y usas los datos y programas de Amazon para crecer con seguridad.
+    accessTier: premium
+    milestone:
+      title: Cuenta protegida
+      description: Revisas el estado de tu cuenta cada semana, tienes lista una plantilla de apelación y plantillas de mensajes, y sigues una rutina semanal en Amazon.
+    modules:
+      - slug: aa-account
+        title: Protección de la cuenta
+        lessons:
+          - aa-account-health-rating
+          - aa-policy-warnings-appeals
+          - aa-ip-complaints-against-you
+          - aa-buyer-seller-messaging-rules
+      - slug: aa-brand
+        title: Protección de la marca
+        lessons:
+          - aa-hijackers-brand-registry-tools
+          - aa-transparency-counterfeits
+      - slug: aa-grow
+        title: Datos y alcance
+        lessons:
+          - aa-brand-analytics-sqp
+          - aa-vine-reviews-at-scale
+          - aa-more-marketplaces-vat
+          - aa-weekly-amazon-routine
+  - slug: amazon-ppc-that-scales
+    title: Publicidad PPC en Amazon que escala
+    outcome: Tus anuncios tienen una estructura clara, una recolección semanal de términos y una auditoría mensual, y los juzgas por el beneficio total con el TACoS.
+    accessTier: premium
+    milestone:
+      title: Anuncios con un sistema
+      description: Tu mejor producto tiene una estructura de campañas en cuatro partes, recolectas términos de búsqueda cada semana y has hecho tu primera auditoría mensual de PPC.
+    modules:
+      - slug: ap-structure
+        title: Estructura y pujas
+        lessons:
+          - ap-campaign-structure
+          - ap-keyword-harvesting
+          - ap-bids-and-placements
+          - ap-tacos
+      - slug: ap-more
+        title: Más herramientas de anuncios
+        lessons:
+          - ap-sponsored-display
+          - ap-budget-rules-dayparting
+          - ap-defending-brand-terms
+          - ap-monthly-ppc-audit

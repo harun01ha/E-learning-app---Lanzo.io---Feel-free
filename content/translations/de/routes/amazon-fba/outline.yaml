@@ -1,0 +1,250 @@
+route:
+  slug: amazon-fba
+  name: Amazon FBA
+  track: { slug: e-commerce, name: E-Commerce }
+  summary: "Komm von null zu deinem eigenen Markenprodukt auf Amazon, das Amazon lagert und versendet, mit einem Budget und Stoppregeln, die du festlegst, bevor du Geld ausgibst. Danach führst du es wie ein echtes Unternehmen: Lagerbestand und Cash, Anzeigen, die mitwachsen, eine Produktlinie und eine Marke, die du eines Tages verkaufen könntest."
+  intro:
+    - title: "Was es ist"
+      text: "Du verkaufst dein eigenes Markenprodukt auf Amazon. Du schickst die Ware in Amazons Lager, und Amazon lagert, verpackt und versendet jede Bestellung für dich."
+    - title: "Wie es Geld bringt"
+      text: "Du verkaufst für mehr, als dich das Produkt, der Versand zu Amazon und Amazons Gebühren kosten. Du bezahlst die Ware, bevor du verkaufst, deshalb kommen zuerst die Zahlen."
+    - title: "Was du tun wirst"
+      text: "Du lernst, wie Amazon funktioniert, findest und prüfst ein Produkt, erstellst dein Angebot und startest mit Stoppregeln. Danach schützt du dein Konto, skalierst Anzeigen, baust eine Produktlinie auf und ein Team."
+roadmap:
+  title: Amazon FBA
+phases:
+  - slug: amazon-fba-quick-win
+    title: Dein schneller Erfolg
+    outcome: Dein erstes echtes Ergebnis, in einer kurzen Lektion.
+    accessTier: free
+    milestone:
+      title: Gebühren eines echten Produkts geprüft
+      description: Du hast Amazons Revenue Calculator an einem echten Produkt genutzt und weißt, was nach den Gebühren übrig bleibt.
+    modules:
+      - slug: amazon-fba-quick-win-module
+        title: Schneller Erfolg
+        lessons:
+          - quick-win-amazon-fba
+
+  - ref: ecommerce-money
+  - slug: fba-how-it-works
+    title: So funktioniert Amazon FBA
+    outcome: Du weißt, wie FBA funktioniert, welche Gebühren anfallen, was dir ein Verkauf übrig lässt und ob dein Budget zum Start reicht.
+    accessTier: free
+    milestone:
+      title: Go oder No-go für dein Budget
+      description: Deine Gewinntabelle zeigt den Gewinn eines Beispielprodukts nach allen Amazon-Gebühren, und dein Startbudget steht aufgeschrieben neben dem Geld, das du verlieren kannst.
+    modules:
+      - slug: fba-the-model
+        title: Das Modell
+        lessons:
+          - fba-is-it-right-for-you
+          - how-amazon-fba-works
+          - fba-private-label-wholesale-arbitrage
+      - slug: fba-the-money
+        title: Das Geld
+        lessons:
+          - amazon-fees-2026
+          - fba-money-on-one-product
+          - fba-what-it-costs-to-start
+
+  - slug: fba-find-product
+    title: Finde ein Produkt
+    outcome: Eine Produktidee, die die Prüfungen zu Nachfrage, Konkurrenz, Gewinn, Sicherheit und Patenten bestanden hat.
+    accessTier: free
+    milestone:
+      title: Ein Produkt gewählt und geprüft
+      description: Dein gewähltes Produkt hat in deiner Tabelle am besten abgeschnitten, erfüllt die Gewinnrichtlinien und hat die Prüfungen zu Beschränkungen, Gefahrgut und Patenten bestanden.
+    modules:
+      - slug: fba-product-ideas
+        title: Produktideen sammeln
+        lessons:
+          - fba-good-first-product
+          - fba-ideas-from-amazon
+          - fba-reading-competitors
+          - fba-research-tools
+      - slug: fba-product-checks
+        title: Prüfen und wählen
+        lessons:
+          - fba-restricted-hazmat-gated
+          - fba-patents-trademarks-to-avoid
+          - fba-score-and-choose
+      - slug: fba-find-product-ground-rules
+        title: Bevor du weitermachst
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: ecommerce-country-rules
+  - ref: fba-supplier
+  - ref: fba-brand-safety
+
+  - ref: fba-account-listing
+
+  - slug: fba-shipping
+    title: Versand zu Amazon
+    outcome: Deine Ware legal importiert, richtig gekennzeichnet und in Amazons Lagern eingecheckt.
+    accessTier: premium
+    milestone:
+      title: Ware bei Amazon eingecheckt
+      description: Deine Sendung hat den US-Zoll mit den richtigen bezahlten Abgaben passiert, und Amazon hat jede Einheit erhalten, die du geschickt hast (oder du hast für fehlende einen Fall eröffnet).
+    modules:
+      - slug: fba-freight
+        title: Fracht und Zoll
+        lessons:
+          - fba-air-or-sea
+          - fba-freight-forwarders
+          - fba-import-duties-customs
+      - slug: fba-inbound
+        title: Versand an Amazon
+        lessons:
+          - fba-prep-labels-boxes
+          - fba-send-to-amazon
+          - fba-inbound-placement-choices
+          - fba-missing-stock
+  - slug: fba-launch
+    title: Start
+    outcome: Dein Produkt ist live, bekommt seine ersten ehrlichen Bewertungen und Verkäufe, und ein erster Anzeigentest läuft nach Stoppregeln.
+    accessTier: premium
+    milestone:
+      title: Erster Anzeigentest abgeschlossen
+      description: Dein erster 30-Tage-Anzeigentest ist durch, du hast jede Woche Sitzungen, Conversion, Anzeigenkosten und Gewinn festgehalten und eine Entscheidung zu den Anzeigen getroffen: behalten, ändern oder stoppen.
+    modules:
+      - slug: fba-launch-basics
+        title: Grundlagen des Starts
+        lessons:
+          - fba-launch-plan
+          - fba-how-amazon-search-ranks
+      - slug: fba-ads
+        title: Anzeigen
+        lessons:
+          - fba-sponsored-products-basics
+          - fba-first-ad-test
+      - slug: fba-launch-growth
+        title: Bewertungen, Angebote und Berichte
+        lessons:
+          - fba-honest-reviews-vine
+          - fba-coupons-deals
+          - fba-reading-business-reports
+  - slug: fba-run-business
+    title: Das Geschäft führen
+    outcome: Gesunder Lagerbestand, ein gesundes Konto, saubere Monatszahlen und eine klare Entscheidung: behalten, ändern oder stoppen.
+    accessTier: premium
+    milestone:
+      title: Erste Monatsauswertung und Entscheidung
+      description: Du hast einen ganzen Monat echter Zahlen ausgewertet, deine Kontogesundheit steht auf Grün, und du hast eine Entscheidung (behalten, ändern oder stoppen) mit Begründung aufgeschrieben.
+    modules:
+      - slug: fba-stock
+        title: Lagerbestand und Gebühren
+        lessons:
+          - fba-restocking-inventory-health
+          - fba-storage-aged-stock-fees
+      - slug: fba-account-customers
+        title: Konto und Kunden
+        lessons:
+          - fba-account-health-policies
+          - fba-returns-reimbursements
+          - fba-customer-messages
+      - slug: fba-decisions
+        title: Zahlen und Entscheidungen
+        lessons:
+          - fba-monthly-numbers-review
+          - fba-keep-change-or-stop
+
+  - ref: run-like-a-business
+  - ref: protect-amazon-account
+  - slug: fba-stock-cash
+    title: Lagerbestand und Cash im großen Stil
+    outcome: Du prognostizierst die Nachfrage, bestellst rechtzeitig nach, hältst dich an Amazons Kapazitätsgrenzen und hast genug Cash, um zu wachsen, ohne dass er ausgeht.
+    accessTier: premium
+    milestone:
+      title: Lagerplan steht
+      description: Du hast eine Prognose für 6 Monate, einen Nachbestellpunkt pro Produkt, einen Kalender fürs vierte Quartal und eine monatliche Prüfung der Erstattungen.
+    modules:
+      - slug: fb-stock-plan
+        title: Plane deinen Lagerbestand
+        lessons:
+          - fb-demand-forecasting
+          - fb-reorder-points-lead-times
+          - fb-amazon-capacity-limits
+          - fb-backup-storage-awd-3pl
+      - slug: fb-stock-cash
+        title: Cash und Hochsaison
+        lessons:
+          - fb-cash-conversion-cycle
+          - fb-financing-stock-risks
+          - fb-q4-stock-plan
+          - fb-monthly-reimbursement-audit
+  - ref: store-customers-rules
+  - ref: amazon-ppc-that-scales
+  - ref: marketing-that-sells
+  - slug: fba-conversion-rank
+    title: Conversion und Ranking
+    outcome: Du testest Bilder, Inhalte und Preis mit echten Daten, planst Aktionen für das Jahr und holst externen Traffic, den Amazon belohnt.
+    accessTier: premium
+    milestone:
+      title: Testgewohnheit gestartet
+      description: Dein erster A/B-Test läuft, dein Aktionskalender steht und du verfolgst dein Ranking jede Woche.
+    modules:
+      - slug: fb-conv-tests
+        title: Testen und verbessern
+        lessons:
+          - fb-manage-your-experiments
+          - fb-main-image-tests
+          - fb-price-tests
+      - slug: fb-conv-traffic
+        title: Aktionen und Traffic
+        lessons:
+          - fb-coupons-deals-calendar
+          - fb-outside-traffic-brand-referral
+          - fba-sponsored-brands-store
+          - fb-tracking-your-rank
+  - slug: fba-product-line
+    title: Produktlinie und Marke
+    outcome: Du wächst von einem Produkt zu einer geschützten Marke, mit besseren Produkten, besseren Lieferantenkonditionen und einem Zuhause außerhalb von Amazon.
+    accessTier: premium
+    milestone:
+      title: Nächstes Produkt gewählt
+      description: Du hast deine nächste Produkterweiterung gewählt, ein Briefing für Version 2 verschickt und einen Ersatzlieferanten in Aussicht.
+    modules:
+      - slug: fb-line-products
+        title: Mehr und bessere Produkte
+        lessons:
+          - fb-line-extensions
+          - fb-variations-bundles-rules
+          - fb-product-version-2
+      - slug: fb-line-supply
+        title: Lieferanten und Marke
+        lessons:
+          - fb-negotiating-second-order
+          - fb-second-supplier-country
+          - fb-brand-outside-amazon
+  - ref: team-systems-automation
+
+  - slug: fba-grow
+    title: Europa und Verkauf jenseits von Amazon
+    outcome: Du weißt, was nötig ist, um in Europa zu verkaufen und Bestellungen aus anderen Kanälen mit deinem Amazon-Lagerbestand zu versenden, und hast entschieden: jetzt, später oder gar nicht.
+    accessTier: premium
+    milestone:
+      title: Nächster Markt oder Kanal entschieden
+      description: Du hast die EU-Unterlagen aufgelistet, die Kosten von Multi-Channel Fulfillment für dein Produkt geprüft und für beides eine Entscheidung aufgeschrieben: jetzt, später oder nie.
+    modules:
+      - slug: fba-grow-range
+        title: Neue Märkte und Kanäle
+        lessons:
+          - fba-selling-in-europe
+          - fba-multi-channel-fulfillment
+
+  - slug: fba-keep-or-sell
+    title: Behalten oder verkaufen
+    outcome: Du weißt, was deine Marke wert ist, deine Bücher sind bereit für jede Prüfung, und du hast in Ruhe entschieden, ob du behältst oder verkaufst.
+    accessTier: premium
+    milestone:
+      title: Langfristige Entscheidung getroffen
+      description: Du hast den Wert deiner Marke geschätzt, einen Ordner für die Due Diligence angelegt und eine Entscheidung (behalten oder verkaufen) mit einem Datum zur Überprüfung aufgeschrieben.
+    modules:
+      - slug: fb-exit
+        title: Die Zukunft deiner Marke
+        lessons:
+          - fb-how-brands-are-valued
+          - fb-books-ready-for-buyer
+          - fb-keep-or-sell

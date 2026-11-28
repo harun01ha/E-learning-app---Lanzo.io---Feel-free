@@ -30,10 +30,10 @@ export default function ProfilePage() {
             )
           ) : a.cancelled ? (
             until ? (
-            <Tr dates={{ date: until }}>{"Premium until {date}"}</Tr>
-          ) : (
-            <Tr>Premium</Tr>
-          )
+              <Tr dates={{ date: until }}>{"Premium until {date}"}</Tr>
+            ) : (
+              <Tr>Premium</Tr>
+            )
           ) : a.premium ? (
             <Tr>Premium</Tr>
           ) : (
@@ -51,7 +51,9 @@ export default function ProfilePage() {
                 >
                   {name.trim().charAt(0).toUpperCase()}
                 </span>
-                <p className="font-display mt-3 text-xl font-bold">{shownName}</p>
+                <p className="font-display mt-3 text-xl font-bold">
+                  {shownName}
+                </p>
                 <p className="text-muted-foreground text-sm">
                   {viewer.kind === "team" ? (
                     <Tr vars={{ email: viewer.email ?? "" }}>

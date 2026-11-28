@@ -1,0 +1,15 @@
+slug: starter-ugc-creator
+title: "Pack de inicio de creador UGC"
+summary: "Haz seguimiento de cada marca a la que escribes y deja bien el móvil, la luz y el sonido antes de grabar."
+route: ugc-creator
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-ugc
+items:
+  - title: "Registro de contactos con marcas"
+    kind: spreadsheet
+    description: "Propuestas, fechas de seguimiento, respuestas y tarifas en un solo lugar."
+    file: ugc-brand-outreach-tracker.xlsx
+  - title: "Comprobación de móvil, luz y sonido"
+    kind: checklist
+    description: "Primero las soluciones gratis y lo único que vale la pena comprar."
+    file: ugc-kit-check.pdf

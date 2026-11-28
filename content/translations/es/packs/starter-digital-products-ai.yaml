@@ -1,0 +1,15 @@
+slug: starter-digital-products-ai
+title: "Pack de inicio de productos digitales"
+summary: "Haz seguimiento de tus ideas y de las pruebas reales que las respaldan, y prueba una antes de crearla."
+route: digital-products-ai
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-digital-products
+items:
+  - title: "Registro de ideas y pruebas"
+    kind: spreadsheet
+    description: "Para quién es, tu promesa, la prueba y lo que hicieron los desconocidos."
+    file: digital-idea-evidence-tracker.xlsx
+  - title: "Valida antes de crear"
+    kind: checklist
+    description: "Tres formas de probar una idea y cómo leer los resultados con honestidad."
+    file: digital-validate-before-you-build.pdf

@@ -10,9 +10,5 @@ import { I18nProvider } from "./i18n";
  */
 export async function LocaleBoundary({ children }: { children: ReactNode }) {
   const locale = await getLocale();
-  return (
-    <I18nProvider locale={locale}>
-      {children}
-    </I18nProvider>
-  );
+  return <I18nProvider locale={locale}>{children}</I18nProvider>;
 }

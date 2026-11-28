@@ -1,0 +1,53 @@
+phases:
+  - slug: run-like-a-business
+    title: Dirige tu negocio como un negocio de verdad
+    outcome: El dinero de tu negocio está separado, tu contabilidad te lleva 20 minutos a la semana, sabes cuántos impuestos debes y revisas el negocio un día fijo.
+    accessTier: premium
+    milestone:
+      title: Contabilidad, impuestos y revisión semanal en marcha
+      description: Tienes una cuenta aparte, una rutina de contabilidad, una regla para apartar dinero de impuestos, una decisión sobre la empresa y una hora semanal de dueño en tu calendario.
+    modules:
+      - slug: rb-money-admin
+        title: Administración del dinero
+        lessons:
+          - rb-separate-business-money
+          - rb-bookkeeping-20-minutes
+          - rb-monthly-profit-and-loss
+          - rb-cash-flow-and-reserve
+      - slug: rb-tax-legal
+        title: Impuestos y temas legales a medida que creces
+        lessons:
+          - rb-taxes-as-you-grow-us
+          - rb-taxes-as-you-grow-eu
+          - rb-when-to-form-a-company
+          - rb-insurance-and-protection
+      - slug: rb-rhythm
+        title: Tu ritmo
+        lessons:
+          - rb-account-security-lockout-plan
+          - rb-weekly-owner-hour
+  - slug: team-systems-automation
+    title: Equipo, sistemas y automatización
+    outcome: Tus tareas repetitivas están escritas, la primera se la has pasado a un ayudante o a una herramienta, y revisas el trabajo con un ritmo fijo.
+    accessTier: premium
+    milestone:
+      title: Primera tarea delegada con un proceso escrito
+      description: Una tarea que hacías cada semana ahora la hace un ayudante o una automatización, siguiendo un proceso escrito, y tú la revisas cada semana.
+    modules:
+      - slug: ts-systems
+        title: Sistemas
+        lessons:
+          - ts-write-your-first-sop
+          - ts-what-to-hand-off-first
+          - ts-one-page-dashboard
+      - slug: ts-helpers
+        title: Ayudantes
+        lessons:
+          - ts-hiring-a-virtual-assistant
+          - ts-contractor-or-employee
+          - ts-giving-access-safely
+          - ts-quality-checks-check-ins
+      - slug: ts-automation
+        title: Automatización
+        lessons:
+          - ts-automate-the-boring-parts

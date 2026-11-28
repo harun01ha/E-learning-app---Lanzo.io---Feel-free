@@ -172,8 +172,12 @@ export function SaveAccount({
           {step === "code"
             ? t("We sent a 6-digit code to {email}.", { email })
             : mode === "save"
-              ? t("Create your free account to start your route. Your quiz result and every lesson you finish are kept, on any phone.")
-              : t("Already have an account? We open it. New here? We create one for you, free.")}
+              ? t(
+                  "Create your free account to start your route. Your quiz result and every lesson you finish are kept, on any phone.",
+                )
+              : t(
+                  "Already have an account? We open it. New here? We create one for you, free.",
+                )}
         </p>
       </div>
 
@@ -377,7 +381,7 @@ function GoogleWebButton({
       document.head.appendChild(s);
     }
     return () => media.removeEventListener("change", render);
-  }, [clientId]);
+  }, [clientId, t]);
   return <div ref={box} className="flex min-h-11 w-full justify-center" />;
 }
 

@@ -158,10 +158,7 @@ export type RouteIntroData = {
 };
 
 /** What the route intro shows: the business, the path, the end goal. */
-export function introData(
-  route: RouteNode,
-  t: T = english,
-): RouteIntroData {
+export function introData(route: RouteNode, t: T = english): RouteIntroData {
   const lessons = lessonsOf(route);
   const budget = budgetText(route.budget, t);
   return {

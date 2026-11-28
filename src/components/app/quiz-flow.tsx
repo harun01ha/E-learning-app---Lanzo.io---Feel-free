@@ -182,7 +182,9 @@ export function QuizFlow({
                     : "hover:border-primary/50",
                 )}
               >
-                <span className="min-w-0 flex-1 leading-snug">{t(o.label)}</span>
+                <span className="min-w-0 flex-1 leading-snug">
+                  {t(o.label)}
+                </span>
                 <span
                   aria-hidden="true"
                   className={cn(

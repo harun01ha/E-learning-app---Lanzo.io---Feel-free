@@ -1,0 +1,30 @@
+phases:
+  - slug: ecommerce-money
+    title: El dinero en números sencillos
+    outcome: Entiendes cómo una venta online gana o pierde dinero y cuál es lo máximo que puedes pagar por una venta.
+    accessTier: free
+    milestone:
+      title: Hoja de beneficios lista
+      description: Tu hoja de beneficios funciona con un producto de ejemplo y conoces tu coste máximo por compra para no perder dinero.
+    modules:
+      - slug: ecommerce-money
+        title: Cómo funciona el dinero
+        lessons:
+          - ways-to-sell-products-online
+          - how-money-moves
+          - the-profit-sheet
+          - break-even-cost-per-purchase
+  - slug: ecommerce-country-rules
+    title: Tu país y sus normas
+    outcome: Conoces las normas del país al que vas a vender y has elegido un país.
+    accessTier: premium
+    milestone:
+      title: País de venta elegido y sus normas conocidas
+      description: Has elegido un país al que vender y conoces sus principales normas de impuestos, envíos y consumo.
+    modules:
+      - slug: ecommerce-country-rules
+        title: Las normas de tu país
+        lessons:
+          - selling-to-the-us
+          - selling-to-the-eu
+          - pick-your-selling-country

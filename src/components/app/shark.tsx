@@ -83,7 +83,9 @@ export function Shark({
       <button
         type="button"
         onClick={onTap}
-        aria-label={canTalk ? t("Tap Lanzo for another tip") : t("Lanzo the shark")}
+        aria-label={
+          canTalk ? t("Tap Lanzo for another tip") : t("Lanzo the shark")
+        }
         className="focus-visible:ring-ring/50 shrink-0 rounded-3xl outline-none focus-visible:ring-[3px]"
       >
         <span

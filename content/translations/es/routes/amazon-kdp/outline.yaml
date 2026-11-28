@@ -1,0 +1,393 @@
+route:
+  slug: amazon-kdp
+  name: Amazon KDP
+  track:
+    slug: digital-products
+    name: Productos digitales
+  summary: "Pasa de cero a tener un libro publicado en Amazon como ebook y en tapa blanda, lanzado con reseñas honestas y una pequeña prueba de anuncios con reglas de parada. Después conviértelo en un negocio editorial: anuncios que escalan, lectores que vuelven, una marca de autor y un catálogo."
+  intro:
+    - title: Qué es
+      text: Publicas libros en Amazon como ebooks y en tapa blanda. Amazon imprime cada libro en tapa blanda solo cuando alguien lo pide, así que no hay stock.
+    - title: Cómo gana dinero
+      text: "Amazon te paga una regalía por cada ejemplar vendido. Al principio los libros ganan poco a poco: un libro es un comienzo, y una serie o un catálogo se va construyendo con el tiempo."
+    - title: Qué harás
+      text: Encontrarás una idea de libro, la escribirás o la diseñarás, harás una portada, publicarás y probarás anuncios con reglas de parada. Después escalarás los anuncios, crearás una lista de lectores y una serie, delegarás trabajo y publicarás en más tiendas.
+roadmap:
+  title: Amazon KDP
+phases:
+  - slug: amazon-kdp-quick-win
+    title: Tu victoria rápida
+    outcome: Tu primer resultado real, en una lección corta.
+    accessTier: free
+    milestone:
+      title: Un tema de libro comprobado
+      description: Comprobaste tres libros reales de un mismo tema y decidiste si ese tipo de libro se vende.
+    modules:
+      - slug: amazon-kdp-quick-win-module
+        title: Victoria rápida
+        lessons:
+          - quick-win-amazon-kdp
+  - slug: kdp-how-it-works
+    title: Cómo funciona KDP
+    outcome: Sabes cómo funciona KDP, qué formatos vender, cuánto gana cada venta, qué significan Kindle+ y KDP Select, qué tipo de libro hacer y si esta ruta es para ti.
+    accessTier: free
+    milestone:
+      title: Decisión sobre la ruta tomada
+      description: Has elegido tu camino de libro (guía o libro de actividades), has puesto precio a tres libros de ejemplo y has fijado tu límite de tiempo y de dinero para el primer libro.
+    modules:
+      - slug: kdp-basics
+        title: Lo básico
+        lessons:
+          - kdp-what-is-kdp
+          - kdp-formats
+          - kdp-content-levels
+      - slug: kdp-money
+        title: Cómo funciona el dinero
+        lessons:
+          - kdp-royalties-printing
+          - kdp-kindle-plus-select
+          - kdp-right-for-you
+  - slug: kdp-find-idea
+    title: Encuentra la idea de tu libro
+    outcome: Sabes cómo encuentran los compradores los libros, sabes leer el ranking de más vendidos, encontrar demanda de búsqueda real, valorar la competencia, usar con cabeza las herramientas gratis y de pago, dar a tu idea un enfoque claro y elegir un libro pensando en una serie.
+    accessTier: free
+    milestone:
+      title: Una idea de libro validada
+      description: Has puntuado tus tres mejores ideas, has escrito un plan de una página para la ganadora con su enfoque, precio y fecha límite, y has anotado dos libros de continuación.
+    modules:
+      - slug: kdp-research-basics
+        title: Cómo se encuentran los libros
+        lessons:
+          - kdp-how-readers-find-books
+          - kdp-best-sellers-rank
+      - slug: kdp-research-do-it
+        title: Haz la investigación
+        lessons:
+          - kdp-find-demand
+          - kdp-check-competition
+          - kdp-research-tools
+      - slug: kdp-research-decide
+        title: Decide
+        lessons:
+          - kdp-find-your-angle
+          - kdp-validate-choose
+          - kdp-plan-series
+      - slug: kdp-find-idea-ground-rules
+        title: Antes de continuar
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - slug: kdp-rules-setup
+    title: Reglas y puesta en marcha
+    outcome: Tu cuenta de KDP, tu perfil fiscal y tu banco están listos, y conoces las reglas de contenido, IA, derechos de autor, nombre de autor, ISBN e impuestos que protegen tus libros y tu cuenta.
+    accessTier: premium
+    milestone:
+      title: Cuenta lista, reglas entendidas
+      description: Tu cuenta de KDP está configurada con los datos de impuestos y del banco, y tienes una hoja de derechos, un plan sobre la IA, un nombre de autor y una decisión sobre el ISBN para el primer libro.
+    modules:
+      - slug: kdp-setup
+        title: Configura tu cuenta
+        lessons:
+          - kdp-account-setup
+          - kdp-pen-names
+          - kdp-isbn
+      - slug: kdp-rules
+        title: Reglas que te protegen
+        lessons:
+          - kdp-content-rules-ai
+          - kdp-copyright-trademarks
+          - kdp-business-tax-basics
+  - slug: kdp-write-book
+    title: Escribe un libro de no ficción
+    outcome: Sabes esquematizar, escribir, editar y maquetar un libro de no ficción útil, usando la IA solo como ayudante, y tienes los archivos de impresión y de ebook listos para subir.
+    accessTier: premium
+    milestone:
+      title: Archivos del interior terminados
+      description: Tu manuscrito editado, con los datos verificados y leído por lectores de prueba está maquetado como ebook (comprobado en Kindle Previewer) y como PDF de tapa blanda listo para imprimir, con páginas iniciales y finales.
+    modules:
+      - slug: kdp-write-plan
+        title: Planifica y escribe
+        lessons:
+          - kdp-outline-book
+          - kdp-write-with-ai
+      - slug: kdp-write-improve
+        title: Hazlo bien
+        lessons:
+          - kdp-edit-proofread
+          - kdp-beta-readers
+      - slug: kdp-write-format
+        title: Dale formato
+        lessons:
+          - kdp-format-ebook
+          - kdp-format-paperback
+          - kdp-front-back-matter
+  - slug: kdp-activity-book
+    title: Crea un libro de actividades o de poco contenido
+    outcome: Sabes planificar, diseñar y comprobar un libro para colorear, de pasatiempos, de actividades o un diario, con las herramientas, licencias, aviso de IA y ajustes de impresión correctos.
+    accessTier: premium
+    milestone:
+      title: Interior del libro de actividades terminado
+      description: El PDF del interior de tu libro de actividades está hecho a partir de una plantilla maestra, comprobado en pantalla, en papel y por un usuario real, con los ajustes de impresión y el coste por ejemplar decididos.
+    modules:
+      - slug: kdp-activity-plan
+        title: Planifícalo
+        lessons:
+          - kdp-activity-book-types
+          - kdp-print-specs
+      - slug: kdp-activity-make
+        title: Hazlo
+        lessons:
+          - kdp-interiors-canva
+          - kdp-puzzle-generators
+          - kdp-ai-illustrations
+      - slug: kdp-activity-check
+        title: Compruébalo
+        lessons:
+          - kdp-test-interior
+  - slug: kdp-cover
+    title: Diseño de portada
+    outcome: Sabes qué hace que una portada venda en tu categoría, las medidas exactas de portada para ebook y tapa blanda, cómo hacer o encargar una portada con seguridad y cómo probarla.
+    accessTier: premium
+    milestone:
+      title: Portada probada y lista
+      description: Tu portada de ebook y tu portada completa de tapa blanda cumplen las especificaciones de KDP, y la versión que elegiste ganó una prueba de miniaturas con lectores de tu público.
+    modules:
+      - slug: kdp-cover-plan
+        title: Planifícala
+        lessons:
+          - kdp-cover-what-sells
+          - kdp-cover-make-or-hire
+      - slug: kdp-cover-files
+        title: Haz los archivos
+        lessons:
+          - kdp-ebook-cover-specs
+          - kdp-paperback-cover
+      - slug: kdp-cover-check
+        title: Compruébala
+        lessons:
+          - kdp-test-cover
+  - slug: kdp-publish
+    title: Publica tu libro
+    outcome: Tu título, descripción, palabras clave, categorías y precios están fijados dentro de las reglas de KDP, revisaste una prueba impresa y los dos formatos están publicados con contenido A+ y una página de autor.
+    accessTier: premium
+    milestone:
+      title: Libro publicado en ebook y en tapa blanda
+      description: Los dos formatos están publicados y vinculados, con una prueba impresa revisada, palabras clave y categorías elegidas, precios calculados por venta y contenido A+ enviado.
+    modules:
+      - slug: kdp-publish-listing
+        title: Escribe la ficha
+        lessons:
+          - kdp-title-subtitle
+          - kdp-description
+          - kdp-keywords
+          - kdp-categories
+      - slug: kdp-publish-money
+        title: Precio y programa
+        lessons:
+          - kdp-pricing
+          - kdp-select-or-wide
+      - slug: kdp-publish-golive
+        title: Publica
+        lessons:
+          - kdp-proof-copies
+          - kdp-aplus-author-central
+  - slug: kdp-launch
+    title: Reseñas y lanzamiento
+    outcome: Conoces las reglas de reseñas de Amazon, tienes lectores previos preparados de la forma permitida y haces un lanzamiento de dos semanas con una promoción, una lista de lectores y publicaciones fuera de Amazon.
+    accessTier: premium
+    milestone:
+      title: Lanzado con las primeras reseñas honestas
+      description: Tu libro se lanzó con un equipo de lectores previos sin obligación de reseñar, usaste a propósito una promoción de KDP Select y ya tienes tus primeras reseñas honestas.
+    modules:
+      - slug: kdp-launch-reviews
+        title: Reseñas de la forma permitida
+        lessons:
+          - kdp-reviews-rules
+          - kdp-advance-readers
+      - slug: kdp-launch-plan
+        title: Lanzamiento
+        lessons:
+          - kdp-launch-week
+          - kdp-free-days-countdown
+      - slug: kdp-launch-readers
+        title: Llega a más lectores
+        lessons:
+          - kdp-reader-list
+          - kdp-promote-outside
+  - slug: kdp-ads
+    title: Amazon Ads
+    outcome: Entiendes cómo funcionan los anuncios de libros, hiciste una pequeña prueba con un presupuesto fijo y reglas de parada escritas, leíste los números y tomaste una decisión clara de mantener, arreglar o parar.
+    accessTier: premium
+    milestone:
+      title: Primera prueba de anuncios hecha
+      description: Una pequeña prueba de Sponsored Products llegó a su final previsto con un presupuesto fijo y reglas de parada, y anotaste una decisión basada en sus números.
+    modules:
+      - slug: kdp-ads-start
+        title: Empieza con poco
+        lessons:
+          - kdp-ads-how-they-work
+          - kdp-ads-auto-campaign
+          - kdp-ads-manual-targeting
+          - kdp-ads-budget-stop-rules
+      - slug: kdp-ads-learn
+        title: Aprende de los números
+        lessons:
+          - kdp-ads-read-numbers
+          - kdp-ads-improve-pause
+          - kdp-ads-decision
+  - slug: kdp-money
+    title: Números y dinero
+    outcome: Sabes leer los informes de KDP, sabes cuándo y cómo te pagan, haces el seguimiento del beneficio por libro, manejas lo básico de impuestos y tomas una decisión a 90 días.
+    accessTier: premium
+    milestone:
+      title: Revisión a 90 días hecha
+      description: Tu hoja de beneficios está al día con las regalías y costes finales, tus hábitos fiscales están en marcha y tomaste una decisión por escrito sobre tu libro.
+    modules:
+      - slug: kdp-money-track
+        title: Haz el seguimiento del dinero
+        lessons:
+          - kdp-reports
+          - kdp-getting-paid
+          - kdp-profit-sheet
+      - slug: kdp-money-review
+        title: Impuestos y revisión
+        lessons:
+          - kdp-taxes-royalties
+          - kdp-90-day-review
+  - ref: run-like-a-business
+  - slug: kdp-run-publishing
+    title: Dirige un negocio editorial
+    outcome: Haces el seguimiento de las regalías por libro, pruebas precios, y gestionas con calma las reseñas, los errores, los avisos de la cuenta, las copias y los formularios de impuestos.
+    accessTier: premium
+    milestone:
+      title: Negocio editorial organizado
+      description: Revisas cada mes el beneficio por libro y has comprobado cada libro frente a las reglas de contenido de KDP.
+    modules:
+      - slug: kx-run
+        title: Dirige tus libros
+        lessons:
+          - kx-royalties-every-month
+          - kx-price-tests
+          - kx-reviews-cant-answer
+          - kx-errors-new-edition
+          - kx-content-warnings-account
+          - kx-piracy-copycats
+  - ref: marketing-that-sells
+  - slug: kdp-ads-scale
+    title: Anuncios de libros a gran escala
+    outcome: Juzgas tus anuncios por el beneficio de la serie, con segmentación, Sponsored Brands, anuncios en Meta, sitios de promoción y reglas claras de presupuesto.
+    accessTier: premium
+    milestone:
+      title: Anuncios basados en el beneficio de la serie
+      description: Conoces el valor de lectura continuada por cada lector del libro 1 y usas reglas de presupuesto escritas.
+    modules:
+      - slug: kx-ads
+        title: Anuncios que hacen crecer un catálogo
+        lessons:
+          - kx-ads-across-series
+          - kx-targeting-at-scale
+          - kx-sponsored-brands-authors
+          - kx-read-through-profit
+          - kx-facebook-ads-books
+          - kx-promo-sites-bookbub
+          - kx-budget-scaling-rules
+  - slug: kdp-readers
+    title: Lectores que vuelven
+    outcome: Un boletín, un regalo para lectores, páginas finales, un equipo de lectores previos y una comunidad hacen que los lectores vuelvan con cada libro.
+    accessTier: premium
+    milestone:
+      title: Lista de lectores en crecimiento
+      description: Tu regalo para lectores y tu boletín están activos, cada libro tiene páginas finales y conoces la lectura continuada de tu serie.
+    modules:
+      - slug: kx-readers
+        title: Tus lectores
+        lessons:
+          - kx-reader-magnet-newsletter
+          - kx-bookfunnel-tools
+          - kx-back-matter-next-book
+          - kx-series-read-through
+          - kx-reader-community
+          - kx-selling-books-directly
+  - slug: kdp-author-brand
+    title: Tú como marca de autor
+    outcome: Tu sitio web, una red social, apariciones públicas y productos extra te convierten en un autor al que los lectores siguen.
+    accessTier: premium
+    milestone:
+      title: Casa de autor en marcha
+      description: Tu sitio web de autor está activo y tienes un plan semanal para las redes sociales.
+    modules:
+      - slug: kx-author
+        title: Tu marca de autor
+        lessons:
+          - kx-author-website
+          - kx-social-sells-books
+          - kx-podcasts-talks
+          - kx-courses-products-books
+  - slug: kdp-catalogue
+    title: Estrategia de catálogo
+    outcome: Planificas los libros como un catálogo con series, portadas renovadas, packs, formatos extra, libros de temporada y traducciones.
+    accessTier: premium
+    milestone:
+      title: Catálogo trazado
+      description: Tienes un mapa de tus próximos 6 libros y un libro de poca venta renovado.
+    modules:
+      - slug: kx-cat
+        title: Planifica tu catálogo
+        lessons:
+          - kx-catalogue-thinking
+          - kx-series-at-scale
+          - kx-new-covers-slow-books
+          - kx-box-sets-bundles
+          - kx-large-print-companions
+          - kdp-hardcover-expanded
+          - kx-seasonal-books
+          - kdp-translations
+  - slug: kdp-outsourcing
+    title: Delegar libros
+    outcome: Escritores fantasma, editores, diseñadores e ilustradores te ayudan a publicar más, con derechos claros y controles de calidad.
+    accessTier: premium
+    milestone:
+      title: Delegación preparada
+      description: Tienes plantillas de encargo, contratos con derechos y una lista de comprobación antes de publicar que incluye el aviso de IA.
+    modules:
+      - slug: kx-out
+        title: Tu equipo editorial
+        lessons:
+          - kx-ghostwriters-ethically
+          - kx-editors
+          - kx-cover-designers-scale
+          - kx-illustrator-contracts
+          - kx-formatting-workflow
+          - kx-quality-ai-disclosure
+  - ref: team-systems-automation
+  - slug: kdp-wide-direct
+    title: Más tiendas y venta directa
+    outcome: Conoces las tiendas más allá de Amazon y decides entre KDP Select y publicar en varias tiendas con tus propios números.
+    accessTier: premium
+    milestone:
+      title: Distribución decidida
+      description: Has tomado una decisión de Select o varias tiendas para cada serie.
+    modules:
+      - slug: kx-wide
+        title: Más allá de Amazon
+        lessons:
+          - kx-kobo-apple-books
+          - kx-google-play-books
+          - kx-draft2digital
+          - kx-ingramspark
+          - kx-wide-or-select-numbers
+  - slug: kdp-long-term-rights
+    title: Derechos a largo plazo
+    outcome: El audio, las licencias y unos buenos registros convierten tu catálogo en un activo a largo plazo.
+    accessTier: premium
+    milestone:
+      title: Plan a largo plazo escrito
+      description: Has planificado los audiolibros y escrito un plan de catálogo a 3 años.
+    modules:
+      - slug: kx-rights
+        title: Tu catálogo como activo
+        lessons:
+          - kx-audiobooks-at-scale
+          - kx-licensing-rights
+          - kx-catalogue-long-term-value
+          - kdp-outsource-keep-stop

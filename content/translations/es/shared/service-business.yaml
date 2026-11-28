@@ -1,0 +1,51 @@
+phases:
+  - slug: run-service-business
+    title: Dirige un negocio de servicios
+    outcome: Haces seguimiento de cada contacto y cliente, calculas tus ingresos, conoces tu capacidad real y te proteges en cuanto a propiedad, impuestos y agotamiento.
+    accessTier: premium
+    milestone:
+      title: Negocio de servicios organizado
+      description: Tu tablero de clientes potenciales está activo, tienes una previsión de ingresos a 3 meses, un horario de trabajo fijo y reglas claras de comunicación con los clientes.
+    modules:
+      - slug: sv-clients
+        title: Clientes y capacidad
+        lessons:
+          - sv-client-pipeline-crm
+          - sv-forecast-income
+          - sv-capacity-clients
+          - sv-client-communication
+      - slug: sv-protect
+        title: Protégete
+        lessons:
+          - sv-confidentiality-ip
+          - sv-cross-border-tax
+          - sv-avoiding-burnout
+  - slug: market-yourself
+    title: "Promociónate: orgánico, contenido y anuncios de pago"
+    outcome: Los clientes te encuentran gracias al contenido, las recomendaciones y pequeñas pruebas de pago, y sabes cuánto cuesta conseguir cada cliente nuevo.
+    accessTier: premium
+    milestone:
+      title: Sistema de marketing en marcha
+      description: Tienes tu página de marca, una página de destino que consigue llamadas, un ritmo semanal de contenido, una prueba de pago y un registro de clientes potenciales.
+    modules:
+      - slug: my-organic
+        title: Orgánico
+        lessons:
+          - my-personal-brand-one-page
+          - my-linkedin-organic
+          - my-tiktok-instagram-services
+          - my-youtube-podcasts-authority
+          - my-case-studies-content
+          - my-newsletter-clients-read
+      - slug: my-referrals
+        title: Recomendaciones y tu página
+        lessons:
+          - my-referral-partner-marketing
+          - my-landing-page-books-calls
+      - slug: my-paid
+        title: Anuncios de pago
+        lessons:
+          - my-meta-lead-ads-services
+          - my-google-search-ads-services
+          - my-retargeting-follow-up
+          - my-measure-leads-cost

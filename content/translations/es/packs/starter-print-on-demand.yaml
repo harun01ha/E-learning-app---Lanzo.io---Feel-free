@@ -1,0 +1,15 @@
+slug: starter-print-on-demand
+title: "Pack de inicio de impresión bajo demanda"
+summary: "Una calculadora de beneficios con las tarifas de Etsy incluidas y la comprobación de propiedad intelectual que protege tu tienda."
+route: print-on-demand
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-print-on-demand
+items:
+  - title: "Calculadora de beneficios de impresión bajo demanda"
+    kind: spreadsheet
+    description: "Metes el precio base, el envío y las tarifas de Etsy; obtienes el beneficio por venta."
+    file: pod-profit-calculator.xlsx
+  - title: "Antes de imprimir: la comprobación de propiedad intelectual"
+    kind: checklist
+    description: "Qué no imprimir nunca y cómo comprobar cualquier frase en 2 minutos."
+    file: pod-ip-check.pdf

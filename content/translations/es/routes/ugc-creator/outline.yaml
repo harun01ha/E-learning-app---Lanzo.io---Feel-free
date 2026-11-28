@@ -1,0 +1,250 @@
+route:
+  slug: ugc-creator
+  name: Creador de UGC
+  track:
+    slug: content-creation
+    name: Creación de contenido
+  summary: "Pasa de cero a tus primeros vídeos cortos pagados para marcas, con un portafolio de práctica, precios claros y formas de trabajar honestas y seguras. Después conviértelo en un negocio de creador de verdad: mejores resultados para los clientes, clientes más grandes, acuerdos mensuales e ingresos más allá de los vídeos."
+  intro:
+    - title: Qué es
+      text: Haces vídeos cortos para que las marcas los usen en sus anuncios y redes sociales. Es tu contenido para sus canales, no para tus propios seguidores.
+    - title: Cómo gana dinero
+      text: Las marcas te pagan por vídeo o por paquete. Tu portafolio y tus precios claros son lo que te consigue el trabajo.
+    - title: Qué harás
+      text: Elegirás un nicho, grabarás vídeos de práctica, crearás un portafolio y conseguirás tus primeros vídeos pagados. Después te promocionarás, lograrás mejores resultados, conseguirás clientes más grandes y añadirás acuerdos mensuales.
+roadmap:
+  title: Creador de UGC
+phases:
+  - slug: ugc-creator-quick-win
+    title: Tu victoria rápida
+    outcome: Tu primer resultado real, en una lección corta.
+    accessTier: free
+    milestone:
+      title: Primer vídeo grabado
+      description: Escribiste un guion con la estructura de cuatro partes y grabaste tu primer vídeo corto.
+    modules:
+      - slug: ugc-creator-quick-win-module
+        title: Victoria rápida
+        lessons:
+          - quick-win-ugc
+  - slug: ugc-how-it-works
+    title: Cómo funciona el UGC
+    outcome: Sabes qué venden los creadores de UGC, quién lo compra, los tipos de vídeo más habituales, el mercado de 2026 y si encaja contigo.
+    accessTier: free
+    milestone:
+      title: Decisión sobre la ruta tomada
+      description: Has detectado tres marcas reales que usan UGC, has elegido tres formatos para practicar y has decidido continuar.
+    modules:
+      - slug: ugc-the-job
+        title: El trabajo
+        lessons:
+          - what-ugc-is
+          - who-buys-ugc
+          - ugc-video-types
+      - slug: ugc-the-market
+        title: El mercado y tú
+        lessons:
+          - ugc-market-2026
+          - is-ugc-right-for-you
+  - slug: ugc-niche-setup
+    title: Nicho y equipo
+    outcome: Tienes uno o dos nichos, un equipo con el móvil probado, lugares en casa para grabar, herramientas gratuitas y una identidad profesional de creador.
+    accessTier: free
+    milestone:
+      title: Listo para grabar
+      description: Tu nicho está elegido, tu luz y tu sonido están probados, tus lugares de grabación están preparados y has exportado tu primer clip de prueba.
+    modules:
+      - slug: ugc-niche
+        title: Tu nicho
+        lessons:
+          - choose-ugc-niches
+      - slug: ugc-setup
+        title: Tu equipo
+        lessons:
+          - phone-light-sound-kit
+          - home-filming-set
+          - ugc-free-tools
+          - creator-email-and-accounts
+      - slug: ugc-niche-setup-ground-rules
+        title: Antes de continuar
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: creator-freelance-basics
+  - slug: ugc-first-videos
+    title: Haz tus primeros vídeos
+    outcome: Sabes escribir, grabar, editar y exportar un vídeo corto de UGC con tres versiones de gancho, y juzgarlo como lo haría una marca.
+    accessTier: premium
+    milestone:
+      title: Primer vídeo de práctica terminado
+      description: Tienes un vídeo de práctica terminado con tres versiones de gancho que obtiene 26 puntos o más en la autoevaluación.
+    modules:
+      - slug: ugc-scripts
+        title: Guiones y ganchos
+        lessons:
+          - ugc-script-shape
+          - ugc-hooks
+      - slug: ugc-filming
+        title: Grabación
+        lessons:
+          - ugc-filming-yourself
+          - ugc-b-roll
+          - ugc-voiceovers
+      - slug: ugc-editing
+        title: Edición y revisión
+        lessons:
+          - ugc-editing-basics
+          - ugc-captions-music-export
+          - ugc-video-self-check
+  - slug: ugc-portfolio-prices
+    title: Portafolio y precios
+    outcome: Tienes un portafolio de práctica etiquetado en línea, paquetes claros, una tarifa con extras y tus condiciones de trabajo habituales.
+    accessTier: premium
+    milestone:
+      title: Portafolio en línea y precios fijados
+      description: Tu página de portafolio muestra cuatro o más vídeos de práctica etiquetados, y tu tarifa y tus condiciones de trabajo están listas para enviar.
+    modules:
+      - slug: ugc-portfolio
+        title: Tu portafolio
+        lessons:
+          - plan-practice-videos
+          - free-portfolio-page
+      - slug: ugc-prices
+        title: Tus precios y condiciones
+        lessons:
+          - ugc-packages
+          - ugc-usage-rights
+          - ugc-rate-card
+          - ugc-working-terms
+  - slug: ugc-find-brands
+    title: Encuentra marcas y haz propuestas
+    outcome: Tienes un perfil en un marketplace, una lista de 50 marcas, plantillas de propuesta y de seguimiento, y un registro con tus primeros números de contactos.
+    accessTier: premium
+    milestone:
+      title: Contactos en marcha
+      description: Tu perfil de marketplace está activo, has enviado al menos diez propuestas personalizadas con seguimientos y tu registro muestra tus números semanales.
+    modules:
+      - slug: ugc-where-to-look
+        title: Dónde encontrar trabajo
+        lessons:
+          - where-brands-find-creators
+          - ugc-marketplace-profile
+          - build-brand-list
+      - slug: ugc-outreach
+        title: Cómo hacer propuestas
+        lessons:
+          - ugc-pitch-email
+          - ugc-social-dms
+          - ugc-follow-ups
+          - ugc-outreach-tracker
+  - slug: ugc-do-the-job
+    title: Haz el trabajo
+    outcome: Sabes llevar un trabajo pagado desde el encargo hasta el cobro, con condiciones claras, un guion aprobado, una entrega organizada y un cierre que lleva a más trabajo.
+    accessTier: premium
+    milestone:
+      title: Proceso de trabajo listo
+      description: Tu lista de comprobación del encargo, tu lista de señales de alerta en contratos, tu formato de aprobación de guion, tu plantilla de producción y tus plantillas de revisiones y de entrega están listas, o has terminado un primer trabajo pagado.
+    modules:
+      - slug: ugc-before-filming
+        title: Antes de grabar
+        lessons:
+          - ugc-brief-and-kickoff
+          - ugc-contract-red-flags
+          - ugc-deposits-and-terms
+          - ugc-script-to-brief
+      - slug: ugc-make-and-deliver
+        title: Haz y entrega
+        lessons:
+          - ugc-production-day
+          - ugc-handling-revisions
+          - ugc-delivering-files
+          - ugc-invoice-and-wrap-up
+  - ref: run-like-a-business
+  - ref: run-service-business
+  - slug: ugc-run-business
+    title: Dirige un negocio de creador
+    outcome: Las grabaciones, los productos, los archivos, los derechos de uso y la comunicación con las marcas funcionan con un sistema sencillo.
+    accessTier: premium
+    milestone:
+      title: Negocio de creador organizado
+      description: Agrupas las grabaciones por lotes, haces seguimiento de productos y derechos de uso, y envías a cada marca tus reglas de trabajo.
+    modules:
+      - slug: ur-run-production
+        title: Producción
+        lessons:
+          - ur-batching-shoots-calendar
+          - ur-products-keep-return-tax
+          - ur-file-storage-delivery
+      - slug: ur-run-rights
+        title: Derechos y reglas
+        lessons:
+          - ur-usage-rights-renewals
+          - ur-brand-communication-rules
+          - ur-raw-footage-policy
+          - ur-gear-upgrades-pay-back
+          - ugc-monthly-numbers
+  - slug: ugc-better-results
+    title: Mejores resultados para las marcas
+    outcome: Entiendes los números de los anuncios, entregas variaciones de ganchos y los formatos que compran las marcas, y añades ingresos de afiliado en TikTok Shop y Amazon.
+    accessTier: premium
+    milestone:
+      title: Creador centrado en resultados
+      description: Entregas 3 ganchos por vídeo, has pedido resultados a las marcas y has escrito tu primera página de estrategia creativa.
+    modules:
+      - slug: ur-res-ads
+        title: Anuncios que funcionan
+        lessons:
+          - ur-reading-ad-results
+          - ur-hook-variations
+          - ur-iteration-packages
+          - ur-ad-formats-brands-buy
+      - slug: ur-res-more
+        title: Más formas de ganar dinero
+        lessons:
+          - ur-tiktok-shop-affiliate
+          - ur-amazon-influencer-program
+          - ur-brief-to-creative-strategy
+  - ref: market-yourself
+  - slug: ugc-bigger-clients
+    title: Clientes más grandes
+    outcome: Consigues agencias y pagos mensuales recurrentes con casos de estudio reales, contactos a gran escala y precios justos por el uso de pago.
+    accessTier: premium
+    milestone:
+      title: Clientes más grandes contactados
+      description: Has propuesto tu trabajo a 5 agencias, enviado una propuesta de pago mensual recurrente y tienes una tabla de precios por uso y una lista de comprobación de contratos.
+    modules:
+      - slug: ur-big-win
+        title: Consigue clientes más grandes
+        lessons:
+          - ur-agencies-as-clients
+          - ugc-retainers
+          - ur-case-studies-real-numbers
+          - ur-ugc-platforms-compared
+          - ur-outreach-at-scale
+      - slug: ur-big-deal
+        title: Precio y contratos
+        lessons:
+          - ugc-whitelisting-spark-ads
+          - ur-pricing-paid-usage
+          - ugc-performance-deals
+          - ur-negotiating-contracts
+          - ugc-raising-rates
+  - ref: team-systems-automation
+  - slug: ugc-beyond-videos
+    title: Crece más allá de tus propios vídeos
+    outcome: Has elegido tu siguiente camino, desde un pequeño equipo de creadores hasta la edición, la estrategia o tu propio canal, con un plan a 12 meses.
+    accessTier: premium
+    milestone:
+      title: Plan a 12 meses escrito
+      description: Has trazado tus fuentes de ingresos y escrito un plan de una página para los próximos 12 meses.
+    modules:
+      - slug: ur-beyond
+        title: Tus próximos pasos
+        lessons:
+          - ur-small-creator-team
+          - ur-editing-as-a-service
+          - ur-creative-strategist-work
+          - ur-own-organic-channel
+          - ur-mixing-income-sources
+          - ugc-keep-change-or-stop
+          - ur-next-12-months

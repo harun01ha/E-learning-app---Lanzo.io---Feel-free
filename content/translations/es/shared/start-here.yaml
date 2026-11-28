@@ -1,0 +1,15 @@
+phases:
+  - slug: plan-and-ground-rules
+    title: Tu plan y las reglas del juego
+    outcome: Sabes cuánto dinero y cuánto tiempo vas a invertir, y las reglas que vas a seguir.
+    accessTier: premium
+    milestone:
+      title: Límite de presupuesto y tiempo semanal fijados
+      description: Has escrito lo máximo que puedes permitirte perder y has reservado en tu calendario tu tiempo semanal de trabajo.
+    modules:
+      - slug: plan-and-ground-rules
+        title: Antes de gastar
+        lessons:
+          - your-money-plan
+          - your-weekly-time-plan
+          - honest-business-rules

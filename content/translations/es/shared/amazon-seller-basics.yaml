@@ -1,0 +1,67 @@
+phases:
+  - slug: fba-supplier
+    title: Encuentra un proveedor
+    outcome: Un proveedor comprobado, una muestra probada y un pedido hecho con pago seguro y una inspección reservada.
+    accessTier: premium
+    milestone:
+      title: Muestra aprobada y pedido hecho
+      description: Comparaste las muestras de al menos dos proveedores, elegiste uno, firmaste un pedido con condiciones claras y pagaste el depósito con un método protegido.
+    modules:
+      - slug: fba-supplier-search
+        title: Encuentra y comprueba proveedores
+        lessons:
+          - fba-where-products-are-made
+          - fba-finding-suppliers-alibaba
+          - fba-checking-supplier-is-real
+          - fba-asking-for-quotes
+      - slug: fba-supplier-order
+        title: Muestras y pedido
+        lessons:
+          - fba-samples
+          - fba-price-moq-terms
+          - fba-paying-safely-contract
+          - fba-inspection-before-shipping
+  - slug: fba-brand-safety
+    title: Marca, seguridad y embalaje
+    outcome: Una marca con la marca registrada solicitada, los códigos de barras correctos, un embalaje que protege tu producto y los documentos de seguridad que tu producto necesita.
+    accessTier: premium
+    milestone:
+      title: Producto listo para lanzar
+      description: Tu marca registrada está solicitada, tu código de barras y tus etiquetas están decididos, las especificaciones de embalaje están con el proveedor y tus documentos de seguridad están en una carpeta.
+    modules:
+      - slug: fba-brand
+        title: Tu marca
+        lessons:
+          - fba-brand-name
+          - fba-trademark-brand-registry
+          - fba-barcodes-gtin-fnsku
+          - fba-packaging-inserts
+      - slug: fba-safety
+        title: Seguridad y protección
+        lessons:
+          - fba-product-safety-us
+          - fba-product-liability-insurance
+          - fba-launch-ready-checklist
+  - slug: fba-account-listing
+    title: Cuenta de vendedor y ficha de producto
+    outcome: Una cuenta de vendedor de Amazon verificada y una ficha completa lista para tu stock.
+    accessTier: premium
+    milestone:
+      title: Cuenta verificada y ficha completa
+      description: Tu cuenta Profesional pasó las comprobaciones de identidad, los datos de impuestos y pagos están configurados, y tu ficha tiene un título que cumple las normas, puntos destacados, viñetas, imágenes y precio.
+    modules:
+      - slug: fba-account
+        title: Tu cuenta de vendedor
+        lessons:
+          - fba-choosing-plan-account-type
+          - fba-registering-identity
+          - fba-tax-payment-setup
+      - slug: fba-listing
+        title: Tu ficha de producto
+        lessons:
+          - fba-creating-listing
+          - fba-keywords
+          - fba-title-bullets-description
+          - fba-photos-video
+          - fba-a-plus-content
+          - fba-setting-price

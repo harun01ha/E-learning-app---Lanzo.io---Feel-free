@@ -1,0 +1,15 @@
+slug: starter-freelancing
+title: "Pack de inicio de freelancing"
+summary: "Tu tarifa mínima calculada por ti, un registro de contactos y la oferta de 4 líneas."
+route: freelancing
+# The pack unlocks when the learner ticks this lesson's action as done.
+unlockedBy: quick-win-freelancing
+items:
+  - title: "Calculadora de tarifa mínima y registro de contactos"
+    kind: spreadsheet
+    description: "Tu precio más bajo por hora y por pieza, más un registro de seguimiento."
+    file: freelance-rate-and-outreach.xlsx
+  - title: "Tu primera oferta"
+    kind: checklist
+    description: "La oferta de 4 líneas y cómo comprobarla con trabajos reales."
+    file: freelance-first-offer.pdf

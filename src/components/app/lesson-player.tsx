@@ -886,13 +886,17 @@ function ActionCard({
             {confirmed && <Check className="size-4" strokeWidth={3} />}
           </span>
           <span className="font-semibold">
-            {confirmed ? t("Done. Nice work.") : t("I've completed this action")}
+            {confirmed
+              ? t("Done. Nice work.")
+              : t("I've completed this action")}
           </span>
         </label>
       )}
       {loaded && !confirmed && (
         <p className="text-muted-foreground text-sm">
-          {t("Not ready yet? That's fine. You can finish the lesson now and tick this later.")}
+          {t(
+            "Not ready yet? That's fine. You can finish the lesson now and tick this later.",
+          )}
         </p>
       )}
     </div>
@@ -1019,7 +1023,9 @@ function Completion({
         </h1>
         {actionOpen ? (
           <p className="text-muted-foreground mt-2 text-base leading-relaxed">
-            {t("Lesson read. Your action is now on your To-do list: split it into small steps there, and tick it when it's done.")}
+            {t(
+              "Lesson read. Your action is now on your To-do list: split it into small steps there, and tick it when it's done.",
+            )}
           </p>
         ) : (
           lesson.outcome && (
@@ -1132,7 +1138,9 @@ function Completion({
         <section className="bg-success-soft mt-6 rounded-2xl p-4">
           <h2 className="font-display text-lg font-bold">{t("Setup done")}</h2>
           <p className="mt-1 text-base">
-            {t("You did this once, and it counts for every route. Now choose the business you'll build.")}
+            {t(
+              "You did this once, and it counts for every route. Now choose the business you'll build.",
+            )}
           </p>
         </section>
       )}
@@ -1168,7 +1176,9 @@ function Completion({
             {t("You reached the end of this route")}
           </h2>
           <p className="mt-1 text-base">
-            {t("Every lesson is done. Your roadmap stays here whenever you need it.")}
+            {t(
+              "Every lesson is done. Your roadmap stays here whenever you need it.",
+            )}
           </p>
         </section>
       )}

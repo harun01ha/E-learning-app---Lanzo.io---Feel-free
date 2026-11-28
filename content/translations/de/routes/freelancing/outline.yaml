@@ -1,0 +1,346 @@
+route:
+  slug: freelancing
+  name: Freelancing
+  track: { slug: services, name: Dienstleistungen }
+  summary: "Komm von null zu deinem ersten zahlenden Freelance-Kunden und Folgeaufträgen, mit einer Fähigkeit, die im KI-Zeitalter gefragt ist, einem klaren Angebot und Preis, einem gekennzeichneten Übungsportfolio und ehrlichen, sicheren Arbeitsweisen. Danach baust du es zu einem echten Dienstleistungsgeschäft aus: Premium-Kunden, monatliches Einkommen und vielleicht eine Agentur."
+  intro:
+    - title: "Was es ist"
+      text: "Du verkaufst Kunden online eine Fähigkeit, pro Projekt oder pro Stunde. Diese Route konzentriert sich auf Fähigkeiten, die im KI-Zeitalter gefragt sind."
+    - title: "Wie es Geld bringt"
+      text: "Kunden bezahlen dich für fertige Arbeit. Du bestimmst deinen Preis, und wiederkehrende Kunden machen es stabil."
+    - title: "Was du tun wirst"
+      text: "Du wählst eine Fähigkeit und eine Nische, baust ein Portfolio auf, schreibst ein klares Angebot und gewinnst deine ersten Kunden. Danach vermarktest du dich, erhöhst deine Preise, nimmst monatliche Retainer dazu und wächst zu einer kleinen Agentur."
+roadmap:
+  title: Freelancing
+phases:
+  - slug: freelancing-quick-win
+    title: Dein schneller Erfolg
+    outcome: Dein erstes echtes Ergebnis, in einer kurzen Lektion.
+    accessTier: free
+    milestone:
+      title: Erstes Angebot geschrieben
+      description: Du hast ein Angebot in 4 Zeilen geschrieben und drei echte Stellenanzeigen gefunden, die danach suchen.
+    modules:
+      - slug: freelancing-quick-win-module
+        title: Schneller Erfolg
+        lessons:
+          - quick-win-freelancing
+  - slug: fl-how-it-works
+    title: So funktioniert Freelancing 2026
+    outcome: Du weißt, was Freelancer verkaufen, was KI verändert hat, woher Kunden kommen und welche Schritte von null zu einem wiederkehrenden Kunden führen.
+    accessTier: free
+    milestone:
+      title: Dein Plan steht
+      description: Du hast deine Wochenstunden, deine Regeln für den Nebenjob, deine grundlegende Arbeitsumgebung und den Schritt der Roadmap aufgeschrieben, an dem du gerade bist.
+    modules:
+      - slug: fl-the-job
+        title: Der Job
+        lessons:
+          - what-freelancing-is
+          - ai-and-freelancing-2026
+          - where-freelance-work-comes-from
+      - slug: fl-your-start
+        title: Dein Start
+        lessons:
+          - start-freelancing-on-the-side
+          - the-freelance-roadmap
+          - freelance-work-setup
+  - slug: fl-niche
+    title: Wähle deine Nische, mit Blick auf KI
+    outcome: Du kennst die klassischen und die KI-Nischen für Dienstleistungen, die Risiken jeder Nische und hast die Nachfrage für deine erste Dienstleistung getestet.
+    accessTier: free
+    milestone:
+      title: Nische gewählt
+      description: Du hast drei Dienstleistungen bewertet, den KI-Risikotest gemacht und echte Stellenanzeigen, Gigs und Unternehmen für deine erste Dienstleistung geprüft.
+    modules:
+      - slug: fl-niche-choose
+        title: So wählst du
+        lessons:
+          - pick-your-freelance-service
+          - classic-freelance-niches
+          - ai-niche-map
+      - slug: fl-niche-ai
+        title: KI-Nischen für Dienstleistungen
+        lessons:
+          - vibe-coding-as-a-service
+          - ai-automation-as-a-service
+          - ai-chatbots-and-voice-agents
+          - ai-video-images-and-ads
+          - ai-data-work
+      - slug: fl-niche-decide
+        title: Entscheiden und testen
+        lessons:
+          - stay-useful-as-ai-grows
+          - test-your-niche
+      - slug: fl-niche-ground-rules
+        title: Bevor du weitermachst
+        lessons:
+          - ground-rules
+  - ref: plan-and-ground-rules
+  - ref: creator-freelance-basics
+  - slug: fl-vibe-coding
+    title: "Skill-Track: Websites und Tools per Vibe Coding (optional)"
+    outcome: Du kannst eine kleine Unternehmenswebsite mit KI-Tools planen, bauen, absichern, testen, veröffentlichen und übergeben.
+    accessTier: premium
+    milestone:
+      title: Übungsseite übergeben
+      description: Deine gekennzeichnete Übungswebsite ist live, besteht die Testcheckliste und hat ein vollständiges Übergabepaket.
+    modules:
+      - slug: fl-vibe-plan
+        title: Planen
+        lessons:
+          - vibe-coding-what-it-can-do
+          - choose-your-vibe-coding-tool
+          - brief-to-build-plan
+      - slug: fl-vibe-build
+        title: Bauen und starten
+        lessons:
+          - build-a-small-business-website
+          - forms-bookings-payments-safely
+          - domain-hosting-go-live
+      - slug: fl-vibe-handover
+        title: Testen und übergeben
+        lessons:
+          - test-before-handover
+          - handover-and-care-plans
+  - slug: fl-ai-automation
+    title: "Skill-Track: KI-Automatisierung (optional)"
+    outcome: Du kannst einen Geschäftsprozess abbilden, Automatisierungen mit KI-Schritten bauen und testen, Schlüssel und Daten schützen und alles mit Dokumentation übergeben.
+    accessTier: premium
+    milestone:
+      title: Übungsautomatisierung übergeben
+      description: Du hast eine funktionierende Übungsautomatisierung mit einem KI-Schritt, Fehlermeldungen, einem getesteten Chatbot oder Sortierschritt und einem einseitigen Übergabedokument.
+    modules:
+      - slug: fl-auto-basics
+        title: Grundlagen
+        lessons:
+          - thinking-in-automations
+          - first-zapier-or-make-automation
+          - n8n-basics
+      - slug: fl-auto-ai
+        title: KI hinzufügen
+        lessons:
+          - ai-steps-costs-and-keys
+          - website-chatbot-from-business-info
+      - slug: fl-auto-reliable
+        title: Mach es zuverlässig
+        lessons:
+          - automation-testing-error-alerts
+          - document-and-hand-over-automation
+  - slug: fl-offer
+    title: Dein Angebot und dein Preis
+    outcome: Du hast ein geschnürtes Angebot in drei Stufen mit Preisen, eine einseitige Leistungsbeschreibung und eine ehrliche Art, den Einsatz von KI zu erklären.
+    accessTier: premium
+    milestone:
+      title: Angebot bereit zum Verkauf
+      description: Dein Angebot in drei Stufen hat Preise über deiner Untergrenze, eine Vorlage für die Leistungsbeschreibung, eine Liste von Extras und eine Zeile zu KI.
+    modules:
+      - slug: fl-offer-package
+        title: Schnüre das Paket
+        lessons:
+          - package-your-service
+          - three-tier-packages
+      - slug: fl-offer-price
+        title: Bestimme den Preis
+        lessons:
+          - freelance-pricing-models
+          - your-first-freelance-prices
+          - scope-revisions-exclusions
+          - pricing-ai-assisted-work
+  - slug: fl-portfolio
+    title: Portfolio und Profil
+    outcome: Du hast gekennzeichnete Übungsprojekte mit Fallstudien, eine Portfolioseite, ein auf Kunden ausgerichtetes LinkedIn-Profil, ehrliche Referenzen und einen getesteten Pitch.
+    accessTier: premium
+    milestone:
+      title: Belege bereit
+      description: Deine Portfolioseite zeigt drei gekennzeichnete Projekte mit Fallstudien, dein LinkedIn spricht Kunden an, und dein Pitch ist getestet.
+    modules:
+      - slug: fl-portfolio-proof
+        title: Deine Belege
+        lessons:
+          - portfolio-without-clients
+          - case-studies-that-sell
+          - one-page-portfolio-site
+      - slug: fl-portfolio-profile
+        title: Dein Profil
+        lessons:
+          - linkedin-profile-for-clients
+          - first-testimonials-honestly
+          - your-one-line-pitch
+  - slug: fl-marketplaces
+    title: Kunden auf Marktplätzen gewinnen
+    outcome: Du hast ein Marktplatzprofil oder einen Gig live, ein System für Angebote oder Gigs und kennst die Gebühren, Regeln und Betrugsmaschen.
+    accessTier: premium
+    milestone:
+      title: Marktplatz live
+      description: Dein Profil oder Gig ist live, deine Preise funktionieren nach Abzug der Gebühren, und du hast ein Wochenziel und eine Auswertung.
+    modules:
+      - slug: fl-market-choose
+        title: Wähle
+        lessons:
+          - marketplaces-compared
+      - slug: fl-market-upwork
+        title: Upwork
+        lessons:
+          - your-upwork-profile
+          - upwork-proposals-and-connects
+      - slug: fl-market-fiverr
+        title: Fiverr
+        lessons:
+          - your-first-fiverr-gig
+          - getting-found-on-fiverr
+      - slug: fl-market-safe
+        title: Bleib sicher
+        lessons:
+          - marketplace-rules
+          - reviews-job-success-levels
+          - marketplace-scams
+  - slug: fl-direct
+    title: Kunden direkt gewinnen
+    outcome: Du kannst Unternehmen finden, die dich brauchen, sie im Rahmen der Regeln ansprechen, Erstgespräche führen, Angebote schicken und jeden Lead verfolgen.
+    accessTier: premium
+    milestone:
+      title: Akquise läuft
+      description: Dein Netzwerk weiß Bescheid, du hast eine Leadliste mit 50 Unternehmen, 20 persönliche Nachrichten verschickt und einen Tracker mit wöchentlicher Auswertung.
+    modules:
+      - slug: fl-direct-find
+        title: Kunden finden
+        lessons:
+          - start-with-people-you-know
+          - find-leads
+          - cold-outreach-rules
+          - personal-outreach-with-ai
+      - slug: fl-direct-win
+        title: Kunden gewinnen
+        lessons:
+          - the-discovery-call
+          - proposals-that-win
+          - follow-ups-and-client-tracker
+  - slug: fl-deliver
+    title: Gute Arbeit abliefern
+    outcome: Du kannst einen Kunden einarbeiten, ihn auf dem Laufenden halten, KI sicher und ehrlich nutzen, die Qualität prüfen, Änderungen handhaben und Projekte sauber abschließen.
+    accessTier: premium
+    milestone:
+      title: Lieferpaket bereit
+      description: Deine Vorlagen für Onboarding, Updates, KI-Richtlinie, Qualität, Änderungswünsche, Abschluss und Bewertung liegen in einem Lieferpaket.
+    modules:
+      - slug: fl-deliver-start
+        title: Gut starten
+        lessons:
+          - client-onboarding
+          - project-tools-and-updates
+          - ai-in-delivery
+      - slug: fl-deliver-finish
+        title: Gut abschließen
+        lessons:
+          - quality-checks-before-delivery
+          - revisions-and-scope-creep
+          - project-handover-and-close
+          - ask-for-review-and-referral
+  - slug: fl-problems
+    title: Wenn etwas schiefgeht
+    outcome: Du kannst mit verspäteten Zahlungen, schwierigen Kunden, Streitfällen, dem Ende einer Zusammenarbeit und Kontoproblemen gelassen und im Rahmen der Regeln umgehen.
+    accessTier: premium
+    milestone:
+      title: Geschützt
+      description: Dein Ablauf bei verspäteten Zahlungen, deine Liste mit Warnzeichen, deine Textvorlagen, Notizen zu Streitfällen, Anmeldung in zwei Schritten und Backups stehen.
+    modules:
+      - slug: fl-problems-money
+        title: Geld und Kunden
+        lessons:
+          - late-payments-what-to-do
+          - difficult-clients
+          - marketplace-disputes
+      - slug: fl-problems-protect
+        title: Schütze dich
+        lessons:
+          - saying-no-and-ending
+          - protect-accounts-from-suspension
+  - ref: run-like-a-business
+  - ref: run-service-business
+  - slug: fl-client-work-scale
+    title: Kundenarbeit im großen Stil
+    outcome: Mehrere Kunden laufen reibungslos auf einem Board, mit erfasster Zeit, Checklisten, Berichten und sauberem Beginn und Ende.
+    accessTier: premium
+    milestone:
+      title: Kundenarbeit läuft nach einem System
+      description: Du verwaltest alle Projekte auf einem Board, kennst deinen Gewinn pro Kunde und nutzt Checklisten für Lieferung und Abschluss.
+    modules:
+      - slug: fr-run-plan
+        title: Planen und verfolgen
+        lessons:
+          - fr-project-pipeline
+          - fr-time-tracking-profit-per-client
+          - fr-handling-3-to-6-clients
+          - fr-delivery-checklists
+      - slug: fr-run-clients
+        title: Halte Kunden zufrieden
+        lessons:
+          - fr-client-reports
+          - fr-change-orders
+          - fr-offboarding-client
+          - fr-satisfaction-check-ins
+  - ref: market-yourself
+  - slug: fl-premium-clients
+    title: Premium-Kunden
+    outcome: Du gewinnst größere Kunden mit einer Spezialistenposition, wertbasierten und standardisierten Angeboten, den richtigen Unterlagen und ruhigen Verhandlungen.
+    accessTier: premium
+    milestone:
+      title: Bereit für größere Kunden
+      description: Du hast einen Pitch als Spezialist, ein standardisiertes Angebot, ein Lieferantenpaket und eine Liste mit 20 Zielunternehmen.
+    modules:
+      - slug: fr-prem-offer
+        title: Positionieren und Preise setzen
+        lessons:
+          - fr-moving-to-bigger-clients
+          - fr-value-based-pricing
+          - raising-your-freelance-prices
+          - fr-productised-services
+          - fr-positioning-specialist
+      - slug: fr-prem-deal
+        title: Unterlagen und Abschlüsse
+        lessons:
+          - fr-supplier-forms-insurance
+          - fr-master-agreements-sow
+          - fr-negotiating
+  - slug: fl-recurring-income
+    title: Wiederkehrendes Einkommen
+    outcome: Ein größerer Teil deines Einkommens kommt jeden Monat wieder, durch Retainer, Pflegepläne, Abos, Stammkunden und kleine Produkte.
+    accessTier: premium
+    milestone:
+      title: Wiederkehrendes Angebot live
+      description: Du hast früheren Kunden Pflegepläne in Stufen oder ein Abo angeboten und ein Upgrade für einen Retainer vorgeschlagen.
+    modules:
+      - slug: fr-rec
+        title: Monatliches Einkommen
+        lessons:
+          - freelance-retainers
+          - fr-maintenance-care-plans
+          - fr-subscription-services
+          - fr-moving-retainers-up
+          - repeat-clients-and-referrals
+          - products-from-your-service
+  - ref: team-systems-automation
+  - slug: fl-agency-path
+    title: Der Weg zur Agentur
+    outcome: Du weißt, wie du mit Subunternehmern, guten Margen, Qualitätskontrolle und den richtigen Verträgen über dich hinauswächst, und hast einen 90-Tage-Plan.
+    accessTier: premium
+    milestone:
+      title: Weg zur Agentur gewählt
+      description: Du hast einen Subunternehmer getestet, deine Margen berechnet, eine Vereinbarung mit Subunternehmern bereit und deinen 90-Tage-Plan geschrieben.
+    modules:
+      - slug: fr-agency-team
+        title: Baue das Team auf
+        lessons:
+          - fr-subcontractors
+          - fr-agency-margins
+          - fr-hiring-vetting
+          - fr-agency-quality-control
+      - slug: fr-agency-run
+        title: Führe die Agentur
+        lessons:
+          - fr-subcontractor-contracts
+          - fr-project-management-team
+          - fr-agency-insurance-legal
+          - fr-white-label-agencies
+          - time-energy-and-90-day-plan
