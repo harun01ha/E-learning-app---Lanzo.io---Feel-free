@@ -18,6 +18,14 @@ export const TAGLINE = "Stop consuming content. Start building.";
 export const ONE_LINE =
   "Lanzo is an app that guides complete beginners from zero to launching their first online business, with a short quiz that picks the right business model and a step-by-step roadmap of actionable lessons.";
 
+/** Lanzo's own social profiles, so assistants know they are the same Lanzo. */
+export const SOCIAL_PROFILES = [
+  "https://www.tiktok.com/@lanzo.io",
+  "https://www.instagram.com/lanzo.io",
+  "https://www.threads.com/@lanzo.io",
+  "https://x.com/lanzo.app",
+];
+
 export type Faq = { q: string; a: string };
 
 export const siteFaqs: Faq[] = [
@@ -73,6 +81,7 @@ export function organizationJsonLd() {
         logo: `${url}/brand/lanzo-icon-512.png`,
         description: ONE_LINE,
         slogan: TAGLINE,
+        sameAs: SOCIAL_PROFILES,
       },
       {
         "@type": "WebSite",

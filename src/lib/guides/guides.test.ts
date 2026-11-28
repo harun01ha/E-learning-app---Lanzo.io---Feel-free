@@ -36,3 +36,20 @@ describe("public route guides", () => {
     expect(full.length).toBeGreaterThan(text.length * 5);
   });
 });
+
+describe("free lessons on the website", () => {
+  it("lists only lessons from free phases, numbered in order", async () => {
+    const { freeLessons } = await import("./guides");
+    for (const g of await loadGuides()) {
+      const list = freeLessons(g);
+      expect(list.length).toBe(g.freeLessons);
+      expect(list.map((l) => l.n)).toEqual(list.map((_, i) => i + 1));
+      const premium = new Set(
+        g.phases
+          .filter((p) => !p.free)
+          .flatMap((p) => p.lessons.map((l) => l.slug)),
+      );
+      for (const l of list) expect(premium.has(l.slug)).toBe(false);
+    }
+  });
+});

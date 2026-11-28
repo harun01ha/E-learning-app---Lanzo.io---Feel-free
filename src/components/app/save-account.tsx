@@ -344,6 +344,7 @@ function GoogleWebButton({
     cb.current = onToken;
   });
   useEffect(() => {
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
     const render = () => {
       const g = (window as unknown as { google?: GoogleId }).google;
       if (!g || !box.current) return;
@@ -351,24 +352,36 @@ function GoogleWebButton({
         client_id: clientId,
         callback: (r) => cb.current(r.credential),
       });
+      box.current.replaceChildren();
       g.accounts.id.renderButton(box.current, {
-        theme: "outline",
+        // Google's dark button in dark mode, so it doesn't glare white.
+        theme: isDark(media) ? "filled_black" : "outline",
         size: "large",
         shape: "pill",
         text: "continue_with",
         width: Math.min(box.current.clientWidth || 360, 400),
       });
     };
+    media.addEventListener("change", render);
     const id = "google-gsi";
-    if (document.getElementById(id)) return render();
-    const s = document.createElement("script");
-    s.id = id;
-    s.src = "https://accounts.google.com/gsi/client";
-    s.async = true;
-    s.onload = render;
-    document.head.appendChild(s);
+    if (document.getElementById(id)) render();
+    else {
+      const s = document.createElement("script");
+      s.id = id;
+      s.src = "https://accounts.google.com/gsi/client";
+      s.async = true;
+      s.onload = render;
+      document.head.appendChild(s);
+    }
+    return () => media.removeEventListener("change", render);
   }, [clientId]);
   return <div ref={box} className="flex min-h-11 w-full justify-center" />;
+}
+
+/** Dark mode as the learner sees it: their setting, else the device's. */
+function isDark(media: MediaQueryList): boolean {
+  const theme = document.documentElement.dataset.theme;
+  return theme === "dark" || (theme !== "light" && media.matches);
 }
 
 function AppleLogo() {
