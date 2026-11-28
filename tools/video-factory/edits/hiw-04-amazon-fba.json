@@ -1,0 +1,77 @@
+{
+  "id": "hiw-04-amazon-fba",
+  "voice": "flow/hiw/04-voice.mp3",
+  "music": "flow/hiw/music.mp3",
+  "musicVolume": 0.13,
+  "clipVolume": 0.35,
+  "script": "How Amazon FBA actually works. [pause] You buy stock from a factory. You send it to Amazon's warehouse. When someone orders, Amazon packs it, ships it and handles returns. You pay fees for that, and you focus on the product and the listing. [pause] Simple. The hard part is knowing what to do first. [pause] Stop watching. Start building your first Amazon brand. [pause] Lanzo gives you every step, in order. Start free at lanzo.io.",
+  "cues": {
+    "stop": "Stop",
+    "build": "building",
+    "app": "Lanzo",
+    "end": "free",
+    "mid": "When",
+    "s0": "buy",
+    "s1": "send",
+    "s2": "packs",
+    "s3": "fees"
+  },
+  "clipsEnd": "stop",
+  "title": "How Amazon FBA *actually* works",
+  "steps": [
+    {
+      "text": "1 \u00b7 BUY STOCK",
+      "at": "s0"
+    },
+    {
+      "text": "2 \u00b7 SEND TO AMAZON",
+      "at": "s1"
+    },
+    {
+      "text": "3 \u00b7 AMAZON PACKS + SHIPS",
+      "at": "s2"
+    },
+    {
+      "text": "YOU PAY FEES",
+      "at": "s3"
+    }
+  ],
+  "clips": [
+    {
+      "video": "flow/hiw/04a.mp4"
+    },
+    {
+      "video": "flow/hiw/04b.mp4",
+      "from": "mid"
+    }
+  ],
+  "card": {
+    "from": "stop",
+    "text": "Stop\nwatching."
+  },
+  "routes": {
+    "from": "build",
+    "lead": "Start building\nyour first",
+    "items": [
+      {
+        "from": "build",
+        "word": "Amazon brand",
+        "image": "flow/hiw/04-still.jpg"
+      }
+    ]
+  },
+  "showcase": {
+    "from": "app",
+    "nav": "app/hiw/nav.png",
+    "screens": [
+      {
+        "image": "app/hiw/road-amazon-fba.png",
+        "text": "Every step,\n*in order.*"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}

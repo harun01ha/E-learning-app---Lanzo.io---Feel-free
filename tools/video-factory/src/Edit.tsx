@@ -59,6 +59,10 @@ export type EditSpec = {
   };
   /** Big line on top for the first seconds. */
   hook?: string;
+  /** Line kept on top for the whole story part (e.g. "How X actually works"). */
+  title?: string;
+  /** Step chips under the title, each from its spoken cue to the next one. */
+  steps?: { text: string; at: string }[];
   /** App screens for the ending (when there is no showcase). */
   outro?: { images: string[]; text?: string };
   /** Filled in by scripts/edit.mjs from the voiceover. */
@@ -150,6 +154,45 @@ const fadeIn = (frame: number, at = 0, len = 6) =>
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
+
+/** A gold chip that pops in for one step of the explanation. */
+const StepChip: React.FC<{ text: string }> = ({ text }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const s = spring({ frame, fps, config: { damping: 12, stiffness: 200 } });
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top: 500,
+        left: 0,
+        right: 0,
+        display: "flex",
+        justifyContent: "center",
+      }}
+    >
+      <div
+        style={{
+          transform: `scale(${interpolate(s, [0, 1], [0.6, 1])})`,
+          opacity: interpolate(s, [0, 0.3], [0, 1], {
+            extrapolateRight: "clamp",
+          }),
+          background: GOLD,
+          color: "#000",
+          fontFamily: "Bricolage Grotesque",
+          fontWeight: 800,
+          fontSize: 58,
+          borderRadius: 999,
+          padding: "16px 44px",
+          whiteSpace: "nowrap",
+          boxShadow: "0 10px 50px rgba(245,184,46,0.45)",
+        }}
+      >
+        {text}
+      </div>
+    </div>
+  );
+};
 
 /** One big line on black: the turn of the story. */
 const Card: React.FC<{ text: string }> = ({ text }) => {
@@ -458,6 +501,40 @@ export const Edit: React.FC<EditSpec> = (spec) => {
           />
         </Sequence>
       ))}
+      {spec.title ? (
+        <Sequence durationInFrames={clipsEnd}>
+          <div
+            style={{
+              position: "absolute",
+              top: 190,
+              left: 70,
+              right: 70,
+              textAlign: "center",
+              fontFamily: "Bricolage Grotesque",
+              fontWeight: 800,
+              fontSize: 80,
+              lineHeight: 1.05,
+              color: "#fff",
+              textShadow: "0 4px 30px rgba(0,0,0,0.9)",
+            }}
+          >
+            <Rich text={spec.title} />
+          </div>
+        </Sequence>
+      ) : null}
+      {(spec.steps ?? []).map((st, i, all) => {
+        const from = at(st.at);
+        const to = i + 1 < all.length ? at(all[i + 1].at) : clipsEnd;
+        return (
+          <Sequence
+            key={i}
+            from={from}
+            durationInFrames={Math.max(1, to - from)}
+          >
+            <StepChip text={st.text} />
+          </Sequence>
+        );
+      })}
       {spec.hook ? (
         <Sequence durationInFrames={Math.min(clipsEnd, 3 * FPS)}>
           <div

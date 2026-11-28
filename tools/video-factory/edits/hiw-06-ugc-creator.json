@@ -1,0 +1,77 @@
+{
+  "id": "hiw-06-ugc-creator",
+  "voice": "flow/hiw/06-voice.mp3",
+  "music": "flow/hiw/music.mp3",
+  "musicVolume": 0.13,
+  "clipVolume": 0.35,
+  "script": "How UGC creators actually get paid. [pause] Brands need videos that look like real customers, not ads. You film the product with your phone. Hands and voice, no big following needed. The brand pays you per video and runs it as an ad. [pause] Simple. The hard part is knowing what to do first. [pause] Stop watching. Start building your first UGC deal. [pause] Lanzo gives you every step, in order. Start free at lanzo.io.",
+  "cues": {
+    "stop": "Stop",
+    "build": "building",
+    "app": "Lanzo",
+    "end": "free",
+    "mid": "Hands",
+    "s0": "Brands",
+    "s1": "film",
+    "s2": "following",
+    "s3": "pays"
+  },
+  "clipsEnd": "stop",
+  "title": "How UGC creators *actually* get paid",
+  "steps": [
+    {
+      "text": "1 \u00b7 BRANDS NEED VIDEOS",
+      "at": "s0"
+    },
+    {
+      "text": "2 \u00b7 YOU FILM THE PRODUCT",
+      "at": "s1"
+    },
+    {
+      "text": "NO FOLLOWERS NEEDED",
+      "at": "s2"
+    },
+    {
+      "text": "3 \u00b7 PAID PER VIDEO",
+      "at": "s3"
+    }
+  ],
+  "clips": [
+    {
+      "video": "flow/hiw/06a.mp4"
+    },
+    {
+      "video": "flow/hiw/06b.mp4",
+      "from": "mid"
+    }
+  ],
+  "card": {
+    "from": "stop",
+    "text": "Stop\nwatching."
+  },
+  "routes": {
+    "from": "build",
+    "lead": "Start building\nyour first",
+    "items": [
+      {
+        "from": "build",
+        "word": "UGC deals",
+        "image": "flow/hiw/06-still.jpg"
+      }
+    ]
+  },
+  "showcase": {
+    "from": "app",
+    "nav": "app/hiw/nav.png",
+    "screens": [
+      {
+        "image": "app/hiw/road-ugc-creator.png",
+        "text": "Every step,\n*in order.*"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}

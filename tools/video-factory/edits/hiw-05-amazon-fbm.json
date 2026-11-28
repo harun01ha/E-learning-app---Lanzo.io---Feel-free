@@ -1,0 +1,77 @@
+{
+  "id": "hiw-05-amazon-fbm",
+  "voice": "flow/hiw/05-voice.mp3",
+  "music": "flow/hiw/music.mp3",
+  "musicVolume": 0.13,
+  "clipVolume": 0.35,
+  "script": "How Amazon FBM actually works. [pause] You list your product on Amazon. A customer orders. You pack it yourself and ship it within a couple of days. No warehouse fees, less money to start. More work for you, but you learn fast. [pause] Simple. The hard part is knowing what to do first. [pause] Stop watching. Start building your first Amazon store. [pause] Lanzo gives you every step, in order. Start free at lanzo.io.",
+  "cues": {
+    "stop": "Stop",
+    "build": "building",
+    "app": "Lanzo",
+    "end": "free",
+    "mid": "pack",
+    "s0": "list",
+    "s1": "customer",
+    "s2": "pack",
+    "s3": "warehouse"
+  },
+  "clipsEnd": "stop",
+  "title": "How Amazon FBM *actually* works",
+  "steps": [
+    {
+      "text": "1 \u00b7 LIST ON AMAZON",
+      "at": "s0"
+    },
+    {
+      "text": "2 \u00b7 AN ORDER COMES IN",
+      "at": "s1"
+    },
+    {
+      "text": "3 \u00b7 YOU PACK + SHIP",
+      "at": "s2"
+    },
+    {
+      "text": "LOW START COST",
+      "at": "s3"
+    }
+  ],
+  "clips": [
+    {
+      "video": "flow/hiw/05a.mp4"
+    },
+    {
+      "video": "flow/hiw/05b.mp4",
+      "from": "mid"
+    }
+  ],
+  "card": {
+    "from": "stop",
+    "text": "Stop\nwatching."
+  },
+  "routes": {
+    "from": "build",
+    "lead": "Start building\nyour first",
+    "items": [
+      {
+        "from": "build",
+        "word": "Amazon store",
+        "image": "flow/hiw/05-still.jpg"
+      }
+    ]
+  },
+  "showcase": {
+    "from": "app",
+    "nav": "app/hiw/nav.png",
+    "screens": [
+      {
+        "image": "app/hiw/road-amazon-fbm.png",
+        "text": "Every step,\n*in order.*"
+      }
+    ],
+    "end": {
+      "from": "end",
+      "text": "Start *free.*"
+    }
+  }
+}
