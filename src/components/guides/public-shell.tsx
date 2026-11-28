@@ -29,9 +29,15 @@ export function PublicShell({ children }: { children: ReactNode }) {
         <nav aria-label="Main" className="flex items-center gap-1">
           <Link
             href="/guides"
-            className={`text-muted-foreground hover:text-foreground inline-flex h-11 items-center rounded-full px-3 text-sm font-medium ${ring}`}
+            className={`text-muted-foreground hover:text-foreground inline-flex h-11 items-center rounded-full px-2 text-sm font-medium sm:px-3 ${ring}`}
           >
             Guides
+          </Link>
+          <Link
+            href="/answers"
+            className={`text-muted-foreground hover:text-foreground inline-flex h-11 items-center rounded-full px-2 text-sm font-medium sm:px-3 ${ring}`}
+          >
+            Answers
           </Link>
           <Link
             href="/learn"
@@ -66,6 +72,7 @@ export function PublicShell({ children }: { children: ReactNode }) {
           {[
             ["/about", "About"],
             ["/guides", "Guides"],
+            ["/answers", "Answers"],
             ["/pricing", "Pricing"],
             ["/terms", "Terms"],
             ["/privacy", "Privacy"],

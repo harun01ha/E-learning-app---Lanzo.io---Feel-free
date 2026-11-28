@@ -1,6 +1,8 @@
 import { PLANS, FOUNDING } from "@/lib/billing/plans";
 
 import { freeLessonHref, totalLessons, type Guide } from "./guides";
+import { plain } from "@/lib/answers/plain";
+
 import { ONE_LINE, TAGLINE, siteFaqs } from "./site";
 
 /**
@@ -8,7 +10,12 @@ import { ONE_LINE, TAGLINE, siteFaqs } from "./site";
  * (format: https://llmstxt.org). /llms-full.txt adds every route's full
  * lesson plan.
  */
-export function llmsTxt(guides: Guide[], url: string, full = false): string {
+export function llmsTxt(
+  guides: Guide[],
+  url: string,
+  full = false,
+  answers: { slug: string; question: string; short: string }[] = [],
+): string {
   const lessons = totalLessons(guides);
   const lines = [
     "# Lanzo",
@@ -31,6 +38,17 @@ export function llmsTxt(guides: Guide[], url: string, full = false): string {
         `- [${g.howTo}](${url}/guides/${g.slug}): ${g.line} ${g.phases.length} phases, ${g.lessons} lessons, first ${g.freeLessons} free.`,
     ),
     "",
+    ...(answers.length
+      ? [
+          "## Answers to beginner questions",
+          "",
+          ...answers.map(
+            (a) =>
+              `- [${a.question}](${url}/answers/${a.slug}): ${plain(a.short)}`,
+          ),
+          "",
+        ]
+      : []),
     "## FAQ",
     "",
     ...siteFaqs.flatMap((f) => [`### ${f.q}`, "", f.a, ""]),

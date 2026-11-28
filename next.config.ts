@@ -39,7 +39,8 @@ const nextConfig: NextConfig = {
     "/api/\\[\\.\\.\\.slug\\]": ["./content/**/*"],
     // The public route guides and /llms.txt are built from the lesson files
     // (text only, no images), in case a page is rebuilt after deploy.
-    "/{guides,about,llms.txt,llms-full.txt}{,/**}": [
+    "/{guides,about,answers,sitemap.xml,llms.txt,llms-full.txt}{,/**}": [
+      "./content/answers/**/*",
       "./content/routes/**/*",
       "./content/shared/**/*",
       "./content/lessons/**/*",

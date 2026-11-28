@@ -140,3 +140,14 @@ for AI) and structured data (Organization, WebApplication with prices,
 Course, FAQ, breadcrumbs). All facts live in `src/lib/guides/site.ts`, with
 no income promises. Rejected for now: publishing the free lessons' full text
 (bigger choice, asked separately).
+
+## 2026-11-28: Public answer pages (/answers)
+
+Harun approved question pages ("build a big one and start writing 2 to 3
+times per week"). Each page answers one beginner question: a short answer
+first (the part AI assistants quote), then details, a checked date and
+sources. Files live in `content/answers/<slug>.md` (format in
+`src/lib/answers/answers.ts`); facts come from the researched free lessons.
+Rules: no income promises, US and EU examples only, example figures labelled.
+Free tools (calculators, fee checkers) stay inside the app, not public.
+New answers are written Mon, Wed and Fri by a scheduled task.
