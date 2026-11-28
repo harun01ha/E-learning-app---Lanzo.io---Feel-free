@@ -125,3 +125,18 @@ so log in opens faster. Route cards still do exactly what "Start free" does.
 The phone on the right is now a moving showcase of four app screens (match,
 roadmap, lesson step, progress), drawn in code so it stays light. "How it
 works" was removed; the header, closing and sticky buttons lead to the quiz.
+
+## 2026-11-28: Readable by AI assistants (AI SEO)
+
+Harun wants ChatGPT, Claude, Perplexity and Gemini to recommend Lanzo. An
+assistant can only recommend what it can read, and the app is behind
+sign-in, so the site now has public pages built from the lesson files:
+`/guides` (the nine routes), `/guides/<route>` (what it is, how it earns and
+the full roadmap: phase titles, lesson titles and one-line summaries, never
+lesson bodies) and `/about` (what Lanzo is, plain facts and FAQ). Also
+`robots.txt` (everyone welcome, AI crawlers named; the app, admin and APIs
+closed), `sitemap.xml`, `/llms.txt` + `/llms-full.txt` (plain-text site map
+for AI) and structured data (Organization, WebApplication with prices,
+Course, FAQ, breadcrumbs). All facts live in `src/lib/guides/site.ts`, with
+no income promises. Rejected for now: publishing the free lessons' full text
+(bigger choice, asked separately).

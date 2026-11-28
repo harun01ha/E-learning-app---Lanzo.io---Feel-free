@@ -1,0 +1,26 @@
+import type { MetadataRoute } from "next";
+
+import { showcaseRoutes } from "@/components/preorder/routes";
+import { siteUrl } from "@/lib/guides/site";
+
+/** The public pages, for search engines and AI assistants. */
+export default function sitemap(): MetadataRoute.Sitemap {
+  const url = siteUrl();
+  const page = (
+    path: string,
+    priority: number,
+    changeFrequency: "weekly" | "monthly" | "yearly" = "monthly",
+  ) => ({ url: `${url}${path}`, changeFrequency, priority });
+  return [
+    page("", 1, "weekly"),
+    page("/guides", 0.9, "weekly"),
+    ...showcaseRoutes.map((r) => page(`/guides/${r.slug}`, 0.8)),
+    page("/about", 0.7),
+    page("/pricing", 0.6),
+    page("/review", 0.4, "weekly"),
+    page("/terms", 0.2, "yearly"),
+    page("/refunds", 0.2, "yearly"),
+    page("/privacy", 0.2, "yearly"),
+    page("/llms.txt", 0.3),
+  ];
+}
