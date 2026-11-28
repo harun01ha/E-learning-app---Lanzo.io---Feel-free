@@ -9,6 +9,7 @@ import type { SignInMethods } from "@/lib/auth/methods";
 import { InviteLinkForm } from "./invite-link-form";
 import { SaveAccount } from "./save-account";
 import { SharkPose } from "./shark";
+import { useT } from "@/components/app/i18n";
 
 const primaryButton =
   "bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-5 text-base font-semibold shadow-lg shadow-primary/25 outline-none focus-visible:ring-[3px] disabled:opacity-60 active:scale-[0.98] transition-transform";
@@ -19,6 +20,7 @@ const primaryButton =
  * quiz and the routes are both one tap away (Harun, 2026-11-23).
  */
 export function Welcome({ methods }: { methods: SignInMethods }) {
+  const t = useT();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [returning, setReturning] = useState(false);
@@ -73,7 +75,7 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
           disabled={busy}
           className="text-primary-ink focus-visible:ring-ring/50 inline-flex h-11 w-full items-center justify-center rounded-full text-sm font-semibold outline-none focus-visible:ring-[3px]"
         >
-          {busy ? "Setting up…" : "New to Lanzo? Start without an account"}
+          {busy ? t("Setting up…") : t("New to Lanzo? Start without an account")}
         </button>
         {error && (
           <p role="alert" className="text-mistake-ink text-center text-sm">
@@ -82,7 +84,7 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
         )}
         <details className="text-muted-foreground text-center text-sm">
           <summary className="inline-flex h-11 cursor-pointer items-center">
-            Have a sign-in link instead?
+            {t("Have a sign-in link instead?")}
           </summary>
           <InviteLinkForm />
         </details>
@@ -102,10 +104,10 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
           className="mx-auto [@media(max-height:700px)]:!size-28"
         />
         <h1 className="font-display mt-4 text-[2rem] leading-[1.1] font-bold text-balance">
-          Build your first online business
+          {t("Build your first online business")}
         </h1>
         <p className="text-muted-foreground mt-3 text-lg text-balance">
-          Stop consuming content. Start building, one small step a day.
+          {t("Stop consuming content. Start building, one small step a day.")}
         </p>
         <ul className="mx-auto mt-6 space-y-3 text-left [@media(max-height:700px)]:hidden">
           {[
@@ -138,15 +140,14 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
           disabled={busy}
           className={primaryButton}
         >
-          {busy ? "Setting up…" : "Get started"}
+          {busy ? t("Setting up…") : t("Get started")}
           {!busy && <ArrowRight className="size-5" aria-hidden="true" />}
         </button>
         {returning ? (
           <>
             <InviteLinkForm />
             <p className="text-muted-foreground mt-2 text-sm">
-              On your other phone: Profile, then &quot;Use Lanzo on another
-              phone&quot;, copies this link.
+              {t("On your other phone: Profile, then \"Use Lanzo on another phone\", copies this link.")}
             </p>
           </>
         ) : (
@@ -155,7 +156,7 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
             onClick={() => setReturning(true)}
             className="text-muted-foreground focus-visible:ring-ring/50 mt-2 inline-flex h-11 w-full items-center justify-center rounded-full text-sm font-medium outline-none focus-visible:ring-[3px]"
           >
-            Log in or create an account
+            {t("Log in or create an account")}
           </button>
         )}
         <p className="text-muted-foreground mt-2 text-center text-xs">
@@ -164,11 +165,11 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
             className="underline underline-offset-4"
             href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
           >
-            Terms of Use
+            {t("Terms of Use")}
           </a>{" "}
           and{" "}
           <Link href="/privacy" className="underline underline-offset-4">
-            Privacy
+            {t("Privacy")}
           </Link>
           .
         </p>

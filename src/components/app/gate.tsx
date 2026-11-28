@@ -7,7 +7,10 @@ import { signInMethods } from "@/lib/auth/methods";
 import { signupAllowed } from "@/lib/learn/signup";
 import { getViewer, type Viewer } from "@/lib/learn/viewer";
 
+import { getLocale } from "@/lib/i18n/server";
+
 import { BetaSignupForm } from "./beta-signup-form";
+import { I18nProvider } from "./i18n";
 import { InviteLinkForm } from "./invite-link-form";
 import { Welcome } from "./welcome";
 
@@ -23,14 +26,19 @@ export async function Gate({
   children: (viewer: Viewer) => ReactNode;
   next: string;
 }) {
-  const viewer = await getViewer();
-  if (!viewer)
-    return signupAllowed((await headers()).get("user-agent"), process.env) ? (
-      <Welcome methods={signInMethods(process.env)} />
-    ) : (
-      <PrivateBeta next={next} />
-    );
-  return children(viewer);
+  const [viewer, locale] = await Promise.all([getViewer(), getLocale()]);
+  // Every screen inside speaks the visitor's language.
+  return (
+    <I18nProvider locale={locale}>
+      {viewer ? (
+        children(viewer)
+      ) : signupAllowed((await headers()).get("user-agent"), process.env) ? (
+        <Welcome methods={signInMethods(process.env)} />
+      ) : (
+        <PrivateBeta next={next} />
+      )}
+    </I18nProvider>
+  );
 }
 
 /**

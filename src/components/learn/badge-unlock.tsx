@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 
 import { chime, haptic } from "./celebrate";
 import { Confetti } from "./confetti";
+import { useT } from "@/components/app/i18n";
 
 /**
  * The "badge unlocked" moment at the end of a phase. In the preview it opens
@@ -19,6 +20,7 @@ export function BadgeUnlock({
   phase: number;
   milestone: string;
 }) {
+  const t = useT();
   const [open, setOpen] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
 
@@ -59,7 +61,7 @@ export function BadgeUnlock({
         <button
           type="button"
           onClick={() => setOpen(false)}
-          aria-label="Close"
+          aria-label={t("Close")}
           className="focus-visible:ring-ring/50 absolute top-3 right-3 flex size-11 items-center justify-center rounded-full outline-none focus-visible:ring-[3px]"
         >
           <X className="size-5" aria-hidden="true" />

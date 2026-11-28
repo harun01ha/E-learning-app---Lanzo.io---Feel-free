@@ -1,3 +1,5 @@
+import { english, type T } from "@/lib/i18n/translate";
+
 import type {
   LessonRef,
   PhaseNode,
@@ -48,10 +50,11 @@ export function totalMinutes(lessons: { minutes: number }[]) {
 }
 
 /** "45 min" under an hour, otherwise hours rounded to a half: "12.5 h". */
-export function formatDuration(minutes: number) {
-  if (minutes < 60) return `${Math.max(1, Math.round(minutes))} min`;
+export function formatDuration(minutes: number, t: T = english) {
+  if (minutes < 60)
+    return t("{n} min", { n: Math.max(1, Math.round(minutes)) });
   const h = Math.round(minutes / 30) / 2;
-  return `${h} h`;
+  return t("{n} h", { n: h });
 }
 
 export function outline(route: RouteNode): RouteOutline {
@@ -127,11 +130,15 @@ export function cardData(route: RouteNode): RouteCardData {
 }
 
 /** A route's start budget in words: "$50 to $300", "From $50"... */
-export function budgetText(b: RouteNode["budget"]): string | null {
+export function budgetText(
+  b: RouteNode["budget"],
+  t: T = english,
+): string | null {
   if (!b) return null;
-  if (b.min != null && b.max != null) return `$${b.min} to $${b.max}`;
-  if (b.min != null) return `From $${b.min}`;
-  return `Up to $${b.max}`;
+  if (b.min != null && b.max != null)
+    return t("${min} to ${max}", { min: b.min, max: b.max });
+  if (b.min != null) return t("From ${min}", { min: b.min });
+  return t("Up to ${max}", { max: b.max ?? 0 });
 }
 
 export type RouteIntroData = {
@@ -151,19 +158,28 @@ export type RouteIntroData = {
 };
 
 /** What the route intro shows: the business, the path, the end goal. */
-export function introData(route: RouteNode): RouteIntroData {
+export function introData(
+  route: RouteNode,
+  t: T = english,
+): RouteIntroData {
   const lessons = lessonsOf(route);
-  const budget = budgetText(route.budget);
+  const budget = budgetText(route.budget, t);
   return {
     slug: route.slug,
     name: route.name,
     summary: route.summary,
     intro: route.intro,
     facts: [
-      `${route.phases.length} phases · ${lessons.length} lessons`,
-      `About ${formatDuration(totalMinutes(lessons))} in all`,
-      budget && `${budget} to start`,
-      route.timeToFirstResult && `First result: ${route.timeToFirstResult}`,
+      t("{phases} phases · {lessons} lessons", {
+        phases: route.phases.length,
+        lessons: lessons.length,
+      }),
+      t("About {time} in all", {
+        time: formatDuration(totalMinutes(lessons), t),
+      }),
+      budget && t("{budget} to start", { budget }),
+      route.timeToFirstResult &&
+        t("First result: {time}", { time: route.timeToFirstResult }),
     ].filter((f): f is string => Boolean(f)),
     phases: route.phases.map((p) => ({
       title: p.title,

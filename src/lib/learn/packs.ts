@@ -4,6 +4,8 @@ import type { Lesson, Media } from "@/payload-types";
 
 import { type AffiliateLink, affiliateLinks } from "./affiliate";
 import { friendlyFileName } from "./download-key";
+import type { Locale } from "@/lib/i18n/locales";
+
 import { cms } from "./payload";
 import type { PackData } from "./types";
 
@@ -15,7 +17,7 @@ export const downloadHref = (filename: string) =>
   `/api/download/${encodeURIComponent(filename)}`;
 
 /** Every published reward pack with its files, ready for the app. */
-export async function loadPacks(): Promise<PackData[]> {
+export async function loadPacks(locale: Locale = "en"): Promise<PackData[]> {
   "use cache";
   cacheLife({ stale: 60, revalidate: 60, expire: 3600 });
   cacheTag("content");
@@ -33,6 +35,7 @@ export async function loadPacks(): Promise<PackData[]> {
     pagination: false,
     limit: 0,
     sort: "createdAt",
+    locale,
   });
   return docs.flatMap((p): PackData[] => {
     const lesson = p.unlockedBy;

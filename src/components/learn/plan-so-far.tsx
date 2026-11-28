@@ -4,6 +4,7 @@ import { NotebookPen } from "lucide-react";
 import { useSyncExternalStore } from "react";
 
 import { loadSaved } from "./celebrate";
+import { useT } from "@/components/app/i18n";
 
 export const PROFIT_SHEET_KEY = "obapp:preview:the-profit-sheet";
 
@@ -19,6 +20,7 @@ const subscribe = (cb: () => void) => {
  * the app holds something they built. Earlier entries are sample text.
  */
 export function PlanSoFar() {
+  const t = useT();
   const raw = useSyncExternalStore(
     subscribe,
     () => localStorage.getItem(PROFIT_SHEET_KEY) ?? "",
@@ -32,11 +34,11 @@ export function PlanSoFar() {
   const entries = [
     {
       lesson: "Your money plan",
-      text: "Sample: total budget $500, hard stop $450.",
+      text: t("Sample: total budget $500, hard stop $450."),
     },
     {
       lesson: "Your weekly time plan",
-      text: "Sample: 5 hours a week, Tue and Thu evenings, Sat morning.",
+      text: t("Sample: 5 hours a week, Tue and Thu evenings, Sat morning."),
     },
     ...(note ? [{ lesson: "The profit sheet", text: note }] : []),
   ];
@@ -48,7 +50,7 @@ export function PlanSoFar() {
         className="font-display flex items-center gap-2 text-lg font-bold"
       >
         <NotebookPen className="text-primary-ink size-5" aria-hidden="true" />
-        Your plan so far
+        {t("Your plan so far")}
       </h2>
       <ul className="mt-3 space-y-3">
         {entries.map((e) => (
@@ -64,7 +66,7 @@ export function PlanSoFar() {
       </ul>
       {!note && (
         <p className="text-muted-foreground mt-3 text-sm">
-          Your profit sheet note will appear here when you write it.
+          {t("Your profit sheet note will appear here when you write it.")}
         </p>
       )}
     </section>

@@ -2,6 +2,8 @@ import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { QuizFlow } from "@/components/app/quiz-flow";
+import { getLocale } from "@/lib/i18n/server";
+import { translator } from "@/lib/i18n/translate";
 import { loadCatalog } from "@/lib/learn/catalog";
 import { cardData, introData, outline } from "@/lib/learn/route-math";
 
@@ -12,13 +14,15 @@ export default function QuizPage() {
     <Suspense fallback={<ScreenSkeleton />}>
       <Gate next="/learn/quiz">
         {async () => {
-          const { routes, setup } = await loadCatalog();
+          const locale = await getLocale();
+          const t = translator(locale);
+          const { routes, setup } = await loadCatalog(locale);
           return (
             <main className="flex flex-1 flex-col">
               <QuizFlow
                 cards={routes.map(cardData)}
                 outlines={routes.map(outline)}
-                intros={routes.map(introData)}
+                intros={routes.map((r) => introData(r, t))}
                 setup={setup && outline(setup)}
               />
             </main>

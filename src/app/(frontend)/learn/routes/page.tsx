@@ -6,6 +6,8 @@ import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { RouteArt } from "@/components/app/route-art";
 import { RouteProgressChip } from "@/components/app/route-progress";
 import { Screen } from "@/components/app/screen";
+import { getLocale } from "@/lib/i18n/server";
+import { type T, translator } from "@/lib/i18n/translate";
 import { loadCatalog } from "@/lib/learn/catalog";
 import {
   budgetText,
@@ -26,17 +28,20 @@ export default function RoutesPage() {
 }
 
 async function Catalog() {
-  const { routes } = await loadCatalog();
+  const locale = await getLocale();
+  const t = translator(locale);
+  const { routes } = await loadCatalog(locale);
   return (
-    <Screen title="Choose your route" search wide>
+    <Screen title={t("Choose your route")} search wide>
       <p className="text-muted-foreground mt-2 text-base leading-relaxed">
-        Each route is one online business, from zero to your first launch. Pick
-        one and follow it step by step. You can switch any time.
+        {t(
+          "Each route is one online business, from zero to your first launch. Pick one and follow it step by step. You can switch any time.",
+        )}
       </p>
       <ul className="mt-6 space-y-4 lg:grid lg:grid-cols-2 lg:gap-5 lg:space-y-0 xl:grid-cols-3">
         {routes.map((r) => (
           <li key={r.slug}>
-            <RouteCard route={r} />
+            <RouteCard route={r} t={t} />
           </li>
         ))}
       </ul>
@@ -44,14 +49,14 @@ async function Catalog() {
   );
 }
 
-function RouteCard({ route }: { route: RouteNode }) {
+function RouteCard({ route, t }: { route: RouteNode; t: T }) {
   const lessons = lessonsOf(route);
   const budget = budgetText(route.budget);
   // One line of facts, the same order on every card.
   const facts = [
-    `${lessons.length} lessons`,
-    formatDuration(totalMinutes(lessons)),
-    budget && `${budget} to start`,
+    t("{n} lessons", { n: lessons.length }),
+    formatDuration(totalMinutes(lessons), t),
+    budget && t("{budget} to start", { budget }),
   ].filter(Boolean);
 
   return (
@@ -78,7 +83,7 @@ function RouteCard({ route }: { route: RouteNode }) {
         {facts.join(" · ")}
       </p>
       <span className="text-primary-ink mt-auto inline-flex h-11 items-center gap-2 self-start pt-4 text-sm font-semibold lg:h-auto lg:pt-6">
-        See the roadmap
+        {t("See the roadmap")}
         <ArrowRight
           className="size-4 transition-transform duration-200 ease-out group-hover:translate-x-0.5"
           aria-hidden="true"

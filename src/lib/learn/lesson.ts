@@ -2,11 +2,16 @@ import { cacheLife, cacheTag } from "next/cache";
 
 import type { Lesson } from "@/payload-types";
 
+import type { Locale } from "@/lib/i18n/locales";
+
 import { cms } from "./payload";
 import { rankLessons, type SearchDoc, type SearchHit } from "./search";
 
 /** One published lesson with its images, resources and tools filled in. */
-export async function loadLesson(slug: string): Promise<Lesson | null> {
+export async function loadLesson(
+  slug: string,
+  locale: Locale = "en",
+): Promise<Lesson | null> {
   "use cache";
   cacheLife({ stale: 60, revalidate: 60, expire: 3600 });
   cacheTag("content");
@@ -17,6 +22,7 @@ export async function loadLesson(slug: string): Promise<Lesson | null> {
     where: { slug: { equals: slug }, _status: { equals: "published" } },
     depth: 1,
     limit: 1,
+    locale,
   });
   return docs[0] ?? null;
 }
@@ -24,7 +30,7 @@ export async function loadLesson(slug: string): Promise<Lesson | null> {
 export type { SearchHit };
 
 /** Every published lesson's title, summary and outcome, for search. */
-async function searchIndex(): Promise<SearchDoc[]> {
+async function searchIndex(locale: Locale): Promise<SearchDoc[]> {
   "use cache";
   cacheLife({ stale: 60, revalidate: 60, expire: 3600 });
   cacheTag("content");
@@ -37,6 +43,7 @@ async function searchIndex(): Promise<SearchDoc[]> {
     depth: 0,
     pagination: false,
     limit: 0,
+    locale,
   });
   return docs.flatMap((d) =>
     d.slug
@@ -53,6 +60,9 @@ async function searchIndex(): Promise<SearchDoc[]> {
 }
 
 /** Lessons matching every word of the query, best matches first. */
-export async function searchLessons(query: string): Promise<SearchHit[]> {
-  return rankLessons(await searchIndex(), query);
+export async function searchLessons(
+  query: string,
+  locale: Locale = "en",
+): Promise<SearchHit[]> {
+  return rankLessons(await searchIndex(locale), query);
 }

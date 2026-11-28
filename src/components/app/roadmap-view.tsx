@@ -27,6 +27,7 @@ import { cn } from "@/lib/utils";
 import { chooseRoute } from "./journey";
 import { Medal } from "./medal";
 import { useProgress } from "./progress";
+import { useT } from "@/components/app/i18n";
 
 type State = "done" | "current" | "upcoming";
 type PhaseView = RouteOutline["phases"][number] & {
@@ -60,6 +61,7 @@ export function RoadmapView({
   /** What this account can open: premium phases show a lock otherwise. */
   access?: Access;
 }) {
+  const t = useT();
   const progress = useProgress();
   const done = progress?.done ?? {};
   const slugs = outlineSlugs(route);
@@ -107,8 +109,8 @@ export function RoadmapView({
       : nextLesson && currentPhase?.locked
         ? {
             href: `/learn/premium?route=${route.slug}`,
-            eyebrow: "Next phase is Premium",
-            title: "Unlock the rest of your route",
+            eyebrow: t("Next phase is Premium"),
+            title: t("Unlock the rest of your route"),
             minutes: 0,
           }
         : nextLesson && {
@@ -162,13 +164,13 @@ export function RoadmapView({
             <span className="font-semibold">
               {currentPhase
                 ? `Phase ${currentPhase.n} of ${phases.length}`
-                : "Route complete"}
+                : t("Route complete")}
             </span>
             <span className="text-muted-foreground tabular-nums">
               {progress ? `${doneCount} of ${slugs.length} lessons` : ""}
             </span>
           </div>
-          <ProgressBar value={percent} label="Route progress" />
+          <ProgressBar value={percent} label={t("Route progress")} />
         </div>
 
         {progress && setup && setupNext && (
@@ -178,7 +180,7 @@ export function RoadmapView({
               aria-hidden="true"
             />
             <div className="min-w-0">
-              <h2 className="font-semibold">Before you begin</h2>
+              <h2 className="font-semibold">{t("Before you begin")}</h2>
               <p className="mt-0.5 text-base leading-snug">
                 {setupDone
                   ? `${setupDone} of ${setupLessons.length} setup lessons done.`
@@ -193,7 +195,7 @@ export function RoadmapView({
         {startButton("mt-6 hidden lg:flex")}
       </div>
 
-      <ol className="mt-6 space-y-3 lg:mt-1" aria-label="Phases">
+      <ol className="mt-6 space-y-3 lg:mt-1" aria-label={t("Phases")}>
         {phases.map((p) => (
           <Phase
             key={p.n}
@@ -256,6 +258,7 @@ function LessonPath({
   routeSlug: string;
   listId: string;
 }) {
+  const t = useT();
   const lessons = phase.lessons;
   const doneUpTo = lessons.findLastIndex((l) => done[l.slug]);
   const end = lessons.length;
@@ -332,7 +335,7 @@ function LessonPath({
                     )}
                   >
                     {l.title}
-                    {isDone && <span className="sr-only"> (done)</span>}
+                    {isDone && <span className="sr-only"> {t("(done)")}</span>}
                   </span>
                   <span
                     className={cn(
@@ -361,7 +364,7 @@ function LessonPath({
           />
           <span className="min-w-0 flex-1">
             <span className="text-reward-ink block text-xs font-bold tracking-wide uppercase">
-              {phase.state === "done" ? "Milestone reached" : "Milestone"}
+              {phase.state === "done" ? t("Milestone reached") : t("Milestone")}
             </span>
             <span className="line-clamp-2 text-sm leading-snug font-medium">
               {phase.milestone || phase.outcome || phase.title}
@@ -384,6 +387,7 @@ function Phase({
   next: string | null;
   routeSlug: string;
 }) {
+  const t = useT();
   const [open, setOpen] = useState<boolean | null>(null);
   const isOpen = open ?? phase.state === "current";
   const count = phase.lessons.filter((l) => done[l.slug]).length;
@@ -419,12 +423,12 @@ function Phase({
             )}
           >
             Phase {phase.n}
-            {phase.state === "done" && " · Done"}
-            {current && " · You're here"}
+            {phase.state === "done" && t(" · Done")}
+            {current && t(" · You're here")}
             {phase.locked && (
               <span className="bg-reward-soft text-reward-ink inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[0.7rem] tracking-normal normal-case">
                 <Lock className="size-3" aria-hidden="true" />
-                Premium
+                {t("Premium")}
               </span>
             )}
           </span>

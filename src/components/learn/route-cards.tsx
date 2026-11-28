@@ -28,6 +28,7 @@ import { cn } from "@/lib/utils";
 
 import { haptic } from "./celebrate";
 import type { ComingSoonRoute } from "./preview-data";
+import { useT } from "@/components/app/i18n";
 
 const icons = {
   box: Box,
@@ -61,6 +62,7 @@ export function OpenRouteCard({
   learners: string;
   progress: number;
 }) {
+  const t = useT();
   return (
     <Link
       href={href}
@@ -82,9 +84,9 @@ export function OpenRouteCard({
       </div>
       <dl className="mt-4 grid grid-cols-3 gap-2 text-xs">
         {[
-          { Icon: Gauge, label: "Difficulty", value: difficulty },
-          { Icon: Clock, label: "Time", value: time },
-          { Icon: Wallet, label: "Start cost", value: cost },
+          { Icon: Gauge, label: t("Difficulty"), value: difficulty },
+          { Icon: Clock, label: t("Time"), value: time },
+          { Icon: Wallet, label: t("Start cost"), value: cost },
         ].map(({ Icon, label, value }) => (
           <div key={label} className="bg-muted rounded-xl p-2.5">
             <dt className="text-muted-foreground flex items-center gap-1">
@@ -101,7 +103,7 @@ export function OpenRouteCard({
           {learners} learners
         </span>
         <span className="bg-primary text-primary-foreground inline-flex h-11 shrink-0 items-center gap-2 rounded-full px-5 text-sm font-semibold whitespace-nowrap">
-          View roadmap
+          {t("View roadmap")}
           <ArrowRight
             className="size-4 transition-transform duration-200 ease-out group-hover:translate-x-0.5"
             aria-hidden="true"
@@ -117,6 +119,7 @@ export function OpenRouteCard({
  * are local toggles in the preview; vote counts are placeholders.
  */
 export function ComingSoonCard({ route }: { route: ComingSoonRoute }) {
+  const t = useT();
   const [notify, setNotify] = useState(false);
   const [voted, setVoted] = useState(false);
   const Icon = icons[route.icon];
@@ -131,7 +134,7 @@ export function ComingSoonCard({ route }: { route: ComingSoonRoute }) {
           <div className="flex flex-wrap items-center gap-2">
             <h3 className="font-semibold">{route.name}</h3>
             <span className="bg-muted text-muted-foreground rounded-full px-2 py-0.5 text-[11px] font-semibold">
-              Coming soon
+              {t("Coming soon")}
             </span>
           </div>
           <p className="text-muted-foreground mt-1 text-sm leading-snug">
@@ -157,7 +160,7 @@ export function ComingSoonCard({ route }: { route: ComingSoonRoute }) {
           ) : (
             <Bell className="size-4" aria-hidden="true" />
           )}
-          {notify ? "We'll tell you" : "Notify me"}
+          {notify ? t("We'll tell you") : t("Notify me")}
         </button>
         <button
           type="button"
@@ -172,7 +175,7 @@ export function ComingSoonCard({ route }: { route: ComingSoonRoute }) {
           )}
         >
           <ThumbsUp className="size-4" aria-hidden="true" />
-          {voted ? "Voted" : "Vote next"} · {route.votes}
+          {voted ? t("Voted") : t("Vote next")} · {route.votes}
         </button>
       </div>
     </article>

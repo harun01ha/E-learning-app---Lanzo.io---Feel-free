@@ -42,6 +42,7 @@ import {
 } from "./native";
 import { useProgress } from "./progress";
 import { SharkPose } from "./shark";
+import { useT } from "@/components/app/i18n";
 
 const primaryButton =
   "bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-5 text-base font-semibold shadow-lg shadow-primary/25 outline-none focus-visible:ring-[3px] disabled:opacity-60 active:scale-[0.98] transition-transform";
@@ -87,6 +88,7 @@ export function Paywall({
   /** The account is saved (has an email), so it can pay on the website. */
   saved?: boolean;
 }) {
+  const t = useT();
   const router = useRouter();
   const progress = useProgress();
   const [busy, setBusy] = useState<null | "buy" | "restore">(null);
@@ -268,15 +270,15 @@ export function Paywall({
           <h1 className="font-display mt-3 text-3xl leading-tight font-bold">
             {access.trial === "active"
               ? `Free trial: ${access.trialDaysLeft} ${access.trialDaysLeft === 1 ? "day" : "days"} left`
-              : "You have Lanzo Premium"}
+              : t("You have Lanzo Premium")}
           </h1>
           <p className="text-muted-foreground mt-2 text-base">
-            Every route, lesson and toolkit is open.
+            {t("Every route, lesson and toolkit is open.")}
           </p>
         </div>
         <div className="mt-auto pt-8">
           <Link href={nextHref ?? backHref} className={primaryButton}>
-            Keep building
+            {t("Keep building")}
             <ArrowRight className="size-5" aria-hidden="true" />
           </Link>
         </div>
@@ -301,8 +303,8 @@ export function Paywall({
       icon: MapIcon,
       text: `All ${data.routes} business routes. Switch any time`,
     },
-    { icon: Package, text: "Every toolkit: templates, checklists, sheets" },
-    { icon: Rocket, text: "Run and scale: what to do after the first sale" },
+    { icon: Package, text: t("Every toolkit: templates, checklists, sheets") },
+    { icon: Rocket, text: t("Run and scale: what to do after the first sale") },
   ];
 
   return (
@@ -316,7 +318,7 @@ export function Paywall({
         <SharkPose pose="pack" size={112} className="mx-auto" />
         <p className="text-reward-ink mt-1 inline-flex items-center gap-1 text-xs font-bold tracking-wide uppercase">
           <Crown className="size-3.5" aria-hidden="true" />
-          Lanzo Premium
+          {t("Lanzo Premium")}
         </p>
         <h1 className="font-display mt-1 text-[1.65rem] leading-[1.15] font-bold text-balance">
           {title}
@@ -332,7 +334,7 @@ export function Paywall({
         )}
       </div>
 
-      <ul className="mt-5 space-y-2.5" aria-label="What opens">
+      <ul className="mt-5 space-y-2.5" aria-label={t("What opens")}>
         {opens.map(({ icon: Icon, text }) => (
           <li key={text} className="flex items-center gap-3">
             <span className="bg-primary-soft text-primary-ink flex size-8 shrink-0 items-center justify-center rounded-xl">
@@ -346,7 +348,7 @@ export function Paywall({
       </ul>
 
       <fieldset className="mt-5 space-y-2.5">
-        <legend className="sr-only">Choose a plan</legend>
+        <legend className="sr-only">{t("Choose a plan")}</legend>
         {onWeb && foundingOpen && (
           <PlanOption
             id="founding"
@@ -355,15 +357,15 @@ export function Paywall({
               setPlan("founding");
               track("plan_selected", { plan: "founding" });
             }}
-            title="Founding member"
+            title={t("Founding member")}
             badge={
               web?.founding?.reserved
-                ? "Your spot"
+                ? t("Your spot")
                 : `${web?.founding?.left ?? 0} left`
             }
             price={FOUNDING.price}
             per="year"
-            note="Limited spots · this price while you stay"
+            note={t("Limited spots · this price while you stay")}
           />
         )}
         <PlanOption
@@ -373,8 +375,8 @@ export function Paywall({
             setPlan("yearly");
             track("plan_selected", { plan: "yearly" });
           }}
-          title="Yearly"
-          badge={save > 0 ? `Save ${save}%` : "Best value"}
+          title={t("Yearly")}
+          badge={save > 0 ? `Save ${save}%` : t("Best value")}
           price={yearly.price}
           per="year"
           note={`${PLANS.yearly.trialDays > 0 ? `${PLANS.yearly.trialDays} days free · ` : ""}just ${perMonth(yearly.amount, yearly.currency)}/month`}
@@ -386,10 +388,10 @@ export function Paywall({
             setPlan("monthly");
             track("plan_selected", { plan: "monthly" });
           }}
-          title="Monthly"
+          title={t("Monthly")}
           price={monthly.price}
           per="month"
-          note="Cancel any time"
+          note={t("Cancel any time")}
         />
       </fieldset>
 
@@ -415,12 +417,12 @@ export function Paywall({
               className={primaryButton}
             >
               {busy === "buy"
-                ? "Opening secure checkout…"
+                ? t("Opening secure checkout…")
                 : !saved
-                  ? "Save my account to continue"
+                  ? t("Save my account to continue")
                   : trialDays > 0
                     ? `Start my ${trialDays}-day free trial`
-                    : "Continue to payment"}
+                    : t("Continue to payment")}
               {busy !== "buy" && (
                 <ArrowRight className="size-5" aria-hidden="true" />
               )}
@@ -444,10 +446,10 @@ export function Paywall({
               className={primaryButton}
             >
               {busy === "buy"
-                ? "Opening Apple…"
+                ? t("Opening Apple…")
                 : trialDays > 0
                   ? `Start my ${trialDays}-day free trial`
-                  : "Continue"}
+                  : t("Continue")}
               {busy !== "buy" && (
                 <ArrowRight className="size-5" aria-hidden="true" />
               )}
@@ -461,18 +463,17 @@ export function Paywall({
         ) : (
           <>
             <p className="bg-reward-soft text-reward-ink rounded-2xl p-3 text-center text-sm font-medium">
-              Premium is sold in the Lanzo iPhone app. Web payments open soon.
-              Everything you built stays yours.
+              {t("Premium is sold in the Lanzo iPhone app. Web payments open soon. Everything you built stays yours.")}
             </p>
             <Link href={backHref} className={cn(primaryButton, "mt-3")}>
-              Back to my route
+              {t("Back to my route")}
             </Link>
           </>
         )}
       </div>
 
       <nav
-        aria-label="Purchase links"
+        aria-label={t("Purchase links")}
         className="flex flex-wrap items-center justify-center gap-x-1"
       >
         {native && (
@@ -481,16 +482,16 @@ export function Paywall({
             className={smallLink}
             onClick={() => memberId && void redeemCode(memberId)}
           >
-            Redeem code
+            {t("Redeem code")}
           </button>
         )}
         {onWeb ? (
           <>
             <Link href="/terms" className={smallLink}>
-              Terms
+              {t("Terms")}
             </Link>
             <Link href="/refunds" className={smallLink}>
-              Refunds
+              {t("Refunds")}
             </Link>
           </>
         ) : (
@@ -500,11 +501,11 @@ export function Paywall({
             target="_blank"
             rel="noreferrer"
           >
-            Terms of Use
+            {t("Terms of Use")}
           </a>
         )}
         <Link href="/privacy" className={smallLink}>
-          Privacy
+          {t("Privacy")}
         </Link>
       </nav>
     </Shell>
@@ -524,6 +525,7 @@ function Shell({
   restore?: () => void;
   busy?: string | null;
 }) {
+  const t = useT();
   return (
     <main
       data-paywall
@@ -534,7 +536,7 @@ function Shell({
         <Link
           href={backHref}
           onClick={onClose}
-          aria-label="Close"
+          aria-label={t("Close")}
           className="bg-card/80 focus-visible:ring-ring/50 -ml-1 inline-flex size-11 items-center justify-center rounded-full border outline-none focus-visible:ring-[3px]"
         >
           <X className="size-5" aria-hidden="true" />
@@ -546,7 +548,7 @@ function Shell({
             disabled={Boolean(busy)}
             className="text-muted-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
           >
-            {busy === "restore" ? "Restoring…" : "Restore"}
+            {busy === "restore" ? t("Restoring…") : t("Restore")}
           </button>
         )}
       </div>
@@ -631,6 +633,7 @@ function TrialTimeline({
   price: string;
   web?: boolean;
 }) {
+  const t = useT();
   const steps = [
     {
       icon: Unlock,
@@ -656,7 +659,7 @@ function TrialTimeline({
     },
   ];
   return (
-    <section aria-label="How the free trial works" className="mt-4">
+    <section aria-label={t("How the free trial works")} className="mt-4">
       <ol className="relative space-y-3 pl-1">
         <span
           aria-hidden="true"

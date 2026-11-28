@@ -4,6 +4,7 @@ import { Bell, BellOff, Flame } from "lucide-react";
 import { useState } from "react";
 
 import { FreezeBadge } from "./badges";
+import { useT } from "@/components/app/i18n";
 
 /**
  * Gentle daily nudge. Reminders are OFF until the learner turns them on,
@@ -18,6 +19,7 @@ export function StreakNudge({
   freezes: number;
   doneToday: boolean;
 }) {
+  const t = useT();
   const [reminders, setReminders] = useState(false);
 
   return (
@@ -35,8 +37,8 @@ export function StreakNudge({
           </p>
           <p className="text-muted-foreground text-sm leading-snug">
             {doneToday
-              ? "Come back tomorrow to keep it going."
-              : "One step today is enough. Even 5 minutes counts."}
+              ? t("Come back tomorrow to keep it going.")
+              : t("One step today is enough. Even 5 minutes counts.")}
           </p>
           <FreezeBadge count={freezes} />
         </div>
@@ -57,7 +59,7 @@ export function StreakNudge({
           Daily reminder
         </span>
         <span className="text-muted-foreground">
-          {reminders ? "On, 7 pm" : "Off"}
+          {reminders ? t("On, 7 pm") : t("Off")}
         </span>
       </button>
     </section>

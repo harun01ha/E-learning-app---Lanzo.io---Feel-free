@@ -40,6 +40,7 @@ import { Shark, SharkPose } from "./shark";
 import { TodayTodos } from "./todo-list";
 import { previousVisitOnce } from "./visits";
 import { localDay } from "@/lib/learn/local-day";
+import { useT } from "@/components/app/i18n";
 
 /** The last day before today the learner opened the app (this device). */
 function usePreviousVisit() {
@@ -315,12 +316,13 @@ function RouteCards({
   progress: Progress;
   last: LastLesson | null;
 }) {
+  const t = useT();
   const many = routes.length > 1;
   const [at, setAt] = useState(0);
   return (
     <section aria-labelledby="continue" className="mt-6">
       <h2 id="continue" className="sr-only">
-        Continue building
+        {t("Continue building")}
       </h2>
       <ul
         onScroll={(e) => {
@@ -360,7 +362,7 @@ function RouteCards({
               )}
             />
           ))}
-          <span className="ml-1">Swipe for your other routes</span>
+          <span className="ml-1">{t("Swipe for your other routes")}</span>
         </p>
       )}
     </section>
@@ -376,6 +378,7 @@ function RouteCard({
   progress: Progress;
   resume: LastLesson | null;
 }) {
+  const t = useT();
   const state = routeState(route, progress);
   const target = resume
     ? { slug: resume.lesson, title: resume.title, minutes: resume.minutesLeft }
@@ -390,7 +393,7 @@ function RouteCard({
     <div className={cn(heroCard, "flex h-full flex-col")}>
       <RouteArt slug={route.slug} className="-mx-2 -mt-2 mb-4 h-28" />
       <p className="text-xs font-bold tracking-wide uppercase opacity-85">
-        Continue building
+        {t("Continue building")}
       </p>
       <p className="mt-1 text-sm opacity-90">
         {route.name}
@@ -407,14 +410,14 @@ function RouteCard({
             {resume && resume.step > 0 && resume.steps
               ? ` · you stopped at step ${resume.step + 1} of ${resume.steps}`
               : target.minutes > 12
-                ? " · stop any time, your place is saved"
+                ? t(" · stop any time, your place is saved")
                 : ""}
           </p>
           <Link
             href={lessonHref(route.slug, target.slug)}
             className={cn(heroButton, "mt-auto")}
           >
-            {resume && resume.step > 0 ? "Continue" : "Start lesson"}
+            {resume && resume.step > 0 ? t("Continue") : t("Start lesson")}
             <ArrowRight className="size-5" aria-hidden="true" />
           </Link>
         </>
@@ -472,6 +475,7 @@ function RewardCard({ reward }: { reward: NextReward }) {
  * a route yourself. How it works comes last.
  */
 function Welcome({ started }: { started: boolean }) {
+  const t = useT();
   return (
     <>
       <section
@@ -480,13 +484,13 @@ function Welcome({ started }: { started: boolean }) {
       >
         <SharkPose pose="hello" size={168} className="mx-auto -mt-1" />
         <h2 id="start" className={cn(heroTitle, "mt-3 text-[1.7rem]")}>
-          Find the online business that fits you
+          {t("Find the online business that fits you")}
         </h2>
         <p className="mt-2 text-base opacity-90">
-          8 quick taps. About 2 minutes. Then your first step.
+          {t("8 quick taps. About 2 minutes. Then your first step.")}
         </p>
         <Link href="/learn/quiz" className={cn(heroButton, "h-14 text-lg")}>
-          {started ? "Carry on with the quiz" : "Find my business"}
+          {started ? t("Carry on with the quiz") : t("Find my business")}
           <ArrowRight className="size-5" aria-hidden="true" />
         </Link>
       </section>
@@ -494,28 +498,28 @@ function Welcome({ started }: { started: boolean }) {
         href="/learn/routes"
         className="bg-card focus-visible:ring-ring/50 mt-3 flex min-h-14 items-center justify-center gap-2 rounded-full border px-5 text-base font-semibold outline-none focus-visible:ring-[3px]"
       >
-        I already know what I want
+        {t("I already know what I want")}
       </Link>
 
       <ol
-        aria-label="How it works"
+        aria-label={t("How it works")}
         className="mt-7 space-y-3 lg:grid lg:grid-cols-3 lg:gap-4 lg:space-y-0"
       >
         {[
           {
             Icon: Sparkles,
-            title: "Find your business",
-            text: "A short quiz picks the route that fits your money and time.",
+            title: t("Find your business"),
+            text: t("A short quiz picks the route that fits your money and time."),
           },
           {
             Icon: Footprints,
-            title: "Build it step by step",
-            text: "Short lessons. Each ends with one real thing you do.",
+            title: t("Build it step by step"),
+            text: t("Short lessons. Each ends with one real thing you do."),
           },
           {
             Icon: ShieldCheck,
-            title: "Stay safe",
-            text: "You set your money limit first. No income promises, ever.",
+            title: t("Stay safe"),
+            text: t("You set your money limit first. No income promises, ever."),
           },
         ].map(({ Icon, title, text }, i) => (
           <li key={title} className="flex items-start gap-3">
@@ -549,12 +553,13 @@ function MatchCard({
   card: RouteCardData;
   href: string | null;
 }) {
+  const t = useT();
   return (
     <section aria-labelledby="match" className="mt-6 lg:max-w-2xl">
       <div className={heroCard}>
         <RouteArt slug={card.slug} className="-mx-2 -mt-2 mb-4 h-28" />
         <p className="text-xs font-bold tracking-wide uppercase opacity-85">
-          Your route
+          {t("Your route")}
         </p>
         <h2 id="match" className={heroTitle}>
           {card.name}
@@ -566,7 +571,7 @@ function MatchCard({
           href={href ?? `/learn/routes/${card.slug}`}
           className={heroButton}
         >
-          Start
+          {t("Start")}
           <ArrowRight className="size-5" aria-hidden="true" />
         </Link>
       </div>
@@ -575,13 +580,13 @@ function MatchCard({
           href="/learn/quiz"
           className="text-muted-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
         >
-          See your quiz result
+          {t("See your quiz result")}
         </Link>
         <Link
           href="/learn/routes"
           className="text-muted-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
         >
-          All routes
+          {t("All routes")}
         </Link>
       </div>
     </section>
@@ -604,6 +609,7 @@ function SetupCard({
   resume: LastLesson | null;
   routeName: string | null;
 }) {
+  const t = useT();
   const count = lessons.filter((l) => done[l.slug]).length;
   const target =
     resume && !done[resume.lesson]
@@ -632,7 +638,7 @@ function SetupCard({
         {/* On the coloured card a light bar reads better than the usual one. */}
         <div
           role="progressbar"
-          aria-label="Setup progress"
+          aria-label={t("Setup progress")}
           aria-valuenow={Math.round((100 * count) / lessons.length)}
           aria-valuemin={0}
           aria-valuemax={100}
@@ -644,7 +650,7 @@ function SetupCard({
           />
         </div>
         <Link href={lessonHref(setup.slug, target.slug)} className={heroButton}>
-          {resume && resume.step > 0 ? "Continue" : "Start lesson"}
+          {resume && resume.step > 0 ? t("Continue") : t("Start lesson")}
           <ArrowRight className="size-5" aria-hidden="true" />
         </Link>
       </div>
@@ -672,22 +678,23 @@ function FirstMoves({
   setupTotal: number;
   routeStarted: boolean;
 }) {
+  const t = useT();
   const moves = [
     {
-      title: "Find your business",
-      text: "Quiz done or route picked.",
+      title: t("Find your business"),
+      text: t("Quiz done or route picked."),
       done: found,
     },
     {
-      title: "Set your limits",
+      title: t("Set your limits"),
       text: setupTotal
         ? `${setupDone} of ${setupTotal} short setup lessons: money, time, rules.`
         : "Money, time and rules, done once.",
       done: setupTotal > 0 && setupDone >= setupTotal,
     },
     {
-      title: "Take your first real step",
-      text: "Your first route lesson, with one real action.",
+      title: t("Take your first real step"),
+      text: t("Your first route lesson, with one real action."),
       done: routeStarted,
     },
     // No separate setup any more: the route itself opens with the Quick win.
@@ -736,7 +743,7 @@ function FirstMoves({
               >
                 {m.title}
                 <span className="sr-only">
-                  {m.done ? " (done)" : i === current ? " (now)" : ""}
+                  {m.done ? t(" (done)") : i === current ? t(" (now)") : ""}
                 </span>
               </span>
               <span className="text-muted-foreground block text-sm leading-snug">
@@ -754,6 +761,7 @@ const PATH_SHOWN = 4;
 
 /** The road ahead in the chosen route: each phase and what it gives you. */
 function RoutePath({ route }: { route: RouteOutline }) {
+  const t = useT();
   const phases = route.phases.filter((p) => p.lessons.length > 0);
   const [all, setAll] = useState(false);
   if (!phases.length) return null;
@@ -785,7 +793,7 @@ function RoutePath({ route }: { route: RouteOutline }) {
             <span className="min-w-0 pt-1">
               <span className="text-muted-foreground block text-xs font-bold tracking-wide uppercase">
                 Phase {i + 1}
-                {i === 0 && " · you start here"}
+                {i === 0 && t(" · you start here")}
               </span>
               <span className="block font-semibold">{p.title}</span>
               {p.outcome && (
@@ -812,6 +820,7 @@ function RoutePath({ route }: { route: RouteOutline }) {
 
 /** The real things the learner has done, newest first. */
 function BusinessSoFar({ progress }: { progress: Progress }) {
+  const t = useT();
   const built = Object.entries(progress.built).sort((a, b) =>
     b[1].day.localeCompare(a[1].day),
   );
@@ -848,15 +857,14 @@ function BusinessSoFar({ progress }: { progress: Progress }) {
         </ul>
       ) : (
         <p className="text-muted-foreground mt-2 text-base leading-snug">
-          Your first real result shows up here when you tick a lesson&apos;s
-          action.
+          {t("Your first real result shows up here when you tick a lesson's action.")}
         </p>
       )}
       <Link
         href="/learn/progress"
         className="text-primary-ink focus-visible:ring-ring/50 mt-2 -ml-1 inline-flex h-11 items-center gap-1 rounded-full px-1 text-sm font-semibold outline-none focus-visible:ring-[3px]"
       >
-        See everything you&apos;ve built
+        {t("See everything you've built")}
         <ArrowRight className="size-4" aria-hidden="true" />
       </Link>
     </section>

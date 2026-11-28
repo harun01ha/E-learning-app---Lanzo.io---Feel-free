@@ -9,6 +9,7 @@ import { track } from "@/lib/analytics";
 
 import { isNativeApp, nativeSignIn } from "./native";
 import { SharkPose } from "./shark";
+import { useT } from "@/components/app/i18n";
 
 const bigButton =
   "focus-visible:ring-ring/50 inline-flex h-14 w-full items-center justify-center gap-2.5 rounded-full px-5 text-base font-semibold outline-none focus-visible:ring-[3px] disabled:opacity-60 active:scale-[0.98] transition-transform";
@@ -45,6 +46,7 @@ export function SaveAccount({
   mode?: "save" | "signin";
   children?: ReactNode;
 }) {
+  const t = useT();
   const [native, setNative] = useState(false);
   const [step, setStep] = useState<"pick" | "email" | "code">("pick");
   const [email, setEmail] = useState("");
@@ -135,7 +137,7 @@ export function SaveAccount({
           className="text-muted-foreground focus-visible:ring-ring/50 -ml-2 inline-flex h-11 w-fit items-center gap-1.5 rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
         >
           <ArrowLeft className="size-4" aria-hidden="true" />
-          Not now
+          {t("Not now")}
         </Link>
       )}
       {(step !== "pick" || onBack) && (
@@ -149,7 +151,7 @@ export function SaveAccount({
           className="text-muted-foreground focus-visible:ring-ring/50 -ml-2 inline-flex h-11 w-fit items-center gap-1.5 rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
         >
           <ArrowLeft className="size-4" aria-hidden="true" />
-          Back
+          {t("Back")}
         </button>
       )}
 
@@ -161,17 +163,17 @@ export function SaveAccount({
         />
         <h1 className="font-display mt-4 text-[1.85rem] leading-[1.1] font-bold text-balance">
           {step === "code"
-            ? "Check your email"
+            ? t("Check your email")
             : mode === "save"
-              ? "Save your progress"
-              : "Log in or sign up"}
+              ? t("Save your progress")
+              : t("Log in or sign up")}
         </h1>
         <p className="text-muted-foreground mt-3 text-lg text-balance">
           {step === "code"
             ? `We sent a 6-digit code to ${email}.`
             : mode === "save"
-              ? "Create your free account to start your route. Your quiz result and every lesson you finish are kept, on any phone."
-              : "Already have an account? We open it. New here? We create one for you, free."}
+              ? t("Create your free account to start your route. Your quiz result and every lesson you finish are kept, on any phone.")
+              : t("Already have an account? We open it. New here? We create one for you, free.")}
         </p>
       </div>
 
@@ -192,7 +194,7 @@ export function SaveAccount({
                 className={`${bigButton} bg-foreground text-background`}
               >
                 <AppleLogo />
-                Continue with Apple
+                {t("Continue with Apple")}
               </button>
             )}
             {showGoogle &&
@@ -204,15 +206,15 @@ export function SaveAccount({
                   className={`${bigButton} bg-card border`}
                 >
                   <GoogleLogo />
-                  Continue with Google
+                  {t("Continue with Google")}
                 </button>
               ) : (
                 <GoogleWebButton
                   clientId={methods.google.web!}
-                  onToken={(t) => {
+                  onToken={(token) => {
                     setBusy(true);
                     setError(null);
-                    void withToken("google", t, null);
+                    void withToken("google", token, null);
                   }}
                 />
               ))}
@@ -224,7 +226,7 @@ export function SaveAccount({
                 className={`${bigButton} bg-card border`}
               >
                 <Mail className="size-5" aria-hidden="true" />
-                Continue with email
+                {t("Continue with email")}
               </button>
             )}
           </>
@@ -238,7 +240,7 @@ export function SaveAccount({
             }}
           >
             <label htmlFor="email" className="sr-only">
-              Your email
+              {t("Your email")}
             </label>
             <input
               id="email"
@@ -249,7 +251,7 @@ export function SaveAccount({
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="you@example.com"
+              placeholder={t("you@example.com")}
               className="bg-card focus-visible:ring-ring/50 h-14 w-full rounded-2xl border px-4 text-base outline-none focus-visible:ring-[3px]"
             />
             <button
@@ -257,7 +259,7 @@ export function SaveAccount({
               disabled={busy || !email}
               className={`${bigButton} bg-primary text-primary-foreground mt-3`}
             >
-              {busy ? "Sending…" : "Send me a code"}
+              {busy ? t("Sending…") : t("Send me a code")}
             </button>
           </form>
         )}
@@ -270,7 +272,7 @@ export function SaveAccount({
             }}
           >
             <label htmlFor="code" className="sr-only">
-              6-digit code
+              {t("6-digit code")}
             </label>
             <input
               id="code"
@@ -293,7 +295,7 @@ export function SaveAccount({
               disabled={busy || code.length !== 6}
               className={`${bigButton} bg-primary text-primary-foreground mt-3`}
             >
-              {busy ? "Checking…" : "Continue"}
+              {busy ? t("Checking…") : t("Continue")}
             </button>
             <button
               type="button"
@@ -301,7 +303,7 @@ export function SaveAccount({
               onClick={() => void sendCode()}
               className="text-muted-foreground mt-1 inline-flex h-11 w-full items-center justify-center text-sm font-medium"
             >
-              Send a new code
+              {t("Send a new code")}
             </button>
           </form>
         )}
@@ -310,7 +312,7 @@ export function SaveAccount({
         <p className="text-muted-foreground pt-1 text-center text-xs">
           Free. No password to remember. We never post anything.{" "}
           <Link href="/privacy" className="underline underline-offset-4">
-            Privacy
+            {t("Privacy")}
           </Link>
         </p>
       </div>
@@ -338,6 +340,7 @@ function GoogleWebButton({
   clientId: string;
   onToken: (idToken: string) => void;
 }) {
+  const t = useT();
   const box = useRef<HTMLDivElement>(null);
   const cb = useRef(onToken);
   useEffect(() => {
@@ -358,7 +361,7 @@ function GoogleWebButton({
         theme: isDark(media) ? "filled_black" : "outline",
         size: "large",
         shape: "pill",
-        text: "continue_with",
+        text: t("continue_with"),
         width: Math.min(box.current.clientWidth || 360, 400),
       });
     };

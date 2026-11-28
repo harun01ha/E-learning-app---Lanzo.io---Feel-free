@@ -37,6 +37,7 @@ import { resetAllProgress } from "./progress";
 import { saveAndClearThisPhone } from "./progress-sync";
 import { type Settings, updateSettings, useSettings } from "./settings";
 import { TourButton } from "./walkthrough";
+import { useT } from "@/components/app/i18n";
 
 /**
  * Settings laid out like the app will have them at launch: grouped lists,
@@ -133,6 +134,7 @@ function InfoRow({
   value: string;
   soon?: boolean;
 }) {
+  const t = useT();
   return (
     <div className={rowBase}>
       <RowIcon Icon={Icon} tone={tone} />
@@ -140,7 +142,7 @@ function InfoRow({
       <span className="text-muted-foreground text-sm">{value}</span>
       {soon && (
         <span className="bg-muted text-muted-foreground rounded-full px-2 py-0.5 text-xs font-semibold">
-          Soon
+          {t("Soon")}
         </span>
       )}
     </div>
@@ -272,6 +274,7 @@ export function SettingsPanel({
   /** The "Add to home screen" card, shown just before Account. */
   install?: ReactNode;
 }) {
+  const t = useT();
   const s = useSettings();
   const journey = useJourney();
   const [sound, setSound] = useState<boolean | null>(null);
@@ -280,13 +283,13 @@ export function SettingsPanel({
   return (
     <>
       <Group
-        title="Learning"
-        footer="Your weekly goal sets the ring on Home. Busy week? Lower it any time."
+        title={t("Learning")}
+        footer={t("Your weekly goal sets the ring on Home. Busy week? Lower it any time.")}
       >
         <Segmented
           Icon={Target}
           tone="bg-rose-500"
-          label="Lessons per week"
+          label={t("Lessons per week")}
           value={journey?.weeklyGoal}
           options={GOAL_OPTIONS.map((g) => ({ value: g, label: String(g) }))}
           onChange={(g) => setWeeklyGoal(g)}
@@ -295,64 +298,64 @@ export function SettingsPanel({
           href="/learn/quiz"
           Icon={Sparkles}
           tone="bg-violet-500"
-          label="Retake the business quiz"
+          label={t("Retake the business quiz")}
         />
         <TourButton className="min-h-14 rounded-none border-0 px-4 [&>img]:size-8" />
       </Group>
 
       <Group
-        title="Notifications"
-        footer="Reminders arrive with the phone app. For now Lanzo nudges you on Home."
+        title={t("Notifications")}
+        footer={t("Reminders arrive with the phone app. For now Lanzo nudges you on Home.")}
       >
         <Switch
           Icon={Bell}
           tone="bg-red-500"
-          label="Weekly reminder"
-          hint="A gentle nudge on your planned days."
+          label={t("Weekly reminder")}
+          hint={t("A gentle nudge on your planned days.")}
           on={false}
           onChange={() => undefined}
           disabled
         />
       </Group>
 
-      <Group title="Appearance">
+      <Group title={t("Appearance")}>
         <Segmented
           Icon={Palette}
           tone="bg-indigo-500"
-          label="Colours"
+          label={t("Colours")}
           value={s?.theme}
           options={[
-            { value: "system", label: "Auto" },
-            { value: "light", label: "Light" },
-            { value: "dark", label: "Dark" },
+            { value: "system", label: t("Auto") },
+            { value: "light", label: t("Light") },
+            { value: "dark", label: t("Dark") },
           ]}
           onChange={set("theme")}
         />
         <Segmented
           Icon={Type}
           tone="bg-sky-500"
-          label="Text size"
+          label={t("Text size")}
           value={s?.text}
           options={[
-            { value: "normal", label: "Standard" },
-            { value: "large", label: "Large" },
-            { value: "xl", label: "Larger" },
+            { value: "normal", label: t("Standard") },
+            { value: "large", label: t("Large") },
+            { value: "xl", label: t("Larger") },
           ]}
           onChange={set("text")}
         />
         <Switch
           Icon={BookOpen}
           tone="bg-amber-500"
-          label="Easy-read font"
-          hint="More space between letters. Many dyslexic readers find it helps."
+          label={t("Easy-read font")}
+          hint={t("More space between letters. Many dyslexic readers find it helps.")}
           on={s?.font === "easy"}
           onChange={(on) => updateSettings({ font: on ? "easy" : "default" })}
         />
         <Switch
           Icon={Move}
           tone="bg-slate-500"
-          label="Reduce motion"
-          hint="Turns off animations and confetti."
+          label={t("Reduce motion")}
+          hint={t("Turns off animations and confetti.")}
           on={s?.motion === "reduce"}
           onChange={(on) =>
             updateSettings({ motion: on ? "reduce" : "system" })
@@ -360,12 +363,12 @@ export function SettingsPanel({
         />
       </Group>
 
-      <Group title="Sound and Lanzo">
+      <Group title={t("Sound and Lanzo")}>
         <Switch
           Icon={Volume2}
           tone="bg-orange-500"
-          label="Sounds"
-          hint="On an iPhone they follow the silent switch."
+          label={t("Sounds")}
+          hint={t("On an iPhone they follow the silent switch.")}
           on={soundIsOn}
           onChange={(on) => {
             setSoundOn(on);
@@ -391,9 +394,9 @@ export function SettingsPanel({
             className="size-8 shrink-0"
           />
           <span className="min-w-0 flex-1">
-            <span className="block font-medium">Show Lanzo the shark</span>
+            <span className="block font-medium">{t("Show Lanzo the shark")}</span>
             <span className="text-muted-foreground block text-sm leading-snug">
-              Cheers your wins and helps when you&apos;re stuck.
+              {t("Cheers your wins and helps when you're stuck.")}
             </span>
           </span>
           <span
@@ -415,11 +418,11 @@ export function SettingsPanel({
         </button>
       </Group>
 
-      <Group title="Language and plan">
+      <Group title={t("Language and plan")}>
         <InfoRow
           Icon={Globe}
           tone="bg-blue-500"
-          label="Language"
+          label={t("Language")}
           value="English"
         />
         {plan ? (
@@ -433,7 +436,7 @@ export function SettingsPanel({
           <InfoRow
             Icon={Gem}
             tone="bg-emerald-500"
-            label="Your plan"
+            label={t("Your plan")}
             value="Free beta"
           />
         )}
@@ -448,8 +451,8 @@ export function SettingsPanel({
             <RowIcon Icon={Gem} tone="bg-gray-500" />
             <span className="min-w-0 flex-1 font-medium">
               {manageUrl.startsWith("/")
-                ? "Manage or cancel (billed by Paddle)"
-                : "Manage or cancel (billed by Apple)"}
+                ? t("Manage or cancel (billed by Paddle)")
+                : t("Manage or cancel (billed by Apple)")}
             </span>
             <ArrowRight
               className="text-muted-foreground size-4 shrink-0"
@@ -459,30 +462,30 @@ export function SettingsPanel({
         )}
       </Group>
 
-      <Group title="Help and legal">
+      <Group title={t("Help and legal")}>
         <LinkRow
           href="/review"
           Icon={Megaphone}
           tone="bg-amber-500"
-          label="Requests and reviews"
+          label={t("Requests and reviews")}
         />
         <LinkRow
           href="/privacy"
           Icon={Lock}
           tone="bg-gray-500"
-          label="Privacy: what we save"
+          label={t("Privacy: what we save")}
         />
         <LinkRow
           href="/terms"
           Icon={FileText}
           tone="bg-gray-500"
-          label="Terms and refunds"
+          label={t("Terms and refunds")}
         />
         <LinkRow
           href="/learn/affiliate-links"
           Icon={Handshake}
           tone="bg-cyan-600"
-          label="How affiliate links work"
+          label={t("How affiliate links work")}
         />
       </Group>
 
@@ -490,7 +493,7 @@ export function SettingsPanel({
 
       <AccountGroup canSignOut={canSignOut} />
 
-      <p className="text-muted-foreground mt-8 text-center text-xs">Lanzo</p>
+      <p className="text-muted-foreground mt-8 text-center text-xs">{t("Lanzo")}</p>
     </>
   );
 }
@@ -500,6 +503,7 @@ export function SettingsPanel({
  * live on the phone, so the confirm step says they will be removed.
  */
 function SignOut() {
+  const t = useT();
   const [confirm, setConfirm] = useState(false);
   const [busy, setBusy] = useState(false);
   return (
@@ -507,11 +511,7 @@ function SignOut() {
       {confirm ? (
         <div className="bg-mistake-soft space-y-3 p-4">
           <p className="text-mistake-ink text-sm font-semibold">
-            Sign out on this phone? Your lessons, ticks and to-dos stay saved in
-            your account. Your notes are only on this phone and will be removed.
-            To get back in, use the Apple, Google or email you saved your
-            account with, or your sign-in link (&quot;Use Lanzo on another
-            phone&quot;).
+            {t("Sign out on this phone? Your lessons, ticks and to-dos stay saved in your account. Your notes are only on this phone and will be removed. To get back in, use the Apple, Google or email you saved your account with, or your sign-in link (\"Use Lanzo on another phone\").")}
           </p>
           <div className="flex gap-2">
             <button
@@ -519,7 +519,7 @@ function SignOut() {
               onClick={() => setConfirm(false)}
               className="focus-visible:ring-ring/50 bg-card h-11 flex-1 rounded-full border text-sm font-semibold outline-none focus-visible:ring-[3px]"
             >
-              Stay signed in
+              {t("Stay signed in")}
             </button>
             <button
               type="button"
@@ -536,7 +536,7 @@ function SignOut() {
               }}
               className="focus-visible:ring-ring/50 bg-destructive h-11 flex-1 rounded-full text-sm font-semibold text-white outline-none focus-visible:ring-[3px] disabled:opacity-60"
             >
-              {busy ? "Signing out…" : "Sign out"}
+              {busy ? t("Signing out…") : t("Sign out")}
             </button>
           </div>
         </div>
@@ -551,7 +551,7 @@ function SignOut() {
         >
           <RowIcon Icon={LogOut} tone="bg-red-600" />
           <span className="min-w-0 flex-1 font-medium">
-            Sign out on this phone
+            {t("Sign out on this phone")}
           </span>
         </button>
       )}
@@ -561,19 +561,18 @@ function SignOut() {
 
 /** Start over and sign out, with a confirm step before anything is lost. */
 function AccountGroup({ canSignOut }: { canSignOut: boolean }) {
+  const t = useT();
   const router = useRouter();
   const [confirmReset, setConfirmReset] = useState(false);
   return (
     <Group
-      title="Account"
-      footer="Lessons, ticks and to-dos are saved to your account. Notes stay on this phone only."
+      title={t("Account")}
+      footer={t("Lessons, ticks and to-dos are saved to your account. Notes stay on this phone only.")}
     >
       {confirmReset ? (
         <div className="bg-mistake-soft space-y-3 p-4">
           <p className="text-mistake-ink text-sm font-semibold">
-            Start over from zero? This clears finished lessons, ticks, to-dos,
-            notes and your quiz, on this phone and in your account, and shows
-            the welcome again. It can&apos;t be undone.
+            {t("Start over from zero? This clears finished lessons, ticks, to-dos, notes and your quiz, on this phone and in your account, and shows the welcome again. It can't be undone.")}
           </p>
           <div className="flex gap-2">
             <button
@@ -581,7 +580,7 @@ function AccountGroup({ canSignOut }: { canSignOut: boolean }) {
               onClick={() => setConfirmReset(false)}
               className="focus-visible:ring-ring/50 bg-card h-11 flex-1 rounded-full border text-sm font-semibold outline-none focus-visible:ring-[3px]"
             >
-              Keep it
+              {t("Keep it")}
             </button>
             <button
               type="button"
@@ -593,7 +592,7 @@ function AccountGroup({ canSignOut }: { canSignOut: boolean }) {
               }}
               className="focus-visible:ring-ring/50 bg-destructive h-11 flex-1 rounded-full text-sm font-semibold text-white outline-none focus-visible:ring-[3px]"
             >
-              Start over
+              {t("Start over")}
             </button>
           </div>
         </div>
@@ -608,7 +607,7 @@ function AccountGroup({ canSignOut }: { canSignOut: boolean }) {
         >
           <RowIcon Icon={RotateCcw} tone="bg-amber-600" />
           <span className="min-w-0 flex-1 font-medium">
-            Start over from zero
+            {t("Start over from zero")}
           </span>
         </button>
       )}
@@ -621,6 +620,7 @@ function AccountGroup({ canSignOut }: { canSignOut: boolean }) {
 
 /** Copies the member's own sign-in link, to open Lanzo on another phone. */
 function CopySignInLink() {
+  const t = useT();
   const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
   return (
     <button
@@ -642,16 +642,16 @@ function CopySignInLink() {
     >
       <RowIcon Icon={Smartphone} tone="bg-indigo-600" />
       <span className="min-w-0 flex-1">
-        <span className="block font-medium">Use Lanzo on another phone</span>
+        <span className="block font-medium">{t("Use Lanzo on another phone")}</span>
         <span
           className="text-muted-foreground block text-sm"
           aria-live="polite"
         >
           {state === "copied"
-            ? "Sign-in link copied. Keep it private: it opens your account."
+            ? t("Sign-in link copied. Keep it private: it opens your account.")
             : state === "failed"
-              ? "Couldn't copy. Check your connection and try again."
-              : "Copies your private sign-in link"}
+              ? t("Couldn't copy. Check your connection and try again.")
+              : t("Copies your private sign-in link")}
         </span>
       </span>
     </button>
@@ -660,6 +660,7 @@ function CopySignInLink() {
 
 /** Deletes the account for good, after a clear confirm step. */
 function DeleteAccount() {
+  const t = useT();
   const [confirm, setConfirm] = useState(false);
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -674,20 +675,17 @@ function DeleteAccount() {
         )}
       >
         <RowIcon Icon={Trash2} tone="bg-red-600" />
-        <span className="min-w-0 flex-1 font-medium">Delete my account</span>
+        <span className="min-w-0 flex-1 font-medium">{t("Delete my account")}</span>
       </button>
     );
   return (
     <div className="bg-mistake-soft space-y-3 p-4">
       <p className="text-mistake-ink text-sm font-semibold">
-        Delete your account for good? Your progress, to-dos and toolkit are
-        erased and can&apos;t come back. If you pay through Apple, also cancel
-        in your iPhone&apos;s Settings &gt; Apple ID &gt; Subscriptions:
-        deleting here doesn&apos;t stop Apple&apos;s billing.
+        {t("Delete your account for good? Your progress, to-dos and toolkit are erased and can't come back. If you pay through Apple, also cancel in your iPhone's Settings > Apple ID > Subscriptions: deleting here doesn't stop Apple's billing.")}
       </p>
       {failed && (
         <p role="alert" className="text-mistake-ink text-sm">
-          That didn&apos;t work. Check your connection and try again.
+          {t("That didn't work. Check your connection and try again.")}
         </p>
       )}
       <div className="flex gap-2">
@@ -696,7 +694,7 @@ function DeleteAccount() {
           onClick={() => setConfirm(false)}
           className="focus-visible:ring-ring/50 bg-card h-11 flex-1 rounded-full border text-sm font-semibold outline-none focus-visible:ring-[3px]"
         >
-          Keep my account
+          {t("Keep my account")}
         </button>
         <button
           type="button"
@@ -719,7 +717,7 @@ function DeleteAccount() {
           }}
           className="focus-visible:ring-ring/50 bg-destructive h-11 flex-1 rounded-full text-sm font-semibold text-white outline-none focus-visible:ring-[3px] disabled:opacity-60"
         >
-          {busy ? "Deleting…" : "Delete for good"}
+          {busy ? t("Deleting…") : t("Delete for good")}
         </button>
       </div>
     </div>

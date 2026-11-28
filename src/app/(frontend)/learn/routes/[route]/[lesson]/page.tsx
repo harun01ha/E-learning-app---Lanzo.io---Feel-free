@@ -14,6 +14,8 @@ import { SaveAccount } from "@/components/app/save-account";
 import { accountRequired, signInMethods } from "@/lib/auth/methods";
 import { RichText, rootNodes } from "@/components/app/rich-text";
 import { canOpen } from "@/lib/learn/access";
+import { getLocale } from "@/lib/i18n/server";
+import { type T, translator } from "@/lib/i18n/translate";
 import { findRoute, loadCatalog } from "@/lib/learn/catalog";
 import { withAffiliateLinks } from "@/lib/learn/affiliate";
 import { paywallData } from "@/lib/learn/paywall";
@@ -50,10 +52,12 @@ async function LessonScreen({ params }: { params: Params }) {
   return (
     <Gate next={`/learn/routes/${routeSlug}/${slug}`}>
       {async (viewer) => {
+        const locale = await getLocale();
+        const t = translator(locale);
         const [catalog, loaded, packs, affiliates] = await Promise.all([
-          loadCatalog(),
-          loadLesson(slug),
-          loadPacks(),
+          loadCatalog(locale),
+          loadLesson(slug, locale),
+          loadPacks(locale),
           loadAffiliateLinks(),
         ]);
         // Links to a tool's website go through the founder's referral link
@@ -135,8 +139,11 @@ async function LessonScreen({ params }: { params: Params }) {
               }}
               phaseLabel={
                 isSetup
-                  ? "Setup · done once, for every route"
-                  : `Phase ${place.phaseIndex + 1} · ${place.phase.title}`
+                  ? t("Setup · done once, for every route")
+                  : t("Phase {n} · {title}", {
+                      n: place.phaseIndex + 1,
+                      title: place.phase.title,
+                    })
               }
               place={
                 isSetup
@@ -161,7 +168,7 @@ async function LessonScreen({ params }: { params: Params }) {
               }
               backHref={`/learn/routes/${route.slug}`}
               routeStarts={isSetup ? (routeStarts ?? {}) : undefined}
-              steps={buildSteps(lesson).map((s) => toPlayerStep(s, lesson))}
+              steps={buildSteps(lesson).map((s) => toPlayerStep(s, lesson, t))}
               next={
                 next
                   ? {
@@ -188,10 +195,10 @@ async function LessonScreen({ params }: { params: Params }) {
   );
 }
 
-function toPlayerStep(s: StepSpec, lesson: Lesson): PlayerStep {
+function toPlayerStep(s: StepSpec, lesson: Lesson, t: T): PlayerStep {
   switch (s.kind) {
     case "intro":
-      return { ...s, body: <Intro lesson={lesson} /> };
+      return { ...s, body: <Intro lesson={lesson} t={t} /> };
     case "content": {
       const first = s.parts[0];
       return {
@@ -222,12 +229,13 @@ function toPlayerStep(s: StepSpec, lesson: Lesson): PlayerStep {
 const difficultyText = { easy: "Easy", medium: "Medium", hard: "Hard" };
 
 /** Step 1: what you'll do, what you'll have at the end, and why. */
-function Intro({ lesson }: { lesson: Lesson }) {
+function Intro({ lesson, t }: { lesson: Lesson; t: T }) {
   const why = rootNodes(lesson.whyItMatters);
   const meta = [
-    lesson.estMinutes && `About ${lesson.estMinutes} min`,
-    lesson.difficulty && difficultyText[lesson.difficulty],
-    lesson.estCostText && `Cost: ${withoutReviewTags(lesson.estCostText)}`,
+    lesson.estMinutes && t("About {n} min", { n: lesson.estMinutes }),
+    lesson.difficulty && t(difficultyText[lesson.difficulty]),
+    lesson.estCostText &&
+      t("Cost: {cost}", { cost: withoutReviewTags(lesson.estCostText) }),
   ].filter(Boolean);
 
   return (
@@ -239,7 +247,7 @@ function Intro({ lesson }: { lesson: Lesson }) {
         <div className="bg-primary-soft rounded-2xl p-4">
           <p className="text-primary-ink flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase">
             <Target className="size-4" aria-hidden="true" />
-            By the end
+            {t("By the end")}
           </p>
           <p className="mt-1 text-lg leading-relaxed font-medium">
             {lesson.outcome}
@@ -249,7 +257,7 @@ function Intro({ lesson }: { lesson: Lesson }) {
       {why.length > 0 && (
         <section aria-labelledby="why" className="space-y-1">
           <h2 id="why" className="text-muted-foreground text-sm font-semibold">
-            Why this matters
+            {t("Why this matters")}
           </h2>
           <RichText nodes={why} />
         </section>

@@ -11,6 +11,7 @@ import { feedback } from "./feedback";
 import { useJourney } from "./journey";
 import { useProgress } from "./progress";
 import { localDay } from "@/lib/learn/local-day";
+import { useT } from "@/components/app/i18n";
 
 const TOUR_KEY = "obapp:tour";
 
@@ -63,6 +64,7 @@ export function Walkthrough({
   open?: boolean;
   onClose?: () => void;
 }) {
+  const t = useT();
   const [autoOpen, setAutoOpen] = useState(false);
   const [i, setI] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -159,7 +161,7 @@ export function Walkthrough({
             onClick={close}
             className="focus-visible:ring-ring/50 text-muted-foreground -mr-2 inline-flex h-11 items-center gap-1 rounded-full px-3 text-sm font-semibold outline-none focus-visible:ring-[3px]"
           >
-            Skip
+            {t("Skip")}
             <X className="size-4" aria-hidden="true" />
           </button>
         </div>
@@ -191,13 +193,13 @@ export function Walkthrough({
           </p>
         </div>
 
-        <ol className="flex justify-center" aria-label="Screens">
-          {TOUR.map((t, k) => (
-            <li key={t.title}>
+        <ol className="flex justify-center" aria-label={t("Screens")}>
+          {TOUR.map((stop, k) => (
+            <li key={stop.title}>
               <button
                 type="button"
                 onClick={() => go(k)}
-                aria-label={`Screen ${k + 1}: ${t.title}`}
+                aria-label={`Screen ${k + 1}: ${stop.title}`}
                 aria-current={k === i ? "step" : undefined}
                 className="focus-visible:ring-ring/50 flex h-11 min-w-11 items-center justify-center rounded-full px-1 outline-none focus-visible:ring-[3px]"
               >
@@ -217,7 +219,7 @@ export function Walkthrough({
             <button
               type="button"
               onClick={() => go(i - 1)}
-              aria-label="Back"
+              aria-label={t("Back")}
               className="bg-card focus-visible:ring-ring/50 inline-flex size-14 shrink-0 items-center justify-center rounded-full border outline-none focus-visible:ring-[3px]"
             >
               <ArrowLeft className="size-5" aria-hidden="true" />
@@ -230,9 +232,9 @@ export function Walkthrough({
           >
             {last
               ? journey?.quizDone
-                ? "Let's build"
-                : "Let's start"
-              : "Next"}
+                ? t("Let's build")
+                : t("Let's start")
+              : t("Next")}
             <ArrowRight className="size-5" aria-hidden="true" />
           </button>
         </div>
@@ -243,6 +245,7 @@ export function Walkthrough({
 
 /** "How the app works" in Profile: replays the walkthrough. */
 export function TourButton({ className }: { className?: string }) {
+  const t = useT();
   const [open, setOpen] = useState(false);
   return (
     <>
@@ -262,7 +265,7 @@ export function TourButton({ className }: { className?: string }) {
           unoptimized
           className="size-6 shrink-0"
         />
-        <span className="min-w-0 flex-1 font-medium">How the app works</span>
+        <span className="min-w-0 flex-1 font-medium">{t("How the app works")}</span>
         <ArrowRight
           className="text-muted-foreground size-4 shrink-0"
           aria-hidden="true"

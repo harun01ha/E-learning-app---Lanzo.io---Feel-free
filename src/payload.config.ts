@@ -96,14 +96,15 @@ export default buildConfig({
     SignInCodes,
     Users,
   ],
-  // English first; the other languages are ready for later translations.
-  // An untranslated field shows the English text.
+  // English is the master; lessons are translated into the app's other
+  // languages (src/lib/i18n/locales.ts). An untranslated field shows the
+  // English text.
   localization: {
     locales: [
       { code: "en", label: "English" },
       { code: "es", label: "Español" },
-      { code: "zh", label: "中文" },
-      { code: "ru", label: "Русский" },
+      { code: "fr", label: "Français" },
+      { code: "de", label: "Deutsch" },
     ],
     defaultLocale: "en",
     fallback: true,

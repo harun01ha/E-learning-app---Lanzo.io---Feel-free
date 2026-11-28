@@ -4,6 +4,7 @@ import { Check, Share2 } from "lucide-react";
 import { useState } from "react";
 
 import { cn } from "@/lib/utils";
+import { useT } from "@/components/app/i18n";
 
 /**
  * Share a finished lesson with the phone's share sheet, or copy the text
@@ -17,6 +18,7 @@ export function ShareButton({
   text: string;
   className?: string;
 }) {
+  const t = useT();
   const [copied, setCopied] = useState(false);
   const share = async () => {
     const url = `${window.location.origin}/`;
@@ -51,7 +53,7 @@ export function ShareButton({
         <Share2 className="size-4" aria-hidden="true" />
       )}
       <span aria-live="polite">
-        {copied ? "Link copied" : "Share your progress"}
+        {copied ? t("Link copied") : t("Share your progress")}
       </span>
     </button>
   );

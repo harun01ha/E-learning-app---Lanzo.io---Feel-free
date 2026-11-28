@@ -117,10 +117,10 @@ export interface Config {
     defaultIDType: number;
   };
   fallbackLocale:
-    ('false' | 'none' | 'null') | false | null | ('en' | 'es' | 'zh' | 'ru') | ('en' | 'es' | 'zh' | 'ru')[];
+    ('false' | 'none' | 'null') | false | null | ('en' | 'es' | 'fr' | 'de') | ('en' | 'es' | 'fr' | 'de')[];
   globals: {};
   globalsSelect: {};
-  locale: 'en' | 'es' | 'zh' | 'ru';
+  locale: 'en' | 'es' | 'fr' | 'de';
   widgets: {
     collections: CollectionsWidget;
   };
@@ -730,7 +730,7 @@ export interface Preorder {
   email: string;
   kind: 'list' | 'founding';
   /**
-   * Their place among the first 100. Set by the page, in the order people reserved.
+   * Their place among the first 20. Set by the page, in the order people reserved.
    */
   foundingSpot?: number | null;
   /**

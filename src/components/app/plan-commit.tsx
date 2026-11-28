@@ -11,6 +11,7 @@ import { cn } from "@/lib/utils";
 
 import { feedback } from "./feedback";
 import { setWeeklyGoal, setWhy } from "./journey";
+import { useT } from "@/components/app/i18n";
 
 /** Reasons to pick from, in the learner's own kind of words. */
 export const WHYS = [
@@ -52,6 +53,7 @@ export function PlanCommit({
   onStart: () => void;
   onLater: () => void;
 }) {
+  const t = useT();
   const dialog = useRef<HTMLDialogElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   const [step, setStep] = useState(0);
@@ -121,7 +123,7 @@ export function PlanCommit({
         {step === 0 && (
           <div key="why" className="animate-rise-in flex flex-1 flex-col pt-8">
             <p className="text-primary-ink text-xs font-bold tracking-wide uppercase">
-              Make it yours · 1 of 2
+              {t("Make it yours · 1 of 2")}
             </p>
             <h2
               id="commit-title"
@@ -129,12 +131,12 @@ export function PlanCommit({
               tabIndex={-1}
               className="font-display mt-1 text-3xl leading-tight font-bold outline-none"
             >
-              Why are you building this?
+              {t("Why are you building this?")}
             </h2>
             <p className="text-muted-foreground mt-2 text-base">
-              Lanzo reminds you of it on the hard days.
+              {t("Lanzo reminds you of it on the hard days.")}
             </p>
-            <ul className="mt-5 space-y-2.5" aria-label="Reasons">
+            <ul className="mt-5 space-y-2.5" aria-label={t("Reasons")}>
               {WHYS.map((w) => {
                 const on = !own.trim() && why === w;
                 return (
@@ -169,14 +171,14 @@ export function PlanCommit({
             </ul>
             <label className="mt-4 block">
               <span className="text-sm font-semibold">
-                Or in your own words
+                {t("Or in your own words")}
               </span>
               <input
                 type="text"
                 value={own}
                 maxLength={120}
                 onChange={(e) => setOwn(e.target.value)}
-                placeholder="I want to…"
+                placeholder={t("I want to…")}
                 className="bg-card focus-visible:ring-ring/50 mt-1.5 h-12 w-full rounded-2xl border px-4 text-base outline-none focus-visible:ring-[3px]"
               />
             </label>
@@ -187,7 +189,7 @@ export function PlanCommit({
                 onClick={next}
                 className={primaryButton}
               >
-                Next
+                {t("Next")}
                 <ArrowRight className="size-5" aria-hidden="true" />
               </button>
             </div>
@@ -197,7 +199,7 @@ export function PlanCommit({
         {step === 1 && (
           <div key="goal" className="animate-rise-in flex flex-1 flex-col pt-8">
             <p className="text-primary-ink text-xs font-bold tracking-wide uppercase">
-              Make it yours · 2 of 2
+              {t("Make it yours · 2 of 2")}
             </p>
             <h2
               id="commit-title"
@@ -205,12 +207,12 @@ export function PlanCommit({
               tabIndex={-1}
               className="font-display mt-1 text-3xl leading-tight font-bold outline-none"
             >
-              How many lessons a week?
+              {t("How many lessons a week?")}
             </h2>
             <p className="text-muted-foreground mt-2 text-base">
-              Small and steady wins. You can change it any time.
+              {t("Small and steady wins. You can change it any time.")}
             </p>
-            <ul className="mt-5 space-y-2.5" aria-label="Weekly goal">
+            <ul className="mt-5 space-y-2.5" aria-label={t("Weekly goal")}>
               {GOAL_OPTIONS.map((g) => {
                 const on = goal === g;
                 return (
@@ -252,7 +254,7 @@ export function PlanCommit({
             </ul>
             <div className="mt-auto pt-6">
               <button type="button" onClick={next} className={primaryButton}>
-                Set my plan
+                {t("Set my plan")}
                 <ArrowRight className="size-5" aria-hidden="true" />
               </button>
             </div>
@@ -274,7 +276,7 @@ export function PlanCommit({
               className="animate-shark-pop size-44 select-none"
             />
             <p className="text-success-ink mt-2 text-xs font-bold tracking-wide uppercase">
-              First win
+              {t("First win")}
             </p>
             <h2
               id="commit-title"
@@ -282,7 +284,7 @@ export function PlanCommit({
               tabIndex={-1}
               className="font-display mt-1 text-3xl leading-tight font-bold outline-none"
             >
-              Your plan is set
+              {t("Your plan is set")}
             </h2>
             <dl className="bg-card mt-5 w-full space-y-3 rounded-3xl border p-5 text-left">
               {[
@@ -319,7 +321,7 @@ export function PlanCommit({
                 onClick={onLater}
                 className="text-muted-foreground focus-visible:ring-ring/50 mt-2 inline-flex h-12 w-full items-center justify-center rounded-full text-sm font-semibold outline-none focus-visible:ring-[3px]"
               >
-                Later, take me Home
+                {t("Later, take me Home")}
               </button>
             </div>
           </div>

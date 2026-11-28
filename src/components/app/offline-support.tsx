@@ -2,6 +2,7 @@
 
 import { WifiOff } from "lucide-react";
 import { useEffect, useSyncExternalStore } from "react";
+import { useT } from "@/components/app/i18n";
 
 function subscribe(onChange: () => void) {
   window.addEventListener("online", onChange);
@@ -17,6 +18,7 @@ function subscribe(onChange: () => void) {
  * plainly when the phone is offline, instead of taps that do nothing.
  */
 export function OfflineSupport() {
+  const t = useT();
   const online = useSyncExternalStore(
     subscribe,
     () => navigator.onLine,
@@ -40,8 +42,7 @@ export function OfflineSupport() {
       className="bg-heads-up-soft text-foreground fixed inset-x-0 top-0 z-50 flex items-center justify-center gap-2 px-4 py-2 pt-[max(0.5rem,env(safe-area-inset-top))] text-center text-sm font-medium"
     >
       <WifiOff className="size-4 shrink-0" aria-hidden="true" />
-      You&apos;re offline. Lessons you opened before still work, and your ticks
-      are saved on this phone.
+      {t("You're offline. Lessons you opened before still work, and your ticks are saved on this phone.")}
     </div>
   );
 }

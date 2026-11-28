@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils";
 
 import { feedback } from "./feedback";
 import { SharkPose } from "./shark";
+import { useT } from "@/components/app/i18n";
 
 export type CheckOption = {
   text: string;
@@ -34,6 +35,7 @@ export function KnowledgeCheck({
   picks: number[];
   onPick: (index: number) => void;
 }) {
+  const t = useT();
   const [showHint, setShowHint] = useState(false);
   const right = options.findIndex((o) => o.correct);
   const solved = picks.includes(right);
@@ -44,7 +46,7 @@ export function KnowledgeCheck({
     <div className="space-y-5">
       <p className="text-xl leading-snug font-semibold">{question}</p>
 
-      <ul className="space-y-3" aria-label="Answers">
+      <ul className="space-y-3" aria-label={t("Answers")}>
         {options.map((o, i) => {
           const tried = picks.includes(i);
           const isRight = tried && o.correct;
@@ -85,7 +87,7 @@ export function KnowledgeCheck({
                 </span>
                 {tried && (
                   <span className="sr-only">
-                    {o.correct ? "(right answer)" : "(not quite)"}
+                    {o.correct ? t("(right answer)") : t("(not quite)")}
                   </span>
                 )}
               </button>
@@ -117,8 +119,8 @@ export function KnowledgeCheck({
               >
                 {options[last].correct
                   ? firstTry
-                    ? "Right, first try!"
-                    : "Right!"
+                    ? t("Right, first try!")
+                    : t("Right!")
                   : pickLine("wrong", question, picks.length)}
               </p>
             </div>
@@ -148,7 +150,7 @@ export function KnowledgeCheck({
               className="text-primary-ink focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1.5 rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]"
             >
               <Lightbulb className="size-4" aria-hidden="true" />
-              Need a hint?
+              {t("Need a hint?")}
             </button>
           )}
         </div>

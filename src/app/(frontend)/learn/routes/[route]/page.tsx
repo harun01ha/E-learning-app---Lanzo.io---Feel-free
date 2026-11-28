@@ -7,6 +7,8 @@ import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { RouteArt } from "@/components/app/route-art";
 import { RoadmapView } from "@/components/app/roadmap-view";
 import { RouteIntro } from "@/components/app/route-intro";
+import { getLocale } from "@/lib/i18n/server";
+import { translator } from "@/lib/i18n/translate";
 import { findRoute, loadCatalog } from "@/lib/learn/catalog";
 import { introData, outline } from "@/lib/learn/route-math";
 
@@ -31,7 +33,9 @@ async function Roadmap({
   return (
     <Gate next={`/learn/routes/${slug}`}>
       {async (viewer) => {
-        const catalog = await loadCatalog();
+        const locale = await getLocale();
+        const t = translator(locale);
+        const catalog = await loadCatalog(locale);
         const route = findRoute(catalog, slug);
         if (!route) notFound();
         const setup =
@@ -45,7 +49,7 @@ async function Roadmap({
               className="text-muted-foreground focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm outline-none focus-visible:ring-[3px]"
             >
               <ArrowLeft className="size-5" aria-hidden="true" />
-              All routes
+              {t("All routes")}
             </Link>
             <RoadmapView
               header={
@@ -67,7 +71,7 @@ async function Roadmap({
                       {route.summary}
                     </p>
                   )}
-                  <RouteIntro data={introData(route)} />
+                  <RouteIntro data={introData(route, t)} />
                 </header>
               }
               route={outline(route)}

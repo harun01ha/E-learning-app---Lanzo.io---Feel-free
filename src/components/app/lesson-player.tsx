@@ -52,6 +52,7 @@ import { Shark, SharkPose } from "./shark";
 import { localDay } from "@/lib/learn/local-day";
 import { formatDuration } from "@/lib/learn/route-math";
 import { track } from "@/lib/analytics";
+import { useT } from "@/components/app/i18n";
 
 export type PlayerStep = {
   kind: "intro" | "content" | "checklist" | "task" | "check";
@@ -145,6 +146,7 @@ const secondaryButton =
  * pick up where they left off.
  */
 export function LessonPlayer(p: Props) {
+  const t = useT();
   const [step, setStep] = useState(0);
   const [work, setWork] = useState<LessonWork>(emptyWork);
   const [loaded, setLoaded] = useState(false);
@@ -173,7 +175,7 @@ export function LessonPlayer(p: Props) {
   const lastTask = p.steps.findLastIndex((s) => s.kind === "task");
 
   const minutesFrom = (i: number) =>
-    p.steps.slice(i).reduce((t, x) => t + x.minutes, 0);
+    p.steps.slice(i).reduce((sum, x) => sum + x.minutes, 0);
 
   const remember = (at: number) =>
     setLast({
@@ -313,8 +315,8 @@ export function LessonPlayer(p: Props) {
   // typing, and never past the last step (finishing stays a click).
   const onKey = useEffectEvent((e: KeyboardEvent) => {
     if (finished || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
-    const t = e.target as HTMLElement | null;
-    if (t?.closest("input, textarea, select, [contenteditable]")) return;
+    const target = e.target as HTMLElement | null;
+    if (target?.closest("input, textarea, select, [contenteditable]")) return;
     if (document.querySelector("dialog[open]")) return;
     if (e.key === "ArrowRight" && step < p.steps.length - 1) {
       e.preventDefault();
@@ -370,7 +372,7 @@ export function LessonPlayer(p: Props) {
         <div className="flex items-center gap-1">
           <Link
             href={backHref}
-            aria-label="Back to the roadmap"
+            aria-label={t("Back to the roadmap")}
             className="focus-visible:ring-ring/50 -ml-2 inline-flex size-11 shrink-0 items-center justify-center rounded-full outline-none focus-visible:ring-[3px]"
           >
             <ArrowLeft className="size-5" aria-hidden="true" />
@@ -382,10 +384,10 @@ export function LessonPlayer(p: Props) {
             <span className="text-muted-foreground block truncate text-xs font-medium">
               {p.place
                 ? `Phase ${p.place.phaseN} of ${p.place.phaseTotal} · ${p.route.name}`
-                : "Setup"}
+                : t("Setup")}
             </span>
             <span className="block truncate text-sm font-semibold">
-              {p.place ? p.place.phaseTitle : "Done once, for every route"}
+              {p.place ? p.place.phaseTitle : t("Done once, for every route")}
             </span>
           </Link>
           <span className="bg-primary-soft text-primary-ink shrink-0 rounded-full px-2.5 py-1 text-xs font-bold tabular-nums">
@@ -456,7 +458,7 @@ export function LessonPlayer(p: Props) {
           {step === 0 && doneBefore && (
             <p className="text-success-ink inline-flex items-center gap-1.5 pt-1 text-sm font-semibold">
               <CircleCheck className="size-4" aria-hidden="true" />
-              You finished this lesson before
+              {t("You finished this lesson before")}
             </p>
           )}
         </div>
@@ -471,9 +473,9 @@ export function LessonPlayer(p: Props) {
             proof={
               loaded && s.proof === "note" ? (
                 <NoteBox
-                  label="Your note (optional)"
-                  hint="A few lines is plenty. Only you can see it."
-                  placeholder="Write what you did or found…"
+                  label={t("Your note (optional)")}
+                  hint={t("A few lines is plenty. Only you can see it.")}
+                  placeholder={t("Write what you did or found…")}
                   value={work.notes[step] ?? ""}
                   onSave={(note) =>
                     store({ ...work, notes: { ...work.notes, [step]: note } })
@@ -538,7 +540,7 @@ export function LessonPlayer(p: Props) {
       </section>
 
       <nav
-        aria-label="Lesson steps"
+        aria-label={t("Lesson steps")}
         className="bg-background/95 fixed inset-x-0 bottom-0 z-10 border-t px-4 pt-2.5 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur"
       >
         <div className="mx-auto flex max-w-xl gap-3 lg:max-w-2xl">
@@ -548,7 +550,7 @@ export function LessonPlayer(p: Props) {
               onClick={() => go(step - 1)}
               className={cn(secondaryButton, "flex-1")}
             >
-              Back
+              {t("Back")}
             </button>
           )}
           <button
@@ -556,7 +558,7 @@ export function LessonPlayer(p: Props) {
             onClick={() => (last ? finish() : go(step + 1))}
             className={cn(primaryButton, "flex-[2]")}
           >
-            {last ? "Finish lesson" : "Next"}
+            {last ? t("Finish lesson") : t("Next")}
             {last ? (
               <Check className="size-4" aria-hidden="true" />
             ) : (
@@ -565,7 +567,7 @@ export function LessonPlayer(p: Props) {
           </button>
         </div>
         <p className="text-muted-foreground mt-1.5 hidden text-center text-xs lg:block">
-          Tip: the ← and → keys move between steps.
+          {t("Tip: the ← and → keys move between steps.")}
         </p>
       </nav>
     </div>
@@ -672,6 +674,7 @@ function PhaseIntro({
   backHref: string;
   onStart: () => void;
 }) {
+  const t = useT();
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => heading.current?.focus(), []);
   return (
@@ -680,7 +683,7 @@ function PhaseIntro({
         <PhaseDots n={place.phaseN} total={place.phaseTotal} />
         <SharkPose pose="go" size={128} className="mt-8" />
         <p className="text-primary-ink mt-6 text-sm font-bold tracking-wide uppercase">
-          {place.phaseN === 1 ? "Your first phase" : "New phase"} ·{" "}
+          {place.phaseN === 1 ? t("Your first phase") : t("New phase")} ·{" "}
           {place.phaseN} of {place.phaseTotal}
         </p>
         <h1
@@ -697,7 +700,7 @@ function PhaseIntro({
         <dl className="mt-6 grid w-full grid-cols-2 gap-3 text-left">
           <div className="bg-card rounded-2xl border p-4">
             <dt className="text-muted-foreground text-xs font-bold tracking-wide uppercase">
-              Lessons
+              {t("Lessons")}
             </dt>
             <dd className="font-display mt-1 text-2xl font-bold tabular-nums">
               {place.lessonTotal}
@@ -705,7 +708,7 @@ function PhaseIntro({
           </div>
           <div className="bg-card rounded-2xl border p-4">
             <dt className="text-muted-foreground text-xs font-bold tracking-wide uppercase">
-              Time
+              {t("Time")}
             </dt>
             <dd className="font-display mt-1 text-2xl font-bold">
               {formatDuration(place.phaseMinutes)}
@@ -716,7 +719,7 @@ function PhaseIntro({
           <div className="bg-reward-soft mt-3 w-full rounded-2xl p-4 text-left">
             <p className="text-reward-ink flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase">
               <Flag className="size-4" aria-hidden="true" />
-              At the end of this phase
+              {t("At the end of this phase")}
             </p>
             <p className="mt-1 text-lg font-semibold">{milestone}</p>
           </div>
@@ -731,7 +734,7 @@ function PhaseIntro({
         <ArrowRight className="size-5" aria-hidden="true" />
       </button>
       <Link href={backHref} className={cn(secondaryButton, "mt-3")}>
-        Back to the roadmap
+        {t("Back to the roadmap")}
       </Link>
     </div>
   );
@@ -752,8 +755,9 @@ function StepBar({
   reached: number;
   onGo: (i: number) => void;
 }) {
+  const t = useT();
   return (
-    <ol className="mt-1 flex items-center gap-1" aria-label="Lesson steps">
+    <ol className="mt-1 flex items-center gap-1" aria-label={t("Lesson steps")}>
       {steps.map((x, i) => {
         const state = i < current ? "done" : i === current ? "current" : "next";
         const canGo = i !== current && i <= reached;
@@ -819,19 +823,20 @@ function ActionCard({
   proof: ReactNode;
   children: ReactNode;
 }) {
+  const t = useT();
   const id = useId();
   return (
     <div className="space-y-4">
       {shark}
       <div className="border-primary/50 bg-card space-y-4 rounded-2xl border-2 p-4">
         <p className="text-primary-ink text-xs font-bold tracking-wide uppercase">
-          Your action
+          {t("Your action")}
         </p>
         <div className="-mt-2">{children}</div>
         {doneWhen && (
           <div className="border-t pt-3">
             <p className="text-muted-foreground text-xs font-bold tracking-wide uppercase">
-              Done when
+              {t("Done when")}
             </p>
             <p className="mt-1 text-base leading-relaxed">{doneWhen}</p>
           </div>
@@ -867,14 +872,13 @@ function ActionCard({
             {confirmed && <Check className="size-4" strokeWidth={3} />}
           </span>
           <span className="font-semibold">
-            {confirmed ? "Done. Nice work." : "I've completed this action"}
+            {confirmed ? t("Done. Nice work.") : t("I've completed this action")}
           </span>
         </label>
       )}
       {loaded && !confirmed && (
         <p className="text-muted-foreground text-sm">
-          Not ready yet? That&apos;s fine. You can finish the lesson now and
-          tick this later.
+          {t("Not ready yet? That's fine. You can finish the lesson now and tick this later.")}
         </p>
       )}
     </div>
@@ -888,13 +892,14 @@ function LinkBox({
   value: string;
   onSave: (link: string) => boolean;
 }) {
+  const t = useT();
   const id = useId();
   const [text, setText] = useState(value);
   const [saved, setSaved] = useState(Boolean(value));
   return (
     <div className="space-y-2">
       <label htmlFor={id} className="text-sm font-semibold">
-        Paste your link (optional)
+        {t("Paste your link (optional)")}
       </label>
       <input
         id={id}
@@ -911,8 +916,8 @@ function LinkBox({
       />
       <p className="text-muted-foreground text-xs" aria-live="polite">
         {saved && text
-          ? "Saved. Only you can see it."
-          : "Saved when you leave the box."}
+          ? t("Saved. Only you can see it.")
+          : t("Saved when you leave the box.")}
       </p>
     </div>
   );
@@ -938,6 +943,7 @@ function Completion({
   quizDone: boolean;
   earned: Earned | null;
 }) {
+  const t = useT();
   const isSetup = Boolean(routeStarts);
   const moment = completionMoment({
     actionOpen,
@@ -952,8 +958,8 @@ function Completion({
   const [armed, setArmed] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
-    const t = window.setTimeout(() => setArmed(true), 700);
-    return () => window.clearTimeout(t);
+    const timer = window.setTimeout(() => setArmed(true), 700);
+    return () => window.clearTimeout(timer);
   }, []);
   useEffect(() => {
     // eslint-disable-next-line react-hooks/set-state-in-effect -- read the saved sound choice after hydration
@@ -990,8 +996,7 @@ function Completion({
         </h1>
         {actionOpen ? (
           <p className="text-muted-foreground mt-2 text-base leading-relaxed">
-            Lesson read. Your action is now on your To-do list: split it into
-            small steps there, and tick it when it&apos;s done.
+            {t("Lesson read. Your action is now on your To-do list: split it into small steps there, and tick it when it's done.")}
           </p>
         ) : (
           lesson.outcome && (
@@ -1004,7 +1009,7 @@ function Completion({
 
       {unlocks && !actionOpen ? (
         <section
-          aria-label="Pack unlocked"
+          aria-label={t("Pack unlocked")}
           className="bg-reward-soft animate-rise-in mt-6 flex items-center gap-4 rounded-2xl p-4"
         >
           <span
@@ -1015,7 +1020,7 @@ function Completion({
           </span>
           <div className="min-w-0 flex-1">
             <p className="text-reward-ink text-xs font-bold tracking-wide uppercase">
-              Pack unlocked
+              {t("Pack unlocked")}
             </p>
             <p className="leading-snug font-semibold">{unlocks.title}</p>
             <p className="text-muted-foreground text-sm">
@@ -1027,7 +1032,7 @@ function Completion({
             href="/learn/progress#toolkit"
             className="text-reward-ink focus-visible:ring-ring/50 inline-flex h-11 shrink-0 items-center rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]"
           >
-            Open
+            {t("Open")}
           </Link>
         </section>
       ) : unlocks ? (
@@ -1052,7 +1057,7 @@ function Completion({
               id="record-added"
               className="text-muted-foreground text-xs font-bold tracking-wide uppercase"
             >
-              Added to your progress
+              {t("Added to your progress")}
             </h2>
             <ul className="mt-2 flex flex-wrap gap-2">
               {[
@@ -1085,7 +1090,7 @@ function Completion({
         <section className="bg-reward-soft mt-6 rounded-2xl p-4">
           <p className="text-reward-ink flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase">
             <Flag className="size-4" aria-hidden="true" />
-            Phase done
+            {t("Phase done")}
           </p>
           <p className="mt-1 text-lg font-semibold">{milestone}</p>
         </section>
@@ -1093,10 +1098,9 @@ function Completion({
 
       {isSetup && !next && (
         <section className="bg-success-soft mt-6 rounded-2xl p-4">
-          <h2 className="font-display text-lg font-bold">Setup done</h2>
+          <h2 className="font-display text-lg font-bold">{t("Setup done")}</h2>
           <p className="mt-1 text-base">
-            You did this once, and it counts for every route. Now choose the
-            business you&apos;ll build.
+            {t("You did this once, and it counts for every route. Now choose the business you'll build.")}
           </p>
         </section>
       )}
@@ -1112,8 +1116,8 @@ function Completion({
             {after
               ? `Setup done · now ${after.routeName}`
               : place?.nextPhase
-                ? "First lesson"
-                : "Up next"}{" "}
+                ? t("First lesson")
+                : t("Up next")}{" "}
             · about {next.minutes} min
           </p>
           <h2 className="font-display mt-1 text-lg font-bold">{next.title}</h2>
@@ -1126,10 +1130,10 @@ function Completion({
       ) : isSetup ? null : (
         <section className="bg-success-soft mt-6 rounded-2xl p-4">
           <h2 className="font-display text-lg font-bold">
-            You reached the end of this route
+            {t("You reached the end of this route")}
           </h2>
           <p className="mt-1 text-base">
-            Every lesson is done. Your roadmap stays here whenever you need it.
+            {t("Every lesson is done. Your roadmap stays here whenever you need it.")}
           </p>
         </section>
       )}
@@ -1153,9 +1157,9 @@ function Completion({
             : next
               ? place?.nextPhase
                 ? `Start phase ${place.nextPhase.n}`
-                : "Continue to next lesson"
+                : t("Continue to next lesson")
               : isSetup
-                ? "Choose your route"
+                ? t("Choose your route")
                 : backText}
           <ArrowRight className="size-5" aria-hidden="true" />
         </Link>

@@ -9,6 +9,7 @@ import type { Quest } from "@/lib/learn/rewards";
 import { cn } from "@/lib/utils";
 
 import { setWeeklyGoal } from "./journey";
+import { useT } from "@/components/app/i18n";
 
 const GOALS = GOAL_OPTIONS;
 const HINT_KEY = "obapp:goal-hint";
@@ -99,6 +100,7 @@ export function WeekCard({
   /** A goal that fits the learner's real pace, if theirs doesn't. */
   suggestion?: GoalSuggestion | null;
 }) {
+  const t = useT();
   const [editing, setEditing] = useState(false);
   const weekKey = week.days[0]?.date ?? "";
   const [hidden, setHidden] = useState(false);
@@ -120,7 +122,7 @@ export function WeekCard({
           >
             <CalendarCheck className="size-4" />
           </span>
-          This week
+          {t("This week")}
         </h2>
         <button
           type="button"
@@ -128,7 +130,7 @@ export function WeekCard({
           onClick={() => setEditing(!editing)}
           className="text-primary-ink focus-visible:ring-ring/50 -mr-2 inline-flex h-11 items-center rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]"
         >
-          {editing ? "Done" : "Change goal"}
+          {editing ? t("Done") : t("Change goal")}
         </button>
       </div>
 
@@ -139,7 +141,7 @@ export function WeekCard({
             {week.count > week.goal
               ? `${week.count} lessons this week`
               : `${week.count} of ${week.goal} lessons`}
-            <span className="sr-only"> done this week</span>
+            <span className="sr-only"> {t("done this week")}</span>
           </p>
           <p className="text-muted-foreground text-base leading-snug">
             {weekMessage(week)}
@@ -152,7 +154,7 @@ export function WeekCard({
         </div>
       </div>
 
-      <ol className="mt-4 grid grid-cols-7 gap-1" aria-label="Days this week">
+      <ol className="mt-4 grid grid-cols-7 gap-1" aria-label={t("Days this week")}>
         {week.days.map((d, i) => (
           <li key={d.date} className="flex flex-col items-center gap-1">
             <span
@@ -173,12 +175,12 @@ export function WeekCard({
               )}
               <span className="sr-only">
                 {fullDay(i)}
-                {d.today ? " (today)" : ""}:{" "}
+                {d.today ? t(" (today)") : ""}:{" "}
                 {d.lessons
                   ? `${d.lessons} lesson${d.lessons === 1 ? "" : "s"}`
                   : d.future
-                    ? "not yet"
-                    : "no lessons"}
+                    ? t("not yet")
+                    : t("no lessons")}
               </span>
             </span>
           </li>
@@ -223,7 +225,7 @@ export function WeekCard({
 
       {editing && (
         <fieldset className="mt-4">
-          <legend className="text-sm font-semibold">Lessons per week</legend>
+          <legend className="text-sm font-semibold">{t("Lessons per week")}</legend>
           <div className="mt-2 grid grid-cols-4 gap-2">
             {GOALS.map((g) => (
               <label
@@ -248,7 +250,7 @@ export function WeekCard({
             ))}
           </div>
           <p className="text-muted-foreground mt-2 text-sm">
-            Pick what fits your week. You can change it any time.
+            {t("Pick what fits your week. You can change it any time.")}
           </p>
         </fieldset>
       )}
@@ -266,13 +268,14 @@ export function QuestList({
   quests: Quest[];
   className?: string;
 }) {
+  const t = useT();
   const done = quests.filter((q) => q.done).length;
   return (
     <div className={className}>
       <p className="text-muted-foreground flex items-center justify-between gap-2 text-xs font-bold tracking-wide uppercase">
         <span className="flex items-center gap-1.5">
           <Flag className="size-4" aria-hidden="true" />
-          Weekly quests
+          {t("Weekly quests")}
         </span>
         <span className="tabular-nums">
           {done} of {quests.length} done
@@ -306,7 +309,7 @@ export function QuestList({
             >
               {q.title}
               <span className="sr-only">
-                {q.done ? " (done)" : ` (${q.count} of ${q.target})`}
+                {q.done ? t(" (done)") : ` (${q.count} of ${q.target})`}
               </span>
             </span>
           </li>

@@ -17,6 +17,7 @@ import { SETUP_SLUG } from "@/lib/learn/route-math";
 import { cn } from "@/lib/utils";
 
 import { haptic } from "./feedback";
+import { useT } from "./i18n";
 import { useJourney } from "./journey";
 import { useProgress } from "./progress";
 
@@ -85,6 +86,7 @@ export function TabBar() {
   const path = usePathname();
   const journey = useJourney();
   const progress = useProgress();
+  const t = useT();
   if (isLessonPath(path)) return null;
   const active = activeTab(path);
   // The route of the last lesson opened (not the setup), else the chosen one.
@@ -94,7 +96,7 @@ export function TabBar() {
   return (
     <>
       <nav
-        aria-label="Main"
+        aria-label={t("Main")}
         data-tabbar
         className="bg-background/95 fixed inset-x-0 bottom-0 z-20 border-t pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden"
       >
@@ -120,7 +122,7 @@ export function TabBar() {
                   >
                     <Icon className="size-5" aria-hidden="true" />
                   </span>
-                  <span className="max-w-full truncate px-0.5">{label}</span>
+                  <span className="max-w-full truncate px-0.5">{t(label)}</span>
                 </Link>
               </li>
             );
@@ -142,11 +144,12 @@ function SideMenu({
   path: string;
   tabs: ReturnType<typeof tabsFor>;
 }) {
+  const t = useT();
   const item =
     "focus-visible:ring-ring/50 flex h-11 items-center gap-3 rounded-xl px-3 text-[0.95rem] font-medium outline-none transition-colors duration-150 focus-visible:ring-[3px]";
   return (
     <nav
-      aria-label="Main"
+      aria-label={t("Main")}
       data-sidebar
       data-tabbar
       className="bg-card fixed inset-y-0 left-0 z-20 hidden w-64 flex-col border-r px-4 py-6 lg:flex"
@@ -173,7 +176,7 @@ function SideMenu({
         className="bg-muted/60 text-muted-foreground hover:text-foreground focus-visible:ring-ring/50 mt-6 flex h-11 items-center gap-2.5 rounded-xl border px-3 text-sm outline-none focus-visible:ring-[3px]"
       >
         <Search className="size-4" aria-hidden="true" />
-        Search lessons
+        {t("Search lessons")}
       </Link>
 
       <ul className="mt-6 space-y-1">
@@ -192,7 +195,7 @@ function SideMenu({
                 )}
               >
                 <Icon className="size-5" aria-hidden="true" />
-                {label}
+                {t(label)}
               </Link>
             </li>
           );
@@ -200,7 +203,7 @@ function SideMenu({
       </ul>
 
       <p className="text-muted-foreground mt-auto px-2 text-xs leading-relaxed">
-        Your progress is saved to your account.
+        {t("Your progress is saved to your account.")}
       </p>
     </nav>
   );

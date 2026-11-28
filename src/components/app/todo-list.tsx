@@ -27,6 +27,7 @@ import {
   useProgress,
 } from "./progress";
 import { Shark } from "./shark";
+import { useT } from "@/components/app/i18n";
 
 export function useTodos() {
   const progress = useProgress();
@@ -46,6 +47,7 @@ const DONE_SHOWN = 10;
 
 /** The To-do tab: add, tick, split into steps, Today or Later. */
 export function TodoList() {
+  const t = useT();
   const items = useTodos();
   const [showAllDone, setShowAllDone] = useState(false);
   if (!items)
@@ -68,15 +70,15 @@ export function TodoList() {
             size="sm"
           />
           <ul className="text-muted-foreground mt-6 space-y-2 text-base leading-relaxed">
-            <li>· Every lesson ends with one real action: it comes here.</li>
-            <li>· Big task? Open it and split it into small steps.</li>
-            <li>· Not for today? Move it to Later.</li>
+            <li>{t("· Every lesson ends with one real action: it comes here.")}</li>
+            <li>{t("· Big task? Open it and split it into small steps.")}</li>
+            <li>{t("· Not for today? Move it to Later.")}</li>
           </ul>
         </div>
       ) : (
         <>
-          <Group title="Today" items={today} empty="Nothing for today." />
-          {later.length > 0 && <Group title="Later" items={later} />}
+          <Group title={t("Today")} items={today} empty="Nothing for today." />
+          {later.length > 0 && <Group title={t("Later")} items={later} />}
           {done.length > 0 && (
             <section aria-labelledby="todo-done" className="mt-8">
               <h2
@@ -150,6 +152,7 @@ export function AddTodo({
   autoFocusHash?: boolean;
   compact?: boolean;
 }) {
+  const t = useT();
   const [text, setText] = useState("");
   const input = useRef<HTMLInputElement>(null);
   const id = useId();
@@ -167,7 +170,7 @@ export function AddTodo({
   return (
     <form onSubmit={submit} className={cn("flex gap-2", !compact && "mt-6")}>
       <label htmlFor={id} className="sr-only">
-        New to-do
+        {t("New to-do")}
       </label>
       <input
         id={id}
@@ -175,12 +178,12 @@ export function AddTodo({
         value={text}
         onChange={(e) => setText(e.target.value)}
         maxLength={200}
-        placeholder="Add your own to-do"
+        placeholder={t("Add your own to-do")}
         className="bg-card focus-visible:ring-ring/50 h-12 min-w-0 flex-1 rounded-full border px-4 text-base outline-none focus-visible:ring-[3px]"
       />
       <button
         type="submit"
-        aria-label="Add"
+        aria-label={t("Add")}
         className="bg-primary text-primary-foreground focus-visible:ring-ring/50 flex size-12 shrink-0 items-center justify-center rounded-full outline-none focus-visible:ring-[3px] disabled:opacity-50"
         disabled={!text.trim()}
       >
@@ -230,6 +233,7 @@ function stepsLabel(item: TodoItem) {
 
 /** One to-do: tick it, open it to split it into steps or move it. */
 function TodoRow({ item }: { item: TodoItem }) {
+  const t = useT();
   const [openDetails, setOpenDetails] = useState(false);
   const detailsId = useId();
   const steps = stepsLabel(item);
@@ -278,7 +282,7 @@ function TodoRow({ item }: { item: TodoItem }) {
             aria-hidden="true"
           />
           <span className="sr-only">
-            {openDetails ? "Hide details" : "Show steps and options"}
+            {openDetails ? t("Hide details") : t("Show steps and options")}
           </span>
         </button>
       </div>
@@ -292,7 +296,7 @@ function TodoRow({ item }: { item: TodoItem }) {
                 className="focus-visible:ring-ring/50 inline-flex h-10 items-center gap-1.5 rounded-full border px-4 text-sm font-semibold outline-none focus-visible:ring-[3px]"
               >
                 <BookOpen className="size-4" aria-hidden="true" />
-                Open lesson
+                {t("Open lesson")}
               </Link>
             )}
             {!item.done && (
@@ -305,7 +309,7 @@ function TodoRow({ item }: { item: TodoItem }) {
                 }
                 className="focus-visible:ring-ring/50 inline-flex h-10 items-center rounded-full border px-4 text-sm font-semibold outline-none focus-visible:ring-[3px]"
               >
-                {item.when === "today" ? "Move to Later" : "Move to Today"}
+                {item.when === "today" ? t("Move to Later") : t("Move to Today")}
               </button>
             )}
             {item.kind === "own" && (
@@ -315,7 +319,7 @@ function TodoRow({ item }: { item: TodoItem }) {
                 className="text-muted-foreground focus-visible:ring-ring/50 inline-flex h-10 items-center gap-1.5 rounded-full px-3 text-sm font-semibold outline-none focus-visible:ring-[3px]"
               >
                 <Trash2 className="size-4" aria-hidden="true" />
-                Delete
+                {t("Delete")}
               </button>
             )}
           </div>
@@ -327,6 +331,7 @@ function TodoRow({ item }: { item: TodoItem }) {
 
 /** Small steps inside a to-do, with a box to add one. */
 function Steps({ item }: { item: TodoItem }) {
+  const t = useT();
   const [text, setText] = useState("");
   const id = useId();
   const save = (steps: TodoItem["steps"]) => setTodoSteps(item.id, steps);
@@ -400,7 +405,7 @@ function Steps({ item }: { item: TodoItem }) {
           className="mt-1 flex gap-2"
         >
           <label htmlFor={id} className="sr-only">
-            Add a small step
+            {t("Add a small step")}
           </label>
           <input
             id={id}
@@ -409,14 +414,14 @@ function Steps({ item }: { item: TodoItem }) {
             maxLength={140}
             placeholder={
               item.steps.length
-                ? "Add another step"
-                : "Split it: add a small step"
+                ? t("Add another step")
+                : t("Split it: add a small step")
             }
             className="bg-background focus-visible:ring-ring/50 h-11 min-w-0 flex-1 rounded-full border px-4 text-sm outline-none focus-visible:ring-[3px]"
           />
           <button
             type="submit"
-            aria-label="Add step"
+            aria-label={t("Add step")}
             disabled={!text.trim()}
             className="focus-visible:ring-ring/50 flex size-11 shrink-0 items-center justify-center rounded-full border outline-none focus-visible:ring-[3px] disabled:opacity-50"
           >
@@ -430,6 +435,7 @@ function Steps({ item }: { item: TodoItem }) {
 
 /** Home: the top 3 open to-dos, ticked right there. */
 export function TodayTodos({ className }: { className?: string }) {
+  const t = useT();
   const items = useTodos();
   if (!items) return null;
   const top = topTodos(items);
@@ -456,7 +462,7 @@ export function TodayTodos({ className }: { className?: string }) {
           href="/learn/todo"
           className="text-primary-ink focus-visible:ring-ring/50 -mr-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-semibold outline-none focus-visible:ring-[3px]"
         >
-          See all
+          {t("See all")}
           <ArrowRight className="size-4" aria-hidden="true" />
         </Link>
       </div>
@@ -490,8 +496,7 @@ export function TodayTodos({ className }: { className?: string }) {
       ) : (
         <>
           <p className="text-muted-foreground mt-2 text-base leading-snug">
-            Nothing open. Each lesson&apos;s real action lands here, and you can
-            add your own.
+            {t("Nothing open. Each lesson's real action lands here, and you can add your own.")}
           </p>
           <div className="mt-3">
             <AddTodo compact />

@@ -14,6 +14,7 @@ import * as migration_20261123_173115_sign_in_accounts from './20261123_173115_s
 import * as migration_20261126_105655_review_board from './20261126_105655_review_board';
 import * as migration_20261126_110853_beta_web_signup from './20261126_110853_beta_web_signup';
 import * as migration_20261127_175022_web_payments from './20261127_175022_web_payments';
+import * as migration_20261128_091423_french_german_locales from './20261128_091423_french_german_locales';
 
 export const migrations = [
   {
@@ -94,6 +95,11 @@ export const migrations = [
   {
     up: migration_20261127_175022_web_payments.up,
     down: migration_20261127_175022_web_payments.down,
-    name: '20261127_175022_web_payments'
+    name: '20261127_175022_web_payments',
+  },
+  {
+    up: migration_20261128_091423_french_german_locales.up,
+    down: migration_20261128_091423_french_german_locales.down,
+    name: '20261128_091423_french_german_locales'
   },
 ];

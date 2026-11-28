@@ -2,6 +2,7 @@
 
 import { Check, LoaderCircle } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
+import { useT } from "@/components/app/i18n";
 
 const MAX = 600;
 
@@ -22,6 +23,7 @@ export function NoteBox({
   value: string;
   onSave: (text: string) => boolean;
 }) {
+  const t = useT();
   const id = useId();
   const [text, setText] = useState(value);
   const [status, setStatus] = useState<"idle" | "saving" | "saved" | "error">(
@@ -56,16 +58,16 @@ export function NoteBox({
                 className="size-3.5 animate-spin"
                 aria-hidden="true"
               />
-              Saving…
+              {t("Saving…")}
             </>
           )}
           {status === "saved" && (
             <>
               <Check className="text-success-ink size-3.5" aria-hidden="true" />
-              Saved to your plan
+              {t("Saved to your plan")}
             </>
           )}
-          {status === "error" && "Couldn't save in this browser"}
+          {status === "error" && t("Couldn't save in this browser")}
         </span>
       </div>
       <textarea

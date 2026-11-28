@@ -5,6 +5,8 @@ import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { Shark } from "@/components/app/shark";
 import { Screen } from "@/components/app/screen";
 import { type Holder, SearchHitLink } from "@/components/app/search-hit";
+import { getLocale } from "@/lib/i18n/server";
+import { translator } from "@/lib/i18n/translate";
 import { loadCatalog } from "@/lib/learn/catalog";
 import { searchLessons } from "@/lib/learn/lesson";
 import { lessonsOf } from "@/lib/learn/route-math";
@@ -32,9 +34,11 @@ async function SearchScreen({ searchParams }: { searchParams: SearchParams }) {
   return (
     <Gate next={`/learn/search${q ? `?q=${encodeURIComponent(q)}` : ""}`}>
       {async () => {
+        const locale = await getLocale();
+        const t = translator(locale);
         const [{ routes, setup }, hits] = await Promise.all([
-          loadCatalog(),
-          searchLessons(q),
+          loadCatalog(locale),
+          searchLessons(q, locale),
         ]);
         // Every route each lesson lives in. Routes whose name matches the
         // search come first ("dropship" → Shopify dropshipping), so shared
@@ -63,10 +67,10 @@ async function SearchScreen({ searchParams }: { searchParams: SearchParams }) {
         const found = hits.filter((h) => home.has(h.slug));
 
         return (
-          <Screen title="Search lessons">
+          <Screen title={t("Search lessons")}>
             <form role="search" action="/learn/search" className="mt-4">
               <label htmlFor="q" className="sr-only">
-                Search lessons
+                {t("Search lessons")}
               </label>
               <div className="relative">
                 <Search
@@ -78,7 +82,7 @@ async function SearchScreen({ searchParams }: { searchParams: SearchParams }) {
                   name="q"
                   type="search"
                   defaultValue={q}
-                  placeholder="For example: profit, Etsy, thumbnails"
+                  placeholder={t("For example: profit, Etsy, thumbnails")}
                   autoComplete="off"
                   className="bg-card placeholder:text-muted-foreground focus-visible:ring-ring/50 h-13 w-full rounded-full border pr-4 pl-12 text-base outline-none focus-visible:ring-[3px]"
                 />
@@ -88,8 +92,10 @@ async function SearchScreen({ searchParams }: { searchParams: SearchParams }) {
             {q.length >= 2 && (
               <p className="text-muted-foreground mt-4 text-sm" role="status">
                 {found.length
-                  ? `${found.length} lesson${found.length === 1 ? "" : "s"} found`
-                  : "No lessons found. Try a shorter or different word."}
+                  ? found.length === 1
+                    ? t("1 lesson found")
+                    : t("{n} lessons found", { n: found.length })
+                  : t("No lessons found. Try a shorter or different word.")}
               </p>
             )}
 

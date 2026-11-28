@@ -14,6 +14,7 @@ import { cn } from "@/lib/utils";
 
 import { playSound } from "./feedback";
 import { useSettings } from "./settings";
+import { useT } from "@/components/app/i18n";
 
 const SIZES = { sm: 72, md: 112, lg: 168 } as const;
 
@@ -50,6 +51,7 @@ export function Shark({
   fallback?: ReactNode;
   className?: string;
 }) {
+  const t = useT();
   const settings = useSettings();
   const spec = MOMENTS[moment];
   const [turn, setTurn] = useState(0);
@@ -63,7 +65,7 @@ export function Shark({
   const onTap = () => {
     setWiggle((w) => w + 1);
     playSound("shark");
-    if (canTalk) setTurn((t) => t + 1);
+    if (canTalk) setTurn((n) => n + 1);
   };
 
   return (
@@ -81,7 +83,7 @@ export function Shark({
       <button
         type="button"
         onClick={onTap}
-        aria-label={canTalk ? "Tap Lanzo for another tip" : "Lanzo the shark"}
+        aria-label={canTalk ? t("Tap Lanzo for another tip") : t("Lanzo the shark")}
         className="focus-visible:ring-ring/50 shrink-0 rounded-3xl outline-none focus-visible:ring-[3px]"
       >
         <span

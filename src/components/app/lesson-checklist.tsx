@@ -6,6 +6,7 @@ import { useId } from "react";
 import { cn } from "@/lib/utils";
 
 import { feedback } from "./feedback";
+import { useT } from "@/components/app/i18n";
 
 /**
  * A checklist with real checkboxes: big rows to tap, a tick mark (not just a
@@ -21,13 +22,14 @@ export function LessonChecklist({
   checked: boolean[];
   onChange: (next: boolean[]) => void;
 }) {
+  const t = useT();
   const id = useId();
   const done = checked.filter(Boolean).length;
   const all = done === items.length;
 
   return (
     <fieldset className="bg-card rounded-2xl border px-4 pt-3 pb-1">
-      <legend className="sr-only">Checklist</legend>
+      <legend className="sr-only">{t("Checklist")}</legend>
       <p
         aria-live="polite"
         className={cn(
@@ -35,7 +37,7 @@ export function LessonChecklist({
           all ? "text-success-ink" : "text-muted-foreground",
         )}
       >
-        {all ? "All done" : `${done} of ${items.length} done`}
+        {all ? t("All done") : `${done} of ${items.length} done`}
       </p>
       <ul className="divide-y">
         {items.map((item, i) => {

@@ -1,6 +1,10 @@
 import { cacheLife, cacheTag } from "next/cache";
 
+import type { Locale } from "@/lib/i18n/locales";
+
 import { cms } from "./payload";
+import { translator } from "@/lib/i18n/translate";
+
 import { SETUP_SLUG } from "./route-math";
 import type {
   Catalog,
@@ -28,13 +32,14 @@ const ids = (list: unknown): Id[] =>
  * Cached for a minute, so a change published in the admin shows up in the
  * app within about a minute.
  */
-export async function loadCatalog(): Promise<Catalog> {
+export async function loadCatalog(locale: Locale = "en"): Promise<Catalog> {
   "use cache";
   cacheLife({ stale: 60, revalidate: 60, expire: 3600 });
   cacheTag("content");
 
   const payload = await cms();
-  const common = { depth: 0, pagination: false, limit: 0 } as const;
+  // Text in the visitor's language; anything not translated stays English.
+  const common = { depth: 0, pagination: false, limit: 0, locale } as const;
 
   const [models, roadmaps, phases, modules, lessons, tracks] =
     await Promise.all([
@@ -129,7 +134,7 @@ export async function loadCatalog(): Promise<Catalog> {
   }
   const setup: RouteNode | null = setupPhase && {
     slug: SETUP_SLUG,
-    name: "Before you begin",
+    name: translator(locale)("Before you begin"),
     summary: setupPhase.outcome,
     track: "",
     difficulty: "easy",

@@ -38,6 +38,7 @@ import { calm } from "./motion";
 import { PlanCommit } from "./plan-commit";
 import { markSeen, RouteIntro } from "./route-intro";
 import { Shark } from "./shark";
+import { useT } from "@/components/app/i18n";
 
 const primaryButton =
   "bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-5 text-base font-semibold outline-none focus-visible:ring-[3px]";
@@ -61,6 +62,7 @@ export function QuizFlow({
   intros?: RouteIntroData[];
   setup: RouteOutline | null;
 }) {
+  const t = useT();
   const journey = useJourney();
   const [index, setIndex] = useState<number | null>(null);
   const [picked, setPicked] = useState<string | null>(null);
@@ -137,7 +139,7 @@ export function QuizFlow({
           className="focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
         >
           <X className="size-5" aria-hidden="true" />
-          Close
+          {t("Close")}
         </Link>
         <span className="text-muted-foreground text-sm tabular-nums">
           Question {index + 1} of {QUIZ.length}
@@ -145,12 +147,12 @@ export function QuizFlow({
       </header>
       <ProgressBar
         value={(100 * index) / QUIZ.length}
-        label="Quiz progress"
+        label={t("Quiz progress")}
         className="mt-1"
       />
 
       <p className="text-primary-ink mt-8 text-xs font-bold tracking-wide uppercase">
-        Which business fits you?
+        {t("Which business fits you?")}
       </p>
       <h1
         ref={heading}
@@ -163,7 +165,7 @@ export function QuizFlow({
         <p className="text-muted-foreground mt-2 text-base">{q.hint}</p>
       )}
 
-      <ul className="mt-6 space-y-3" aria-label="Answers">
+      <ul className="mt-6 space-y-3" aria-label={t("Answers")}>
         {q.options.map((o) => {
           const on = chosen === o.id;
           return (
@@ -205,7 +207,7 @@ export function QuizFlow({
           className="focus-visible:ring-ring/50 text-muted-foreground mt-8 inline-flex h-11 items-center gap-1 self-start rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
         >
           <ArrowLeft className="size-5" aria-hidden="true" />
-          Previous question
+          {t("Previous question")}
         </button>
       )}
     </div>
@@ -229,6 +231,7 @@ function QuizResult({
   headingRef: React.RefObject<HTMLHeadingElement | null>;
   onRetake: () => void;
 }) {
+  const t = useT();
   const router = useRouter();
   const progress = useProgress();
   const journey = useJourney();
@@ -266,10 +269,10 @@ function QuizResult({
   // The route's first real milestone: the end of its free part.
   const freePhases = topOutline?.phases.filter((p) => p.free) ?? [];
   const milestone = freePhases.at(-1) ?? topOutline?.phases.at(-1) ?? null;
-  const freeLessons = freePhases.reduce((t, p) => t + p.lessons.length, 0);
+  const freeLessons = freePhases.reduce((sum, p) => sum + p.lessons.length, 0);
   const plan = [
     {
-      title: "Set your limits",
+      title: t("Set your limits"),
       text: setupLeft.length
         ? `${setupLeft.length} short lessons, about ${formatDuration(totalMinutes(setupLeft))}: your money limit, weekly time and the rules. Done once, for every route.`
         : "Done: your money limit, weekly time and the rules.",
@@ -327,14 +330,14 @@ function QuizResult({
           className="focus-visible:ring-ring/50 -ml-2 inline-flex h-11 items-center gap-1 rounded-full px-2 text-sm font-medium outline-none focus-visible:ring-[3px]"
         >
           <X className="size-5" aria-hidden="true" />
-          Close
+          {t("Close")}
         </Link>
       </header>
 
       <div className="animate-rise-in mt-6">
         <Shark moment="match" seed={best.slug} size="md" className="mb-5" />
         <p className="text-primary-ink text-xs font-bold tracking-wide uppercase">
-          Your plan is ready
+          {t("Your plan is ready")}
         </p>
         <h1
           ref={headingRef}
@@ -366,7 +369,7 @@ function QuizResult({
 
         {best.reasons.length > 0 && (
           <section className="bg-card mt-5 rounded-2xl border p-4">
-            <h2 className="text-sm font-semibold">Why it fits you</h2>
+            <h2 className="text-sm font-semibold">{t("Why it fits you")}</h2>
             <ul className="mt-2 space-y-2">
               {best.reasons.map((r) => (
                 <li key={r} className="flex items-start gap-2.5">
@@ -385,7 +388,7 @@ function QuizResult({
       <section aria-labelledby="first-steps" className="mt-6">
         <div className="flex items-baseline justify-between gap-3">
           <h2 id="first-steps" className="font-display text-lg font-bold">
-            Your first 3 steps
+            {t("Your first 3 steps")}
           </h2>
           {firstWin > 0 && (
             <p className="text-success-ink text-sm font-semibold">
@@ -415,7 +418,7 @@ function QuizResult({
               <span className="min-w-0">
                 <span className="block font-semibold">
                   {step.title}
-                  {step.done && <span className="sr-only"> (done)</span>}
+                  {step.done && <span className="sr-only"> {t("(done)")}</span>}
                 </span>
                 <span className="text-muted-foreground block text-base leading-snug">
                   {step.text}
@@ -441,7 +444,7 @@ function QuizResult({
         }}
         className={cn(primaryButton, "mt-6")}
       >
-        {setupLeft.length ? "Start with the setup" : `Start ${top.name}`}
+        {setupLeft.length ? t("Start with the setup") : `Start ${top.name}`}
         <ArrowRight className="size-5" aria-hidden="true" />
       </button>
       <PlanCommit
@@ -460,17 +463,17 @@ function QuizResult({
       />
       <div className="mt-3 grid grid-cols-2 gap-3">
         <Link href={`/learn/routes/${top.slug}`} className={secondaryButton}>
-          See the roadmap
+          {t("See the roadmap")}
         </Link>
         <Link href="/learn/routes" className={secondaryButton}>
-          Change route
+          {t("Change route")}
         </Link>
       </div>
 
       {second && (
         <section className="mt-8 rounded-2xl border p-4">
           <p className="text-muted-foreground text-xs font-bold tracking-wide uppercase">
-            Also a good fit
+            {t("Also a good fit")}
           </p>
           <h2 className="font-display mt-1 text-lg font-bold">
             {card(second.slug).name}
@@ -485,7 +488,7 @@ function QuizResult({
             onClick={() => start(second.slug)}
             className="text-primary-ink focus-visible:ring-ring/50 mt-1 -ml-1 inline-flex h-11 items-center gap-1 rounded-full px-1 text-sm font-semibold outline-none focus-visible:ring-[3px]"
           >
-            Choose this one instead
+            {t("Choose this one instead")}
             <ArrowRight className="size-4" aria-hidden="true" />
           </button>
         </section>
@@ -500,7 +503,7 @@ function QuizResult({
           className="text-muted-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center gap-1.5 rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
         >
           <RotateCcw className="size-4" aria-hidden="true" />
-          Retake the quiz
+          {t("Retake the quiz")}
         </button>
         <Link
           href="/learn/routes"
@@ -510,7 +513,7 @@ function QuizResult({
         </Link>
       </div>
       <p className="text-muted-foreground mt-4 text-center text-xs">
-        A suggestion, not a promise. You can switch routes any time.
+        {t("A suggestion, not a promise. You can switch routes any time.")}
       </p>
     </div>
   );
@@ -521,23 +524,24 @@ function QuizResult({
  * Helps the founder see which channel brings learners during the ads test.
  */
 function HeardFrom() {
+  const t = useT();
   const journey = useJourney();
   if (!journey || journey.heardFrom !== undefined) return null;
   return (
     <section aria-labelledby="heard" className="mt-8 rounded-2xl border p-4">
       <div className="flex items-baseline justify-between gap-3">
         <h2 id="heard" className="font-semibold">
-          Where did you hear about us?
+          {t("Where did you hear about us?")}
         </h2>
         <button
           type="button"
           onClick={() => setHeardFrom(null)}
           className="text-muted-foreground focus-visible:ring-ring/50 -mr-2 inline-flex h-11 items-center rounded-full px-2 text-sm outline-none focus-visible:ring-[3px]"
         >
-          Skip
+          {t("Skip")}
         </button>
       </div>
-      <p className="text-muted-foreground text-sm">Optional. One tap.</p>
+      <p className="text-muted-foreground text-sm">{t("Optional. One tap.")}</p>
       <ul className="mt-3 flex flex-wrap gap-2">
         {HEARD_FROM.map((h) => (
           <li key={h}>

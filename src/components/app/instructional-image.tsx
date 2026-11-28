@@ -2,6 +2,7 @@
 
 import { Maximize2, X, ZoomIn, ZoomOut } from "lucide-react";
 import { type MouseEvent, useRef, useState } from "react";
+import { useT } from "@/components/app/i18n";
 
 export type ImageSource = {
   src: string;
@@ -38,6 +39,7 @@ export function InstructionalImage({
   image: ImageSource;
   caption?: string;
 }) {
+  const t = useT();
   const dialog = useRef<HTMLDialogElement>(null);
   const pane = useRef<HTMLDivElement>(null);
   const [zoom, setZoom] = useState(1);
@@ -98,7 +100,7 @@ export function InstructionalImage({
         {/* Small, so it hides as little of the picture as possible. */}
         <span className="bg-background/90 text-foreground absolute right-2 bottom-2 inline-flex size-8 items-center justify-center rounded-full border shadow-sm">
           <Maximize2 className="size-4" aria-hidden="true" />
-          <span className="sr-only">Enlarge picture</span>
+          <span className="sr-only">{t("Enlarge picture")}</span>
         </span>
       </button>
       {caption && (
@@ -109,7 +111,7 @@ export function InstructionalImage({
 
       <dialog
         ref={dialog}
-        aria-label={caption || image.alt || "Picture"}
+        aria-label={caption || image.alt || t("Picture")}
         onClick={(e) => {
           if (e.target === e.currentTarget) close();
         }}
@@ -127,7 +129,7 @@ export function InstructionalImage({
               className="focus-visible:ring-ring/50 flex size-11 items-center justify-center rounded-full outline-none focus-visible:ring-[3px] disabled:opacity-40"
             >
               <ZoomOut className="size-5" aria-hidden="true" />
-              <span className="sr-only">Zoom out</span>
+              <span className="sr-only">{t("Zoom out")}</span>
             </button>
             <button
               type="button"
@@ -136,7 +138,7 @@ export function InstructionalImage({
               className="focus-visible:ring-ring/50 flex size-11 items-center justify-center rounded-full outline-none focus-visible:ring-[3px] disabled:opacity-40"
             >
               <ZoomIn className="size-5" aria-hidden="true" />
-              <span className="sr-only">Zoom in</span>
+              <span className="sr-only">{t("Zoom in")}</span>
             </button>
             <button
               type="button"
@@ -145,7 +147,7 @@ export function InstructionalImage({
               className="focus-visible:ring-ring/50 inline-flex h-11 items-center gap-1.5 rounded-full border px-4 text-sm font-semibold outline-none focus-visible:ring-[3px]"
             >
               <X className="size-4" aria-hidden="true" />
-              Close
+              {t("Close")}
             </button>
           </div>
           <div
@@ -174,8 +176,8 @@ export function InstructionalImage({
           </div>
           <p className="text-muted-foreground border-t px-3 py-2 text-center text-xs">
             {zoom > 1
-              ? "Drag to look around. Double tap to see it whole."
-              : "Double tap a spot to zoom in on it."}
+              ? t("Drag to look around. Double tap to see it whole.")
+              : t("Double tap a spot to zoom in on it.")}
           </p>
         </div>
       </dialog>

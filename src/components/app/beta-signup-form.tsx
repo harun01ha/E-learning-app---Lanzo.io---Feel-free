@@ -2,12 +2,14 @@
 
 import { MailCheck } from "lucide-react";
 import { useState } from "react";
+import { useT } from "@/components/app/i18n";
 
 /**
  * "Want to be a beta tester?": the person leaves their email and we email
  * them their personal invite link (never shown here).
  */
 export function BetaSignupForm() {
+  const t = useT();
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<
     "idle" | "sending" | "sent" | "bad-email" | "error"
@@ -17,7 +19,7 @@ export function BetaSignupForm() {
     return (
       <div role="status" className="bg-primary-soft mt-8 rounded-2xl p-5">
         <MailCheck className="text-primary-ink size-7" aria-hidden="true" />
-        <p className="font-display mt-2 text-xl font-bold">Check your email</p>
+        <p className="font-display mt-2 text-xl font-bold">{t("Check your email")}</p>
         <p className="mt-1 leading-relaxed">
           We sent your beta link to <strong>{email}</strong>. Open it on your
           phone, or copy it and paste it below. It can take a minute; check your
@@ -28,7 +30,7 @@ export function BetaSignupForm() {
           onClick={() => setStatus("idle")}
           className="text-primary-ink focus-visible:ring-ring/50 mt-2 -ml-2 inline-flex h-11 items-center rounded-full px-2 text-sm font-semibold underline outline-none focus-visible:ring-[3px]"
         >
-          Use a different email
+          {t("Use a different email")}
         </button>
       </div>
     );
@@ -50,7 +52,7 @@ export function BetaSignupForm() {
       }}
     >
       <label htmlFor="beta-email" className="font-semibold">
-        Your email
+        {t("Your email")}
       </label>
       <input
         id="beta-email"
@@ -63,7 +65,7 @@ export function BetaSignupForm() {
           setEmail(e.target.value);
           if (status !== "sending") setStatus("idle");
         }}
-        placeholder="you@example.com"
+        placeholder={t("you@example.com")}
         aria-invalid={status === "bad-email"}
         aria-describedby={
           status === "bad-email" || status === "error"
@@ -75,8 +77,8 @@ export function BetaSignupForm() {
       {(status === "bad-email" || status === "error") && (
         <p id="beta-error" className="text-mistake-ink mt-2 text-sm">
           {status === "bad-email"
-            ? "That email doesn't look right. Check it and try again."
-            : "Couldn't send it. Check your connection and try again in a minute."}
+            ? t("That email doesn't look right. Check it and try again.")
+            : t("Couldn't send it. Check your connection and try again in a minute.")}
         </p>
       )}
       <button
@@ -84,10 +86,10 @@ export function BetaSignupForm() {
         disabled={status === "sending"}
         className="bg-primary text-primary-foreground focus-visible:ring-ring/50 mt-3 inline-flex h-13 w-full items-center justify-center rounded-full px-6 font-semibold outline-none focus-visible:ring-[3px] disabled:opacity-60"
       >
-        {status === "sending" ? "Sending..." : "Send me my beta link"}
+        {status === "sending" ? t("Sending...") : t("Send me my beta link")}
       </button>
       <p className="text-muted-foreground mt-2 text-sm">
-        Free. We only use your email for your link and Lanzo news.
+        {t("Free. We only use your email for your link and Lanzo news.")}
       </p>
     </form>
   );

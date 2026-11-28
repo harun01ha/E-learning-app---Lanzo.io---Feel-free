@@ -26,6 +26,7 @@ import { Checklist } from "./checklist";
 import { Confetti } from "./confetti";
 import { NoteBox } from "./note-box";
 import type { SavedLessonWork } from "./plan-so-far";
+import { useT } from "@/components/app/i18n";
 
 export type LessonStep =
   | { kind: "content"; title: string; minutes: number; body: ReactNode }
@@ -256,6 +257,7 @@ function Completion({
   ticks,
   total,
 }: Props & { note: string; ticks: number; total: number }) {
+  const t = useT();
   const [sound, setSound] = useState(false);
   // eslint-disable-next-line react-hooks/set-state-in-effect -- read the saved sound choice after hydration
   useEffect(() => setSound(soundOn()), []);
@@ -268,7 +270,7 @@ function Completion({
           <Sparkles className="size-10" aria-hidden="true" />
         </span>
         <p className="text-success-ink mt-4 text-sm font-semibold">
-          Lesson complete
+          {t("Lesson complete")}
         </p>
         <h1 className="font-display mt-1 text-3xl leading-tight font-bold">
           {doneHeadline}
@@ -278,13 +280,13 @@ function Completion({
 
       <dl className="mt-6 grid grid-cols-2 gap-3">
         <div className="bg-primary-soft rounded-3xl p-4 text-center">
-          <dt className="text-primary-ink text-xs font-semibold">XP earned</dt>
+          <dt className="text-primary-ink text-xs font-semibold">{t("XP earned")}</dt>
           <dd className="font-display text-primary-ink mt-1 text-3xl font-bold">
             +{xp}
           </dd>
         </div>
         <div className="bg-reward-soft rounded-3xl p-4 text-center">
-          <dt className="text-reward-ink text-xs font-semibold">Streak</dt>
+          <dt className="text-reward-ink text-xs font-semibold">{t("Streak")}</dt>
           <dd className="font-display text-reward-ink mt-1 inline-flex items-center gap-1 text-3xl font-bold">
             <Flame className="size-7" aria-hidden="true" />
             {streakDays + 1} days
@@ -293,10 +295,10 @@ function Completion({
       </dl>
 
       <section className="bg-card mt-4 rounded-3xl border p-4">
-        <h2 className="text-sm font-semibold">Saved to your plan</h2>
+        <h2 className="text-sm font-semibold">{t("Saved to your plan")}</h2>
         <p className="text-muted-foreground mt-1 text-sm">
           Checklist {ticks}/{total} done
-          {note ? " · your note is saved" : " · add your note any time"}
+          {note ? t(" · your note is saved") : t(" · add your note any time")}
         </p>
         {note && (
           <p className="bg-muted mt-2 line-clamp-3 rounded-2xl p-3 text-[15px] whitespace-pre-line">
@@ -319,7 +321,7 @@ function Completion({
         href={continueHref}
         className="bg-primary text-primary-foreground focus-visible:ring-ring/50 mt-6 inline-flex h-14 items-center justify-center gap-2 rounded-full text-base font-semibold outline-none focus-visible:ring-[3px]"
       >
-        Continue
+        {t("Continue")}
         <ArrowRight className="size-5" aria-hidden="true" />
       </Link>
       <button

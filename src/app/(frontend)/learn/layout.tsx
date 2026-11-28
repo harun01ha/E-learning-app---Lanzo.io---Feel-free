@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 
+import { LocaleBoundary } from "@/components/app/locale-boundary";
 import { NativeShell } from "@/components/app/native-shell";
 import { OfflineSupport } from "@/components/app/offline-support";
 import { ProgressSync } from "@/components/app/progress-sync";
@@ -25,7 +26,9 @@ export default function LearnLayout({ children }: LayoutProps<"/learn">) {
       <NativeShell />
       {/* The tab bar reads the URL, which is only known at request time. */}
       <Suspense fallback={null}>
-        <TabBar />
+        <LocaleBoundary>
+          <TabBar />
+        </LocaleBoundary>
       </Suspense>
     </div>
   );

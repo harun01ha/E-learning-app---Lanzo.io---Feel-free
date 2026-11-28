@@ -26,6 +26,7 @@ import { RouteArt } from "./route-art";
 import { Shark } from "./shark";
 import { Toolkit } from "./toolkit";
 import { useRewards } from "./use-rewards";
+import { useT } from "@/components/app/i18n";
 
 /**
  * Progress: everything the learner has done, in one place and in the same
@@ -41,6 +42,7 @@ export function ProgressView({
   setup: RouteOutline | null;
   packs: PackData[];
 }) {
+  const t = useT();
   const r = useRewards(routes, setup);
   const progress = useProgress();
   const journey = useJourney();
@@ -66,14 +68,14 @@ export function ProgressView({
       <div className="mt-6 rounded-3xl border border-dashed p-6 text-center">
         <Shark moment="empty" size="md" layout="stack" />
         <p className="text-muted-foreground mt-4 text-base">
-          Your level, medals and toolkit show up here after your first lesson.
+          {t("Your level, medals and toolkit show up here after your first lesson.")}
         </p>
         <Link
           href="/learn"
           className="bg-primary text-primary-foreground focus-visible:ring-ring/50 mt-5 inline-flex h-12 items-center gap-2 rounded-full px-5 font-semibold outline-none focus-visible:ring-[3px]"
         >
           <Compass className="size-5" aria-hidden="true" />
-          Take my first step
+          {t("Take my first step")}
         </Link>
       </div>
     );
@@ -84,7 +86,7 @@ export function ProgressView({
 
       <section aria-labelledby="recap" className="mt-4">
         <h2 id="recap" className="sr-only">
-          Your recap
+          {t("Your recap")}
         </h2>
         <ul className="grid grid-cols-3 gap-3">
           <RecapTile
@@ -96,13 +98,13 @@ export function ProgressView({
           <RecapTile
             Icon={Hammer}
             value={r.record.actions}
-            label={r.record.actions === 1 ? "real action" : "real actions"}
+            label={r.record.actions === 1 ? t("real action") : t("real actions")}
             tone="bg-orange-500"
           />
           <RecapTile
             Icon={Flame}
             value={r.streak.weeks}
-            label={r.streak.weeks === 1 ? "week on plan" : "weeks on plan"}
+            label={r.streak.weeks === 1 ? t("week on plan") : t("weeks on plan")}
             tone="bg-rose-500"
           />
         </ul>
@@ -111,7 +113,7 @@ export function ProgressView({
       {built.length > 0 && (
         <section aria-labelledby="wins" className="mt-8">
           <h2 id="wins" className="font-display text-lg font-bold">
-            Latest wins
+            {t("Latest wins")}
           </h2>
           <ol className="mt-3">
             {built.slice(0, 3).map(([slug, b], i, list) => (
@@ -165,7 +167,7 @@ export function ProgressView({
                       <span className="text-reward-ink block text-sm font-semibold">
                         {medal?.tier
                           ? `${TIER_NAMES[medal.tier]} medal`
-                          : "Medal: finish the free part"}
+                          : t("Medal: finish the free part")}
                       </span>
                     </span>
                     <ProgressRing
@@ -185,11 +187,10 @@ export function ProgressView({
       {medals.length > 0 && (
         <section aria-labelledby="medals" className="mt-8">
           <h2 id="medals" className="font-display text-lg font-bold">
-            Route medals
+            {t("Route medals")}
           </h2>
           <p className="text-muted-foreground mt-1 text-sm">
-            One per route. Bronze for the free part, silver for half the route,
-            gold for all of it.
+            {t("One per route. Bronze for the free part, silver for half the route, gold for all of it.")}
           </p>
           <BadgeGrid badges={medals} />
         </section>
@@ -198,14 +199,14 @@ export function ProgressView({
       <section aria-labelledby="badges" className="mt-8">
         <div className="flex items-baseline justify-between gap-3">
           <h2 id="badges" className="font-display text-lg font-bold">
-            Badges
+            {t("Badges")}
           </h2>
           <span className="text-muted-foreground text-sm tabular-nums">
             {earned} of {r.badges.length}
           </span>
         </div>
         <p className="text-muted-foreground mt-1 text-sm">
-          Hard on purpose. Each level takes real, steady work.
+          {t("Hard on purpose. Each level takes real, steady work.")}
         </p>
         <BadgeGrid badges={r.badges} />
       </section>
@@ -224,6 +225,7 @@ export function ProgressView({
 const MEDALS_SHOWN = 6;
 
 function BadgeGrid({ badges }: { badges: Badge[] }) {
+  const t = useT();
   const [all, setAll] = useState(false);
   const tierName = TIER_NAMES;
   // Earned first, then the ones still to win, in their usual order.
@@ -254,7 +256,7 @@ function BadgeGrid({ badges }: { badges: Badge[] }) {
             <p className="mt-1.5 text-sm leading-tight font-semibold">
               {b.title}
               <span className="sr-only">
-                {b.earned ? " (earned)" : " (not yet)"}
+                {b.earned ? t(" (earned)") : t(" (not yet)")}
               </span>
             </p>
             {b.tier ? (
@@ -274,7 +276,7 @@ function BadgeGrid({ badges }: { badges: Badge[] }) {
           onClick={() => setAll(!all)}
           className="text-primary-ink focus-visible:ring-ring/50 mt-2 inline-flex h-11 items-center rounded-full text-sm font-semibold outline-none focus-visible:ring-[3px]"
         >
-          {all ? "Show fewer" : `Show all ${sorted.length}`}
+          {all ? t("Show fewer") : `Show all ${sorted.length}`}
         </button>
       )}
     </>
@@ -331,14 +333,15 @@ const RANK_TONES = [
 
 /** The learner's level: XP bar to the next level, and the ranks ahead. */
 function LevelCard({ level, xp }: { level: Level; xp: XpBreakdown }) {
+  const t = useT();
   const rankIndex = RANKS.findIndex((x) => x.name === level.rank.name);
   const [open, setOpen] = useState(false);
   const earn = [
-    { label: "Lesson finished", xp: XP.lesson },
-    { label: "Real action confirmed", xp: XP.action },
-    { label: "Phase finished", xp: XP.phase },
-    { label: "Week on plan", xp: XP.week },
-    { label: "Quick check right first try", xp: 5 },
+    { label: t("Lesson finished"), xp: XP.lesson },
+    { label: t("Real action confirmed"), xp: XP.action },
+    { label: t("Phase finished"), xp: XP.phase },
+    { label: t("Week on plan"), xp: XP.week },
+    { label: t("Quick check right first try"), xp: 5 },
   ];
   return (
     <section
@@ -380,7 +383,7 @@ function LevelCard({ level, xp }: { level: Level; xp: XpBreakdown }) {
         <span className="tabular-nums opacity-90">
           {level.toNext !== null
             ? `${level.toNext.toLocaleString("en-US")} XP to level ${level.level + 1}`
-            : "Top level reached"}
+            : t("Top level reached")}
         </span>
       </div>
       {level.nextRank && (
@@ -396,7 +399,7 @@ function LevelCard({ level, xp }: { level: Level; xp: XpBreakdown }) {
         onClick={() => setOpen(!open)}
         className="focus-visible:ring-ring/50 mt-3 inline-flex h-11 items-center rounded-full text-sm font-semibold underline underline-offset-4 outline-none focus-visible:ring-[3px]"
       >
-        {open ? "Hide how levels work" : "How to earn XP"}
+        {open ? t("Hide how levels work") : t("How to earn XP")}
       </button>
       {open && (
         <div className="mt-2 space-y-4">
@@ -408,7 +411,7 @@ function LevelCard({ level, xp }: { level: Level; xp: XpBreakdown }) {
               </li>
             ))}
           </ul>
-          <ol className="grid grid-cols-2 gap-1.5 text-sm" aria-label="Ranks">
+          <ol className="grid grid-cols-2 gap-1.5 text-sm" aria-label={t("Ranks")}>
             {RANKS.map((x, i) => (
               <li
                 key={x.name}
@@ -426,7 +429,7 @@ function LevelCard({ level, xp }: { level: Level; xp: XpBreakdown }) {
                 <span className="tabular-nums opacity-85">
                   {x.from === 100 ? "100" : `${x.from}+`}
                 </span>
-                {i === rankIndex && <span className="sr-only">(you)</span>}
+                {i === rankIndex && <span className="sr-only">{t("(you)")}</span>}
               </li>
             ))}
           </ol>

@@ -2,6 +2,7 @@ import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
 import { Paywall } from "@/components/app/paywall";
+import { getLocale } from "@/lib/i18n/server";
 import { findRoute, loadCatalog } from "@/lib/learn/catalog";
 import { paywallData } from "@/lib/learn/paywall";
 import { SaveAccount } from "@/components/app/save-account";
@@ -31,7 +32,7 @@ async function Premium({ searchParams }: { searchParams: Search }) {
   return (
     <Gate next="/learn/premium">
       {async (viewer) => {
-        const catalog = await loadCatalog();
+        const catalog = await loadCatalog(await getLocale());
         const route =
           typeof slug === "string" ? (findRoute(catalog, slug) ?? null) : null;
         const back = route ? `/learn/routes/${route.slug}` : "/learn/profile";

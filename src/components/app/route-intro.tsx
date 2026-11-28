@@ -21,6 +21,7 @@ import { writeText } from "./local-store";
 import { accountLoaded } from "./progress-sync";
 import { useSettings } from "./settings";
 import { localDay } from "@/lib/learn/local-day";
+import { useT } from "@/components/app/i18n";
 
 const KEY = "obapp:intro:";
 
@@ -66,6 +67,7 @@ export function RouteIntro({
   /** Opens the intro each time this goes up (the quiz result's Start). */
   openCount?: number;
 }) {
+  const t = useT();
   const [open, setOpen] = useState(false);
   const [i, setI] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -119,8 +121,8 @@ export function RouteIntro({
 
   const screens: { pose: Pose; title: string; tab: string }[] = [
     { pose: "thinking", title: `What is ${data.name}?`, tab: "What it is" },
-    { pose: "go", title: "Your path", tab: "Your path" },
-    { pose: "win", title: "Where you'll end up", tab: "The result" },
+    { pose: "go", title: t("Your path"), tab: "Your path" },
+    { pose: "win", title: t("Where you'll end up"), tab: "The result" },
   ];
   const last = i === screens.length - 1;
   const go = (to: number) => {
@@ -148,7 +150,7 @@ export function RouteIntro({
         className="text-primary-ink focus-visible:ring-ring/50 -ml-1 inline-flex h-11 items-center gap-1.5 rounded-full px-1 text-sm font-semibold outline-none focus-visible:ring-[3px]"
       >
         <Info className="size-4" aria-hidden="true" />
-        About this route
+        {t("About this route")}
       </button>
       <dialog
         ref={dialog}
@@ -186,7 +188,7 @@ export function RouteIntro({
             <div
               className="bg-muted hidden gap-1 rounded-full p-1 lg:flex"
               role="group"
-              aria-label="Jump to"
+              aria-label={t("Jump to")}
             >
               {screens.map((s, k) => (
                 <button
@@ -210,7 +212,7 @@ export function RouteIntro({
               onClick={close}
               className="focus-visible:ring-ring/50 text-muted-foreground -mr-2 inline-flex h-11 items-center gap-1 rounded-full px-3 text-sm font-semibold outline-none focus-visible:ring-[3px]"
             >
-              Skip
+              {t("Skip")}
               <X className="size-4" aria-hidden="true" />
             </button>
           </div>
@@ -278,7 +280,7 @@ export function RouteIntro({
             )}
           </div>
 
-          <ol className="flex justify-center" aria-label="Screens">
+          <ol className="flex justify-center" aria-label={t("Screens")}>
             {screens.map((s, k) => (
               <li key={s.title}>
                 <button
@@ -304,7 +306,7 @@ export function RouteIntro({
               <button
                 type="button"
                 onClick={() => go(i - 1)}
-                aria-label="Back"
+                aria-label={t("Back")}
                 className="bg-card focus-visible:ring-ring/50 inline-flex size-14 shrink-0 items-center justify-center rounded-full border outline-none focus-visible:ring-[3px]"
               >
                 <ArrowLeft className="size-5" aria-hidden="true" />
@@ -315,7 +317,7 @@ export function RouteIntro({
               onClick={() => (last ? start() : go(i + 1))}
               className="bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 flex-1 items-center justify-center gap-2 rounded-full text-base font-semibold outline-none focus-visible:ring-[3px]"
             >
-              {last ? "Start the route" : "Next"}
+              {last ? t("Start the route") : t("Next")}
               <ArrowRight className="size-5" aria-hidden="true" />
             </button>
           </div>
@@ -331,6 +333,7 @@ export function RouteIntro({
  * a 25-phase route fits on about one screen.
  */
 function PathMap({ phases }: { phases: RouteIntroData["phases"] }) {
+  const t = useT();
   return (
     <div className="relative mt-5">
       <span
@@ -391,7 +394,7 @@ function PathMap({ phases }: { phases: RouteIntroData["phases"] }) {
                 {!p.free && !p.quickWin && (
                   <Lock
                     className="ml-1 inline size-3 align-[-1px] opacity-60"
-                    aria-label="Premium"
+                    aria-label={t("Premium")}
                   />
                 )}
               </span>
@@ -401,14 +404,14 @@ function PathMap({ phases }: { phases: RouteIntroData["phases"] }) {
       </ol>
       <p className="text-muted-foreground mt-4 flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs">
         <span className="inline-flex items-center gap-1.5">
-          <span className="bg-reward size-2.5 rounded-full" /> Quick win
+          <span className="bg-reward size-2.5 rounded-full" /> {t("Quick win")}
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <span className="bg-primary size-2.5 rounded-full" /> Free
+          <span className="bg-primary size-2.5 rounded-full" /> {t("Free")}
         </span>
         <span className="inline-flex items-center gap-1.5">
           <span className="bg-muted-foreground/40 size-2.5 rounded-full" />{" "}
-          Premium
+          {t("Premium")}
         </span>
       </p>
     </div>

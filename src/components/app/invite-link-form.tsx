@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useT } from "@/components/app/i18n";
 
 /** Finds the invite code in a pasted link like https://…/join/<code>. */
 export function inviteToken(text: string): string | null {
@@ -18,6 +19,7 @@ export function InviteLinkForm({
 }: {
   label?: string;
 }) {
+  const t = useT();
   const [value, setValue] = useState("");
   const [wrong, setWrong] = useState(false);
   return (
@@ -52,15 +54,14 @@ export function InviteLinkForm({
       />
       {wrong && (
         <p id="invite-error" className="text-mistake-ink mt-2 text-sm">
-          That doesn&apos;t look like an invite link. Copy the whole link from
-          your message and try again.
+          {t("That doesn't look like an invite link. Copy the whole link from your message and try again.")}
         </p>
       )}
       <button
         type="submit"
         className="bg-primary text-primary-foreground focus-visible:ring-ring/50 mt-3 inline-flex h-13 w-full items-center justify-center rounded-full px-6 font-semibold outline-none focus-visible:ring-[3px]"
       >
-        Sign in
+        {t("Sign in")}
       </button>
     </form>
   );

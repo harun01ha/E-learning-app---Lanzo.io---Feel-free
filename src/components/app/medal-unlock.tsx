@@ -8,6 +8,7 @@ import { feedback } from "./feedback";
 import { Medal } from "./medal";
 import { Shark } from "./shark";
 import { useRewards } from "./use-rewards";
+import { useT } from "@/components/app/i18n";
 
 /** Badges and route medals already shown to the learner on this phone. */
 export const MEDALS_KEY = "obapp:medals";
@@ -63,6 +64,7 @@ export function MedalUnlock({
   routes: RouteOutline[];
   setup: RouteOutline | null;
 }) {
+  const t = useT();
   const r = useRewards(routes, setup);
   const [shown, setShown] = useState<Won | null>(null);
   const button = useRef<HTMLButtonElement>(null);
@@ -123,7 +125,7 @@ export function MedalUnlock({
     >
       <div className="bg-card animate-rise-in w-full max-w-sm rounded-3xl border p-6 text-center shadow-xl">
         <p className="text-reward-ink text-xs font-bold tracking-wide uppercase">
-          {shown.id.endsWith(":medal") ? "New medal" : "New badge"}
+          {shown.id.endsWith(":medal") ? t("New medal") : t("New badge")}
           {shown.tier > 0 ? ` · ${TIER[shown.tier]}` : ""}
         </p>
         <div className="mt-4 flex justify-center">
@@ -151,7 +153,7 @@ export function MedalUnlock({
           onClick={close}
           className="bg-primary text-primary-foreground focus-visible:ring-ring/50 mt-5 inline-flex h-12 w-full items-center justify-center rounded-full font-semibold outline-none focus-visible:ring-[3px]"
         >
-          Nice!
+          {t("Nice!")}
         </button>
       </div>
     </div>

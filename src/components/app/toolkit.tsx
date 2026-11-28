@@ -19,6 +19,7 @@ import type { PackData, PackItem, RouteOutline } from "@/lib/learn/types";
 import { cn } from "@/lib/utils";
 
 import { routeTone } from "./route-art";
+import { useT } from "@/components/app/i18n";
 
 const kindIcon: Record<PackItem["kind"], LucideIcon> = {
   spreadsheet: Sheet,
@@ -96,6 +97,7 @@ export function Toolkit({
   /** The learner's main route: its packs come first. */
   route?: string | null;
 }) {
+  const t = useT();
   if (!packs.length) return null;
   const unlocked = packs.filter((p) => isUnlocked(p, built));
   const locked = packs.filter((p) => !isUnlocked(p, built));
@@ -119,15 +121,14 @@ export function Toolkit({
     <section aria-labelledby="toolkit" className="mt-8">
       <div className="flex items-baseline justify-between gap-3">
         <h2 id="toolkit" className="font-display text-lg font-bold">
-          Your toolkit
+          {t("Your toolkit")}
         </h2>
         <span className="text-muted-foreground text-sm tabular-nums">
           {open} of {packs.length} unlocked
         </span>
       </div>
       <p className="text-muted-foreground mt-1 text-base">
-        Real templates and spreadsheets. Each pack opens when you do a real
-        step.
+        {t("Real templates and spreadsheets. Each pack opens when you do a real step.")}
       </p>
       <ul className="mt-3 grid grid-cols-1 gap-3 min-[300px]:grid-cols-2 sm:grid-cols-3">
         {[...unlocked, ...mine].map((p) => (
@@ -237,6 +238,7 @@ function PackTile({
   open: boolean;
   routes?: RouteOutline[];
 }) {
+  const t = useT();
   const [show, setShow] = useState(false);
   const close = useRef<HTMLButtonElement>(null);
   useEffect(() => {
@@ -265,7 +267,7 @@ function PackTile({
         >
           {open
             ? `Open · ${p.items.length} file${p.items.length === 1 ? "" : "s"}`
-            : "Locked"}
+            : t("Locked")}
         </span>
       </button>
       {show && (
@@ -283,7 +285,7 @@ function PackTile({
                 ref={close}
                 type="button"
                 onClick={() => setShow(false)}
-                aria-label="Close"
+                aria-label={t("Close")}
                 className="text-muted-foreground focus-visible:ring-ring/50 -mt-1 -mr-2 flex size-11 items-center justify-center rounded-full outline-none focus-visible:ring-[3px]"
               >
                 <X className="size-5" aria-hidden="true" />
@@ -332,7 +334,7 @@ function PackTile({
                           className="text-muted-foreground size-5 shrink-0"
                           aria-hidden="true"
                         />
-                        <span className="sr-only">Download</span>
+                        <span className="sr-only">{t("Download")}</span>
                       </a>
                     </li>
                   );
