@@ -9,7 +9,7 @@ import {
   StartFree,
 } from "@/components/guides/public-shell";
 import { showcaseRoutes } from "@/components/preorder/routes";
-import { findGuide, type Guide } from "@/lib/guides/guides";
+import { findGuide, freeLessonHref, type Guide } from "@/lib/guides/guides";
 import { PLANS } from "@/lib/billing/plans";
 import { faqJsonLd, siteUrl } from "@/lib/guides/site";
 
@@ -168,7 +168,8 @@ export default async function GuidePage({
         </h2>
         <p className="text-muted-foreground mt-1 leading-relaxed">
           Every phase ends with a milestone you can check off. Tap a phase to
-          see its lessons.
+          see its lessons. The free lessons are linked: read them here, no
+          account needed.
         </p>
         <ol className="mt-4 space-y-3">
           {g.phases.map((p, i) => (
@@ -192,7 +193,16 @@ export default async function GuidePage({
                 <ol className="mt-3 list-decimal space-y-2 pl-5">
                   {p.lessons.map((l) => (
                     <li key={l.slug}>
-                      <span className="font-medium">{l.title}</span>
+                      {p.free ? (
+                        <Link
+                          href={freeLessonHref(g.slug, l.slug)}
+                          className="text-primary-ink font-medium underline underline-offset-4"
+                        >
+                          {l.title}
+                        </Link>
+                      ) : (
+                        <span className="font-medium">{l.title}</span>
+                      )}
                       {l.summary && (
                         <span className="text-muted-foreground">
                           {" "}

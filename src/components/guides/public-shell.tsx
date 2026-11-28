@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
+import { SOCIAL_PROFILES } from "@/lib/guides/site";
 import { legalInfo } from "@/lib/legal";
 
 const ring = "focus-visible:ring-ring/50 outline-none focus-visible:ring-[3px]";
@@ -45,6 +46,22 @@ export function PublicShell({ children }: { children: ReactNode }) {
       </main>
       <footer className="text-muted-foreground mx-auto flex w-full max-w-3xl flex-wrap items-center justify-between gap-2 border-t px-4 pt-6 pb-10 text-sm">
         <span>© 2026 Lanzo</span>
+        <nav
+          aria-label="Lanzo on social media"
+          className="flex flex-wrap gap-x-1"
+        >
+          {SOCIAL_PROFILES.map((href) => (
+            <a
+              key={href}
+              href={href}
+              rel="me noopener noreferrer"
+              target="_blank"
+              className={`inline-flex h-11 items-center rounded-full px-2 ${ring}`}
+            >
+              {socialName(href)}
+            </a>
+          ))}
+        </nav>
         <nav aria-label="More" className="flex flex-wrap gap-x-1">
           {[
             ["/about", "About"],
@@ -94,5 +111,17 @@ export function FaqList({ faqs }: { faqs: { q: string; a: string }[] }) {
         </div>
       ))}
     </dl>
+  );
+}
+
+function socialName(href: string): string {
+  const host = new URL(href).hostname.replace(/^www\./, "");
+  return (
+    {
+      "tiktok.com": "TikTok",
+      "instagram.com": "Instagram",
+      "threads.com": "Threads",
+      "x.com": "X",
+    }[host] ?? host
   );
 }

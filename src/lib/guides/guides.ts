@@ -172,3 +172,17 @@ export function totalLessons(guides: Guide[]): number {
       .map((l) => l.slug),
   ).size;
 }
+
+export type FreeLesson = GuideLesson & { phase: string; n: number };
+
+/** The route's free lessons, in order: readable on the website. */
+export function freeLessons(guide: Guide): FreeLesson[] {
+  let n = 0;
+  return guide.phases
+    .filter((p) => p.free)
+    .flatMap((p) => p.lessons.map((l) => ({ ...l, phase: p.title, n: ++n })));
+}
+
+/** The website address of a free lesson. */
+export const freeLessonHref = (route: string, lesson: string) =>
+  `/guides/${route}/${lesson}`;
