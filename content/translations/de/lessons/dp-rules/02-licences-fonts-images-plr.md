@@ -1,7 +1,7 @@
 ---
 slug: licences-fonts-images-plr
 title: "Lizenzen für Schriften, Bilder, Vorlagen und Wiederverkaufs-Inhalte"
-summary: Alles in deinem Produkt, von Schriften über Stockfotos bis zu Canva-Elementen, hat eine Lizenz. Lerne, was du verkaufen darfst, was nicht, und warum wir Inhalte mit „Wiederverkaufsrechten" meiden.
+summary: Alles in deinem Produkt, von Schriften über Stockfotos bis zu Canva-Elementen, hat eine Lizenz. Lerne, was du verkaufen darfst, was nicht, und warum wir Inhalte mit „Wiederverkaufsrechten“ meiden.
 outcome: Du kannst prüfen, dass jede Schrift, jedes Bild und jedes Element in deinem Produkt in etwas erlaubt ist, das du verkaufst.
 estCostText: Kostenlos
 ---

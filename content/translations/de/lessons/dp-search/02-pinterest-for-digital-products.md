@@ -7,7 +7,7 @@ estCostText: Kostenlos
 ---
 
 ::: why
-Menschen suchen auf Pinterest nach „Budgetplaner", „Meal Prep für die Nachtschicht" oder „Notion-Vorlage für Studierende" und speichern Ideen für später. Ein guter Pin kann monatelang Besucher*innen zu dir schicken, ohne dass du jeden Tag postest.
+Menschen suchen auf Pinterest nach „Budgetplaner“, „Meal Prep für die Nachtschicht“ oder „Notion-Vorlage für Studierende“ und speichern Ideen für später. Ein guter Pin kann monatelang Besucher*innen zu dir schicken, ohne dass du jeden Tag postest.
 :::
 
 ## Einrichten
@@ -18,11 +18,11 @@ Pinterest **Settings** (Einstellungen) > **Link to Pinterest** (Mit Pinterest ve
 
 1. Erstelle ein **Business-Konto** (kostenlos) oder wandle dein privates Konto um.
 2. **Füge deine Website hinzu und beanspruche sie** unter **Settings** (Einstellungen) > **Link to Pinterest** > **Websites** > **Claim** (Beanspruchen) (dein Payhip-Shop oder deine eigene Domain, falls du eine hast). Wenn du sie beanspruchst, bekommst du Statistiken und dein Logo kann auf deinen Pins erscheinen.
-3. Schreib eine Profilbeschreibung mit deinen Keywords: _„Meal-Prep-Ideen für die Nachtschicht, Mittagessen ohne Mikrowelle und druckbare Essenspläne für Pflegekräfte."_
+3. Schreib eine Profilbeschreibung mit deinen Keywords: _„Meal-Prep-Ideen für die Nachtschicht, Mittagessen ohne Mikrowelle und druckbare Essenspläne für Pflegekräfte.“_
 
 ## Pinnwände
 
-Erstelle 5 bis 10 Pinnwände, die so heißen, wie Leute suchen: „Meal Prep Nachtschicht", „Mittagessen ohne Mikrowelle", „Gesunde Snacks für Pflegekräfte". Gib jeder eine kurze Beschreibung mit Keywords.
+Erstelle 5 bis 10 Pinnwände, die so heißen, wie Leute suchen: „Meal Prep Nachtschicht“, „Mittagessen ohne Mikrowelle“, „Gesunde Snacks für Pflegekräfte“. Gib jeder eine kurze Beschreibung mit Keywords.
 
 ## Keywords
 
@@ -32,7 +32,7 @@ Erstelle 5 bis 10 Pinnwände, die so heißen, wie Leute suchen: „Meal Prep Nac
 
 ## Pins, die Klicks bekommen
 
-- **Hochformatige Bilder** mit klarem Text auf dem Bild: _„5 Gerichte ohne Mikrowelle für die Nachtschicht"_
+- **Hochformatige Bilder** mit klarem Text auf dem Bild: _„5 Gerichte ohne Mikrowelle für die Nachtschicht“_
 - eine Idee pro Pin
 - Links zu einer **hilfreichen Seite**: dein kostenloses Produkt, ein Blogbeitrag oder die Produktseite
 - mit der Zeit mehrere verschiedene Pin-Designs für denselben Link
@@ -62,7 +62,7 @@ Ergebnisse auf Pinterest brauchen Zeit: oft mehrere Monate. Beurteile es nach 3 
 
 ::: step 2. Erstelle Pinnwände
 
-1. Erstelle 5 bis 10 Pinnwände, die so heißen, wie Leute suchen, zum Beispiel „Meal Prep Nachtschicht".
+1. Erstelle 5 bis 10 Pinnwände, die so heißen, wie Leute suchen, zum Beispiel „Meal Prep Nachtschicht“.
 2. Gib jeder eine kurze Beschreibung.
 3. Ordne sie nach Wichtigkeit.
 
@@ -71,7 +71,7 @@ Ergebnisse auf Pinterest brauchen Zeit: oft mehrere Monate. Beurteile es nach 3 
 
 ::: step 3. Erstelle Pins
 
-1. Erstelle Pins im Hochformat mit klarem Text, zum Beispiel „5 Gerichte ohne Mikrowelle für die Nachtschicht".
+1. Erstelle Pins im Hochformat mit klarem Text, zum Beispiel „5 Gerichte ohne Mikrowelle für die Nachtschicht“.
 2. Verlinke jeden auf dein kostenloses Produkt oder deine Produktseite.
 3. Erstelle alle zwei Wochen 10 bis 20 im Block.
 

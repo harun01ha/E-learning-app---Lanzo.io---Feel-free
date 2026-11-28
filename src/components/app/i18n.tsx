@@ -6,6 +6,7 @@ import {
   DEFAULT_LOCALE,
   LOCALE_COOKIE,
   LOCALE_COOKIE_MAX_AGE,
+  INTL_LOCALE,
   isLocale,
   type Locale,
 } from "@/lib/i18n/locales";
@@ -69,16 +70,27 @@ export function savedLocale(): Locale | null {
 
 /**
  * Translated text for server components, which can't call useT: <Tr>Back</Tr>.
- * Words in braces are filled from `vars`.
+ * Words in braces are filled from `vars`; `dates` (ISO strings) are filled in
+ * as a short date in the learner's language, like "Dec 3" or "3 déc.".
  */
 export function Tr({
   children,
   vars,
+  dates,
 }: {
   children: string;
   vars?: Record<string, string | number>;
+  dates?: Record<string, string>;
 }) {
-  return useT()(children, vars);
+  const t = useT();
+  const locale = useLocale();
+  const all = { ...vars };
+  for (const [k, iso] of Object.entries(dates ?? {}))
+    all[k] = new Date(iso).toLocaleDateString(INTL_LOCALE[locale], {
+      month: "short",
+      day: "numeric",
+    });
+  return t(children, all);
 }
 
 /** A labelled region whose label is translated (for server components). */

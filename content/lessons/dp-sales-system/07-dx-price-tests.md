@@ -30,8 +30,8 @@ Many digital sellers underprice. Since there's no product cost, a higher price o
 
 | Price | Visits | Sales | Revenue | Revenue per visitor |
 | ----- | ------ | ----- | ------- | ------------------- |
-| 9     | 1,000  | 30    | 70      | /bin/bash.57        |
-| 7     | 1,000  | 25    | 75      | /bin/bash.68        |
+| $19   | 1,000  | 30    | $570    | $0.57               |
+| $27   | 1,000  | 25    | $675    | $0.68               |
 
 ## Do it, step by step
 

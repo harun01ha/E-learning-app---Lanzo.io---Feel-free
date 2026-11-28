@@ -28,7 +28,7 @@ Wer dir 10 Minuten lang dabei zusieht, wie du sein Problem erklärst, fängt an,
 1. **Das Versprechen** (erste 15 Sekunden): was man am Ende weiß oder hat.
 2. **Bring es vollständig bei:** echte Schritte, echte Beispiele. Halte das Gute nicht zurück.
 3. **Zeig es, erzähl nicht nur:** dein Bildschirm, deine Küche, deine Vorlage.
-4. **Ein klarer Handlungsaufruf:** „Hol dir die kostenlose 5-Gerichte-Liste, Link in der Beschreibung." Erwähne dein bezahltes Produkt kurz, wenn es passt.
+4. **Ein klarer Handlungsaufruf:** „Hol dir die kostenlose 5-Gerichte-Liste, Link in der Beschreibung.“ Erwähne dein bezahltes Produkt kurz, wenn es passt.
 
 ## Sorge dafür, dass man dich findet
 
@@ -50,7 +50,7 @@ Ein gutes Video alle zwei Wochen schlägt drei hastige pro Woche. Entscheidend i
 ::: step 1. Wähle ein Thema
 
 1. Nutze die YouTube-Suchvorschläge für dein Thema.
-2. Schreib 10 Ideen auf, zum Beispiel „Was du in einer 12-Stunden-Nachtschicht essen kannst (ohne Mikrowelle)".
+2. Schreib 10 Ideen auf, zum Beispiel „Was du in einer 12-Stunden-Nachtschicht essen kannst (ohne Mikrowelle)“.
 3. Nimm die erste.
 
 **Du weißt, dass es geklappt hat, wenn** 10 Ideen und ein erstes Thema vorliegen.

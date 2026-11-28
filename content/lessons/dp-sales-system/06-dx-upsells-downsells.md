@@ -32,7 +32,7 @@ It's easier to sell to someone who just bought than to find a new buyer. A helpf
 | -------- | ------------------------------------------------ |
 | Upsell   | Bought the budget template → add the tax planner |
 | Bundle   | All 3 planners at 30% less                       |
-| Downsell | Didn't buy the course → mini-guide for           |
+| Downsell | Didn't buy the course → mini-guide for $9        |
 
 Keep upsells related and optional. Never pre-tick boxes.
 

@@ -28,13 +28,13 @@ Schreib die Antworten in eine einfache Tabelle.
 
 ## Finde Muster, dann mach deine eigenen
 
-Such nach Wiederholungen: „Liste mit 3 Fehlern", „Ein Tag in meinem Leben", „Vorher und nachher meines Setups", „Antwort auf einen Kommentar". Dann mach **deine** Version:
+Such nach Wiederholungen: „Liste mit 3 Fehlern“, „Ein Tag in meinem Leben“, „Vorher und nachher meines Setups“, „Antwort auf einen Kommentar“. Dann mach **deine** Version:
 
 - dein Blickwinkel auf das Thema und dein Produkt
 - deine eigenen Worte, Aufnahmen und Beispiele
 - deine eigene Erfahrung
 
-**Beispiel:** Ein beliebtes Video zeigt „3 Snacks, die ich in der Nachtschicht esse". Deine Version: „3 Snacks, die ich in der Nachtschicht nicht mehr esse, und was ich stattdessen esse", gefilmt in deinem eigenen Umkleideraum.
+**Beispiel:** Ein beliebtes Video zeigt „3 Snacks, die ich in der Nachtschicht esse“. Deine Version: „3 Snacks, die ich in der Nachtschicht nicht mehr esse, und was ich stattdessen esse“, gefilmt in deinem eigenen Umkleideraum.
 
 ## Was du nicht tun solltest
 

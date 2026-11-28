@@ -110,7 +110,7 @@ function LinkRow({
   href: string;
   Icon: LucideIcon;
   tone: string;
-  label: string;
+  label: ReactNode;
 }) {
   return (
     <Link
@@ -329,7 +329,7 @@ export function SettingsPanel({
    * link to Paddle's page for website payments), if billed. */
   manageUrl?: string | null;
   /** The plan's name when premium locks are on (links to the offer). */
-  plan?: string | null;
+  plan?: ReactNode;
   /** The "Add to home screen" card, shown just before Account. */
   install?: ReactNode;
 }) {
@@ -492,7 +492,11 @@ export function SettingsPanel({
             href="/learn/premium"
             Icon={Gem}
             tone="bg-emerald-500"
-            label={t("Your plan: {plan}", { plan })}
+            label={
+              <>
+                {t("Your plan:")} {plan}
+              </>
+            }
           />
         ) : (
           <InfoRow

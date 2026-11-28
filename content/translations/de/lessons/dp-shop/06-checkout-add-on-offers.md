@@ -15,8 +15,8 @@ Eine*n Käufer*in zu gewinnen ist der schwierigste und teuerste Teil. Ihm oder i
 | Art                           | Was es ist                                             | Beispiel                                     |
 | ----------------------------- | ------------------------------------------------------ | -------------------------------------------- |
 | **Bundle**                    | Mehrere Produkte zusammen zu einem niedrigeren Gesamtpreis | Ratgeber + Einkaufsliste + Rezeptkarten  |
-| **Zusatzangebot (Order Bump)** | Ein kleiner Extra-Artikel an der Kasse                | „Füge den 4-Wochen-Essenstracker für $7 hinzu" |
-| **Cross-Sell**                | Ein verwandtes Produkt, das während oder nach dem Kauf gezeigt wird | „Wer das gekauft hat, nutzt auch …" |
+| **Zusatzangebot (Order Bump)** | Ein kleiner Extra-Artikel an der Kasse                | „Füge den 4-Wochen-Essenstracker für $7 hinzu“ |
+| **Cross-Sell**                | Ein verwandtes Produkt, das während oder nach dem Kauf gezeigt wird | „Wer das gekauft hat, nutzt auch …“ |
 | **Upgrade**                   | Eine größere Version, die nach dem Kauf angeboten wird | Der Ratgeber plus die Video-Anleitung        |
 
 ## Regeln für ehrliche Zusatzangebote
@@ -25,7 +25,7 @@ Eine*n Käufer*in zu gewinnen ist der schwierigste und teuerste Teil. Ihm oder i
 - **hak das Kästchen nie vorher an**; die Käufer*innen entscheiden
 - zeig den **vollen Preis** von allem vor der Zahlung
 - lass das Hauptprodukt nicht unvollständig wirken, wenn man das Zusatzangebot nicht nimmt
-- keine falschen „nur in den nächsten 10 Minuten"-Timer
+- keine falschen „nur in den nächsten 10 Minuten“-Timer
 
 ## Fang einfach an
 
@@ -41,7 +41,7 @@ Für dein erstes Produkt reicht ein Zusatzangebot. Gute Kandidaten:
 Füge mehr erst hinzu, wenn du mehr Produkte hast.
 
 ::: callout tip
-Schau dir die Fragen deiner Tester*innen an. Wenn mehrere gefragt haben „Gibt es eine Version für X?", ist das dein Zusatzangebot oder dein nächstes Produkt.
+Schau dir die Fragen deiner Tester*innen an. Wenn mehrere gefragt haben „Gibt es eine Version für X?“, ist das dein Zusatzangebot oder dein nächstes Produkt.
 :::
 
 ## Schritt für Schritt
@@ -50,7 +50,7 @@ Schau dir die Fragen deiner Tester*innen an. Wenn mehrere gefragt haben „Gibt 
 
 1. Wähle eine: ein Bundle, ein Zusatzangebot (Order Bump), einen Cross-Sell oder ein Upgrade.
 2. Nimm die, die den Käufer*innen am meisten hilft, zum Beispiel jemand, der einen Essensplaner kauft und einen 4-Wochen-Tracker dazunimmt.
-3. Schreib das Angebot in einer Zeile: „Füge den 4-Wochen-Essenstracker für $7 hinzu."
+3. Schreib das Angebot in einer Zeile: „Füge den 4-Wochen-Essenstracker für $7 hinzu.“
 
 **Du weißt, dass es geklappt hat, wenn** ein Angebot in einer Zeile geschrieben ist.
 :::

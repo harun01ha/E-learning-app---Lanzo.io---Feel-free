@@ -21,10 +21,10 @@ Beide sollten auf dasselbe Problem zeigen.
 
 | Art              | Beispiel                                                                              |
 | ---------------- | ------------------------------------------------------------------------------------- |
-| **Problem**      | „Wenn du in der Nachtschicht um 3 Uhr morgens Junkfood isst, ist das hier für dich."  |
-| **Ergebnis**     | „Das esse ich in einer 12-Stunden-Schicht ohne Mikrowelle."                           |
-| **Fehler**       | „Hör auf, an deinem freien Tag Mahlzeiten vorzukochen. Mach stattdessen das."         |
-| **Neugier**      | „Das eine Lebensmittel, das ich immer für die Nachtschicht einpacke (es ist nicht, was du denkst)." |
+| **Problem**      | „Wenn du in der Nachtschicht um 3 Uhr morgens Junkfood isst, ist das hier für dich.“  |
+| **Ergebnis**     | „Das esse ich in einer 12-Stunden-Schicht ohne Mikrowelle.“                           |
+| **Fehler**       | „Hör auf, an deinem freien Tag Mahlzeiten vorzukochen. Mach stattdessen das.“         |
+| **Neugier**      | „Das eine Lebensmittel, das ich immer für die Nachtschicht einpacke (es ist nicht, was du denkst).“ |
 
 Halte Ergebnis-Hooks ehrlich: Zeig _dein_ echtes Ergebnis, nie ein Versprechen an die Zuschauenden.
 
@@ -33,7 +33,7 @@ Halte Ergebnis-Hooks ehrlich: Zeig _dein_ echtes Ergebnis, nie ein Versprechen a
 1. **Talking Head:** du, ein klarer Tipp, 20 bis 40 Sekunden.
 2. **Hände und Produkte:** dein Mittagessen einpacken, den Planer ausfüllen, ganz ohne Gesicht.
 3. **Bildschirmaufnahme:** deine Vorlage oder Tabelle in Aktion, mit Text auf dem Bildschirm.
-4. **Liste mit B-Roll:** „3 Fehler" mit Clips zu jedem Punkt und einer Sprecherstimme.
+4. **Liste mit B-Roll:** „3 Fehler“ mit Clips zu jedem Punkt und einer Sprecherstimme.
 5. **Auf einen Kommentar antworten:** Beantworte eine echte Frage mit einem Video.
 
 ## Mach es leicht anzuschauen
@@ -41,7 +41,7 @@ Halte Ergebnis-Hooks ehrlich: Zeig _dein_ echtes Ergebnis, nie ein Versprechen a
 - Text auf dem Bildschirm in der ersten Sekunde, der den Hook wiederholt
 - Untertitel (die meisten Apps erstellen sie; prüf die Wörter)
 - ein Punkt pro Video
-- schließe mit einem kleinen, natürlichen Handlungsaufruf: „Kostenlose 5-Gerichte-Liste in meiner Bio."
+- schließe mit einem kleinen, natürlichen Handlungsaufruf: „Kostenlose 5-Gerichte-Liste in meiner Bio.“
 
 ::: callout tip
 Schreib für jede Idee 3 verschiedene Hooks und wähle den klarsten. Frag einen KI-Chat nach weiteren Optionen und wähle dann den, der nach dir klingt.
@@ -52,7 +52,7 @@ Schreib für jede Idee 3 verschiedene Hooks und wähle den klarsten. Frag einen 
 ::: step 1. Wähle Hook-Arten
 
 1. Nutze Problem-, Ergebnis-, Fehler- und Neugier-Hooks.
-2. Beispiel für einen Fehler-Hook: „Hör auf, an deinem freien Tag Mahlzeiten vorzukochen. Mach stattdessen das."
+2. Beispiel für einen Fehler-Hook: „Hör auf, an deinem freien Tag Mahlzeiten vorzukochen. Mach stattdessen das.“
 3. Wähle 2 bis 3 Arten.
 
 **Du weißt, dass es geklappt hat, wenn** Hook-Arten gewählt sind.

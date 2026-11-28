@@ -14,9 +14,9 @@ Pins und Videos verlinken oft auf einen Artikel. Artikel beantworten außerdem F
 
 Beantworte konkrete Fragen, nach denen deine Käufer*innen suchen, die aus deinem Recherche-Sheet:
 
-- „Was kann ich in der Nachtschicht ohne Mikrowelle essen?"
-- „Wie teilen Paare ein Budget fair auf?"
-- „Das beste Notion-Setup für die Pflegeausbildung"
+- „Was kann ich in der Nachtschicht ohne Mikrowelle essen?“
+- „Wie teilen Paare ein Budget fair auf?“
+- „Das beste Notion-Setup für die Pflegeausbildung“
 
 Jeder Artikel löst die Frage vollständig und schlägt dann dein kostenloses Produkt als nächsten Schritt vor.
 
@@ -49,7 +49,7 @@ Artikel können Monate brauchen, bis sie in den Google-Ergebnissen auftauchen. S
 
 ::: step 1. Wähle 3 Themen
 
-1. Gib dein Thema bei Google ein und notiere die Autovervollständigung und die Fragen unter „Ähnliche Fragen", zum Beispiel „wie plane ich Mahlzeiten mit kleinem Budget".
+1. Gib dein Thema bei Google ein und notiere die Autovervollständigung und die Fragen unter „Ähnliche Fragen“, zum Beispiel „wie plane ich Mahlzeiten mit kleinem Budget“.
 2. Wähle 3 Fragen, nach denen deine Käufer*innen suchen würden und die zu deinem kostenlosen oder bezahlten Produkt führen.
 3. Schreib zuerst die, die dir am leichtesten fällt.
 
@@ -59,7 +59,7 @@ Artikel können Monate brauchen, bis sie in den Google-Ergebnissen auftauchen. S
 ::: step 2. Schreib für Menschen
 
 1. Beantworte die Frage in den ersten 2 bis 3 Sätzen klar.
-2. Füge deine eigenen Schritte, Zahlen und Beispiele hinzu, zum Beispiel „Meine vierköpfige Familie gibt mit diesem Plan $120 pro Woche aus."
+2. Füge deine eigenen Schritte, Zahlen und Beispiele hinzu, zum Beispiel „Meine vierköpfige Familie gibt mit diesem Plan $120 pro Woche aus.“
 3. Verlinke dein kostenloses Produkt einmal in der Mitte und einmal am Ende.
 
 **Du weißt, dass es geklappt hat, wenn** der erste Artikel geschrieben ist.

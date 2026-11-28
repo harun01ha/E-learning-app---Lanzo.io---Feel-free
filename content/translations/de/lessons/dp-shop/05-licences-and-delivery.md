@@ -16,7 +16,7 @@ Setz sie auf deine Produktseite und in das Produkt:
 
 > **Lizenz:** Für die private Nutzung durch eine Person (oder einen Haushalt). Du darfst Kopien für den eigenen Gebrauch drucken. Du darfst die Dateien oder Links nicht weitergeben, weiterverkaufen, anderswo hochladen oder als deine eigenen ausgeben.
 
-Passe sie an dein Produkt an. Eine Vorlage für Unternehmer*innen könnte stattdessen „ein Unternehmen" sagen.
+Passe sie an dein Produkt an. Eine Vorlage für Unternehmer*innen könnte stattdessen „ein Unternehmen“ sagen.
 
 ## Kommerzielle oder Team-Lizenz (optional)
 
@@ -41,11 +41,11 @@ Füge in jedes Produkt Folgendes ein:
 - eine **Willkommensseite:** was zuerst zu tun ist
 - deine **Support-E-Mail**
 - die **Lizenz**
-- die **Version und das Datum „zuletzt geprüft"**
+- die **Version und das Datum „zuletzt geprüft“**
 
 ## Verlorene Links und Updates
 
-Käufer*innen verlieren E-Mails. Entscheide, wie du mit „Ich finde meinen Download nicht" umgehst (bei Payhip kannst du den Beleg erneut senden, oder die Käufer*innen können ihn meist aus ihrem Postfach wiederfinden). Wenn du das Produkt aktualisierst, informiere die bisherigen Käufer*innen und gib ihnen die neue Version kostenlos.
+Käufer*innen verlieren E-Mails. Entscheide, wie du mit „Ich finde meinen Download nicht“ umgehst (bei Payhip kannst du den Beleg erneut senden, oder die Käufer*innen können ihn meist aus ihrem Postfach wiederfinden). Wenn du das Produkt aktualisierst, informiere die bisherigen Käufer*innen und gib ihnen die neue Version kostenlos.
 
 ::: callout warning
 Wenn die Links deiner Vorlage online auftauchen, erstelle neue Kopien mit neuen Links für künftige Käufer*innen. Versuch nicht, alle zu bestrafen; die meisten Käufer*innen sind ehrlich.
@@ -73,7 +73,7 @@ Wenn die Links deiner Vorlage online auftauchen, erstelle neue Kopien mit neuen 
 
 ::: step 3. Plane verlorene Links ein
 
-1. Schreib eine Antwort für „Ich habe meinen Link verloren".
+1. Schreib eine Antwort für „Ich habe meinen Link verloren“.
 2. Prüf die Bestellung in Payhip und sende den Link erneut.
 3. Speichere die Vorlage.
 

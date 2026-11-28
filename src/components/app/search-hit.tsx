@@ -6,6 +6,8 @@ import Link from "next/link";
 import { lessonHref } from "@/lib/learn/route-math";
 
 import { useJourney } from "./journey";
+import { plural } from "@/lib/i18n/translate";
+import { useT } from "./i18n";
 
 export type Holder = { route: string; name: string };
 
@@ -28,6 +30,7 @@ export function SearchHitLink({
   const chosen = useJourney()?.chosen;
   const where = holders.find((h) => h.route === chosen) ?? holders[0];
   const others = holders.length - 1;
+  const t = useT();
   return (
     <Link
       href={lessonHref(where.route, slug)}
@@ -37,7 +40,12 @@ export function SearchHitLink({
         <span className="text-muted-foreground block text-xs font-semibold">
           {where.name}
           {others > 0 &&
-            ` · basics shared with ${others} other route${others === 1 ? "" : "s"}`}
+            ` · ${plural(
+              t,
+              others,
+              "basics shared with {n} other route",
+              "basics shared with {n} other routes",
+            )}`}
         </span>
         <span className="block font-semibold [overflow-wrap:anywhere]">
           {title}

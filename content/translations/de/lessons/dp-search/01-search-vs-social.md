@@ -94,5 +94,5 @@ Viele Käufer*innen digitaler Produkte suchen auf Pinterest nach Vorlagen, Plane
   :::
 
 ::: assignment note Dein Kanal
-Schreib: „Mein Hauptkanal ist ___, weil ___. Ich werde ___ Stunden pro Woche dafür einplanen."
+Schreib: „Mein Hauptkanal ist ___, weil ___. Ich werde ___ Stunden pro Woche dafür einplanen.“
 :::

@@ -26,8 +26,8 @@ Starte mit einem **Hauptinhalt**: einem Blogartikel oder einem YouTube-Video. Da
 
 Füge deinen fertigen Artikel oder das Transkript deines Videos in einen KI-Chat ein und frag:
 
-- „Gib mir 5 Pin-Titel und Beschreibungen für diese Punkte."
-- „Mach aus dem dritten Abschnitt eine E-Mail mit 200 Wörtern in meinem Stil."
+- „Gib mir 5 Pin-Titel und Beschreibungen für diese Punkte.“
+- „Mach aus dem dritten Abschnitt eine E-Mail mit 200 Wörtern in meinem Stil.“
 
 Überarbeite alles, wie immer.
 
@@ -35,9 +35,9 @@ Füge deinen fertigen Artikel oder das Transkript deines Videos in einen KI-Chat
 
 | Woche | Hauptinhalt                                                | Weiterverwendung               |
 | ----- | ---------------------------------------------------------- | ------------------------------ |
-| 1     | Artikel: „Gerichte ohne Mikrowelle für die Nachtschicht"   | 5 Pins, wöchentliche E-Mail    |
+| 1     | Artikel: „Gerichte ohne Mikrowelle für die Nachtschicht“   | 5 Pins, wöchentliche E-Mail    |
 | 2     | Pin-Block für das kostenlose Produkt                       | Wöchentliche E-Mail            |
-| 3     | Artikel: „Einkaufsliste für die Nachtschicht"              | 5 Pins, wöchentliche E-Mail    |
+| 3     | Artikel: „Einkaufsliste für die Nachtschicht“              | 5 Pins, wöchentliche E-Mail    |
 | 4     | Statistiken prüfen; nächsten Monat planen                  | Wöchentliche E-Mail            |
 
 ## Miss einmal im Monat
@@ -58,7 +58,7 @@ Schau auf: Besucher*innen in deinem Shop, Downloads des kostenlosen Produkts, E-
 ::: step 2. Erstelle Versionen
 
 1. Mach daraus 5 Pins, 1 E-Mail und 2 bis 3 Kurzvideos.
-2. Lass dir von KI helfen, zum Beispiel: „Gib mir 5 Pin-Titel für diese 5 Punkte, unter 60 Zeichen."
+2. Lass dir von KI helfen, zum Beispiel: „Gib mir 5 Pin-Titel für diese 5 Punkte, unter 60 Zeichen.“
 3. Überarbeite alles in deiner eigenen Stimme und prüfe die Fakten.
 
 **Du weißt, dass es geklappt hat, wenn** die Versionen erstellt und überarbeitet sind.

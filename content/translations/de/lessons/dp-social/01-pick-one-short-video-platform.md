@@ -14,7 +14,7 @@ Dasselbe Video auf drei Apps zu posten klingt effizient, aber am Ende lernst du 
 
 | Plattform           | Oft gut für                                                          | Hinweise                                                                                                  |
 | ------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| **TikTok**          | Junge Erwachsene, schnelle Trends, „So mache ich es"-Inhalte         | Gute Reichweite für neue Konten; Link-in-Bio-Optionen hängen von Kontotyp und Region ab                   |
+| **TikTok**          | Junge Erwachsene, schnelle Trends, „So mache ich es“-Inhalte         | Gute Reichweite für neue Konten; Link-in-Bio-Optionen hängen von Kontotyp und Region ab                   |
 | **Instagram Reels** | Visuelle Produkte (Planer, Vorlagen, Design), kleine Unternehmen     | Reels können Menschen erreichen, die dir nicht folgen; Link in der Bio und in Stories                     |
 | **YouTube Shorts**  | Lehrinhalte; passt gut zu langen YouTube-Videos                      | Shorts können Zuschauende zu deinen langen Videos führen                                                  |
 
@@ -22,8 +22,8 @@ Frag dich: Wo schauen _meine_ Käufer*innen schon Inhalte zu diesem Problem? Suc
 
 ## Richte dein Profil ein
 
-- **Name:** dein Name oder deine Marke plus das Thema: „Sam | Nachtschicht-Essen"
-- **Bio:** wem du hilfst und was sie bekommen: „Gerichte ohne Mikrowelle für Pflegekräfte in der Nachtschicht. Kostenlose 5-Gerichte-Liste unten."
+- **Name:** dein Name oder deine Marke plus das Thema: „Sam | Nachtschicht-Essen“
+- **Bio:** wem du hilfst und was sie bekommen: „Gerichte ohne Mikrowelle für Pflegekräfte in der Nachtschicht. Kostenlose 5-Gerichte-Liste unten.“
 - **Link:** die Seite deines kostenlosen Produkts auf Payhip (prüf die aktuellen Link-in-Bio-Regeln deiner Plattform)
 - **Profilfoto:** dein Gesicht oder ein klares Logo
 
@@ -48,8 +48,8 @@ Arbeite im Block: Plane und filme 5 bis 10 Kurzvideos in einer Session und poste
 
 ::: step 2. Richte das Profil ein
 
-1. Name: dein Name oder deine Marke plus das Thema, zum Beispiel „Sam | Nachtschicht-Essen".
-2. Bio: wem du hilfst und was sie bekommen, zum Beispiel „Gerichte ohne Mikrowelle für Pflegekräfte in der Nachtschicht. Kostenlose 5-Gerichte-Liste unten."
+1. Name: dein Name oder deine Marke plus das Thema, zum Beispiel „Sam | Nachtschicht-Essen“.
+2. Bio: wem du hilfst und was sie bekommen, zum Beispiel „Gerichte ohne Mikrowelle für Pflegekräfte in der Nachtschicht. Kostenlose 5-Gerichte-Liste unten.“
 3. Link: die Seite deines kostenlosen Produkts (prüf die Link-in-Bio-Regeln der Plattform).
 
 **Du weißt, dass es geklappt hat, wenn** das Profil auf dein kostenloses Produkt verweist.

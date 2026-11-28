@@ -84,3 +84,6 @@ every language). If a formula counts or compares a word the learner types,
 like `"Yes"`, use the translated word in both the table and the formula.
 The first time a lesson shows a formula, add one short sentence: if the
 sheet uses a comma for decimals, type `;` instead of `,` between the parts.
+
+German quotes in front matter: inside a double-quoted YAML value, never close
+a quote with a plain `"`. Use „…“ (the closing mark is the curly “).

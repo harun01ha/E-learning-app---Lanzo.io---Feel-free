@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 
 import { Gate, ScreenSkeleton } from "@/components/app/gate";
+import { Tr } from "@/components/app/i18n";
 import { Screen } from "@/components/app/screen";
 import { SettingsPanel } from "@/components/app/settings-panel";
 
@@ -12,27 +13,37 @@ export default function ProfilePage() {
       <Gate next="/learn/profile">
         {(viewer) => {
           const a = viewer.access;
-          const until = a.renews
-            ? new Date(a.renews).toLocaleDateString("en-US", {
-                month: "short",
-                day: "numeric",
-              })
-            : null;
-          const plan = !a.locks
-            ? null
-            : a.trial === "active"
-              ? `Free trial · ${a.trialDaysLeft} ${a.trialDaysLeft === 1 ? "day" : "days"} left`
-              : a.storeTrial
-                ? `Premium trial${until ? ` · first payment ${until}` : ""}`
-                : a.cancelled
-                  ? `Premium until ${until}`
-                  : a.premium
-                    ? "Premium"
-                    : "Free";
+          const until = a.renews ? new Date(a.renews).toISOString() : null;
+          const plan = !a.locks ? null : a.trial === "active" ? (
+            <Tr vars={{ n: a.trialDaysLeft ?? 0 }}>
+              {a.trialDaysLeft === 1
+                ? "Free trial · {n} day left"
+                : "Free trial · {n} days left"}
+            </Tr>
+          ) : a.storeTrial ? (
+            until ? (
+              <Tr dates={{ date: until }}>
+                {"Premium trial · first payment {date}"}
+              </Tr>
+            ) : (
+              <Tr>Premium trial</Tr>
+            )
+          ) : a.cancelled ? (
+            until ? (
+            <Tr dates={{ date: until }}>{"Premium until {date}"}</Tr>
+          ) : (
+            <Tr>Premium</Tr>
+          )
+          ) : a.premium ? (
+            <Tr>Premium</Tr>
+          ) : (
+            <Tr>Free</Tr>
+          );
           const name =
             viewer.name ?? (viewer.kind === "team" ? "Team member" : "Builder");
+          const shownName = viewer.name ? name : <Tr>{name}</Tr>;
           return (
-            <Screen title="Profile">
+            <Screen title={<Tr>Profile</Tr>}>
               <div className="mt-5 flex flex-col items-center text-center">
                 <span
                   aria-hidden="true"
@@ -40,16 +51,20 @@ export default function ProfilePage() {
                 >
                   {name.trim().charAt(0).toUpperCase()}
                 </span>
-                <p className="font-display mt-3 text-xl font-bold">{name}</p>
+                <p className="font-display mt-3 text-xl font-bold">{shownName}</p>
                 <p className="text-muted-foreground text-sm">
-                  {viewer.kind === "team"
-                    ? `${viewer.email} · team account`
-                    : a.premium && a.locks
-                      ? "Lanzo Premium member"
-                      : "Lanzo member"}
+                  {viewer.kind === "team" ? (
+                    <Tr vars={{ email: viewer.email ?? "" }}>
+                      {"{email} · team account"}
+                    </Tr>
+                  ) : a.premium && a.locks ? (
+                    <Tr>Lanzo Premium member</Tr>
+                  ) : (
+                    <Tr>Lanzo member</Tr>
+                  )}
                 </p>
                 <span className="bg-reward-soft text-reward-ink mt-2 rounded-full px-3 py-1 text-xs font-bold tracking-wide uppercase">
-                  {plan ?? "Free beta"}
+                  {plan ?? <Tr>Free beta</Tr>}
                 </span>
               </div>
               <SettingsPanel

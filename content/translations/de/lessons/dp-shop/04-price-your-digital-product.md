@@ -34,7 +34,7 @@ Das sind Startpunkte. Spezielle Produkte für Berufsgruppen (Lehrkräfte, Salons
 - **Regulärer Preis:** dort, wo du hinwillst.
 - **Einführungspreis:** ein echter Rabatt für deine Warteliste und die ersten Käufer*innen, mit einem **echten Enddatum**, zum Beispiel 30% Rabatt für 7 Tage.
 
-Zeig nie einen „vorher $49"-Preis, den du nie verlangt hast. In der EU muss sich eine Preissenkung auf den niedrigsten Preis der letzten 30 Tage beziehen; in den USA sind erfundene „vorher"-Preise irreführend.
+Zeig nie einen „vorher $49“-Preis, den du nie verlangt hast. In der EU muss sich eine Preissenkung auf den niedrigsten Preis der letzten 30 Tage beziehen; in den USA sind erfundene „vorher“-Preise irreführend.
 
 ## Mach beim Preisverfall nicht mit
 
