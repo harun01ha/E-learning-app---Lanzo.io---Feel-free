@@ -571,6 +571,10 @@
   dialog:has(> [data-focus-card]):not([open]) {
     display: none;
   }
+  /* A screen in a dialog never grows past the window: its middle scrolls. */
+  dialog > [data-focus-card] {
+    max-height: calc(100dvh - 5rem);
+  }
   [data-focus-card] [data-focus-sticky] {
     background-color: color-mix(in oklch, var(--background) 95%, transparent);
   }
