@@ -47,10 +47,6 @@ Before you use any generator, find its **terms of use** and check:
 
 Many free online puzzle makers are **for personal or classroom use only**. Selling those puzzles breaks their terms. KDP-focused tools such as **Book Bolt** (from $9.99/month in 2026) include puzzle generators made for publishing; still read their terms.
 
-::: tool Book Bolt
-Research and interior tools for KDP.
-:::
-
 ## Make the puzzles fit your buyer
 
 - **Difficulty:** label it clearly (easy, medium, hard) and keep it consistent with your title.

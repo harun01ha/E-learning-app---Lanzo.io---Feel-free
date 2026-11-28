@@ -19,10 +19,6 @@ sources:
 n8n has become a favourite for AI automation because it handles complex logic and AI steps well, and it can run on the client's own server. Fiverr saw "n8n AI automation" searches grow 125% in six months to April 2026. Knowing it lets you take on bigger projects.
 :::
 
-::: tool n8n
-Automation tool, cloud or self-hosted.
-:::
-
 ## What makes n8n different
 
 - **Visual workflows** with many built-in connections, plus the option to add code steps when needed.

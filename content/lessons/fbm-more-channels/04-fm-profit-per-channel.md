@@ -38,10 +38,6 @@ Don't forget monthly costs per channel: store plan, apps, tools.
 
 ## Do it, step by step
 
-::: tool Sellerboard
-Tracks your real Amazon profit after fees and ads, once you sell.
-:::
-
 ::: step 1. Build the monthly table
 
 1. Columns per channel: orders, sales, fees, product cost, shipping, packaging, ads, profit.

@@ -43,10 +43,6 @@ Formatting from scratch for each book wastes hours and causes errors. A template
 **You know it worked when** your templates are saved.
 :::
 
-::: tool Atticus
-Book formatting on any computer.
-:::
-
 ::: step 2. Write a checklist
 
 1. TOC works, chapters start on new pages, images sharp, links work, page numbers, headers, copyright page.

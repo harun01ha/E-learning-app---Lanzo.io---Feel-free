@@ -25,10 +25,6 @@ You can't honestly describe a product you have never held. The sample tells you 
 
 ## Order it like a customer
 
-::: tool AliExpress
-Where you order and check your sample.
-:::
-
 ::: step 1. Order from the supplier you plan to use
 
 1. Open the exact listing from your "Suppliers" tab.

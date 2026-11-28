@@ -50,10 +50,6 @@ AI video is priced per second, and you rarely get a usable clip on the first try
 | Higgsfield, Seedance 2.5, 720p                 | about 7 credits/s            |
 | Higgsfield, Cinema Studio 4.0, 720p with sound | about 70 credits per 10 s    |
 
-::: tool Higgsfield
-AI video with many models in one place.
-:::
-
 Credits in different tools aren't worth the same money. Compare by **cost per finished minute**, not by credit numbers.
 
 ## Worked example (illustrative)

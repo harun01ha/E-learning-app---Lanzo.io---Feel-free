@@ -46,10 +46,6 @@ sources:
 Higgsfield gives you many video models in one place plus director-style controls (camera, lens, lighting, tempo) and strong character tools. That control is useful once you know what you want. It also costs more than Flow, so it's worth using deliberately.
 :::
 
-::: tool Higgsfield
-AI video with many models in one place.
-:::
-
 ## Step 1: choose a plan carefully
 
 | Plan    | Monthly | Credits a month          | What matters for you                                               |

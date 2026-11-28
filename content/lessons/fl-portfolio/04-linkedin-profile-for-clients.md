@@ -16,9 +16,6 @@ sources: []
 When you message a business owner, they look you up. LinkedIn is usually the first result. A profile that says "Looking for opportunities" sends the wrong signal; one that says who you help and shows proof wins replies.
 :::
 
-::: tool LinkedIn
-:::
-
 ## Section by section
 
 **See this screen:** [LinkedIn Help: Edit your profile](https://www.linkedin.com/help/linkedin/answer/a546603)

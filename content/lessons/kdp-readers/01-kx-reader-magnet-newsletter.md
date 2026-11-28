@@ -53,10 +53,6 @@ Amazon owns the reader relationship. A newsletter is yours: when you launch a ne
 **You know it worked when** you signed up and received the magnet.
 :::
 
-::: tool MailerLite
-Email tool with a free plan.
-:::
-
 ::: step 3. Write 3 welcome emails
 
 1. Day 0: magnet + hello. Day 2: your story. Day 5: your books.

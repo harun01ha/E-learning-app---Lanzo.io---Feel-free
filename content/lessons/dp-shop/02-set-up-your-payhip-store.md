@@ -31,9 +31,6 @@ A store set up properly from the start means no tax surprises, no EU refund loop
 Payhip > Products > Add new digital product (example title and price, not saved).
 :::
 
-::: tool Payhip
-:::
-
 1. **Create your account** at [payhip.com](https://payhip.com) and choose a store name. Use your brand or product name; don't overthink it. You can change it later.
 2. **Connect payments.** Payhip asks you to connect a payment processor before selling. Most sellers connect **PayPal** plus **Stripe** (for cards). You'll need to verify your identity with them.
 3. **Tax settings.**

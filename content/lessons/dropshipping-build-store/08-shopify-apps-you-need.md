@@ -46,10 +46,6 @@ App stores are full of apps promising more sales. Each one adds a monthly cost, 
 | Collect **real** reviews later           | A reviews app with a free plan, for example Judge.me                            | After your first orders                                                 | Free plan available                        |
 | Email (order follow-ups, abandoned cart) | Shopify Email                                                                   | The "Grow after your first test" phase                                  | First 10,000 emails a month free           |
 
-::: tool Judge.me
-A Shopify review app.
-:::
-
 That's it. Shopify already includes checkout, order emails, basic analytics, discount codes and policy pages.
 
 ::: callout warning

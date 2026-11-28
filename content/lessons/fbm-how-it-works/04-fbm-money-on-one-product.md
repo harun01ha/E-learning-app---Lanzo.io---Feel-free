@@ -76,10 +76,6 @@ The same product with FBA (from the FBA route's example) made **$7.58, a 30% mar
 
 FBM starts to win as products get heavy or bulky, because Amazon's fulfilment fees climb fast with weight. In one 2026 example from SellerSprite, a 35 lb product selling at $89.99 had FBA fees of over $50 a unit, against about $34 to ship it yourself. That gap is the profit.
 
-::: tool SellerSprite
-Amazon research data: sales estimates and keywords.
-:::
-
 Run your own: put your product in both the FBA and FBM tabs. Use Amazon's **Revenue Calculator** for the FBA fee and a real label price for FBM.
 
 ## Our guidelines for a first product

@@ -19,10 +19,6 @@ sources:
 Notion templates are popular because buyers use them every day. But a template that's confusing to set up gets abandoned in an hour. The difference is a clear start page and good examples.
 :::
 
-::: tool Notion
-Notes, documents and simple databases.
-:::
-
 ## Build for one job
 
 Good: "Job search tracker for nurses changing hospitals." Weak: "Life operating system for everything." One job means fewer pages, fewer questions and a clearer sales page.

@@ -42,9 +42,6 @@ Many authors go direct to big stores and use an aggregator for the rest.
 **You know it worked when** you know how it works.
 :::
 
-::: tool Draft2Digital
-:::
-
 ::: step 2. Compare with going direct
 
 1. Direct: more control, more accounts. Aggregator: less work, small fee.

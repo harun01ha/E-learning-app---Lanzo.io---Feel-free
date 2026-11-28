@@ -69,14 +69,6 @@ Free stock is used by thousands of channels, so it can look generic. Mix it with
   - Some tracks can still get an automatic claim. If that happens, dispute it and point to the library.
 - **Paid music libraries** (Epidemic Sound, Artlist and others) are an option later. Read what their licence covers if you cancel.
 
-::: tool Artlist
-Music and footage licensed for YouTube.
-:::
-
-::: tool Epidemic Sound
-Music and sound effects licensed for YouTube.
-:::
-
 Never use popular songs, film soundtracks or "no copyright music" from random uploads. "No copyright" in a video title means nothing.
 
 ## Public domain

@@ -44,9 +44,6 @@ A shirt printed in the US and sent to a buyer in Germany costs more to ship, tak
 - **Printful:** prints in its own facilities, which include the US and Europe. Check where your product is made, and its shipping times, on its product page.
 - **Gelato:** sends each order to a partner near the buyer; it says it has local production in 33 countries.
 
-::: tool Gelato
-:::
-
 ::: step Filter by your main country
 In your print company's catalogue, find your product and look at which providers or facilities make it in your main buying region.
 

@@ -30,13 +30,6 @@ Design matters, but less than you think. Buyers want a guide that's easy to read
 | **Gamma**               | Fast, clean, document-style guides from your text | AI creates layouts from your text; free plan has limited credits and Gamma branding; exports PDF |
 | **Google Docs or Word** | Simple text guides                                | Fine for a first version; less visual                                                            |
 
-::: tool Canva
-:::
-
-::: tool Gamma
-Makes guides and slides with AI.
-:::
-
 ## A simple design system
 
 Decide these once and use them everywhere:

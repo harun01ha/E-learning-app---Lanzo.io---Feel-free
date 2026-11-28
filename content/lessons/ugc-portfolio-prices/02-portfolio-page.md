@@ -34,9 +34,6 @@ Every pitch you send points to your portfolio. A brand manager will spend about 
 | A free page builder or link-in-bio tool | Quick, mobile-friendly       | Free plans may show the tool's branding |
 | Shared Google Drive folder              | Fastest to set up            | Looks less professional; set to "view"  |
 
-::: tool Canva
-:::
-
 Any of these is fine to start. Choose one and finish it today rather than comparing tools for a week.
 
 ## What goes on the page, top to bottom
@@ -73,10 +70,6 @@ Uploading every video you've ever made. One weak video makes a brand doubt the s
 3. Choose a simple address with your name.
 
 **You know it worked when** your portfolio page exists with an address.
-:::
-
-::: tool Carrd
-Simple one-page sites.
 :::
 
 ::: step 2. Add the sections
