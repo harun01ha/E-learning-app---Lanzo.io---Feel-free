@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 import { cn } from "@/lib/utils";
+import { Tr } from "./i18n";
 
 /** The frame of every tab screen: same width, same header, same spacing. */
 export function Screen({
@@ -41,7 +42,7 @@ export function Screen({
             className="focus-visible:ring-ring/50 -mr-2 inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px] lg:hidden"
           >
             <Search className="size-5" aria-hidden="true" />
-            Search
+            <Tr>Search</Tr>
           </Link>
         )}
       </header>

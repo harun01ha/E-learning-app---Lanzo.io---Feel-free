@@ -74,7 +74,7 @@ export function MedalUnlock({
         ...r.badges.map((b) => ({ ...b, sub: b.how })),
         ...r.routeMedals.map((m) => ({
           ...m.medal,
-          title: `${m.name} medal`,
+          title: t("{route} medal", { route: m.name }),
           sub: ROUTE_TIER[m.medal.tier ?? 0],
         })),
       ]
@@ -126,7 +126,7 @@ export function MedalUnlock({
       <div className="bg-card animate-rise-in w-full max-w-sm rounded-3xl border p-6 text-center shadow-xl">
         <p className="text-reward-ink text-xs font-bold tracking-wide uppercase">
           {shown.id.endsWith(":medal") ? t("New medal") : t("New badge")}
-          {shown.tier > 0 ? ` · ${TIER[shown.tier]}` : ""}
+          {shown.tier > 0 ? ` · ${t(TIER[shown.tier])}` : ""}
         </p>
         <div className="mt-4 flex justify-center">
           <span className="animate-shark-pop rounded-full">
@@ -137,9 +137,9 @@ export function MedalUnlock({
           id="medal-title"
           className="font-display mt-4 text-2xl leading-tight font-bold"
         >
-          {shown.title}
+          {t(shown.title)}
         </h2>
-        <p className="text-muted-foreground mt-1 text-base">{shown.sub}</p>
+        <p className="text-muted-foreground mt-1 text-base">{t(shown.sub)}</p>
         <Shark
           moment="milestone"
           pose="win"

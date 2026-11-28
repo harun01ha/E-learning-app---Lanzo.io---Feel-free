@@ -35,7 +35,7 @@ export function InviteLinkForm({
       }}
     >
       <label htmlFor="invite" className="font-semibold">
-        {label}
+        {t(label)}
       </label>
       <input
         id="invite"

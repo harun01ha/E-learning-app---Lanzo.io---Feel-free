@@ -120,9 +120,13 @@ export function RouteIntro({
   };
 
   const screens: { pose: Pose; title: string; tab: string }[] = [
-    { pose: "thinking", title: `What is ${data.name}?`, tab: "What it is" },
-    { pose: "go", title: t("Your path"), tab: "Your path" },
-    { pose: "win", title: t("Where you'll end up"), tab: "The result" },
+    {
+      pose: "thinking",
+      title: t("What is {route}?", { route: data.name }),
+      tab: t("What it is"),
+    },
+    { pose: "go", title: t("Your path"), tab: t("Your path") },
+    { pose: "win", title: t("Where you'll end up"), tab: t("The result") },
   ];
   const last = i === screens.length - 1;
   const go = (to: number) => {
@@ -137,7 +141,7 @@ export function RouteIntro({
     // Land on the map with the next lesson in view, not inside a lesson.
     requestAnimationFrame(() =>
       document
-        .querySelector('[aria-label="Phases"] [aria-current="step"]')
+        .querySelector('[data-phases] [aria-current="step"]')
         ?.scrollIntoView({ block: "center" }),
     );
   };
@@ -182,7 +186,7 @@ export function RouteIntro({
         >
           <div className="flex items-center justify-between">
             <p className="text-muted-foreground text-sm tabular-nums lg:hidden">
-              {i + 1} of {screens.length}
+              {t("{n} of {total}", { n: i + 1, total: screens.length })}
             </p>
             {/* On a computer: the three screens as tabs you can click. */}
             <div
@@ -286,7 +290,7 @@ export function RouteIntro({
                 <button
                   type="button"
                   onClick={() => go(k)}
-                  aria-label={`Screen ${k + 1}: ${s.title}`}
+                  aria-label={t("Screen {n}: {title}", { n: k + 1, title: s.title })}
                   aria-current={k === i ? "step" : undefined}
                   className="focus-visible:ring-ring/50 flex h-11 min-w-11 items-center justify-center rounded-full px-1 outline-none focus-visible:ring-[3px]"
                 >
@@ -389,7 +393,9 @@ function PathMap({ phases }: { phases: RouteIntroData["phases"] }) {
                   !p.free && !p.quickWin && "text-muted-foreground",
                 )}
               >
-                <span className="sr-only">Phase {k + 1}: </span>
+                <span className="sr-only">
+                  {t("Phase {n}: ", { n: k + 1 })}
+                </span>
                 {p.title}
                 {!p.free && !p.quickWin && (
                   <Lock

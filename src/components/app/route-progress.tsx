@@ -21,7 +21,7 @@ export function RouteProgressChip({ lessons }: { lessons: string[] }) {
   return (
     <span className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1">
       <span className="text-success-ink text-xs font-semibold tracking-wide whitespace-nowrap uppercase">
-        You&apos;re {percent}% in
+        {t("You're {n}% in", { n: percent })}
       </span>
       <ProgressBar
         value={percent}

@@ -39,6 +39,7 @@ import { PlanCommit } from "./plan-commit";
 import { markSeen, RouteIntro } from "./route-intro";
 import { Shark } from "./shark";
 import { useT } from "@/components/app/i18n";
+import { plural } from "@/lib/i18n/translate";
 
 const primaryButton =
   "bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-5 text-base font-semibold outline-none focus-visible:ring-[3px]";
@@ -142,7 +143,7 @@ export function QuizFlow({
           {t("Close")}
         </Link>
         <span className="text-muted-foreground text-sm tabular-nums">
-          Question {index + 1} of {QUIZ.length}
+          {t("Question {n} of {total}", { n: index + 1, total: QUIZ.length })}
         </span>
       </header>
       <ProgressBar
@@ -159,10 +160,10 @@ export function QuizFlow({
         tabIndex={-1}
         className="font-display mt-1 text-2xl leading-tight font-bold outline-none"
       >
-        {q.question}
+        {t(q.question)}
       </h1>
       {q.hint && (
-        <p className="text-muted-foreground mt-2 text-base">{q.hint}</p>
+        <p className="text-muted-foreground mt-2 text-base">{t(q.hint)}</p>
       )}
 
       <ul className="mt-6 space-y-3" aria-label={t("Answers")}>
@@ -181,7 +182,7 @@ export function QuizFlow({
                     : "hover:border-primary/50",
                 )}
               >
-                <span className="min-w-0 flex-1 leading-snug">{o.label}</span>
+                <span className="min-w-0 flex-1 leading-snug">{t(o.label)}</span>
                 <span
                   aria-hidden="true"
                   className={cn(
@@ -274,17 +275,33 @@ function QuizResult({
     {
       title: t("Set your limits"),
       text: setupLeft.length
-        ? `${setupLeft.length} short lessons, about ${formatDuration(totalMinutes(setupLeft))}: your money limit, weekly time and the rules. Done once, for every route.`
-        : "Done: your money limit, weekly time and the rules.",
+        ? t(
+            "{n} short lessons, about {time}: your money limit, weekly time and the rules. Done once, for every route.",
+            {
+              n: setupLeft.length,
+              time: formatDuration(totalMinutes(setupLeft), t),
+            },
+          )
+        : t("Done: your money limit, weekly time and the rules."),
       done: setup !== null && setupLeft.length === 0,
     },
     ...(quickWin
       ? [
           {
-            title: `Quick win: ${quickWin.title.replace(/^Quick win:\s*/i, "")}`,
+            title: t("Quick win: {title}", {
+              title: quickWin.title.replace(/^[^:]{2,20}:\s*/, ""),
+            }),
             text: basicsLeft.length
-              ? `After ${basicsLeft.length} short lessons on the basics: your first real result, in about ${formatDuration(quickWin.minutes)}.`
-              : `Your first real result, in about ${formatDuration(quickWin.minutes)}.`,
+              ? t(
+                  "After {n} short lessons on the basics: your first real result, in about {time}.",
+                  {
+                    n: basicsLeft.length,
+                    time: formatDuration(quickWin.minutes, t),
+                  },
+                )
+              : t("Your first real result, in about {time}.", {
+                  time: formatDuration(quickWin.minutes, t),
+                }),
             done: Boolean(done[quickWin.slug]),
           },
         ]
@@ -294,8 +311,10 @@ function QuizResult({
           {
             title: milestone.milestone || milestone.title,
             text: freeLessons
-              ? `Your first real milestone, ${freeLessons} lessons in.`
-              : "Your first real milestone.",
+              ? t("Your first real milestone, {n} lessons in.", {
+                  n: freeLessons,
+                })
+              : t("Your first real milestone."),
             done: milestone.lessons.every((l) => done[l.slug]),
           },
         ]
@@ -377,7 +396,7 @@ function QuizResult({
                     className="text-success-ink mt-0.5 size-5 shrink-0"
                     aria-hidden="true"
                   />
-                  <span className="text-base leading-snug">{r}</span>
+                  <span className="text-base leading-snug">{t(r)}</span>
                 </li>
               ))}
             </ul>
@@ -392,8 +411,12 @@ function QuizResult({
           </h2>
           {firstWin > 0 && (
             <p className="text-success-ink text-sm font-semibold">
-              First win in {firstWin} short{" "}
-              {firstWin === 1 ? "lesson" : "lessons"}
+              {plural(
+                t,
+                firstWin,
+                "First win in {n} short lesson",
+                "First win in {n} short lessons",
+              )}
             </p>
           )}
         </div>
@@ -444,7 +467,9 @@ function QuizResult({
         }}
         className={cn(primaryButton, "mt-6")}
       >
-        {setupLeft.length ? t("Start with the setup") : `Start ${top.name}`}
+        {setupLeft.length
+          ? t("Start with the setup")
+          : t("Start {route}", { route: top.name })}
         <ArrowRight className="size-5" aria-hidden="true" />
       </button>
       <PlanCommit
@@ -452,8 +477,10 @@ function QuizResult({
         routeName={top.name}
         firstLesson={
           setupLeft.length
-            ? `the setup · ${formatDuration(setupLeft[0].minutes)}`
-            : "my first lesson"
+            ? t("the setup · {time}", {
+                time: formatDuration(setupLeft[0].minutes, t),
+              })
+            : t("my first lesson")
         }
         onStart={() => {
           setCommitting(false);
@@ -480,7 +507,7 @@ function QuizResult({
           </h2>
           {second.reasons[0] && (
             <p className="text-muted-foreground mt-1 text-base">
-              {second.reasons[0]}
+              {t(second.reasons[0])}
             </p>
           )}
           <button
@@ -509,7 +536,7 @@ function QuizResult({
           href="/learn/routes"
           className="text-muted-foreground focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-3 text-sm font-medium outline-none focus-visible:ring-[3px]"
         >
-          See all {cards.length} routes
+          {t("See all {n} routes", { n: cards.length })}
         </Link>
       </div>
       <p className="text-muted-foreground mt-4 text-center text-xs">
@@ -550,7 +577,7 @@ function HeardFrom() {
               onClick={() => setHeardFrom(h)}
               className="bg-card hover:border-primary/50 focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full border px-4 text-sm font-medium outline-none focus-visible:ring-[3px]"
             >
-              {h}
+              {t(h)}
             </button>
           </li>
         ))}

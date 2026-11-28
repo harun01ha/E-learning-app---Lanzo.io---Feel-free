@@ -19,6 +19,12 @@ import {
 } from "./outline";
 import { type PackSpec, parsePack } from "./packs";
 import { type LessonSpec, parseLesson } from "./parse-lesson";
+import {
+  TRANSLATED_LOCALES,
+  type TranslatedLocale,
+  TRANSLATIONS_DIR,
+  translationProblems,
+} from "./translations";
 
 /**
  * Loads lessons and outlines from the content/ folder into the CMS.
@@ -116,6 +122,11 @@ export async function importContent(
     packs.push(
       parsePack(await readFile(file, "utf8"), path.relative(contentDir, file)),
     );
+
+  // Translations: copies of the English files under translations/<lang>/
+  // (content/translations/README.md). A broken one is skipped with a
+  // warning, so that lesson shows in English.
+  const tr = await loadTranslations(contentDir, lessons, report);
 
   // Resources and tools first, so lessons can point at them.
   const resourceIds = new Map<string, number | string>();
@@ -269,69 +280,71 @@ export async function importContent(
       );
       return report;
     }
-    const blocks = spec.blocks.flatMap((b): Record<string, unknown>[] => {
-      switch (b.blockType) {
-        case "richText":
-          return [{ blockType: "richText", body: toRichText(b.body) }];
-        case "instructionStep": {
-          const { screenshotFile, ...step } = b;
-          const image = screenshotFile && mediaIds.get(screenshotFile);
-          return [
-            image
-              ? {
-                  ...step,
-                  body: toRichText(b.body),
-                  image,
-                  needsScreenshot: false,
-                }
-              : { ...step, body: toRichText(b.body) },
-          ];
-        }
-        case "image": {
-          const image = mediaIds.get(b.file);
-          if (!image) {
-            report.warnings.push(
-              `Lesson "${spec.slug}": image ${b.file} is not in Media yet, skipped`,
-            );
-            return [];
+    const blocksOf = (spec: LessonSpec) =>
+      spec.blocks.flatMap((b): Record<string, unknown>[] => {
+        switch (b.blockType) {
+          case "richText":
+            return [{ blockType: "richText", body: toRichText(b.body) }];
+          case "instructionStep": {
+            const { screenshotFile, ...step } = b;
+            const image = screenshotFile && mediaIds.get(screenshotFile);
+            return [
+              image
+                ? {
+                    ...step,
+                    body: toRichText(b.body),
+                    image,
+                    needsScreenshot: false,
+                  }
+                : { ...step, body: toRichText(b.body) },
+            ];
           }
-          return [
-            {
-              blockType: "image",
-              image,
-              ...(b.caption ? { caption: b.caption } : {}),
-            },
-          ];
-        }
-        case "callout":
-          return [{ ...b, body: toRichText(b.body) }];
-        case "assignment":
-          return [{ ...b, instructions: toRichText(b.instructions) }];
-        case "checklist":
-        case "knowledgeCheck":
-          return [b];
-        case "resource": {
-          const id = resourceIds.get(b.url);
-          if (!id) {
-            report.warnings.push(
-              `Lesson "${spec.slug}": resource ${b.url} is not listed in an outline, skipped`,
-            );
-            return [];
+          case "image": {
+            const image = mediaIds.get(b.file);
+            if (!image) {
+              report.warnings.push(
+                `Lesson "${spec.slug}": image ${b.file} is not in Media yet, skipped`,
+              );
+              return [];
+            }
+            return [
+              {
+                blockType: "image",
+                image,
+                ...(b.caption ? { caption: b.caption } : {}),
+              },
+            ];
           }
-          return [{ blockType: "resource", resource: id, why: b.why || "-" }];
-        }
-        case "tool": {
-          const id = toolIds.get(b.name);
-          if (!id) {
-            report.warnings.push(
-              `Lesson "${spec.slug}": tool "${b.name}" is not listed in an outline, skipped`,
-            );
-            return [];
+          case "callout":
+            return [{ ...b, body: toRichText(b.body) }];
+          case "assignment":
+            return [{ ...b, instructions: toRichText(b.instructions) }];
+          case "checklist":
+          case "knowledgeCheck":
+            return [b];
+          case "resource": {
+            const id = resourceIds.get(b.url);
+            if (!id) {
+              report.warnings.push(
+                `Lesson "${spec.slug}": resource ${b.url} is not listed in an outline, skipped`,
+              );
+              return [];
+            }
+            return [{ blockType: "resource", resource: id, why: b.why || "-" }];
           }
-          return [{ blockType: "tool", tool: id, note: b.note }];
+          case "tool": {
+            const id = toolIds.get(b.name);
+            if (!id) {
+              report.warnings.push(
+                `Lesson "${spec.slug}": tool "${b.name}" is not listed in an outline, skipped`,
+              );
+              return [];
+            }
+            return [{ blockType: "tool", tool: id, note: b.note }];
+          }
         }
-      }
-    });
+      });
+    const blocks = blocksOf(spec);
     const data = {
       title: spec.title,
       slug: spec.slug,
@@ -357,6 +370,24 @@ export async function importContent(
         { slug: spec.slug },
         data,
         saveAs(used.lessons.has(spec.slug)),
+        TRANSLATED_LOCALES.flatMap((locale) => {
+          const t = tr[locale].lessons.get(spec.slug);
+          return t
+            ? [
+                {
+                  locale,
+                  data: {
+                    title: t.title,
+                    summary: t.summary,
+                    outcome: t.outcome,
+                    whyItMatters: toRichText(t.whyItMatters),
+                    blocks: blocksOf(t),
+                    estCostText: t.estCostText,
+                  },
+                },
+              ]
+            : [];
+        }),
       ),
     );
   }
@@ -390,6 +421,10 @@ export async function importContent(
             lessons: ids,
           },
           saveAs(used.modules.has(mod.slug)),
+          translated(tr, (o) => {
+            const m = o.modules.get(mod.slug);
+            return m && { title: m.title, outcome: m.outcome };
+          }),
         ),
       );
     }
@@ -409,6 +444,16 @@ export async function importContent(
           modules: moduleIds,
         },
         saveAs(used.phases.has(phase.slug)),
+        translated(tr, (o) => {
+          const p = o.phases.get(phase.slug);
+          return (
+            p && {
+              title: p.title,
+              outcome: p.outcome,
+              milestone: p.milestone,
+            }
+          );
+        }),
       ),
     );
   }
@@ -425,6 +470,10 @@ export async function importContent(
         name: spec.route.track.name,
       },
       "plain",
+      translated(tr, (o) => {
+        const name = o.tracks.get(spec.route!.track.slug);
+        return name && { name };
+      }),
     );
     const routeId = await upsert(
       payload,
@@ -439,6 +488,16 @@ export async function importContent(
         ...(spec.route.intro ? { intro: spec.route.intro } : {}),
       },
       saveAs(Boolean(spec.roadmap)),
+      translated(tr, (o) => {
+        const r = o.routes.get(spec.route!.slug);
+        return (
+          r && {
+            name: r.name,
+            summary: r.summary,
+            ...(r.intro ? { intro: r.intro } : {}),
+          }
+        );
+      }),
     );
     if (!spec.roadmap) continue;
     const phases = spec.phases.flatMap((p) => {
@@ -462,6 +521,10 @@ export async function importContent(
         phases,
       },
       saveAs(true),
+      translated(tr, (o) => {
+        const title = o.roadmaps.get(spec.route!.slug);
+        return title && { title };
+      }),
     );
   }
 
@@ -490,6 +553,24 @@ export async function importContent(
       { slug: pack.slug },
       { ...pack, unlockedBy, items },
       saveAs(used.lessons.has(pack.unlockedBy)),
+      // Pack items are rows shared by every language; only their words
+      // are translated, so the rows are matched by position.
+      translated(tr, (o) => {
+        const p = o.packs.get(pack.slug);
+        return (
+          p && {
+            title: p.title,
+            summary: p.summary,
+            items: (ids: (number | string)[]) =>
+              items.map((item, i) => ({
+                ...item,
+                id: ids[i],
+                title: p.items[i]?.title ?? item.title,
+                description: p.items[i]?.description ?? item.description,
+              })),
+          }
+        );
+      }),
     );
   }
 
@@ -503,20 +584,194 @@ async function upsert(
   match: Record<string, unknown>,
   data: Record<string, unknown>,
   mode: SaveMode,
+  translations: Translated[] = [],
 ): Promise<number | string> {
+  let saved = mode;
+  let id: number | string;
   if (mode !== "publish")
-    return save(payload, report, collection, match, data, mode);
-  // Publishing checks required fields that drafts skip. If one document
-  // fails, keep it as a draft and carry on, so the rest still goes live.
+    id = await save(payload, report, collection, match, data, mode);
+  else
+    try {
+      id = await save(payload, report, collection, match, data, mode);
+    } catch (error) {
+      // Publishing checks required fields that drafts skip. If one
+      // document fails, keep it as a draft and carry on, so the rest
+      // still goes live.
+      if (!(error instanceof ValidationError)) throw error;
+      report.warnings.push(
+        `${collection}: ${String(data.slug ?? data.title ?? "")} kept as a draft, not published: ${error.message}`,
+      );
+      saved = "draft";
+      id = await save(payload, report, collection, match, data, "draft");
+    }
+  for (const t of translations)
+    await saveTranslation(payload, report, collection, id, t, saved);
+  return id;
+}
+
+/** One document's words in another language. */
+type Translated = {
+  locale: TranslatedLocale;
+  /** Fields to save; `items` may be built from the saved row ids. */
+  data: Record<string, unknown>;
+};
+
+/**
+ * Saves the translated words on a document already saved in English, the
+ * same way (draft or published). A translation that fails is reported and
+ * skipped: the English text shows instead.
+ */
+async function saveTranslation(
+  payload: Payload,
+  report: ImportReport,
+  collection: CollectionSlug,
+  id: number | string,
+  { locale, data }: Translated,
+  mode: SaveMode,
+) {
   try {
-    return await save(payload, report, collection, match, data, mode);
+    let fields = data;
+    if (typeof data.items === "function") {
+      const doc = (await payload.findByID({
+        collection,
+        id,
+        depth: 0,
+        draft: mode !== "plain",
+        locale,
+      })) as { items?: { id?: number | string }[] };
+      const rowIds = (doc.items ?? []).map((r) => r.id ?? "");
+      fields = {
+        ...data,
+        items: (data.items as (ids: (number | string)[]) => unknown)(rowIds),
+      };
+    }
+    await payload.update({
+      collection,
+      id,
+      locale,
+      ...(mode === "publish"
+        ? { data: { ...fields, _status: "published" } as never }
+        : mode === "draft"
+          ? { data: fields as never, draft: true }
+          : { data: fields as never }),
+    });
   } catch (error) {
-    if (!(error instanceof ValidationError)) throw error;
     report.warnings.push(
-      `${collection}: ${String(data.slug ?? data.title ?? "")} kept as a draft, not published: ${error.message}`,
+      `${collection} ${id}: ${locale} translation not saved: ${error instanceof Error ? error.message : String(error)}`,
     );
-    return save(payload, report, collection, match, data, "draft");
   }
+}
+
+type OutlineWords = {
+  lessons: Map<string, LessonSpec>;
+  phases: Map<
+    string,
+    {
+      title: string;
+      outcome?: string;
+      milestone: { title: string; description?: string };
+    }
+  >;
+  modules: Map<string, { title: string; outcome?: string }>;
+  routes: Map<
+    string,
+    {
+      name: string;
+      summary?: string;
+      intro?: { title: string; text: string }[];
+    }
+  >;
+  tracks: Map<string, string>;
+  roadmaps: Map<string, string>;
+  packs: Map<string, PackSpec>;
+};
+
+type Translations = Record<TranslatedLocale, OutlineWords>;
+
+/** One translation per language, where the language has one. */
+function translated(
+  tr: Translations,
+  pick: (words: OutlineWords) => Record<string, unknown> | undefined | "",
+): Translated[] {
+  return TRANSLATED_LOCALES.flatMap((locale) => {
+    const data = pick(tr[locale]);
+    return data ? [{ locale, data }] : [];
+  });
+}
+
+/** Reads content/translations/<lang>/ for every translated language. */
+async function loadTranslations(
+  contentDir: string,
+  english: Map<string, LessonSpec>,
+  report: ImportReport,
+): Promise<Translations> {
+  const out = {} as Translations;
+  for (const locale of TRANSLATED_LOCALES) {
+    const root = path.join(contentDir, TRANSLATIONS_DIR, locale);
+    const words: OutlineWords = {
+      lessons: new Map(),
+      phases: new Map(),
+      modules: new Map(),
+      routes: new Map(),
+      tracks: new Map(),
+      roadmaps: new Map(),
+      packs: new Map(),
+    };
+    out[locale] = words;
+    for (const file of await listFiles(path.join(root, "lessons"), ".md")) {
+      const rel = path.relative(contentDir, file);
+      try {
+        const spec = parseLesson(await readFile(file, "utf8"), rel);
+        const en = english.get(spec.slug);
+        const problems = en
+          ? translationProblems(en, spec)
+          : [`no English lesson "${spec.slug}"`];
+        if (problems.length)
+          report.warnings.push(`${rel}: skipped, ${problems.join("; ")}`);
+        else words.lessons.set(spec.slug, spec);
+      } catch (error) {
+        report.warnings.push(
+          `${rel}: skipped, ${error instanceof Error ? error.message : String(error)}`,
+        );
+      }
+    }
+    for (const file of [
+      ...(await listFiles(path.join(root, "shared"), ".yaml")),
+      ...(await listFiles(path.join(root, "routes"), ".yaml")),
+    ]) {
+      const rel = path.relative(contentDir, file);
+      try {
+        const spec = parseOutline(await readFile(file, "utf8"), rel);
+        if (spec.route) {
+          words.routes.set(spec.route.slug, spec.route);
+          words.tracks.set(spec.route.track.slug, spec.route.track.name);
+          if (spec.roadmap)
+            words.roadmaps.set(spec.route.slug, spec.roadmap.title);
+        }
+        for (const p of spec.phases) {
+          if ("ref" in p) continue;
+          words.phases.set(p.slug, p);
+          for (const m of p.modules) words.modules.set(m.slug, m);
+        }
+      } catch (error) {
+        report.warnings.push(
+          `${rel}: skipped, ${error instanceof Error ? error.message : String(error)}`,
+        );
+      }
+    }
+    for (const file of await listFiles(path.join(root, "packs"), ".yaml")) {
+      const rel = path.relative(contentDir, file);
+      try {
+        const pack = parsePack(await readFile(file, "utf8"), rel);
+        words.packs.set(pack.slug, pack);
+      } catch (error) {
+        report.warnings.push(
+          `${rel}: skipped, ${error instanceof Error ? error.message : String(error)}`,
+        );
+      }
+    }
+  }
+  return out;
 }
 
 async function save(

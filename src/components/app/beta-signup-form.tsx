@@ -21,9 +21,10 @@ export function BetaSignupForm() {
         <MailCheck className="text-primary-ink size-7" aria-hidden="true" />
         <p className="font-display mt-2 text-xl font-bold">{t("Check your email")}</p>
         <p className="mt-1 leading-relaxed">
-          We sent your beta link to <strong>{email}</strong>. Open it on your
-          phone, or copy it and paste it below. It can take a minute; check your
-          spam folder too.
+          {t("We sent your beta link to")} <strong>{email}</strong>.{" "}
+          {t(
+            "Open it on your phone, or copy it and paste it below. It can take a minute; check your spam folder too.",
+          )}
         </p>
         <button
           type="button"

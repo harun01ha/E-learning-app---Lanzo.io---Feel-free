@@ -28,6 +28,7 @@ import { chooseRoute } from "./journey";
 import { Medal } from "./medal";
 import { useProgress } from "./progress";
 import { useT } from "@/components/app/i18n";
+import { plural } from "@/lib/i18n/translate";
 
 type State = "done" | "current" | "upcoming";
 type PhaseView = RouteOutline["phases"][number] & {
@@ -90,7 +91,7 @@ export function RoadmapView({
   useEffect(() => {
     if (!started) return;
     document
-      .querySelector('[aria-label="Phases"] [aria-current="step"]')
+      .querySelector('[data-phases] [aria-current="step"]')
       ?.scrollIntoView({ block: "center" });
   }, [started]);
 
@@ -102,7 +103,10 @@ export function RoadmapView({
     progress && setup && setupNext
       ? {
           href: lessonHref(setup.slug, setupNext.slug),
-          eyebrow: `First, the setup · ${setupDone + 1} of ${setupLessons.length}`,
+          eyebrow: t("First, the setup · {n} of {total}", {
+            n: setupDone + 1,
+            total: setupLessons.length,
+          }),
           title: setupNext.title,
           minutes: setupNext.minutes,
         }
@@ -115,7 +119,7 @@ export function RoadmapView({
           }
         : nextLesson && {
             href: lessonHref(route.slug, nextLesson.slug),
-            eyebrow: doneCount ? "Continue" : "Start",
+            eyebrow: doneCount ? t("Continue") : t("Start"),
             title: nextLesson.title,
             minutes: nextLesson.minutes,
           };
@@ -135,7 +139,8 @@ export function RoadmapView({
         <span className="flex min-w-0 flex-col leading-tight">
           <span className="text-xs opacity-85">
             {button.eyebrow}
-            {button.minutes > 0 && ` · about ${button.minutes} min`}
+            {button.minutes > 0 &&
+              ` · ${t("about {n} min", { n: button.minutes })}`}
           </span>
           <span className="truncate font-semibold">{button.title}</span>
         </span>
@@ -163,11 +168,19 @@ export function RoadmapView({
           <div className="flex items-baseline justify-between gap-3 text-sm">
             <span className="font-semibold">
               {currentPhase
-                ? `Phase ${currentPhase.n} of ${phases.length}`
+                ? t("Phase {n} of {total}", {
+                    n: currentPhase.n,
+                    total: phases.length,
+                  })
                 : t("Route complete")}
             </span>
             <span className="text-muted-foreground tabular-nums">
-              {progress ? `${doneCount} of ${slugs.length} lessons` : ""}
+              {progress
+                ? t("{n} of {total} lessons", {
+                    n: doneCount,
+                    total: slugs.length,
+                  })
+                : ""}
             </span>
           </div>
           <ProgressBar value={percent} label={t("Route progress")} />
@@ -183,10 +196,16 @@ export function RoadmapView({
               <h2 className="font-semibold">{t("Before you begin")}</h2>
               <p className="mt-0.5 text-base leading-snug">
                 {setupDone
-                  ? `${setupDone} of ${setupLessons.length} setup lessons done.`
-                  : `${setupLessons.length} short setup lessons first.`}{" "}
-                Your money limit, your weekly time and the rules. You do them
-                once, for every route.
+                  ? t("{n} of {total} setup lessons done.", {
+                      n: setupDone,
+                      total: setupLessons.length,
+                    })
+                  : t("{n} short setup lessons first.", {
+                      n: setupLessons.length,
+                    })}{" "}
+                {t(
+                  "Your money limit, your weekly time and the rules. You do them once, for every route.",
+                )}
               </p>
             </div>
           </section>
@@ -195,7 +214,11 @@ export function RoadmapView({
         {startButton("mt-6 hidden lg:flex")}
       </div>
 
-      <ol className="mt-6 space-y-3 lg:mt-1" aria-label={t("Phases")}>
+      <ol
+        data-phases
+        className="mt-6 space-y-3 lg:mt-1"
+        aria-label={t("Phases")}
+      >
         {phases.map((p) => (
           <Phase
             key={p.n}
@@ -345,7 +368,9 @@ function LessonPath({
                         : "text-muted-foreground tabular-nums",
                     )}
                   >
-                    {isNext ? `Next · ${l.minutes} min` : `${l.minutes} min`}
+                    {isNext
+                      ? t("Next · {n} min", { n: l.minutes })
+                      : t("{n} min", { n: l.minutes })}
                   </span>
                 </span>
               </Link>
@@ -422,7 +447,7 @@ function Phase({
               current ? "text-primary-ink" : "text-muted-foreground",
             )}
           >
-            Phase {phase.n}
+            {t("Phase {n}", { n: phase.n })}
             {phase.state === "done" && t(" · Done")}
             {current && t(" · You're here")}
             {phase.locked && (
@@ -437,10 +462,15 @@ function Phase({
           </span>
           <span className="text-muted-foreground mt-0.5 block text-sm">
             {phase.state === "done"
-              ? `${phase.lessons.length} lessons done`
+              ? t("{n} lessons done", { n: phase.lessons.length })
               : current
-                ? `${left} ${left === 1 ? "lesson" : "lessons"} to the milestone`
-                : `${phase.lessons.length} lessons · ${formatDuration(totalMinutes(phase.lessons))}`}
+                ? plural(
+                    t,
+                    left,
+                    "{n} lesson to the milestone",
+                    "{n} lessons to the milestone",
+                  )
+                : `${t("{n} lessons", { n: phase.lessons.length })} · ${formatDuration(totalMinutes(phase.lessons), t)}`}
           </span>
           {phase.state !== "upcoming" && (
             <span

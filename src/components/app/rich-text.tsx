@@ -7,6 +7,7 @@ import type { ReactNode } from "react";
 import { plainText, type RichNode } from "@/lib/learn/steps";
 import { tableLayout } from "@/lib/learn/table-layout";
 import { cn } from "@/lib/utils";
+import { Tr, TrRegion } from "./i18n";
 
 type LinkFields = {
   url?: string;
@@ -57,12 +58,9 @@ function DataTable({ table, render }: { table: RichNode; render: Render }) {
   const [header, ...body] = rowsOf(table);
   const wide = header.length > 2;
   return (
-    <div
+    <TrRegion
       className="data-table"
-      role="region"
-      aria-label={
-        wide ? "Table. Scroll sideways to see every column." : "Table"
-      }
+      label={wide ? "Table. Scroll sideways to see every column." : "Table"}
       tabIndex={0}
     >
       <table>
@@ -91,7 +89,7 @@ function DataTable({ table, render }: { table: RichNode; render: Render }) {
           ))}
         </tbody>
       </table>
-    </div>
+    </TrRegion>
   );
 }
 
@@ -102,7 +100,7 @@ export function AffiliateLabel() {
       href="/learn/affiliate-links"
       className="text-muted-foreground ml-1 text-xs whitespace-nowrap no-underline"
     >
-      (affiliate link)
+      <Tr>(affiliate link)</Tr>
     </a>
   );
 }
@@ -121,7 +119,12 @@ const converters: JSXConvertersFunction = ({ defaultConverters }) => ({
       <>
         <a href={href} {...(external ? { target: "_blank", rel } : {})}>
           {nodesToJSX({ nodes: node.children })}
-          {external && <span className="sr-only"> (opens in a new tab)</span>}
+          {external && (
+            <span className="sr-only">
+              {" "}
+              <Tr>(opens in a new tab)</Tr>
+            </span>
+          )}
         </a>
         {fields.affiliate && <AffiliateLabel />}
       </>

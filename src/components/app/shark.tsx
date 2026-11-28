@@ -115,7 +115,7 @@ export function Shark({
             : "rounded-b-md text-center",
         )}
       >
-        {text}
+        {t(text)}
       </p>
     </div>
   );

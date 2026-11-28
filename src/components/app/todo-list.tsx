@@ -85,7 +85,7 @@ export function TodoList() {
                 id="todo-done"
                 className="text-muted-foreground text-sm font-bold tracking-wide uppercase"
               >
-                Done · {done.length}
+                {t("Done · {n}", { n: done.length })}
               </h2>
               <ul className="mt-2 space-y-2">
                 {(showAllDone ? done : done.slice(0, DONE_SHOWN)).map((i) => (
@@ -100,7 +100,7 @@ export function TodoList() {
                   onClick={() => setShowAllDone(true)}
                   className="text-primary-ink focus-visible:ring-ring/50 mt-2 inline-flex h-11 items-center rounded-full text-sm font-semibold outline-none focus-visible:ring-[3px]"
                 >
-                  Show all {done.length}
+                  {t("Show all {n}", { n: done.length })}
                 </button>
               )}
             </section>
@@ -120,6 +120,7 @@ function Group({
   items: TodoItem[];
   empty?: string;
 }) {
+  const t = useT();
   const id = useId();
   return (
     <section aria-labelledby={id} className="mt-8">
@@ -138,7 +139,7 @@ function Group({
           ))}
         </ul>
       ) : (
-        <p className="text-muted-foreground mt-2 text-base">{empty}</p>
+        <p className="text-muted-foreground mt-2 text-base">{empty && t(empty)}</p>
       )}
     </section>
   );
@@ -377,7 +378,7 @@ function Steps({ item }: { item: TodoItem }) {
               </button>
               <button
                 type="button"
-                aria-label={`Remove step: ${s.text}`}
+                aria-label={t("Remove step: {step}", { step: s.text })}
                 onClick={() => save(item.steps.filter((x) => x.id !== s.id))}
                 className="text-muted-foreground focus-visible:ring-ring/50 flex size-11 shrink-0 items-center justify-center rounded-full outline-none focus-visible:ring-[3px]"
               >
@@ -456,7 +457,8 @@ export function TodayTodos({ className }: { className?: string }) {
           >
             <ListChecks className="size-4" />
           </span>
-          Your to-dos{open ? ` · ${open}` : ""}
+          {t("Your to-dos")}
+          {open ? ` · ${open}` : ""}
         </h2>
         <Link
           href="/learn/todo"

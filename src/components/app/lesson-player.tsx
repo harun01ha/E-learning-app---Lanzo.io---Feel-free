@@ -53,6 +53,7 @@ import { localDay } from "@/lib/learn/local-day";
 import { formatDuration } from "@/lib/learn/route-math";
 import { track } from "@/lib/analytics";
 import { useT } from "@/components/app/i18n";
+import { plural } from "@/lib/i18n/translate";
 
 export type PlayerStep = {
   kind: "intro" | "content" | "checklist" | "task" | "check";
@@ -383,7 +384,11 @@ export function LessonPlayer(p: Props) {
           >
             <span className="text-muted-foreground block truncate text-xs font-medium">
               {p.place
-                ? `Phase ${p.place.phaseN} of ${p.place.phaseTotal} · ${p.route.name}`
+                ? t("Phase {n} of {total} · {route}", {
+                    n: p.place.phaseN,
+                    total: p.place.phaseTotal,
+                    route: p.route.name,
+                  })
                 : t("Setup")}
             </span>
             <span className="block truncate text-sm font-semibold">
@@ -391,8 +396,10 @@ export function LessonPlayer(p: Props) {
             </span>
           </Link>
           <span className="bg-primary-soft text-primary-ink shrink-0 rounded-full px-2.5 py-1 text-xs font-bold tabular-nums">
-            Lesson {p.place ? p.place.lessonN : p.lesson.n} of{" "}
-            {p.place ? p.place.lessonTotal : p.lesson.total}
+            {t("Lesson {n} of {total}", {
+              n: p.place ? p.place.lessonN : p.lesson.n,
+              total: p.place ? p.place.lessonTotal : p.lesson.total,
+            })}
           </span>
         </div>
         <StepBar
@@ -426,14 +433,17 @@ export function LessonPlayer(p: Props) {
                 )}
               >
                 <kind.icon className="size-3.5" aria-hidden="true" />
-                {kind.label}
+                {t(kind.label)}
               </span>
             )}
             <span className="text-primary-ink font-semibold">
-              Step {step + 1} of {p.steps.length}
+              {t("Step {n} of {total}", {
+                n: step + 1,
+                total: p.steps.length,
+              })}
             </span>
             <span className="text-muted-foreground">
-              about {minutesFrom(step)} min left
+              {t("about {n} min left", { n: minutesFrom(step) })}
             </span>
           </p>
           {step === 0 ? (
@@ -452,7 +462,7 @@ export function LessonPlayer(p: Props) {
               tabIndex={-1}
               className="font-display text-2xl leading-tight font-bold outline-none"
             >
-              {s.title}
+              {t(s.title)}
             </h2>
           )}
           {step === 0 && doneBefore && (
@@ -684,7 +694,7 @@ function PhaseIntro({
         <SharkPose pose="go" size={128} className="mt-8" />
         <p className="text-primary-ink mt-6 text-sm font-bold tracking-wide uppercase">
           {place.phaseN === 1 ? t("Your first phase") : t("New phase")} ·{" "}
-          {place.phaseN} of {place.phaseTotal}
+          {t("{n} of {total}", { n: place.phaseN, total: place.phaseTotal })}
         </p>
         <h1
           ref={heading}
@@ -711,7 +721,7 @@ function PhaseIntro({
               {t("Time")}
             </dt>
             <dd className="font-display mt-1 text-2xl font-bold">
-              {formatDuration(place.phaseMinutes)}
+              {formatDuration(place.phaseMinutes, t)}
             </dd>
           </div>
         </dl>
@@ -730,7 +740,7 @@ function PhaseIntro({
         onClick={onStart}
         className={cn(primaryButton, "mt-8 h-14 text-base")}
       >
-        Start phase {place.phaseN}
+        {t("Start phase {n}", { n: place.phaseN })}
         <ArrowRight className="size-5" aria-hidden="true" />
       </button>
       <Link href={backHref} className={cn(secondaryButton, "mt-3")}>
@@ -772,8 +782,12 @@ function StepBar({
             )}
           />
         );
-        const label = `Step ${i + 1}: ${i === 0 ? "What you'll do" : x.title}${
-          state === "done" ? " (done)" : state === "current" ? " (current)" : ""
+        const label = `${t("Step {n}: ", { n: i + 1 })}${t(i === 0 ? "What you'll do" : x.title)}${
+          state === "done"
+            ? t(" (done)")
+            : state === "current"
+              ? t(" (current)")
+              : ""
         }`;
         return (
           <li key={i} className="flex-1">
@@ -781,7 +795,7 @@ function StepBar({
               <button
                 type="button"
                 onClick={() => onGo(i)}
-                aria-label={`Go to ${label}`}
+                aria-label={t("Go to {step}", { step: label })}
                 className="focus-visible:ring-ring/50 flex h-6 w-full items-center rounded-full outline-none focus-visible:ring-[3px]"
               >
                 {bar}
@@ -951,7 +965,7 @@ function Completion({
     routeEnd: !next && !isSetup,
     pack: Boolean(unlocks),
   });
-  const backText = "Back to the roadmap";
+  const backText = t("Back to the roadmap");
   const [sound, setSound] = useState(false);
   // A quick double tap on "Finish lesson" must not also press the button
   // that appears under the finger: buttons wake up after a short moment.
@@ -984,8 +998,17 @@ function Completion({
         />
         <p className="text-success-ink mt-5 text-sm font-semibold">
           {place
-            ? `${route.name} · Phase ${place.phaseN} · Lesson ${place.lessonN} of ${place.lessonTotal}`
-            : `Lesson ${lesson.n} of ${lesson.total} · ${route.name}`}
+            ? t("{route} · Phase {phase} · Lesson {n} of {total}", {
+                route: route.name,
+                phase: place.phaseN,
+                n: place.lessonN,
+                total: place.lessonTotal,
+              })
+            : t("Lesson {n} of {total} · {route}", {
+                n: lesson.n,
+                total: lesson.total,
+                route: route.name,
+              })}
         </p>
         <h1
           ref={heading}
@@ -1024,8 +1047,12 @@ function Completion({
             </p>
             <p className="leading-snug font-semibold">{unlocks.title}</p>
             <p className="text-muted-foreground text-sm">
-              {unlocks.files} file{unlocks.files === 1 ? "" : "s"} in your
-              toolkit
+              {plural(
+                t,
+                unlocks.files,
+                "{n} file in your toolkit",
+                "{n} files in your toolkit",
+              )}
             </p>
           </div>
           <Link
@@ -1042,9 +1069,9 @@ function Completion({
             aria-hidden="true"
           />
           <span>
-            Tick the action as done to unlock{" "}
+            {t("Tick the action as done to unlock")}{" "}
             <span className="font-semibold">{unlocks.title}</span> (
-            {unlocks.files} file{unlocks.files === 1 ? "" : "s"}).
+            {plural(t, unlocks.files, "{n} file", "{n} files")}).
           </span>
         </p>
       ) : (
@@ -1061,11 +1088,16 @@ function Completion({
             </h2>
             <ul className="mt-2 flex flex-wrap gap-2">
               {[
-                "Lesson finished",
-                earned.action && "Action done",
+                t("Lesson finished"),
+                earned.action && t("Action done"),
                 earned.checks > 0 &&
-                  `${earned.checks} quick check${earned.checks === 1 ? "" : "s"} right`,
-                earned.milestone && "Phase done",
+                  plural(
+                    t,
+                    earned.checks,
+                    "{n} quick check right",
+                    "{n} quick checks right",
+                  ),
+                earned.milestone && t("Phase done"),
               ]
                 .filter(Boolean)
                 .map((x) => (
@@ -1108,17 +1140,20 @@ function Completion({
         <section className="mt-6 rounded-2xl border p-4">
           {place?.nextPhase && (
             <p className="text-primary-ink mb-2 text-sm font-bold">
-              Next: Phase {place.nextPhase.n} of {place.phaseTotal} ·{" "}
-              {place.nextPhase.title}
+              {t("Next: Phase {n} of {total} · {title}", {
+                n: place.nextPhase.n,
+                total: place.phaseTotal,
+                title: place.nextPhase.title,
+              })}
             </p>
           )}
           <p className="text-muted-foreground text-xs font-bold tracking-wide uppercase">
             {after
-              ? `Setup done · now ${after.routeName}`
+              ? t("Setup done · now {route}", { route: after.routeName })
               : place?.nextPhase
                 ? t("First lesson")
                 : t("Up next")}{" "}
-            · about {next.minutes} min
+            · {t("about {n} min", { n: next.minutes })}
           </p>
           <h2 className="font-display mt-1 text-lg font-bold">{next.title}</h2>
           {next.summary && (
@@ -1153,10 +1188,10 @@ function Completion({
           className={cn(primaryButton, "mt-8 h-14 text-base")}
         >
           {after
-            ? `Start ${after.routeName}`
+            ? t("Start {route}", { route: after.routeName })
             : next
               ? place?.nextPhase
-                ? `Start phase ${place.nextPhase.n}`
+                ? t("Start phase {n}", { n: place.nextPhase.n })
                 : t("Continue to next lesson")
               : isSetup
                 ? t("Choose your route")
@@ -1170,7 +1205,10 @@ function Completion({
         )}
       </div>
       <ShareButton
-        text={`I just finished "${lesson.title}" on my way to starting my first online business.`}
+        text={t(
+          'I just finished "{lesson}" on my way to starting my first online business.',
+          { lesson: lesson.title },
+        )}
         className="text-primary-ink mx-auto mt-3"
       />
       <button
@@ -1188,7 +1226,7 @@ function Completion({
         ) : (
           <VolumeX className="size-4" aria-hidden="true" />
         )}
-        Sounds: {sound ? "on" : "off"}
+        {sound ? t("Sounds: on") : t("Sounds: off")}
       </button>
     </div>
   );

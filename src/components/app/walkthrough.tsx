@@ -154,7 +154,7 @@ export function Walkthrough({
       >
         <div className="flex items-center justify-between">
           <p className="text-muted-foreground text-sm tabular-nums">
-            {i + 1} of {TOUR.length}
+            {t("{n} of {total}", { n: i + 1, total: TOUR.length })}
           </p>
           <button
             type="button"
@@ -186,10 +186,10 @@ export function Walkthrough({
             tabIndex={-1}
             className="font-display mt-6 text-3xl leading-tight font-bold outline-none"
           >
-            {s.title}
+            {t(s.title)}
           </h2>
           <p className="text-muted-foreground mt-3 text-lg leading-relaxed">
-            {s.text}
+            {t(s.text)}
           </p>
         </div>
 
@@ -199,7 +199,10 @@ export function Walkthrough({
               <button
                 type="button"
                 onClick={() => go(k)}
-                aria-label={`Screen ${k + 1}: ${stop.title}`}
+                aria-label={t("Screen {n}: {title}", {
+                  n: k + 1,
+                  title: t(stop.title),
+                })}
                 aria-current={k === i ? "step" : undefined}
                 className="focus-visible:ring-ring/50 flex h-11 min-w-11 items-center justify-center rounded-full px-1 outline-none focus-visible:ring-[3px]"
               >

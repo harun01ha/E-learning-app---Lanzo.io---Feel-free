@@ -156,7 +156,7 @@ export function PlanCommit({
                           : "bg-card",
                       )}
                     >
-                      <span className="min-w-0 flex-1">{w}</span>
+                      <span className="min-w-0 flex-1">{t(w)}</span>
                       {on && (
                         <Check
                           className="size-5 shrink-0"
@@ -242,9 +242,11 @@ export function PlanCommit({
                         {g}
                       </span>
                       <span className="min-w-0 flex-1">
-                        <span className="block">{g} lessons a week</span>
+                        <span className="block">
+                          {t("{n} lessons a week", { n: g })}
+                        </span>
                         <span className="text-muted-foreground block text-sm font-normal">
-                          {GOAL_TEXT[g]}
+                          {t(GOAL_TEXT[g])}
                         </span>
                       </span>
                     </button>
@@ -288,9 +290,9 @@ export function PlanCommit({
             </h2>
             <dl className="bg-card mt-5 w-full space-y-3 rounded-3xl border p-5 text-left">
               {[
-                ["Your business", routeName],
-                ["Your reason", reason ?? ""],
-                ["Your pace", `${goal} lessons a week`],
+                [t("Your business"), routeName],
+                [t("Your reason"), t(reason ?? "")],
+                [t("Your pace"), t("{n} lessons a week", { n: goal })],
               ].map(([k, v]) => (
                 <div key={k} className="flex items-start gap-3">
                   <span className="bg-success text-success-foreground mt-0.5 flex size-6 shrink-0 items-center justify-center rounded-full">
@@ -313,7 +315,7 @@ export function PlanCommit({
             </dl>
             <div className="mt-auto w-full pt-6">
               <button type="button" onClick={onStart} className={primaryButton}>
-                Start {firstLesson}
+                {t("Start {lesson}", { lesson: firstLesson })}
                 <ArrowRight className="size-5" aria-hidden="true" />
               </button>
               <button

@@ -2,6 +2,7 @@ import { CircleAlert, Lightbulb, TriangleAlert } from "lucide-react";
 import type { ReactNode } from "react";
 
 import { cn } from "@/lib/utils";
+import { Tr } from "@/components/app/i18n";
 
 const kinds = {
   tip: {
@@ -40,7 +41,9 @@ export function Callout({
         aria-hidden="true"
       />
       <div className="space-y-1">
-        <p className={cn("text-sm font-semibold", k.ink)}>{k.label}</p>
+        <p className={cn("text-sm font-semibold", k.ink)}>
+          <Tr>{k.label}</Tr>
+        </p>
         <div className="text-[15px] leading-relaxed">{children}</div>
       </div>
     </aside>

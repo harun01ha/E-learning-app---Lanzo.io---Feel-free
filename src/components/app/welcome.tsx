@@ -79,7 +79,7 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
         </button>
         {error && (
           <p role="alert" className="text-mistake-ink text-center text-sm">
-            {error}
+            {t(error)}
           </p>
         )}
         <details className="text-muted-foreground text-center text-sm">
@@ -121,7 +121,9 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
                 <span className="bg-primary-soft text-primary-ink flex size-9 shrink-0 items-center justify-center rounded-xl">
                   <I className="size-4.5" aria-hidden="true" />
                 </span>
-                <span className="text-base font-medium">{text as string}</span>
+                <span className="text-base font-medium">
+                  {t(text as string)}
+                </span>
               </li>
             );
           })}
@@ -131,7 +133,7 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
       <div className="mt-8">
         {error && (
           <p role="alert" className="text-mistake-ink mb-3 text-center text-sm">
-            {error}
+            {t(error)}
           </p>
         )}
         <button
@@ -160,14 +162,14 @@ export function Welcome({ methods }: { methods: SignInMethods }) {
           </button>
         )}
         <p className="text-muted-foreground mt-2 text-center text-xs">
-          By continuing you agree to the{" "}
+          {t("By continuing you agree to the")}{" "}
           <a
             className="underline underline-offset-4"
             href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
           >
             {t("Terms of Use")}
           </a>{" "}
-          and{" "}
+          {t("and")}{" "}
           <Link href="/privacy" className="underline underline-offset-4">
             {t("Privacy")}
           </Link>

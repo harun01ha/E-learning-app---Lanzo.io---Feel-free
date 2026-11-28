@@ -82,7 +82,11 @@ export function formatMoney(amount: number, currency = "USD") {
 }
 
 /** The date the first payment is taken, for "You're charged on 29 Nov". */
-export function chargeDate(trialDays: number, from = new Date()) {
+export function chargeDate(
+  trialDays: number,
+  from = new Date(),
+  intl = "en-US",
+) {
   const d = new Date(from.getTime() + trialDays * 86_400_000);
-  return d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  return d.toLocaleDateString(intl, { month: "short", day: "numeric" });
 }

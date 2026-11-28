@@ -42,7 +42,9 @@ import {
 } from "./native";
 import { useProgress } from "./progress";
 import { SharkPose } from "./shark";
-import { useT } from "@/components/app/i18n";
+import { useLocale, useT } from "@/components/app/i18n";
+import { plural } from "@/lib/i18n/translate";
+import { INTL_LOCALE } from "@/lib/i18n/locales";
 
 const primaryButton =
   "bg-primary text-primary-foreground focus-visible:ring-ring/50 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full px-5 text-base font-semibold shadow-lg shadow-primary/25 outline-none focus-visible:ring-[3px] disabled:opacity-60 active:scale-[0.98] transition-transform";
@@ -227,10 +229,12 @@ export function Paywall({
       track("purchase_failed", { plan, web: true, reason: result.reason });
       setMessage(
         result.reason === "founding-full"
-          ? "The founding spots just ran out. Pick yearly or monthly."
+          ? t("The founding spots just ran out. Pick yearly or monthly.")
           : result.reason === "already-premium"
-            ? "You already have Premium."
-            : "The payment window didn't open. Check your connection and try again. Nothing was charged.",
+            ? t("You already have Premium.")
+            : t(
+                "The payment window didn't open. Check your connection and try again. Nothing was charged.",
+              ),
       );
       setBusy(null);
       if (result.reason === "already-premium") router.refresh();
@@ -241,7 +245,9 @@ export function Paywall({
     if (await unlockedWeb(result.transactionId)) goOn();
     else {
       setMessage(
-        "Payment done. Unlocking is taking a moment: refresh this page in a minute. Paddle has emailed your receipt.",
+        t(
+          "Payment done. Unlocking is taking a moment: refresh this page in a minute. Paddle has emailed your receipt.",
+        ),
       );
       setBusy(null);
     }
@@ -257,7 +263,7 @@ export function Paywall({
       feedback("unlock");
       goOn();
     } else {
-      setMessage("No Lanzo Premium found for this Apple ID.");
+      setMessage(t("No Lanzo Premium found for this Apple ID."));
       setBusy(null);
     }
   };
@@ -269,7 +275,12 @@ export function Paywall({
           <SharkPose pose="win" size={140} className="mx-auto" />
           <h1 className="font-display mt-3 text-3xl leading-tight font-bold">
             {access.trial === "active"
-              ? `Free trial: ${access.trialDaysLeft} ${access.trialDaysLeft === 1 ? "day" : "days"} left`
+              ? plural(
+                  t,
+                  access.trialDaysLeft,
+                  "Free trial: {n} day left",
+                  "Free trial: {n} days left",
+                )
               : t("You have Lanzo Premium")}
           </h1>
           <p className="text-muted-foreground mt-2 text-base">
@@ -286,22 +297,25 @@ export function Paywall({
     );
 
   const title = freeDone
-    ? `You finished the free part of ${route!.name}`
+    ? t("You finished the free part of {route}", { route: route!.name })
     : route
-      ? `Build all of your ${route.name} business`
-      : "Build your whole business with Lanzo";
+      ? t("Build all of your {route} business", { route: route.name })
+      : t("Build your whole business with Lanzo");
 
   const opens = [
     {
       icon: Unlock,
       text:
         route && route.lockedLessons > 0
-          ? `${route.lockedLessons} more lessons in ${route.name}, step by step`
-          : "Every lesson, step by step",
+          ? t("{n} more lessons in {route}, step by step", {
+              n: route.lockedLessons,
+              route: route.name,
+            })
+          : t("Every lesson, step by step"),
     },
     {
       icon: MapIcon,
-      text: `All ${data.routes} business routes. Switch any time`,
+      text: t("All {n} business routes. Switch any time", { n: data.routes }),
     },
     { icon: Package, text: t("Every toolkit: templates, checklists, sheets") },
     { icon: Rocket, text: t("Run and scale: what to do after the first sale") },
@@ -325,11 +339,11 @@ export function Paywall({
         </h1>
         {done > 0 && (
           <p className="text-muted-foreground mt-2 text-base text-balance">
-            You&apos;ve finished{" "}
+            {t("You've finished")}{" "}
             <strong className="text-foreground">
-              {done} {done === 1 ? "lesson" : "lessons"}
+              {plural(t, done, "{n} lesson", "{n} lessons")}
             </strong>
-            . Don&apos;t stop at the start.
+            . {t("Don't stop at the start.")}
           </p>
         )}
       </div>
@@ -361,7 +375,7 @@ export function Paywall({
             badge={
               web?.founding?.reserved
                 ? t("Your spot")
-                : `${web?.founding?.left ?? 0} left`
+                : t("{n} left", { n: web?.founding?.left ?? 0 })
             }
             price={FOUNDING.price}
             per="year"
@@ -376,10 +390,10 @@ export function Paywall({
             track("plan_selected", { plan: "yearly" });
           }}
           title={t("Yearly")}
-          badge={save > 0 ? `Save ${save}%` : t("Best value")}
+          badge={save > 0 ? t("Save {n}%", { n: save }) : t("Best value")}
           price={yearly.price}
           per="year"
-          note={`${PLANS.yearly.trialDays > 0 ? `${PLANS.yearly.trialDays} days free · ` : ""}just ${perMonth(yearly.amount, yearly.currency)}/month`}
+          note={`${PLANS.yearly.trialDays > 0 ? t("{n} days free · ", { n: PLANS.yearly.trialDays }) : ""}${t("just {price}/month", { price: perMonth(yearly.amount, yearly.currency) })}`}
         />
         <PlanOption
           id="monthly"
@@ -405,7 +419,7 @@ export function Paywall({
       >
         {message && (
           <p role="alert" className="text-mistake-ink mb-2 text-center text-sm">
-            {message}
+            {t(message)}
           </p>
         )}
         {onWeb ? (
@@ -421,7 +435,7 @@ export function Paywall({
                 : !saved
                   ? t("Save my account to continue")
                   : trialDays > 0
-                    ? `Start my ${trialDays}-day free trial`
+                    ? t("Start my {n}-day free trial", { n: trialDays })
                     : t("Continue to payment")}
               {busy !== "buy" && (
                 <ArrowRight className="size-5" aria-hidden="true" />
@@ -429,12 +443,20 @@ export function Paywall({
             </button>
             <p className="text-muted-foreground mt-2 text-center text-xs leading-relaxed">
               {trialDays > 0
-                ? `${trialDays} days free, then ${chosen.price} a year.`
+                ? t("{n} days free, then {price} a year.", {
+                    n: trialDays,
+                    price: chosen.price,
+                  })
                 : plan === "monthly"
-                  ? `${chosen.price} a month. Renews monthly.`
-                  : `${chosen.price} a year. Renews yearly.`}{" "}
-              Cancel any time in Profile. Payments by Paddle, with a 14-day
-              refund.
+                  ? t("{price} a month. Renews monthly.", {
+                      price: chosen.price,
+                    })
+                  : t("{price} a year. Renews yearly.", {
+                      price: chosen.price,
+                    })}{" "}
+              {t(
+                "Cancel any time in Profile. Payments by Paddle, with a 14-day refund.",
+              )}
             </p>
           </>
         ) : native ? (
@@ -448,7 +470,7 @@ export function Paywall({
               {busy === "buy"
                 ? t("Opening Apple…")
                 : trialDays > 0
-                  ? `Start my ${trialDays}-day free trial`
+                  ? t("Start my {n}-day free trial", { n: trialDays })
                   : t("Continue")}
               {busy !== "buy" && (
                 <ArrowRight className="size-5" aria-hidden="true" />
@@ -456,8 +478,14 @@ export function Paywall({
             </button>
             <p className="text-muted-foreground mt-2 text-center text-xs leading-relaxed">
               {trialDays > 0
-                ? `${trialDays} days free, then ${chosen.price} a year. Cancel any time in Settings.`
-                : `${chosen.price} a month. Renews monthly. Cancel any time in Settings.`}
+                ? t(
+                    "{n} days free, then {price} a year. Cancel any time in Settings.",
+                    { n: trialDays, price: chosen.price },
+                  )
+                : t(
+                    "{price} a month. Renews monthly. Cancel any time in Settings.",
+                    { price: chosen.price },
+                  )}
             </p>
           </>
         ) : (
@@ -576,6 +604,7 @@ function PlanOption({
   price: string;
   note: string;
 }) {
+  const t = useT();
   return (
     <label
       className={cn(
@@ -617,7 +646,9 @@ function PlanOption({
         <span className="font-display block text-lg font-bold tabular-nums">
           {price}
         </span>
-        <span className="text-muted-foreground block text-xs">/{per}</span>
+        <span className="text-muted-foreground block text-xs">
+          /{per === "year" ? t("year") : t("month")}
+        </span>
       </span>
     </label>
   );
@@ -634,28 +665,33 @@ function TrialTimeline({
   web?: boolean;
 }) {
   const t = useT();
+  const locale = useLocale();
   const steps = [
     {
       icon: Unlock,
-      when: "Today",
-      what: "Everything opens. Keep building.",
+      when: t("Today"),
+      what: t("Everything opens. Keep building."),
     },
     web
       ? {
           icon: Bell,
-          when: "Any day",
-          what: "Cancel in Profile with a few taps.",
+          when: t("Any day"),
+          what: t("Cancel in Profile with a few taps."),
         }
       : {
           icon: Bell,
           when:
-            reminderDay(days) === 1 ? "Tomorrow" : `Day ${reminderDay(days)}`,
-          what: "We remind you the trial is ending.",
+            reminderDay(days) === 1
+              ? t("Tomorrow")
+              : t("Day {n}", { n: reminderDay(days) }),
+          what: t("We remind you the trial is ending."),
         },
     {
       icon: Crown,
-      when: `Day ${days} · ${chargeDate(days)}`,
-      what: `You pay ${price} for the year. Cancel before and pay nothing.`,
+      when: `${t("Day {n}", { n: days })} · ${chargeDate(days, new Date(), INTL_LOCALE[locale])}`,
+      what: t("You pay {price} for the year. Cancel before and pay nothing.", {
+        price,
+      }),
     },
   ];
   return (

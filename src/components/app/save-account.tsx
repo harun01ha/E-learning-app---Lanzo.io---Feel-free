@@ -170,7 +170,7 @@ export function SaveAccount({
         </h1>
         <p className="text-muted-foreground mt-3 text-lg text-balance">
           {step === "code"
-            ? `We sent a 6-digit code to ${email}.`
+            ? t("We sent a 6-digit code to {email}.", { email })
             : mode === "save"
               ? t("Create your free account to start your route. Your quiz result and every lesson you finish are kept, on any phone.")
               : t("Already have an account? We open it. New here? We create one for you, free.")}
@@ -180,7 +180,7 @@ export function SaveAccount({
       <div className="mt-8 space-y-3">
         {error && (
           <p role="alert" className="text-mistake-ink text-center text-sm">
-            {error}
+            {t(error)}
           </p>
         )}
 
@@ -310,7 +310,7 @@ export function SaveAccount({
 
         {step === "pick" && children}
         <p className="text-muted-foreground pt-1 text-center text-xs">
-          Free. No password to remember. We never post anything.{" "}
+          {t("Free. No password to remember. We never post anything.")}{" "}
           <Link href="/privacy" className="underline underline-offset-4">
             {t("Privacy")}
           </Link>

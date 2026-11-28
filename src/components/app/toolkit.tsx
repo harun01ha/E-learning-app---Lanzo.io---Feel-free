@@ -20,6 +20,7 @@ import { cn } from "@/lib/utils";
 
 import { routeTone } from "./route-art";
 import { useT } from "@/components/app/i18n";
+import { plural } from "@/lib/i18n/translate";
 
 const kindIcon: Record<PackItem["kind"], LucideIcon> = {
   spreadsheet: Sheet,
@@ -124,7 +125,7 @@ export function Toolkit({
           {t("Your toolkit")}
         </h2>
         <span className="text-muted-foreground text-sm tabular-nums">
-          {open} of {packs.length} unlocked
+          {t("{n} of {total} unlocked", { n: open, total: packs.length })}
         </span>
       </div>
       <p className="text-muted-foreground mt-1 text-base">
@@ -143,7 +144,7 @@ export function Toolkit({
       {others.length > 0 && (
         <details className="group mt-3 rounded-2xl border">
           <summary className="focus-visible:ring-ring/50 flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 rounded-2xl px-4 font-semibold outline-none focus-visible:ring-[3px]">
-            Packs for other routes ({others.length})
+            {t("Packs for other routes ({n})", { n: others.length })}
             <ArrowRight
               className="text-muted-foreground size-4 transition-transform group-open:rotate-90"
               aria-hidden="true"
@@ -307,7 +308,7 @@ function PackTile({
                 {p.items.map((item) => {
                   const Icon = kindIcon[item.kind];
                   const meta = [
-                    kindLabel[item.kind],
+                    t(kindLabel[item.kind]),
                     fileType(item.filename),
                     fileSize(item.size),
                   ].filter(Boolean);
@@ -347,16 +348,20 @@ function PackTile({
                     className="text-muted-foreground mr-1.5 inline size-4 align-text-bottom"
                     aria-hidden="true"
                   />
-                  {p.items.length} file{p.items.length === 1 ? "" : "s"} inside.
-                  To open it, do the real action in &ldquo;
-                  {p.unlockedBy.title}&rdquo; and tick it.
+                  {plural(
+                    t,
+                    p.items.length,
+                    "{n} file inside. To open it, do the real action in “{lesson}” and tick it.",
+                    "{n} files inside. To open it, do the real action in “{lesson}” and tick it.",
+                    { lesson: p.unlockedBy.title },
+                  )}
                 </p>
                 {link && (
                   <Link
                     href={link.href}
                     className="bg-primary text-primary-foreground focus-visible:ring-ring/50 mt-4 flex h-12 items-center justify-center gap-2 rounded-full font-semibold outline-none focus-visible:ring-[3px]"
                   >
-                    {link.label}
+                    {t(link.label)}
                     <ArrowRight className="size-5" aria-hidden="true" />
                   </Link>
                 )}

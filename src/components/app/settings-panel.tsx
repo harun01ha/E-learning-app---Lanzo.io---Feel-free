@@ -3,6 +3,7 @@
 import {
   ArrowRight,
   Bell,
+  ChevronsUpDown,
   BookOpen,
   FileText,
   Gem,
@@ -25,10 +26,13 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { type ReactNode, useId, useState } from "react";
+import { type ReactNode, useId, useState, useSyncExternalStore } from "react";
+
+const noSubscribe = () => () => {};
 
 import { GOAL_OPTIONS } from "@/lib/learn/profile";
 import { poseSrc } from "@/lib/mascot/mascot";
+import { isLocale, LOCALE_NAMES, LOCALES } from "@/lib/i18n/locales";
 import { cn } from "@/lib/utils";
 
 import { setSoundOn, soundOn } from "./feedback";
@@ -37,12 +41,17 @@ import { resetAllProgress } from "./progress";
 import { saveAndClearThisPhone } from "./progress-sync";
 import { type Settings, updateSettings, useSettings } from "./settings";
 import { TourButton } from "./walkthrough";
-import { useT } from "@/components/app/i18n";
+import {
+  saveLocale,
+  savedLocale,
+  useLocale,
+  useT,
+} from "@/components/app/i18n";
 
 /**
  * Settings laid out like the app will have them at launch: grouped lists,
  * one coloured icon per row. Rows for things that come with the phone app
- * (reminders, more languages, plans) are already here, marked "Soon".
+ * (reminders) are already here, marked "Soon".
  */
 
 const rowBase =
@@ -118,6 +127,56 @@ function LinkRow({
         aria-hidden="true"
       />
     </Link>
+  );
+}
+
+/**
+ * The app's language. "Phone language" follows the phone (English when the
+ * phone's language isn't one Lanzo speaks); picking one keeps it on this
+ * phone. The page reloads so every screen and lesson switches at once.
+ */
+function LanguageRow() {
+  const t = useT();
+  const locale = useLocale();
+  const id = useId();
+  // Read after the first paint: the server can't see this choice.
+  const saved = useSyncExternalStore(noSubscribe, savedLocale, () => null);
+  return (
+    <label
+      htmlFor={id}
+      className={cn(
+        rowBase,
+        "has-focus-visible:ring-ring/50 relative has-focus-visible:ring-[3px] has-focus-visible:ring-inset",
+      )}
+    >
+      <RowIcon Icon={Globe} tone="bg-blue-500" />
+      <span className="min-w-0 flex-1 font-medium">{t("Language")}</span>
+      <span className="text-muted-foreground text-sm">
+        {LOCALE_NAMES[locale]}
+      </span>
+      <ChevronsUpDown
+        className="text-muted-foreground size-4 shrink-0"
+        aria-hidden="true"
+      />
+      <select
+        id={id}
+        value={saved ?? "auto"}
+        onChange={(e) => {
+          const v = e.target.value;
+          saveLocale(isLocale(v) ? v : null);
+          window.location.reload();
+        }}
+        // Invisible on top of the row: the phone's own picker opens.
+        className="absolute inset-0 cursor-pointer opacity-0"
+      >
+        <option value="auto">{t("Phone language")}</option>
+        {LOCALES.map((l) => (
+          <option key={l} value={l}>
+            {LOCALE_NAMES[l]}
+          </option>
+        ))}
+      </select>
+    </label>
   );
 }
 
@@ -284,7 +343,9 @@ export function SettingsPanel({
     <>
       <Group
         title={t("Learning")}
-        footer={t("Your weekly goal sets the ring on Home. Busy week? Lower it any time.")}
+        footer={t(
+          "Your weekly goal sets the ring on Home. Busy week? Lower it any time.",
+        )}
       >
         <Segmented
           Icon={Target}
@@ -305,7 +366,9 @@ export function SettingsPanel({
 
       <Group
         title={t("Notifications")}
-        footer={t("Reminders arrive with the phone app. For now Lanzo nudges you on Home.")}
+        footer={t(
+          "Reminders arrive with the phone app. For now Lanzo nudges you on Home.",
+        )}
       >
         <Switch
           Icon={Bell}
@@ -347,7 +410,9 @@ export function SettingsPanel({
           Icon={BookOpen}
           tone="bg-amber-500"
           label={t("Easy-read font")}
-          hint={t("More space between letters. Many dyslexic readers find it helps.")}
+          hint={t(
+            "More space between letters. Many dyslexic readers find it helps.",
+          )}
           on={s?.font === "easy"}
           onChange={(on) => updateSettings({ font: on ? "easy" : "default" })}
         />
@@ -394,7 +459,9 @@ export function SettingsPanel({
             className="size-8 shrink-0"
           />
           <span className="min-w-0 flex-1">
-            <span className="block font-medium">{t("Show Lanzo the shark")}</span>
+            <span className="block font-medium">
+              {t("Show Lanzo the shark")}
+            </span>
             <span className="text-muted-foreground block text-sm leading-snug">
               {t("Cheers your wins and helps when you're stuck.")}
             </span>
@@ -419,25 +486,20 @@ export function SettingsPanel({
       </Group>
 
       <Group title={t("Language and plan")}>
-        <InfoRow
-          Icon={Globe}
-          tone="bg-blue-500"
-          label={t("Language")}
-          value="English"
-        />
+        <LanguageRow />
         {plan ? (
           <LinkRow
             href="/learn/premium"
             Icon={Gem}
             tone="bg-emerald-500"
-            label={`Your plan: ${plan}`}
+            label={t("Your plan: {plan}", { plan })}
           />
         ) : (
           <InfoRow
             Icon={Gem}
             tone="bg-emerald-500"
             label={t("Your plan")}
-            value="Free beta"
+            value={t("Free beta")}
           />
         )}
         {manageUrl && (
@@ -493,7 +555,9 @@ export function SettingsPanel({
 
       <AccountGroup canSignOut={canSignOut} />
 
-      <p className="text-muted-foreground mt-8 text-center text-xs">{t("Lanzo")}</p>
+      <p className="text-muted-foreground mt-8 text-center text-xs">
+        {t("Lanzo")}
+      </p>
     </>
   );
 }
@@ -511,7 +575,9 @@ function SignOut() {
       {confirm ? (
         <div className="bg-mistake-soft space-y-3 p-4">
           <p className="text-mistake-ink text-sm font-semibold">
-            {t("Sign out on this phone? Your lessons, ticks and to-dos stay saved in your account. Your notes are only on this phone and will be removed. To get back in, use the Apple, Google or email you saved your account with, or your sign-in link (\"Use Lanzo on another phone\").")}
+            {t(
+              'Sign out on this phone? Your lessons, ticks and to-dos stay saved in your account. Your notes are only on this phone and will be removed. To get back in, use the Apple, Google or email you saved your account with, or your sign-in link ("Use Lanzo on another phone").',
+            )}
           </p>
           <div className="flex gap-2">
             <button
@@ -567,12 +633,16 @@ function AccountGroup({ canSignOut }: { canSignOut: boolean }) {
   return (
     <Group
       title={t("Account")}
-      footer={t("Lessons, ticks and to-dos are saved to your account. Notes stay on this phone only.")}
+      footer={t(
+        "Lessons, ticks and to-dos are saved to your account. Notes stay on this phone only.",
+      )}
     >
       {confirmReset ? (
         <div className="bg-mistake-soft space-y-3 p-4">
           <p className="text-mistake-ink text-sm font-semibold">
-            {t("Start over from zero? This clears finished lessons, ticks, to-dos, notes and your quiz, on this phone and in your account, and shows the welcome again. It can't be undone.")}
+            {t(
+              "Start over from zero? This clears finished lessons, ticks, to-dos, notes and your quiz, on this phone and in your account, and shows the welcome again. It can't be undone.",
+            )}
           </p>
           <div className="flex gap-2">
             <button
@@ -642,7 +712,9 @@ function CopySignInLink() {
     >
       <RowIcon Icon={Smartphone} tone="bg-indigo-600" />
       <span className="min-w-0 flex-1">
-        <span className="block font-medium">{t("Use Lanzo on another phone")}</span>
+        <span className="block font-medium">
+          {t("Use Lanzo on another phone")}
+        </span>
         <span
           className="text-muted-foreground block text-sm"
           aria-live="polite"
@@ -675,13 +747,17 @@ function DeleteAccount() {
         )}
       >
         <RowIcon Icon={Trash2} tone="bg-red-600" />
-        <span className="min-w-0 flex-1 font-medium">{t("Delete my account")}</span>
+        <span className="min-w-0 flex-1 font-medium">
+          {t("Delete my account")}
+        </span>
       </button>
     );
   return (
     <div className="bg-mistake-soft space-y-3 p-4">
       <p className="text-mistake-ink text-sm font-semibold">
-        {t("Delete your account for good? Your progress, to-dos and toolkit are erased and can't come back. If you pay through Apple, also cancel in your iPhone's Settings > Apple ID > Subscriptions: deleting here doesn't stop Apple's billing.")}
+        {t(
+          "Delete your account for good? Your progress, to-dos and toolkit are erased and can't come back. If you pay through Apple, also cancel in your iPhone's Settings > Apple ID > Subscriptions: deleting here doesn't stop Apple's billing.",
+        )}
       </p>
       {failed && (
         <p role="alert" className="text-mistake-ink text-sm">

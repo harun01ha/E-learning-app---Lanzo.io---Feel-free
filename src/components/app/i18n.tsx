@@ -35,7 +35,8 @@ export function useLocale(): Locale {
   if (locale) return locale;
   // Outside a provider (error screens): the page's language, set by the
   // settings script in the root layout.
-  const lang = typeof document === "undefined" ? null : document.documentElement.lang;
+  const lang =
+    typeof document === "undefined" ? null : document.documentElement.lang;
   return isLocale(lang) ? lang : DEFAULT_LOCALE;
 }
 
@@ -45,8 +46,54 @@ export function useT(): T {
   return useMemo(() => translator(locale), [locale]);
 }
 
-/** Saves the visitor's language choice for the server to read. */
-export function saveLocale(locale: Locale) {
-  document.cookie = `${LOCALE_COOKIE}=${locale}; path=/; max-age=${LOCALE_COOKIE_MAX_AGE}; samesite=lax${location.protocol === "https:" ? "; secure" : ""}`;
-  document.documentElement.lang = locale;
+/**
+ * Saves the visitor's language choice for the server to read, or forgets
+ * it (null) so the phone's language decides again.
+ */
+export function saveLocale(locale: Locale | null) {
+  const secure = location.protocol === "https:" ? "; secure" : "";
+  document.cookie = locale
+    ? `${LOCALE_COOKIE}=${locale}; path=/; max-age=${LOCALE_COOKIE_MAX_AGE}; samesite=lax${secure}`
+    : `${LOCALE_COOKIE}=; path=/; max-age=0; samesite=lax${secure}`;
+  if (locale) document.documentElement.lang = locale;
+}
+
+/** The language picked in Profile, if any (null: the phone's language). */
+export function savedLocale(): Locale | null {
+  if (typeof document === "undefined") return null;
+  const m = document.cookie.match(
+    new RegExp(`(?:^|; )${LOCALE_COOKIE}=([a-z]+)`),
+  );
+  return m && isLocale(m[1]) ? m[1] : null;
+}
+
+/**
+ * Translated text for server components, which can't call useT: <Tr>Back</Tr>.
+ * Words in braces are filled from `vars`.
+ */
+export function Tr({
+  children,
+  vars,
+}: {
+  children: string;
+  vars?: Record<string, string | number>;
+}) {
+  return useT()(children, vars);
+}
+
+/** A labelled region whose label is translated (for server components). */
+export function TrRegion({
+  label,
+  children,
+  ...props
+}: {
+  label: string;
+  children: ReactNode;
+} & Omit<React.HTMLAttributes<HTMLDivElement>, "aria-label">) {
+  const t = useT();
+  return (
+    <div role="region" aria-label={t(label)} {...props}>
+      {children}
+    </div>
+  );
 }

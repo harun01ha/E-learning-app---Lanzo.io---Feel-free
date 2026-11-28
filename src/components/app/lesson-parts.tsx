@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { ExternalLink, PlayCircle, Wrench } from "lucide-react";
 
 import { Callout } from "@/components/learn/callout";
@@ -8,6 +9,7 @@ import type { Media, Resource, Tool } from "@/payload-types";
 
 import { InstructionalImage } from "./instructional-image";
 import { AffiliateLabel, RichText, rootNodes } from "./rich-text";
+import { Tr } from "./i18n";
 
 const isDoc = <T extends object>(v: unknown): v is T =>
   Boolean(v) && typeof v === "object";
@@ -37,7 +39,7 @@ function OutLink({
   affiliate,
 }: {
   href: string;
-  children: string;
+  children: ReactNode;
   /** The founder's referral link: labelled, and marked for search engines. */
   affiliate?: boolean;
 }) {
@@ -53,7 +55,9 @@ function OutLink({
       >
         {children}
         <ExternalLink className="size-4" aria-hidden="true" />
-        <span className="sr-only">(opens in a new tab)</span>
+        <span className="sr-only">
+          <Tr>(opens in a new tab)</Tr>
+        </span>
       </a>
       {affiliate && <AffiliateLabel />}
     </span>
@@ -82,7 +86,7 @@ function Block({ block }: { block: LessonBlock }) {
                 (block.link as { affiliate?: boolean }).affiliate,
               )}
             >
-              {block.link.label || "Open the page"}
+              {block.link.label || <Tr>{"Open the page"}</Tr>}
             </OutLink>
           )}
         </div>
@@ -138,7 +142,7 @@ function Block({ block }: { block: LessonBlock }) {
             />
             <div className="min-w-0">
               <p className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">
-                Tool
+                <Tr>Tool</Tr>
               </p>
               <p className="font-semibold">{t.name}</p>
               {t.costText && (

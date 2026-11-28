@@ -10,7 +10,7 @@ import { getViewer, type Viewer } from "@/lib/learn/viewer";
 import { getLocale } from "@/lib/i18n/server";
 
 import { BetaSignupForm } from "./beta-signup-form";
-import { I18nProvider } from "./i18n";
+import { I18nProvider, Tr } from "./i18n";
 import { InviteLinkForm } from "./invite-link-form";
 import { Welcome } from "./welcome";
 
@@ -67,19 +67,23 @@ export function PrivateBeta({
         )}
       </span>
       <h1 className="font-display mt-5 text-3xl leading-tight font-bold">
-        {expired
-          ? "This invite link doesn't work"
-          : "Want to be a beta tester?"}
+        <Tr>
+          {expired
+            ? "This invite link doesn't work"
+            : "Want to be a beta tester?"}
+        </Tr>
       </h1>
       <p className="text-muted-foreground mt-3 text-lg leading-relaxed">
-        {expired
-          ? "It may have been replaced by a new one. Leave your email and we'll send you a fresh link."
-          : "Lanzo is in private testing before it opens on iPhone. Leave your email and we'll send you a personal link to start testing today."}
+        <Tr>
+          {expired
+            ? "It may have been replaced by a new one. Leave your email and we'll send you a fresh link."
+            : "Lanzo is in private testing before it opens on iPhone. Leave your email and we'll send you a personal link to start testing today."}
+        </Tr>
       </p>
       <BetaSignupForm />
       <div className="text-muted-foreground mt-8 flex items-center gap-3 text-sm">
         <span className="bg-border h-px flex-1" aria-hidden="true" />
-        Already have your link?
+        <Tr>Already have your link?</Tr>
         <span className="bg-border h-px flex-1" aria-hidden="true" />
       </div>
       <InviteLinkForm label="Paste your beta link here" />
@@ -87,14 +91,14 @@ export function PrivateBeta({
         href="/"
         className="text-muted-foreground focus-visible:ring-ring/50 mt-4 inline-flex h-11 items-center justify-center rounded-full text-sm outline-none focus-visible:ring-[3px]"
       >
-        Go to the home page
+        <Tr>Go to the home page</Tr>
       </Link>
       <div className="text-muted-foreground flex justify-center gap-2 text-sm">
         <Link
           href={`/admin/login?redirect=${encodeURIComponent(next)}`}
           className="focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-2 outline-none focus-visible:ring-[3px]"
         >
-          Team login
+          <Tr>Team login</Tr>
         </Link>
         <span aria-hidden="true" className="self-center">
           ·
@@ -103,7 +107,7 @@ export function PrivateBeta({
           href="/privacy"
           className="focus-visible:ring-ring/50 inline-flex h-11 items-center rounded-full px-2 outline-none focus-visible:ring-[3px]"
         >
-          Privacy
+          <Tr>Privacy</Tr>
         </Link>
       </div>
     </main>

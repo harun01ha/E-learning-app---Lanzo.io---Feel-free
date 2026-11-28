@@ -26,7 +26,8 @@ import { RouteArt } from "./route-art";
 import { Shark } from "./shark";
 import { Toolkit } from "./toolkit";
 import { useRewards } from "./use-rewards";
-import { useT } from "@/components/app/i18n";
+import { useLocale, useT } from "@/components/app/i18n";
+import { INTL_LOCALE } from "@/lib/i18n/locales";
 
 /**
  * Progress: everything the learner has done, in one place and in the same
@@ -43,6 +44,7 @@ export function ProgressView({
   packs: PackData[];
 }) {
   const t = useT();
+  const locale = useLocale();
   const r = useRewards(routes, setup);
   const progress = useProgress();
   const journey = useJourney();
@@ -57,7 +59,7 @@ export function ProgressView({
   const earned = r.badges.filter((b) => b.earned).length;
   const medals = r.routeMedals.map((m) => ({
     ...m.medal,
-    how: m.medal.earned ? m.medal.how : "Finish the free part for bronze.",
+    how: m.medal.earned ? m.medal.how : t("Finish the free part for bronze."),
   }));
   const built = Object.entries(progress.built)
     .sort((a, b) => b[1].day.localeCompare(a[1].day))
@@ -92,7 +94,7 @@ export function ProgressView({
           <RecapTile
             Icon={BookOpen}
             value={r.record.lessons}
-            label={r.record.lessons === 1 ? "lesson" : "lessons"}
+            label={r.record.lessons === 1 ? t("lesson") : t("lessons")}
             tone="bg-sky-500"
           />
           <RecapTile
@@ -135,7 +137,7 @@ export function ProgressView({
                     {b.outcome || b.title}
                   </span>
                   <span className="text-muted-foreground block text-sm">
-                    {shortDay(b.day)}
+                    {shortDay(b.day, INTL_LOCALE[locale])}
                   </span>
                 </span>
               </li>
@@ -147,7 +149,7 @@ export function ProgressView({
       {started.length > 0 && (
         <section aria-labelledby="routes" className="mt-8">
           <h2 id="routes" className="font-display text-lg font-bold">
-            Your route{started.length === 1 ? "" : "s"}
+            {started.length === 1 ? t("Your route") : t("Your routes")}
           </h2>
           <ul className="mt-3 space-y-3">
             {started.map((route) => {
@@ -166,7 +168,7 @@ export function ProgressView({
                       <span className="block font-semibold">{route.name}</span>
                       <span className="text-reward-ink block text-sm font-semibold">
                         {medal?.tier
-                          ? `${TIER_NAMES[medal.tier]} medal`
+                          ? t(`${TIER_NAMES[medal.tier]} medal`)
                           : t("Medal: finish the free part")}
                       </span>
                     </span>
@@ -174,7 +176,7 @@ export function ProgressView({
                       value={percent}
                       size={52}
                       stroke={5}
-                      label={`${route.name} progress`}
+                      label={t("{route} progress", { route: route.name })}
                     />
                   </Link>
                 </li>
@@ -202,7 +204,7 @@ export function ProgressView({
             {t("Badges")}
           </h2>
           <span className="text-muted-foreground text-sm tabular-nums">
-            {earned} of {r.badges.length}
+            {t("{n} of {total}", { n: earned, total: r.badges.length })}
           </span>
         </div>
         <p className="text-muted-foreground mt-1 text-sm">
@@ -254,18 +256,18 @@ function BadgeGrid({ badges }: { badges: Badge[] }) {
               className={b.earned ? undefined : "opacity-45 grayscale-[.3]"}
             />
             <p className="mt-1.5 text-sm leading-tight font-semibold">
-              {b.title}
+              {t(b.title)}
               <span className="sr-only">
                 {b.earned ? t(" (earned)") : t(" (not yet)")}
               </span>
             </p>
             {b.tier ? (
               <p className="text-reward-ink mt-0.5 text-[0.65rem] font-bold tracking-wide uppercase">
-                {tierName[b.tier]}
+                {t(tierName[b.tier])}
               </p>
             ) : null}
             <p className="text-muted-foreground mt-1 line-clamp-3 text-xs leading-snug">
-              {b.earned && b.next ? b.next : b.how}
+              {t(b.earned && b.next ? b.next : b.how)}
             </p>
           </li>
         ))}
@@ -276,7 +278,7 @@ function BadgeGrid({ badges }: { badges: Badge[] }) {
           onClick={() => setAll(!all)}
           className="text-primary-ink focus-visible:ring-ring/50 mt-2 inline-flex h-11 items-center rounded-full text-sm font-semibold outline-none focus-visible:ring-[3px]"
         >
-          {all ? t("Show fewer") : `Show all ${sorted.length}`}
+          {all ? t("Show fewer") : t("Show all {n}", { n: sorted.length })}
         </button>
       )}
     </>
@@ -334,6 +336,7 @@ const RANK_TONES = [
 /** The learner's level: XP bar to the next level, and the ranks ahead. */
 function LevelCard({ level, xp }: { level: Level; xp: XpBreakdown }) {
   const t = useT();
+  const locale = useLocale();
   const rankIndex = RANKS.findIndex((x) => x.name === level.rank.name);
   const [open, setOpen] = useState(false);
   const earn = [
@@ -352,20 +355,20 @@ function LevelCard({ level, xp }: { level: Level; xp: XpBreakdown }) {
         <LevelEmblem n={level.level} tone={RANK_TONES[rankIndex]} />
         <div className="min-w-0">
           <p className="text-xs font-bold tracking-wide uppercase opacity-85">
-            Level {level.level} of 100
+            {t("Level {n} of 100", { n: level.level })}
           </p>
           <h2
             id="level"
             className="font-display text-3xl leading-tight font-bold"
           >
-            {level.rank.name}
+            {t(level.rank.name)}
           </h2>
-          <p className="text-sm opacity-90">{level.rank.about}</p>
+          <p className="text-sm opacity-90">{t(level.rank.about)}</p>
         </div>
       </div>
       <div
         role="progressbar"
-        aria-label={`Progress to level ${level.level + 1}`}
+        aria-label={t("Progress to level {n}", { n: level.level + 1 })}
         aria-valuenow={level.percent}
         aria-valuemin={0}
         aria-valuemax={100}
@@ -378,19 +381,22 @@ function LevelCard({ level, xp }: { level: Level; xp: XpBreakdown }) {
       </div>
       <div className="mt-2 flex flex-wrap items-center justify-between gap-x-2 text-sm">
         <span className="font-semibold tabular-nums">
-          {xp.total.toLocaleString("en-US")} XP
+          {xp.total.toLocaleString(INTL_LOCALE[locale])} XP
         </span>
         <span className="tabular-nums opacity-90">
           {level.toNext !== null
-            ? `${level.toNext.toLocaleString("en-US")} XP to level ${level.level + 1}`
+            ? t("{xp} XP to level {n}", {
+                xp: level.toNext.toLocaleString(INTL_LOCALE[locale]),
+                n: level.level + 1,
+              })
             : t("Top level reached")}
         </span>
       </div>
       {level.nextRank && (
         <p className="mt-3 text-sm opacity-90">
-          Next rank:{" "}
-          <span className="font-semibold">{level.nextRank.name}</span> at level{" "}
-          {level.nextRank.from}.
+          {t("Next rank:")}{" "}
+          <span className="font-semibold">{t(level.nextRank.name)}</span>{" "}
+          {t("at level {n}.", { n: level.nextRank.from })}
         </p>
       )}
       <button
@@ -425,7 +431,7 @@ function LevelCard({ level, xp }: { level: Level; xp: XpBreakdown }) {
                   className="size-3 shrink-0 rounded-full"
                   style={{ background: RANK_TONES[i] }}
                 />
-                <span className="min-w-0 flex-1">{x.name}</span>
+                <span className="min-w-0 flex-1">{t(x.name)}</span>
                 <span className="tabular-nums opacity-85">
                   {x.from === 100 ? "100" : `${x.from}+`}
                 </span>
@@ -475,9 +481,9 @@ function LevelEmblem({ n, tone }: { n: number; tone: string }) {
   );
 }
 
-function shortDay(day: string) {
+function shortDay(day: string, intl: string) {
   const d = new Date(`${day}T12:00:00Z`);
   return Number.isNaN(d.getTime())
     ? day
-    : d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+    : d.toLocaleDateString(intl, { month: "short", day: "numeric" });
 }
