@@ -61,10 +61,6 @@ For history and science channels: national archives, the Library of Congress, NA
 
 **See this screen:** [OBS Studio: Quick Start Guide](https://obsproject.com/kb/quick-start-guide)
 
-::: tool OBS Studio
-Free screen recording.
-:::
-
 OBS Studio works on Windows, Mac and Linux.
 
 1. Download it from the official site and run the setup wizard. Choose "optimise for recording".
@@ -87,10 +83,6 @@ In your script mark each line S, R, G or A.
 Search a stock site such as Pexels for what is in the shot, download at least 1080p, and rename files like 03-roman-wall-closeup-pexels.mp4.
 
 **You know it worked when** each S line has a clip with a clear name.
-:::
-
-::: tool Pexels
-Free stock videos and photos.
 :::
 
 ::: step 3. Log each source

@@ -126,10 +126,6 @@ Leaving the description empty or writing one line. You lose search signals and t
 - **Forgot a music credit:** edit the description; you can change it any time.
 - **Description flagged as spam:** remove repeated keywords and tag lists.
 
-::: tool Descript
-Edit video by editing the text; makes transcripts and chapters.
-:::
-
 ::: checklist Description
 
 - Two strong opening lines

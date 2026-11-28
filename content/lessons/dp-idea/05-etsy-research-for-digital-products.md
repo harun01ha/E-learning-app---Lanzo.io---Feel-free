@@ -48,19 +48,12 @@ Search Etsy for your idea in buyer words ("night shift meal planner", "student l
 
 Tools such as EverBee estimate sales and revenue for Etsy listings. Two things to know:
 
-::: tool Everbee
-Etsy research: sales estimates for listings.
-:::
-
 - They are **estimates**. Etsy doesn't share sales data with these tools.
 - Most useful features are on paid plans (about $30 a month in 2026). Use a free trial for one focused research session if you want, then cancel.
 
 You can do this whole lesson without them.
 
 ## Do it, step by step
-
-::: tool eRank
-:::
 
 ::: step 1. Make the Etsy tab
 In your research sheet add a tab "Etsy". Columns: Idea, Results, Price low, Price high, Typical reviews, Bestsellers, Missing. Type your top three ideas.

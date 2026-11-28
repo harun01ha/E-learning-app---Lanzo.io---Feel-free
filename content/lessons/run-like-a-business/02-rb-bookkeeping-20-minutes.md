@@ -29,18 +29,6 @@ Bookkeeping is just writing down what came in and what went out. Done weekly it 
 | Bookkeeping app      | More volume, or you want bank sync   | Wave, QuickBooks, Xero, Holded |
 | Accountant's own app | Your accountant asks you to use it   | Whatever they give you         |
 
-::: tool Wave
-Free bookkeeping software.
-:::
-
-::: tool Xero
-Bookkeeping software.
-:::
-
-::: tool QuickBooks
-Bookkeeping software.
-:::
-
 Start with the simplest one that works. You can move later.
 
 ## The columns you need

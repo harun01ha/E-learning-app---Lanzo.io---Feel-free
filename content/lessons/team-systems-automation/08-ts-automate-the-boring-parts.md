@@ -31,14 +31,6 @@ Before adding a new tool, check what your platform already does:
 
 Tools like **Zapier** and **Make** connect apps with "when this happens, do that" rules:
 
-::: tool Zapier
-Connect apps and build automations.
-:::
-
-::: tool Make
-Connect apps and build automations.
-:::
-
 | Trigger (when)              | Action (do)                                    |
 | --------------------------- | ---------------------------------------------- |
 | New order over $150         | Send a message to your team chat               |

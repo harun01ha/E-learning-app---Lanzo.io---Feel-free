@@ -42,15 +42,6 @@ Your print company makes every single item your customers receive. A cheaper bas
 - **Printful** mostly prints **in its own facilities**, so quality and processes are more uniform. Base prices tend to be higher.
 - **Gelato** routes each order to a partner printer **close to the buyer**. It says it has local production in 33 countries.
 
-::: tool Gelato
-:::
-
-::: tool Printful
-:::
-
-::: tool Printify
-:::
-
 All three connect to Etsy and Shopify, have no minimum order, and charge you only when an order comes in.
 
 ## Plans and prices (checked November 2026)

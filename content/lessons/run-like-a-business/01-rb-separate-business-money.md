@@ -39,10 +39,6 @@ You do not need a company to start. Many banks and money apps offer a free or ch
 | Selling in several currencies | A multi-currency account (for example Wise or Revolut Business) |
 | You have formed a company     | A business account in the company's name (required)             |
 
-::: tool Wise
-Receive and send money in many currencies.
-:::
-
 Check three things before opening: monthly fee, card fees on foreign currency, and whether your sales platforms can pay out to it.
 
 ## Before you start

@@ -19,10 +19,6 @@ sources:
 On Upwork, clients see your profile next to your proposal and decide in seconds. A specific, complete profile gets more interviews than a general one with a long skills list. It's worth an hour to get right.
 :::
 
-::: tool Upwork
-Marketplace to hire freelancers or find clients.
-:::
-
 ## Section by section
 
 **See this screen:** [Upwork Help: How to build your freelancer profile](https://support.upwork.com/hc/en-us/articles/360016252373-How-to-build-your-freelancer-profile-the-essentials)

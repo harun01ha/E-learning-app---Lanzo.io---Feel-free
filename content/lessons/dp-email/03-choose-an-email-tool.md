@@ -38,14 +38,6 @@ Your email tool sends your welcome emails automatically and keeps your list safe
 | **MailerLite**                | 250 subscribers, 2,500 emails a month                   | Was more generous before 2026; fine for testing                           |
 | Others                        | Vary                                                    | Compare on the five points above                                          |
 
-::: tool Kit
-Email tool made for creators.
-:::
-
-::: tool MailerLite
-Email tool with a free plan.
-:::
-
 Free plans change often, as MailerLite's 2026 cut shows. Check each site before you choose and again every few months.
 
 ## Our suggestion
