@@ -1,8 +1,8 @@
 ---
 slug: fbm-first-30-days-review
 title: "Deine ersten 30 Tage: auswerten und entscheiden"
-summary: Nutze dein Start-Blatt, Business Reports und Account Health, um den ersten Monat ehrlich auszuwerten und zu entscheiden: behalten, ändern oder aufhören.
-outcome: Du hast deine ersten 30 Tage ausgewertet und eine Entscheidung zu behalten, ändern oder aufhören mit einem Grund aufgeschrieben.
+summary: "Nutze dein Start-Blatt, Business Reports und Account Health, um den ersten Monat ehrlich auszuwerten und zu entscheiden: behalten, ändern oder aufhören."
+outcome: "Du hast deine ersten 30 Tage ausgewertet und eine Entscheidung zu behalten, ändern oder aufhören mit einem Grund aufgeschrieben."
 estCostText: Kostenlos
 ---
 
