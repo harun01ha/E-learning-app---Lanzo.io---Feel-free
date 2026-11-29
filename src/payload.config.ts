@@ -72,6 +72,7 @@ export default buildConfig({
     // No Gravatar: it would send a hash of the admin email to a third party.
     avatar: "default",
     components: {
+      beforeDashboard: ["@/cms/components/users-overview#UsersOverview"],
       afterDashboard: [
         "@/cms/components/import-content-button#ImportContentButton",
       ],
