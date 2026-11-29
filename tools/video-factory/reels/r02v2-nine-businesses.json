@@ -1,0 +1,365 @@
+{
+  "id": "r02v2-nine-businesses",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "scenes": [
+    {
+      "say": "I made over *36 thousand dollars* in sales with one dropshipping store.",
+      "hud": "proof",
+      "stat": {
+        "label": "sales",
+        "text": "$36K+"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/shopify-dashboard.png",
+        "box": [
+          330,
+          250,
+          420,
+          100
+        ],
+        "source": "my store \u00b7 Analytics \u00b7 Feb\u2013Nov 2026",
+        "value": 36,
+        "label": "in sales \u00b7 one store",
+        "zoomAt": "36",
+        "prefix": "$",
+        "numberAt": "dollars",
+        "suffix": "K+"
+      },
+      "pose": "explain"
+    },
+    {
+      "say": "And my faceless YouTube channel? Over *100 thousand views* in a single month.",
+      "hud": "proof",
+      "stat": {
+        "label": "views \u00b7 1 month",
+        "text": "100K+"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/youtube-dashboard.png",
+        "box": [
+          312,
+          335,
+          255,
+          125
+        ],
+        "source": "my channel \u00b7 Analytics \u00b7 Oct 2026",
+        "dark": true,
+        "value": 100,
+        "label": "views in one month",
+        "zoomAt": "channel",
+        "numberAt": "views",
+        "suffix": "K+"
+      },
+      "pose": "point",
+      "transition": "whip"
+    },
+    {
+      "say": "It took me years to learn what actually works. So we turned it into *one clear plan*.",
+      "hud": "the plan",
+      "stat": {
+        "label": "years",
+        "from": 0,
+        "to": 4
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "counter",
+        "from": 0,
+        "to": 4,
+        "suffix": " yrs",
+        "label": "years of testing",
+        "sub": "now one plan"
+      },
+      "pose": "thinking",
+      "poses": [
+        {
+          "at": "plan",
+          "pose": "present"
+        }
+      ],
+      "stamp": {
+        "text": "one plan",
+        "at": "plan",
+        "x": 700,
+        "y": 1100
+      }
+    },
+    {
+      "say": "Every concept, explained *simply*. Every step, *in order*. From zero to your first online business.",
+      "hud": "inside lanzo",
+      "stat": {
+        "label": "steps",
+        "text": "ALL"
+      },
+      "transition": "whip",
+      "prop": {
+        "kind": "checklist",
+        "title": "the-plan.md",
+        "rows": [
+          "Every concept, explained simply",
+          "Every step, in order",
+          "From zero to launch"
+        ],
+        "badge": "plan"
+      },
+      "pose": "explain"
+    },
+    {
+      "say": "It's all inside *Lanzo*. And it works for *nine* different businesses.",
+      "hud": "9 routes",
+      "stat": {
+        "label": "routes",
+        "from": 0,
+        "to": 9
+      },
+      "prop": {
+        "kind": "explode",
+        "title": "Lanzo",
+        "sub": "routes",
+        "chips": [
+          "Shopify dropshipping",
+          "Print on demand",
+          "Amazon FBA",
+          "Amazon FBM",
+          "Amazon KDP",
+          "Freelancing",
+          "UGC creator",
+          "Faceless YouTube",
+          "Digital products"
+        ],
+        "burstAt": "nine"
+      },
+      "pose": "present",
+      "poses": [
+        {
+          "at": "nine",
+          "pose": "point-up"
+        }
+      ]
+    },
+    {
+      "say": "Group one... *products*.",
+      "hud": "01 \u00b7 products",
+      "prop": {
+        "kind": "cta",
+        "word": "PRODUCTS",
+        "url": "group 1 of 3",
+        "line": "you sell a thing"
+      },
+      "pose": "point-up",
+      "stat": {
+        "label": "group",
+        "text": "1/3"
+      },
+      "transition": "dots",
+      "bg": "rays"
+    },
+    {
+      "say": "*Dropshipping*. You sell it, a supplier ships it. You never touch the stock.",
+      "hud": "dropshipping",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-shopify-dropshipping.png",
+        "tag": "1",
+        "scroll": 0.4
+      },
+      "pose": "explain",
+      "stat": {
+        "label": "routes",
+        "text": "1/9"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "*Print on demand*. Your designs on shirts and mugs, printed only when someone buys.",
+      "hud": "print on demand",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-print-on-demand.png",
+        "tag": "2",
+        "scroll": 0.4
+      },
+      "pose": "present",
+      "stat": {
+        "label": "routes",
+        "text": "2/9"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "And *Amazon*. FBA, Amazon ships for you. FBM, you ship it yourself.",
+      "hud": "amazon",
+      "prop": {
+        "kind": "versus",
+        "left": {
+          "label": "FBA",
+          "tiles": [
+            "AMAZON",
+            "STORES",
+            "PACKS",
+            "SHIPS"
+          ]
+        },
+        "right": {
+          "label": "FBM",
+          "rows": [
+            "You store it",
+            "You pack it",
+            "You ship it"
+          ],
+          "sticker": "YOU"
+        },
+        "rightAt": "FBM"
+      },
+      "pose": "three",
+      "stat": {
+        "label": "routes",
+        "text": "4/9"
+      }
+    },
+    {
+      "say": "Group two... *content*.",
+      "hud": "02 \u00b7 content",
+      "prop": {
+        "kind": "cta",
+        "word": "CONTENT",
+        "url": "group 2 of 3",
+        "line": "you make things people watch or read"
+      },
+      "pose": "point-up",
+      "stat": {
+        "label": "group",
+        "text": "2/3"
+      },
+      "transition": "dots",
+      "bg": "rays"
+    },
+    {
+      "say": "A *faceless YouTube* channel. Like mine.",
+      "hud": "faceless youtube",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-faceless-youtube.png",
+        "tag": "5",
+        "scroll": 0.4
+      },
+      "pose": "point",
+      "stat": {
+        "label": "routes",
+        "text": "5/9"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "*Kindle books* on Amazon, and *digital products* you make with AI.",
+      "hud": "books + digital",
+      "prop": {
+        "kind": "steps",
+        "title": "content",
+        "steps": [
+          {
+            "name": "KDP",
+            "value": "books"
+          },
+          {
+            "name": "Digital",
+            "value": "made with AI"
+          }
+        ]
+      },
+      "pose": "explain",
+      "stat": {
+        "label": "routes",
+        "text": "7/9"
+      }
+    },
+    {
+      "say": "Group three... *skills*.",
+      "hud": "03 \u00b7 skills",
+      "prop": {
+        "kind": "cta",
+        "word": "SKILLS",
+        "url": "group 3 of 3",
+        "line": "you sell what you can do"
+      },
+      "pose": "point-up",
+      "stat": {
+        "label": "group",
+        "text": "3/3"
+      },
+      "transition": "dots",
+      "bg": "rays"
+    },
+    {
+      "say": "*Freelancing*, or filming *UGC videos* for brands.",
+      "hud": "skills",
+      "prop": {
+        "kind": "steps",
+        "title": "skills",
+        "steps": [
+          {
+            "name": "Freelance",
+            "value": "clients"
+          },
+          {
+            "name": "UGC",
+            "value": "brand videos"
+          }
+        ]
+      },
+      "pose": "shrug",
+      "stat": {
+        "label": "routes",
+        "text": "9/9"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Remember, those were my results. *Yours will vary*. But you'll always know your *next step*.",
+      "hud": "honest",
+      "prop": {
+        "kind": "checklist",
+        "title": "you.md",
+        "rows": [
+          "Pick one route",
+          "Do the next step",
+          "Keep going"
+        ],
+        "badge": "steps"
+      },
+      "pose": "arms-crossed",
+      "stat": {
+        "label": "next",
+        "text": "1 step"
+      }
+    },
+    {
+      "say": "Link in bio. *Lanzo* is free to start.",
+      "hud": "start",
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "cta",
+        "word": "START",
+        "url": "lanzo.io",
+        "line": "free \u00b7 link in bio"
+      },
+      "pose": "thumbs-up",
+      "poses": [
+        {
+          "at": "free",
+          "pose": "wave"
+        }
+      ]
+    }
+  ],
+  "voiceFile": "voice/r02v2-jackjohn-fast.mp3",
+  "tail": 1.8
+}
