@@ -1,0 +1,190 @@
+{
+  "id": "bvp5-amazon-fbm",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "tail": 1.8,
+  "voiceFile": "voice/bvp5-amazon-fbm.mp3",
+  "scenes": [
+    {
+      "say": "*Beginner* versus *pro*. Amazon FBM.",
+      "hud": "beginner vs pro",
+      "prop": {
+        "kind": "vstitle",
+        "route": "Amazon FBM",
+        "sub": "4 rounds"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point-up"
+        }
+      ],
+      "stat": {
+        "label": "rounds",
+        "text": "4"
+      }
+    },
+    {
+      "say": "Round one. *The start*. A beginner orders a thousand units. A pro starts *small*, with stock they can ship from home, and tests.",
+      "hud": "round 1",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 1 · the start",
+        "beginner": "Orders 1,000 units",
+        "pro": "Starts small, ships from home",
+        "tip": "test before you stock up",
+        "proAt": "pro"
+      },
+      "pose": "shrug",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point-up"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 1–0"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "Round two. *The shipping*. A beginner ships whenever they have time. A pro sets a handling time they can *always* keep. Amazon tracks late shipments.",
+      "hud": "round 2",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 2 · the shipping",
+        "beginner": "Ships when there's time",
+        "pro": "A handling time they always keep",
+        "tip": "late shipments hurt the account",
+        "proAt": "pro"
+      },
+      "pose": "thinking",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 2–0"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Round three. *The labels*. A beginner buys labels at the post office. A pro buys them inside Amazon with *Buy Shipping*, which protects them when a carrier is late.",
+      "hud": "round 3",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 3 · the labels",
+        "beginner": "Labels at the post office",
+        "pro": "Amazon Buy Shipping",
+        "tip": "protected when the carrier is late",
+        "proAt": "pro"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "explain"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 3–0"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "Round four. *The price*. A beginner is the cheapest on the page. A pro builds shipping *into the price* and wins with fast, reliable delivery.",
+      "hud": "round 4",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 4 · the price",
+        "beginner": "The cheapest on the page",
+        "pro": "Shipping in the price, fast delivery",
+        "tip": "reliable beats cheap",
+        "proAt": "pro"
+      },
+      "pose": "shrug",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "thumbs-up"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 4–0"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "The pro isn't smarter. They just *know the steps*.",
+      "hud": "the difference",
+      "prop": {
+        "kind": "checklist",
+        "title": "the-steps.md",
+        "rows": [
+          "Know what to do",
+          "Do it in order",
+          "Skip the guessing"
+        ],
+        "badge": "plan"
+      },
+      "pose": "thinking",
+      "poses": [
+        {
+          "at": "know",
+          "pose": "present"
+        }
+      ],
+      "stat": {
+        "label": "secret",
+        "text": "STEPS"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "All of it is inside Lanzo's *Amazon FBM* route.",
+      "hud": "the route",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-amazon-fbm.png",
+        "tag": "MAP",
+        "scroll": 0.4
+      },
+      "pose": "present",
+      "stat": {
+        "label": "pro moves",
+        "text": "4/4"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Link in bio. *Lanzo* is free to start.",
+      "hud": "start",
+      "prop": {
+        "kind": "cta",
+        "word": "START",
+        "url": "lanzo.io",
+        "line": "free · link in bio"
+      },
+      "pose": "thumbs-up",
+      "poses": [
+        {
+          "at": "free",
+          "pose": "wave"
+        }
+      ],
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots"
+    }
+  ]
+}

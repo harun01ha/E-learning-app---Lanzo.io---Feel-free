@@ -1,0 +1,190 @@
+{
+  "id": "bvp3-print-on-demand",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "tail": 1.8,
+  "voiceFile": "voice/bvp3-print-on-demand.mp3",
+  "scenes": [
+    {
+      "say": "*Beginner* versus *pro*. Print on demand.",
+      "hud": "beginner vs pro",
+      "prop": {
+        "kind": "vstitle",
+        "route": "Print on demand",
+        "sub": "4 rounds"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point-up"
+        }
+      ],
+      "stat": {
+        "label": "rounds",
+        "text": "4"
+      }
+    },
+    {
+      "say": "Round one. *The design*. A beginner prints a funny quote for everyone. A pro designs for *one group*. Nurses, dog moms, fishermen. It feels made for them.",
+      "hud": "round 1",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 1 · the design",
+        "beginner": "A funny quote for everyone",
+        "pro": "A design for one group",
+        "tip": "nurses · dog moms · fishermen",
+        "proAt": "pro"
+      },
+      "pose": "shrug",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point-up"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 1–0"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "Round two. *The sample*. A beginner sells a shirt they've never seen. A pro orders a *sample first*, to check the print and the fit.",
+      "hud": "round 2",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 2 · the sample",
+        "beginner": "Never sees the product",
+        "pro": "Orders a sample first",
+        "tip": "check print + fit",
+        "proAt": "pro"
+      },
+      "pose": "thinking",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 2–0"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Round three. *The photos*. A beginner uses a flat white mockup. A pro shows it *being worn*, in the buyer's real life.",
+      "hud": "round 3",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 3 · the photos",
+        "beginner": "Flat white mockup",
+        "pro": "Shown being worn, in real life",
+        "tip": "lifestyle mockups sell",
+        "proAt": "pro"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "explain"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 3–0"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "Round four. *The price*. A beginner adds three dollars on top of the cost. A pro counts *every fee*. Printing, shipping, platform. Then sets the price.",
+      "hud": "round 4",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 4 · the price",
+        "beginner": "Cost + 3 dollars",
+        "pro": "Counts every fee first",
+        "tip": "printing + shipping + platform",
+        "proAt": "pro"
+      },
+      "pose": "shrug",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "thumbs-up"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 4–0"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "The pro isn't smarter. They just *know the steps*.",
+      "hud": "the difference",
+      "prop": {
+        "kind": "checklist",
+        "title": "the-steps.md",
+        "rows": [
+          "Know what to do",
+          "Do it in order",
+          "Skip the guessing"
+        ],
+        "badge": "plan"
+      },
+      "pose": "thinking",
+      "poses": [
+        {
+          "at": "know",
+          "pose": "present"
+        }
+      ],
+      "stat": {
+        "label": "secret",
+        "text": "STEPS"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "All of it is inside Lanzo's *Print on demand* route.",
+      "hud": "the route",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-print-on-demand.png",
+        "tag": "MAP",
+        "scroll": 0.4
+      },
+      "pose": "present",
+      "stat": {
+        "label": "pro moves",
+        "text": "4/4"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Link in bio. *Lanzo* is free to start.",
+      "hud": "start",
+      "prop": {
+        "kind": "cta",
+        "word": "START",
+        "url": "lanzo.io",
+        "line": "free · link in bio"
+      },
+      "pose": "thumbs-up",
+      "poses": [
+        {
+          "at": "free",
+          "pose": "wave"
+        }
+      ],
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "bvp8-ugc-creator",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "tail": 1.8,
+  "voiceFile": "voice/bvp8-ugc-creator.mp3",
+  "scenes": [
+    {
+      "say": "*Beginner* versus *pro*. UGC creator.",
+      "hud": "beginner vs pro",
+      "prop": {
+        "kind": "vstitle",
+        "route": "UGC creator",
+        "sub": "4 rounds"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point-up"
+        }
+      ],
+      "stat": {
+        "label": "rounds",
+        "text": "4"
+      }
+    },
+    {
+      "say": "Round one. *The portfolio*. A beginner waits for a brand to send products. A pro films *three sample ads* with things they already own.",
+      "hud": "round 1",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 1 · the portfolio",
+        "beginner": "Waits for free products",
+        "pro": "3 sample ads with own stuff",
+        "tip": "start today, at home",
+        "proAt": "pro"
+      },
+      "pose": "shrug",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point-up"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 1–0"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "Round two. *The hook*. A beginner starts with, hi, I'm Sam. A pro opens with the *problem* in the first two seconds.",
+      "hud": "round 2",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 2 · the hook",
+        "beginner": "“Hi, I'm Sam”",
+        "pro": "The problem in 2 seconds",
+        "tip": "hook first, intro never",
+        "proAt": "pro"
+      },
+      "pose": "thinking",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 2–0"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Round three. *The pitch*. A beginner sends, can I work with you? A pro emails a *video idea* made for that brand's product, plus a portfolio link.",
+      "hud": "round 3",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 3 · the pitch",
+        "beginner": "“Can I work with you?”",
+        "pro": "A video idea for their product",
+        "tip": "+ portfolio link",
+        "proAt": "pro"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "explain"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 3–0"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "Round four. *The rates*. A beginner gives the brand everything for one fee. A pro charges for the video, and *extra* if the brand runs it as an ad.",
+      "hud": "round 4",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 4 · the rates",
+        "beginner": "One fee for everything",
+        "pro": "Video fee + ad usage extra",
+        "tip": "usage rights are worth money",
+        "proAt": "pro"
+      },
+      "pose": "shrug",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "thumbs-up"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 4–0"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "The pro isn't smarter. They just *know the steps*.",
+      "hud": "the difference",
+      "prop": {
+        "kind": "checklist",
+        "title": "the-steps.md",
+        "rows": [
+          "Know what to do",
+          "Do it in order",
+          "Skip the guessing"
+        ],
+        "badge": "plan"
+      },
+      "pose": "thinking",
+      "poses": [
+        {
+          "at": "know",
+          "pose": "present"
+        }
+      ],
+      "stat": {
+        "label": "secret",
+        "text": "STEPS"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "All of it is inside Lanzo's *UGC creator* route.",
+      "hud": "the route",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-ugc-creator.png",
+        "tag": "MAP",
+        "scroll": 0.4
+      },
+      "pose": "present",
+      "stat": {
+        "label": "pro moves",
+        "text": "4/4"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Link in bio. *Lanzo* is free to start.",
+      "hud": "start",
+      "prop": {
+        "kind": "cta",
+        "word": "START",
+        "url": "lanzo.io",
+        "line": "free · link in bio"
+      },
+      "pose": "thumbs-up",
+      "poses": [
+        {
+          "at": "free",
+          "pose": "wave"
+        }
+      ],
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots"
+    }
+  ]
+}

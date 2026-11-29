@@ -17,7 +17,7 @@ SR = 16000
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
 SPELL = {"dropshipping": "drop shipping", "fba": "f b a", "fbm": "f b m", "ugc": "u g c",
-         "ai": "a i", "kdp": "k d p", "pod": "p o d", "io": "i o"}
+         "ai": "a i", "mockup": "mock up", "shopify": "shop if i", "kdp": "k d p", "pod": "p o d", "io": "i o"}
 
 
 def num(n: int) -> str:

@@ -1,0 +1,190 @@
+{
+  "id": "bvp6-amazon-kdp",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "tail": 1.8,
+  "voiceFile": "voice/bvp6-amazon-kdp.mp3",
+  "scenes": [
+    {
+      "say": "*Beginner* versus *pro*. Amazon KDP.",
+      "hud": "beginner vs pro",
+      "prop": {
+        "kind": "vstitle",
+        "route": "Amazon KDP",
+        "sub": "4 rounds"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point-up"
+        }
+      ],
+      "stat": {
+        "label": "rounds",
+        "text": "4"
+      }
+    },
+    {
+      "say": "Round one. *The topic*. A beginner writes the book *they* want. A pro checks that people are *already buying* similar books, by their best seller rank.",
+      "hud": "round 1",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 1 · the topic",
+        "beginner": "Writes the book they want",
+        "pro": "Checks similar books sell",
+        "tip": "best seller rank = demand",
+        "proAt": "pro"
+      },
+      "pose": "shrug",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point-up"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 1–0"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "Round two. *The cover*. A beginner makes one in five minutes. A pro studies the *top ten covers* in the niche, then makes one that fits and stands out.",
+      "hud": "round 2",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 2 · the cover",
+        "beginner": "A 5-minute cover",
+        "pro": "Studies the top 10 covers",
+        "tip": "fit in, then stand out",
+        "proAt": "pro"
+      },
+      "pose": "thinking",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 2–0"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Round three. *The keywords*. A beginner leaves the keyword boxes empty. A pro fills *all seven* with phrases buyers really type.",
+      "hud": "round 3",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 3 · the keywords",
+        "beginner": "Keyword boxes empty",
+        "pro": "All 7 boxes filled",
+        "tip": "what buyers really type",
+        "proAt": "pro"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "explain"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 3–0"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "Round four. *The launch*. A beginner hits publish and waits. A pro runs *small Amazon ads* from day one, so Amazon learns who the book is for.",
+      "hud": "round 4",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 4 · the launch",
+        "beginner": "Publishes and waits",
+        "pro": "Small ads from day one",
+        "tip": "teach Amazon who it's for",
+        "proAt": "pro"
+      },
+      "pose": "shrug",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "thumbs-up"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 4–0"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "The pro isn't smarter. They just *know the steps*.",
+      "hud": "the difference",
+      "prop": {
+        "kind": "checklist",
+        "title": "the-steps.md",
+        "rows": [
+          "Know what to do",
+          "Do it in order",
+          "Skip the guessing"
+        ],
+        "badge": "plan"
+      },
+      "pose": "thinking",
+      "poses": [
+        {
+          "at": "know",
+          "pose": "present"
+        }
+      ],
+      "stat": {
+        "label": "secret",
+        "text": "STEPS"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "All of it is inside Lanzo's *Amazon KDP* route.",
+      "hud": "the route",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-amazon-kdp.png",
+        "tag": "MAP",
+        "scroll": 0.4
+      },
+      "pose": "present",
+      "stat": {
+        "label": "pro moves",
+        "text": "4/4"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Link in bio. *Lanzo* is free to start.",
+      "hud": "start",
+      "prop": {
+        "kind": "cta",
+        "word": "START",
+        "url": "lanzo.io",
+        "line": "free · link in bio"
+      },
+      "pose": "thumbs-up",
+      "poses": [
+        {
+          "at": "free",
+          "pose": "wave"
+        }
+      ],
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots"
+    }
+  ]
+}

@@ -141,7 +141,7 @@ function build(spec) {
   const out = scenes.map(({ scene, sw, start }, i) => {
     const end = scenes[i + 1]?.start ?? duration;
     const prop = { ...scene.prop };
-    for (const k of ["youAt", "rightAt", "burstAt"])
+    for (const k of ["youAt", "rightAt", "burstAt", "proAt"])
       if (prop[k] !== undefined) prop[k] = at(sw, prop[k]) - start;
     for (const k of ["zoomAt", "numberAt"])
       if (prop[k] !== undefined) prop[k] = at(sw, prop[k]) - start;

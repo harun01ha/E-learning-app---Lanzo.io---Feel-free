@@ -801,6 +801,118 @@ const Lanes: React.FC<{ p: Extract<Prop, { kind: "lanes" }>; c: PropCtx }> = ({ 
   );
 };
 
+// ---------------------------------------------------------------- beginner vs pro
+const Bvp: React.FC<{ p: Extract<Prop, { kind: "bvp" }>; c: PropCtx }> = ({ p, c }) => {
+  const proAt = p.proAt ?? c.dur * 0.45;
+  const h = sp(c, 0, { damping: 14 });
+  const b = sp(c, 0.12, { damping: 12 });
+  const r = sp(c, proAt, { damping: 10, stiffness: 200 });
+  const strike = ease((c.t - proAt - 0.25) / 0.35);
+  const dim = interpolate(c.t, [proAt, proAt + 0.35], [1, 0.55], clamp);
+  const shake = c.t > 0.2 && c.t < 0.7 ? Math.sin(c.t * 60) * 4 * (0.7 - c.t) : 0;
+  const tag = (txt: string, bg: string, fg: string): React.CSSProperties => ({
+    display: "inline-block",
+    background: bg,
+    color: fg,
+    fontFamily: SANS,
+    fontWeight: 900,
+    fontSize: 30,
+    letterSpacing: 3,
+    padding: "6px 18px",
+    borderRadius: 10,
+  });
+  return (
+    <div style={{ position: "relative", width: 940, height: 860, display: "flex", flexDirection: "column", justifyContent: "center", paddingBottom: 60 }}>
+      <div style={{ ...mono(28, INK), opacity: h, transform: `translateY(${interpolate(h, [0, 1], [-30, 0])}px)`, marginBottom: 22, textTransform: "uppercase" }}>
+        {`// ${p.round}`}
+      </div>
+      <div
+        style={{
+          position: "relative",
+          ...card,
+          background: "#E9E8E5",
+          border: "2px solid #D2D1CD",
+          boxShadow: "none",
+          padding: "30px 36px 36px",
+          opacity: interpolate(b, [0, 0.3], [0, 1], clamp) * dim,
+          transform: `translateX(${interpolate(b, [0, 1], [-200, 0]) + shake}px) rotate(${interpolate(b, [0, 1], [-5, -1.2])}deg) scale(${interpolate(c.t, [proAt, proAt + 0.35], [1, 0.94], clamp)})`,
+          transformOrigin: "left center",
+        }}
+      >
+        <div style={tag("BEGINNER", "#9A9A9A", "#fff")}>BEGINNER</div>
+        <div style={{ position: "relative", marginTop: 18, fontFamily: SANS, fontWeight: 600, fontSize: 50, lineHeight: 1.18, color: "#555" }}>
+          {p.beginner}
+          <div style={{ position: "absolute", left: -8, top: "50%", height: 7, width: `${strike * 104}%`, background: c.accent, borderRadius: 4, transform: "rotate(-2deg)" }} />
+        </div>
+        <div style={{ position: "absolute", right: 26, top: 22, width: 64, height: 64, borderRadius: 32, border: "5px solid #9A9A9A", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: SANS, fontWeight: 900, fontSize: 40, color: "#9A9A9A" }}>✕</div>
+      </div>
+      <div
+        style={{
+          position: "relative",
+          marginTop: -18,
+          marginLeft: 40,
+          ...card,
+          border: `4px solid ${INK}`,
+          padding: "30px 36px 34px",
+          opacity: interpolate(r, [0, 0.25], [0, 1], clamp),
+          transform: `translateY(${interpolate(r, [0, 1], [260, 0])}px) rotate(${interpolate(r, [0, 1], [7, 1.2])}deg)`,
+        }}
+      >
+        <div style={tag("PRO", INK, "#fff")}>PRO</div>
+        <div style={{ marginTop: 18, fontFamily: SANS, fontWeight: 700, fontSize: 58, lineHeight: 1.14, color: INK }}>{p.pro}</div>
+        {p.tip ? (
+          <div style={{ marginTop: 20, ...mono(30, c.accent), opacity: sp(c, proAt + 0.45) }}>{`→ ${p.tip}`}</div>
+        ) : null}
+        <div style={{ position: "absolute", right: 24, top: 20, width: 70, height: 70, borderRadius: 35, background: c.accent, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: SANS, fontWeight: 900, fontSize: 44, color: "#fff", transform: `scale(${sp(c, proAt + 0.3, { damping: 7, stiffness: 280 })})` }}>✓</div>
+        <div
+          style={{
+            position: "absolute",
+            right: -26,
+            bottom: -30,
+            background: c.accent,
+            color: "#fff",
+            fontFamily: SANS,
+            fontWeight: 900,
+            fontSize: 36,
+            padding: "6px 20px",
+            borderRadius: 10,
+            transform: `rotate(-8deg) scale(${sp(c, proAt + 0.55, { damping: 8, stiffness: 260 })})`,
+          }}
+        >
+          PRO MOVE
+        </div>
+      </div>
+    </div>
+  );
+};
+
+const VsTitle: React.FC<{ p: Extract<Prop, { kind: "vstitle" }>; c: PropCtx }> = ({ p, c }) => {
+  const a = sp(c, 0, { damping: 11 });
+  const v = sp(c, 0.25, { damping: 7, stiffness: 260 });
+  const b = sp(c, 0.4, { damping: 11 });
+  const rt = sp(c, 0.7, { damping: 13 });
+  const box = (bg: string, fg: string): React.CSSProperties => ({
+    background: bg,
+    color: fg,
+    fontFamily: SANS,
+    fontWeight: 900,
+    fontSize: 120,
+    letterSpacing: 4,
+    padding: "18px 44px",
+    borderRadius: 22,
+    display: "inline-block",
+  });
+  return (
+    <div style={{ width: 940, height: 860, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 10 }}>
+      <div style={{ ...box("#CFCFCC", "#6A6A6A"), opacity: a, transform: `translateX(${interpolate(a, [0, 1], [-300, 0])}px) rotate(-3deg)` }}>BEGINNER</div>
+      <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 150, color: c.accent, lineHeight: 1, transform: `scale(${v}) rotate(${interpolate(v, [0, 1], [-30, 0])}deg)` }}>vs</div>
+      <div style={{ ...box(INK, "#fff"), opacity: b, transform: `translateX(${interpolate(b, [0, 1], [300, 0])}px) rotate(2deg)` }}>PRO</div>
+      <div style={{ marginTop: 40, fontFamily: SANS, fontWeight: 800, fontSize: 58, color: INK, opacity: rt, transform: `translateY(${interpolate(rt, [0, 1], [40, 0])}px)` }}>{p.route}</div>
+      {p.sub ? <div style={{ ...mono(28), opacity: rt }}>{p.sub}</div> : null}
+    </div>
+  );
+};
+
 export const PropView: React.FC<{ prop: Prop; c: PropCtx }> = ({ prop, c }) => {
   switch (prop.kind) {
     case "counter":
@@ -829,5 +941,9 @@ export const PropView: React.FC<{ prop: Prop; c: PropCtx }> = ({ prop, c }) => {
       return <Proof p={prop} c={c} />;
     case "lanes":
       return <Lanes p={prop} c={c} />;
+    case "bvp":
+      return <Bvp p={prop} c={c} />;
+    case "vstitle":
+      return <VsTitle p={prop} c={c} />;
   }
 };

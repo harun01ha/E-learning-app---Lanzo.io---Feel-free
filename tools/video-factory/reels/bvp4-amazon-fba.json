@@ -1,0 +1,190 @@
+{
+  "id": "bvp4-amazon-fba",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "tail": 1.8,
+  "voiceFile": "voice/bvp4-amazon-fba.mp3",
+  "scenes": [
+    {
+      "say": "*Beginner* versus *pro*. Amazon FBA.",
+      "hud": "beginner vs pro",
+      "prop": {
+        "kind": "vstitle",
+        "route": "Amazon FBA",
+        "sub": "4 rounds"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point-up"
+        }
+      ],
+      "stat": {
+        "label": "rounds",
+        "text": "4"
+      }
+    },
+    {
+      "say": "Round one. *The product*. A beginner jumps on a hot trend. A pro picks a *boring* product with steady demand, and weak reviews they can *beat*.",
+      "hud": "round 1",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 1 · the product",
+        "beginner": "Jumps on a hot trend",
+        "pro": "Boring product, steady demand",
+        "tip": "weak reviews = your chance",
+        "proAt": "pro"
+      },
+      "pose": "shrug",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point-up"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 1–0"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "Round two. *The numbers*. A beginner looks at the selling price. A pro runs Amazon's *revenue calculator* first. Product, shipping, fees, ads.",
+      "hud": "round 2",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 2 · the numbers",
+        "beginner": "Looks at the price only",
+        "pro": "Runs the revenue calculator",
+        "tip": "product + shipping + fees + ads",
+        "proAt": "pro"
+      },
+      "pose": "thinking",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "point"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 2–0"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Round three. *The supplier*. A beginner pays the first supplier they find. A pro gets *samples from three* and compares them side by side.",
+      "hud": "round 3",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 3 · the supplier",
+        "beginner": "Pays the first supplier",
+        "pro": "Samples from 3, compares",
+        "tip": "quality before price",
+        "proAt": "pro"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "explain"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 3–0"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "Round four. *The listing*. A beginner shoots photos on the kitchen table. A pro puts the *main benefit* in the first image, because that's what people click.",
+      "hud": "round 4",
+      "prop": {
+        "kind": "bvp",
+        "round": "round 4 · the listing",
+        "beginner": "Kitchen-table photos",
+        "pro": "Main benefit in image 1",
+        "tip": "the photo sells the click",
+        "proAt": "pro"
+      },
+      "pose": "shrug",
+      "poses": [
+        {
+          "at": "pro",
+          "pose": "thumbs-up"
+        }
+      ],
+      "stat": {
+        "label": "score",
+        "text": "PRO 4–0"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "The pro isn't smarter. They just *know the steps*.",
+      "hud": "the difference",
+      "prop": {
+        "kind": "checklist",
+        "title": "the-steps.md",
+        "rows": [
+          "Know what to do",
+          "Do it in order",
+          "Skip the guessing"
+        ],
+        "badge": "plan"
+      },
+      "pose": "thinking",
+      "poses": [
+        {
+          "at": "know",
+          "pose": "present"
+        }
+      ],
+      "stat": {
+        "label": "secret",
+        "text": "STEPS"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "All of it is inside Lanzo's *Amazon FBA* route.",
+      "hud": "the route",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-amazon-fba.png",
+        "tag": "MAP",
+        "scroll": 0.4
+      },
+      "pose": "present",
+      "stat": {
+        "label": "pro moves",
+        "text": "4/4"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Link in bio. *Lanzo* is free to start.",
+      "hud": "start",
+      "prop": {
+        "kind": "cta",
+        "word": "START",
+        "url": "lanzo.io",
+        "line": "free · link in bio"
+      },
+      "pose": "thumbs-up",
+      "poses": [
+        {
+          "at": "free",
+          "pose": "wave"
+        }
+      ],
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots"
+    }
+  ]
+}

@@ -38,6 +38,18 @@ export type Prop =
   | { kind: "prompt"; text: string; tabs?: string[]; rows?: string[] }
   | { kind: "cta"; word: string; url: string; line?: string }
   | {
+      kind: "bvp";
+      /** Round header, e.g. "round 1 · the product". */
+      round: string;
+      beginner: string;
+      pro: string;
+      /** Small extra line under the pro move (a tool, a number). */
+      tip?: string;
+      /** When the pro card lands (cue word). */
+      proAt?: number;
+    }
+  | { kind: "vstitle"; route: string; sub?: string }
+  | {
       kind: "lanes";
       /** Each lane: a package travels across its nodes, starting at `at` (cue word). */
       lanes: { label: string; sub?: string; accent?: boolean; at?: number; nodes: { label: string; icon: string }[] }[];
