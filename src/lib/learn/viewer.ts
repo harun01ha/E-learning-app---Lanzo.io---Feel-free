@@ -73,6 +73,7 @@ export async function getViewer(): Promise<Viewer | null> {
         premiumUntil: tester.premiumUntil,
         billingSource: tester.billingSource,
         billingStatus: tester.billingStatus,
+        billingProduct: tester.billingProduct,
       },
       accessFlags(process.env),
     ),

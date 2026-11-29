@@ -151,3 +151,15 @@ sources. Files live in `content/answers/<slug>.md` (format in
 Rules: no income promises, US and EU examples only, example figures labelled.
 Free tools (calculators, fee checkers) stay inside the app, not public.
 New answers are written Mon, Wed and Fri by a scheduled task.
+
+## 2026-11-29: Settings for computers, with a Billing section
+
+Harun asked for a professional, desktop-style Settings page with a Billing
+section "as all webs", without saying who handles cancelling. On a computer
+Settings now has a section menu on the left and card sections on the right;
+the phone layout keeps its grouped lists. Billing shows the plan, price and
+renewal date, and lets website members change plan (monthly and yearly
+swap in the app: the price for today is shown before confirming, prorated
+by Paddle), update the card, see receipts and cancel. Founding members,
+trials, failed payments and scheduled ends can't switch. App Store members
+are sent to Apple's subscriptions page.

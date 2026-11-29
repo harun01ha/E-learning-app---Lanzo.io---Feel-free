@@ -8,6 +8,10 @@ import {
   paddleConfig,
   paddleRowUpdate,
   planOfPrice,
+  planOfProduct,
+  planSwitchTargets,
+  portalLinks,
+  previewFromResponse,
   verifySignature,
 } from "./paddle";
 import { rowUpdate } from "./revenuecat";
@@ -164,5 +168,69 @@ describe("saving memberships", () => {
         },
       ),
     ).toBeNull();
+  });
+});
+
+describe("plan switching", () => {
+  it("only swaps monthly and yearly on an active subscription", () => {
+    expect(planSwitchTargets("monthly", "active")).toEqual(["yearly"]);
+    expect(planSwitchTargets("yearly", "active")).toEqual(["monthly"]);
+    expect(planSwitchTargets("founding", "active")).toEqual([]);
+    expect(planSwitchTargets("yearly", "trial")).toEqual([]);
+    expect(planSwitchTargets("monthly", "cancelled")).toEqual([]);
+    expect(planSwitchTargets(null, "active")).toEqual([]);
+  });
+  it("reads plans from saved products", () => {
+    expect(planOfProduct("web_yearly")).toBe("yearly");
+    expect(planOfProduct("lanzo_premium_yearly")).toBeNull();
+  });
+  it("reads what is due today from Paddle's answer", () => {
+    expect(
+      previewFromResponse({
+        data: {
+          currency_code: "USD",
+          immediate_transaction: {
+            currency_code: "USD",
+            details: { totals: { grand_total: "27500" } },
+          },
+        },
+      }),
+    ).toEqual({ dueNow: 27500, currency: "USD" });
+    expect(
+      previewFromResponse({
+        data: { currency_code: "EUR", immediate_transaction: null },
+      }),
+    ).toEqual({ dueNow: 0, currency: "EUR" });
+    expect(previewFromResponse(null)).toEqual({ dueNow: 0, currency: "USD" });
+  });
+});
+
+describe("portalLinks", () => {
+  it("picks the cancel and card links for the subscription", () => {
+    const body = {
+      data: {
+        urls: {
+          general: { overview: "https://p.test/o" },
+          subscriptions: [
+            {
+              id: "sub_1",
+              cancel_subscription: "https://p.test/c",
+              update_subscription_payment_method: "https://p.test/u",
+            },
+          ],
+        },
+      },
+    };
+    expect(portalLinks(body, "sub_1")).toEqual({
+      overview: "https://p.test/o",
+      cancel: "https://p.test/c",
+      payment: "https://p.test/u",
+    });
+    expect(portalLinks(body, "sub_2")).toEqual({
+      overview: "https://p.test/o",
+      cancel: null,
+      payment: null,
+    });
+    expect(portalLinks({ data: { urls: {} } }, null).overview).toBeNull();
   });
 });

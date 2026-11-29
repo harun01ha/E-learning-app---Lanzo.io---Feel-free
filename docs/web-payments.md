@@ -91,3 +91,13 @@ destination: that changes the secret).
 
 The webhook also refuses callers that aren't on Paddle's own list of sender
 addresses (`/ips` on Paddle's API, fetched live and cached for an hour).
+
+## Billing section in Settings (2026-11-29)
+
+- Change plan: `POST /api/billing/change-plan {plan, confirm}`. Without
+  `confirm` it asks Paddle for a preview (amount due today); with it, it
+  updates the subscription (`prorated_immediately`, `prevent_change` if the
+  payment fails) and saves the result. Only monthly and yearly swap, only
+  on an active subscription that belongs to the member.
+- `/api/billing/portal?to=payment` and `?to=cancel` open Paddle's card
+  update and cancel steps directly; no `to` opens the overview (receipts).

@@ -266,15 +266,53 @@ export function fetchTransaction(config: PaddleConfig, id: string) {
   return paddleGet<PaddleTransaction>(config, `/transactions/${id}`);
 }
 
+export type PortalLinks = {
+  overview: string | null;
+  cancel: string | null;
+  payment: string | null;
+};
+
+/** The https links in Paddle's portal-session answer. */
+export function portalLinks(
+  body: unknown,
+  subscriptionId: string | null,
+): PortalLinks {
+  const urls =
+    (
+      body as {
+        data?: {
+          urls?: {
+            general?: { overview?: string };
+            subscriptions?: {
+              id?: string;
+              cancel_subscription?: string;
+              update_subscription_payment_method?: string;
+            }[];
+          };
+        };
+      } | null
+    )?.data?.urls ?? {};
+  const safe = (u: unknown) =>
+    typeof u === "string" && u.startsWith("https://") ? u : null;
+  const sub = subscriptionId
+    ? urls.subscriptions?.find((s) => s.id === subscriptionId)
+    : undefined;
+  return {
+    overview: safe(urls.general?.overview),
+    cancel: safe(sub?.cancel_subscription),
+    payment: safe(sub?.update_subscription_payment_method),
+  };
+}
+
 /**
- * A one-time link to Paddle's customer page, where the member can change
+ * One-time links to Paddle's customer page, where the member can change
  * their card, see receipts, or cancel. Null if Paddle doesn't answer.
  */
-export async function portalUrl(
+export async function portalUrls(
   config: PaddleConfig,
   customerId: string,
   subscriptionId: string | null,
-) {
+): Promise<PortalLinks | null> {
   if (!/^ctm_[a-z0-9]+$/i.test(customerId)) return null;
   try {
     const r = await fetch(
@@ -293,12 +331,92 @@ export async function portalUrl(
       },
     );
     if (!r.ok) return null;
-    const body = (await r.json()) as {
-      data?: { urls?: { general?: { overview?: string } } };
-    };
-    const url = body.data?.urls?.general?.overview;
-    return url && url.startsWith("https://") ? url : null;
+    return portalLinks(await r.json(), subscriptionId);
   } catch {
     return null;
   }
+}
+
+/**
+ * Which plans a website member may switch to from their current one. Only
+ * monthly and yearly swap: founding members keep their locked-in price, and
+ * nothing changes during a trial, a failed payment or a scheduled end.
+ */
+export function planSwitchTargets(
+  current: WebPlanId | null,
+  status: string | null | undefined,
+): WebPlanId[] {
+  if (status !== "active") return [];
+  if (current === "monthly") return ["yearly"];
+  if (current === "yearly") return ["monthly"];
+  return [];
+}
+
+/** The plan a saved product id ("web_yearly") stands for, or null. */
+export function planOfProduct(product: string | null | undefined) {
+  for (const id of ["yearly", "monthly", "founding"] as const)
+    if (WEB_PRODUCT[id] === product) return id;
+  return null;
+}
+
+export type PlanChangePreview = {
+  /** Charged today in the smallest unit (cents); 0 for a credit. */
+  dueNow: number;
+  currency: string;
+};
+
+/**
+ * Swaps the subscription to another price. Billing changes straight away
+ * and the difference is prorated: the unused part of the current period is
+ * credited. With `preview` Paddle only answers what it would charge.
+ */
+export async function changeSubscriptionPrice(
+  config: PaddleConfig,
+  subscriptionId: string,
+  priceId: string,
+  preview: boolean,
+): Promise<PlanChangePreview | null> {
+  if (!/^sub_[a-z0-9]+$/i.test(subscriptionId)) return null;
+  try {
+    const r = await fetch(
+      `${apiBase(config)}/subscriptions/${subscriptionId}${preview ? "/preview" : ""}`,
+      {
+        method: "PATCH",
+        headers: {
+          Authorization: `Bearer ${config.apiKey}`,
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          items: [{ price_id: priceId, quantity: 1 }],
+          proration_billing_mode: "prorated_immediately",
+          ...(preview ? {} : { on_payment_failure: "prevent_change" }),
+        }),
+        cache: "no-store",
+        signal: AbortSignal.timeout(15000),
+      },
+    );
+    if (!r.ok) return null;
+    return previewFromResponse(await r.json());
+  } catch {
+    return null;
+  }
+}
+
+/** Reads what is charged today from Paddle's update or preview answer. */
+export function previewFromResponse(body: unknown): PlanChangePreview {
+  const data = (body as { data?: Record<string, unknown> } | null)?.data ?? {};
+  const txn = data.immediate_transaction as
+    | {
+        currency_code?: string;
+        details?: { totals?: { grand_total?: string } };
+      }
+    | null
+    | undefined;
+  const total = Number(txn?.details?.totals?.grand_total ?? 0);
+  return {
+    dueNow: Number.isFinite(total) && total > 0 ? Math.round(total) : 0,
+    currency:
+      txn?.currency_code ??
+      (typeof data.currency_code === "string" ? data.currency_code : "USD"),
+  };
 }
