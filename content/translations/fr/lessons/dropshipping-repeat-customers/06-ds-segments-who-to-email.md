@@ -19,12 +19,12 @@ Envoyer chaque e-mail à tout le monde apprend aux gens à t'ignorer. Quelqu'un 
 
 ## Quatre segments pour démarrer
 
-| Segment                         | Qui                                          | Quoi envoyer                                      |
-| ------------------------------- | -------------------------------------------- | ------------------------------------------------- |
-| **Abonnés sans achat**          | Inscrits, jamais acheté                      | Best-sellers, avis, réponses aux doutes           |
-| **Acheteurs d'une fois**        | 1 commande                                   | Produits liés, contenus pratiques                 |
-| **Acheteurs fidèles**           | 2 commandes ou plus                          | Accès anticipé, nouveautés, remerciements         |
-| **Inactifs**                    | Aucune ouverture ni clic depuis plus de 90 jours | Une tentative de réactivation, puis arrêter d'envoyer |
+| Segment                  | Qui                                              | Quoi envoyer                                          |
+| ------------------------ | ------------------------------------------------ | ----------------------------------------------------- |
+| **Abonnés sans achat**   | Inscrits, jamais acheté                          | Best-sellers, avis, réponses aux doutes               |
+| **Acheteurs d'une fois** | 1 commande                                       | Produits liés, contenus pratiques                     |
+| **Acheteurs fidèles**    | 2 commandes ou plus                              | Accès anticipé, nouveautés, remerciements             |
+| **Inactifs**             | Aucune ouverture ni clic depuis plus de 90 jours | Une tentative de réactivation, puis arrêter d'envoyer |
 
 ## Fais-le étape par étape
 

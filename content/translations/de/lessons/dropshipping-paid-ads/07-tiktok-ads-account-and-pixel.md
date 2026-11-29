@@ -60,11 +60,11 @@ TikTok empfiehlt, für den Pixel **Automatic Advanced Matching** (Automatischer 
 
 TikTok empfiehlt neuen E-Commerce-Werbetreibenden mindestens diese drei Ereignisse:
 
-| Ereignis         | Wann es auslöst                   |
-| ---------------- | --------------------------------- |
-| View Content     | Die Produktseite lädt             |
-| Add to Cart      | In den Warenkorb geklickt         |
-| Complete Payment | Die Bestellung ist abgeschlossen  |
+| Ereignis         | Wann es auslöst                  |
+| ---------------- | -------------------------------- |
+| View Content     | Die Produktseite lädt            |
+| Add to Cart      | In den Warenkorb geklickt        |
+| Complete Payment | Die Bestellung ist abgeschlossen |
 
 ::: callout warning
 Nutze **nur eine** Verbindung: die offizielle App. Wenn du den Pixel noch einmal von Hand oder mit einer zweiten App hinzufügst, werden Käufe doppelt gezählt.

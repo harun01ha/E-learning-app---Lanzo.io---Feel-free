@@ -19,11 +19,11 @@ Los clientes contentos se lo cuentan a sus amigos. Un programa de referidos les 
 
 ## ¿Cuál encaja con tu tienda?
 
-| Programa                              | Buen encaje                                                 | Mal encaje            |
-| ------------------------------------- | ----------------------------------------------------------- | --------------------- |
-| **Referidos** ("da $10, recibe $10")  | Productos para regalar, productos que la gente enseña a sus amigos | Márgenes muy bajos |
-| **Puntos de fidelidad**               | Productos que se compran una y otra vez                     | Compras únicas        |
-| **Ninguno todavía**                   | Tasa de recompra de pocos puntos porcentuales, sin flujos de correo aún | -        |
+| Programa                             | Buen encaje                                                             | Mal encaje         |
+| ------------------------------------ | ----------------------------------------------------------------------- | ------------------ |
+| **Referidos** ("da $10, recibe $10") | Productos para regalar, productos que la gente enseña a sus amigos      | Márgenes muy bajos |
+| **Puntos de fidelidad**              | Productos que se compran una y otra vez                                 | Compras únicas     |
+| **Ninguno todavía**                  | Tasa de recompra de pocos puntos porcentuales, sin flujos de correo aún | -                  |
 
 ## Hazlo paso a paso
 

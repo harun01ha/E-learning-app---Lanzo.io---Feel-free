@@ -19,12 +19,12 @@ Enviar todos los correos a todo el mundo enseña a la gente a ignorarte. Alguien
 
 ## Cuatro segmentos para empezar
 
-| Segmento                        | Quiénes                                       | Qué enviar                                       |
-| ------------------------------- | --------------------------------------------- | ------------------------------------------------ |
-| **Suscriptores sin compra**     | Se apuntaron, nunca compraron                 | Más vendidos, reseñas, respuestas a las dudas    |
-| **Compradores de una vez**      | 1 pedido                                      | Productos relacionados, contenido de cómo usarlo |
-| **Compradores que repiten**     | 2 o más pedidos                               | Acceso anticipado, productos nuevos, agradecimiento |
-| **Inactivos**                   | Sin aperturas ni clics en más de 90 días      | Un intento de recuperación y luego dejar de enviar |
+| Segmento                    | Quiénes                                  | Qué enviar                                          |
+| --------------------------- | ---------------------------------------- | --------------------------------------------------- |
+| **Suscriptores sin compra** | Se apuntaron, nunca compraron            | Más vendidos, reseñas, respuestas a las dudas       |
+| **Compradores de una vez**  | 1 pedido                                 | Productos relacionados, contenido de cómo usarlo    |
+| **Compradores que repiten** | 2 o más pedidos                          | Acceso anticipado, productos nuevos, agradecimiento |
+| **Inactivos**               | Sin aperturas ni clics en más de 90 días | Un intento de recuperación y luego dejar de enviar  |
 
 ## Hazlo paso a paso
 

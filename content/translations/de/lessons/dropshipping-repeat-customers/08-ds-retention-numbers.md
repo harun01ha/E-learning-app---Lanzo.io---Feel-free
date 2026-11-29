@@ -20,13 +20,13 @@ Die meisten Dropshipping-Shops messen nur neue Verkäufe aus Anzeigen. Das verde
 
 ## Die fünf Kennzahlen
 
-| Kennzahl                              | So berechnest du sie                                   | Wo                                  |
-| ------------------------------------- | ------------------------------------------------------ | ----------------------------------- |
-| **Wiederkaufsrate (90 Tage)**         | Kunden mit 2+ Bestellungen ÷ alle Kunden               | Shopify-Kundenberichte              |
-| **Umsatzanteil von Stammkunden**      | Umsatz von wiederkehrenden Kunden ÷ Gesamtumsatz       | Shopify Analytics                   |
-| **E-Mail-Umsatzanteil**               | Umsatz aus E-Mail-Abläufen und -Kampagnen ÷ Gesamtumsatz | Berichte des E-Mail-Tools         |
-| **Abmelderate**                       | Abmeldungen ÷ zugestellte E-Mails                      | E-Mail-Tool                         |
-| **90-Tage-Kundenwert**                | Aus der Lektion zum Customer Lifetime Value            | Deine Tabelle                       |
+| Kennzahl                         | So berechnest du sie                                     | Wo                        |
+| -------------------------------- | -------------------------------------------------------- | ------------------------- |
+| **Wiederkaufsrate (90 Tage)**    | Kunden mit 2+ Bestellungen ÷ alle Kunden                 | Shopify-Kundenberichte    |
+| **Umsatzanteil von Stammkunden** | Umsatz von wiederkehrenden Kunden ÷ Gesamtumsatz         | Shopify Analytics         |
+| **E-Mail-Umsatzanteil**          | Umsatz aus E-Mail-Abläufen und -Kampagnen ÷ Gesamtumsatz | Berichte des E-Mail-Tools |
+| **Abmelderate**                  | Abmeldungen ÷ zugestellte E-Mails                        | E-Mail-Tool               |
+| **90-Tage-Kundenwert**           | Aus der Lektion zum Customer Lifetime Value              | Deine Tabelle             |
 
 ## Schritt für Schritt
 

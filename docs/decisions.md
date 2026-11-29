@@ -151,3 +151,30 @@ sources. Files live in `content/answers/<slug>.md` (format in
 Rules: no income promises, US and EU examples only, example figures labelled.
 Free tools (calculators, fee checkers) stay inside the app, not public.
 New answers are written Mon, Wed and Fri by a scheduled task.
+
+## 2026-11-28: The app in Spanish, French and German
+
+Harun asked for the whole app and every lesson in Spanish plus other
+languages, with a language button in Settings. He chose Spanish, French and
+German; Arabic comes later, because it needs the layout mirrored right to left.
+
+- **Screen text:** a small homemade dictionary, no new dependency. The English
+  sentence in the code is the key (`t("Start lesson")`, `<Tr>` in server
+  components) and `src/lib/i18n/messages/<lang>.ts` holds the translations.
+  A missing translation shows the English. A test lists any phrase in the app
+  without a translation (`scripts/i18n-keys.cjs` finds them).
+- **Which language:** the choice in Settings > Language is kept in the
+  `lanzo_lang` cookie. With no choice, the phone's language decides, then
+  English.
+- **Lessons, outlines and packs:** full translated copies under
+  `content/translations/<lang>/`, with the same paths as the English files
+  (rules in `content/translations/README.md`). A checker test makes sure each
+  copy has the same steps, answers, links and pictures as its English file.
+  "Import and publish" saves each copy into Payload's matching language; a
+  broken copy is skipped and that lesson shows in English. The English files
+  stay the master copy.
+- **Database size:** every language adds a copy of each lesson to every stored
+  version, so Payload now keeps only the last 2 versions per document (was 20,
+  Harun's choice). The free database limit is 500 MB.
+- **Not yet:** the public pages (home, /guides, /answers, legal) stay English
+  for now; they come last, with proper language links for search engines.

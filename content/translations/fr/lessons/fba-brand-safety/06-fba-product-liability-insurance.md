@@ -12,9 +12,9 @@ Si quelqu'un est blessé par un produit que tu vends, il peut faire une réclama
 
 ## Quand Amazon l'exige (États-Unis)
 
-| Situation | Règle |
-| --- | --- |
-| La plupart des produits | Prends la couverture dans les **30 jours** après que tes ventes sur Amazon.com dépassent **10 000 $ en un mois**, ou plus tôt si Amazon te le demande |
+| Situation                                                     | Règle                                                                                                                                                                                       |
+| ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| La plupart des produits                                       | Prends la couverture dans les **30 jours** après que tes ventes sur Amazon.com dépassent **10 000 $ en un mois**, ou plus tôt si Amazon te le demande                                       |
 | Catégories à sécurité renforcée (à partir du 2 novembre 2026) | Couverture nécessaire **quel que soit ton volume de ventes**. Inclut les produits pour enfants, les cosmétiques et ce qui se mange, et les produits avec batteries au lithium, entre autres |
 
 La liste complète des catégories de sécurité se trouve dans Seller Central. Consulte-la quand tu auras un compte.

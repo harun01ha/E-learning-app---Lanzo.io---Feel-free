@@ -12,9 +12,9 @@ Si alguien resulta herido por un producto que vendes, puede presentar una reclam
 
 ## Cuándo lo exige Amazon (EE. UU.)
 
-| Situación | Regla |
-| --- | --- |
-| La mayoría de los productos | Contrata la cobertura en los **30 días** posteriores a que tus ventas en Amazon.com superen los **10.000 $ en un mes**, o antes si Amazon te lo pide |
+| Situación                                                           | Regla                                                                                                                                                                |
+| ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| La mayoría de los productos                                         | Contrata la cobertura en los **30 días** posteriores a que tus ventas en Amazon.com superen los **10.000 $ en un mes**, o antes si Amazon te lo pide                 |
 | Categorías de seguridad reforzada (desde el 2 de noviembre de 2026) | Se necesita cobertura **sean cuales sean tus ventas**. Incluye productos infantiles, cosméticos y cosas que se comen, y productos con baterías de litio, entre otros |
 
 La lista completa de categorías de seguridad está en Seller Central. Revísala cuando tengas una cuenta.

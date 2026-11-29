@@ -12,10 +12,10 @@ El almacenamiento es una tarifa pequeña por unidad, hasta que el stock se queda
 
 ## Almacenamiento mensual
 
-| Tamaño          | Enero a septiembre         | Octubre a diciembre        |
-| --------------- | -------------------------- | -------------------------- |
-| Tamaño estándar | $0.78 por pie cúbico       | $2.40 por pie cúbico       |
-| Sobredimensionado | $0.56 por pie cúbico     | $1.40 por pie cúbico       |
+| Tamaño            | Enero a septiembre   | Octubre a diciembre  |
+| ----------------- | -------------------- | -------------------- |
+| Tamaño estándar   | $0.78 por pie cúbico | $2.40 por pie cúbico |
+| Sobredimensionado | $0.56 por pie cúbico | $1.40 por pie cúbico |
 
 Calcula tu coste: **pies cúbicos por unidad × unidades en stock × tarifa mensual**.
 
@@ -27,13 +27,13 @@ El stock que está en Amazon más de **12 meses** paga un **recargo mensual por 
 
 ## Opciones para el stock lento
 
-| Opción                              | Qué pasa                                                                                                         | Es buena cuando                     |
-| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
-| Bajar el precio o hacer un cupón    | Se vende más rápido                                                                                              | El producto está bien, solo es lento |
-| Mejorar la ficha o los anuncios     | Más visibilidad o conversión                                                                                     | La ficha tiene puntos débiles claros |
-| Orden de retirada                   | Amazon te lo devuelve (tarifa por unidad)                                                                        | Puedes venderlo en otro sitio       |
-| Liquidación                         | Amazon lo vende a compradores mayoristas; recibes una parte. Desde 2026, una comisión de referencia del 15% más una tarifa de procesamiento | Quieres recuperar algo de dinero rápido |
-| Destrucción                         | Amazon lo destruye o lo dona (tarifa por unidad)                                                                 | Valor bajo, nada más funciona       |
+| Opción                           | Qué pasa                                                                                                                                    | Es buena cuando                         |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- |
+| Bajar el precio o hacer un cupón | Se vende más rápido                                                                                                                         | El producto está bien, solo es lento    |
+| Mejorar la ficha o los anuncios  | Más visibilidad o conversión                                                                                                                | La ficha tiene puntos débiles claros    |
+| Orden de retirada                | Amazon te lo devuelve (tarifa por unidad)                                                                                                   | Puedes venderlo en otro sitio           |
+| Liquidación                      | Amazon lo vende a compradores mayoristas; recibes una parte. Desde 2026, una comisión de referencia del 15% más una tarifa de procesamiento | Quieres recuperar algo de dinero rápido |
+| Destrucción                      | Amazon lo destruye o lo dona (tarifa por unidad)                                                                                            | Valor bajo, nada más funciona           |
 
 ::: callout tip
 Revisa tu informe de **Inventory Age** (Antigüedad del inventario) cada mes. Todo lo que tenga más de unos **6 meses** (nuestra pauta) merece un plan antes de convertirse en "antiguo".

@@ -12,10 +12,10 @@ Wenn jemand durch ein Produkt, das du verkaufst, verletzt wird, kann er Ansprüc
 
 ## Wann Amazon sie verlangt (USA)
 
-| Situation | Regel |
-| --- | --- |
-| Die meisten Produkte | Schließe den Schutz innerhalb von **30 Tagen** ab, nachdem deine Umsätze auf Amazon.com in einem Monat über **10.000 $** liegen, oder früher, wenn Amazon es verlangt |
-| Kategorien mit erhöhten Sicherheitsanforderungen (ab 2. November 2026) | Schutz ist **unabhängig vom Umsatz** nötig. Dazu gehören unter anderem Kinderprodukte, Kosmetik und Dinge, die man isst, sowie Produkte mit Lithiumbatterien |
+| Situation                                                              | Regel                                                                                                                                                                 |
+| ---------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Die meisten Produkte                                                   | Schließe den Schutz innerhalb von **30 Tagen** ab, nachdem deine Umsätze auf Amazon.com in einem Monat über **10.000 $** liegen, oder früher, wenn Amazon es verlangt |
+| Kategorien mit erhöhten Sicherheitsanforderungen (ab 2. November 2026) | Schutz ist **unabhängig vom Umsatz** nötig. Dazu gehören unter anderem Kinderprodukte, Kosmetik und Dinge, die man isst, sowie Produkte mit Lithiumbatterien          |
 
 Die vollständige Liste der Sicherheitskategorien findest du in Seller Central. Sieh sie dir an, sobald du ein Konto hast.
 

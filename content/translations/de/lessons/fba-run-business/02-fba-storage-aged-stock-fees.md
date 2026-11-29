@@ -12,10 +12,10 @@ Lagerung ist eine kleine Gebühr pro Einheit, bis die Ware zu lange liegt oder d
 
 ## Monatliche Lagerung
 
-| Größe           | Januar bis September       | Oktober bis Dezember       |
-| --------------- | -------------------------- | -------------------------- |
-| Standardgröße   | $0.78 pro Kubikfuß         | $2.40 pro Kubikfuß         |
-| Übergröße       | $0.56 pro Kubikfuß         | $1.40 pro Kubikfuß         |
+| Größe         | Januar bis September | Oktober bis Dezember |
+| ------------- | -------------------- | -------------------- |
+| Standardgröße | $0.78 pro Kubikfuß   | $2.40 pro Kubikfuß   |
+| Übergröße     | $0.56 pro Kubikfuß   | $1.40 pro Kubikfuß   |
 
 Berechne deine Kosten: **Kubikfuß pro Einheit × Einheiten auf Lager × Monatssatz**.
 
@@ -27,13 +27,13 @@ Ware, die länger als **12 Monate** bei Amazon liegt, zahlt monatlich einen zus�
 
 ## Optionen für langsame Ware
 
-| Option                             | Was passiert                                                                                                     | Gut, wenn                           |
-| ---------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ----------------------------------- |
-| Preis senken oder Coupon starten   | Sie verkauft sich schneller                                                                                      | Das Produkt ist in Ordnung, nur langsam |
-| Angebot oder Werbung verbessern    | Mehr Sichtbarkeit oder Conversion                                                                                | Das Angebot hat klare Schwachstellen |
-| Entfernungsauftrag                 | Amazon schickt sie dir zurück (Gebühr pro Einheit)                                                               | Du kannst sie anderswo verkaufen    |
-| Liquidation                        | Amazon verkauft sie an Großhandelskäufer; du bekommst einen Anteil. Seit 2026 eine Verkaufsgebühr von 15 % plus eine Bearbeitungsgebühr | Du willst schnell etwas Geld zurück |
-| Entsorgung                         | Amazon vernichtet oder spendet sie (Gebühr pro Einheit)                                                          | Geringer Wert, nichts anderes hilft |
+| Option                           | Was passiert                                                                                                                            | Gut, wenn                               |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- |
+| Preis senken oder Coupon starten | Sie verkauft sich schneller                                                                                                             | Das Produkt ist in Ordnung, nur langsam |
+| Angebot oder Werbung verbessern  | Mehr Sichtbarkeit oder Conversion                                                                                                       | Das Angebot hat klare Schwachstellen    |
+| Entfernungsauftrag               | Amazon schickt sie dir zurück (Gebühr pro Einheit)                                                                                      | Du kannst sie anderswo verkaufen        |
+| Liquidation                      | Amazon verkauft sie an Großhandelskäufer; du bekommst einen Anteil. Seit 2026 eine Verkaufsgebühr von 15 % plus eine Bearbeitungsgebühr | Du willst schnell etwas Geld zurück     |
+| Entsorgung                       | Amazon vernichtet oder spendet sie (Gebühr pro Einheit)                                                                                 | Geringer Wert, nichts anderes hilft     |
 
 ::: callout tip
 Sieh dir jeden Monat deinen **Inventory Age**-Bericht (Bestandsalter) an. Alles, was älter als etwa **6 Monate** ist (unser Richtwert), verdient einen Plan, bevor es „Altbestand“ wird.

@@ -19,11 +19,11 @@ Zufriedene Kunden erzählen es Freunden. Ein Empfehlungsprogramm gibt ihnen eine
 
 ## Was passt zu deinem Shop?
 
-| Programm                                  | Gute Passung                                              | Schlechte Passung        |
-| ----------------------------------------- | --------------------------------------------------------- | ------------------------ |
-| **Empfehlung** („Gib $10, erhalte $10“)   | Produkte zum Verschenken, Produkte, die man Freunden zeigt | Sehr niedrige Margen    |
-| **Treuepunkte**                           | Produkte, die immer wieder gekauft werden                 | Einmalkäufe              |
-| **Noch keines**                           | Wiederkaufsrate bei wenigen Prozent, noch keine E-Mail-Abläufe | -                   |
+| Programm                                | Gute Passung                                                   | Schlechte Passung    |
+| --------------------------------------- | -------------------------------------------------------------- | -------------------- |
+| **Empfehlung** („Gib $10, erhalte $10“) | Produkte zum Verschenken, Produkte, die man Freunden zeigt     | Sehr niedrige Margen |
+| **Treuepunkte**                         | Produkte, die immer wieder gekauft werden                      | Einmalkäufe          |
+| **Noch keines**                         | Wiederkaufsrate bei wenigen Prozent, noch keine E-Mail-Abläufe | -                    |
 
 ## Schritt für Schritt
 

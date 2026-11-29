@@ -20,13 +20,13 @@ La plupart des boutiques de dropshipping ne mesurent que les nouvelles ventes ve
 
 ## Les cinq chiffres
 
-| Chiffre                                      | Comment le calculer                                      | Où                              |
-| -------------------------------------------- | -------------------------------------------------------- | ------------------------------- |
-| **Taux de réachat (90 jours)**               | Clients avec 2 commandes ou plus ÷ tous les clients      | Rapports clients Shopify        |
-| **% du chiffre d'affaires de clients fidèles** | CA des clients qui reviennent ÷ CA total               | Statistiques Shopify            |
-| **% du chiffre d'affaires par e-mail**       | CA des séquences et campagnes d'e-mails ÷ total          | Rapports de l'outil d'e-mailing |
-| **Taux de désabonnement**                    | Désabonnements ÷ e-mails délivrés                        | Outil d'e-mailing               |
-| **Valeur client à 90 jours**                 | De la leçon sur la valeur vie client                     | Ta feuille                      |
+| Chiffre                                        | Comment le calculer                                 | Où                              |
+| ---------------------------------------------- | --------------------------------------------------- | ------------------------------- |
+| **Taux de réachat (90 jours)**                 | Clients avec 2 commandes ou plus ÷ tous les clients | Rapports clients Shopify        |
+| **% du chiffre d'affaires de clients fidèles** | CA des clients qui reviennent ÷ CA total            | Statistiques Shopify            |
+| **% du chiffre d'affaires par e-mail**         | CA des séquences et campagnes d'e-mails ÷ total     | Rapports de l'outil d'e-mailing |
+| **Taux de désabonnement**                      | Désabonnements ÷ e-mails délivrés                   | Outil d'e-mailing               |
+| **Valeur client à 90 jours**                   | De la leçon sur la valeur vie client                | Ta feuille                      |
 
 ## Fais-le étape par étape
 

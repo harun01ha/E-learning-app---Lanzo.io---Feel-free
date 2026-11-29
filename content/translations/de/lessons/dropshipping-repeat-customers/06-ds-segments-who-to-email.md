@@ -19,12 +19,12 @@ Jede E-Mail an alle zu schicken bringt den Leuten bei, dich zu ignorieren. Wer g
 
 ## Vier Start-Segmente
 
-| Segment                          | Wer                                            | Was du schickst                                    |
-| -------------------------------- | ---------------------------------------------- | -------------------------------------------------- |
-| **Abonnenten ohne Kauf**         | Angemeldet, nie gekauft                        | Bestseller, Bewertungen, Antworten auf Zweifel     |
-| **Einmalkäufer**                 | 1 Bestellung                                   | Passende Produkte, Anleitungen                     |
-| **Wiederkäufer**                 | 2+ Bestellungen                                | Früher Zugang, neue Produkte, Dankeschön           |
-| **Inaktive**                     | Seit mehr als 90 Tagen keine Öffnung und kein Klick | Ein Rückgewinnungsversuch, dann nicht mehr senden |
+| Segment                  | Wer                                                 | Was du schickst                                   |
+| ------------------------ | --------------------------------------------------- | ------------------------------------------------- |
+| **Abonnenten ohne Kauf** | Angemeldet, nie gekauft                             | Bestseller, Bewertungen, Antworten auf Zweifel    |
+| **Einmalkäufer**         | 1 Bestellung                                        | Passende Produkte, Anleitungen                    |
+| **Wiederkäufer**         | 2+ Bestellungen                                     | Früher Zugang, neue Produkte, Dankeschön          |
+| **Inaktive**             | Seit mehr als 90 Tagen keine Öffnung und kein Klick | Ein Rückgewinnungsversuch, dann nicht mehr senden |
 
 ## Schritt für Schritt
 

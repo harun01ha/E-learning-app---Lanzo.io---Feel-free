@@ -19,11 +19,11 @@ Les clients contents en parlent à leurs amis. Un programme de parrainage leur d
 
 ## Lequel convient à ta boutique ?
 
-| Programme                               | Bonne option                                              | Mauvaise option          |
-| --------------------------------------- | --------------------------------------------------------- | ------------------------ |
-| **Parrainage** (« offre $10, reçois $10 ») | Produits à offrir, produits qu'on montre à ses amis    | Marges très faibles      |
-| **Points de fidélité**                  | Produits rachetés encore et encore                        | Achats uniques           |
-| **Aucun pour l'instant**                | Taux de réachat de quelques pour cent, pas encore de séquences d'e-mails | -         |
+| Programme                                  | Bonne option                                                             | Mauvaise option     |
+| ------------------------------------------ | ------------------------------------------------------------------------ | ------------------- |
+| **Parrainage** (« offre $10, reçois $10 ») | Produits à offrir, produits qu'on montre à ses amis                      | Marges très faibles |
+| **Points de fidélité**                     | Produits rachetés encore et encore                                       | Achats uniques      |
+| **Aucun pour l'instant**                   | Taux de réachat de quelques pour cent, pas encore de séquences d'e-mails | -                   |
 
 ## Fais-le étape par étape
 

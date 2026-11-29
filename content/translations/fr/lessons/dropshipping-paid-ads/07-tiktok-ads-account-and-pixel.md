@@ -60,11 +60,11 @@ Dans **Events Manager**, ouvre ton pixel et utilise **Test Events** (Événement
 
 TikTok recommande au minimum ces trois événements aux nouveaux annonceurs e-commerce :
 
-| Événement        | Quand il se déclenche             |
-| ---------------- | --------------------------------- |
-| View Content     | La page produit se charge         |
-| Add to Cart      | On clique sur ajouter au panier   |
-| Complete Payment | La commande est terminée          |
+| Événement        | Quand il se déclenche           |
+| ---------------- | ------------------------------- |
+| View Content     | La page produit se charge       |
+| Add to Cart      | On clique sur ajouter au panier |
+| Complete Payment | La commande est terminée        |
 
 ::: callout warning
 Utilise **une seule** connexion : l'application officielle. Ajouter à nouveau le pixel à la main ou avec une deuxième application compte les achats deux fois.

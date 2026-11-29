@@ -20,13 +20,13 @@ La mayoría de las tiendas de dropshipping solo miden las ventas nuevas de los a
 
 ## Los cinco números
 
-| Número                                  | Cómo se calcula                                       | Dónde                         |
-| --------------------------------------- | ----------------------------------------------------- | ----------------------------- |
-| **Tasa de recompra (90 días)**          | Clientes con 2 o más pedidos ÷ todos los clientes     | Informes de clientes de Shopify |
-| **% de ingresos de clientes que vuelven** | Ingresos de clientes que vuelven ÷ ingresos totales | Analíticas de Shopify         |
-| **% de ingresos del correo**            | Ingresos de flujos y campañas de correo ÷ total       | Informes de la herramienta de correo |
-| **Tasa de bajas**                       | Bajas ÷ correos entregados                            | Herramienta de correo         |
-| **Valor de cliente a 90 días**          | De la lección de valor de vida del cliente            | Tu hoja                       |
+| Número                                    | Cómo se calcula                                     | Dónde                                |
+| ----------------------------------------- | --------------------------------------------------- | ------------------------------------ |
+| **Tasa de recompra (90 días)**            | Clientes con 2 o más pedidos ÷ todos los clientes   | Informes de clientes de Shopify      |
+| **% de ingresos de clientes que vuelven** | Ingresos de clientes que vuelven ÷ ingresos totales | Analíticas de Shopify                |
+| **% de ingresos del correo**              | Ingresos de flujos y campañas de correo ÷ total     | Informes de la herramienta de correo |
+| **Tasa de bajas**                         | Bajas ÷ correos entregados                          | Herramienta de correo                |
+| **Valor de cliente a 90 días**            | De la lección de valor de vida del cliente          | Tu hoja                              |
 
 ## Hazlo paso a paso
 

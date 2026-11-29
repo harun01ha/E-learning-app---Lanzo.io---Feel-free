@@ -12,10 +12,10 @@ Le stockage, ce sont de petits frais par unité, jusqu'à ce que le stock reste 
 
 ## Stockage mensuel
 
-| Taille          | Janvier à septembre        | Octobre à décembre         |
-| --------------- | -------------------------- | -------------------------- |
-| Taille standard | $0.78 par pied cube        | $2.40 par pied cube        |
-| Hors format     | $0.56 par pied cube        | $1.40 par pied cube        |
+| Taille          | Janvier à septembre | Octobre à décembre  |
+| --------------- | ------------------- | ------------------- |
+| Taille standard | $0.78 par pied cube | $2.40 par pied cube |
+| Hors format     | $0.56 par pied cube | $1.40 par pied cube |
 
 Calcule ton coût : **pieds cubes par unité × unités en stock × tarif mensuel**.
 
@@ -27,13 +27,13 @@ Le stock qui reste chez Amazon plus de **12 mois** paie en plus une **surtaxe me
 
 ## Options pour le stock lent
 
-| Option                               | Ce qui se passe                                                                                                  | Bien quand                           |
-| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
-| Baisser le prix ou lancer un coupon  | Il se vend plus vite                                                                                             | Le produit est bon, juste lent       |
-| Améliorer la fiche ou les pubs       | Plus de visibilité ou de conversion                                                                              | La fiche a des points faibles clairs |
-| Ordre de retrait                     | Amazon te le renvoie (frais par unité)                                                                           | Tu peux le vendre ailleurs           |
-| Liquidation                          | Amazon le vend à des acheteurs grossistes ; tu reçois une part. Depuis 2026, une commission de référencement de 15 % plus des frais de traitement | Tu veux récupérer vite un peu d'argent |
-| Destruction                          | Amazon le détruit ou le donne (frais par unité)                                                                  | Faible valeur, rien d'autre ne marche |
+| Option                              | Ce qui se passe                                                                                                                                   | Bien quand                             |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- |
+| Baisser le prix ou lancer un coupon | Il se vend plus vite                                                                                                                              | Le produit est bon, juste lent         |
+| Améliorer la fiche ou les pubs      | Plus de visibilité ou de conversion                                                                                                               | La fiche a des points faibles clairs   |
+| Ordre de retrait                    | Amazon te le renvoie (frais par unité)                                                                                                            | Tu peux le vendre ailleurs             |
+| Liquidation                         | Amazon le vend à des acheteurs grossistes ; tu reçois une part. Depuis 2026, une commission de référencement de 15 % plus des frais de traitement | Tu veux récupérer vite un peu d'argent |
+| Destruction                         | Amazon le détruit ou le donne (frais par unité)                                                                                                   | Faible valeur, rien d'autre ne marche  |
 
 ::: callout tip
 Consulte ton rapport **Inventory Age** (Ancienneté de l'inventaire) chaque mois. Tout ce qui a plus d'environ **6 mois** (notre repère) mérite un plan avant de devenir « ancien ».
