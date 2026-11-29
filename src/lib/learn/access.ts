@@ -33,6 +33,10 @@ export type Access = {
   renews: string | null;
   /** The member turned auto-renew off: access ends at `renews`. */
   cancelled: boolean;
+  /** The paid product ("web_monthly", an App Store id…), if paying. */
+  product: string | null;
+  /** The last payment failed and is being retried. */
+  billingIssue: boolean;
 };
 
 export type AccessFlags = { locks: boolean; payments: boolean };
@@ -54,6 +58,7 @@ export function accessFor(
     premiumUntil?: string | null;
     billingSource?: string | null;
     billingStatus?: string | null;
+    billingProduct?: string | null;
   },
   flags: AccessFlags,
   now = Date.now(),
@@ -87,6 +92,8 @@ export function accessFor(
     storeTrial: paid && account.billingStatus === "trial",
     renews: paid && !Number.isNaN(until) ? account.premiumUntil! : null,
     cancelled: paid && account.billingStatus === "cancelled",
+    product: paid && billing ? (account.billingProduct ?? null) : null,
+    billingIssue: paid && account.billingStatus === "billing_issue",
   };
 }
 
@@ -106,4 +113,6 @@ export const openAccess: Access = {
   storeTrial: false,
   renews: null,
   cancelled: false,
+  product: null,
+  billingIssue: false,
 };

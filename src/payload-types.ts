@@ -730,7 +730,7 @@ export interface Preorder {
   email: string;
   kind: 'list' | 'founding';
   /**
-   * Their place among the first 100. Set by the page, in the order people reserved.
+   * Their place among the first 20. Set by the page, in the order people reserved.
    */
   foundingSpot?: number | null;
   /**
