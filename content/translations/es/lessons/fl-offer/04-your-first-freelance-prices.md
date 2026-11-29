@@ -28,13 +28,13 @@ Luego compáralo con el rango del mercado:
 
 ## Ejemplo resuelto (solo cifras de ejemplo)
 
-| Línea                                 | Ejemplo EE. UU.         | Ejemplo UE     |
-| ------------------------------------- | ----------------------- | -------------- |
-| Tarifa mínima por hora                | 40 $                    | 35 €           |
-| Horas reales para la web Estándar     | 16 (12 + 30 %, redondeado) | 16          |
-| Precio mínimo                         | 640 $                   | 560 €          |
-| Rango del mercado visto en la prueba de nicho | 500 $ a 2.000 $ | 400 € a 1.800 € |
-| **Primer precio Estándar**            | **750 $**               | **650 €**      |
+| Línea                                         | Ejemplo EE. UU.            | Ejemplo UE      |
+| --------------------------------------------- | -------------------------- | --------------- |
+| Tarifa mínima por hora                        | 40 $                       | 35 €            |
+| Horas reales para la web Estándar             | 16 (12 + 30 %, redondeado) | 16              |
+| Precio mínimo                                 | 640 $                      | 560 €           |
+| Rango del mercado visto en la prueba de nicho | 500 $ a 2.000 $            | 400 € a 1.800 € |
+| **Primer precio Estándar**                    | **750 $**                  | **650 €**       |
 
 ## La regla del precio de presentación (nuestra pauta)
 

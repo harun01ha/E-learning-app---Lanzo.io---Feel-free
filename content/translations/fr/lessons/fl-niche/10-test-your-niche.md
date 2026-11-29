@@ -32,11 +32,11 @@ Cherche sur Google Maps 10 entreprises du type visé près de chez toi (par exem
 
 ## Lis tes notes
 
-| Signal                                                          | Notre repère                              |
-| --------------------------------------------------------------- | ----------------------------------------- |
-| Offres récentes pour ton service exact                          | Au moins 5 par semaine sur une place de marché |
-| Annonces de vendeurs plus récents avec des avis                 | Au moins 2 ou 3 sur les premières pages   |
-| Entreprises du type visé qui ont clairement le problème         | Au moins 4 sur 10                         |
+| Signal                                                  | Notre repère                                   |
+| ------------------------------------------------------- | ---------------------------------------------- |
+| Offres récentes pour ton service exact                  | Au moins 5 par semaine sur une place de marché |
+| Annonces de vendeurs plus récents avec des avis         | Au moins 2 ou 3 sur les premières pages        |
+| Entreprises du type visé qui ont clairement le problème | Au moins 4 sur 10                              |
 
 Tu en remplis deux ou trois : c'est bon. Tu en remplis un ou aucun : essaie d'autres mots, un autre type de client, ou le service suivant de ta grille de notation.
 

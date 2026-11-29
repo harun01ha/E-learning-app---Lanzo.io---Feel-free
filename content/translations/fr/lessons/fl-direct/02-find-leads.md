@@ -12,19 +12,19 @@ La prospection directe marche quand tu contactes les bonnes entreprises avec une
 
 ## Où les trouver
 
-| Source                  | Comment l'utiliser                                                                                           |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------ |
-| Google Maps             | Cherche « [type d'entreprise] [ville] ». Ouvre les sites. Note qui a le problème que tu résous               |
-| LinkedIn                | Cherche des entreprises par secteur et par taille ; trouve le patron ou le responsable concerné              |
-| Annuaires professionnels | Les associations et les annuaires listent leurs membres (cabinets, architectes, agences)                    |
-| Offres d'emploi         | Les entreprises qui recrutent pour un poste où tu peux aider (p. ex. « assistant marketing ») peuvent avoir besoin de ton service |
-| Communautés et événements | Groupes d'entrepreneurs locaux, rencontres du secteur                                                      |
+| Source                    | Comment l'utiliser                                                                                                                |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Google Maps               | Cherche « [type d'entreprise] [ville] ». Ouvre les sites. Note qui a le problème que tu résous                                    |
+| LinkedIn                  | Cherche des entreprises par secteur et par taille ; trouve le patron ou le responsable concerné                                   |
+| Annuaires professionnels  | Les associations et les annuaires listent leurs membres (cabinets, architectes, agences)                                          |
+| Offres d'emploi           | Les entreprises qui recrutent pour un poste où tu peux aider (p. ex. « assistant marketing ») peuvent avoir besoin de ton service |
+| Communautés et événements | Groupes d'entrepreneurs locaux, rencontres du secteur                                                                             |
 
 ## Ce qu'il faut noter pour chaque prospect
 
-| Entreprise                | Site        | Contact et fonction | Où le joindre                    | Le problème que j'ai remarqué                        |
-| ------------------------- | ----------- | ------------------- | -------------------------------- | ---------------------------------------------------- |
-| Exemple Kiné Lyon         | example.com | Gérant, Dr X        | Formulaire de contact, LinkedIn  | Pas de prise de rendez-vous en ligne ; site lent sur mobile |
+| Entreprise        | Site        | Contact et fonction | Où le joindre                   | Le problème que j'ai remarqué                               |
+| ----------------- | ----------- | ------------------- | ------------------------------- | ----------------------------------------------------------- |
+| Exemple Kiné Lyon | example.com | Gérant, Dr X        | Formulaire de contact, LinkedIn | Pas de prise de rendez-vous en ligne ; site lent sur mobile |
 
 La colonne **problème remarqué** est la plus importante. C'est la raison pour laquelle ton message n'est pas du spam.
 

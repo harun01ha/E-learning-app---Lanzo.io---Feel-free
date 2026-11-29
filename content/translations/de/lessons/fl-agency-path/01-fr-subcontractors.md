@@ -18,11 +18,11 @@ Wenn du ausgebucht bist, kannst du die Preise erhöhen, Nein sagen oder dir Hilf
 
 ## Was du zuerst abgeben kannst
 
-| Gut abzugeben                       | Behalte (zuerst) selbst             |
-| ----------------------------------- | ----------------------------------- |
-| Wiederholbare Aufgaben mit Checkliste | Die Kundenbeziehung               |
-| Fähigkeiten, die du nicht hast      | Strategie und Endkontrolle          |
-| Überlauf in stressigen Wochen       | Alles, was du nicht gut prüfen kannst |
+| Gut abzugeben                         | Behalte (zuerst) selbst               |
+| ------------------------------------- | ------------------------------------- |
+| Wiederholbare Aufgaben mit Checkliste | Die Kundenbeziehung                   |
+| Fähigkeiten, die du nicht hast        | Strategie und Endkontrolle            |
+| Überlauf in stressigen Wochen         | Alles, was du nicht gut prüfen kannst |
 
 ## So gibst du Aufträge sicher ab
 

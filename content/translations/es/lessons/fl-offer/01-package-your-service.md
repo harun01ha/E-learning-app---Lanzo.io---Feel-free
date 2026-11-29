@@ -12,16 +12,16 @@ A los clientes les cuesta comprar "diseño web, 30 $ la hora" porque no saben qu
 
 ## La plantilla de oferta
 
-| Parte           | Ejemplo (automatización con IA)                                                                                                                       |
-| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Nombre          | Lead Autopilot                                                                                                                                        |
-| Para            | Pequeñas consultoras y agencias que reciben consultas por un formulario web                                                                           |
-| Resultado       | Cada consulta clasificada, registrada y respondida en menos de 5 minutos, sin copiar y pegar                                                          |
-| Entregables     | Una automatización (formulario → clasificación con IA → CRM u hoja de cálculo → correo de respuesta → recordatorio), informe de pruebas, documento de una página, llamada de entrega de 20 minutos |
-| Plazo           | 7 días laborables desde que recibes los accesos                                                                                                       |
-| El cliente aporta | Acceso al formulario, al correo y al CRM; aprobación del texto del correo de respuesta                                                              |
-| Precio          | Precio fijo (lo fijarás en la lección 4)                                                                                                              |
-| No incluido     | Cambios en la web, planes de pago de herramientas, soporte continuo (se ofrece por separado)                                                          |
+| Parte             | Ejemplo (automatización con IA)                                                                                                                                                                    |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nombre            | Lead Autopilot                                                                                                                                                                                     |
+| Para              | Pequeñas consultoras y agencias que reciben consultas por un formulario web                                                                                                                        |
+| Resultado         | Cada consulta clasificada, registrada y respondida en menos de 5 minutos, sin copiar y pegar                                                                                                       |
+| Entregables       | Una automatización (formulario → clasificación con IA → CRM u hoja de cálculo → correo de respuesta → recordatorio), informe de pruebas, documento de una página, llamada de entrega de 20 minutos |
+| Plazo             | 7 días laborables desde que recibes los accesos                                                                                                                                                    |
+| El cliente aporta | Acceso al formulario, al correo y al CRM; aprobación del texto del correo de respuesta                                                                                                             |
+| Precio            | Precio fijo (lo fijarás en la lección 4)                                                                                                                                                           |
+| No incluido       | Cambios en la web, planes de pago de herramientas, soporte continuo (se ofrece por separado)                                                                                                       |
 
 ## Reglas para un buen paquete
 

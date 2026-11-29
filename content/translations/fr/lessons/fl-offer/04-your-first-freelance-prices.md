@@ -28,13 +28,13 @@ Compare ensuite avec la fourchette du marché :
 
 ## Exemple détaillé (chiffres d'exemple uniquement)
 
-| Ligne                                   | Exemple États-Unis         | Exemple UE     |
-| --------------------------------------- | -------------------------- | -------------- |
-| Tarif horaire minimum                   | 40 $                       | 35 €           |
-| Heures réelles pour le site Standard    | 16 (12 + 30 %, arrondi)    | 16             |
-| Prix plancher                           | 640 $                      | 560 €          |
-| Fourchette du marché vue dans le test de niche | 500 $ à 2 000 $     | 400 € à 1 800 € |
-| **Premier prix Standard**               | **750 $**                  | **650 €**      |
+| Ligne                                          | Exemple États-Unis      | Exemple UE      |
+| ---------------------------------------------- | ----------------------- | --------------- |
+| Tarif horaire minimum                          | 40 $                    | 35 €            |
+| Heures réelles pour le site Standard           | 16 (12 + 30 %, arrondi) | 16              |
+| Prix plancher                                  | 640 $                   | 560 €           |
+| Fourchette du marché vue dans le test de niche | 500 $ à 2 000 $         | 400 € à 1 800 € |
+| **Premier prix Standard**                      | **750 $**               | **650 €**       |
 
 ## La règle du prix de lancement (notre repère)
 

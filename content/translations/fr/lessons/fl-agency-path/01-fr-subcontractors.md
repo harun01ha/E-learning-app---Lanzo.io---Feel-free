@@ -18,11 +18,11 @@ Quand ton agenda est plein, tu peux augmenter tes prix, dire non ou chercher de 
 
 ## Quoi sous-traiter en premier
 
-| Bon à confier                       | À garder pour toi (au début)        |
-| ----------------------------------- | ----------------------------------- |
-| Les tâches répétables avec une liste | La relation avec le client          |
-| Les compétences que tu n'as pas     | La stratégie et la relecture finale |
-| Le surplus des semaines chargées    | Tout ce que tu ne peux pas bien vérifier |
+| Bon à confier                        | À garder pour toi (au début)             |
+| ------------------------------------ | ---------------------------------------- |
+| Les tâches répétables avec une liste | La relation avec le client               |
+| Les compétences que tu n'as pas      | La stratégie et la relecture finale      |
+| Le surplus des semaines chargées     | Tout ce que tu ne peux pas bien vérifier |
 
 ## Sous-traite en sécurité
 

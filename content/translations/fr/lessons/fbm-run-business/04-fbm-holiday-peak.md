@@ -12,12 +12,12 @@ Pour beaucoup de produits, novembre et décembre apportent le plus de commandes 
 
 ## Ce qui change en haute saison
 
-| Quoi                | Exemple 2026                                                                                                                                                                                                                                                  |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Quoi                | Exemple 2026                                                                                                                                                                                                                                                     |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Prix des étiquettes | Les tarifs professionnels d'USPS Ground Advantage augmentent **du 4 octobre 2026 au 17 janvier 2027**, par exemple de $0.40 à $0.55 de plus pour les colis jusqu'à 3 lb. UPS et FedEx ajoutent une surtaxe résidentielle d'environ $0.50 à $0.80 dès fin octobre |
-| Délais de livraison | Les transporteurs sont plus chargés, donc les livraisons peuvent prendre un jour ou deux de plus                                                                                                                                                              |
-| Retours             | Les articles achetés **du 1er novembre au 31 décembre** peuvent être retournés jusqu'au **31 janvier**. Cela concerne les commandes expédiées par le vendeur, et Amazon dit que ce sera le cas chaque année                                                    |
-| Commandes           | Souvent plusieurs fois une semaine normale, surtout du Black Friday à la mi-décembre                                                                                                                                                                          |
+| Délais de livraison | Les transporteurs sont plus chargés, donc les livraisons peuvent prendre un jour ou deux de plus                                                                                                                                                                 |
+| Retours             | Les articles achetés **du 1er novembre au 31 décembre** peuvent être retournés jusqu'au **31 janvier**. Cela concerne les commandes expédiées par le vendeur, et Amazon dit que ce sera le cas chaque année                                                      |
+| Commandes           | Souvent plusieurs fois une semaine normale, surtout du Black Friday à la mi-décembre                                                                                                                                                                             |
 
 ## Ton plan pour la haute saison
 

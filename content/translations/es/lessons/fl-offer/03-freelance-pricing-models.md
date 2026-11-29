@@ -12,12 +12,12 @@ Cómo cobras importa tanto como cuánto cobras. Cobrar por horas te castiga por 
 
 ## Los cuatro modelos
 
-| Modelo        | Cómo funciona                                     | Bueno para                                                         | Ojo con                                                |
-| ------------- | ------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------ |
-| Por horas     | El cliente paga por el tiempo trabajado           | Alcance poco claro, tareas pequeñas continuas, primeros trabajos en marketplaces | Más rápido = menos pago; el cliente vigila el reloj |
-| Precio fijo   | Un precio por un paquete definido                 | Entregables claros (webs, automatizaciones)                        | Que el alcance crezca; necesitas un "no incluido" claro |
-| Por valor     | Precio ligado al valor para el cliente            | Resultados medibles (contactos, horas ahorradas)                   | Pide experiencia y confianza; más difícil para empezar |
-| Iguala mensual | Cuota mensual por trabajo continuo o disponibilidad | Planes de cuidado, contenido mensual, soporte                    | Hay que definir horas o entregables al mes             |
+| Modelo         | Cómo funciona                                       | Bueno para                                                                       | Ojo con                                                 |
+| -------------- | --------------------------------------------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Por horas      | El cliente paga por el tiempo trabajado             | Alcance poco claro, tareas pequeñas continuas, primeros trabajos en marketplaces | Más rápido = menos pago; el cliente vigila el reloj     |
+| Precio fijo    | Un precio por un paquete definido                   | Entregables claros (webs, automatizaciones)                                      | Que el alcance crezca; necesitas un "no incluido" claro |
+| Por valor      | Precio ligado al valor para el cliente              | Resultados medibles (contactos, horas ahorradas)                                 | Pide experiencia y confianza; más difícil para empezar  |
+| Iguala mensual | Cuota mensual por trabajo continuo o disponibilidad | Planes de cuidado, contenido mensual, soporte                                    | Hay que definir horas o entregables al mes              |
 
 ## Cuál usar
 

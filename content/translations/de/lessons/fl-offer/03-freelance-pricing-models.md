@@ -12,12 +12,12 @@ Wie du abrechnest, ist so wichtig wie die Höhe. Ein Stundensatz bestraft dich d
 
 ## Die vier Modelle
 
-| Modell       | So funktioniert es                                  | Gut für                                                           | Worauf du achten musst                              |
-| ------------ | --------------------------------------------------- | ----------------------------------------------------------------- | --------------------------------------------------- |
-| Stundensatz  | Der Kunde zahlt für die gearbeitete Zeit            | Unklarer Umfang, laufende kleine Aufgaben, frühe Marktplatz-Jobs  | Schneller = weniger Geld; Kunden schauen auf die Uhr |
-| Festpreis    | Ein Preis für ein klar definiertes Paket            | Klarer Lieferumfang (Websites, Automatisierungen)                 | Umfang wächst schleichend; du brauchst ein klares „nicht enthalten“ |
-| Wertbasiert  | Preis ist an den Wert für den Kunden gekoppelt      | Messbare Ergebnisse (Kontakte, gesparte Stunden)                  | Braucht Erfahrung und Vertrauen; zum Start schwerer |
-| Retainer     | Monatliche Gebühr für laufende Arbeit oder Verfügbarkeit | Pflegepläne, monatliche Inhalte, Support                     | Stunden oder Lieferumfang pro Monat müssen festgelegt sein |
+| Modell      | So funktioniert es                                       | Gut für                                                          | Worauf du achten musst                                              |
+| ----------- | -------------------------------------------------------- | ---------------------------------------------------------------- | ------------------------------------------------------------------- |
+| Stundensatz | Der Kunde zahlt für die gearbeitete Zeit                 | Unklarer Umfang, laufende kleine Aufgaben, frühe Marktplatz-Jobs | Schneller = weniger Geld; Kunden schauen auf die Uhr                |
+| Festpreis   | Ein Preis für ein klar definiertes Paket                 | Klarer Lieferumfang (Websites, Automatisierungen)                | Umfang wächst schleichend; du brauchst ein klares „nicht enthalten“ |
+| Wertbasiert | Preis ist an den Wert für den Kunden gekoppelt           | Messbare Ergebnisse (Kontakte, gesparte Stunden)                 | Braucht Erfahrung und Vertrauen; zum Start schwerer                 |
+| Retainer    | Monatliche Gebühr für laufende Arbeit oder Verfügbarkeit | Pflegepläne, monatliche Inhalte, Support                         | Stunden oder Lieferumfang pro Monat müssen festgelegt sein          |
 
 ## Welches du nutzt
 

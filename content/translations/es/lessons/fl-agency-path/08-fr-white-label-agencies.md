@@ -12,11 +12,11 @@ Las agencias a menudo necesitan manos extra. Si entregas con fiabilidad bajo su 
 
 ## ¿Es para ti?
 
-| A favor                                | En contra                              |
-| -------------------------------------- | -------------------------------------- |
-| Trabajo constante, sin esfuerzo de venta | Tarifa más baja                      |
-| Proyectos más grandes                  | No puedes mostrar el trabajo           |
-| Briefings claros                       | La agencia puede dejarte cuando quiera |
+| A favor                                  | En contra                              |
+| ---------------------------------------- | -------------------------------------- |
+| Trabajo constante, sin esfuerzo de venta | Tarifa más baja                        |
+| Proyectos más grandes                    | No puedes mostrar el trabajo           |
+| Briefings claros                         | La agencia puede dejarte cuando quiera |
 
 ## La oferta
 

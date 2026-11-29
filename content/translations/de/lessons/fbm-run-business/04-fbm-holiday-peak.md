@@ -12,12 +12,12 @@ Bei vielen Produkten bringen November und Dezember die meisten Bestellungen des 
 
 ## Was sich in der Hochsaison ändert
 
-| Was                | Beispiel 2026                                                                                                                                                                                                                                                         |
-| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Etikettenpreise    | Die Geschäftskundentarife von USPS Ground Advantage steigen **vom 4. Oktober 2026 bis zum 17. Januar 2027**, zum Beispiel um $0.40 bis $0.55 für Pakete bis 3 lb. UPS und FedEx erheben ab Ende Oktober einen Zuschlag für Privatadressen von etwa $0.50 bis $0.80 |
-| Lieferzeiten       | Die Versanddienste haben mehr zu tun, deshalb können sich Lieferungen um ein bis zwei Tage verzögern                                                                                                                                                                  |
-| Retouren           | Artikel, die **vom 1. November bis 31. Dezember** gekauft wurden, können bis zum **31. Januar** zurückgegeben werden. Das gilt für Bestellungen, die der Verkäufer selbst versendet, und Amazon sagt, dass es jedes Jahr so sein wird                                  |
-| Bestellungen       | Oft ein Mehrfaches einer normalen Woche, vor allem vom Black Friday bis Mitte Dezember                                                                                                                                                                                |
+| Was             | Beispiel 2026                                                                                                                                                                                                                                                      |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Etikettenpreise | Die Geschäftskundentarife von USPS Ground Advantage steigen **vom 4. Oktober 2026 bis zum 17. Januar 2027**, zum Beispiel um $0.40 bis $0.55 für Pakete bis 3 lb. UPS und FedEx erheben ab Ende Oktober einen Zuschlag für Privatadressen von etwa $0.50 bis $0.80 |
+| Lieferzeiten    | Die Versanddienste haben mehr zu tun, deshalb können sich Lieferungen um ein bis zwei Tage verzögern                                                                                                                                                               |
+| Retouren        | Artikel, die **vom 1. November bis 31. Dezember** gekauft wurden, können bis zum **31. Januar** zurückgegeben werden. Das gilt für Bestellungen, die der Verkäufer selbst versendet, und Amazon sagt, dass es jedes Jahr so sein wird                              |
+| Bestellungen    | Oft ein Mehrfaches einer normalen Woche, vor allem vom Black Friday bis Mitte Dezember                                                                                                                                                                             |
 
 ## Dein Plan für die Hochsaison
 

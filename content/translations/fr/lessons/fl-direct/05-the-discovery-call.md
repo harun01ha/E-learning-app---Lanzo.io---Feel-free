@@ -18,12 +18,12 @@ Lors du premier appel, la plupart des débutants parlent d'eux. Les meilleurs fr
 
 ## La structure de 20 minutes
 
-| Minutes   | Ce qu'il faut faire                                                                     |
-| --------- | --------------------------------------------------------------------------------------- |
-| 0 à 2     | Merci, programme : « Je vais te poser quelques questions, puis je te dirai comment je pourrais t'aider. » |
-| 2 à 12    | Questions (ci-dessous), prends des notes, reformule ce que tu as entendu                |
-| 12 à 17   | Explique comment tu t'y prendrais, avec un exemple pertinent                            |
-| 17 à 20   | Prochaine étape : « Je t'envoie une courte proposition d'ici jeudi. Ça te va ? »        |
+| Minutes | Ce qu'il faut faire                                                                                       |
+| ------- | --------------------------------------------------------------------------------------------------------- |
+| 0 à 2   | Merci, programme : « Je vais te poser quelques questions, puis je te dirai comment je pourrais t'aider. » |
+| 2 à 12  | Questions (ci-dessous), prends des notes, reformule ce que tu as entendu                                  |
+| 12 à 17 | Explique comment tu t'y prendrais, avec un exemple pertinent                                              |
+| 17 à 20 | Prochaine étape : « Je t'envoie une courte proposition d'ici jeudi. Ça te va ? »                          |
 
 ## Questions à poser
 

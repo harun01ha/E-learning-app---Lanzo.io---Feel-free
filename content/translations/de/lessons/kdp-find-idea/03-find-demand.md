@@ -1,6 +1,6 @@
 ---
 slug: kdp-find-demand
-title: „Finde Nachfrage: Suchleiste, Kategorien, ‚Kunden kauften auch‘“
+title: "Finde Nachfrage: Suchleiste, Kategorien, ‚Kunden kauften auch‘"
 summary: Nutze kostenlose Amazon-Funktionen, um Buchideen zu finden, nach denen Käufer:innen schon suchen. Starte breit und werde dann enger.
 outcome: Du hast eine Liste von mindestens 10 konkreten Suchbegriffen, die Käufer:innen in deinem Bereich nutzen.
 estCostText: Kostenlos

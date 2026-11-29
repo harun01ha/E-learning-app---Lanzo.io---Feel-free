@@ -20,11 +20,11 @@ Bitte um Feedback als konkrete Änderungen („mach den Button größer“), nic
 
 ## Sortiere jeden Wunsch
 
-| Wunsch                                              | Was es ist       | Was du tust                                   |
-| --------------------------------------------------- | ---------------- | --------------------------------------------- |
-| Etwas passt nicht zum Briefing                      | Dein Fehler      | Beheben, kostenlos, zählt nicht als Runde     |
-| Änderung innerhalb der Lieferergebnisse             | Überarbeitung    | In der aktuellen Runde enthalten              |
-| Neue Seite, Funktion, Integration oder Änderung des Briefings | Neue Arbeit | Änderungsanfrage (unten)               |
+| Wunsch                                                        | Was es ist    | Was du tust                               |
+| ------------------------------------------------------------- | ------------- | ----------------------------------------- |
+| Etwas passt nicht zum Briefing                                | Dein Fehler   | Beheben, kostenlos, zählt nicht als Runde |
+| Änderung innerhalb der Lieferergebnisse                       | Überarbeitung | In der aktuellen Runde enthalten          |
+| Neue Seite, Funktion, Integration oder Änderung des Briefings | Neue Arbeit   | Änderungsanfrage (unten)                  |
 
 ## Die Änderungsanfrage
 

@@ -12,13 +12,13 @@ Como freelancer en solitario, los errores son pequeños. Como agencia, firmas co
 
 ## Lista de comprobación
 
-| Área                   | Qué comprobar                                                                       |
-| ---------------------- | ----------------------------------------------------------------------------------- |
-| Empresa                | LLC (EE. UU.) o sociedad (UE) para separar el riesgo personal                       |
-| Seguro                 | Responsabilidad civil profesional que cubra el trabajo de los subcontratistas       |
-| Contratos              | Contrato marco (MSA) con clientes, acuerdos con subcontratistas                     |
-| Situación laboral      | Los subcontratistas que trabajan como empleados pueden ser empleados legalmente     |
-| Cuentas                | Banco de empresa aparte, contabilidad, alta fiscal                                  |
+| Área              | Qué comprobar                                                                   |
+| ----------------- | ------------------------------------------------------------------------------- |
+| Empresa           | LLC (EE. UU.) o sociedad (UE) para separar el riesgo personal                   |
+| Seguro            | Responsabilidad civil profesional que cubra el trabajo de los subcontratistas   |
+| Contratos         | Contrato marco (MSA) con clientes, acuerdos con subcontratistas                 |
+| Situación laboral | Los subcontratistas que trabajan como empleados pueden ser empleados legalmente |
+| Cuentas           | Banco de empresa aparte, contabilidad, alta fiscal                              |
 
 ## Hazlo paso a paso
 

@@ -24,12 +24,12 @@ Und aus deinem Startbudget: **Wie viel hast du insgesamt ausgegeben**, vergliche
 
 ## Die Entscheidung (unsere Richtwerte)
 
-| Was du siehst                                                                                           | Entscheidung                                                                                                                         |
-| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Marge um 20 % oder mehr, Verkäufe stabil oder steigend, Account Health grün                              | **Weitermachen.** Bestelle nach, halte die Werbung nahe am Break-even und sieh dir die Phase „Das Geschäft Monat für Monat führen“ an |
-| Die Verkäufe sind echt, aber eine Sache bremst: Preis, Fotos, Etikettenkosten, Werbung, Lieferdatum     | **Ändere** diese eine Sache. Prüfe nach 4 bis 6 Wochen erneut                                                                        |
-| Die Verkäufe sind gut, aber die Marge ist dünn, weil der Versand zu viel kostet                         | **Ändere, wie du versendest:** eine kleinere Versandtasche, ein anderer Dienst oder teste FBA (Phase „Prime, FBA und dein zweites Produkt“) |
-| Wenige Verkäufe nach den Korrekturen, jeden Monat Verluste oder du hast dein Maximum erreicht           | **Aufhören.** Kein neuer Bestand, keine Werbung mehr. Verkaufe ab, was du hast                                                       |
+| Was du siehst                                                                                       | Entscheidung                                                                                                                                |
+| --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Marge um 20 % oder mehr, Verkäufe stabil oder steigend, Account Health grün                         | **Weitermachen.** Bestelle nach, halte die Werbung nahe am Break-even und sieh dir die Phase „Das Geschäft Monat für Monat führen“ an       |
+| Die Verkäufe sind echt, aber eine Sache bremst: Preis, Fotos, Etikettenkosten, Werbung, Lieferdatum | **Ändere** diese eine Sache. Prüfe nach 4 bis 6 Wochen erneut                                                                               |
+| Die Verkäufe sind gut, aber die Marge ist dünn, weil der Versand zu viel kostet                     | **Ändere, wie du versendest:** eine kleinere Versandtasche, ein anderer Dienst oder teste FBA (Phase „Prime, FBA und dein zweites Produkt“) |
+| Wenige Verkäufe nach den Korrekturen, jeden Monat Verluste oder du hast dein Maximum erreicht       | **Aufhören.** Kein neuer Bestand, keine Werbung mehr. Verkaufe ab, was du hast                                                              |
 
 ## Wenn du weitermachst oder etwas änderst
 

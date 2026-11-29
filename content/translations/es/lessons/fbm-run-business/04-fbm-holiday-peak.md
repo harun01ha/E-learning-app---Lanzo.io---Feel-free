@@ -12,12 +12,12 @@ Para muchos productos, noviembre y diciembre traen más pedidos que ningún otro
 
 ## Qué cambia en temporada alta
 
-| Qué                 | Ejemplo de 2026                                                                                                                                                                                                                                       |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Qué                 | Ejemplo de 2026                                                                                                                                                                                                                                                        |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Precio de etiquetas | Las tarifas comerciales de USPS Ground Advantage suben **del 4 de octubre de 2026 al 17 de enero de 2027**, por ejemplo entre $0.40 y $0.55 más para paquetes de hasta 3 lb. UPS y FedEx añaden un recargo residencial de entre $0.50 y $0.80 desde finales de octubre |
-| Plazos de entrega   | Los transportistas tienen más trabajo, así que las entregas pueden retrasarse uno o dos días                                                                                                                                                          |
-| Devoluciones        | Los artículos comprados **del 1 de noviembre al 31 de diciembre** se pueden devolver hasta el **31 de enero**. Esto se aplica a los pedidos enviados por el vendedor, y Amazon dice que ocurrirá todos los años                                        |
-| Pedidos             | A menudo varias veces una semana normal, sobre todo del Black Friday a mediados de diciembre                                                                                                                                                          |
+| Plazos de entrega   | Los transportistas tienen más trabajo, así que las entregas pueden retrasarse uno o dos días                                                                                                                                                                           |
+| Devoluciones        | Los artículos comprados **del 1 de noviembre al 31 de diciembre** se pueden devolver hasta el **31 de enero**. Esto se aplica a los pedidos enviados por el vendedor, y Amazon dice que ocurrirá todos los años                                                        |
+| Pedidos             | A menudo varias veces una semana normal, sobre todo del Black Friday a mediados de diciembre                                                                                                                                                                           |
 
 ## Tu plan para la temporada alta
 

@@ -12,13 +12,13 @@ In einem Team funktioniert „ich merk es mir“ nicht. Alle müssen sehen, wer 
 
 ## Die Regeln
 
-| Regel                        | Beispiel                                          |
-| ---------------------------- | ------------------------------------------------- |
-| Ein Board                    | Alle Projekte, alle Personen                      |
-| Ein Verantwortlicher pro Karte | Auch wenn mehrere helfen                        |
-| Fristen                      | Interne Frist 2 Tage vor der des Kunden           |
-| Wöchentlicher Check-in       | 20 Minuten, montags                               |
-| Schriftliche Updates         | Auf der Karte, nicht in privaten Chats            |
+| Regel                          | Beispiel                                |
+| ------------------------------ | --------------------------------------- |
+| Ein Board                      | Alle Projekte, alle Personen            |
+| Ein Verantwortlicher pro Karte | Auch wenn mehrere helfen                |
+| Fristen                        | Interne Frist 2 Tage vor der des Kunden |
+| Wöchentlicher Check-in         | 20 Minuten, montags                     |
+| Schriftliche Updates           | Auf der Karte, nicht in privaten Chats  |
 
 ## Schritt für Schritt
 

@@ -32,11 +32,11 @@ Busca en Google Maps 10 negocios cercanos del tipo que te interesa (por ejemplo 
 
 ## Lee tus notas
 
-| Señal                                                        | Nuestra pauta                          |
-| ------------------------------------------------------------ | -------------------------------------- |
-| Ofertas de trabajo recientes para tu servicio exacto         | Al menos 5 por semana en un marketplace |
-| Anuncios de vendedores nuevos con reseñas                    | Al menos 2 o 3 en las primeras páginas |
-| Negocios de tu tipo objetivo que claramente tienen el problema | Al menos 4 de 10                       |
+| Señal                                                          | Nuestra pauta                           |
+| -------------------------------------------------------------- | --------------------------------------- |
+| Ofertas de trabajo recientes para tu servicio exacto           | Al menos 5 por semana en un marketplace |
+| Anuncios de vendedores nuevos con reseñas                      | Al menos 2 o 3 en las primeras páginas  |
+| Negocios de tu tipo objetivo que claramente tienen el problema | Al menos 4 de 10                        |
 
 Cumples dos o tres: adelante. Cumples una o ninguna: prueba otra forma de buscar, otro tipo de cliente o el siguiente servicio de tu tabla de puntuación.
 

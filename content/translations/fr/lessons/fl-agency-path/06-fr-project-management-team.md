@@ -12,13 +12,13 @@ En équipe, « je m'en souviendrai » ne marche pas. Chacun doit voir qui s'occu
 
 ## Les règles
 
-| Règle                          | Exemple                                         |
-| ------------------------------ | ----------------------------------------------- |
-| Un seul tableau                | Tous les projets, toutes les personnes          |
-| Un responsable par carte       | Même si plusieurs personnes aident              |
-| Échéances                      | Échéance interne 2 jours avant celle du client  |
-| Point hebdomadaire             | 20 minutes, le lundi                            |
-| Mises à jour écrites           | Sur la carte, pas dans des discussions privées  |
+| Règle                    | Exemple                                        |
+| ------------------------ | ---------------------------------------------- |
+| Un seul tableau          | Tous les projets, toutes les personnes         |
+| Un responsable par carte | Même si plusieurs personnes aident             |
+| Échéances                | Échéance interne 2 jours avant celle du client |
+| Point hebdomadaire       | 20 minutes, le lundi                           |
+| Mises à jour écrites     | Sur la carte, pas dans des discussions privées |
 
 ## Fais-le étape par étape
 

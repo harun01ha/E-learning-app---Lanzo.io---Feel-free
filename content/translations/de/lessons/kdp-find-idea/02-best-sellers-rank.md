@@ -1,6 +1,6 @@
 ---
 slug: kdp-best-sellers-rank
-title: „Best Sellers Rank: was er dir sagt und was nicht“
+title: "Best Sellers Rank: was er dir sagt und was nicht"
 summary: Lerne, wie du den Best Sellers Rank (BSR) eines Buchs liest, wie du damit prüfst, ob sich eine Art von Buch verkauft, und wo seine Grenzen liegen.
 outcome: Du kannst den BSR nutzen, um zu beurteilen, ob sich ähnliche Bücher verkaufen, ohne ihm zu sehr zu vertrauen.
 estCostText: Kostenlos

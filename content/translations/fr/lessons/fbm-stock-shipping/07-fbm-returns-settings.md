@@ -26,10 +26,10 @@ Dans **Settings → Return settings** (Paramètres → Paramètres de retours) :
 
 ## Délais quand un retour arrive
 
-| Quand                                    | Tu dois                                                            |
-| ---------------------------------------- | ------------------------------------------------------------------ |
-| Une demande de retour attend ton examen  | Répondre sous 24 heures                                            |
-| L'article retourné t'arrive              | Rembourser sous **4 jours calendaires** (depuis le 26 janvier 2026) |
+| Quand                                   | Tu dois                                                             |
+| --------------------------------------- | ------------------------------------------------------------------- |
+| Une demande de retour attend ton examen | Répondre sous 24 heures                                             |
+| L'article retourné t'arrive             | Rembourser sous **4 jours calendaires** (depuis le 26 janvier 2026) |
 
 Si tu rates les 4 jours, Amazon peut **rembourser automatiquement**, et un remboursement automatique ne peut généralement pas être récupéré ensuite via SAFE-T (phase « Gère tes opérations au quotidien »).
 

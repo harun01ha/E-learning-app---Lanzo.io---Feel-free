@@ -12,11 +12,11 @@ Les agences ont souvent besoin de bras en plus. Si tu livres de façon fiable so
 
 ## Est-ce fait pour toi ?
 
-| Plus                                   | Moins                                  |
-| -------------------------------------- | -------------------------------------- |
-| Travail régulier, sans effort de vente | Tarif plus bas                         |
-| Projets plus gros                      | Impossible de montrer le travail       |
-| Briefs clairs                          | L'agence peut te lâcher à tout moment  |
+| Plus                                   | Moins                                 |
+| -------------------------------------- | ------------------------------------- |
+| Travail régulier, sans effort de vente | Tarif plus bas                        |
+| Projets plus gros                      | Impossible de montrer le travail      |
+| Briefs clairs                          | L'agence peut te lâcher à tout moment |
 
 ## L'offre
 

@@ -12,19 +12,19 @@ El contacto directo funciona cuando escribes a los negocios adecuados con un mot
 
 ## Dónde encontrarlos
 
-| Fuente                   | Cómo usarla                                                                                              |
-| ------------------------ | -------------------------------------------------------------------------------------------------------- |
-| Google Maps              | Busca "[tipo de negocio] [ciudad]". Abre las webs. Anota quién tiene el problema que tú resuelves        |
-| LinkedIn                 | Busca empresas por sector y tamaño; encuentra al dueño o al responsable adecuado                         |
-| Directorios del sector   | Las asociaciones y los directorios listan a sus miembros (clínicas, arquitectos, agencias)               |
-| Ofertas de empleo        | Las empresas que buscan a alguien para un puesto en el que puedes ayudar (p. ej. "asistente de marketing") pueden necesitar tu servicio |
-| Comunidades y eventos    | Grupos de negocios locales, encuentros del sector                                                        |
+| Fuente                 | Cómo usarla                                                                                                                             |
+| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Google Maps            | Busca "[tipo de negocio] [ciudad]". Abre las webs. Anota quién tiene el problema que tú resuelves                                       |
+| LinkedIn               | Busca empresas por sector y tamaño; encuentra al dueño o al responsable adecuado                                                        |
+| Directorios del sector | Las asociaciones y los directorios listan a sus miembros (clínicas, arquitectos, agencias)                                              |
+| Ofertas de empleo      | Las empresas que buscan a alguien para un puesto en el que puedes ayudar (p. ej. "asistente de marketing") pueden necesitar tu servicio |
+| Comunidades y eventos  | Grupos de negocios locales, encuentros del sector                                                                                       |
 
 ## Qué anotar de cada cliente potencial
 
-| Negocio                   | Web         | Persona de contacto y cargo | Dónde contactarla         | El problema que noté                              |
-| ------------------------- | ----------- | --------------------------- | ------------------------- | ------------------------------------------------- |
-| Ejemplo Fisio Lyon        | example.com | Dueña, Dra. X               | Formulario de contacto, LinkedIn | Sin reserva online; web lenta en el móvil  |
+| Negocio            | Web         | Persona de contacto y cargo | Dónde contactarla                | El problema que noté                      |
+| ------------------ | ----------- | --------------------------- | -------------------------------- | ----------------------------------------- |
+| Ejemplo Fisio Lyon | example.com | Dueña, Dra. X               | Formulario de contacto, LinkedIn | Sin reserva online; web lenta en el móvil |
 
 La columna **problema que noté** es la más importante. Es el motivo por el que tu mensaje no es spam.
 

@@ -20,11 +20,11 @@ Pide los comentarios como cambios concretos ("haz el botón más grande"), no co
 
 ## Clasifica cada petición
 
-| Petición                                          | Qué es         | Qué haces                                     |
-| ------------------------------------------------- | -------------- | --------------------------------------------- |
-| Algo no coincide con el encargo                   | Un arreglo tuyo | Lo arreglas, sin coste, no gasta una ronda    |
-| Un cambio dentro de los entregables               | Revisión       | Se incluye en la ronda actual                 |
-| Página, función, integración o cambio de encargo nuevos | Trabajo nuevo | Solicitud de cambio (abajo)                |
+| Petición                                                | Qué es          | Qué haces                                  |
+| ------------------------------------------------------- | --------------- | ------------------------------------------ |
+| Algo no coincide con el encargo                         | Un arreglo tuyo | Lo arreglas, sin coste, no gasta una ronda |
+| Un cambio dentro de los entregables                     | Revisión        | Se incluye en la ronda actual              |
+| Página, función, integración o cambio de encargo nuevos | Trabajo nuevo   | Solicitud de cambio (abajo)                |
 
 ## La solicitud de cambio
 

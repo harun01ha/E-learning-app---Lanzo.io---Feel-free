@@ -12,13 +12,13 @@ Con un equipo, "ya me acordaré" no funciona. Todos necesitan ver quién se enca
 
 ## Las reglas
 
-| Regla                         | Ejemplo                                           |
-| ----------------------------- | ------------------------------------------------- |
-| Un solo tablero               | Todos los proyectos, todas las personas           |
-| Un responsable por tarjeta    | Aunque ayuden varias personas                     |
-| Plazos                        | Plazo interno 2 días antes que el del cliente     |
-| Reunión semanal               | 20 minutos, el lunes                              |
-| Actualizaciones por escrito   | En la tarjeta, no en chats privados               |
+| Regla                       | Ejemplo                                       |
+| --------------------------- | --------------------------------------------- |
+| Un solo tablero             | Todos los proyectos, todas las personas       |
+| Un responsable por tarjeta  | Aunque ayuden varias personas                 |
+| Plazos                      | Plazo interno 2 días antes que el del cliente |
+| Reunión semanal             | 20 minutos, el lunes                          |
+| Actualizaciones por escrito | En la tarjeta, no en chats privados           |
 
 ## Hazlo paso a paso
 

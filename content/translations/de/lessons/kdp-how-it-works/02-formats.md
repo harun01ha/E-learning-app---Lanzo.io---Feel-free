@@ -1,6 +1,6 @@
 ---
 slug: kdp-formats
-title: „E-Book, Taschenbuch, gebundenes Buch, Hörbuch: die Formate“
+title: "E-Book, Taschenbuch, gebundenes Buch, Hörbuch: die Formate"
 summary: Vergleiche die vier Formate, die du über KDP verkaufen kannst, was jedes braucht und mit welchem du anfängst.
 outcome: Du weißt, welche Formate zu deinem Buch passen und warum wir mit E-Book plus Taschenbuch anfangen.
 estCostText: Kostenlos

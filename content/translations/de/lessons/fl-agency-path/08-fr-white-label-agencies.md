@@ -12,10 +12,10 @@ Agenturen brauchen oft zusätzliche Hände. Wenn du zuverlässig unter ihrer Mar
 
 ## Passt das zu dir?
 
-| Plus                                  | Minus                                  |
-| ------------------------------------- | -------------------------------------- |
-| Stetige Arbeit, kein Vertriebsaufwand | Niedrigerer Satz                       |
-| Größere Projekte                      | Du kannst die Arbeit nicht zeigen      |
+| Plus                                  | Minus                                         |
+| ------------------------------------- | --------------------------------------------- |
+| Stetige Arbeit, kein Vertriebsaufwand | Niedrigerer Satz                              |
+| Größere Projekte                      | Du kannst die Arbeit nicht zeigen             |
 | Klare Briefings                       | Die Agentur kann dich jederzeit fallen lassen |
 
 ## Das Angebot

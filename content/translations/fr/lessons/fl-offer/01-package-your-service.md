@@ -12,16 +12,16 @@ Les clients ont du mal à acheter du « design web, 30 $ de l'heure », parce qu
 
 ## Le modèle d'offre
 
-| Partie            | Exemple (automatisation par IA)                                                                                                                                         |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Nom               | Lead Autopilot                                                                                                                                                          |
-| Pour              | Petits cabinets de conseil et agences qui reçoivent des demandes via un formulaire de site                                                                              |
-| Résultat          | Chaque demande triée, enregistrée et traitée en moins de 5 minutes, sans copier-coller                                                                                  |
+| Partie            | Exemple (automatisation par IA)                                                                                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nom               | Lead Autopilot                                                                                                                                                            |
+| Pour              | Petits cabinets de conseil et agences qui reçoivent des demandes via un formulaire de site                                                                                |
+| Résultat          | Chaque demande triée, enregistrée et traitée en moins de 5 minutes, sans copier-coller                                                                                    |
 | Livrables         | Une automatisation (formulaire → tri par IA → CRM ou feuille de calcul → e-mail de réponse → rappel), rapport de test, document d'une page, appel de remise de 20 minutes |
-| Délai             | 7 jours ouvrés à partir de la réception des accès                                                                                                                       |
-| Le client fournit | L'accès au formulaire, à la messagerie et au CRM ; la validation du texte de l'e-mail de réponse                                                                       |
-| Prix              | Prix fixe (tu le fixeras dans la leçon 4)                                                                                                                               |
-| Non inclus        | Modifications du site, abonnements payants aux outils, support continu (proposé séparément)                                                                             |
+| Délai             | 7 jours ouvrés à partir de la réception des accès                                                                                                                         |
+| Le client fournit | L'accès au formulaire, à la messagerie et au CRM ; la validation du texte de l'e-mail de réponse                                                                          |
+| Prix              | Prix fixe (tu le fixeras dans la leçon 4)                                                                                                                                 |
+| Non inclus        | Modifications du site, abonnements payants aux outils, support continu (proposé séparément)                                                                               |
 
 ## Règles pour un bon forfait
 

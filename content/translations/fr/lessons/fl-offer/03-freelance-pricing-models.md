@@ -12,12 +12,12 @@ La façon dont tu factures compte autant que le montant. Le tarif horaire te pé
 
 ## Les quatre modèles
 
-| Modèle           | Comment ça marche                                       | Convient pour                                                           | Attention à                                           |
-| ---------------- | ------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------- |
-| À l'heure        | Le client paie le temps travaillé                       | Périmètre flou, petites tâches continues, premières missions sur les places de marché | Plus rapide = moins payé ; le client surveille l'horloge |
-| Prix fixe        | Un prix pour un forfait défini                          | Livrables clairs (sites, automatisations)                               | Le périmètre qui gonfle ; il faut un « non inclus » clair |
-| Selon la valeur  | Prix lié à la valeur pour le client                     | Résultats mesurables (contacts, heures gagnées)                         | Demande de l'expérience et de la confiance ; plus dur pour débuter |
-| Abonnement mensuel | Somme mensuelle pour un travail continu ou une disponibilité | Suivi, contenu mensuel, support                                    | Il faut définir des heures ou des livrables par mois  |
+| Modèle             | Comment ça marche                                            | Convient pour                                                                         | Attention à                                                        |
+| ------------------ | ------------------------------------------------------------ | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| À l'heure          | Le client paie le temps travaillé                            | Périmètre flou, petites tâches continues, premières missions sur les places de marché | Plus rapide = moins payé ; le client surveille l'horloge           |
+| Prix fixe          | Un prix pour un forfait défini                               | Livrables clairs (sites, automatisations)                                             | Le périmètre qui gonfle ; il faut un « non inclus » clair          |
+| Selon la valeur    | Prix lié à la valeur pour le client                          | Résultats mesurables (contacts, heures gagnées)                                       | Demande de l'expérience et de la confiance ; plus dur pour débuter |
+| Abonnement mensuel | Somme mensuelle pour un travail continu ou une disponibilité | Suivi, contenu mensuel, support                                                       | Il faut définir des heures ou des livrables par mois               |
 
 ## Lequel utiliser
 

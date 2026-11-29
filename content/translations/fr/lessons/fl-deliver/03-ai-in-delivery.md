@@ -16,10 +16,10 @@ Informations générales, pas un conseil juridique. Pour les contrats avec de gr
 
 ## 1. Confidentialité : ce qui peut entrer dans les outils d'IA
 
-| En général sans souci                                     | Il faut d'abord l'accord du client                          | Jamais                                                                    |
-| --------------------------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------- |
-| Informations publiques (leur site, publications publiques) | Documents internes, stratégies, contenu non publié          | Mots de passe, clés d'API, données de carte                               |
-| Tes propres brouillons sans détails du client             | Listes de clients, e-mails, enregistrements                 | Données de santé, financières ou d'enfants sans accord en bonne et due forme |
+| En général sans souci                                      | Il faut d'abord l'accord du client                 | Jamais                                                                       |
+| ---------------------------------------------------------- | -------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Informations publiques (leur site, publications publiques) | Documents internes, stratégies, contenu non publié | Mots de passe, clés d'API, données de carte                                  |
+| Tes propres brouillons sans détails du client              | Listes de clients, e-mails, enregistrements        | Données de santé, financières ou d'enfants sans accord en bonne et due forme |
 
 Avant d'utiliser un outil d'IA pour le travail d'un client, regarde ses réglages de données (par exemple, si ce que tu écris peut servir à l'entraîner) et prends des formules pro ou équipe, plus protectrices, quand c'est nécessaire.
 

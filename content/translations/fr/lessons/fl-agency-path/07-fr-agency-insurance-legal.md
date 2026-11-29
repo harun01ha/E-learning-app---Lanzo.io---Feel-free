@@ -12,13 +12,13 @@ Freelance en solo, les erreurs sont petites. En agence, tu signes de plus gros c
 
 ## Liste de contrôle
 
-| Domaine               | À vérifier                                                                            |
-| --------------------- | ------------------------------------------------------------------------------------- |
-| Société               | LLC (États-Unis) ou société (UE) pour séparer le risque personnel                     |
-| Assurance             | Responsabilité civile professionnelle couvrant le travail des sous-traitants          |
-| Contrats              | Contrat-cadre (MSA) client, contrats de sous-traitance                                |
+| Domaine                 | À vérifier                                                                                 |
+| ----------------------- | ------------------------------------------------------------------------------------------ |
+| Société                 | LLC (États-Unis) ou société (UE) pour séparer le risque personnel                          |
+| Assurance               | Responsabilité civile professionnelle couvrant le travail des sous-traitants               |
+| Contrats                | Contrat-cadre (MSA) client, contrats de sous-traitance                                     |
 | Statut des travailleurs | Des sous-traitants qui travaillent comme des salariés peuvent légalement être des salariés |
-| Comptes               | Compte bancaire professionnel séparé, comptabilité, immatriculation fiscale           |
+| Comptes                 | Compte bancaire professionnel séparé, comptabilité, immatriculation fiscale                |
 
 ## Fais-le étape par étape
 

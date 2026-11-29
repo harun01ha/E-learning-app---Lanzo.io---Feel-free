@@ -32,11 +32,11 @@ Suche in Google Maps 10 Unternehmen deiner Zielbranche in der Nähe (zum Beispie
 
 ## Lies deine Notizen
 
-| Signal                                                    | Unsere Richtlinie                            |
-| --------------------------------------------------------- | -------------------------------------------- |
-| Aktuelle Jobanzeigen für genau deinen Service             | Mindestens 5 pro Woche auf einem Marktplatz  |
-| Gigs neuerer Anbieter mit Bewertungen                     | Mindestens 2 oder 3 auf den ersten Seiten    |
-| Unternehmen deiner Zielbranche, die das Problem klar haben | Mindestens 4 von 10                          |
+| Signal                                                     | Unsere Richtlinie                           |
+| ---------------------------------------------------------- | ------------------------------------------- |
+| Aktuelle Jobanzeigen für genau deinen Service              | Mindestens 5 pro Woche auf einem Marktplatz |
+| Gigs neuerer Anbieter mit Bewertungen                      | Mindestens 2 oder 3 auf den ersten Seiten   |
+| Unternehmen deiner Zielbranche, die das Problem klar haben | Mindestens 4 von 10                         |
 
 Du erfüllst zwei oder drei: Du kannst loslegen. Du erfüllst eines oder keines: Probiere andere Suchbegriffe, eine andere Kundengruppe oder den nächsten Service auf deiner Bewertungstabelle.
 

@@ -25,11 +25,11 @@ Ofrecer un vídeo breve personalizado o una lista de 3 observaciones no es traba
 
 ## Cómo usar bien la IA
 
-| Buen uso                                               | Mal uso                                                       |
-| ------------------------------------------------------ | ------------------------------------------------------------- |
-| Resumir su web para ayudarte a detectar problemas      | Enviar mensajes de IA que no has leído                        |
-| Sugerir tres formas de redactar tu frase de apertura   | Inventar datos sobre su negocio                               |
-| Revisar la longitud y la claridad de tu mensaje        | Personalizar en masa miles de emails con falsos cumplidos     |
+| Buen uso                                             | Mal uso                                                   |
+| ---------------------------------------------------- | --------------------------------------------------------- |
+| Resumir su web para ayudarte a detectar problemas    | Enviar mensajes de IA que no has leído                    |
+| Sugerir tres formas de redactar tu frase de apertura | Inventar datos sobre su negocio                           |
+| Revisar la longitud y la claridad de tu mensaje      | Personalizar en masa miles de emails con falsos cumplidos |
 
 Comprueba siempre tú mismo cada afirmación sobre su negocio.
 

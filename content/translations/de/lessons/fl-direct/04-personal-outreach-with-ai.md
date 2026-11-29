@@ -25,10 +25,10 @@ Ein kurzes persönliches Video oder eine Liste mit 3 Beobachtungen anzubieten is
 
 ## Wie du KI gut nutzt
 
-| Gute Nutzung                                             | Schlechte Nutzung                                                |
-| -------------------------------------------------------- | ---------------------------------------------------------------- |
-| Ihre Website zusammenfassen, um Probleme zu erkennen     | KI-Nachrichten verschicken, die du nicht gelesen hast            |
-| Drei Formulierungen für deinen Einstiegssatz vorschlagen | Fakten über ihr Geschäft erfinden                                |
+| Gute Nutzung                                             | Schlechte Nutzung                                                       |
+| -------------------------------------------------------- | ----------------------------------------------------------------------- |
+| Ihre Website zusammenfassen, um Probleme zu erkennen     | KI-Nachrichten verschicken, die du nicht gelesen hast                   |
+| Drei Formulierungen für deinen Einstiegssatz vorschlagen | Fakten über ihr Geschäft erfinden                                       |
 | Deine Nachricht auf Länge und Klarheit prüfen            | Tausende E-Mails mit falschen Komplimenten massenhaft „personalisieren“ |
 
 Prüf jede Aussage über ihr Geschäft immer selbst.

@@ -12,14 +12,14 @@ Prometes a tus clientes que serán dueños del trabajo. Pero si lo hizo un subco
 
 ## Cláusulas imprescindibles
 
-| Cláusula               | Dice                                                                      |
-| ---------------------- | ------------------------------------------------------------------------- |
-| Alcance y pago         | Tarea, precio, fecha de pago                                              |
-| Cesión de la PI        | Todos los derechos sobre el trabajo pasan a ti al pagar                   |
-| Confidencialidad       | La información del cliente se mantiene privada                            |
-| No captación           | No trabajarán directamente para tus clientes durante un periodo           |
-| Calidad                | Tu lista de comprobación y las rondas de revisión                         |
-| Uso de IA              | Si se pueden usar herramientas de IA, y cómo                              |
+| Cláusula         | Dice                                                            |
+| ---------------- | --------------------------------------------------------------- |
+| Alcance y pago   | Tarea, precio, fecha de pago                                    |
+| Cesión de la PI  | Todos los derechos sobre el trabajo pasan a ti al pagar         |
+| Confidencialidad | La información del cliente se mantiene privada                  |
+| No captación     | No trabajarán directamente para tus clientes durante un periodo |
+| Calidad          | Tu lista de comprobación y las rondas de revisión               |
+| Uso de IA        | Si se pueden usar herramientas de IA, y cómo                    |
 
 ::: callout warning
 Las reglas de no captación y de no competencia cambian según el país y el estado de EE. UU. Pide a un abogado local que revise tu plantilla. Esto es una guía general, no asesoramiento legal.

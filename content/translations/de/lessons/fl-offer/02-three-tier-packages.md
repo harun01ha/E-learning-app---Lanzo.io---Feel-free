@@ -14,11 +14,11 @@ Bei einem einzigen Preis entscheiden Kunden „Ja oder Nein“. Bei dreien entsc
 
 Ändere den **Umfang**, nicht die Qualität. Jede Stufe muss gut gemacht sein.
 
-| Stufe    | Beispiel (Website für ein kleines Unternehmen)                                                                    |
-| -------- | ----------------------------------------------------------------------------------------------------------------- |
-| Starter  | Einseitige Website, Kontaktformular, mobilfreundlich, 1 Änderungsrunde, 5 Tage                                    |
-| Standard | Bis zu 5 Seiten, Buchungslink, einfache Suchmaschinen-Einrichtung, 2 Änderungsrunden, 10 Tage, Übergabevideo      |
-| Premium  | Bis zu 8 Seiten, alles aus Standard, Texte schreiben, Geschwindigkeitsoptimierung, 1 Monat Pflegeplan inklusive   |
+| Stufe    | Beispiel (Website für ein kleines Unternehmen)                                                                  |
+| -------- | --------------------------------------------------------------------------------------------------------------- |
+| Starter  | Einseitige Website, Kontaktformular, mobilfreundlich, 1 Änderungsrunde, 5 Tage                                  |
+| Standard | Bis zu 5 Seiten, Buchungslink, einfache Suchmaschinen-Einrichtung, 2 Änderungsrunden, 10 Tage, Übergabevideo    |
+| Premium  | Bis zu 8 Seiten, alles aus Standard, Texte schreiben, Geschwindigkeitsoptimierung, 1 Monat Pflegeplan inklusive |
 
 ## Regeln
 

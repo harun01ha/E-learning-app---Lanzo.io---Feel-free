@@ -14,13 +14,13 @@ Muchas agencias nuevas aumentan sus ingresos y pierden dinero. Pagan a los subco
 
 **Margen bruto = (precio al cliente − coste del subcontratista) ÷ precio al cliente**
 
-| Concepto                  | Ejemplo |
-| ------------------------- | ------- |
-| Precio al cliente         | $4,000  |
-| Subcontratista            | $1,800  |
-| Beneficio bruto           | $2,200  |
-| Margen bruto              | 55 %    |
-| Tus horas de gestión      | 10 h    |
+| Concepto             | Ejemplo |
+| -------------------- | ------- |
+| Precio al cliente    | $4,000  |
+| Subcontratista       | $1,800  |
+| Beneficio bruto      | $2,200  |
+| Margen bruto         | 55 %    |
+| Tus horas de gestión | 10 h    |
 
 Después resta las herramientas, las ventas y tu tiempo. Si queda poco, sube el precio o ajusta el proceso.
 

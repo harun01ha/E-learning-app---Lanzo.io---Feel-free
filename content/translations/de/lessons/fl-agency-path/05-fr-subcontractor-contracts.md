@@ -12,14 +12,14 @@ Du versprichst Kunden, dass ihnen die Arbeit gehört. Hat sie aber ein Subuntern
 
 ## Unverzichtbare Klauseln
 
-| Klausel                | Regelt                                                              |
-| ---------------------- | ------------------------------------------------------------------- |
-| Umfang und Bezahlung   | Aufgabe, Preis, Zahlungsdatum                                       |
+| Klausel                             | Regelt                                                        |
+| ----------------------------------- | ------------------------------------------------------------- |
+| Umfang und Bezahlung                | Aufgabe, Preis, Zahlungsdatum                                 |
 | Übertragung des geistigen Eigentums | Alle Rechte an der Arbeit gehen mit der Zahlung auf dich über |
-| Vertraulichkeit        | Kundeninformationen bleiben privat                                  |
-| Abwerbeverbot          | Sie arbeiten für einen Zeitraum nicht direkt für deine Kunden       |
-| Qualität               | Deine Checkliste und die Korrekturrunden                            |
-| KI-Nutzung             | Ob und wie KI-Tools verwendet werden dürfen                         |
+| Vertraulichkeit                     | Kundeninformationen bleiben privat                            |
+| Abwerbeverbot                       | Sie arbeiten für einen Zeitraum nicht direkt für deine Kunden |
+| Qualität                            | Deine Checkliste und die Korrekturrunden                      |
+| KI-Nutzung                          | Ob und wie KI-Tools verwendet werden dürfen                   |
 
 ::: callout warning
 Regeln zu Abwerbe- und Wettbewerbsverboten unterscheiden sich je nach Land und US-Bundesstaat. Lass deine Vorlage von einer Anwältin oder einem Anwalt vor Ort prüfen. Das ist eine allgemeine Orientierung, keine Rechtsberatung.

@@ -12,13 +12,13 @@ Als Freelancer allein sind Fehler klein. Als Agentur unterschreibst du größere
 
 ## Checkliste
 
-| Bereich              | Prüfen                                                                              |
-| -------------------- | ----------------------------------------------------------------------------------- |
-| Unternehmen          | LLC (USA) oder Gesellschaft (EU), um das private Risiko zu trennen                  |
-| Versicherung         | Berufshaftpflicht, die die Arbeit der Subunternehmer abdeckt                        |
-| Verträge             | Rahmenvertrag (MSA) mit Kunden, Subunternehmer-Vereinbarungen                       |
+| Bereich                   | Prüfen                                                                          |
+| ------------------------- | ------------------------------------------------------------------------------- |
+| Unternehmen               | LLC (USA) oder Gesellschaft (EU), um das private Risiko zu trennen              |
+| Versicherung              | Berufshaftpflicht, die die Arbeit der Subunternehmer abdeckt                    |
+| Verträge                  | Rahmenvertrag (MSA) mit Kunden, Subunternehmer-Vereinbarungen                   |
 | Status der Mitarbeitenden | Subunternehmer, die wie Angestellte arbeiten, können rechtlich Angestellte sein |
-| Konten               | Eigenes Geschäftskonto, Buchhaltung, steuerliche Anmeldung                          |
+| Konten                    | Eigenes Geschäftskonto, Buchhaltung, steuerliche Anmeldung                      |
 
 ## Schritt für Schritt
 

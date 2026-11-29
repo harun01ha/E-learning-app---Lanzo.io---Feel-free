@@ -12,14 +12,14 @@ Tu promets à tes clients qu'ils seront propriétaires du travail. Mais si un so
 
 ## Clauses indispensables
 
-| Clause                | Dit que                                                                    |
-| --------------------- | -------------------------------------------------------------------------- |
-| Périmètre et paiement | Tâche, prix, date de paiement                                              |
-| Cession de la PI      | Tous les droits sur le travail te sont transmis au paiement                |
-| Confidentialité       | Les informations du client restent privées                                 |
-| Non-sollicitation     | Ils ne travailleront pas directement pour tes clients pendant une période  |
-| Qualité               | Ta liste de contrôle et les tours de révision                              |
-| Usage de l'IA         | Si des outils d'IA peuvent être utilisés, et comment                       |
+| Clause                | Dit que                                                                   |
+| --------------------- | ------------------------------------------------------------------------- |
+| Périmètre et paiement | Tâche, prix, date de paiement                                             |
+| Cession de la PI      | Tous les droits sur le travail te sont transmis au paiement               |
+| Confidentialité       | Les informations du client restent privées                                |
+| Non-sollicitation     | Ils ne travailleront pas directement pour tes clients pendant une période |
+| Qualité               | Ta liste de contrôle et les tours de révision                             |
+| Usage de l'IA         | Si des outils d'IA peuvent être utilisés, et comment                      |
 
 ::: callout warning
 Les règles de non-sollicitation et de non-concurrence diffèrent selon les pays et les États américains. Fais relire ton modèle par un avocat local. Il s'agit de conseils généraux, pas d'un avis juridique.

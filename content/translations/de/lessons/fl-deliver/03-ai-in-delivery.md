@@ -16,10 +16,10 @@ Allgemeine Informationen, keine Rechtsberatung. Bei Verträgen mit großen Unter
 
 ## 1. Vertraulichkeit: was in KI-Tools darf
 
-| Meist in Ordnung                                            | Braucht vorher die Erlaubnis des Kunden                      | Nie                                                                          |
-| ----------------------------------------------------------- | ------------------------------------------------------------ | ---------------------------------------------------------------------------- |
-| Öffentliche Informationen (seine Website, öffentliche Beiträge) | Interne Dokumente, Strategien, unveröffentlichte Inhalte  | Passwörter, API-Schlüssel, Kartendaten                                       |
-| Deine eigenen Entwürfe ohne Kundendetails                   | Kundenlisten, E-Mails, Aufnahmen                             | Gesundheits-, Finanz- oder Kinderdaten ohne eine ordentliche Vereinbarung    |
+| Meist in Ordnung                                                | Braucht vorher die Erlaubnis des Kunden                  | Nie                                                                       |
+| --------------------------------------------------------------- | -------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Öffentliche Informationen (seine Website, öffentliche Beiträge) | Interne Dokumente, Strategien, unveröffentlichte Inhalte | Passwörter, API-Schlüssel, Kartendaten                                    |
+| Deine eigenen Entwürfe ohne Kundendetails                       | Kundenlisten, E-Mails, Aufnahmen                         | Gesundheits-, Finanz- oder Kinderdaten ohne eine ordentliche Vereinbarung |
 
 Bevor du ein KI-Tool für Kundenarbeit nutzt, prüf seine Datenschutzeinstellungen (zum Beispiel, ob deine Eingaben zum Training verwendet werden dürfen) und nimm bei Bedarf Business- oder Team-Tarife mit mehr Datenschutz.
 

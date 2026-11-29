@@ -26,10 +26,10 @@ En **Settings → Return settings** (Ajustes → Ajustes de devoluciones):
 
 ## Plazos cuando llega una devolución
 
-| Cuándo                                        | Debes                                                             |
-| --------------------------------------------- | ----------------------------------------------------------------- |
-| Una solicitud de devolución necesita tu revisión | Responder en 24 horas                                          |
-| El artículo devuelto llega a ti               | Reembolsar en **4 días naturales** (desde el 26 de enero de 2026) |
+| Cuándo                                           | Debes                                                             |
+| ------------------------------------------------ | ----------------------------------------------------------------- |
+| Una solicitud de devolución necesita tu revisión | Responder en 24 horas                                             |
+| El artículo devuelto llega a ti                  | Reembolsar en **4 días naturales** (desde el 26 de enero de 2026) |
 
 Si se te pasan los 4 días, Amazon puede **reembolsar automáticamente**, y un reembolso automático normalmente no se puede reclamar después a través de SAFE-T (fase "Gestiona tu día a día").
 

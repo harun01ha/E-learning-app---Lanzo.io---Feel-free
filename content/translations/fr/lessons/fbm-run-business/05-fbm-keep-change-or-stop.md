@@ -24,12 +24,12 @@ Et à partir de ton budget de départ : **combien as-tu dépensé au total**, pa
 
 ## La décision (nos repères)
 
-| Ce que tu vois                                                                                       | Décision                                                                                                                         |
-| ---------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| Marge autour de 20 % ou plus, ventes stables ou en hausse, Account Health au vert                     | **Continuer.** Réapprovisionne, garde la publicité proche de l'équilibre et regarde la phase « Gère ton activité mois après mois » |
-| Les ventes sont réelles mais une chose les freine : prix, photos, coût de l'étiquette, pub, date de livraison | **Changer** cette seule chose. Refais le point après 4 à 6 semaines                                                              |
-| Les ventes vont bien mais la marge est mince parce que l'expédition coûte trop cher                  | **Change ta façon d'expédier :** une enveloppe plus petite, un autre service, ou teste FBA (phase « Prime, FBA et ton deuxième produit ») |
-| Peu de ventes après les corrections, des pertes chaque mois, ou tu as atteint ton maximum            | **Arrêter.** Plus de stock, plus de publicité. Écoule ce que tu as                                                               |
+| Ce que tu vois                                                                                                | Décision                                                                                                                                  |
+| ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Marge autour de 20 % ou plus, ventes stables ou en hausse, Account Health au vert                             | **Continuer.** Réapprovisionne, garde la publicité proche de l'équilibre et regarde la phase « Gère ton activité mois après mois »        |
+| Les ventes sont réelles mais une chose les freine : prix, photos, coût de l'étiquette, pub, date de livraison | **Changer** cette seule chose. Refais le point après 4 à 6 semaines                                                                       |
+| Les ventes vont bien mais la marge est mince parce que l'expédition coûte trop cher                           | **Change ta façon d'expédier :** une enveloppe plus petite, un autre service, ou teste FBA (phase « Prime, FBA et ton deuxième produit ») |
+| Peu de ventes après les corrections, des pertes chaque mois, ou tu as atteint ton maximum                     | **Arrêter.** Plus de stock, plus de publicité. Écoule ce que tu as                                                                        |
 
 ## Si tu continues ou si tu changes
 

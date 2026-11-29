@@ -14,11 +14,11 @@ Avec un seul prix, le client décide « oui ou non ». Avec trois, il décide «
 
 Change le **périmètre**, pas la qualité. Chaque niveau doit être bien fait.
 
-| Niveau   | Exemple (site d'une petite entreprise)                                                                                          |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| Départ   | Site d'une page, formulaire de contact, adapté au mobile, 1 série de modifications, 5 jours                                     |
-| Standard | Jusqu'à 5 pages, lien de réservation, réglage de base de la recherche, 2 séries de modifications, 10 jours, vidéo de remise     |
-| Premium  | Jusqu'à 8 pages, tout ce qu'il y a dans Standard, rédaction des textes, optimisation de la vitesse, 1 mois de suivi inclus      |
+| Niveau   | Exemple (site d'une petite entreprise)                                                                                      |
+| -------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Départ   | Site d'une page, formulaire de contact, adapté au mobile, 1 série de modifications, 5 jours                                 |
+| Standard | Jusqu'à 5 pages, lien de réservation, réglage de base de la recherche, 2 séries de modifications, 10 jours, vidéo de remise |
+| Premium  | Jusqu'à 8 pages, tout ce qu'il y a dans Standard, rédaction des textes, optimisation de la vitesse, 1 mois de suivi inclus  |
 
 ## Règles
 

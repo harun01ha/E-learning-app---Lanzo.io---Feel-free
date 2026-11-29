@@ -24,12 +24,12 @@ Y de tu presupuesto inicial: **¿cuánto has gastado en total?**, comparado con 
 
 ## La decisión (nuestras pautas)
 
-| Lo que ves                                                                                              | Decisión                                                                                                                              |
-| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Margen de alrededor del 20 % o más, ventas estables o en crecimiento, Account Health en verde           | **Seguir.** Repón, mantén los anuncios cerca del punto de equilibrio y mira la fase "Dirige el negocio mes a mes"                     |
-| Las ventas son reales pero una cosa lo frena: precio, fotos, coste de la etiqueta, anuncios, fecha de entrega | **Cambiar** esa única cosa. Vuelve a revisar a las 4 o 6 semanas                                                                      |
-| Las ventas van bien pero el margen es escaso porque el envío cuesta demasiado                           | **Cambia cómo envías:** un sobre más pequeño, otro servicio, o prueba FBA (fase "Prime, FBA y tu segundo producto")                  |
-| Pocas ventas después de los arreglos, pérdidas cada mes, o has llegado a tu máximo                      | **Parar.** No más stock, no más anuncios. Vende lo que tienes                                                                         |
+| Lo que ves                                                                                                    | Decisión                                                                                                            |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Margen de alrededor del 20 % o más, ventas estables o en crecimiento, Account Health en verde                 | **Seguir.** Repón, mantén los anuncios cerca del punto de equilibrio y mira la fase "Dirige el negocio mes a mes"   |
+| Las ventas son reales pero una cosa lo frena: precio, fotos, coste de la etiqueta, anuncios, fecha de entrega | **Cambiar** esa única cosa. Vuelve a revisar a las 4 o 6 semanas                                                    |
+| Las ventas van bien pero el margen es escaso porque el envío cuesta demasiado                                 | **Cambia cómo envías:** un sobre más pequeño, otro servicio, o prueba FBA (fase "Prime, FBA y tu segundo producto") |
+| Pocas ventas después de los arreglos, pérdidas cada mes, o has llegado a tu máximo                            | **Parar.** No más stock, no más anuncios. Vende lo que tienes                                                       |
 
 ## Si sigues o cambias
 

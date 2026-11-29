@@ -16,10 +16,10 @@ Información general, no asesoramiento legal. Para contratos con empresas grande
 
 ## 1. Confidencialidad: qué puede entrar en las herramientas de IA
 
-| Normalmente está bien                                     | Antes necesita permiso del cliente                           | Nunca                                                                      |
-| --------------------------------------------------------- | ------------------------------------------------------------ | -------------------------------------------------------------------------- |
-| Información pública (su web, publicaciones públicas)      | Documentos internos, estrategias, contenido sin publicar     | Contraseñas, claves de API, datos de tarjetas                              |
-| Tus propios borradores sin datos del cliente              | Listas de clientes, emails, grabaciones                      | Datos de salud, financieros o de menores sin un acuerdo adecuado           |
+| Normalmente está bien                                | Antes necesita permiso del cliente                       | Nunca                                                            |
+| ---------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------------------------- |
+| Información pública (su web, publicaciones públicas) | Documentos internos, estrategias, contenido sin publicar | Contraseñas, claves de API, datos de tarjetas                    |
+| Tus propios borradores sin datos del cliente         | Listas de clientes, emails, grabaciones                  | Datos de salud, financieros o de menores sin un acuerdo adecuado |
 
 Antes de usar cualquier herramienta de IA con trabajo de clientes, revisa sus ajustes de datos (por ejemplo, si lo que escribes se puede usar para entrenarla) y usa planes de empresa o de equipo con más privacidad cuando haga falta.
 

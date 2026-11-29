@@ -18,10 +18,10 @@ Cuando tienes la agenda llena, puedes subir los precios, decir que no o buscar a
 
 ## Qué subcontratar primero
 
-| Bueno para delegar                  | Quédate tú con ello (al principio) |
-| ----------------------------------- | ---------------------------------- |
-| Tareas repetibles con una lista     | La relación con el cliente         |
-| Habilidades que no tienes           | La estrategia y la revisión final  |
+| Bueno para delegar                           | Quédate tú con ello (al principio)   |
+| -------------------------------------------- | ------------------------------------ |
+| Tareas repetibles con una lista              | La relación con el cliente           |
+| Habilidades que no tienes                    | La estrategia y la revisión final    |
 | El exceso de trabajo en semanas muy cargadas | Todo lo que no puedas comprobar bien |
 
 ## Subcontrata con seguridad

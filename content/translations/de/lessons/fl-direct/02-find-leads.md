@@ -12,19 +12,19 @@ Direkte Ansprache funktioniert, wenn du die richtigen Firmen mit einem echten Gr
 
 ## Wo du sie findest
 
-| Quelle                     | So nutzt du sie                                                                                        |
-| -------------------------- | ------------------------------------------------------------------------------------------------------ |
-| Google Maps                | Such nach „[Art der Firma] [Stadt]“. Öffne die Websites. Notiere, wer das Problem hat, das du löst     |
-| LinkedIn                   | Such Firmen nach Branche und Größe; finde die Inhaberin, den Inhaber oder die zuständige Führungskraft |
-| Branchenverzeichnisse      | Verbände und Verzeichnisse listen Mitglieder auf (Praxen, Architekturbüros, Agenturen)                 |
-| Stellenanzeigen            | Firmen, die für eine Stelle suchen, bei der du helfen kannst (z. B. „Marketing-Assistenz“), brauchen vielleicht dein Angebot |
-| Communitys und Veranstaltungen | Lokale Unternehmergruppen, Branchentreffen                                                         |
+| Quelle                         | So nutzt du sie                                                                                                              |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| Google Maps                    | Such nach „[Art der Firma] [Stadt]“. Öffne die Websites. Notiere, wer das Problem hat, das du löst                           |
+| LinkedIn                       | Such Firmen nach Branche und Größe; finde die Inhaberin, den Inhaber oder die zuständige Führungskraft                       |
+| Branchenverzeichnisse          | Verbände und Verzeichnisse listen Mitglieder auf (Praxen, Architekturbüros, Agenturen)                                       |
+| Stellenanzeigen                | Firmen, die für eine Stelle suchen, bei der du helfen kannst (z. B. „Marketing-Assistenz“), brauchen vielleicht dein Angebot |
+| Communitys und Veranstaltungen | Lokale Unternehmergruppen, Branchentreffen                                                                                   |
 
 ## Was du zu jedem Lead notierst
 
-| Firma                     | Website     | Ansprechperson und Rolle | Wo du sie erreichst            | Das Problem, das mir aufgefallen ist                    |
-| ------------------------- | ----------- | ------------------------ | ------------------------------ | ------------------------------------------------------- |
-| Beispiel Physio Lyon      | example.com | Inhaberin, Dr. X         | Kontaktformular, LinkedIn      | Keine Online-Terminbuchung; Seite langsam auf dem Handy |
+| Firma                | Website     | Ansprechperson und Rolle | Wo du sie erreichst       | Das Problem, das mir aufgefallen ist                    |
+| -------------------- | ----------- | ------------------------ | ------------------------- | ------------------------------------------------------- |
+| Beispiel Physio Lyon | example.com | Inhaberin, Dr. X         | Kontaktformular, LinkedIn | Keine Online-Terminbuchung; Seite langsam auf dem Handy |
 
 Die Spalte **aufgefallenes Problem** ist die wichtigste. Sie ist der Grund, warum deine Nachricht kein Spam ist.
 

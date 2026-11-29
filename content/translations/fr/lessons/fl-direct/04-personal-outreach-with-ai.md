@@ -25,11 +25,11 @@ Offrir une courte vidéo personnalisée ou une liste de 3 observations, ce n'est
 
 ## Bien utiliser l'IA
 
-| Bon usage                                                 | Mauvais usage                                                    |
-| --------------------------------------------------------- | ---------------------------------------------------------------- |
-| Résumer leur site pour t'aider à repérer des problèmes    | Envoyer des messages d'IA que tu n'as pas lus                    |
-| Proposer trois façons de formuler ta phrase d'accroche    | Inventer des faits sur leur entreprise                           |
-| Vérifier la longueur et la clarté de ton message          | Personnaliser en masse des milliers d'e-mails avec de faux compliments |
+| Bon usage                                              | Mauvais usage                                                          |
+| ------------------------------------------------------ | ---------------------------------------------------------------------- |
+| Résumer leur site pour t'aider à repérer des problèmes | Envoyer des messages d'IA que tu n'as pas lus                          |
+| Proposer trois façons de formuler ta phrase d'accroche | Inventer des faits sur leur entreprise                                 |
+| Vérifier la longueur et la clarté de ton message       | Personnaliser en masse des milliers d'e-mails avec de faux compliments |
 
 Vérifie toujours toi-même chaque affirmation sur leur entreprise.
 

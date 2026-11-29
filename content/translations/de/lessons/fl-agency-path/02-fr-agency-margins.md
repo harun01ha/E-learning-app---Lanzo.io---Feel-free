@@ -14,13 +14,13 @@ Viele neue Agenturen steigern ihren Umsatz und verlieren Geld. Sie zahlen ihren 
 
 **Bruttomarge = (Kundenpreis − Kosten des Subunternehmers) ÷ Kundenpreis**
 
-| Posten                       | Beispiel |
-| ---------------------------- | -------- |
-| Kundenpreis                  | $4,000   |
-| Subunternehmer               | $1,800   |
-| Bruttogewinn                 | $2,200   |
-| Bruttomarge                  | 55 %     |
-| Deine Stunden für die Steuerung | 10 h  |
+| Posten                          | Beispiel |
+| ------------------------------- | -------- |
+| Kundenpreis                     | $4,000   |
+| Subunternehmer                  | $1,800   |
+| Bruttogewinn                    | $2,200   |
+| Bruttomarge                     | 55 %     |
+| Deine Stunden für die Steuerung | 10 h     |
 
 Zieh dann Tools, Vertrieb und deine Zeit ab. Bleibt wenig übrig, erhöhe den Preis oder straffe den Ablauf.
 

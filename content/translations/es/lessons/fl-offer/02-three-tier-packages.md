@@ -14,10 +14,10 @@ Con un solo precio, el cliente decide "sí o no". Con tres, decide "cuál", y mu
 
 Cambia el **alcance**, no la calidad. Cada nivel debe estar bien hecho.
 
-| Nivel    | Ejemplo (web de un negocio pequeño)                                                                                  |
-| -------- | -------------------------------------------------------------------------------------------------------------------- |
-| Inicial  | Web de una página, formulario de contacto, adaptada al móvil, 1 ronda de cambios, 5 días                             |
-| Estándar | Hasta 5 páginas, enlace de reservas, configuración básica de búsqueda, 2 rondas de cambios, 10 días, vídeo de entrega |
+| Nivel    | Ejemplo (web de un negocio pequeño)                                                                                      |
+| -------- | ------------------------------------------------------------------------------------------------------------------------ |
+| Inicial  | Web de una página, formulario de contacto, adaptada al móvil, 1 ronda de cambios, 5 días                                 |
+| Estándar | Hasta 5 páginas, enlace de reservas, configuración básica de búsqueda, 2 rondas de cambios, 10 días, vídeo de entrega    |
 | Premium  | Hasta 8 páginas, todo lo del Estándar, redacción de textos, optimización de velocidad, 1 mes de plan de cuidado incluido |
 
 ## Reglas

@@ -18,12 +18,12 @@ En la primera llamada, la mayoría de los principiantes hablan de sí mismos. Lo
 
 ## La estructura de 20 minutos
 
-| Minutos   | Qué hacer                                                                          |
-| --------- | ---------------------------------------------------------------------------------- |
-| 0 a 2     | Gracias, agenda: "Voy a hacerte unas preguntas y luego te cuento cómo podría ayudarte." |
-| 2 a 12    | Preguntas (abajo), toma notas, repite lo que has entendido                         |
-| 12 a 17   | Explica cómo lo abordarías, con un ejemplo relevante                               |
-| 17 a 20   | Siguiente paso: "Te envío una propuesta corta antes del jueves. ¿Te parece bien?"  |
+| Minutos | Qué hacer                                                                               |
+| ------- | --------------------------------------------------------------------------------------- |
+| 0 a 2   | Gracias, agenda: "Voy a hacerte unas preguntas y luego te cuento cómo podría ayudarte." |
+| 2 a 12  | Preguntas (abajo), toma notas, repite lo que has entendido                              |
+| 12 a 17 | Explica cómo lo abordarías, con un ejemplo relevante                                    |
+| 17 a 20 | Siguiente paso: "Te envío una propuesta corta antes del jueves. ¿Te parece bien?"       |
 
 ## Preguntas que hacer
 

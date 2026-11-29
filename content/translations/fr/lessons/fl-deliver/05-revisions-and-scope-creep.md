@@ -20,11 +20,11 @@ Demande des retours sous forme de changements précis (« agrandis le bouton »)
 
 ## Trie chaque demande
 
-| Demande                                            | De quoi il s'agit   | Ce que tu fais                              |
-| -------------------------------------------------- | ------------------- | ------------------------------------------- |
-| Quelque chose ne correspond pas au brief           | Ta correction       | Tu corriges, sans frais, ça ne compte pas comme un tour |
-| Un changement dans les livrables                   | Modification        | Inclus dans le tour en cours                |
-| Nouvelle page, fonctionnalité, intégration ou changement du brief | Travail en plus | Demande de modification (ci-dessous) |
+| Demande                                                           | De quoi il s'agit | Ce que tu fais                                          |
+| ----------------------------------------------------------------- | ----------------- | ------------------------------------------------------- |
+| Quelque chose ne correspond pas au brief                          | Ta correction     | Tu corriges, sans frais, ça ne compte pas comme un tour |
+| Un changement dans les livrables                                  | Modification      | Inclus dans le tour en cours                            |
+| Nouvelle page, fonctionnalité, intégration ou changement du brief | Travail en plus   | Demande de modification (ci-dessous)                    |
 
 ## La demande de modification
 

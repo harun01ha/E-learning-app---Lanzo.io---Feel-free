@@ -14,13 +14,13 @@ Beaucoup de nouvelles agences augmentent leur chiffre d'affaires et perdent de l
 
 **Marge brute = (prix client − coût du sous-traitant) ÷ prix client**
 
-| Élément                    | Exemple |
-| -------------------------- | ------- |
-| Prix client                | $4,000  |
-| Sous-traitant              | $1,800  |
-| Bénéfice brut              | $2,200  |
-| Marge brute                | 55 %    |
-| Tes heures de gestion      | 10 h    |
+| Élément               | Exemple |
+| --------------------- | ------- |
+| Prix client           | $4,000  |
+| Sous-traitant         | $1,800  |
+| Bénéfice brut         | $2,200  |
+| Marge brute           | 55 %    |
+| Tes heures de gestion | 10 h    |
 
 Ensuite, retire les outils, la vente et ton temps. S'il reste peu, augmente le prix ou resserre le processus.
 

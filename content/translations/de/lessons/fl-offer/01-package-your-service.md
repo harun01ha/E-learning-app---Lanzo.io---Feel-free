@@ -12,16 +12,16 @@ Kunden tun sich schwer, „Webdesign, 30 $ pro Stunde“ zu kaufen, weil sie nic
 
 ## Die Angebotsvorlage
 
-| Teil              | Beispiel (KI-Automatisierung)                                                                                                                                              |
-| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Name              | Lead Autopilot                                                                                                                                                             |
-| Für               | Kleine Beratungen und Agenturen, die Anfragen über ein Website-Formular bekommen                                                                                           |
-| Ergebnis          | Jede Anfrage sortiert, erfasst und innerhalb von 5 Minuten beantwortet, ohne Copy-and-paste                                                                                |
-| Lieferumfang      | Eine Automatisierung (Formular → KI-Sortierung → CRM oder Tabelle → Antwort-E-Mail → Erinnerung), Testbericht, Dokument auf einer Seite, 20-minütiges Übergabegespräch      |
-| Zeitplan          | 7 Werktage ab Erhalt der Zugänge                                                                                                                                           |
-| Kunde liefert     | Zugang zu Formular, E-Mail und CRM; Freigabe des Textes der Antwort-E-Mail                                                                                                 |
-| Preis             | Festpreis (den legst du in Lektion 4 fest)                                                                                                                                 |
-| Nicht enthalten   | Änderungen an der Website, kostenpflichtige Tarife der Tools, laufender Support (wird separat angeboten)                                                                   |
+| Teil            | Beispiel (KI-Automatisierung)                                                                                                                                          |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Name            | Lead Autopilot                                                                                                                                                         |
+| Für             | Kleine Beratungen und Agenturen, die Anfragen über ein Website-Formular bekommen                                                                                       |
+| Ergebnis        | Jede Anfrage sortiert, erfasst und innerhalb von 5 Minuten beantwortet, ohne Copy-and-paste                                                                            |
+| Lieferumfang    | Eine Automatisierung (Formular → KI-Sortierung → CRM oder Tabelle → Antwort-E-Mail → Erinnerung), Testbericht, Dokument auf einer Seite, 20-minütiges Übergabegespräch |
+| Zeitplan        | 7 Werktage ab Erhalt der Zugänge                                                                                                                                       |
+| Kunde liefert   | Zugang zu Formular, E-Mail und CRM; Freigabe des Textes der Antwort-E-Mail                                                                                             |
+| Preis           | Festpreis (den legst du in Lektion 4 fest)                                                                                                                             |
+| Nicht enthalten | Änderungen an der Website, kostenpflichtige Tarife der Tools, laufender Support (wird separat angeboten)                                                               |
 
 ## Regeln für ein gutes Paket
 

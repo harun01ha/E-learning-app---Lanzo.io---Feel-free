@@ -28,13 +28,13 @@ Vergleiche sie dann mit der Marktspanne:
 
 ## Durchgerechnetes Beispiel (nur Beispielzahlen)
 
-| Zeile                                    | US-Beispiel              | EU-Beispiel    |
-| ---------------------------------------- | ------------------------ | -------------- |
-| Mindeststundensatz                       | 40 $                     | 35 €           |
-| Echte Stunden für die Standard-Website   | 16 (12 + 30 %, gerundet) | 16             |
-| Untergrenze                              | 640 $                    | 560 €          |
-| Marktspanne aus dem Nischentest          | 500 $ bis 2.000 $        | 400 € bis 1.800 € |
-| **Erster Standard-Preis**                | **750 $**                | **650 €**      |
+| Zeile                                  | US-Beispiel              | EU-Beispiel       |
+| -------------------------------------- | ------------------------ | ----------------- |
+| Mindeststundensatz                     | 40 $                     | 35 €              |
+| Echte Stunden für die Standard-Website | 16 (12 + 30 %, gerundet) | 16                |
+| Untergrenze                            | 640 $                    | 560 €             |
+| Marktspanne aus dem Nischentest        | 500 $ bis 2.000 $        | 400 € bis 1.800 € |
+| **Erster Standard-Preis**              | **750 $**                | **650 €**         |
 
 ## Die Regel für den Einführungspreis (unsere Richtlinie)
 

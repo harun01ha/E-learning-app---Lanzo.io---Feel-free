@@ -1,9 +1,9 @@
 ---
 slug: kdp-research-tools
-title: „Recherche-Tools: erst kostenlos, dann kostenpflichtig“
+title: "Recherche-Tools: erst kostenlos, dann kostenpflichtig"
 summary: Sieh, welche Tools bei der KDP-Recherche helfen, was sie tun, was sie im November 2026 kosten und wann sich ein kostenpflichtiges Tool lohnt.
 outcome: Du hast deine Recherche-Tools gewählt und bleibst bei den kostenlosen, bis dein Vorgehen mehr braucht.
-estCostText: „Kostenlos bis etwa $20 im Monat“
+estCostText: "Kostenlos bis etwa $20 im Monat"
 ---
 
 ::: why

@@ -18,12 +18,12 @@ Im ersten Gespräch reden die meisten Anfänger über sich selbst. Die besten Fr
 
 ## Der Ablauf in 20 Minuten
 
-| Minuten    | Was du tust                                                                         |
-| ---------- | ----------------------------------------------------------------------------------- |
-| 0 bis 2    | Danke, Ablauf: „Ich stelle ein paar Fragen und erzähle dann, wie ich helfen könnte.“ |
-| 2 bis 12   | Fragen (unten), Notizen machen, wiederholen, was du gehört hast                     |
-| 12 bis 17  | Erkläre, wie du es angehen würdest, mit einem passenden Beispiel                    |
-| 17 bis 20  | Nächster Schritt: „Ich schicke dir bis Donnerstag ein kurzes Angebot. Passt das?“   |
+| Minuten   | Was du tust                                                                          |
+| --------- | ------------------------------------------------------------------------------------ |
+| 0 bis 2   | Danke, Ablauf: „Ich stelle ein paar Fragen und erzähle dann, wie ich helfen könnte.“ |
+| 2 bis 12  | Fragen (unten), Notizen machen, wiederholen, was du gehört hast                      |
+| 12 bis 17 | Erkläre, wie du es angehen würdest, mit einem passenden Beispiel                     |
+| 17 bis 20 | Nächster Schritt: „Ich schicke dir bis Donnerstag ein kurzes Angebot. Passt das?“    |
 
 ## Fragen, die du stellen kannst
 
