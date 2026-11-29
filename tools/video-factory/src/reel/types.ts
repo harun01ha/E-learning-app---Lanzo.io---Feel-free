@@ -38,6 +38,11 @@ export type Prop =
   | { kind: "prompt"; text: string; tabs?: string[]; rows?: string[] }
   | { kind: "cta"; word: string; url: string; line?: string }
   | {
+      kind: "lanes";
+      /** Each lane: a package travels across its nodes, starting at `at` (cue word). */
+      lanes: { label: string; sub?: string; accent?: boolean; at?: number; nodes: { label: string; icon: string }[] }[];
+    }
+  | {
       kind: "proof";
       /** Real dashboard screenshot (assets/...). */
       image: string;

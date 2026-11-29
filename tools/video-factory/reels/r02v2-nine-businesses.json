@@ -23,9 +23,9 @@
         "source": "my store \u00b7 Analytics \u00b7 Feb\u2013Nov 2026",
         "value": 36,
         "label": "in sales \u00b7 one store",
-        "zoomAt": "36",
+        "zoomAt": "I",
         "prefix": "$",
-        "numberAt": "dollars",
+        "numberAt": "36",
         "suffix": "K+"
       },
       "pose": "explain"
@@ -50,8 +50,8 @@
         "dark": true,
         "value": 100,
         "label": "views in one month",
-        "zoomAt": "channel",
-        "numberAt": "views",
+        "zoomAt": "And",
+        "numberAt": "100",
         "suffix": "K+"
       },
       "pose": "point",
@@ -194,28 +194,58 @@
       "say": "And *Amazon*. FBA, Amazon ships for you. FBM, you ship it yourself.",
       "hud": "amazon",
       "prop": {
-        "kind": "versus",
-        "left": {
-          "label": "FBA",
-          "tiles": [
-            "AMAZON",
-            "STORES",
-            "PACKS",
-            "SHIPS"
-          ]
-        },
-        "right": {
-          "label": "FBM",
-          "rows": [
-            "You store it",
-            "You pack it",
-            "You ship it"
-          ],
-          "sticker": "YOU"
-        },
-        "rightAt": "FBM"
+        "kind": "lanes",
+        "lanes": [
+          {
+            "label": "FBA",
+            "sub": "Amazon ships for you",
+            "at": "FBA",
+            "nodes": [
+              {
+                "label": "You",
+                "icon": "you"
+              },
+              {
+                "label": "Amazon",
+                "icon": "warehouse"
+              },
+              {
+                "label": "Shipping",
+                "icon": "truck"
+              },
+              {
+                "label": "Customer",
+                "icon": "home"
+              }
+            ]
+          },
+          {
+            "label": "FBM",
+            "sub": "you ship it yourself",
+            "accent": true,
+            "at": "FBM",
+            "nodes": [
+              {
+                "label": "You",
+                "icon": "you"
+              },
+              {
+                "label": "Pack",
+                "icon": "box"
+              },
+              {
+                "label": "Shipping",
+                "icon": "truck"
+              },
+              {
+                "label": "Customer",
+                "icon": "home"
+              }
+            ]
+          }
+        ]
       },
-      "pose": "three",
+      "pose": "explain",
       "stat": {
         "label": "routes",
         "text": "4/9"

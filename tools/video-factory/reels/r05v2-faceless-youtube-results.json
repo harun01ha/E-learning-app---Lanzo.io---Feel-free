@@ -1,0 +1,280 @@
+{
+  "id": "r05v2-faceless-youtube-results",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "tail": 1.8,
+  "voiceFile": "voice/r05v2-faceless-youtube-results.mp3",
+  "scenes": [
+    {
+      "say": "My faceless YouTube channel got over *100 thousand views* in October.",
+      "hud": "proof",
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/youtube-dashboard.png",
+        "box": [
+          312,
+          335,
+          255,
+          125
+        ],
+        "source": "my channel \u00b7 Analytics \u00b7 Oct 2026",
+        "value": 100,
+        "suffix": "K+",
+        "label": "views in October 2026",
+        "zoomAt": "My",
+        "numberAt": "100",
+        "dark": true
+      },
+      "pose": "point",
+      "stat": {
+        "label": "views",
+        "text": "100K+"
+      }
+    },
+    {
+      "say": "Over *4 thousand hours* of watch time.",
+      "hud": "watch time",
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/youtube-dashboard.png",
+        "box": [
+          567,
+          335,
+          255,
+          125
+        ],
+        "source": "my channel \u00b7 Analytics \u00b7 Oct 2026",
+        "value": 4,
+        "suffix": "K+ h",
+        "label": "watch hours \u00b7 one month",
+        "zoomAt": "Over",
+        "numberAt": "4",
+        "dark": true
+      },
+      "pose": "celebrate",
+      "stat": {
+        "label": "watch time",
+        "text": "4K+ h"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "And more than *11 thousand* subscribers. Without ever showing my face.",
+      "hud": "subscribers",
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/youtube-dashboard.png",
+        "box": [
+          1385,
+          320,
+          340,
+          90
+        ],
+        "source": "my channel \u00b7 Analytics \u00b7 Oct 2026",
+        "value": 11,
+        "suffix": "K+",
+        "label": "subscribers",
+        "zoomAt": "And",
+        "numberAt": "11",
+        "dark": true
+      },
+      "pose": "thumbs-up",
+      "stat": {
+        "label": "subs",
+        "text": "11K+"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "It took me *years* to figure out what actually works.",
+      "hud": "real talk",
+      "prop": {
+        "kind": "counter",
+        "from": 0,
+        "to": 4,
+        "suffix": " yrs",
+        "label": "years of testing",
+        "sub": "courses \u00b7 gurus \u00b7 mistakes"
+      },
+      "pose": "thinking",
+      "stat": {
+        "label": "years",
+        "from": 0,
+        "to": 4
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "So we turned it into *one clear plan*. Every concept explained simply, every step *in order*.",
+      "hud": "the plan",
+      "prop": {
+        "kind": "checklist",
+        "title": "the-plan.md",
+        "rows": [
+          "One clear plan",
+          "Every concept, explained simply",
+          "Every step, in order"
+        ],
+        "badge": "plan"
+      },
+      "pose": "present",
+      "stat": {
+        "label": "plan",
+        "text": "1"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "For YouTube, it comes down to *three* things.",
+      "hud": "the system",
+      "prop": {
+        "kind": "steps",
+        "title": "what worked",
+        "steps": [
+          {
+            "name": "Niche",
+            "value": "people search"
+          },
+          {
+            "name": "Format",
+            "value": "repeatable"
+          },
+          {
+            "name": "Schedule",
+            "value": "every week"
+          }
+        ]
+      },
+      "pose": "three",
+      "stat": {
+        "label": "steps",
+        "text": "3"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "One. Pick a niche people *already search for*.",
+      "hud": "01 \u00b7 niche",
+      "prop": {
+        "kind": "chart",
+        "label": "search demand",
+        "pin": "your niche",
+        "note": "searched every month"
+      },
+      "pose": "point",
+      "stat": {
+        "label": "step",
+        "text": "1/3"
+      }
+    },
+    {
+      "say": "Two. Make *one format* you can repeat. No face needed.",
+      "hud": "02 \u00b7 format",
+      "prop": {
+        "kind": "card",
+        "title": "repeatable format",
+        "sub": "script \u00b7 voice \u00b7 visuals \u00b7 thumbnail",
+        "tags": [
+          "faceless",
+          "same every time"
+        ]
+      },
+      "pose": "present",
+      "stat": {
+        "label": "step",
+        "text": "2/3"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Three. Upload on a *schedule*, and double down on *what gets views*.",
+      "hud": "03 \u00b7 schedule",
+      "prop": {
+        "kind": "steps",
+        "title": "every week",
+        "steps": [
+          {
+            "name": "Mon",
+            "value": "script"
+          },
+          {
+            "name": "Wed",
+            "value": "edit"
+          },
+          {
+            "name": "Fri",
+            "value": "upload"
+          },
+          {
+            "name": "Sun",
+            "value": "review"
+          }
+        ]
+      },
+      "pose": "explain",
+      "stat": {
+        "label": "step",
+        "text": "3/3"
+      }
+    },
+    {
+      "say": "Every step is inside Lanzo's *faceless YouTube route*.",
+      "hud": "the route",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-faceless-youtube.png",
+        "tag": "MAP",
+        "scroll": 0.4
+      },
+      "pose": "present",
+      "stat": {
+        "label": "next step",
+        "text": "READY"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Remember, those were my results. *Yours will vary*.",
+      "hud": "honest",
+      "prop": {
+        "kind": "card",
+        "title": "my results",
+        "sub": "yours will vary \u00b7 no promises, just the plan",
+        "tags": [
+          "honest",
+          "real dashboards"
+        ]
+      },
+      "pose": "arms-crossed",
+      "stat": {
+        "label": "promises",
+        "text": "0"
+      },
+      "transition": "dots",
+      "bg": "rays"
+    },
+    {
+      "say": "Link in bio. *Lanzo* is free to start.",
+      "hud": "start",
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "cta",
+        "word": "START",
+        "url": "lanzo.io",
+        "line": "free \u00b7 link in bio"
+      },
+      "pose": "thumbs-up",
+      "poses": [
+        {
+          "at": "free",
+          "pose": "wave"
+        }
+      ]
+    }
+  ]
+}

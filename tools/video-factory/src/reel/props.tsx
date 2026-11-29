@@ -667,7 +667,7 @@ const Proof: React.FC<{ p: Extract<Prop, { kind: "proof" }>; c: PropCtx }> = ({ 
   const pulse = 1 + 0.04 * Math.sin((c.t - zoomAt) * 9);
   const numAt = p.numberAt ?? zoomAt + 0.8;
   const n = sp(c, numAt, { damping: 9, stiffness: 220 });
-  const v = p.value * ease((c.t - numAt) / 0.9);
+  const v = p.value * ease((c.t - numAt) / 0.6);
   const shown = (p.decimals ? v.toFixed(p.decimals) : fmt(v)).replace(/\B(?=(\d{3})+(?!\d))/g, p.decimals ? "," : ",");
   return (
     <div style={{ position: "relative", width: W, height: H + 330 }}>
@@ -739,6 +739,68 @@ const Proof: React.FC<{ p: Extract<Prop, { kind: "proof" }>; c: PropCtx }> = ({ 
   );
 };
 
+// ---------------------------------------------------------------- lanes
+/** Shipping-style flow: a package travels node to node along each lane. */
+const NodeIcon: React.FC<{ kind: string; color: string }> = ({ kind, color }) => {
+  const st = { fill: "none", stroke: color, strokeWidth: 5, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
+  if (kind === "warehouse")
+    return (<svg width="64" height="64" viewBox="0 0 64 64"><path d="M6 28 L32 10 L58 28 V56 H6 Z" {...st} /><path d="M18 56 V38 H46 V56 M18 46 H46" {...st} /></svg>);
+  if (kind === "truck")
+    return (<svg width="64" height="64" viewBox="0 0 64 64"><path d="M4 18 H38 V46 H4 Z M38 28 H50 L58 38 V46 H38" {...st} /><circle cx="16" cy="48" r="6" {...st} /><circle cx="48" cy="48" r="6" {...st} /></svg>);
+  if (kind === "home")
+    return (<svg width="64" height="64" viewBox="0 0 64 64"><path d="M8 30 L32 10 L56 30 M14 26 V56 H50 V26" {...st} /><path d="M27 56 V40 H37 V56" {...st} /></svg>);
+  if (kind === "you")
+    return (<svg width="64" height="64" viewBox="0 0 64 64"><circle cx="32" cy="20" r="10" {...st} /><path d="M12 58 C12 40 52 40 52 58" {...st} /></svg>);
+  return (<svg width="64" height="64" viewBox="0 0 64 64"><path d="M10 22 L32 10 L54 22 V44 L32 56 L10 44 Z M10 22 L32 34 L54 22 M32 34 V56" {...st} /></svg>);
+};
+
+const Lanes: React.FC<{ p: Extract<Prop, { kind: "lanes" }>; c: PropCtx }> = ({ p, c }) => {
+  const s = sp(c, 0);
+  const W = 940;
+  return (
+    <div style={{ display: "flex", flexDirection: "column", gap: 34, width: W, ...popStyle(s) }}>
+      {p.lanes.map((lane, li) => {
+        const at = lane.at ?? li * 1.6 + 0.2;
+        const ls = sp(c, at, { damping: 12 });
+        const n = lane.nodes.length;
+        const span = Math.max(1.2, Math.min(2.2, c.dur - at - 0.4));
+        const prog = ease((c.t - at - 0.3) / span) * (n - 1);
+        const gap = (W - 200) / (n - 1);
+        const bx = 100 + prog * gap;
+        const hop = Math.abs(Math.sin(prog * Math.PI)) * 26;
+        const active = lane.accent ? c.accent : INK;
+        return (
+          <div key={li} style={{ ...card, position: "relative", padding: "26px 0 30px", opacity: interpolate(ls, [0, 0.3], [0, 1], clamp), transform: `translateX(${(1 - ls) * (li % 2 ? 300 : -300)}px)` }}>
+            <div style={{ display: "flex", alignItems: "baseline", gap: 18, padding: "0 34px", marginBottom: 18 }}>
+              <span style={{ fontFamily: SANS, fontWeight: 900, fontSize: 56, color: active, letterSpacing: -1 }}>{lane.label}</span>
+              <span style={{ ...mono(26, "#555") }}>{lane.sub}</span>
+            </div>
+            <div style={{ position: "relative", height: 170 }}>
+              <div style={{ position: "absolute", left: 100, right: 100, top: 50, borderTop: `5px dashed #CFCECA` }} />
+              <div style={{ position: "absolute", left: 100, top: 48, width: Math.max(0, bx - 100), borderTop: `9px solid ${active}`, borderRadius: 5 }} />
+              {lane.nodes.map((node, i) => {
+                const reached = prog >= i - 0.05;
+                const k = sp(c, at + 0.3 + (i * span) / (n - 1), { damping: 8, stiffness: 260 });
+                return (
+                  <div key={i} style={{ position: "absolute", left: 100 + i * gap - 65, top: 0, width: 130, textAlign: "center" }}>
+                    <div style={{ width: 100, height: 100, margin: "0 auto", borderRadius: 28, background: reached ? "#fff" : "#F3F3F1", border: `5px solid ${reached ? active : "#CFCECA"}`, display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${reached ? 0.9 + 0.1 * k + (k < 1 ? 0.12 * Math.sin(k * Math.PI) : 0) : 0.9})` }}>
+                      <NodeIcon kind={node.icon} color={reached ? active : "#BBB"} />
+                    </div>
+                    <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 26, color: reached ? INK : GREY, marginTop: 10, whiteSpace: "nowrap" }}>{node.label}</div>
+                  </div>
+                );
+              })}
+              <div style={{ position: "absolute", left: bx - 26, top: 0 - hop, width: 52, height: 46, background: "#C8935A", border: `4px solid ${INK}`, borderRadius: 8, opacity: c.t > at + 0.2 ? 1 : 0, boxShadow: "0 8px 14px rgba(0,0,0,0.2)" }}>
+                <div style={{ position: "absolute", left: 18, top: 0, width: 8, height: 38, background: "#F1E2C8" }} />
+              </div>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
 export const PropView: React.FC<{ prop: Prop; c: PropCtx }> = ({ prop, c }) => {
   switch (prop.kind) {
     case "counter":
@@ -765,5 +827,7 @@ export const PropView: React.FC<{ prop: Prop; c: PropCtx }> = ({ prop, c }) => {
       return <Cta p={prop} c={c} />;
     case "proof":
       return <Proof p={prop} c={c} />;
+    case "lanes":
+      return <Lanes p={prop} c={c} />;
   }
 };

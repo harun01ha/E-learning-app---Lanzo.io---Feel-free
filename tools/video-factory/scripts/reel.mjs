@@ -145,6 +145,8 @@ function build(spec) {
       if (prop[k] !== undefined) prop[k] = at(sw, prop[k]) - start;
     for (const k of ["zoomAt", "numberAt"])
       if (prop[k] !== undefined) prop[k] = at(sw, prop[k]) - start;
+    if (prop.kind === "lanes")
+      prop.lanes = prop.lanes.map((l) => (l.at !== undefined ? { ...l, at: at(sw, l.at) - start } : l));
     if (prop.kind === "proof") {
       const [w, h] = execFileSync("ffprobe", ["-v", "error", "-show_entries", "stream=width,height", "-of", "csv=p=0", path.join(root, "assets", prop.image.replace(/^assets\//, ""))], { encoding: "utf8" }).trim().split(",").map(Number);
       prop.imageWidth = w;

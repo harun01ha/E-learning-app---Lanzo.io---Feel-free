@@ -1,0 +1,274 @@
+{
+  "id": "r01v2-stop-watching",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "tail": 1.8,
+  "voiceFile": "voice/r01v2-stop-watching.mp3",
+  "scenes": [
+    {
+      "say": "I made over *36 thousand dollars* in sales with one dropshipping store.",
+      "hud": "proof",
+      "stat": {
+        "label": "sales",
+        "text": "$36K+"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/shopify-dashboard.png",
+        "box": [
+          330,
+          250,
+          420,
+          100
+        ],
+        "source": "my store \u00b7 Analytics \u00b7 Feb\u2013Nov 2026",
+        "value": 36,
+        "label": "in sales \u00b7 one store",
+        "zoomAt": "I",
+        "prefix": "$",
+        "numberAt": "36",
+        "suffix": "K+"
+      },
+      "pose": "explain"
+    },
+    {
+      "say": "And my faceless YouTube channel? Over *100 thousand views* in a single month.",
+      "hud": "proof",
+      "stat": {
+        "label": "views \u00b7 1 month",
+        "text": "100K+"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/youtube-dashboard.png",
+        "box": [
+          312,
+          335,
+          255,
+          125
+        ],
+        "source": "my channel \u00b7 Analytics \u00b7 Oct 2026",
+        "dark": true,
+        "value": 100,
+        "label": "views in one month",
+        "zoomAt": "And",
+        "numberAt": "100",
+        "suffix": "K+"
+      },
+      "pose": "point",
+      "transition": "whip"
+    },
+    {
+      "say": "But here's what nobody tells you. Before that, I watched *hundreds of hours* of business videos.",
+      "hud": "the truth",
+      "prop": {
+        "kind": "counter",
+        "from": 0,
+        "to": 312,
+        "suffix": " h",
+        "label": "watch time",
+        "sub": "business videos"
+      },
+      "pose": "thinking",
+      "stat": {
+        "label": "hours",
+        "from": 0,
+        "to": 312
+      },
+      "transition": "dots",
+      "stamp": {
+        "text": "0 sales",
+        "at": "videos",
+        "x": 700,
+        "y": 1080
+      }
+    },
+    {
+      "say": "And honestly? It *didn't help*. Videos give you *ideas*. Not a *plan*.",
+      "hud": "ideas vs plan",
+      "prop": {
+        "kind": "versus",
+        "left": {
+          "label": "your feed",
+          "tiles": [
+            "MAKE $10K FAST",
+            "MY ROUTINE",
+            "TOP 5 IDEAS",
+            "WATCH THIS"
+          ]
+        },
+        "right": {
+          "label": "a plan",
+          "rows": [
+            "Pick one route",
+            "Do step 1",
+            "Do step 2"
+          ],
+          "sticker": "PLAN"
+        },
+        "rightAt": "Not"
+      },
+      "pose": "shrug",
+      "stat": {
+        "label": "plans",
+        "text": "0"
+      }
+    },
+    {
+      "say": "So after years of figuring it out, we turned it into *one clear plan*.",
+      "hud": "the plan",
+      "prop": {
+        "kind": "checklist",
+        "title": "the-plan.md",
+        "rows": [
+          "One clear plan",
+          "Every concept, explained simply",
+          "Every step, in order"
+        ],
+        "badge": "plan"
+      },
+      "pose": "present",
+      "stat": {
+        "label": "plan",
+        "text": "1"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Every concept explained *simply*. Every step *in order*. From zero to your first online business.",
+      "hud": "from zero",
+      "prop": {
+        "kind": "steps",
+        "title": "from zero",
+        "steps": [
+          {
+            "name": "Learn",
+            "value": "simply"
+          },
+          {
+            "name": "Do",
+            "value": "in order"
+          },
+          {
+            "name": "Launch",
+            "value": "your first"
+          }
+        ]
+      },
+      "pose": "explain",
+      "stat": {
+        "label": "steps",
+        "text": "ALL"
+      }
+    },
+    {
+      "say": "It's called *Lanzo*. You pick one of *nine* businesses,",
+      "hud": "lanzo",
+      "prop": {
+        "kind": "explode",
+        "title": "Lanzo",
+        "sub": "routes",
+        "chips": [
+          "Shopify dropshipping",
+          "Print on demand",
+          "Amazon FBA",
+          "Amazon FBM",
+          "Amazon KDP",
+          "Freelancing",
+          "UGC creator",
+          "Faceless YouTube",
+          "Digital products"
+        ],
+        "burstAt": "nine"
+      },
+      "pose": "point-up",
+      "stat": {
+        "label": "routes",
+        "from": 0,
+        "to": 9
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "and it tells you exactly what to do *next*. One lesson at a time.",
+      "hud": "the roadmap",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-shopify-dropshipping.png",
+        "tag": "NEXT",
+        "scroll": 0.4
+      },
+      "pose": "present",
+      "stat": {
+        "label": "next step",
+        "text": "READY"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Your first *quick win* comes in lesson one.",
+      "hud": "quick win",
+      "prop": {
+        "kind": "counter",
+        "from": 0,
+        "to": 1,
+        "label": "quick wins",
+        "sub": "lesson one \u00b7 day one"
+      },
+      "pose": "celebrate",
+      "stat": {
+        "label": "progress",
+        "text": "1/1"
+      },
+      "stamp": {
+        "text": "done",
+        "at": "one",
+        "x": 720,
+        "y": 1120
+      }
+    },
+    {
+      "say": "Remember, those were my results. *Yours will vary*.",
+      "hud": "honest",
+      "prop": {
+        "kind": "card",
+        "title": "my results",
+        "sub": "yours will vary \u00b7 no promises, just the plan",
+        "tags": [
+          "honest",
+          "real dashboards"
+        ]
+      },
+      "pose": "arms-crossed",
+      "stat": {
+        "label": "promises",
+        "text": "0"
+      },
+      "transition": "dots",
+      "bg": "rays"
+    },
+    {
+      "say": "So stop watching. *Start building*. Link in bio, it's free to start.",
+      "hud": "start",
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "cta",
+        "word": "BUILD",
+        "url": "lanzo.io",
+        "line": "free \u00b7 link in bio"
+      },
+      "pose": "thumbs-up",
+      "poses": [
+        {
+          "at": "free",
+          "pose": "wave"
+        }
+      ]
+    }
+  ]
+}

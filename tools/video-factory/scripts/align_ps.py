@@ -56,7 +56,12 @@ dec = ps.Decoder(cfg)
 flat = [w for s in spk for w in s]
 for w in set(flat):
     if dec.lookup_word(w) is None:
-        print(f"missing in dictionary: {w}", file=sys.stderr)
+        base = w[:-2] if w.endswith("'s") else w.rstrip("s")
+        ph = dec.lookup_word(base)
+        if ph:
+            dec.add_word(w, ph + " Z", True)
+        else:
+            print(f"missing in dictionary: {w}", file=sys.stderr)
 dec.set_align_text(" ".join(flat))
 dec.start_utt()
 dec.process_raw(raw, full_utt=True)
