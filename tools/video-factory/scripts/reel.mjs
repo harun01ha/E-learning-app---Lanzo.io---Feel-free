@@ -89,10 +89,10 @@ function timeVoice(spec, id) {
     ff(["-i", src, "-ac", "1", "-ar", "44100", wav]);
     const txt = path.join(dir, "script.txt");
     writeFileSync(txt, text);
-    const { duration, words } = JSON.parse(
-      execFileSync(python, [path.join(root, "scripts/align.py"), wav, txt], { encoding: "utf8" }),
+    // Forced alignment (PocketSphinx) gives real start/end per word.
+    const { words } = JSON.parse(
+      execFileSync("python3", [path.join(root, "scripts/align_ps.py"), wav, txt], { encoding: "utf8" }),
     );
-    words.forEach((w, i) => (w.e = words[i + 1]?.t ?? duration));
     return { voice: `reels/${id}/voice.wav`, words };
   }
   const tmpSpec = path.join(dir, "spec.json");

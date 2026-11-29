@@ -1,6 +1,6 @@
 """Time every word of a known script against a finished voiceover.
 
-Usage: python align.py <voice.(mp3|wav)> <script text file>
+Fallback (no model). Usage: python align.py <voice.(mp3|wav)> <script text file>
 Prints JSON: {"duration": seconds, "words": [{"w": word, "t": start}, ...]}
 
 No speech-recognition model needed: we know the words, so we find the pauses
