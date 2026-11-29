@@ -3,6 +3,7 @@ import { Suspense } from "react";
 
 import { NativeShell } from "@/components/app/native-shell";
 import { OfflineSupport } from "@/components/app/offline-support";
+import { Presence } from "@/components/app/presence";
 import { ProgressSync } from "@/components/app/progress-sync";
 import { TabBar } from "@/components/app/tab-bar";
 
@@ -21,6 +22,7 @@ export default function LearnLayout({ children }: LayoutProps<"/learn">) {
     <div className="learn-shell flex flex-1 flex-col lg:[&:has(>[data-sidebar])]:pl-64">
       {children}
       <ProgressSync />
+      <Presence />
       <OfflineSupport />
       <NativeShell />
       {/* The tab bar reads the URL, which is only known at request time. */}

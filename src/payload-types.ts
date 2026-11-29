@@ -687,6 +687,10 @@ export interface Tester {
    */
   newLink?: boolean | null;
   token?: string | null;
+  /**
+   * Updated about once a minute while this person has the app open.
+   */
+  lastSeenAt?: string | null;
   lastSignIn?: string | null;
   updatedAt: string;
   createdAt: string;
@@ -1319,6 +1323,7 @@ export interface TestersSelect<T extends boolean = true> {
   inviteLink?: T;
   newLink?: T;
   token?: T;
+  lastSeenAt?: T;
   lastSignIn?: T;
   updatedAt?: T;
   createdAt?: T;

@@ -163,3 +163,18 @@ swap in the app: the price for today is shown before confirming, prorated
 by Paddle), update the card, see receipts and cancel. Founding members,
 trials, failed payments and scheduled ends can't switch. App Store members
 are sent to Apple's subscriptions page.
+
+## 2026-11-29: Live dashboard in the admin
+
+Harun asked for one place with the numbers he cares about, close to real
+time: people on the website (not him), signed-in users and revenue. It
+lives at the top of the admin home (`/admin`) and refreshes every 30
+seconds. Visitors come from PostHog (server-side, with a read-only personal
+key), signed-in users from a new "last seen" time the app sends once a
+minute while it is open, and money straight from Paddle (exact sales, MRR,
+trials, refunds). The team is left out three ways: a browser that opens the
+admin or signs in with a team account stops being counted (like
+`?notrack`), team accounts and test payments are filtered by email and
+transaction id (`src/lib/staff.ts`), and visitors from the UAE can be hidden
+with one tick (on by default). Rejected: a page inside Claude (it couldn't
+read Paddle, and the admin is where the keys already live).

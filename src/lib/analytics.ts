@@ -114,6 +114,27 @@ export function trackingSwitchedOff(): boolean {
   }
 }
 
+/**
+ * Quietly stops counting this browser, as if it had opened ?notrack. Used
+ * when the team opens the admin or signs in with one of their own accounts,
+ * so their visits never show up as visitors.
+ */
+export function stopCountingThisBrowser() {
+  try {
+    if (localStorage.getItem(OFF_KEY) === "1") return;
+    localStorage.setItem(OFF_KEY, "1");
+  } catch {
+    // Storage blocked: still stop for this visit.
+  }
+  off = true;
+  queue.length = 0;
+  try {
+    client?.opt_out_capturing();
+  } catch {
+    // Ignore.
+  }
+}
+
 /** A small message at the bottom of the screen that goes away by itself. */
 function notice(text: string) {
   const show = () => {
