@@ -7,7 +7,7 @@
   "voiceFile": "voice/bvp1-dropshipping.mp3",
   "scenes": [
     {
-      "say": "I did over *36 thousand dollars* in sales with dropshipping. Here's what pros do that beginners *don't*.",
+      "say": "I did over *36 thousand dollars* in sales with dropshipping. And here's what I learned about beginners and pros.",
       "hud": "proof",
       "prop": {
         "kind": "proof",
@@ -33,11 +33,11 @@
       }
     },
     {
-      "say": "Round one. *The product*. A beginner sells what *they* like. A pro looks for ads that have been running for *weeks*. If an ad keeps running, it's making money.",
-      "hud": "round 1",
+      "say": "Most beginners start by selling a product *they* like. But a pro looks for ads that have been running for *weeks*, because if an ad keeps running, it's making money.",
+      "hud": "the product",
       "prop": {
         "kind": "bvp",
-        "round": "round 1 · the product",
+        "round": "the product",
         "beginner": "Sells what they like",
         "pro": "Finds ads running for weeks",
         "tip": "long-running ad = it sells",
@@ -57,11 +57,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round two. *The store*. A beginner builds a store with fifty products. A pro sells *one product*, on one page, with one clear offer.",
-      "hud": "round 2",
+      "say": "Then the beginner builds a store with fifty products. The pro does the opposite. *One product*, one page, one clear offer.",
+      "hud": "the store",
       "prop": {
         "kind": "bvp",
-        "round": "round 2 · the store",
+        "round": "the store",
         "beginner": "50 products, no focus",
         "pro": "One product, one page, one offer",
         "tip": "less choice, more sales",
@@ -81,20 +81,20 @@
       "transition": "whip"
     },
     {
-      "say": "Round three. *The price*. A beginner just doubles the cost. A pro charges about *three times* the cost, because ads and refunds eat the middle.",
-      "hud": "round 3",
+      "say": "When it's time to set the price, beginners just double the cost. Pros charge about *three times* the cost, because ads and refunds eat the middle.",
+      "hud": "the price",
       "prop": {
         "kind": "bvp",
-        "round": "round 3 · the price",
+        "round": "the price",
         "beginner": "Price = cost x 2",
         "pro": "Price = cost x 3",
         "tip": "ads + refunds eat the middle",
-        "proAt": "pro"
+        "proAt": "Pros"
       },
       "pose": "arms-crossed",
       "poses": [
         {
-          "at": "pro",
+          "at": "Pros",
           "pose": "explain"
         }
       ],
@@ -105,11 +105,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round four. *The ads*. A beginner puts the whole budget on one ad. A pro tests *five videos* on a small budget and keeps the one that *sells*.",
-      "hud": "round 4",
+      "say": "And when the ads start, the beginner bets the whole budget on one video. The pro tests *five* small ones, and keeps the one that *sells*.",
+      "hud": "the ads",
       "prop": {
         "kind": "bvp",
-        "round": "round 4 · the ads",
+        "round": "the ads",
         "beginner": "Whole budget, one ad",
         "pro": "5 videos, small budget, keep the winner",
         "tip": "test small, then scale",
@@ -129,7 +129,7 @@
       "transition": "whip"
     },
     {
-      "say": "The pro isn't smarter. They just *know the steps*.",
+      "say": "See? The pro isn't smarter. They just *know the steps*.",
       "hud": "the difference",
       "prop": {
         "kind": "checklist",
@@ -155,7 +155,7 @@
       "transition": "dots"
     },
     {
-      "say": "Every one of these is a step in Lanzo's *Dropshipping* route. In order.",
+      "say": "That's why we put every step, in order, inside Lanzo's *dropshipping* route.",
       "hud": "the route",
       "prop": {
         "kind": "phone",
@@ -171,7 +171,7 @@
       "transition": "whip"
     },
     {
-      "say": "Those were my results. *Yours will vary*.",
+      "say": "Those were my results, and *yours will vary*.",
       "hud": "honest",
       "prop": {
         "kind": "card",

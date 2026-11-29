@@ -7,31 +7,31 @@
   "voiceFile": "voice/bvp3-print-on-demand.mp3",
   "scenes": [
     {
-      "say": "*Beginner* versus *pro*. Print on demand.",
+      "say": "Two people start print on demand on the same day. One is a *beginner*. The other thinks like a *pro*.",
       "hud": "beginner vs pro",
       "prop": {
         "kind": "vstitle",
         "route": "Print on demand",
-        "sub": "4 rounds"
+        "sub": "who gets there first?"
       },
       "pose": "arms-crossed",
       "poses": [
         {
-          "at": "pro",
+          "at": "other",
           "pose": "point-up"
         }
       ],
       "stat": {
-        "label": "rounds",
-        "text": "4"
+        "label": "players",
+        "text": "2"
       }
     },
     {
-      "say": "Round one. *The design*. A beginner prints a funny quote for everyone. A pro designs for *one group*. Nurses, dog moms, fishermen. It feels made for them.",
-      "hud": "round 1",
+      "say": "The beginner prints a funny quote for everyone. The pro designs for *one group*, like nurses or dog moms, so it feels made for them.",
+      "hud": "the design",
       "prop": {
         "kind": "bvp",
-        "round": "round 1 · the design",
+        "round": "the design",
         "beginner": "A funny quote for everyone",
         "pro": "A design for one group",
         "tip": "nurses · dog moms · fishermen",
@@ -51,11 +51,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round two. *The sample*. A beginner sells a shirt they've never seen. A pro orders a *sample first*, to check the print and the fit.",
-      "hud": "round 2",
+      "say": "Next, the beginner starts selling a shirt they've never seen. The pro orders a *sample first*, to check the print and the fit.",
+      "hud": "the sample",
       "prop": {
         "kind": "bvp",
-        "round": "round 2 · the sample",
+        "round": "the sample",
         "beginner": "Never sees the product",
         "pro": "Orders a sample first",
         "tip": "check print + fit",
@@ -75,11 +75,11 @@
       "transition": "whip"
     },
     {
-      "say": "Round three. *The photos*. A beginner uses a flat white mockup. A pro shows it *being worn*, in the buyer's real life.",
-      "hud": "round 3",
+      "say": "For the photos, the beginner uses a flat white mockup. The pro shows it *being worn*, in the buyer's real life.",
+      "hud": "the photos",
       "prop": {
         "kind": "bvp",
-        "round": "round 3 · the photos",
+        "round": "the photos",
         "beginner": "Flat white mockup",
         "pro": "Shown being worn, in real life",
         "tip": "lifestyle mockups sell",
@@ -99,11 +99,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round four. *The price*. A beginner adds three dollars on top of the cost. A pro counts *every fee*. Printing, shipping, platform. Then sets the price.",
-      "hud": "round 4",
+      "say": "And at the price, the beginner just adds three dollars. The pro counts *every fee* first, printing, shipping, platform, and then sets the price.",
+      "hud": "the price",
       "prop": {
         "kind": "bvp",
-        "round": "round 4 · the price",
+        "round": "the price",
         "beginner": "Cost + 3 dollars",
         "pro": "Counts every fee first",
         "tip": "printing + shipping + platform",
@@ -123,7 +123,7 @@
       "transition": "whip"
     },
     {
-      "say": "The pro isn't smarter. They just *know the steps*.",
+      "say": "Same start, different results. The pro isn't smarter. They just *know the steps*.",
       "hud": "the difference",
       "prop": {
         "kind": "checklist",
@@ -149,7 +149,7 @@
       "transition": "dots"
     },
     {
-      "say": "All of it is inside Lanzo's *Print on demand* route.",
+      "say": "That's why we put every step, in order, inside Lanzo's *print on demand* route.",
       "hud": "the route",
       "prop": {
         "kind": "phone",

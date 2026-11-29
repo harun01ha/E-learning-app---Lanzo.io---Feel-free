@@ -7,31 +7,31 @@
   "voiceFile": "voice/bvp9-digital-products.mp3",
   "scenes": [
     {
-      "say": "*Beginner* versus *pro*. Digital products with AI.",
+      "say": "You can make a digital product with AI in one afternoon. But here's what separates *beginners* from *pros*.",
       "hud": "beginner vs pro",
       "prop": {
         "kind": "vstitle",
         "route": "Digital products with AI",
-        "sub": "4 rounds"
+        "sub": "who gets there first?"
       },
       "pose": "arms-crossed",
       "poses": [
         {
-          "at": "pro",
+          "at": "here's",
           "pose": "point-up"
         }
       ],
       "stat": {
-        "label": "rounds",
-        "text": "4"
+        "label": "players",
+        "text": "2"
       }
     },
     {
-      "say": "Round one. *The idea*. A beginner makes something they think is cool. A pro checks what's *already selling*, then makes it better for one type of buyer.",
-      "hud": "round 1",
+      "say": "The beginner makes something they think is cool. The pro checks what's *already selling*, and makes it better for one type of buyer.",
+      "hud": "the idea",
       "prop": {
         "kind": "bvp",
-        "round": "round 1 · the idea",
+        "round": "the idea",
         "beginner": "Something they think is cool",
         "pro": "What's already selling, made better",
         "tip": "one type of buyer",
@@ -51,11 +51,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round two. *The AI*. A beginner asks AI for the whole product and sells it as it is. A pro uses AI for the *first draft*, then edits and tests it.",
-      "hud": "round 2",
+      "say": "Then the beginner asks AI for the whole thing, and sells it as it is. The pro uses AI for the *first draft*, then edits and tests it.",
+      "hud": "the AI",
       "prop": {
         "kind": "bvp",
-        "round": "round 2 · the AI",
+        "round": "the AI",
         "beginner": "AI makes it, sells as is",
         "pro": "AI first draft, then edit + test",
         "tip": "your examples make it worth it",
@@ -75,11 +75,11 @@
       "transition": "whip"
     },
     {
-      "say": "Round three. *The listing*. A beginner shows one cover image. A pro shows *what's inside*. Every page, every template, in the preview.",
-      "hud": "round 3",
+      "say": "On the listing, the beginner shows one cover image. The pro shows *what's inside*, every page, every template.",
+      "hud": "the listing",
       "prop": {
         "kind": "bvp",
-        "round": "round 3 · the listing",
+        "round": "the listing",
         "beginner": "One cover image",
         "pro": "Shows what's inside",
         "tip": "every page in the preview",
@@ -99,11 +99,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round four. *The offer*. A beginner sells one product and stops. A pro makes a *bundle* of related products, so one buyer can get more.",
-      "hud": "round 4",
+      "say": "And after the first sale, the beginner stops. The pro builds a *bundle* of related products, so one buyer can get more.",
+      "hud": "the offer",
       "prop": {
         "kind": "bvp",
-        "round": "round 4 · the offer",
+        "round": "the offer",
         "beginner": "One product, then stops",
         "pro": "A bundle of related products",
         "tip": "one buyer, more value",
@@ -123,7 +123,7 @@
       "transition": "whip"
     },
     {
-      "say": "The pro isn't smarter. They just *know the steps*.",
+      "say": "Same start, different results. The pro isn't smarter. They just *know the steps*.",
       "hud": "the difference",
       "prop": {
         "kind": "checklist",
@@ -149,7 +149,7 @@
       "transition": "dots"
     },
     {
-      "say": "All of it is inside Lanzo's *Digital products with AI* route.",
+      "say": "That's why we put every step, in order, inside Lanzo's *digital products* route.",
       "hud": "the route",
       "prop": {
         "kind": "phone",

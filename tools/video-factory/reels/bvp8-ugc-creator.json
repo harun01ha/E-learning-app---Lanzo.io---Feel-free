@@ -7,31 +7,31 @@
   "voiceFile": "voice/bvp8-ugc-creator.mp3",
   "scenes": [
     {
-      "say": "*Beginner* versus *pro*. UGC creator.",
+      "say": "Brands pay creators to film videos about their products. But *beginners* and *pros* get very different results.",
       "hud": "beginner vs pro",
       "prop": {
         "kind": "vstitle",
         "route": "UGC creator",
-        "sub": "4 rounds"
+        "sub": "who gets there first?"
       },
       "pose": "arms-crossed",
       "poses": [
         {
-          "at": "pro",
+          "at": "But",
           "pose": "point-up"
         }
       ],
       "stat": {
-        "label": "rounds",
-        "text": "4"
+        "label": "players",
+        "text": "2"
       }
     },
     {
-      "say": "Round one. *The portfolio*. A beginner waits for a brand to send products. A pro films *three sample ads* with things they already own.",
-      "hud": "round 1",
+      "say": "The beginner waits for a brand to send free products. The pro films *three sample ads*, with things they already own.",
+      "hud": "the portfolio",
       "prop": {
         "kind": "bvp",
-        "round": "round 1 · the portfolio",
+        "round": "the portfolio",
         "beginner": "Waits for free products",
         "pro": "3 sample ads with own stuff",
         "tip": "start today, at home",
@@ -51,11 +51,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round two. *The hook*. A beginner starts with, hi, I'm Sam. A pro opens with the *problem* in the first two seconds.",
-      "hud": "round 2",
+      "say": "When they hit record, the beginner starts with, hi, I'm Sam. The pro opens with the *problem*, in the first two seconds.",
+      "hud": "the hook",
       "prop": {
         "kind": "bvp",
-        "round": "round 2 · the hook",
+        "round": "the hook",
         "beginner": "“Hi, I'm Sam”",
         "pro": "The problem in 2 seconds",
         "tip": "hook first, intro never",
@@ -75,11 +75,11 @@
       "transition": "whip"
     },
     {
-      "say": "Round three. *The pitch*. A beginner sends, can I work with you? A pro emails a *video idea* made for that brand's product, plus a portfolio link.",
-      "hud": "round 3",
+      "say": "To find work, the beginner sends, can I work with you? The pro emails a *video idea* made for that brand's product, plus a portfolio link.",
+      "hud": "the pitch",
       "prop": {
         "kind": "bvp",
-        "round": "round 3 · the pitch",
+        "round": "the pitch",
         "beginner": "“Can I work with you?”",
         "pro": "A video idea for their product",
         "tip": "+ portfolio link",
@@ -99,11 +99,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round four. *The rates*. A beginner gives the brand everything for one fee. A pro charges for the video, and *extra* if the brand runs it as an ad.",
-      "hud": "round 4",
+      "say": "And when the brand pays, the beginner gives everything for one fee. The pro charges for the video, and *extra* if the brand runs it as an ad.",
+      "hud": "the rates",
       "prop": {
         "kind": "bvp",
-        "round": "round 4 · the rates",
+        "round": "the rates",
         "beginner": "One fee for everything",
         "pro": "Video fee + ad usage extra",
         "tip": "usage rights are worth money",
@@ -123,7 +123,7 @@
       "transition": "whip"
     },
     {
-      "say": "The pro isn't smarter. They just *know the steps*.",
+      "say": "Same start, different results. The pro isn't smarter. They just *know the steps*.",
       "hud": "the difference",
       "prop": {
         "kind": "checklist",
@@ -149,7 +149,7 @@
       "transition": "dots"
     },
     {
-      "say": "All of it is inside Lanzo's *UGC creator* route.",
+      "say": "That's why we put every step, in order, inside Lanzo's *UGC creator* route.",
       "hud": "the route",
       "prop": {
         "kind": "phone",

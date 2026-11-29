@@ -7,31 +7,31 @@
   "voiceFile": "voice/bvp5-amazon-fbm.mp3",
   "scenes": [
     {
-      "say": "*Beginner* versus *pro*. Amazon FBM.",
+      "say": "Amazon FBM looks easy. You just ship from home. But beginners and *pros* do it very differently.",
       "hud": "beginner vs pro",
       "prop": {
         "kind": "vstitle",
         "route": "Amazon FBM",
-        "sub": "4 rounds"
+        "sub": "who gets there first?"
       },
       "pose": "arms-crossed",
       "poses": [
         {
-          "at": "pro",
+          "at": "But",
           "pose": "point-up"
         }
       ],
       "stat": {
-        "label": "rounds",
-        "text": "4"
+        "label": "players",
+        "text": "2"
       }
     },
     {
-      "say": "Round one. *The start*. A beginner orders a thousand units. A pro starts *small*, with stock they can ship from home, and tests.",
-      "hud": "round 1",
+      "say": "The beginner orders a thousand units on day one. The pro starts *small*, ships from home, and tests first.",
+      "hud": "the start",
       "prop": {
         "kind": "bvp",
-        "round": "round 1 · the start",
+        "round": "the start",
         "beginner": "Orders 1,000 units",
         "pro": "Starts small, ships from home",
         "tip": "test before you stock up",
@@ -51,11 +51,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round two. *The shipping*. A beginner ships whenever they have time. A pro sets a handling time they can *always* keep. Amazon tracks late shipments.",
-      "hud": "round 2",
+      "say": "Then the orders come in, and the beginner ships whenever there's time. The pro sets a handling time they can *always* keep, because Amazon tracks late shipments.",
+      "hud": "the shipping",
       "prop": {
         "kind": "bvp",
-        "round": "round 2 · the shipping",
+        "round": "the shipping",
         "beginner": "Ships when there's time",
         "pro": "A handling time they always keep",
         "tip": "late shipments hurt the account",
@@ -75,11 +75,11 @@
       "transition": "whip"
     },
     {
-      "say": "Round three. *The labels*. A beginner buys labels at the post office. A pro buys them inside Amazon with *Buy Shipping*, which protects them when a carrier is late.",
-      "hud": "round 3",
+      "say": "For labels, the beginner queues at the post office. The pro buys them inside Amazon with *Buy Shipping*, which protects them when a carrier is late.",
+      "hud": "the labels",
       "prop": {
         "kind": "bvp",
-        "round": "round 3 · the labels",
+        "round": "the labels",
         "beginner": "Labels at the post office",
         "pro": "Amazon Buy Shipping",
         "tip": "protected when the carrier is late",
@@ -99,11 +99,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round four. *The price*. A beginner is the cheapest on the page. A pro builds shipping *into the price* and wins with fast, reliable delivery.",
-      "hud": "round 4",
+      "say": "And on price, the beginner tries to be the cheapest. The pro builds shipping *into the price*, and wins with fast, reliable delivery.",
+      "hud": "the price",
       "prop": {
         "kind": "bvp",
-        "round": "round 4 · the price",
+        "round": "the price",
         "beginner": "The cheapest on the page",
         "pro": "Shipping in the price, fast delivery",
         "tip": "reliable beats cheap",
@@ -123,7 +123,7 @@
       "transition": "whip"
     },
     {
-      "say": "The pro isn't smarter. They just *know the steps*.",
+      "say": "Same start, different results. The pro isn't smarter. They just *know the steps*.",
       "hud": "the difference",
       "prop": {
         "kind": "checklist",
@@ -149,7 +149,7 @@
       "transition": "dots"
     },
     {
-      "say": "All of it is inside Lanzo's *Amazon FBM* route.",
+      "say": "That's why we put every step, in order, inside Lanzo's *Amazon FBM* route.",
       "hud": "the route",
       "prop": {
         "kind": "phone",

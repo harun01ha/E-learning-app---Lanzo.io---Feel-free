@@ -7,7 +7,7 @@
   "voiceFile": "voice/bvp2-faceless-youtube.mp3",
   "scenes": [
     {
-      "say": "My faceless YouTube channel got over *100 thousand views* in one month. Here's what pros do that beginners *don't*.",
+      "say": "My faceless YouTube channel got over *100 thousand views* in one month. And the gap between beginners and pros is simpler than you think.",
       "hud": "proof",
       "prop": {
         "kind": "proof",
@@ -32,11 +32,11 @@
       }
     },
     {
-      "say": "Round one. *The idea*. A beginner makes videos about anything. A pro picks *one topic* and studies the videos that already work in it.",
-      "hud": "round 1",
+      "say": "A beginner makes videos about anything. A pro picks *one topic*, and first studies the videos that already work in it.",
+      "hud": "the idea",
       "prop": {
         "kind": "bvp",
-        "round": "round 1 · the idea",
+        "round": "the idea",
         "beginner": "Videos about anything",
         "pro": "One topic, study what already works",
         "tip": "sort the niche by popular",
@@ -56,11 +56,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round two. *The click*. A beginner makes the video, then thinks of a title. A pro writes the *title and thumbnail first*. If nobody clicks, nothing else matters.",
-      "hud": "round 2",
+      "say": "Then the beginner films the video, and thinks of a title at the end. The pro writes the *title and thumbnail first*, because if nobody clicks, nothing else matters.",
+      "hud": "the click",
       "prop": {
         "kind": "bvp",
-        "round": "round 2 · the click",
+        "round": "the click",
         "beginner": "Title last",
         "pro": "Title + thumbnail first",
         "tip": "no click, no views",
@@ -80,11 +80,11 @@
       "transition": "whip"
     },
     {
-      "say": "Round three. *The first seconds*. A beginner opens with, hey guys, welcome back. A pro opens with the *payoff*, and keeps that promise fast.",
-      "hud": "round 3",
+      "say": "Once someone clicks, the beginner says, hey guys, welcome back. The pro jumps straight to the *payoff*, and keeps that promise fast.",
+      "hud": "the first seconds",
       "prop": {
         "kind": "bvp",
-        "round": "round 3 · the start",
+        "round": "the first seconds",
         "beginner": "“Hey guys, welcome back”",
         "pro": "Open with the payoff",
         "tip": "keep the promise early",
@@ -104,20 +104,20 @@
       "transition": "dots"
     },
     {
-      "say": "Round four. *The habit*. A beginner uploads ten videos, then quits. A pro posts on a *schedule* and checks retention after *every* video.",
-      "hud": "round 4",
+      "say": "And after ten videos, most beginners quit. Pros keep a *schedule*, and check retention after *every* upload.",
+      "hud": "the habit",
       "prop": {
         "kind": "bvp",
-        "round": "round 4 · the habit",
+        "round": "the habit",
         "beginner": "10 videos, then quits",
         "pro": "A schedule + check retention",
         "tip": "YouTube Studio · retention graph",
-        "proAt": "pro"
+        "proAt": "Pros"
       },
       "pose": "shrug",
       "poses": [
         {
-          "at": "pro",
+          "at": "Pros",
           "pose": "thumbs-up"
         }
       ],
@@ -128,7 +128,7 @@
       "transition": "whip"
     },
     {
-      "say": "The pro isn't smarter. They just *know the steps*.",
+      "say": "See? The pro isn't smarter. They just *know the steps*.",
       "hud": "the difference",
       "prop": {
         "kind": "checklist",
@@ -154,7 +154,7 @@
       "transition": "dots"
     },
     {
-      "say": "All of it is inside Lanzo's *Faceless YouTube* route.",
+      "say": "That's why we put every step, in order, inside Lanzo's *faceless YouTube* route.",
       "hud": "the route",
       "prop": {
         "kind": "phone",
@@ -170,7 +170,7 @@
       "transition": "whip"
     },
     {
-      "say": "Those were my results. *Yours will vary*.",
+      "say": "Those were my results, and *yours will vary*.",
       "hud": "honest",
       "prop": {
         "kind": "card",

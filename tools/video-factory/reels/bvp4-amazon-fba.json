@@ -7,31 +7,31 @@
   "voiceFile": "voice/bvp4-amazon-fba.mp3",
   "scenes": [
     {
-      "say": "*Beginner* versus *pro*. Amazon FBA.",
+      "say": "Two people start selling on Amazon FBA. Same money, same time. But only one of them thinks like a *pro*.",
       "hud": "beginner vs pro",
       "prop": {
         "kind": "vstitle",
         "route": "Amazon FBA",
-        "sub": "4 rounds"
+        "sub": "who gets there first?"
       },
       "pose": "arms-crossed",
       "poses": [
         {
-          "at": "pro",
+          "at": "only",
           "pose": "point-up"
         }
       ],
       "stat": {
-        "label": "rounds",
-        "text": "4"
+        "label": "players",
+        "text": "2"
       }
     },
     {
-      "say": "Round one. *The product*. A beginner jumps on a hot trend. A pro picks a *boring* product with steady demand, and weak reviews they can *beat*.",
-      "hud": "round 1",
+      "say": "The beginner jumps on a hot trend. The pro picks a *boring* product with steady demand, and weak reviews they can *beat*.",
+      "hud": "the product",
       "prop": {
         "kind": "bvp",
-        "round": "round 1 · the product",
+        "round": "the product",
         "beginner": "Jumps on a hot trend",
         "pro": "Boring product, steady demand",
         "tip": "weak reviews = your chance",
@@ -51,11 +51,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round two. *The numbers*. A beginner looks at the selling price. A pro runs Amazon's *revenue calculator* first. Product, shipping, fees, ads.",
-      "hud": "round 2",
+      "say": "Before buying anything, the beginner only looks at the selling price. The pro runs Amazon's *revenue calculator*, with product, shipping, fees and ads.",
+      "hud": "the numbers",
       "prop": {
         "kind": "bvp",
-        "round": "round 2 · the numbers",
+        "round": "the numbers",
         "beginner": "Looks at the price only",
         "pro": "Runs the revenue calculator",
         "tip": "product + shipping + fees + ads",
@@ -75,11 +75,11 @@
       "transition": "whip"
     },
     {
-      "say": "Round three. *The supplier*. A beginner pays the first supplier they find. A pro gets *samples from three* and compares them side by side.",
-      "hud": "round 3",
+      "say": "Then the beginner pays the first supplier they find. The pro gets *samples from three*, and compares them side by side.",
+      "hud": "the supplier",
       "prop": {
         "kind": "bvp",
-        "round": "round 3 · the supplier",
+        "round": "the supplier",
         "beginner": "Pays the first supplier",
         "pro": "Samples from 3, compares",
         "tip": "quality before price",
@@ -99,11 +99,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round four. *The listing*. A beginner shoots photos on the kitchen table. A pro puts the *main benefit* in the first image, because that's what people click.",
-      "hud": "round 4",
+      "say": "And for the listing, the beginner shoots photos on the kitchen table, while the pro puts the *main benefit* in the first image, because that's what people click.",
+      "hud": "the listing",
       "prop": {
         "kind": "bvp",
-        "round": "round 4 · the listing",
+        "round": "the listing",
         "beginner": "Kitchen-table photos",
         "pro": "Main benefit in image 1",
         "tip": "the photo sells the click",
@@ -123,7 +123,7 @@
       "transition": "whip"
     },
     {
-      "say": "The pro isn't smarter. They just *know the steps*.",
+      "say": "Same start, different results. The pro isn't smarter. They just *know the steps*.",
       "hud": "the difference",
       "prop": {
         "kind": "checklist",
@@ -149,7 +149,7 @@
       "transition": "dots"
     },
     {
-      "say": "All of it is inside Lanzo's *Amazon FBA* route.",
+      "say": "That's why we put every step, in order, inside Lanzo's *Amazon FBA* route.",
       "hud": "the route",
       "prop": {
         "kind": "phone",

@@ -7,31 +7,31 @@
   "voiceFile": "voice/bvp6-amazon-kdp.mp3",
   "scenes": [
     {
-      "say": "*Beginner* versus *pro*. Amazon KDP.",
+      "say": "Anyone can publish a book on Amazon KDP. But a *beginner* and a *pro* do it in completely different ways.",
       "hud": "beginner vs pro",
       "prop": {
         "kind": "vstitle",
         "route": "Amazon KDP",
-        "sub": "4 rounds"
+        "sub": "who gets there first?"
       },
       "pose": "arms-crossed",
       "poses": [
         {
-          "at": "pro",
+          "at": "But",
           "pose": "point-up"
         }
       ],
       "stat": {
-        "label": "rounds",
-        "text": "4"
+        "label": "players",
+        "text": "2"
       }
     },
     {
-      "say": "Round one. *The topic*. A beginner writes the book *they* want. A pro checks that people are *already buying* similar books, by their best seller rank.",
-      "hud": "round 1",
+      "say": "The beginner writes the book *they* want. The pro first checks that people are *already buying* similar books, by their best seller rank.",
+      "hud": "the topic",
       "prop": {
         "kind": "bvp",
-        "round": "round 1 · the topic",
+        "round": "the topic",
         "beginner": "Writes the book they want",
         "pro": "Checks similar books sell",
         "tip": "best seller rank = demand",
@@ -51,11 +51,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round two. *The cover*. A beginner makes one in five minutes. A pro studies the *top ten covers* in the niche, then makes one that fits and stands out.",
-      "hud": "round 2",
+      "say": "When it's cover time, the beginner makes one in five minutes. The pro studies the *top ten covers* in the niche, and makes one that fits in but stands out.",
+      "hud": "the cover",
       "prop": {
         "kind": "bvp",
-        "round": "round 2 · the cover",
+        "round": "the cover",
         "beginner": "A 5-minute cover",
         "pro": "Studies the top 10 covers",
         "tip": "fit in, then stand out",
@@ -75,11 +75,11 @@
       "transition": "whip"
     },
     {
-      "say": "Round three. *The keywords*. A beginner leaves the keyword boxes empty. A pro fills *all seven* with phrases buyers really type.",
-      "hud": "round 3",
+      "say": "At upload, the beginner leaves the keyword boxes empty. The pro fills *all seven*, with phrases buyers really type.",
+      "hud": "the keywords",
       "prop": {
         "kind": "bvp",
-        "round": "round 3 · the keywords",
+        "round": "the keywords",
         "beginner": "Keyword boxes empty",
         "pro": "All 7 boxes filled",
         "tip": "what buyers really type",
@@ -99,11 +99,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round four. *The launch*. A beginner hits publish and waits. A pro runs *small Amazon ads* from day one, so Amazon learns who the book is for.",
-      "hud": "round 4",
+      "say": "And on launch day, the beginner hits publish and waits. The pro runs *small ads* from day one, so Amazon learns who the book is for.",
+      "hud": "the launch",
       "prop": {
         "kind": "bvp",
-        "round": "round 4 · the launch",
+        "round": "the launch",
         "beginner": "Publishes and waits",
         "pro": "Small ads from day one",
         "tip": "teach Amazon who it's for",
@@ -123,7 +123,7 @@
       "transition": "whip"
     },
     {
-      "say": "The pro isn't smarter. They just *know the steps*.",
+      "say": "Same start, different results. The pro isn't smarter. They just *know the steps*.",
       "hud": "the difference",
       "prop": {
         "kind": "checklist",
@@ -149,7 +149,7 @@
       "transition": "dots"
     },
     {
-      "say": "All of it is inside Lanzo's *Amazon KDP* route.",
+      "say": "That's why we put every step, in order, inside Lanzo's *Amazon KDP* route.",
       "hud": "the route",
       "prop": {
         "kind": "phone",

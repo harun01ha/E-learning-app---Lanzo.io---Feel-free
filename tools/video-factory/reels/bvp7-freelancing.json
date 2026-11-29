@@ -7,31 +7,31 @@
   "voiceFile": "voice/bvp7-freelancing.mp3",
   "scenes": [
     {
-      "say": "*Beginner* versus *pro*. Freelancing.",
+      "say": "Two freelancers, same skills. One gets *clients*. The other doesn't. Here's why.",
       "hud": "beginner vs pro",
       "prop": {
         "kind": "vstitle",
         "route": "Freelancing",
-        "sub": "4 rounds"
+        "sub": "who gets there first?"
       },
       "pose": "arms-crossed",
       "poses": [
         {
-          "at": "pro",
+          "at": "why",
           "pose": "point-up"
         }
       ],
       "stat": {
-        "label": "rounds",
-        "text": "4"
+        "label": "players",
+        "text": "2"
       }
     },
     {
-      "say": "Round one. *The offer*. A beginner says, I can do everything. A pro sells *one service* with one clear result. I write product pages for Shopify stores.",
-      "hud": "round 1",
+      "say": "The beginner says, I can do everything. The pro sells *one service*, with one clear result. Like, I write product pages for online stores.",
+      "hud": "the offer",
       "prop": {
         "kind": "bvp",
-        "round": "round 1 · the offer",
+        "round": "the offer",
         "beginner": "“I can do everything”",
         "pro": "One service, one result",
         "tip": "“I write product pages for stores”",
@@ -51,11 +51,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round two. *The proof*. A beginner waits for a client to build a portfolio. A pro makes *three sample projects* before the first client.",
-      "hud": "round 2",
+      "say": "While the beginner waits for a client to build a portfolio, the pro makes *three sample projects* before anyone even asks.",
+      "hud": "the proof",
       "prop": {
         "kind": "bvp",
-        "round": "round 2 · the proof",
+        "round": "the proof",
         "beginner": "Waits for a first client",
         "pro": "3 sample projects first",
         "tip": "proof before clients",
@@ -75,11 +75,11 @@
       "transition": "whip"
     },
     {
-      "say": "Round three. *The pitch*. A beginner sends the same copy paste message to everyone. A pro answers the client's *exact problem* in the first line.",
-      "hud": "round 3",
+      "say": "Then the beginner sends the same copy paste message to everyone. The pro answers the client's *exact problem*, right in the first line.",
+      "hud": "the pitch",
       "prop": {
         "kind": "bvp",
-        "round": "round 3 · the pitch",
+        "round": "the pitch",
         "beginner": "Same message to everyone",
         "pro": "Their exact problem, line one",
         "tip": "short and specific",
@@ -99,11 +99,11 @@
       "transition": "dots"
     },
     {
-      "say": "Round four. *The price*. A beginner charges a tiny hourly rate. A pro charges *per project*, with a clear scope, and raises the price as they grow.",
-      "hud": "round 4",
+      "say": "And when it's time to get paid, the beginner charges a tiny hourly rate. The pro charges *per project*, with a clear scope, and raises the price as they grow.",
+      "hud": "the price",
       "prop": {
         "kind": "bvp",
-        "round": "round 4 · the price",
+        "round": "the price",
         "beginner": "A tiny hourly rate",
         "pro": "Per project, clear scope",
         "tip": "raise prices as you grow",
@@ -123,7 +123,7 @@
       "transition": "whip"
     },
     {
-      "say": "The pro isn't smarter. They just *know the steps*.",
+      "say": "Same start, different results. The pro isn't smarter. They just *know the steps*.",
       "hud": "the difference",
       "prop": {
         "kind": "checklist",
@@ -149,7 +149,7 @@
       "transition": "dots"
     },
     {
-      "say": "All of it is inside Lanzo's *Freelancing* route.",
+      "say": "That's why we put every step, in order, inside Lanzo's *freelancing* route.",
       "hud": "the route",
       "prop": {
         "kind": "phone",
