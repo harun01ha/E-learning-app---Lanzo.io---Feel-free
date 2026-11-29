@@ -1,0 +1,212 @@
+{
+  "id": "r02-nine-businesses",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "scenes": [
+    {
+      "say": "*$36,000* in sales from one dropshipping store.",
+      "hud": "proof",
+      "stat": {
+        "label": "total sales",
+        "text": "$36,336"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/shopify-dashboard.png",
+        "box": [
+          330,
+          250,
+          420,
+          100
+        ],
+        "source": "my store \u00b7 Analytics \u00b7 Feb\u2013Nov 2026",
+        "value": 36336,
+        "label": "total sales \u00b7 Feb\u2013Nov 2026",
+        "zoomAt": "36000",
+        "prefix": "$"
+      },
+      "pose": "explain"
+    },
+    {
+      "say": "*107,000 views* in one month on a faceless channel.",
+      "hud": "proof",
+      "stat": {
+        "label": "views \u00b7 Oct",
+        "text": "107.4K"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/youtube-dashboard.png",
+        "box": [
+          312,
+          335,
+          255,
+          125
+        ],
+        "source": "my channel \u00b7 Analytics \u00b7 Oct 2026",
+        "dark": true,
+        "value": 107422,
+        "label": "views in October 2026",
+        "zoomAt": "107000",
+        "numberAt": "views"
+      },
+      "pose": "point",
+      "transition": "whip"
+    },
+    {
+      "say": "Here are *nine* online businesses you can start from zero.",
+      "hud": "nine routes",
+      "stat": {
+        "label": "routes",
+        "from": 0,
+        "to": 9
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "explode",
+        "title": "9 routes",
+        "sub": "from zero",
+        "chips": [
+          "Shopify dropshipping",
+          "Print on demand",
+          "Amazon FBA",
+          "Amazon FBM",
+          "Amazon KDP",
+          "Freelancing",
+          "UGC creator",
+          "Faceless YouTube",
+          "Digital products"
+        ],
+        "burstAt": "nine"
+      },
+      "pose": "present",
+      "poses": [
+        {
+          "at": "nine",
+          "pose": "point-up"
+        }
+      ]
+    },
+    {
+      "say": "*Products*: dropshipping, print on demand, Amazon FBA and FBM.",
+      "hud": "products",
+      "stat": {
+        "label": "routes",
+        "text": "4/9"
+      },
+      "prop": {
+        "kind": "steps",
+        "title": "sell products",
+        "steps": [
+          {
+            "name": "Dropship",
+            "value": "no stock"
+          },
+          {
+            "name": "POD",
+            "value": "your designs"
+          },
+          {
+            "name": "FBA",
+            "value": "Amazon ships"
+          },
+          {
+            "name": "FBM",
+            "value": "you ship"
+          }
+        ]
+      },
+      "pose": "explain"
+    },
+    {
+      "say": "*Content*: faceless YouTube, Kindle books and digital products.",
+      "hud": "content",
+      "stat": {
+        "label": "routes",
+        "text": "7/9"
+      },
+      "transition": "whip",
+      "prop": {
+        "kind": "steps",
+        "title": "make content",
+        "steps": [
+          {
+            "name": "YouTube",
+            "value": "no face"
+          },
+          {
+            "name": "KDP",
+            "value": "books"
+          },
+          {
+            "name": "Digital",
+            "value": "made with AI"
+          }
+        ]
+      },
+      "pose": "three"
+    },
+    {
+      "say": "*Skills*: freelancing and UGC videos for brands.",
+      "hud": "skills",
+      "stat": {
+        "label": "routes",
+        "text": "9/9"
+      },
+      "prop": {
+        "kind": "steps",
+        "title": "sell skills",
+        "steps": [
+          {
+            "name": "Freelance",
+            "value": "clients"
+          },
+          {
+            "name": "UGC",
+            "value": "brand videos"
+          }
+        ]
+      },
+      "pose": "shrug"
+    },
+    {
+      "say": "Lanzo gives every one a *step by step* roadmap.",
+      "hud": "the roadmap",
+      "stat": {
+        "label": "next step",
+        "text": "READY"
+      },
+      "transition": "whip",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-faceless-youtube.png",
+        "tag": "STEP 1",
+        "scroll": 0.35
+      },
+      "pose": "present"
+    },
+    {
+      "say": "Pick *one*. Start free at *lanzo.io*.",
+      "hud": "start",
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "cta",
+        "word": "START",
+        "url": "lanzo.io",
+        "line": "free \u00b7 link in bio"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "Start",
+          "pose": "wave"
+        }
+      ]
+    }
+  ]
+}

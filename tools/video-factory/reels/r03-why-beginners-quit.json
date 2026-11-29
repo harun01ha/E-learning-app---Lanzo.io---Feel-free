@@ -1,0 +1,180 @@
+{
+  "id": "r03-why-beginners-quit",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "scenes": [
+    {
+      "say": "My store did *$36,000* in sales.",
+      "hud": "proof",
+      "stat": {
+        "label": "total sales",
+        "text": "$36,336"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/shopify-dashboard.png",
+        "box": [
+          330,
+          250,
+          420,
+          100
+        ],
+        "source": "my store \u00b7 Analytics \u00b7 Feb\u2013Nov 2026",
+        "value": 36336,
+        "label": "total sales \u00b7 Feb\u2013Nov 2026",
+        "zoomAt": "store",
+        "prefix": "$"
+      },
+      "pose": "explain"
+    },
+    {
+      "say": "My channel hit *107,000 views* in one month.",
+      "hud": "proof",
+      "stat": {
+        "label": "views \u00b7 Oct",
+        "text": "107.4K"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/youtube-dashboard.png",
+        "box": [
+          312,
+          335,
+          255,
+          125
+        ],
+        "source": "my channel \u00b7 Analytics \u00b7 Oct 2026",
+        "dark": true,
+        "value": 107422,
+        "label": "views in October 2026",
+        "zoomAt": "channel",
+        "numberAt": "107000"
+      },
+      "pose": "point",
+      "transition": "whip"
+    },
+    {
+      "say": "But most beginners *quit* in week one.",
+      "hud": "week one",
+      "stat": {
+        "label": "still going",
+        "text": "?"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "crowd",
+        "you": "YOU",
+        "question": true,
+        "youAt": "quit"
+      },
+      "pose": "shocked"
+    },
+    {
+      "say": "Not because it's *hard*. Because of *three* mistakes.",
+      "hud": "the reason",
+      "stat": {
+        "label": "mistakes",
+        "from": 0,
+        "to": 3
+      },
+      "prop": {
+        "kind": "checklist",
+        "title": "why-they-quit.md",
+        "rows": [
+          "Too many ideas",
+          "No clear next step",
+          "No quick win"
+        ],
+        "badge": "found"
+      },
+      "pose": "three",
+      "stamp": {
+        "text": "not hard",
+        "at": "hard",
+        "x": 720,
+        "y": 1120
+      }
+    },
+    {
+      "say": "Ten ideas, ten tabs, *zero* progress.",
+      "hud": "ten tabs",
+      "stat": {
+        "label": "progress",
+        "text": "0%"
+      },
+      "transition": "whip",
+      "prop": {
+        "kind": "versus",
+        "left": {
+          "label": "your week",
+          "tiles": [
+            "IDEA 1",
+            "IDEA 2",
+            "IDEA 3",
+            "IDEA 4"
+          ]
+        },
+        "right": {
+          "label": "one route",
+          "rows": [
+            "Pick one",
+            "Step 1",
+            "Quick win"
+          ],
+          "sticker": "FOCUS"
+        },
+        "rightAt": "zero"
+      },
+      "pose": "shrug"
+    },
+    {
+      "say": "Lanzo fixes it: *one route*, one step, and a *quick win* in lesson one.",
+      "hud": "the fix",
+      "stat": {
+        "label": "progress",
+        "text": "1/3"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "checklist",
+        "title": "day-one.md",
+        "rows": [
+          "Pick one route",
+          "Do the next step",
+          "Get your quick win"
+        ],
+        "badge": "done"
+      },
+      "pose": "thumbs-up",
+      "stamp": {
+        "text": "started",
+        "at": "one#3",
+        "x": 720,
+        "y": 1160
+      }
+    },
+    {
+      "say": "Don't quit. *Start building* at *lanzo.io*.",
+      "hud": "start",
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "cta",
+        "word": "BUILD",
+        "url": "lanzo.io",
+        "line": "free \u00b7 link in bio"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "Start",
+          "pose": "wave"
+        }
+      ]
+    }
+  ]
+}

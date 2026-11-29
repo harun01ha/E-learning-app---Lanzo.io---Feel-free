@@ -1,0 +1,149 @@
+{
+  "id": "r04-dropshipping-results",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "scenes": [
+    {
+      "say": "This is my dropshipping store: *$36,336* in sales.",
+      "hud": "proof",
+      "stat": {
+        "label": "total sales",
+        "text": "$36,336"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/shopify-dashboard.png",
+        "box": [
+          330,
+          250,
+          420,
+          100
+        ],
+        "source": "my store \u00b7 Analytics \u00b7 Feb\u2013Nov 2026",
+        "value": 36336,
+        "label": "total sales \u00b7 Feb\u2013Nov 2026",
+        "zoomAt": "store",
+        "prefix": "$",
+        "numberAt": "36336"
+      },
+      "pose": "explain"
+    },
+    {
+      "say": "*61,000* visits in ten months.",
+      "hud": "traffic",
+      "stat": {
+        "label": "sessions",
+        "text": "61,393"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/shopify-dashboard.png",
+        "box": [
+          760,
+          250,
+          420,
+          100
+        ],
+        "source": "my store \u00b7 Analytics \u00b7 Feb\u2013Nov 2026",
+        "value": 61393,
+        "label": "sessions \u00b7 Feb\u2013Nov 2026",
+        "zoomAt": "61000"
+      },
+      "pose": "point",
+      "transition": "whip"
+    },
+    {
+      "say": "And *35 percent* of customers came back.",
+      "hud": "repeat buyers",
+      "stat": {
+        "label": "returning",
+        "text": "35%"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/shopify-dashboard.png",
+        "box": [
+          1190,
+          250,
+          420,
+          100
+        ],
+        "source": "my store \u00b7 Analytics \u00b7 Feb\u2013Nov 2026",
+        "value": 35.03,
+        "label": "returning customers",
+        "zoomAt": "35",
+        "suffix": "%",
+        "decimals": 2
+      },
+      "pose": "celebrate",
+      "transition": "whip"
+    },
+    {
+      "say": "No secret trick. *A product*, a store, and *ads that test fast*.",
+      "hud": "the system",
+      "stat": {
+        "label": "steps",
+        "text": "3"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "steps",
+        "title": "what worked",
+        "steps": [
+          {
+            "name": "Product",
+            "value": "research"
+          },
+          {
+            "name": "Store",
+            "value": "simple"
+          },
+          {
+            "name": "Ads",
+            "value": "test fast"
+          }
+        ]
+      },
+      "pose": "explain"
+    },
+    {
+      "say": "Every step is inside Lanzo's *dropshipping route*.",
+      "hud": "the route",
+      "stat": {
+        "label": "next step",
+        "text": "READY"
+      },
+      "transition": "whip",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-shopify-dropshipping.png",
+        "tag": "NEXT",
+        "scroll": 0.35
+      },
+      "pose": "present"
+    },
+    {
+      "say": "My results, *yours will vary*. Start free at *lanzo.io*.",
+      "hud": "start",
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "cta",
+        "word": "BUILD",
+        "url": "lanzo.io",
+        "line": "free \u00b7 link in bio"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "Start",
+          "pose": "wave"
+        }
+      ]
+    }
+  ]
+}

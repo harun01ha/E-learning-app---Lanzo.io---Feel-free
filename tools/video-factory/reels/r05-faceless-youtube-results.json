@@ -1,0 +1,151 @@
+{
+  "id": "r05-faceless-youtube-results",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "scenes": [
+    {
+      "say": "My faceless YouTube channel: *107,000 views* in October.",
+      "hud": "proof",
+      "stat": {
+        "label": "views \u00b7 Oct",
+        "text": "107.4K"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/youtube-dashboard.png",
+        "box": [
+          312,
+          335,
+          255,
+          125
+        ],
+        "source": "my channel \u00b7 Analytics \u00b7 Oct 2026",
+        "dark": true,
+        "value": 107422,
+        "label": "views in October 2026",
+        "zoomAt": "faceless",
+        "numberAt": "107000"
+      },
+      "pose": "point"
+    },
+    {
+      "say": "*4,200 hours* of watch time.",
+      "hud": "proof",
+      "stat": {
+        "label": "watch time",
+        "text": "4.2K h"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/youtube-dashboard.png",
+        "box": [
+          567,
+          335,
+          255,
+          125
+        ],
+        "source": "my channel \u00b7 Analytics \u00b7 Oct 2026",
+        "dark": true,
+        "value": 4.2,
+        "label": "watch hours \u00b7 Oct 2026",
+        "zoomAt": "4200",
+        "suffix": "K h",
+        "decimals": 1
+      },
+      "pose": "celebrate",
+      "transition": "whip"
+    },
+    {
+      "say": "And *11,640* subscribers. No face on camera.",
+      "hud": "proof",
+      "stat": {
+        "label": "subscribers",
+        "text": "11,640"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/youtube-dashboard.png",
+        "box": [
+          1385,
+          320,
+          340,
+          90
+        ],
+        "source": "my channel \u00b7 Analytics \u00b7 Oct 2026",
+        "dark": true,
+        "value": 11640,
+        "label": "subscribers",
+        "zoomAt": "11640"
+      },
+      "pose": "thumbs-up",
+      "transition": "whip"
+    },
+    {
+      "say": "The system: *one niche*, one format, and *uploads on a schedule*.",
+      "hud": "the system",
+      "stat": {
+        "label": "steps",
+        "text": "3"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "steps",
+        "title": "what worked",
+        "steps": [
+          {
+            "name": "Niche",
+            "value": "just one"
+          },
+          {
+            "name": "Format",
+            "value": "repeatable"
+          },
+          {
+            "name": "Schedule",
+            "value": "every week"
+          }
+        ]
+      },
+      "pose": "explain"
+    },
+    {
+      "say": "Every step is inside Lanzo's *faceless YouTube route*.",
+      "hud": "the route",
+      "stat": {
+        "label": "next step",
+        "text": "READY"
+      },
+      "transition": "whip",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-faceless-youtube.png",
+        "tag": "NEXT",
+        "scroll": 0.35
+      },
+      "pose": "present"
+    },
+    {
+      "say": "My results, *yours will vary*. Start free at *lanzo.io*.",
+      "hud": "start",
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "cta",
+        "word": "BUILD",
+        "url": "lanzo.io",
+        "line": "free \u00b7 link in bio"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "Start",
+          "pose": "wave"
+        }
+      ]
+    }
+  ]
+}

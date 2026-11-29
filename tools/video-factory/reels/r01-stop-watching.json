@@ -1,0 +1,185 @@
+{
+  "id": "r01-stop-watching",
+  "draftVoice": "am_michael",
+  "speed": 1.0,
+  "presenter": "hoodie",
+  "scenes": [
+    {
+      "say": "I did *$36,000* in sales with my dropshipping store.",
+      "hud": "proof",
+      "stat": {
+        "label": "total sales",
+        "text": "$36,336"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/shopify-dashboard.png",
+        "box": [
+          330,
+          250,
+          420,
+          100
+        ],
+        "source": "my store \u00b7 Analytics \u00b7 Feb\u2013Nov 2026",
+        "value": 36336,
+        "prefix": "$",
+        "label": "total sales \u00b7 Feb\u2013Nov 2026",
+        "zoomAt": "36000"
+      },
+      "pose": "explain"
+    },
+    {
+      "say": "My faceless YouTube channel got *107,000 views* in one month.",
+      "hud": "proof",
+      "stat": {
+        "label": "views \u00b7 Oct",
+        "text": "107.4K"
+      },
+      "transition": "whip",
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/youtube-dashboard.png",
+        "box": [
+          312,
+          335,
+          255,
+          125
+        ],
+        "source": "my channel \u00b7 Analytics \u00b7 Oct 2026",
+        "dark": true,
+        "value": 107422,
+        "label": "views in October 2026",
+        "zoomAt": "faceless",
+        "numberAt": "107000"
+      },
+      "pose": "point"
+    },
+    {
+      "say": "But first, I watched *hundreds of hours* of business videos.",
+      "hud": "the problem",
+      "stat": {
+        "label": "hours watched",
+        "from": 0,
+        "to": 312
+      },
+      "prop": {
+        "kind": "counter",
+        "from": 0,
+        "to": 312,
+        "suffix": " h",
+        "label": "watch time",
+        "sub": "business videos \u00b7 one year"
+      },
+      "pose": "thinking",
+      "stamp": {
+        "text": "0 sales",
+        "at": "videos",
+        "x": 700,
+        "y": 1080
+      }
+    },
+    {
+      "say": "Videos give you *ideas*. Not a *plan*.",
+      "hud": "ideas vs plan",
+      "stat": {
+        "label": "plans",
+        "text": "0"
+      },
+      "prop": {
+        "kind": "versus",
+        "left": {
+          "label": "your feed",
+          "tiles": [
+            "MAKE $10K FAST",
+            "MY ROUTINE",
+            "TOP 5 IDEAS",
+            "WATCH THIS"
+          ]
+        },
+        "right": {
+          "label": "a plan",
+          "rows": [
+            "Pick one route",
+            "Do step 1",
+            "Do step 2"
+          ],
+          "sticker": "PLAN"
+        },
+        "rightAt": "Not"
+      },
+      "pose": "shrug"
+    },
+    {
+      "say": "So I built *Lanzo*. Pick one of *nine* business routes,",
+      "hud": "lanzo",
+      "stat": {
+        "label": "routes",
+        "from": 0,
+        "to": 9
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "explode",
+        "title": "Lanzo",
+        "sub": "routes",
+        "chips": [
+          "Shopify dropshipping",
+          "Print on demand",
+          "Amazon FBA",
+          "Amazon FBM",
+          "Amazon KDP",
+          "Freelancing",
+          "UGC creator",
+          "Faceless YouTube",
+          "Digital products"
+        ],
+        "burstAt": "nine"
+      },
+      "pose": "present",
+      "poses": [
+        {
+          "at": "nine",
+          "pose": "point-up"
+        }
+      ]
+    },
+    {
+      "say": "and follow the *exact next step*, one lesson at a time.",
+      "hud": "the roadmap",
+      "stat": {
+        "label": "next step",
+        "text": "READY"
+      },
+      "transition": "whip",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-shopify-dropshipping.png",
+        "tag": "NEXT",
+        "scroll": 0.35
+      },
+      "pose": "explain"
+    },
+    {
+      "say": "Stop watching. *Start building*. Try *lanzo.io* free.",
+      "hud": "start",
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "cta",
+        "word": "BUILD",
+        "url": "lanzo.io",
+        "line": "free \u00b7 link in bio"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "Try",
+          "pose": "wave"
+        }
+      ]
+    }
+  ]
+}

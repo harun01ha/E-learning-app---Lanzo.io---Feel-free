@@ -1,0 +1,423 @@
+{
+  "id": "r04L-dropshipping-results",
+  "draftVoice": "am_michael",
+  "speed": 1.1,
+  "presenter": "hoodie",
+  "scenes": [
+    {
+      "say": "This is my dropshipping store: *$36,336* in sales.",
+      "hud": "proof",
+      "stat": {
+        "label": "total sales",
+        "text": "$36,336"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/shopify-dashboard.png",
+        "box": [
+          330,
+          250,
+          420,
+          100
+        ],
+        "source": "my store \u00b7 Analytics \u00b7 Feb\u2013Nov 2026",
+        "value": 36336,
+        "label": "total sales \u00b7 Feb\u2013Nov 2026",
+        "zoomAt": "store",
+        "prefix": "$",
+        "numberAt": "36336"
+      },
+      "pose": "explain"
+    },
+    {
+      "say": "*61,000* visits in ten months.",
+      "hud": "traffic",
+      "stat": {
+        "label": "sessions",
+        "text": "61,393"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/shopify-dashboard.png",
+        "box": [
+          760,
+          250,
+          420,
+          100
+        ],
+        "source": "my store \u00b7 Analytics \u00b7 Feb\u2013Nov 2026",
+        "value": 61393,
+        "label": "sessions \u00b7 Feb\u2013Nov 2026",
+        "zoomAt": "61000"
+      },
+      "pose": "point",
+      "transition": "whip"
+    },
+    {
+      "say": "And *35 percent* of customers came back.",
+      "hud": "repeat buyers",
+      "stat": {
+        "label": "returning",
+        "text": "35%"
+      },
+      "prop": {
+        "kind": "proof",
+        "image": "assets/results/shopify-dashboard.png",
+        "box": [
+          1190,
+          250,
+          420,
+          100
+        ],
+        "source": "my store \u00b7 Analytics \u00b7 Feb\u2013Nov 2026",
+        "value": 35.03,
+        "label": "returning customers",
+        "zoomAt": "35",
+        "suffix": "%",
+        "decimals": 2
+      },
+      "pose": "celebrate",
+      "transition": "whip"
+    },
+    {
+      "say": "But it took me *years* of testing to get there.",
+      "hud": "the truth",
+      "prop": {
+        "kind": "counter",
+        "from": 0,
+        "to": 4,
+        "suffix": " yrs",
+        "label": "testing",
+        "sub": "courses \u00b7 gurus \u00b7 videos"
+      },
+      "pose": "thinking",
+      "stat": {
+        "label": "years",
+        "from": 0,
+        "to": 4
+      },
+      "transition": "dots",
+      "stamp": {
+        "text": "trial + error",
+        "at": "testing",
+        "x": 690,
+        "y": 1100
+      }
+    },
+    {
+      "say": "Courses, gurus, *hundreds* of videos. Most of it was *noise*.",
+      "hud": "the noise",
+      "prop": {
+        "kind": "versus",
+        "left": {
+          "label": "what I tried",
+          "tiles": [
+            "$997 COURSE",
+            "GURU SECRET",
+            "10 HACKS",
+            "GET RICH"
+          ]
+        },
+        "right": {
+          "label": "what worked",
+          "rows": [
+            "Same steps",
+            "Same order",
+            "Every time"
+          ],
+          "sticker": "SIGNAL"
+        },
+        "rightAt": "noise"
+      },
+      "pose": "shrug",
+      "stat": {
+        "label": "noise",
+        "text": "95%"
+      }
+    },
+    {
+      "say": "What worked was always the *same steps*, in the *same order*.",
+      "hud": "the pattern",
+      "prop": {
+        "kind": "steps",
+        "title": "the pattern",
+        "steps": [
+          {
+            "name": "Pick",
+            "value": "one route"
+          },
+          {
+            "name": "Learn",
+            "value": "the basics"
+          },
+          {
+            "name": "Launch",
+            "value": "small"
+          },
+          {
+            "name": "Grow",
+            "value": "what works"
+          }
+        ]
+      },
+      "pose": "explain",
+      "stat": {
+        "label": "steps",
+        "text": "4"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "So I turned it into *one plan*. Step by step, from *zero*.",
+      "hud": "the plan",
+      "prop": {
+        "kind": "checklist",
+        "title": "the-plan.md",
+        "rows": [
+          "Start from zero",
+          "One step at a time",
+          "Launch your first store"
+        ],
+        "badge": "plan"
+      },
+      "pose": "present",
+      "stat": {
+        "label": "plan",
+        "text": "1"
+      },
+      "stamp": {
+        "text": "from zero",
+        "at": "zero",
+        "x": 700,
+        "y": 1130
+      }
+    },
+    {
+      "say": "That plan is *Lanzo*.",
+      "hud": "lanzo",
+      "prop": {
+        "kind": "card",
+        "title": "Lanzo",
+        "sub": "step-by-step plans to launch your first online business",
+        "tags": [
+          "9 routes",
+          "from zero",
+          "free to start"
+        ]
+      },
+      "pose": "point-up",
+      "stat": {
+        "label": "app",
+        "text": "LANZO"
+      },
+      "transition": "dots",
+      "bg": "rays"
+    },
+    {
+      "say": "For dropshipping, that's *product*, store, and *ads that test fast*.",
+      "hud": "the system",
+      "prop": {
+        "kind": "steps",
+        "title": "what worked",
+        "steps": [
+          {
+            "name": "Product",
+            "value": "research"
+          },
+          {
+            "name": "Store",
+            "value": "simple"
+          },
+          {
+            "name": "Ads",
+            "value": "test fast"
+          }
+        ]
+      },
+      "pose": "explain",
+      "stat": {
+        "label": "steps",
+        "text": "3"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Find a product with *proof* people already buy it.",
+      "hud": "step 1",
+      "prop": {
+        "kind": "chart",
+        "label": "product demand",
+        "pin": "winner",
+        "note": "real orders, not guesses"
+      },
+      "pose": "point",
+      "stat": {
+        "label": "step",
+        "text": "1/3"
+      }
+    },
+    {
+      "say": "Build a *simple* store. One product, one page.",
+      "hud": "step 2",
+      "prop": {
+        "kind": "card",
+        "title": "one-product store",
+        "sub": "clear photos \u00b7 one offer \u00b7 fast checkout",
+        "tags": [
+          "simple",
+          "mobile first"
+        ]
+      },
+      "pose": "present",
+      "stat": {
+        "label": "step",
+        "text": "2/3"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Test ads *small and fast*. Keep what sells, *cut the rest*.",
+      "hud": "step 3",
+      "prop": {
+        "kind": "versus",
+        "left": {
+          "label": "ad tests",
+          "tiles": [
+            "AD A",
+            "AD B",
+            "AD C",
+            "AD D"
+          ]
+        },
+        "right": {
+          "label": "keep",
+          "rows": [
+            "Ad B sells",
+            "Scale it slowly",
+            "Cut A, C, D"
+          ],
+          "sticker": "KEEP"
+        },
+        "rightAt": "cut"
+      },
+      "pose": "three",
+      "stat": {
+        "label": "step",
+        "text": "3/3"
+      }
+    },
+    {
+      "say": "Open the *dropshipping* route and you get the full *roadmap*.",
+      "hud": "the roadmap",
+      "prop": {
+        "kind": "phone",
+        "image": "assets/app/hiw/road-shopify-dropshipping.png",
+        "tag": "MAP",
+        "scroll": 0.5
+      },
+      "pose": "present",
+      "stat": {
+        "label": "next step",
+        "text": "READY"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "Every lesson ends with *one task*. Do it, tick it, *next step*.",
+      "hud": "one task",
+      "prop": {
+        "kind": "checklist",
+        "title": "today.md",
+        "rows": [
+          "Read the lesson",
+          "Do the one task",
+          "Tick it, next step"
+        ],
+        "badge": "done"
+      },
+      "pose": "thumbs-up",
+      "stat": {
+        "label": "today",
+        "text": "1 task"
+      }
+    },
+    {
+      "say": "Your first *quick win* comes in lesson one.",
+      "hud": "quick win",
+      "prop": {
+        "kind": "counter",
+        "from": 0,
+        "to": 1,
+        "label": "quick wins",
+        "sub": "lesson one \u00b7 day one"
+      },
+      "pose": "celebrate",
+      "stat": {
+        "label": "progress",
+        "text": "1/1"
+      },
+      "stamp": {
+        "text": "done",
+        "at": "one",
+        "x": 720,
+        "y": 1120
+      }
+    },
+    {
+      "say": "No more guessing what to do *today*.",
+      "hud": "no guessing",
+      "prop": {
+        "kind": "prompt",
+        "text": "What do I do today?\n\u2192 Lesson 4: set up your first test.",
+        "tabs": [
+          "today",
+          "roadmap",
+          "progress"
+        ]
+      },
+      "pose": "point",
+      "stat": {
+        "label": "guessing",
+        "text": "0"
+      },
+      "transition": "whip"
+    },
+    {
+      "say": "My results, *yours will vary*. But now you have *the map*.",
+      "hud": "honest",
+      "prop": {
+        "kind": "crowd",
+        "you": "YOU",
+        "youAt": "map"
+      },
+      "pose": "arms-crossed",
+      "stat": {
+        "label": "map",
+        "text": "YOURS"
+      },
+      "transition": "dots"
+    },
+    {
+      "say": "Stop watching. *Start building*. Try *lanzo.io* free.",
+      "hud": "start",
+      "stat": {
+        "label": "price",
+        "text": "FREE"
+      },
+      "transition": "dots",
+      "prop": {
+        "kind": "cta",
+        "word": "BUILD",
+        "url": "lanzo.io",
+        "line": "free \u00b7 link in bio"
+      },
+      "pose": "arms-crossed",
+      "poses": [
+        {
+          "at": "Try",
+          "pose": "wave"
+        }
+      ]
+    }
+  ]
+}

@@ -4,6 +4,8 @@ import { Composition } from "remotion";
 import { Edit, editFrames, type EditSpec } from "./Edit";
 import { FPS, Short, totalFrames } from "./Short";
 import type { VideoSpec } from "./types";
+import { REEL_FPS, Reel, reelFrames, reelPreview } from "./reel/Reel";
+import type { ReelSpec } from "./reel/types";
 
 const preview: VideoSpec = {
   id: "preview",
@@ -41,6 +43,18 @@ export const Root: React.FC = () => (
       defaultProps={preview as unknown as Record<string, unknown>}
       calculateMetadata={({ props }) => ({
         durationInFrames: totalFrames(props as unknown as VideoSpec),
+      })}
+    />
+    <Composition
+      id="Reel"
+      component={Reel as unknown as React.FC<Record<string, unknown>>}
+      width={1080}
+      height={1920}
+      fps={REEL_FPS}
+      durationInFrames={90}
+      defaultProps={reelPreview as unknown as Record<string, unknown>}
+      calculateMetadata={({ props }) => ({
+        durationInFrames: reelFrames(props as unknown as ReelSpec),
       })}
     />
   </>
