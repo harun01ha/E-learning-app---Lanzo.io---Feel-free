@@ -26,6 +26,7 @@ import { Testers } from "@/cms/collections/testers";
 import { Tools } from "@/cms/collections/tools";
 import { Users } from "@/cms/collections/users";
 import { importContentEndpoint } from "@/cms/endpoints/import-content";
+import { liveStatsEndpoint } from "@/cms/endpoints/live-stats";
 import { resolveDbConnection } from "@/lib/db/connection";
 
 const filename = fileURLToPath(import.meta.url);
@@ -72,7 +73,10 @@ export default buildConfig({
     // No Gravatar: it would send a hash of the admin email to a third party.
     avatar: "default",
     components: {
-      beforeDashboard: ["@/cms/components/users-overview#UsersOverview"],
+      beforeDashboard: [
+        "@/cms/components/live-dashboard#LiveDashboard",
+        "@/cms/components/users-overview#UsersOverview",
+      ],
       afterDashboard: [
         "@/cms/components/import-content-button#ImportContentButton",
       ],
@@ -109,7 +113,7 @@ export default buildConfig({
     defaultLocale: "en",
     fallback: true,
   },
-  endpoints: [importContentEndpoint],
+  endpoints: [importContentEndpoint, liveStatsEndpoint],
   email: smtp,
   editor: lexicalEditor({ features: editorFeatures }),
   secret: process.env.PAYLOAD_SECRET ?? "",

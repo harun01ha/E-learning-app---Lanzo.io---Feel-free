@@ -265,6 +265,17 @@ export const Testers: CollectionConfig = {
       admin: { hidden: true },
     },
     {
+      name: "lastSeenAt",
+      label: "Last seen in the app",
+      type: "date",
+      admin: {
+        readOnly: true,
+        date: { pickerAppearance: "dayAndTime" },
+        description:
+          "Updated about once a minute while this person has the app open.",
+      },
+    },
+    {
       name: "lastSignIn",
       label: "Last opened the link",
       type: "date",
