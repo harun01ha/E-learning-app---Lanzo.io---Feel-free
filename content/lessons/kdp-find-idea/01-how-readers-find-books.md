@@ -41,6 +41,15 @@ A great book nobody finds sells nothing. Before you choose an idea, you need to 
 | **Ads**             | Sponsored books in search and on other books' pages                   | Your Amazon Ads (the "Amazon Ads" phase)                    |
 | **Outside Amazon**  | Social media, email lists, websites                                   | Your own promotion (the "Reviews and launch" phase)         |
 
+::: diagram flow Five ways a buyer finds a book
+
+- Search :: you control title, subtitle, 7 keywords
+- Categories :: you pick 3
+- Recommendations :: earned through sales
+- Ads :: Sponsored books, if you choose
+- Outside Amazon :: social, email, websites
+  :::
+
 ## What this means for research
 
 1. **People must already search for it.** Most first-book sales come from search. If nobody types words that describe your book, you'd have to create the demand yourself, which is hard.

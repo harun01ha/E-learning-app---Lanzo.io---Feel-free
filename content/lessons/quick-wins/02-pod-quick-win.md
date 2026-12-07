@@ -31,6 +31,16 @@ In print on demand, your designs are your products. Seeing your own design on a 
 
 ## Do it, step by step
 
+::: diagram flow From idea to mockup
+
+- One group + a short phrase
+- Custom size in Canva
+- Big, simple text
+- Download a PNG
+- Put it on a product :: in a print company's free editor
+- Save the mockup
+  :::
+
 ::: step 1. Pick one group of people and a short phrase
 Think of one group of people you know well (dog owners, nurses, gardeners, runners). Write down a short, friendly phrase they would wear, three to six words. Make it your own: no brand names, famous quotes, characters or song lyrics. Write two or three options and choose the one that makes you smile.
 

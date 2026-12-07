@@ -24,6 +24,13 @@ Choose a mix:
 - **Two mid-size channels** (50,000 to 500,000): realistic models.
 - **One small, growing channel** (under 50,000) with recent outliers: proof a newcomer can grow.
 
+::: diagram flow Pick five channels
+
+- Two big ones :: over 500,000 subscribers: what the audience wants
+- Two mid-size :: 50,000 to 500,000: realistic models
+- One small, growing :: under 50,000 with outliers: proof you can grow
+  :::
+
 ## What to note for each channel
 
 | Question                                          | Where to look                        |
@@ -53,6 +60,14 @@ After the five channels, write a list:
 - **Depth gaps:** topics covered only shallowly
 - **Style gaps:** everyone is loud and fast; maybe calm and detailed is missing (or the reverse)
 - **Audience gaps:** everyone targets experts; nobody explains for beginners (or the reverse)
+
+::: diagram flow Four kinds of gap
+
+- Topic :: what viewers ask for that nobody covers
+- Depth :: topics covered only shallowly
+- Style :: everyone loud and fast, nobody calm (or the reverse)
+- Audience :: everyone talks to experts, nobody to beginners
+  :::
 
 ## Do it, step by step
 

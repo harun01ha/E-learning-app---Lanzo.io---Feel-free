@@ -73,6 +73,17 @@ The numbers below are **example figures** to show how the sheet works. Replace t
 
 This product leaves about $21 per sale **before** you pay to find the customer. The next lesson shows how much of that you can spend on ads.
 
+::: diagram split Where a $39.99 sale goes, before ads
+
+- Product :: $9.00
+- Shipping :: $6.00
+- Payment fee :: $1.46
+- Apps :: $0.50
+- Refund allowance :: $2.00
+  = Profit before ads :: $21.03
+  Caption: The worked example above: 53% of the price is left to pay for ads and profit.
+  :::
+
 ## Build it, click by click
 
 ::: step 1. Create the sheet

@@ -48,6 +48,17 @@ Where you sell decides where your first visitors come from. Pick a place with no
 | Your own brand            | Partly (shop name, banner)               | Fully                                                                  | Very little        |
 | Difficulty for a beginner | Easy                                     | Medium                                                                 | Easy to medium     |
 
+::: diagram compare Etsy or your own store?
+A: Etsy
+B: Your own Shopify store
+
+- Buyers already there :: Yes | No, you bring every visitor
+- Monthly cost :: None | From $39 a month
+- Ads to start :: Not needed | Usually needed
+- Your own brand :: Partly | Fully
+- For a beginner :: Easy | Medium
+  :::
+
 ## Etsy in short
 
 - A listing costs **$0.20** and lasts **4 months**. If it auto-renews, that's another $0.20.

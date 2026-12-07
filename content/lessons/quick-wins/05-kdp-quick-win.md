@@ -76,6 +76,14 @@ Look at the guideline table below. Count how many of your three books have a ran
 
 A good sign is when **several** books, not just one famous one, have a rank under about 100,000.
 
+::: diagram flow How to read a Best Sellers Rank (Amazon.com Books)
+
+- Under 50,000 :: likely several copies a day
+- 50,000 to 200,000 :: some copies most weeks
+- Above about 500,000 :: rarely selling
+  Caption: Our rough guidelines. A good sign: several books in the topic, not just one famous one, under about 100,000.
+  :::
+
 ::: callout warning
 Rank changes every day, and each format (Kindle, paperback) has its own. Amazon itself says it isn't an exact way to track sales. Use it to compare, never to predict income.
 :::

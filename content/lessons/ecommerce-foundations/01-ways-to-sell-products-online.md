@@ -38,6 +38,14 @@ Every way of selling online has a trade-off between money up front, control and 
 3. The supplier ships straight to the customer.
 4. You keep the difference, minus fees and the cost of finding the customer (usually ads).
 
+::: diagram flow How one dropshipping order works
+
+- A customer buys on your store :: and pays you
+- You order from your supplier :: and pay product + shipping
+- The supplier ships :: straight to the customer
+- You keep the difference :: minus fees and the cost of ads
+  :::
+
 ## The honest pros and cons
 
 **Why people choose it**

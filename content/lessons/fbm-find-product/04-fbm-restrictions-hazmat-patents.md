@@ -41,6 +41,14 @@ sources:
 Shipping it yourself doesn't get you around Amazon's rules. A banned or gated product can't be listed, a dangerous one can be blocked by Amazon **and** refused by your carrier, and a patented one can be removed after you've paid for the stock. Ten minutes per idea now saves months later.
 :::
 
+::: diagram flow Three checks before you keep an idea
+
+- Amazon's limits :: prohibited, restricted, gated, regulated
+- Dangerous goods, twice :: Amazon's rules and the carrier's
+- Patent signs :: listings, Google Patents, USPTO
+- Keep it? :: only if all three are clear
+  :::
+
 ## Check 1: Amazon's limits
 
 | Kind                        | What it means                        | Examples                                               |

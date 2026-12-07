@@ -39,6 +39,18 @@ Add the four scores. The highest total is your first test. If two are close, pic
 
 These scores are an example for one imaginary person. Yours will be different.
 
+::: diagram compare Two services, scored
+A: Websites built with AI
+B: Workflow automation for shops
+
+- Demand :: 4 | 4
+- Head start :: 2 | 1
+- Learnability :: 4 | 3
+- Fit :: 4 | 4
+- Total of 20 :: 14 | 12
+  Caption: The made-up example above. Score your own three services honestly.
+  :::
+
 ## Narrow it down
 
 A service becomes easier to sell when it is **specific**:

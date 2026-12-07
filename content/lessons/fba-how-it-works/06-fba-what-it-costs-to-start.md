@@ -61,6 +61,20 @@ This uses the same example product as the last lesson: silicone food bags with a
 | Buffer, 10%                              | $350             | For surprises: a second sample, a price rise, a missing box                   |
 | **Total**                                | **about $3,880** |                                                                               |
 
+::: diagram split A first FBA budget: about $3,880
+
+- Stock: 400 units :: $1,120
+- Freight and duty :: $560
+- Launch ads :: $600
+- Trademark (USPTO) :: $350
+- Quality inspection :: $300
+- Photos, packaging, barcode :: $330
+- Samples :: $150
+- Plan, 3 months :: $120
+- Buffer, 10% :: $350
+  Caption: The example table above. Stock and getting it to Amazon are almost half.
+  :::
+
 ## Credits that can lower the bill
 
 Amazon's New Seller Incentives give credits if you act within set time limits, for example:

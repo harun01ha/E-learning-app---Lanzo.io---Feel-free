@@ -74,6 +74,13 @@ This course uses these rules for a first test. They are our guidelines, chosen t
 | Profit before ads is $10 to $15, or margin 30% to 40%                                | **Borderline.** Try a higher price or a bundle (2 for a lower price each) and run it again |
 | Less than that                                                                       | **Fail.** Drop it and run your number 2 from the scoring table                             |
 
+::: diagram flow Pass, borderline or fail
+
+- Pass :: $15 or more before ads, and 40% margin or more: test it
+- Borderline :: $10 to $15, or 30% to 40%: try a higher price or a bundle
+- Fail :: less than that: drop it, run your number 2
+  :::
+
 Why these numbers? On most ad platforms, a new store rarely gets a sale for just a few dollars of ads. If each sale leaves less than about $15 before ads, there is very little room to pay for the customer.
 
 ::: callout tip

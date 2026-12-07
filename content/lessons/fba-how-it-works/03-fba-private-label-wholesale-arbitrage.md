@@ -41,6 +41,17 @@ sources:
 | Main risk                          | Product doesn't sell              | Price wars, brand won't approve you                          | Brand complaints, account problems, stock runs out |
 | Do you build something you own?    | Yes: a brand you can grow or sell | Partly: supplier relationships                               | Very little                                        |
 
+::: diagram compare Private label vs. arbitrage
+A: Private label
+B: Arbitrage
+
+- What you sell :: Your own brand | Other brands, bought cheaply
+- Start money (our estimate) :: $3,000 to $5,500 | $300 to $1,500
+- Your own listing :: Yes | No, shared
+- What you build :: A brand you can grow or sell | Very little
+  Caption: Wholesale sits in between: $2,000 to $5,000, shared listings, supplier relationships.
+  :::
+
 ## Private label
 
 You find a product that already sells, improve it a little, and have a factory make it with **your brand** on it. You create a new listing, so you control the photos, words and price. With a registered trademark you can join **Brand Registry**, which gives extra tools and protection.

@@ -39,6 +39,17 @@ Shorts are quick to make and can get huge view counts, so many beginners make on
 
 From **1 February 2027**, YouTube says creators need **10 million qualified Shorts views in the last 90 days** to earn Shorts revenue at all. That's a lot for a new channel.
 
+::: diagram compare Long videos vs. Shorts
+A: Long videos
+B: Shorts
+
+- Length :: 8 to 20 minutes (faceless niches) | Up to 3 minutes, vertical
+- Earning :: 55% of ad revenue | A share of a pool, much lower
+- To ad revenue :: 4,000 watch hours in 12 months | 10 million views in 90 days
+- Loyal viewers :: Yes | Less, people swipe on
+  Caption: In this route: long videos are the product, Shorts are the trailer.
+  :::
+
 ## Our approach for this route
 
 1. **Long videos are the main product.** They build watch hours, trust and income.

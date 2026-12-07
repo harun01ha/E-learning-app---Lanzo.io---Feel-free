@@ -35,6 +35,15 @@ Businesses get the same questions every day: opening hours, prices, delivery tim
 
 The key idea: the bot answers **from the business's own information** (website pages, FAQs, price lists), not from the AI's general knowledge. That's called giving the AI a **knowledge base**.
 
+::: diagram compare Three kinds of bot
+A: Where it lives
+B: Typical jobs
+
+- Website chatbot :: A chat bubble on the site | Answers from the business's info, books appointments
+- Messaging bot :: WhatsApp, Instagram, Messenger | Common questions, simple orders
+- Voice agent :: A phone line | Answers calls, takes messages, books
+  :::
+
 ## Ways to build them
 
 - **No-code chatbot platforms:** upload documents, set rules, paste a code snippet into the website. Fastest start.

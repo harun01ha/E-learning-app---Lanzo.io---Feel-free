@@ -27,6 +27,15 @@ Millions of people now use AI tools but don't know how to get good results in th
 | **Course on a tool for a specific group**     | "Canva AI for real estate agents"                                                                        | Learning curve saved                           |
 | **Small AI app** (optional phase 7)           | A meal planner that builds a week of meals for one diet                                                  | Ongoing use; more work to run                  |
 
+::: diagram compare AI products people still pay for
+A: Usually doesn't sell
+B: Holds value
+
+- Prompts :: "1,000 ChatGPT prompts" | Etsy listing kit: 12 prompts, examples and a checklist
+- Guides :: What a free AI chat says in one answer | AI workflow guide for one job, like report cards
+- Business :: "Make money with AI" without real results | AI starter pack for independent hairdressers
+  :::
+
 ## Ideas that usually don't
 
 - "1,000 ChatGPT prompts": huge, generic, and free versions exist everywhere.

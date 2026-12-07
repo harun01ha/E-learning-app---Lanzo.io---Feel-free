@@ -40,6 +40,16 @@ The leaders prove that buyers want this **kind** of book. Your job is to serve p
 | **Update**                         | Old guide still selling → same topic, current tools and prices            |
 | **Format**                         | Thin guide → workbook with exercises and checklists                       |
 
+::: diagram compare Same demand, a different book
+A: What's on page one
+B: Your angle
+
+- Narrower audience :: Budget planner | Budget planner for freelancers with irregular income
+- Different level :: Sudoku | Large-print easy sudoku for beginners
+- Fix the complaints :: Reviews say "too hard for kids" | Age-checked puzzles with answers
+- Format :: Thin guide | Workbook with exercises
+  :::
+
 ## Write your angle sentence
 
 > **For** [who], **who want** [result], **this book** [what's different], **unlike** [what the leaders do].

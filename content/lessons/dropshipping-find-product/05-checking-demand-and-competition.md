@@ -21,6 +21,16 @@ sources:
 A product can pass every safety and margin check and still fail because nobody wants it, or because a hundred stores already sell it cheaper with faster delivery. These checks take about five minutes per product and save you from testing a dead idea.
 :::
 
+::: diagram compare Five free checks
+A: Demand: do people want it?
+B: Competition: how crowded?
+
+- Check 1 :: Google Trends | Count the advertisers
+- Check 2 :: TikTok and YouTube searches | Find the cheapest fast offer
+- Check 3 :: Marketplace reviews | -
+  Caption: At the end, every idea gets two ratings, and the weak ones are cut.
+  :::
+
 ## Before you start
 
 - **Your "Product ideas" tab**, with the ideas that survived the "Products to avoid" lesson. Add four columns: **demand (1 to 3)**, **competition (1 to 3)**, **cheapest local price** and **notes**.

@@ -35,6 +35,15 @@ Vibe coding lets people without years of coding build real websites and tools by
 
 Beginners usually start with app builders. As projects grow, many move to code editors, which need more technical understanding.
 
+::: diagram compare Two kinds of vibe coding tools
+A: AI app builders
+B: AI code editors and agents
+
+- What it is :: Chat, see it live, publish | AI writes and changes code files
+- Examples :: Lovable, Bolt, Replit, v0 | Cursor, Claude Code, GitHub Copilot
+- Good for :: Landing pages, simple sites | Bigger projects, custom work
+  :::
+
 ## What clients pay for
 
 - **Websites for small businesses:** fast, modern, mobile-friendly, with contact or booking forms.

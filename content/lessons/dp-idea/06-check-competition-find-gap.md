@@ -39,6 +39,16 @@ Choose products that serve the same person and problem. Look at their sales page
 5. **Real examples:** filled-in samples, not blank pages.
 6. **Better support:** a short setup video or a quick-start page.
 
+::: diagram flow Six gaps you can fill
+
+- A more specific person
+- A clearer path :: steps, not a pile of tips
+- Easier to use :: set up in 10 minutes
+- Up to date :: current tools and prices
+- Real examples :: filled-in samples
+- Better support :: a quick-start page or video
+  :::
+
 ## Your difference in one sentence
 
 > Unlike [the usual products], mine [your difference], so [the buyer's benefit].

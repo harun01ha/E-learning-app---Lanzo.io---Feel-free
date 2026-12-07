@@ -92,6 +92,13 @@ These rows come from a third-party copy of Amazon's rate card. Always check your
 
 Since **17 April 2026**, Amazon adds **3.5%** to US FBA fulfilment fees. Amazon calls it temporary but gave no end date. Check whether it still applies when you price.
 
+::: diagram flow The fees on every sale
+
+- Selling plan :: $0.99 per item, or $39.99 a month
+- Referral fee :: a % of the price by category, often 15%
+- Fulfilment fee :: by size and weight, e.g. $5.22 for 16 to 20 oz
+  :::
+
 ## The fees on your stock
 
 ### 5. Monthly storage

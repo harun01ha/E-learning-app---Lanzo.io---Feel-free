@@ -63,6 +63,14 @@ Example: `BrandName_ProductName_Hook1_v1_2026-11-07.mp4`
 
 Clear names stop you sending the wrong version, and clients notice the care.
 
+::: diagram flow Your free set-up
+
+- CapCut :: edit, caption, export (free plan)
+- Canva :: portfolio images, rate card, covers
+- Cloud storage :: one folder per brand (15 GB free with Google)
+- One naming rule :: Brand_Product_Hook1_v1_date.mp4
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Install the editor

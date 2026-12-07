@@ -28,6 +28,14 @@ Ads show what sellers push. TikTok shows what ordinary people get excited about.
 - **Your phone** with the TikTok app, and a laptop for the marketplaces and catalogues.
 - **A 30-minute timer:** about 10 minutes for each source.
 
+::: diagram flow Three sources, ten ideas
+
+- Everyday TikTok :: what people film and share
+- Marketplaces :: Amazon's public best-seller lists
+- Supplier catalogues :: what can really ship to you
+- Ten ideas, then stop :: and mark the doubles
+  :::
+
 ## Source 1: everyday TikTok
 
 Use your normal TikTok app, or create a fresh account so the feed isn't based on your past viewing.

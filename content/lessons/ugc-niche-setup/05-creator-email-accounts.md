@@ -26,6 +26,13 @@ Options:
 
 Check that the name is free as a username on the platforms you'll use and doesn't copy a brand name.
 
+::: diagram flow Three ways to name yourself
+
+- Your real name :: "Maria Lopez UGC"
+- Name plus niche :: "Maria Home and Kitchen"
+- A short brand name :: only for a bigger business later
+  :::
+
 ## A separate work email
 
 Create a free email account just for this work, for example `firstname.lastname.ugc@...`. A custom domain email (like `hello@yourname.com`) looks more professional but costs money; it can wait.

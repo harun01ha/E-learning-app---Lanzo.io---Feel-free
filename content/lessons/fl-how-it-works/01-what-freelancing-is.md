@@ -38,6 +38,16 @@ Examples:
 
 At the start, finding clients takes more time than doing the work. That is normal, not a sign of failure.
 
+::: diagram compare A freelancer's week
+A: When starting
+B: Later, with repeat clients
+
+- Doing paid work :: Low | Most of the week
+- Finding clients :: High | Lower
+- Admin :: Some | Some
+- Learning :: High | Regular, smaller
+  :::
+
 ## The trade-offs
 
 | Good side                                | Hard side                                              |

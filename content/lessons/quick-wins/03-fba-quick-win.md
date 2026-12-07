@@ -35,6 +35,15 @@ Many new Amazon sellers find out about fees after they've paid for stock. You'll
 
 ## Do it, step by step
 
+::: diagram flow Your 15 minutes
+
+- Pick a simple product :: $20 to $50
+- Open the Revenue Calculator :: free, from Amazon
+- Paste the product
+- Fill the Amazon Fulfillment column
+- Write down 3 numbers :: price, Amazon fees, what is left
+  :::
+
 ::: step 1. Pick a simple product on Amazon
 Open amazon.com (or your Amazon store in the EU) and search for a small, light, everyday product that sells for **$20 to $50**, for example a kitchen tool or a desk organiser. Avoid brands, electronics and anything for babies or health. Open the product page and copy the link. Write the price.
 

@@ -42,6 +42,15 @@ Marketing agencies make ads for many brands and hire creators for them.
 
 **What they want:** creators who follow briefs exactly, deliver on time and come back for the next client. Agencies can become steady repeat clients.
 
+::: diagram compare Three kinds of buyer
+A: They sell
+B: They want
+
+- Online brands :: Skincare, gadgets, pet, kitchen | Many videos to test in ads, fast
+- Apps and software :: Budget, language, AI apps | A real person showing one benefit on screen
+- Service businesses :: Courses, coaching, subscriptions | Trust: a natural explainer
+  :::
+
 ## Where the videos end up
 
 | Place                                                        | Why the brand uses UGC there             |
@@ -53,6 +62,15 @@ Marketing agencies make ads for many brands and hire creators for them.
 | Emails and landing pages                                     | Short clips that explain the product     |
 
 Where the video is used changes its value. A video running as a paid ad for a year is worth more to the brand than a post on its page. That is why **usage rights** matter, and your route has a full lesson on them.
+
+::: diagram flow Where your video ends up
+
+- Paid social ads :: Meta, TikTok, YouTube, Pinterest
+- The brand's own accounts
+- Product pages and Amazon listings
+- TikTok Shop and live shopping
+- Emails and landing pages
+  :::
 
 ## Why brands don't just film it themselves
 

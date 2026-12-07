@@ -47,6 +47,13 @@ For each search phrase, look at the **first page of results**, skipping "Sponsor
 
 These are our guidelines, not Amazon rules.
 
+::: diagram flow Rate page one: green, yellow or red
+
+- Green :: books sell, some with under 100 reviews or weak covers: good chance
+- Yellow :: leaders have 500+ reviews and strong covers: only with a clearly better angle
+- Red :: nothing sells, or all big publishers: skip or go narrower
+  :::
+
 ## Spot the opportunities
 
 - **Recent books selling well with few reviews:** buyers in this niche are open to new authors.

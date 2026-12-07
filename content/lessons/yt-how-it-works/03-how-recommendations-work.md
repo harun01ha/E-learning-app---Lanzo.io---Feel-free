@@ -53,6 +53,14 @@ You'll see these in YouTube Studio (the "Learn from your numbers" phase explains
 
 A video that does well on both, and gets good satisfaction, gets shown to more people. A video with a high CTR but a sudden drop in the first 30 seconds usually promised something it didn't deliver.
 
+::: diagram flow Two numbers that show if a video works
+
+- Your thumbnail is shown
+- Click-through rate :: did they click? (title and thumbnail)
+- Retention :: did they keep watching? (hook, script, editing)
+- Satisfied viewers :: YouTube shows it to more people
+  :::
+
 ## Shorts are a separate system
 
 Industry reports say Shorts are recommended by a **separate system** from long videos. A viral Short doesn't automatically bring viewers to your long videos, so treat Shorts as their own format (lesson 5).

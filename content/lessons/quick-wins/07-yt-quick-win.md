@@ -23,6 +23,16 @@ A channel's videos usually get about 5,000 views. One got 80,000. That is **16 t
 
 Our guideline: **3 times or more** the usual views is an outlier.
 
+::: diagram compare A usual video vs. an outlier
+A: A usual video
+B: An outlier
+
+- Views :: 5,000 | 80,000
+- Times the channel's normal :: 1 | 16
+- What it tells you :: Nothing new | This topic, title or thumbnail worked
+  Caption: Our guideline: 3 times the channel's usual views or more is an outlier.
+  :::
+
 ## Before you start
 
 - **YouTube open in a browser** (no account needed to look).

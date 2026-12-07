@@ -94,6 +94,17 @@ Many print-on-demand sales are gifts. Gifts cluster around dates:
 | October              | Halloween                                                                                 |
 | All year             | Birthdays, retirements, new jobs, new babies, weddings                                    |
 
+::: diagram flow The gifting year
+
+- February :: Valentine's Day
+- Spring :: Mother's Day
+- May to June :: graduations, Father's Day (US)
+- August to September :: back to school, teachers
+- October :: Halloween
+- November to December :: the biggest season
+  Caption: List seasonal designs 6 to 8 weeks before the date. Birthdays, weddings and new jobs sell all year.
+  :::
+
 ::: callout tip
 List designs for a season **6 to 8 weeks before** the date. Buyers start searching early, and printing plus shipping takes time.
 :::

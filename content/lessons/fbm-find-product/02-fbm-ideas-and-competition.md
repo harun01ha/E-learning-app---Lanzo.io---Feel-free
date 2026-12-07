@@ -60,6 +60,14 @@ These are this course's guidelines:
 - **FBM is accepted:** at least 2 of the top 10 are shipped by the seller, or delivery dates of 3 to 5 days are common.
 - **A problem to fix:** the same complaint in many low reviews, for example "arrived dented" or "handles broke".
 
+::: diagram flow Four signs an idea is worth it
+
+- Demand :: steady sales on page one
+- Room to compete :: 3 of the top 10 with under about 500 reviews
+- FBM is accepted :: 2 of the top 10 seller-shipped, or 3 to 5 day delivery is normal
+- A problem to fix :: the same complaint in many low reviews
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Open the three lists

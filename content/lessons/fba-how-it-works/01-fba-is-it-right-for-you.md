@@ -31,6 +31,15 @@ In dropshipping and print on demand, a product is only made or bought **after** 
 
 If it doesn't sell, the money is already spent. That's why FBA can earn more per sale and also why it needs more care.
 
+::: diagram compare Who pays first?
+A: Dropshipping and print on demand
+B: Amazon FBA
+
+- When stock is bought :: After a customer pays | Before you know it sells
+- If nothing sells :: Little is lost | The stock money is already spent
+- Per sale :: Usually less profit | Can earn more
+  :::
+
 ## The three numbers to be honest about
 
 | Question                     | What FBA usually needs (our estimate)                           |

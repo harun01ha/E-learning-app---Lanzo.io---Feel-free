@@ -32,6 +32,15 @@ AI companies need people to label data and judge AI answers. It's real work, it'
 | Expert review           | Doctors, lawyers, coders, translators check AI answers in their field |
 | Transcription and audio | Check or correct speech-to-text                                       |
 
+::: diagram flow From simplest to best paid
+
+- Labelling :: boxes around cars, topic tags
+- Transcription :: check speech-to-text
+- Rating AI answers :: choose the better one, with reasons
+- Writing examples :: ideal answers, tricky questions
+- Expert review :: in your own field: usually pays more
+  :::
+
 ## Who pays for it
 
 - **Specialist platforms** that hire many remote workers for AI companies. You apply, pass tests, then pick tasks. Pay and availability vary a lot by project and country.

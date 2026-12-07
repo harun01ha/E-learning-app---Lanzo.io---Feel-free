@@ -37,6 +37,16 @@ The buyer pays, gets a download link or a login, and uses it to get a **result**
 | Margins often 20% to 40%          | Most of the price stays with you after platform and card fees |
 | A broken item gets sent back      | A confusing product gets refund requests and bad reviews      |
 
+::: diagram compare Why a digital product is different
+A: Physical product
+B: Digital product
+
+- Each extra copy :: You pay for every unit | Costs almost nothing
+- Stock and shipping :: Yes | None
+- What's left per sale :: Often 20% to 40% | Most of the price
+- When it goes wrong :: Items sent back | Refund requests, bad reviews
+  :::
+
 ## What it is not
 
 - **Not passive.** You still answer buyer emails, fix mistakes, update the product when tools change and keep bringing in new buyers. It's _less_ work per sale, not _no_ work.

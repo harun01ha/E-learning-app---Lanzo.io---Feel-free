@@ -39,6 +39,15 @@ When a seller keeps paying for an ad week after week, it is a sign (not proof) t
 | [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/) | Top Ads, trending hashtags, songs and keywords            | Seeing which product videos perform well on TikTok            |
 | [Google Ads Transparency Center](https://adstransparency.google.com/)     | Ads by one advertiser across Search, YouTube and Shopping | Checking what one store advertises on Google                  |
 
+::: diagram compare Three free ad libraries
+A: Shows
+B: Best for
+
+- Meta Ad Library :: Ads running on Facebook and Instagram | How long an ad has run
+- TikTok Creative Center :: Top ads, hashtags, songs | Which product videos work
+- Google Ads Transparency Center :: All ads of one advertiser | Checking one store
+  :::
+
 ## Before you start
 
 - **Your "Product ideas" tab** in the profit sheet, with these columns: product, link to the ad, link to the store, selling price, ad running since.

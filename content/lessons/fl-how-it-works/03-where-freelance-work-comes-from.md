@@ -31,6 +31,14 @@ Most beginners sit on one marketplace, send proposals and wait. If that channel 
 2. **First clients:** do great work and ask for reviews and referrals.
 3. **Later:** referrals and repeat clients become your main source. You keep one other channel running so you never depend on one source.
 
+::: diagram flow How the four channels work together
+
+- Start :: your network + one marketplace + direct outreach
+- First clients :: great work, then ask for reviews and referrals
+- Later :: referrals and repeat clients become the main source
+- Always :: keep one other channel running
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Write your network list

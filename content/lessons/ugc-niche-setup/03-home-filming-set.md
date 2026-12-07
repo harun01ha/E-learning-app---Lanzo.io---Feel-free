@@ -41,6 +41,15 @@ For each spot:
 3. Film a 5-second test at the time of day you'll usually film.
 4. Take a photo of the setup so you can rebuild it quickly.
 
+::: diagram compare Two or three spots at home
+A: Spot
+B: Good for
+
+- Talking spot :: A quiet corner with daylight | Testimonials, talking ads, FAQs
+- Product surface :: Counter, table or desk | Close-ups, unboxing, demos
+- Life spot :: Where you'd really use it | Routines, natural use
+  :::
+
 ## Framing basics
 
 - **Vertical video (9:16)** for most UGC. Hold the phone upright or use a stand.

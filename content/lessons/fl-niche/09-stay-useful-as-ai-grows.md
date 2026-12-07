@@ -45,6 +45,16 @@ For your chosen service, answer yes or no:
 | "Translation"             | "Product listing localisation for EU marketplaces, checked by a native speaker"           |
 | "Simple website"          | "Booking-ready clinic website, tested, secured and cared for monthly"                     |
 
+::: diagram compare From at risk to stronger
+A: At risk
+B: Stronger
+
+- Writing :: Blog posts, 1,000 words | Expert articles for physiotherapists that bring patients
+- Design :: Logo design | Brand identity for new cafés
+- Admin :: Data entry | Automated order processing for shops
+- Websites :: Simple website | Booking-ready clinic website, cared for monthly
+  :::
+
 ## The human skills clients keep paying for
 
 - **Understanding the problem:** asking the right questions before building anything.

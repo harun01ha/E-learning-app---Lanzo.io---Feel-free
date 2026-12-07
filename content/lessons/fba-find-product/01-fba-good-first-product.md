@@ -38,6 +38,17 @@ These are this course's guidelines. Amazon's own advice points the same way: eas
 | Can be improved          | Reviews show clear complaints you can fix                          | That's your reason for a buyer to choose you                            |
 | Not a brand's own design | A common product type, not a copy                                  | Avoids patent and trademark trouble                                     |
 
+::: diagram flow A good first product is...
+
+- $15 to $50
+- Shoebox-sized, under about 2 lb
+- Simple :: no electronics, no batteries
+- Hard to break
+- Not regulated, not hazmat
+- Sold all year
+- Easy to improve :: reviews show fixable complaints
+  :::
+
 ::: callout tip
 Think "boring and useful". Kitchen tools, storage and organising, home and garden accessories, fitness accessories, pet accessories (not food or medicine) and office items often fit these rules well.
 :::

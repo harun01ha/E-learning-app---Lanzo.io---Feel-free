@@ -36,6 +36,17 @@ Give each idea 1 to 3 points per line:
 
 **Best score wins.** A total under 12 out of 18 means: keep researching or go narrower.
 
+::: diagram flow Six checks, 1 to 3 points each
+
+- Demand :: search suggestions
+- Sales :: page-one books under BSR 100,000
+- Competition :: green, yellow or red
+- Angle :: clear, and shown by reviews
+- Fit for you
+- Royalty :: over $3 a copy is best
+  Caption: Best score wins. Under 12 of 18: keep researching or go narrower.
+  :::
+
 ## Write your one-page plan
 
 - **Working title** and angle sentence

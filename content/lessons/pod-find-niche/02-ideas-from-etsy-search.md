@@ -48,6 +48,13 @@ Type your niche plus a letter, like "nurse gift a", "nurse gift b", and so on. E
 **You know it worked when** new phrases stop appearing, or you reached the letter m.
 :::
 
+::: diagram flow Three ways to read Etsy's search bar
+
+- Type the start of your niche
+- Write down the suggestions :: these are real searches
+- Try the alphabet trick :: your niche + a, b, c…
+  :::
+
 ## Read the results page
 
 Search one phrase and look at the first two pages of results. For each idea, note:

@@ -28,6 +28,14 @@ Brands pay UGC creators for short, natural videos that show a product working. T
 
 15 seconds holds about **30 to 35 words** at a natural pace.
 
+::: diagram flow A 15-second video in 4 parts
+
+- Hook :: 0 to 2 seconds: the right person stops scrolling
+- Problem :: 2 to 5 seconds: one everyday problem
+- Solution :: 5 to 12 seconds: the product solving it
+- Call to action :: 12 to 15 seconds: what to do next
+  :::
+
 ## Before you start
 
 - **A smartphone** with a camera.

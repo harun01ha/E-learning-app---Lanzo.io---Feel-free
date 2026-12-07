@@ -45,6 +45,17 @@ These are this course's guidelines, not Amazon rules.
 | **Simple**: no sizes or electronics                           | Fewer returns for "didn't fit" or "doesn't work"        |
 | **Not seasonal only**                                         | You want orders every month while you learn             |
 
+::: diagram compare Good and weak first FBM ideas
+A: Good first idea
+B: Weak first idea
+
+- Kitchen :: Cast iron cookware set | Glass vases (fragile)
+- Home :: Heavy-duty storage bins | Phone chargers (batteries)
+- Garden :: Steel garden tool set | Clothing (sizes, returns)
+- Fitness :: Kettlebell | Candles in summer (melt)
+  Caption: The pattern: heavy or bulky, tough, simple, sold all year.
+  :::
+
 ## Parcel limits to know
 
 A first product should stay well inside the parcel limits of the main carriers, so you can choose the cheapest one:

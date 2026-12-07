@@ -28,6 +28,15 @@ You are not choosing your product today. You are learning to see products the wa
 
 **You need:** your phone or a laptop, and somewhere to write three lines (the note box at the end of this lesson works). No account, no card, no money.
 
+::: diagram flow Your 15 minutes
+
+- Open the Meta Ad Library :: free, no account needed to look
+- Search a problem :: not a product name
+- Find ads running for weeks :: long-running ads usually make money
+- Write down 3 products
+- Profit-check one :: the 3 times check
+  :::
+
 ::: step 1. Open the Meta Ad Library
 
 1. Open [facebook.com/ads/library](https://www.facebook.com/ads/library/) in a new tab. You don't need to log in.
@@ -90,6 +99,13 @@ Two yeses: it passes the quick filter. One no: it fails, and you have learned wh
 ::: callout warning
 The quick filter is not your real profit. Fees, refunds and ads come out of the gap. In the course you will build a profit sheet that shows the real number before you spend anything.
 :::
+
+::: diagram split The 3 times check on a $29.99 product
+
+- Product + shipping from the supplier :: $8.50
+  = Left to pay fees, refunds, ads and your profit :: $21.49
+  Caption: The price ($29.99) is more than 3 times $8.50 ($25.50), so the gap is big enough to test.
+  :::
 
 ## What you just did
 

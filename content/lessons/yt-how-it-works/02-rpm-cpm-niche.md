@@ -33,6 +33,16 @@ Earnings screenshots and "highest paying niche" lists are everywhere. Most mix u
 
 So **RPM is always lower than CPM**. RPM is the number that matters to you, and only you can see it, in YouTube Studio, once you're in the Partner Program.
 
+::: diagram compare CPM vs. RPM
+A: CPM
+B: RPM
+
+- Who :: What advertisers pay | What you earn
+- Per :: 1,000 views with an ad | 1,000 views of any kind
+- YouTube's share :: Before it | After it
+- Always :: The bigger number | The smaller number
+  :::
+
 ## Why niche matters
 
 Advertisers pay more to reach people who are about to spend money. A video about investing or software reaches buyers that advertisers value highly. A video about video games or memes reaches a younger audience that advertisers pay less for.
@@ -46,6 +56,16 @@ Published ranges for **CPM** in 2026 (reported, not measured, and not what you'l
 | Gaming                         | about $3 to $8     |
 
 Remember: these are **advertiser** prices from websites that don't show their method. Your RPM will be lower, and different.
+
+::: diagram compare Reported CPM by niche
+A: Low end
+B: High end
+
+- Personal finance and investing :: about $15 | about $45
+- Technology reviews :: about $10 | about $18
+- Gaming :: about $3 | about $8
+  Caption: What advertisers pay per 1,000 ad views. What you earn (RPM) is lower.
+  :::
 
 ## What else changes your RPM
 

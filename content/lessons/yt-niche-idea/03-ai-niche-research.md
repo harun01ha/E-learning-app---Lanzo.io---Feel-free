@@ -45,6 +45,15 @@ Paste the titles from your outlier log (previous lesson):
 
 > These video titles did much better than their channel's average: [paste 10 titles]. What patterns do you see in topics, promises and wording? Don't rewrite them; explain what they have in common.
 
+::: diagram flow Four prompts, then check
+
+- Map a niche
+- Find the viewer
+- Stress-test an idea
+- Turn outliers into patterns
+- Check it on YouTube :: AI can invent channels and numbers
+  :::
+
 ## Check everything
 
 AI tools can **invent** facts, channels, numbers and trends. For every promising idea:

@@ -30,6 +30,15 @@ The format decides how long your first product takes, what tools you pay for and
 
 These time ranges are our guidelines for someone working about 5 hours a week with AI help. Yours may differ.
 
+::: diagram flow Smallest first: time to make a first version
+
+- Printable :: days
+- Workbook or checklist :: 1 week
+- Guide, template or spreadsheet tool :: 1 to 2 weeks
+- Mini-course :: 2 to 4 weeks, better as a second product
+- Small AI app :: 3 to 8 weeks, optional, later
+  :::
+
 ## How to choose
 
 1. **Start with the result**, not the format. "Plan a week of meals in 20 minutes" could be a guide, a template or an app.

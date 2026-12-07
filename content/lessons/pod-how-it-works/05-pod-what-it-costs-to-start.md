@@ -56,6 +56,16 @@ This is **before** any business set-up costs in your country (covered later in t
 Compare this with the dropshipping example budget of about $460. Print on demand is cheaper to start mainly because there's no monthly store plan and the ad test can be much smaller.
 :::
 
+::: diagram split An example start: about $128
+
+- Etsy shop set-up :: $15
+- 10 listings :: $2
+- 3 samples :: $60
+- Etsy Ads test :: $30
+- Safety buffer :: $21
+  Caption: Print company plan, design tools and fonts can all be $0 at the start. Compare: about $460 for the dropshipping example.
+  :::
+
 ## Your own budget, step by step
 
 ::: step 1. Copy the table into a sheet

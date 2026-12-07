@@ -23,6 +23,15 @@ A faceless channel is a long game. Deciding honestly now, before you invest mont
 - **Money:** you can start with **$0**. A simple microphone (about $30 to $60) helps if you use your own voice. AI and stock tools are optional and monthly, only when you need them.
 - **Skills you'll learn:** research, writing, voice, editing, thumbnails, AI tools and reading numbers.
 
+::: diagram compare What it takes (our estimates)
+A: At the start
+B: Over time
+
+- Time :: 10 to 20 hours for your first long video | 5 to 10 hours a week
+- Money :: $0 | A microphone ($30 to $60) and tools only when needed
+- Income :: None for many months | May come, and may never
+  :::
+
 ## It's a good fit if you...
 
 - Enjoy **learning about a topic** and explaining it

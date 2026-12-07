@@ -53,6 +53,18 @@ Some products look like easy money and turn into banned ad accounts, closed paym
 "I'll just say it in a different way" doesn't work. Ad platforms review the product page too, not only the ad. If the product is risky, a clever description won't save the account.
 :::
 
+::: diagram flow Cut an idea if it is...
+
+- Someone else's brand :: logos, characters, look-alikes
+- A health claim :: supplements, "fixers", cures
+- For children or babies
+- Electrical or battery-powered
+- Put in or on the body :: creams, food, lenses
+- A weapon or look-alike
+- Adult or age-limited
+- Sold by shaming people
+  :::
+
 ## Check your own list
 
 You need your "Product ideas" tab with its 10 ideas, and 20 minutes. Add two columns: **keep or drop** and **reason**.

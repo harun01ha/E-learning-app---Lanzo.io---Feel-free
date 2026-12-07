@@ -52,6 +52,16 @@ One book can be sold in several formats, and each format reaches different buyer
 - **Children's picture books:** paperback (and hardcover later), in colour.
 - **Low-content books** (journals, planners): paperback or hardcover only.
 
+::: diagram compare Which format for which book
+A: Ebook
+B: Paperback
+
+- Guides and how-to :: Yes | Yes
+- Workbooks, colouring, puzzles :: No, people write in them | Yes
+- Journals and planners :: No | Yes
+- Children's picture books :: Later | Yes, in colour
+  :::
+
 ## Audiobooks in short
 
 - **Virtual voice (KDP, beta):** Amazon turns your ebook into an AI-narrated audiobook. In November 2026 it's **invite-only, US only**, priced $3.99 to $14.99, with a 40% royalty.

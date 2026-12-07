@@ -32,6 +32,13 @@ Every automation has three parts:
 
 An **AI step** adds judgement: "read the form message and decide if it's a sales enquiry, a complaint or spam", or "write a first draft reply for the owner to approve".
 
+::: diagram flow What an automation is
+
+- Trigger :: a customer fills the website form
+- Steps :: add to the sheet, send a welcome email, tell the owner
+- Result :: done, with nobody copying anything
+  :::
+
 ## The main tools
 
 | Tool   | What it's like                                                                        | Good for                                                                   |

@@ -53,6 +53,15 @@ Write your goal as sales per month, not per day:
 
 Now ask the real question: _how many people need to see my product to get 21 sales?_ If 1 to 3 visitors in 100 buy (an example range, not a promise), you need roughly 700 to 2,100 visitors to your product page each month. That is why most of this route is about being found.
 
+::: diagram flow From a money goal to visitors
+
+- Goal :: $500 a month
+- About $24.50 kept per sale
+- About 21 sales a month
+- 700 to 2,100 visitors :: if 1 to 3 in 100 buy (an example range)
+  Caption: That's why most of this route is about being found.
+  :::
+
 ## Refunds
 
 Some buyers will ask for refunds. Plan for it:

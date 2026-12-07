@@ -28,6 +28,16 @@ Clients judge you on small things: the email you write from, how easy it is to b
 | Notes and to-dos | One place for tasks and client notes                                     | Notion, Google Docs, Trello                      |
 | Video calls      | A tool that works in the browser                                         | Google Meet, Zoom, Microsoft Teams               |
 
+::: diagram flow Your day-one kit
+
+- Work email
+- Booking link :: Calendly, Cal.com or Google Calendar
+- One folder per client
+- Password manager :: Bitwarden or 1Password
+- Two-step login :: on every work account
+- Notes, to-dos, video calls
+  :::
+
 ## A simple folder system
 
 ```

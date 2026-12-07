@@ -40,6 +40,16 @@ All three videos say AI makes building easy. That's true, and it cuts both ways.
 | A pretty PDF                   | A product tested with five real buyers and improved                |
 | A sales page with big promises | A page with clear limits, real samples and honest reviews          |
 
+::: diagram compare What AI can copy, and what it can't
+A: Easy to copy with AI
+B: Hard to copy
+
+- The idea :: "Budget planner" | Budget system for couples paying off student loans on one income
+- The content :: Generic tips | Your own steps, examples and mistakes
+- The product :: A pretty PDF | Tested with five real buyers, then improved
+- The sales page :: Big promises | Clear limits, real samples, honest reviews
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Run the one-prompt test

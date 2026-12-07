@@ -69,6 +69,14 @@ The tool shows related searches. Note 3 to 5 longer phrases with decent searches
 
 Printful's guide gives the same rule of thumb: look for phrases with good search volume and low-to-medium competition.
 
+::: diagram compare Read eRank's two numbers
+A: Low to medium competition
+B: Very high competition
+
+- Good searches :: Promising: shortlist it | Crowded: go one level deeper
+- Very low searches :: Probably too small | Skip
+  :::
+
 ::: callout tip
 Long phrases ("gift for balcony vegetable gardener") have fewer searches but buyers who know exactly what they want. For a new shop, several long phrases are often better than one huge one.
 :::

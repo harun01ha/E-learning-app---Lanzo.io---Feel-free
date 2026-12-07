@@ -49,6 +49,15 @@ Answer each question with yes, no or not sure.
 
 - Am I happy to only show products I've really used, and never fake results?
 
+::: diagram flow The self-check, in five parts
+
+- Time :: 5 hours a week for 3 months
+- Comfort on camera :: or at least hands and voice
+- Space and kit :: a 1080p phone, a quiet corner with daylight
+- Selling :: contacting brands yourself
+- Honesty :: only real experiences
+  :::
+
 ## Reading your answers
 
 - **Mostly yes:** UGC is a good fit. Carry on.

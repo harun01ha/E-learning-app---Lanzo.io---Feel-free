@@ -36,6 +36,13 @@ sources:
 
 "Medium-content" is a seller term, not an Amazon category. Amazon only defines **low-content**.
 
+::: diagram flow More of your work, less competition
+
+- Low-content :: notebooks, planners, logbooks: extremely crowded
+- Medium-content :: colouring, puzzles, workbooks: you can stand out
+- High-content :: guides, cookbooks: more work, less competition per idea
+  :::
+
 ## What KDP says about low-content
 
 - Low-content books have "minimal or no content" inside and are meant to be filled in.

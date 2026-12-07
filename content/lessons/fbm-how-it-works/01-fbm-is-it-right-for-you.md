@@ -52,6 +52,15 @@ These are this course's guidelines. FBM probably fits you if you can say yes to 
 3. **Routine:** someone can ship for you when you're ill or away, or you're willing to pause the listing.
 4. **Product:** your product is one FBM suits (below), or you have another reason to keep stock yourself.
 
+::: diagram flow Your FBM routine
+
+- Check new orders :: every working day, at a set time
+- Pack, label, hand over :: the same day you have orders
+- Answer messages :: within 24 hours, weekends too
+- Handle returns :: within a few days
+- Count and reorder :: once a week
+  :::
+
 ## Products that suit FBM
 
 | Usually good for FBM                                    | Usually better with FBA                      |

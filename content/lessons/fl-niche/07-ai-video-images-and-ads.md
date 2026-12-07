@@ -40,6 +40,15 @@ AI video generation was the fastest-growing skill on Upwork in 2025. Brands need
 
 Upwork's 2026 report: AI video generation and editing grew 329% and AI image generation 95% in 2025. Fiverr reported searches for AI video ads up 63% and "AI UGC video ads" up 265%.
 
+::: diagram flow What clients buy
+
+- Product images :: the product in new scenes, no photo shoot
+- Ad variations :: 20 versions of one ad
+- Short ad videos :: animations, explainers, AI b-roll
+- Clips from long videos :: with captions
+- Monthly content packs
+  :::
+
 ## Tools
 
 The tools change every few months. The **Faceless YouTube** route in this app has a full phase on AI video tools (including Higgsfield and Google Flow) that applies here too. Image tools, AI video tools and an editor (CapCut, DaVinci Resolve, Premiere) are the usual kit.

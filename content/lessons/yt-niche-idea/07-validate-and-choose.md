@@ -38,6 +38,14 @@ Write your decision like this:
 
 Our guideline: 10 long videos over about **10 to 20 weeks** (one a week or one every two weeks). Fewer than 10 doesn't give you enough data.
 
+::: diagram flow Commit with a test
+
+- Score each niche :: 7 factors, 1 to 5
+- Pick the top one :: break ties by interest
+- Publish 10 long videos :: over 10 to 20 weeks
+- Review the numbers :: keep going, change the angle, or switch
+  :::
+
 ## What doesn't count as a reason to switch early
 
 - One video got very few views

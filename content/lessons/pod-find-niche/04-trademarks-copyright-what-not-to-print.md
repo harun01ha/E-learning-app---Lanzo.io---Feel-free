@@ -44,6 +44,15 @@ This is the lesson that protects your shop. Etsy's policy says sellers are respo
 
 You need to avoid both.
 
+::: diagram compare Two rights you must avoid
+A: Copyright
+B: Trademark
+
+- Protects :: Creative work: drawings, characters, lyrics, quotes | Names, logos and slogans used to sell
+- Registered? :: No, it exists automatically | Often, even for ordinary phrases
+- Check with :: Don't copy anything you didn't make | USPTO (US) and TMview (EU)
+  :::
+
 ## Never print these
 
 - Brand names and logos, or anything that looks like them
