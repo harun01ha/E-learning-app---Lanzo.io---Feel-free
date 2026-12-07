@@ -37,6 +37,17 @@ A popular line goes: in a gold rush, the people selling shovels got rich, so sel
 | "Anyone can do this in an afternoon"  | Making the file might take an afternoon; selling it takes months          |
 | AI-generated "customer reviews"       | Illegal in the US under the FTC rule if presented as real                 |
 
+::: diagram compare What a red flag usually means
+A: They say
+B: It usually means
+
+- Income :: "I made $500k a month" | Revenue before refunds, fees and ads
+- Effort :: "Passive income" | Ignores support, updates and marketing
+- Tools :: "My special link for 30% off" | They earn a commission
+- Urgency :: A countdown that resets | Fake urgency
+- Proof :: Payment dashboard screenshots | Sales, not profit, and easy to fake
+  :::
+
 ## What to take from them
 
 Free videos still contain good methods. From the ones that shaped this route we kept:

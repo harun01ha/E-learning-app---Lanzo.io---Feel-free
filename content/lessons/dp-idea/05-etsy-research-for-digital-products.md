@@ -38,6 +38,15 @@ Search Etsy for your idea in buyer words ("night shift meal planner", "student l
 | What the listing photos show         | What buyers want to see before buying        |
 | The 2- and 3-star reviews            | What's missing or confusing                  |
 
+::: diagram flow What to note for the top 20 results
+
+- Number of results :: how crowded
+- Price range :: what buyers expect to pay
+- Reviews :: a rough sign of sales
+- Bestseller labels :: what sells now
+- 2- and 3-star reviews :: what's missing
+  :::
+
 ## Read the signals
 
 - **Many listings, many reviews, prices $3 to $10:** proven demand, but crowded and cheap. You'll need a very specific angle.

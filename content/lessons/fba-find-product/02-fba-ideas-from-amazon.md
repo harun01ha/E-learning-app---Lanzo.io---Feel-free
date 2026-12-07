@@ -64,6 +64,14 @@ Amazon Best Sellers, two levels down in a category (prices in USD).
 Write the **product type**, not the brand. "Silicone food bags" is an idea. "Brand X food bags" is someone else's business. You'll make your own version.
 :::
 
+::: diagram flow 20 ideas in an hour
+
+- Best Sellers :: one department
+- Movers and Shakers :: and Hot New Releases
+- The search bar :: suggestions show real searches
+- Cross out ideas :: that break your rules
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Open Best Sellers in one department

@@ -51,6 +51,14 @@ Rules for a fair pre-sale:
 - deliver on time, or refund straight away
 - don't take pre-orders for something you're not sure you can make
 
+::: diagram flow Three tests, from easiest to strongest
+
+- Ten conversations :: good sign: 6 of 10 call the problem real
+- A waitlist :: good sign: 25+ sign-ups from strangers
+- A pre-sale :: good sign: 3 to 5 pre-orders from strangers
+  Caption: Our guidelines. Little interest is a success too: you saved weeks.
+  :::
+
 ## Reading the results
 
 | Result                               | What to do                                                             |

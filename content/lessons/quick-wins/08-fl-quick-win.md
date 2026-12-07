@@ -25,6 +25,15 @@ Clients don't buy "I can do anything". They buy a clear result for a clear price
 
 ## Do it, step by step
 
+::: diagram flow Your 15 to 20 minutes
+
+- Pick one skill
+- Write a 4-line offer
+- Search real job posts
+- Save 3 that match
+- Sharpen your result line
+  :::
+
 ::: step 1. Pick one skill
 Choose one thing you can already do, or could do well with AI tools: for example writing product descriptions, editing short videos, making slide decks, building a simple spreadsheet, or setting up a basic automation.
 

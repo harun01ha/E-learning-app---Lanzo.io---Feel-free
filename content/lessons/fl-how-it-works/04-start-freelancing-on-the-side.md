@@ -31,6 +31,14 @@ Before you take any client, read your contract and any staff handbook. Look for:
 3. **Intellectual property clauses.** Some contracts say work you create, even at home, belongs to the employer if it relates to their business.
 4. **Confidentiality.** Never use your employer's information, tools, files or paid software licences for freelance work.
 
+::: diagram flow Four things to check in your job contract
+
+- Outside work rules :: permission first?
+- Non-compete :: no work for your employer's clients or rivals
+- Intellectual property :: who owns what you make at home
+- Confidentiality :: never use your employer's information or tools
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Find your contract

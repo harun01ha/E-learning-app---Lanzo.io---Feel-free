@@ -42,6 +42,19 @@ A good first test product passes **all eight** checks. Keep this list open for t
 The "3 times" rule in check 4 is only a quick filter for this phase. The "Run the numbers on your top pick" lesson replaces it with your real profit sheet. A product can pass the quick filter and still fail the real numbers.
 :::
 
+::: diagram flow The 8 checks, in order
+
+- Solves a clear problem
+- Easy to show on video
+- Not easy to find locally
+- Price about 3 times the cost
+- Sells for $20 to $60
+- Ships well
+- Safe and allowed
+- One size, few variants
+  Caption: Keep a product only if it passes all eight.
+  :::
+
 ## Good and bad examples
 
 These are made-up examples to show the thinking, not product recommendations.

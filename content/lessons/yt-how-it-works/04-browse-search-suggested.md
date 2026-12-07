@@ -33,6 +33,17 @@ YouTube Studio shows where each view came from. The three that matter most for f
 
 Others: Shorts feed, playlists, channel page, notifications, end screens, external sites and direct links.
 
+::: diagram compare Where views come from
+A: Search
+B: Browse and suggested
+
+- How :: Someone typed a question | Home page, or next to another video
+- Views :: Smaller, steady for months | Bigger, less predictable
+- New channel? :: Can rank for specific questions | Usually needs some history
+- Aim with :: The words people type | Curiosity titles, strong thumbnails
+  Caption: Our guideline for your first 10 videos: about half for search, half for browse.
+  :::
+
 ## Search: the beginner's friend
 
 People search for things like "how did the Romans build roads" or "how to use a budget spreadsheet".

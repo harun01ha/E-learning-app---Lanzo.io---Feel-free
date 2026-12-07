@@ -41,6 +41,16 @@ With FBM, Amazon judges you on how well you ship, not just on what you sell. Kno
 6. **Amazon pays you** on its usual schedule, after taking its fees.
 7. **If there's a problem,** the buyer messages you, asks for a return, or opens a claim. You handle it.
 
+::: diagram flow One FBM order
+
+- The buyer orders :: Amazon takes the payment
+- You see the order :: in Seller Central
+- You buy a label :: Buy Shipping sends tracking
+- You pack and hand it over :: by your cutoff time
+- The carrier delivers :: by the promised date
+- Amazon pays you :: minus its fees
+  :::
+
 ## Who does what
 
 | Job                               | Amazon | You |
@@ -52,6 +62,17 @@ With FBM, Amazon judges you on how well you ship, not just on what you sell. Kno
 | Customer messages                 |        |  ✓  |
 | Returns and refunds               |        |  ✓  |
 | Collects US sales tax             |   ✓    |     |
+
+::: diagram compare FBA or FBM: who does what
+A: FBA
+B: FBM
+
+- Stores stock :: Amazon | You
+- Packs and ships :: Amazon | You
+- Delivery questions :: Amazon | You
+- Returns :: Amazon | You
+- Takes payment :: Amazon | Amazon
+  :::
 
 ## The Prime badge
 

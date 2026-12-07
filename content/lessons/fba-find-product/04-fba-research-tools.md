@@ -68,6 +68,16 @@ The same comparison tested both tools against real Amazon data and found:
 
 So: **use one tool for all your ideas** so the errors are the same for each, and compare ideas against each other. Never treat a single estimate as a forecast.
 
+::: diagram compare Two ways to research
+A: Product Opportunity Explorer
+B: A paid tool
+
+- Cost :: Free, from Amazon | From about $29 a month
+- Needs :: A seller account | A subscription
+- Use it for :: Search volume, trends, return reasons | Sales and search estimates
+  Caption: Every tool estimates. Use the numbers to compare ideas, never as a promise.
+  :::
+
 ## What to record for each top idea
 
 Add to your "Ideas" tab:

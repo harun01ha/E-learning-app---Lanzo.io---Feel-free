@@ -69,6 +69,14 @@ We're not paid by any of these tools. Prices change, so check before you buy.
 2. If you have 3 to 5 promising phrases and want search numbers to decide, buy **one month** of one tool.
 3. Do all your research in that month, then cancel if you don't need it.
 
+::: diagram flow Our rule for paid tools
+
+- Free tools first :: lessons 3 and 4
+- 3 to 5 promising phrases? :: buy one month of one tool
+- Do all your research that month
+- Cancel if you don't need it
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Open the free tools

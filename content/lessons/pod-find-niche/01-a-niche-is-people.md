@@ -33,6 +33,15 @@ sources:
 
 The right side tells you what to design. The left side tells you nothing.
 
+::: diagram compare A product is not a niche
+A: Not a niche (a product)
+B: A niche (people)
+
+- Example 1 :: T-shirts | Night-shift nurses
+- Example 2 :: Mugs | First-year teachers
+- Example 3 :: Hoodies | Trail runners who run in the rain
+  :::
+
 ## What makes a niche good for a beginner
 
 1. **People feel proud of it.** Jobs, hobbies, pets, places, life moments. Pride makes people buy things that show it.
@@ -49,6 +58,13 @@ Most broad niches are crowded. Add a second detail to find a smaller group that'
 - Teachers → **teachers who teach maths**
 - Gardeners → **people growing vegetables on a balcony**
 - Runners → **runners training for their first marathon**
+
+::: diagram flow Go one level deeper
+
+- Dog owners :: broad and crowded
+- Owners of rescue greyhounds :: smaller, easier to reach
+- A phrase only they would get :: your first design idea
+  :::
 
 ::: callout tip
 A good test: can you picture one real person in this niche, their day, and what would make them smile? If yes, you can design for them.

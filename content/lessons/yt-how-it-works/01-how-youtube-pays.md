@@ -55,6 +55,13 @@ For both levels you also need: 2-Step Verification on your Google account, one *
 
 If you're refused, you can appeal within 21 days, or keep uploading and reapply after 30 days. After a second refusal you wait 90 days.
 
+::: diagram flow Two levels of the Partner Program (2026)
+
+- Level 1: fan funding :: 500 subscribers, 3 uploads in 90 days, 3,000 watch hours in 12 months
+- Level 2: ad revenue :: 1,000 subscribers and 4,000 watch hours in 12 months
+  Caption: Or with Shorts: 3 million (level 1) or 10 million (level 2) Shorts views in 90 days.
+  :::
+
 ## Income from YouTube itself
 
 | Stream                                    | How it works                                                                     | Your share                                        |
@@ -63,6 +70,15 @@ If you're refused, you can appeal within 21 days, or keep uploading and reapply 
 | **Shorts ads**                            | Shorts ad money goes into a pool, split by each creator's share of views         | Creators keep 45% of their part of the pool       |
 | **YouTube Premium**                       | Premium members don't see ads; part of their fee goes to the creators they watch | A share based on watch time                       |
 | **Memberships, Super Thanks, Super Chat** | Viewers pay you directly                                                         | Creator gets most of it (YouTube keeps a share)   |
+
+::: diagram compare Where the money comes from
+A: From YouTube
+B: From outside YouTube
+
+- Main :: Ads: 55% of net ad revenue on long videos | Affiliate links
+- More :: A share of YouTube Premium | Sponsorships
+- Direct :: Memberships, Super Thanks, Super Chat | Your own products
+  :::
 
 ## Do it, step by step
 

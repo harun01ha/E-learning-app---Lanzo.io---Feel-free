@@ -99,10 +99,44 @@ Optional note.
 - Another item (optional)
   :::
 
+::: diagram flow How one order moves
+
+- Customer pays you :: $30 (the part after "::" is optional detail)
+- You pay the supplier :: $12
+- The supplier ships
+  Caption: Optional line under the drawing.
+  :::
+
+::: diagram compare Etsy or your own store?
+A: Etsy
+B: Your own store
+
+- Monthly cost :: None | From $39
+- Buyers already there :: Yes | No
+  :::
+
+::: diagram split Where a $28 sale goes
+
+- Product :: $12.00 (the first number sizes the part)
+- Fees :: $3.11
+  = Your profit :: $7.30 ("= " marks the result, shown in green)
+  :::
+
 ::: assignment link Title of the task
 Instructions. Proof: none, note or link.
 :::
 ```
+
+## Diagrams (from 2026-12-07)
+
+A real learner asked for more visuals. `::: diagram` draws a simple picture
+from text in the app (sharp, dark-mode ready, readable by screen readers and
+translatable): **flow** for steps with arrows, **compare** for two options
+side by side, **split** for how an amount divides (a money breakdown). 2 to 10
+parts each. Use only numbers the lesson already states; mark examples as
+examples in the caption. Put one where it explains the lesson's main idea
+better than a paragraph, usually at the end of the section it sums up. Never
+copy screenshots or logos from other sites.
 
 ## How deep a lesson goes (standard from 2026-11-17)
 

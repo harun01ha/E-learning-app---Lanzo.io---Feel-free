@@ -38,6 +38,16 @@ Starting is free, which makes KDP tempting, but your time is not free. A clear p
 
 At 5 hours a week, a first guide can take **2 to 4 months**, and an activity book **1 to 2 months**.
 
+::: diagram split A first guide: about 46 to 115 hours
+
+- Research and idea :: 5 to 10 h
+- Make the interior :: 30 to 80 h
+- Cover :: 3 to 10 h
+- Listing and publishing :: 3 to 5 h
+- Launch and first ads :: 5 to 10 h
+  Caption: Our guidelines, using the lower numbers. The interior is most of the work. At 5 hours a week: 2 to 4 months.
+  :::
+
 ## Money (our example, US)
 
 | Item                                             | Cost                         |

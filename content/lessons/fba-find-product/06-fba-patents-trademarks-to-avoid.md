@@ -83,6 +83,15 @@ You can search US trademarks for free on the USPTO's trademark search.
 Don't think "I changed it by 10%, so it's mine". Patents protect ideas and designs, not exact copies. Changing the colour doesn't make a patented product yours.
 :::
 
+::: diagram flow A free first check
+
+- Competitors' pages :: look for "patented" or "patent pending"
+- Google Patents
+- USPTO :: patents and trademarks
+- Your own brand name :: free to use?
+  Caption: Common products sold by many brands are usually lower risk. One clever feature only one brand sells is a warning sign.
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Look at competitors for patent words

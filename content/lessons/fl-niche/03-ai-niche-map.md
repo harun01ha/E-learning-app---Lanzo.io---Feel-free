@@ -44,6 +44,15 @@ Platform numbers show direction, not guaranteed demand. A big percentage can sta
 4. **Already technical?** Chatbots, voice agents and AI integration (lesson 6).
 5. **Need a first income while you learn?** AI data work (lesson 8) can be a bridge, not the final goal.
 
+::: diagram flow Which AI service fits you?
+
+- A creative eye? :: AI video and images
+- Like building things fast? :: Vibe coding websites
+- Like saving people time? :: AI automation
+- Already technical? :: Chatbots, voice agents, AI integration
+- Need income while you learn? :: AI data work, as a bridge
+  :::
+
 ## Risks that apply to all AI services
 
 - **Tools change monthly.** Learn the ideas (planning, testing, clear instructions), not only one tool's buttons.

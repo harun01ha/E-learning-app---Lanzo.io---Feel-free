@@ -15,6 +15,7 @@ import { parse as parseYaml } from "yaml";
  *   ::: tool Shopify             -> body = optional note
  *   ::: checklist Optional title -> "- item" lines; "(optional)" at the end
  *   ::: assignment note|link|none Title
+ *   ::: diagram flow|compare|split Title -> a drawing (see content/README.md)
  *   :::                          -> closes the block
  *
  * Rich text stays Markdown here; the importer converts it for the editor.
@@ -46,6 +47,15 @@ export type LessonBlockSpec =
       proofType: "none" | "note" | "link";
     }
   | {
+      blockType: "diagram";
+      kind: DiagramKind;
+      title: string;
+      columnA?: string;
+      columnB?: string;
+      items: { label: string; a?: string; b?: string; value?: number }[];
+      caption?: string;
+    }
+  | {
       blockType: "knowledgeCheck";
       question: string;
       hint?: string;
@@ -73,6 +83,9 @@ export class LessonParseError extends Error {
     super(`${file}: ${message}`);
   }
 }
+
+const DIAGRAM_KINDS = ["flow", "compare", "split"] as const;
+export type DiagramKind = (typeof DIAGRAM_KINDS)[number];
 
 const CALLOUT_KINDS = ["tip", "warning", "mistake"] as const;
 const PROOF_TYPES = ["none", "note", "link"] as const;
@@ -290,6 +303,8 @@ function toBlock(
         );
       return [{ blockType: "knowledgeCheck", question: args, hint, options }];
     }
+    case "diagram":
+      return [parseDiagram(file, args, content)];
     default:
       throw new LessonParseError(file, `unknown block "::: ${kind}"`);
   }
@@ -304,4 +319,101 @@ function oneOf<T extends string>(
   options: readonly T[],
 ): T | undefined {
   return options.includes(value as T) ? (value as T) : undefined;
+}
+
+/**
+ * ::: diagram flow Title        - Label :: detail          (2-10 parts)
+ * ::: diagram compare Title     A: Option one / B: Option two, then
+ *                               - Row label :: first | second
+ * ::: diagram split Title       - Label :: $12.50  (the number sizes the part)
+ *                               = Profit :: $4     (the result, highlighted)
+ * Caption: optional line under the drawing
+ */
+function parseDiagram(
+  file: string,
+  args: string,
+  content: string,
+): LessonBlockSpec {
+  const [first, ...rest] = args.split(/\s+/);
+  const kind = oneOf(first, DIAGRAM_KINDS);
+  const title = rest.join(" ").trim();
+  if (!kind)
+    throw new LessonParseError(
+      file,
+      `diagram must be flow, compare or split, not "${first}"`,
+    );
+  if (!title) throw new LessonParseError(file, "a diagram needs a title");
+  let columnA: string | undefined;
+  let columnB: string | undefined;
+  let caption: string | undefined;
+  const items: { label: string; a?: string; b?: string; value?: number }[] = [];
+  for (const line of content.split("\n")) {
+    if (!line.trim()) continue;
+    const head = line.match(/^\s*(A|B|Caption):\s*(.+)$/);
+    if (head) {
+      if (head[1] === "A") columnA = head[2].trim();
+      else if (head[1] === "B") columnB = head[2].trim();
+      else caption = head[2].trim();
+      continue;
+    }
+    // "= Profit :: $21" marks the part of a split that is the result.
+    const m = line.match(/^\s*([-*=])\s+(.+)$/);
+    if (!m)
+      throw new LessonParseError(
+        file,
+        `diagram "${title}": each part starts with "- ", not "${line.trim()}"`,
+      );
+    const result = m[1] === "=";
+    if (result && kind !== "split")
+      throw new LessonParseError(
+        file,
+        `diagram "${title}": only a split can mark a result with "= "`,
+      );
+    const [label, detail = ""] = m[2].split(/\s+::\s+/, 2);
+    const [a, b] =
+      kind === "compare"
+        ? detail.split(/\s+\|\s+/, 2).map((x) => x.trim())
+        : [detail.trim(), undefined];
+    const item: { label: string; a?: string; b?: string; value?: number } = {
+      label: label.trim(),
+    };
+    if (a) item.a = a;
+    if (b) item.b = b;
+    if (result) item.b = "result";
+    if (kind === "split") {
+      // The first number sizes the part: "$1,250.75" is 1250.75, and a
+      // range like "5 to 10 h" counts as 5.
+      const n = Number(
+        (a ?? "").match(/\d[\d,]*(?:\.\d+)?/)?.[0].replace(/,/g, "") ?? NaN,
+      );
+      if (!a || !Number.isFinite(n) || n <= 0)
+        throw new LessonParseError(
+          file,
+          `diagram "${title}": each part of a split needs an amount, like "- Fees :: $3.20"`,
+        );
+      item.value = n;
+    }
+    if (kind === "compare" && (!a || !b))
+      throw new LessonParseError(
+        file,
+        `diagram "${title}": compare rows look like "- Cost :: $0 | $500"`,
+      );
+    items.push(item);
+  }
+  if (items.length < 2 || items.length > 10)
+    throw new LessonParseError(file, `diagram "${title}" needs 2 to 10 parts`);
+  if (kind === "compare" && (!columnA || !columnB))
+    throw new LessonParseError(
+      file,
+      `diagram "${title}": a compare needs "A: ..." and "B: ..." lines`,
+    );
+  return {
+    blockType: "diagram",
+    kind,
+    title,
+    ...(columnA ? { columnA } : {}),
+    ...(columnB ? { columnB } : {}),
+    items,
+    ...(caption ? { caption } : {}),
+  };
 }

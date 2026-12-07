@@ -51,6 +51,17 @@ Money out (orange) happens before the payout (green). The dashed box is your cas
 
 For a while, money goes out (ads, supplier) before money comes in (payouts). That difference is your **cash gap**. If sales grow quickly, the gap grows too. This is why your budget has to cover spending for several days ahead, not just one order.
 
+::: diagram compare One $40 order in your bank account
+A: Money out
+B: Money in
+
+- Day 0: ads :: $12 | -
+- Day 1: supplier :: $18 | -
+- Day 4: payout :: - | $38.54
+- Lowest balance :: -$30 (your cash gap) | -
+  Caption: From the sheet you build below. For 10 orders in the same days, the gap is about $300.
+  :::
+
 ::: callout warning
 A chargeback costs you the sale **and** usually a fee from the payment provider. Too many of them can get your payment account closed. Clear product pages, honest delivery times and fast replies are the best protection, and later lessons cover them.
 :::

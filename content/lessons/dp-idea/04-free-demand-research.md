@@ -53,6 +53,15 @@ On Amazon, read the **3-star reviews** of popular books on your topic. They tell
 
 Avoid topics that are falling fast or only spike for one week a year, unless you plan around that season.
 
+::: diagram flow Five free places to check demand
+
+- Search suggestions
+- Comments under popular videos
+- Reddit and forums
+- Reviews of existing products
+- Trends :: steady beats a spike
+  :::
+
 ## Your research sheet
 
 | Idea                  | Searches I found                                         | Questions and complaints                    | Existing products        | Trend  |

@@ -51,6 +51,16 @@ Then you add a title, description, keywords and a price. Within about 72 hours y
 - Get first readers and honest reviews (the "Reviews and launch" phase).
 - Decide whether to advertise (the "Amazon Ads" phase).
 
+::: diagram compare Who does what on KDP
+A: Amazon
+B: You
+
+- The book :: Prints each copy when ordered | Find the idea, write or make it
+- The shop :: Payment, delivery, returns | Cover and listing
+- Readers :: Shows it to buyers | First readers, reviews, ads if you choose
+- Money :: Pays a monthly royalty | Hold no stock, pay nothing upfront
+  :::
+
 ## The kinds of books people publish
 
 | Type           | Examples                                    | Effort                           |

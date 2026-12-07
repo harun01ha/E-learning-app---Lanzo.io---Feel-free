@@ -44,6 +44,16 @@ A 2023 study of Upwork found writing and image jobs fell after ChatGPT and image
 - Writing that has to **sell** and is measured by results (sales pages, email sequences).
 - Design that needs **brand strategy**, consistency across many pieces, or print production skills.
 
+::: diagram compare Where AI hit hardest, and what clients still pay for
+A: Under pressure
+B: Still paid well
+
+- Writing :: Generic articles, proofreading | Expert, research-based writing
+- Design :: Simple logos and graphics | Brand thinking
+- Video :: Simple cuts and captions | Video keeps growing
+- Data :: Formulas alone | Correct numbers and clear reports
+  :::
+
 ## Social media management and UGC
 
 Two related services have their own routes in this app:

@@ -41,6 +41,13 @@ Examples:
 
 You only need **one** clear difference to start.
 
+::: diagram flow Three ways to be different
+
+- Audience :: beginners, a country, an age, a job
+- Depth or length :: shorter and simpler, or longer and deeper
+- Style :: calm or energetic, maps or talking points
+  :::
+
 ## Test your angle
 
 Answer yes or no:

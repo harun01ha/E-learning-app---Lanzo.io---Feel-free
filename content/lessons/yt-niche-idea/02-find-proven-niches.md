@@ -29,6 +29,16 @@ Example: a channel's videos usually get about 5,000 views. One got 80,000. That'
 
 Outliers from **small channels** are the most useful, because the views can't come from a big subscriber base. The topic itself pulled them in.
 
+::: diagram compare One line of your outlier log
+A: The channel's usual video
+B: The outlier
+
+- Views :: 15,000 | 210,000
+- Times normal :: 1x | 14x
+- Why :: - | Curious question, simple thumbnail
+  Caption: Our guideline: 3 times the usual views or more counts as an outlier.
+  :::
+
 ## Find outliers by hand (free, no tools)
 
 1. Search YouTube for a broad topic in your niche ("ancient history", "budgeting", "space facts").

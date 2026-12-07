@@ -40,6 +40,17 @@ You could research forever. A score turns your notes into a decision. One niche,
 
 Add up the scores. The maximum is 30.
 
+::: diagram flow Six scores, 1 to 5 each
+
+- Pride :: people love showing it
+- Phrases :: you already have ideas
+- Demand :: good searches
+- Competition :: clear gaps
+- Gifts :: often a gift
+- Safe :: your own ideas, far from brands
+  Caption: Maximum 30; around 20 is a good start. Safe must be 4 or 5, whatever the total.
+  :::
+
 ## Decide
 
 - **Pick the highest total.** If two are tied, pick the one you understand better.

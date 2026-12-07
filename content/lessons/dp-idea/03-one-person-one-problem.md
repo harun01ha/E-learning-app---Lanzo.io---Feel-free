@@ -25,6 +25,15 @@ sources: []
 | Social media templates | 30 Instagram post templates for independent hair salons            |
 | Productivity system    | Notion study planner for nursing students preparing for exams      |
 
+::: diagram compare From broad to specific
+A: Broad (hard to sell)
+B: Specific (easier to sell)
+
+- Money :: Budget template | For couples paying off student loans on one income
+- Food :: Meal plans | 4-week freezer plan for parents with two kids under 5
+- Social :: Social media templates | 30 Instagram templates for independent hair salons
+  :::
+
 ## The one-sentence promise
 
 Fill in this sentence for each idea:

@@ -25,6 +25,14 @@ Good digital products solve one problem for one kind of person. You already know
 
 ## Do it, step by step
 
+::: diagram flow From what you know to one clear promise
+
+- Write your three lists
+- Ask an AI for 5 ideas
+- Pick the best one
+- Write a one-sentence promise
+  :::
+
 ::: step 1. Write your three lists
 On paper or in a note, write three short lists, three to five items each:
 

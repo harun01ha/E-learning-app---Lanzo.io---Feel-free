@@ -39,6 +39,15 @@ Almost any smartphone from the last few years films good enough video. Check the
 - **Turn off mixed lights** (a yellow lamp plus daylight looks odd).
 - If you film at night, a **small LED light or ring light** helps. Buy it later, when you know you need it.
 
+::: diagram compare Light: where the window goes
+A: Good
+B: Avoid
+
+- Window :: In front of you | Behind you (you become a dark shape)
+- Sun :: Soft daylight, or a thin curtain | Harsh midday sun on your face
+- Lamps :: One kind of light | A yellow lamp mixed with daylight
+  :::
+
 ## Sound: the one thing worth buying
 
 Your phone's built-in mic picks up the room's echo. A **clip-on (lavalier) microphone** placed near your mouth fixes most of that.
@@ -55,6 +64,14 @@ Your phone's built-in mic picks up the room's echo. A **clip-on (lavalier) micro
 | Phone stand or small tripod | $10 to $20                                                        | When holding the phone gets tiring     |
 | Small LED light             | $15 to $30                                                        | Only if you must film without daylight |
 | **Total**                   | **Up to about $50** to start, more only when a client pays for it |
+
+::: diagram split A starter kit: up to about $50
+
+- Clip-on mic :: $15 to $40
+- Phone stand :: $10 to $20
+- Small LED light :: $15 to $30
+  Caption: Example prices, lower ends. Buy the mic first, and the rest only when you need it.
+  :::
 
 ## Do it, step by step
 

@@ -153,10 +153,20 @@ export function updateTodo(id: string, change: Partial<TodoRecord>) {
 }
 
 /** Adds the learner's own to-do. */
-export function addTodo(title: string, when: "today" | "later" = "today") {
-  track("todo_added", { when });
+export function addTodo(
+  title: string,
+  when: "today" | "later" = "today",
+  lesson?: string,
+) {
+  track("todo_added", { when, inLesson: Boolean(lesson) });
   const id = `own:${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`;
-  updateTodo(id, { title: title.trim(), when, done: null, created: today() });
+  updateTodo(id, {
+    title: title.trim(),
+    when,
+    done: null,
+    created: today(),
+    ...(lesson ? { lesson } : {}),
+  });
   return id;
 }
 
@@ -205,6 +215,13 @@ export type LessonWork = {
   /** Knowledge checks: answers tapped, in order, by step number. */
   answers?: Record<number, number[]>;
 };
+
+/**
+ * The learner's own summary of a lesson ("My notes") is kept with the
+ * lesson's other notes under this step number, so it stays private the same
+ * way: on this device only, never sent to the account.
+ */
+export const SUMMARY_NOTE = -1;
 
 const emptyWork: LessonWork = {
   checked: {},

@@ -24,6 +24,14 @@ If you can't list 20 ideas now, you'll run out of steam after five videos. A ful
 - **YouTube search suggestions** for your topic
 - An **AI brainstorm** (below)
 
+::: diagram flow Where 20 ideas come from
+
+- Gaps :: from your competitor study
+- Comments :: viewers asking for videos
+- Search suggestions :: what people type
+- An AI brainstorm :: then cut the list
+  :::
+
 ## AI brainstorm prompt
 
 > My faceless YouTube channel angle is: [your angle sentence]. Here are 10 videos that did well in my niche: [paste titles from your outlier log]. Suggest 30 new video ideas that fit my angle. Mark each as "search" (answers a question people type) or "browse" (curiosity-driven story or explainer). Don't copy the titles I gave you; use them only to understand what viewers like.

@@ -50,6 +50,21 @@ The same example product as the last lesson, a first order of 400 units. **All p
 
 Shipping labels aren't in the budget because each one is paid from the sale it ships. Keep at least a month of labels' worth of cash in your account anyway.
 
+::: diagram split A first FBM budget: about $4,225
+
+- Stock: 400 units :: $1,120
+- Freight and duty :: $560
+- Launch ads :: $750
+- Trademark (USPTO) :: $350
+- Quality inspection :: $300
+- Photos, packaging, barcode :: $330
+- Samples :: $150
+- Plan, 3 months :: $120
+- Shipping supplies, shelves, scale :: $160
+- Buffer, 10% :: $384
+  Caption: The example table above. Launch ads are higher than with FBA because there's no Prime badge.
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Copy the table

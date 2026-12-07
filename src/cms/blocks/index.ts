@@ -1,6 +1,6 @@
 import type { Block } from "payload";
 
-// The 8 building blocks of a lesson. Each maps to one component on the site.
+// The building blocks of a lesson. Each maps to one component on the site.
 
 export const InstructionStepBlock: Block = {
   slug: "instructionStep",
@@ -164,6 +164,67 @@ export const KnowledgeCheckBlock: Block = {
   ],
 };
 
+/**
+ * A simple drawing made from text, so it stays sharp, follows dark mode and
+ * can be translated: steps with arrows (flow), two options side by side
+ * (compare), or how an amount splits into parts (split).
+ */
+export const DiagramBlock: Block = {
+  slug: "diagram",
+  labels: { singular: "Diagram", plural: "Diagrams" },
+  fields: [
+    {
+      name: "kind",
+      type: "select",
+      required: true,
+      defaultValue: "flow",
+      options: [
+        { label: "Steps with arrows", value: "flow" },
+        { label: "Compare two options", value: "compare" },
+        { label: "How an amount splits", value: "split" },
+      ],
+    },
+    { name: "title", type: "text", required: true },
+    {
+      type: "row",
+      fields: [
+        {
+          name: "columnA",
+          type: "text",
+          admin: { description: "Compare only: the first option." },
+        },
+        {
+          name: "columnB",
+          type: "text",
+          admin: { description: "Compare only: the second option." },
+        },
+      ],
+    },
+    {
+      name: "items",
+      type: "array",
+      required: true,
+      minRows: 2,
+      maxRows: 10,
+      fields: [
+        { name: "label", type: "text", required: true },
+        {
+          name: "a",
+          label: "Detail (or first option)",
+          type: "text",
+        },
+        { name: "b", label: "Second option (compare only)", type: "text" },
+        {
+          name: "value",
+          type: "number",
+          admin: { description: "Split only: the size of this part." },
+        },
+      ],
+    },
+    { name: "caption", type: "text" },
+  ],
+};
+
 export const lessonBlocks: Block[] = [
   InstructionStepBlock,
   ImageBlock,
@@ -173,5 +234,6 @@ export const lessonBlocks: Block[] = [
   ChecklistBlock,
   AssignmentBlock,
   KnowledgeCheckBlock,
+  DiagramBlock,
   RichTextBlock,
 ];

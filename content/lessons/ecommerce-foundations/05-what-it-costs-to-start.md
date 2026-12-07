@@ -70,6 +70,17 @@ All non-Shopify numbers are **example figures**.
 
 Most of the money is the **ad test budget**, and it's the part you control. A smaller ad budget is possible, but it gives fewer results to judge the product by. A later phase shows how to test interest with free organic videos first.
 
+::: diagram split A first 3-month test: about $458
+
+- Shopify Basic, 3 months :: $3
+- Shopify Basic, month 4 :: $39
+- Domain :: $15
+- Sample product :: $25
+- Ad test budget :: $300
+- Safety buffer :: $76
+  Caption: The worked example above. The ad budget is most of it; the shop itself costs little.
+  :::
+
 ## How it changes where you live
 
 ::: step If you are in the US

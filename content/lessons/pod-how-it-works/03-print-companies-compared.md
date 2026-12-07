@@ -68,6 +68,14 @@ Pick the company that has, in this order:
 
 Price comes fourth. A dollar cheaper is worth nothing if a buyer leaves a 1-star review.
 
+::: diagram flow Pick a print company in this order
+
+- The product you want :: for example a heavyweight T-shirt
+- A printer near your buyers :: US for US buyers, EU for EU buyers
+- A sample you're happy with
+- Price, last :: a dollar cheaper never beats a 1-star review
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Check the facts for your country

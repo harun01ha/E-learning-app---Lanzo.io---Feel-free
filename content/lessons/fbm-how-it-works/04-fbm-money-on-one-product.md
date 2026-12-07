@@ -72,11 +72,33 @@ Open the profit sheet from the "The money in plain numbers" phase and add a tab 
 
 The same product with FBA (from the FBA route's example) made **$7.58, a 30% margin**. For a small, light product that sells often, FBA usually wins: Amazon ships cheaper than you can, and the Prime badge lowers ad costs.
 
+::: diagram split Where a $24.99 sale goes (FBM, small product)
+
+- Landed cost :: $4.20
+- Referral fee :: $3.75
+- Shipping label :: $6.50
+- Packaging :: $0.40
+- Your time :: $1.25
+- Ads :: $4.50
+- Problem allowance :: $1.00
+  = Your profit :: $3.39
+  Caption: 14% margin. The same product with FBA left $7.58: small, light products usually do better with FBA.
+  :::
+
 ## Example 2: a heavy product
 
 FBM starts to win as products get heavy or bulky, because Amazon's fulfilment fees climb fast with weight. In one 2026 example from SellerSprite, a 35 lb product selling at $89.99 had FBA fees of over $50 a unit, against about $34 to ship it yourself. That gap is the profit.
 
 Run your own: put your product in both the FBA and FBM tabs. Use Amazon's **Revenue Calculator** for the FBA fee and a real label price for FBM.
+
+::: diagram compare Heavy products are where FBM wins
+A: FBA
+B: FBM
+
+- Small, light, sells often :: Usually wins | Usually costs more
+- A 35 lb product at $89.99 :: Over $50 in fees a unit | About $34 to ship it yourself
+  Caption: One 2026 example from SellerSprite. Run your own product through both tabs.
+  :::
 
 ## Our guidelines for a first product
 

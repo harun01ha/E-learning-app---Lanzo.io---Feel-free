@@ -33,6 +33,14 @@ A buyer who liked your first book is the easiest buyer for your second. Planning
 - Each book's back pages can point to the others (the "Write a non-fiction book" phase).
 - A consistent cover style makes your books recognisable in search (the "Cover design" phase).
 
+::: diagram flow How a series sells itself
+
+- A reader finishes book 1
+- The back pages point to book 2
+- Amazon's series page links them
+- The same cover style is easy to spot
+  :::
+
 ## Series ideas for each path
 
 | First book                      | Possible series                                              |

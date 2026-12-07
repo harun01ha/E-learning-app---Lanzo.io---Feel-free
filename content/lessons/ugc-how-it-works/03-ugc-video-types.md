@@ -33,6 +33,15 @@ Briefs use short names like "unboxing", "talking head" or "problem/solution". If
 
 Brands also use **app screen recordings** (for software), **green screen** (you in front of a page or review), and **"street-style" or reaction** videos. Learn the ten above first.
 
+::: diagram compare Talk to camera, or not
+A: You talk to camera
+B: No face needed
+
+- Trust :: Testimonial | Product B-roll with captions
+- Ads :: Talking head ad | Voiceover on B-roll
+- Show it :: Problem and solution, FAQ | Demo with hands only, unboxing
+  :::
+
 ## Hooks and versions
 
 Many briefs ask for **one video with several hooks**: the same video with two or three different opening lines. Brands test them in ads to see which stops more people. The "Make your first videos" phase has a full lesson on hooks.

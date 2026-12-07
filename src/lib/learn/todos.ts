@@ -23,6 +23,8 @@ export type TodoRecord = {
   updated: number;
   /** Deleted: kept so the other phone deletes it too. */
   deleted?: boolean;
+  /** Own to-dos added inside a lesson: that lesson's slug. */
+  lesson?: string;
 };
 
 export type TodoItem = {

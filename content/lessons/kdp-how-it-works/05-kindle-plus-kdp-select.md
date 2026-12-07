@@ -72,6 +72,16 @@ We use these in the launch phase (the "Reviews and launch" phase).
 | Promo tools        | Free days or Countdown Deals | Each store's own tools                       |
 | Best for           | New authors, fiction, series | Authors with readers on other stores         |
 
+::: diagram compare Exclusive or "wide"?
+A: KDP Select (exclusive)
+B: Wide (all stores)
+
+- Ebook stores :: Amazon only | Amazon, Apple, Kobo, Google Play…
+- Paid for pages read in Kindle+ :: Yes | No
+- Promo tools :: Free days or Countdown Deals | Each store's own
+- Best for :: New authors, fiction, series | Authors with readers elsewhere
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Make the comparison table

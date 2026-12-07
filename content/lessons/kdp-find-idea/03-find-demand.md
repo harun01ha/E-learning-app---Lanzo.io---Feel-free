@@ -36,6 +36,13 @@ A broad term like "colouring book" has tens of thousands of results. You can't c
 | Budget book    | Budget workbook     | Budget planner workbook for couples             |
 | Dog book       | Dog training book   | Puppy potty training guide for apartment owners |
 
+::: diagram flow Start broad, then go narrow
+
+- Broad :: colouring book (you can't compete)
+- Narrower :: food colouring book
+- Specific :: food colouring book for adults bold and easy
+  :::
+
 ## Method 1: The search bar (free)
 
 1. Open Amazon in a **private browser window** (so your history doesn't change suggestions).

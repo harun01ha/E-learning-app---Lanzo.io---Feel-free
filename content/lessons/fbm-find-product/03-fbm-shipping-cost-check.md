@@ -37,6 +37,13 @@ Shipping is usually your biggest cost after the product itself, and it's decided
 2. **Zone:** how far the parcel travels. In the mainland US, zones run from 1 (nearby) to 8 (across the country).
 3. **Service:** ground is cheapest; faster services cost more.
 
+::: diagram flow What sets a label price
+
+- Billable weight :: the higher of real and dimensional weight
+- Zone :: 1 (nearby) to 8 (across the US)
+- Service :: ground is cheapest
+  :::
+
 ## Dimensional weight in 2026
 
 Carriers charge big, light boxes as if they were heavier:

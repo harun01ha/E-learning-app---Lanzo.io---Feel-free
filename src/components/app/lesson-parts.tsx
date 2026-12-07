@@ -6,6 +6,7 @@ import { withoutReviewTags } from "@/lib/learn/review-tags";
 import type { LessonBlock, Part } from "@/lib/learn/steps";
 import type { Media, Resource, Tool } from "@/payload-types";
 
+import { Diagram } from "./diagram";
 import { InstructionalImage } from "./instructional-image";
 import { AffiliateLabel, RichText, rootNodes } from "./rich-text";
 
@@ -91,6 +92,8 @@ function Block({ block }: { block: LessonBlock }) {
       return isDoc<Media>(block.image) ? (
         <LessonImage media={block.image} caption={block.caption ?? undefined} />
       ) : null;
+    case "diagram":
+      return <Diagram data={block} />;
     case "callout":
       return (
         <Callout kind={block.kind}>

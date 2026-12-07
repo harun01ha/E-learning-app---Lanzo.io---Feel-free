@@ -72,6 +72,18 @@ The base price, shipping and sale price are **example figures** to show the meth
 
 About $7 a shirt, **before** any ads and before your own time. Printful's guide suggests aiming for a margin of 20 to 50%; this example sits near the bottom of that range.
 
+::: diagram split Where a $28 T-shirt sale goes (US shop)
+
+- Base price :: $12.00
+- Print company shipping :: $4.75
+- Etsy listing fee :: $0.20
+- Etsy transaction fee :: $1.82
+- Card fee :: $1.09
+- Problem allowance :: $0.84
+  = Your profit :: $7.30
+  Caption: The worked example above: a 26% margin, before any ads and your own time.
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Make the tab and the headers

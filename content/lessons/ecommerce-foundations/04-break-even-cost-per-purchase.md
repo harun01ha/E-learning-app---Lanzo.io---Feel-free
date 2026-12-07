@@ -28,6 +28,15 @@ In the worked example from the last lesson, profit before ads was $21.03. So:
 - Pay $21 per sale: you roughly break even.
 - Pay $30 per sale: you lose about $9 on every sale.
 
+::: diagram compare $21.03 profit before ads: what ads can cost
+A: You pay per sale in ads
+B: What each sale leaves you
+
+- Cheap sales :: $15 | about +$6
+- Break-even :: $21 | about $0
+- Expensive sales :: $30 | about -$9
+  :::
+
 ## ROAS, the other way to say it
 
 Ad platforms often show **ROAS** (return on ad spend): revenue ÷ ad spend. A ROAS of 2 means every $1 of ads brought $2 of sales.

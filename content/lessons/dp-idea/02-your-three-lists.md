@@ -54,6 +54,14 @@ Your best ideas appear on all three lists: **you know it, you've solved it, and 
 | Rock collecting             | Yes       | No                            | No                           | No    |
 | Etsy shop setup             | Some      | Yes (my own shop)             | Yes                          | Yes   |
 
+::: diagram flow Keep an idea only where all three meet
+
+- I know it
+- I solved it :: for myself or someone else
+- People pay for it :: books, apps, templates exist
+- Keep it
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Set a timer and write list 1

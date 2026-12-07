@@ -41,6 +41,14 @@ sources:
 - **Most editing:** documentary and story channels with many visuals per minute.
 - **Watch out:** relaxing and music channels can slip into "template" content if every video is the same. Each video needs its own idea.
 
+::: diagram flow Choose by risk and effort
+
+- Lowest copyright risk :: how-to, original stories, data explainers, your own gameplay
+- Most research :: history, explainers, finance: facts must be right
+- Most editing :: documentaries and stories with many visuals
+- Watch out :: ambient channels that repeat one template
+  :::
+
 ## Formats we don't teach
 
 Movie recaps, compilations, reading Reddit or news posts, re-uploaded clips and mass-produced AI videos (the "Faceless content rules" phase explains why). They depend on other people's work and often lose monetization.

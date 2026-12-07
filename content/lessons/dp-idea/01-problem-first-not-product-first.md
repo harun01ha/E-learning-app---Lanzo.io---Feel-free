@@ -28,6 +28,15 @@ Every product moves a buyer from where they are now to where they want to be:
 
 Your product is just the **vehicle** for that move. The format (PDF, template, app) matters much less than how quickly and clearly it closes the gap.
 
+::: diagram compare The gap your product closes
+A: Where they are now
+B: Where they want to be
+
+- Money :: Overspending, no idea where it goes | A budget they check every Sunday
+- Etsy :: Listings get no views | Clear titles, tags and photos
+- Teaching :: Sundays spent making worksheets | A ready set for the whole term
+  :::
+
 ## Signs of a good problem
 
 - **People already search for it.** They type it into Google, YouTube, Pinterest or Reddit.

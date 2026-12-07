@@ -36,6 +36,17 @@ You can start this business for almost nothing, and that's a trap too: it's easy
 
 **Example total:** $0 to about $60 a month. Check every price yourself; they change often.
 
+::: diagram flow Your 90 days at 5 hours a week
+
+- Weeks 1 to 3 :: find the idea
+- Week 4 :: plan, budget, rules
+- Weeks 5 to 8 :: plan with AI, then build
+- Week 9 :: shop live
+- Week 10 :: free starter product and emails
+- Weeks 10 to 12 :: get found
+- Week 13 :: launch
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Copy the budget

@@ -38,6 +38,16 @@ So, in this course:
 
 Some people do both, and some brands ask UGC creators to post too. That is a different service at a different price. Your route covers it later.
 
+::: diagram compare UGC creator vs. influencer
+A: UGC creator
+B: Influencer
+
+- The brand buys :: The video and the right to use it | Access to an audience
+- Who posts it :: Usually the brand | The influencer
+- Followers needed :: No | Yes
+- Price set by :: Video, package, usage rights | Reach and engagement
+  :::
+
 ## What brands are really paying for
 
 1. **A video that stops the scroll** in the first seconds (the "hook").
@@ -47,6 +57,15 @@ Some people do both, and some brands ask UGC creators to post too. That is a dif
 5. **Reliability:** on time, following the brief, easy to work with.
 
 Notice that "a lot of followers" is not on the list. Skill, honesty and reliability are.
+
+::: diagram flow What a brand really pays for
+
+- A hook :: stops the scroll in the first seconds
+- A clear, believable message :: one product, one problem
+- Usable files :: length, format, sound, light
+- Usage rights :: set time, set places
+- Reliability :: on time, follows the brief
+  :::
 
 ## What stays the same: honesty
 

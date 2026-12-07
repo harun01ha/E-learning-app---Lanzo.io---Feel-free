@@ -85,6 +85,14 @@ The 5-star reviews tell you **why** people buy: the words they use and what they
 Don't fight on price alone. A slightly better product with clear photos at the same price usually beats the cheapest copy.
 :::
 
+::: diagram flow Find your way in
+
+- Search like a buyer :: page one
+- Read the signals :: reviews, prices, sellers
+- Mine 1 to 3 star reviews :: problems you can fix
+- Read the good reviews :: what buyers love
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Record page one

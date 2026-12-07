@@ -51,6 +51,14 @@ A good sign: **several books** (not just one bestseller) on the first page with 
 
 These are our rough guidelines from how BSR behaves, not Amazon numbers.
 
+::: diagram flow How to read a Best Sellers Rank (Amazon.com Books)
+
+- Under 50,000 :: likely several copies a day
+- 50,000 to 200,000 :: some copies most weeks
+- Above about 500,000 :: rarely selling
+  Caption: Our rough guidelines. A good sign: several page-one books under about 100,000.
+  :::
+
 ## BSR to sales calculators
 
 Free tools (for example the BSR calculator from Self-Publishing Titans) turn a rank into an estimated number of sales a day. They're **estimates**. Different tools give different numbers. Use them to compare books, not to plan income.

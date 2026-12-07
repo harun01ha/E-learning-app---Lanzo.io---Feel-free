@@ -49,6 +49,14 @@ Score each niche you're considering from 1 to 3 on each question.
 
 Pick the one or two niches with the highest total.
 
+::: diagram flow Four questions for each niche
+
+- Do I really use these products?
+- Does real use show on camera?
+- Are brands advertising here? :: check the Meta Ad Library
+- Do I look like the buyer?
+  :::
+
 ## Niches to be careful with
 
 Some products come with strict rules on claims and ads. As a beginner, avoid making them your main niche:

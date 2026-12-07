@@ -59,6 +59,14 @@ On the cheapest marketplaces, **brands** pay from about **$69 to $99 a video**, 
 
 Extras such as ad usage rights, more hooks, raw footage, exclusivity and rush delivery are often charged on top. The "Portfolio and prices" phase covers them.
 
+::: diagram flow Reported price per video (US, 2026)
+
+- Beginner :: about $150 to $400
+- Intermediate :: about $400 to $1,000
+- Experienced :: about $1,000 to $3,000 or more
+  Caption: Reported ranges, not a promise. Your first paid videos are usually at the low end, or below.
+  :::
+
 ## The competition is real too
 
 UGC has been promoted heavily as an "easy side hustle", so many people offer it. Most send generic pitches and have weak portfolios. That is good news for you: a clear niche, good sound and light, strong hooks and a professional way of working put you ahead of most beginners.
@@ -78,6 +86,16 @@ What that means for you:
 - You use AI as a **helper**: ideas, script drafts, captions, sound cleanup, editing speed.
 - You never present an AI person as a real customer, and you don't make AI avatar videos as a service in this course.
 - You lean into what AI can't do: **real hands, real homes, real use, real reactions.**
+
+::: diagram compare People vs. AI avatars
+A: Under pressure from AI
+B: Where people still win
+
+- Scripts :: Reading a script to camera | Real use in a real home
+- Senses :: - | Touch, taste, texture
+- Reactions :: Generic | Honest reactions, unboxing
+  Caption: Platforms now ask for AI labels on realistic AI people, and fake "real customer" videos break the rules.
+  :::
 
 ## What this means for your plan
 

@@ -48,6 +48,18 @@ Score each idea that passed every check from 1 (weak) to 5 (strong):
 
 **Total = score × weight, added up.** These weights are this course's guidelines.
 
+::: diagram split What decides the score (weights)
+
+- FBM profit :: 3
+- Shipping gap vs FBA :: 2
+- Demand :: 2
+- Room to compete :: 2
+- FBM accepted :: 1
+- A problem you can fix :: 1
+- Easy to pack and ship :: 1
+  Caption: Profit counts three times. Then the winner must pass 20% margin after ads and 100% ROI.
+  :::
+
 ## Choose
 
 1. Rank your ideas by total score.

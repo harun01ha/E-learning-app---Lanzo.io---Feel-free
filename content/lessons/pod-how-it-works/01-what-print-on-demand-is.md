@@ -66,6 +66,15 @@ One print on demand order, from your shop to the print company and back to the b
 | Bring visitors and answer customers      | Reprint items they made wrong |
 | Handle returns and problems              |                               |
 
+::: diagram compare Who does what
+A: You
+B: The print company
+
+- Product :: Niche and designs | Blank products in stock
+- Each order :: Prices and listings | Print, pack, ship
+- Customers :: Visitors, answers, returns | Reprints of their mistakes
+  :::
+
 ## How it differs from dropshipping
 
 - **Your design is the product.** You aren't reselling a gadget; you're selling your idea on a blank. That makes it easier to stand out, and harder to copy legally.

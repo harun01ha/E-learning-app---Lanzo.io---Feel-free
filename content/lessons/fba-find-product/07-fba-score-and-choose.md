@@ -73,6 +73,14 @@ Write a short **product brief** for your winner. You'll send it to suppliers in 
 Don't launch three products at once to "spread the risk". It splits your money, your attention and your ad budget. One product, done well.
 :::
 
+::: diagram flow From shortlist to one product
+
+- Keep only ideas that passed
+- Score each 1 to 5
+- Profit sheet for the top two
+- Choose and write it down
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Make the score table

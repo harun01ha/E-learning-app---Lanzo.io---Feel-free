@@ -48,6 +48,14 @@ Meets two or three: good to go. Meets one or none: try a different wording, a di
 
 These numbers are our guidelines for a quick check, not proof of income.
 
+::: diagram flow Three signals in one afternoon
+
+- Job posts :: at least 5 a week for your exact service
+- Gigs :: 2 or 3 newer sellers with reviews
+- Local businesses :: 4 of 10 clearly have the problem
+  Caption: Our guidelines. Two or three met: good to go. One or none: try other wording, another client type or your next service.
+  :::
+
 ## Use the words clients use
 
 Clients rarely say "AI automation". They say "connect my Shopify orders to Google Sheets" or "stop copying leads by hand". Write down their exact phrases. You'll use them in your offer, profile and proposals.

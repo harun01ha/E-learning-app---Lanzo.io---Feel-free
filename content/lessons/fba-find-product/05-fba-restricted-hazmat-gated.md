@@ -37,6 +37,15 @@ A product can pass every sales and profit check and still be one you're not allo
 
 Categories and product types that commonly need approval include: automotive and powersports, button cell and coin batteries, children's toys, dietary supplements, grocery and gourmet food, jewellery, laser products, medical devices, and pesticides. Amazon's examples are not a full list.
 
+::: diagram flow Four kinds of limits, from worst
+
+- Prohibited :: nobody can sell it
+- Restricted :: allowed only under conditions
+- Approval needed ("gated") :: apply before you list
+- Regulated :: allowed, with legal rules and labels
+  Caption: For a first product: if it needs approval, skip it.
+  :::
+
 ## How to check a product idea
 
 **See this screen:** [Amazon: Sell on Amazon FAQ](https://sell.amazon.com/learn/faq)

@@ -48,6 +48,16 @@ FBM has fewer Amazon fees than FBA, which makes it look cheap. But you take over
 
 For a beginner selling more than about 40 items a month, the Professional plan works out cheaper, and you need it for ads and most reports.
 
+::: diagram compare What one FBM order costs you
+A: Paid to Amazon
+B: Paid by you, outside Amazon
+
+- Every month :: Professional plan, $39.99 | Storage at home is free
+- Every sale :: Referral fee, often 15% of item + shipping | Label and packaging
+- Problems :: 20% of the referral fee on refunds, up to $5 | Return labels, lost parcels
+- Optional :: Ads | Your time (count it)
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Open a fee tab

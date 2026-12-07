@@ -58,6 +58,15 @@ Fiverr's 2026 Business Trends Index (June 2026) compared searches on Fiverr from
 - Vibe coding: +61%
 - AI voice agents: +49%
 
+::: diagram compare What shrank and what grew
+A: Shrank (2023 study of Upwork)
+B: Grew in 2025 (Upwork categories)
+
+- Writing :: Proofreading, copy editing: jobs about -2% | AI video generation and editing: +329%
+- Images :: Design, image editing: jobs about -4% | AI integration: +178%
+- Pattern :: Simple tasks AI does "well enough" | AI data annotation: +154%
+  :::
+
 ## Do it, step by step
 
 ::: step 1. Mark your current skills
