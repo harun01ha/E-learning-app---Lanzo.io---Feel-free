@@ -1,4 +1,4 @@
-import { Target } from "lucide-react";
+import { ExternalLink, Target } from "lucide-react";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 
@@ -21,6 +21,7 @@ import { appUserId } from "@/lib/billing/revenuecat";
 import { webOffer } from "@/lib/billing/web";
 import { cms } from "@/lib/learn/payload";
 import { loadLesson } from "@/lib/learn/lesson";
+import { type LessonLink, lessonLinks } from "@/lib/learn/platform-links";
 import { loadAffiliateLinks, loadPacks } from "@/lib/learn/packs";
 import {
   SETUP_SLUG,
@@ -65,6 +66,9 @@ async function LessonScreen({ params }: { params: Params }) {
         const i = all.findIndex((l) => l.slug === slug);
         if (!route || !lesson || i < 0) notFound();
         const place = all[i];
+        // Plain official links (never referral links), from the lesson as
+        // written.
+        const links = lessonLinks(loaded);
         const next = all[i + 1];
         const isSetup = route.slug === SETUP_SLUG;
         const inPhase = phaseLessons(place.phase);
@@ -161,7 +165,10 @@ async function LessonScreen({ params }: { params: Params }) {
               }
               backHref={`/learn/routes/${route.slug}`}
               routeStarts={isSetup ? (routeStarts ?? {}) : undefined}
-              steps={buildSteps(lesson).map((s) => toPlayerStep(s, lesson))}
+              steps={buildSteps(lesson).map((s) =>
+                toPlayerStep(s, lesson, links),
+              )}
+              links={links}
               next={
                 next
                   ? {
@@ -188,10 +195,14 @@ async function LessonScreen({ params }: { params: Params }) {
   );
 }
 
-function toPlayerStep(s: StepSpec, lesson: Lesson): PlayerStep {
+function toPlayerStep(
+  s: StepSpec,
+  lesson: Lesson,
+  links: LessonLink[],
+): PlayerStep {
   switch (s.kind) {
     case "intro":
-      return { ...s, body: <Intro lesson={lesson} /> };
+      return { ...s, body: <Intro lesson={lesson} links={links} /> };
     case "content": {
       const first = s.parts[0];
       return {
@@ -222,7 +233,8 @@ function toPlayerStep(s: StepSpec, lesson: Lesson): PlayerStep {
 const difficultyText = { easy: "Easy", medium: "Medium", hard: "Hard" };
 
 /** Step 1: what you'll do, what you'll have at the end, and why. */
-function Intro({ lesson }: { lesson: Lesson }) {
+function Intro({ lesson, links }: { lesson: Lesson; links: LessonLink[] }) {
+  const shown = links.filter((l) => l.from === "mentioned").slice(0, 8);
   const why = rootNodes(lesson.whyItMatters);
   const meta = [
     lesson.estMinutes && `About ${lesson.estMinutes} min`,
@@ -252,6 +264,36 @@ function Intro({ lesson }: { lesson: Lesson }) {
             Why this matters
           </h2>
           <RichText nodes={why} />
+        </section>
+      )}
+      {shown.length > 0 && (
+        // On a laptop the same links sit in the panel next to the lesson.
+        <section aria-labelledby="intro-links" className="space-y-2 lg:hidden">
+          <h2
+            id="intro-links"
+            className="text-muted-foreground text-sm font-semibold"
+          >
+            Sites you&apos;ll use
+          </h2>
+          <ul className="flex flex-wrap gap-2">
+            {shown.map((l) => (
+              <li key={l.url}>
+                <a
+                  href={l.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-card focus-visible:ring-ring/50 inline-flex min-h-11 items-center gap-1.5 rounded-full border px-3.5 text-sm font-semibold outline-none focus-visible:ring-[3px]"
+                >
+                  {l.name}
+                  <ExternalLink
+                    className="text-muted-foreground size-3.5"
+                    aria-hidden="true"
+                  />
+                  <span className="sr-only">(opens in a new tab)</span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
       {meta.length > 0 && (

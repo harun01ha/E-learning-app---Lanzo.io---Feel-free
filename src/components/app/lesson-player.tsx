@@ -29,12 +29,19 @@ import { Confetti } from "@/components/learn/confetti";
 import { NoteBox } from "@/components/learn/note-box";
 import { CHECK_SCORE } from "@/lib/learn/rewards";
 import { completionCue, completionMoment } from "@/lib/mascot/mascot";
+import type { LessonLink } from "@/lib/learn/platform-links";
 import { cn } from "@/lib/utils";
 
 import { feedback, preloadSounds, setSoundOn, soundOn } from "./feedback";
 import { useJourney } from "./journey";
 import { type CheckOption, KnowledgeCheck } from "./knowledge-check";
 import { LessonChecklist } from "./lesson-checklist";
+import {
+  ChecklistPanel,
+  LinksPanel,
+  NotesPanel,
+  SideSheet,
+} from "./lesson-side";
 import { ShareButton } from "./share-button";
 import {
   type LessonWork,
@@ -46,6 +53,7 @@ import {
   setOpenAction,
   setCheckResult,
   setLast,
+  SUMMARY_NOTE,
   useProgress,
 } from "./progress";
 import { Shark, SharkPose } from "./shark";
@@ -123,6 +131,8 @@ type Props = {
   routeStarts?: Record<string, RouteStart>;
   /** The reward pack this lesson's action unlocks, if any. */
   unlocks?: { title: string; files: number } | null;
+  /** Official websites of the platforms the lesson names, and its links. */
+  links?: LessonLink[];
 };
 
 const emptyWork: LessonWork = {
@@ -214,6 +224,17 @@ export function LessonPlayer(p: Props) {
   const store = (next: LessonWork) => {
     setWork(next);
     return saveWork(p.lesson.slug, next);
+  };
+
+  // The learner's summary saves a moment after typing stops, so it reads
+  // the latest saved work instead of the one from when typing started.
+  const summary = work.notes[SUMMARY_NOTE] ?? "";
+  const saveSummary = (text: string) => {
+    const saved = readWork(p.lesson.slug);
+    const notes = { ...saved.notes, [SUMMARY_NOTE]: text };
+    const ok = saveWork(p.lesson.slug, { ...saved, notes });
+    setWork((w) => ({ ...w, notes: { ...w.notes, [SUMMARY_NOTE]: text } }));
+    return ok;
   };
 
   const go = (to: number) => {
@@ -341,6 +362,20 @@ export function LessonPlayer(p: Props) {
         quizDone={Boolean(journey?.quizDone)}
         actionOpen={lastTask >= 0 && !work.actions[lastTask]}
         earned={earned}
+        notes={
+          loaded ? (
+            <NoteBox
+              label="Before you go: what did you learn?"
+              hint="Optional. Kept on this device in My notes."
+              placeholder="In my own words…"
+              value={summary}
+              onSave={saveSummary}
+              max={3000}
+              rows={3}
+              savedText="Saved to My notes"
+            />
+          ) : null
+        }
       />
     );
 
@@ -364,205 +399,270 @@ export function LessonPlayer(p: Props) {
   const last = step === p.steps.length - 1;
   const kind = stepKind(s);
 
+  const links = p.links ?? [];
+  const sideSteps = p.steps.map((x) => ({ title: x.title, kind: x.kind }));
+  const action =
+    lastTask >= 0
+      ? {
+          title: p.steps[lastTask].title,
+          done: Boolean(work.actions[lastTask]),
+          onToggle: (on: boolean) => confirmAction(lastTask, on),
+        }
+      : null;
+  const notesPanel = (rows?: number) =>
+    loaded ? (
+      <NotesPanel value={summary} onSave={saveSummary} rows={rows} />
+    ) : (
+      <div className="bg-muted h-48 animate-pulse rounded-2xl" />
+    );
+
   return (
-    <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pb-32 lg:max-w-2xl">
-      <header className="bg-background/95 sticky top-[env(safe-area-inset-top)] z-10 -mx-4 px-4 pt-1 pb-3 backdrop-blur lg:pt-4">
-        <div className="flex items-center gap-1">
-          <Link
-            href={backHref}
-            aria-label="Back to the roadmap"
-            className="focus-visible:ring-ring/50 -ml-2 inline-flex size-11 shrink-0 items-center justify-center rounded-full outline-none focus-visible:ring-[3px]"
-          >
-            <ArrowLeft className="size-5" aria-hidden="true" />
-          </Link>
-          <Link
-            href={backHref}
-            className="focus-visible:ring-ring/50 min-w-0 flex-1 rounded-lg py-1 outline-none focus-visible:ring-[3px]"
-          >
-            <span className="text-muted-foreground block truncate text-xs font-medium">
-              {p.place
-                ? `Phase ${p.place.phaseN} of ${p.place.phaseTotal} · ${p.route.name}`
-                : "Setup"}
-            </span>
-            <span className="block truncate text-sm font-semibold">
-              {p.place ? p.place.phaseTitle : "Done once, for every route"}
-            </span>
-          </Link>
-          <span className="bg-primary-soft text-primary-ink shrink-0 rounded-full px-2.5 py-1 text-xs font-bold tabular-nums">
-            Lesson {p.place ? p.place.lessonN : p.lesson.n} of{" "}
-            {p.place ? p.place.lessonTotal : p.lesson.total}
-          </span>
-        </div>
-        <StepBar
-          steps={p.steps}
-          current={step}
-          reached={work.maxStep}
-          onGo={go}
-        />
-      </header>
-
-      <section
-        key={step}
-        className="animate-rise-in mt-4 space-y-5"
-        aria-labelledby="step-title"
-      >
-        <div className="space-y-1.5">
-          {step > 0 && (
-            <p className="text-muted-foreground truncate text-sm">
-              {p.lesson.title}
-            </p>
-          )}
-          <p
-            className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm"
-            aria-live="polite"
-          >
-            {step > 0 && (
-              <span
-                className={cn(
-                  "inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-bold tracking-wide uppercase",
-                  kind.tone,
-                )}
-              >
-                <kind.icon className="size-3.5" aria-hidden="true" />
-                {kind.label}
+    <div className={LAYOUT}>
+      <div className="mx-auto flex w-full max-w-xl flex-col lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:max-w-2xl xl:col-start-2">
+        <header className="bg-background/95 sticky top-[env(safe-area-inset-top)] z-10 -mx-4 px-4 pt-1 pb-3 backdrop-blur lg:pt-4">
+          <div className="flex items-center gap-1">
+            <Link
+              href={backHref}
+              aria-label="Back to the roadmap"
+              className="focus-visible:ring-ring/50 -ml-2 inline-flex size-11 shrink-0 items-center justify-center rounded-full outline-none focus-visible:ring-[3px]"
+            >
+              <ArrowLeft className="size-5" aria-hidden="true" />
+            </Link>
+            <Link
+              href={backHref}
+              className="focus-visible:ring-ring/50 min-w-0 flex-1 rounded-lg py-1 outline-none focus-visible:ring-[3px]"
+            >
+              <span className="text-muted-foreground block truncate text-xs font-medium">
+                {p.place
+                  ? `Phase ${p.place.phaseN} of ${p.place.phaseTotal} · ${p.route.name}`
+                  : "Setup"}
               </span>
+              <span className="block truncate text-sm font-semibold">
+                {p.place ? p.place.phaseTitle : "Done once, for every route"}
+              </span>
+            </Link>
+            <span className="bg-primary-soft text-primary-ink shrink-0 rounded-full px-2.5 py-1 text-xs font-bold tabular-nums">
+              Lesson {p.place ? p.place.lessonN : p.lesson.n} of{" "}
+              {p.place ? p.place.lessonTotal : p.lesson.total}
+            </span>
+            <SideSheet>
+              {notesPanel(6)}
+              <ChecklistPanel
+                steps={sideSteps}
+                current={step}
+                reached={work.maxStep}
+                onGo={go}
+                action={action}
+                lesson={p.lesson.slug}
+              />
+              <LinksPanel links={links} />
+            </SideSheet>
+          </div>
+          <StepBar
+            steps={p.steps}
+            current={step}
+            reached={work.maxStep}
+            onGo={go}
+          />
+        </header>
+
+        <section
+          key={step}
+          className="animate-rise-in mt-4 space-y-5"
+          aria-labelledby="step-title"
+        >
+          <div className="space-y-1.5">
+            {step > 0 && (
+              <p className="text-muted-foreground truncate text-sm">
+                {p.lesson.title}
+              </p>
             )}
-            <span className="text-primary-ink font-semibold">
-              Step {step + 1} of {p.steps.length}
-            </span>
-            <span className="text-muted-foreground">
-              about {minutesFrom(step)} min left
-            </span>
-          </p>
-          {step === 0 ? (
-            <h1
-              id="step-title"
-              ref={heading}
-              tabIndex={-1}
-              className="font-display text-3xl leading-tight font-bold outline-none"
+            <p
+              className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm"
+              aria-live="polite"
             >
-              {p.lesson.title}
-            </h1>
-          ) : (
-            <h2
-              id="step-title"
-              ref={heading}
-              tabIndex={-1}
-              className="font-display text-2xl leading-tight font-bold outline-none"
-            >
-              {s.title}
-            </h2>
-          )}
-          {step === 0 && doneBefore && (
-            <p className="text-success-ink inline-flex items-center gap-1.5 pt-1 text-sm font-semibold">
-              <CircleCheck className="size-4" aria-hidden="true" />
-              You finished this lesson before
+              {step > 0 && (
+                <span
+                  className={cn(
+                    "inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-bold tracking-wide uppercase",
+                    kind.tone,
+                  )}
+                >
+                  <kind.icon className="size-3.5" aria-hidden="true" />
+                  {kind.label}
+                </span>
+              )}
+              <span className="text-primary-ink font-semibold">
+                Step {step + 1} of {p.steps.length}
+              </span>
+              <span className="text-muted-foreground">
+                about {minutesFrom(step)} min left
+              </span>
             </p>
+            {step === 0 ? (
+              <h1
+                id="step-title"
+                ref={heading}
+                tabIndex={-1}
+                className="font-display text-3xl leading-tight font-bold outline-none"
+              >
+                {p.lesson.title}
+              </h1>
+            ) : (
+              <h2
+                id="step-title"
+                ref={heading}
+                tabIndex={-1}
+                className="font-display text-2xl leading-tight font-bold outline-none"
+              >
+                {s.title}
+              </h2>
+            )}
+            {step === 0 && doneBefore && (
+              <p className="text-success-ink inline-flex items-center gap-1.5 pt-1 text-sm font-semibold">
+                <CircleCheck className="size-4" aria-hidden="true" />
+                You finished this lesson before
+              </p>
+            )}
+          </div>
+
+          {s.kind === "task" ? (
+            <ActionCard
+              shark={<Shark moment="action" seed={p.lesson.slug} size="sm" />}
+              doneWhen={step === lastTask ? p.lesson.outcome : ""}
+              confirmed={work.actions[step] ?? false}
+              onConfirm={(on) => confirmAction(step, on)}
+              loaded={loaded}
+              proof={
+                loaded && s.proof === "note" ? (
+                  <NoteBox
+                    label="Your note (optional)"
+                    hint="A few lines is plenty. Only you can see it."
+                    placeholder="Write what you did or found…"
+                    value={work.notes[step] ?? ""}
+                    onSave={(note) =>
+                      store({ ...work, notes: { ...work.notes, [step]: note } })
+                    }
+                  />
+                ) : loaded && s.proof === "link" ? (
+                  <LinkBox
+                    value={work.notes[step] ?? ""}
+                    onSave={(link) =>
+                      store({ ...work, notes: { ...work.notes, [step]: link } })
+                    }
+                  />
+                ) : null
+              }
+            >
+              {s.body}
+            </ActionCard>
+          ) : s.how ? (
+            <div className="bg-card rounded-3xl border p-4 shadow-sm">
+              {s.body}
+            </div>
+          ) : (
+            s.body
+          )}
+
+          {s.kind === "check" && loaded && s.check && (
+            <KnowledgeCheck
+              key={step}
+              {...s.check}
+              picks={work.answers?.[step] ?? []}
+              onPick={(i) => {
+                const before = work.answers?.[step] ?? [];
+                track("check_answered", {
+                  lesson: p.lesson.slug,
+                  right: Boolean(s.check!.options[i]?.correct),
+                  firstTry: before.length === 0,
+                });
+                if (s.check!.options[i]?.correct)
+                  setCheckResult(
+                    `${p.lesson.slug}#${step}`,
+                    before.length === 0
+                      ? CHECK_SCORE.firstTry
+                      : CHECK_SCORE.later,
+                  );
+                store({
+                  ...work,
+                  answers: { ...work.answers, [step]: [...before, i] },
+                });
+              }}
+            />
+          )}
+
+          {s.kind === "checklist" && loaded && s.items && (
+            <LessonChecklist
+              items={s.items}
+              checked={s.items.map((_, i) => work.checked[step]?.[i] ?? false)}
+              onChange={(checked) =>
+                store({
+                  ...work,
+                  checked: { ...work.checked, [step]: checked },
+                })
+              }
+            />
+          )}
+        </section>
+      </div>
+
+      <aside
+        aria-label="Lesson checklist"
+        className="hidden lg:col-start-2 lg:row-start-1 lg:block xl:col-start-1 xl:row-span-2"
+      >
+        <div className="bg-card rounded-3xl border p-4 lg:mt-4 lg:max-h-[38dvh] lg:overflow-y-auto xl:sticky xl:top-4 xl:max-h-[calc(100dvh-8rem)]">
+          <ChecklistPanel
+            steps={sideSteps}
+            current={step}
+            reached={work.maxStep}
+            onGo={go}
+            action={action}
+            lesson={p.lesson.slug}
+          />
+        </div>
+      </aside>
+      <aside
+        aria-label="My notes"
+        className="hidden lg:col-start-2 lg:row-start-2 lg:block xl:col-start-3 xl:row-span-2 xl:row-start-1"
+      >
+        <div className="mt-4 space-y-6 lg:sticky lg:top-4 lg:max-h-[calc(100dvh-8rem)] lg:overflow-y-auto">
+          <div className="bg-card rounded-3xl border p-4">{notesPanel(7)}</div>
+          {links.length > 0 && (
+            <div className="bg-card rounded-3xl border p-4">
+              <LinksPanel links={links} />
+            </div>
           )}
         </div>
-
-        {s.kind === "task" ? (
-          <ActionCard
-            shark={<Shark moment="action" seed={p.lesson.slug} size="sm" />}
-            doneWhen={step === lastTask ? p.lesson.outcome : ""}
-            confirmed={work.actions[step] ?? false}
-            onConfirm={(on) => confirmAction(step, on)}
-            loaded={loaded}
-            proof={
-              loaded && s.proof === "note" ? (
-                <NoteBox
-                  label="Your note (optional)"
-                  hint="A few lines is plenty. Only you can see it."
-                  placeholder="Write what you did or found…"
-                  value={work.notes[step] ?? ""}
-                  onSave={(note) =>
-                    store({ ...work, notes: { ...work.notes, [step]: note } })
-                  }
-                />
-              ) : loaded && s.proof === "link" ? (
-                <LinkBox
-                  value={work.notes[step] ?? ""}
-                  onSave={(link) =>
-                    store({ ...work, notes: { ...work.notes, [step]: link } })
-                  }
-                />
-              ) : null
-            }
-          >
-            {s.body}
-          </ActionCard>
-        ) : s.how ? (
-          <div className="bg-card rounded-3xl border p-4 shadow-sm">
-            {s.body}
-          </div>
-        ) : (
-          s.body
-        )}
-
-        {s.kind === "check" && loaded && s.check && (
-          <KnowledgeCheck
-            key={step}
-            {...s.check}
-            picks={work.answers?.[step] ?? []}
-            onPick={(i) => {
-              const before = work.answers?.[step] ?? [];
-              track("check_answered", {
-                lesson: p.lesson.slug,
-                right: Boolean(s.check!.options[i]?.correct),
-                firstTry: before.length === 0,
-              });
-              if (s.check!.options[i]?.correct)
-                setCheckResult(
-                  `${p.lesson.slug}#${step}`,
-                  before.length === 0
-                    ? CHECK_SCORE.firstTry
-                    : CHECK_SCORE.later,
-                );
-              store({
-                ...work,
-                answers: { ...work.answers, [step]: [...before, i] },
-              });
-            }}
-          />
-        )}
-
-        {s.kind === "checklist" && loaded && s.items && (
-          <LessonChecklist
-            items={s.items}
-            checked={s.items.map((_, i) => work.checked[step]?.[i] ?? false)}
-            onChange={(checked) =>
-              store({ ...work, checked: { ...work.checked, [step]: checked } })
-            }
-          />
-        )}
-      </section>
+      </aside>
 
       <nav
         aria-label="Lesson steps"
-        className="bg-background/95 fixed inset-x-0 bottom-0 z-10 border-t px-4 pt-2.5 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur"
+        className="bg-background/95 fixed inset-x-0 bottom-0 z-10 border-t pt-2.5 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur"
       >
-        <div className="mx-auto flex max-w-xl gap-3 lg:max-w-2xl">
-          {step > 0 && (
+        <div className={cn(LAYOUT, "pb-0")}>
+          <div className="mx-auto flex w-full max-w-xl gap-3 lg:col-start-1 lg:max-w-2xl xl:col-start-2">
+            {step > 0 && (
+              <button
+                type="button"
+                onClick={() => go(step - 1)}
+                className={cn(secondaryButton, "flex-1")}
+              >
+                Back
+              </button>
+            )}
             <button
               type="button"
-              onClick={() => go(step - 1)}
-              className={cn(secondaryButton, "flex-1")}
+              onClick={() => (last ? finish() : go(step + 1))}
+              className={cn(primaryButton, "flex-[2]")}
             >
-              Back
+              {last ? "Finish lesson" : "Next"}
+              {last ? (
+                <Check className="size-4" aria-hidden="true" />
+              ) : (
+                <ArrowRight className="size-4" aria-hidden="true" />
+              )}
             </button>
-          )}
-          <button
-            type="button"
-            onClick={() => (last ? finish() : go(step + 1))}
-            className={cn(primaryButton, "flex-[2]")}
-          >
-            {last ? "Finish lesson" : "Next"}
-            {last ? (
-              <Check className="size-4" aria-hidden="true" />
-            ) : (
-              <ArrowRight className="size-4" aria-hidden="true" />
-            )}
-          </button>
+          </div>
         </div>
         <p className="text-muted-foreground mt-1.5 hidden text-center text-xs lg:block">
           Tip: the ← and → keys move between steps.
@@ -571,6 +671,14 @@ export function LessonPlayer(p: Props) {
     </div>
   );
 }
+
+/**
+ * Phone: one column. Laptop: the step, with the lesson checklist and My
+ * notes on the right. Wide screen: checklist on the left, notes on the
+ * right. The bottom buttons line up with the step in every case.
+ */
+const LAYOUT =
+  "mx-auto w-full flex-1 px-4 pb-32 lg:grid lg:max-w-6xl lg:grid-cols-[minmax(0,1fr)_19rem] lg:content-start lg:gap-x-10 xl:max-w-[88rem] xl:grid-cols-[17rem_minmax(0,1fr)_20rem]";
 
 const KINDS = {
   how: {
@@ -931,12 +1039,14 @@ function Completion({
   earned,
   unlocks,
   place,
+  notes,
 }: Props & {
   milestone: string | null;
   actionOpen: boolean;
   after: RouteStart | null;
   quizDone: boolean;
   earned: Earned | null;
+  notes: ReactNode;
 }) {
   const isSetup = Boolean(routeStarts);
   const moment = completionMoment({
@@ -1090,6 +1200,8 @@ function Completion({
           <p className="mt-1 text-lg font-semibold">{milestone}</p>
         </section>
       )}
+
+      {notes && <div className="mt-6">{notes}</div>}
 
       {isSetup && !next && (
         <section className="bg-success-soft mt-6 rounded-2xl p-4">

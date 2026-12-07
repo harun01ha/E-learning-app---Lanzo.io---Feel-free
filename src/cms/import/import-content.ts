@@ -309,6 +309,7 @@ export async function importContent(
           return [{ ...b, instructions: toRichText(b.instructions) }];
         case "checklist":
         case "knowledgeCheck":
+        case "diagram":
           return [b];
         case "resource": {
           const id = resourceIds.get(b.url);

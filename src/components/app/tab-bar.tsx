@@ -64,7 +64,8 @@ export function isLessonPath(path: string) {
 }
 
 function activeTab(path: string) {
-  if (path.startsWith("/learn/todo")) return "/learn/todo";
+  if (path.startsWith("/learn/todo") || path.startsWith("/learn/notes"))
+    return "/learn/todo";
   if (path.startsWith("/learn/routes") || path.startsWith("/learn/search"))
     return "/learn/routes";
   if (

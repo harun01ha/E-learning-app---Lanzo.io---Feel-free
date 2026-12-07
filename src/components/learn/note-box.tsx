@@ -3,8 +3,6 @@
 import { Check, LoaderCircle } from "lucide-react";
 import { useEffect, useId, useRef, useState } from "react";
 
-const MAX = 600;
-
 /**
  * The learner's task note. Saves itself shortly after they stop typing and
  * says so ("Saving…" → "Saved"). The parent decides where it is stored.
@@ -15,12 +13,18 @@ export function NoteBox({
   placeholder,
   value,
   onSave,
+  max = 600,
+  rows = 5,
+  savedText = "Saved to your plan",
 }: {
   label: string;
   hint: string;
   placeholder: string;
   value: string;
   onSave: (text: string) => boolean;
+  max?: number;
+  rows?: number;
+  savedText?: string;
 }) {
   const id = useId();
   const [text, setText] = useState(value);
@@ -62,7 +66,7 @@ export function NoteBox({
           {status === "saved" && (
             <>
               <Check className="text-success-ink size-3.5" aria-hidden="true" />
-              Saved to your plan
+              {savedText}
             </>
           )}
           {status === "error" && "Couldn't save in this browser"}
@@ -71,8 +75,8 @@ export function NoteBox({
       <textarea
         id={id}
         value={text}
-        maxLength={MAX}
-        rows={5}
+        maxLength={max}
+        rows={rows}
         placeholder={placeholder}
         aria-describedby={`${id}-hint`}
         onChange={(e) => change(e.target.value)}
@@ -84,7 +88,7 @@ export function NoteBox({
       >
         <span>{hint}</span>
         <span className="tabular-nums">
-          {text.length}/{MAX}
+          {text.length}/{max}
         </span>
       </p>
     </div>

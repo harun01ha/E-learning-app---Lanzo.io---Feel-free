@@ -15,6 +15,7 @@ import * as migration_20261126_105655_review_board from './20261126_105655_revie
 import * as migration_20261126_110853_beta_web_signup from './20261126_110853_beta_web_signup';
 import * as migration_20261127_175022_web_payments from './20261127_175022_web_payments';
 import * as migration_20261129_112054_live_presence from './20261129_112054_live_presence';
+import * as migration_20261207_103447_lesson_diagrams from './20261207_103447_lesson_diagrams';
 
 export const migrations = [
   {
@@ -100,6 +101,11 @@ export const migrations = [
   {
     up: migration_20261129_112054_live_presence.up,
     down: migration_20261129_112054_live_presence.down,
-    name: '20261129_112054_live_presence'
+    name: '20261129_112054_live_presence',
+  },
+  {
+    up: migration_20261207_103447_lesson_diagrams.up,
+    down: migration_20261207_103447_lesson_diagrams.down,
+    name: '20261207_103447_lesson_diagrams'
   },
 ];

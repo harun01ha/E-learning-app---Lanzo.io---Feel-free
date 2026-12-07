@@ -444,6 +444,32 @@ export interface Lesson {
             blockType: 'knowledgeCheck';
           }
         | {
+            kind: 'flow' | 'compare' | 'split';
+            title: string;
+            /**
+             * Compare only: the first option.
+             */
+            columnA?: string | null;
+            /**
+             * Compare only: the second option.
+             */
+            columnB?: string | null;
+            items: {
+              label: string;
+              a?: string | null;
+              b?: string | null;
+              /**
+               * Split only: the size of this part.
+               */
+              value?: number | null;
+              id?: string | null;
+            }[];
+            caption?: string | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'diagram';
+          }
+        | {
             body: {
               root: {
                 type: string;
@@ -1162,6 +1188,26 @@ export interface LessonsSelect<T extends boolean = true> {
                     feedback?: T;
                     id?: T;
                   };
+              id?: T;
+              blockName?: T;
+            };
+        diagram?:
+          | T
+          | {
+              kind?: T;
+              title?: T;
+              columnA?: T;
+              columnB?: T;
+              items?:
+                | T
+                | {
+                    label?: T;
+                    a?: T;
+                    b?: T;
+                    value?: T;
+                    id?: T;
+                  };
+              caption?: T;
               id?: T;
               blockName?: T;
             };
